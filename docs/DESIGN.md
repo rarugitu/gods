@@ -27,6 +27,8 @@ Every page wears the design, the public "coming soon" page included. `npm run de
 | `src/styles/design.css` | The look: it places the parts of a page. Not in a layer, so it wins over the structure |
 | `src/styles/fonts.css` | Which font file draws which characters |
 | `src/fonts/` | The font files, their origin and licences |
+| `public/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The icon: the N of the name on white, over the three accent colours. The SVG is the drawing; the other two are made from it, for browsers that ask for them |
+| `src/lib/short-words.ts` | Binds short Polish words („w", „z", „i") to the next word in the finished page. The stored texts, their fingerprints and the search do not know of it. Which words they are is in `src/i18n/pl.yaml` |
 
 ## 3. Values
 
@@ -75,20 +77,52 @@ In the order of reading: pantheon, name and original form; artwork; summary; the
 | Other versions | `GodPage.astro` | A version without a title of its own gets no heading |
 | Not known | `Part.astro` | "Not known from the sources." in the place of the part |
 
-The family tree (phase 2), lists, search and the error link (M4) have no place marked on the page. The tree would follow the relatives; the error link would follow the sources.
+The family tree (phase 2) has no place marked on the page. It would follow the relatives.
+
+### Lists and search
+
+Styles: `src/styles/lists.css`. Scripts: `public/scripts/`.
+
+| Part | Component | Rule |
+|---|---|---|
+| Menu | `Base.astro` | The list of all gods and the search, beside the site's name. Only when the build has these pages |
+| Card of a god | `GodCards.astro` | The artwork whole on the wall of its pantheon, then name, original form and domains. The name is the link, and the whole card can be clicked. The artwork is silent for a screen reader, because the name follows. An AI image says so here too |
+| List of all gods | `BrowsePage.astro` | One part per pantheon, in its colour. Two filters, pantheon and domain; each choice says how many gods it would show, and one that would show none cannot be chosen |
+| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other spellings, then the mythology, facts and headings, then the text. When a word names a mythology, "roman god", the plain pages come last |
+| Mythologies on the start page | `HomePage.astro` | One panel per pantheon with the names of its gods |
+
+- **Without scripts**, or when a script does not load, the list is whole. In the place of the filters and of the search field stands a sentence that says why they are not there, and the search page has the links to the lists.
+- **The filters and the searched words stand behind `#` in the address**, which a browser never sends to a server. A filtered list can be linked, and the Back button returns to it. The scripts store nothing.
+- **The index of the search** is one file per language, made by the build from the texts the pages show, and loaded when the reader first looks for something. The public build is checked word for word: the index holds nothing that its public pages do not.
+- **A word is found from its beginning.** Accents, capitals, ł, ø, þ and æ do not matter. There is no list of inflected forms.
+
+### Sources, glossary and footer
+
+Styles: `src/styles/sources.css`.
+
+| Part | Component | Rule |
+|---|---|---|
+| List of the sources | `SourcesPage.astro` | A numbered list, not a table, so that it reads at 320 px: rank and title, then the facts with their names. One column on a phone, two from 60 rem. The title of a book in another language carries that language |
+| Entry of the glossary | `GlossaryPage.astro` | Under the text, the pages and the entries that lead to it. Two pages of one name are told apart by their pantheon |
+| Footer | `SiteFooter.astro` | Sources, glossary and the plain pages, as far as the build has them; the link that reports an error, with a line that says what it does. The "coming soon" site has no footer. Not printed |
+
+- **The report link is a plain link** to a new issue on GitHub (`issues` in `site.config.json`) with the page's address and language in it. The page sends nothing. "Not found" cannot know the address that was asked for, so its report asks the reader for it.
 
 ## 5. Rules
 
 1. **Colour never carries meaning alone.** Links in text are underlined, and the pantheon is named in words.
 2. **Contrast:** 4.5:1 for all text, on the page, the surface and the wall, for every accent.
 3. **Focus** is a ring of 3 px in the accent colour, on everything that takes it.
-4. **Targets** are at least 24 by 24 px, or part of a sentence.
+4. **Targets** are at least 24 by 24 px, or part of a sentence. Nothing may lie on them.
 5. **Nothing scrolls sideways** from 320 px up, except a wide table inside its own frame.
-6. **Foreign words carry their language** (`lang`), and every letter is drawn by the site's fonts.
+6. **Foreign words carry their language** (`lang`), the titles of books in the notes too, and every letter is drawn by the site's fonts.
 7. **Movement:** one, the skip link sliding in, and none when the reader asks for reduced motion.
-8. **Print:** no navigation, draft notice or wall; smaller sizes; sources in two columns.
+8. **Print:** no navigation, draft notice or wall; smaller sizes; sources in two columns. No grid around text that can run over a page break: Chromium loses its end.
 9. **The display serif** is for headings and quotes, not below 21 px.
 10. **No inline styles, no outside requests.**
+11. **Large text finds room:** at 200 % a row of controls wraps, and nothing leaves the window.
+
+The review by the checklist of WCAG 2.2, with what is still open, is in [`ACCESSIBILITY.md`](ACCESSIBILITY.md).
 
 ## 6. Fonts, weight and checks
 
@@ -96,8 +130,10 @@ Every file is self-hosted under the SIL Open Font License 1.1: see [`src/fonts/R
 
 | | Fonts | Page and styles |
 |---|---|---|
-| English | 129 kB | 11 kB |
-| Polish | 211 kB | 12 kB |
+| English | 95 kB | 15 kB |
+| Polish | 107 kB | 15 kB |
+
+The display serif holds the weights 400 to 600 only. The letters of Polish, of Latin with macrons and of Old Norse are in small files of their own, so that a page with an "ł" does not load every letter of Latin Extended (60 kB for each style). Every page asks at once for the two files that draw its first screen (`preload`).
 
 **The artwork** is served as WebP, 480, 960 and 1600 px wide, made by the build from the stored file ([`CONTENT-FORMAT.md`](CONTENT-FORMAT.md), section 8). `srcset` offers them and `sizes` says how wide the design shows the artwork: 25.5 rem on a desktop (the column of 27 rem without the white mount), 26.5 rem below 60 rem, the width of the window less 4.5 rem on a phone. `width` and `height` keep its place free while it loads. A width changed in `design.css` is changed in `imageSizes` or `shownSize` (`src/lib/views.ts`) too. The coin of Zeus:
 
@@ -109,16 +145,45 @@ Every file is self-hosted under the SIL Open Font License 1.1: see [`src/fonts/R
 
 | Check | Where |
 |---|---|
-| Every character of the name map, the guide's name tables, the content files and the interface texts, and all of polytonic Greek, Old Norse, macrons and Polish, has a glyph in every family and style | `tests/unit/fonts.test.ts` |
+| No page loads more than its type may | `tools/check/page-size.ts` |
+| A pointer reaches 24 px of every target; room for text at 200 % and for wide spacing; whole arrows in the notes; the languages of titles; no single letter at the end of a Polish line | `tests/browser/design/reach.spec.ts` |
+| Every page has the icons | `tests/browser/icons.spec.ts` |
+| Every character of the name map, the guide's name tables, the content files and the interface texts, and all of polytonic Greek, Old Norse, macrons and Polish, has a glyph in the headings and in both styles of the text; none of them needs a large file | `tests/unit/fonts.test.ts` |
 | Contrast of every pair of colours for every accent; every pantheon has an accent | `tests/unit/design-values.test.ts` |
 | On the page of Zeus: axe (WCAG 2.2 A and AA) at 390 and 1280 px, no sideways scrolling at 320, 390, 768 and 1280 px, a visible focus on every link, no letter drawn by a font of the system. With other content put into that page: room for the name of each of the 42 gods in both languages, Latin set with its own letters, a tall artwork, the grey field of a missing one, a section, words longer than a column | `tests/browser/design/` |
 | `sizes` is the width the artwork has, from 320 to 1280 px; nothing moves while it loads; a phone loads one file, under 250 kB and sharp | `tests/browser/design/` |
+| Lists, filters and search: with scripts and without, by keyboard, through the address, in both languages; nothing is stored, and no request carries the reader's words | `tests/browser/preview/browse.spec.ts`, `search.spec.ts` |
+| The fixed list of test searches on the site's own pages | `tests/browser/design/search.spec.ts` |
+| The index of the public build holds public texts only | `tools/check/built-site.ts` |
+| The Sources page and the glossary: axe at 390 and 1280 px, no sideways scrolling from 320 px, in both languages | `tests/browser/design/` |
+| The Sources page agrees with `docs/SOURCES.md`; every page has its own report link | `tools/check/sources-page.ts`, `tools/check/report-links.ts` |
 | A version is the whole picture in its own colours, with no text inside, and the same bytes each time | `tests/unit/images.test.ts` |
 | The public build holds the images of approved pages only, each as the build makes it of the approved file | `tools/check/built-site.ts` |
 | No letter of a public page is drawn by a font of the system | `tests/browser/own-fonts.spec.ts` |
 | The public build holds no font file but copies of those `src/styles/fonts.css` loads, and nothing packed into a stylesheet | `tools/check/built-site.ts` |
 
-A limit for the size of a page is set in task 4.8.
+### The size of a page
+
+What a first visit loads before the reader scrolls, in kB (1,000 bytes): text packed with gzip, and of an artwork the version a phone with a sharp screen takes. In brackets the most that a page of the type loads today (2026-12-24, three gods).
+
+| Page | HTML | Fonts | Images |
+|---|---|---|---|
+| God | 16 (9.5) | 200 (122) | 350 (147) |
+| Mythology | 8 (1.4) | 200 (93) | 300 (39) |
+| List of all gods | 14 (2.1) | 200 (93) | 300 (34) |
+| Glossary | 60 (5.1) | 200 (129) | none |
+| Sources | 10 (5.4) | 120 (99) | none |
+| Search | 5 (1.8) | 120 (64) | none |
+| Start, "coming soon", "not found", bare address | 8 (1.6) | 120 (64) | none |
+| Plain page | 8 (3.3) | 120 (92) | none |
+
+On every page: styles 10 (5.9), scripts 12 (6.1). The index of the search: 160 (11), loaded when a reader first searches. Any one file of an image: 800 (302); an icon: 10 (1.7).
+
+- **The room** is for 42 gods: about 150 entries in the glossary, and an index of about 125 kB. The numbers in it are estimates from the three pages there are.
+- **What a limit catches:** an artwork served as it is stored, a list whose pictures all load at once, a page that needs the large font files again, a script or a style nobody meant to add.
+- **What it does not know is an error:** a page that the content does not have, and any other way to load a file than those the site uses (`<source>`, `modulepreload`, `url()` outside `@font-face` and so on). Who needs one teaches the check to count it.
+- **Fonts are counted from the letters on the page**, a little too high: the check does not know which of them stand in a heading.
+- **A page over its limit** is made smaller. A limit is raised only with a reason, here and in `LIMITS` of `tools/check/page-size.ts` together.
 
 ## 7. The owner's decisions
 

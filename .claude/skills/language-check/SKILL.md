@@ -5,7 +5,7 @@ description: Step 6 of the content chain. A fresh agent with the ear of a Polish
 
 # Language check
 
-**Arguments:** file keys: `<pantheon>/<god>` and the glossary entries translated with it (`glossary:<id>`), `image:<id>`, `page:<id>`; for a re-check, the ids that changed.
+**Arguments:** file keys: `<pantheon>/<god>` and the glossary entries translated with it (`glossary:<id>`), `image:<id>`, `page:<id>`, `data:sources-page`; for a re-check, the ids that changed.
 
 **Who:** a fresh agent, never the Translator of these texts.
 
@@ -34,6 +34,8 @@ node tools/content/validate.ts --fingerprint <file key> en
    - **labels** of domains, relations and sections, as they stand in `content/data/`: propose, do not change.
 
 4. **Everything a reader sees**, not the sentences alone: names and other spellings, titles, headings, terms, the names of symbols and relatives, every quote as it is shown and every translation of our own. Of an **image record**: open the picture with the Read tool and hold the Polish alt text against it, not only against the English; title, maker, date and credit against the holder's page (`origin`) or, where that turns programs away, the holder's own data service.
+
+5. **The Sources page** (`data:sources-page`, `content/data/sources-page.yaml`): the texts are `title`, `intro`, `notes`, `basis`, and under `languages` and `cells` the translations of the cells of `docs/SOURCES.md`. A translation is held against its cell: the numbers and the names of people stay, the author and the title are those of `content/data/sources.yaml`.
 
 ## What you may change
 

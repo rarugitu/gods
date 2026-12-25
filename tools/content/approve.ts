@@ -66,6 +66,8 @@ function withDoc(model: ContentModel, doc: ContentDoc): ContentModel {
         ...model,
         plainPages: new Map(model.plainPages).set(doc.id, doc),
       };
+    case "sources-page":
+      return { ...model, sourcesPage: doc };
   }
 }
 

@@ -1,0 +1,76 @@
+---
+// The foot of every page: the link that reports an error, and on a page that
+// belongs to a language the ways to the pages about the site, as far as this
+// build has them. "Not found" speaks every language of the site, so there the
+// link is in every one. The "coming soon" site has no foot: there is nothing to
+// report on it and nothing to lead to.
+import ReportLink from "./ReportLink.astro";
+import { pageOfKind, pagesOfKind } from "../lib/content.ts";
+import { textsFor } from "../lib/i18n-texts.ts";
+import { href, languages } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+
+interface Props {
+  language: Language;
+  /** Site path of the page; none for "not found". */
+  path?: string;
+  /** The title of the document, which names a page that has no path. */
+  title: string;
+  /** False for the pages that belong to no language. */
+  inLanguage: boolean;
+}
+
+const { language, path, title, inLanguage } = Astro.props;
+const texts = textsFor(language);
+const lang = language.code;
+const sources = pageOfKind("sources", lang);
+const glossary = pageOfKind("glossary", lang);
+const links = inLanguage
+  ? [
+      ...(sources === undefined
+        ? []
+        : [{ path: sources.path, name: sources.sources.title[lang] ?? "" }]),
+      ...(glossary === undefined
+        ? []
+        : [{ path: glossary.path, name: texts.glossary.title }]),
+      ...pagesOfKind("plain")
+        .filter((page) => page.lang === lang)
+        .map((page) => ({
+          path: page.path,
+          name: page.doc.title[lang] ?? page.doc.id,
+        })),
+    ]
+  : [];
+const others =
+  path === undefined ? languages.filter((other) => other.code !== lang) : [];
+---
+
+<footer class="site-footer">
+  {links.length > 0 && (
+    <nav aria-label={texts.footer.label}>
+      <ul>
+        {links.map((link) => (
+          <li>
+            <a
+              href={href(link.path)}
+              aria-current={link.path === path ? "page" : undefined}
+            >
+              {link.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
+  <ReportLink language={language} path={path} title={title} />
+  {others.map((other) => {
+    const { notFound, siteName } = textsFor(other);
+    return (
+      <ReportLink
+        language={other}
+        title={`${notFound.title} – ${siteName}`}
+        other
+      />
+    );
+  })}
+</footer>

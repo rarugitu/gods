@@ -1,0 +1,488 @@
+# What the site is and how it is made. Rests on docs/PRD.md, docs/PLAN.md and docs/SOURCES.md.
+id: about
+place: page
+subject: site
+title:
+  en: About Numina
+  pl: O serwisie Numina
+flags:
+  - note: >-
+      Should the page call the site "a private project"? No document of the project says so in these words.
+      Recommended: say what the PRD does say, that the site is free and has no advertisements, payments or
+      accounts, and leave the phrase out.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: The phrase is left out. (standing rule of the owner, 2026-12-24)
+body:
+  - type: paragraph
+    claims:
+      - id: a1
+        text:
+          en: Numina is a free website about the gods of Greek, Roman and Norse mythology, in English and Polish.
+          pl: Numina to bezpłatny serwis o bogach mitologii greckiej, rzymskiej i nordyckiej, po polsku i po angielsku.
+        check:
+          verdict: supported
+          note: "PRD, section 1."
+          date: 2026-12-24
+          fingerprint: sha256:de739ac206454d57
+      - id: a2
+        text:
+          en: It is written for curious adults and assumes no earlier knowledge.
+          pl: Powstaje z myślą o ciekawych świata dorosłych i nie wymaga wcześniejszej wiedzy.
+        check:
+          verdict: supported
+          note: "PRD, section 3."
+          date: 2026-12-24
+          fingerprint: sha256:073420bd172302e2
+      - id: a3
+        text:
+          en: Its texts and images are meant to suit a general audience.
+          pl: Jego teksty i ilustracje mają być odpowiednie dla każdego odbiorcy.
+        check:
+          verdict: supported
+          note: "PRD, section 3."
+          date: 2026-12-24
+          fingerprint: sha256:c58f8c593c6f240b
+      - id: a4
+        text:
+          en: The name is Latin for “divine powers”, the plural of {{la|numen}}.
+          pl: Nazwa pochodzi z łaciny i znaczy „boskie moce”; to liczba mnoga słowa {{la|numen}}.
+        check:
+          verdict: supported
+          note: "PRD, section 1."
+          date: 2026-12-24
+          fingerprint: sha256:030c2f07732c33fd
+      - id: a5
+        text:
+          en: The site has no advertisements, payments or user accounts; the [[page:privacy|privacy note]] says more.
+          pl: Serwis nie ma reklam, płatności ani kont użytkowników; więcej mówi [[page:privacy|nota o prywatności]].
+        check:
+          verdict: supported
+          note: "PRD, section 2, non-goals; nothing of the kind is in the built site, and the link leads to the privacy note."
+          date: 2026-12-24
+          fingerprint: sha256:7222e726afb295fd
+  - type: heading
+    text:
+      en: Sources
+      pl: Źródła
+  - type: paragraph
+    claims:
+      - id: s1
+        text:
+          en: Every statement about mythology is tied to a passage in a book on the list of sources.
+          pl: Każde stwierdzenie o mitologii jest powiązane z fragmentem książki z listy źródeł.
+        check:
+          verdict: supported
+          note: "PRD, sections 1 and 7; the check of the content refuses a statement without a citation."
+          date: 2026-12-24
+          fingerprint: sha256:2bbfa82ac259c1b8
+      - id: s2
+        text:
+          en: The number beside a sentence leads to a note that names the book and the passage.
+          pl: Numer przy zdaniu prowadzi do przypisu, który podaje książkę i fragment.
+        check:
+          verdict: supported
+          note: "src/components/NoteMark.astro and Notes.astro; looked at in the draft build."
+          date: 2026-12-24
+          fingerprint: sha256:083047986c11ffe0
+      - id: s3
+        text:
+          en: The [[page:sources|Sources page]] lists the books in order of authority.
+          pl: "[[page:sources|Strona ze źródłami]] wymienia książki według ich rangi."
+        check:
+          verdict: supported
+          note: "docs/SOURCES.md; the link leads to the Sources page in the draft build."
+          date: 2026-12-24
+          fingerprint: sha256:495cad0692bf5586
+        flags:
+          - note: >-
+              The Sources page is built from docs/SOURCES.md and is not a plain page, so "page:sources" leads
+              nowhere yet and shows as plain words. Recommended: keep the reference, which becomes a link once
+              the site resolves it, rather than write an outside address to the site itself.
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: The reference is kept. (standing rule of the owner, 2026-12-24)
+      - id: s4
+        text:
+          en: Everything the site uses from them is in the public domain in both the European Union and the United States.
+          pl: Wszystko, co serwis z nich bierze, należy do domeny publicznej zarówno w Unii Europejskiej, jak i w Stanach Zjednoczonych.
+        check:
+          verdict: supported
+          note: "PRD, section 8, and docs/SOURCES.md, status line and row 25, whose stanzas by F. Genzmer are excluded."
+          date: 2026-12-24
+          fingerprint: sha256:d16ebfc009581b17
+        flags:
+          - note: >-
+              "All of them" said too much: the German Edda of 1925 also holds stanzas by F. Genzmer, which the
+              list of sources excludes. Recommended: speak of what the site uses from the books.
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: The sentence speaks of what the site uses. (standing rule of the owner, 2026-12-24)
+      - id: s5
+        text:
+          en: The site therefore reflects knowledge up to about 1930 and leaves out later research.
+          pl: Dlatego serwis oddaje stan wiedzy mniej więcej do 1930 roku i pomija późniejsze badania.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Listed books only, and section 2, non-goals."
+          date: 2026-12-24
+          fingerprint: sha256:e3fdb94277cd4fe7
+      - id: s6
+        text:
+          en: What the listed books do not support is left out, even when it is well known.
+          pl: Serwis pomija to, czego nie potwierdzają książki z listy, nawet jeśli jest to powszechnie znane.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Listed books only; CLAUDE.md, rule 1."
+          date: 2026-12-24
+          fingerprint: sha256:e3a17ea921b85f8d
+  - type: heading
+    text:
+      en: When the books disagree
+      pl: Gdy książki się różnią
+  - type: paragraph
+    claims:
+      - id: v1
+        text:
+          en: Ancient and medieval works in published English or Polish translations rank highest.
+          pl: Najwyższą rangę mają dzieła starożytne i średniowieczne w wydanych przekładach na angielski lub polski.
+        check:
+          verdict: supported
+          note: "PRD, section 8, Authority, and docs/SOURCES.md, group A."
+          date: 2026-12-24
+          fingerprint: sha256:49deef98170a0f84
+      - id: v2
+        text:
+          en: Later reference books and retellings come second and supply background.
+          pl: Po nich idą późniejsze leksykony i książki opowiadające mity na nowo, które dostarczają tła.
+        check:
+          verdict: supported
+          note: "PRD, section 8, Authority, and docs/SOURCES.md, group B."
+          date: 2026-12-24
+          fingerprint: sha256:95a3ae0905ffa855
+      - id: v3
+        text:
+          en: Works in other languages come last, because the site translates them itself.
+          pl: Dzieła w innych językach są na końcu, bo serwis sam je tłumaczy.
+        check:
+          verdict: supported
+          note: "docs/SOURCES.md, group C, gives the same reason."
+          date: 2026-12-24
+          fingerprint: sha256:4ece46aa72292cfe
+      - id: v4
+        text:
+          en: This order was set by AI.
+          pl: Tę kolejność ustaliła sztuczna inteligencja (AI).
+        check:
+          verdict: supported
+          note: "PRD, section 8, and docs/SOURCES.md, How the order was set: Claude set the order."
+          date: 2026-12-24
+          fingerprint: sha256:606a3308448a1f68
+      - id: v5
+        text:
+          en: Where the books disagree, the one that ranks highest gives the main version.
+          pl: Gdy książki się różnią, główną wersję podaje ta, która ma najwyższą rangę.
+        check:
+          verdict: supported
+          note: "PRD, sections 7 and 8."
+          date: 2026-12-24
+          fingerprint: sha256:c6c59a31f0ec2a7f
+      - id: v6
+        text:
+          en: Other versions are marked as such, each with its own source.
+          pl: Inne wersje są oznaczone jako takie, każda z własnym źródłem.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Variants; the part Other versions on the pages of Zeus, Jupiter and Odin."
+          date: 2026-12-24
+          fingerprint: sha256:1846d524d274cf54
+  - type: heading
+    text:
+      en: Greek and Roman gods
+      pl: Bogowie greccy i rzymscy
+  - type: paragraph
+    claims:
+      - id: g1
+        text:
+          en: Many older books call Greek gods by Roman names, for example Jupiter for Zeus.
+          pl: Wiele dawnych książek nadaje greckim bogom rzymskie imiona, na przykład nazywa Zeusa Jowiszem.
+        check:
+          verdict: supported
+          note: "PRD, section 7; docs/SOURCES.md, Notes on editions."
+          date: 2026-12-24
+          fingerprint: sha256:14385a3e0811864f
+      - id: g2
+        text:
+          en: Numina therefore keeps Greek and Roman gods apart, on separate pages.
+          pl: Dlatego Numina rozdziela bogów greckich i rzymskich i daje im osobne strony.
+        check:
+          verdict: supported
+          note: "PRD, sections 4 and 7; Zeus and Jupiter have a page each."
+          date: 2026-12-24
+          fingerprint: sha256:45f4ddb7941b8158
+      - id: g3
+        text:
+          en: Each page uses the god's own name, whatever the book prints.
+          pl: Na każdej stronie bóg występuje pod własnym imieniem, niezależnie od tego, jakie podaje książka.
+        check:
+          verdict: supported
+          note: "PRD, section 7."
+          date: 2026-12-24
+          fingerprint: sha256:6e6a6d38417a1f0b
+      - id: g4
+        text:
+          en: A Roman page covers the Roman name, worship, festivals and stories found only in Roman sources.
+          pl: Strona rzymska obejmuje rzymskie imię, kult, święta i opowieści znane tylko ze źródeł rzymskich.
+        check:
+          verdict: supported
+          note: "PRD, section 4; the page of Jupiter."
+          date: 2026-12-24
+          fingerprint: sha256:0bce96428398aa4a
+      - id: g5
+        text:
+          en: A myth shared with a Greek god is told on the Greek page, and the Roman page links to it.
+          pl: Mit wspólny z greckim bogiem jest opowiedziany na stronie greckiej, a strona rzymska do niej odsyła.
+        check:
+          verdict: supported
+          note: "PRD, section 4; the page of Jupiter has one line for each shared myth, with a link to Zeus."
+          date: 2026-12-24
+          fingerprint: sha256:5213f335d6fc0992
+  - type: heading
+    text:
+      en: How the pages are made
+      pl: Jak powstają strony
+  - type: paragraph
+    claims:
+      - id: m1
+        text:
+          en: The texts about mythology are drafted by AI from the listed books, not from what the model remembers.
+          pl: Teksty o mitologii pisze AI na podstawie książek z listy, a nie tego, co pamięta model.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Workflow, step 1; CLAUDE.md, rule 1."
+          date: 2026-12-24
+          fingerprint: sha256:6e0601628e7d3eb3
+      - id: m2
+        text:
+          en: A separate AI pass then checks each statement against the passage it rests on.
+          pl: Następnie osobna kontrola AI porównuje każde stwierdzenie z fragmentem, na którym się ono opiera.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Workflow, step 2."
+          date: 2026-12-24
+          fingerprint: sha256:23d6f80fec28287d
+      - id: m3
+        text:
+          en: Automated checks compare quotes with the stored text of the books and test citations, links and image records.
+          pl: Automatyczne testy porównują cytaty z zapisanym tekstem książek oraz sprawdzają przypisy, odnośniki i opisy ilustracji.
+        check:
+          verdict: supported
+          note: "docs/PLAN.md, section 8; tools/content/check.ts and tools/check/links.ts. The quotes from Lelewel have no stored text and are read from the page image."
+          date: 2026-12-24
+          fingerprint: sha256:d42584dab5da5c1d
+      - id: m4
+        text:
+          en: The Polish texts are translated from the English by AI, and a separate AI pass checks the language and the names.
+          pl: Polskie teksty tłumaczy z angielskiego AI, a osobna kontrola AI sprawdza język i imiona.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Workflow, step 4."
+          date: 2026-12-24
+          fingerprint: sha256:89aafeeedef2922b
+      - id: m5
+        text:
+          en: The owner of the site did not review each page.
+          pl: Właściciel serwisu nie sprawdzał każdej strony.
+        check:
+          verdict: supported
+          note: "PRD, sections 2, 5 and 7: the page has to say this."
+          date: 2026-12-24
+          fingerprint: sha256:80131feae9153f71
+      - id: m6
+        text:
+          en: Errors are therefore possible, both in the statements and in the translations.
+          pl: Dlatego możliwe są błędy, zarówno w stwierdzeniach, jak i w tłumaczeniach.
+        check:
+          verdict: supported
+          note: "Follows from the sentences before it; docs/PLAN.md, section 10, names the same risk."
+          date: 2026-12-24
+          fingerprint: sha256:89fdd290cf41641f
+  - type: heading
+    text:
+      en: Quotes and translations
+      pl: Cytaty i przekłady
+  - type: paragraph
+    claims:
+      - id: q1
+        text:
+          en: English pages quote the listed English editions as printed.
+          pl: Strony angielskie cytują angielskie wydania z listy tak, jak je wydrukowano.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Quotes; content guide, section 9. The English quotes shown differ from the stored text in recognition errors only."
+          date: 2026-12-24
+          fingerprint: sha256:e2d14afd99e98019
+      - id: q2
+        text:
+          en: As a rule, Polish pages quote a listed Polish translation where one has the passage.
+          pl: Strony polskie z zasady cytują polski przekład z listy, jeśli zawiera on dany fragment.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Quotes. Not always: one quote on the page of Zeus is our own translation although the Iliada of 1800 has the lines (owner, 2026-12-24)."
+          date: 2026-12-24
+          fingerprint: sha256:d3f71f7d94ecff17
+      - id: q3
+        text:
+          en: Those translations were printed between 1800 and 1873, so the quotes are given in modern spelling.
+          pl: Przekłady te wydrukowano w latach 1800–1873, dlatego cytaty z nich mają współczesną pisownię.
+        check:
+          verdict: supported
+          note: "PRD, section 7; docs/SOURCES.md, rows 3, 5, 9, 12 and 17: 1800 to 1873."
+          date: 2026-12-24
+          fingerprint: sha256:6052e02f5d984948
+      - id: q4
+        text:
+          en: Where such a translation gives a Greek god a Roman name, the quote has the Greek name in square brackets.
+          pl: Jeśli taki przekład nadaje greckiemu bogu rzymskie imię, w cytacie stoi imię greckie w nawiasie kwadratowym.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Old Polish quotes; content guide, section 10.3."
+          date: 2026-12-24
+          fingerprint: sha256:8a9d6c293c4fcd7e
+      - id: q5
+        text:
+          en: A translation marked “our translation” was made by AI.
+          pl: Przekład z dopiskiem „przekład własny” wykonała AI.
+        check:
+          verdict: supported
+          note: "PRD, section 7, Quotes, and section 8; the words are those of src/i18n."
+          date: 2026-12-24
+          fingerprint: sha256:918c1fff6feebc0c
+  - type: heading
+    text:
+      en: Images
+      pl: Ilustracje
+  - type: paragraph
+    claims:
+      - id: i1
+        text:
+          en: As a rule, the images show public-domain works of art held by museums and libraries.
+          pl: Ilustracje z zasady przedstawiają dzieła sztuki z domeny publicznej, przechowywane w muzeach i bibliotekach.
+        check:
+          verdict: supported
+          note: "PRD, section 9; all three images are works held by museums."
+          date: 2026-12-24
+          fingerprint: sha256:e7789295f7db5b2d
+      - id: i2
+        text:
+          en: The photographs and scans of these works are in the public domain too, or under [[https://creativecommons.org/publicdomain/zero/1.0/|CC0]].
+          pl: Fotografie i skany tych dzieł także należą do domeny publicznej albo są udostępnione na zasadach [[https://creativecommons.org/publicdomain/zero/1.0/|CC0]].
+        check:
+          verdict: supported
+          note: "PRD, section 9; content/data/licences.yaml allows no other licence."
+          date: 2026-12-24
+          fingerprint: sha256:839a0b53259b93e9
+      - id: i3
+        text:
+          en: The label of each work gives its title, date, origin and licence, and its creator where one is known.
+          pl: Podpis każdego dzieła podaje tytuł, datę, pochodzenie i licencję, a także twórcę, jeśli jest znany.
+        check:
+          verdict: supported
+          note: "src/components/Figure.astro and the three image records: two name a culture because no maker is known."
+          date: 2026-12-24
+          fingerprint: sha256:62efa72bc3507c7a
+      - id: i4
+        text:
+          en: An AI image is used only where no suitable art exists, and it is visibly labelled as AI-generated.
+          pl: Obraz stworzony przez AI pojawia się tylko tam, gdzie brak odpowiedniego dzieła, i jest wyraźnie oznaczony jako wygenerowany przez AI.
+        check:
+          verdict: supported
+          note: "PRD, section 9; src/components/Figure.astro and GodCards.astro print the label."
+          date: 2026-12-24
+          fingerprint: sha256:fc4950f95ac690e1
+  - type: heading
+    text:
+      en: Licences
+      pl: Licencje
+  - type: list
+    claims:
+      - id: l1
+        text:
+          en: The texts of the site are under [[https://creativecommons.org/publicdomain/zero/1.0/|CC0]].
+          pl: Teksty serwisu są udostępnione na zasadach [[https://creativecommons.org/publicdomain/zero/1.0/|CC0]].
+        check:
+          verdict: supported
+          note: "PRD, section 11."
+          date: 2026-12-24
+          fingerprint: sha256:80dbae66488b0f7f
+      - id: l2
+        text:
+          en: The code of the site is under the MIT licence.
+          pl: Kod serwisu jest udostępniony na licencji MIT.
+        check:
+          verdict: supported
+          note: "PRD, section 11, and the file LICENSE."
+          date: 2026-12-24
+          fingerprint: sha256:42d60066dc8c3462
+      - id: l3
+        text:
+          en: AI images are under CC0.
+          pl: Obrazy stworzone przez AI są udostępnione na zasadach CC0.
+        check:
+          verdict: supported
+          note: "PRD, section 11. There is no AI image yet."
+          date: 2026-12-24
+          fingerprint: sha256:533492b603ea3b76
+  - type: heading
+    text:
+      en: Reporting an error
+      pl: Zgłaszanie błędów
+  - type: paragraph
+    claims:
+      - id: e1
+        text:
+          en: Each page has a link for reporting an error.
+          pl: Na każdej stronie jest odnośnik do zgłoszenia błędu.
+        check:
+          verdict: supported
+          note: "src/components/SiteFooter.astro, checked by tools/check/report-links.ts on every page of the draft build."
+          date: 2026-12-24
+          fingerprint: sha256:bc42eeda1ffbe6e7
+      - id: e2
+        text:
+          en: It opens a report on GitHub with the page and the language already filled in; on “Page not found” the reader adds the address.
+          pl: Otwiera on zgłoszenie w serwisie GitHub z wpisaną już stroną i językiem; na stronie „Nie znaleziono strony” adres dopisuje czytelnik.
+        check:
+          verdict: supported
+          note: "src/lib/report.ts; on the page for a missing address the report asks for the address."
+          date: 2026-12-24
+          fingerprint: sha256:4f89ee15dee3c327
+      - id: e3
+        text:
+          en: Sending a report needs a GitHub account, and the report is public.
+          pl: Do wysłania zgłoszenia potrzebne jest konto w serwisie GitHub, a samo zgłoszenie jest publiczne.
+        check:
+          verdict: supported
+          note: "The report is an issue of the public repository rarugitu/gods; the note under the link says the same."
+          date: 2026-12-24
+          fingerprint: sha256:a4055fc8d9375d44
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:479007da84eeadf926d2edad97d3bdf60ebfeaf634a6208525e94c83a9d0c236
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:1f826fbe742d48d82d6ababf174007171b4a4958c6c8208844c5020130b19ab1
+    of: sha256:479007da84eeadf926d2edad97d3bdf60ebfeaf634a6208525e94c83a9d0c236
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:479007da84eeadf926d2edad97d3bdf60ebfeaf634a6208525e94c83a9d0c236
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1f826fbe742d48d82d6ababf174007171b4a4958c6c8208844c5020130b19ab1

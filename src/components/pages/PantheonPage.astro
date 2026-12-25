@@ -5,10 +5,11 @@
 // list out.
 import Blocks from "../Blocks.astro";
 import Content from "./Content.astro";
+import GodCards from "../GodCards.astro";
 import { viewOptions } from "../../lib/content.ts";
 import { textsFor } from "../../lib/i18n-texts.ts";
 import type { SitePage } from "../../lib/pages.ts";
-import { build, href, languageOf } from "../../lib/site.ts";
+import { build, languageOf } from "../../lib/site.ts";
 import { listedPages, plainView } from "../../lib/views.ts";
 
 interface Props {
@@ -30,23 +31,19 @@ const title = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
   drafts={intro?.drafts}
   notes={intro?.notes}
   pantheon={page.pantheon.id}
+  class="wide"
 >
   <h1>{title}</h1>
-  {intro !== null && <Blocks blocks={intro.blocks} language={language} />}
+  {intro !== null && (
+    <div class="prose">
+      <Blocks blocks={intro.blocks} language={language} />
+    </div>
+  )}
   {(list.length > 0 || build.state === "draft") && (
     <h2>{page.pantheon.gods[page.lang]}</h2>
   )}
   {list.length > 0 ? (
-    <ul class="link-list">
-      {list.map((item) => (
-        <li>
-          <a href={href(item.path)}>{item.name}</a>
-          {item.group && <span class="muted"> ({texts.page.group})</span>}
-          {item.draft && " "}
-          {item.draft && <span class="draft-mark">{texts.draft.label}</span>}
-        </li>
-      ))}
-    </ul>
+    <GodCards items={list} language={language} />
   ) : (
     build.state === "draft" && (
       <p class="draft-mark" data-missing-part>

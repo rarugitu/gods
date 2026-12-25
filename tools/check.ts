@@ -22,6 +22,18 @@ export function contentCommand(released: boolean): string {
   return `node tools/content/check.ts${released ? " --after-release" : ""}`;
 }
 
+/** The builds that have content pages: before the release the draft alone. */
+const contentBuilds = (released: boolean): string =>
+  `dist-draft${released ? " dist" : ""}`;
+
+export function reportLinksCommand(released: boolean): string {
+  return `node tools/check/report-links.ts ${contentBuilds(released)}`;
+}
+
+export function sourcesPageCommand(released: boolean): string {
+  return `node tools/check/sources-page.ts ${contentBuilds(released)}`;
+}
+
 export const STEPS: readonly Step[] = [
   { name: "format", command: "npm run --silent format:check" },
   { name: "lint", command: "npm run --silent lint" },
@@ -61,6 +73,30 @@ export const STEPS: readonly Step[] = [
   // The draft of the repository's own pages, for the browser tests of the
   // design (docs/DESIGN.md).
   { name: "draft", command: "npm run --silent build:draft" },
+  // Every link of the repository's own pages leads somewhere, an entry of
+  // the glossary included, and every page has the link that reports an error.
+  {
+    name: "draft-links",
+    command: "node tools/check/links.ts dist-draft",
+    needs: "draft",
+  },
+  {
+    name: "report-links",
+    command: reportLinksCommand(loadSiteConfig().released),
+    needs: ["build", "draft"],
+  },
+  // The Sources page says what docs/SOURCES.md says.
+  {
+    name: "sources-page",
+    command: sourcesPageCommand(loadSiteConfig().released),
+    needs: ["build", "draft"],
+  },
+  // No page loads more than its type may (docs/DESIGN.md, section 6).
+  {
+    name: "page-size",
+    command: "node tools/check/page-size.ts dist-draft dist",
+    needs: ["build", "draft"],
+  },
   {
     name: "browser",
     command: "npm run --silent test:browser",

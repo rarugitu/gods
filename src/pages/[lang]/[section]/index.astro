@@ -1,15 +1,20 @@
 ---
 // The pages one step below a language: a pantheon (`/<lang>/<pantheon>/`),
-// the glossary (`/<lang>/glossary/`) and a plain page (`/<lang>/<id>/`).
+// the glossary (`/<lang>/glossary/`), the sources (`/<lang>/sources/`) and a
+// plain page (`/<lang>/<id>/`).
 // The list of pages (src/lib/pages.ts) decides which exist; before the
 // release the public build has none.
 import GlossaryPage from "../../../components/pages/GlossaryPage.astro";
 import PantheonPage from "../../../components/pages/PantheonPage.astro";
 import PlainPage from "../../../components/pages/PlainPage.astro";
+import SourcesPage from "../../../components/pages/SourcesPage.astro";
 import { pages } from "../../../lib/content.ts";
 import type { SitePage } from "../../../lib/pages.ts";
 
-type Page = Extract<SitePage, { kind: "pantheon" | "glossary" | "plain" }>;
+type Page = Extract<
+  SitePage,
+  { kind: "pantheon" | "glossary" | "plain" | "sources" }
+>;
 
 export function getStaticPaths() {
   return pages
@@ -17,7 +22,8 @@ export function getStaticPaths() {
       (page): page is Page =>
         page.kind === "pantheon" ||
         page.kind === "glossary" ||
-        page.kind === "plain",
+        page.kind === "plain" ||
+        page.kind === "sources",
     )
     .map((page) => ({
       params: { lang: page.lang, section: page.slug.split("/")[1] },
@@ -36,6 +42,8 @@ const { page } = Astro.props;
   <PantheonPage page={page} />
 ) : page.kind === "glossary" ? (
   <GlossaryPage page={page} />
+) : page.kind === "sources" ? (
+  <SourcesPage page={page} />
 ) : (
   <PlainPage page={page} />
 )}

@@ -78,6 +78,9 @@ import type {
   ReviewContext,
   StatementView,
 } from "./review-parts.ts";
+import type { SourcesPage } from "./sources-page.ts";
+import { plainPieces } from "./sources-view.ts";
+import type { TextBlock, TextPiece } from "./sources-view.ts";
 
 interface Section {
   id: string;
@@ -93,7 +96,10 @@ function plural(count: number, one: string, many = `${one}s`): string {
 
 /** True when the sentences of the file need a citation or a reason. */
 function needsCitations(doc: ContentDoc): boolean {
-  return !(doc.fileType === "plain-page" && doc.subject === "site");
+  return !(
+    doc.fileType === "sources-page" ||
+    (doc.fileType === "plain-page" && doc.subject === "site")
+  );
 }
 
 // ---------------------------------------------------------------------------
@@ -595,6 +601,56 @@ function plainSections(
   return [{ id: "sec-text", title: "Text", lines }];
 }
 
+/** What the Sources page prints: it has no statements, so the sheet shows the page. */
+function sourcesSections(page: SourcesPage, lang: string): Section[] {
+  const view = page.views[lang];
+  if (view === undefined) return [];
+  const words = (text: readonly TextPiece[]): string =>
+    escapeMarkdown(plainPieces(text));
+  const blocks = (list: readonly TextBlock[]): string[] =>
+    list.flatMap((block) => [
+      ...(block.title === null
+        ? []
+        : [`### Heading: ${escapeMarkdown(block.title)}`, ""]),
+      ...block.paragraphs.flatMap((text) => [words(text), ""]),
+    ]);
+  const rows = view.groups.flatMap((group) => [
+    `### Heading: ${escapeMarkdown(group.label)}`,
+    "",
+    ...group.sources.flatMap((source) => [
+      `- **${source.rank}. ${words(source.work)}** (${code(source.id)}): ${[
+        source.translator,
+        source.language,
+        source.published,
+        source.covers,
+      ]
+        .filter((text) => text !== null)
+        .map(escapeMarkdown)
+        .join(" · ")}`,
+      `  - ${words(source.basis)}`,
+      ...(source.scans.length === 0
+        ? []
+        : [
+            `  - ${source.scans.map((scan) => link(escapeMarkdown(scan.text), scan.url)).join(" · ")}: ${escapeMarkdown(source.printing ?? "")}`,
+          ]),
+    ]),
+    "",
+  ]);
+  return [
+    {
+      id: "sec-text",
+      title: "Text",
+      lines: [
+        "The page has no statements about mythology and no citations: the checker compares its texts with `docs/SOURCES.md` and `docs/PRD.md`, and the stamp is the verdict.",
+        "",
+        ...blocks(view.intro),
+        ...rows,
+        ...blocks(view.notes),
+      ],
+    },
+  ];
+}
+
 // ---------------------------------------------------------------------------
 // Glossary entries and the image
 
@@ -891,6 +947,8 @@ function kindWords(
       return "image record";
     case "plain-page":
       return `plain page · ${doc.subject === "site" ? "about the site itself" : "about mythology"}`;
+    case "sources-page":
+      return "the page of the sources";
   }
 }
 
@@ -993,6 +1051,9 @@ export function renderClaimSheet(
       break;
     case "plain-page":
       sections.push(...plainSections(context, doc, own, lang));
+      break;
+    case "sources-page":
+      sections.push(...sourcesSections(doc, lang));
       break;
     case "glossary":
       sections.push({

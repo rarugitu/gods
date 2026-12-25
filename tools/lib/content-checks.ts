@@ -12,7 +12,10 @@ import {
 import type { RefTarget } from "./content-inline.ts";
 import {
   DATA_FILES,
+  GLOSSARY_SEGMENT,
   IMAGES_DIR,
+  RESERVED_IDS,
+  SOURCES_SEGMENT,
   YAML_EXTENSION,
   templateFieldFilled,
   templateFieldNames,
@@ -37,6 +40,7 @@ import type {
   LoadedPlainPage,
   PathSegment,
 } from "./content-schema.ts";
+import type { SourcesPage } from "./sources-page.ts";
 import { translatorsOf } from "./content-translators.ts";
 import {
   citables,
@@ -117,7 +121,11 @@ function checkTarget(
       break;
     case "plain":
       key = `page:${target.id}`;
-      exists = model.plainPages.has(target.id);
+      // A page the site makes itself is no file, and never pending.
+      exists =
+        model.plainPages.has(target.id) ||
+        (target.id === SOURCES_SEGMENT && model.sourcesPage !== null) ||
+        (target.id === GLOSSARY_SEGMENT && model.glossary.size > 0);
       break;
   }
   if (!exists && !model.unreadable.includes(key)) {
@@ -750,6 +758,13 @@ export function checkGlossaryEntry(
   entry: LoadedGlossaryEntry,
 ): void {
   const { add, lookup } = context;
+  if (RESERVED_IDS.includes(entry.id)) {
+    add(
+      "id",
+      ["id"],
+      `every page of the site uses the id "${entry.id}" itself, and an entry has its id as the fragment of its address; choose another id`,
+    );
+  }
   if (!lookup.glossaryKindIds.includes(entry.kind)) {
     add(
       "reference",
@@ -882,5 +897,13 @@ export function checkPlainPage(
         );
     }
   });
+  checkFlags(context, ["flags"], page.flags);
+}
+
+/** The flags of the Sources page; its texts were checked when it was read. */
+export function checkSourcesPage(
+  context: FileContext,
+  page: SourcesPage,
+): void {
   checkFlags(context, ["flags"], page.flags);
 }

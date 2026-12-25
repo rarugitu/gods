@@ -84,11 +84,11 @@ node tools/content/review-sheet.ts --all [options]
 ```
 
 A file key is `<pantheon>/<id>` for a god or group page, `page:<id>`,
-`glossary:<id>` or `image:<id>`.
+`glossary:<id>`, `image:<id>` or `data:sources-page`.
 
 | Option | Meaning |
 |---|---|
-| `--all` | Every god and group page and every plain page, and the glossary entries and images that no page's sheet carries |
+| `--all` | Every god and group page, every plain page and the Sources page, and the glossary entries and images that no page's sheet carries |
 | `--lang <code>` | Only this language; may be given more than once. Default: every language the file is written in |
 | `--with-missing` | Also a sheet in a language the file is not written in yet; it shows every missing text as a gap |
 | `--root <dir>` | The project root (the folder that holds `content/`, `docs/SOURCES.md` and `sources/`). Default: the working directory |

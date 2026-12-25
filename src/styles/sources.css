@@ -1,0 +1,175 @@
+/*
+ * The foot of every page, the ranked list of the sources and the lines under
+ * a glossary entry that say where it is used. Part of design.css, and like it
+ * in no layer.
+ */
+
+.site-footer {
+  display: grid;
+  width: 100%;
+  max-width: var(--page-width);
+  margin-inline: auto;
+  gap: var(--space-3) var(--space-6);
+  margin-top: var(--space-4);
+  padding: var(--space-4) var(--space-4) var(--space-5);
+  border-top: 1px solid var(--color-line);
+  font-size: var(--text-small);
+}
+
+.site-footer p,
+.site-footer ul {
+  margin: 0;
+}
+
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+}
+
+.site-footer nav a {
+  font-weight: 600;
+}
+
+.site-footer a[aria-current] {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.site-footer .muted {
+  max-width: 34rem;
+  font-size: var(--text-note);
+}
+
+@media (min-width: 60rem) {
+  .site-footer {
+    grid-template-columns: minmax(16rem, 1fr) minmax(0, 34rem);
+  }
+
+  /* Alone when a page belongs to no language. */
+  .site-footer .report:only-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* The sources: every source under a rule, its rank before its title. */
+.page.sources {
+  gap: var(--space-5);
+  max-width: none;
+}
+
+.page .source-group {
+  gap: var(--space-4);
+}
+
+.page .source-group > ol {
+  display: grid;
+  gap: var(--space-5) var(--space-6);
+  padding: 0;
+  list-style: none;
+}
+
+.page .source-group > ol > li {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: var(--space-2) 0;
+  align-content: start;
+  margin: 0;
+  padding-top: var(--space-2);
+  border-top: 2px solid var(--accent);
+}
+
+/* The rank is the number of the list item, drawn here so that it stands beside
+   the title. Screen readers read it as part of the entry. */
+.source-group > ol > li::before {
+  grid-row: 1;
+  color: var(--accent);
+  font-weight: 700;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1.75rem;
+  content: attr(value);
+}
+
+.source-group h3 {
+  grid-column: 2;
+}
+
+.source-group dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  grid-column: 2;
+  gap: var(--space-2) var(--space-3);
+}
+
+.source-group dt {
+  color: var(--color-text-muted);
+  font-size: var(--text-note);
+}
+
+.source-group dd > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  margin-right: var(--space-3);
+}
+
+.source-wide {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 40rem) {
+  .source-group dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 60rem) {
+  .page .source-group > ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Where an entry of the glossary is used. */
+.uses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--space-3);
+  font-size: var(--text-small);
+}
+
+.uses p {
+  color: var(--color-text-muted);
+}
+
+.page .uses ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.page .uses li {
+  margin: 0;
+}
+
+.uses a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+}
+
+@media print {
+  .site-footer {
+    display: none;
+  }
+}

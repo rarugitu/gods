@@ -54,6 +54,11 @@ a:hover {
   outline-offset: var(--focus-offset);
 }
 
+/* What takes focus is scrolled into view with its ring. */
+:where(a, button, input, select) {
+  scroll-margin: calc(var(--focus-width) + var(--focus-offset));
+}
+
 /* The main region takes focus when the skip link is followed. */
 main:focus {
   outline: none;
@@ -140,6 +145,7 @@ main:focus {
   display: grid;
   gap: var(--space-4);
   max-width: var(--measure);
+  overflow-wrap: break-word;
 }
 
 .notice h1 {
@@ -208,8 +214,9 @@ main:focus {
     display: none;
   }
 
+  .site-header,
   .site-main {
     max-width: none;
-    padding: 0;
+    padding-inline: 0;
   }
 }

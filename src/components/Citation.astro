@@ -1,5 +1,6 @@
 ---
-// One citation: "Testor, The Trials 1, trans. Translator", titles marked.
+// One citation: "Testor, The Trials 1, trans. Translator", titles marked, and
+// a title that is not in the language of the page with its own.
 import type { CitationSegment } from "../lib/views.ts";
 
 interface Props {
@@ -10,5 +11,11 @@ const { segments } = Astro.props;
 ---
 
 {segments.map((segment) =>
-  segment.title ? <cite>{segment.text}</cite> : segment.text,
+  segment.title ? (
+    <cite lang={segment.lang}>{segment.text}</cite>
+  ) : segment.lang !== undefined ? (
+    <span lang={segment.lang}>{segment.text}</span>
+  ) : (
+    segment.text
+  ),
 )}

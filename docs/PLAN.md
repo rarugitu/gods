@@ -71,7 +71,7 @@ These rules go into `CLAUDE.md` (task 0.1), which every session loads on its own
 | Content | One structured text file per page, holding both languages; every sentence carries its citations | Claude |
 | Styles | Plain CSS with shared design values (colours, type, spacing); no CSS framework | Claude |
 | Scripts in the browser | Small plain scripts for search, filters and language choice; no interface framework | Claude |
-| Search | Pagefind, with one index per language and filters; confirmed by a trial in task 4.2 | Claude |
+| Search | An index of our own, one file per language, made by the build and searched in the browser. It took the place of Pagefind in task 4.2: the checks can compare its text word for word with the public pages, and it adds no dependency. A word is found from its beginning, so another case of a Polish word may be missed | Claude |
 | Fonts | Stored in the repository; they must cover Polish, ancient Greek and Old Norse letters | Claude |
 | Tools and checks | TypeScript scripts in the repository, run by one `check` command, locally and on GitHub | Claude |
 | Tests | Unit tests for the tools; browser tests and accessibility tests on the built site | Claude |
@@ -137,7 +137,7 @@ Lelewel's *Edda* has no recognised text at the library. Its passages are read fr
 
 Notes on the status, 2026-12-23:
 
-- **0.3** is done: the "coming soon" page is live at its address, and on 2026-12-24 a test that failed on purpose blocked pull request 3 (GitHub: `BLOCKED`, required check `ci`).
+- **0.3** is done: the "coming soon" page is live at its address. On 2026-12-24 a test failed on purpose on pull request 3: GitHub reported `ci` as failed and as a required check of that pull request, under the active rule for `main`. The state `BLOCKED` alone proves nothing, because the rule also requires one approving review and that was missing too; a merge with the review given and `ci` failing was not tried.
 - **1.3:** 34 volumes are stored. The title pages of four scans differ from `SOURCES.md`, one scan lacks a leaf, and two editions name further translators; these are listed in `sources/FETCH-METHOD.md` and `sources/passages/checks/` and wait for the owner.
 - **1.4:** 24 of the 25 address schemes are confirmed against page images. The scheme for row 23 (original texts) is provisional: it is confirmed only where an original is indexed beside its translation.
 - **1.5:** every source with stored text has a name map. The original-language pages and Lelewel's *Edda* have none.
@@ -176,14 +176,14 @@ Notes on the pilot, 2026-12-24:
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
-| 4.1 | **Lists and filters.** A list per pantheon; filters by pantheon and domain | Browser tests pass in both languages | M | todo |
-| 4.2 | **Search.** By name, other spellings and page text, with and without diacritics, in each language | A fixed list of test searches passes, e.g. "odin" finds the page of Óðinn | M | todo |
-| 4.3 | **Languages.** The switch stays on the same page. The bare address follows the browser's language, falls back to English and works without scripts. Foreign names are marked with their language | Browser tests pass | M | todo |
-| 4.4 | **Sources page.** Built from `SOURCES.md` in ranked order, with the public-domain basis, scan links and the note on modernised quotes; in both languages | A check proves that page and file agree | M | todo |
-| 4.5 | **Glossary.** Entries, links from pages to entries, an alphabetical page per language | Browser tests pass; every link from a page leads to an entry | M | todo |
-| 4.6 | **Plain pages.** Home, About (says that AI drafts, that a separate AI pass checks each statement against its passage, and that the owner did not review each page), privacy note, "not found" page | Gate G5: the texts are approved by the checks in both languages; a fresh agent has compared each sentence about the site with the PRD, this plan and the site | M | todo |
-| 4.7 | **Error reports.** A link on every page opens a GitHub issue filled in with the page and language | The link works from a god page in each language | S | todo |
-| 4.8 | **Accessibility and speed.** A WCAG 2.2 AA review by checklist, beyond the automated test; a size limit per page, enforced by a check | Checklist done, findings fixed, limit recorded in `docs/DESIGN.md` | M | todo |
+| 4.1 | **Lists and filters.** A list per pantheon; filters by pantheon and domain | Browser tests pass in both languages | M | done |
+| 4.2 | **Search.** By name, other spellings and page text, with and without diacritics, in each language | A fixed list of test searches passes, e.g. "odin" finds the page of Óðinn | M | done |
+| 4.3 | **Languages.** The switch stays on the same page. The bare address follows the browser's language, falls back to English and works without scripts. Foreign names are marked with their language | Browser tests pass | M | done |
+| 4.4 | **Sources page.** Built from `SOURCES.md` in ranked order, with the public-domain basis, scan links and the note on modernised quotes; in both languages | A check proves that page and file agree | M | done |
+| 4.5 | **Glossary.** Entries, links from pages to entries, an alphabetical page per language | Browser tests pass; every link from a page leads to an entry | M | done |
+| 4.6 | **Plain pages.** Home, About (says that AI drafts, that a separate AI pass checks each statement against its passage, and that the owner did not review each page), privacy note, "not found" page | Gate G5: the texts are approved by the checks in both languages; a fresh agent has compared each sentence about the site with the PRD, this plan and the site | M | done |
+| 4.7 | **Error reports.** A link on every page opens a GitHub issue filled in with the page and language | The link works from a god page in each language | S | done |
+| 4.8 | **Accessibility and speed.** A WCAG 2.2 AA review by checklist, beyond the automated test; a size limit per page, enforced by a check | Checklist done, findings fixed, limit recorded in `docs/DESIGN.md` | M | done |
 
 ### M5 Content at scale
 
@@ -250,7 +250,8 @@ Added by this plan:
 - Before the release the public build holds the "coming soon" page alone; after it, approved pages only.
 - Built pages request nothing from other servers.
 - The Sources page agrees with `SOURCES.md`.
-- The accessibility test passes on every page type, and the test searches pass.
+- The accessibility test passes on every page type, and the test searches pass. The review by hand is in [`ACCESSIBILITY.md`](ACCESSIBILITY.md).
+- No page loads more than its type may (`DESIGN.md`, section 6).
 - A warning, not a failure: a Roman god's name on a Greek page outside quotes and name lists, and the reverse.
 
 ## 9. What the owner does

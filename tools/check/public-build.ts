@@ -31,6 +31,7 @@ import { loadInterfaceTexts } from "../../src/lib/i18n.ts";
 import { formatProblem, loadContent } from "../lib/content.ts";
 import type { ContentModel } from "../lib/content.ts";
 import { loadSiteConfig } from "../lib/site.ts";
+import { plainPieces } from "../lib/sources-view.ts";
 import {
   checkComingSoon,
   checkReleased,
@@ -88,6 +89,14 @@ export function publicCheckOptions(
           (item.otherTranslators ?? []).map((part) => part.translator),
           Object.values(item.works).map((work) => work.title),
         ]),
+        // The names of the books, as the page of the sources writes them: a
+        // citation may print the same words. The other texts of that page
+        // are content: they are public only when the page is approved.
+        Object.values(model.sourcesPage?.views ?? {}).map((view) =>
+          view.groups.flatMap((group) =>
+            group.sources.map((source) => plainPieces(source.work)),
+          ),
+        ),
       ]),
     ],
   };

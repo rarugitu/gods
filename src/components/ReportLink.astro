@@ -1,0 +1,38 @@
+---
+// The link that reports an error, with a note that says what it does, in one
+// language. Every page has one; "not found" has one in each language.
+import { textsFor } from "../lib/i18n-texts.ts";
+import { reportUrl } from "../lib/report.ts";
+import { absoluteUrl, siteConfig } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+
+interface Props {
+  language: Language;
+  /** Site path of the page; none for "not found". */
+  path?: string;
+  /** The title of the document, which names a page that has no path. */
+  title: string;
+  /** True for a language that is not the one of the page. */
+  other?: boolean;
+}
+
+const { language, path, title, other = false } = Astro.props;
+const { report } = textsFor(language);
+const address = reportUrl(siteConfig.issues, report, {
+  page: path ?? title,
+  address: path === undefined ? null : absoluteUrl(path),
+  language,
+});
+const noteId = other ? `report_note_${language.code}` : "report_note";
+---
+
+<div class="report" lang={other ? language.code : undefined}>
+  <p>
+    <a href={address} aria-describedby={noteId} data-report>
+      {report.link}
+    </a>
+  </p>
+  <p id={noteId} class="muted">
+    {path === undefined ? report.noteWithoutAddress : report.note}
+  </p>
+</div>

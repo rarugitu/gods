@@ -35,6 +35,11 @@ const SiteConfigSchema = z.strictObject({
    * the approved pages.
    */
   released: z.boolean(),
+  /** The page that takes a new error report, without a query. */
+  issues: z.url({ protocol: /^https$/ }).refine((value) => {
+    const { search, hash } = new URL(value);
+    return search === "" && hash === "";
+  }, "must be an address without a query: the site adds what the report says"),
 });
 
 export type SiteConfig = z.infer<typeof SiteConfigSchema>;
@@ -177,7 +182,10 @@ export function baseDirectory(base: string): string {
 }
 
 /** Full public address of a site path: origin, prefix and path. */
-export function absoluteUrl(config: SiteConfig, path: string): string {
+export function absoluteUrl(
+  config: Pick<SiteConfig, "site" | "base">,
+  path: string,
+): string {
   return new URL(joinBase(config.base, path), config.site).href;
 }
 

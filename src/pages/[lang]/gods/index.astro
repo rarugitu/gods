@@ -1,0 +1,23 @@
+---
+// The list of all gods: `/<lang>/gods/`. The list of pages
+// (src/lib/pages.ts) decides whether it exists; the folder has the name of
+// BROWSE_SEGMENT (tools/lib/search-index.ts).
+import BrowsePage from "../../../components/pages/BrowsePage.astro";
+import { pagesOfKind } from "../../../lib/content.ts";
+import type { SitePage } from "../../../lib/pages.ts";
+
+export function getStaticPaths() {
+  return pagesOfKind("browse").map((page) => ({
+    params: { lang: page.lang },
+    props: { page },
+  }));
+}
+
+interface Props {
+  page: Extract<SitePage, { kind: "browse" }>;
+}
+
+const { page } = Astro.props;
+---
+
+<BrowsePage page={page} />

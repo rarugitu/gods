@@ -108,7 +108,7 @@ test.describe("the table of drafts", () => {
       "Ready for the public site",
     ]);
     // Sixteen content files in the fixture, and the row of headings.
-    await expect(table.getByRole("row")).toHaveCount(17);
+    await expect(table.getByRole("row")).toHaveCount(18);
 
     const cells = (key: string) =>
       table.locator(`tr[data-file="${key}"]`).getByRole("cell");
@@ -207,7 +207,7 @@ test.describe("the language switch", () => {
     page,
     baseURL,
   }) => {
-    for (const path of ["glossary/", "testian/", "about/"]) {
+    for (const path of ["glossary/", "testian/", "about/", "gods/"]) {
       await page.goto(`en/${path}`);
       await page.getByRole("link", { name: "Polski", exact: true }).click();
       await expect(page).toHaveURL(new URL(`pl/${path}`, baseURL).href);
@@ -434,7 +434,7 @@ test("a part the sources say nothing about is marked as not known", async ({
   await expect(myths).toContainText("Not known from the sources.");
   await page.goto("pl/mockish/testus/");
   await expect(page.getByRole("region", { name: "Mity" })).toContainText(
-    "Źródła o tym nie mówią.",
+    "Źródła tego nie podają.",
   );
 });
 
@@ -448,11 +448,24 @@ test("the start page leads to the pantheons, the glossary and the plain pages", 
   );
   await expect(
     page.getByRole("navigation", { name: "Mythologies" }).getByRole("link"),
-  ).toHaveText(["Testian mythology", "Mockish mythology", "Samplic mythology"]);
+  ).toHaveText([
+    // Each mythology with its gods; one has none yet.
+    "Testian mythology",
+    "Sample Sisters",
+    "Testia",
+    "Testus",
+    "Mockish mythology",
+    "Testus",
+    "Umbra",
+    "Samplic mythology",
+  ]);
   await expect(
     page.getByRole("navigation", { name: "More" }).getByRole("link"),
   ).toHaveText([
+    "All gods",
+    "Search",
     "Glossary",
+    "Sources",
     "About this fixture",
     "How this fixture is checked",
   ]);
@@ -460,11 +473,13 @@ test("the start page leads to the pantheons, the glossary and the plain pages", 
   await expect(page).toHaveURL(new URL("en/testian/", baseURL).href);
 
   // The list of a pantheon: its pages by name, groups and drafts marked.
-  await expect(
-    page.locator("main ul.link-list").getByRole("listitem"),
-  ).toHaveText(["Sample Sisters (Group) Draft", "Testia Draft", "Testus"]);
+  await expect(page.locator("main .god-card-name")).toHaveText([
+    "Sample Sisters (Group) Draft",
+    "Testia Draft",
+    "Testus",
+  ]);
   await page
-    .locator("main ul.link-list")
+    .locator("main .god-cards")
     .getByRole("link", { name: "Testus", exact: true })
     .click();
   await expect(page).toHaveURL(new URL("en/testian/testus/", baseURL).href);

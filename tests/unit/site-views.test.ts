@@ -6,7 +6,6 @@ import { join } from "node:path";
 import { test } from "node:test";
 
 import {
-  RESERVED_IDS,
   isLongName,
   citationSegments,
   glossaryView,
@@ -16,10 +15,12 @@ import {
   plainView,
   shownSize,
   statusRows,
+  titleLanguages,
 } from "../../src/lib/views.ts";
 import type { GodView, ViewOptions } from "../../src/lib/views.ts";
 import {
   ID_PATTERN,
+  RESERVED_IDS,
   allDocs,
   citationParts,
   citeLists,
@@ -508,11 +509,37 @@ test("the draft build says what each file on a page lacks", () => {
   );
 });
 
+test("a list shows of each god the original form, the domains and the smallest artwork", () => {
+  const [testus, testia, sisters] = listedPages(
+    [
+      god("testian/testus"),
+      god("testian/testia"),
+      god("testian/sample-sisters"),
+    ],
+    options("draft", "en"),
+  );
+  assert.deepEqual(testus?.original, { text: "Τέστος", lang: "grc" });
+  assert.deepEqual(testus.domains, [
+    { id: "trials", label: "Trials" },
+    { id: "lamps", label: "Lamps" },
+  ]);
+  assert.equal(testus.pantheon, "testian");
+  assert.deepEqual(testus.image, {
+    src: "/images/testus-statue.480.webp",
+    width: 480,
+    height: 600,
+    aiGenerated: false,
+  });
+  assert.equal(testia?.image?.aiGenerated, true);
+  assert.equal(sisters?.image, null);
+  assert.equal(sisters.group, true);
+});
+
 test("the table of drafts has every file with its state in each language", () => {
   const rows = statusRows(model, "pl", allDocs(model), (doc) =>
     pathOf(doc, "pl"),
   );
-  assert.equal(rows.length, 16);
+  assert.equal(rows.length, 17);
   const row = (key: string) => {
     const found = rows.find((item) => item.key === key);
     assert.ok(found !== undefined, key);
@@ -599,4 +626,144 @@ test("a symbol with an entry leads to it, a symbol without one is plain", () => 
   };
   assert.equal(inRelease({}), "/en/glossary/#mock-mountain");
   assert.equal(inRelease({ approvals: {} }), null);
+});
+
+test("an entry names its mythology, which has to agree with no kind", () => {
+  const entry = glossaryView(
+    [...model.glossary.values()].filter(({ id }) => id === "mock-mountain"),
+    options("draft", "pl"),
+  ).entries[0];
+  assert.deepEqual(entry?.pantheons, ["Mitologia testyjska"]);
+});
+
+test("an entry names the pages and the entries that lead to it", () => {
+  const uses = (state: SiteState, lang: string, source = model) =>
+    Object.fromEntries(
+      glossaryView(
+        [...source.glossary.values()].filter(
+          (entry) => state === "draft" || entry.id === "mock-mountain",
+        ),
+        { ...options(state, lang), model: source },
+      ).entries.map((entry) => [
+        entry.id,
+        [...entry.usedOn, ...entry.usedIn].map(
+          (use) => `${use.title}: ${use.path}`,
+        ),
+      ]),
+    );
+  // The public page of the public entry, and no draft.
+  const released = uses("released", "en")["mock-mountain"] ?? [];
+  assert.ok(released.includes("Testus: /en/testian/testus/"));
+  const publicPaths = new Set([
+    "/en/testian/testus/",
+    "/en/testian/sample-sisters/",
+    "/en/about/",
+    "/en/",
+  ]);
+  for (const use of released) {
+    assert.ok(publicPaths.has(use.split(": ")[1] ?? ""), use);
+  }
+  // A draft leads to it as well, and is named in the draft preview only.
+  assert.ok(!released.some((use) => use.startsWith("Testia")));
+  assert.ok(
+    uses("draft", "en")["mock-mountain"]?.includes(
+      "Testia: /en/testian/testia/",
+    ),
+  );
+  // Every reference is there in the draft, resolved for the language.
+  const draft = uses("draft", "pl");
+  assert.ok(
+    draft["spark-jar"]?.some((use) => use.endsWith("/pl/testian/testus/")),
+  );
+  // Two pages of one name are told apart by their pantheon.
+  const renamed = new Map(model.gods);
+  const sisters = god("testian/sample-sisters");
+  const other = god("mockish/testus");
+  const claims = sisters.summary ?? [];
+  renamed.set("mockish/testus", {
+    ...other,
+    summary: [
+      ...(other.summary ?? []),
+      ...claims.slice(0, 1).map((claim) => ({
+        ...claim,
+        text: {
+          en: "See [[glossary:mock-mountain|it]].",
+          pl: "Zobacz [[glossary:mock-mountain|to]].",
+        },
+      })),
+    ],
+  });
+  const both = uses("draft", "en", { ...model, gods: renamed })[
+    "mock-mountain"
+  ];
+  assert.ok(
+    both?.includes("Testus · Testian mythology: /en/testian/testus/"),
+    both?.join(),
+  );
+  assert.ok(
+    both?.includes("Testus · Mockish mythology: /en/mockish/testus/"),
+    both?.join(),
+  );
+});
+
+test("a title in another language than the page carries that language", () => {
+  // The repository's own data: the fixture has no book with such a title.
+  const own = loadContent(process.cwd());
+  const languages = (source: string, work: string | undefined, lang: string) =>
+    titleLanguages(
+      own,
+      citationParts(
+        own,
+        {
+          source,
+          passage: "1",
+          volume: "1",
+          pages: [1],
+          ...(work === undefined ? {} : { work }),
+        },
+        lang,
+      ),
+      lang,
+    );
+  // A name nobody translated is in the language of the book.
+  assert.deepEqual(languages("prose-edda", "gylfe", "pl"), { work: "en" });
+  assert.deepEqual(languages("prose-edda", "gylfe", "en"), {});
+  assert.deepEqual(languages("juengere-edda", "skaldskaparmal", "en"), {
+    title: "de",
+    work: "de",
+  });
+  // A title as the page of the sources marks it.
+  assert.deepEqual(languages("smith", undefined, "pl"), { title: "en" });
+  assert.deepEqual(languages("smith", undefined, "en"), {});
+  assert.deepEqual(languages("eneida", undefined, "en"), { title: "pl" });
+  assert.deepEqual(languages("eneida", undefined, "pl"), {});
+  // A translated title is in the language of the page, and so is what no data
+  // says anything about.
+  assert.deepEqual(languages("hesiod", "theogony", "pl"), {});
+  assert.deepEqual(languages("plutarch", "numa", "pl"), {});
+});
+
+test("the pieces of a citation carry the languages, and nothing else changes", () => {
+  const parts = {
+    source: "x",
+    rank: 1,
+    group: "A",
+    title: "Titel",
+    work: "Teil",
+    passage: "3",
+    ourTranslation: false,
+  };
+  assert.deepEqual(
+    citationSegments(
+      parts,
+      { translatedBy: "trans." },
+      { title: "de", work: "de" },
+    ),
+    [
+      { text: "Titel", title: true, lang: "de" },
+      { text: ", ", title: false },
+      { text: "Teil", title: false, lang: "de" },
+      { text: " 3", title: false },
+    ],
+  );
 });

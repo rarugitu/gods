@@ -10,6 +10,8 @@
  */
 @import "./fonts.css";
 @import "./accents.css";
+@import "./lists.css";
+@import "./sources.css";
 
 /* The frame. */
 .site-header {
@@ -53,7 +55,7 @@
 /* A long title, "Greek mythology", needs a smaller size than a name. */
 .page:not(.god) h1,
 .notice h1 {
-  font-size: clamp(2.75rem, 2rem + 3vw, 4.5rem);
+  font-size: min(clamp(2.75rem, 2rem + 3vw, 4.5rem), 16vw);
   font-weight: 500;
 }
 
@@ -91,6 +93,13 @@
 .god-opening .muted,
 .god-opening figcaption {
   color: var(--color-text);
+}
+
+/* Over the name: its letters are set so tight that their box covers this
+   line, and with it the link. */
+.god-pantheon {
+  position: relative;
+  z-index: 1;
 }
 
 .god-pantheon a {
@@ -202,9 +211,11 @@
   gap: var(--space-3) var(--space-5);
 }
 
+/* On a phone the label stands beside its list, or above it when large text
+   leaves no room beside it. */
 .fact {
-  display: grid;
-  grid-template-columns: 6.75rem minmax(0, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--space-1) var(--space-2);
   align-content: start;
   padding-top: var(--space-2);
@@ -212,7 +223,12 @@
 }
 
 .god .facts dt {
+  flex: 0 0 6.75rem;
   font-weight: 700;
+}
+
+.god .facts dd {
+  flex: 1 1 8rem;
 }
 
 .page .fact-list li + li {
@@ -299,6 +315,7 @@
   }
 
   .fact {
+    display: grid;
     grid-template-columns: minmax(0, 1fr);
     border-top-width: 3px;
   }
@@ -341,6 +358,35 @@
 @media print {
   .site-main {
     padding: 0;
+  }
+
+  /* A grid that runs over a page break can print a quote and the rule of the
+     next story over each other, leaves a heading alone at the foot of a page
+     and drops the last of the notes. */
+  .god-part,
+  .stories,
+  .story,
+  .prose,
+  .page .notes {
+    display: block;
+  }
+
+  .god-part > h2,
+  .story > h3,
+  .notes > h2 {
+    margin-bottom: var(--space-3);
+  }
+
+  .variant {
+    break-inside: avoid;
+  }
+
+  .story + .story {
+    margin-top: var(--space-5);
+  }
+
+  .prose > * + * {
+    margin-top: var(--space-3);
   }
 
   .page .notes ol {

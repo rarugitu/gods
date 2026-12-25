@@ -1,0 +1,21 @@
+---
+// A text of the Sources page in pieces: titles of works marked as titles,
+// words in another language with their language.
+import type { TextPiece } from "../../tools/lib/sources-view.ts";
+
+interface Props {
+  pieces: readonly TextPiece[];
+}
+
+const { pieces } = Astro.props;
+---
+
+{pieces.map((piece) =>
+  piece.title ? (
+    <cite lang={piece.lang}>{piece.text}</cite>
+  ) : piece.lang !== undefined ? (
+    <i lang={piece.lang}>{piece.text}</i>
+  ) : (
+    piece.text
+  ),
+)}

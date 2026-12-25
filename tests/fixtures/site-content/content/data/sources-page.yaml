@@ -1,0 +1,66 @@
+# Invented texts of the Sources page.
+writtenIn: en
+
+title: { en: Sources, pl: Źródła }
+
+limits:
+  died: 1902
+  published: 1892
+
+intro:
+  - text:
+      - en: Every sentence of the fixture rests on one of these invented books.
+        pl: Każde zdanie próbki opiera się na jednej z tych zmyślonych książek.
+      - en: They are listed because of the invented limits {diedLimit} and {publishedLimit}.
+        pl: Są na liście ze względu na zmyślone granice {diedLimit} i {publishedLimit}.
+
+notes:
+  - title: { en: A note on titles, pl: Uwaga o tytułach }
+    text:
+      - en: The {{la|lucerna}} of *The Lamps* is a lamp.
+        pl: "{{la|Lucerna}} z dzieła *Lampy* to lampa."
+
+basis:
+  dates:
+    en: "Died by {died} (limit: {diedLimit}), published by {published} (limit: {publishedLimit})."
+    pl: "Śmierć do {died} (granica: {diedLimit}), wydanie do {published} (granica: {publishedLimit})."
+  own:
+    handbook:
+      en: This basis has words of its own.
+      pl: Ta podstawa ma własne słowa.
+
+providers:
+  archive.org: Internet Archive
+  polona: Polona
+
+languages:
+  English: { tag: en, label: { pl: angielski } }
+  Polish: { tag: pl, label: { pl: polski } }
+  Latin: { tag: la, label: { pl: łaciński } }
+
+cells:
+  "Testor, *The Trials* and *The Lamps*":
+    pl: "Testor, *Próby* i *Lampy*"
+  "*Ballada o próbach*":
+    pl: "*Ballada o próbach*"
+  "M. Mock, *Handbook of Invented Gods*":
+    pl: "M. Mock, {{en|Handbook of Invented Gods}}"
+  "*Fragmenta ficta*":
+    pl: "{{la|Fragmenta ficta}}"
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:2704121d415981ef4a0250aab3d2a16346e8b849d6711d4489357f48a124c34a
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:099bd36905b73dd4feb523240bfb6405462fc53f4d0f065f7caf2fa5a39477a3
+    of: sha256:2704121d415981ef4a0250aab3d2a16346e8b849d6711d4489357f48a124c34a
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2704121d415981ef4a0250aab3d2a16346e8b849d6711d4489357f48a124c34a
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:099bd36905b73dd4feb523240bfb6405462fc53f4d0f065f7caf2fa5a39477a3

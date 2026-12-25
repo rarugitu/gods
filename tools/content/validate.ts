@@ -15,8 +15,8 @@
 //   --root <dir>   the project root (the folder that holds content/ and
 //                  docs/SOURCES.md) instead of the working directory
 //
-// A file key is `<pantheon>/<id>`, `glossary:<id>`, `image:<id>` or
-// `page:<id>`. A ref is the id of a claim, symbol or relative, or
+// A file key is `<pantheon>/<id>`, `glossary:<id>`, `image:<id>`,
+// `page:<id>` or `data:sources-page`. A ref is the id of a claim, symbol or relative, or
 // `domain:<id>`. The format is described in docs/CONTENT-FORMAT.md.
 
 import { existsSync } from "node:fs";

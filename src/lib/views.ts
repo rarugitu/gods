@@ -16,11 +16,15 @@ import {
   citationParts,
   citationTitles,
   formatCitation,
+  languagesOf,
+  parseInline,
+  pathOf,
   resolveInline,
   resolveRef,
   restsOnOurTranslation,
   shownQuotes,
   templateStatus,
+  textSites,
 } from "../../tools/lib/content.ts";
 import type {
   Citation,
@@ -33,10 +37,14 @@ import type {
   LoadedImage,
   LoadedPlainPage,
   NameForm,
+  RefTarget,
   ResolvedNode,
 } from "../../tools/lib/content.ts";
 import type { ServedImage } from "../../tools/lib/images.ts";
 import type { SiteState } from "../../tools/lib/site.ts";
+import { fillIn } from "../../tools/lib/sources-page.ts";
+import type { SourcesPage } from "../../tools/lib/sources-page.ts";
+import type { SourcesView } from "../../tools/lib/sources-view.ts";
 import { imageOf, isReady, shortfalls, visibility } from "./visibility.ts";
 import type { Shortfall, Visibility } from "./visibility.ts";
 
@@ -47,6 +55,54 @@ import type { Shortfall, Visibility } from "./visibility.ts";
 export interface CitationSegment {
   readonly text: string;
   readonly title: boolean;
+  /** The language of the words, when it is not the one of the page. */
+  readonly lang?: string;
+}
+
+/** The languages of the names in a citation that are not in the page's own. */
+export interface TitleLanguages {
+  readonly title?: string;
+  readonly work?: string;
+}
+
+/**
+ * In which language a page prints the title of a source and the name of the
+ * work in it, where that is not its own: a screen reader then says "The
+ * Fooling of Gylfe" on a Polish page with an English voice.
+ *
+ * - A title has the language that the page of the sources marks it with.
+ * - A name of a work that the data gives in the same words for every language
+ *   of the site was not translated: it is in the language of the book.
+ *
+ * What neither rule knows stays unmarked.
+ */
+export function titleLanguages(
+  model: ContentModel,
+  parts: CitationParts,
+  lang: string,
+): TitleLanguages {
+  const page = model.sourcesPage;
+  if (page === null) return {};
+  const marked = page.views[lang]?.groups
+    .flatMap((group) => group.sources)
+    .find((source) => source.id === parts.source)
+    ?.work.find((piece) => piece.title && piece.text === parts.title)?.lang;
+  const names = Object.values(
+    model.sourceLabels.find((item) => item.id === parts.source)?.works ?? {},
+  ).map((work) => new Set(Object.values(work.title)));
+  const untranslated =
+    parts.title !== undefined &&
+    parts.work !== undefined &&
+    names.some((all) => all.size === 1 && all.has(parts.work ?? ""));
+  const written = page.tables.sources.find((item) => item.id === parts.source);
+  // Of a book in two languages it cannot be told which one a name is in.
+  const own = untranslated
+    ? page.languages[written?.language ?? ""]?.tag
+    : undefined;
+  return {
+    ...(marked === undefined || marked === lang ? {} : { title: marked }),
+    ...(own === undefined || own === lang ? {} : { work: own }),
+  };
 }
 
 /**
@@ -58,15 +114,22 @@ export interface CitationSegment {
 export function citationSegments(
   parts: CitationParts,
   words: { translatedBy: string },
+  languages: TitleLanguages = {},
 ): CitationSegment[] {
   const line = formatCitation(parts, words);
   const titles = citationTitles(parts)
-    .filter((title) => title.marked)
-    .map((title) => title.text);
+    .map((title, index) => ({
+      ...title,
+      lang:
+        index === 0 && parts.title !== undefined
+          ? languages.title
+          : languages.work,
+    }))
+    .filter((title) => title.marked || title.lang !== undefined);
   const segments: CitationSegment[] = [];
   let rest = line;
-  for (const title of titles) {
-    const marked = `*${title}*`;
+  for (const { text: title, marked: isTitle, lang } of titles) {
+    const marked = isTitle ? `*${title}*` : title;
     const at = rest.indexOf(marked);
     if (at < 0) {
       throw new Error(
@@ -74,7 +137,11 @@ export function citationSegments(
       );
     }
     if (at > 0) segments.push({ text: rest.slice(0, at), title: false });
-    segments.push({ text: title, title: true });
+    segments.push({
+      text: title,
+      title: isTitle,
+      ...(lang === undefined ? {} : { lang }),
+    });
     rest = rest.slice(at + marked.length);
   }
   if (rest !== "") segments.push({ text: rest, title: false });
@@ -190,9 +257,11 @@ class PageBuilder {
   }
 
   private citation(cite: Citation): CitationSegment[] {
+    const parts = citationParts(this.model, cite, this.lang);
     return citationSegments(
-      citationParts(this.model, cite, this.lang),
+      parts,
       this.words,
+      titleLanguages(this.model, parts, this.lang),
     );
   }
 
@@ -691,6 +760,44 @@ export function plainView(
 }
 
 // ---------------------------------------------------------------------------
+// The page of the sources
+
+export interface SourcesPageView extends SourcesView {
+  readonly title: string;
+  readonly drafts: readonly DraftNotice[];
+}
+
+/** `died` is the interface text that says when a person died: "died {year}". */
+export function sourcesPageView(
+  doc: SourcesPage,
+  options: ViewOptions,
+  words: { readonly died: string },
+): SourcesPageView {
+  const builder = new PageBuilder(options);
+  const title = builder.text(doc.title);
+  builder.showable(doc, title);
+  const view = doc.views[options.lang];
+  if (view === undefined) {
+    throw new Error(`${doc.key} has no "${options.lang}" version`);
+  }
+  return {
+    ...view,
+    title,
+    groups: view.groups.map((group) => ({
+      ...group,
+      sources: group.sources.map((source) => ({
+        ...source,
+        translator: source.translator.replace(
+          /\((\d{4})\)/g,
+          (_, year: string) => `(${fillIn(words.died, { year })})`,
+        ),
+      })),
+    })),
+    drafts: builder.drafts,
+  };
+}
+
+// ---------------------------------------------------------------------------
 // Lists
 
 export interface ListedPage {
@@ -699,9 +806,41 @@ export interface ListedPage {
   readonly group: boolean;
   /** True when the page is not ready for the public site (draft build only). */
   readonly draft: boolean;
+  /** The id of its pantheon. */
+  readonly pantheon: string;
+  readonly original: { readonly text: string; readonly lang: string } | null;
+  /** Its domains; their sources are on its page. */
+  readonly domains: readonly { readonly id: string; readonly label: string }[];
+  /** The smallest file of its artwork; null when it has none. */
+  readonly image: {
+    readonly src: string;
+    readonly width: number;
+    readonly height: number;
+    readonly aiGenerated: boolean;
+  } | null;
 }
 
-/** The pages of a list, each with its address. */
+/** The artwork of a page in a list: the smallest file, whole. */
+function listedImage(
+  builder: PageBuilder,
+  doc: LoadedGodPage,
+): ListedPage["image"] {
+  const image = imageOf(builder.model, doc);
+  if (image === undefined) return null;
+  const served = builder.images.get(image.id);
+  const smallest = served?.files[0];
+  if (served === undefined || smallest === undefined) {
+    throw new Error(`${image.key}: the build has no file of this image`);
+  }
+  return {
+    src: imagePath(smallest.name),
+    width: smallest.width,
+    height: Math.round((served.height * smallest.width) / served.width),
+    aiGenerated: image.aiGenerated,
+  };
+}
+
+/** The pages of a list, each with its address and what a list shows of it. */
 export function listedPages(
   pages: readonly LoadedGodPage[],
   options: ViewOptions,
@@ -715,6 +854,21 @@ export function listedPages(
       path: `/${options.lang}/${doc.pantheon}/${doc.id}/`,
       group: doc.type === "group",
       draft: !isReady(options.model, doc),
+      pantheon: doc.pantheon,
+      original:
+        doc.original === undefined
+          ? null
+          : { text: doc.original.text, lang: doc.original.lang },
+      domains: (doc.domains ?? []).map(({ domain }) => {
+        const label = options.model.domains.find(
+          (item) => item.id === domain,
+        )?.label;
+        return {
+          id: domain,
+          label: label === undefined ? domain : builder.text(label),
+        };
+      }),
+      image: listedImage(builder, doc),
     };
   });
 }
@@ -730,19 +884,113 @@ export interface GlossaryEntryView {
   readonly kind: string;
   readonly original: NameView | null;
   readonly otherNames: readonly NameView[];
-  /** The pantheons whose stories mention it, by name. */
+  /** The mythologies whose stories mention it, by name. */
   readonly pantheons: readonly string[];
   readonly claims: ClaimsView;
+  /** The pages of this build that lead to the entry, and the entries that do. */
+  readonly usedOn: readonly UseView[];
+  readonly usedIn: readonly UseView[];
   /** What keeps the entry off the public site; null when it is ready. */
   readonly draft: DraftNotice | null;
 }
 
+/** A page or an entry that leads to an entry. */
+export interface UseView {
+  readonly title: string;
+  /** Site path of the page; for an entry, with its fragment. */
+  readonly path: string;
+}
+
+/** The references of a file in one language: in its sentences, symbols and relatives. */
+function refsOf(doc: ContentDoc, lang: string): (RefTarget | string)[] {
+  const refs: (RefTarget | string)[] = textSites(doc)
+    .filter((site) => site.rich)
+    .flatMap(({ value }) => {
+      const text = typeof value === "string" ? value : value[lang];
+      return text === undefined ? [] : parseInline(text).nodes;
+    })
+    .flatMap((node) => (node.type === "ref" ? [node.target] : []));
+  if (doc.fileType === "god-page") {
+    for (const { ref } of [...(doc.symbols ?? []), ...(doc.relatives ?? [])]) {
+      if (ref !== undefined) refs.push(ref);
+    }
+  }
+  return refs;
+}
+
 /**
- * Ids the layout uses in every page. An entry's id is the fragment of its
- * address, so it must not be one of them. The other ids of the templates
- * hold a "_", which an id of the content never does.
+ * What leads to each entry of the glossary, by the key of the entry. Every
+ * reference is resolved as the page that holds it resolves it, so a page
+ * stands here exactly when it is in the build and shows the link. Pages come
+ * in the order of the pantheons, then by title; then the plain pages; the
+ * entries by their term.
  */
-export const RESERVED_IDS: readonly string[] = ["main"];
+function glossaryUses(
+  options: ViewOptions,
+): Map<string, { usedOn: UseView[]; usedIn: UseView[] }> {
+  const { model, lang } = options;
+  const isVisible = visibility(model, options.state);
+  const compare = new Intl.Collator(lang).compare;
+  const orderOf = (doc: ContentDoc): number =>
+    doc.fileType === "god-page"
+      ? (model.pantheons.find((item) => item.id === doc.pantheon)?.order ?? 0)
+      : Number.POSITIVE_INFINITY;
+  const docs = [
+    ...model.gods.values(),
+    ...model.plainPages.values(),
+    ...model.glossary.values(),
+  ]
+    .filter(
+      (doc) => languagesOf(model, doc).includes(lang) && isVisible(doc, lang),
+    )
+    .map((doc) => ({
+      doc,
+      order: orderOf(doc),
+      title: titleOf(model, doc, lang),
+      path: pathOf(doc, lang),
+    }))
+    .sort(
+      (a, b) =>
+        (a.order === b.order ? 0 : a.order - b.order) ||
+        compare(a.title, b.title),
+    );
+  const uses = new Map<string, { usedOn: UseView[]; usedIn: UseView[] }>();
+  for (const { doc, title, path } of docs) {
+    // A page without an address ("not found") cannot be led to.
+    if (path === null) continue;
+    const targets = new Set(
+      refsOf(doc, lang).map(
+        (ref) =>
+          resolveRef(model, ref, {
+            lang,
+            isVisible,
+            ...(doc.fileType === "god-page" ? { pantheon: doc.pantheon } : {}),
+          })?.key,
+      ),
+    );
+    // Two pantheons can have a god of the same name.
+    const mythology =
+      doc.fileType === "god-page" &&
+      docs.some((other) => other.doc !== doc && other.title === title)
+        ? model.pantheons.find((item) => item.id === doc.pantheon)?.mythology[
+            lang
+          ]
+        : undefined;
+    const view: UseView = {
+      title: mythology === undefined ? title : `${title} · ${mythology}`,
+      path,
+    };
+    for (const key of targets) {
+      if (key === undefined || key === null || key === doc.key) continue;
+      if (![...model.glossary.values()].some((entry) => entry.key === key))
+        continue;
+      const found = uses.get(key) ?? { usedOn: [], usedIn: [] };
+      uses.set(key, found);
+      found[doc.fileType === "glossary" ? "usedIn" : "usedOn"].push(view);
+    }
+  }
+  return uses;
+}
 
 export interface GlossaryView {
   readonly entries: readonly GlossaryEntryView[];
@@ -756,12 +1004,8 @@ export function glossaryView(
 ): GlossaryView {
   const builder = new PageBuilder(options);
   const { model } = options;
+  const uses = glossaryUses(options);
   const views = entries.map((doc): GlossaryEntryView => {
-    if (RESERVED_IDS.includes(doc.id)) {
-      throw new Error(
-        `${doc.sourceFile}: the page uses the id "${doc.id}" itself; give the entry another id`,
-      );
-    }
     const term = builder.text(doc.term);
     builder.showable(doc, term);
     const kind = model.glossaryKinds.find((item) => item.id === doc.kind);
@@ -773,10 +1017,11 @@ export function glossaryView(
       otherNames: (doc.otherNames ?? []).map((form) => builder.name(form)),
       pantheons: (doc.pantheons ?? []).map((id) => {
         const pantheon = model.pantheons.find((item) => item.id === id);
-        return pantheon === undefined ? id : builder.text(pantheon.name);
+        return pantheon === undefined ? id : builder.text(pantheon.mythology);
       }),
       // An entry belongs to no pantheon: its references name theirs.
       claims: builder.claims(doc.claims, null),
+      ...(uses.get(doc.key) ?? { usedOn: [], usedIn: [] }),
       draft: builder.drafts.find((notice) => notice.key === doc.key) ?? null,
     };
   });

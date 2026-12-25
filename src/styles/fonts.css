@@ -1,12 +1,18 @@
 /*
  * The fonts of the site, from src/fonts/ (origin and licences there). A
  * browser fetches a file only when the page holds a character of its range.
+ *
+ * The letters of Polish, of Latin with macrons and of Old Norse stand in
+ * small files of their own ("letters"), so that a Polish page does not load
+ * every letter of "latin-ext". Those of the text belong to a family of their
+ * own, Numina Letters: they are cut out of Source Sans 3, whose licence
+ * reserves its name. `--font-body` in tokens.css names both.
  */
 
 @font-face {
   font-family: "Noto Serif Display";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400 600;
   font-display: swap;
   src: url("../fonts/noto-serif-display/latin-normal.woff2") format("woff2");
   unicode-range:
@@ -17,17 +23,32 @@
 @font-face {
   font-family: "Noto Serif Display";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400 600;
   font-display: swap;
-  src: url("../fonts/noto-serif-display/latin-ext-normal.woff2") format("woff2");
+  src: url("../fonts/noto-serif-display/letters-normal.woff2") format("woff2");
   unicode-range:
-    U+0100-0130, U+0132-0151, U+0154-02BA, U+0304, U+0308, U+1E00-1E9F;
+    U+0100-0101, U+0104-0107, U+0112-0113, U+0118-0119, U+012A-012B,
+    U+0141-0144, U+014C-014D, U+015A-015B, U+016A-016B, U+0179-017C,
+    U+01E2-01E3, U+01EA-01ED, U+01FC-01FF, U+0232-0233;
 }
 
 @font-face {
   font-family: "Noto Serif Display";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../fonts/noto-serif-display/latin-ext-normal.woff2") format("woff2");
+  unicode-range:
+    U+0102-0103, U+0108-0111, U+0114-0117, U+011A-0129, U+012C-0130,
+    U+0132-0140, U+0145-014B, U+014E-0151, U+0154-0159, U+015C-0169,
+    U+016C-0178, U+017D-01E1, U+01E4-01E9, U+01EE-01FB, U+0200-0231,
+    U+0234-02BA, U+0304, U+0308, U+1E00-1E9F;
+}
+
+@font-face {
+  font-family: "Noto Serif Display";
+  font-style: normal;
+  font-weight: 400 600;
   font-display: swap;
   src: url("../fonts/noto-serif-display/greek-normal.woff2") format("woff2");
   unicode-range:
@@ -37,7 +58,7 @@
 @font-face {
   font-family: "Noto Serif Display";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400 600;
   font-display: swap;
   src: url("../fonts/noto-serif-display/greek-ext-normal.woff2") format("woff2");
   unicode-range: U+1F00-1FFF;
@@ -61,7 +82,10 @@
   font-display: swap;
   src: url("../fonts/source-sans-3/latin-ext-normal.woff2") format("woff2");
   unicode-range:
-    U+0100-0130, U+0132-0151, U+0154-02BA, U+0304, U+0308, U+1E00-1E9F;
+    U+0102-0103, U+0108-0111, U+0114-0117, U+011A-0129, U+012C-0130,
+    U+0132-0140, U+0145-014B, U+014E-0151, U+0154-0159, U+015C-0169,
+    U+016C-0178, U+017D-01E1, U+01E4-01E9, U+01EE-01FB, U+0200-0231,
+    U+0234-02BA, U+0304, U+0308, U+1E00-1E9F;
 }
 
 @font-face {
@@ -101,7 +125,10 @@
   font-display: swap;
   src: url("../fonts/source-sans-3/latin-ext-italic.woff2") format("woff2");
   unicode-range:
-    U+0100-0130, U+0132-0151, U+0154-02BA, U+0304, U+0308, U+1E00-1E9F;
+    U+0102-0103, U+0108-0111, U+0114-0117, U+011A-0129, U+012C-0130,
+    U+0132-0140, U+0145-014B, U+014E-0151, U+0154-0159, U+015C-0169,
+    U+016C-0178, U+017D-01E1, U+01E4-01E9, U+01EE-01FB, U+0200-0231,
+    U+0234-02BA, U+0304, U+0308, U+1E00-1E9F;
 }
 
 @font-face {
@@ -121,4 +148,29 @@
   font-display: swap;
   src: url("../fonts/source-sans-3/greek-ext-italic.woff2") format("woff2");
   unicode-range: U+1F00-1FFF;
+}
+
+/* The letters that Source Sans 3 leaves to this family. */
+@font-face {
+  font-family: "Numina Letters";
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../fonts/numina-letters/letters-normal.woff2") format("woff2");
+  unicode-range:
+    U+0100-0101, U+0104-0107, U+0112-0113, U+0118-0119, U+012A-012B,
+    U+0141-0144, U+014C-014D, U+015A-015B, U+016A-016B, U+0179-017C,
+    U+01E2-01E3, U+01EA-01ED, U+01FC-01FF, U+0232-0233;
+}
+
+@font-face {
+  font-family: "Numina Letters";
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url("../fonts/numina-letters/letters-italic.woff2") format("woff2");
+  unicode-range:
+    U+0100-0101, U+0104-0107, U+0112-0113, U+0118-0119, U+012A-012B,
+    U+0141-0144, U+014C-014D, U+015A-015B, U+016A-016B, U+0179-017C,
+    U+01E2-01E3, U+01EA-01ED, U+01FC-01FF, U+0232-0233;
 }

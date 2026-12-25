@@ -7,6 +7,7 @@
 
 import {
   GLOSSARY_SEGMENT,
+  SOURCES_SEGMENT,
   introductionOf,
   pagesOfPantheon,
   pathOf,
@@ -18,7 +19,12 @@ import type {
   LoadedPlainPage,
   Pantheon,
 } from "../../tools/lib/content.ts";
+import {
+  BROWSE_SEGMENT,
+  SEARCH_SEGMENT,
+} from "../../tools/lib/search-index.ts";
 import type { SiteState } from "../../tools/lib/site.ts";
+import type { SourcesPage } from "../../tools/lib/sources-page.ts";
 import { visibility } from "./visibility.ts";
 
 interface PageBase {
@@ -43,6 +49,12 @@ export type SitePage =
   | (PageBase & { kind: "god"; doc: LoadedGodPage })
   | (PageBase & { kind: "glossary"; entries: LoadedGlossaryEntry[] })
   | (PageBase & { kind: "plain"; doc: LoadedPlainPage })
+  /** The ranked list of the sources (tools/lib/sources-view.ts). */
+  | (PageBase & { kind: "sources"; sources: SourcesPage })
+  /** The list of every god of every pantheon, with its filters. */
+  | (PageBase & { kind: "browse"; pages: LoadedGodPage[] })
+  /** The search, in the pages of its language. */
+  | (PageBase & { kind: "search" })
   /** The table of every file and its state. Draft build only. */
   | (PageBase & { kind: "status" });
 
@@ -51,6 +63,13 @@ export type SitePage =
  * language code (too long to be one), so it clashes with no page.
  */
 export const PREVIEW_SEGMENT = "preview";
+
+/** The kinds of page the search finds, in the order of equally good results. */
+export const SEARCHED_KINDS = ["god", "pantheon", "glossary", "plain"] as const;
+
+function isSearched(page: SitePage): boolean {
+  return SEARCHED_KINDS.some((kind) => kind === page.kind);
+}
 
 function inLanguage(lang: string, slug: string): PageBase {
   return { lang, path: `/${lang}${slug}`, slug };
@@ -72,6 +91,7 @@ export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
     );
     pages.push({ kind: "home", ...inLanguage(lang, "/"), doc: home ?? null });
 
+    const listed: LoadedGodPage[] = [];
     for (const pantheon of [...model.pantheons].sort(
       (a, b) => a.order - b.order,
     )) {
@@ -94,6 +114,7 @@ export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
           pages: gods,
         });
       }
+      listed.push(...gods);
       for (const doc of gods) {
         pages.push({
           kind: "god",
@@ -121,6 +142,29 @@ export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
       if (doc.place === "page" && isVisible(doc, lang)) {
         pages.push({ kind: "plain", ...inLanguage(lang, `/${doc.id}/`), doc });
       }
+    }
+
+    if (model.sourcesPage !== null && isVisible(model.sourcesPage, lang)) {
+      pages.push({
+        kind: "sources",
+        ...inLanguage(lang, `/${SOURCES_SEGMENT}/`),
+        sources: model.sourcesPage,
+      });
+    }
+
+    // Neither is there while it would have nothing to show.
+    if (listed.length > 0) {
+      pages.push({
+        kind: "browse",
+        ...inLanguage(lang, `/${BROWSE_SEGMENT}/`),
+        pages: listed,
+      });
+    }
+    if (pages.some((page) => page.lang === lang && isSearched(page))) {
+      pages.push({
+        kind: "search",
+        ...inLanguage(lang, `/${SEARCH_SEGMENT}/`),
+      });
     }
   }
 

@@ -51,6 +51,35 @@ test.describe("with scripts", () => {
     },
   ];
 
+  // What a browser sends as its list of languages, in the reader's order.
+  const lists = [
+    {
+      wanted: ["pl"],
+      expected: "pl",
+      why: "a language without a country is enough",
+    },
+    {
+      wanted: [foreign, "pl-PL", "en-GB"],
+      expected: "pl",
+      why: "the first language the site has is taken, not the default",
+    },
+    {
+      wanted: ["en-US", "pl"],
+      expected: "en",
+      why: "the order of the reader decides",
+    },
+  ];
+  for (const { wanted, expected, why } of lists) {
+    test(why, async ({ page, baseURL }) => {
+      await page.addInitScript((languages) => {
+        Object.defineProperty(navigator, "languages", { value: languages });
+      }, wanted);
+      await page.goto(BARE_ADDRESS, { waitUntil: "commit" });
+      await page.waitForURL(new URL(startPage(expected), baseURL).href);
+      await expect(page.locator("html")).toHaveAttribute("lang", expected);
+    });
+  }
+
   for (const { locale, expected, why } of cases) {
     test.describe(locale, () => {
       test.use({ locale });

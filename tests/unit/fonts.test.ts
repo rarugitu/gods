@@ -30,15 +30,64 @@ test("the texts hold the letters this test is about", () => {
   assert.ok(neededLetters().length > 300);
 });
 
+/**
+ * What the styles set text in: a list of families of which a browser takes, for
+ * each letter, the first that has it. The letters of the text are in two.
+ */
+const stacks = [
+  ...readFileSync("src/styles/tokens.css", "utf8").matchAll(
+    /--font-(\w+):([^;]+);/g,
+  ),
+].map(([, name = "", list = ""]) => ({
+  name,
+  own: list
+    .split(",")
+    .map((family) => family.trim().replaceAll('"', ""))
+    .filter((family) => faces.some((face) => face.family === family)),
+}));
+
 const families = new Map<string, typeof faces>();
-for (const face of faces) {
-  const name = `${face.family}, ${face.style}`;
-  families.set(name, [...(families.get(name) ?? []), face]);
+for (const { name, own } of stacks) {
+  for (const face of faces.filter((item) => own.includes(item.family))) {
+    const key = `${name}, ${face.style}`;
+    families.set(key, [...(families.get(key) ?? []), face]);
+  }
 }
 
-test("the site has at most two families", () => {
-  const names = new Set(faces.map((face) => face.family));
-  assert.ok(names.size === 1 || names.size === 2);
+test("text is set in two designs at most, and every font belongs to one", () => {
+  assert.deepEqual(
+    stacks.map(({ name }) => name),
+    ["heading", "body"],
+  );
+  assert.deepEqual(
+    new Set(stacks.flatMap(({ own }) => own)),
+    new Set(faces.map((face) => face.family)),
+  );
+  assert.deepEqual([...families.keys()].sort(), [
+    "body, italic",
+    "body, normal",
+    "heading, normal",
+  ]);
+});
+
+test("the letters of the site's languages do not need the large files", () => {
+  for (const face of faces.filter(({ file }) => /latin-ext/.test(file))) {
+    for (const letter of neededLetters()) {
+      const code = letter.codePointAt(0) ?? 0;
+      assert.ok(
+        !face.ranges?.some(([first, last]) => code >= first && code <= last),
+        `"${letter}" loads ${face.file}`,
+      );
+    }
+  }
+});
+
+test("a font cut out of Source Sans 3 does not bear its name", () => {
+  // The licence reserves "Source". The names are in the table "name", which
+  // WOFF2 packs; the family of the style sheet is what this can see.
+  const letters = faces.filter(({ file }) => file.includes("numina-letters"));
+  assert.equal(letters.length, 2);
+  for (const face of letters) assert.doesNotMatch(face.family, /Source/i);
 });
 
 for (const [name, group] of families) {

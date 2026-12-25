@@ -36,10 +36,11 @@ Every file states its own `id`, and it must be the file's name. A god page also 
 | `content/glossary/mock-mountain.yaml` | `glossary:mock-mountain` | `/<lang>/glossary/#mock-mountain` |
 | `content/images/testus-statue.yaml` | `image:testus-statue` | none |
 | `content/pages/about.yaml` | `page:about` | by its `place` (section 9) |
+| `content/data/sources-page.yaml` | `data:sources-page` | `/<lang>/sources/` |
 
 The **key** names a file among all content. The pantheon is part of a god's key, so the two Apollos do not clash. Addresses start with the language code and are otherwise the same in every language, so the language switch stays on the same page. The site puts its address prefix (`/gods`) in front.
 
-Three things follow, and the format check enforces them: no pantheon may have the id `glossary`; no plain page with its own address may have the id of a pantheon or `glossary`; file names are ids followed by `.yaml`.
+Three things follow, and the format check enforces them: no pantheon and no plain page with its own address may have the id `glossary`, `sources`, `gods` or `search`, which are the addresses of pages the site makes itself, and no such plain page the id of a pantheon; no glossary entry and no source may have the id `main`, which every page uses itself; file names are ids followed by `.yaml`.
 
 ## 3. Writing the YAML
 
@@ -164,6 +165,37 @@ A source needs its entry before the first page cites it. An entry needs at least
 
 **What an entry cannot say.** Nothing about the language of the translation. So a citation cannot mark a translation as English or Polish, or name the editor of one volume among the editors' notes. The content guide proposes both (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
 
+### `sources-page.yaml`: the texts of the Sources page
+
+The page `/<lang>/sources/` prints the rows of [`SOURCES.md`](SOURCES.md) in their order. That file stays the authority, and it is written in one language. This one holds what the page needs besides. It is optional: without it the site has no Sources page. Its format and its rules are in `tools/lib/sources-page.ts`.
+
+```yaml
+writtenIn: en # the language of SOURCES.md: its own words are printed there and never repeated here
+title: { en: Sources, pl: Źródła } # the heading of the page and the name of the links to it
+limits: { died: 1955, published: 1930 } # the last years the public-domain rule allows
+intro: # before the list
+  - title: { en: "…", pl: "…" } # optional
+    text: # paragraphs
+      - { en: "… died in {diedLimit} or earlier …", pl: "…" }
+notes: [ … ] # after the list, in the same form
+basis:
+  dates: { en: "… {died} … {published} …", pl: "…" } # {died}, {published}: the last years of the row
+  own: # for a source whose row does not give both years, or that needs more words
+    smith: { en: "…", pl: "…" }
+providers: { archive.org: Internet Archive, polona: Polona }
+languages:
+  Latin: { tag: la, label: { pl: łaciński } } # a name in the column "Language"
+cells: # the translation of every other cell, under the words of the cell
+  "Homer, *Iliad*":
+    pl: "Homer, *Iliada*"
+```
+
+**A cell of `SOURCES.md` that changes has no translation any more**, and the format check and every build stop until it has one: the page cannot go on saying the old thing. An entry for a cell that is no longer there is an error too. A translation has the numbers of its cell and names the same people with their years, the author and title are those of `sources.yaml`, and a number in any other text of the file must stand in `SOURCES.md`. No source may break the limits. The names of pantheons come from `pantheons.yaml`; a cell that only names people and years needs no translation.
+
+`tools/check/sources-page.ts` then compares the built page with `SOURCES.md`, row by row: every source, order, rank, title, translator, year and link, and the heading of the group each source stands under.
+
+**The file is checked and approved like a plain page**, under the key `data:sources-page`: it may carry `flags`, `checked` and `approvals` (section 10), and the page is public only when it is approved in every language. Until then the footer and the start page leave it out, and `page:sources` shows its plain words. The other data files carry no approval.
+
 ## 5. Texts, sentences and citations
 
 ### Texts in every language
@@ -237,6 +269,7 @@ Targets:
 | `zeus` | The same, in the pantheon of the file the sentence is in. Only in a god or group page and in the introduction of a pantheon |
 | `glossary:typhon` | A glossary entry |
 | `page:about` | A plain page |
+| `page:sources`, `page:glossary` | The Sources page and the glossary, which the site makes itself: a link while the build has the page, the plain words otherwise. The Sources page is there only when it is approved. No plain page can have one of these ids |
 | `https://…` | An outside address |
 
 **The words are always given**, because they are what the reader sees: the name in the right case (`[[testus|Testusa]]`), or other words entirely. So a page **may name a god who has no page yet**: `[[nulla|Nulla]]` shows "Nulla" as plain text today and becomes a link on the day `nulla.yaml` exists, with no change to this file. The format check lists such references as notes ("does not exist yet"), not as problems; a mistyped id shows up in that list. The pantheon of a target must exist.
@@ -558,7 +591,7 @@ approvals: { … }
 | `home` | `/<lang>/` | one |
 | `pantheon` | `/<lang>/<pantheon>/`: the introduction to that mythology | one per pantheon |
 | `page` | `/<lang>/<id>/` | any |
-| `not-found` | none: the page shown for an address that does not exist | one |
+| `not-found` | none: the page shown for an address that does not exist, in every language at once. Until the file may be shown, the interface texts stand in for it | one |
 
 **`subject` decides whether citations are needed.** It is a field, not a list in the code:
 
@@ -628,6 +661,8 @@ checked:
 
 It says: a fresh checker has read everything a reader of this language sees of this file, as it is now, and stands by it. The Checker of the pre-check gives it in the default language, the agent of the language check in any other.
 
+**What no stamp and no approval covers:** the words of the interface in `src/i18n/*.yaml`. A page prints them around its own text. On the Sources page, for example, the word before the year of a death (`died`) comes from there, so a change to it makes neither the stamp nor the approval of that page stale. A fresh agent reads these words in both languages before the release (`PLAN.md`, task 6.1).
+
 ```
 node tools/content/stamp.ts <file key> <language>
 ```
@@ -641,6 +676,8 @@ The tool refuses while a text is missing, while a flag is open that names the la
 | outdated | A translation only: its own text is the same, but what it was compared with (`of`) has changed: the text in the default language, or a stored quote it shows |
 
 `of` is `textFingerprint(doc, <language of the translation>)`: what a reader sees in the default language and the **stored `text` of every quote that has a `shown` in the language of the translation**, because the shown words are made from it. The volume, the scan pages and the quotes that the translation does not show stay out. So a corrected scan page does not send a translation back to be checked; a changed sentence, title or shown quote does, and so does a stored quote behind a modernised spelling or a translation of our own. The content check warns of a stamp that is not current (`stamp-stale`). No fingerprint covers a stamp. The format check asks for `of` on a translation and refuses it in the default language.
+
+**The Sources page** (`data:sources-page`) has no statements, so it has no verdicts: the stamp is all that says it was checked. In the default language it means that every text agrees with `SOURCES.md`, `PRD.md` and the site as it is. A translation is stamped and approved as for any other file.
 
 ### Approvals and fingerprints
 
@@ -695,6 +732,7 @@ What a reader sees, in every language:
 | Glossary entry | id, kind, term in the language, original form, other spellings, pantheons, the claims and their citations |
 | Image record | id, file name, **the sha256 of the image file**, title, creator, date, origin, licence, institution, credit and alt text in the language, `aiGenerated`, the AI tool and the citations of an AI image |
 | Plain page | id, place, pantheon, subject, title, every block and claim in the language, and their citations |
+| Sources page | the title and the whole page as it is printed in the language: the texts before and after the list with their numbers filled in, the headings of the groups, and of every row the work, the people, the language, the year, the pantheons, the basis, the links and the printing |
 
 Of a citation it covers, in every language: source, work, the passage in the language, and the quotes that the language shows, in the words it shows them, with their `ours` mark.
 
@@ -716,7 +754,7 @@ Which language is the default one is data. The loader writes it on every file it
 
 The canonical JSON has its keys in code-point order and no white space; its strings are in NFC without white space at their ends; lists keep their order; a part that is left out counts as empty. The evidence of a citation stands under a key of its own, apart from the quotes a page shows, so that a stored quote and a shown one are never taken for each other. So the order of keys, the indentation and the quoting of the YAML never matter, and any change to a visible text in that language does, as does any change to the evidence in the default language. The JSON names its language and the version of these rules (`FINGERPRINT_VERSION`). The version is raised when the rules change in a way that would otherwise leave an old fingerprint valid for something it never covered; that is a deliberate act that makes every approval stale. Adding the evidence did not need it: the fingerprint of every file with a citation changed in the default language with the form itself, and nothing else changed. Tests change every value of a sample page in turn, in each language, and prove that exactly the values listed above change its fingerprint (`tests/unit/content.test.ts`, `tests/unit/content-fingerprint.test.ts`).
 
-**One file, one fingerprint.** A fingerprint never reaches into another file. A page's fingerprint covers *which* image it shows; the image's alt text and credit are covered by the image record's own approvals; a glossary entry has its own. What follows:
+**One file, one fingerprint.** A fingerprint never reaches into another file, but for the Sources page: its rows are those of `SOURCES.md`, and its headings and pantheons those of `source-groups.yaml` and `pantheons.yaml`. A change there that a reader of the page sees makes its approval stale. A page's fingerprint covers *which* image it shows; the image's alt text and credit are covered by the image record's own approvals; a glossary entry has its own. What follows:
 
 | State | Means | Function |
 |---|---|---|
@@ -763,11 +801,13 @@ Two lists are notes, not problems: files that are not written in every language 
 
 **A pantheon:** add its entry to `data/pantheons.yaml` (names in every language, `order`, `accent`), add its accent colour to the design values, and put its pages in `content/gods/<id>/`. An introduction is a plain page with `place: pantheon`.
 
-**A language:** add it to `data/languages.yaml`, add its label to every entry of the other data files, and give the site its interface texts (`src/i18n/<code>.yaml`). Existing pages are then "not written in it yet" and their approvals in the other languages stay valid; each page is translated by adding its texts in the new language.
+**A language:** add it to `data/languages.yaml`, add its label to every entry of the other data files, and give the site its interface texts (`src/i18n/<code>.yaml`). Existing pages are then "not written in it yet" and their approvals in the other languages stay valid; each page is translated by adding its texts in the new language. `sources-page.yaml` is the exception: it is one page of data and must have the new language at once.
+
+**After the release a new language empties the public site.** A file is public only when it is approved in every language of the site (section 10). From the moment a language stands in `languages.yaml`, no file is, until it is translated, checked and approved in that language too: the next public build takes every page off the site and leaves the bare start pages. No check calls this an error, for each file is only not ready, as a draft is. So the language is added on a branch of its own, and the branch is merged when `node tools/content/check.ts --release` passes on it, not before.
 
 **Another default language** is a different matter. The fingerprint of the default language covers the evidence (section 10), so moving `default: true` changes the fingerprints of every file with citations in both languages concerned: those approvals become stale, and the files are checked and approved again, the new default language claim by claim.
 
-Neither a pantheon nor a language takes a change to the code. A test does both on the sample content (`tests/unit/content.test.ts`: `extended/` laid over `sample/`), and another fails if the code of the content tools (`tools/lib/content*.ts`, `tools/lib/review*.ts`, `tools/lib/scan-links.ts`, `tools/content/`) names a pantheon, a domain, a kind of relation or a language of the site, by its code or by its name.
+Neither a pantheon nor a language takes a change to the code. A test does both on the sample content (`tests/unit/content.test.ts`: `extended/` laid over `sample/`), and another fails if the code of the content tools (`tools/lib/content*.ts`, `tools/lib/review*.ts`, `tools/lib/scan-links.ts`, `tools/lib/sources-page.ts`, `tools/lib/sources-view.ts`, `tools/content/`) names a pantheon, a domain, a kind of relation or a language of the site, by its code or by its name.
 
 ## 13. For code
 
@@ -785,7 +825,7 @@ assertNoProblems(model); // throws a ContentError that lists every problem
 | Need | Use |
 |---|---|
 | The lists | `model.languages`, `defaultLanguage`, `pantheons`, `domains`, `relations`, `glossaryKinds`, `foreignLanguages`, `licences`, `sectionKinds`, `sourceGroups`, `sourceLabels`, `sources` |
-| The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id); `docByKey`, `allDocs`, `pagesOfPantheon`, `introductionOf` |
+| The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id), `sourcesPage`; `docByKey`, `allDocs`, `pagesOfPantheon`, `introductionOf` |
 | Languages of a file | `languagesOf`, `missingLanguages` |
 | Addresses and links | `pathOf`, `resolveInline`, `resolveRef`, `parseInline`, `inlineToPlain` |
 | Approvals | `fingerprint`, `coversEvidence`, `hasCoveredEvidence`, `approvalState`, `approvalSubject`, `isApproved`, `approvalConditions`, `stampState`, `stampConditions`, `textFingerprint`, `isPublishable`, `publicVisibility` |

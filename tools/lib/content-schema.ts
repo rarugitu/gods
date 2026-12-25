@@ -11,6 +11,8 @@
 
 import { z } from "zod";
 
+import type { SourcesPage } from "./sources-page.ts";
+
 // ---------------------------------------------------------------------------
 // Small parts
 
@@ -540,13 +542,15 @@ export type SourceLabelsFile = z.infer<typeof SourceLabelsFileSchema>;
 // ---------------------------------------------------------------------------
 // What the loader returns for each content file
 
-export type FileType = "god-page" | "glossary" | "image" | "plain-page";
+export type FileType =
+  "god-page" | "glossary" | "image" | "plain-page" | "sources-page";
 
-interface Loaded<T extends FileType> {
+export interface Loaded<T extends FileType> {
   fileType: T;
   /**
    * The key of the file among all content: `<pantheon>/<id>` for a god or
-   * group page, `glossary:<id>`, `image:<id>`, `page:<id>`.
+   * group page, `glossary:<id>`, `image:<id>`, `page:<id>`; for the texts of
+   * the Sources page, `data:sources-page`.
    */
   key: string;
   /** The file, relative to the project root, with forward slashes. */
@@ -570,7 +574,11 @@ export type LoadedImage = ImageRecord &
 export type LoadedPlainPage = PlainPage & Loaded<"plain-page">;
 
 export type ContentDoc =
-  LoadedGodPage | LoadedGlossaryEntry | LoadedImage | LoadedPlainPage;
+  | LoadedGodPage
+  | LoadedGlossaryEntry
+  | LoadedImage
+  | LoadedPlainPage
+  | SourcesPage;
 
 // ---------------------------------------------------------------------------
 // Things that carry citations

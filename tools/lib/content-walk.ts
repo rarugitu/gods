@@ -4,6 +4,8 @@
 // all read a file through these functions, so that none of them can miss a
 // part the others see.
 
+import { plainPieces } from "./sources-view.ts";
+import type { SourcesView, TextPiece } from "./sources-view.ts";
 import type {
   Citable,
   Citation,
@@ -65,7 +67,9 @@ export function claimLists(doc: ContentDoc): ClaimList[] {
         }
       });
       break;
+    // Neither has a statement of its own.
     case "image":
+    case "sources-page":
       break;
   }
   return lists;
@@ -187,7 +191,9 @@ export interface TextSite {
 /**
  * Every text of a file that readers see in their language: names, titles,
  * sentences, passage addresses, credits and alt texts. Quotes are not listed:
- * they belong to a book, not to a language of the site.
+ * they belong to a book, not to a language of the site. Of the Sources page
+ * these are the texts as the page prints them, those of the rows too; not the
+ * bare years, languages and pantheons of a row, which any page may print.
  */
 export function textSites(doc: ContentDoc): TextSite[] {
   const sites: TextSite[] = [];
@@ -230,6 +236,10 @@ export function textSites(doc: ContentDoc): TextSite[] {
         plain(["body", i, "text"], block.text);
       });
       break;
+    case "sources-page":
+      plain(["title"], doc.title);
+      sites.push(...sourcesPageSites(doc.views));
+      break;
   }
   for (const list of claimLists(doc)) {
     list.claims.forEach((claim, i) => {
@@ -246,6 +256,49 @@ export function textSites(doc: ContentDoc): TextSite[] {
     });
   }
   return sites;
+}
+
+/** The texts of the Sources page, each in every language. */
+function sourcesPageSites(
+  views: Readonly<Record<string, SourcesView>>,
+): TextSite[] {
+  const byPath = new Map<string, TextSite>();
+  for (const [lang, view] of Object.entries(views)) {
+    const add = (
+      path: PathSegment[],
+      text: string | readonly TextPiece[] | null,
+      rich = false,
+    ): void => {
+      if (text === null) return;
+      const words = typeof text === "string" ? text : plainPieces(text);
+      const key = pathText(path);
+      const site = byPath.get(key) ?? { path, value: {}, rich };
+      byPath.set(key, site);
+      site.value = { ...(site.value as LangMap), [lang]: words };
+    };
+    for (const part of ["intro", "notes"] as const) {
+      view[part].forEach((block, i) => {
+        add([part, i, "title"], block.title);
+        block.paragraphs.forEach((paragraph, j) => {
+          add([part, i, "text", j], paragraph, true);
+        });
+      });
+    }
+    for (const group of view.groups) {
+      add(["groups", group.id], group.label);
+      for (const source of group.sources) {
+        const at = ["sources", source.id];
+        add([...at, "work"], source.work);
+        add([...at, "translator"], source.translator);
+        add([...at, "basis"], source.basis, true);
+        source.scans.forEach((scan, i) => {
+          add([...at, "scans", i], scan.text);
+        });
+        add([...at, "printing"], source.printing);
+      }
+    }
+  }
+  return [...byPath.values()];
 }
 
 /** A text in one language: the text itself when it is the same in all. */

@@ -13,15 +13,12 @@
   --color-text-muted: #4b5056;
   --color-line: #82878d;
   --color-hair: #d2d6da;
-  --color-link: var(--accent);
   --color-link-hover: var(--color-text);
-  --color-focus: var(--accent);
-  /* The painted wall: the accent, thinned with white. */
-  --color-wall: color-mix(in srgb, var(--accent) 17%, #ffffff);
 
   /* Type: the site's own fonts (fonts.css). */
   --font-heading: "Noto Serif Display", Georgia, "Times New Roman", serif;
-  --font-body: "Source Sans 3", system-ui, "Segoe UI", Arial, sans-serif;
+  --font-body:
+    "Source Sans 3", "Numina Letters", system-ui, "Segoe UI", Arial, sans-serif;
   --text-small: 0.9375rem;
   --text-note: 0.875rem;
   --text-body: 1.0625rem;
@@ -47,6 +44,16 @@
   --focus-width: 3px;
   --focus-offset: 3px;
   --target-min: 2.75rem;
+}
+
+/* The colours made from the accent: for the page, and for a part of it that
+   has the accent of another pantheon. */
+:root,
+[data-accent] {
+  --color-link: var(--accent);
+  --color-focus: var(--accent);
+  /* The painted wall: the accent, thinned with white. */
+  --color-wall: color-mix(in srgb, var(--accent) 17%, #ffffff);
 }
 
 @media (min-width: 60rem) {

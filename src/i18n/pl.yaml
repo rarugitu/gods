@@ -1,16 +1,19 @@
 # Teksty interfejsu po polsku. Każdy plik językowy ma te same klucze.
 siteName: Numina
+# Wyrazy, które nie mogą zostać na końcu wiersza. Klucz ma tylko język z taką
+# zasadą.
+shortWords: [a, i, o, u, w, z]
 skipToContent: Przejdź do treści
 languageNav: Język
 
 comingSoon:
   title: Numina – wkrótce
   description: >-
-    Numina: bogowie mitologii greckiej, rzymskiej i nordyckiej, a każde
+    Numina: bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde
     stwierdzenie jest powiązane z fragmentem książki z domeny publicznej.
     Wkrótce.
   tagline: >-
-    Bogowie mitologii greckiej, rzymskiej i nordyckiej, a każde stwierdzenie
+    Bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde stwierdzenie
     jest powiązane z fragmentem książki z domeny publicznej.
   status: Strona jest w budowie. Zostanie otwarta pod tym adresem, gdy będzie gotowa.
 
@@ -25,6 +28,63 @@ home:
 
 glossary:
   title: Słownik
+  usedOn: Na tych stronach
+  usedIn: W tych hasłach
+
+sources:
+  translator: Tłumacz lub redaktor
+  died: zm. {year}
+  language: Język
+  published: Wydano
+  covers: Panteon
+  basis: Domena publiczna
+  read: Gdzie przeczytać
+  printing: Zeskanowane wydanie
+
+report:
+  link: Zgłoś błąd na tej stronie
+  note: >-
+    Otwiera zgłoszenie w serwisie GitHub z wpisanym już adresem strony
+    i językiem. Całą jego treść widać przed wysłaniem. Potrzebne jest konto
+    w tym serwisie, a zgłoszenie jest publiczne.
+  issueTitle: "Błąd na stronie: {page}"
+  issueBody: |-
+    Strona: {address}
+    Język: {language}
+
+    Co się nie zgadza:
+  # For the page shown at an address that does not exist.
+  noteWithoutAddress: >-
+    Otwiera zgłoszenie w serwisie GitHub. Prosimy dopisać w nim adres, pod
+    którym nie ma strony. Całą treść zgłoszenia widać przed wysłaniem.
+    Potrzebne jest konto w tym serwisie, a zgłoszenie jest publiczne.
+  unknownAddress: (prosimy dopisać adres)
+
+footer:
+  label: O serwisie
+
+browse:
+  title: Wszyscy bogowie
+  nav: Menu główne
+  link: Bogowie
+  filters: Filtruj listę
+  domain: Domena
+  all: Wszystkie
+  clear: Wyczyść filtry
+  count: "Widoczne: {shown} z {total}"
+  none: Żaden bóg na tej liście nie pasuje do obu filtrów.
+  without: Filtry wymagają JavaScriptu. Poniższa lista jest bez nich kompletna.
+
+search:
+  title: Szukaj
+  label: Imię lub słowo
+  hint: Znajduje imiona, ich inne formy oraz słowa na stronach i w słowniku. Znaki diakrytyczne można pominąć.
+  count: "Wyniki dla „{query}”: {count}"
+  none: Nic nie znaleziono dla „{query}”.
+  loading: Wczytywanie wyszukiwarki…
+  failed: Nie udało się wczytać wyszukiwarki. Sprawdź połączenie i spróbuj ponownie.
+  without: Wyszukiwarka działa w przeglądarce i wymaga JavaScriptu. Poniższe listy działają bez niego.
+  lists: Wszystko na listach
 
 page:
   pantheon: Mitologia
@@ -37,7 +97,7 @@ page:
   variants: Inne wersje
   otherVersion: w innej wersji
   image: Ilustracja
-  notKnown: Źródła o tym nie mówią.
+  notKnown: Źródła tego nie podają.
   missing: Jeszcze nieuzupełnione.
   group: Grupa
 
@@ -84,3 +144,4 @@ status:
     glossary: Hasło słownika
     image: Ilustracja
     plain-page: Strona zwykła
+    sources-page: Strona źródeł

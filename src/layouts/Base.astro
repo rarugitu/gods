@@ -1,5 +1,6 @@
 ---
-// The frame of every page: document head, skip link, header, main region.
+// The frame of every page: document head, skip link, header, main region,
+// footer.
 //
 // A page that exists in more than one language passes `versions`: the
 // languages it exists in, each with its address. It then gets a language
@@ -7,11 +8,18 @@
 // `hreflang` links to them. The two pages that belong to no language (the
 // bare address and "not found") pass none.
 //
+// The two fonts that every page draws its first screen with are asked for at
+// once, and not only when the styles have been read.
+//
 // In the draft build every page tells search engines to leave it out, and
 // the header links to the table of drafts.
 import "../styles/base.css";
 import "../styles/design.css";
 
+import headingFont from "../fonts/noto-serif-display/latin-normal.woff2?url";
+import bodyFont from "../fonts/source-sans-3/latin-normal.woff2?url";
+
+import SiteFooter from "../components/SiteFooter.astro";
 import { pageOfKind } from "../lib/content.ts";
 import type { PageVersion } from "../lib/content.ts";
 import { textsFor } from "../lib/i18n-texts.ts";
@@ -45,6 +53,20 @@ const texts = textsFor(language);
 const draft = build.state === "draft";
 const status = pageOfKind("status", language.code);
 const isStart = path === localizedPath(language, "/");
+// Only a page that belongs to a language leads to the lists in it. Before the
+// release there are none.
+const menu = (["browse", "search"] as const).flatMap((kind) => {
+  const page =
+    versions === undefined ? undefined : pageOfKind(kind, language.code);
+  return page === undefined
+    ? []
+    : [
+        {
+          path: page.path,
+          name: kind === "browse" ? texts.browse.link : texts.search.title,
+        },
+      ];
+});
 ---
 
 <!doctype html>
@@ -69,6 +91,12 @@ const isStart = path === localizedPath(language, "/");
     {versions !== undefined && isStart && (
       <link rel="alternate" hreflang="x-default" href={absoluteUrl("/")} />
     )}
+    <link rel="icon" href={href("/favicon.ico")} sizes="32x32" />
+    <link rel="icon" href={href("/favicon.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={href("/apple-touch-icon.png")} />
+    {[bodyFont, headingFont].map((font) => (
+      <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+    ))}
     <slot name="head" />
   </head>
   <body>
@@ -79,6 +107,22 @@ const isStart = path === localizedPath(language, "/");
       <p class="site-name">
         <a href={href(localizedPath(language, "/"))}>{texts.siteName}</a>
       </p>
+      {menu.length > 0 && (
+        <nav class="site-menu" aria-label={texts.browse.nav}>
+          <ul>
+            {menu.map((item) => (
+              <li>
+                <a
+                  href={href(item.path)}
+                  aria-current={item.path === path ? "page" : undefined}
+                >
+                  {item.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
       {status !== undefined && (
         <p class="draft-link">
           <a href={href(status.path)}>{texts.draft.preview}</a>
@@ -108,5 +152,13 @@ const isStart = path === localizedPath(language, "/");
     <main id="main" class="site-main" tabindex="-1">
       <slot />
     </main>
+    {build.state !== "coming-soon" && (
+      <SiteFooter
+        language={language}
+        path={path}
+        title={title}
+        inLanguage={versions !== undefined}
+      />
+    )}
   </body>
 </html>

@@ -24,6 +24,63 @@ home:
 
 glossary:
   title: Glossary
+  usedOn: On these pages
+  usedIn: In these entries
+
+sources:
+  translator: Translator or editor
+  died: died {year}
+  language: Language
+  published: Published
+  covers: Covers
+  basis: Public domain
+  read: Where to read
+  printing: Printing scanned
+
+report:
+  link: Report an error on this page
+  note: >-
+    Opens a report on GitHub with the page and the language already filled in.
+    You see it all before you send it. It needs a GitHub account, and the
+    report is public.
+  issueTitle: "Error on the page: {page}"
+  issueBody: |-
+    Page: {address}
+    Language: {language}
+
+    What is wrong:
+  # For the page shown at an address that does not exist.
+  noteWithoutAddress: >-
+    Opens a report on GitHub. Please add to it the address that has no page.
+    You see it all before you send it. It needs a GitHub account, and the
+    report is public.
+  unknownAddress: (please add the address here)
+
+footer:
+  label: About the site
+
+browse:
+  title: All gods
+  nav: Main menu
+  link: Gods
+  filters: Filter the list
+  domain: Domain
+  all: All
+  clear: Clear filters
+  count: "Shown: {shown} of {total}"
+  none: No god in this list fits both filters.
+  without: The filters need JavaScript. The list below is complete without them.
+
+search:
+  title: Search
+  label: A name or a word
+  hint: Finds names, other spellings and words on the pages and in the glossary. Accents may be left out.
+  count: "Results for “{query}”: {count}"
+  none: Nothing was found for “{query}”.
+  loading: Loading the search…
+  failed: The search could not be loaded. Check the connection and try again.
+  without: The search runs in the browser and needs JavaScript. The lists below work without it.
+  lists: Everything in lists
 
 page:
   pantheon: Mythology
@@ -82,3 +139,4 @@ status:
     glossary: Glossary entry
     image: Image
     plain-page: Plain page
+    sources-page: Page of the sources

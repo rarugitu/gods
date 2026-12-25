@@ -1,7 +1,12 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { STEPS, contentCommand } from "../../tools/check.ts";
+import {
+  STEPS,
+  contentCommand,
+  reportLinksCommand,
+  sourcesPageCommand,
+} from "../../tools/check.ts";
 import { loadSiteConfig } from "../../tools/lib/site.ts";
 import {
   UsageError,
@@ -173,6 +178,10 @@ test("the repository's list of steps is valid and holds every kind of check", ()
     "outside-requests",
     "public-build",
     "release-switch",
+    "draft-links",
+    "report-links",
+    "sources-page",
+    "page-size",
     "browser",
   ]) {
     assert.ok(names.includes(name), `the step "${name}" is missing`);
@@ -194,6 +203,19 @@ test("the repository's list of steps is valid and holds every kind of check", ()
   assert.equal(
     contentCommand(true),
     "node tools/content/check.ts --after-release",
+  );
+  // After the release the public build has these pages too.
+  assert.equal(
+    sourcesPageCommand(false),
+    "node tools/check/sources-page.ts dist-draft",
+  );
+  assert.equal(
+    sourcesPageCommand(true),
+    "node tools/check/sources-page.ts dist-draft dist",
+  );
+  assert.equal(
+    reportLinksCommand(true),
+    "node tools/check/report-links.ts dist-draft dist",
   );
   // The evidence is checked after the content, and as it is in the repository.
   assert.equal(commandOf("evidence"), "node tools/evidence/check.ts");

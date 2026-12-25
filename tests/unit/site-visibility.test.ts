@@ -30,6 +30,7 @@ import {
   isPublishable,
   loadContent,
   publicVisibility,
+  resolveRef,
 } from "../../tools/lib/content.ts";
 import type { ContentDoc, ContentModel } from "../../tools/lib/content.ts";
 import type { BuildSettings, SiteState } from "../../tools/lib/site.ts";
@@ -78,6 +79,7 @@ const READY = [
   "image:testus-statue",
   "page:about",
   "page:home",
+  "data:sources-page",
 ];
 
 test("the fixture is sound", () => {
@@ -86,7 +88,7 @@ test("the fixture is sound", () => {
     model.languages.map((language) => language.code),
     ["en", "pl"],
   );
-  assert.equal(allDocs(model).length, 16);
+  assert.equal(allDocs(model).length, 17);
 });
 
 test("a file is ready when it is approved in every language, and its image too", () => {
@@ -192,6 +194,9 @@ test("the released site has the pages of ready files, and no empty list", () => 
       "/en/testian/testus/",
       "/en/glossary/",
       "/en/about/",
+      "/en/sources/",
+      "/en/gods/",
+      "/en/search/",
     ],
   );
   assert.deepEqual(
@@ -204,9 +209,12 @@ test("the released site has the pages of ready files, and no empty list", () => 
       "/pl/testian/testus/",
       "/pl/glossary/",
       "/pl/about/",
+      "/pl/sources/",
+      "/pl/gods/",
+      "/pl/search/",
     ],
   );
-  assert.equal(paths.length, 12);
+  assert.equal(paths.length, 18);
   const pages = sitePages(model, "released");
   const pantheon = pages.find((page) => page.path === "/en/testian/");
   assert.ok(pantheon?.kind === "pantheon");
@@ -218,6 +226,68 @@ test("the released site has the pages of ready files, and no empty list", () => 
     glossary.entries.map((entry) => entry.id),
     ["mock-mountain"],
   );
+  const browse = pages.find((page) => page.path === "/en/gods/");
+  assert.ok(browse?.kind === "browse");
+  assert.deepEqual(
+    browse.pages.map((page) => page.key),
+    ["testian/sample-sisters", "testian/testus"],
+  );
+});
+
+test("the glossary is in the alphabetical order of its language", () => {
+  const [entry] = model.glossary.values();
+  assert.ok(entry !== undefined);
+  const terms = ["Święto", "Lampa", "Zorza", "Łódź", "Ster", "Żagiel", "Ławka"];
+  const glossary = new Map(
+    terms.map((term, i) => [
+      `entry-${i}`,
+      { ...entry, id: `entry-${i}`, term: { en: term, pl: term } },
+    ]),
+  );
+  const ordered = (lang: string) => {
+    const page = sitePages({ ...model, glossary }, "draft").find(
+      (item) => item.kind === "glossary" && item.lang === lang,
+    );
+    assert.ok(page?.kind === "glossary");
+    return page.entries.map((item) => (item.term as { pl: string }).pl);
+  };
+  // In Polish "Ł", "Ś" and "Ż" are letters of their own, after "L", "S", "Z".
+  assert.deepEqual(ordered("pl"), [
+    "Lampa",
+    "Ławka",
+    "Łódź",
+    "Ster",
+    "Święto",
+    "Zorza",
+    "Żagiel",
+  ]);
+  assert.notDeepEqual(ordered("en"), ordered("pl"));
+});
+
+test("without its texts there is no page of the sources, before the release neither", () => {
+  const sources = (pages: ReturnType<typeof sitePages>) =>
+    pages.filter((page) => page.kind === "sources").map((page) => page.path);
+  assert.deepEqual(sources(sitePages(model, "draft")), [
+    "/en/sources/",
+    "/pl/sources/",
+  ]);
+  assert.deepEqual(
+    sources(sitePages({ ...model, sourcesPage: null }, "draft")),
+    [],
+  );
+  assert.deepEqual(sources(sitePages(model, "coming-soon")), []);
+});
+
+test("without a public page there is no list and no search", () => {
+  const empty = { ...model, gods: new Map(), glossary: new Map() };
+  const paths = (plainPages: typeof model.plainPages) =>
+    sitePages({ ...empty, plainPages }, "released").map((page) => page.path);
+  const none = paths(new Map());
+  assert.ok(!none.some((path) => /\/(?:gods|search)\/$/.test(path)));
+  // One plain page can be searched, but there is still no god to list.
+  const some = paths(model.plainPages);
+  assert.ok(some.includes("/en/search/"));
+  assert.ok(!some.includes("/en/gods/"));
 });
 
 test("the draft build has every page, and the table of drafts", () => {
@@ -233,6 +303,8 @@ test("the draft build has every page, and the table of drafts", () => {
     "/en/mockish/umbra/",
     "/en/glossary/",
     "/en/method/",
+    "/en/gods/",
+    "/pl/search/",
     "/pl/mockish/umbra/",
     "/preview/en/",
     "/preview/pl/",
@@ -241,8 +313,8 @@ test("the draft build has every page, and the table of drafts", () => {
   }
   // An English draft has no Polish page.
   assert.ok(!paths.includes("/pl/testian/testia/"));
-  // Twelve pages in English, eleven in Polish, two tables of drafts.
-  assert.equal(paths.length, 25);
+  // Fifteen pages in English, fourteen in Polish, two tables of drafts.
+  assert.equal(paths.length, 31);
   assert.equal(new Set(paths).size, paths.length);
 });
 
@@ -349,4 +421,18 @@ test("content that fails the format check stops every build", () => {
       message: /The content has \d+ problems?:[^]*testus-statue/,
     });
   }
+});
+
+test("a reference to a page the site makes itself leads there while there is one", () => {
+  const link = (target: string, source = model, isVisible = () => true) =>
+    resolveRef(source, target, { lang: "pl", isVisible })?.href ?? null;
+  assert.equal(link("page:sources"), "/pl/sources/");
+  assert.equal(link("page:glossary"), "/pl/glossary/");
+  assert.equal(link("page:sources", { ...model, sourcesPage: null }), null);
+  assert.equal(link("page:glossary", { ...model, glossary: new Map() }), null);
+  // No entry may be shown: the build has no glossary.
+  assert.equal(
+    link("page:glossary", model, () => false),
+    null,
+  );
 });
