@@ -1,0 +1,1146 @@
+id: set
+pantheon: egyptian
+type: god
+name:
+  en: Set
+original:
+  text: Set
+  lang: egy-Latn
+otherNames:
+  - text: Seth
+    lang: en
+  - text: Suti
+    lang: en
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 57
+        volume: book-of-the-dead-1
+        pages:
+          - 165
+        quotes:
+          - text: Suti or Set
+  - text: Typhon
+    lang: en
+    cites:
+      - source: isis-and-osiris
+        passage: "41"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 341
+        quotes:
+          - text: Egyptians always call Typhon
+          - text: Seth,
+  - text: Sutech
+    lang: pl
+domains:
+  - domain: thunder
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 39 p. 169
+        volume: book-of-the-dead-1
+        pages:
+          - 277
+        quotes:
+          - text: I am Set who let loose
+          - text: the storm-clouds and the
+          - text: thunder in the horizon
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 244
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 344
+        quotes:
+          - text: the cause of clouds, mist, rain, thunder and lightning
+  - domain: desert
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 122
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 194
+        quotes:
+          - text: The natural opponent of Osiris was Set
+          - text: who was the god par excellence of the desert
+  - domain: kingship
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 243–244
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 343
+          - 344
+        quotes:
+          - text: the god Set became, in consequence,
+            page: 343
+          - text: he assisted at the coronation ceremonies of
+            page: 343
+          - text: Set says, " I stablish the
+            page: 344
+symbols:
+  - id: set-animal
+    name:
+      en: Unidentified animal with pricked ears
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 243
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 343
+        quotes:
+          - text: the animal has not yet been identified
+          - text: of Set represent it with a head something like that of a camel, with curious, pricked ears
+      - source: breasted
+        passage: p. 41
+        volume: breasted
+        pages:
+          - 65
+        quotes:
+          - text: the falcon of Horus and the strange animal
+  - id: black-pig
+    name:
+      en: Black pig
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 112 p. 337
+        volume: book-of-the-dead-2
+        pages:
+          - 133
+        quotes:
+          - text: Now the black pig was Suti who had transformed
+  - id: ass
+    name:
+      en: Ass
+    cites:
+      - source: isis-and-osiris
+        passage: "50"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 351
+        quotes:
+          - text: image of
+          - text: Typhon, they show us a hippopotamus
+          - text: they ap- portion to him the least tractable — the ass
+  - id: crocodile
+    name:
+      en: Crocodile
+    cites:
+      - source: isis-and-osiris
+        passage: "50"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 351
+        quotes:
+          - text: Typhon, they show us a hippopotamus
+          - text: of wild ones, the most savage — the crocodile
+  - id: hippopotamus
+    name:
+      en: Hippopotamus
+    cites:
+      - source: isis-and-osiris
+        passage: "50"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 351
+        quotes:
+          - text: Typhon, they show us a hippopotamus
+relatives:
+  - id: geb
+    kind: parent
+    name:
+      en: Geb
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: and Seb and
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set
+  - id: nut
+    kind: parent
+    name:
+      en: Nut
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 86 p. 276
+        volume: book-of-the-dead-2
+        pages:
+          - 72
+        quotes:
+          - text: Set, that son of Nut
+  - id: shu
+    kind: parent
+    name:
+      en: Shu
+    variant: v-shu
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 13
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: Then Shu and Tefnut brought forth Osiris
+          - text: and Heru-khenti-an-maa, and Set
+  - id: tefnut
+    kind: parent
+    name:
+      en: Tefnut
+    variant: v-shu
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 13
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: Then Shu and Tefnut brought forth Osiris
+          - text: and Heru-khenti-an-maa, and Set
+  - id: osiris
+    kind: sibling
+    name:
+      en: Osiris
+    ref: osiris
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set, and [sis, and Nephthys at one birth
+      - source: diodorus
+        passage: 1 p. 27
+        volume: diodorus-1
+        pages:
+          - 30
+        quotes:
+          - text: was murdered by his wicked brother Typhon
+  - id: isis
+    kind: sibling
+    name:
+      en: Isis
+    ref: isis
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 157
+        volume: legends-of-the-gods
+        pages:
+          - 283
+        quotes:
+          - text: am Isis, [and] I have come forth from the
+          - text: wherein my brother Set placed
+  - id: nephthys
+    kind: sibling
+    name:
+      en: Nephthys
+    ref: nephthys
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set, and [sis, and Nephthys at one birth
+  - id: horus-the-elder
+    kind: sibling
+    name:
+      en: Horus the Elder
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 300
+          - 301
+          - 302
+        quotes:
+          - text: They say that when Ehea
+            page: 300
+          - text: And on the second [they say] Aroueris
+            page: 301
+          - text: On the third that Typhon
+            page: 301
+          - text: that he is called Elder Horus by Egyptians
+            page: 302
+  - id: nephthys-consort
+    kind: consort
+    name:
+      en: Nephthys
+    ref: nephthys
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 302
+        quotes:
+          - text: that Nephthys was married to
+  - id: anubis
+    kind: child
+    name:
+      en: Anubis
+    ref: anubis
+    variant: v-anubis
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 217
+        volume: legends-of-the-gods
+        pages:
+          - 343
+        quotes:
+          - text: Set and Nephthys are regarded as husband and wife in the
+          - text: their offspring was Anubis
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 241
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 339
+        quotes:
+          - text: the husband of Nephthys, and the father of Anubis
+summary:
+  - id: summary-1
+    text:
+      en: Set is a god of storm clouds and thunder and, as Budge writes, of the desert.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 39 p. 169
+        volume: book-of-the-dead-1
+        pages:
+          - 277
+        quotes:
+          - text: I am Set who let loose
+          - text: the storm-clouds and the
+          - text: thunder in the horizon
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 122
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 194
+        quotes:
+          - text: The natural opponent of Osiris was Set
+          - text: who was the god par excellence of the desert
+  - id: summary-2
+    text:
+      en: He is a son of the earth god Geb and the sky goddess Nut.
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: and Seb and
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xx
+        volume: legends-of-the-gods
+        pages:
+          - 50
+        quotes:
+          - text: Nut, the Sky-goddess, and Keb, the Earth- god
+  - id: summary-3
+    text:
+      en: Plutarch, a Greek writer, tells how he traps his brother [[egyptian/osiris|Osiris]] in a chest and later tears his body to pieces.
+    cites:
+      - source: isis-and-osiris
+        passage: 13–18
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 304
+          - 310
+        quotes:
+          - text: Typhon, in sport, promised to give the chest
+            page: 304
+          - text: Osiris stepped in and laid himself down
+            page: 304
+          - text: dashed on the lid
+            page: 304
+          - text: Typhon, taking
+            page: 310
+          - text: recognising the body, tore it into fourteen pieces
+            page: 310
+      - source: diodorus
+        passage: 1 p. 27
+        volume: diodorus-1
+        pages:
+          - 30
+        quotes:
+          - text: was murdered by his wicked brother Typhon
+  - id: summary-4
+    text:
+      en: The Greek writer Herodotus reports that [[egyptian/horus|Horus]], the son of Osiris, deposed him and became king of Egypt.
+    cites:
+      - source: herodotus
+        passage: "2.144"
+        volume: herodotus-1
+        pages:
+          - 197
+          - 198
+        quotes:
+          - text: was king over Egypt was Oros the son
+            page: 197
+          - text: of Osiris, whom the Hellenes call Apollo
+            page: 198
+          - text: he was king over Egypt last, having deposed Typhon
+            page: 198
+  - id: summary-5
+    text:
+      en: Yet in some Egyptian texts he helps the dead and fights the enemies of the sun god [[egyptian/ra|Ra]].
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 153 p. 514
+        volume: book-of-the-dead-2
+        pages:
+          - 310
+        quotes:
+          - text: cometh forth upon your ladder which Ra hath
+          - text: and Horus and Suti hold him fast
+      - source: mueller
+        passage: p. 107–108
+        volume: mythology-of-all-races-12
+        pages:
+          - 133
+          - 134
+        quotes:
+          - text: in the Vatican Magic Papyrus
+            page: 133
+          - text: Stand up, O Seth, beloved of Re'
+            page: 134
+          - text: Thou hast thrown down [the enemies] of thy father Re'
+            page: 134
+myths:
+  - id: plot
+    title:
+      en: The plot against Osiris
+    claims:
+      - id: plot-1
+        text:
+          en: Plutarch tells that Set tricks Osiris into lying down in a chest, and that Set’s friends let it go into the sea.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 303
+              - 304
+            quotes:
+              - text: Typhon attempted no revolution
+                page: 303
+              - text: he made with art a wile for him
+                page: 303
+              - text: Typhon, in sport, promised to give the chest to him who could make himself exactly equal to it by laying himself down in it.
+                page: 304
+              - text: Osiris stepped in and laid himself down
+                page: 304
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 305
+            quotes:
+              - text: the friends of Typhon let the
+              - text: go into the Sea
+      - id: plot-2
+        text:
+          en: Later he finds the body and tears it into 14 pieces, as told on the page of [[egyptian/osiris|Osiris]].
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 310
+              - 311
+            quotes:
+              - text: Typhon, taking
+                page: 310
+              - text: recognising the body, tore it into fourteen pieces
+                page: 310
+              - text: many tombs of Osiris are spoken of in Egypt
+                page: 311
+      - id: plot-3
+        text:
+          en: On the Metternich Stele, an Egyptian stone covered with spells, [[egyptian/isis|Isis]] says that she has left the house where her brother Set put her.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 157
+            volume: legends-of-the-gods
+            pages:
+              - 283
+            quotes:
+              - text: am Isis, [and] I have come forth from the
+              - text: dwelling (or, prison) wherein my brother Set placed
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxi–lxxiv
+            volume: legends-of-the-gods
+            pages:
+              - 111
+              - 112
+              - 114
+            quotes:
+              - text: two sides of the Metternich Stele
+                page: 111
+              - text: spells, which are cut in hieroglyphics on all the parts of the stele
+                page: 112
+              - text: by a long narrative put into the mouth of Isis
+                page: 114
+      - id: plot-4
+        text:
+          en: Herodotus tells that Set searches everywhere for the son of Osiris, who is hidden on an island.
+        cites:
+          - source: herodotus
+            passage: "2.156"
+            volume: herodotus-1
+            pages:
+              - 204
+            quotes:
+              - text: concealing him in the island
+              - text: when Typhon came after him seeking everywhere and desiring to find the son of Osiris
+  - id: war
+    title:
+      en: The war with Horus
+    claims:
+      - id: war-1
+        text:
+          en: In the *Book of the Dead* Set throws filth in the face of [[egyptian/horus|Horus]] on the day of their fight, and Horus maims him.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 98
+            volume: book-of-the-dead-1
+            pages:
+              - 206
+            quotes:
+              - text: It is the day on which Horus fought with Set
+              - text: who cast filth in the face of Horus, and when Horus destroyed the members
+              - text: of Set
+      - id: war-2
+        text:
+          en: In another of its chapters he turns into a black pig and aims a blow of fire at the eye of Horus.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 112 p. 337
+            volume: book-of-the-dead-2
+            pages:
+              - 133
+            quotes:
+              - text: Now the black pig was Suti who had transformed
+              - text: himself into a
+              - text: black pig, and he it was who had
+              - text: aimed the blow of fire which was in the eye of Horus
+      - id: war-3
+        text:
+          en: A hymn to Osiris in the same book says that [[egyptian/thoth|Thoth]] has reconciled the two fighters.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 98
+            volume: book-of-the-dead-1
+            pages:
+              - 206
+            quotes:
+              - text: on the day of the combat of the two Fighters
+              - text: Horus and Set
+          - source: book-of-the-dead
+            work: chapters
+            passage: 183 p. 625–626
+            volume: book-of-the-dead-3
+            pages:
+              - 113
+              - 114
+            quotes:
+              - text: HYMN TO OSIRIS
+                page: 113
+              - text: of the god Thoth, and I have rejoiced
+                page: 113
+              - text: he hath put away the wrath which ‘was in their hearts
+                page: 113
+                shown:
+                  en:
+                    text: "[Thoth] hath put away the wrath which was in their hearts"
+              - text: and each hath become reconciled
+                page: 113
+              - text: unto his brother
+                page: 114
+      - id: war-4
+        text:
+          en: In Plutarch’s story Horus and Set fight for many days, and Horus wins.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: The fight lasted for many days, and Horus won.
+              - text: received Typhon in bonds
+      - id: war-5
+        text:
+          en: Isis receives Set in bonds, but she unties him and lets him go.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: when I sis received Typhon in bonds
+              - text: unbound him and let him go
+      - id: war-6
+        text:
+          en: Set also brings a suit against Horus over his birth, but the gods judge Horus to be a lawful son.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 313
+            quotes:
+              - text: when Typhon got the chance of bringing a bastardy suit against Horus
+              - text: Horus was judged legitimate by the Gods
+      - id: war-7
+        text:
+          en: Afterwards Set is beaten in two more fights.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 313
+            quotes:
+              - text: that [afterwards] Typhon was fought under in two other fights
+  - id: disk
+    title:
+      en: Beaten by the Winged Disk
+    claims:
+      - id: disk-1
+        text:
+          en: In an Egyptian legend the enemies of the sun god [[egyptian/ra|Ra]] flee to join others who serve Set.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 69
+            volume: legends-of-the-gods
+            pages:
+              - 195
+            quotes:
+              - text: turned and fled
+              - text: in order to join themselves with the enemies [who serve] Set
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xl–xliii
+            volume: legends-of-the-gods
+            pages:
+              - 70
+              - 73
+            quotes:
+              - text: the old Sun- god
+                page: 70
+              - text: the enemies of Ra were defeated with great slaughter
+                page: 73
+      - id: disk-2
+        text:
+          en: The god Horus of Edfu, who has taken the form of a winged disk, slaughters 381 of them in Ra’s boat.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 63
+            volume: legends-of-the-gods
+            pages:
+              - 189
+            quotes:
+              - text: Then Heru-Behutet took upon himself the form of the Winged Disk
+          - source: legends-of-the-gods
+            passage: p. 71
+            volume: legends-of-the-gods
+            pages:
+              - 197
+            quotes:
+              - text: he brought in three hundred and eighty-one ene-
+              - text: and he slaughtered them in the forepart of the Boat of Ra
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xxxix
+            volume: legends-of-the-gods
+            pages:
+              - 69
+            quotes:
+              - text: or Horus of Edfa
+      - id: disk-3
+        text:
+          en: Then Set comes out in a rage over the slaughter.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 71
+            volume: legends-of-the-gods
+            pages:
+              - 197
+            quotes:
+              - text: Then Set ruse up and came forth, and raged loudly with words of cursing and abuse
+                shown:
+                  en:
+                    text: Then Set rose up and came forth, and raged loudly with words of cursing and abuse
+              - text: in respect of .the slaughter of the enemies
+      - id: disk-4
+        text:
+          en: Horus of Edfu throws him to the ground with an iron lance and brings him to Ra in chains.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 73
+            volume: legends-of-the-gods
+            pages:
+              - 199
+            quotes:
+              - text: Heru-Behutet did battle with the Enemy
+              - text: he hurled his iron lance at him, and he threw him down on the ground
+              - text: his chain was round his hands and arms
+              - text: he went with him before his father Ra
+              - text: the head of the Enemy [Set]
+      - id: disk-5
+        text:
+          en: Ra hands Set over to Isis and her son Horus, who cuts off his head.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 73
+            volume: legends-of-the-gods
+            pages:
+              - 199
+            quotes:
+              - text: And Ra said unto Thoth, “Let the “enemies and Set be given over to Isis and her son “Horus
+              - text: the son of Isis cut off. the head of the Enemy [Set]
+      - id: disk-6
+        text:
+          en: Later in the same legend, however, Set takes the form of a hissing serpent and goes into the earth.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 77
+            volume: legends-of-the-gods
+            pages:
+              - 203
+            quotes:
+              - text: Then Set took upon himself the form of a hissing serpent, and he entered into the earth
+      - id: disk-7
+        text:
+          en: At Ra’s word Horus, the son of Isis, sets himself over the place, so that the serpent may never appear again.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 77
+            volume: legends-of-the-gods
+            pages:
+              - 203
+            quotes:
+              - text: Horus, the son of Isis, in the form of a hawk-headed
+              - text: set himself over the place where he is, so that
+              - text: the serpent may never more appear
+              - text: took up his'abode there with his mother
+  - id: helper
+    title:
+      en: Helper of Ra and the dead
+    claims:
+      - id: helper-1
+        text:
+          en: One spell of the *Book of the Dead* drives back the serpent [[glossary:apep|Apep]], the enemy of Ra.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 39 p. 167–168
+            volume: book-of-the-dead-1
+            pages:
+              - 275
+              - 276
+            quotes:
+              - text: CHAPTER OF DRIVING BACK THE
+                page: 275
+              - text: fall down and
+                page: 276
+              - text: depart, O Apep, thou Enemy of Ra
+                page: 276
+      - id: helper-2
+        text:
+          en: In it the speaker says that he is Set, who let loose the storm clouds and the thunder.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 39 p. 169
+            volume: book-of-the-dead-1
+            pages:
+              - 277
+            quotes:
+              - text: I am Set who let loose “the storm-clouds
+                shown:
+                  en:
+                    text: I am Set who let loose the storm-clouds
+              - text: and the
+              - text: thunder in the horizon
+      - id: helper-3
+        text:
+          en: For another spell a painted figure of Set is placed with those of other gods in a model of the sun’s boat.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 134 p. 405–406
+            volume: book-of-the-dead-2
+            pages:
+              - 201
+              - 202
+            quotes:
+              - text: Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Suti
+                page: 201
+              - text: and Nephthys painted in yellow
+                page: 202
+              - text: which shall be placed in [a model of] the boat [of the sun]
+                page: 202
+      - id: helper-4
+        text:
+          en: The scholar Müller quotes a magic papyrus in which Set attacks the great serpent with arrows and thunderstorms.
+        cites:
+          - source: mueller
+            passage: p. 107
+            volume: mythology-of-all-races-12
+            pages:
+              - 133
+            quotes:
+              - text: Harris Magic Papyrus says of the dragon
+              - text: distinguish the warrior Seth from the great serpent
+              - text: The god of Ombos (i. e. Seth) sharpeneth (?) his arrows in (!) him
+              - text: He shaketh sky and earth by his thunder-storms
+      - id: helper-5
+        text:
+          en: Another papyrus quoted by him tells Set, the beloved of Ra, to stand at his place in Ra’s ship.
+        cites:
+          - source: mueller
+            passage: p. 107–108
+            volume: mythology-of-all-races-12
+            pages:
+              - 133
+              - 134
+            quotes:
+              - text: in the Vatican Magic Papyrus
+                page: 133
+              - text: Stand up, O Seth, beloved of Re'
+                page: 134
+              - text: Stand at thy place in the ship of Re'
+                page: 134
+      - id: helper-6
+        text:
+          en: In the *Book of the Dead* a dead man named Nu climbs a ladder made by Ra, and Horus and Set hold his hand.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 153 p. 514
+            volume: book-of-the-dead-2
+            pages:
+              - 310
+            quotes:
+              - text: The Osiris Nu, trium-
+              - text: cometh forth upon your ladder which Ra hath
+              - text: and Horus and Suti hold him fast
+              - text: by the hand
+      - id: helper-7
+        text:
+          en: Nu also says that Set, lord of heaven and earth, will reap the harvest for him in the [[glossary:field-of-reeds|Field of Reeds]].
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 189 p. 639–642
+            volume: book-of-the-dead-3
+            pages:
+              - 127
+              - 130
+            quotes:
+              - text: house of the overseer of the seal, Nu, triumphant
+                page: 127
+              - text: myself plough the fields of [my] estate in Sekhet-
+                page: 130
+              - text: and the harvest shall be reaped for me by Suti
+                page: 130
+              - text: of heaven and of earth
+                page: 130
+variants:
+  - id: v-shu
+    of: summary-2
+    title:
+      en: Son of Shu and Tefnut
+    claims:
+      - id: v-shu-1
+        text:
+          en: A second version of the same creation story makes Shu and Tefnut, his grandparents in the first, his parents.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 7
+            volume: legends-of-the-gods
+            pages:
+              - 133
+            quotes:
+              - text: Tefnut brought forth
+              - text: Nut; and Seb and
+              - text: Nut brought forth Osiris
+              - text: and Set
+          - source: legends-of-the-gods
+            passage: p. 13
+            volume: legends-of-the-gods
+            pages:
+              - 139
+            quotes:
+              - text: Then Shu and Tefnut brought forth Osiris
+              - text: and Heru-khenti-an-maa, and Set
+  - id: v-anubis
+    of: nephthys-consort
+    title:
+      en: Father of Anubis
+    claims:
+      - id: v-anubis-1
+        text:
+          en: Plutarch says that Set’s wife [[egyptian/nephthys|Nephthys]] had [[egyptian/anubis|Anubis]] by Osiris; Budge makes Anubis the son of Set.
+        cites:
+          - source: isis-and-osiris
+            passage: 12–14
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+              - 306
+            quotes:
+              - text: that Nephthys was married to
+                page: 302
+              - text: Osiris in ignorance had fallen in love and united him- self with her sister
+                page: 306
+              - text: wreath which he had left behind with Nephthys
+                page: 306
+              - text: being called Anubis
+                page: 306
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 217
+            volume: legends-of-the-gods
+            pages:
+              - 343
+            quotes:
+              - text: Set and Nephthys are regarded as husband and wife in the
+              - text: their offspring was Anubis
+  - id: v-nedyt
+    of: plot-1
+    title:
+      en: Struck down at Nedyt
+    claims:
+      - id: v-nedyt-1
+        text:
+          en: In the old Pyramid Texts, the scholar Breasted writes, Set fells his brother to the earth at a place called Nedyt.
+        cites:
+          - source: breasted
+            passage: p. 25
+            volume: breasted
+            pages:
+              - 49
+            quotes:
+              - text: The oldest source, the Pyramid Texts, indicates assas-
+              - text: his brother Set felled him to the earth in
+  - id: v-end
+    of: war-5
+    title:
+      en: Other ends
+    claims:
+      - id: v-end-1
+        text:
+          en: Diodorus, a Greek writer, says that Isis has Set put to death for the murder of her husband.
+        cites:
+          - source: diodorus
+            passage: 1 p. 88
+            volume: diodorus-1
+            pages:
+              - 90
+            quotes:
+              - text: who treacherously murdered Osiris
+              - text: and was himself put to death by Isis, for the murder of her
+              - text: like Typhon
+      - id: v-end-2
+        text:
+          en: In the Pyramid Texts, Breasted writes, Set has to carry Osiris on his back.
+        cites:
+          - source: breasted
+            passage: p. 35
+            volume: breasted
+            pages:
+              - 59
+            quotes:
+              - text: The Pyramid Texts several times refer to the fact that Set was obliged to take Osiris on his back and carry him
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Budge describes a scene in which Set and Horus place the double crown of Egypt on the head of King Rameses II.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 244
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 344
+            quotes:
+              - text: Horus and Set are represented in the act of placing the double crown of the South and the North upon the head of Rameses II.
+      - id: worship-2
+        text:
+          en: Soldiers especially honoured Set, Müller writes.
+        cites:
+          - source: mueller
+            passage: p. 103
+            volume: mythology-of-all-races-12
+            pages:
+              - 129
+            quotes:
+              - text: was especially honoured by soldiers
+      - id: worship-3
+        text:
+          en: According to Budge his worship was widespread in early times, but about 1700 BC the Egyptians began to detest him.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 250
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 352
+            quotes:
+              - text: it is tolerably certain that the worship of Set was wide-
+              - text: but about B.C. 1700
+              - text: the Egyptians began to show the greatest detestation for him
+      - id: worship-4
+        text:
+          en: Budge links this with the Hyksos, who occupied northern Egypt and whose king Apepa made Set his greatest god.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 250–251
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 352
+              - 353
+            quotes:
+              - text: he was associated with the occupation of Northern Egypt by the Hyksos
+                page: 352
+              - text: Hyksos king Apepa made him to be the greatest of all the gods of his dominions
+                page: 353
+      - id: worship-5
+        text:
+          en: Plutarch calls him Typhon and says that the Egyptians always call Typhon Seth.
+        cites:
+          - source: isis-and-osiris
+            passage: "41"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 341
+            quotes:
+              - text: Egyptians always call Typhon
+              - text: Seth,
+      - id: worship-6
+        text:
+          en: As they believed that he was born red-skinned, he writes, they sacrificed red oxen, but none with a single black or white hair.
+        cites:
+          - source: isis-and-osiris
+            passage: "31"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 328
+            quotes:
+              - text: as Egyptians believe that Typhon was born red-skinned
+              - text: they offer in sacrifice even the red ones of the oxen
+              - text: that if [the beast] has even a single hair black or white, they consider it ought not to be offered
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Set was born, Plutarch writes, on the third of the five days added to the year, and the kings held that day unlucky.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 301
+              - 302
+            quotes:
+              - text: five days
+                page: 301
+              - text: On the third that Typhon
+                page: 301
+              - text: therefore the kings considering
+                page: 302
+              - text: "[days] nefast, used neither to consult nor serve themselves till night"
+                page: 302
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 217
+            volume: legends-of-the-gods
+            pages:
+              - 343
+            quotes:
+              - text: his day is described as unlucky
+      - id: festivals-2
+        text:
+          en: At certain festivals, he adds, people humiliated the broken power of Set, and at Koptos they drove an ass over a precipice.
+        cites:
+          - source: isis-and-osiris
+            passage: "30"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 326
+              - 327
+            quotes:
+              - text: shattered power of Typhon
+                page: 326
+              - text: at certain festivals they humiliate it
+                page: 327
+              - text: driving an ass over a precipice (as the Koptos folk)
+                page: 327
+      - id: festivals-3
+        text:
+          en: On cakes for the feasts of offerings in two months they stamped a tied ass, an animal thought to resemble him.
+        cites:
+          - source: isis-and-osiris
+            passage: "30"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 327
+            quotes:
+              - text: because Typhon was born with his skin red and ass-like
+              - text: the ass is not clean, but a daimonic animal, on account of its resemblance to
+              - text: making round-cakes for feasts of offer-
+              - text: on both the month of Payni and that of Phaophi
+              - text: they stamp on them an " ass tied."
+      - id: festivals-4
+        text:
+          en: For the day called the Arrival of Isis from Phoenicia the cakes bore a bound hippopotamus, which stood for Set.
+        cites:
+          - source: isis-and-osiris
+            passage: "50"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 351
+              - 352
+            quotes:
+              - text: indicating by the hippo- potamus Typhon
+                page: 351
+              - text: when they make offerings on the seventh of the month Tybi
+                page: 351
+              - text: Arrival of Isis from Phoenicia
+                page: 352
+              - text: they mould on the cakes a bound hippopotamus
+                page: 352
