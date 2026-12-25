@@ -39,6 +39,10 @@ domains:
           - 489
         quotes:
           - text: the region of the sky or heaven
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5698c8870e136c86
   - domain: love
     cites:
       - source: gods-of-the-egyptians
@@ -56,6 +60,10 @@ domains:
           - 66
         quotes:
           - text: the deity of love, beauty, joy, music
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9f8cdef07a493622
   - domain: beauty
     cites:
       - source: mueller
@@ -65,6 +73,10 @@ domains:
           - 66
         quotes:
           - text: the deity of love, beauty, joy, music
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:bd5d24b8034c9c3d
   - domain: music
     cites:
       - source: gods-of-the-egyptians
@@ -82,6 +94,10 @@ domains:
           - 66
         quotes:
           - text: the deity of love, beauty, joy, music
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9bdf54c95b04579b
   - domain: dead
     cites:
       - source: book-of-the-dead
@@ -101,6 +117,10 @@ domains:
           - 504
         quotes:
           - text: It was Hathor in the form of a cow who received the dead
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:f401f3c1d04afd85
 symbols:
   - id: cow
     name:
@@ -114,6 +134,10 @@ symbols:
           - 489
         quotes:
           - text: head and horns of the cow, which was her type and symbol
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:a6b4fc815d2b8a8b
   - id: horns-and-disk
     name:
       en: Horns with the sun disk
@@ -135,6 +159,10 @@ symbols:
           - 492
         quotes:
           - text: a woman who wears upon her head a pair of horns within which rests the solar disk
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:989cb7e4c81cca16
   - id: sycamore
     name:
       en: Sycamore tree
@@ -148,6 +176,10 @@ symbols:
         quotes:
           - text: “the sycamore tree
           - text: of my lady, the goddess Hathor
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ff1f602c891e01de
   - id: sistrum
     name:
       en: Sistrum
@@ -169,6 +201,10 @@ symbols:
           - 67
         quotes:
           - text: as a sistrum, i. e. a sacred rattle
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2bedaf954b8a26d8
 relatives:
   - id: ra
     kind: parent
@@ -194,6 +230,10 @@ relatives:
           - 500
         quotes:
           - text: both the wife of Ra, and the daughter of Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d54a8fd99f18ef9e
   - id: nut
     kind: parent
     name:
@@ -207,6 +247,10 @@ relatives:
           - 500
         quotes:
           - text: she herself was brought forth by the goddess Nut
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4c7aaf6953ec542d
   - id: ra-consort
     kind: consort
     name:
@@ -229,6 +273,10 @@ relatives:
           - 500
         quotes:
           - text: both the wife of Ra, and the daughter of Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9e8f196e463092ec
   - id: horus-consort
     kind: consort
     name:
@@ -243,6 +291,10 @@ relatives:
           - 128
         quotes:
           - text: The wife of Horus is usually the goddess Hat-hor
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b1f8cc4220ce7b96
   - id: horus
     kind: child
     name:
@@ -258,6 +310,10 @@ relatives:
         quotes:
           - text: Thou art Horus, the
           - text: “son of Hathor
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:1abe3addd990db38
   - id: ra-child
     kind: child
     name:
@@ -274,6 +330,10 @@ relatives:
         quotes:
           - text: A Hymn or Praise To Ra by Nekht
           - text: “Disk within thy mother Hathor
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:3e4ac4d2b9540bb7
   - id: shu
     kind: child
     name:
@@ -287,20 +347,10 @@ relatives:
           - 201
         quotes:
           - text: Shu was the first-born son of Ra, by the goddess Hathor
-  - id: horus-the-elder
-    kind: child
-    name:
-      en: Horus the Elder
-    cites:
-      - source: gods-of-the-egyptians
-        work: vol-1
-        passage: p. 467
-        volume: gods-of-the-egyptians-1
-        pages:
-          - 548
-        quotes:
-          - text: Horus the elder
-          - text: son of Ra and Hathor
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:954cec1b20f81f0f
   - id: ehi
     kind: child
     name:
@@ -313,6 +363,10 @@ relatives:
           - 163
         quotes:
           - text: Ehi (Ahi) was associated with the Hat-hor of Den- derah as her little son
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:aba302d2f7e335c0
   - id: aphrodite
     kind: counterpart
     name:
@@ -328,11 +382,15 @@ relatives:
         quotes:
           - text: The Greeks identified Hathor with
           - text: their goddess Aphrodite
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:84cf6212685cbdb6
 image: hathor-panel-met
 summary:
   - id: summary-1
     text:
-      en: Hathor is a goddess of the sky, of love and of music.
+      en: Hathor, the scholars Budge and Müller write, is a goddess of the sky, of love and of music.
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -359,6 +417,16 @@ summary:
           - 66
         quotes:
           - text: the deity of love, beauty, joy, music
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:e9e8c778ac6bf4da
+    flags:
+      - note: "The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-1 of Maat). Recommended: “Hathor, the scholars Budge and Müller write, is a goddess of the sky, of love and of music.” The citations stay."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-2
     text:
       en: She appears as a cow, or as a woman with horns and the sun disk on her head.
@@ -388,6 +456,10 @@ summary:
           - 493
         quotes:
           - text: of a cow walking out from the funeral mountain
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:a3c42b8ba3d4e9a2
   - id: summary-3
     text:
       en: In an Egyptian legend the Eye of the sun god [[egyptian/ra|Ra]] goes out in her form against the people who revile him.
@@ -409,6 +481,10 @@ summary:
           - 54
         quotes:
           - text: Ra, the Sun-god
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:48a2c0b957c0c1cb
   - id: summary-4
     text:
       en: In the *Book of the Dead* she is the lady of the West, and a dead man asks to eat under her sycamore.
@@ -440,6 +516,10 @@ summary:
           - 105
         quotes:
           - text: souls of Amentet” (i.e., of the West)
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4c80e386ab828ad1
   - id: summary-5
     text:
       en: At her festival, the legend says, people made beer that brings sleep.
@@ -452,6 +532,10 @@ summary:
         quotes:
           - text: the festival of Hathor vessels of the beer which make
           - text: them to sleep
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:caeb95a1c3ac2209
 myths:
   - id: eye
     title:
@@ -478,6 +562,10 @@ myths:
               - text: Then the gods spake in the presence
               - text: Let thine Eye go forth
               - text: let it destroy for thee those who revile thee
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cd69108250631785
       - id: eye-2
         text:
           en: No other eye, they say, can resist it when it travels in the form of Hathor.
@@ -491,6 +579,10 @@ myths:
               - text: there is no eye whatsoever
               - text: that can go before it and resist thee and it when it
               - text: journeyeth in the form of Hathor
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:26dcfb60e880042f
       - id: eye-3
         text:
           en: The goddess kills the men and women on the mountain, and Ra calls her back in peace.
@@ -507,6 +599,10 @@ myths:
                 shown:
                   en:
                     text: Come, come in peace, O Hathor, for the work is accomplished.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4c8f086c6700cc7b
       - id: eye-4
         text:
           en: She answers that it was sweet to her heart to gain the mastery over human beings.
@@ -520,6 +616,10 @@ myths:
               - text: Then this goddess said
               - text: I gained the mastery over
               - text: “women it was sweet to my heart
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6aa7bfe28bec2428
       - id: eye-5
         text:
           en: For the night that follows, the text names the goddess [[egyptian/sekhmet|Sekhmet]]; at dawn it speaks only of “this goddess”.
@@ -546,6 +646,10 @@ myths:
               - 149
             quotes:
               - text: Majesty of Ra to this goddess
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:edc0fec5a64391e0
       - id: eye-6
         text:
           en: The scholar Budge takes it to be Hathor who drinks the beer that Ra has poured out, and who then leaves mankind alone.
@@ -574,6 +678,10 @@ myths:
             quotes:
               - text: when Hathor came she saw the
               - text: paid no further attention
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1ab26dc25f3e439a
       - id: eye-7
         text:
           en: Ra then orders that beer which brings sleep be made for the goddess at every holy season of the year.
@@ -587,6 +695,10 @@ myths:
               - text: Let there be made for her vessels
               - text: “of the beer which produceth sleep at every holy
               - text: “time and season of the year
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a4ce3071e4f6f99e
   - id: nubia
     title:
       en: The return from Nubia
@@ -604,6 +716,10 @@ myths:
               - text: been preserved only in very late texts
               - text: as Tefenet or Hat-hor, had retired from
               - text: Egypt to Nubia
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8517af473464ba8f
       - id: nubia-2
         text:
           en: She lives there as a wild lioness or lynx.
@@ -615,6 +731,10 @@ myths:
               - 112
             quotes:
               - text: where it lived as a wild lioness or lynx
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b7dd7242b7cef2f6
       - id: nubia-3
         text:
           en: "The sun god sends out two gods to bring her back: Shu, the brother of Tefnut, and [[egyptian/thoth|Thoth]]."
@@ -628,6 +748,10 @@ myths:
               - text: As messengers to bring her back the sun-god sent Tefenet
               - text: brother, the lion-formed Shu
               - text: baboon or ibis Thout
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c804d66f29987f1a
       - id: nubia-4
         text:
           en: They wander through all Nubia and find her at last in the mountain of sunrise, in the east.
@@ -641,9 +765,13 @@ myths:
               - text: Wandering through
               - text: all Nubia, they finally discovered her in the eastern mountain
               - text: of sunrise
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:358094d73f70b5fc
       - id: nubia-5
         text:
-          en: It is hard to persuade her, and the wise words of Thoth do most to win her consent.
+          en: They win her consent with some difficulty, above all by the wise words of Thoth.
         cites:
           - source: mueller
             passage: p. 86
@@ -653,6 +781,11 @@ myths:
             quotes:
               - text: winning her consent with some difficulty
               - text: by the wise speech of Thout
+        check:
+          verdict: partly
+          note: '"It is hard to persuade her" says more than the passage, which has "with some difficulty". The rest is carried ("especially by the wise speech of Thout").'
+          date: 2026-12-25
+          fingerprint: sha256:b62bf9256447f77b
       - id: nubia-6
         text:
           en: In Egypt she is received with music, dancing and banquets, and at [[glossary:heliopolis|Heliopolis]] she is reconciled with her father.
@@ -667,6 +800,10 @@ myths:
               - text: and banquets
               - text: in Heliopolis she was
               - text: reconciled to her father
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e4cce3888cedfeaa
   - id: west
     title:
       en: Lady of the West
@@ -692,6 +829,10 @@ myths:
               - 105
             quotes:
               - text: souls of Amentet” (i.e., of the West)
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:56eee12627d01ee3
       - id: west-2
         text:
           en: In one spell a dead man named Nu asks to eat his food under the sycamore tree of his lady Hathor.
@@ -707,6 +848,10 @@ myths:
               - text: Let me eat my food under
               - text: “the sycamore tree
               - text: of my lady, the goddess Hathor
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c5d3a9cd319f8e5c
       - id: west-3
         text:
           en: In another, called the chapter of being with Hathor, he asks for a place among her followers.
@@ -724,6 +869,10 @@ myths:
                 shown:
                   en:
                     text: let me be among those who follow the goddess Hathor.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:47c00b47ecf8936a
       - id: west-4
         text:
           en: Budge describes a picture in which the goddess of the sycamore, whom he takes to be Hathor, pours water into a dead man’s bowl.
@@ -738,6 +887,10 @@ myths:
               - text: receiving water in a bowl, which he holds in his right hand
               - text: from a vessel which the goddess of the sycamore tree (Hathor)
               - text: is emptying into it
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e2941d67cd274606
       - id: west-5
         text:
           en: In the form of a cow, he writes, Hathor receives the dead and gives them new life and heavenly food.
@@ -750,6 +903,10 @@ myths:
               - 504
             quotes:
               - text: It was Hathor in the form of a cow who received the dead when they entered the Underworld, she gave them new life, and celestial food
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:885c0fea9aa60369
   - id: seven
     title:
       en: The seven Hathors
@@ -767,6 +924,10 @@ myths:
             quotes:
               - text: Tale of the Two Brothers
               - text: Seven Hathors acting the part of prophetic fairies
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e30a3416dc251497
       - id: seven-2
         text:
           en: They come to look at the wife whom the god Khnum has made for the younger brother, Bata.
@@ -787,6 +948,10 @@ myths:
               - 497
             quotes:
               - text: they are made to come and look upon the wife whom Khnemu had fashioned for the younger brother Bata
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:bab6507798a7e580
       - id: seven-3
         text:
           en: She is more beautiful than any other woman on earth.
@@ -800,6 +965,10 @@ myths:
             quotes:
               - text: more beautiful in her person than any other woman
               - text: in all the earth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d1dfa018acbae2c7
       - id: seven-4
         text:
           en: With one voice the seven say that a knife will cause her death.
@@ -813,6 +982,10 @@ myths:
             quotes:
               - text: they said with one voice
               - text: Her death will be caused by the knife
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9494e2799a57522d
       - id: seven-5
         text:
           en: Müller writes that the seven foretell above all the future of every child at its birth.
@@ -824,6 +997,10 @@ myths:
               - 66
             quotes:
               - text: the group of the "seven Hat-hors" who foretell the future, especially of every child at his birth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b4814ad0c6093cac
 variants:
   - id: v-ra
     of: ra
@@ -853,6 +1030,10 @@ variants:
             quotes:
               - text: A Hymn or Praise To Ra by Nekht
               - text: “Disk within thy mother Hathor
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:928236b19b204cbe
   - id: v-horus
     of: horus
     title:
@@ -886,6 +1067,10 @@ variants:
               - 128
             quotes:
               - text: The wife of Horus is usually the goddess Hat-hor
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4cdb15141c559f9a
 sections:
   - kind: worship
     claims:
@@ -901,6 +1086,10 @@ sections:
               - 494
             quotes:
               - text: of Hathor was also universal, and that her shrines were even more numerous than those of Horus
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e3a112d5ea98bb04
       - id: worship-2
         text:
           en: At the city of Dendera, he adds, her worshippers called her the mother of the gods and the creator of heaven and earth.
@@ -922,6 +1111,10 @@ sections:
               - 120
             quotes:
               - text: her devotees declared that she was the mother of the gods, and the creator of the heavens and the earth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:395637cd619806f5
       - id: worship-3
         text:
           en: Seven Hathors were worshipped there too, shown as beautiful young women with tambourines in their hands.
@@ -943,6 +1136,10 @@ sections:
               - 497
             quotes:
               - text: holding tambourines in their hands
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a9678175c023dd3e
       - id: worship-4
         text:
           en: She was also worshipped in Sinai, he notes, where turquoise was mined for the kings of Egypt.
@@ -956,6 +1153,10 @@ sections:
             quotes:
               - text: the turquoise mines of Sinai were worked for the benefit of the kings of Egypt
               - text: Hathor was especially worshipped in the Peninsula of Sinai
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:08bca138f88aa2b2
       - id: worship-5
         text:
           en: The Greeks, he writes, identified Hathor with their goddess [[greek/aphrodite|Aphrodite]].
@@ -969,6 +1170,10 @@ sections:
             quotes:
               - text: The Greeks identified Hathor with
               - text: their goddess Aphrodite
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cdd19bcfc47fb732
   - kind: festivals
     claims:
       - id: festivals-1
@@ -991,6 +1196,10 @@ sections:
               - text: the festival of Hathor vessels of the beer which make
               - text: them to sleep in number according to the number of
               - text: the handmaidens of
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:80bf7aa5e65bd2a7
       - id: festivals-2
         text:
           en: In Müller’s translation Ra orders this drink for the New Year festival.
@@ -1003,6 +1212,10 @@ sections:
             quotes:
               - text: Re' said
               - text: "'Make sleeping-draughts for her at the time of the New Year festival!"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e7ae8f8369061db7
       - id: festivals-3
         text:
           en: The [[glossary:sistrum|sistrum]], a sacred rattle, was used especially at the goddess’s festivals, Müller writes.
@@ -1014,6 +1227,10 @@ sections:
               - 67
             quotes:
               - text: as a sistrum, i. e. a sacred rattle, as it was used especially at the festivals of the joyful goddess
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f0700c01297654e4
       - id: festivals-4
         text:
           en: Many temples, he adds, celebrated the memory of the return from Nubia.
@@ -1026,3 +1243,7 @@ sections:
             quotes:
               - text: the memory of her return was cele
               - text: brated in many temples
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:494109d7ad621f5f

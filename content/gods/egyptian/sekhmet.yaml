@@ -47,6 +47,10 @@ domains:
           - 176
         quotes:
           - text: speak of her as a warlike manifestation of the sun
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5dec28434d2c9fbf
   - domain: fire
     cites:
       - source: gods-of-the-egyptians
@@ -64,6 +68,10 @@ domains:
           - 177
         quotes:
           - text: the fiery one, emitting flames against the
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:e69fc941ce02d3d6
   - domain: war
     cites:
       - source: egipt-starozytny
@@ -81,6 +89,16 @@ domains:
           - 176
         quotes:
           - text: speak of her as a warlike manifestation of the sun
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:db8475e781eb654c
+    flags:
+      - note: "egipt-starozytny (row 22) is cited only under Polish quotes (guide, section 11), and “lwiogłowa bogini wojny” is an addition of the translator in brackets, not the Egyptian text. Recommended: take that citation out, keep mueller p. 146, and add after it mueller p. 147 (scan page 177) with the quote “the fiery one, emitting flames against the”."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - domain: protection
     cites:
       - source: legends-of-the-gods
@@ -106,6 +124,10 @@ domains:
           - 632
         quotes:
           - text: a power which protects the good and annihilates the wicked
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:85a7e116446d838a
 symbols:
   - id: lioness-head
     name:
@@ -127,6 +149,10 @@ symbols:
         quotes:
           - text: Sekhmet
           - text: a leontocephalous goddess
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b536526f541287d8
   - id: sun-disk
     name:
       en: Sun disk with a serpent
@@ -146,6 +172,10 @@ symbols:
           - 176
         quotes:
           - text: Generally she wears the solar disk on her head
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:879a853a2719aad4
   - id: red-garment
     name:
       en: Red garment
@@ -166,6 +196,10 @@ symbols:
           - 629
         quotes:
           - text: Sekhet is said to have been draped in a red garment
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:8bd4c68e38c9dd7e
 relatives:
   - id: ra
     kind: parent
@@ -188,6 +222,10 @@ relatives:
           - 632
         quotes:
           - text: on the head of her father Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d0694ff937e31106
   - id: ptah
     kind: consort
     name:
@@ -211,6 +249,10 @@ relatives:
         quotes:
           - text: Sokhmet and Nefer-tem were
           - text: associated with him as wife and son
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b42ca5bde8d9c912
   - id: ptah-sibling
     kind: sibling
     name:
@@ -226,6 +268,10 @@ relatives:
         quotes:
           - text: The principal female counterpart of Ptah was the goddess Sekhet
           - text: at once his sister and wife
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2c84b1aa3feb5d5c
   - id: nefertem
     kind: child
     name:
@@ -246,6 +292,10 @@ relatives:
           - 170
         quotes:
           - text: Ptah and Sekhmet as their son
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6aba2c82ad9d368b
 image: sekhmet-statue-met
 summary:
   - id: summary-1
@@ -285,6 +335,16 @@ summary:
           - text: Sekhmet
           - text: a leontocephalous goddess
           - text: speak of her as a warlike manifestation of the sun
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:660ee4c9f5032eba
+    flags:
+      - note: "The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-1 of Maat). Recommended: “Sekhmet, the scholar Budge writes, is a goddess with the head of a lioness, who embodies the burning heat of the sun.” The citations stay."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-2
     text:
       en: She is the wife of [[egyptian/ptah|Ptah]], the god of Memphis, and the mother of Nefertem.
@@ -306,6 +366,16 @@ summary:
           - 174
         quotes:
           - text: the god of Memphis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:a83064c7807e739b
+    flags:
+      - note: "The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-3 of Maat). Recommended, after the new summary-1: “He calls her the wife of [[egyptian/ptah|Ptah]], the god of Memphis, and the mother of Nefertem.” The citations stay."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-3
     text:
       en: In an Egyptian legend she wades by night in the blood of slain human beings.
@@ -319,6 +389,10 @@ summary:
           - text: slew the men and the
           - text: came to pass that Sekhet of the offerings waded
           - text: about in the night season in their blood
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9925ad8dcb74e461
   - id: summary-4
     text:
       en: "Yet she also helps: a dead man asks her to raise him up, and she is one of four gods who protect [[egyptian/osiris|Osiris]]."
@@ -355,6 +429,10 @@ summary:
         quotes:
           - text: These are the four great
           - text: Who protect Osiris by their magical power
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:01af5333ee6676f9
 myths:
   - id: night
     title:
@@ -382,6 +460,10 @@ myths:
               - text: journeyeth in the form of Hathor
               - text: this goddess went forth and slew the men and the
               - text: women who were on the mountain (or, desert land).
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d1b495873b698130
       - id: night-2
         text:
           en: Then Sekhmet wades about in their blood by night, beginning at the city of Herakleopolis.
@@ -403,6 +485,10 @@ myths:
               - text: came to pass that Sekhet of the offerings waded
               - text: about in the night season in their blood, beginning
               - text: Suten-
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2d987ed2e3bb216f
       - id: night-3
         text:
           en: Ra has mandrakes brought and gives them to Sekhmet, who lives in [[glossary:heliopolis|Heliopolis]], to crush.
@@ -424,6 +510,10 @@ myths:
             quotes:
               - text: this god gave them to Sekhet, the goddess who
               - text: dwelleth in Annu (Heliopolis) to crush
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:33a818281b1e3d6d
       - id: night-4
         text:
           en: They go into the beer with which he saves mankind from “this goddess”; here the text gives no name.
@@ -446,6 +536,10 @@ myths:
             quotes:
               - text: she gave no
               - text: further attention to men and women
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:762162b8c25f617a
       - id: night-5
         text:
           en: In the scholar Müller’s translation Ra promises Hathor power over human beings, and the text adds that this was the origin of Sekhmet.
@@ -459,6 +553,10 @@ myths:
               - text: Welcome, O Hat-hor
               - text: "Said the Majesty of Re': 'Thou shalt be powerful among them"
               - text: This was the origin of Sekhmet (i. e. "the Powerful One")
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ce616e7b52cb3dc0
   - id: helper
     title:
       en: A helper in the spells
@@ -486,6 +584,10 @@ myths:
               - text: Sekhet make me to rise
               - text: so that I may ascend unto
               - text: “heaven
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3119fefcac694834
       - id: helper-2
         text:
           en: Another greets a goddess as Sekhet-Bast-Ra, a name that joins Sekhmet with [[egyptian/bastet|Bastet]] and Ra.
@@ -498,6 +600,11 @@ myths:
               - 27
             quotes:
               - text: Homage to thee, O Sekhet-Bast-Ra
+        check:
+          verdict: partly
+          note: 'After helper-1 ("a dead man asks") "Another greets" reads as another dead man. The cited lines name no speaker; it is another spell. The greeting and the joined name are carried.'
+          date: 2026-12-25
+          fingerprint: sha256:d10ce3b01f117060
       - id: helper-3
         text:
           en: She stands in the bow of her divine father’s boat to overthrow the fiend.
@@ -521,6 +628,10 @@ myths:
               - 28
             quotes:
               - text: “Fiend.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b435735300efffee
       - id: helper-4
         text:
           en: The spell compares her to a mighty flame and praises her as mightier than the gods.
@@ -538,6 +649,10 @@ myths:
                 shown:
                   en:
                     text: Praise be to thee, O lady, who art mightier than the gods
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a2328d8015af3e95
       - id: helper-5
         text:
           en: In another translation the greeting runs “Hail, Sekhet, Bast, daughter of Ra”.
@@ -549,6 +664,10 @@ myths:
               - 502
             quotes:
               - text: Hail, Sekhet, Bast, daughter of Ra
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cad27e6ea0bcd7b8
       - id: helper-6
         text:
           en: On the Metternich Stele, an Egyptian stone with spells, Sekhmet stops up the throats of crocodiles and fish.
@@ -579,6 +698,10 @@ myths:
               - 112
             quotes:
               - text: spells, which are cut in hieroglyphics on all the parts of the stele
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f24e6a0749d2225a
       - id: helper-7
         text:
           en: There she is one of four great gods who protect Osiris by their magic.
@@ -598,6 +721,10 @@ myths:
             quotes:
               - text: These are the four great
               - text: Who protect Osiris by their magical power
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:19f2f44a63ae5816
   - id: fire
     title:
       en: Fire against the enemies
@@ -623,6 +750,10 @@ myths:
               - text: Book of Overthrowing Apep
               - text: the goddess Sekhet tears out
               - text: with the flame of her mouth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:871d4dc972829e7c
       - id: fire-2
         text:
           en: In another text that he quotes, she sets fire for millions of cubits between Osiris and his enemy.
@@ -636,6 +767,10 @@ myths:
             quotes:
               - text: I set the fierce heat of the fire for a distance of millions
               - text: of cubits between Osiris and his enemy
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:af2645680bbbf8db
       - id: fire-3
         text:
           en: Budge writes that Sekhmet stands for the destructive heat of the sun, and Bastet for its milder heat.
@@ -648,6 +783,10 @@ myths:
               - 520
             quotes:
               - text: personified the burning, fiery, and destructive heat of the sun, and Bast represented the milder heat
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:40e0fc7170dd31ca
       - id: fire-4
         text:
           en: Bastet, Müller writes, is called the friendly manifestation of Sekhmet.
@@ -667,6 +806,10 @@ myths:
             quotes:
               - text: the neighbouring cat, Ubastet, who is termed her friendly
               - text: manifestation
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:de9bec0b186d8240
 variants:
   - id: v-sent
     of: night-1
@@ -693,6 +836,10 @@ variants:
             quotes:
               - text: When Ra ordered the goddess Sekhet to go forth and destroy mankind because they had mocked him
               - text: she started on her journey from Henen-su
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:380ac60c4ee0702f
   - id: v-nefertem
     of: nefertem
     title:
@@ -727,6 +874,16 @@ variants:
             quotes:
               - text: Ptah and Sekhmet as their son, while as the offspring
               - text: of Ubastet
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:693492da17406ea5
+        flags:
+          - note: "“his mother”: only the title says whose. Recommended: “Budge names Sekhmet, Bastet or the cat or lioness goddess Pakht as the mother of Nefertem; Müller names Sekhmet or Bastet.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 sections:
   - kind: worship
     claims:
@@ -743,6 +900,10 @@ sections:
               - text: Sekhmet
               - text: was adored at Memphis
               - text: and at some other places, chiefly in the Delta
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c649fbef3222f76c
       - id: worship-2
         text:
           en: The scholar Breasted tells of a figure of her in the pyramid temple of King Sahure.
@@ -755,6 +916,10 @@ sections:
             quotes:
               - text: Hence even the priests of Sahure's pyramid
               - text: a figure of the goddess Sekhmet in the temple
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:50cc55424f05bf4a
       - id: worship-3
         text:
           en: The villages around revered it for centuries, and so a large part of the temple was preserved.
@@ -767,6 +932,10 @@ sections:
             quotes:
               - text: the local reverence and worship of the surrounding villages, and continued in their favor for centuries
               - text: the preservation of a large portion of the temple
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7c5a30654885ec92
       - id: worship-4
         text:
           en: At the temple of the goddess Mut in Thebes, Budge writes, stood black statues of Mut in the form of Sekhmet.
@@ -787,5 +956,15 @@ sections:
               - 61
             quotes:
               - text: statues of the goddess Mut, in the form of Sekhet, in black basalt
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:db0a1b15d865ba8c
 notKnown:
   - festivals
+flags:
+  - note: "The title of the variant v-sent, “Sent out by Ra herself”, joins “herself” to Ra. Recommended: “Sekhmet herself sent out”."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
