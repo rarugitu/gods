@@ -1,0 +1,1305 @@
+id: osiris
+pantheon: egyptian
+type: god
+name:
+  en: Osiris
+original:
+  text: Ȧs-Ȧr
+  lang: egy-Latn
+otherNames:
+  - text: Asar
+    lang: en
+  - text: Un-nefer
+    lang: en
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 18
+        volume: book-of-the-dead-1
+        pages:
+          - 126
+        quotes:
+          - text: Glory be to Osiris Un-nefer
+  - text: Oziris
+    lang: pl
+  - text: Osiris
+    lang: pl
+domains:
+  - domain: dead
+    cites:
+      - source: isis-and-osiris
+        passage: "78"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 384
+        quotes:
+          - text: this God is ruler and king of the dead
+          - text: the truly sacred and holy Osiris
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 113
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 179
+        quotes:
+          - text: the god of the dead
+          - text: commonly known to us as “ Osiris.”
+  - domain: underworld
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 15 p. 67
+        volume: book-of-the-dead-1
+        pages:
+          - 175
+        quotes:
+          - text: Praise be unto thee, O Osiris, lord of
+          - text: the guide of the underworld
+  - domain: justice
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 140
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 220
+        quotes:
+          - text: In this work Osiris is held to be the greatest of the gods, and it is he who is the judge of men after death
+      - source: breasted
+        passage: p. 255
+        volume: breasted
+        pages:
+          - 279
+        quotes:
+          - text: I am Osiris, the god who does righteousness, I live in it.
+  - domain: kingship
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 97
+        volume: legends-of-the-gods
+        pages:
+          - 223
+        quotes:
+          - text: Homage to thee, Osiris, Lord of eternity, King of the gods
+      - source: legends-of-the-gods
+        passage: p. 101
+        volume: legends-of-the-gods
+        pages:
+          - 227
+        quotes:
+          - text: thou art the heir of Keb and of the sovereignty of the Two Lands
+  - domain: plants
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 19
+        volume: book-of-the-dead-1
+        pages:
+          - 127
+        quotes:
+          - text: Through thee
+          - text: the world waxeth green in
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 139
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 219
+        quotes:
+          - text: Osiris appears as a god of vegetation
+          - text: from his body a row of plants is seen growing
+symbols:
+  - id: atef-crown
+    name:
+      en: Atef crown
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+        quotes:
+          - text: Osiris has upon his head the Atef crown
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 131
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 205
+        quotes:
+          - text: White Crown with plumes, to which the name Atef is usually-
+  - id: crook-and-whip
+    name:
+      en: Crook and whip
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 19
+        volume: book-of-the-dead-1
+        pages:
+          - 127
+        quotes:
+          - text: crook, and the whip, and the dignity of his divine
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+        quotes:
+          - text: Osiris has upon his head the Atef crown, and he holds in his hands the crook
+  - id: djed
+    name:
+      en: Djed pillar
+    ref: glossary:djed
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 15 p. 73
+        volume: book-of-the-dead-1
+        pages:
+          - 181
+        quotes:
+          - text: tree-trunk which held the body of Osiris
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 130–131
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 202
+          - 205
+        quotes:
+          - text: he appears in the form of the Tet
+            page: 202
+          - text: pillar, and is called “ Osiris Tet,”
+            page: 205
+  - id: apis
+    name:
+      en: Apis bull
+    ref: glossary:apis
+    cites:
+      - source: isis-and-osiris
+        passage: "29"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 326
+        quotes:
+          - text: on the Apis as an en-formed image of the soul of Osiris
+relatives:
+  - id: geb
+    kind: parent
+    name:
+      en: Geb
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 128 p. 387
+        volume: book-of-the-dead-2
+        pages:
+          - 183
+        quotes:
+          - text: Homage to thee, O Osiris Un-nefer, triumphant
+          - text: thou first-born son of Seb
+  - id: nut
+    kind: parent
+    name:
+      en: Nut
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 128 p. 387
+        volume: book-of-the-dead-2
+        pages:
+          - 183
+        quotes:
+          - text: Homage to thee, O Osiris Un-nefer, triumphant
+          - text: thou son of Nut
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+    ref: ra
+    variant: v-ra
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 175 p. 598
+        volume: book-of-the-dead-3
+        pages:
+          - 86
+        quotes:
+          - text: Osiris, thou hast done for me that which thy father
+          - text: Ra did for thee
+  - id: shu
+    kind: parent
+    name:
+      en: Shu
+    variant: v-shu
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 13
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: Then Shu and Tefnut brought forth Osiris
+  - id: tefnut
+    kind: parent
+    name:
+      en: Tefnut
+    variant: v-shu
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 13
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: Then Shu and Tefnut brought forth Osiris
+  - id: isis
+    kind: sibling
+    name:
+      en: Isis
+    ref: isis
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26–29
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+          - 137
+        quotes:
+          - text: into the presence of Osiris who is enthroned within a shrine
+            page: 134
+          - text: sister, on his right hand and Isis, his sister and wife, on his left
+            page: 137
+  - id: nephthys
+    kind: sibling
+    name:
+      en: Nephthys
+    ref: nephthys
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 181 p. 617–618
+        volume: book-of-the-dead-3
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Osiris, | have given unto thee thy hand, and I make
+            page: 105
+          - text: sisters Isis and Nephthys come unto thee
+            page: 106
+  - id: set
+    kind: sibling
+    name:
+      en: Set
+    ref: set
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set, and
+      - source: diodorus
+        passage: 1 p. 27
+        volume: diodorus-1
+        pages:
+          - 30
+        quotes:
+          - text: was murdered by his wicked brother Typhon
+  - id: horus-the-elder
+    kind: sibling
+    name:
+      en: Horus the Elder
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 301
+          - 302
+        quotes:
+          - text: that on the first Osiris was born
+            page: 301
+          - text: And on the second [they say] Aroueris
+            page: 301
+          - text: that he is called Elder Horus by Egyptians
+            page: 302
+  - id: isis-consort
+    kind: consort
+    name:
+      en: Isis
+    ref: isis
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26–29
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+          - 137
+        quotes:
+          - text: into the presence of Osiris who is enthroned within a shrine
+            page: 134
+          - text: Isis, his sister and wife
+            page: 137
+      - source: diodorus
+        passage: 1 p. 27
+        volume: diodorus-1
+        pages:
+          - 30
+        quotes:
+          - text: But Isis, the sister and wife likewise of Osiris
+  - id: nephthys-consort
+    kind: consort
+    name:
+      en: Nephthys
+    ref: nephthys
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: wreath which he had left behind with Nephthys
+  - id: horus
+    kind: child
+    name:
+      en: Horus
+    ref: horus
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 105
+        volume: legends-of-the-gods
+        pages:
+          - 231
+        quotes:
+          - text: the coming of Horus, the son of Osiris
+  - id: anubis
+    kind: child
+    name:
+      en: Anubis
+    ref: anubis
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: being called Anubis
+      - source: diodorus
+        passage: 1 p. 24
+        volume: diodorus-1
+        pages:
+          - 27
+        quotes:
+          - text: two of his sons accompanied their father Osiris
+          - text: one called Anubis
+  - id: dionysus
+    kind: counterpart
+    name:
+      en: Dionysus
+    ref: greek/dionysus
+    cites:
+      - source: herodotus
+        passage: "2.144"
+        volume: herodotus-1
+        pages:
+          - 198
+        quotes:
+          - text: Now Osiris in the tongue of Hellas is Dionysos.
+  - id: hades
+    kind: counterpart
+    name:
+      en: Hades
+    ref: greek/hades
+    cites:
+      - source: isis-and-osiris
+        passage: "78"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 384
+        quotes:
+          - text: being no other than him who is called Hades and Pluto among Greeks
+          - text: the truly sacred and holy Osiris
+summary:
+  - id: summary-1
+    text:
+      en: Osiris is the king of the dead, who are judged in his presence.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+        quotes:
+          - text: great company of the gods who are in the presence of Osiris, saith
+          - text: Hear ye this judgment.
+      - source: isis-and-osiris
+        passage: "78"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 384
+        quotes:
+          - text: this God is ruler and king of the dead
+          - text: the truly sacred and holy Osiris
+  - id: summary-2
+    text:
+      en: He is the first-born son of the earth god Geb and the sky goddess Nut.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 128 p. 387
+        volume: book-of-the-dead-2
+        pages:
+          - 183
+        quotes:
+          - text: Homage to thee, O Osiris Un-nefer, triumphant
+          - text: thou son of Nut, thou first-born son of Seb
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xx
+        volume: legends-of-the-gods
+        pages:
+          - 50
+        quotes:
+          - text: Nut, the Sky-goddess, and Keb, the Earth- god
+  - id: summary-3
+    text:
+      en: "[[egyptian/isis|Isis]] is both his sister and his wife, and [[egyptian/horus|Horus]] is their son."
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 105
+        volume: legends-of-the-gods
+        pages:
+          - 231
+        quotes:
+          - text: the coming of Horus, the son of Osiris
+          - text: one, the son of Isis
+      - source: diodorus
+        passage: 1 p. 27
+        volume: diodorus-1
+        pages:
+          - 30
+        quotes:
+          - text: But Isis, the sister and wife likewise of Osiris
+  - id: summary-4
+    text:
+      en: Plutarch, a Greek writer, tells how [[egyptian/set|Set]] traps him in a chest and later tears his body into fourteen pieces.
+    cites:
+      - source: isis-and-osiris
+        passage: "13"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 304
+        quotes:
+          - text: since no one fitted, Osiris stepped in and laid himself down.
+          - text: dashed on the lid
+      - source: isis-and-osiris
+        passage: "18"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 310
+        quotes:
+          - text: recognising the body, tore it into fourteen pieces
+  - id: summary-5
+    text:
+      en: In the *Book of the Dead* he is raised up and stands alive for ever.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 181 p. 617
+        volume: book-of-the-dead-3
+        pages:
+          - 105
+        quotes:
+          - text: thou art raised up, then, O “Osiris, | have given unto thee thy hand, and I make
+          - text: thee to stand up alive for ever and ever
+myths:
+  - id: reign
+    title:
+      en: King of the Two Lands
+    claims:
+      - id: reign-1
+        text:
+          en: An Egyptian hymn praises Osiris as the heir of Geb and of the rule over the Two Lands, that is, Egypt.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 101
+            volume: legends-of-the-gods
+            pages:
+              - 227
+            quotes:
+              - text: thou art the heir of Keb and of the sovereignty of the Two Lands
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxviii
+            volume: legends-of-the-gods
+            pages:
+              - 118
+            quotes:
+              - text: the Two Lands, ie., Egypt.
+      - id: reign-2
+        text:
+          en: Geb sees his son’s splendid qualities and commands him to guide the lands for all time.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 101–103
+            volume: legends-of-the-gods
+            pages:
+              - 227
+              - 229
+            quotes:
+              - text: he (ie., Keb) hath seen thy
+                page: 227
+              - text: splendid qualities, and hath commanded thee to guide
+                page: 229
+              - text: times [and seasons] endure
+                page: 229
+      - id: reign-3
+        text:
+          en: The hymn calls him prince of the [[glossary:ennead|company of the gods]] and says that he establishes truth in Egypt.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 101
+            volume: legends-of-the-gods
+            pages:
+              - 227
+            quotes:
+              - text: the Prince of the Company of the Gods, and the stablisher of Truth throughout the Two Lands
+      - id: reign-4
+        text:
+          en: Plutarch, a Greek writer, tells that King Osiris frees the Egyptians from a life like that of wild beasts.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: when Osiris was king, he straightway set free the Egyptians from a life from
+              - text: no way out and like unto that of wild beasts
+      - id: reign-5
+        text:
+          en: He shows them the fruits of the earth, gives them laws and teaches them to honour the gods.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: both setting fruits before them, and laying down laws, and teaching them to honour the Gods
+      - id: reign-6
+        text:
+          en: Then he travels over the whole earth and wins the people without weapons, by persuasion and song.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: subsequently he went over the whole earth
+              - text: not in the least requiring arms, but drawing the multitude to himself by charming them with persuasion and reason
+              - text: with song and every art the Muses give
+  - id: chest
+    title:
+      en: The chest
+    claims:
+      - id: chest-1
+        text:
+          en: Plutarch tells that [[egyptian/set|Set]], the brother of Osiris, attempts nothing while the king is away, because Isis keeps careful guard.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 303
+            quotes:
+              - text: while he was away, Typhon attempted no revolution, owing to Isis keeping very careful guard
+          - source: diodorus
+            passage: 1 p. 27
+            volume: diodorus-1
+            pages:
+              - 30
+            quotes:
+              - text: was murdered by his wicked brother Typhon
+      - id: chest-2
+        text:
+          en: When Osiris returns, Set plots against him with 72 men and a queen from Ethiopia.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 303
+            quotes:
+              - text: when he [Osiris] came back, he made with art a wile for him, con-juring seventy-two men, and having as co-worker a queen coming out of Ethiopia
+      - id: chest-3
+        text:
+          en: He secretly measures the king’s body and has a beautiful chest made to its size.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 303
+            quotes:
+              - text: after measuring out for himself in secret the body of Osiris
+              - text: a beautiful and extraordinarily ornamented chest
+      - id: chest-4
+        text:
+          en: At a banquet Set promises, as if in play, to give the chest to whoever fits it exactly.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 303
+              - 304
+            quotes:
+              - text: brought it into the banqueting hall
+                page: 303
+              - text: Typhon, in sport, promised to give the chest to him who could make himself exactly equal to it by laying himself down in it.
+                page: 304
+      - id: chest-5
+        text:
+          en: All the guests try in turn and none fits, until Osiris steps in and lies down.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 304
+            quotes:
+              - text: when all were trying, one after another, since no one fitted, Osiris stepped in and laid himself down.
+      - id: chest-6
+        text:
+          en: The plotters rush up, shut the lid and pour hot lead over it.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 304
+            quotes:
+              - text: they who were present running up, dashed on the lid
+              - text: others had poured hot lead over it
+      - id: chest-7
+        text:
+          en: They carry the chest to the river and let it go into the sea.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 304
+            quotes:
+              - text: they carried it out to the
+              - text: let it go into the Sea by way of the Tanitic
+      - id: chest-8
+        text:
+          en: Plutarch dates the deed to the 28th year of the king’s reign.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 304
+            quotes:
+              - text: it being the eight- and-twentieth year of Osiris' reign
+  - id: search
+    title:
+      en: The torn body
+    claims:
+      - id: search-1
+        text:
+          en: In Plutarch’s story the sea carries the chest to the land of Byblos, where a tree grows round it and hides it.
+        cites:
+          - source: isis-and-osiris
+            passage: "15"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: wave-tossed out by the Sea to the
+              - text: grew round it
+              - text: hid it entirely within itself
+      - id: search-2
+        text:
+          en: The king of that land makes the trunk a pillar of his house, not seeing what it holds.
+        cites:
+          - source: isis-and-osiris
+            passage: "15"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+              - 307
+            quotes:
+              - text: And the King
+                page: 306
+              - text: the trunk that surrounded the coffin without its being seen
+                page: 307
+              - text: set it up as the prop of his roof
+                page: 307
+      - id: search-3
+        text:
+          en: Isis, who has been searching for the chest, finds it there and takes it away in a boat.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 305
+            quotes:
+              - text: she, wandering about in every direction
+              - text: whom she happened to meet, about the chest.
+          - source: isis-and-osiris
+            passage: "16"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 308
+              - 309
+            quotes:
+              - text: when the Goddess revealed herself, she claimed for herself the pillar of the roof
+                page: 308
+              - text: placing the coffin on a boat, she sailed away
+                page: 309
+      - id: search-4
+        text:
+          en: While she visits her son Horus, Set is out at night with his dogs and comes upon the chest.
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 310
+            quotes:
+              - text: when Isis had gone a journey to her son Horus
+              - text: taking his dogs
+              - text: out by night towards the moon, came upon it
+      - id: search-5
+        text:
+          en: He recognises the body, tears it into fourteen pieces and scatters them.
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 310
+            quotes:
+              - text: recognising the body, tore it into fourteen pieces, and scattered them abroad
+      - id: search-6
+        text:
+          en: Isis looks for the pieces in a papyrus boat and holds burial rites for each one she finds.
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 310
+              - 311
+            quotes:
+              - text: searched for them in a papyrus skiff
+                page: 310
+              - text: performing burial rites on meeting with each piece
+                page: 311
+      - id: search-7
+        text:
+          en: For this reason, Plutarch says, people speak of many tombs of Osiris in Egypt.
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 311
+            quotes:
+              - text: it is because of this [they say] that many tombs of Osiris are spoken of in Egypt
+  - id: raised
+    title:
+      en: Raised to life
+    claims:
+      - id: raised-1
+        text:
+          en: The Egyptian hymn to Osiris also tells that Isis seeks her brother untiringly.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 103
+            volume: legends-of-the-gods
+            pages:
+              - 229
+            quotes:
+              - text: Isis the magician avenged her
+              - text: seeking for him untiringly
+      - id: raised-2
+        text:
+          en: She flies round the earth with cries of grief and does not alight until she has found him.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 105
+            volume: legends-of-the-gods
+            pages:
+              - 231
+            quotes:
+              - text: She flew round and round over this earth uttering wailing
+              - text: she did not alight on the ground until she had found him
+      - id: raised-3
+        text:
+          en: She makes air with her wings and raises up his helpless limbs.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 105
+            volume: legends-of-the-gods
+            pages:
+              - 231
+            quotes:
+              - text: she made air to come into being by means of her two wings
+              - text: She made to rise up the helpless members of him whose heart was at rest
+      - id: raised-4
+        text:
+          en: From him she conceives an heir, Horus, and brings the child up in secret.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 105
+            volume: legends-of-the-gods
+            pages:
+              - 231
+            quotes:
+              - text: she drew from him his essence, and she made therefrom an heir
+              - text: none knew where his place was
+              - text: the coming of Horus, the son of Osiris
+      - id: raised-5
+        text:
+          en: The *Book of the Dead* is a funeral work that scribes copied for rich and poor alike.
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. i
+            volume: book-of-the-dead-1
+            pages:
+              - 13
+            quotes:
+              - text: great national funeral work which was copied by the scribes for themselves
+              - text: gentle and simple, rich and poor
+      - id: raised-6
+        text:
+          en: In one of its spells the speaker tells Osiris that Horus avenges him and gathers his limbs and bones.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 181 p. 617
+            volume: book-of-the-dead-3
+            pages:
+              - 105
+            quotes:
+              - text: thy son Horus avengeth thee
+              - text: together for thee thy members, he col-
+              - text: for thee thy bones
+              - text: Osiris, | have given unto thee thy hand, and I make
+      - id: raised-7
+        text:
+          en: Osiris is raised up, and the speaker lets him stand alive for ever.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 181 p. 617
+            volume: book-of-the-dead-3
+            pages:
+              - 105
+            quotes:
+              - text: thou art raised up, then, O “Osiris, | have given unto thee thy hand, and I make
+              - text: thee to stand up alive for ever and ever
+      - id: raised-8
+        text:
+          en: Another spell, meant to save the body from decay, greets him as the god who did not decay.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 154 p. 519–520
+            volume: book-of-the-dead-2
+            pages:
+              - 315
+              - 316
+            quotes:
+              - text: Homage to thee, O my divine father Osiris, thou “hast thy being with thy members.
+                page: 315
+                shown:
+                  en:
+                    text: Homage to thee, O my divine father Osiris, thou hast thy being with thy members.
+              - text: OF NOT LETTING THE BODY PERISH
+                page: 315
+              - text: not decay, thou didst not become worms
+                page: 316
+          - source: swiecicki
+            passage: p. 246
+            volume: swiecicki
+            pages:
+              - 251
+            quotes:
+              - text: Cześć tobie, o boski ojcze Ozyrysie, który bytujesz w całości członków swoich.
+  - id: judge
+    title:
+      en: The judge of the dead
+    claims:
+      - id: judge-1
+        text:
+          en: In the *Book of the Dead* a dead man named Nu enters the hall of right and truth and greets Osiris.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 360
+            volume: book-of-the-dead-2
+            pages:
+              - 156
+            quotes:
+              - text: Homage to thee, O Great God, thou Lord of double “ Maati, I have come to thee, O my Lord
+                shown:
+                  en:
+                    text: Homage to thee, O Great God, thou Lord of double Maāti, I have come to thee, O my Lord
+              - text: COMETH FORTH INTO
+              - text: ADDRESS TO OSIRIS
+              - text: in the presence of the god Un-nefer
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 29
+            volume: book-of-the-dead-1
+            pages:
+              - 137
+            quotes:
+              - text: Right and Truth
+              - text: come to thee, O Un-nefer
+          - source: egipt-starozytny
+            passage: p. 31
+            volume: egipt-starozytny
+            pages:
+              - 36
+            quotes:
+              - text: Cześć ci, o boże wielki, panie podwójnej sprawiedliwości! przybyłem do ciebie, o panie mój!
+      - id: judge-2
+        text:
+          en: Forty-two gods are with Osiris there on the day when human lives are taken into account.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 360
+            volume: book-of-the-dead-2
+            pages:
+              - 156
+            quotes:
+              - text: of the two and forty gods who
+              - text: on the day when the lives of men are taken
+              - text: into account in the presence of the god Un-nefer
+      - id: judge-3
+        text:
+          en: In another papyrus the heart of the scribe Ani is [[glossary:weighing-of-the-heart|weighed]] in a great balance.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 26
+            volume: book-of-the-dead-1
+            pages:
+              - 134
+            quotes:
+              - text: hath in very truth been weighed
+              - text: true by trial in the Great Balance
+              - text: Osiris, the scribe Ani victorious, is holy and righteous
+      - id: judge-4
+        text:
+          en: "[[egyptian/thoth|Thoth]] finds it true, and the gods forbid the devourer [[glossary:ammit|Ammit]] to have power over him."
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 26
+            volume: book-of-the-dead-1
+            pages:
+              - 134
+            quotes:
+              - text: great company of the gods reply to Thoth
+              - text: It shall not be allowed to the devourer Amemet
+              - text: to prevail over him
+      - id: judge-5
+        text:
+          en: They grant him a home for ever in the Field of Peace, to which the [[glossary:field-of-reeds|Field of Reeds]] belongs.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 26
+            volume: book-of-the-dead-1
+            pages:
+              - 134
+            quotes:
+              - text: unto him, together with a homestead for ever in
+              - text: Sekhet-hetepu
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. lxix
+            volume: book-of-the-dead-1
+            pages:
+              - 81
+            quotes:
+              - text: Field of Reeds, however, was but a portion of the
+              - text: “Fields of Peace,”
+      - id: judge-6
+        text:
+          en: Horus leads Ani to Osiris, who sits on his throne with Isis and Nephthys behind him.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 26–29
+            volume: book-of-the-dead-1
+            pages:
+              - 134
+              - 137
+            quotes:
+              - text: The scribe Ani is led by Horus, the son of Isis, into the presence of Osiris who is enthroned
+                page: 134
+              - text: Behind him stand Nephthys, his sister, on his right hand and Isis
+                page: 137
+      - id: judge-7
+        text:
+          en: Ani declares that there is no sin in his body and asks to be among the god’s favoured followers.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 29–30
+            volume: book-of-the-dead-1
+            pages:
+              - 137
+              - 138
+            quotes:
+              - text: There is no sin in
+                page: 137
+              - text: Grant thou that I may be like unto
+                page: 138
+              - text: those favoured ones who are in thy following
+                page: 138
+variants:
+  - id: v-ra
+    of: summary-2
+    title:
+      en: Son of the sun god
+    claims:
+      - id: v-ra-1
+        text:
+          en: In two spells of the *Book of the Dead* the father of Osiris is not Geb but [[egyptian/ra|Ra]].
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 175 p. 598
+            volume: book-of-the-dead-3
+            pages:
+              - 86
+            quotes:
+              - text: Osiris, thou hast done for me that which thy father
+              - text: Ra did for thee
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 94
+            volume: book-of-the-dead-1
+            pages:
+              - 202
+            quotes:
+              - text: of the meeting of the dead Osiris with his father Ra
+  - id: v-shu
+    of: summary-2
+    title:
+      en: Son of Shu and Tefnut
+    claims:
+      - id: v-shu-1
+        text:
+          en: "A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Osiris, in the other his parents."
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 7
+            volume: legends-of-the-gods
+            pages:
+              - 133
+            quotes:
+              - text: Tefnut brought forth
+              - text: Nut; and Seb and
+              - text: Nut brought forth Osiris
+          - source: legends-of-the-gods
+            passage: p. 13
+            volume: legends-of-the-gods
+            pages:
+              - 139
+            quotes:
+              - text: Then Shu and Tefnut brought forth Osiris
+  - id: v-death
+    of: chest-7
+    title:
+      en: Struck down or drowned
+    claims:
+      - id: v-death-1
+        text:
+          en: The scholar Breasted finds no trace of the chest in the Egyptian sources.
+        cites:
+          - source: breasted
+            passage: p. 25
+            volume: breasted
+            pages:
+              - 49
+            quotes:
+              - text: there is no trace in the Egyptian sources of Plutarch's story of the chest
+      - id: v-death-2
+        text:
+          en: The old texts he quotes say that Set felled Osiris at a place called Nedyt, or that Osiris drowned.
+        cites:
+          - source: breasted
+            passage: p. 25
+            volume: breasted
+            pages:
+              - 49
+            quotes:
+              - text: his brother Set felled him to the earth in
+              - text: Nedyt
+              - text: Osiris was drowned in his new water
+  - id: v-pieces
+    of: search-5
+    title:
+      en: How many pieces
+    claims:
+      - id: v-pieces-1
+        text:
+          en: Diodorus, a Greek writer, counts 26 pieces, which Set shares out among his helpers.
+        cites:
+          - source: diodorus
+            passage: 1 p. 27
+            volume: diodorus-1
+            pages:
+              - 30
+            quotes:
+              - text: he mangled his dead body into six-and-twenty pieces, and gave to each of his confederates in the treason a piece
+      - id: v-pieces-2
+        text:
+          en: The scholar Budge writes that the hieroglyphic texts give sometimes fourteen, sometimes sixteen.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 126
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 198
+            quotes:
+              - text: the number of portions into which Set tore the body of Osiris was fourteen, but the hieroglyphic texts give at times fourteen and at others sixteen
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Herodotus, a Greek writer, reports that Isis and Osiris were the only gods whom all Egyptians worshipped alike.
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+            quotes:
+              - text: not all the Egyptians equally reverence the
+              - text: same gods, except only Isis and Osiris
+      - id: worship-2
+        text:
+          en: He gives [[greek/dionysus|Dionysus]] as the Greek name of Osiris, while Plutarch says that the Greeks call him [[greek/hades|Hades]].
+        cites:
+          - source: isis-and-osiris
+            passage: "78"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 384
+            quotes:
+              - text: ruler and king of the dead, being no other than him who is called Hades and Pluto among Greeks
+              - text: the truly sacred and holy Osiris
+          - source: herodotus
+            passage: "2.144"
+            volume: herodotus-1
+            pages:
+              - 198
+            quotes:
+              - text: Now Osiris in the tongue of Hellas is Dionysos.
+      - id: worship-3
+        text:
+          en: Rich Egyptians, Plutarch writes, were mostly buried at [[glossary:abydos|Abydos]], to share a burial place with the body of Osiris.
+        cites:
+          - source: isis-and-osiris
+            passage: "20"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 314
+            quotes:
+              - text: is at Abydos that the wealthy and powerful of the Egyptians are mostly buried
+              - text: to have a common place of burial with the body of Osiris
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: On a lake at the city of Sais, Herodotus writes, the Egyptians showed the sufferings of a god by night.
+        cites:
+          - source: herodotus
+            passage: 2.170–171
+            volume: herodotus-1
+            pages:
+              - 210
+            quotes:
+              - text: Also at Sais there is the burial-place of
+              - text: show of his sufferings, and this the Egyptians call Mysteries
+      - id: festivals-2
+        text:
+          en: He would not name the god, whom his translator Macaulay takes to be Osiris, and kept silent about the rites.
+        cites:
+          - source: herodotus
+            passage: 2.170–171
+            volume: herodotus-1
+            pages:
+              - 210
+            quotes:
+              - text: whom I account it not pious to name in
+              - text: Of these things I know more fully in detail how they take place, but I shall leave this unspoken
+                shown:
+                  en: {}
+          - source: herodot
+            passage: "2.171"
+            volume: herodot
+            pages:
+              - 215
+            quotes:
+              - text: O tych ja, jakkolwiek
+              - text: wiedzący jeszcze jakie są szczególowo w nich
+              - text: niechaj przecież świątobliwe zachowam milczenie.
+          - source: edition-notes
+            work: herodotus-1
+            passage: p. 205
+            volume: herodotus-1
+            pages:
+              - 219
+            quotes:
+              - text: In connexion with death apparently, cp. ch. 132, 170. Osiris is meant
+      - id: festivals-3
+        text:
+          en: In the month Athyr, Plutarch writes, the priests went down to the sea at night, and a shout rose as though Osiris had been found.
+        cites:
+          - source: isis-and-osiris
+            passage: "39"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 338
+              - 339
+            quotes:
+              - text: Osiris disappeared in the
+                page: 338
+              - text: at night they go down to the sea; and the keepers and priests
+                page: 338
+              - text: shouts are raised by the assistants as though Osiris were found
+                page: 339
