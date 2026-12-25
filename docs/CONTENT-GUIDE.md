@@ -594,18 +594,18 @@ The hieroglyphs do not write the vowels, so every reading of them is a conventio
 
 | ID | English | Polish (genitive) | Original (egy-Latn) | Other spellings |
 |---|---|---|---|---|
-| `ra` | Ra | Ra (Ra) | Rā | Re (`breasted`, `mueller`, `egipt-starozytny`) |
-| `osiris` | Osiris | Ozyrys (Ozyrysa) | Ȧs-Ȧr | Asar (`isis-and-osiris` notes); Oziris (`egipt-starozytny`); Osiris (as a Polish form: `egipt-starozytny`) |
+| `ra` | Ra | Ra (Ra) | Rā | Re (`breasted`, `mueller`, `egipt-starozytny`); Re-Harakhte (`breasted`); Rā-Harmachis (`legends-of-the-gods`) |
+| `osiris` | Osiris | Ozyrys (Ozyrysa) | Ȧs-Ȧr | Asar (`isis-and-osiris` notes); Un-nefer (`book-of-the-dead`); Oziris (`egipt-starozytny`); Osiris (as a Polish form: `egipt-starozytny`) |
 | `isis` | Isis | Izyda (Izydy) | Ȧst | Eset, Aset (`mueller`); Izys (`swiecicki`) |
 | `horus` | Horus | Horus (Horusa) | Ḥeru | Hor (`breasted`, `mueller`, `swiecicki`); Orus (`diodorus`); Oros (`herodotus`, `herodot`) |
 | `set` | Set | Set (Seta) | Set | Seth (`mueller`, `isis-and-osiris`); Suti (`book-of-the-dead`); Sutech (`egipt-starozytny`); Typhon (`isis-and-osiris`, `diodorus`) |
-| `nephthys` | Nephthys | Neftyda (Neftydy) | Nebt-ḥet | Neftys (`swiecicki`) |
+| `nephthys` | Nephthys | Neftyda (Neftydy) | Nebt-ḥet | Nebt-ḥôt (`mueller`); Neftys (`swiecicki`) |
 | `anubis` | Anubis | Anubis (Anubisa) | Ȧnpu | Anupu (`mueller`) |
 | `thoth` | Thoth | Thot (Thota) | Teḥuti | Thout (`mueller`); Thoth (as a Polish form: `swiecicki`) |
-| `hathor` | Hathor | Hathor (Hathor) | Ḥet-Ḥert | Hator (`swiecicki`) |
+| `hathor` | Hathor | Hathor (Hathor) | Ḥet-Ḥert | Hat-hor (`mueller`); Hator (`swiecicki`) |
 | `ptah` | Ptah | Ptah (Ptaha) | Ptaḥ | – |
 | `amun` | Amun | Amon (Amona) | Ȧmen | Amen (`book-of-the-dead`, `legends-of-the-gods`); Amon (`breasted`, `mueller`); Ammon (`herodotus`, `diodorus`); Ammun (`herodot`) |
-| `sekhmet` | Sekhmet | Sachmet (Sachmet) | Sekhet | Sechit (`book-of-the-dead-renouf`); Sekhet (as a Polish form: `swiecicki`) |
+| `sekhmet` | Sekhmet | Sachmet (Sachmet) | Sekhet | Sechit (`book-of-the-dead-renouf`); Sokhmet (`mueller`); Sekhet (as a Polish form: `swiecicki`) |
 | `bastet` | Bastet | Bastet (Bastet) | Bast | Ubastet (`mueller`); Bastat (`swiecicki`); Bubastis (`herodotus`, `herodot`) |
 | `maat` | Maat | Maat (Maat) | Maāt | Mat (`breasted`) |
 

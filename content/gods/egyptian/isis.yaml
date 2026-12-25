@@ -511,25 +511,6 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:c29b17b1aacc4a0f
-  - id: bastet
-    kind: child
-    name:
-      en: Bastet
-      pl: Bastet
-    ref: bastet
-    cites:
-      - source: herodotus
-        passage: "2.156"
-        volume: herodotus-1
-        pages:
-          - 204
-        quotes:
-          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
-          - text: is Isis, and Artemis is Bubastis
-    check:
-      verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:7dc7106ae4f87e8e
   - id: demeter
     kind: counterpart
     name:
@@ -1646,8 +1627,8 @@ variants:
     claims:
       - id: v-nedyt-1
         text:
-          en: The scholar Breasted writes that the old Pyramid Texts let her find Osiris on the shore of a place called Nedyt.
-          pl: Uczony Breasted pisze, że według starych Tekstów Piramid Izyda znajduje Ozyrysa na brzegu, w miejscu zwanym Nedyt.
+          en: The scholar Breasted writes that the old [[glossary:pyramid-texts|Pyramid Texts]] let her find Osiris on the shore of a place called Nedyt.
+          pl: Uczony Breasted pisze, że według starych [[glossary:pyramid-texts|Tekstów Piramid]] Izyda znajduje Ozyrysa na brzegu, w miejscu zwanym Nedyt.
         cites:
           - source: breasted
             passage: p. 26

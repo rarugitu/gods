@@ -277,25 +277,6 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:5d3ff0db96c42348
-  - id: bastet
-    kind: sibling
-    name:
-      en: Bastet
-      pl: Bastet
-    ref: bastet
-    cites:
-      - source: herodotus
-        passage: "2.156"
-        volume: herodotus-1
-        pages:
-          - 204
-        quotes:
-          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
-          - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
-    check:
-      verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:a3a888f4f92c1986
   - id: set
     kind: sibling
     name:
@@ -777,8 +758,8 @@ myths:
           fingerprint: sha256:d08be06ec17d1f56
       - id: eye-5
         text:
-          en: The scholar Breasted, who follows the Pyramid Texts, tells of a battle in which Horus loses an eye to Set.
-          pl: Uczony Breasted, który opiera się na Tekstach Piramid, opowiada o walce, w której Set pozbawia Horusa oka.
+          en: The scholar Breasted, who follows the [[glossary:pyramid-texts|Pyramid Texts]], tells of a battle in which Horus loses an eye to Set.
+          pl: Uczony Breasted, który opiera się na [[glossary:pyramid-texts|Tekstach Piramid]], opowiada o walce, w której Set pozbawia Horusa oka.
         cites:
           - source: breasted
             passage: p. 31

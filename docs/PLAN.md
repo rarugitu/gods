@@ -72,7 +72,7 @@ These rules go into `CLAUDE.md` (task 0.1), which every session loads on its own
 | Styles | Plain CSS with shared design values (colours, type, spacing); no CSS framework | Claude |
 | Scripts in the browser | Small plain scripts for search, filters and language choice; no interface framework | Claude |
 | Search | An index of our own, one file per language, made by the build and searched in the browser. It took the place of Pagefind in task 4.2: the checks can compare its text word for word with the public pages, and it adds no dependency. A word is found from its beginning, so another case of a Polish word may be missed; the names of the mythologies are found in every ending | Claude |
-| Fonts | Stored in the repository; they must cover Polish, ancient Greek and Old Norse letters | Claude |
+| Fonts | Stored in the repository; they must cover Polish, ancient Greek, Old Norse and Egyptian letters | Claude |
 | Tools and checks | TypeScript scripts in the repository, run by one `check` command, locally and on GitHub | Claude |
 | Tests | Unit tests for the tools; browser tests and accessibility tests on the built site | Claude |
 

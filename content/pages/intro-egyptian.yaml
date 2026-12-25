@@ -1,12 +1,12 @@
 # The introduction to Egyptian mythology. The myths come first, then the cities and their teachings; the books and the
-# spelling of the names stand last. The Polish title is
-# „Mitologia egipska”: the format check allows it only once the whole Polish text is there.
+# spelling of the names stand last.
 id: intro-egyptian
 place: pantheon
 pantheon: egyptian
 subject: mythology
 title:
   en: Egyptian mythology
+  pl: Mitologia egipska
 flags:
   - note: "The running text has 609 words; the target is 400 to 600, and the other three introductions keep it. With the additions recommended below it would grow. Recommended: leave out dead-6 (the glossary has it), cities-7 and books-4, and shorten names-2 to “Scholars must often put in vowels of their own choice, he adds, and so rarely agree on a spelling.”"
     by: checker
@@ -18,11 +18,13 @@ body:
   - type: heading
     text:
       en: The beginning of the world
+      pl: Początek świata
   - type: paragraph
     claims:
       - id: begin-1
         text:
           en: "*The Book of Knowing the Evolutions of Ra*, an Egyptian text, tells of a time without sky or earth."
+          pl: "*Księga poznania przemian Ra*, egipski tekst, opowiada o czasach, gdy nie było ani nieba, ani ziemi."
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -40,6 +42,7 @@ body:
       - id: begin-2
         text:
           en: A creator called Neb-er-tcher raises things up out of Nun, the first waters.
+          pl: Stwórca imieniem Neb-er-dżer wydobywa rzeczy z Nuna, czyli z pierwotnych wód.
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -65,6 +68,7 @@ body:
       - id: begin-3
         text:
           en: Without help he brings the god Shu and the goddess Tefnut into being.
+          pl: Bez niczyjej pomocy powołuje do istnienia boga Szu i boginię Tefnut.
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -90,6 +94,7 @@ body:
       - id: begin-4
         text:
           en: When he weeps, men and women spring from his tears.
+          pl: Gdy płacze, z jego łez powstają mężczyźni i kobiety.
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -114,6 +119,7 @@ body:
       - id: begin-5
         text:
           en: The children of Shu and Tefnut are the earth god Geb and the sky goddess Nut.
+          pl: Dziećmi Szu i Tefnut są bóg ziemi Geb i bogini nieba Nut.
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -138,6 +144,7 @@ body:
       - id: begin-6
         text:
           en: Geb and Nut are the parents of [[osiris|Osiris]], [[isis|Isis]], [[set|Set]] and [[nephthys|Nephthys]].
+          pl: Geb i Nut są rodzicami [[osiris|Ozyrysa]], [[isis|Izydy]], [[set|Seta]] i [[nephthys|Neftydy]].
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -155,11 +162,13 @@ body:
   - type: heading
     text:
       en: Ra and his boat
+      pl: Ra i jego barka
   - type: paragraph
     claims:
       - id: ra-1
         text:
           en: The sun god [[ra|Ra]] is king of gods and human beings in the legend *The Destruction of Mankind*.
+          pl: W legendzie *Zagłada ludzkości* bóg słońca [[ra|Ra]] jest królem bogów i ludzi.
         cites:
           - source: legends-of-the-gods
             passage: p. 15
@@ -185,6 +194,7 @@ body:
       - id: ra-2
         text:
           en: His Eye goes out as the goddess [[hathor|Hathor]] against people who revile him and kills men and women.
+          pl: Jego Oko wyrusza jako bogini [[hathor|Hathor]] przeciw ludziom, którzy złorzeczą Ra, i zabija mężczyzn i kobiety.
         cites:
           - source: legends-of-the-gods
             passage: p. 19
@@ -211,6 +221,7 @@ body:
       - id: ra-7
         text:
           en: "As the scholar Budge reads it, Ra saves the others with beer that makes Hathor drunk."
+          pl: Uczony Budge rozumie ten tekst tak, że Ra ratuje pozostałych piwem, którym Hathor się upija.
         cites:
           - source: legends-of-the-gods
             passage: "p. 21"
@@ -244,6 +255,7 @@ body:
       - id: ra-3
         text:
           en: In the *Book of the Dead*, a collection of texts for the dead, Ra crosses the sky in a boat.
+          pl: W *Księdze Umarłych*, zbiorze tekstów dla zmarłych, Ra przemierza niebo w barce.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -272,6 +284,7 @@ body:
       - id: ra-4
         text:
           en: In its bow stands the god [[thoth|Thoth]], to destroy Ra’s foes.
+          pl: Na jej dziobie stoi bóg [[thoth|Thot]], by niszczyć wrogów Ra.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -297,6 +310,7 @@ body:
       - id: ra-5
         text:
           en: One of these is the serpent [[glossary:apep|Apep]].
+          pl: Jednym z nich jest wąż [[glossary:apep|Apop]].
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -320,6 +334,7 @@ body:
       - id: ra-6
         text:
           en: "At night, Budge writes, Ra passes through the underworld."
+          pl: Nocą, pisze Budge, Ra przechodzi przez świat podziemny.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -336,11 +351,13 @@ body:
   - type: heading
     text:
       en: Osiris and his family
+      pl: Ozyrys i jego rodzina
   - type: paragraph
     claims:
       - id: osiris-1
         text:
           en: Plutarch, a Greek writer, tells how King Osiris gives the Egyptians laws.
+          pl: Grecki pisarz Plutarch opowiada, jak król Ozyrys nadaje Egipcjanom prawa.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -357,6 +374,7 @@ body:
       - id: osiris-2
         text:
           en: "Set, the king’s brother, tricks him into lying in a chest; others shut the lid."
+          pl: Set, brat króla, podstępem skłania go, by położył się w skrzyni, a inni zamykają wieko.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -394,6 +412,7 @@ body:
       - id: osiris-8
         text:
           en: "Later Set finds the dead body and tears it to pieces."
+          pl: Później Set znajduje martwe ciało i rozrywa je na części.
         cites:
           - source: isis-and-osiris
             passage: "18"
@@ -419,6 +438,7 @@ body:
       - id: osiris-3
         text:
           en: In an Egyptian hymn Isis, the sister and wife of Osiris, searches until she finds him.
+          pl: W egipskim hymnie Izyda, siostra i żona Ozyrysa, szuka go tak długo, aż go znajduje.
         cites:
           - source: legends-of-the-gods
             passage: "p. 97"
@@ -459,6 +479,7 @@ body:
       - id: osiris-4
         text:
           en: By him she has a son, [[horus|Horus]], and brings him up in secret.
+          pl: Izyda ma z nim syna, [[horus|Horusa]], którego wychowuje w ukryciu.
         cites:
           - source: legends-of-the-gods
             passage: p. 105
@@ -477,6 +498,7 @@ body:
       - id: osiris-5
         text:
           en: "In the [[glossary:pyramid-texts|Pyramid Texts]], quoted by the scholar Breasted, Nephthys and Isis mourn their brother Osiris."
+          pl: W [[glossary:pyramid-texts|Tekstach Piramid]], które przytacza uczony Breasted, Neftyda i Izyda opłakują swojego brata Ozyrysa.
         cites:
           - source: breasted
             passage: p. 27
@@ -509,6 +531,7 @@ body:
       - id: osiris-6
         text:
           en: Horus loses an [[glossary:eye-of-horus|eye]] in battle with Set, Breasted adds, but Set is overthrown and Thoth heals it.
+          pl: W walce z Setem Horus traci [[glossary:eye-of-horus|oko]], dodaje Breasted, ale Set zostaje pokonany, a Thot je uzdrawia.
         cites:
           - source: breasted
             passage: p. 31
@@ -526,6 +549,7 @@ body:
       - id: osiris-7
         text:
           en: Herodotus, another Greek writer, names Horus as the last god to be king of Egypt.
+          pl: Inny grecki pisarz, Herodot, wymienia Horusa jako ostatniego boga, który był królem Egiptu.
         cites:
           - source: herodotus
             passage: "2.144"
@@ -547,11 +571,13 @@ body:
   - type: heading
     text:
       en: The dead and their judgment
+      pl: Zmarli i sąd nad nimi
   - type: paragraph
     claims:
       - id: dead-1
         text:
           en: The dead are judged in the presence of Osiris, their king.
+          pl: Zmarłych sądzi się w obecności Ozyrysa, ich króla.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -586,6 +612,7 @@ body:
       - id: dead-2
         text:
           en: In a picture from the Papyrus of Ani, the heart of the dead scribe Ani is [[glossary:weighing-of-the-heart|weighed]] against a feather.
+          pl: Na ilustracji z Papirusu Aniego [[glossary:weighing-of-the-heart|waży się]] serce zmarłego skryby Aniego, a przeciwwagą jest pióro.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -605,6 +632,7 @@ body:
       - id: dead-3
         text:
           en: It is the sign of [[maat|Maat]], the goddess of right and truth.
+          pl: Pióro to jest znakiem [[maat|Maat]], bogini prawości i prawdy.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -630,6 +658,7 @@ body:
       - id: dead-4
         text:
           en: "[[anubis|Anubis]], the jackal-headed god, tests the balance, and Thoth is there to record the result."
+          pl: "[[anubis|Anubis]], bóg z głową szakala, sprawdza wagę, a Thot stoi obok, by zapisać wynik."
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -648,6 +677,7 @@ body:
       - id: dead-5
         text:
           en: The gods find Ani righteous and grant him a home for ever in the Field of Peace.
+          pl: Bogowie uznają Aniego za prawego i przyznają mu wieczny dom na Polu Pokoju.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -675,11 +705,13 @@ body:
   - type: heading
     text:
       en: Many cities, many teachings
+      pl: Wiele miast, wiele nauk
   - type: paragraph
     claims:
       - id: cities-1
         text:
           en: The religious texts of Egypt, Budge warns, hold beliefs that conflict with one another.
+          pl: Teksty religijne Egiptu, ostrzega Budge, zawierają wierzenia, które są ze sobą sprzeczne.
         cites:
           - source: edition-notes
             work: gods-of-the-egyptians-1
@@ -697,6 +729,7 @@ body:
       - id: cities-2
         text:
           en: "Some very old cities, he writes, had their own gods, whom priests made the head of the company of gods."
+          pl: Niektóre bardzo stare miasta, pisze, miały własnych bogów, których kapłani stawiali na czele zgromadzenia bogów.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -717,6 +750,7 @@ body:
       - id: cities-3
         text:
           en: At [[glossary:heliopolis|Heliopolis]], according to Breasted, the old god Atum stood at the head of nine gods, an [[glossary:ennead|ennead]].
+          pl: W [[glossary:heliopolis|Heliopolis]], według Breasteda, dawny bóg Atum stał na czele dziewięciu bogów, czyli [[glossary:ennead|Enneady]].
         cites:
           - source: breasted
             passage: p. 42
@@ -734,6 +768,7 @@ body:
       - id: cities-4
         text:
           en: The priests of Memphis, Breasted adds, taught that [[ptah|Ptah]], the craftsman of the gods, had made all gods, even Atum.
+          pl: Kapłani z Memfis, dodaje Breasted, nauczali, że [[ptah|Ptah]], rzemieślnik wśród bogów, stworzył wszystkich bogów, nawet Atuma.
         cites:
           - source: breasted
             passage: p. 43
@@ -757,6 +792,7 @@ body:
       - id: cities-5
         text:
           en: Ptah’s wife, Budge writes, is [[sekhmet|Sekhmet]], who has a lioness’s head.
+          pl: Żoną Ptaha, pisze Budge, jest [[sekhmet|Sachmet]], która ma głowę lwicy.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -783,6 +819,7 @@ body:
       - id: cities-6
         text:
           en: "[[amun|Amun]], a little-known god of Thebes, gained the chief place, Breasted writes, when a family from that city ruled Egypt."
+          pl: "[[amun|Amon]], mało znany bóg Teb, zdobył pierwsze miejsce, pisze Breasted, gdy Egiptem rządziła rodzina z tego miasta."
         cites:
           - source: breasted
             passage: p. 318
@@ -799,6 +836,7 @@ body:
       - id: cities-8
         text:
           en: Men and women sailed together to Bubastis for the festival of its cat goddess, [[bastet|Bastet]], says Herodotus.
+          pl: Mężczyźni i kobiety, mówi Herodot, płynęli razem do Bubastis na święto tamtejszej bogini kotki, [[bastet|Bastet]].
         cites:
           - source: herodotus
             passage: "2.59"
@@ -831,11 +869,13 @@ body:
   - type: heading
     text:
       en: The books and the names
+      pl: Książki i imiona
   - type: paragraph
     claims:
       - id: books-1
         text:
           en: No Egyptian text, says Budge, gives a connected account of why Set murdered Osiris and what followed.
+          pl: Żaden egipski tekst, mówi Budge, nie opowiada w sposób ciągły, dlaczego Set zamordował Ozyrysa i co było potem.
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -852,6 +892,7 @@ body:
       - id: books-2
         text:
           en: "Plutarch’s book *On Isis and Osiris*, he adds, gives the story as learned men of Plutarch’s own day knew it."
+          pl: Książka Plutarcha *O Izydzie i Ozyrysie*, dodaje Budge, podaje tę opowieść tak, jak znali ją uczeni w czasach Plutarcha.
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -885,6 +926,7 @@ body:
       - id: books-3
         text:
           en: Yet Breasted finds no trace of the chest in Egyptian sources.
+          pl: Breasted nie znajduje jednak w egipskich źródłach śladu skrzyni.
         cites:
           - source: breasted
             passage: p. 25
@@ -900,6 +942,7 @@ body:
       - id: names-1
         text:
           en: "Egyptian writing shortens most names so much, the scholar Müller explains, that their vowels stay doubtful unless a later tradition gives the sound."
+          pl: Pismo egipskie tak bardzo skraca większość imion, wyjaśnia uczony Müller, że ich samogłoski pozostają niepewne, chyba że brzmienie przekazała późniejsza tradycja.
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -922,6 +965,7 @@ body:
       - id: names-2
         text:
           en: "Scholars must often put in vowels of their own choice, he adds, and so rarely agree on a spelling."
+          pl: Uczeni często muszą wstawiać samogłoski według własnego uznania, dodaje Müller, i dlatego rzadko zgadzają się co do pisowni.
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -939,6 +983,7 @@ body:
       - id: names-4
         text:
           en: "The original form on a god’s page is Budge’s reading of the hieroglyphs: for Amun, {{egy-Latn|Ȧmen}}."
+          pl: "Forma oryginalna na stronie boga to odczytanie hieroglifów, które podaje Budge: dla Amona {{egy-Latn|Ȧmen}}."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2

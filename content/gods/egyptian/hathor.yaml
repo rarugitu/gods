@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Hathor
+  pl: Hathor
 original:
   text: Ḥet-Ḥert
   lang: egy-Latn
@@ -125,6 +126,7 @@ symbols:
   - id: cow
     name:
       en: Cow
+      pl: krowa
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -141,6 +143,7 @@ symbols:
   - id: horns-and-disk
     name:
       en: Horns with the sun disk
+      pl: rogi z tarczą słoneczną
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -166,6 +169,7 @@ symbols:
   - id: sycamore
     name:
       en: Sycamore tree
+      pl: sykomora
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -183,6 +187,7 @@ symbols:
   - id: sistrum
     name:
       en: Sistrum
+      pl: sistrum
     ref: glossary:sistrum
     cites:
       - source: gods-of-the-egyptians
@@ -210,6 +215,7 @@ relatives:
     kind: parent
     name:
       en: Ra
+      pl: Ra
     ref: ra
     cites:
       - source: book-of-the-dead
@@ -238,6 +244,7 @@ relatives:
     kind: parent
     name:
       en: Nut
+      pl: Nut
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -255,6 +262,7 @@ relatives:
     kind: consort
     name:
       en: Ra
+      pl: Ra
     ref: ra
     cites:
       - source: edition-notes
@@ -281,8 +289,8 @@ relatives:
     kind: consort
     name:
       en: Horus
+      pl: Horus
     ref: horus
-    variant: v-horus
     cites:
       - source: mueller
         passage: p. 102
@@ -295,29 +303,11 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:b1f8cc4220ce7b96
-  - id: horus
-    kind: child
-    name:
-      en: Horus
-    ref: horus
-    cites:
-      - source: book-of-the-dead
-        work: chapters
-        passage: 166 p. 545
-        volume: book-of-the-dead-3
-        pages:
-          - 33
-        quotes:
-          - text: Thou art Horus, the
-          - text: “son of Hathor
-    check:
-      verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:1abe3addd990db38
   - id: ra-child
     kind: child
     name:
       en: Ra
+      pl: Ra
     ref: ra
     variant: v-ra
     cites:
@@ -338,6 +328,7 @@ relatives:
     kind: child
     name:
       en: Shu
+      pl: Szu
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -355,6 +346,7 @@ relatives:
     kind: child
     name:
       en: Ehi
+      pl: Ehi
     cites:
       - source: mueller
         passage: p. 133
@@ -371,6 +363,7 @@ relatives:
     kind: counterpart
     name:
       en: Aphrodite
+      pl: Afrodyta
     ref: greek/aphrodite
     cites:
       - source: gods-of-the-egyptians
@@ -391,6 +384,7 @@ summary:
   - id: summary-1
     text:
       en: Hathor, the scholars Budge and Müller write, is a goddess of the sky, of love and of music.
+      pl: Hathor, piszą uczeni Budge i Müller, jest boginią nieba, miłości i muzyki.
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -430,6 +424,7 @@ summary:
   - id: summary-2
     text:
       en: She appears as a cow, or as a woman with horns and the sun disk on her head.
+      pl: Ukazuje się jako krowa albo jako kobieta z rogami i tarczą słoneczną na głowie.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -463,6 +458,7 @@ summary:
   - id: summary-3
     text:
       en: In an Egyptian legend the Eye of the sun god [[egyptian/ra|Ra]] goes out in her form against the people who revile him.
+      pl: W egipskiej legendzie Oko boga słońca [[egyptian/ra|Ra]] wyrusza pod postacią Hathor przeciw ludziom, którzy mu złorzeczą.
     cites:
       - source: legends-of-the-gods
         passage: p. 19
@@ -488,6 +484,7 @@ summary:
   - id: summary-4
     text:
       en: In the *Book of the Dead* she is the lady of the West, and a dead man asks to eat under her sycamore.
+      pl: W *Księdze Umarłych* Hathor jest panią Zachodu, a pewien zmarły prosi, by mógł jeść pod jej sykomorą.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -523,6 +520,7 @@ summary:
   - id: summary-5
     text:
       en: At her festival, the legend says, people made beer that brings sleep.
+      pl: W święto bogini, mówi legenda, ludzie przygotowywali piwo, które sprowadza sen.
     cites:
       - source: legends-of-the-gods
         passage: p. 23
@@ -540,10 +538,12 @@ myths:
   - id: eye
     title:
       en: Sent out as the Eye
+      pl: Wysłana jako Oko
     claims:
       - id: eye-1
         text:
           en: In the Egyptian legend *The Destruction of Mankind* the gods tell [[egyptian/ra|Ra]] to send his Eye against those who revile him.
+          pl: W egipskiej legendzie *Zagłada ludzkości* bogowie wzywają [[egyptian/ra|Ra]], by wysłał swoje Oko przeciw tym, którzy mu złorzeczą.
         cites:
           - source: legends-of-the-gods
             passage: p. 15
@@ -569,6 +569,7 @@ myths:
       - id: eye-2
         text:
           en: No other eye, they say, can resist it when it travels in the form of Hathor.
+          pl: Mówią, że żadne inne oko nie zdoła oprzeć się Oku Ra, gdy wędruje ono pod postacią Hathor.
         cites:
           - source: legends-of-the-gods
             passage: p. 19
@@ -586,6 +587,7 @@ myths:
       - id: eye-3
         text:
           en: The goddess kills the men and women on the mountain, and Ra calls her back in peace.
+          pl: Bogini zabija mężczyzn i kobiety na górze, a Ra wzywa ją, by wróciła w pokoju.
         cites:
           - source: legends-of-the-gods
             passage: p. 19
@@ -599,6 +601,9 @@ myths:
                 shown:
                   en:
                     text: Come, come in peace, O Hathor, for the work is accomplished.
+                  pl:
+                    text: Przyjdź, przyjdź w pokoju, o Hathor, bo dzieło zostało dokonane.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -606,6 +611,7 @@ myths:
       - id: eye-4
         text:
           en: She answers that it was sweet to her heart to gain the mastery over human beings.
+          pl: Hathor odpowiada, że słodko było jej sercu zdobyć władzę nad ludźmi.
         cites:
           - source: legends-of-the-gods
             passage: p. 19
@@ -623,6 +629,7 @@ myths:
       - id: eye-5
         text:
           en: For the night that follows, the text names the goddess [[egyptian/sekhmet|Sekhmet]]; at dawn it speaks only of “this goddess”.
+          pl: W opisie nocy, która potem następuje, tekst wymienia boginię [[egyptian/sekhmet|Sachmet]]; o świcie mówi już tylko o „tej bogini”.
         cites:
           - source: legends-of-the-gods
             passage: p. 19
@@ -653,6 +660,7 @@ myths:
       - id: eye-6
         text:
           en: The scholar Budge takes it to be Hathor who drinks the beer that Ra has poured out, and who then leaves mankind alone.
+          pl: Uczony Budge uważa, że to Hathor wypija piwo, które Ra kazał wylać, i że to ona zostawia potem ludzi w spokoju.
         cites:
           - source: legends-of-the-gods
             passage: p. 21
@@ -685,6 +693,7 @@ myths:
       - id: eye-7
         text:
           en: Ra then orders that beer which brings sleep be made for the goddess at every holy season of the year.
+          pl: Następnie Ra nakazuje, by w każdym świętym okresie roku przygotowywano dla bogini piwo, które sprowadza sen.
         cites:
           - source: legends-of-the-gods
             passage: p. 23
@@ -702,10 +711,12 @@ myths:
   - id: nubia
     title:
       en: The return from Nubia
+      pl: Powrót z Nubii
     claims:
       - id: nubia-1
         text:
           en: "The scholar Müller retells another story from very late texts: the sun’s eye, as Hathor or the goddess Tefnut, leaves Egypt for Nubia."
+          pl: "Uczony Müller przekazuje inną opowieść, z bardzo późnych tekstów: oko słońca, jako Hathor albo bogini Tefnut, opuszcza Egipt i udaje się do Nubii."
         cites:
           - source: mueller
             passage: p. 86
@@ -723,6 +734,7 @@ myths:
       - id: nubia-2
         text:
           en: She lives there as a wild lioness or lynx.
+          pl: Bogini żyje tam jako dzika lwica albo dziki ryś.
         cites:
           - source: mueller
             passage: p. 86
@@ -738,6 +750,7 @@ myths:
       - id: nubia-3
         text:
           en: "The sun god sends out two gods to bring her back: Shu, the brother of Tefnut, and [[egyptian/thoth|Thoth]]."
+          pl: "Bóg słońca wysyła dwóch bogów, by ją sprowadzili z powrotem: Szu, brata Tefnut, i [[egyptian/thoth|Thota]]."
         cites:
           - source: mueller
             passage: p. 86
@@ -755,6 +768,7 @@ myths:
       - id: nubia-4
         text:
           en: They wander through all Nubia and find her at last in the mountain of sunrise, in the east.
+          pl: Posłańcy wędrują przez całą Nubię i w końcu znajdują boginię na wschodzie, na górze wschodzącego słońca.
         cites:
           - source: mueller
             passage: p. 86
@@ -772,6 +786,7 @@ myths:
       - id: nubia-5
         text:
           en: They win her consent with some difficulty, above all by the wise words of Thoth.
+          pl: Z pewnym trudem zyskują jej zgodę, przede wszystkim dzięki mądrym słowom Thota.
         cites:
           - source: mueller
             passage: p. 86
@@ -788,6 +803,7 @@ myths:
       - id: nubia-6
         text:
           en: In Egypt she is received with music, dancing and banquets, and at [[glossary:heliopolis|Heliopolis]] she is reconciled with her father.
+          pl: W Egipcie boginię witają muzyka, tańce i uczty, a w [[glossary:heliopolis|Heliopolis]] godzi się ona ze swoim ojcem.
         cites:
           - source: mueller
             passage: p. 86
@@ -806,10 +822,12 @@ myths:
   - id: west
     title:
       en: Lady of the West
+      pl: Pani Zachodu
     claims:
       - id: west-1
         text:
           en: The *Book of the Dead* calls Hathor the lady of Amentet, that is, the West, who dwells in the funeral mountain.
+          pl: "*Księga Umarłych* nazywa Hathor panią Amentet, czyli Zachodu, mieszkającą w grobowej górze."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -835,6 +853,7 @@ myths:
       - id: west-2
         text:
           en: In one spell a dead man named Nu asks to eat his food under the sycamore tree of his lady Hathor.
+          pl: W jednym z zaklęć zmarły imieniem Nu prosi, by mógł jeść swój pokarm pod sykomorą swojej pani Hathor.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -854,6 +873,7 @@ myths:
       - id: west-3
         text:
           en: In another, called the chapter of being with Hathor, he asks for a place among her followers.
+          pl: W innym, zwanym rozdziałem o przebywaniu z Hathor, Nu prosi o miejsce wśród tych, którzy idą za boginią.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -868,6 +888,9 @@ myths:
                 shown:
                   en:
                     text: let me be among those who follow the goddess Hathor.
+                  pl:
+                    text: niech będę wśród tych, którzy idą za boginią Hathor.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -875,6 +898,7 @@ myths:
       - id: west-4
         text:
           en: Budge describes a picture in which the goddess of the sycamore, whom he takes to be Hathor, pours water into a dead man’s bowl.
+          pl: Budge opisuje ilustrację, na której bogini sykomory, uważana przez niego za Hathor, nalewa wodę do misy zmarłego.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -893,6 +917,7 @@ myths:
       - id: west-5
         text:
           en: In the form of a cow, he writes, Hathor receives the dead and gives them new life and heavenly food.
+          pl: Pod postacią krowy, pisze Budge, Hathor przyjmuje zmarłych i daje im nowe życie i niebiański pokarm.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -909,10 +934,12 @@ myths:
   - id: seven
     title:
       en: The seven Hathors
+      pl: Siedem Hathor
     claims:
       - id: seven-1
         text:
           en: In the Egyptian *Tale of the Two Brothers*, Budge writes, seven Hathors act as fairies who foretell the future.
+          pl: W egipskiej *Opowieści o dwóch braciach*, pisze Budge, siedem Hathor występuje jako wróżki, które przepowiadają przyszłość.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -930,6 +957,7 @@ myths:
       - id: seven-2
         text:
           en: They come to look at the wife whom the god Khnum has made for the younger brother, Bata.
+          pl: Przychodzą obejrzeć żonę, którą bóg Chnum stworzył dla młodszego brata, Baty.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -954,6 +982,7 @@ myths:
       - id: seven-3
         text:
           en: She is more beautiful than any other woman on earth.
+          pl: Żona Baty jest piękniejsza od wszystkich innych kobiet na ziemi.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -971,6 +1000,7 @@ myths:
       - id: seven-4
         text:
           en: With one voice the seven say that a knife will cause her death.
+          pl: Siedem Hathor mówi jednym głosem, że przyczyną jej śmierci będzie nóż.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -988,6 +1018,7 @@ myths:
       - id: seven-5
         text:
           en: Müller writes that the seven foretell above all the future of every child at its birth.
+          pl: Müller pisze, że siedem Hathor przepowiada przede wszystkim przyszłość każdego dziecka przy jego narodzinach.
         cites:
           - source: mueller
             passage: p. 40
@@ -1005,10 +1036,12 @@ variants:
     of: ra
     title:
       en: Mother or daughter of Ra
+      pl: Matka albo córka Ra
     claims:
       - id: v-ra-1
         text:
           en: The *Book of the Dead* calls Hathor the daughter or eye of Ra, but a hymn in it calls her his mother.
+          pl: "*Księga Umarłych* nazywa Hathor córką albo okiem Ra, ale jeden z hymnów w tej księdze nazywa ją matką tego boga."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1033,49 +1066,13 @@ variants:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:928236b19b204cbe
-  - id: v-horus
-    of: horus
-    title:
-      en: Mother or wife of Horus
-    claims:
-      - id: v-horus-1
-        text:
-          en: In the *Book of the Dead* a man is called [[egyptian/horus|Horus]], the son of Hathor; Müller writes that she is usually the wife of Horus.
-        cites:
-          - source: book-of-the-dead
-            work: chapters
-            passage: 166 p. 544
-            volume: book-of-the-dead-3
-            pages:
-              - 32
-            quotes:
-              - text: O scribe Nebseni
-          - source: book-of-the-dead
-            work: chapters
-            passage: 166 p. 545
-            volume: book-of-the-dead-3
-            pages:
-              - 33
-            quotes:
-              - text: Thou art Horus, the
-              - text: “son of Hathor
-          - source: mueller
-            passage: p. 102
-            volume: mythology-of-all-races-12
-            pages:
-              - 128
-            quotes:
-              - text: The wife of Horus is usually the goddess Hat-hor
-        check:
-          verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:4cdb15141c559f9a
 sections:
   - kind: worship
     claims:
       - id: worship-1
         text:
           en: Hathor was worshipped all over Egypt, Budge writes, and had even more shrines than Horus.
+          pl: Hathor czczono w całym Egipcie, pisze Budge, i miała ona nawet więcej sanktuariów niż Horus.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1092,6 +1089,7 @@ sections:
       - id: worship-2
         text:
           en: At the city of Dendera, he adds, her worshippers called her the mother of the gods and the creator of heaven and earth.
+          pl: W mieście Dendera, dodaje, czciciele nazywali Hathor matką bogów i stwórczynią nieba i ziemi.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1117,6 +1115,7 @@ sections:
       - id: worship-3
         text:
           en: Seven Hathors were worshipped there too, shown as beautiful young women with tambourines in their hands.
+          pl: Czczono tam także siedem Hathor, przedstawianych jako piękne młode kobiety z tamburynami w rękach.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1142,6 +1141,7 @@ sections:
       - id: worship-4
         text:
           en: She was also worshipped in Sinai, he notes, where turquoise was mined for the kings of Egypt.
+          pl: Boginię czczono również na Synaju, zauważa Budge, gdzie wydobywano turkusy dla królów Egiptu.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1159,6 +1159,7 @@ sections:
       - id: worship-5
         text:
           en: The Greeks, he writes, identified Hathor with their goddess [[greek/aphrodite|Aphrodite]].
+          pl: Grecy, pisze Budge, utożsamiali Hathor ze swoją boginią [[greek/aphrodite|Afrodytą]].
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1178,6 +1179,7 @@ sections:
       - id: festivals-1
         text:
           en: At the festival of Hathor, says *The Destruction of Mankind*, people made as many vessels of beer as Ra had handmaidens.
+          pl: W święto Hathor, mówi *Zagłada ludzkości*, ludzie przygotowywali tyle naczyń piwa, ile Ra miał służebnic.
         cites:
           - source: legends-of-the-gods
             passage: p. 15
@@ -1202,6 +1204,7 @@ sections:
       - id: festivals-2
         text:
           en: In Müller’s translation Ra orders this drink for the New Year festival.
+          pl: W przekładzie Müllera Ra nakazuje przygotować ten napój na święto Nowego Roku.
         cites:
           - source: mueller
             passage: p. 76
@@ -1218,6 +1221,7 @@ sections:
       - id: festivals-3
         text:
           en: The [[glossary:sistrum|sistrum]], a sacred rattle, was used especially at the goddess’s festivals, Müller writes.
+          pl: "[[glossary:sistrum|Sistrum]], czyli świętej grzechotki, używano, pisze Müller, szczególnie w święta bogini."
         cites:
           - source: mueller
             passage: p. 41
@@ -1233,6 +1237,7 @@ sections:
       - id: festivals-4
         text:
           en: Many temples, he adds, celebrated the memory of the return from Nubia.
+          pl: W wielu świątyniach, dodaje Müller, uroczyście wspominano powrót z Nubii.
         cites:
           - source: mueller
             passage: p. 86

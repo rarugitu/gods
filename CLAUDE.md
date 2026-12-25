@@ -1,6 +1,6 @@
 # Numina: rules for agents
 
-Numina is a static website about the gods of Greek, Roman and Norse mythology, in English and Polish. Every statement about mythology is tied to a passage in a public-domain book.
+Numina is a static website about the gods of Greek, Roman, Norse and Egyptian mythology, in English and Polish. Every statement about mythology is tied to a passage in a public-domain book.
 
 Read these before you work:
 

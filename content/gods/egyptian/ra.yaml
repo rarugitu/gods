@@ -427,6 +427,34 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:924519a217bf0eb4
+  - id: sekhmet
+    kind: child
+    name:
+      en: Sekhmet
+      pl: Sachmet
+    ref: sekhmet
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 164 p. 336
+        volume: book-of-the-dead-renouf
+        pages:
+          - 502
+        quotes:
+          - text: Hail, Sekhet, Bast, daughter of Ra
+  - id: bastet
+    kind: child
+    name:
+      en: Bastet
+      pl: Bastet
+    ref: bastet
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 164 p. 336
+        volume: book-of-the-dead-renouf
+        pages:
+          - 502
+        quotes:
+          - text: Hail, Sekhet, Bast, daughter of Ra
   - id: maat
     kind: child
     name:
@@ -648,8 +676,8 @@ summary:
       fingerprint: sha256:bdbd254932131c6d
   - id: summary-4
     text:
-      en: He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night.
-      pl: W dzień Ra przemierza niebo w barce, a nocą, jak pisze Budge, przechodzi przez świat podziemny.
+      en: He crosses the sky in a boat by day and, as the scholar Budge writes, passes through the underworld at night.
+      pl: W dzień Ra przemierza niebo w barce, a nocą, jak pisze uczony Budge, przechodzi przez świat podziemny.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -1386,8 +1414,8 @@ myths:
           fingerprint: sha256:eb25b83ed002d05e
       - id: voyage-5
         text:
-          en: In a book of the underworld, the scholar Budge writes, blessed souls pull the boat through a serpent at the end of the night.
-          pl: W jednej z ksiąg o świecie podziemnym, pisze uczony Budge, błogosławione dusze przeciągają barkę pod koniec nocy przez wnętrze węża.
+          en: In a book of the underworld, Budge writes, blessed souls pull the boat through a serpent at the end of the night.
+          pl: W jednej z ksiąg o świecie podziemnym, pisze Budge, błogosławione dusze przeciągają barkę pod koniec nocy przez wnętrze węża.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1

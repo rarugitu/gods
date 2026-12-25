@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Amun
+  pl: Amon
 original:
   text: Ȧmen
   lang: egy-Latn
@@ -140,6 +141,7 @@ symbols:
   - id: ram
     name:
       en: Ram
+      pl: baran
     cites:
       - source: herodotus
         passage: "2.42"
@@ -176,6 +178,7 @@ symbols:
   - id: feathers
     name:
       en: Two tall feathers
+      pl: dwa wysokie pióra
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -199,6 +202,7 @@ symbols:
   - id: goose
     name:
       en: Goose
+      pl: gęś
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -225,6 +229,7 @@ relatives:
     kind: consort
     name:
       en: Mut
+      pl: Mut
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -250,6 +255,7 @@ relatives:
     kind: consort
     name:
       en: Amonet
+      pl: Amonet
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -274,6 +280,7 @@ relatives:
     kind: child
     name:
       en: Khonsu
+      pl: Chonsu
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -292,6 +299,7 @@ relatives:
     kind: counterpart
     name:
       en: Zeus
+      pl: Zeus
     ref: greek/zeus
     cites:
       - source: isis-and-osiris
@@ -330,6 +338,7 @@ relatives:
     kind: parent
     name:
       en: Ptah
+      pl: Ptah
     ref: ptah
     variant: v-ptah
     cites:
@@ -358,6 +367,7 @@ summary:
   - id: summary-1
     text:
       en: Amun is the hidden god of Thebes, a city that became the capital of Egypt, and the king of the gods.
+      pl: Amon jest królem bogów i ukrytym bogiem Teb, miasta, które stało się stolicą Egiptu.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -389,6 +399,7 @@ summary:
   - id: summary-2
     text:
       en: As Amun-Ra, joined with the sun god [[egyptian/ra|Ra]], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.
+      pl: Pod imieniem Amon-Ra, połączony z bogiem słońca [[egyptian/ra|Ra]], jest w egipskim papirusie wysławiany jako stwórca nieba, ziemi i ludzi.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -437,6 +448,7 @@ summary:
   - id: summary-4
     text:
       en: In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice.
+      pl: W modlitwach, które przełożył uczony Breasted, ludzie proszą Amona o pomoc przeciw chorobie i niesprawiedliwości.
     cites:
       - source: breasted
         passage: p. 350
@@ -473,6 +485,7 @@ summary:
   - id: summary-5
     text:
       en: The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.
+      pl: Jego żoną, pisze uczony Budge, jest bogini Mut, a ich synem Chonsu, którego Tebańczycy uważali za boga księżyca.
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -512,6 +525,7 @@ summary:
   - id: summary-6
     text:
       en: The Greeks called him [[greek/zeus|Zeus]].
+      pl: Grecy nazywali Amona [[greek/zeus|Zeusem]].
     cites:
       - source: herodotus
         passage: "2.42"
@@ -542,10 +556,12 @@ myths:
   - id: hidden
     title:
       en: The god whom no one knows
+      pl: Bóg, którego nikt nie zna
     claims:
       - id: hidden-1
         text:
           en: In the *Book of the Dead* a hymn from the papyrus of one Hu-nefer says that every face sees Amun-Ra cross the sky.
+          pl: W *Księdze Umarłych* hymn z papirusu człowieka imieniem Hunefer mówi, że każda twarz widzi, jak Amon-Ra przemierza niebo.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -572,6 +588,7 @@ myths:
       - id: hidden-2
         text:
           en: Yet he is unknown, and no tongue is worthy to tell what he is like.
+          pl: A jednak bóg pozostaje nieznany i żaden język nie jest godny powiedzieć, jaki on jest.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -590,6 +607,7 @@ myths:
       - id: hidden-3
         text:
           en: The papyrus of Nesi-Khonsu, a priestess of Amun, calls him more hidden than the other gods.
+          pl: Papirus Nesi-Chonsu, kapłanki Amona, nazywa go bogiem bardziej ukrytym niż inni bogowie.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -615,6 +633,7 @@ myths:
       - id: hidden-4
         text:
           en: The divine disk stands for him, it says; he can be seen when he appears, but he cannot be understood.
+          pl: Zastępuje go boska tarcza, mówi papirus; gdy bóg się ukazuje, można go zobaczyć, ale nie można go pojąć.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -634,6 +653,7 @@ myths:
       - id: hidden-5
         text:
           en: Plutarch, a Greek writer, reports that Manetho, an Egyptian priest, explained the name Amun as “hidden”.
+          pl: Grecki pisarz Plutarch podaje, że egipski kapłan Maneton objaśniał imię Amon jako „ukryty”.
         cites:
           - source: isis-and-osiris
             passage: "9"
@@ -658,10 +678,12 @@ myths:
   - id: word
     title:
       en: Maker of the world
+      pl: Stwórca świata
     claims:
       - id: word-1
         text:
           en: The same papyrus of Nesi-Khonsu praises Amun-Ra as the maker of everything.
+          pl: Ten sam papirus Nesi-Chonsu wysławia Amona-Ra jako stwórcę wszystkiego.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -687,6 +709,7 @@ myths:
       - id: word-2
         text:
           en: He makes heaven and earth by his will, and at the beginning no one exists but him.
+          pl: Bóg tworzy niebo i ziemię swoją wolą, a na początku nie istnieje nikt oprócz niego.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -712,6 +735,7 @@ myths:
       - id: word-3
         text:
           en: Men and women come out of his eyes; when he speaks, the gods come into being and food is made.
+          pl: Z jego oczu wychodzą mężczyźni i kobiety; gdy bóg przemawia, powstają bogowie i tworzy się pokarm.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -738,6 +762,7 @@ myths:
       - id: word-4
         text:
           en: He is an old man who shines in the form of a young one.
+          pl: Jest starcem, który jaśnieje pod postacią młodzieńca.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -763,6 +788,7 @@ myths:
       - id: word-5
         text:
           en: Then Amun-Ra himself speaks, and he makes Nesi-Khonsu divine in the underworld.
+          pl: Potem przemawia sam Amon-Ra i czyni Nesi-Chonsu boską w świecie podziemnym.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -796,10 +822,12 @@ myths:
   - id: painter
     title:
       en: Help for the poor and sick
+      pl: Pomoc dla ubogich i chorych
     claims:
       - id: painter-1
         text:
           en: On a stone at Thebes, which the scholar Breasted translates, the painter Nebre tells how Amun saved his son.
+          pl: Na kamieniu w Tebach, którego napis przełożył uczony Breasted, malarz Nebre opowiada, jak Amon ocalił jego syna.
         cites:
           - source: breasted
             passage: p. 350
@@ -824,6 +852,7 @@ myths:
       - id: painter-2
         text:
           en: The son lies sick to death because of a sin.
+          pl: Syn leży śmiertelnie chory z powodu grzechu.
         cites:
           - source: breasted
             passage: p. 351
@@ -842,6 +871,7 @@ myths:
       - id: painter-3
         text:
           en: Nebre promises the god a stone with a hymn on it if he will save his son.
+          pl: Nebre obiecuje bogu kamień z hymnem, jeśli ten ocali jego syna.
         cites:
           - source: breasted
             passage: p. 352
@@ -857,6 +887,7 @@ myths:
       - id: painter-4
         text:
           en: Amun comes as the north wind, with fragrant air before him.
+          pl: Amon przychodzi jako wiatr północny, a przed nim płynie wonne powietrze.
         cites:
           - source: breasted
             passage: p. 352
@@ -873,6 +904,7 @@ myths:
       - id: painter-5
         text:
           en: A servant may sin, the painter writes, but his lord is gracious.
+          pl: Sługa może grzeszyć, pisze malarz, ale jego pan jest łaskawy.
         cites:
           - source: breasted
             passage: p. 352
@@ -883,6 +915,9 @@ myths:
               - text: Though the servant be wont to commit sin, yet is the lord wont to be gracious.
                 shown:
                   en: {}
+                  pl:
+                    text: Choć sługa zwykł popełniać grzech, to pan zwykł okazywać łaskę.
+                    ours: true
               - text: Made by the painter, Nebre
         check:
           verdict: supported
@@ -891,6 +926,7 @@ myths:
       - id: painter-6
         text:
           en: In another prayer a poor man stands alone in court against a rich opponent.
+          pl: W innej modlitwie ubogi człowiek stoi w sądzie sam przeciw bogatemu przeciwnikowi.
         cites:
           - source: breasted
             passage: p. 353
@@ -906,6 +942,7 @@ myths:
       - id: painter-7
         text:
           en: Amun turns himself into the vizier, the king’s minister, so that the poor man may win.
+          pl: Amon przemienia się w wezyra, ministra króla, aby ubogi mógł wygrać.
         cites:
           - source: breasted
             passage: p. 66
@@ -929,10 +966,12 @@ myths:
   - id: fleece
     title:
       en: The ram’s fleece
+      pl: Runo barana
     claims:
       - id: fleece-1
         text:
           en: Herodotus, a Greek writer, reports a story that the people of Thebes told to explain why they sacrificed no sheep.
+          pl: Grecki pisarz Herodot podaje opowieść, którą mieszkańcy Teb wyjaśniali, dlaczego nie składają w ofierze owiec.
         cites:
           - source: herodotus
             passage: "2.42"
@@ -948,6 +987,7 @@ myths:
       - id: fleece-2
         text:
           en: A god whom he calls Heracles, an old god of Egypt, longs to see Amun, but Amun does not wish to be seen.
+          pl: Bóg, którego Herodot nazywa Heraklesem, dawny bóg Egiptu, bardzo pragnie zobaczyć Amona, ale Amon nie chce, by go widziano.
         cites:
           - source: herodotus
             passage: "2.42"
@@ -971,6 +1011,7 @@ myths:
       - id: fleece-3
         text:
           en: When Heracles keeps begging, Amun skins a ram and cuts off its head.
+          pl: Gdy Herakles wciąż błaga, Amon zdziera skórę z barana i odcina mu głowę.
         cites:
           - source: herodotus
             passage: "2.42"
@@ -988,6 +1029,7 @@ myths:
       - id: fleece-4
         text:
           en: He holds the head in front of him, puts on the fleece and shows himself like that.
+          pl: Trzyma głowę barana przed sobą, wkłada na siebie runo i tak się pokazuje.
         cites:
           - source: herodotus
             passage: "2.42"
@@ -1004,6 +1046,7 @@ myths:
       - id: fleece-5
         text:
           en: That is why, Herodotus says, the Egyptians give the image of Amun the face of a ram.
+          pl: Dlatego, mówi Herodot, Egipcjanie nadają posągowi Amona twarz barana.
         cites:
           - source: herodotus
             passage: "2.42"
@@ -1022,10 +1065,12 @@ variants:
     of: word-2
     title:
       en: Made by Ptah
+      pl: Stworzony przez Ptaha
     claims:
       - id: v-ptah-1
         text:
           en: In a hymn that the scholar Budge translates, Amun-Ra is himself made by [[egyptian/ptah|Ptah]].
+          pl: W hymnie, który przełożył uczony Budge, sam Amon-Ra zostaje stworzony przez [[egyptian/ptah|Ptaha]].
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1054,6 +1099,7 @@ sections:
       - id: worship-1
         text:
           en: Amun was at first a little-known god of Thebes, Breasted writes, and rose when a family from that city ruled Egypt.
+          pl: Amon był początkowo mało znanym bogiem Teb, pisze Breasted, a zyskał znaczenie, gdy Egiptem rządziła rodzina z tego miasta.
         cites:
           - source: breasted
             passage: p. 318
@@ -1070,6 +1116,7 @@ sections:
       - id: worship-2
         text:
           en: Mut and Khonsu were associated with him, the scholar Müller writes, while an earlier wife, Amonet, was almost forgotten.
+          pl: Łączono z nim Mut i Chonsu, pisze uczony Müller, a wcześniejsza żona, Amonet, została niemal zapomniana.
         cites:
           - source: mueller
             passage: p. 129
@@ -1099,6 +1146,7 @@ sections:
       - id: worship-3
         text:
           en: King Akhenaten, Breasted writes, wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.
+          pl: Król Echnaton, pisze Breasted, chciał, by jedynym bogiem był bóg słońca Aton, i kazał usunąć imię Amona z wielkich monumentów Teb.
         cites:
           - source: breasted
             passage: p. 321
@@ -1129,6 +1177,7 @@ sections:
       - id: worship-4
         text:
           en: Tutankhamun, one of the kings after him, restored the worship of Amun.
+          pl: Tutanchamon, jeden z królów panujących po nim, przywrócił kult Amona.
         cites:
           - source: breasted
             passage: p. 344
@@ -1144,6 +1193,7 @@ sections:
       - id: worship-5
         text:
           en: Later, Breasted adds, even ordinary cases at law were decided by a nod of the god.
+          pl: Później, dodaje Breasted, nawet zwykłe sprawy sądowe rozstrzygało skinienie boga.
         cites:
           - source: breasted
             passage: p. 364
@@ -1162,6 +1212,7 @@ sections:
       - id: festivals-1
         text:
           en: On one day of the year, Herodotus writes, the Thebans skinned a single ram and put its skin on the image of Amun.
+          pl: Jednego dnia w roku, pisze Herodot, Tebańczycy zdzierali skórę z jednego tylko barana i nakładali ją na posąg Amona.
         cites:
           - source: herodotus
             passage: "2.42"
@@ -1183,6 +1234,7 @@ sections:
       - id: festivals-2
         text:
           en: Then they brought an image of Heracles to it, mourned the ram and buried it in a sacred tomb.
+          pl: Potem przynosili do tego posągu wizerunek Heraklesa, opłakiwali barana i grzebali go w świętym grobie.
         cites:
           - source: herodotus
             passage: "2.42"
@@ -1199,6 +1251,7 @@ sections:
       - id: festivals-3
         text:
           en: An Egyptian legend shows a king at Thebes, praising Amun in the “beautiful Festival of the Southern Apt”.
+          pl: Egipska legenda przedstawia króla, który w Tebach wysławia Amona podczas „pięknego Święta Południowego Aptu”.
         cites:
           - source: legends-of-the-gods
             passage: p. 109
@@ -1216,6 +1269,7 @@ sections:
       - id: festivals-4
         text:
           en: “The Apts”, Budge explains, means Thebes, north and south.
+          pl: „Apty”, wyjaśnia Budge, oznaczają Teby, północne i południowe.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2

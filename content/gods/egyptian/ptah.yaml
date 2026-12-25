@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Ptah
+  pl: Ptah
 original:
   text: Ptaḥ
   lang: egy-Latn
@@ -66,6 +67,7 @@ symbols:
   - id: sceptre
     name:
       en: Sceptre
+      pl: berło
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -90,6 +92,7 @@ symbols:
   - id: apis
     name:
       en: Apis bull
+      pl: byk Apis
     ref: glossary:apis
     cites:
       - source: gods-of-the-egyptians
@@ -117,6 +120,7 @@ relatives:
     kind: consort
     name:
       en: Sekhmet
+      pl: Sachmet
     ref: sekhmet
     cites:
       - source: gods-of-the-egyptians
@@ -144,6 +148,7 @@ relatives:
     kind: sibling
     name:
       en: Sekhmet
+      pl: Sachmet
     ref: sekhmet
     cites:
       - source: gods-of-the-egyptians
@@ -163,6 +168,7 @@ relatives:
     kind: child
     name:
       en: Nefertem
+      pl: Nefertem
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -188,6 +194,7 @@ relatives:
     kind: child
     name:
       en: Imhotep
+      pl: Imhotep
     cites:
       - source: legends-of-the-gods
         passage: p. 123
@@ -214,6 +221,7 @@ relatives:
     kind: counterpart
     name:
       en: Hephaestus
+      pl: Hefajstos
     ref: greek/hephaestus
     cites:
       - source: gods-of-the-egyptians
@@ -253,6 +261,7 @@ relatives:
     kind: child
     name:
       en: Amun
+      pl: Amon
     ref: amun
     variant: v-children
     cites:
@@ -281,6 +290,7 @@ summary:
   - id: summary-1
     text:
       en: Ptah, the scholars Breasted and Müller write, is the god of Memphis; Breasted calls him the master craftsman of the gods.
+      pl: Ptah, piszą uczeni Breasted i Müller, jest bogiem Memfis; Breasted nazywa go mistrzem rzemiosła wśród bogów.
     cites:
       - source: breasted
         passage: p. 43
@@ -309,6 +319,7 @@ summary:
   - id: summary-2
     text:
       en: Pictures, the scholar Budge writes, usually show him as a bearded man in a close-fitting garment, with a sceptre in his hands.
+      pl: Wizerunki, pisze uczony Budge, przedstawiają go zwykle jako brodatego mężczyznę w obcisłej szacie, z berłem w dłoniach.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -341,6 +352,7 @@ summary:
   - id: summary-3
     text:
       en: A text of his priests, which Breasted translates, says that he made everything by thought and word.
+      pl: Tekst jego kapłanów, który przełożył Breasted, mówi, że Ptah stworzył wszystko myślą i słowem.
     cites:
       - source: breasted
         passage: p. 43
@@ -371,6 +383,7 @@ summary:
   - id: summary-4
     text:
       en: Budge and Müller name the lioness goddess [[egyptian/sekhmet|Sekhmet]] as his wife and Nefertem as their son.
+      pl: Budge i Müller podają, że żoną Ptaha jest bogini lwica [[egyptian/sekhmet|Sachmet]], a ich synem Nefertem.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -404,6 +417,7 @@ summary:
   - id: summary-5
     text:
       en: The Greeks, Müller writes, compared him to their god [[greek/hephaestus|Hephaestus]].
+      pl: Grecy, pisze Müller, porównywali Ptaha do swojego boga [[greek/hephaestus|Hefajstosa]].
     cites:
       - source: mueller
         passage: p. 145
@@ -426,10 +440,12 @@ myths:
   - id: heart
     title:
       en: Heart and tongue
+      pl: Serce i język
     claims:
       - id: heart-1
         text:
           en: A damaged stone, whose text the scholar Breasted translates, preserves a teaching of the priests of Ptah; it is no folk tale.
+          pl: Uszkodzony kamień, którego napis przełożył uczony Breasted, przechował naukę kapłanów Ptaha; nie jest to opowieść ludowa.
         cites:
           - source: breasted
             passage: p. 43
@@ -453,6 +469,7 @@ myths:
       - id: heart-2
         text:
           en: In it Ptah is the heart and tongue of the [[glossary:ennead|ennead]]; by the heart, Breasted explains, the Egyptians meant the mind.
+          pl: Ptah jest w niej sercem i językiem [[glossary:ennead|Enneady]]; przez serce, wyjaśnia Breasted, Egipcjanie rozumieli umysł.
         cites:
           - source: breasted
             passage: p. 44
@@ -470,6 +487,7 @@ myths:
       - id: heart-3
         text:
           en: The heart thinks, the tongue commands, and so every divine word comes into being.
+          pl: Serce myśli, język rozkazuje i tak powstaje każde boskie słowo.
         cites:
           - source: breasted
             passage: p. 45
@@ -486,6 +504,7 @@ myths:
       - id: heart-4
         text:
           en: Even the creator god Atum says that Ptah shaped the gods and that all things came from him.
+          pl: Nawet bóg stwórca Atum mówi, że Ptah ukształtował bogów i że wszystko pochodzi od niego.
         cites:
           - source: breasted
             passage: p. 45
@@ -509,6 +528,7 @@ myths:
       - id: heart-5
         text:
           en: The god founds the cities and puts the gods into their holy places.
+          pl: Ptah zakłada miasta i wprowadza bogów do ich świętych miejsc.
         cites:
           - source: breasted
             passage: p. 45
@@ -531,6 +551,7 @@ myths:
       - id: heart-6
         text:
           en: When everything is made, Ptah is content.
+          pl: Gdy wszystko jest już stworzone, Ptah jest zadowolony.
         cites:
           - source: breasted
             passage: p. 45
@@ -541,6 +562,9 @@ myths:
               - text: Then Ptah was satisfied, after he had made all things and every divine word.
                 shown:
                   en: {}
+                  pl:
+                    text: Wtedy Ptah był zadowolony, stworzywszy wszystkie rzeczy i każde boskie słowo.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -548,10 +572,12 @@ myths:
   - id: mice
     title:
       en: The king and the mice
+      pl: Król i myszy
     claims:
       - id: mice-1
         text:
           en: Priests in Egypt told the Greek writer Herodotus of Sethos, a priest of Ptah who became king and slighted the warriors.
+          pl: Kapłani w Egipcie opowiedzieli greckiemu pisarzowi Herodotowi o Setosie, kapłanie Ptaha, który został królem i lekceważył wojowników.
         cites:
           - source: herodotus
             passage: "2.141"
@@ -583,6 +609,7 @@ myths:
       - id: mice-2
         text:
           en: When Sennacherib, king of the Arabians and Assyrians, marches against Egypt, the warriors refuse to help.
+          pl: Gdy Sennacheryb, król Arabów i Asyryjczyków, wyrusza przeciw Egiptowi, wojownicy odmawiają pomocy.
         cites:
           - source: herodotus
             passage: "2.141"
@@ -599,6 +626,7 @@ myths:
       - id: mice-3
         text:
           en: The king laments before the image of Ptah and falls asleep, and the god promises in a dream to send him helpers.
+          pl: Król żali się przed posągiem Ptaha i zasypia, a bóg we śnie obiecuje, że przyśle mu pomocników.
         cites:
           - source: herodotus
             passage: "2.141"
@@ -629,6 +657,7 @@ myths:
       - id: mice-4
         text:
           en: At night field mice eat the enemies’ quivers, their bows and the handles of their shields, and the next day the enemies flee.
+          pl: Nocą myszy polne zjadają wrogom kołczany, łuki i uchwyty tarcz, a następnego dnia wrogowie uciekają.
         cites:
           - source: herodotus
             passage: "2.141"
@@ -644,6 +673,7 @@ myths:
       - id: mice-5
         text:
           en: In the temple of Ptah, Herodotus says, stands a stone statue of the king with a mouse in his hand and an inscription.
+          pl: W świątyni Ptaha, mówi Herodot, stoi kamienny posąg króla z myszą w dłoni i z napisem.
         cites:
           - source: herodotus
             passage: "2.141"
@@ -662,6 +692,9 @@ myths:
               - 201
             quotes:
               - text: na mnie pa- trząc niechaj każdy będzie pobożnym
+                shown:
+                  pl:
+                    text: na mnie patrząc niechaj każdy będzie pobożnym.
           - source: mueller
             passage: p. 145
             volume: mythology-of-all-races-12
@@ -676,10 +709,12 @@ myths:
   - id: oath
     title:
       en: The false oath
+      pl: Fałszywa przysięga
     claims:
       - id: oath-1
         text:
           en: In an Egyptian text, which the scholar Müller translates, a man confesses that he swore falsely by Ptah, the lord of justice.
+          pl: W egipskim tekście, który przełożył uczony Müller, pewien człowiek wyznaje, że fałszywie przysiągł na Ptaha, pana sprawiedliwości.
         cites:
           - source: mueller
             passage: p. 234
@@ -695,6 +730,7 @@ myths:
       - id: oath-2
         text:
           en: Ptah makes him “see darkness in day-time”; the man has gone blind, Müller explains.
+          pl: Ptah każe mu „widzieć ciemność za dnia”; człowiek ten oślepł, wyjaśnia Müller.
         cites:
           - source: mueller
             passage: p. 234
@@ -711,6 +747,7 @@ myths:
       - id: oath-3
         text:
           en: He warns great and small to beware of Ptah, who overlooks no wrong deed.
+          pl: Ostrzega wielkich i małych, by strzegli się Ptaha, który nie przeoczy żadnego złego czynu.
         cites:
           - source: mueller
             passage: p. 234
@@ -728,6 +765,7 @@ myths:
       - id: oath-4
         text:
           en: Then he begs for mercy, for he has seen that the god is merciful.
+          pl: Potem błaga o miłosierdzie, bo zobaczył, że bóg jest miłosierny.
         cites:
           - source: mueller
             passage: p. 234
@@ -747,10 +785,12 @@ variants:
     of: nefertem
     title:
       en: Maker of Amun-Ra
+      pl: Stwórca Amona-Ra
     claims:
       - id: v-children-2
         text:
           en: A hymn that the scholar Budge translates says that Ptah made [[egyptian/amun|Amun-Ra]].
+          pl: Hymn, który przełożył uczony Budge, mówi, że Ptah stworzył [[egyptian/amun|Amona-Ra]].
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -785,6 +825,7 @@ sections:
       - id: worship-1
         text:
           en: Min, the first king of Egypt, founded the temple of Ptah in Memphis, the priests told Herodotus.
+          pl: Kapłani powiedzieli Herodotowi, że świątynię Ptaha w Memfis założył Min, pierwszy król Egiptu.
         cites:
           - source: herodotus
             passage: "2.99"
@@ -813,6 +854,7 @@ sections:
       - id: worship-2
         text:
           en: The high priest there, Müller writes, had the title “chief artificer”, that is, chief craftsman.
+          pl: Tamtejszy arcykapłan, pisze Müller, nosił tytuł „naczelnego rękodzielnika”, czyli głównego rzemieślnika.
         cites:
           - source: mueller
             passage: p. 145
@@ -828,6 +870,7 @@ sections:
       - id: worship-3
         text:
           en: The [[glossary:apis|Apis bull]] had a court of his own opposite a gateway of this temple, Herodotus writes.
+          pl: "[[glossary:apis|Byk Apis]] miał własny dziedziniec naprzeciw jednej z bram tej świątyni, pisze Herodot."
         cites:
           - source: herodotus
             passage: "2.153"
@@ -851,6 +894,7 @@ sections:
       - id: worship-4
         text:
           en: He was usually regarded as the embodiment of Ptah, Müller writes, and was called “son of Ptah”.
+          pl: Apisa uważano zwykle za wcielenie Ptaha, pisze Müller, i nazywano go „synem Ptaha”.
         cites:
           - source: mueller
             passage: p. 162
@@ -868,6 +912,7 @@ sections:
       - id: worship-5
         text:
           en: Imhotep, a famous priest, was later worshipped as a god; an Egyptian legend calls him the son of Ptah.
+          pl: Imhotepa, słynnego kapłana, czczono później jako boga; egipska legenda nazywa go synem Ptaha.
         cites:
           - source: legends-of-the-gods
             passage: p. 123
@@ -892,6 +937,7 @@ sections:
       - id: worship-6
         text:
           en: In the *Book of the Dead* the dead scribe Ani asks Ptah to open his mouth.
+          pl: W *Księdze Umarłych* zmarły skryba Ani prosi Ptaha, by otworzył mu usta.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -910,6 +956,7 @@ sections:
       - id: worship-7
         text:
           en: The picture there shows a priest about to touch the lips of Ani’s statue, in the ceremony of “Opening the Mouth”.
+          pl: Ilustracja w tym miejscu przedstawia kapłana, który ma właśnie dotknąć ust posągu Aniego w obrzędzie „otwarcia ust”.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -929,6 +976,7 @@ sections:
       - id: worship-8
         text:
           en: In the *Book of the Dead* a dead man is called [[egyptian/horus|Horus]], the son of Isis, begotten of Ptah.
+          pl: W *Księdze Umarłych* pewien zmarły nazwany jest [[egyptian/horus|Horusem]], synem Izydy, spłodzonym przez Ptaha.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -954,6 +1002,7 @@ sections:
       - id: festivals-1
         text:
           en: Once a year, Budge writes, priests marched in procession round the walls of Memphis, usually with the king.
+          pl: Raz w roku, pisze Budge, kapłani szli w procesji wokół murów Memfis, zwykle razem z królem.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -972,6 +1021,7 @@ sections:
       - id: festivals-2
         text:
           en: They served Ptah-Seker-Asar, a god in whom Ptah was joined with the gods Seker and Osiris.
+          pl: Kapłani ci służyli bogu imieniem Ptah-Seker-Asar, w którym Ptah był połączony z bogami Sekerem i Ozyrysem.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
