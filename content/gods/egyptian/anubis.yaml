@@ -1,0 +1,959 @@
+id: anubis
+pantheon: egyptian
+type: god
+name:
+  en: Anubis
+original:
+  text: Ȧnpu
+  lang: egy-Latn
+otherNames:
+  - text: Anpu
+    lang: en
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 17 p. 109
+        volume: book-of-the-dead-1
+        pages:
+          - 217
+        quotes:
+          - text: Anpu (Anubis), who is behind the chest
+  - text: Anupu
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 110
+        volume: mythology-of-all-races-12
+        pages:
+          - 136
+        quotes:
+          - text: Anubis (Egyptian Anupu) was originally a black jackal
+domains:
+  - domain: embalming
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 145 p. 454
+        volume: book-of-the-dead-2
+        pages:
+          - 250
+        quotes:
+          - text: the god Anpu washed when
+          - text: he had performed the office of embalmer and bandager
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 262
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 366
+        quotes:
+          - text: Tradition declared that Anubis embalmed the body of Osiris
+  - domain: dead
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 45 p. 186
+        volume: book-of-the-dead-1
+        pages:
+          - 294
+        quotes:
+          - text: Anubis, jackal-headed, the god of the dead
+  - domain: underworld
+    cites:
+      - source: breasted
+        passage: p. 27
+        volume: breasted
+        pages:
+          - 51
+        quotes:
+          - text: despatches the ancient mortuary god "Anubis
+          - text: lord of the Nether World
+  - domain: protection
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 151 p. 504
+        volume: book-of-the-dead-2
+        pages:
+          - 300
+        quotes:
+          - text: Anubis, (2) who is at the head of the divine
+          - text: I have come (4) to
+          - text: Osiris Mut-hetep, triumphant.
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 262
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 366
+        quotes:
+          - text: In the speech which is put into the mouth of Anubis, he says
+          - text: I have come to protect Osiris
+symbols:
+  - id: jackal
+    name:
+      en: Jackal
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: the god Anubis, jackal-headed
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 261
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 365
+        quotes:
+          - text: Nephthys gave birth to a son called Anpu
+          - text: The animal which was at once the type and symbol of the god was the jackal
+  - id: dog
+    name:
+      en: Dog
+    cites:
+      - source: isis-and-osiris
+        passage: "44"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 344
+        quotes:
+          - text: has been called Anubis, and is likened to a dog
+      - source: diodorus
+        passage: 1 p. 87
+        volume: diodorus-1
+        pages:
+          - 89
+        quotes:
+          - text: their god whom they call Anubis, they represent with a dog's head
+  - id: palm-branch
+    name:
+      en: Green palm branch
+    cites:
+      - source: golden-ass
+        passage: "11.11"
+        volume: golden-ass
+        pages:
+          - 585
+        quotes:
+          - text: specially Anubis
+          - text: in his right hand the green branch of a palm-tree
+  - id: ox-skin
+    name:
+      en: Ox skin on a pole
+    cites:
+      - source: mueller
+        passage: p. 111
+        volume: mythology-of-all-races-12
+        pages:
+          - 137
+        quotes:
+          - text: pray that Anubis may care for their bodies
+          - text: his emblem
+          - text: the skin of a newly killed ox, spotted black and
+          - text: hanging from a pole
+relatives:
+  - id: nephthys
+    kind: parent
+    name:
+      en: Nephthys
+    ref: nephthys
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: wreath which he had left behind with Nephthys
+          - text: exposed it immediately she bore it
+          - text: being called Anubis
+      - source: isis-and-osiris
+        passage: "38"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 337
+        quotes:
+          - text: but Nephthys Anubis clandestinely
+  - id: osiris
+    kind: parent
+    name:
+      en: Osiris
+    ref: osiris
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: wreath which he had left behind with Nephthys
+          - text: being called Anubis
+      - source: diodorus
+        passage: 1 p. 24
+        volume: diodorus-1
+        pages:
+          - 27
+        quotes:
+          - text: two of his sons accompanied their father Osiris
+          - text: one called Anubis
+  - id: set
+    kind: parent
+    name:
+      en: Set
+    ref: set
+    variant: v-set
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 217
+        volume: legends-of-the-gods
+        pages:
+          - 343
+        quotes:
+          - text: Set and Nephthys are regarded as husband and wife in the
+          - text: their offspring was Anubis
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 261
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 365
+        quotes:
+          - text: Nephthys gave birth to a son called Anpu
+          - text: according to others, Set
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+    ref: ra
+    variant: v-ra
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 261
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 365
+        quotes:
+          - text: Nephthys gave birth to a son called Anpu
+          - text: from another point of view he was the son of Ra
+      - source: breasted
+        passage: p. 27
+        volume: breasted
+        pages:
+          - 51
+        quotes:
+          - text: despatches the ancient mortuary god "Anubis
+          - text: fourth of the sons of Re
+  - id: macedo
+    kind: sibling
+    name:
+      en: Macedo
+    variant: v-march
+    cites:
+      - source: diodorus
+        passage: 1 p. 24
+        volume: diodorus-1
+        pages:
+          - 27
+        quotes:
+          - text: two of his sons accompanied their father Osiris
+          - text: one called Anubis
+          - text: and the other Macedo
+  - id: kebehet
+    kind: child
+    name:
+      en: Kebehet
+    cites:
+      - source: breasted
+        passage: p. 112
+        volume: breasted
+        pages:
+          - 136
+        quotes:
+          - text: Kebehet, daughter of Anubis
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: Qebhet (Qebhut) was a serpent-goddess, and as "the daughter of Anubis"
+
+image: anubis-facsimile-met
+
+summary:
+  - id: summary-1
+    text:
+      en: Anubis is a god of the dead, shown with the head of a jackal.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 45 p. 186
+        volume: book-of-the-dead-1
+        pages:
+          - 294
+        quotes:
+          - text: Anubis, jackal-headed, the god of the dead
+  - id: summary-2
+    text:
+      en: He is an embalmer, and at the [[glossary:weighing-of-the-heart|weighing of the heart]] he tests the balance.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 125 p. 366
+        volume: book-of-the-dead-2
+        pages:
+          - 162
+        quotes:
+          - text: balance with the heart, symbolizing the conscience of the deceased, in one scale
+          - text: The god Anubis is testing the tongue of the balance
+      - source: book-of-the-dead
+        work: chapters
+        passage: 145 p. 454
+        volume: book-of-the-dead-2
+        pages:
+          - 250
+        quotes:
+          - text: the god Anpu washed when
+          - text: he had performed the office of embalmer and bandager
+  - id: summary-3
+    text:
+      en: In a story of Plutarch, a Greek writer, his parents are [[egyptian/nephthys|Nephthys]] and [[egyptian/osiris|Osiris]], but [[egyptian/isis|Isis]] adopts him.
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: wreath which he had left behind with Nephthys
+          - text: exposed it immediately she bore it
+          - text: being called Anubis
+      - source: isis-and-osiris
+        passage: "44"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 344
+        quotes:
+          - text: when Nephthys conceives Anubis, Isis adopts him
+  - id: summary-4
+    text:
+      en: An Egyptian text quoted by the scholar Breasted makes him a son of the sun god [[egyptian/ra|Ra]], sent down from the sky to embalm Osiris.
+    cites:
+      - source: breasted
+        passage: p. 27
+        volume: breasted
+        pages:
+          - 51
+        quotes:
+          - text: the Sun-god is moved with pity and despatches the ancient mortuary god "Anubis
+          - text: fourth of the sons of Re, who was made to descend from the sky to embalm Osiris
+
+myths:
+  - id: found
+    title:
+      en: The child found by dogs
+    claims:
+      - id: found-1
+        text:
+          en: Plutarch tells that Nephthys bears a child and exposes it at once, for fear of her husband [[egyptian/set|Set]].
+        cites:
+          - source: isis-and-osiris
+            passage: 12–14
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+              - 306
+            quotes:
+              - text: Nephthys was married to Typhon
+                page: 302
+              - text: wreath which he had left behind with Nephthys
+                page: 306
+              - text: exposed it immediately she bore it, through fear of Typhon3
+                page: 306
+              - text: being called Anubis
+                page: 306
+      - id: found-2
+        text:
+          en: The father is [[egyptian/osiris|Osiris]], as told on the page of [[egyptian/nephthys|Nephthys]].
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: Osiris in ignorance had fallen in love and united him- self with her sister
+              - text: wreath which he had left behind with Nephthys
+              - text: being called Anubis
+          - source: isis-and-osiris
+            passage: "38"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 337
+            quotes:
+              - text: they call it the union of Osiris with Nephthys
+              - text: but Nephthys Anubis clandestinely
+      - id: found-3
+        text:
+          en: "[[egyptian/isis|Isis]], the sister of Nephthys, searches for the child, which is found with toil and trouble."
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 305
+              - 306
+            quotes:
+              - text: when [Isis] was aware that
+                page: 305
+              - text: Osiris in ignorance had fallen in love and united him- self with her sister
+                page: 306
+              - text: wreath which he had left behind with Nephthys, she sought for the babe
+                page: 306
+              - text: after it was found with toil and trouble
+                page: 306
+      - id: found-4
+        text:
+          en: Dogs lead her to it.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: dogs 4 guiding Isis to it
+              - text: being called Anubis
+      - id: found-5
+        text:
+          en: The child is reared, becomes her guard and follower, and is called Anubis.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: guiding Isis to it
+              - text: it was reared and became her guard and follower, being called Anubis, and is said to guard the Gods, as their dogs men.
+                shown:
+                  en: {}
+      - id: found-6
+        text:
+          en: He is said to guard the gods as dogs guard men.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: being called Anubis, and is said to guard the Gods, as their dogs men.
+      - id: found-7
+        text:
+          en: From him Isis learns that the sea has carried the chest with the body of Osiris to [[glossary:byblos|Byblos]].
+        cites:
+          - source: isis-and-osiris
+            passage: 13–15
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 304
+              - 306
+            quotes:
+              - text: Osiris stepped in and laid himself down
+                page: 304
+              - text: let it go into the Sea
+                page: 304
+              - text: guiding Isis to it
+                page: 306
+              - text: being called Anubis
+                page: 306
+              - text: It was from him she got intelligence about the chest
+                page: 306
+              - text: the Sea to the Byblos6 country
+                page: 306
+  - id: embalmer
+    title:
+      en: The embalmer
+    claims:
+      - id: embalmer-1
+        text:
+          en: Breasted quotes an Egyptian coffin on which Anubis comes down from the sky to embalm the dead Osiris.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: despatches the ancient mortuary god "Anubis
+              - text: who was made to descend from the sky to embalm Osiris
+              - text: Coffin of Heuui
+      - id: embalmer-2
+        text:
+          en: It is the sun god, he writes, who feels pity and sends him.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: the Sun-god is moved with pity and despatches the ancient mortuary god "Anubis
+      - id: embalmer-3
+        text:
+          en: The scholar Budge gives a tradition that Anubis wrapped the body in linen woven by Isis and Nephthys.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 262
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 366
+            quotes:
+              - text: Tradition declared that Anubis embalmed the body of Osiris, and that he swathed it in the linen swathings which were woven by Isis and Nephthys for their brother
+      - id: embalmer-4
+        text:
+          en: Horus, Isis and Nephthys directed the work, and the body was believed to withstand time and decay.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 262
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 366
+            quotes:
+              - text: Anubis embalmed the body of Osiris
+              - text: it was believed that his work was so thoroughly well performed under the direction of Horus and Isis and Nephthys, that it resisted the influences of time and decay
+      - id: embalmer-5
+        text:
+          en: In the *Book of the Dead* Anubis lays his two hands on the dead body of the scribe Nebseni.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 151 p. 506
+            volume: book-of-the-dead-2
+            pages:
+              - 302
+            quotes:
+              - text: The god Anpu (Anubis) standing by the mummy
+              - text: placeth his two hands upon the lord of life
+              - text: Nebseni, the scribe and draughtsman of the Temple of Ptah
+          - source: edition-notes
+            work: book-of-the-dead-2
+            passage: p. 506
+            volume: book-of-the-dead-2
+            pages:
+              - 302
+            quotes:
+              - text: the dead body of Nebseni
+      - id: embalmer-6
+        text:
+          en: In another chapter Nebseni is told that Anubis has given him his winding-sheet.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 172 p. 586
+            volume: book-of-the-dead-3
+            pages:
+              - 74
+            quotes:
+              - text: O Nebseni
+              - text: Anubis hath bestowed upon thee
+              - text: thy winding-sheet
+      - id: embalmer-7
+        text:
+          en: A picture shows Anubis bending over a mummy, and he says that he has come to protect the dead woman, Mut-hetep.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 151 p. 503–504
+            volume: book-of-the-dead-2
+            pages:
+              - 299
+              - 300
+            quotes:
+              - text: the god Anubis, jackal- headed, stands by the side bending over the mummy
+                page: 299
+              - text: my sister Osiris Mut-hetep
+                page: 299
+              - text: Anubis, (2) who is at the head of the divine
+                page: 300
+              - text: I have come (4) to
+                page: 300
+              - text: Osiris Mut-hetep, triumphant.
+                page: 300
+  - id: balance
+    title:
+      en: At the door and the balance
+    claims:
+      - id: balance-1
+        text:
+          en: In one chapter of the *Book of the Dead* the scribe Ani speaks as he enters the hall of right and truth.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 357
+            volume: book-of-the-dead-2
+            pages:
+              - 153
+            quotes:
+              - text: CHAPTER OF ENTERING INTO THE HALL OF DOUBLE MAATI
+              - text: scribe Ani, triumphant, saith
+              - text: thy name ‘Right and Truth
+      - id: balance-8
+        text:
+          en: There Anubis asks him the name of a door.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 357–359
+            volume: book-of-the-dead-2
+            pages:
+              - 153
+              - 154
+              - 155
+            quotes:
+              - text: scribe Ani, triumphant, saith
+                page: 153
+              - text: The Majesty of the god Anpu saith
+                page: 154
+              - text: thou the name of this door so as to declare it unto
+                page: 155
+      - id: balance-2
+        text:
+          en: He also asks for the names of its upper and lower leaf.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 359
+            volume: book-of-the-dead-2
+            pages:
+              - 155
+            quotes:
+              - text: the god Anpu saith, (21) ‘ Knowest thou the name of
+              - text: leaf and of the lower leaf
+      - id: balance-3
+        text:
+          en: Ani knows the names, and Anubis lets him pass on.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 359
+            volume: book-of-the-dead-2
+            pages:
+              - 155
+            quotes:
+              - text: Majesty of the god Anpu saith], ‘Since thou knowest
+              - text: pass on, O Osiris the scribe
+              - text: divine offerings of all the gods of Thebes, (28) Ani
+      - id: balance-4
+        text:
+          en: Breasted describes a picture of the judgment in which Ani and his wife enter and Anubis at once calls for Ani’s heart.
+        cites:
+          - source: breasted
+            passage: p. 304–305
+            volume: breasted
+            pages:
+              - 328
+              - 329
+            quotes:
+              - text: depicts the judgment as effected by the bal- ances
+                page: 328
+              - text: Ani and his wife
+                page: 329
+              - text: enter the fateful hall, and Anubis at once calls for the heart of Ani
+                page: 329
+      - id: balance-5
+        text:
+          en: While the heart is [[glossary:weighing-of-the-heart|weighed]], Anubis tests the tongue of the balance.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 25
+            volume: book-of-the-dead-1
+            pages:
+              - 133
+            quotes:
+              - text: the god Anubis, jackal-headed, tests the tongue of the balance
+          - source: breasted
+            passage: p. 305
+            volume: breasted
+            pages:
+              - 329
+            quotes:
+              - text: one side of the balances bears the heart of Ani
+      - id: balance-6
+        text:
+          en: He takes care, Budge writes, that the body is not handed over by accident to [[glossary:ammit|Ammit]], the Eater of the Dead.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 25
+            volume: book-of-the-dead-1
+            pages:
+              - 133
+            quotes:
+              - text: or Am-mit, the “Eater of the Dead.”
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 262
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 366
+            quotes:
+              - text: Anubis not only produces the heart of the deceased for judgment, but also takes care that the body which has been committed to his charge shall not be handed over to the "Eater of the Dead" by accident
+      - id: balance-7
+        text:
+          en: In some papyri, Budge adds, Anubis leads the dead person into the hall or weighs the heart himself.
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 30
+            volume: book-of-the-dead-1
+            pages:
+              - 138
+            quotes:
+              - text: vary considerably in the papyri of different periods
+              - text: The actual weighing of the heart is performed sometimes by Anubis
+              - text: sometimes he is led in by Anubis
+
+variants:
+  - id: v-set
+    of: osiris
+    title:
+      en: Son of Set
+    claims:
+      - id: v-set-1
+        text:
+          en: Budge writes that some made Osiris his father and others Set, the husband of Nephthys.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 217
+            volume: legends-of-the-gods
+            pages:
+              - 343
+            quotes:
+              - text: Set and Nephthys are regarded as husband and wife in the
+              - text: their offspring was Anubis
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 261
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 365
+            quotes:
+              - text: Nephthys gave birth to a son called Anpu
+              - text: his father was, according to some, Osiris, and according to others, Set
+  - id: v-ra
+    of: osiris
+    title:
+      en: Son of Ra
+    claims:
+      - id: v-ra-1
+        text:
+          en: The coffin that Breasted quotes calls him the fourth of the sons of Ra.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: despatches the ancient mortuary god "Anubis
+              - text: fourth of the sons of Re
+              - text: Coffin of Heuui
+  - id: v-march
+    of: found
+    title:
+      en: On the march with Osiris
+    claims:
+      - id: v-march-1
+        text:
+          en: Diodorus, a Greek writer, tells that Anubis and Macedo, two brave sons of Osiris, go with their father on his march out of Egypt.
+        cites:
+          - source: diodorus
+            passage: 1 p. 24
+            volume: diodorus-1
+            pages:
+              - 27
+            quotes:
+              - text: Then marching out of Egypt, he began his expedition
+              - text: two of his sons accompanied their father Osiris in
+              - text: one called Anubis
+              - text: and the other Macedo, both valiant men
+      - id: v-march-2
+        text:
+          en: Anubis wears armour covered with the skin of a dog.
+        cites:
+          - source: diodorus
+            passage: 1 p. 24
+            volume: diodorus-1
+            pages:
+              - 27
+            quotes:
+              - text: both of them wore coats of mail
+              - text: Anubis was covered with a dog's
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: The worship of Anubis was very old, Budge writes, and general in Egypt even in the earliest times.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 261
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 365
+            quotes:
+              - text: Nephthys gave birth to a son called Anpu
+              - text: His worship is very ancient, and there is no doubt that even in the earliest times his cult was general in Egypt
+      - id: worship-2
+        text:
+          en: At the city of Siut, according to Breasted, his temple stood at the foot of the cliff with the tombs.
+        cites:
+          - source: breasted
+            passage: p. 259–260
+            volume: breasted
+            pages:
+              - 283
+              - 284
+            quotes:
+              - text: Hepzefi of Siut
+                page: 283
+              - text: in the temple of Anubis, a well-known Dog- or Jackal- god
+                page: 283
+              - text: Anubis was farther out on the outskirts of the necropolis, at the foot of the cliff
+                page: 283
+              - text: the temple of Anubis at the foot of the cemetery cliff
+                page: 284
+      - id: worship-3
+        text:
+          en: At Cynopolis, Müller writes, a goddess named Anupet was his consort or female form.
+        cites:
+          - source: mueller
+            passage: p. 131
+            volume: mythology-of-all-races-12
+            pages:
+              - 161
+            quotes:
+              - text: Anupet, once termed
+              - text: consort or female form of Amibis at Kynopolis
+      - id: worship-4
+        text:
+          en: Breasted quotes a prayer for a dead king that calls for bread, beer and incense, given by the king and by Anubis.
+        cites:
+          - source: breasted
+            passage: p. 131
+            volume: breasted
+            pages:
+              - 155
+            quotes:
+              - text: the dead king receives all that is offered by Egypt to Re
+              - text: We hear the voice calling for the mortuary revenues in his behalf
+              - text: An offering which the king gives! An offering which Anubis gives! Thy thousand of bread! Thy thousand of beer! Thy thousand of incense
+      - id: worship-5
+        text:
+          en: Plutarch writes that he was sometimes also called Hermanubis, and was offered a white cock under one name and a saffron-coloured one under the other.
+        cites:
+          - source: isis-and-osiris
+            passage: "61"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 364
+            quotes:
+              - text: is called Anubis, and sometimes also Hermanubis
+              - text: they offer him in his former capacity a white cock
+              - text: and in his latter a saffron-coloured one
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: At Siut, Breasted writes, priests led the wolf god Upwawet to the temple of Anubis five days before the end of the year.
+        cites:
+          - source: breasted
+            passage: p. 259–260
+            volume: breasted
+            pages:
+              - 283
+              - 284
+            quotes:
+              - text: the temple of Upwawet, an ancient Wolf-god of the place
+                page: 283
+              - text: five days before the end of the old year
+                page: 284
+              - text: the priests of Upwawet in procession winding through the streets and bazaars of Siut
+                page: 284
+              - text: they conducted their god to the temple of Anubis
+                page: 284
+      - id: festivals-2
+        text:
+          en: On New Year’s Eve, he adds, the courts of both gods’ temples were lit up.
+        cites:
+          - source: breasted
+            passage: p. 261
+            volume: breasted
+            pages:
+              - 285
+            quotes:
+              - text: It is New Year's Eve
+              - text: temple of Anubis
+              - text: They are the courts of the two tem- ples, where the illumination is now in full progress
+      - id: festivals-3
+        text:
+          en: Breasted pictures these feasts from the contracts that a nobleman, Hepzefi, had inscribed in his tomb.
+        cites:
+          - source: breasted
+            passage: p. 259–260
+            volume: breasted
+            pages:
+              - 283
+              - 284
+            quotes:
+              - text: The rich noble Hepzefi of Siut
+                page: 283
+              - text: These contracts, ten in number, were placed by the noble in bold inscriptions on the inner wall of his tomb- chapel
+                page: 284
+              - text: the following imaginative reconstruc- tion
+                page: 284
+      - id: festivals-4
+        text:
+          en: In *The Golden Ass*, a book by the Latin writer Apuleius, he walks in the procession of Isis and holds his dog’s head high.
+        cites:
+          - source: golden-ass
+            passage: "11.5"
+            volume: golden-ass
+            pages:
+              - 575
+            quotes:
+              - text: do call me by my true name, Queen Isis
+          - source: golden-ass
+            passage: "11.9"
+            volume: golden-ass
+            pages:
+              - 583
+            quotes:
+              - text: this regal and devout pro- cession
+          - source: golden-ass
+            passage: "11.11"
+            volume: golden-ass
+            pages:
+              - 585
+            quotes:
+              - text: the gods deigned to follow afoot as men do
+              - text: Anubis, the messenger of the gods internal and supernal, tall, with his face sometime black, sometime fair as gold, lifting up on high his dog’s head
+                shown:
+                  en:
+                    text: Anubis, the messenger of the gods infernal and supernal, tall, with his face sometime black, sometime fair as gold, lifting up on high his dog’s head

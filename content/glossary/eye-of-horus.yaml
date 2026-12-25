@@ -7,7 +7,7 @@ pantheons:
 claims:
   - id: g1
     text:
-      en: The Eye of Horus is the eye that [[egyptian/horus|Horus]] loses in his battle with [[egyptian/set|Set]] and that [[egyptian/thoth|Thoth]] heals.
+      en: The Eye of Horus, Breasted writes, is the eye that [[egyptian/horus|Horus]] loses in his battle with [[egyptian/set|Set]] and that [[egyptian/thoth|Thoth]] heals.
     cites:
       - source: breasted
         passage: p. 31
@@ -18,9 +18,19 @@ claims:
           - text: The battle of Horus with Set
           - text: lost his eye at the hands of his father's enemy
           - text: recovered by Thoth, this wise god spat upon the wound and healed it
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:bb85d9afd7eea782
+    flags:
+      - note: "The sentence rests on Breasted alone and does not name him (guide, sections 4.6 and 5, rule 3); the page of Horus tells first another story of the hurt eye, from the Book of the Dead. Recommended: “The Eye of Horus, Breasted writes, is the eye that Horus loses in his battle with Set and that Thoth heals.” and, in g2, “It became a sign of every offering, he adds, and was copied in glaze and costly stone.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: g2
     text:
-      en: It became a sign of every offering, Breasted writes, and was copied in glaze and costly stone.
+      en: It became a sign of every offering, he adds, and was copied in glaze and costly stone.
     cites:
       - source: breasted
         passage: p. 31
@@ -30,6 +40,10 @@ claims:
         quotes:
           - text: It became the symbol of all sacrifice; every gift or offering might be called a " Horus-eye,"
           - text: eyes, wrought in blue or green glaze, or even cut from costly stone
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5ae1dd0ccd1d2f15
   - id: g3
     text:
       en: The sun and the moon, according to Budge, were also called the right and the left Eye of Horus.
@@ -42,3 +56,7 @@ claims:
           - 548
         quotes:
           - text: the Sun is frequently called " Eye of Horus," and the Moon is also an " Eye of Horus," the Sun being the right eye, and the Moon the left
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:0818a0a2f5cf085c

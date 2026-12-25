@@ -1,0 +1,979 @@
+id: nephthys
+pantheon: egyptian
+type: god
+name:
+  en: Nephthys
+original:
+  text: Nebt-ḥet
+  lang: egy-Latn
+otherNames:
+  - text: Nebt-hot
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 110
+        volume: mythology-of-all-races-12
+        pages:
+          - 136
+        quotes:
+          - text: the obscure goddess Nephthys
+          - text: Nebt-hot, "Mistress of the Temple")
+  - text: Neftys
+    lang: pl
+domains:
+  - domain: dead
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 255
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 359
+        quotes:
+          - text: In the Pyramid Texts she appears as a friend of the deceased
+          - text: find Nephthys playing a prominent part in connexion
+      - source: mueller
+        passage: p. 110
+        volume: mythology-of-all-races-12
+        pages:
+          - 136
+        quotes:
+          - text: the obscure goddess Nephthys
+          - text: she became queen of the night and of the dead
+  - domain: protection
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 151 p. 503–504
+        volume: book-of-the-dead-2
+        pages:
+          - 299
+          - 300
+        quotes:
+          - text: Nephthys saith
+            page: 299
+          - text: may protect thee, and my strength which protecteth
+            page: 299
+          - text: shall be behind thee for
+            page: 300
+  - domain: magic
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 256
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 360
+        quotes:
+          - text: Like Isis, Nephthys
+          - text: was believed to possess magical powers
+symbols:
+  - id: bird
+    name:
+      en: Bird
+    cites:
+      - source: breasted
+        passage: p. 27
+        volume: breasted
+        pages:
+          - 51
+        quotes:
+          - text: Nephthys frequently ac- companies her sister in the long search, both of them being in the form of birds
+      - source: mueller
+        passage: p. 115
+        volume: mythology-of-all-races-12
+        pages:
+          - 141
+        quotes:
+          - text: Accompanied by her sister, Nephthys
+          - text: as mourners both sisters were often represented in the form of birds
+  - id: horns
+    name:
+      en: Horns and disk
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 255
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 359
+        quotes:
+          - text: a woman who wears upon her head a pair of horns and a disk
+          - text: find Nephthys playing a prominent part in connexion
+      - source: mueller
+        passage: p. 110
+        volume: mythology-of-all-races-12
+        pages:
+          - 136
+        quotes:
+          - text: the obscure goddess Nephthys
+          - text: Horns and the disk sometimes symbolized her
+  - id: name-sign
+    name:
+      en: Sign of her name on her head
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 255
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 359
+        quotes:
+          - text: a woman who wears upon her head a pair of horns and a disk which is surmounted by the symbol of her name
+          - text: find Nephthys playing a prominent part in connexion
+  - id: sistrum
+    name:
+      en: Sistrum
+    ref: glossary:sistrum
+    cites:
+      - source: isis-and-osiris
+        passage: "63"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 366
+        quotes:
+          - text: on the arch of the sistrum
+          - text: the face some- times of Isis and sometimes of Nephthys
+relatives:
+  - id: geb
+    kind: parent
+    name:
+      en: Geb
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut; and Seb and
+          - text: Nut brought forth Osiris
+          - text: and Set, and [sis, and Nephthys at one birth
+  - id: nut
+    kind: parent
+    name:
+      en: Nut
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set, and [sis, and Nephthys at one birth
+  - id: shu
+    kind: parent
+    name:
+      en: Shu
+    variant: v-shu
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 13
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: Then Shu and Tefnut brought forth Osiris
+          - text: and Set, ‘and Isis, and “Nephthys
+  - id: tefnut
+    kind: parent
+    name:
+      en: Tefnut
+    variant: v-shu
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 13
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: Then Shu and Tefnut brought forth Osiris
+          - text: and Set, ‘and Isis, and “Nephthys
+  - id: osiris
+    kind: sibling
+    name:
+      en: Osiris
+    ref: osiris
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 181 p. 618
+        volume: book-of-the-dead-3
+        pages:
+          - 106
+        quotes:
+          - text: sisters Isis and Nephthys come unto thee, and they
+          - text: praise thee for ever. Happy art thou, O Osiris, for
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set, and [sis, and Nephthys at one birth
+  - id: isis
+    kind: sibling
+    name:
+      en: Isis
+    ref: isis
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 128 p. 388
+        volume: book-of-the-dead-2
+        pages:
+          - 184
+        quotes:
+          - text: Tsis and unto her sister Nephthys
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set, and [sis, and Nephthys at one birth
+  - id: set
+    kind: sibling
+    name:
+      en: Set
+    ref: set
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut brought forth Osiris, and Heru-khent-an-maati
+          - text: and Set, and [sis, and Nephthys at one birth
+  - id: horus-the-elder
+    kind: sibling
+    name:
+      en: Horus the Elder
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 300
+          - 301
+          - 302
+        quotes:
+          - text: They say that when Ehea
+            page: 300
+          - text: And on the second [they say] Aroueris
+            page: 301
+          - text: On the fifth Nephthys
+            page: 302
+          - text: that he is called Elder Horus by Egyptians
+            page: 302
+  - id: set-consort
+    kind: consort
+    name:
+      en: Set
+    ref: set
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 302
+        quotes:
+          - text: Nephthys was married to Typhon
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 217
+        volume: legends-of-the-gods
+        pages:
+          - 343
+        quotes:
+          - text: Set and Nephthys are regarded as husband and wife in the
+  - id: osiris-consort
+    kind: consort
+    name:
+      en: Osiris
+    ref: osiris
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: wreath which he had left behind with Nephthys
+  - id: anubis
+    kind: child
+    name:
+      en: Anubis
+    ref: anubis
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: wreath which he had left behind with Nephthys
+          - text: exposed it immediately she bore it
+          - text: being called Anubis
+      - source: isis-and-osiris
+        passage: "38"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 337
+        quotes:
+          - text: but Nephthys Anubis clandestinely
+
+image: nephthys-statuette-met
+
+summary:
+  - id: summary-1
+    text:
+      en: Nephthys is a goddess who protects the dead and weeps for her dead brother [[egyptian/osiris|Osiris]].
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 151 p. 503–504
+        volume: book-of-the-dead-2
+        pages:
+          - 299
+          - 300
+        quotes:
+          - text: Nephthys saith
+            page: 299
+          - text: may protect thee, and my strength which protecteth
+            page: 299
+          - text: shall be behind thee for
+            page: 300
+      - source: breasted
+        passage: p. 97
+        volume: breasted
+        pages:
+          - 121
+        quotes:
+          - text: one of the many descriptions of the resurrection of Osiris
+          - text: the locks of Nephthys
+          - text: the weeping goddess hanging over the body of her dead brother
+  - id: summary-2
+    text:
+      en: She is a daughter of the earth god Geb and the sky goddess Nut, and a sister of [[egyptian/isis|Isis]].
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut; and Seb and
+          - text: Nut brought forth Osiris
+          - text: and Set, and [sis, and Nephthys at one birth
+      - source: breasted
+        passage: p. 11
+        volume: breasted
+        pages:
+          - 35
+        quotes:
+          - text: born Geb the Earth-god, and Nut the goddess of the sky, whose children were the two brothers Osiris and Set, and the sisters Isis and Nephthys
+  - id: summary-3
+    text:
+      en: Plutarch, a Greek writer, says that she was married to [[egyptian/set|Set]], who is also her brother.
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: and Set, and [sis, and Nephthys at one birth
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 302
+        quotes:
+          - text: Nephthys was married to Typhon
+  - id: summary-4
+    text:
+      en: In his story, however, she has a son, [[egyptian/anubis|Anubis]], by Osiris.
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: wreath which he had left behind with Nephthys
+          - text: exposed it immediately she bore it
+          - text: being called Anubis
+  - id: summary-5
+    text:
+      en: In the *Book of the Dead* it is she who nursed [[egyptian/horus|Horus]], the son of Isis.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 134 p. 405
+        volume: book-of-the-dead-2
+        pages:
+          - 201
+        quotes:
+          - text: god Horus to whom his mother the goddess
+          - text: Tsis hath given birth
+          - text: Nephthys hath nursed and dandled, even like Horus
+
+myths:
+  - id: mourning
+    title:
+      en: The two mourning sisters
+    claims:
+      - id: mourning-1
+        text:
+          en: The scholar Breasted quotes the Pyramid Texts, which stand on the walls inside five old pyramids.
+        cites:
+          - source: breasted
+            passage: p. 84–85
+            volume: breasted
+            pages:
+              - 108
+              - 109
+            quotes:
+              - text: The Pyramid Texts as a whole furnish us the oldest chapter in human thinking preserved to us
+                page: 108
+              - text: Written in hieroglyphic they occupy the walls of the passages, galleries, and chambers in five of the pyramids
+                page: 109
+      - id: mourning-2
+        text:
+          en: There Nephthys and [[egyptian/isis|Isis]] come as birds and find [[egyptian/osiris|Osiris]], felled to the earth by his brother Set.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: both of them being in the form of birds
+              - text: '"Isis comes, Nephthys comes'
+              - text: They have found Osiris, as his brother Set felled him to the earth in Nedyt.
+      - id: mourning-3
+        text:
+          en: Nephthys says that she has found him.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: "'I have found (him),' said Nephthys, when they saw Osiris (lying) on his side on the shore"
+      - id: mourning-4
+        text:
+          en: Another passage calls on both sisters to weep for their brother.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: embracing their brother, Osiris
+              - text: Weep for thy brother, Isis! Weep for thy brother, Nephthys!
+      - id: mourning-5
+        text:
+          en: Osiris is also told that the two have purified him and put his flesh together.
+        cites:
+          - source: breasted
+            passage: p. 32–33
+            volume: breasted
+            pages:
+              - 56
+              - 57
+            quotes:
+              - text: They say of thee, O Osiris
+                page: 56
+              - text: '"Thy libation is poured by Isis, Nephthys has purified'
+                page: 56
+              - text: thee, thy two great and mighty sisters, who have put to- gether thy flesh
+                page: 57
+      - id: mourning-6
+        text:
+          en: When he is to rise, one text says that his bandages are not bandages but the locks of Nephthys.
+        cites:
+          - source: breasted
+            passage: p. 97
+            volume: breasted
+            pages:
+              - 121
+            quotes:
+              - text: one of the many descriptions of the resurrection of Osiris
+              - text: '"Loose thy bandages! They are not bandages, they are the locks of Nephthys,"'
+      - id: mourning-7
+        text:
+          en: The scholar Müller translates a hymn in which Nephthys calls the dead king Osiris home.
+        cites:
+          - source: mueller
+            passage: p. 122–123
+            volume: mythology-of-all-races-12
+            pages:
+              - 152
+              - 153
+            quotes:
+              - text: THE DIRGE OF ISIS AND NEPHTHYS
+                page: 152
+              - text: '"Hymn sung by the two divine sisters in the house of Osiris'
+                page: 152
+              - text: "Nephthys saith:"
+                page: 153
+              - text: O good king, come to thy home!
+                page: 153
+              - text: Protecting thy funeral bed
+                page: 153
+      - id: mourning-8
+        text:
+          en: His two sisters, she says, guard his funeral bed and call him in tears.
+        cites:
+          - source: mueller
+            passage: p. 123
+            volume: mythology-of-all-races-12
+            pages:
+              - 153
+            quotes:
+              - text: "Nephthys saith:"
+              - text: Thy two sisters are beside thee Protecting thy funeral bed, Calling thee in tears.
+              - text: I am Nephthys, thy sister who loveth thee. Thine enemy is overthrown, He is no more.
+                shown:
+                  en:
+                    text: |-
+                      I am Nephthys, thy sister who loveth thee.
+                      Thine enemy is overthrown,
+                      He is no more.
+  - id: child
+    title:
+      en: The child she exposes
+    claims:
+      - id: child-1
+        text:
+          en: Plutarch tells that Osiris unites with Nephthys without knowing it, taking her for Isis.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 305
+              - 306
+            quotes:
+              - text: when [Isis] was aware that
+                page: 305
+              - text: Osiris in ignorance had fallen in love and united him- self with her sister
+                page: 306
+              - text: as with herself
+                page: 306
+              - text: wreath which he had left behind with Nephthys
+                page: 306
+      - id: child-2
+        text:
+          en: Isis learns of it and sees the proof, a wreath of honey-clover that he has left with Nephthys.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 305
+              - 306
+            quotes:
+              - text: when [Isis] was aware that
+                page: 305
+              - text: Osiris in ignorance had fallen in love
+                page: 306
+              - text: seeing as proof the honey-clover2 wreath which he had left behind with Nephthys
+                page: 306
+      - id: child-3
+        text:
+          en: Nephthys has borne a child and exposed it at once, for fear of her husband [[egyptian/set|Set]].
+        cites:
+          - source: isis-and-osiris
+            passage: 12–14
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+              - 306
+            quotes:
+              - text: Nephthys was married to Typhon
+                page: 302
+              - text: wreath which he had left behind with Nephthys
+                page: 306
+              - text: exposed it immediately she bore it, through fear of Typhon3
+                page: 306
+      - id: child-4
+        text:
+          en: Isis looks for the child, which grows up to be her guard; how it is found is told on the page of [[egyptian/anubis|Anubis]].
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 305
+              - 306
+            quotes:
+              - text: when [Isis] was aware that
+                page: 305
+              - text: she sought for the babe
+                page: 306
+              - text: it was reared and became her guard and follower, being called Anubis
+                page: 306
+      - id: child-5
+        text:
+          en: When the Nile floods more than usual and reaches the outermost land, Plutarch writes, people call it the union of Osiris with Nephthys.
+        cites:
+          - source: isis-and-osiris
+            passage: "38"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 337
+            quotes:
+              - text: And when the Nile exceeds its boundaries and overflows more than usual, and [so] consorts with the extreme districts, they call it the union of Osiris with Nephthys
+  - id: nurse
+    title:
+      en: Nurse and protector
+    claims:
+      - id: nurse-1
+        text:
+          en: In the *Book of the Dead* a dead man named Nu is called [[egyptian/horus|Horus]], whom Isis bore and Nephthys nursed.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 134 p. 405
+            volume: book-of-the-dead-2
+            pages:
+              - 201
+            quotes:
+              - text: Nu is the god Horus to whom his mother the goddess
+              - text: Tsis hath given birth
+              - text: Nephthys hath nursed and dandled, even like Horus
+      - id: nurse-2
+        text:
+          en: On the Metternich Stele, an Egyptian stone covered with spells, she comes weeping when a scorpion has stung Horus, as the page of [[egyptian/isis|Isis]] tells.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 183–185
+            volume: legends-of-the-gods
+            pages:
+              - 309
+              - 311
+            quotes:
+              - text: A scorpion hath smitten (ie. stung) him
+                page: 309
+              - text: Then came Nephthys
+                page: 311
+              - text: shedding tears and uttering cries of lamentation
+                page: 311
+              - text: what hath happened to Horus, son
+                page: 311
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxi–lxxii
+            volume: legends-of-the-gods
+            pages:
+              - 111
+              - 112
+            quotes:
+              - text: two sides of the Metternich Stele
+                page: 111
+              - text: spells, which are cut in hieroglyphics on all the parts of the stele
+                page: 112
+      - id: nurse-3
+        text:
+          en: In a hymn of the *Book of the Dead* she and Isis sing songs of joy to the rising sun god [[egyptian/ra|Ra]].
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 15–17
+            volume: book-of-the-dead-1
+            pages:
+              - 123
+              - 125
+            quotes:
+              - text: Hymn to Ra when he riseth
+                page: 123
+              - text: Isis* and Nephthys‘ salute thee
+                page: 125
+              - text: they sing unto thee songs of joy at thy rising in the
+                page: 125
+      - id: nurse-4
+        text:
+          en: They protect him in his boat with their hands.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 15–17
+            volume: book-of-the-dead-1
+            pages:
+              - 123
+              - 125
+            quotes:
+              - text: Hymn to Ra when he riseth
+                page: 123
+              - text: Isis* and Nephthys‘ salute thee
+                page: 125
+              - text: boat, they protect thee with their hands
+                page: 125
+      - id: nurse-5
+        text:
+          en: A picture in the same book shows a mummy on a bier, with Nephthys kneeling at the head and Isis at the foot.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 151 p. 503
+            volume: book-of-the-dead-2
+            pages:
+              - 299
+            quotes:
+              - text: bier, lies the mummy of the deceased
+              - text: head of the bier kneels Nephthys, and at the foot Isis
+      - id: nurse-6
+        text:
+          en: Nephthys tells the dead woman, Mut-hetep, that she has come to protect her and that her strength will be behind her for ever.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 151 p. 503–504
+            volume: book-of-the-dead-2
+            pages:
+              - 299
+              - 300
+            quotes:
+              - text: Nephthys saith
+                page: 299
+              - text: my sister Osiris Mut-hetep. I have come that
+                page: 299
+              - text: may protect thee, and my strength which protecteth
+                page: 299
+              - text: shall be behind thee for (3) ever and ever
+                page: 300
+
+variants:
+  - id: v-shu
+    of: geb
+    title:
+      en: Daughter of Shu and Tefnut
+    claims:
+      - id: v-shu-1
+        text:
+          en: In the second version of an Egyptian creation story her parents are Shu and Tefnut, in the first the parents of Geb and Nut.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 7
+            volume: legends-of-the-gods
+            pages:
+              - 133
+            quotes:
+              - text: thing which came into being from them. Shu and
+              - text: Tefnut brought forth [Seb and] Nut; and Seb and
+              - text: Nut brought forth Osiris
+              - text: and Set, and [sis, and Nephthys at one birth
+          - source: legends-of-the-gods
+            passage: p. 13
+            volume: legends-of-the-gods
+            pages:
+              - 139
+            quotes:
+              - text: Then Shu and Tefnut brought forth Osiris
+              - text: and Set, ‘and Isis, and “Nephthys
+  - id: v-anubis
+    of: anubis
+    title:
+      en: The father of Anubis
+    claims:
+      - id: v-anubis-1
+        text:
+          en: The scholar Budge calls Anubis the child of Set and Nephthys, but elsewhere leaves open whether his father was Osiris or Set.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 217
+            volume: legends-of-the-gods
+            pages:
+              - 343
+            quotes:
+              - text: Set and Nephthys are regarded as husband and wife in the
+              - text: their offspring was Anubis
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 254
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 356
+            quotes:
+              - text: Nebt-het, or Nephthys, was the daughter of Seb and Nut
+              - text: the mother of Anpu, or Anubis, either by Osiris or Set
+  - id: v-water
+    of: mourning-2
+    title:
+      en: Osiris saved from drowning
+    claims:
+      - id: v-water-1
+        text:
+          en: In another version quoted by Breasted, Horus commands Isis and Nephthys to seize Osiris and prevent him from drowning.
+        cites:
+          - source: breasted
+            passage: p. 26
+            volume: breasted
+            pages:
+              - 50
+            quotes:
+              - text: '"Isis and Nephthys saw him'
+              - text: Horus com- manded Isis and Nephthys in Busiris, that they seize upon Osiris, and that they prevent him from drowning
+      - id: v-water-2
+        text:
+          en: They bring him to land.
+        cites:
+          - source: breasted
+            passage: p. 26–27
+            volume: breasted
+            pages:
+              - 50
+              - 51
+            quotes:
+              - text: Horus com- manded Isis and Nephthys in Busiris
+                page: 50
+              - text: They turned around the head (of Osiris)
+                page: 50
+              - text: brought him to the land."
+                page: 51
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Budge counts two places called Senu and Hebet among the chief centres of her worship.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 255
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 359
+            quotes:
+              - text: The chief centres of her worship were Senu
+              - text: Hebet
+              - text: (Behbit), Per-mert
+              - text: find Nephthys playing a prominent part in connexion
+      - id: worship-2
+        text:
+          en: In several places in Egypt, he writes, Set, Nephthys and Anubis were worshipped as a triad, a group of three gods.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 114–115
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 141
+              - 142
+            quotes:
+              - text: The triad contains two gods and one goddess
+                page: 141
+              - text: triads like Osiris, Isis, and Horus
+                page: 141
+              - text: Nephthys, and Anubis
+                page: 141
+              - text: shipped in several places in Egypt
+                page: 142
+      - id: worship-3
+        text:
+          en: At Antaeopolis in Middle Egypt, according to Müller, she was linked with a god known only by the classical name Antaeus.
+        cites:
+          - source: mueller
+            passage: p. 130
+            volume: mythology-of-all-races-12
+            pages:
+              - 160
+            quotes:
+              - text: Antaeus (Antaios) is known only by this classical name
+              - text: in Middle Egypt, where he was associated with Nephthys
+      - id: worship-4
+        text:
+          en: Plutarch reports that people named her End and [[greek/aphrodite|Aphrodite]], and some also Victory.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: On the fifth Nephthys, whom they name End and Aphrodite, while some [call] her also Victory.
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Plutarch writes that Nephthys was born on the last of five days added to the year, which were kept as the birthdays of the gods.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 301
+              - 302
+            quotes:
+              - text: five days and in-duced them into the three hundred and sixty
+                page: 301
+              - text: keep as birthdays of the Gods
+                page: 301
+              - text: On the fifth Nephthys, whom they name End
+                page: 302
+      - id: festivals-2
+        text:
+          en: Budge adds that this day was unlucky.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 109
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 175
+            quotes:
+              - text: Osiris, Horus, Set, Isis, and Nephthys, were born on the five epagomenal days of the year
+              - text: first, third, and fifth of the epagomenal days were unlucky
+      - id: festivals-3
+        text:
+          en: On five days in December, he writes, two priestesses sang to Osiris in the temple of [[glossary:abydos|Abydos]].
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 259
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 363
+            quotes:
+              - text: The goddesses were personified by two priestesses
+              - text: On five days during the month of December these women took their places in the temple of Abydos
+              - text: Hail, lord Osiris
+      - id: festivals-4
+        text:
+          en: They stood for Isis and Nephthys, and each was to wear the name of one goddess on her arm.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 259
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 363
+            quotes:
+              - text: The goddesses were personified by two priestesses
+              - text: on the arm of one of them was to be a fillet inscribed " to Isis," and on the arm of the other was to be a fillet inscribed "to Nephthys."
+      - id: festivals-5
+        text:
+          en: The hymn that Müller translates was sung on the 25th day of the month Choiak.
+        cites:
+          - source: mueller
+            passage: p. 122
+            volume: mythology-of-all-races-12
+            pages:
+              - 152
+            quotes:
+              - text: THE DIRGE OF ISIS AND NEPHTHYS
+              - text: '"Hymn sung by the two divine sisters in the house of Osiris'
+              - text: in the month of Choiak,2 the twenty-fifth day
