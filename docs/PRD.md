@@ -189,4 +189,4 @@ Sources may be in any language. Those not in English or Polish are translated by
 
 For phase 1, none. The sources in `SOURCES.md` were checked on 2026-12-23: dates, and a scan of each edition.
 
-For phase 1b, the sources: `SOURCES.md` lists no book on Egyptian mythology yet. Books that pass the rule in section 8 have to be found, checked and added to the list before any Egyptian page is drafted. If too few pass, the owner decides how to go on.
+For phase 1b, none. Thirteen books on Egyptian mythology were found and checked on 2026-12-25; `SOURCES.md` lists them in a section of their own. Their text has to be in the source library before any Egyptian page is drafted.
