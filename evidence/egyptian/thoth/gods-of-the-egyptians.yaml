@@ -1,0 +1,555 @@
+god: egyptian/thoth
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/thoth --source
+      gods-of-the-egyptians --content text --count: 254 hits. Only those on
+      the pages named below were read in context
+  - how: >-
+      Read whole: vol. 1 pp. 400–427 (his own section is pp. 400–415),
+      322–327, 360–371, 466–499; vol. 2 pp. 85–87, 113–175, 202–221, 241–274
+  - how: >-
+      Every other sentence of the running text that has the name Thoth or
+      Tehuti was looked at in a list made by script; vol. 1 pp. 20, 113, 292
+      and vol. 2 pp. 33–35, 364, 375 are cited from there
+  - how: >-
+      Not harvested: passages Budge takes from the Book of the Dead, vol. 1
+      pp. 405–414 (book-of-the-dead); Thoth made the vicar of Ra, vol. 1 p.
+      370 (legends-of-the-gods has the text)
+  - how: >-
+      Left out as Budge's theory: the comparison with Marduk and with the
+      Logos (vol. 1 pp. 406–407), and the praise of vol. 1 p. 415
+coverage: partial
+unread: >-
+  The hits outside the pages named under search were seen one sentence
+  at a time only, and Plutarch's text in vol. 2 pp. 186–194 and the
+  lists of vol. 2 pp. 275–345 not at all.
+
+passages:
+  - id: n1
+    work: vol-1
+    passage: "p. 400–401"
+    volume: gods-of-the-egyptians-1
+    pages: [443, 446]
+    topics: [names, domains]
+    says: >-
+      Thoth is called lord of Khemennu, self-created, to whom none has given
+      birth, god One; he who reckons in heaven, the counter of the stars and
+      the measurer of the earth; and the heart of Ra that comes forth in the
+      form of the god Thoth.
+    quotes:
+      - text: "self-created, to whom none hath given birth"
+        page: 443
+      - text: "he who reckons in heaven, the counter of the stars"
+        page: 443
+      - text: "heart of Ra which cometh forth in the"
+        page: 443
+    names: [Thoth, Ra]
+    note: >-
+      Titles from later Egyptian inscriptions, after Lanzone. In vol. 1 p.
+      109 he is named among the brothers of the dead king who is made one
+      with Osiris.
+
+  - id: n2
+    work: vol-1
+    passage: "p. 401"
+    volume: gods-of-the-egyptians-1
+    pages: [446]
+    topics: [names, domains]
+    says: >-
+      Other titles are lord of divine words, judge of the two combatant gods
+      Horus and Set, twice great and thrice great. From the last came the
+      Trismegistos of the Greek writers.
+    quotes:
+      - text: "titles we find him called \"Twice great,\""
+        page: 446
+      - text: "From this last were derived the epithets \"Trismegistos\""
+        page: 446
+    names: [Thoth, Horus, Set, Trismegistos]
+    note: >-
+      On p. 415 Budge says that the exact meaning of 'three times great,
+      great' is unknown.
+
+  - id: n3
+    work: vol-1
+    passage: "p. 402"
+    volume: gods-of-the-egyptians-1
+    pages: [447]
+    topics: [names, symbols]
+    says: >-
+      The name Tehuti seems to come from tehu, supposed to be the oldest
+      name of the ibis in Egypt. The Egyptians themselves seem to have
+      linked it with the word tekh, a weight.
+    quotes:
+      - text: "appears to be derived from the supposed oldest name of the ibis in Egypt"
+        page: 447
+      - text: "A derivation of the name which appears to have been favoured by the Egyptians connected it with the word"
+        page: 447
+    names: [Thoth, Tehuti]
+    note: >-
+      Two derivations, neither certain. The word for a weight is spoiled in
+      the stored text ('tehh'); 'tekh' stands a few lines on.
+
+  - id: n4
+    work: vol-1
+    passage: "p. 402–403"
+    volume: gods-of-the-egyptians-1
+    pages: [447, 450]
+    topics: [names]
+    says: >-
+      Other names of Thoth were A, Sheps, lord of Khemennu, Asten, Khenti
+      and Mehi; the commonest of all was hab, ibis.
+    quotes:
+      - text: "Other names given to Thoth were"
+        page: 447
+      - text: "The commonest name given to Thoth is"
+        page: 450
+    names: [Thoth, A, Sheps, Asten, Khenti, Mehi]
+    note: >-
+      The word for ibis is spoiled in the stored text ('hah'); 'hab' and
+      'habi' stand on p. 370.
+
+  - id: d1
+    work: vol-1
+    passage: "p. 401"
+    volume: gods-of-the-egyptians-1
+    pages: [446]
+    topics: [domains]
+    says: >-
+      Thoth was the inventor and god of all arts and sciences, lord of books
+      and scribe of the gods, mighty in speech. He was held to be the author
+      of many of the works that gave the dead everlasting life.
+    quotes:
+      - text: "he was the inventor and god of all arts and sciences"
+        page: 446
+      - text: "the author of many of the funeral works by which the deceased gained everlasting life"
+        page: 446
+    names: [Thoth]
+
+  - id: d2
+    work: vol-1
+    passage: "p. 407"
+    volume: gods-of-the-egyptians-1
+    pages: [454]
+    topics: [domains, myth]
+    story: creation
+    says: >-
+      Thoth was the heart and the tongue of Ra: the reason of the god and
+      the means by which his will became speech. He spoke the words by which
+      heaven and earth were made.
+    quotes:
+      - text: "he was held to be both the heart and the tongue of Ra"
+        page: 454
+      - text: "He spoke the words which resulted in the creation of the heavens and the earth"
+        page: 454
+    names: [Thoth, Ra]
+    note: >-
+      Budge's summary; he names no text here.
+
+  - id: d3
+    work: vol-1
+    passage: "p. 407"
+    volume: gods-of-the-egyptians-1
+    pages: [454]
+    topics: [myth, domains]
+    story: birth-of-horus
+    says: >-
+      Thoth taught Isis the words with which she gave life again to the dead
+      body of Osiris, so that he could beget a child by her, and the
+      formulas that brought back her son Horus after a scorpion had stung
+      him to death.
+    quotes:
+      - text: "he taught Isis the words which enabled her to revivify the dead body of Osiris"
+        page: 454
+      - text: "brought back her son Horus to life after he had been stung to death by a scorpion"
+        page: 454
+    names: [Thoth, Isis, Osiris, Horus]
+    note: >-
+      The texts are in legends-of-the-gods (Metternich Stele).
+
+  - id: d4
+    work: vol-1
+    passage: "p. 407–408"
+    volume: gods-of-the-egyptians-1
+    pages: [454, 455]
+    topics: [domains]
+    says: >-
+      His knowledge and reckoning measured out the heavens and planned the
+      earth; his will kept the forces of heaven and earth in balance. He
+      directed the movements of the heavenly bodies, their times and
+      seasons.
+    quotes:
+      - text: "His knowledge and powers of calculation measured out the heavens, and planned the earth"
+        page: 454
+      - text: "the motions of the heavenly bodies and their times and seasons"
+        page: 455
+    names: [Thoth]
+
+  - id: d5
+    work: vol-1
+    passage: "p. 408"
+    volume: gods-of-the-egyptians-1
+    pages: [455]
+    topics: [domains, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the judgment of the dead Thoth is the recording scribe. The gods
+      accept his decision and report it to Osiris. The testing of the soul
+      is called the weighing of words, not of actions.
+    quotes:
+      - text: "it is his decision which is accepted by the gods, who ratify the same and report it to Osiris"
+        page: 455
+      - text: "the \" weighing of words,\""
+        page: 455
+    names: [Thoth, Osiris]
+    note: >-
+      Budge describes the judgment scene of the Book of the Dead.
+
+  - id: d6
+    work: vol-1
+    passage: "p. 409"
+    volume: gods-of-the-egyptians-1
+    pages: [458]
+    topics: [domains]
+    says: >-
+      The words that Thoth taught opened the secret gates to the dead, gave
+      them food, drink and clothes, drove off evil spirits and let them know
+      the hidden names of the monsters of the Underworld.
+    quotes:
+      - text: "The formulae of Thoth opened the secret pylons for him"
+        page: 458
+      - text: "the power to know the secret or hidden names of the monsters of the Underworld"
+        page: 458
+    names: [Thoth]
+
+  - id: d7
+    work: vol-1
+    passage: "p. 409"
+    volume: gods-of-the-egyptians-1
+    pages: [458]
+    topics: [domains, other]
+    says: >-
+      The whole Book of the Dead was held to be the work of Thoth, and some
+      chapters he wrote with his own fingers. In the late Book of Breathings
+      he comes to the dead man and writes the book for him with his own
+      fingers.
+    quotes:
+      - text: "wrote with his own fingers"
+        page: 458
+      - text: "cometh to thee, and he writeth for thee"
+        page: 458
+    names: [Thoth]
+    note: >-
+      The second quote is from the Book of Breathings, which is in none of
+      our other books.
+
+  - id: d8
+    work: vol-1
+    passage: "p. 412"
+    volume: gods-of-the-egyptians-1
+    pages: [461]
+    topics: [domains, names, appearance]
+    says: >-
+      As Moon-god he is Aah-Tehuti, called great god, lord of heaven, king
+      of the gods, maker of eternity. He is shown as a mummy with the
+      crescent moon on his head and the lock of youth, or as a bearded mummy
+      with two faces, perhaps for the waxing and the waning moon.
+    quotes:
+      - text: "in his capacity of measurer and regulator of times and seasons, that is to say, as the Moon-god"
+        page: 461
+      - text: "on his head is the crescent moon"
+        page: 461
+      - text: "the periods of the waxing and the waning of the moon"
+        page: 461
+    names: [Thoth, Aah-Tehuti, Aah-Tehdti]
+    note: >-
+      The compound name is spoiled in the stored text here; 'Aah-Tehuti'
+      stands on pp. 412–413. The reading of the two faces is Budge's
+      ('presumably').
+
+  - id: d9
+    work: vol-1
+    passage: "p. 413"
+    volume: gods-of-the-egyptians-1
+    pages: [464]
+    topics: [domains, symbols, other]
+    says: >-
+      Aah-Tehuti stands for the new moon and Thoth as Moon-god for the moon
+      all through the month; the eye of Thoth is the full moon, as the eye
+      of Ra is the midday sun. A picture shows a stairway of fourteen steps,
+      the first fourteen days of the month, with fourteen gods at its foot.
+    quotes:
+      - text: "symbolizes the new moon"
+        page: 464
+      - text: "the moon during the whole month"
+        page: 464
+      - text: "which are intended to represent the first fourteen days of the month"
+        page: 464
+    names: [Aah-Tehuti, Thoth, Ra, Tem]
+
+  - id: d10
+    work: vol-1
+    passage: "p. 414"
+    volume: gods-of-the-egyptians-1
+    pages: [465]
+    topics: [domains, names]
+    says: >-
+      The Greeks took Thoth for their own Hermes. They called him the
+      inventor of astronomy, numbers, geometry, medicine and botany, the
+      founder of worship and government, and the inventor of letters,
+      reading, writing and oratory.
+    quotes:
+      - text: "whom they identified with their own Hermes"
+        page: 465
+      - text: "he invented figures, and the letters of the alphabet, and the arts of reading, writing, and oratory in all its branches"
+        page: 465
+    names: [Thoth, Hermes]
+    note: >-
+      What the Greeks said. Clement of Alexandria counts forty-two books of
+      Thoth (pp. 414–415).
+
+  - id: a1
+    work: vol-1
+    passage: "p. 401–402"
+    volume: gods-of-the-egyptians-1
+    pages: [446, 447]
+    topics: [appearance, symbols]
+    says: >-
+      Thoth usually has a human body and the head of an ibis, or he is an
+      ibis. As the reckoner of times and seasons he wears the crescent moon
+      and disk; he is also seen with the atef crown or the crowns of the
+      South and the North. As scribe he holds the reed and the palette.
+    quotes:
+      - text: "Usually he appears in human form with the head of an ibis, but he also appears as an ibis"
+        page: 446
+      - text: "he has upon his head the crescent moon and disk"
+        page: 447
+      - text: "he holds in his hands the writing reed and palette of the scribe"
+        page: 447
+    names: [Thoth]
+
+  - id: a2
+    work: vol-1
+    passage: "p. 403"
+    volume: gods-of-the-egyptians-1
+    pages: [450]
+    topics: [appearance, symbols]
+    says: >-
+      One of his commonest forms is the dog-headed ape. In the judgment
+      scene it sits on top of the balance, watches the pointer and tells the
+      ibis-headed Thoth when the beam is level. It often carries the
+      crescent moon and disk on its head.
+    quotes:
+      - text: "one of his commonest forms is the dog-headed ape"
+        page: 450
+      - text: "his duty is to watch the pointer, and tell the ibis-headed Thoth when the beam is exactly level"
+        page: 450
+    names: [Thoth]
+    note: >-
+      On p. 20 Budge calls the ape the companion of Thoth, not a form of
+      him.
+
+  - id: s1
+    work: vol-2
+    passage: "p. 375"
+    volume: gods-of-the-egyptians-2
+    pages: [491]
+    topics: [symbols, worship]
+    says: >-
+      The ibis was linked with the Moon and with Thoth; the centre of its
+      worship in very early times was Khemennu, or Hermopolis.
+    quotes:
+      - text: "where the bird was associated with the Moon and with Thoth, the scribe of the gods"
+        page: 491
+    names: [Thoth]
+
+  - id: w1
+    work: vol-1
+    passage: "p. 401"
+    volume: gods-of-the-egyptians-1
+    pages: [446]
+    topics: [worship]
+    says: >-
+      The chief shrine of Thoth was in Khemennu, which the Greeks called
+      Hermopolis and the Arabs Eshmunen. He also had shrines at Abydos and
+      in other towns.
+    quotes:
+      - text: "The chief shrine of the god was in Khemennu"
+        page: 446
+      - text: "but he also had shrines in Abydos"
+        page: 446
+    names: [Thoth]
+
+  - id: w2
+    work: vol-1
+    passage: "p. 403–404"
+    volume: gods-of-the-egyptians-1
+    pages: [450, 451]
+    topics: [other, worship]
+    says: >-
+      At Hermopolis Thoth was the head of the company of the gods of the
+      city, eight in number: Nu and Nut, Hehu and Hehut, Kek and Keket, Kerh
+      and Kerhet, four pairs, each a god and a goddess. The city was famous
+      for the high ground on which Ra rested when he first rose.
+    quotes:
+      - text: "Here he was regarded as the head of the company of the gods of the city"
+        page: 450
+      - text: "Nu and Nut, Hehu and Hehut, Kek and Keket, and Kerh and Kerhet"
+        page: 450
+    names: [Thoth, Nu, Nut, Hehu, Hehut, Kek, Keket, Kerh, Kerhet, Ra]
+    note: >-
+      The Eight of Hermopolis. The last pair is also called Nau and Nait.
+      Scholars differ on their age (p. 404).
+
+  - id: w3
+    work: vol-1
+    passage: "p. 292"
+    volume: gods-of-the-egyptians-1
+    pages: [319]
+    topics: [other, worship, variant]
+    says: >-
+      There is no proof that Thoth led the Eight of Hermopolis from the
+      beginning. Budge thinks that the priests took over the ancient company
+      and put their own local god at its head.
+    quotes:
+      - text: "But there is no proof whatsoever that Thoth was the original leader of this company of gods"
+        page: 319
+      - text: "appointed their own local god Thoth to be their head"
+        page: 319
+    names: [Thoth]
+    note: >-
+      Budge's opinion; disagrees with vol. 1 p. 113, where the Eight 'with
+      their leader Tehuti, or Thoth' form one of the oldest companies of
+      gods in all Egypt.
+
+  - id: w4
+    work: vol-1
+    passage: "p. 405–406"
+    volume: gods-of-the-egyptians-1
+    pages: [452, 453]
+    topics: [worship]
+    says: >-
+      One of the chief sanctuaries of Thoth in Hermopolis was called the
+      House of the Net; a net, or the sign of one, was kept and honoured
+      there.
+    quotes:
+      - text: "which was one of the chief sanctuaries of the god, and was situated in Hermopolis"
+        page: 452
+      - text: "temple where a net was preserved and venerated"
+        page: 453
+    names: [Thoth]
+    note: >-
+      What the net meant is not told; Budge guesses at a net of Ra (pp.
+      406–407).
+
+  - id: m1
+    work: vol-1
+    passage: "p. 405"
+    volume: gods-of-the-egyptians-1
+    pages: [452]
+    topics: [myth, domains]
+    story: horus-and-set
+    says: >-
+      In all the fights between the gods of light and darkness Thoth was the
+      umpire, who kept either god from winning outright and destroying the
+      other. When Horus had cut off his mother's head because she had
+      interfered, Thoth gave her a cow's head in its place.
+    quotes:
+      - text: "Thoth was the arbiter, and his duty was to prevent either god from gaining a decisive victory"
+        page: 452
+      - text: "it was Thoth who gave her a cow's head in place of her own"
+        page: 452
+    names: [Thoth, Horus, Set, Isis]
+    note: >-
+      The cow's head is in the Fourth Sallier Papyrus (vol. 2 p. 212).
+
+  - id: m2
+    work: vol-1
+    passage: "p. 405"
+    volume: gods-of-the-egyptians-1
+    pages: [452]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      When the Eye of Ra, the Sun, fought with Set, Set threw clouds over
+      it. Thoth swept them away and brought the Eye back to its lord alive,
+      whole and sound.
+    quotes:
+      - text: "this evil power managed to cast clouds over it, and it was Thoth who swept them away"
+        page: 452
+    names: [Thoth, Ra, Set]
+    note: >-
+      Budge refers to chapter 17 of the Book of the Dead.
+
+  - id: c1
+    work: vol-1
+    passage: "p. 400"
+    volume: gods-of-the-egyptians-1
+    pages: [443]
+    topics: [consorts, siblings, other]
+    says: >-
+      Thoth and Maat stand one on each side of Ra in his boat and share in
+      steering its course. They were with him when he first rose from the
+      abyss of Nu. Maat may be thought of as the female counterpart of
+      Thoth.
+    quotes:
+      - text: "stand one on each side of the great god in his boat"
+        page: 443
+      - text: "Maat may be considered the female counterpart of Thoth"
+        page: 443
+    names: [Thoth, Maat, Ra]
+    note: >-
+      'Female counterpart' is Budge's term; no text is quoted that calls her
+      his wife.
+
+  - id: c2
+    work: vol-1
+    passage: "p. 421"
+    volume: gods-of-the-egyptians-1
+    pages: [476]
+    topics: [consorts, worship]
+    says: >-
+      The goddess Nehemauait was linked with Thoth. She was the holy and
+      mighty lady in Khemennu, the goddess of the great temple in his city.
+    quotes:
+      - text: "she was the goddess of the great temple in the city of Thoth"
+        page: 476
+    names: [Nehemauait, Thoth]
+    note: >-
+      On p. 427 she is called his female counterpart at Hermopolis Parva, in
+      the Delta.
+
+  - id: c3
+    work: vol-1
+    passage: "p. 423–424"
+    volume: gods-of-the-egyptians-1
+    pages: [480, 481]
+    topics: [consorts, other]
+    says: >-
+      In his work as god of letters and learning Thoth has beside him a
+      goddess whose name is read Sefkhet-aabut or Sesheta. She wears a
+      panther skin, holds palette and reed, and is called lady of the house
+      of books.
+    quotes:
+      - text: "his duties as the god of letters and learning, was the goddess"
+        page: 481
+      - text: "the great one, the lady of the house of books"
+        page: 481
+    names: [Thoth, Sefkhet-aabut, Sesheta]
+    note: >-
+      Budge calls both readings of the name 'merely guesses'. In a text on
+      p. 426 she calls Thoth her brother.
+
+silent:
+  - topic: parents
+    how: >-
+      Titles call him self-created, 'to whom none hath given birth' (vol. 1
+      p. 400); no father or mother is named on the pages read.
+  - topic: children
+    how: >-
+      Nothing on the pages read or in the sentences seen.
+  - topic: festivals
+    how: >-
+      Only a 'Day of Thoth' in a list, vol. 2 p. 320.

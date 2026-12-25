@@ -1,0 +1,568 @@
+god: egyptian/ra
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/ra --source gods-of-the-egyptians
+      --content text --count: 1283 hits. Only those on the pages named below
+      were read in context
+  - how: >-
+      Read whole: vol. 1 pp. 322–371 (his own chapters), 174–178, 204–206,
+      256–259, 400–443, 466–499; vol. 2 pp. 85–87, 113–175, 202–221, 241–274
+  - how: >-
+      Not harvested because legends-of-the-gods has the text: Ra and Isis
+      (vol. 1 pp. 360–363, 372–387), the destruction of mankind and Ra's
+      going up to heaven (vol. 1 pp. 363–371, 388–399), the creation by
+      Neb-er-tcher. The hymns of vol. 1 pp. 335–339 and 351–352 are from
+      papyri of the Book of the Dead and are left to book-of-the-dead
+  - how: >-
+      Left out as Budge's theory: the Asiatic origin of the cult (vol. 1 pp.
+      334–335), the comparison with Marduk (p. 327) and with the God of the
+      Bible (p. 348), the origin of the name (p. 322)
+coverage: partial
+unread: >-
+  The greater part of the hits: the Book of the Gates and the Book of
+  what is in the Underworld hour by hour (vol. 1 pp. 178–262, of which
+  only the pages named were read), the chapter on creation (vol. 1 pp.
+  282–321) and most of vol. 2, Amen-Ra apart.
+
+passages:
+  - id: n1
+    work: vol-1
+    passage: "p. 322"
+    volume: gods-of-the-egyptians-1
+    pages: [351]
+    topics: [names, domains]
+    says: >-
+      Ra is the name of the god of the sun, who was held to be the maker of
+      everything in the visible world, of the gods, of heaven and of the
+      Tuat, the Underworld. The first meaning of the name is unknown.
+    quotes:
+      - text: "who was regarded as the maker and creator of everything which we see in the visible world around us"
+        page: 351
+      - text: "the original meaning of his name is unknown"
+        page: 351
+    names: [Ra]
+    note: >-
+      Budge adds that at one time the word seems to have been taken to mean
+      creative power.
+
+  - id: a1
+    work: vol-1
+    passage: "p. 322–323"
+    volume: gods-of-the-egyptians-1
+    pages: [351, 352]
+    topics: [appearance, symbols]
+    says: >-
+      Ra usually has the body of a man and the head of a hawk; sometimes he
+      is a hawk. On his head he wears the disk of the sun with the serpent
+      khut round it. He holds the sign of life in his right hand and a
+      sceptre in his left, and a tail hangs from his belt.
+    quotes:
+      - text: "usually depicted with the body of a man and the head of a hawk, but sometimes he is represented in the form of a hawk"
+        page: 351
+      - text: "the disk of the sun encircled by"
+        page: 351
+      - text: "a sceptre, 1, in his left"
+        page: 352
+    names: [Ra]
+
+  - id: m1
+    work: vol-1
+    passage: "p. 323"
+    volume: gods-of-the-egyptians-1
+    pages: [352]
+    topics: [myth, birth]
+    story: creation
+    says: >-
+      Creation began when the disk of Ra appeared above the waters of the
+      world-ocean; with his first rising time began. Of a very old thing the
+      Egyptians said that it had been there since the time of Ra.
+    quotes:
+      - text: "the first act of creation was the appearance of his disk above the waters of the world-ocean ; with his first rising time began"
+        page: 352
+      - text: "since the time of Ra"
+        page: 352
+    names: [Ra]
+    note: >-
+      Budge's summary.
+
+  - id: s1
+    work: vol-1
+    passage: "p. 323"
+    volume: gods-of-the-egyptians-1
+    pages: [352]
+    topics: [symbols, domains]
+    says: >-
+      Ra crossed the waters of the sky in two boats: the morning boat was
+      called Matet, becoming strong, the evening boat Semktet, becoming
+      weak. Maat had laid down his course at the creation.
+    quotes:
+      - text: "The morning boat of the sun was called Matet"
+        page: 352
+      - text: "the name of the evening boat was Semktet"
+        page: 352
+      - text: "was thought to have been defined at creation by the goddess called Maat"
+        page: 352
+    names: [Ra, Maat]
+    note: >-
+      Elsewhere the boats are also spelled Atet and Sektet (pp. 335–338). By
+      one opinion he changed boats every hour (pp. 323–324).
+
+  - id: m2
+    work: vol-1
+    passage: "p. 324"
+    volume: gods-of-the-egyptians-1
+    pages: [353]
+    topics: [other, myth]
+    story: war-of-apophis
+    says: >-
+      Thoth and Maat set the course of the boat of Ra and stood on either
+      side of Horus, who steered. Two pilot fishes, Abtu and Ant, swam
+      before it. Monsters tried to stop it, the serpent Apep, Sebau and Nak;
+      the greatest and most wicked was Apep, the darkness of the darkest
+      hour of the night.
+    quotes:
+      - text: "the course was set by Thoth and his female counterpart Maat"
+        page: 353
+      - text: "the greatest and most wicked was Apep"
+        page: 353
+      - text: "a personification of the darkness of the darkest hour of the night"
+        page: 353
+    names: [Ra, Thoth, Maat, Horus, Apep, Sebau, Nak]
+
+  - id: m3
+    work: vol-1
+    passage: "p. 325–326"
+    volume: gods-of-the-egyptians-1
+    pages: [354, 355]
+    topics: [worship, myth]
+    story: war-of-apophis
+    says: >-
+      The Books of Overthrowing Apep were recited every day in the temple of
+      Amen-Ra at Thebes. They have chapters of spitting on Apep, trampling
+      him with the left foot, spearing, chaining, cutting and burning him.
+      He was cursed by every one of his names.
+    quotes:
+      - text: "this work was recited daily in the temple of Amen-Ra at Thebes"
+        page: 354
+      - text: "Chapter of spitting upon Apep"
+        page: 354
+      - text: "it was necessary to curse him by each and every name by which he was known"
+        page: 355
+    names: [Amen-Ra, Apep, Ra]
+    note: >-
+      The Papyrus of Nesi-Amsu.
+
+  - id: c1
+    work: vol-1
+    passage: "p. 328"
+    volume: gods-of-the-egyptians-1
+    pages: [357]
+    topics: [consorts, names]
+    says: >-
+      From the Fifth Dynasty Ra has a female counterpart, Rat, later called
+      Rat of the two lands, lady of heaven, mistress of the gods. She is a
+      woman with a disk, horns and a uraeus on her head.
+    quotes:
+      - text: "a female counterpart, who was the mother of the gods, was assigned to him"
+        page: 357
+      - text: "She is depicted in the form of a woman who wears on her head a disk with horns and a uraeus"
+        page: 357
+    names: [Ra, Rat, Rat-taiut]
+    note: >-
+      Named in the Pyramid Texts, Unas line 253. In vol. 1 p. 429 Hathor is
+      his principal female counterpart.
+
+  - id: w1
+    work: vol-1
+    passage: "p. 328"
+    volume: gods-of-the-egyptians-1
+    pages: [357]
+    topics: [worship]
+    says: >-
+      The home and centre of the worship of Ra was the city of Annu, the On
+      of the Hebrews and the Heliopolis of the Greeks, about five miles
+      north-east of Cairo. The Egyptians believed that Ra bathed there every
+      day at sunrise in a lake or pool.
+    quotes:
+      - text: "The home and centre of the worship of Ra in Egypt during dynastic times was the city called Annu"
+        page: 357
+      - text: "the ancient Egyptians also believed that Ra bathed each day at sunrise in a certain lake or pool"
+        page: 357
+    names: [Ra]
+
+  - id: w2
+    work: vol-1
+    passage: "p. 329"
+    volume: gods-of-the-egyptians-1
+    pages: [360]
+    topics: [myth, children, worship]
+    story: birth-of-the-three-kings
+    says: >-
+      The Westcar Papyrus makes User-ka-f, first king of the Fifth Dynasty,
+      and the two kings after him the sons of Ra by Rut-tetet, a priest's
+      wife. User-ka-f was high priest of Ra and the first to call himself
+      son of the Sun, as every later king did.
+    quotes:
+      - text: "were the sons of the god Ra by Rut-tetet, the wife of a priest"
+        page: 360
+      - text: "he was the first to add \" son of the Sun \" to the titles of Egyptian monarchs"
+        page: 360
+    names: [Ra, Rut-tetet, User-ka-f, Sahu-Ra, Kakaa]
+    note: >-
+      An ancient tale summarised by Budge after Erman. New story label:
+      birth-of-the-three-kings.
+
+  - id: w3
+    work: vol-1
+    passage: "p. 329–330"
+    volume: gods-of-the-egyptians-1
+    pages: [360, 361]
+    topics: [children, worship, other]
+    says: >-
+      Ra was believed once to have ruled over Egypt, and every king was held
+      to have his blood. Reliefs at Der al-Bahari and Luxor show how Ra or
+      Amen-Ra took the form of the reigning king, visited the queen and
+      became the father of her child.
+    quotes:
+      - text: "Ra had once ruled over Egypt"
+        page: 360
+      - text: "the god took upon himself the form of the reigning king of Egypt, and that he visited the queen in her chamber"
+        page: 360
+    names: [Ra, Amen-Ra, Hatshepset, Amen-hetep III]
+
+  - id: w4
+    work: vol-1
+    passage: "p. 330"
+    volume: gods-of-the-egyptians-1
+    pages: [361]
+    topics: [worship, symbols]
+    says: >-
+      Usertsen I built a temple at Heliopolis for Ra and two of his forms,
+      Horus and Temu, who were thought to live in the bull Mnevis, and set
+      up two great granite obelisks before it. The bull was worshipped there
+      as Apis was at Memphis.
+    quotes:
+      - text: "who were supposed to be incarnate in the famous Bull of Mnevis"
+        page: 361
+      - text: "he set up two massive granite obelisks"
+        page: 361
+    names: [Ra, Horus, Temu, Mnevis]
+
+  - id: w5
+    work: vol-1
+    passage: "p. 331"
+    volume: gods-of-the-egyptians-1
+    pages: [364]
+    topics: [worship]
+    says: >-
+      The stele of King Piankhi tells how he washed his face at Heliopolis
+      in the milk of Nu in which Ra used to wash his face, brought offerings
+      at sunrise, went up the steps alone, opened the doors of the shrine
+      and saw his father Ra, and sealed the doors again.
+    quotes:
+      - text: "milk of Nu wherein Ra was wont to"
+        page: 364
+      - text: "he saw his father Ra in Het-Benbenet"
+        page: 364
+    names: [Ra, Tern]
+    note: >-
+      An ancient text in Budge's translation, the Stele of Piankhi; in none
+      of our other books. 'Tern' is Tem.
+
+  - id: w6
+    work: vol-1
+    passage: "p. 332"
+    volume: gods-of-the-egyptians-1
+    pages: [365]
+    topics: [worship, symbols]
+    says: >-
+      The sacred boats of Ra stood in a wooden shrine with two doors at the
+      top of a flight of steps. The Matet boat held a hawk-headed figure of
+      Ra, the Sektet boat one with a man's head.
+    quotes:
+      - text: "the Matet boat contained a hawk-headed figure of Ra, and that the Sektet boat contained a man-headed figure of Ra"
+        page: 365
+    names: [Ra]
+    note: >-
+      Budge's conclusion from the stele and from pictures. The steps stood
+      for the high ground at Khemennu on which Ra first stood.
+
+  - id: d1
+    work: vol-1
+    passage: "p. 333"
+    volume: gods-of-the-egyptians-1
+    pages: [366]
+    topics: [domains, other]
+    says: >-
+      The priests of Heliopolis taught that Ra stood above all the gods and
+      was the head of every company of gods. The souls of the blessed went
+      to the boat of Ra; there they lived on light, clothed in light, safe
+      from every enemy.
+    quotes:
+      - text: "pro- claimed the absolute sovereignty of Ra among the gods"
+        page: 366
+      - text: "that food was light. They were apparelled in light"
+        page: 366
+    names: [Ra, Osiris]
+    note: >-
+      The chief authority is the Pyramid Texts.
+
+  - id: d2
+    work: vol-1
+    passage: "p. 339"
+    volume: gods-of-the-egyptians-1
+    pages: [374]
+    topics: [names, domains, other]
+    says: >-
+      In the Seventy-five Praises of Ra, written on the walls of royal tombs
+      at Thebes, he is called exalted Sekhem (power), lord of the hidden
+      circles of the Tuat, bringer of forms, who rests in secret places.
+    quotes:
+      - text: "found inscribed on the walls of royal tombs of the XlXth and XXth Dynasties at Thebes"
+        page: 374
+      - text: "lord of the hidden \" circles [of the Tuat], bringer of forms"
+        page: 374
+    names: [Ra, Sekhem]
+    note: >-
+      An ancient text, the Litany of Ra, in Budge's translation (pp.
+      339–348) after Naville; in none of our other books.
+
+  - id: d3
+    work: vol-1
+    passage: "p. 340–341"
+    volume: gods-of-the-egyptians-1
+    pages: [375, 376]
+    topics: [names, other]
+    says: >-
+      Many of the Praises make Ra one with another god: he is the body of
+      Temu, of Shu, Tefnut, Seb, Nut, Isis, Nephthys and Horus.
+    quotes:
+      - text: "thou art indeed the body of Temu"
+        page: 375
+      - text: "thou art indeed the \" bodies of Tefnut"
+        page: 376
+    names: [Ra, Temu, Shu, Tefnut, Seb, Nut, Isis, Nephthys, Horus]
+    note: >-
+      The Litany of Ra, praises 11 to 19.
+
+  - id: d4
+    work: vol-1
+    passage: "p. 344–345"
+    volume: gods-of-the-egyptians-1
+    pages: [379, 380]
+    topics: [domains, other]
+    says: >-
+      Praise 51 calls Ra the maker of the circles of the Underworld, who
+      created what exists and what does not, the dead, the gods and the
+      spirits. Praise 56 calls him the Great Cat, the avenger of the gods
+      and the judge of words.
+    quotes:
+      - text: "hast created \" the things which exist, and the things which do not exist"
+        page: 379
+      - text: "thou art the \" Great Cat, the avenger of the gods, and the judge of words"
+        page: 380
+    names: [Ra]
+    note: >-
+      The Litany of Ra.
+
+  - id: d5
+    work: vol-1
+    passage: "p. 348–349"
+    volume: gods-of-the-egyptians-1
+    pages: [383, 386]
+    topics: [domains, parents, other]
+    says: >-
+      Budge sums up the hymns: Ra was one, maker of gods and men, creator of
+      heaven, earth and the Underworld, self-begotten and self-created, the
+      source of life and light, the enemy of darkness and evil, god of the
+      living and of the dead.
+    quotes:
+      - text: "he was self-begotten, self-created, and self-produced"
+        page: 383
+      - text: "for he was not only the god of the living but also the god of the dead"
+        page: 383
+    names: [Ra, Osiris]
+    note: >-
+      The same page calls him the father of Osiris.
+
+  - id: t1
+    work: vol-1
+    passage: "p. 349"
+    volume: gods-of-the-egyptians-1
+    pages: [386]
+    topics: [names, domains, appearance, worship]
+    says: >-
+      Tem, Temu or Atem was first the local god of Heliopolis and then a
+      form of Ra, the setting sun. He is always shown as a man, usually with
+      the crowns of the South and North.
+    quotes:
+      - text: "was originally the local god of the city of Annu, or Heliopolis"
+        page: 386
+      - text: "one of the forms of the great Sun-god Ra, and to be the personification of the setting sun"
+        page: 386
+      - text: "always represented in human form and with a human head"
+        page: 386
+    names: [Tem, Temu, Atem, Ra]
+    note: >-
+      Tem, joined with Ra as Ra-Tem. P. 353 says that at Pithom he was
+      probably worshipped as a huge serpent.
+
+  - id: t2
+    work: vol-1
+    passage: "p. 352"
+    volume: gods-of-the-egyptians-1
+    pages: [391]
+    topics: [names, domains, variant]
+    says: >-
+      In the myth of Ra and Isis Ra says that he is Khepera in the morning,
+      Ra at noon and Temu in the evening.
+    quotes:
+      - text: "I am Khepera \"in the morning, and Ra at noonday, and Temu in the evening"
+        page: 391
+    names: [Ra, Khepera, Temu, Tem]
+    note: >-
+      The text itself is in legends-of-the-gods. In other passages Budge
+      cites Tem is the first god, coupled with forms of the rising sun (p.
+      353).
+
+  - id: t3
+    work: vol-1
+    passage: "p. 355"
+    volume: gods-of-the-egyptians-1
+    pages: [396]
+    topics: [names, appearance, symbols, myth]
+    story: creation
+    says: >-
+      The third form of the Sun-god was Khepera, the self-produced, whose
+      sign was the beetle. He is usually a man with a beetle on his head, or
+      with a beetle in place of the head.
+    quotes:
+      - text: "whose type and symbol was a beetle ; he is usually represented in human form with a beetle upon the head"
+        page: 396
+      - text: "from out of the primeval watery mass of Nu"
+        page: 396
+    names: [Khepera, Ra, Nu, Shu, Tefnut]
+    note: >-
+      Khepera as a form of Ra.
+
+  - id: t4
+    work: vol-1
+    passage: "p. 356–357"
+    volume: gods-of-the-egyptians-1
+    pages: [397, 400]
+    topics: [symbols, domains]
+    says: >-
+      The beetle rolls along a ball that holds its eggs, and the Egyptians
+      compared it with the ball of the sun rolling across the sky. Khepera
+      stood for the rising again of the body, and so they laid scarabs in
+      the tombs and on the dead.
+    quotes:
+      - text: "which seemed to be rolled across the sky daily, and which was the source of all life"
+        page: 397
+      - text: "placing them in the tombs and on the bodies of the dead"
+        page: 400
+    names: [Khepera, Ra]
+    note: >-
+      That this idea lies behind the custom is Budge's explanation.
+
+  - id: v1
+    work: vol-1
+    passage: "p. 206"
+    volume: gods-of-the-egyptians-1
+    pages: [233]
+    topics: [myth, appearance]
+    story: night-voyage-of-ra
+    says: >-
+      The Book of what is in the Underworld follows Ra through the twelve
+      hours of the night. In the first hour he is no longer the sun of day
+      but a dead god, a body called Af, flesh, with the head of a ram and a
+      disk on it.
+    quotes:
+      - text: "he is the sun of night"
+        page: 233
+      - text: "is represented with the head of a ram surmounted by a solar disk"
+        page: 233
+    names: [Ra, Af]
+    note: >-
+      An ancient text, the Shat Am Tuat, summarised by Budge from its
+      Abridgment; in none of our other books.
+
+  - id: v2
+    work: vol-1
+    passage: "p. 257"
+    volume: gods-of-the-egyptians-1
+    pages: [284]
+    topics: [myth, birth]
+    story: night-voyage-of-ra
+    says: >-
+      In the twelfth hour twelve gods pull the boat of Ra through the body
+      of a serpent. It goes in at the tail in deep darkness and comes out at
+      the mouth in daylight; the god goes in old and dead and comes out
+      young and alive as Khepera.
+    quotes:
+      - text: "The boat enters the serpent at his tail in deep darkness, and passing through his body emerges through the mouth into the light of day"
+        page: 284
+      - text: "not only alive, but made young again, and appears in the sky under the form of Khepera"
+        page: 284
+    names: [Ra, Af, Khepera]
+    note: >-
+      The Shat Am Tuat. The souls of the blessed who pull the boat are made
+      young with him.
+
+  - id: h1
+    work: vol-1
+    passage: "p. 435"
+    volume: gods-of-the-egyptians-1
+    pages: [500]
+    topics: [consorts, children, other]
+    says: >-
+      Hathor was both the wife and the daughter of Ra. As the star Sothis
+      she went with him into his boat on the first day of the year and took
+      her place like a crown on his forehead.
+    quotes:
+      - text: "both the wife of Ra, and the daughter of Ra"
+        page: 500
+      - text: "took up her place like a crown upon his forehead"
+        page: 500
+    names: [Ra, Hathor, Nut]
+
+  - id: h2
+    work: vol-1
+    passage: "p. 418"
+    volume: gods-of-the-egyptians-1
+    pages: [469]
+    topics: [children, other]
+    says: >-
+      Maat, who kept the path of the Sun-god regular, is called the daughter
+      of Ra and the eye of Ra.
+    quotes:
+      - text: "Sun-god Maat is said to be the \" daughter of Ra.\""
+        page: 469
+    names: [Maat, Ra]
+
+  - id: h3
+    work: vol-1
+    passage: "p. 350"
+    volume: gods-of-the-egyptians-1
+    pages: [387]
+    topics: [myth, domains]
+    story: night-voyage-of-ra
+    says: >-
+      The priests of Heliopolis taught that the souls of the dead waited in
+      Amentet for the boat of the setting sun. Those who had served Ra on
+      earth and been buried with the right rites were taken on board.
+    quotes:
+      - text: "they waited there until the Boat of the Setting Sun"
+        page: 387
+      - text: "were admitted to the boat of Tem"
+        page: 387
+    names: [Ra, Temu, Tem]
+
+silent:
+  - topic: festivals
+    how: >-
+      Nothing on the pages read; the hits outside them were not looked
+      through for it.
