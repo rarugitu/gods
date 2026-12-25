@@ -1,0 +1,697 @@
+{
+  "format": 1,
+  "source": "legends-of-the-gods",
+  "languages": [
+    "en"
+  ],
+  "note": "Budge prints Rā, Set, Heru-Behutet (Horus of Behutet), Khensu, Åmen, Maāt; the stored text spoils \"Rā\" in many ways (Ra, Ri, Rai, Ré). In the last part, after Plutarch, Set is Typhon, Thoth is Hermes, and Horus the Elder is Aroueris. The even pages of pp. 2–197 hold hieroglyphs: noise, with footnotes in English at the foot of some.",
+  "volumes": [
+    {
+      "id": "legends-of-the-gods",
+      "content": "notes",
+      "pages": [
+        1,
+        127
+      ],
+      "note": "Plates, preface, contents, introduction with summaries of the legends, half title. Scan pages 126 and 127 repeat 124 and 125."
+    },
+    {
+      "id": "legends-of-the-gods",
+      "content": "text",
+      "pages": [
+        128,
+        374
+      ],
+      "note": "The legends, with Budge’s footnotes on the same pages."
+    },
+    {
+      "id": "legends-of-the-gods",
+      "content": "notes",
+      "pages": [
+        375,
+        376
+      ],
+      "note": "Blank leaves."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Ra",
+          "tolerant": false,
+          "note": "Also in Ra-Harmachis, Ra-Heru-Khuti, Ra-Tem, Amen-Ra, Khnemu-Ra. Too short for the tolerant search; on the pages of hieroglyphs a hit can be noise."
+        },
+        {
+          "form": "Ré",
+          "flags": [
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "A misreading of \"Rā\"."
+        },
+        {
+          "form": "Rai",
+          "flags": [
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "A misreading of \"Rā\"."
+        },
+        {
+          "form": "Ri",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "A misreading of \"Rā\"; on a few pages noise."
+        },
+        {
+          "form": "User Maat Ra setep en Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of a king, a queen or a private person, not the god himself."
+        },
+        {
+          "form": "Ri meses meri Amen",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of a king, a queen or a private person, not the god himself."
+        },
+        {
+          "form": "Ra neferu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of a king, a queen or a private person, not the god himself."
+        },
+        {
+          "form": "Senetchem ab Ra setep",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of a king, a queen or a private person, not the god himself."
+        },
+        {
+          "form": "Mer en Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of a king, a queen or a private person, not the god himself."
+        },
+        {
+          "form": "Harmachis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus of the two horizons, joined with Ra."
+        },
+        {
+          "form": "Harmakhis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same name in the introduction."
+        },
+        {
+          "form": "Heru khuti",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus of the two horizons, joined with Ra."
+        },
+        {
+          "form": "Sun god",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Mostly Ra."
+        },
+        {
+          "form": "Helios",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In Plutarch’s tale of the birth of the gods."
+        }
+      ],
+      "ocr": {
+        "Rii": "Ra"
+      },
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 169,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"The Legend of Ra and Isis\", printed p. 43 (scan page 169)."
+        },
+        {
+          "volume": "legends-of-the-gods",
+          "page": 141,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"The Destruction of Mankind\", printed p. 15 (scan page 141)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris",
+          "case": "any"
+        },
+        {
+          "form": "Un nefer",
+          "kind": "epithet",
+          "note": "By-name of Osiris."
+        },
+        {
+          "form": "Neb er tcher",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the History of Creation the creator himself; in the other legends a name of Osiris or of the highest god."
+        },
+        {
+          "form": "Sarapis",
+          "kind": "epithet",
+          "note": "The later name, in the introduction."
+        }
+      ],
+      "ocr": {
+        "Qsiris": "Osiris",
+        "Osisis": "Osiris"
+      },
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 223,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"A Hymn to Osiris\", printed p. 97 (scan page 223)."
+        },
+        {
+          "volume": "legends-of-the-gods",
+          "page": 345,
+          "how": "The tale of the chest in the History of Isis and Osiris, printed p. 219 (scan page 345), found by the word \"chest\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis"
+        }
+      ],
+      "ocr": {
+        "Lsis": "Isis",
+        "Isig": "Isis"
+      },
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 169,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"The Legend of Ra and Isis\", printed p. 43 (scan page 169)."
+        },
+        {
+          "volume": "legends-of-the-gods",
+          "page": 347,
+          "how": "The search for the chest, printed p. 221 (scan page 347), found by the word \"Byblos\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Horus",
+          "case": "any",
+          "note": "The son of Isis and Osiris; also Horus of Behutet, Horus the Elder and other local forms under the one name."
+        },
+        {
+          "form": "Heru Behutet",
+          "case": "any",
+          "note": "Horus of Behutet (Edfu), the hero of the legend of the Winged Disk; a form of the Sun-god there and distinct from Horus the son of Isis, who fights at his side."
+        },
+        {
+          "form": "Heru khuti",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus of the two horizons, joined with Ra."
+        },
+        {
+          "form": "Harmachis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus of the two horizons, joined with Ra."
+        },
+        {
+          "form": "Harmakhis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same name in the introduction."
+        },
+        {
+          "form": "Harpokrates",
+          "note": "Horus the Child."
+        },
+        {
+          "form": "Heru ur",
+          "note": "Horus the Elder."
+        },
+        {
+          "form": "Aroueris",
+          "note": "Plutarch’s name of Horus the Elder."
+        },
+        {
+          "form": "Heru",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In joined names (Heru-khenti-an-maati, Heru-Hekennu) and in names of places."
+        },
+        {
+          "form": "Two Combatants",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus and Set."
+        }
+      ],
+      "ocr": {
+        "Horvs": "Horus",
+        "Horvus": "Horus",
+        "Horns": "Horus",
+        "Yorus": "Horus",
+        "Iforus": "Horus",
+        "Jforus": "Horus",
+        "Horas": "Horus",
+        "Hferu ur": "Heru ur"
+      },
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 183,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"The Legend of Horus of Behutet and the Winged Disk\", printed p. 56; the first English page is p. 57 (scan page 183)."
+        },
+        {
+          "volume": "legends-of-the-gods",
+          "page": 231,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"The Origin of Horus\", printed p. 105 (scan page 231)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "form": "Set",
+          "tolerant": false,
+          "note": "Once the verb. Too short for the tolerant search; on the pages of hieroglyphs a hit can be noise."
+        },
+        {
+          "form": "Set thou",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The verb."
+        },
+        {
+          "form": "Sct",
+          "flags": [
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "A misreading of \"Set\"."
+        },
+        {
+          "form": "Typhon",
+          "note": "Plutarch’s name for Set."
+        },
+        {
+          "form": "Seth",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "In Plutarch, \"Typhon is therefore called Seth\"; once noise."
+        },
+        {
+          "form": "Two Combatants",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus and Set."
+        }
+      ],
+      "ocr": {
+        "Typhen": "Typhon"
+      },
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 197,
+          "how": "The legend of the Winged Disk (printed pp. 56–95): the fight with \"the Enemy\", printed p. 71 (scan page 197), found by that word."
+        },
+        {
+          "volume": "legends-of-the-gods",
+          "page": 345,
+          "how": "The tale of the chest, printed p. 219 (scan page 345): Typhon."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/nephthys": {
+      "forms": [
+        {
+          "form": "Nephthys"
+        }
+      ],
+      "ocr": {
+        "Nephthye": "Nephthys"
+      },
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 133,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"The History of Creation\", version A, ends on printed p. 7 (scan page 133): the children of Nut."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "form": "Anubis"
+        },
+        {
+          "form": "Anpu"
+        }
+      ],
+      "ocr": {
+        "Annbis": "Anubis"
+      },
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 347,
+          "how": "The tale of the child of Osiris and Nephthys, printed p. 221 (scan page 347), found by the words \"watches and guards the gods\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "All hits were read."
+      }
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "form": "Thoth"
+        },
+        {
+          "form": "Tehuti",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Only in the name of the scribe Tehuti-em-heb."
+        },
+        {
+          "form": "Hermes",
+          "note": "Plutarch’s name for Thoth."
+        },
+        {
+          "form": "month of Thoth",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The month, in Plutarch."
+        }
+      ],
+      "ocr": {
+        "Hermies": "Hermes",
+        "Tebuti": "Tehuti"
+      },
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 161,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"The Destruction of Mankind\", printed pp. 14–41: Ra makes Thoth his deputy, printed p. 35 (scan page 161), found by the words \"in my place\"."
+        },
+        {
+          "volume": "legends-of-the-gods",
+          "page": 343,
+          "how": "The birth of the five gods, printed p. 217 (scan page 343): Hermes."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "form": "Hathor",
+          "note": "In the legend of the Destruction of Mankind."
+        },
+        {
+          "form": "month of Hathor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The month, in Plutarch."
+        },
+        {
+          "form": "seventeenth of Hathor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The month, in Plutarch."
+        }
+      ],
+      "known": [
+        {
+          "volume": "legends-of-the-gods",
+          "page": 145,
+          "how": "The list of contents (scan page 39) and the titles of the legends: \"The Destruction of Mankind\": the slaughter, printed p. 19 (scan page 145), found by the word \"journeyeth\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 11,
+        "confirmed": 11,
+        "note": "All sure hits were read; the three that need reading are the month."
+      }
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "form": "Ptah"
+        },
+        {
+          "form": "Ptah Nefer hetep",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the title and the running heads of the legend of the Princess of Bekhten: a misprint for Khensu Nefer-hetep, which Budge corrects in a note (scan page 86). Not Ptah."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All sure hits were read; the nine that need reading are the misprint for Khensu."
+      }
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Amen",
+          "note": "Also in Amen-Ra and Amen-Horus."
+        },
+        {
+          "form": "meri Amen",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of King Rameses."
+        },
+        {
+          "form": "Amoun",
+          "note": "In Plutarch, on the meaning of the name."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 11,
+        "confirmed": 11,
+        "note": "All sure hits were read; two are remarks on the word. Of the three that need reading one is the god (Amen-Ra, scan page 90) and two are names of kings."
+      }
+    },
+    "egyptian/sekhmet": {
+      "forms": [
+        {
+          "form": "Sekhet",
+          "note": "The goddess is written so. The same word means \"field\" and begins the names of places."
+        },
+        {
+          "form": "Sekhet hetep",
+          "case": "any",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a region or field in the other world, not the goddess."
+        },
+        {
+          "form": "Sekhet Aaru",
+          "case": "any",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a region or field in the other world, not the goddess."
+        },
+        {
+          "form": "Sekhet An",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a place."
+        },
+        {
+          "form": "Het Sekhet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a place."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 4,
+        "note": "All sure hits were read; the eight that need reading are names of places."
+      }
+    },
+    "egyptian/bastet": {
+      "forms": [
+        {
+          "form": "Bast",
+          "tolerant": false,
+          "note": "Once, in the legend of the Death of Horus. Too short for the tolerant search."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "The one hit was read."
+      }
+    },
+    "egyptian/maat": {
+      "forms": [
+        {
+          "form": "Maat",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess, and the word for truth."
+        },
+        {
+          "form": "Mait",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "A misreading of \"Maāt\"."
+        },
+        {
+          "form": "User Maat Ra setep en Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of King Rameses, not the goddess."
+        },
+        {
+          "form": "User Mait Ra setep en Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of King Rameses, not the goddess."
+        },
+        {
+          "form": "User Maat en Ri",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of King Rameses, not the goddess."
+        }
+      ],
+      "ocr": {
+        "Maiat": "Maat"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 11,
+        "confirmed": 8,
+        "note": "All hits were read. Eight are the goddess or the word; three stand in the name of King Rameses."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "legends-of-the-gods",
+      "page": 169,
+      "result": "Ra 3, Isis 2: all found."
+    },
+    {
+      "volume": "legends-of-the-gods",
+      "page": 197,
+      "result": "Ra 6, Heru-Behutet and Horus 5, Set 2, Thoth 2: all found; \"set thy boat\" is the verb and is not a hit."
+    },
+    {
+      "volume": "legends-of-the-gods",
+      "page": 279,
+      "result": "Ra 2, Osiris 4, Horus 4, Thoth 2, Sekhet 1: all found."
+    },
+    {
+      "volume": "legends-of-the-gods",
+      "page": 343,
+      "result": "Isis 5, Osiris 3, Horus 5, Set and Typhon 5, Nephthys 4, Anubis 2, Hermes 1, Helios 1: all found."
+    }
+  ]
+}

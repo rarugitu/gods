@@ -312,9 +312,13 @@ heimskringla:
 
 # 19. Scheme: see sources/passages/checks/book-of-the-dead.md.
 book-of-the-dead:
-  title:
-    en: "The Book of the Dead"
-    pl: "Księga Umarłych"
+  works:
+    chapters:
+      title: { en: The Book of the Dead, pl: Księga Umarłych }
+    other-texts:
+      title:
+        en: The Book of the Dead, texts outside the chapters
+        pl: Księga Umarłych, teksty spoza rozdziałów
   translator: "Budge"
   language: en
 
@@ -323,8 +327,11 @@ book-of-the-dead-renouf:
   title:
     en: "The Egyptian Book of the Dead"
     pl: "Egipska Księga Umarłych"
-  translator: "Renouf and Naville"
+  translator: "Renouf"
   language: en
+  otherTranslators:
+    - passages: "140–186"
+      translator: "Naville"
 
 # 21. Scheme: see sources/passages/checks/legends-of-the-gods.md.
 legends-of-the-gods:
@@ -357,7 +364,7 @@ golden-ass:
   title:
     en: "The Golden Ass"
     pl: "Złoty osioł"
-  translator: "Adlington, revised by Gaselee"
+  translator: "Adlington"
   language: en
 
 # 25. Scheme: see sources/passages/checks/herodotus.md.
@@ -585,18 +592,15 @@ bulfinch:
 # 31. Scheme: see sources/passages/checks/gods-of-the-egyptians.md.
 gods-of-the-egyptians:
   author: { en: "Budge", pl: "Budge" }
-  title:
-    en: "The Gods of the Egyptians"
-    pl: "The Gods of the Egyptians"
   works:
     vol-1:
       title:
-        en: "The Gods of the Egyptians, vol. 1"
-        pl: "The Gods of the Egyptians, t. 1"
+        en: The Gods of the Egyptians, vol. 1
+        pl: The Gods of the Egyptians, t. 1
     vol-2:
       title:
-        en: "The Gods of the Egyptians, vol. 2"
-        pl: "The Gods of the Egyptians, t. 2"
+        en: The Gods of the Egyptians, vol. 2
+        pl: The Gods of the Egyptians, t. 2
 
 # 32. Scheme: see sources/passages/checks/breasted.md.
 breasted:

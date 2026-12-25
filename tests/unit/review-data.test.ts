@@ -268,6 +268,42 @@ const PRINTED: Record<string, [string, string]> = {
     "Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing",
     "Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing (ang.)",
   ],
+  "book-of-the-dead": [
+    "*The Book of the Dead*, ch.~125, p.~360, trans. Budge",
+    "*Księga Umarłych*, rozdz.~125, s.~360, przeł. Budge (ang.)",
+  ],
+  "book-of-the-dead-renouf": [
+    "*The Egyptian Book of the Dead*, ch.~17, p.~35, trans. Renouf",
+    "*Egipska Księga Umarłych*, rozdz.~17, s.~35, przeł. Renouf (ang.)",
+  ],
+  "legends-of-the-gods": [
+    "*Legends of the Gods*, p.~43, trans. Budge",
+    "*Legends of the Gods*, s.~43, przeł. Budge (ang.)",
+  ],
+  "egipt-starozytny": [
+    "*Egipt starożytny*, p.~8, trans. Śmieszek (Polish)",
+    "*Egipt starożytny*, s.~8, przeł. Śmieszek",
+  ],
+  "isis-and-osiris": [
+    "Plutarch, *On Isis and Osiris* 12, trans. Mead",
+    "Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.)",
+  ],
+  "golden-ass": [
+    "Apuleius, *The Golden Ass* 11.5, trans. Adlington",
+    "Apulejusz, *Złoty osioł* 11.5, przeł. Adlington (ang.)",
+  ],
+  herodotus: [
+    "Herodotus, *History* 2.42, trans. Macaulay",
+    "Herodot, *Dzieje* 2.42, przeł. Macaulay (ang.)",
+  ],
+  herodot: [
+    "Herodotus, *Dzieje* 2.42, trans. Bronikowski (Polish)",
+    "Herodot, *Dzieje* 2.42, przeł. Bronikowski",
+  ],
+  diodorus: [
+    "Diodorus, *Historical Library*, book~1, p.~20, trans. Booth",
+    "Diodor, *Biblioteka historyczna*, ks.~1, s.~20, przeł. Booth (ang.)",
+  ],
   "edition-notes": [
     "*Iliada (Dmochowski), vol. 3*, p.~159",
     "*Iliada (Dmochowski), t. 3*, s.~159",
@@ -279,6 +315,22 @@ const PRINTED: Record<string, [string, string]> = {
   bulfinch: [
     "Bulfinch, *The Age of Fable*, ch.~3, p.~40",
     "Bulfinch, *The Age of Fable*, rozdz.~3, s.~40",
+  ],
+  "gods-of-the-egyptians": [
+    "Budge, *The Gods of the Egyptians, vol. 2*, p.~114",
+    "Budge, *The Gods of the Egyptians, t. 2*, s.~114",
+  ],
+  breasted: [
+    "Breasted, *Development of Religion and Thought in Ancient Egypt*, p.~30",
+    "Breasted, *Development of Religion and Thought in Ancient Egypt*, s.~30",
+  ],
+  mueller: [
+    "Müller, *Egyptian Mythology*, p.~92",
+    "Müller, *Egyptian Mythology*, s.~92",
+  ],
+  swiecicki: [
+    "Święcicki, *Historya literatury babilońsko-assyryjskiej i egipskiej*, p.~300",
+    "Święcicki, *Historia literatury babilońsko-asyryjskiej i egipskiej*, s.~300",
   ],
   originals: [
     "*Przemiany* 1.76–88 (our translation)",

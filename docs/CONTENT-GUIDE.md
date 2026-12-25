@@ -364,9 +364,22 @@ The table gives the example address of each scheme and the line the site prints 
 | 16 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński (Polish) | *Edda (1828)*, s. 45, przeł. Brodziński |
 | 17 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History*, book 2, p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 2, s. 54, przeł. Elton (ang.) |
 | 18 | `heimskringla` | `ynglinga-saga 4` | Saga, chapter | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing (ang.) |
+| 19 | `book-of-the-dead` | `chapters 125 p. 360` | Part (`chapters`, `other-texts`), chapter, printed page | *The Book of the Dead*, ch. 125, p. 360, trans. Budge | *Księga Umarłych*, rozdz. 125, s. 360, przeł. Budge (ang.) |
+| 20 | `book-of-the-dead-renouf` | `17 p. 35` | Chapter, printed page | *The Egyptian Book of the Dead*, ch. 17, p. 35, trans. Renouf | *Egipska Księga Umarłych*, rozdz. 17, s. 35, przeł. Renouf (ang.) |
+| 21 | `legends-of-the-gods` | `p. 43` | Printed page | *Legends of the Gods*, p. 43, trans. Budge | *Legends of the Gods*, s. 43, przeł. Budge (ang.) |
+| 22 | `egipt-starozytny` | `p. 8` | Printed page | *Egipt starożytny*, p. 8, trans. Śmieszek (Polish) | *Egipt starożytny*, s. 8, przeł. Śmieszek |
+| 23 | `isis-and-osiris` | `12` | Chapter | Plutarch, *On Isis and Osiris* 12, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.) |
+| 24 | `golden-ass` | `11.5` | Book, chapter | Apuleius, *The Golden Ass* 11.5, trans. Adlington | Apulejusz, *Złoty osioł* 11.5, przeł. Adlington (ang.) |
+| 25 | `herodotus` | `2.42` | Book, chapter | Herodotus, *History* 2.42, trans. Macaulay | Herodot, *Dzieje* 2.42, przeł. Macaulay (ang.) |
+| 26 | `herodot` | `2.42` | Book, chapter | Herodotus, *Dzieje* 2.42, trans. Bronikowski (Polish) | Herodot, *Dzieje* 2.42, przeł. Bronikowski |
+| 27 | `diodorus` | `1 p. 20` | Book, printed page | Diodorus, *Historical Library*, book 1, p. 20, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 20, przeł. Booth (ang.) |
 | 28 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, s. 159 |
 | 29 | `smith` | `Zeus` | Headword | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Zeus |
 | 30 | `bulfinch` | `3 p. 40` | Chapter, printed page | Bulfinch, *The Age of Fable*, ch. 3, p. 40 | Bulfinch, *The Age of Fable*, rozdz. 3, s. 40 |
+| 31 | `gods-of-the-egyptians` | `vol-2 p. 114` | Volume, printed page | Budge, *The Gods of the Egyptians, vol. 2*, p. 114 | Budge, *The Gods of the Egyptians, t. 2*, s. 114 |
+| 32 | `breasted` | `p. 30` | Printed page | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 30 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 30 |
+| 33 | `mueller` | `p. 92` | Printed page | Müller, *Egyptian Mythology*, p. 92 | Müller, *Egyptian Mythology*, s. 92 |
+| 34 | `swiecicki` | `p. 300` | Printed page | Święcicki, *Historya literatury babilońsko-assyryjskiej i egipskiej*, p. 300 | Święcicki, *Historia literatury babilońsko-asyryjskiej i egipskiej*, s. 300 |
 | 35 | `originals` | `przemiany 1.76–88` | As the translated work (provisional) | *Przemiany* 1.76–88 (our translation) | *Przemiany* 1.76–88 (przekład własny) |
 | 36 | `hyginus` | `fabulae 139 p. 17` | Fable, printed page | Hyginus, *Fabulae*, fab. 139, p. 17 (our translation) | Hyginus, *Fabulae*, fab. 139, s. 17 (przekład własny) |
 | 37 | `juengere-edda` | `gylfaginning 26` | Part, chapter | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny) |
