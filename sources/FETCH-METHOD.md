@@ -10,7 +10,7 @@ Tasks 1.2 and 1.3 of [`docs/PLAN.md`](../docs/PLAN.md): the method, the trials t
 | Internet Archive: text page by page, printed page numbers, page images | Works. Trial book (`poetic-edda`) fetched and checked against five page images. All 25 listed scans stored |
 | Lelewel's *Edda* (two Polona scans) | No recognised text exists. The plan records the reason |
 
-`node tools/sources/verify.ts --complete` passes: 33 of 35 scans stored, 2 without recognised text by plan.
+`node tools/sources/verify.ts --complete` passes: 49 of 51 scans stored, 2 without recognised text by plan.
 
 **One scan lacks a leaf, and one has a leaf twice.** See "Gaps and repeats in the scans" below. Every volume is the scan that `SOURCES.md` names. By the owner's decision of 2026-12-23 a scan of a later printing is replaced by a scan of a printing from before 1931 with a dated title page, and `SOURCES.md` names the new scan: see "Scans replaced on 2026-12-23".
 
@@ -294,6 +294,54 @@ Seen on the pages that were compared with their images. Recognition errors are n
 - `hyginus`: Latin throughout, preface and index included; index pages in two columns, read left then right.
 - `juengere-edda`: Fraktur type. The long s is kept as `ſ` or read as "f" ("Befjongefchichte" for "Gefjongeschichte"), line-end hyphens are `⸗` or `-`, and misreads are frequent. The quote search maps `ſ` to "s" but cannot repair an "f".
 - **Indexes** of names and numbers in two-language volumes are tagged `und`, `en` or `mixed`, page by page.
+
+### The Egyptian volumes (task E2, 2026-12-25)
+
+Sixteen volumes for the 13 Egyptian books, fetched on 2026-12-25 with the same tools and rules: 14 from the Internet Archive, `egipt-starozytny` and `swiecicki` from Polona. Together with the 33 volumes above that have text, the library holds 49.
+
+| Volume | Item | Leaves in the scan | Scan pages stored | With text | With printed number | `text.txt`, bytes | Pages by tag |
+|---|---|---|---|---|---|---|---|
+| `book-of-the-dead-1` | `bookofdeadenglis0001unse` | 342 | 340 | 327 | 311 | 428,683 | en 324, und 16 |
+| `book-of-the-dead-2` | `bookofdeadenglis0002unse` | 334 | 332 | 321 | 311 | 404,760 | en 317, und 15 |
+| `book-of-the-dead-3` | `bookofdeadenglis0003unse` | 202 | 200 | 192 | 183 | 257,625 | en 192, und 8 |
+| `book-of-the-dead-renouf` | `egyptianbookofde00reno` | 560 | 542 | 462 | 390 | 774,490 | en 456, und 86 |
+| `legends-of-the-gods` | `india.history.resource.91924` | 377 | 377 | 348 | 266 | 387,429 | en 341, und 36 |
+| `thrice-greatest-hermes-1` | `thricegreatesthe01hermuoft` | 514 | 510 | 496 | 493 | 874,134 | en 495, und 15 |
+| `golden-ass` | `dli.ministry.00317` | 639 | 639 | 634 | 634 | 1,018,469 | en 328, la 296, mixed 2, und 13 |
+| `herodotus-1` | `historyofherodo01hero` | 404 | 400 | 388 | 377 | 935,573 | en 386, und 14 |
+| `herodot` | `rcin.org.pl.WA248_110993_F-24-040_herodot-dzieje_o_86668` | 708 | 708 | 699 | 679 | 1,488,403 | pl 698, und 10 |
+| `diodorus-1` | `historicallibra01bootgoog` | 680 | 680 | 673 | 632 | 1,820,945 | en 671, und 9 |
+| `gods-of-the-egyptians-1` | `cu31924092320500` | 658 | 658 | 580 | 454 | 996,645 | en 527, und 131 |
+| `gods-of-the-egyptians-2` | `godsofegyptianso02budg` | 562 | 556 | 484 | 464 | 791,230 | en 442, und 114 |
+| `breasted` | `developmentofrel00brea` | 412 | 406 | 398 | 377 | 731,711 | en 395, und 11 |
+| `mythology-of-all-races-12` | `themythologyofal12alexuoft` | 568 | 564 | 482 | 440 | 885,604 | en 473, und 91 |
+| `egipt-starozytny` | `d8e1af34-938e-4959-8eef-2b4741e66de2` | – | 44 | 37 | 32 | 118,383 | pl 37, und 7 |
+| `swiecicki` | `d52b16c9-e3eb-455c-be15-7a1a3d8a6ddc` | – | 394 | 377 | 378 | 658,231 | pl 369, und 25 |
+| **16 volumes** | | | **7,350** | **6,898** | **6,421** | **12,572,315** | |
+
+**Title pages.** The title page of every volume was looked at on its image (640 pixels wide), and each agrees with `SOURCES.md`:
+
+| Volume | Title page (leaf) |
+|---|---|
+| `book-of-the-dead-1`, `-2`, `-3` | 11 in each: Chicago, The Open Court Publishing Co.; London, Kegan Paul, Trench, Trübner & Co.; 1901 |
+| `book-of-the-dead-renouf` | 7: "Privately printed for the Society of Biblical Archæology", London, 1904 |
+| `legends-of-the-gods` | 3: "Egyptian Literature, Volume I. Legends of the Gods", London, Kegan Paul, Trench, Trübner & Co., 1912 |
+| `thrice-greatest-hermes-1` | 9: London and Benares, The Theosophical Publishing Society, 1906 |
+| `golden-ass` | 5: London, Heinemann; New York, Macmillan; MCMXV. "With an English translation by W. Adlington (1566), revised by S. Gaselee" |
+| `herodotus-1` | 9: London, Macmillan and Co., 1890 |
+| `herodot` | 6: Poznań, w komisie Jana Konstantego Żupańskiego, 1862 |
+| `diodorus-1` | 4: London, for J. Davis, 1814 |
+| `gods-of-the-egyptians-1`, `-2` | 6 and 13: Chicago, The Open Court Publishing Company; London, Methuen & Co.; 1904 |
+| `breasted` | 7: New York, Charles Scribner's Sons, 1912. 8: "Published September, 1912" |
+| `mythology-of-all-races-12` | 13: Boston, Marshall Jones Company, MDCCCCXVIII. 14: "Printed February, 1918" |
+| `egipt-starozytny` | 4 (the cover): Kraków, Krakowska Spółka Wydawnicza, 1924 |
+| `swiecicki` | 8: Warszawa, drukarnia A. T. Jezierskiego, no year. 9: the censor's permission, Warsaw, 19 February 1901 (old style) |
+
+**Printed numbers.** The numbers that could be read at the head or foot of the pages were compared with the page markers by a script. In 15 volumes they agree, apart from single odd readings. In `diodorus-1` the scan record is one too high from scan page 28 on (its image prints 25, the marker says 26); how far, and what follows from it, is in `passages/checks/diodorus.md`. The passage index gives the numbers that are printed.
+
+**Repeats.** The title page of `golden-ass` is in the scan twice (0 and 5).
+
+**Digitiser notices removed:** `book-of-the-dead-renouf`: `internet-archive-notice`, scan page 6, 4 lines; `herodotus-1`: `internet-archive-notice`, scan page 3, 4 lines; `herodot`: `rcin-watermark`, 678 pages, 678 lines; `diodorus-1`: `google-notice-page`, scan page 1, 29 lines; `gods-of-the-egyptians-2`: `internet-archive-notice`, scan page 3, 4 lines. In `herodot` ten lines of the watermark stand in the text still, misread or joined to other marks ("http://rcin.org.pl d-ro"): the rule takes only lines that hold nothing else.
 
 ## Language tags
 

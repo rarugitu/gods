@@ -1,10 +1,10 @@
 # Name map
 
-How each of the 42 gods is named in each source. The Harvester uses it to collect every passage about a god: it searches a source for the forms that the map lists for the god, and reads what it finds.
+How each of the 56 gods is named in each source. The Harvester uses it to collect every passage about a god: it searches a source for the forms that the map lists for the god, and reads what it finds.
 
 The map records what a book prints, not what a god is usually called. Dmochowski's *Iliada* calls Zeus "Jowisz" on every page; Siemieński's *Odyseja* calls him "Zews" and "Kronion". A form is in the map for a source only when it was found in the stored text of that source and read in context.
 
-- Data: `sources/names/gods.json` (the 42 gods) and one file per source, `sources/names/<source-id>.json`.
+- Data: `sources/names/gods.json` (the 56 gods) and one file per source, `sources/names/<source-id>.json`.
 - Code: `tools/lib/names.ts` (reading, checking, searching), `tools/lib/names-match.ts` (the matcher), `tools/lib/names-check.ts` (statistics, verification, helpers for filling the map).
 - Commands: `tools/sources/find.ts` and `tools/sources/names.ts`.
 - Tests: `tests/unit/names.test.ts`, `tests/unit/names-match.test.ts`, fixtures in `tests/unit/fixtures/names/`.
