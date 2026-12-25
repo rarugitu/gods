@@ -58,11 +58,11 @@ test("absoluteUrl joins origin, prefix and path", () => {
   );
 });
 
-test("the repository's site.config.json is valid and not released", () => {
+test("the repository's site.config.json is valid and released", () => {
   const config = loadSiteConfig();
   assert.equal(config.site, "https://numina.pieszy.dev");
   assert.equal(config.base, "/");
-  assert.equal(config.released, false);
+  assert.equal(config.released, true);
   assert.equal(config.issues, "https://github.com/rarugitu/gods/issues/new");
 });
 

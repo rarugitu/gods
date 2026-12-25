@@ -5,6 +5,8 @@
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 
+import { released } from "../site.ts";
+
 const banner = (page: Page) => page.getByRole("note", { name: /.+/ });
 
 test.describe("the draft banner", () => {
@@ -162,7 +164,7 @@ test.describe("the table of drafts", () => {
       "no",
     ]);
     await expect(page.getByRole("main")).toContainText(
-      "The release switch is off.",
+      released ? "The release switch is on." : "The release switch is off.",
     );
   });
 

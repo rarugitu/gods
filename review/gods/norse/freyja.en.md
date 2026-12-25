@@ -1210,7 +1210,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-aesir-and-vanir"></a>Aesir and Vanir (`glossary:aesir-and-vanir`)
 
 - **File:** [`content/glossary/aesir-and-vanir.yaml`](../../../content/glossary/aesir-and-vanir.yaml) · Being · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-25
 - **Term:** Aesir and Vanir
 
 #### <a id="g-aesir-and-vanir--g1"></a>`g1`

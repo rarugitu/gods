@@ -274,21 +274,22 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-aesir-and-vanir"></a>Aesir and Vanir (`glossary:aesir-and-vanir`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-25
 
 |   | English | Polish |
 |---|---|---|
-| Term | Aesir and Vanir | Azowie i Wanowie |
+| Term | Aesir and Vanir | Asowie i Wanowie |
 
 Notes of the language check on names, labels and the file:
 
 - The file as a whole: **Flag, answered** (checker, 2026-12-24): The names of the two families. „Azowie” and „Wanowie”, or „Asowie” (Lelewel has „Asy”, „Asów”), or the undeclined „Aesir” and „Vanir”? Recommended: Azowie (Azów) and Wanowie (Wanów), current Polish forms that can be declined. **Answer:** Azowie (Azów) and Wanowie (Wanów), as recommended (standing rule of the owner, 2026-12-24).
+- The file as a whole: **Flag, answered** (checker, 2026-12-25): The owner asked on 2026-12-25 why the page says „Azowie” and not „Asowie”. Recommended: „Asowie”, „Wanowie”: Lelewel, the Polish book of the list, prints „Asów” and „Asom”, the Old Norse word has an s, and so has „Asgard” beside it. **Answer:** Asowie (Asów) and Wanowie (Wanów); replaces the earlier answer (standing rule of the owner, 2026-12-24).
 
 |   | English | Polish |
 |---|---|---|
-| <a id="g-aesir-and-vanir--g1"></a>`g1` | The Aesir are the gods of <ins>Asgard</ins><sup>→ glossary:asgard</sup>, the race of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>. | Azowie to bogowie z <ins>Asgardu</ins><sup>→ glossary:asgard</sup>, ród <ins>Odyna</ins><sup>→ norse/odin</sup> i <ins>Frigg</ins><sup>→ norse/frigg</sup>. |
+| <a id="g-aesir-and-vanir--g1"></a>`g1` | The Aesir are the gods of <ins>Asgard</ins><sup>→ glossary:asgard</sup>, the race of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>. | Asowie to bogowie z <ins>Asgardu</ins><sup>→ glossary:asgard</sup>, ród <ins>Odyna</ins><sup>→ norse/odin</sup> i <ins>Frigg</ins><sup>→ norse/frigg</sup>. |
 | <a id="g-aesir-and-vanir--g2"></a>`g2` | The Vanir are another people; <ins>Njord</ins><sup>→ norse/njord</sup>, the father of <ins>Freyr</ins><sup>→ norse/freyr</sup> and <ins>Freyja</ins><sup>→ norse/freyja</sup>, comes from them. | Wanowie to inny lud; wywodzi się z niego <ins>Njord</ins><sup>→ norse/njord</sup>, ojciec <ins>Frejra</ins><sup>→ norse/freyr</sup> i <ins>Frei</ins><sup>→ norse/freyja</sup>. |
-| <a id="g-aesir-and-vanir--g3"></a>`g3` | The two fight a war, make peace and exchange hostages. | Azowie i Wanowie toczą ze sobą wojnę, zawierają pokój i wymieniają się zakładnikami. |
+| <a id="g-aesir-and-vanir--g3"></a>`g3` | The two fight a war, make peace and exchange hostages. | Asowie i Wanowie toczą ze sobą wojnę, zawierają pokój i wymieniają się zakładnikami. |
 
 ### <a id="g-brisingamen"></a>Brisingamen (`glossary:brisingamen`)
 
@@ -321,7 +322,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `norse/freyja` | `pl` | `sha256:d39832c7d44254f97d68097da6b289be5d8e196ee6c6eb3a4afd110b4568f8da` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:aesir-and-vanir` | `pl` | `sha256:c03ad3f4d4f10323faef12c1b1ea557eeb091dde350dba508742edc83a358c89`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:aesir-and-vanir` | `pl` | `sha256:a40d0d8372dcb748508d797e8e1bba9e8a46dc806c361c8201608c88307b7d02`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:brisingamen` | `pl` | `sha256:39bb0157863843d8c77d7be271f241acb3317fa831f0de3e4580c3aed9f16e7e`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyja-engraving-smk` | `pl` | `sha256:4ac4956fe4d94e7bb6fc3f2c12cdbddcf78fe715f362d2c92184112fc2364117` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

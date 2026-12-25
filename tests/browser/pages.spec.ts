@@ -1,25 +1,36 @@
-// The "coming soon" pages and the language switch.
+// The start pages, "coming soon" before the release and the home pages after
+// it, and the language switch.
 import { expect, test } from "@playwright/test";
 
-import { languages, startPage } from "./site.ts";
+import { languages, released, startPage } from "./site.ts";
 
-// What the two start pages of the PRD must say, written out here and not read
-// from the interface texts, so that a wrong text or a page in the wrong
-// language fails. A language added later is covered by the tests below, which
+// What the two start pages of the PRD must say in each state of the release
+// switch, written out here and not read from the interface texts, so that a
+// wrong text or a page in the wrong language fails. A language added later is covered by the tests below, which
 // run for every language of the list.
 const EXPECTED = [
   {
     code: "en",
-    title: "Numina – coming soon",
-    tagline:
-      "The gods of Greek, Roman and Norse mythology, with every statement about them tied to a passage in a public-domain book.",
+    comingSoon: {
+      title: "Numina – coming soon",
+      text: "The gods of Greek, Roman and Norse mythology, with every statement about them tied to a passage in a public-domain book.",
+    },
+    released: {
+      title: "Numina",
+      text: "Numina is about the gods of Greek, Roman and Norse mythology, in English and Polish.",
+    },
     skip: "Skip to content",
   },
   {
     code: "pl",
-    title: "Numina – wkrótce",
-    tagline:
-      "Bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde stwierdzenie o nich jest powiązane z fragmentem książki z domeny publicznej.",
+    comingSoon: {
+      title: "Numina – wkrótce",
+      text: "Bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde stwierdzenie o nich jest powiązane z fragmentem książki z domeny publicznej.",
+    },
+    released: {
+      title: "Numina",
+      text: "Numina to serwis o bogach mitologii greckiej, rzymskiej i nordyckiej, po polsku i po angielsku.",
+    },
     skip: "Przejdź do treści",
   },
 ] as const;
@@ -30,13 +41,14 @@ for (const expected of EXPECTED) {
       await page.goto(startPage(expected.code));
     });
 
-    test("says in its language what the site will be", async ({ page }) => {
+    test("says in its language what the site is", async ({ page }) => {
+      const says = released ? expected.released : expected.comingSoon;
       await expect(page.locator("html")).toHaveAttribute("lang", expected.code);
-      await expect(page).toHaveTitle(expected.title);
+      await expect(page).toHaveTitle(says.title);
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(
         "Numina",
       );
-      await expect(page.getByRole("main")).toContainText(expected.tagline);
+      await expect(page.getByRole("main")).toContainText(says.text);
     });
 
     test("has a skip link that leads to the main content", async ({ page }) => {
@@ -82,7 +94,10 @@ for (const language of languages) {
       page,
       baseURL,
     }) => {
-      const switcher = page.getByRole("navigation").getByRole("list");
+      const switcher = page
+        .getByRole("navigation")
+        .and(page.locator(".language-switch"))
+        .getByRole("list");
       await expect(switcher.getByRole("link")).toHaveText(
         languages.map((other) => other.name),
       );

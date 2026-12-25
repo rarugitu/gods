@@ -9,9 +9,9 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
 - **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
 - **Sentences:** 27 · **texts without a Polish form:** 0
-- **Notes of the language check:** 0 open · 2 answered
+- **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:3b7612332e970ff32e8f9375981d651831ce6d79eeddf9d97128af8082872e93`
+- **Fingerprint of the Polish text:** `sha256:640306b91fbe782add038ae3e87ff430dc3d4a9ac6f7ac9d47261d38e6587d19`
 
 ## <a id="contents"></a>Contents
 
@@ -55,6 +55,7 @@ Notes of the language check on names, labels and the file:
 
 - The file as a whole: **Flag, answered** (checker, 2026-12-25): The quote of quarrel-4: Lelewel prints „Braga” and „Asom”. Recommended: „\[Bragiego\]” and „\[Azom\]”, both in brackets, because the names change in form and not only in spelling. The page image was compared. **Answer:** Both in brackets, as recommended (standing rule of the owner, 2026-12-24).
 - The file as a whole: **Flag, answered** (checker, 2026-12-25): The mead of poetry. Recommended: „miód pitny” for the drink and „miód pszczeli” for the honey in teller-5, so that the two are not confused. **Answer:** As recommended (standing rule of the owner, 2026-12-24).
+- The file as a whole: **Flag, answered** (checker, 2026-12-25): The quote of quarrel-4 again: this replaces what the flag above says of „\[Azom\]”. The site now writes „Asowie”, so Lelewel's „Asom” is the site's own form. Recommended: „Asom” as printed, without brackets; „\[Bragiego\]” keeps them. **Answer:** „Asom” without brackets, as recommended (standing rule of the owner, 2026-12-24).
 
 ## <a id="sec-sentences"></a>Sentences
 
@@ -146,8 +147,8 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 
 | Form | Text |
 |---|---|
-| Stored, as the scan's text has it | Konia i pałasz, dam tobie, i zaspokoję pierścieniem <strong>Braga</strong>, byleś <strong>Asom</strong> zniewag nie czynił, nie oburzał na siebie bogów. |
-| Shown on the Polish page | Konia i pałasz, dam tobie, i zaspokoję pierścieniem <strong>\[Bragiego\]</strong>, byleś <strong>\[Azom\]</strong> zniewag nie czynił, nie oburzał na siebie bogów. |
+| Stored, as the scan's text has it | Konia i pałasz, dam tobie, i zaspokoję pierścieniem <strong>Braga</strong>, byleś Asom zniewag nie czynił, nie oburzał na siebie bogów. |
+| Shown on the Polish page | Konia i pałasz, dam tobie, i zaspokoję pierścieniem <strong>\[Bragiego\]</strong>, byleś Asom zniewag nie czynił, nie oburzał na siebie bogów. |
 
 ❔ The stored passage: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
@@ -196,7 +197,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/bragi` | `pl` | `sha256:3b7612332e970ff32e8f9375981d651831ce6d79eeddf9d97128af8082872e93` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `norse/bragi` | `pl` | `sha256:640306b91fbe782add038ae3e87ff430dc3d4a9ac6f7ac9d47261d38e6587d19` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:bragi-watercolour-smk` | `pl` | `sha256:ab9812f5c71758f047ac73cb99b7ec4b284804acd77ad056c48c223a9c1f1b43` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/bragi pl` prints it from the content file.

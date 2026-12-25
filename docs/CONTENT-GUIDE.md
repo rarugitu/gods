@@ -486,7 +486,7 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | dwarf; giant, giantess | karzeł; olbrzym, olbrzymka | |
 | mead; mead of poetry; draught | miód pitny, then miód; miód poezji; haust | |
 | editor of a printing | edytor | Not „wydawca”, which is a publisher |
-| Aesir, Vanir | Azowie (Azów), Wanowie (Wanów) | |
+| Aesir, Vanir | Asowie (Asów), Wanowie (Wanów) | Not „Azowie”: Lelewel prints „Asów”, and „Asgard” has the same s |
 | Brisings; Brisingamen | Brisingowie (Brisingów); Brisingamen | Brisingamen is not declined |
 | Mjolnir, Skidbladnir | Mjolnir (Mjolnira), Skidbladnir (Skidbladnira) | Accusative like the nominative, as with Draupnir |
 | Midgard serpent | wąż Midgardu (węża Midgardu) | Lower case |
