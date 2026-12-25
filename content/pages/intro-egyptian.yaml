@@ -208,6 +208,35 @@ body:
             date: 2026-12-25
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: ra-7
+        text:
+          en: "As the scholar Budge reads it, Ra saves the others with beer that makes Hathor drunk."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 21"
+            volume: legends-of-the-gods
+            pages:
+              - 147
+            quotes:
+              - text: "the Majesty of Ra said, “It is good, it is"
+              - text: "against her."
+              - text: "poured out these vases of beer"
+          - source: legends-of-the-gods
+            passage: "p. 23"
+            volume: legends-of-the-gods
+            pages:
+              - 149
+            quotes:
+              - text: "she became drunk, and she gave no further attention to men and women"
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. xxvii"
+            volume: legends-of-the-gods
+            pages:
+              - 57
+            quotes:
+              - text: "when Hathor came she saw the"
+              - text: "paid no further attention"
       - id: ra-3
         text:
           en: In the *Book of the Dead*, a collection of texts for the dead, Ra crosses the sky in a boat.
@@ -286,7 +315,7 @@ body:
           fingerprint: sha256:947ce7d77645820f
       - id: ra-6
         text:
-          en: At night, the scholar Budge writes, Ra passes through the underworld.
+          en: "At night, Budge writes, Ra passes through the underworld."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -323,7 +352,7 @@ body:
           fingerprint: sha256:08c57d038e4d9019
       - id: osiris-2
         text:
-          en: Set, the king’s brother, tricks him into lying down in a chest and later tears his body to pieces.
+          en: "Set, the king’s brother, tricks him into lying in a chest; others shut the lid."
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -332,27 +361,21 @@ body:
               - 303
               - 304
             quotes:
-              - text: he made with art a wile for him
+              - text: "he made with art a wile for him"
                 page: 303
-              - text: Typhon, in sport, promised to give the chest to him who could make himself exactly equal to it by laying himself down in it.
+              - text: "Typhon, in sport, promised to give the chest to him who could make himself exactly equal to it by laying himself down in it."
                 page: 304
-              - text: Osiris stepped in and laid himself down
+              - text: "Osiris stepped in and laid himself down"
                 page: 304
-          - source: isis-and-osiris
-            passage: "18"
-            volume: thrice-greatest-hermes-1
-            pages:
-              - 310
-            quotes:
-              - text: Typhon, taking
-              - text: recognising the body, tore it into fourteen pieces
+              - text: "on the lid, and, after some [of them] had closed it down"
+                page: 304
           - source: diodorus
-            passage: 1 p. 27
+            passage: "1 p. 27"
             volume: diodorus-1
             pages:
               - 30
             quotes:
-              - text: was murdered by his wicked brother Typhon
+              - text: "was murdered by his wicked brother Typhon"
         check:
           verdict: supported
           date: 2026-12-25
@@ -364,10 +387,39 @@ body:
             date: 2026-12-25
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: osiris-8
+        text:
+          en: "Later Set finds the dead body and tears it to pieces."
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 310
+            quotes:
+              - text: "Typhon, taking"
+              - text: "came upon it"
+              - text: "recognising the body, tore it into fourteen pieces"
+          - source: diodorus
+            passage: "1 p. 27"
+            volume: diodorus-1
+            pages:
+              - 30
+            quotes:
+              - text: "was murdered by his wicked brother Typhon"
+              - text: "he mangled his dead body"
       - id: osiris-3
         text:
           en: In an Egyptian hymn Isis, the sister and wife of Osiris, searches until she finds him.
         cites:
+          - source: legends-of-the-gods
+            passage: "p. 97"
+            volume: legends-of-the-gods
+            pages:
+              - 223
+            quotes:
+              - text: "A HYMN TO OSIRIS"
+              - text: "Homage to thee, Osiris"
           - source: legends-of-the-gods
             passage: p. 103
             volume: legends-of-the-gods
@@ -417,7 +469,7 @@ body:
           fingerprint: sha256:1d634ef9649f47f6
       - id: osiris-5
         text:
-          en: The scholar Breasted quotes the [[glossary:pyramid-texts|Pyramid Texts]], from inside five pyramids, where Nephthys and Isis mourn their brother Osiris.
+          en: "In the [[glossary:pyramid-texts|Pyramid Texts]], quoted by the scholar Breasted, Nephthys and Isis mourn their brother Osiris."
         cites:
           - source: breasted
             passage: p. 27
@@ -495,22 +547,31 @@ body:
           en: The dead are judged in the presence of Osiris, their king.
         cites:
           - source: book-of-the-dead
+            work: chapters
+            passage: "125 p. 360"
+            volume: book-of-the-dead-2
+            pages:
+              - 156
+            quotes:
+              - text: "ADDRESS TO OSIRIS"
+              - text: "on the day when the lives of men are taken"
+              - text: "into account in the presence of the god Un-nefer"
+          - source: book-of-the-dead
             work: other-texts
-            passage: p. 26
+            passage: "p. 18"
             volume: book-of-the-dead-1
             pages:
-              - 134
+              - 126
             quotes:
-              - text: company of the gods who are in the presence of Osiris
-              - text: Hear ye this judgment.
+              - text: "Glory be to Osiris Un-nefer"
           - source: isis-and-osiris
             passage: "78"
             volume: thrice-greatest-hermes-1
             pages:
               - 384
             quotes:
-              - text: this God is ruler and king of the dead
-              - text: the truly sacred and holy Osiris
+              - text: "this God is ruler and king of the dead"
+              - text: "the truly sacred and holy Osiris"
         check:
           verdict: partly
           note: 'The text on p. 26 tells of the judgment of one man, Ani, and does not say that the dead in general are judged before Osiris. Plutarch carries "their king".'
@@ -605,25 +666,6 @@ body:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:b9180d63d205c716
-      - id: dead-6
-        text:
-          en: The [[glossary:field-of-reeds|Field of Reeds]], Budge explains, is a part of it and the home of the blessed dead.
-        cites:
-          - source: edition-notes
-            work: book-of-the-dead-1
-            passage: p. lxix
-            volume: book-of-the-dead-1
-            pages:
-              - 81
-            quotes:
-              - text: home of the blessed dead
-              - text: This place is called Sekhet-Aaru or “ Field of Reeds,”
-              - text: Field of Reeds, however, was but a portion of the
-              - text: “Fields of Peace,”
-        check:
-          verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:4a82c6f084affdf7
   - type: heading
     text:
       en: Many cities, many teachings
@@ -648,18 +690,20 @@ body:
           fingerprint: sha256:c4df98bac613540f
       - id: cities-2
         text:
-          en: Very old cities had gods of their own, he writes, and their priests put these first.
+          en: "Some very old cities, he writes, had their own gods, whom priests made the head of the company of gods."
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
-            passage: p. 92
+            passage: "p. 92"
             volume: gods-of-the-egyptians-1
             pages:
               - 119
             quotes:
-              - text: certain very ancient cities had their own special gods
-              - text: the priests of these and other cities
-              - text: they always made the great local god or goddess the head or
+              - text: "certain very ancient cities had their own special gods"
+              - text: "the priests of these and other cities"
+              - text: "its Great company of gods"
+              - text: "they always made the great local god or goddess the head or"
+              - text: "of the company."
         check:
           verdict: partly
           note: 'Budge says "certain very ancient cities", not very old cities in general; and the priests made their god "the head or chief" of the company of gods, which "put these first" says only vaguely.'
@@ -747,37 +791,6 @@ body:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:a9f4ff4f1b8a969d
-      - id: cities-7
-        text:
-          en: Amun was also joined with the sun god and called Amun-Ra.
-        cites:
-          - source: gods-of-the-egyptians
-            work: vol-2
-            passage: p. 5
-            volume: gods-of-the-egyptians-2
-            pages:
-              - 27
-            quotes:
-              - text: every form of the Sun-god Ra by adding his name to that of Amen, and thus forming a great god
-          - source: breasted
-            passage: p. 318
-            volume: breasted
-            pages:
-              - 342
-            quotes:
-              - text: identified the old local gods with the Sun-god
-              - text: he had long been called " Amon-Re."
-        check:
-          verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:f8115dc1acf4042c
-        flags:
-          - note: "Rests only on Budge and Breasted and names neither (guide, section 5). Recommended: leave the sentence out, because the page of Amun tells it and this page is too long. If it stays: “Amun was also joined with the sun god, Budge writes, and called Amun-Ra.”"
-            by: checker
-            lang: en
-            date: 2026-12-25
-            status: resolved
-            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: cities-8
         text:
           en: Men and women sailed together to Bubastis for the festival of its cat goddess, [[bastet|Bastet]], says Herodotus.
@@ -833,8 +846,16 @@ body:
           fingerprint: sha256:599c98328fd69a86
       - id: books-2
         text:
-          en: Plutarch’s book *On Isis and Osiris*, he adds, gives a fairly accurate account of it.
+          en: "Plutarch’s book *On Isis and Osiris*, he adds, gives the story as learned men of Plutarch’s own day knew it."
         cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. lxxx"
+            volume: legends-of-the-gods
+            pages:
+              - 120
+            quotes:
+              - text: "Legend of Isis and Osiris as it was known to the learned men of his day"
           - source: gods-of-the-egyptians
             work: vol-2
             passage: p. 123
@@ -871,33 +892,9 @@ body:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:a2311b6959c6de2a
-      - id: books-4
-        text:
-          en: Herodotus and Diodorus, a third Greek writer, both went to Egypt themselves.
-        cites:
-          - source: herodotus
-            passage: "2.99"
-            volume: herodotus-1
-            pages:
-              - 172
-            quotes:
-              - text: I am about to tell the history of Egypt
-              - text: something of that which I have myself seen
-          - source: diodorus
-            passage: 1 p. 50
-            volume: diodorus-1
-            pages:
-              - 53
-            quotes:
-              - text: at which time I myself came into Egypt
-        check:
-          verdict: partly
-          note: "Herodotus 2.99 says that he will add something of what he has himself seen; that he went to Egypt follows only by implication. Diodorus says it of himself."
-          date: 2026-12-25
-          fingerprint: sha256:19558443befa8695
       - id: names-1
         text:
-          en: Egyptian writing shortens most names so much, the scholar Müller explains, that their vowels often stay doubtful.
+          en: "Egyptian writing shortens most names so much, the scholar Müller explains, that their vowels stay doubtful unless a later tradition gives the sound."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -920,7 +917,7 @@ body:
             answer: "The rule stands: the sentence rests on Müller's preface, p. 3, instead (standing rule of the owner, 2026-12-24)."
       - id: names-2
         text:
-          en: In many cases scholars must put in vowels of their own choice, he adds, and so they rarely agree on a spelling.
+          en: "Scholars must often put in vowels of their own choice, he adds, and so rarely agree on a spelling."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -935,30 +932,18 @@ body:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:8fce52c6c2f85290
-      - id: names-3
+      - id: names-4
         text:
-          en: Thus Amun-Ra is Amen-Ra in the books of Budge and Amon-Re in those of Breasted.
+          en: "The original form on a god’s page is Budge’s reading of the hieroglyphs: for Amun, {{egy-Latn|Ȧmen}}."
         cites:
-          - source: book-of-the-dead
-            work: other-texts
-            passage: p. 648
-            volume: book-of-the-dead-3
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 1"
+            volume: gods-of-the-egyptians-2
             pages:
-              - 136
+              - 21
             quotes:
-              - text: Amen-Ra, the king of the gods
-          - source: breasted
-            passage: p. 318
-            volume: breasted
-            pages:
-              - 342
-            quotes:
-              - text: he had long been called " Amon-Re."
-        check:
-          verdict: partly
-          note: 'The cited page shows one book of Breasted, not "those of Breasted". "Thus" makes Amun-Ra an example of the doubtful vowels, which no cited page does.'
-          date: 2026-12-25
-          fingerprint: sha256:9fae7232555e1af1
+              - text: "AMEN AND AMEN-RA"
         flags:
           - note: "The guide (section 12) says that this page explains the original forms on the pages of the gods, and it does not. Recommended: put this in the place of names-3: “The original form on a god’s page is Budge’s reading of the hieroglyphs: for Amun he writes *Ȧmen*.”, citing gods-of-the-egyptians vol-2 p. 1 alone (gods-of-the-egyptians-2, scan page 21: “AMEN AND AMEN-RA”; the page image shows the dot over the A and the hieroglyphs beside the name)."
             by: checker
