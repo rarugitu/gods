@@ -38,6 +38,10 @@ domains:
           - 49
         quotes:
           - text: the goddess of law, order, and truth
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:bca768646860772a
   - domain: justice
     cites:
       - source: gods-of-the-egyptians
@@ -56,6 +60,10 @@ domains:
           - 165
         quotes:
           - text: Ma'et, the goddess of justice
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4335f09e13b523f7
 
 symbols:
   - id: feather
@@ -80,6 +88,10 @@ symbols:
         quotes:
           - text: The type and symbol of this goddess is the ostrich feather
           - text: The goddess Maa, or Maat
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:3853579675c55df8
   - id: balance
     name:
       en: Scales
@@ -93,6 +105,10 @@ symbols:
         quotes:
           - text: in her dual form of Maati
           - text: she took at times the form of the Balance itself
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6d93396324571f7e
 
 relatives:
   - id: ra
@@ -117,6 +133,10 @@ relatives:
           - 469
         quotes:
           - text: Maat is said to be the " daughter of Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9302682e40800a7f
   - id: thoth
     kind: consort
     name:
@@ -131,6 +151,10 @@ relatives:
           - 112
         quotes:
           - text: The wife of Thoth, and daughter of Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:fe24ee9f2df40a8c
 
 image: maat-figure-met
 
@@ -164,6 +188,10 @@ summary:
           - 468
         quotes:
           - text: The goddess Maat was, then, the personification of physical and moral law, and order and truth
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2641e95adfacc4b8
   - id: summary-2
     text:
       en: Her name, he explains, is also the Egyptian word for what is right, true and just.
@@ -184,6 +212,10 @@ summary:
           - 468
         quotes:
           - text: right, true, truth, real, genuine, upright, righteous, just
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:40f24e2af9b6f76c
   - id: summary-3
     text:
       en: He calls her the daughter of the sun god [[egyptian/ra|Ra]] and the wife of the god [[egyptian/thoth|Thoth]].
@@ -205,6 +237,10 @@ summary:
           - 469
         quotes:
           - text: Sun-god Maat is said to be the " daughter of Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:1f159431b612c3dc
   - id: summary-4
     text:
       en: At the judgment of the dead the heart is weighed against her sign, the ostrich feather.
@@ -235,6 +271,10 @@ summary:
         quotes:
           - text: The type and symbol of this goddess is the ostrich feather
           - text: The goddess Maa, or Maat
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4631dba369f6738a
 
 myths:
   - id: boat
@@ -263,6 +303,10 @@ myths:
               - text: Ani the scribe
               - text: and the goddess Maat
               - text: embraceth thee both at morn and at eve
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8b181e96c1b38cf9
       - id: boat-2
         text:
           en: Thoth and Maat, he says, write down the course of Ra for every day.
@@ -276,6 +320,10 @@ myths:
             quotes:
               - text: O come and acclaim ye Ra
               - text: The god Thoth® and the goddess “Maat have written down [thy course] for thee daily
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2a85999f1a3e1916
       - id: boat-3
         text:
           en: He hopes to see [[egyptian/horus|Horus]] steer the boat, with Thoth and Maat one on each side of him.
@@ -290,20 +338,35 @@ myths:
               - text: May I see Horus acting as steersman
               - text: the god Thoth and the goddess Maat, one on each “side of him
               - text: Osiris Ani
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3d6a74dd0d7f29ad
       - id: boat-4
         text:
           en: A spell of the same book tells the serpent [[glossary:apep|Apep]], the enemy of Ra, that Maat has sent out his destruction.
         cites:
           - source: book-of-the-dead
             work: chapters
-            passage: 39 p. 168
+            passage: 39 p. 167–168
             volume: book-of-the-dead-1
             pages:
+              - 275
               - 276
             quotes:
+              - text: SERPENT REREK
+                page: 275
               - text: and Maat
+                page: 276
               - text: hath sent forth thy destruction
+                page: 276
               - text: depart, O Apep, thou Enemy of Ra
+                page: 276
+        check:
+          verdict: partly
+          note: "The cited page (p. 168) calls Apep the enemy of Ra, but not a serpent. The serpent stands on p. 167, in the title of the same chapter."
+          date: 2026-12-25
+          fingerprint: sha256:d1c3a8b3f47fa059
   - id: hall
     title:
       en: The hall of the two Maats
@@ -330,6 +393,10 @@ myths:
               - 183
             quotes:
               - text: Homage to thee, O Osiris Un-nefer, triumphant
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:000865ccdddec6ee
       - id: hall-2
         text:
           en: A picture of the hall shows two goddesses called Maat, each on a throne with a sceptre and the sign of life.
@@ -350,6 +417,10 @@ myths:
               - 469
             quotes:
               - text: in her dual form of Maati
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:bfabce564fc157d7
       - id: hall-3
         text:
           en: In the roll of a woman named Anhai the gods sit in two rows, and nearly all of them wear the feather of Maat.
@@ -371,6 +442,10 @@ myths:
             quotes:
               - text: In the Papyrus of Anhai the gods are seated in a double row
               - text: nearly all wear the feather of Maat
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:866dce09bc9d901e
       - id: hall-4
         text:
           en: The scribe Nebseni speaks to 42 beings in turn and tells each of them a wrong that he has not done.
@@ -401,6 +476,10 @@ myths:
             quotes:
               - text: forty-two assessors
               - text: forty-two sins
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cde431ecc0ab4ee7
       - id: hall-5
         text:
           en: He has not stolen, killed or lied, he says.
@@ -423,6 +502,10 @@ myths:
               - text: I have not ‘committed theft
               - text: have not slain man or woman
               - text: I have not uttered “ falsehood
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c47e21172d5b2e37
       - id: hall-6
         text:
           en: In the *Book of Breathings*, another text for the dead, the two Maats purify a man named Kerasher in the great hall.
@@ -437,6 +520,10 @@ myths:
               - text: Osiris Kerasher, the son of Tashenatit
               - text: purified by the two Maat god-
               - text: desses in the Great Hall
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8814cf92ca8bb9ce
   - id: scales
     title:
       en: On the scales
@@ -455,6 +542,10 @@ myths:
               - text: From the Papyrus of Ani
               - text: weighed in the balance against the feather
               - text: emblematical of Right and Truth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e8c506fc858b7f60
       - id: scales-2
         text:
           en: In other pictures, Budge writes, a figure of the goddess herself often lies in the pan instead of the feather.
@@ -467,6 +558,10 @@ myths:
               - 138
             quotes:
               - text: which is in one pan of the scales, is often exchanged for the figure of the goddess herself
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ae1a1e6ba9a8de03
       - id: scales-3
         text:
           en: Sometimes, he adds, it is Maat who weighs the heart.
@@ -480,10 +575,21 @@ myths:
             quotes:
               - text: The actual weighing of the heart is performed sometimes by Anubis
               - text: sometimes by Maat
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7f6fc65bebeb2533
       - id: scales-4
         text:
           en: In some rolls, writes the scholar Breasted, the goddess stands at the entrance and leads the newly arrived soul into the hall.
         cites:
+          - source: breasted
+            passage: p. 255
+            volume: breasted
+            pages:
+              - 279
+            quotes:
+              - text: Mat (Goddess of Truth)
           - source: breasted
             passage: p. 305
             volume: breasted
@@ -491,6 +597,11 @@ myths:
               - 329
             quotes:
               - text: In other rolls we not infrequently find standing at the entrance the goddess "Truth, daughter of Re," who ushers into the hall of judgment the newly arrived soul
+        check:
+          verdict: partly
+          note: "The cited page (p. 305) names the goddess “Truth, daughter of Re”, never Maat. That Truth is Maat rests on something outside the cited lines."
+          date: 2026-12-25
+          fingerprint: sha256:57f3cd645b8a7b74
 
 variants:
   - id: v-sisters
@@ -509,6 +620,23 @@ variants:
               - 127
             quotes:
               - text: When this doctrine of the "double justice" became popular, Isis and Nephthys 24 were identified with these two feather- wearing goddesses at the judgement of Osiris
+          - source: mueller
+            passage: p. 135
+            volume: mythology-of-all-races-12
+            pages:
+              - 165
+            quotes:
+              - text: Ma'et, the goddess of justice
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:bf3a1f73c20fa6b3
+        flags:
+          - note: "The title speaks of “the two Maats”, but the cited page (Müller, p. 101) has only “the double justice” and “two feather-wearing goddesses”. Recommended: add after it a citation of Müller, p. 135 (scan page 165), with the quote “Ma'et, the goddess of justice”, where he names her as the goddess of justice with the ostrich feather."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 
 sections:
   - kind: worship
@@ -532,6 +660,10 @@ sections:
             quotes:
               - text: THE DESTRUCTION OF MANKIND
               - text: a figure of the goddess Maat shall be drawn upon his tongue with green-coloured ochre
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cc5d5ecea2639ead
       - id: worship-2
         text:
           en: In the *Book of the Dead* a man offers cakes, ale and meat to a long row of gods, among them Maat.
@@ -545,22 +677,22 @@ sections:
             quotes:
               - text: maketh offerings of cakes, and ale, and oxen, and feathered fowl, and joints of roast meat
               - text: to Maat
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e0444378f9427651
       - id: worship-3
         text:
-          en: The chief judge in Egypt, writes the Greek author Diodorus, wore a picture of truth on a golden chain; he does not name the goddess.
+          en: At court in the Ancient Empire, an early age of Egypt, Müller writes, Maat was widely worshipped as the principle governing state and dynasty.
         cites:
-          - source: diodorus
-            passage: 1 p. 78
-            volume: diodorus-1
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: p. 4
+            volume: mythology-of-all-races-12
             pages:
-              - 80
+              - 30
             quotes:
-              - text: chose one^ the most eminent among them, to be president
-              - text: about his neck be wore a golden chain, at which hung a picture representing truths
-      - id: worship-4
-        text:
-          en: At the court of the Ancient Empire, Müller writes, the worship of Maat was widespread.
-        cites:
+              - text: the Old Empire (First
           - source: edition-notes
             work: mythology-of-all-races-12
             passage: p. 387
@@ -569,6 +701,17 @@ sections:
               - 495
             quotes:
               - text: The extensive worship of Ma'et ("Justice") at the court of the Ancient Empire
+              - text: which governs state and dynasty
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6e422f0fbdc58418
+        flags:
+          - note: "“Ancient Empire” is not explained, and Müller adds in the next sentence that Justice appears there as the principle that governs state and dynasty. Recommended: “At court in the Ancient Empire, an early age of Egypt, Müller writes, Maat was widely worshipped as the principle governing state and dynasty.”, with a first citation of edition-notes, mythology-of-all-races-12, p. 4 (scan page 30), quote “the Old Empire (First”, before p. 387, and there a second quote, “which governs state and dynasty”."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 
 notKnown:
   - festivals
