@@ -41,6 +41,10 @@ Print the English fingerprint of every file you will write in, and compare it wi
    - A participle for the English "by …ing": use "by" or "i dzięki temu".
    - The past tense after "mówili, że" for what people believed: use the present.
    - A noun of action as a title ("Powalenie"): use a participle ("Powalony").
+   - "jego", "jej", "go", "niego", "tej pary" after the wrong noun: repeat the name or change the subject.
+   - "X tells Y that …": "mówi bogu Ra, że …" or "Y słyszy, że …", not "zwraca się do … i mówi".
+   - "At one temple": "w jednej świątyni mówiono"; "według" is for people and texts.
+   - "of X" that belongs to a whole list stands at its end.
 
 If an English sentence seems wrong, do not mend it in Polish. Translate it as it stands and report it.
 
