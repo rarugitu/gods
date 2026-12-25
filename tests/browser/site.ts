@@ -8,10 +8,13 @@ import type { Page } from "@playwright/test";
 import {
   defaultLanguage as defaultLanguageOf,
   loadLanguages,
+  loadSiteConfig,
 } from "../../tools/lib/site.ts";
 
 export const languages = loadLanguages();
 export const defaultLanguage = defaultLanguageOf(languages);
+/** The release switch: which of its two states the public build shows. */
+export const released = loadSiteConfig().released;
 
 /** The bare address: the site's root. */
 export const BARE_ADDRESS = "./";
