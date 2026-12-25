@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 201; 201 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:f2b2911625adbf449b782be821ae122ecf512ad283efbd12d27c544358acbac5`
+- **Fingerprint of the English text and its evidence:** `sha256:e1bd5da5295448e459c15d022c0fc4b22e35996b2aa5b466c42ba555f2405333`
 
 ## <a id="contents"></a>Contents
 
@@ -42,7 +42,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`plot-3`](#st-plot-3)<br>Myth: The plot against Osiris | On the Metternich Stele, an Egyptian stone covered with spells, <ins>Isis</ins><sup>→ egyptian/isis</sup> says she has left the dwelling, or prison, where her brother Set put her. | **Flag, answered** (checker, 2026-12-25): “The house where her brother Set put her” hides what Budge prints: “dwelling (or, prison)”. Recommended: “… Isis says that she has left the dwelling, or prison, where her brother Set put her.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`war-3`](#st-war-3)<br>Myth: The war with Horus | A hymn to Osiris in the same book says that the god <ins>Thoth</ins><sup>→ egyptian/thoth</sup> has reconciled the two fighters. | **Flag, answered** (checker, 2026-12-25): Thoth comes in without a word on who he is (guide, section 3), and the stored quotes of chapter 183 leave out the words that name the two fighters. Recommended: “the god Thoth” in the sentence (the cited line says so), and a further evidence quote from scan page 113: “he hath made the two Combatants to be”. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`v-shu-1`](#st-v-shu-1)<br>Variant: Son of Shu and Tefnut | A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents. | **Flag, answered** (checker, 2026-12-25): “The same creation story” and “in the first” point to a story that the page has not mentioned. Recommended, as on the page of Osiris: “A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`v-nedyt-1`](#st-v-nedyt-1)<br>Variant: Struck down at Nedyt | In the old Pyramid Texts, the scholar Breasted writes, Set fells his brother to the earth at a place called Nedyt. | **Flag, answered** (checker, 2026-12-25): The stored quote stops before the word that matters, the name of the place. Recommended: add the evidence quote “Nedyt” from the same page (p. 25, scan page 49); the sentence stays. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`v-nedyt-1`](#st-v-nedyt-1)<br>Variant: Struck down at Nedyt | In the old <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup>, the scholar Breasted writes, Set fells his brother to the earth at a place called Nedyt. | **Flag, answered** (checker, 2026-12-25): The stored quote stops before the word that matters, the name of the place. Recommended: add the evidence quote “Nedyt” from the same page (p. 25, scan page 49); the sentence stays. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-3`](#st-worship-3)<br>Worship | According to Budge his worship was widespread in early times, but later the Egyptians began to detest him. | **Flag, answered** (checker, 2026-12-25): “About 1700 BC” is Budge’s dating, and the guide keeps his datings out (section 4.6). Recommended: “According to Budge his worship was widespread in early times, but later the Egyptians began to detest him.” Leave out the quote with the date. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-4`](#st-worship-4)<br>Worship | The Hyksos occupied northern Egypt, Budge writes, and their king Apepa made Set the greatest god of his lands. | **Flag, answered** (checker, 2026-12-25): That the Hyksos are the reason for the change is a theory of Budge’s, and the guide keeps his theories out (section 4.6). Recommended: “The Hyksos occupied northern Egypt, Budge writes, and their king Apepa made Set the greatest god of his lands.” The two cited quotes carry it. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-6`](#st-worship-6)<br>Worship | As the Egyptians believed that Set was born red-skinned, Plutarch writes, they sacrificed red oxen, but none with a single black or white hair. | **Flag, answered** (checker, 2026-12-25): Two different persons are “he” in one sentence (Set was born, Plutarch writes), and “they” has no clear owner. Recommended: “As the Egyptians believed that Set was born red-skinned, Plutarch writes, they sacrificed red oxen, but none with a single black or white hair.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
@@ -423,7 +423,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 #### <a id="st-summary-1"></a>`summary-1`
 
-<strong>Set is a god of storm clouds and thunder and, as Budge writes, of the desert.</strong>
+<strong>Set is a god of storm clouds and thunder and, as the scholar Budge writes, of the desert.</strong>
 
 - *The Book of the Dead*, ch. 39, p. 169, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 277](https://archive.org/details/bookofdeadenglis0001unse/page/n276/mode/1up) (printed 169)
 
@@ -1251,7 +1251,7 @@ Main version: rank 23 (`isis-and-osiris`). This variant: rank 32 (`breasted`). �
 
 #### <a id="st-v-nedyt-1"></a>`v-nedyt-1`
 
-<strong>In the old Pyramid Texts, the scholar Breasted writes, Set fells his brother to the earth at a place called Nedyt.</strong>
+<strong>In the old <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup>, the scholar Breasted writes, Set fells his brother to the earth at a place called Nedyt.</strong>
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 25<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 49](https://archive.org/details/developmentofrel00brea/page/n48/mode/1up) (printed 25)
 
@@ -1637,6 +1637,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:field-of-reeds`](osiris.en.md#g-field-of-reeds) Field of Reeds: approved by the checks on 2026-12-25
+- [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1652,7 +1653,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/set` | `en` | `sha256:f2b2911625adbf449b782be821ae122ecf512ad283efbd12d27c544358acbac5` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/set` | `en` | `sha256:e1bd5da5295448e459c15d022c0fc4b22e35996b2aa5b466c42ba555f2405333` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:apep` | `en` | `sha256:024958634a8e37c5d8246272820acf996d197c75e0b27d45a8a283b61bf9b9eb`<br>recorded with `with: egyptian/set` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:set-amulet-chicago` | `en` | `sha256:6fd6425c1c9bdbf49e724b20c87ba309c8bdcd97f9d3b75e87e1cec366bb27dd` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

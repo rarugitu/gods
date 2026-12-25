@@ -302,7 +302,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:b1f8cc4220ce7b96
+      fingerprint: sha256:3c6af09ab36177c8
   - id: ra-child
     kind: child
     name:
@@ -587,7 +587,7 @@ myths:
       - id: eye-3
         text:
           en: The goddess kills the men and women on the mountain, and Ra calls her back in peace.
-          pl: Bogini zabija mężczyzn i kobiety na górze, a Ra wzywa ją, by wróciła w pokoju.
+          pl: Bogini zabija mężczyzn i kobiety w górach, a Ra wzywa ją, by wróciła w pokoju.
         cites:
           - source: legends-of-the-gods
             passage: p. 19
@@ -1071,8 +1071,8 @@ sections:
     claims:
       - id: worship-1
         text:
-          en: Hathor was worshipped all over Egypt, Budge writes, and had even more shrines than Horus.
-          pl: Hathor czczono w całym Egipcie, pisze Budge, i miała ona nawet więcej sanktuariów niż Horus.
+          en: Hathor was worshipped all over Egypt, Budge writes, and had even more shrines than [[egyptian/horus|Horus]].
+          pl: Hathor czczono w całym Egipcie, pisze Budge, i miała ona nawet więcej sanktuariów niż [[egyptian/horus|Horus]].
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1085,7 +1085,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:e3a112d5ea98bb04
+          fingerprint: sha256:840cf04cb1f30da7
       - id: worship-2
         text:
           en: At the city of Dendera, he adds, her worshippers called her the mother of the gods and the creator of heaven and earth.
@@ -1254,9 +1254,17 @@ sections:
 checked:
   en:
     date: 2026-12-25
-    fingerprint: sha256:6219b867baa76aa41f55a71b25d4588590d7f9fc1e1cc1ebb2c73926b082098d
+    fingerprint: sha256:5f868dd8b61984680707c07a052b2a2db09d99ca5d09f11e46c473f6c514b346
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:6ef697b4a6c0269f09501943265a75c444708abbc6835ccdd8078f4acd85dd38
+    of: sha256:bb9f35befad46063f4c4f968b96d9c1bfeab87d8e48cad4297f5379bf5233465
 approvals:
   en:
     by: checks
     date: 2026-12-25
-    fingerprint: sha256:6219b867baa76aa41f55a71b25d4588590d7f9fc1e1cc1ebb2c73926b082098d
+    fingerprint: sha256:5f868dd8b61984680707c07a052b2a2db09d99ca5d09f11e46c473f6c514b346
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:6ef697b4a6c0269f09501943265a75c444708abbc6835ccdd8078f4acd85dd38

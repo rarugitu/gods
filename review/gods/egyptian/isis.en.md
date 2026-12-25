@@ -7,12 +7,12 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `egyptian/isis`, [`content/gods/egyptian/isis.yaml`](../../../content/gods/egyptian/isis.yaml) · god page · Egyptian
 - **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 82 (57 sentences, 5 domains, 5 symbols, 14 relatives, 1 cited name form)
-- **Checker's verdicts:** 81 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Statements:** 81 (57 sentences, 5 domains, 5 symbols, 13 relatives, 1 cited name form)
+- **Checker's verdicts:** 80 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 263; 263 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:b6a85d14abf7bdb6d325148bf719c50c3270bf84869d6d59c5ce6bcea55c0ab1`
+- **Quoted passages:** 261; 261 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:5f53af1069313923e9d3e96ff3c956f38dc6667211ce32443b4ae124a7bbabbc`
 
 ## <a id="contents"></a>Contents
 
@@ -521,22 +521,6 @@ Belongs to the variant [`v-thoth`](#var-v-thoth), not to the main version.
   > the son of Isis
 
   ✅ Found word for word on scan page 231.
-
-✅ **Checker: supported** (2026-12-25).
-
-#### <a id="st-bastet"></a>`bastet`
-
-<strong>Children: Bastet<sup>→ egyptian/bastet, no page yet</sup></strong>
-
-- Herodotus, *History* 2\.156, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 204](https://archive.org/details/historyofherodo01hero/page/n203/mode/1up) (printed 190)
-
-  > Now they say that Apollo and Artemis are children of Dionysos and of Isis
-
-  ✅ Found word for word on scan page 204.
-
-  > is Isis, and Artemis is Bubastis
-
-  ✅ Found word for word on scan page 204.
 
 ✅ **Checker: supported** (2026-12-25).
 
@@ -1652,7 +1636,7 @@ Main version: rank 23 (`isis-and-osiris`). This variant: rank 32 (`breasted`). �
 
 #### <a id="st-v-nedyt-1"></a>`v-nedyt-1`
 
-<strong>The scholar Breasted writes that the old Pyramid Texts let her find Osiris on the shore of a place called Nedyt.</strong>
+<strong>The scholar Breasted writes that the old <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup> let her find Osiris on the shore of a place called Nedyt.</strong>
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 26<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 50](https://archive.org/details/developmentofrel00brea/page/n49/mode/1up) (printed 26)
 
@@ -2026,6 +2010,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:byblos`](anubis.en.md#g-byblos) Byblos: approved by the checks on 2026-12-25
+- [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
 - [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -2050,7 +2035,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/isis` | `en` | `sha256:b6a85d14abf7bdb6d325148bf719c50c3270bf84869d6d59c5ce6bcea55c0ab1` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/isis` | `en` | `sha256:5f53af1069313923e9d3e96ff3c956f38dc6667211ce32443b4ae124a7bbabbc` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:sistrum` | `en` | `sha256:feaa2e4da7528649e4426b96e93c02fe2ffcd1d976c208c9825b9178cfcbe9de`<br>recorded with `with: egyptian/isis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:isis-statue-met` | `en` | `sha256:8e3119f72013db01364a64bea43849ad5f1a8c2e7657802db2fa7b7312efe579` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

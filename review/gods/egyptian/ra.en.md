@@ -7,12 +7,12 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `egyptian/ra`, [`content/gods/egyptian/ra.yaml`](../../../content/gods/egyptian/ra.yaml) · god page · Egyptian
 - **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 75 (49 sentences, 3 domains, 5 symbols, 15 relatives, 3 cited name forms)
-- **Checker's verdicts:** 72 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Statements:** 77 (49 sentences, 3 domains, 5 symbols, 17 relatives, 3 cited name forms)
+- **Checker's verdicts:** 74 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 274; 274 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:70004ada17a56e7d972d4c46e6b42908bb3a869653ca11a885159f6101adf6f7`
+- **Quoted passages:** 276; 276 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:90120d08be592f1b900ad3519285fb6c2b7fc6168074d5e97d809a81f525ac3d`
 
 ## <a id="contents"></a>Contents
 
@@ -40,7 +40,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | Statement | It says | Why it is listed |
 |---|---|---|
 | [`maat`](#st-maat)<br>Relatives | Children: Maat<sup>→ egyptian/maat</sup> | **Flag, answered** (checker, 2026-12-25): The two citations are not in rank order (guide, sections 3 and 11; the content check warns \`cite-order\`): edition-notes is row 28, gods-of-the-egyptians row 31. Recommended: put the citation of edition-notes (book-of-the-dead-1 p. 4) first; nothing else changes. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`summary-4`](#st-summary-4)<br>Summary | He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night. | **Flag, answered** (checker, 2026-12-25): The way through the underworld at night rests on Budge alone (gods-of-the-egyptians vol-1 p. 323; the hymn on p. 8 has only the way over the sky), and the sentence does not name him (guide, sections 4.6 and 5). Recommended: “He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`summary-4`](#st-summary-4)<br>Summary | He crosses the sky in a boat by day and, as the scholar Budge writes, passes through the underworld at night. | **Flag, answered** (checker, 2026-12-25): The way through the underworld at night rests on Budge alone (gods-of-the-egyptians vol-1 p. 323; the hymn on p. 8 has only the way over the sky), and the sentence does not name him (guide, sections 4.6 and 5). Recommended: “He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`creation-4`](#st-creation-4)<br>Myth: The making of the world | Before sky and earth exist, Neb-er-tcher raises things up out of Nun and finds no place to stand. | **Flag, answered** (checker, 2026-12-25): After creation-3, which quotes another legend, “the speaker” seems to be the Ra of that legend, so two texts run together (guide, section 7, rule 6). Recommended: “Before sky and earth exist, Neb-er-tcher raises things up out of Nun, the first waters, and finds no place to stand.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`voyage-3`](#st-voyage-3)<br>Myth: The voyage of the sun | Thoth stands in the bow of the boat to destroy Ra’s enemies. | **Flag, answered** (checker, 2026-12-25): “His enemies” reads as the enemies of Thoth; the hymn says “thy foes” to the sun god. Recommended: “Thoth stands in the bow of the boat to destroy Ra’s enemies.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`g2`](#g-heliopolis--g2)<br>Glossary entry: Heliopolis | Its own god, he writes, was at first Atum, whom the priests joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | **Flag, answered** (checker, 2026-12-25): The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended: “Its own god, he writes, was at first Atum, whom the priests joined with the sun god \[\[egyptian/ra\|Ra\]\].” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
@@ -437,6 +437,30 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st-sekhmet"></a>`sekhmet`
+
+<strong>Children: Sekhmet<sup>→ egyptian/sekhmet</sup></strong>
+
+- *The Egyptian Book of the Dead*, ch. 164, p. 336, trans. Naville<br>source `book-of-the-dead-renouf` · rank 20 · group A · volume `book-of-the-dead-renouf` · [scan page 502](https://archive.org/details/egyptianbookofde00reno/page/n487/mode/1up) (printed 336)
+
+  > Hail, Sekhet, Bast, daughter of Ra
+
+  ✅ Found word for word on scan page 502.
+
+✅ **Checker: supported** (2026-12-25).
+
+#### <a id="st-bastet"></a>`bastet`
+
+<strong>Children: Bastet<sup>→ egyptian/bastet</sup></strong>
+
+- *The Egyptian Book of the Dead*, ch. 164, p. 336, trans. Naville<br>source `book-of-the-dead-renouf` · rank 20 · group A · volume `book-of-the-dead-renouf` · [scan page 502](https://archive.org/details/egyptianbookofde00reno/page/n487/mode/1up) (printed 336)
+
+  > Hail, Sekhet, Bast, daughter of Ra
+
+  ✅ Found word for word on scan page 502.
+
+✅ **Checker: supported** (2026-12-25).
+
 #### <a id="st-maat"></a>`maat`
 
 <strong>Children: Maat<sup>→ egyptian/maat</sup></strong>
@@ -633,7 +657,7 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
 #### <a id="st-summary-4"></a>`summary-4`
 
-<strong>He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night.</strong>
+<strong>He crosses the sky in a boat by day and, as the scholar Budge writes, passes through the underworld at night.</strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 8, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 116](https://archive.org/details/bookofdeadenglis0001unse/page/n115/mode/1up) (printed 8)
 
@@ -1455,7 +1479,7 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
 #### <a id="st-voyage-5"></a>`voyage-5`
 
-<strong>In a book of the underworld, the scholar Budge writes, blessed souls pull the boat through a serpent at the end of the night.</strong>
+<strong>In a book of the underworld, Budge writes, blessed souls pull the boat through a serpent at the end of the night.</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 174<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 201](https://archive.org/details/cu31924092320500/page/n201/mode/1up) (printed 174)
 
@@ -2119,7 +2143,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ra` | `en` | `sha256:70004ada17a56e7d972d4c46e6b42908bb3a869653ca11a885159f6101adf6f7` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/ra` | `en` | `sha256:90120d08be592f1b900ad3519285fb6c2b7fc6168074d5e97d809a81f525ac3d` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:heliopolis` | `en` | `sha256:062286e05fac2416d8105b34db466bef9d127307d89a9b70961810d760593d9b`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:pyramid-texts` | `en` | `sha256:a4c00f80f4cbd44719953c3f0f98d8d5a385c543b4faca6b2c525b0ae4f4ee4d`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:ra-stela-met` | `en` | `sha256:f51b4893d0c7cea55f29be45c59e3c00d2fc15e397eecdb48edc1f02c810161f` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

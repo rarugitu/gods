@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 60 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:f6f358fbf26b8e43ce1d3cdd2dddf837c9c06a5868d232ad6d6d22f5a4511f7f`
+- **Fingerprint of the Polish text:** `sha256:c6f982759ad2c1e4404d0b8f745df0f5695525f0c7587cad5f4384fd8f67e290`
 
 ## <a id="contents"></a>Contents
 
@@ -50,7 +50,6 @@ Nothing on this sheet is marked for attention.
 | Relative `horus-the-elder` | Horus the Elder | Horus Starszy |
 | Relative `osiris-consort` | Osiris | Ozyrys |
 | Relative `horus` | Horus | Horus |
-| Relative `bastet` | Bastet | Bastet |
 | Relative `demeter` | Demeter | Demeter |
 | Relative `ceres` | Ceres | Ceres |
 | Title of the myth `byblos` | The search in Byblos | Poszukiwania w Byblos |
@@ -91,15 +90,15 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-summary-1"></a>`summary-1` | Isis is a goddess and a great mistress of spells, whose words destroy diseases. | Izyda jest boginią i wielką panią zaklęć, której słowa niszczą choroby. |
 | <a id="st-summary-2"></a>`summary-2` | She is the daughter of the earth god Geb and the sky goddess Nut. | Jest córką boga ziemi Geba i bogini nieba Nut. |
-| <a id="st-summary-3"></a>`summary-3` | <ins>Osiris</ins><sup>→ egyptian/osiris</sup> is both her brother and her husband, and <ins>Horus</ins><sup>→ egyptian/horus</sup> is their son. | <ins>Ozyrys</ins><sup>→ egyptian/osiris</sup> jest zarazem jej bratem i mężem, a Horus<sup>→ egyptian/horus, not in Polish yet</sup> jest ich synem. |
+| <a id="st-summary-3"></a>`summary-3` | <ins>Osiris</ins><sup>→ egyptian/osiris</sup> is both her brother and her husband, and <ins>Horus</ins><sup>→ egyptian/horus</sup> is their son. | <ins>Ozyrys</ins><sup>→ egyptian/osiris</sup> jest zarazem jej bratem i mężem, a <ins>Horus</ins><sup>→ egyptian/horus</sup> jest ich synem. |
 | <a id="st-summary-4"></a>`summary-4` | Plutarch, a Greek writer, tells how she searches for the chest that holds the body of Osiris and finds it in <ins>Byblos</ins><sup>→ glossary:byblos</sup>. | Grecki pisarz Plutarch opowiada, jak Izyda szuka skrzyni z ciałem Ozyrysa i znajduje ją w <ins>Byblos</ins><sup>→ glossary:byblos</sup>. |
-| <a id="st-summary-5"></a>`summary-5` | An Egyptian legend tells how she learns the hidden name of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | Egipska legenda opowiada, jak bogini poznaje ukryte imię boga słońca Ra<sup>→ egyptian/ra, not in Polish yet</sup>. |
+| <a id="st-summary-5"></a>`summary-5` | An Egyptian legend tells how she learns the hidden name of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | Egipska legenda opowiada, jak bogini poznaje ukryte imię boga słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>. |
 
 ### Myth: The search in Byblos
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-byblos-1"></a>`byblos-1` | Plutarch tells how <ins>Set</ins><sup>→ egyptian/set</sup>, the brother of Isis, traps Osiris in a chest. | Plutarch opowiada, jak Set<sup>→ egyptian/set, not in Polish yet</sup>, brat Izydy, podstępem zamyka Ozyrysa w skrzyni. |
+| <a id="st-byblos-1"></a>`byblos-1` | Plutarch tells how <ins>Set</ins><sup>→ egyptian/set</sup>, the brother of Isis, traps Osiris in a chest. | Plutarch opowiada, jak <ins>Set</ins><sup>→ egyptian/set</sup>, brat Izydy, podstępem zamyka Ozyrysa w skrzyni. |
 | <a id="st-byblos-9"></a>`byblos-9` | Isis puts on mourning and searches everywhere for the chest. | Izyda przywdziewa żałobę i wszędzie szuka skrzyni. |
 | <a id="st-byblos-2"></a>`byblos-2` | She hears that it lies in <ins>Byblos</ins><sup>→ glossary:byblos</sup>, hidden in a tree trunk that props up the king’s roof. | Dowiaduje się, że skrzynia jest w <ins>Byblos</ins><sup>→ glossary:byblos</sup>, ukryta w pniu drzewa, który podpiera dach w domu króla. |
 | <a id="st-byblos-3"></a>`byblos-3` | There the queen takes in the weeping stranger as the nurse of her little child. | Tam królowa przyjmuje zapłakaną nieznajomą na piastunkę swojego małego dziecka. |
@@ -113,7 +112,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-scorpions-1"></a>`scorpions-1` | On the Metternich Stele, an Egyptian stone covered with spells, Isis tells that her brother Set has shut her up. | Na Steli Metternicha, egipskim kamieniu pokrytym zaklęciami, Izyda opowiada, że uwięził ją jej brat Set. |
-| <a id="st-scorpions-2"></a>`scorpions-2` | The god <ins>Thoth</ins><sup>→ egyptian/thoth</sup> advises her to hide with her son, who is to sit on his father’s throne. | Bóg Thot<sup>→ egyptian/thoth, not in Polish yet</sup> radzi jej, by ukryła się z synem, który ma zasiąść na tronie ojca. |
+| <a id="st-scorpions-2"></a>`scorpions-2` | The god <ins>Thoth</ins><sup>→ egyptian/thoth</sup> advises her to hide with her son, who is to sit on his father’s throne. | Bóg <ins>Thot</ins><sup>→ egyptian/thoth</sup> radzi jej, by ukryła się z synem, który ma zasiąść na tronie ojca. |
 | <a id="st-scorpions-3"></a>`scorpions-3` | She leaves in the evening, and seven scorpions go with her. | Izyda wyrusza wieczorem, a idzie z nią siedem skorpionów. |
 | <a id="st-scorpions-4"></a>`scorpions-4` | Near the papyrus swamps a noble lady, Usert, sees her coming and shuts her doors. | Niedaleko bagien papirusowych Usert, kobieta wysokiego stanu, widzi, że Izyda nadchodzi, i zamyka swoje drzwi. |
 | <a id="st-scorpions-5"></a>`scorpions-5` | The scorpions give all their poison to one of them, which creeps in under the door and stings Usert’s son. | Skorpiony oddają cały swój jad jednemu spośród siebie, a ten wpełza pod drzwiami do środka i żądli syna Usert. |
@@ -129,7 +128,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-stung-2"></a>`stung-2` | She goes away to find food for the child, and when she returns he lies lifeless. | Odchodzi, by znaleźć pożywienie dla dziecka, a gdy wraca, leży ono bez życia. |
 | <a id="st-stung-3"></a>`stung-3` | The people of the swamps lament with her, but none knows how to make him live. | Ludzie z bagien lamentują razem z nią, ale nikt nie wie, jak sprawić, by dziecko żyło. |
 | <a id="st-stung-4"></a>`stung-4` | Isis finds poison in his wound, for a scorpion has stung him. | Izyda znajduje jad w jego ranie, bo użądlił je skorpion. |
-| <a id="st-stung-5"></a>`stung-5` | Her sister <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup> comes weeping and advises her to pray to heaven. | Z płaczem przychodzi jej siostra Neftyda<sup>→ egyptian/nephthys, not in Polish yet</sup> i radzi jej modlić się do nieba. |
+| <a id="st-stung-5"></a>`stung-5` | Her sister <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup> comes weeping and advises her to pray to heaven. | Z płaczem przychodzi jej siostra <ins>Neftyda</ins><sup>→ egyptian/nephthys</sup> i radzi jej modlić się do nieba. |
 | <a id="st-stung-6"></a>`stung-6` | Isis calls out, and the boat of the sun god Ra stops in its course. | Izyda woła, a barka boga słońca Ra zatrzymuje się w drodze. |
 | <a id="st-stung-7"></a>`stung-7` | Thoth comes from the boat with his spells to heal the child. | Z barki wychodzi Thot ze swoimi zaklęciami, by uzdrowić dziecko. |
 | <a id="st-stung-8"></a>`stung-8` | The poison loses its power, the boat travels on, and Horus lives. | Jad traci moc, barka płynie dalej, a Horus żyje. |
@@ -172,7 +171,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-nedyt-1"></a>`v-nedyt-1` | The scholar Breasted writes that the old Pyramid Texts let her find Osiris on the shore of a place called Nedyt. | Uczony Breasted pisze, że według starych Tekstów Piramid Izyda znajduje Ozyrysa na brzegu, w miejscu zwanym Nedyt. |
+| <a id="st-v-nedyt-1"></a>`v-nedyt-1` | The scholar Breasted writes that the old <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup> let her find Osiris on the shore of a place called Nedyt. | Uczony Breasted pisze, że według starych <ins>Tekstów Piramid</ins><sup>→ glossary:pyramid-texts</sup> Izyda znajduje Ozyrysa na brzegu, w miejscu zwanym Nedyt. |
 
 ### Variant: A medicine for Horus
 
@@ -239,7 +238,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead, texts outside the chapters*, pp. 26–29, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 26–29, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, p. 29, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 29, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 105, trans. Budge | *Legends of the Gods*, s. 105, przeł. Budge (ang.) |
-| Herodotus, *History* 2\.156, trans. Macaulay | Herodot, *Dzieje* 2\.156, przeł. Macaulay (ang.) |
 | Herodotus, *History* 2\.59, trans. Macaulay | Herodot, *Dzieje* 2\.59, przeł. Macaulay (ang.) |
 | Apuleius, *The Golden Ass* 11\.5, trans. Adlington | Apulejusz, *Złoty osioł* 11\.5, przeł. Adlington (ang.) |
 | *Legends of the Gods*, p. 163, trans. Budge | *Legends of the Gods*, s. 163, przeł. Budge (ang.) |
@@ -360,8 +358,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-sistrum--g1"></a>`g1` | Müller describes the sistrum as a rattle and a sacred musical instrument of Egypt. | Müller opisuje sistrum jako grzechotkę i święty instrument muzyczny Egiptu. |
-| <a id="g-sistrum--g2"></a>`g2` | Plutarch writes that it had a cat with a human face on top and, below, the face of <ins>Isis</ins><sup>→ egyptian/isis</sup> or <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Plutarch pisze, że miało ono na szczycie kota z ludzką twarzą, a niżej twarz <ins>Izydy</ins><sup>→ egyptian/isis</sup> lub Neftydy<sup>→ egyptian/nephthys, not in Polish yet</sup>. |
-| <a id="g-sistrum--g3"></a>`g3` | With sistra, he was told, the Egyptians drove off <ins>Set</ins><sup>→ egyptian/set</sup>. | Sistrami, jak mu powiedziano, Egipcjanie odpędzali Seta<sup>→ egyptian/set, not in Polish yet</sup>. |
+| <a id="g-sistrum--g2"></a>`g2` | Plutarch writes that it had a cat with a human face on top and, below, the face of <ins>Isis</ins><sup>→ egyptian/isis</sup> or <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Plutarch pisze, że miało ono na szczycie kota z ludzką twarzą, a niżej twarz <ins>Izydy</ins><sup>→ egyptian/isis</sup> lub <ins>Neftydy</ins><sup>→ egyptian/nephthys</sup>. |
+| <a id="g-sistrum--g3"></a>`g3` | With sistra, he was told, the Egyptians drove off <ins>Set</ins><sup>→ egyptian/set</sup>. | Sistrami, jak mu powiedziano, Egipcjanie odpędzali <ins>Seta</ins><sup>→ egyptian/set</sup>. |
 
 ## <a id="approval"></a>Approval
 
@@ -375,7 +373,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/isis` | `pl` | `sha256:f6f358fbf26b8e43ce1d3cdd2dddf837c9c06a5868d232ad6d6d22f5a4511f7f` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/isis` | `pl` | `sha256:c6f982759ad2c1e4404d0b8f745df0f5695525f0c7587cad5f4384fd8f67e290` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:sistrum` | `pl` | `sha256:49dd5b0ded60e5a1aaa12a15d45d214494ab78349fa513e779812640c5802955`<br>recorded with `with: egyptian/isis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:isis-statue-met` | `pl` | `sha256:590bd4ba4d06f967025a475f24039a01329d11595ff72c07b30dee047a5767d9` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

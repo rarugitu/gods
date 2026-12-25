@@ -7,12 +7,12 @@ This sheet is the record of the check of the **English** text: every statement w
 - **File:** `egyptian/horus`, [`content/gods/egyptian/horus.yaml`](../../../content/gods/egyptian/horus.yaml) · god page · Egyptian
 - **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 69 (51 sentences, 3 domains, 5 symbols, 10 relatives)
-- **Checker's verdicts:** 69 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Statements:** 68 (51 sentences, 3 domains, 5 symbols, 9 relatives)
+- **Checker's verdicts:** 68 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 1 exempt sentence · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 175; 175 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:7f19b8a8723c28651b0d4a523e70c67e9c1cd6818a93a5c81617be1d4a5a7f55`
+- **Quoted passages:** 173; 173 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:6f760d0d8b918cb68acdc27c7c1314bc59606f3a1ffcfae712fec283b77d30e2`
 
 ## <a id="contents"></a>Contents
 
@@ -279,22 +279,6 @@ Belongs to the variant [`v-hathor`](#var-v-hathor), not to the main version.
   > Ptah
 
   ✅ Found word for word on scan page 67.
-
-✅ **Checker: supported** (2026-12-25).
-
-#### <a id="st-bastet"></a>`bastet`
-
-<strong>Siblings: Bastet<sup>→ egyptian/bastet</sup></strong>
-
-- Herodotus, *History* 2\.156, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 204](https://archive.org/details/historyofherodo01hero/page/n203/mode/1up) (printed 190)
-
-  > Now they say that Apollo and Artemis are children of Dionysos and of Isis
-
-  ✅ Found word for word on scan page 204.
-
-  > in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
-
-  ✅ Found word for word on scan page 204.
 
 ✅ **Checker: supported** (2026-12-25).
 
@@ -720,7 +704,7 @@ No citation: the sentence is **exempt**. Reason given: Says what the page holds 
 
 #### <a id="st-eye-5"></a>`eye-5`
 
-<strong>The scholar Breasted, who follows the Pyramid Texts, tells of a battle in which Horus loses an eye to Set.</strong>
+<strong>The scholar Breasted, who follows the <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup>, tells of a battle in which Horus loses an eye to Set.</strong>
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 31<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 55](https://archive.org/details/developmentofrel00brea/page/n54/mode/1up) (printed 31)
 
@@ -1725,6 +1709,10 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ✅ **Checker: supported** (2026-12-25).
 
+Entries this page links to that are reviewed on another sheet:
+
+- [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
@@ -1749,7 +1737,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/horus` | `en` | `sha256:7f19b8a8723c28651b0d4a523e70c67e9c1cd6818a93a5c81617be1d4a5a7f55` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/horus` | `en` | `sha256:6f760d0d8b918cb68acdc27c7c1314bc59606f3a1ffcfae712fec283b77d30e2` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:abydos` | `en` | `sha256:909eb1a6f9a71b6a76c73334c22a5966265aedc79a1cb9209066c2ca21238e37`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:eye-of-horus` | `en` | `sha256:47128741b81684797c21501b1750c5d7c37a4252cfc0ec9c791569d1bf69dc5e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:four-sons-of-horus` | `en` | `sha256:ca8246ad252a8f90d6b87b52ae547b1ef3e0ed02c8be1785f2b3eb93586ba16e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

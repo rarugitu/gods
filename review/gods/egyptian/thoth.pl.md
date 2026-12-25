@@ -136,7 +136,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-self-1"></a>`v-self-1` | Later Egyptian inscriptions, Budge writes, call Thoth self-created and say that nobody gave birth to him. | Późniejsze egipskie inskrypcje, pisze Budge, nazywają Thota stworzonym przez samego siebie i mówią, że nikt go nie urodził. |
-| <a id="st-v-self-2"></a>`v-self-2` | A text on a block of stone, the scholar Müller writes, says that Thoth came from <ins>Ptah</ins><sup>→ egyptian/ptah</sup>, the god of Memphis. | Tekst na kamiennym bloku, pisze uczony Müller, mówi, że Thot pochodzi od Ptaha<sup>→ egyptian/ptah, not in Polish yet</sup>, boga Memfis. |
+| <a id="st-v-self-2"></a>`v-self-2` | A text on a block of stone, the scholar Müller writes, says that Thoth came from <ins>Ptah</ins><sup>→ egyptian/ptah</sup>, the god of Memphis. | Tekst na kamiennym bloku, pisze uczony Müller, mówi, że Thot pochodzi od <ins>Ptaha</ins><sup>→ egyptian/ptah</sup>, boga Memfis. |
 
 ### Worship
 

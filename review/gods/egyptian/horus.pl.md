@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 63 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:b25b6160529227b5c8a07b9dbdd06eddf0f7649e0520632508cb659b3eedd4db`
+- **Fingerprint of the Polish text:** `sha256:7bd5595180916dc169b2050596086a4d2733619c05b8cbe156ae5d82ad40f0da`
 
 ## <a id="contents"></a>Contents
 
@@ -44,7 +44,6 @@ Nothing on this sheet is marked for attention.
 | Relative `ra` | Ra | Ra |
 | Relative `hathor` | Hathor | Hathor |
 | Relative `ptah` | Ptah | Ptah |
-| Relative `bastet` | Bastet | Bastet |
 | Relative `set` | Set | Set |
 | Relative `hathor-consort` | Hathor | Hathor |
 | Relative `four-sons` | Four sons of Horus | Czterej synowie Horusa |
@@ -107,7 +106,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-eye-2"></a>`eye-2` | The sun god <ins>Ra</ins><sup>→ egyptian/ra</sup> tells Horus to look at a black pig, and at once his eye is hurt. | Bóg słońca <ins>Ra</ins><sup>→ egyptian/ra</sup> każe Horusowi spojrzeć na czarną świnię i natychmiast oko Horusa zostaje zranione. |
 | <a id="st-eye-3"></a>`eye-3` | The pig is Set in disguise, who has sent the fiery blow. | Pod postacią świni kryje się Set, który wymierzył ognisty cios. |
 | <a id="st-eye-4"></a>`eye-4` | Ra promises that Horus will recover, and gives him Pe in return for the injury. | Ra obiecuje, że Horus wyzdrowieje, i daje mu Pe w zamian za tę ranę. |
-| <a id="st-eye-5"></a>`eye-5` | The scholar Breasted, who follows the Pyramid Texts, tells of a battle in which Horus loses an eye to Set. | Uczony Breasted, który opiera się na Tekstach Piramid, opowiada o walce, w której Set pozbawia Horusa oka. |
+| <a id="st-eye-5"></a>`eye-5` | The scholar Breasted, who follows the <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup>, tells of a battle in which Horus loses an eye to Set. | Uczony Breasted, który opiera się na <ins>Tekstach Piramid</ins><sup>→ glossary:pyramid-texts</sup>, opowiada o walce, w której Set pozbawia Horusa oka. |
 | <a id="st-eye-6"></a>`eye-6` | When Set is beaten, <ins>Thoth</ins><sup>→ egyptian/thoth</sup> recovers the eye, spits on the wound and heals it. | Gdy Set zostaje pokonany, <ins>Thot</ins><sup>→ egyptian/thoth</sup> odzyskuje oko, pluje na ranę i ją goi. |
 | <a id="st-eye-7"></a>`eye-7` | Horus then seeks his dead father, to raise him and to offer him the <ins>eye</ins><sup>→ glossary:eye-of-horus</sup>. | Potem Horus szuka zmarłego ojca, by go wskrzesić i ofiarować mu to <ins>oko</ins><sup>→ glossary:eye-of-horus</sup>. |
 
@@ -156,7 +155,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-hathor-1"></a>`v-hathor-1` | In the <em>Book of the Dead</em> one man is called Horus, son of <ins>Hathor</ins><sup>→ egyptian/hathor</sup>, and another Horus, begotten by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>. | W <em>Księdze Umarłych</em> jeden człowiek nazwany jest Horusem, synem Hathor<sup>→ egyptian/hathor, not in Polish yet</sup>, a inny Horusem, spłodzonym przez Ptaha<sup>→ egyptian/ptah, not in Polish yet</sup>. |
+| <a id="st-v-hathor-1"></a>`v-hathor-1` | In the <em>Book of the Dead</em> one man is called Horus, son of <ins>Hathor</ins><sup>→ egyptian/hathor</sup>, and another Horus, begotten by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>. | W <em>Księdze Umarłych</em> jeden człowiek nazwany jest Horusem, synem <ins>Hathor</ins><sup>→ egyptian/hathor</sup>, a inny Horusem, spłodzonym przez <ins>Ptaha</ins><sup>→ egyptian/ptah</sup>. |
 
 ### Variant: Brother of Set
 
@@ -204,7 +203,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 19, p. 125, trans. Budge | *Księga Umarłych*, rozdz. 19, s. 125, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 166, p. 545, trans. Budge | *Księga Umarłych*, rozdz. 166, s. 545, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 170, p. 579, trans. Budge | *Księga Umarłych*, rozdz. 170, s. 579, przeł. Budge (ang.) |
-| Herodotus, *History* 2\.156, trans. Macaulay | Herodot, *Dzieje* 2\.156, przeł. Macaulay (ang.) |
 | *The Book of the Dead*, ch. 38, p. 165, trans. Budge | *Księga Umarłych*, rozdz. 38, s. 165, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 112, p. 337, trans. Budge | *Księga Umarłych*, rozdz. 112, s. 337, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 17, p. 107, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 107, przeł. Budge (ang.) |
@@ -244,6 +242,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 166, pp. 544–545, trans. Budge | *Księga Umarłych*, rozdz. 166, s. 544–545, przeł. Budge (ang.) |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 267 | Budge, *The Gods of the Egyptians, t. 2*, s. 267 |
 | Müller, *Egyptian Mythology*, p. 243 | Müller, *Egyptian Mythology*, s. 243 |
+| Herodotus, *History* 2\.156, trans. Macaulay | Herodot, *Dzieje* 2\.156, przeł. Macaulay (ang.) |
 | Herodotus, *Dzieje* 2\.144, trans. Bronikowski (Polish) | Herodot, *Dzieje* 2\.144, przeł. Bronikowski |
 | Plutarch, *On Isis and Osiris* 52, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 52, przeł. Mead (ang.) |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 248 | Budge, *The Gods of the Egyptians, t. 2*, s. 248 |
@@ -391,7 +390,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/horus` | `pl` | `sha256:b25b6160529227b5c8a07b9dbdd06eddf0f7649e0520632508cb659b3eedd4db` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/horus` | `pl` | `sha256:7bd5595180916dc169b2050596086a4d2733619c05b8cbe156ae5d82ad40f0da` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:abydos` | `pl` | `sha256:4d7ac3a9f916335a6e2a66f5995f9370196a7065e5c6004d356beb0215df2d5e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:eye-of-horus` | `pl` | `sha256:1c74301faad4ad1e28bb9c132dd4b70c2520c881c00740b5d07e3b3182da07e1`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:four-sons-of-horus` | `pl` | `sha256:8d031c82a3079aeebb3cd01e7d3e40ee78e811c582706e5885a3f6dee9c8a9aa`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

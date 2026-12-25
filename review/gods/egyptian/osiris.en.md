@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 199; 199 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e6646fa7d5deb1bfa3c19cc3b4366a1488df5100ce994fe03b4da2d35e15d752`
+- **Fingerprint of the English text and its evidence:** `sha256:ba3fe4f2810702a7407747ba1c1fde818b093aeec461b6c0c7fdc8892d23bc96`
 
 ## <a id="contents"></a>Contents
 
@@ -875,7 +875,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 #### <a id="st-search-1"></a>`search-1`
 
-<strong>In Plutarch’s story the sea carries the chest to the land of Byblos, where a tree grows round it and hides it.</strong>
+<strong>In Plutarch’s story the sea carries the chest to the land of <ins>Byblos</ins><sup>→ glossary:byblos</sup>, where a tree grows round it and hides it.</strong>
 
 - Plutarch, *On Isis and Osiris* 15, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 306](https://archive.org/details/thricegreatesthe01hermuoft/page/n305/mode/1up) (printed 284)
 
@@ -1417,7 +1417,7 @@ Main version: rank 23 (`isis-and-osiris`). This variant: rank 28 (`edition-notes
 
 #### <a id="st-v-death-2"></a>`v-death-2`
 
-<strong>In the Pyramid Texts Set throws Osiris to the ground at a place called Nedyt; in another text Osiris drowns.</strong>
+<strong>In the <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup> Set throws Osiris to the ground at a place called Nedyt; in another text Osiris drowns.</strong>
 
 - *Legends of the Gods (Budge)*, p. xlix<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 81](https://archive.org/details/india.history.resource.91924/page/n81/mode/1up)
 
@@ -1956,7 +1956,9 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
+- [`glossary:byblos`](anubis.en.md#g-byblos) Byblos: approved by the checks on 2026-12-25
 - [`glossary:weighing-of-the-heart`](horus.en.md#g-weighing-of-the-heart) Weighing of the heart: approved by the checks on 2026-12-25
+- [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
 - [`glossary:abydos`](horus.en.md#g-abydos) Abydos: approved by the checks on 2026-12-25
 
 <sub>[↑ contents](#contents)</sub>
@@ -1983,7 +1985,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/osiris` | `en` | `sha256:e6646fa7d5deb1bfa3c19cc3b4366a1488df5100ce994fe03b4da2d35e15d752` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/osiris` | `en` | `sha256:ba3fe4f2810702a7407747ba1c1fde818b093aeec461b6c0c7fdc8892d23bc96` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:ammit` | `en` | `sha256:6599188a44699555ea463e4df22892172f64c5807c9dde83e6b301e0446c4612`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:apis` | `en` | `sha256:e238f1c682d33897b334acd7d2a6ac1706303a358ae115e7fc7098ba003f85d1`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:djed` | `en` | `sha256:2328c9e1bcae89e706ae5a7d935b70a5f33b3e1d1036071a48607875d530f856`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 162; 162 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:d51b02c3114aa77347fd5c9dea46e5462180c70246cf6660cdb77aa4f2b10aba`
+- **Fingerprint of the English text and its evidence:** `sha256:9518b6285f1184af593c100e1d53a0f59c1459a56213bf763e1cc9e9252d35c0`
 
 ## <a id="contents"></a>Contents
 
@@ -1087,7 +1087,7 @@ Relatives that belong to this variant: [`macedo`](#st-macedo).
 
 #### <a id="st-worship-3"></a>`worship-3`
 
-<strong>At Cynopolis, Müller writes, a goddess named Anupet was his consort or female form.</strong>
+<strong>At Cynopolis, the scholar Müller writes, a goddess named Anupet was his consort or female form.</strong>
 
 - Müller, *Egyptian Mythology*, p. 131<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 161](https://archive.org/details/themythologyofal12alexuoft/page/n160/mode/1up) (printed 131)
 
@@ -1371,7 +1371,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/anubis` | `en` | `sha256:d51b02c3114aa77347fd5c9dea46e5462180c70246cf6660cdb77aa4f2b10aba` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/anubis` | `en` | `sha256:9518b6285f1184af593c100e1d53a0f59c1459a56213bf763e1cc9e9252d35c0` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:byblos` | `en` | `sha256:21b04fe7da8fb3bfaa1c671fd97ee59375f2915638136c36811e9a4b1a2482d8`<br>recorded with `with: egyptian/anubis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:anubis-facsimile-met` | `en` | `sha256:3bda6bcdddba874a0988dff3566c334b7d1a48dfe5732c417a7da76b949dee1b` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

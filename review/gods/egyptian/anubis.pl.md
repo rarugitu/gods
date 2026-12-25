@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 41 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:6721635c2bec041804958d5285eed02535e72ea1fbab6d727550f79154df0564`
+- **Fingerprint of the Polish text:** `sha256:6e92755445a180245740c57518fdde3a5a553ded090947288a98aef560a7e148`
 
 ## <a id="contents"></a>Contents
 
@@ -76,7 +76,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-summary-1"></a>`summary-1` | Anubis is a god of the dead, shown with the head of a jackal. | Anubis jest bogiem zmarłych, przedstawianym z głową szakala. |
 | <a id="st-summary-2"></a>`summary-2` | He is an embalmer, and at the <ins>weighing of the heart</ins><sup>→ glossary:weighing-of-the-heart</sup> he tests the balance. | Jest balsamistą, a podczas <ins>ważenia serca</ins><sup>→ glossary:weighing-of-the-heart</sup> sprawdza wagę. |
 | <a id="st-summary-3"></a>`summary-3` | In a story of Plutarch, a Greek writer, his parents are <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup> and <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, but <ins>Isis</ins><sup>→ egyptian/isis</sup> adopts him. | W opowieści greckiego pisarza Plutarcha jego rodzicami są <ins>Neftyda</ins><sup>→ egyptian/nephthys</sup> i <ins>Ozyrys</ins><sup>→ egyptian/osiris</sup>, ale adoptuje go <ins>Izyda</ins><sup>→ egyptian/isis</sup>. |
-| <a id="st-summary-4"></a>`summary-4` | An Egyptian text quoted by the scholar Breasted makes him a son of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>, sent down from the sky to embalm Osiris. | Egipski tekst przytoczony przez uczonego Breasteda czyni go synem boga słońca Ra<sup>→ egyptian/ra, not in Polish yet</sup>, zesłanym z nieba, by zabalsamował Ozyrysa. |
+| <a id="st-summary-4"></a>`summary-4` | An Egyptian text quoted by the scholar Breasted makes him a son of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>, sent down from the sky to embalm Osiris. | Egipski tekst przytoczony przez uczonego Breasteda czyni go synem boga słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>, zesłanym z nieba, by zabalsamował Ozyrysa. |
 
 ### Myth: The child found by dogs
 
@@ -140,7 +140,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-worship-1"></a>`worship-1` | The worship of Anubis was very old, Budge writes, and general in Egypt even in the earliest times. | Kult Anubisa był bardzo stary, pisze Budge, i już w najdawniejszych czasach powszechny w Egipcie. |
 | <a id="st-worship-2"></a>`worship-2` | At the city of Siut, according to Breasted, his temple stood at the foot of the cliff with the tombs. | W mieście Siut jego świątynia stała, według Breasteda, u stóp urwiska z grobowcami. |
-| <a id="st-worship-3"></a>`worship-3` | At Cynopolis, Müller writes, a goddess named Anupet was his consort or female form. | W Kynopolis, pisze Müller, bogini imieniem Anupet była jego małżonką lub żeńską postacią. |
+| <a id="st-worship-3"></a>`worship-3` | At Cynopolis, the scholar Müller writes, a goddess named Anupet was his consort or female form. | W Kynopolis, pisze uczony Müller, bogini imieniem Anupet była jego małżonką lub żeńską postacią. |
 | <a id="st-worship-4"></a>`worship-4` | Breasted quotes a prayer for a dead king that calls for bread, beer and incense, given by the king and by Anubis. | Breasted przytacza modlitwę za zmarłego króla, w której prosi się o chleb, piwo i kadzidło, dawane przez króla i przez Anubisa. |
 | <a id="st-worship-5"></a>`worship-5` | Plutarch writes that he was sometimes also called Hermanubis, and was offered a white cock under one name and a saffron-coloured one under the other. | Plutarch pisze, że boga tego nazywano czasem także Hermanubisem i że pod jednym imieniem ofiarowywano mu białego koguta, a pod drugim szafranowego. |
 
@@ -278,7 +278,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/anubis` | `pl` | `sha256:6721635c2bec041804958d5285eed02535e72ea1fbab6d727550f79154df0564` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/anubis` | `pl` | `sha256:6e92755445a180245740c57518fdde3a5a553ded090947288a98aef560a7e148` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:byblos` | `pl` | `sha256:7166c1b0c1c4d1e76d09947334d819ebbec92d3c97c5d5dc6c9263db4ab0fc97`<br>recorded with `with: egyptian/anubis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:anubis-facsimile-met` | `pl` | `sha256:c1cb092a25bda32740d977bcea0be8df2f01b60b4a568b335cc4d04c511313d2` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

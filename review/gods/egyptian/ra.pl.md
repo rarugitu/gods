@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 55 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:2c8c59dd5d63456f877aa145fb2dd64ecac480d72dccdd4f8108ffc235745dc5`
+- **Fingerprint of the Polish text:** `sha256:63e5b4ac0de7c80c825079f09e4fe1cdeda5e3cbe669ecb240231d659465123a`
 
 ## <a id="contents"></a>Contents
 
@@ -48,6 +48,8 @@ Nothing on this sheet is marked for attention.
 | Relative `tefnut` | Tefnut | Tefnut |
 | Relative `thoth` | Thoth | Thot |
 | Relative `hathor` | Hathor | Hathor |
+| Relative `sekhmet` | Sekhmet | Sachmet |
+| Relative `bastet` | Bastet | Bastet |
 | Relative `maat` | Maat | Maat |
 | Relative `nut-daughter` | Nut | Nut |
 | Relative `osiris` | Osiris | Ozyrys |
@@ -89,7 +91,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-summary-1"></a>`summary-1` | Ra is the sun god and, in one legend, the maker of heaven and earth, gods and human beings. | Ra jest bogiem słońca, a według jednej z legend także stwórcą nieba i ziemi, bogów i ludzi. |
 | <a id="st-summary-2"></a>`summary-2` | A hymn in the <em>Book of the Dead</em> calls Nun, the first waters, his father and the sky goddess Nut his mother. | Hymn w <em>Księdze Umarłych</em> nazywa Nuna, czyli pierwotne wody, jego ojcem, a boginię nieba Nut jego matką. |
 | <a id="st-summary-3"></a>`summary-3` | Another says that he gave birth to himself. | Inny hymn mówi, że Ra sam siebie zrodził. |
-| <a id="st-summary-4"></a>`summary-4` | He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night. | W dzień Ra przemierza niebo w barce, a nocą, jak pisze Budge, przechodzi przez świat podziemny. |
+| <a id="st-summary-4"></a>`summary-4` | He crosses the sky in a boat by day and, as the scholar Budge writes, passes through the underworld at night. | W dzień Ra przemierza niebo w barce, a nocą, jak pisze uczony Budge, przechodzi przez świat podziemny. |
 | <a id="st-summary-5"></a>`summary-5` | In another legend he sends his Eye against people who speak ill of him, and later leaves them for the sky. | W innej legendzie Ra posyła swoje Oko przeciw ludziom, którzy źle o nim mówią, a później odchodzi od nich na niebo. |
 
 ### Myth: The making of the world
@@ -111,8 +113,8 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-mankind-1"></a>`mankind-1` | In the Egyptian legend <em>The Destruction of Mankind</em> Ra rules over gods and human beings. | W egipskiej legendzie <em>Zagłada ludzkości</em> Ra panuje nad bogami i ludźmi. |
 | <a id="st-mankind-2"></a>`mankind-2` | People complain that he has grown old, with bones like silver, limbs turned to gold and hair like lapis lazuli. | Ludzie skarżą się, że Ra się zestarzał i ma kości jak srebro, kończyny zamienione w złoto i włosy jak lapis-lazuli. |
 | <a id="st-mankind-3"></a>`mankind-3` | The gods, whom Ra has called together in secret, advise him to send out his Eye against those who revile him. | Bogowie, których Ra potajemnie zwołał, radzą mu, by wysłał swoje Oko przeciw tym, którzy mu złorzeczą. |
-| <a id="st-mankind-4"></a>`mankind-4` | The Eye goes out in the form of the goddess <ins>Hathor</ins><sup>→ egyptian/hathor</sup> and kills the men and women who have fled to the mountains. | Oko wyrusza pod postacią bogini Hathor<sup>→ egyptian/hathor, not in Polish yet</sup> i zabija mężczyzn i kobiety, którzy uciekli w góry. |
-| <a id="st-mankind-5"></a>`mankind-5` | The text then speaks of the goddess <ins>Sekhmet</ins><sup>→ egyptian/sekhmet</sup> among the slain by night, without saying whether she and Hathor are one. | Potem tekst mówi o bogini Sachmet<sup>→ egyptian/sekhmet, not in Polish yet</sup>, która nocą jest wśród zabitych, ale nie podaje, czy ona i Hathor to jedna i ta sama bogini. |
+| <a id="st-mankind-4"></a>`mankind-4` | The Eye goes out in the form of the goddess <ins>Hathor</ins><sup>→ egyptian/hathor</sup> and kills the men and women who have fled to the mountains. | Oko wyrusza pod postacią bogini <ins>Hathor</ins><sup>→ egyptian/hathor</sup> i zabija mężczyzn i kobiety, którzy uciekli w góry. |
+| <a id="st-mankind-5"></a>`mankind-5` | The text then speaks of the goddess <ins>Sekhmet</ins><sup>→ egyptian/sekhmet</sup> among the slain by night, without saying whether she and Hathor are one. | Potem tekst mówi o bogini <ins>Sachmet</ins><sup>→ egyptian/sekhmet</sup>, która nocą jest wśród zabitych, ale nie podaje, czy ona i Hathor to jedna i ta sama bogini. |
 | <a id="st-mankind-6"></a>`mankind-6` | Ra has mandrakes fetched and crushed, and they are put into 7,000 vessels of beer. | Ra każe sprowadzić i rozgnieść mandragory, które trafiają do 7000 naczyń z piwem. |
 | <a id="st-mankind-7"></a>`mankind-7` | He says that he must protect human beings from the goddess, and has the beer poured out by night. | Bóg mówi, że musi ochronić ludzi przed boginią, i każe nocą wylać piwo. |
 | <a id="st-mankind-8"></a>`mankind-8` | At dawn she finds the beer, drinks until she is drunk, and pays no more attention to mankind. | O świcie bogini znajduje piwo, pije, aż się upija, i nie zwraca już uwagi na ludzi. |
@@ -136,7 +138,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-voyage-2"></a>`voyage-2` | When he rises, the gods rejoice and his rays flood the world with light. | Gdy Ra wschodzi, bogowie się radują, a jego promienie zalewają świat światłem. |
 | <a id="st-voyage-3"></a>`voyage-3` | Thoth stands in the bow of the boat to destroy Ra’s enemies. | Na dziobie barki stoi Thot, by niszczyć wrogów Ra. |
 | <a id="st-voyage-4"></a>`voyage-4` | A spell against the serpent <ins>Apep</ins><sup>→ glossary:apep</sup>, the enemy of Ra, ends with the triumph of Ra over him. | Zaklęcie przeciw wężowi <ins>Apopowi</ins><sup>→ glossary:apep</sup>, wrogowi Ra, kończy się triumfem Ra nad wężem. |
-| <a id="st-voyage-5"></a>`voyage-5` | In a book of the underworld, the scholar Budge writes, blessed souls pull the boat through a serpent at the end of the night. | W jednej z ksiąg o świecie podziemnym, pisze uczony Budge, błogosławione dusze przeciągają barkę pod koniec nocy przez wnętrze węża. |
+| <a id="st-voyage-5"></a>`voyage-5` | In a book of the underworld, Budge writes, blessed souls pull the boat through a serpent at the end of the night. | W jednej z ksiąg o świecie podziemnym, pisze Budge, błogosławione dusze przeciągają barkę pod koniec nocy przez wnętrze węża. |
 | <a id="st-voyage-6"></a>`voyage-6` | The god goes in old and dead, he explains, and comes out alive and young as Khepri. | Bóg wchodzi tam stary i martwy, wyjaśnia Budge, a wychodzi żywy i młody jako Chepri. |
 
 ### Myth: The hidden name and the enemies
@@ -171,7 +173,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-egg-1"></a>`v-egg-1` | At one temple, Breasted writes, the sun god came from an egg shaped by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>, at another from a lotus flower. | W jednej świątyni, pisze Breasted, mówiono, że bóg słońca wyszedł z jaja ukształtowanego przez Ptaha<sup>→ egyptian/ptah, not in Polish yet</sup>, a w innej, że z kwiatu lotosu. |
+| <a id="st-v-egg-1"></a>`v-egg-1` | At one temple, Breasted writes, the sun god came from an egg shaped by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>, at another from a lotus flower. | W jednej świątyni, pisze Breasted, mówiono, że bóg słońca wyszedł z jaja ukształtowanego przez <ins>Ptaha</ins><sup>→ egyptian/ptah</sup>, a w innej, że z kwiatu lotosu. |
 | <a id="st-v-egg-2"></a>`v-egg-2` | At <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, he adds, people believed that the god had appeared as a phoenix. | W <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, dodaje, wierzono, że bóg ukazał się jako feniks. |
 
 ### Worship
@@ -219,6 +221,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Legends of the Gods*, p. 177, trans. Budge | *Legends of the Gods*, s. 177, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 169, p. 574, trans. Budge | *Księga Umarłych*, rozdz. 169, s. 574, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 193, trans. Budge | *Legends of the Gods*, s. 193, przeł. Budge (ang.) |
+| *The Egyptian Book of the Dead*, ch. 164, p. 336, trans. Naville | *Egipska Księga Umarłych*, rozdz. 164, s. 336, przeł. Naville (ang.) |
 | *The Book of the Dead (Budge), vol. 1*, p. 4 | *Księga Umarłych (Budge), t. 1*, s. 4 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 418 | Budge, *The Gods of the Egyptians, t. 1*, s. 418 |
 | *The Book of the Dead*, ch. 17, p. 94, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 94, przeł. Budge (ang.) |
@@ -374,7 +377,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ra` | `pl` | `sha256:2c8c59dd5d63456f877aa145fb2dd64ecac480d72dccdd4f8108ffc235745dc5` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/ra` | `pl` | `sha256:63e5b4ac0de7c80c825079f09e4fe1cdeda5e3cbe669ecb240231d659465123a` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:heliopolis` | `pl` | `sha256:2e280afe958a1acada7d9838e38be52ed9add0cd46a81300afd270ce8dc661c0`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:pyramid-texts` | `pl` | `sha256:6bae3a6c12f4ed6733b5809e4d6ededfb2bf3bede09584512f81e78d9f7de0f5`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:ra-stela-met` | `pl` | `sha256:f5e0c76d0c83851f0cee03d002a0cde459e499bd604184b418550ce987ed6bd1` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

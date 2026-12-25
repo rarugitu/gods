@@ -221,7 +221,7 @@ Decision 11 in section 12. The work of E2 to E5 is done on one branch and merged
 | E1 | **Books.** Find books on Egyptian mythology that pass the public-domain rule, with a scan of each | They are listed in `SOURCES.md`, each title page read, each year of death traced or its lack explained | M | done |
 | E2 | **Library.** Store the text of the books, move them into the ranked list, add passage addresses and the name map for the 14 gods. The texts of the Sources page follow | `verify.ts --complete`, `names.ts verify` and `passages.ts verify --complete` pass; ten sample citations per source lead to the right page | L | done |
 | E3 | **Site.** The pantheon as data, an accent colour, the letters that Egyptian names need, the texts that name three mythologies | The draft preview shows an Egyptian section in both languages; the owner has seen the colour | S | todo |
-| E4 | **Pages.** The chain of section 7 for the 14 gods, their images and glossary entries, and the introduction. Osiris first, then rounds of four or five | Every file is approved by the checks in both languages | L | todo |
+| E4 | **Pages.** The chain of section 7 for the 14 gods, their images and glossary entries, and the introduction. Osiris first, then rounds of four or five | Every file is approved by the checks in both languages | L | done |
 | E5 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | todo |
 
 ## 7. The content chain for one page

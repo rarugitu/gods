@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 48 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:89136023a5097a976e013a59bff8bdc748034be66e39c2506f8f6233adaff87b`
+- **Fingerprint of the Polish text:** `sha256:b6c7a74b7b9b41e4079541e67dba4d1de6e6c2958752e406284437935abe3a97`
 
 ## <a id="contents"></a>Contents
 
@@ -80,11 +80,11 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-summary-1"></a>`summary-1` | Set is a god of storm clouds and thunder and, as Budge writes, of the desert. | Set jest bogiem burzowych chmur i grzmotu, a także, jak pisze Budge, pustyni. |
+| <a id="st-summary-1"></a>`summary-1` | Set is a god of storm clouds and thunder and, as the scholar Budge writes, of the desert. | Set jest bogiem burzowych chmur i grzmotu, a także, jak pisze uczony Budge, pustyni. |
 | <a id="st-summary-2"></a>`summary-2` | He is a son of the earth god Geb and the sky goddess Nut. | Jest synem boga ziemi Geba i bogini nieba Nut. |
 | <a id="st-summary-3"></a>`summary-3` | Plutarch, a Greek writer, tells how he traps his brother <ins>Osiris</ins><sup>→ egyptian/osiris</sup> in a chest and later tears his body to pieces. | Grecki pisarz Plutarch opowiada, jak Set podstępem zamyka swojego brata <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup> w skrzyni, a później rozrywa jego ciało na części. |
 | <a id="st-summary-4"></a>`summary-4` | The Greek writer Herodotus reports that <ins>Horus</ins><sup>→ egyptian/horus</sup>, the son of Osiris, deposed him and became king of Egypt. | Grecki pisarz Herodot podaje, że <ins>Horus</ins><sup>→ egyptian/horus</sup>, syn Ozyrysa, pozbawił Seta władzy i został królem Egiptu. |
-| <a id="st-summary-5"></a>`summary-5` | Yet in some Egyptian texts he helps the dead and fights the enemies of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | W niektórych egipskich tekstach Set pomaga jednak zmarłym i walczy z wrogami boga słońca Ra<sup>→ egyptian/ra, not in Polish yet</sup>. |
+| <a id="st-summary-5"></a>`summary-5` | Yet in some Egyptian texts he helps the dead and fights the enemies of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | W niektórych egipskich tekstach Set pomaga jednak zmarłym i walczy z wrogami boga słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>. |
 
 ### Myth: The plot against Osiris
 
@@ -101,7 +101,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-war-1"></a>`war-1` | In the <em>Book of the Dead</em> Set throws filth in the face of <ins>Horus</ins><sup>→ egyptian/horus</sup> on the day of their fight, and Horus maims him. | W <em>Księdze Umarłych</em> Set rzuca nieczystościami w twarz <ins>Horusa</ins><sup>→ egyptian/horus</sup> w dniu ich walki, a Horus go okalecza. |
 | <a id="st-war-2"></a>`war-2` | In another of its chapters he turns into a black pig and aims a blow of fire at the eye of Horus. | W innym jej rozdziale Set zamienia się w czarną świnię i wymierza ognisty cios w oko Horusa. |
-| <a id="st-war-3"></a>`war-3` | A hymn to Osiris in the same book says that the god <ins>Thoth</ins><sup>→ egyptian/thoth</sup> has reconciled the two fighters. | Hymn do Ozyrysa w tej samej księdze mówi, że bóg Thot<sup>→ egyptian/thoth, not in Polish yet</sup> pogodził obu walczących. |
+| <a id="st-war-3"></a>`war-3` | A hymn to Osiris in the same book says that the god <ins>Thoth</ins><sup>→ egyptian/thoth</sup> has reconciled the two fighters. | Hymn do Ozyrysa w tej samej księdze mówi, że bóg <ins>Thot</ins><sup>→ egyptian/thoth</sup> pogodził obu walczących. |
 | <a id="st-war-4"></a>`war-4` | In Plutarch’s story Horus and Set fight for many days, and Horus wins. | W opowieści Plutarcha Horus i Set walczą przez wiele dni i Horus zwycięża. |
 | <a id="st-war-5"></a>`war-5` | Isis receives Set in bonds, but she unties him and lets him go. | Izyda przejmuje Seta w więzach, ale rozwiązuje go i puszcza wolno. |
 | <a id="st-war-6"></a>`war-6` | Set also brings a suit against Horus over his birth, but the gods judge Horus to be a lawful son. | Set wytacza też Horusowi sprawę o jego pochodzenie, ale bogowie uznają Horusa za prawowitego syna. |
@@ -111,7 +111,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-disk-1"></a>`disk-1` | In an Egyptian legend the enemies of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup> flee to join others who serve Set. | W egipskiej legendzie wrogowie boga słońca Ra<sup>→ egyptian/ra, not in Polish yet</sup> uciekają, by przyłączyć się do innych, którzy służą Setowi. |
+| <a id="st-disk-1"></a>`disk-1` | In an Egyptian legend the enemies of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup> flee to join others who serve Set. | W egipskiej legendzie wrogowie boga słońca <ins>Ra</ins><sup>→ egyptian/ra</sup> uciekają, by przyłączyć się do innych, którzy służą Setowi. |
 | <a id="st-disk-2"></a>`disk-2` | The god Horus of Edfu, who has taken the form of a winged disk, slaughters 381 of them in Ra’s boat. | Bóg Horus z Edfu, który przybrał postać uskrzydlonej tarczy, zabija 381 z nich w barce Ra. |
 | <a id="st-disk-3"></a>`disk-3` | Then Set comes out in a rage over the slaughter. | Wtedy wychodzi Set, rozwścieczony tą rzezią. |
 | <a id="st-disk-4"></a>`disk-4` | Horus of Edfu throws him to the ground with an iron lance and brings him to Ra in chains. | Horus z Edfu powala go na ziemię żelazną włócznią i prowadzi w łańcuchach do Ra. |
@@ -147,7 +147,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-nedyt-1"></a>`v-nedyt-1` | In the old Pyramid Texts, the scholar Breasted writes, Set fells his brother to the earth at a place called Nedyt. | W starych Tekstach Piramid, pisze uczony Breasted, Set powala brata na ziemię w miejscu zwanym Nedyt. |
+| <a id="st-v-nedyt-1"></a>`v-nedyt-1` | In the old <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup>, the scholar Breasted writes, Set fells his brother to the earth at a place called Nedyt. | W starych <ins>Tekstach Piramid</ins><sup>→ glossary:pyramid-texts</sup>, pisze uczony Breasted, Set powala brata na ziemię w miejscu zwanym Nedyt. |
 
 ### Variant: Other ends
 
@@ -312,7 +312,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 |   | English | Polish |
 |---|---|---|
-| <a id="g-apep--g1"></a>`g1` | Apep is a serpent without arms or legs and the enemy of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | Apop to wąż bez rąk i nóg, wróg boga słońca Ra<sup>→ egyptian/ra, not in Polish yet</sup>. |
+| <a id="g-apep--g1"></a>`g1` | Apep is a serpent without arms or legs and the enemy of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | Apop to wąż bez rąk i nóg, wróg boga słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>. |
 | <a id="g-apep--g2"></a>`g2` | He leads the fiends, Budge writes, and tries to keep the sun god imprisoned in the kingdom of darkness. | Przewodzi demonom, pisze Budge, i próbuje utrzymać boga słońca w niewoli w królestwie ciemności. |
 | <a id="g-apep--g3"></a>`g3` | In the <em>Book of the Dead</em> the gods of the south, north, west and east bind him with chains. | W <em>Księdze Umarłych</em> bogowie południa, północy, zachodu i wschodu pętają go łańcuchami. |
 
@@ -328,7 +328,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/set` | `pl` | `sha256:89136023a5097a976e013a59bff8bdc748034be66e39c2506f8f6233adaff87b` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/set` | `pl` | `sha256:b6c7a74b7b9b41e4079541e67dba4d1de6e6c2958752e406284437935abe3a97` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:apep` | `pl` | `sha256:b5c03a2f2c958bd7a3a79bc434f106033c0073dff3ed7232a772f0b3e7aa272c`<br>recorded with `with: egyptian/set` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:set-amulet-chicago` | `pl` | `sha256:273d8eefd2196719d0151519ca937dac53ebed85059dca952295267d6e779d29` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

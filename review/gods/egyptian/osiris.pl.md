@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 64 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:04ad46df9a5e5cfc85b1a8e6a7caab6e720c78ada0b28ecddf71d86968abe0df`
+- **Fingerprint of the Polish text:** `sha256:5d3df3ed1341b53ce63f8a621e98400b7b5efd2136f74986a507aa9c730f59bb`
 
 ## <a id="contents"></a>Contents
 
@@ -90,8 +90,8 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-summary-1"></a>`summary-1` | Osiris is the king of the dead, who are judged in his presence. | Ozyrys jest królem zmarłych, których sądzi się w jego obecności. |
 | <a id="st-summary-2"></a>`summary-2` | He is the first-born son of the earth god Geb and the sky goddess Nut. | Jest pierworodnym synem boga ziemi Geba i bogini nieba Nut. |
-| <a id="st-summary-3"></a>`summary-3` | <ins>Isis</ins><sup>→ egyptian/isis</sup> is both his sister and his wife, and <ins>Horus</ins><sup>→ egyptian/horus</sup> is their son. | <ins>Izyda</ins><sup>→ egyptian/isis</sup> jest zarazem jego siostrą i żoną, a Horus<sup>→ egyptian/horus, not in Polish yet</sup> jest ich synem. |
-| <a id="st-summary-4"></a>`summary-4` | Plutarch, a Greek writer, tells how <ins>Set</ins><sup>→ egyptian/set</sup>, the god’s brother, traps him in a chest and later tears his body into 14 pieces. | Grecki pisarz Plutarch opowiada, jak Set<sup>→ egyptian/set, not in Polish yet</sup>, brat Ozyrysa, podstępem zamyka go w skrzyni, a później rozrywa jego ciało na 14 części. |
+| <a id="st-summary-3"></a>`summary-3` | <ins>Isis</ins><sup>→ egyptian/isis</sup> is both his sister and his wife, and <ins>Horus</ins><sup>→ egyptian/horus</sup> is their son. | <ins>Izyda</ins><sup>→ egyptian/isis</sup> jest zarazem jego siostrą i żoną, a <ins>Horus</ins><sup>→ egyptian/horus</sup> jest ich synem. |
+| <a id="st-summary-4"></a>`summary-4` | Plutarch, a Greek writer, tells how <ins>Set</ins><sup>→ egyptian/set</sup>, the god’s brother, traps him in a chest and later tears his body into 14 pieces. | Grecki pisarz Plutarch opowiada, jak <ins>Set</ins><sup>→ egyptian/set</sup>, brat Ozyrysa, podstępem zamyka go w skrzyni, a później rozrywa jego ciało na 14 części. |
 | <a id="st-summary-5"></a>`summary-5` | In the <em>Book of the Dead</em> he is raised up and stands alive for ever. | W <em>Księdze Umarłych</em> zostaje podniesiony i stoi żywy na wieki. |
 
 ### Myth: King of the Two Lands
@@ -109,7 +109,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-chest-1"></a>`chest-1` | Plutarch tells that <ins>Set</ins><sup>→ egyptian/set</sup>, the brother of Osiris, attempts no revolt while the king is away, because Isis keeps careful guard. | Plutarch opowiada, że Set<sup>→ egyptian/set, not in Polish yet</sup>, brat Ozyrysa, nie próbuje wzniecić buntu pod nieobecność króla, ponieważ Izyda pilnie czuwa. |
+| <a id="st-chest-1"></a>`chest-1` | Plutarch tells that <ins>Set</ins><sup>→ egyptian/set</sup>, the brother of Osiris, attempts no revolt while the king is away, because Isis keeps careful guard. | Plutarch opowiada, że <ins>Set</ins><sup>→ egyptian/set</sup>, brat Ozyrysa, nie próbuje wzniecić buntu pod nieobecność króla, ponieważ Izyda pilnie czuwa. |
 | <a id="st-chest-2"></a>`chest-2` | When Osiris returns, Set plots against him with 72 men and a queen from Ethiopia. | Gdy Ozyrys wraca, Set spiskuje przeciw niemu z 72 mężczyznami i królową z Etiopii. |
 | <a id="st-chest-3"></a>`chest-3` | He secretly measures the king’s body and has a beautiful chest made to its size. | Potajemnie mierzy ciało króla i każe zrobić na tę miarę piękną skrzynię. |
 | <a id="st-chest-4"></a>`chest-4` | At a banquet Set promises, as if in play, to give the chest to whoever fits it exactly. | Na uczcie Set, jakby dla zabawy, obiecuje dać skrzynię temu, kto będzie do niej dokładnie pasował. |
@@ -121,7 +121,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-search-1"></a>`search-1` | In Plutarch’s story the sea carries the chest to the land of Byblos, where a tree grows round it and hides it. | W opowieści Plutarcha morze zanosi skrzynię do kraju Byblos, gdzie drzewo obrasta ją i ukrywa. |
+| <a id="st-search-1"></a>`search-1` | In Plutarch’s story the sea carries the chest to the land of <ins>Byblos</ins><sup>→ glossary:byblos</sup>, where a tree grows round it and hides it. | W opowieści Plutarcha morze zanosi skrzynię do kraju <ins>Byblos</ins><sup>→ glossary:byblos</sup>, gdzie drzewo obrasta ją i ukrywa. |
 | <a id="st-search-3"></a>`search-3` | Isis, who has been searching for the chest, finds it there and takes it away in a boat. | Izyda, która szukała skrzyni, znajduje ją tam i zabiera ze sobą łodzią. |
 | <a id="st-search-4"></a>`search-4` | While she visits her son Horus, Set is out at night with his dogs and comes upon the chest. | Gdy Izyda odwiedza swojego syna Horusa, Set wyrusza nocą ze swoimi psami i natrafia na skrzynię. |
 | <a id="st-search-5"></a>`search-5` | He recognises the body, tears it into 14 pieces and scatters them. | Rozpoznaje ciało, rozrywa je na 14 części i rozrzuca. |
@@ -148,7 +148,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-judge-1"></a>`judge-1` | In the <em>Book of the Dead</em> a dead man named Nu enters the hall of right and truth and greets Osiris. | W <em>Księdze Umarłych</em> zmarły imieniem Nu wchodzi do sali prawości i prawdy i pozdrawia Ozyrysa. |
 | <a id="st-judge-2"></a>`judge-2` | Forty-two gods are with Osiris there on the day when human lives are taken into account. | Czterdziestu dwóch bogów jest tam z Ozyrysem w dniu, w którym rozlicza się życie ludzi. |
 | <a id="st-judge-3"></a>`judge-3` | In the Papyrus of Ani the heart of the scribe Ani is <ins>weighed</ins><sup>→ glossary:weighing-of-the-heart</sup> in a great balance. | W Papirusie Aniego serce skryby Aniego zostaje <ins>zważone</ins><sup>→ glossary:weighing-of-the-heart</sup> na wielkiej wadze. |
-| <a id="st-judge-4"></a>`judge-4` | <ins>Thoth</ins><sup>→ egyptian/thoth</sup>, the scribe of the gods, finds it true, and the gods forbid the devourer <ins>Ammit</ins><sup>→ glossary:ammit</sup> power over him. | Thot<sup>→ egyptian/thoth, not in Polish yet</sup>, skryba bogów, uznaje je za prawe, a bogowie odmawiają pożeraczce <ins>Ammit</ins><sup>→ glossary:ammit</sup> władzy nad Anim. |
+| <a id="st-judge-4"></a>`judge-4` | <ins>Thoth</ins><sup>→ egyptian/thoth</sup>, the scribe of the gods, finds it true, and the gods forbid the devourer <ins>Ammit</ins><sup>→ glossary:ammit</sup> power over him. | <ins>Thot</ins><sup>→ egyptian/thoth</sup>, skryba bogów, uznaje je za prawe, a bogowie odmawiają pożeraczce <ins>Ammit</ins><sup>→ glossary:ammit</sup> władzy nad Anim. |
 | <a id="st-judge-5"></a>`judge-5` | They grant him a home for ever in the Field of Peace, to which the <ins>Field of Reeds</ins><sup>→ glossary:field-of-reeds</sup> belongs. | Przyznają mu wieczny dom na Polu Pokoju, do którego należy <ins>Pole Trzcin</ins><sup>→ glossary:field-of-reeds</sup>. |
 | <a id="st-judge-6"></a>`judge-6` | Horus leads Ani to Osiris, who sits on his throne with his sisters Isis and Nephthys behind him. | Horus prowadzi Aniego do Ozyrysa, który siedzi na tronie, mając za sobą swoje siostry Izydę i Neftydę. |
 | <a id="st-judge-7"></a>`judge-7` | Ani declares that there is no sin in his body and asks to be among the god’s favoured followers. | Skryba Ani oświadcza, że w jego ciele nie ma grzechu, i prosi o miejsce wśród ulubionych towarzyszy boga. |
@@ -157,7 +157,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-ra-1"></a>`v-ra-1` | In two spells of the <em>Book of the Dead</em> his father is the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>, not Geb. | W dwóch zaklęciach <em>Księgi Umarłych</em> jego ojcem jest bóg słońca Ra<sup>→ egyptian/ra, not in Polish yet</sup>, a nie Geb. |
+| <a id="st-v-ra-1"></a>`v-ra-1` | In two spells of the <em>Book of the Dead</em> his father is the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>, not Geb. | W dwóch zaklęciach <em>Księgi Umarłych</em> jego ojcem jest bóg słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>, a nie Geb. |
 
 ### Variant: Son of Shu and Tefnut
 
@@ -170,7 +170,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-death-1"></a>`v-death-1` | The scholar Breasted finds no trace in the Egyptian sources of the chest in which Osiris is shut in to die. | Uczony Breasted nie znajduje w egipskich źródłach śladu skrzyni, w której Ozyrys zostaje zamknięty, by w niej umarł. |
-| <a id="st-v-death-2"></a>`v-death-2` | In the Pyramid Texts Set throws Osiris to the ground at a place called Nedyt; in another text Osiris drowns. | W Tekstach Piramid Set rzuca Ozyrysa na ziemię w miejscu zwanym Nedyt; w innym tekście Ozyrys tonie. |
+| <a id="st-v-death-2"></a>`v-death-2` | In the <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup> Set throws Osiris to the ground at a place called Nedyt; in another text Osiris drowns. | W <ins>Tekstach Piramid</ins><sup>→ glossary:pyramid-texts</sup> Set rzuca Ozyrysa na ziemię w miejscu zwanym Nedyt; w innym tekście Ozyrys tonie. |
 
 ### Variant: How many pieces
 
@@ -340,7 +340,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 |   | English | Polish |
 |---|---|---|
-| <a id="g-ammit--g1"></a>`g1` | Ammit, the “Eater of the Dead”, is a monster who stands behind <ins>Thoth</ins><sup>→ egyptian/thoth</sup> at the <ins>weighing of the heart</ins><sup>→ glossary:weighing-of-the-heart</sup>. | Ammit, „Pożeraczka Umarłych”, to potwór, który stoi za Thotem<sup>→ egyptian/thoth, not in Polish yet</sup> podczas <ins>ważenia serca</ins><sup>→ glossary:weighing-of-the-heart</sup>. |
+| <a id="g-ammit--g1"></a>`g1` | Ammit, the “Eater of the Dead”, is a monster who stands behind <ins>Thoth</ins><sup>→ egyptian/thoth</sup> at the <ins>weighing of the heart</ins><sup>→ glossary:weighing-of-the-heart</sup>. | Ammit, „Pożeraczka Umarłych”, to potwór, który stoi za <ins>Thotem</ins><sup>→ egyptian/thoth</sup> podczas <ins>ważenia serca</ins><sup>→ glossary:weighing-of-the-heart</sup>. |
 | <a id="g-ammit--g2"></a>`g2` | Breasted describes a creature with a crocodile’s head, a lion’s forequarters and a hippopotamus’s hindquarters, waiting to devour the unjust soul. | Breasted opisuje stwora z głową krokodyla, przodem lwa i zadem hipopotama, który czeka, by pożreć niesprawiedliwą duszę. |
 
 ### <a id="g-apis"></a>Apis bull (`glossary:apis`)
@@ -381,7 +381,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-ennead--g1"></a>`g1` | An ennead is a group of nine gods; the priests of the city of Heliopolis, Budge writes, believed in three such companies of gods. | Enneada to grupa dziewięciu bogów; kapłani miasta Heliopolis, pisze Budge, wierzyli w trzy takie zgromadzenia bogów. |
-| <a id="g-ennead--g2"></a>`g2` | One old list names Atum, Shu, Tefnut, Geb, Nut, <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup>, <ins>Set</ins><sup>→ egyptian/set</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Pewien stary spis wymienia Atuma, Szu, Tefnut, Geba, Nut, <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup>, <ins>Izydę</ins><sup>→ egyptian/isis</sup>, Seta<sup>→ egyptian/set, not in Polish yet</sup> i Neftydę<sup>→ egyptian/nephthys, not in Polish yet</sup>. |
+| <a id="g-ennead--g2"></a>`g2` | One old list names Atum, Shu, Tefnut, Geb, Nut, <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup>, <ins>Set</ins><sup>→ egyptian/set</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Pewien stary spis wymienia Atuma, Szu, Tefnut, Geba, Nut, <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup>, <ins>Izydę</ins><sup>→ egyptian/isis</sup>, <ins>Seta</ins><sup>→ egyptian/set</sup> i <ins>Neftydę</ins><sup>→ egyptian/nephthys</sup>. |
 
 ### <a id="g-field-of-reeds"></a>Field of Reeds (`glossary:field-of-reeds`)
 
@@ -409,7 +409,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/osiris` | `pl` | `sha256:04ad46df9a5e5cfc85b1a8e6a7caab6e720c78ada0b28ecddf71d86968abe0df` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/osiris` | `pl` | `sha256:5d3df3ed1341b53ce63f8a621e98400b7b5efd2136f74986a507aa9c730f59bb` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:ammit` | `pl` | `sha256:d6b5e45c32dfd572283d709cce8ca6d160c16d48764573bb426502fe97f00d7e`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:apis` | `pl` | `sha256:d8ce39ecc28fb3f771d3a5a3a780045a7dc30034174d4d168360383aed599951`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:djed` | `pl` | `sha256:4cac07540f7c91bf2a7f548a040365edc609436c8ec2004c7d5305d8ab01965b`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
