@@ -1,0 +1,489 @@
+{
+  "format": 1,
+  "source": "breasted",
+  "languages": [
+    "en"
+  ],
+  "note": "Breasted writes the names in short forms without marks: Re, Set, Amon, Mat. \"Osirian\", \"Osirianized\" and \"Solar\" are frequent adjectives and are not searched. Atum, Khepri, Shu and Aton, whom he also calls Sun-gods, are names of their own and are not listed under ra. His footnotes stand on the pages of the lectures. The index at the end lists every god, with printed pages.",
+  "volumes": [
+    {
+      "id": "breasted",
+      "content": "notes",
+      "pages": [
+        11,
+        25
+      ],
+      "note": "Preface, epitome, contents, chronology, corrigenda."
+    },
+    {
+      "id": "breasted",
+      "content": "text",
+      "pages": [
+        27,
+        394
+      ],
+      "note": "Lectures I to X, with Breasted's footnotes on the same pages."
+    },
+    {
+      "id": "breasted",
+      "content": "notes",
+      "pages": [
+        395,
+        403
+      ],
+      "note": "Index."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Re",
+          "note": "Also in Amon-Re, Re-Atum, Re-Harakhte."
+        },
+        {
+          "form": "Sun god",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Mostly Re; also Atum, Khepri, Harakhte, Amon-Re and Aton."
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 34,
+          "how": "The index (printed page + offset = scan page): \"Sun as Re, 10\" (printed p. 10)."
+        },
+        {
+          "volume": "breasted",
+          "page": 144,
+          "how": "The index (printed page + offset = scan page): \"Re … 120, 121, 122\": the dead king with the Sun-god (printed p. 120)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris",
+          "note": "In the texts of the dead also the dead person (\"Osiris Ani\", \"king Osiris Mernere\")."
+        },
+        {
+          "form": "Wennofer",
+          "kind": "epithet",
+          "note": "By-name of Osiris; once in the name of the god Amon-Re-Wennofer."
+        },
+        {
+          "form": "First of the Westerners",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Khenti-Amentiu, an old god of the dead at Abydos, whose name Osiris took over."
+        },
+        {
+          "form": "Khenti Amentiu",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "As First of the Westerners."
+        },
+        {
+          "form": "KhentiAmentiu",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same name, cut at the hyphen at the end of a line."
+        },
+        {
+          "form": "Serapis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Osiris-Apis, in the last lecture."
+        }
+      ],
+      "ocr": {
+        "OSIRTS": "Osiris"
+      },
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 42,
+          "how": "The index (printed page + offset = scan page): \"Osiris as Nile, 18, 146\" (printed p. 18)."
+        },
+        {
+          "volume": "breasted",
+          "page": 60,
+          "how": "The index (printed page + offset = scan page): \"Osiris receives the kingdom, 36\" (printed p. 36)."
+        },
+        {
+          "volume": "breasted",
+          "page": 279,
+          "how": "The index (printed page + offset = scan page): \"Osiris as judge, 255\" (printed p. 255)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 50,
+          "how": "The index (printed page + offset = scan page): \"Isis … 26, 27\": the search for the dead Osiris (printed p. 26)."
+        },
+        {
+          "volume": "breasted",
+          "page": 53,
+          "how": "The index (printed page + offset = scan page): \"Isis … 29\": the child in the marshes (printed p. 29)."
+        }
+      ]
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Horus",
+          "note": "The son of Osiris and Isis, and also the older falcon Sun-god Horus; Breasted keeps the two apart in lecture I."
+        },
+        {
+          "form": "Horuses",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The four Horuses of the eastern sky, Sun-gods."
+        },
+        {
+          "form": "Harakhte",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Horus of the horizon\", a form of the Sun-god; also in Re-Harakhte."
+        },
+        {
+          "form": "Hor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Egyptian name of Horus (scan p. 33); elsewhere Hor the architect."
+        },
+        {
+          "form": "Horos"
+        },
+        {
+          "form": "Heru"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 33,
+          "how": "The index (printed page + offset = scan page): \"Horuses, four, 9\" (printed p. 9)."
+        },
+        {
+          "volume": "breasted",
+          "page": 53,
+          "how": "The index (printed page + offset = scan page): \"Horus … 28, 29, 30\": the boy grows up and avenges his father (printed p. 29)."
+        },
+        {
+          "volume": "breasted",
+          "page": 65,
+          "how": "The index (printed page + offset = scan page): \"Osiris and Set, correlation of, 40\"; the page after it, Horus and Set as the two kingdoms (printed p. 41)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "form": "Set"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 49,
+          "how": "The index (printed page + offset = scan page): \"Set … 25\" (printed p. 25)."
+        },
+        {
+          "volume": "breasted",
+          "page": 58,
+          "how": "The index (printed page + offset = scan page): \"Osiris, triumph of, 33\": the trial before the gods (printed p. 34)."
+        },
+        {
+          "volume": "breasted",
+          "page": 65,
+          "how": "The index (printed page + offset = scan page): \"Set … 40, 41\" (printed p. 41)."
+        }
+      ]
+    },
+    "egyptian/nephthys": {
+      "forms": [
+        {
+          "form": "Nephthys"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 51,
+          "how": "The index (printed page + offset = scan page): \"Nephthys … 26, 27\" (printed p. 27)."
+        },
+        {
+          "volume": "breasted",
+          "page": 328,
+          "how": "The index (printed page + offset = scan page): \"Nephthys … 304\": the judgment scene (printed p. 304)."
+        }
+      ]
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "form": "Anubis"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 51,
+          "how": "The index (printed page + offset = scan page): \"Anubis: god of the dead, 27\" (printed p. 27)."
+        },
+        {
+          "volume": "breasted",
+          "page": 283,
+          "how": "The index (printed page + offset = scan page): \"Anubis … 259, 260, 261\": his temple at Siut (printed p. 259)."
+        },
+        {
+          "volume": "breasted",
+          "page": 328,
+          "how": "The index (printed page + offset = scan page): \"Anubis … 304\": the balance (printed p. 304)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "form": "Thoth"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 59,
+          "how": "The index (printed page + offset = scan page): \"Thoth … 34, 35\" (printed p. 35)."
+        },
+        {
+          "volume": "breasted",
+          "page": 279,
+          "how": "The index (printed page + offset = scan page): \"Thoth … 254, 255\": justification (printed p. 255)."
+        },
+        {
+          "volume": "breasted",
+          "page": 328,
+          "how": "The index (printed page + offset = scan page): \"Thoth … 304\": the judgment scene (printed p. 304)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "form": "Hathor"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 148,
+          "how": "The index (printed page + offset = scan page): \"Hathor, the eye of Re, 124\" (printed p. 124)."
+        },
+        {
+          "volume": "breasted",
+          "page": 277,
+          "how": "The index (printed page + offset = scan page): \"Hathor … 253\" (printed p. 253)."
+        },
+        {
+          "volume": "breasted",
+          "page": 302,
+          "how": "The index (printed page + offset = scan page): \"Hathor … 278, 279\" (printed p. 278)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All hits were read: four in the lectures, one in the index."
+      }
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "form": "Ptah"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 67,
+          "how": "The index (printed page + offset = scan page): \"Ptah: god, 11, 43, 44\": the theology of Memphis (printed p. 43)."
+        },
+        {
+          "volume": "breasted",
+          "page": 385,
+          "how": "The index (printed page + offset = scan page): \"Ptah … 361\": Amon, Re and Ptah as one god (printed p. 361)."
+        }
+      ]
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Amon",
+          "note": "Also in the man's name Nakht-Amon."
+        },
+        {
+          "form": "Amen",
+          "note": "Once, where the king's name Amenhotep is explained as \"Amen rests\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 342,
+          "how": "The index (printed page + offset = scan page): \"Amon: god, 310, 318\" (printed p. 318)."
+        },
+        {
+          "volume": "breasted",
+          "page": 373,
+          "how": "The index (printed page + offset = scan page): \"Amon … 349, 350, 351\" (printed p. 349)."
+        }
+      ]
+    },
+    "egyptian/sekhmet": {
+      "forms": [
+        {
+          "form": "Sekhmet"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 106,
+          "how": "The index (printed page + offset = scan page): \"Sekhmet: goddess, 82\" (printed p. 82)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read: p. 82 and the index. The one passage is about a figure of the goddess in the temple of Sahure."
+      }
+    },
+    "egyptian/bastet": {
+      "forms": [
+        {
+          "form": "Bastet"
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 197,
+          "how": "The index (printed page + offset = scan page): \"Bastet: goddess, 173\" (printed p. 173)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read: p. 173, a quotation from the Pyramid Texts, and the index."
+      }
+    },
+    "egyptian/maat": {
+      "forms": [
+        {
+          "form": "Mat",
+          "note": "Breasted's spelling of Maat."
+        },
+        {
+          "form": "goddess of Truth",
+          "kind": "epithet",
+          "case": "any",
+          "note": "Describes Maat, whose name is not printed at these places."
+        },
+        {
+          "form": "Truth",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With a capital: sometimes the goddess (\"Truth, daughter of Re\", scan p. 329), mostly the idea, for which Breasted also writes small \"truth\" and \"Righteousness\"."
+        },
+        {
+          "form": "Truths",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"The Two Truths\", the double Maat of the judgment."
+        }
+      ],
+      "known": [
+        {
+          "volume": "breasted",
+          "page": 279,
+          "how": "The index (printed page + offset = scan page): \"Mat: goddess of truth, 173, 255, 338\" (printed p. 255)."
+        },
+        {
+          "volume": "breasted",
+          "page": 197,
+          "how": "The index (printed page + offset = scan page): \"Mat: goddess of truth, 173, 255, 338\"; here only \"the goddess of Truth or Righteousness\" (printed p. 173)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "The five sure hits were read (two of them in the index); the hits of \"Truth\" and \"Truths\" stay to be read."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "breasted",
+      "page": 53,
+      "result": "Read in full (the youth of Horus): Horus, Set, Isis, Osiris all marked. Nothing missed."
+    },
+    {
+      "volume": "breasted",
+      "page": 279,
+      "result": "Read in full (Osiris as judge): Osiris, Thoth, Horus, Mat and \"Goddess of Truth\" marked, \"Sun-god\" as a hit to read. Small \"truth\" is not searched."
+    }
+  ]
+}

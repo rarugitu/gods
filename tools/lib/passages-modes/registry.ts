@@ -17,12 +17,15 @@ import { headedPiecesLayout } from "./layout-headed-pieces.ts";
 import { latinLoebProseLayout } from "./layout-latin-loeb-prose.ts";
 import { loebVerseLayout } from "./layout-loeb-verse.ts";
 import { norsePiecesLayout } from "./layout-norse-pieces.ts";
+import { chaptersInTextNumbering } from "./numbering-chapters-in-text.ts";
 import { latinFacingNumbering } from "./numbering-latin-facing.ts";
 import { latinHeadRangeNumbering } from "./numbering-latin-head-range.ts";
+import { marginChaptersNumbering } from "./numbering-margin-chapters.ts";
 import { marginNumbering } from "./numbering-margin.ts";
 import { norseMarginChaptersNumbering } from "./numbering-norse-margin-chapters.ts";
 import { norseOpeningNumbering } from "./numbering-norse-opening.ts";
 import { norsePrintedPageNumbering } from "./numbering-norse-printed-page.ts";
+import { numberedPageNumbering } from "./numbering-numbered-page.ts";
 import { printedPageNumbering } from "./numbering-printed-page.ts";
 import { runningHeadNumbering } from "./numbering-running-head.ts";
 import { headingTopSeparator } from "./separator-heading-top.ts";
@@ -56,12 +59,15 @@ const SEPARATORS: readonly Separator[] = [
 ];
 
 const NUMBERING: readonly NumberingMode[] = [
+  chaptersInTextNumbering, // "chapters-in-text": numbers in running prose
   latinFacingNumbering, // "latin-facing": Latin verse, translation facing
   latinHeadRangeNumbering, // "latin-head-range": lines named in the head
+  marginChaptersNumbering, // "margin-chapters": chapter numbers in the margin
   marginNumbering, // "margin": a number at the end of every fifth line
   norseMarginChaptersNumbering, // "norse-margin-chapters": marks in the margin
   norseOpeningNumbering, // "norse-opening": a number opens each unit
   norsePrintedPageNumbering, // "norse-printed-page": pages, notes left out
+  numberedPageNumbering, // "numbered-page": pages by number, plates left out
   printedPageNumbering, // "printed-page": the printed page is the address
   runningHeadNumbering, // "running-head": one line number in the head
 ];

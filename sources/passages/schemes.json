@@ -1281,19 +1281,37 @@
     },
     {
       "source": "book-of-the-dead",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Chapter and printed page: The Book of the Dead, ch. 125, p. 360. What Budge prints outside the numbered chapters: printed page alone.",
+      "numbering": "Budge's chapters 1–190 (roman numerals in the book, arabic in addresses) and the printed pages of the edition of 1901, which run on through the three volumes (3–222, 225–526, 529–702), so that the page alone names the volume. A page that holds the end of one chapter and the start of the next belongs to both. Versions of one chapter (30, 30A, 30B) share its number; two chapters under one heading (96 and 97, 100 and 129, 123 or 139, 141 and 142) are both cited. The hymns and the judgment scene before chapter 1 (pp. 3–35) and the later texts after chapter 190 (pp. 645–666) are the work other-texts.",
+      "basis": "Stored text of book-of-the-dead-1, -2 and -3 and page images, 2026-12-25 (sources/passages/checks/book-of-the-dead.md): the first pages of all chapters compared with the printed lists of contents; ten samples right.",
       "works": [
         {
-          "id": "book-of-the-dead",
+          "id": "chapters",
           "names": {
             "en": "The Book of the Dead",
             "pl": "Księga Umarłych"
+          },
+          "levels": [
+            {
+              "name": "chapter",
+              "max": 190,
+              "label": {
+                "en": "ch.",
+                "pl": "rozdz."
+              }
+            },
+            {
+              "name": "page",
+              "type": "page"
+            }
+          ]
+        },
+        {
+          "id": "other-texts",
+          "names": {
+            "en": "The Book of the Dead, texts outside the chapters",
+            "pl": "Księga Umarłych, teksty spoza rozdziałów"
           },
           "levels": [
             {
@@ -1303,17 +1321,14 @@
           ]
         }
       ],
-      "example": "p. 360"
+      "example": "chapters 125 p. 360"
     },
     {
       "source": "book-of-the-dead-renouf",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Chapter and printed page: The Egyptian Book of the Dead, ch. 17, p. 35.",
+      "numbering": "The chapters 1–186 (roman numerals in the book, arabic in addresses) and the printed pages 1–376 of the edition of 1904. Chapters 1–139 are Renouf's translation, 140–186 Naville's. A page that holds the end of one chapter and the start of the next belongs to both. Chapter 110 is printed after 116; versions of one chapter (30A, 30B) share its number; two or three chapters under one heading (48 and 49, 141 to 143, 145 and 146) are each cited. The notes after each chapter stand on the same pages.",
+      "basis": "Stored text of book-of-the-dead-renouf and page images, 2026-12-25 (sources/passages/checks/book-of-the-dead-renouf.md): the first pages of the chapters compared with the book's own index to the chapters; ten samples right.",
       "works": [
         {
           "id": "book-of-the-dead",
@@ -1323,23 +1338,28 @@
           },
           "levels": [
             {
+              "name": "chapter",
+              "max": 186,
+              "label": {
+                "en": "ch.",
+                "pl": "rozdz."
+              }
+            },
+            {
               "name": "page",
               "type": "page"
             }
           ]
         }
       ],
-      "example": "p. 40"
+      "example": "17 p. 35"
     },
     {
       "source": "legends-of-the-gods",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Printed page: Legends of the Gods, p. 43.",
+      "numbering": "The printed pages 2–248 of the edition of 1912. Up to p. 197 the even pages print the hieroglyphs and the odd pages the English translation of the same lines; from p. 198 every page is English. A page of hieroglyphs has an address only where English footnotes stand at its foot. The lines of the hieroglyphic text, numbered inside the translation, are not part of the address.",
+      "basis": "Stored text of legends-of-the-gods and page images, 2026-12-25 (sources/passages/checks/legends-of-the-gods.md): ten samples right.",
       "works": [
         {
           "id": "legends-of-the-gods",
@@ -1355,17 +1375,14 @@
           ]
         }
       ],
-      "example": "p. 42"
+      "example": "p. 43"
     },
     {
       "source": "egipt-starozytny",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Printed page: Egipt starożytny, s. 9.",
+      "numbering": "The printed page numbers of the booklet of 1924, 1 to 32. Its nineteen texts are numbered, but some fill several pages and the notes stand at the foot of the pages, so the page is the address a reader finds.",
+      "basis": "Stored text of egipt-starozytny and page images, 2026-12-25 (PASSAGES.md, sample check).",
       "works": [
         {
           "id": "egipt-starozytny",
@@ -1385,13 +1402,10 @@
     },
     {
       "source": "isis-and-osiris",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Chapter: On Isis and Osiris 12.",
+      "numbering": "The 80 chapters of Plutarch's treatise. Mead prints the number of a chapter in roman numerals before its first words (\"XII. 1. The myth which is told is\"); addresses write it in arabic. The arabic number after it is a paragraph of his own (\"I have numbered the paragraphs for greater convenience of reference\") and is not part of an address, nor are the sub-headings, which he added too. Only the treatise is a listed source: Mead's foreword, afterword and other chapters are not.",
+      "basis": "Stored text of thrice-greatest-hermes-1 and page images, 2026-12-25 (sources/passages/checks/isis-and-osiris.md): all 80 numerals read in the text, one after the other; ten samples right.",
       "works": [
         {
           "id": "isis-and-osiris",
@@ -1401,7 +1415,7 @@
           },
           "levels": [
             {
-              "name": "section"
+              "name": "chapter"
             }
           ]
         }
@@ -1410,13 +1424,11 @@
     },
     {
       "source": "golden-ass",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Book and chapter: The Golden Ass 11.5.",
+      "numbering": "The chapters of the Latin text, numbered in the margin of the Latin page (the left page) only; the English page beside it holds the same text without numbers. Book 11 has 30 chapters. The number 5 is not printed: chapter 5 is taken to begin at \"En adsum tuis commota\" (\"Behold, Lucius, I am come\"), the only new paragraph between the 4 and the 6. Only book 11 is a listed source; the volume holds all eleven books.",
+      "basis": "Stored text of golden-ass and page images, 2026-12-25 (sources/passages/checks/golden-ass.md): all 58 pages of book 11 were looked at, every chapter was placed on both pages of its opening, ten samples right.",
+      "original": "la",
       "works": [
         {
           "id": "golden-ass",
@@ -1439,13 +1451,10 @@
     },
     {
       "source": "herodotus",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Book and chapter: History 2.42.",
+      "numbering": "The chapters of Herodotus, printed in arabic numerals in the running text of Macaulay's translation, often inside a paragraph (\"42. Now all who have a temple set up to the Theban Zeus\"). Book 2 has 182 chapters. The letters that divide chapter 121 (\"(a)\", \"(b)\" and so on) are not part of an address. Only book 2 is a listed source; the volume holds books 1 to 4.",
+      "basis": "Stored text of herodotus-1 and page images, 2026-12-25 (sources/passages/checks/herodotus.md): 179 of the 182 numbers read in the text, one after the other, the other three seen on the images; ten samples right.",
       "works": [
         {
           "id": "history",
@@ -1468,13 +1477,10 @@
     },
     {
       "source": "herodot",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Book and chapter: Dzieje 2.42. The chapter is the finest address the book prints.",
+      "numbering": "The chapter numbers in the outer margin of the printing of 1862, the usual chapters of Herodotus. Only book 2 is indexed. The margin prints no number for chapters 73 and 180 and a wrong one for 136 and 163; the overrides of the volume say where these open.",
+      "basis": "Stored text of herodot and page images, 2026-12-25: every margin of book 2 was looked at (PASSAGES.md, sample check).",
       "works": [
         {
           "id": "dzieje",
@@ -1497,13 +1503,10 @@
     },
     {
       "source": "diodorus",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Book and printed page of the first volume of Booth's translation (the printing of 1814): Historical Library, book 1, p. 20.",
+      "numbering": "The printed pages. Booth divides the books into chapters of his own and prints no other numbers, so the chapters and sections by which Diodorus is cited elsewhere cannot be read from this book. Book 1 stands on pages 15 to 98; page 15, its first, carries no number. Printed page 71, the end of chapter V, is missing from the scan and cannot be cited. The labels of the scan library are one too high on scan pages 28 to 73; the index is corrected. Only book 1 is a listed source; the preface of Diodorus before it (pages vii to xiii) is outside the scheme.",
+      "basis": "Stored text of diodorus-1 and page images, 2026-12-25 (sources/passages/checks/diodorus.md): the running heads, the images at both ends of the shifted stretch and inside it, ten samples right.",
       "works": [
         {
           "id": "historical-library",
@@ -1596,13 +1599,10 @@
     },
     {
       "source": "gods-of-the-egyptians",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Volume and printed page: The Gods of the Egyptians, vol. 2, p. 114.",
+      "numbering": "Each volume counts its pages from 1. The coloured plates are leaves without a number, so the distance between printed page and scan page grows; the chapters are parts of the index and not of the address, because volume 2 numbers two chapters XIV.",
+      "basis": "Stored text and page images, 2026-12-25 (sources/passages/checks/gods-of-the-egyptians.md): the printed numbers, the overrides and the chapter openings of volume 2; ten samples right.",
       "works": [
         {
           "id": "vol-1",
@@ -1635,13 +1635,10 @@
     },
     {
       "source": "breasted",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Printed page: Development of Religion and Thought in Ancient Egypt, p. 30.",
+      "numbering": "One run of printed pages, 3 to 379; the scan page is the printed page plus 24. The ten lectures are parts of the index.",
+      "basis": "Stored text and page images, 2026-12-25 (sources/passages/checks/breasted.md): ten samples right.",
       "works": [
         {
           "id": "breasted",
@@ -1661,13 +1658,10 @@
     },
     {
       "source": "mueller",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Printed page: Egyptian Mythology, p. 92.",
+      "numbering": "The printed pages 7 to 245 of volume XII of The Mythology of All Races; the endnotes, pp. 361 to 428, are cited as edition notes. The Indo-Chinese Mythology in the same volume is not a listed work and has no address.",
+      "basis": "Stored text and page images, 2026-12-25 (sources/passages/checks/mueller.md): the plates and the endnotes too; ten samples right.",
       "works": [
         {
           "id": "mueller",
@@ -1687,13 +1681,10 @@
     },
     {
       "source": "swiecicki",
-      "status": "provisional",
-      "cited": "To be settled when the volume is indexed.",
-      "numbering": "To be settled when the volume is indexed.",
-      "basis": "The recognised text was read in part on 2026-12-25; no page image was compared.",
-      "toConfirm": [
-        "The scheme, against the page images."
-      ],
+      "status": "confirmed",
+      "cited": "Printed page: Historia literatury babilońsko-asyryjskiej i egipskiej, s. 242.",
+      "numbering": "The printed page numbers of the volume. The Egyptian part fills pages 197 to 377. Its chapters are long, and the number VI stands over two of them, so the page alone is the address. The Babylonian-Assyrian part is not indexed.",
+      "basis": "Stored text of swiecicki and page images, 2026-12-25 (PASSAGES.md, sample check).",
       "works": [
         {
           "id": "swiecicki",
