@@ -720,7 +720,7 @@ What follows for the work:
 - **No question about the gods, a text or an image goes to the owner.** Whoever raises a doubt writes a flag with a recommendation. The session takes the recommended option and answers the flag: `status: resolved`, `answer: "<what was decided> (standing rule of the owner, 2026-12-24)"`. It does not write that the owner decided the point.
 - **The rule settles choices, not facts.** It never makes a statement supported. Where the passage does not carry the sentence, the recommended option is to mend the sentence or to leave it out.
 - **An approval by the checks is written `by: checks`** and never as a review by the owner (`CONTENT-FORMAT.md`, section 10).
-- **Still the owner's:** the design, `PRD.md`, the list in `SOURCES.md` and doubts about the copyright rule, an AI-generated image, the merges, the release.
+- **Still the owner's:** the design, `PRD.md`, the list in `SOURCES.md` and doubts about the copyright rule, an AI-generated image, the approval of pull requests, the release.
 
 ### The points
 
