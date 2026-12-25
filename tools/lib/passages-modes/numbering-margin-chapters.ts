@@ -17,7 +17,10 @@
 // rises from page to page; what does not fit into it is reported.
 //
 // Chapters whose number was not read lie between two that were:
-//   - both on one page: they open on that page, and nothing is in doubt;
+//   - both on one page, and one chapter is missing: it opens on that page,
+//     and nothing is in doubt. If more are missing, or if nothing was read
+//     before them, one of the numbers may be a note's or a stray mark: the
+//     page is marked `estimated`;
 //   - on different pages: they open somewhere on those pages. If all but
 //     one of the pages were looked at (an override says what opens there),
 //     they open on the one that is left, which is marked `counted`.
@@ -27,6 +30,10 @@
 // A page takes the chapters that open on it, and the chapter that runs on
 // from the page before, unless an override says that the page starts with a
 // chapter. A page on which no chapter opens carries on the last one.
+//
+// Numbers lost at the end of a piece are not noticed by the mode: nothing
+// comes after them. Give the piece its "last" chapter in the profile, and
+// the build fails if it is not reached.
 //
 // Overrides (after a look at the page image):
 //   data   {"opens": [first, last]}: the chapters that open on the page;
@@ -182,6 +189,8 @@ export const marginChaptersNumbering: NumberingMode = {
         const readBetween = (to: number, ceiling: number): void => {
           const marks: Mark[] = [];
           for (let at = from; at < to; at++) {
+            // Numbers on a page that was looked at do not count.
+            if (reads[at]?.seen !== undefined) continue;
             for (const chapter of reads[at]?.numbers ?? []) {
               if (chapter > floor && chapter < ceiling)
                 marks.push({ at, chapter });
@@ -190,6 +199,7 @@ export const marginChaptersNumbering: NumberingMode = {
           const found = longestRow(marks);
           row.push(...found);
           for (let at = from; at < to; at++) {
+            if (reads[at]?.seen !== undefined) continue;
             const left = (reads[at]?.numbers ?? []).filter(
               (n) => !found.some((m) => m.at === at && m.chapter === n),
             );
@@ -214,12 +224,7 @@ export const marginChaptersNumbering: NumberingMode = {
           from = at + 1;
         });
         readBetween(reads.length, Infinity);
-        // Numbers on pages that were looked at do not count: what was seen does.
-        const kept = row.filter((mark) => {
-          const seen = reads[mark.at]?.seen;
-          return seen === undefined || seen.opens !== null;
-        });
-        if (kept.length === 0) {
+        if (row.length === 0) {
           throw new PassagesError(
             `${where}: no chapter number was read on scan pages ${ranges(pages)}; the numbering "margin-chapters" needs arabic numbers in the margin`,
           );
@@ -235,7 +240,7 @@ export const marginChaptersNumbering: NumberingMode = {
         const counted = new Set<number>();
         let maxError = 0;
         let before: Mark = { at: 0, chapter: 0 };
-        for (const mark of kept) {
+        for (const mark of row) {
           const lost: number[] = [];
           for (let n = before.chapter + 1; n < mark.chapter; n++) lost.push(n);
           const names =
@@ -253,11 +258,15 @@ export const marginChaptersNumbering: NumberingMode = {
                 `${where}: chapter ${names} should open on scan pages ${reads[before.at]?.page}–${reads[mark.at]?.page}, but the overrides of all of them leave it out`,
               );
             }
-            if (before.at === mark.at) {
+            if (
+              before.at === mark.at &&
+              before.chapter > 0 &&
+              lost.length === 1
+            ) {
               context.report(
                 `${label}: the number of chapter ${names} was not read; it stands between two that were read on scan page ${holder.page}`,
               );
-            } else if (open.length === 1) {
+            } else if (open.length === 1 && before.at !== mark.at) {
               counted.add(holder.page);
               context.report(
                 `${label}: the number of chapter ${names} was not read; the pages around it were looked at, so it opens on scan page ${holder.page}`,
@@ -266,7 +275,7 @@ export const marginChaptersNumbering: NumberingMode = {
               for (const read of open) estimated.add(read.page);
               maxError = Math.max(maxError, lost.length);
               context.report(
-                `${label}: the number of chapter ${names} was not read; it opens on one of the scan pages ${ranges(open.map((r) => r.page))}, which are marked estimated. Look at them and say in the overrides which chapters open on each`,
+                `${label}: the number of chapter ${names} was not read; before chapter ${mark.chapter}, on scan pages ${ranges(open.map((r) => r.page))}, which are marked estimated. Look at them and say in the overrides which chapters open on each`,
               );
             }
             holder.opened.push(...lost);

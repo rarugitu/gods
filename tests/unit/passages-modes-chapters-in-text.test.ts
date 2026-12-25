@@ -224,3 +224,38 @@ test("chapters-in-text: options and texts it cannot number are refused", () => {
     /stands before chapter 1/,
   );
 });
+
+test("chapters-in-text: a lost number never lands on a page whose override leaves it out", () => {
+  const pages = testPages([
+    `1. When the king had died ${FILL}. 2. Now the river ${FILL}`,
+    `${FILL}`,
+    `4. The marsh ${FILL}. 5. The sea ${FILL}`,
+  ]);
+  const result = number(
+    ARABIC,
+    pages,
+    testContext(pages, { data: { 2: { opens: [4, 5], carries: false } } }),
+  );
+  assert.deepEqual(result.spans, [
+    [0, 1, 2],
+    [1, 2, 3],
+    [2, 4, 5],
+  ]);
+  assert.deepEqual(result.estimated, [0, 1]);
+});
+
+test("chapters-in-text: an override that says nothing is refused", () => {
+  const pages = testPages([
+    `1. When the king had died ${FILL}. 2. Now the river ${FILL}`,
+    `${FILL}`,
+    "A PLATE",
+  ]);
+  const run = (data: Record<number, unknown>) => () =>
+    number(ARABIC, pages, testContext(pages, { data }));
+  assert.throws(run({ 1: { carries: false } }), /no chapter opens on the page/);
+  assert.throws(
+    run({ 1: { opens: [], carries: false } }),
+    /no chapter opens on the page/,
+  );
+  assert.throws(run({ 2: { carries: false } }), /has no running text/);
+});

@@ -46,7 +46,7 @@ test("every language of the repository has all interface texts", () => {
   assert.equal(texts.get("pl")?.comingSoon.title, "Numina – wkrótce");
   assert.match(
     texts.get("pl")?.comingSoon.tagline ?? "",
-    /^Bogowie mitologii greckiej, rzymskiej i nordyckiej/,
+    /^Bogowie mitologii greckiej, rzymskiej, nordyckiej i egipskiej/,
   );
 });
 

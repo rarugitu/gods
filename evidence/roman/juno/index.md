@@ -11,8 +11,8 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 30 | 62 | `children`, `birth`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 20 | 43 | `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 25 | 52 | `birth`, `festivals`, `appearance` |
-| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 51 | `children`, `birth`, `appearance` |
-| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 6 | `names`, `symbols`, `worship`, `festivals` |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 51 | `children`, `birth`, `appearance` |
+| 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 6 | `names`, `symbols`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 

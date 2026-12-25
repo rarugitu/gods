@@ -14,11 +14,13 @@
 // So this mode goes by the number: every page with an arabic printed number
 // gets a span, also one without text. A page without a number gets none.
 // If it holds running text it must be named in "plates", so that a page of
-// the book whose number was lost is never passed over as a plate.
+// the book whose number was lost is never passed over as a plate. If it
+// holds none, the numbers on both sides of it must follow on each other.
 //
 // Keys of the "text" block:
 //   plates   the scan pages of the plates whose caption reads as running
-//            text, optional. Each was looked at on its page image.
+//            text, optional. Each was looked at on its page image. A page
+//            outside every piece of the text is not seen here.
 //
 // The report names the plates and the numbered pages without running text.
 // No overrides of its own: a wrong number is corrected with "printed".
@@ -53,17 +55,30 @@ export const numberedPageNumbering: NumberingMode = {
         const wrong: number[] = [];
         const passed: number[] = [];
         const bare: number[] = [];
+        const stale: number[] = [];
+        const jumps: string[] = [];
+        let before: { page: number; number: number } | null = null;
+        let passedSince = false;
         for (const page of pages) {
           const printed = context.printed(page);
           const hasText = (context.facts.get(page)?.textLines ?? 0) > 0;
           if (printed !== null && printed.style === "arabic") {
             if (plates.has(page)) wrong.push(page);
             const number = Number(printed.number);
+            if (before !== null && passedSince && number !== before.number + 1)
+              jumps.push(
+                `${before.number} on scan page ${before.page}, then ${number} on ${page}`,
+              );
+            before = { page, number };
+            passedSince = false;
             spans.push([page, number, number]);
             if (!hasText) bare.push(page);
-          } else if (!hasText) passed.push(page);
-          else if (plates.has(page)) passed.push(page);
-          else lost.push(page);
+            continue;
+          }
+          passedSince = true;
+          if (hasText && !plates.has(page)) lost.push(page);
+          else passed.push(page);
+          if (!hasText && plates.has(page)) stale.push(page);
         }
         if (wrong.length > 0) {
           throw new PassagesError(
@@ -73,6 +88,16 @@ export const numberedPageNumbering: NumberingMode = {
         if (lost.length > 0) {
           throw new PassagesError(
             `${at}: scan pages ${ranges(lost)} hold text but have no printed page number, which the address needs. Look at the pages: name a plate in "plates", set a lost number in the overrides of the volume`,
+          );
+        }
+        if (stale.length > 0) {
+          throw new PassagesError(
+            `${at}: scan pages ${ranges(stale)} are named in "plates" but hold no running text, so they need no entry there`,
+          );
+        }
+        if (jumps.length > 0) {
+          throw new PassagesError(
+            `${at}: the printed numbers do not go on across pages without a number: ${jumps.join("; ")}. A page between them may have lost its number. Look at the pages and set the number in the overrides of the volume`,
           );
         }
         if (passed.length > 0) {

@@ -31,6 +31,10 @@
 // are marked `estimated` and reported, until an override says what opens on
 // them.
 //
+// Numbers lost at the end of a piece are not noticed by the mode: nothing
+// comes after them. Give the piece its "last" chapter in the profile, and
+// the build fails if it is not reached.
+//
 // Options (keys of the "text" block):
 //   chapterNumerals   "arabic" or "roman"
 //   chapterMaxGap     how many numbers in a row may be lost; default 3
@@ -231,6 +235,11 @@ export const chaptersInTextNumbering: NumberingMode = {
             `${where}, scan page ${page}`,
           );
           if (told.opens === undefined && !facts.lines.some(runningText)) {
+            if (told.carries !== undefined) {
+              throw new PassagesError(
+                `${where}, scan page ${page}: the override says "carries", but the page has no running text and gets no address`,
+              );
+            }
             continue;
           }
           reads.push({
@@ -271,7 +280,9 @@ export const chaptersInTextNumbering: NumberingMode = {
             );
           }
           const only = open.length === 1 ? open[0] : undefined;
-          for (let n = last + 1; n < next; n++) (only ?? here).opened.push(n);
+          // Of several pages the last one takes them until it is known.
+          const holder = only ?? open.at(-1) ?? here;
+          for (let n = last + 1; n < next; n++) holder.opened.push(n);
           if (only !== undefined) {
             lost.push(`${missing} on scan page ${only.page}`);
             return;
@@ -344,6 +355,11 @@ export const chaptersInTextNumbering: NumberingMode = {
             if (open === 0) {
               throw new PassagesError(
                 `${where}: scan page ${read.page} stands before chapter 1; leave it out of the pages of the text`,
+              );
+            }
+            if (read.told.carries !== undefined) {
+              throw new PassagesError(
+                `${where}, scan page ${read.page}: the override says "carries", but no chapter opens on the page, so it says nothing; take it out`,
               );
             }
             spans.push([read.page, open, open]);

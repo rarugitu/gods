@@ -11,8 +11,8 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-24 | full | 5 | 12 | `names`, `domains`, `symbols`, `consorts`, `children`, `worship`, `festivals`, `appearance` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-24 | full | 6 | 13 | `symbols`, `siblings`, `consorts`, `children`, `festivals`, `variant` |
 | 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-24 | full | 2 | 4 | `names`, `domains`, `symbols`, `consorts`, `children`, `worship`, `festivals`, `appearance` |
-| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 16 | 25 | `symbols`, `children`, `festivals`, `appearance` |
-| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 1 | 1 | `other` |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 16 | 25 | `symbols`, `children`, `festivals`, `appearance` |
+| 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 1 | 1 | `other` |
 
 Not read, where the coverage is partial:
 

@@ -12,7 +12,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 26 | 62 | `parents`, `siblings`, `children` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 2 | 5 | `domains`, `parents`, `siblings`, `birth`, `festivals` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 3 | 6 | `parents`, `festivals`, `appearance` |
-| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 45 | `birth` |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 45 | `birth` |
 
 Not read, where the coverage is partial:
 

@@ -156,3 +156,37 @@ test("margin-chapters: faults", () => {
     /no chapter number was read on scan pages 0/,
   );
 });
+
+test("margin-chapters: a number on a page that opens nothing does not push out the right one", () => {
+  const pages = testPages([
+    `97\n\n1 ${line}`,
+    // The mark of a note, seen as such.
+    `98\n\n${line}\n2 ${line}`,
+    `99\n\n2 ${line}\n${line}`,
+  ]);
+  const result = number(
+    [0, 1, 2],
+    testContext(pages, { data: { 1: { opens: [] } } }),
+  );
+  assert.deepEqual(result.spans, [
+    [0, 1, 1],
+    [1, 1, 1],
+    [2, 1, 2],
+  ]);
+  assert.equal(result.estimated, undefined);
+});
+
+test("margin-chapters: several lost numbers on one page, or none read before them, are in doubt", () => {
+  const several = number(
+    [0],
+    testContext(testPages([`97\n\n1 ${line}\n${line}\n5 ${line}`])),
+  );
+  assert.deepEqual(several.estimated, [0]);
+  assert.equal(several.maxError, 3);
+
+  const context = testContext(testPages([`97\n\n${line}\n2 ${line}`]));
+  const start = number([0], context);
+  assert.deepEqual(start.estimated, [0]);
+  assert.equal(start.maxError, 1);
+  assert.doesNotMatch(context.reports.join("\n"), /between two/);
+});

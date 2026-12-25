@@ -89,3 +89,20 @@ test("numbered-page: checks its option", () => {
 test("numbered-page: registered", () => {
   assert.equal(MODES.numbering("numbered-page", "test"), numberedPageNumbering);
 });
+
+test("numbered-page: numbers that do not go on across a page without one are a fault", () => {
+  const names = testPages([text, "NAMES\nIsis\nPtah", text], {
+    printed: ["1", null, "3"],
+  });
+  assert.throws(
+    () => run({}, names),
+    /do not go on across pages without a number: 1 on scan page 0, then 3 on 2/,
+  );
+});
+
+test("numbered-page: a plate without running text needs no entry", () => {
+  assert.throws(
+    () => run({ plates: [1, 3] }),
+    /scan pages 1 are named in "plates" but hold no running text/,
+  );
+});

@@ -2228,7 +2228,7 @@ test("the data files of the repository pass", () => {
   assert.deepEqual(lines(real), []);
   assert.deepEqual(
     real.pantheons.map((pantheon) => pantheon.id),
-    ["greek", "roman", "norse"],
+    ["greek", "roman", "norse", "egyptian"],
   );
   assert.deepEqual(
     real.sourceGroups.map(

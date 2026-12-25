@@ -12,10 +12,10 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 103 | 210 | – |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 141 | 230 | `festivals` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 22 | 47 | `symbols`, `parents`, `siblings`, `consorts`, `birth`, `festivals`, `appearance`, `variant` |
-| 19 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 2 | 5 | – |
-| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 95 | 140 | `birth` |
-| 21 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 7 | 10 | `domains`, `symbols`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
-| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 14 | 32 | `names`, `symbols`, `worship`, `festivals`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 2 | 5 | – |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 95 | 140 | `birth` |
+| 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 7 | 10 | `domains`, `symbols`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
+| 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 14 | 32 | `names`, `symbols`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
