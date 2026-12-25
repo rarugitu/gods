@@ -318,13 +318,24 @@ body:
     claims:
       - id: q1
         text:
-          en: English pages quote the listed English editions as printed.
-          pl: Strony angielskie cytują angielskie wydania z listy tak, jak je wydrukowano.
+          en: English pages quote the listed English editions as printed, except that a changed word stands in square brackets.
+          pl: Strony angielskie cytują angielskie wydania z listy tak, jak je wydrukowano, tyle że zmienione słowo stoi w nawiasie kwadratowym.
         check:
           verdict: supported
-          note: "PRD, section 7, Quotes; content guide, section 9. The English quotes shown differ from the stored text in recognition errors only."
-          date: 2026-12-24
-          fingerprint: sha256:e2d14afd99e98019
+          note: 'PRD, section 7, Quotes, and Egyptian and Greek gods are kept apart; content guide, section 9. "As printed" is the printed page: a corrected recognition error brings the quote back to it. Words left out change no word and show as [...], in brackets too; no English quote has them yet. A bracketed first letter, as in "[H]ear me", fits the exception.'
+          date: 2026-12-25
+          fingerprint: sha256:64007292786d1447
+        flags:
+          - note: >-
+              "As printed" will not hold for the Egyptian pages. By the PRD, section 7, and the content guide, sections
+              9 and 10.3, an English quote also shows a changed name in square brackets, for example [Osiris] for
+              Dionysos in the English Herodotus; the page speaks of brackets for the Polish translations only (q4). No
+              English quote has such a name yet. Recommended: "English pages quote the listed English editions as
+              printed, except that a changed word stands in square brackets."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "The recommended sentence is used. (standing rule of the owner, 2026-12-24)"
       - id: q2
         text:
           en: As a rule, Polish pages quote a listed Polish translation where one has the passage.
@@ -349,9 +360,9 @@ body:
           pl: Jeśli taki przekład nazywa boga imieniem z innej mitologii, w cytacie stoi właściwe imię boga w nawiasie kwadratowym.
         check:
           verdict: supported
-          note: "PRD, section 7, Old Polish quotes; content guide, section 10.3."
-          date: 2026-12-24
-          fingerprint: sha256:8a9d6c293c4fcd7e
+          note: "PRD, section 7, Old Polish quotes, and Egyptian and Greek gods are kept apart; content guide, section 10.3: a Roman name for a Greek god and a Greek name for an Egyptian god both give way to the god's own name in square brackets."
+          date: 2026-12-25
+          fingerprint: sha256:cd16edb7fd21703b
         flags:
           - note: >-
               True, but no longer complete: by the PRD, section 7, a quote on an Egyptian page also shows a changed
@@ -482,7 +493,7 @@ body:
 checked:
   en:
     date: 2026-12-25
-    fingerprint: sha256:8c77ee9d5b0024c5bfa9192edc01ef488240be0228ba9ae65acb0e475455b653
+    fingerprint: sha256:36d605ce4fe5df1f501b83ff320cc9752d2f32d3a60a6394187ff2844b586505
   pl:
     date: 2026-12-25
     fingerprint: sha256:15902b4b351a08a56ea9b3d2a1108a7c03c517e5971fe3f0711a3a7b9f17816f
