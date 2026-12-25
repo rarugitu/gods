@@ -24,7 +24,7 @@ import {
   loadContent,
   restsOnOurTranslation,
 } from "../../tools/lib/content.ts";
-import type { Citation } from "../../tools/lib/content.ts";
+import type { Citation, CitationWords } from "../../tools/lib/content.ts";
 
 const REPOSITORY = fileURLToPath(new URL("../../", import.meta.url));
 const SCHEMES = join(REPOSITORY, "sources/passages/schemes.json");
@@ -192,105 +192,101 @@ test(
  * Polish. A statement with this one citation is printed so in the notes of a
  * page. The guide's table of citations (section 11) repeats these lines.
  *
- * Several lines are not the form the guide proposes: the site prints the
- * stored address as it stands, so a printed page keeps the English "p." on a
- * Polish page and a book or a chapter has no word before it. The passage
- * tool already gives the proposed form (`formatAddress`); the guide lists
- * the difference among its open points. When the site prints that form, the
- * lines here and in the guide change together.
+ * "~" stands for a no-break space: a word and its number share a line. The
+ * guide is written with plain spaces.
  */
 const PRINTED: Record<string, [string, string]> = {
   hesiod: [
     "Hesiod, *Theogony* 453–506, trans. Evelyn-White",
-    "Hezjod, *Teogonia* 453–506, przeł. Evelyn-White",
+    "Hezjod, *Teogonia* 453–506, przeł. Evelyn-White (ang.)",
   ],
   iliad: [
     "Homer, *Iliad* 1.1–7, trans. Murray",
-    "Homer, *Iliada* 1.1–7, przeł. Murray",
+    "Homer, *Iliada* 1.1–7, przeł. Murray (ang.)",
   ],
   iliada: [
-    "Homer, *Iliada* 1.22–47, trans. Dmochowski",
-    "Homer, *Iliada* 1.22–47, przeł. Dmochowski",
+    "Homer, *Iliada*, book~1, lines~22–47, trans. Dmochowski (Polish)",
+    "Homer, *Iliada*, ks.~1, w.~22–47, przeł. Dmochowski",
   ],
   odyssey: [
     "Homer, *Odyssey* 1.1–7, trans. Murray",
-    "Homer, *Odyseja* 1.1–7, przeł. Murray",
+    "Homer, *Odyseja* 1.1–7, przeł. Murray (ang.)",
   ],
   odyseja: [
-    "Homer, *Odyseja* 11 p. 284, trans. Siemieński",
-    "Homer, *Odyseja* 11 p. 284, przeł. Siemieński",
+    "Homer, *Odyseja*, book~11, p.~284, trans. Siemieński (Polish)",
+    "Homer, *Odyseja*, pieśń~11, s.~284, przeł. Siemieński",
   ],
   "homeric-hymns": [
     "*Homeric Hymns* 2.1–3, trans. Evelyn-White",
-    "*Hymny homeryckie* 2.1–3, przeł. Evelyn-White",
+    "*Hymny homeryckie* 2.1–3, przeł. Evelyn-White (ang.)",
   ],
   apollodorus: [
     "Apollodorus, *The Library* 1.6.1–3, trans. Frazer",
-    "Apollodoros, *Biblioteka* 1.6.1–3, przeł. Frazer",
+    "Apollodoros, *Biblioteka* 1.6.1–3, przeł. Frazer (ang.)",
   ],
   aeneid: [
     "Virgil, *Aeneid* 1.1–7, trans. Fairclough",
-    "Wergiliusz, *Eneida* 1.1–7, przeł. Fairclough",
+    "Wergiliusz, *Eneida* 1.1–7, przeł. Fairclough (ang.)",
   ],
   eneida: [
-    "Virgil, *Eneida* 1.90–94, trans. Dmochowski",
-    "Wergiliusz, *Eneida* 1.90–94, przeł. Dmochowski",
+    "Virgil, *Eneida*, book~1, lines~90–94, trans. Dmochowski (Polish)",
+    "Wergiliusz, *Eneida*, ks.~1, w.~90–94, przeł. Dmochowski",
   ],
   fasti: [
     "Ovid, *Fasti* 1.1–7, trans. Frazer",
-    "Owidiusz, *Fasti* 1.1–7, przeł. Frazer",
+    "Owidiusz, *Fasti* 1.1–7, przeł. Frazer (ang.)",
   ],
   metamorphoses: [
     "Ovid, *Metamorphoses* 1.1–7, trans. Miller",
-    "Owidiusz, *Metamorfozy* 1.1–7, przeł. Miller",
+    "Owidiusz, *Metamorfozy* 1.1–7, przeł. Miller (ang.)",
   ],
   przemiany: [
-    "Ovid, *Przemiany* 1.105–112, trans. Kiciński",
-    "Owidiusz, *Przemiany* 1.105–112, przeł. Kiciński",
+    "Ovid, *Przemiany*, book~1, lines~105–112, trans. Kiciński (Polish)",
+    "Owidiusz, *Przemiany*, ks.~1, w.~105–112, przeł. Kiciński",
   ],
   livy: [
     "Livy, *History of Rome* 1.4.2, trans. Foster",
-    "Liwiusz, *Dzieje Rzymu* 1.4.2, przeł. Foster",
+    "Liwiusz, *Dzieje Rzymu* 1.4.2, przeł. Foster (ang.)",
   ],
   "poetic-edda": [
     "*Poetic Edda*, Voluspo 45–46, trans. Bellows",
-    "*Edda poetycka*, Voluspo 45–46, przeł. Bellows",
+    "*Edda poetycka*, Voluspo 45–46, przeł. Bellows (ang.)",
   ],
   "prose-edda": [
     "Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20–22, trans. Anderson",
-    "Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson",
+    "Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson (ang.)",
   ],
   "edda-lelewel": [
-    "*Edda (1828)*, p. 45, trans. Brodziński",
-    "*Edda (1828)*, p. 45, przeł. Brodziński",
+    "*Edda (1828)*, p.~45, trans. Brodziński (Polish)",
+    "*Edda (1828)*, s.~45, przeł. Brodziński",
   ],
   saxo: [
-    "Saxo Grammaticus, *Danish History* 2 p. 54, trans. Elton",
-    "Saxo Gramatyk, *Gesta Danorum* 2 p. 54, przeł. Elton",
+    "Saxo Grammaticus, *Danish History*, book~2, p.~54, trans. Elton",
+    "Saxo Gramatyk, *Gesta Danorum*, ks.~2, s.~54, przeł. Elton (ang.)",
   ],
   heimskringla: [
     "Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing",
-    "Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing",
+    "Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing (ang.)",
   ],
   "edition-notes": [
-    "*Iliada (Dmochowski), vol. 3*, p. 159",
-    "*Iliada (Dmochowski), t. 3*, p. 159",
+    "*Iliada (Dmochowski), vol. 3*, p.~159",
+    "*Iliada (Dmochowski), t. 3*, s.~159",
   ],
   smith: [
-    "Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus",
-    "Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus",
+    "Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v.~Zeus",
+    "Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło~Zeus",
   ],
   bulfinch: [
-    "Bulfinch, *The Age of Fable* 3 p. 40",
-    "Bulfinch, *The Age of Fable* 3 p. 40",
+    "Bulfinch, *The Age of Fable*, ch.~3, p.~40",
+    "Bulfinch, *The Age of Fable*, rozdz.~3, s.~40",
   ],
   originals: [
     "*Przemiany* 1.76–88 (our translation)",
     "*Przemiany* 1.76–88 (przekład własny)",
   ],
   hyginus: [
-    "Hyginus, *Fabulae* 139 p. 17 (our translation)",
-    "Hyginus, *Fabulae* 139 p. 17 (przekład własny)",
+    "Hyginus, *Fabulae*, fab.~139, p.~17 (our translation)",
+    "Hyginus, *Fabulae*, fab.~139, s.~17 (przekład własny)",
   ],
   "juengere-edda": [
     "Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation)",
@@ -391,13 +387,52 @@ test("a citation prints the translator that the passage index records for the pa
   );
 });
 
+test("every translation has the language that the sources list gives it", () => {
+  // The fifth column of the ranked list, read here on its own.
+  const listed = new Map(
+    [
+      ...readFileSync(join(REPOSITORY, "docs/SOURCES.md"), "utf8").matchAll(
+        /^\| \d+ \| `([a-z-]+)` \| [ABC] \| [^|]+ \| ([^|]+) \|/gmu,
+      ),
+    ].map((row) => [row[1], row[2]]),
+  );
+  const names: Record<string, string> = { en: "English", pl: "Polish" };
+  let compared = 0;
+  for (const { id } of model.sources) {
+    const labels = model.sourceLabels.find((item) => item.id === id);
+    if (labels?.translator === undefined) {
+      assert.equal(labels?.language, undefined, id);
+      continue;
+    }
+    assert.equal(names[labels.language ?? ""], listed.get(id), id);
+    compared += 1;
+  }
+  assert.equal(compared, 18);
+});
+
+test("the Sources page explains the marks that the pages print", () => {
+  const page = model.sourcesPage;
+  assert.ok(page !== null);
+  for (const lang of ["en", "pl"]) {
+    const texts = parse(
+      readFileSync(join(REPOSITORY, "src/i18n", `${lang}.yaml`), "utf8"),
+    ) as { notes: { ourTranslation: string; ourQuote: string } };
+    const words = JSON.stringify(page.notes).replaceAll("\\n", " ");
+    const [open, close] = lang === "pl" ? ["„", "”"] : ["“", "”"];
+    for (const mark of [texts.notes.ourTranslation, texts.notes.ourQuote]) {
+      assert.ok(words.includes(`${open}${mark}${close}`), `${lang}: ${mark}`);
+    }
+  }
+});
+
 /** The words a page prints around a citation, from the site's interface texts. */
-function wordsOf(lang: string): { translatedBy: string; ours: string } {
+function wordsOf(lang: string): CitationWords & { ours: string } {
   const texts = parse(
     readFileSync(join(REPOSITORY, "src/i18n", `${lang}.yaml`), "utf8"),
-  ) as { notes: { translatedBy: string; ourTranslation: string } };
+  ) as { notes: CitationWords & { ourTranslation: string } };
   return {
     translatedBy: texts.notes.translatedBy,
+    languages: texts.notes.languages ?? {},
     ours: texts.notes.ourTranslation,
   };
 }
@@ -442,18 +477,24 @@ test(
       assert.ok(expected);
       for (const [index, lang] of ["en", "pl"].entries()) {
         const words = wordsOf(lang);
-        const line = formatCitation(citationParts(model, cite, lang), words);
-        const printed = restsOnOurTranslation(model, [cite])
-          ? `${line} (${words.ours})`
-          : line;
-        assert.equal(printed, expected[index], `${scheme.source}, ${lang}`);
+        const printed = formatCitation(
+          citationParts(model, cite, lang),
+          words,
+          restsOnOurTranslation(model, [cite]) ? words.ours : undefined,
+        );
+        assert.equal(
+          printed.replaceAll("\u00a0", "~"),
+          expected[index],
+          `${scheme.source}, ${lang}`,
+        );
+        const written = printed.replaceAll("\u00a0", " ");
         assert.ok(
           guide.includes(`\`${scheme.example}\``),
           `docs/CONTENT-GUIDE.md, section 11, gives the example address of ${scheme.source}: ${scheme.example}`,
         );
         assert.ok(
-          guide.includes(printed),
-          `docs/CONTENT-GUIDE.md, section 11, shows what the site prints for ${scheme.source} in "${lang}": ${printed}`,
+          guide.includes(written),
+          `docs/CONTENT-GUIDE.md, section 11, shows what the site prints for ${scheme.source} in "${lang}": ${written}`,
         );
       }
     }

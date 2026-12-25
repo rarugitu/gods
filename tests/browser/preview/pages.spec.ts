@@ -274,7 +274,7 @@ test.describe("a god page", () => {
 
     // The first sentence rests on two passages: both are in its note.
     await expect(notes.nth(0).locator(".note-citations")).toHaveText(
-      "Testor, The Trials 1, trans. Translator; Ballada o próbach, stanza 1, trans. Tłumacz",
+      "Testor, The Trials 1, trans. Translator; Ballada o próbach, stanza 1, trans. Tłumacz (Polish)",
     );
     await expect(notes.nth(0).locator("cite")).toHaveText([
       "The Trials",
@@ -326,7 +326,7 @@ test.describe("a god page", () => {
       "Testus strzeże lampy na zmyślonej górze.",
     ]);
     await expect(quotes.locator("figcaption")).toHaveText([
-      "Testor, Próby 1, przeł. Translator (przekład własny)",
+      "Testor, Próby 1, przeł. Translator (ang.; cytat w przekładzie własnym)",
       "Ballada o próbach, strofa 1, przeł. Tłumacz",
       "Fragmenta ficta 1 (przekład własny)",
     ]);
@@ -483,4 +483,49 @@ test("the start page leads to the pantheons, the glossary and the plain pages", 
     .getByRole("link", { name: "Testus", exact: true })
     .click();
   await expect(page).toHaveURL(new URL("en/testian/testus/", baseURL).href);
+});
+
+test("the head of a page describes it in the page's own words, without links and marks", async ({
+  page,
+}) => {
+  const description = page.locator('head meta[name="description"]');
+  // The start page: the sentence that says what the site is.
+  for (const [lang, words] of [
+    ["en", /^The gods of Greek, Roman and Norse mythology, with every /],
+    ["pl", /^Bogowie mitologii greckiej, rzymskiej i nordyckiej\. /],
+  ] as const) {
+    await page.goto(`${lang}/`);
+    await expect(description).toHaveAttribute("content", words);
+  }
+  // A god: the first sentence of the summary. This one holds a link.
+  await page.goto("en/testian/testia/");
+  await expect(description).toHaveAttribute(
+    "content",
+    "Testia is the sister of Testus and counts the trials.",
+  );
+  await page.goto("pl/testian/testus/");
+  await expect(description).toHaveAttribute(
+    "content",
+    "Testus jest pierwszym z bogów prób i strażnikiem lampy prób.",
+  );
+  // A page without such a sentence of its own has none.
+  for (const path of ["en/glossary/", "en/search/", "en/testian/"]) {
+    await page.goto(path);
+    await expect(description).toHaveCount(0);
+  }
+});
+
+test("an excerpt of the search keeps a one-letter word with the next one", async ({
+  page,
+}) => {
+  await page.goto("pl/search/#q=strażnikiem");
+  const excerpt = page.locator("[data-results] [data-snippet]").first();
+  await expect(excerpt).toContainText("jest pierwszym z bogów prób i");
+  const text = (await excerpt.textContent()) ?? "";
+  expect(text).toContain("pierwszym z\u00a0bogów prób i\u00a0strażnikiem");
+  // An English page has no such rule.
+  await page.goto("en/search/#q=keeper");
+  const english = page.locator("[data-results] [data-snippet]").first();
+  await expect(english).toContainText("keeper");
+  expect(await english.textContent()).not.toContain("\u00a0");
 });

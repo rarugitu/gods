@@ -12,13 +12,15 @@
 #     <work id>:
 #       title:   { <language>: … }
 #   translator:  …                   the translator's name as citations give it
+#   language:    …                   the language of the translation, by its code
 #   otherTranslators:                parts by another translator than the rest
 #     - work:       <work id>        for a source that holds several works
 #       passages:   …                as the source's addresses write them; the
 #                                    upper levels alone name all under them
 #       translator: …
 #
-# A citation prints: author, title, work and passage, then the translator.
+# A citation prints: author, title, work and passage, then the translator and
+# the language of the translation.
 # The title of a work is set in italics. A work under a title of the source
 # (a poem of the Poetic Edda, a part of the Prose Edda) is a part of that
 # book and is printed plain.
@@ -34,9 +36,10 @@
 # "translator", or the one whose part under "otherTranslators" holds the
 # passage; a passage that runs over both prints both, in the order of the
 # text. The passage indexes record the translator of every part too, and
-# tests/unit/review-data.test.ts compares the two. An entry cannot mark the
-# language of a translation, which the guide proposes ("(ang.)" on Polish
-# pages, "(Polish)" on English ones): see its open points. A source in our own
+# tests/unit/review-data.test.ts compares the two. Behind the translator a page
+# names the language of the translation when it is not its own: "(ang.)" on
+# Polish pages, "(Polish)" on English ones. The language is that of the row in
+# docs/SOURCES.md, and the format check compares the two. A source in our own
 # translation (group C) has no translator: the site adds "(our translation)".
 
 # 1. Scheme confirmed (sources/passages/checks/hesiod.md).
@@ -48,12 +51,14 @@ hesiod:
     works-and-days:
       title: { en: Works and Days, pl: Prace i dni }
   translator: Evelyn-White
+  language: en
 
 # 2. Scheme confirmed (checks/iliad.md).
 iliad:
   author: { en: Homer, pl: Homer }
   title: { en: Iliad, pl: Iliada }
   translator: Murray
+  language: en
 
 # 3. Scheme confirmed on both volumes (sources/PASSAGES.md, sample check).
 # The lines are Dmochowski's own count, not the Greek one.
@@ -61,18 +66,21 @@ iliada:
   author: { en: Homer, pl: Homer }
   title: { en: Iliada, pl: Iliada }
   translator: Dmochowski
+  language: pl
 
 # 4. Scheme confirmed (checks/odyssey.md).
 odyssey:
   author: { en: Homer, pl: Homer }
   title: { en: Odyssey, pl: Odyseja }
   translator: Murray
+  language: en
 
 # 5. Scheme confirmed: book and printed page (sources/PASSAGES.md).
 odyseja:
   author: { en: Homer, pl: Homer }
   title: { en: Odyseja, pl: Odyseja }
   translator: Siemieński
+  language: pl
 
 # 6. Scheme confirmed (checks/homeric-hymns.md): the number of the hymn and
 # the line, "2.1–16". The collection is named, as the volume's running head
@@ -82,6 +90,7 @@ odyseja:
 homeric-hymns:
   title: { en: Homeric Hymns, pl: Hymny homeryckie }
   translator: Evelyn-White
+  language: en
 
 # 7. Scheme confirmed on both volumes (checks/apollodorus.md). The Epitome
 # follows book 3 in volume 2 under its own title. Its Polish name is a
@@ -94,12 +103,14 @@ apollodorus:
     epitome:
       title: { en: Epitome, pl: Epitome }
   translator: Frazer
+  language: en
 
 # 8. Scheme confirmed (checks/aeneid.md).
 aeneid:
   author: { en: Virgil, pl: Wergiliusz }
   title: { en: Aeneid, pl: Eneida }
   translator: Fairclough
+  language: en
 
 # 9. Scheme confirmed (sources/PASSAGES.md, sample check). Books 10–12 are
 # by Jakubowski: the publisher's notice (scan page 12) and the heading of book
@@ -108,6 +119,7 @@ eneida:
   author: { en: Virgil, pl: Wergiliusz }
   title: { en: Eneida, pl: Eneida }
   translator: Dmochowski
+  language: pl
   otherTranslators:
     - passages: "10–12"
       translator: Jakubowski
@@ -117,12 +129,14 @@ fasti:
   author: { en: Ovid, pl: Owidiusz }
   title: { en: Fasti, pl: Fasti }
   translator: Frazer
+  language: en
 
 # 11. Scheme confirmed (checks/metamorphoses.md).
 metamorphoses:
   author: { en: Ovid, pl: Owidiusz }
   title: { en: Metamorphoses, pl: Metamorfozy }
   translator: Miller
+  language: en
 
 # 12. Scheme confirmed (sources/PASSAGES.md, sample check). The lines are
 # Kiciński's own count, not the Latin one.
@@ -130,6 +144,7 @@ przemiany:
   author: { en: Ovid, pl: Owidiusz }
   title: { en: Przemiany, pl: Przemiany }
   translator: Kiciński
+  language: pl
 
 # 13. Scheme confirmed (checks/livy.md). The preface is a work of its own in
 # the passage schemes.
@@ -141,6 +156,7 @@ livy:
     preface:
       title: { en: "History of Rome, Preface", pl: "Dzieje Rzymu, przedmowa" }
   translator: Foster
+  language: en
 
 # 14. Scheme confirmed (checks/poetic-edda.md). The poems are named as
 # Bellows prints them, in both languages: Polish names are an open point of
@@ -225,6 +241,7 @@ poetic-edda:
     hamthesmol:
       title: { en: Hamthesmol, pl: Hamthesmol }
   translator: Bellows
+  language: en
 
 # 15. Scheme confirmed for all six parts (checks/prose-edda.md): Anderson's
 # paragraph numbers, or the printed page where a part has none. The parts are
@@ -252,6 +269,7 @@ prose-edda:
         en: Extracts from the Poetical Diction
         pl: Extracts from the Poetical Diction
   translator: Anderson
+  language: en
 
 # 16. Scheme confirmed from the page images (checks/edda-lelewel.md): the
 # edition and the printed page. Each edition is a work, so the year stands
@@ -268,6 +286,7 @@ edda-lelewel:
     ed-1828:
       title: { en: Edda (1828), pl: Edda (1828) }
   translator: Lelewel
+  language: pl
   otherTranslators:
     - work: ed-1828
       passages: p. 33–45
@@ -278,6 +297,7 @@ saxo:
   author: { en: Saxo Grammaticus, pl: Saxo Gramatyk }
   title: { en: Danish History, pl: Gesta Danorum }
   translator: Elton
+  language: en
 
 # 18. Scheme confirmed for the Ynglinga Saga, the one saga SOURCES.md names
 # (checks/heimskringla.md). The other fifteen sagas have no work id.
@@ -288,6 +308,7 @@ heimskringla:
     ynglinga-saga:
       title: { en: Ynglinga Saga, pl: Saga o Ynglingach }
   translator: Laing
+  language: en
 
 # 19. Scheme confirmed: the volume and the printed page, or a part of the
 # volume's index (sources/PASSAGES.md). Draft 0.1 of the guide named the
@@ -370,13 +391,13 @@ edition-notes:
     poetic-edda:
       title: { en: The Poetic Edda (Bellows), pl: Edda poetycka (Bellows) }
     prose-edda:
-      title: { en: The Younger Edda (Anderson), pl: Edda młodsza (Anderson) }
+      title: { en: Prose Edda (Anderson), pl: Edda prozaiczna (Anderson) }
     edda-lelewel-1807:
       title: { en: "Edda (Lelewel, 1807)", pl: "Edda (Lelewel, 1807)" }
     edda-lelewel-1828:
       title: { en: "Edda (Lelewel, 1828)", pl: "Edda (Lelewel, 1828)" }
     saxo:
-      title: { en: Saxo Grammaticus (Elton), pl: Saxo Grammaticus (Elton) }
+      title: { en: Saxo Grammaticus (Elton), pl: Saxo Gramatyk (Elton) }
     heimskringla-1:
       title:
         en: "Heimskringla (Laing), vol. 1"
@@ -466,7 +487,7 @@ hyginus:
     genealogies:
       title:
         en: "Fabulae, the opening genealogies"
-        pl: "Fabulae, genealogie otwierające"
+        pl: "Fabulae, genealogie wstępne"
 
 # 24. Scheme confirmed (checks/juengere-edda.md): part and chapter. The
 # parts have the titles the book prints, in German, in both languages of the

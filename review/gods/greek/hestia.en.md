@@ -52,7 +52,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Hearth</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444)
 
   > the goddess of the hearth, or rather the fire burning on the hearth, was regarded as one of the twelve great gods
 
@@ -210,13 +210,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Vesta<sup>→ roman/vesta</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > worshipped the same goddess, or rather the same ideas embodied in her, under the name of Vesta, .which is in reality identical with Hestia
 
   ✅ Found word for word on scan page 459.
 
-- Bulfinch, *The Age of Fable* 1 p. 22<br>source `bulfinch` · rank 21 · group B · volume `bulfinch` · [scan page 34](https://archive.org/details/ageoffableorstor00bulfiala/page/n31/mode/1up) (printed 22)
+- Bulfinch, *The Age of Fable*, ch. 1, p. 22<br>source `bulfinch` · rank 21 · group B · volume `bulfinch` · [scan page 34](https://archive.org/details/ageoffableorstor00bulfiala/page/n31/mode/1up) (printed 22)
 
   > Vesta (the Hestia of the Greeks)
 
@@ -252,7 +252,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she is the goddess of the hearth, or rather of the fire that burns on it.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444)
 
   > the goddess of the hearth, or rather the fire burning on the hearth, was regarded as one of the twelve great gods
 
@@ -608,7 +608,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>According to Smith's <em>Dictionary</em>, Hestia was invoked first at sacrifices and received the first part of them.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > Hence when sacrifices were offered, she was invoked first, and the first part of the sacrifice was offered to her
 
@@ -628,7 +628,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>Smith writes that a town had a sacred hearth of its own, usually in the building where the goddess had her sanctuary.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > A town or city is only an extended family, and therefore had likewise its sacred hearth
 
@@ -648,7 +648,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>By his account, the state usually received its guests and foreign ambassadors at this public hearth.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > As this public hearth was the sacred asylum in every town, the state usually received its guests and foreign ambassadors there
 
@@ -660,7 +660,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>He adds that people who left to found a colony took the fire for their new hearth from the mother town.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > When a colony was sent out, the emigrants took the fire which was to burn on the hearth of their new home from that of the mother town
 
@@ -672,7 +672,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>Smith knows few separate temples of Hestia; the one at Hermione held an altar but no image of her.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > but few special temples of Hestia in Greece
 

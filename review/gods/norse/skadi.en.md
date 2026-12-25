@@ -561,7 +561,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, p. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Loki’s taunts to the assembled gods and goddesses
 

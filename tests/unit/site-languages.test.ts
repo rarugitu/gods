@@ -1,4 +1,12 @@
 import assert from "node:assert/strict";
+import {
+  cpSync,
+  mkdtempSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 
@@ -61,6 +69,23 @@ test("a third language takes one entry in languages.yaml and one texts file", ()
     languages.map((language) => joinBase(base, `/${language.code}/`)),
     ["/gods/en/", "/gods/pl/", "/gods/de/"],
   );
+});
+
+test("a language needs a short word for every other language of the site", () => {
+  const root = mkdtempSync(join(tmpdir(), "languages-"));
+  try {
+    cpSync(join(FIXTURES, "three-languages"), root, { recursive: true });
+    const file = join(root, "src/i18n/pl.yaml");
+    const texts = readFileSync(file, "utf8");
+    assert.ok(texts.includes("    de: de (pl)\n"));
+    writeFileSync(file, texts.replace("    de: de (pl)\n", ""));
+    assert.throws(() => loadAllInterfaceTexts(loadLanguages(root), root), {
+      name: "InterfaceTextsError",
+      message: /pl\.yaml: notes\.languages: no word for "de"/,
+    });
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });
 
 test("the list must have exactly one default language", () => {

@@ -144,6 +144,7 @@ testament: # a source id of SOURCES.md
     lamps:
       title: { en: The Lamps, pl: Lampy }
   translator: Translator # optional; printed after "trans." / "przeł."
+  language: en # the language of the translation, by its code in languages.yaml; stands beside "translator"
   otherTranslators: # optional; the parts of the source that someone else translated
     - work: lamps # needed when the source holds several works
       passages: "3–4" # an address or a list of addresses, as a citation writes it
@@ -153,17 +154,19 @@ handbook:
   title: { en: Handbook of Invented Gods, pl: Handbook of Invented Gods } # for a source that is one work
 ```
 
-A citation is printed as *author, title, work, passage, translator*, each part where the entry has it: "Testor, *The Trials* 1, trans. Translator". The rules of the line (`formatCitation`):
+A citation is printed as *author, title, work, passage, translator, language of the translation*, each part where the entry has it: "Testor, *The Trials* 1, trans. Translator". The rules of the line (`formatCitation`):
 
 - The title of a work is set off, in italics on the site. A work of a source that has a `title` of its own is a part of that book (a poem of a collection) and is printed plain after the title: "*Collected*, Part 3".
-- The passage is printed as it is stored. One that opens with a number follows the title after a space ("*The Trials* 1"); any other follows after a comma ("*Ballada o próbach*, stanza 1").
+- The passage is printed in the words of the source's address scheme, in the language of the page: `11 p. 284` is "book 11, p. 284" and „pieśń 11, s. 284” (`CONTENT-GUIDE.md`, section 11). A named part of a volume (`edition-notes`: `iliada-1 preface`) is printed under the heading it has in the book. An address whose scheme has no words stays in figures, in its canonical form, and a passage without a scheme, or not an address of it, is printed as it is stored. One that opens with a number follows the title after a space ("*The Trials* 1"); any other follows after a comma ("*Ballada o próbach*, stanza 1").
 - The translator follows the word for "translated by", which is an interface text of the site (`notes.translatedBy`: "trans.", „przeł.”). It is **the translator of the passage cited**: the one of `otherTranslators` whose `passages` hold it, and `translator` everywhere else. A citation that runs over a boundary names both, in the order of the text: "*Eneida* 9.800–10.5, trans. Dmochowski, Jakubowski".
+- The language of the translation follows in brackets when it is not the language of the page: "trans. Siemieński (Polish)", „przeł. Evelyn-White (ang.)”. The short word is an interface text (`notes.languages`, one for every other language of the site). The format check refuses a `language` that is no language of the site, one without a `translator`, and one that the source's row in `SOURCES.md` does not name.
+- One pair of brackets closes the line. Under a quote in our own translation the mark joins the language there: „przeł. Evelyn-White (ang.; cytat w przekładzie własnym)”.
 
 A source needs its entry before the first page cites it. An entry needs at least one of `author`, `title` and `works`. For the listed sources the work ids are those of the passage schemes (`sources/passages/schemes.json`); a test compares the two files (`tests/unit/review-data.test.ts`).
 
 **A source with more than one translator.** `passages` compares numbers level by level, and an address of fewer levels holds everything below it: `10–12` is books 10 to 12 of the *Eneida*, `p. 33–45` is thirteen pages. The format check refuses an entry without a main `translator`, a work the source does not have, passages it cannot read, and two parts that overlap; and a citation whose passage it cannot read in a source that has `otherTranslators`, because its translator cannot be told. A test compares every name that is printed with the translators the passage indexes record. Two sources use it: `eneida` (books 10–12: Jakubowski) and `edda-lelewel` (`ed-1828`, pp. 33–45: Brodziński, by the owner's decision, although the next poem, which is Lelewel's, begins at the foot of p. 45: quote that one from p. 46 on).
 
-**What an entry cannot say.** Nothing about the language of the translation. So a citation cannot mark a translation as English or Polish, or name the editor of one volume among the editors' notes. The content guide proposes both (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
+**What an entry cannot say.** Who edited one volume among the editors' notes, and who wrote an article of a dictionary. A citation names neither (`CONTENT-GUIDE.md`, sections 11 and 17); each needs an extension of this file's format and is not built.
 
 ### `sources-page.yaml`: the texts of the Sources page
 
@@ -304,12 +307,14 @@ What is stored and what is derived:
 | The source and its rank | `source`, looked up in `SOURCES.md` |
 | Author, title of the work | `data/sources.yaml`, by `source` and `work`, in the language of the page |
 | Translator | `data/sources.yaml`, by `source`, `work` and `passage` |
-| The passage | `passage`, printed as it is stored |
+| The language of the translation, on a page in another language | `language` in `data/sources.yaml` |
+| The passage | `passage`, in the words of the address scheme (`sources/passages/schemes.json`), in the language of the page |
 | The scan page, for the review sheet and the quote check | `volume` and `pages` |
 | "our translation" after the note of a statement | A statement all of whose sources are in a group with `ourTranslation: true` (`data/source-groups.yaml`): `restsOnOurTranslation` |
-| "our translation" after a shown quote | `ours: true` on what the language shows of the quote |
+| "our translation" after a shown quote | `ours: true` on what the language shows of the quote, from a source in a group with `ourTranslation: true` |
+| "quote in our translation" after a shown quote | `ours: true`, from any other source: a published translation in another language |
 
-**The passage is an address.** Every listed source has an address scheme (`sources/PASSAGES.md`), and `passage` is written in the scheme's canonical form: `"453–506"`, `"1.6.1–3"`, `"11 p. 284"`, `Zeus`. For a source with several works the work stands in `work` and not in the passage. The content check reads the passage of the default language, looks it up in the passage index as it is written and then with the work in front of it, and compares the scan pages it finds with `pages`. Every passage of a list must exist and sit on one of the cited pages, and both ends of a range must be passages the index holds. The original text of a work is cited as the translated work (`source: originals`, `work: theogony`, `passage: "453–506"`): the check finds the source that prints that work with its original and looks up `hesiod theogony 453–506`. An address in the canonical form is the same in every language, so it is written once, as plain text; the per-language form is for a source without a scheme, as in the fixtures. The site prints the passage as it is stored. The passage tool also knows a display form in words for each language ("book 11, p. 284", „pieśń 11, s. 284”); the site does not print it yet (`CONTENT-GUIDE.md`, section 17).
+**The passage is an address.** Every listed source has an address scheme (`sources/PASSAGES.md`), and `passage` is written in the scheme's canonical form: `"453–506"`, `"1.6.1–3"`, `"11 p. 284"`, `Zeus`. For a source with several works the work stands in `work` and not in the passage. The content check reads the passage of the default language, looks it up in the passage index as it is written and then with the work in front of it, and compares the scan pages it finds with `pages`. Every passage of a list must exist and sit on one of the cited pages, and both ends of a range must be passages the index holds. The original text of a work is cited as the translated work (`source: originals`, `work: theogony`, `passage: "453–506"`): the check finds the source that prints that work with its original and looks up `hesiod theogony 453–506`. An address in the canonical form is the same in every language, so it is written once, as plain text; the per-language form is for a source without a scheme, as in the fixtures. The site prints the address in words, in the language of the page ("book 11, p. 284", „pieśń 11, s. 284”): the same words as the passage tool, from the same data. What is stored, and every fingerprint, is the address.
 
 What the check reports about a passage (`RULES` in `tools/lib/content-rules-core.ts` has every code):
 
@@ -476,6 +481,7 @@ Rules the format check enforces:
 - **Symbols.** A symbol may have a `ref` too, to a glossary entry only (`glossary:<id>`). It is held to the same rule: when the entry exists, the name of the symbol must be the entry's term in each language; when it does not, the reference is listed as a note and the name is plain text until it does. The site and the review sheet show it as a link. A page that names an entry this way refers to it, as one whose sentence links to it does, so the entry may be approved `with` that page.
 - **Variants.** `of` names something of the main version: not a variant, not a claim inside one, not a relative marked with a `variant`. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
 - **Family trees** (phase 2) read `relatives`: the entries without `variant` are the main line, those with one are the other versions, each with its source.
+- **The first sentence of `summary`** is also the description in the head of the page, which a search engine may show: plain text, without its links and marks.
 - **The page template** is: `original`, `otherNames`, `domains`, `symbols`, `relatives`, `myths`, `variants`, `image`, and the `sections` its pantheon lists in `pantheons.yaml`. `name` and `summary` are always needed. A part is either filled or listed in `notKnown`, never both; a part that is neither is *missing* and the page is not done (`templateStatus`). The site prints "not known from the sources" for a part listed in `notKnown`.
 - **Names of the other pantheon.** In sentences, titles, and the names of symbols and relatives, a name that belongs only to a god of a pantheon paired with the page's own is a warning (`name-other-pantheon`, from the content check). Two pantheons are paired by the relatives that lead from one to the other. The names come from the pages and from the name map (`sources/names/`), with the inflected forms these give; a form that no data gives is not found. No finding: a name both pantheons share, the page's own names and `otherNames`, a relative of the kind that pairs the two, a reference to that god's page, the title of a work (`*…*`) and a quote.
 - A Roman page with one line that points to the Greek page is a claim with a reference, cited or `exempt` as the content guide says.

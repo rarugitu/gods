@@ -142,7 +142,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 259.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Memmius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1040](https://archive.org/details/dictionaryofgree02smituoft/page/n1039/mode/1up) (printed 1026)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Memmius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1040](https://archive.org/details/dictionaryofgree02smituoft/page/n1039/mode/1up) (printed 1026)
 
   > represents Ceres sitting ; a serpent at her feet ; in her right hand, three ears of corn
 
@@ -354,7 +354,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Counterparts: Demeter<sup>→ greek/demeter</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily
 
@@ -380,7 +380,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 83.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The first temple of Ceres at Rome
 
@@ -430,7 +430,7 @@ Nothing on this sheet is marked for attention.
 
   > Ceres was the first to turn the glebe with the hooked plowshare; she first gave corn and kindly sustenance to the world; she first gave laws.
 
-- Ovid, *Przemiany* 5\.343–345, trans. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 380](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=380) (printed 329)
+- Ovid, *Przemiany*, book 5, lines 343–345, trans. Kiciński (Polish)<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 380](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=380) (printed 329)
 
   > Pierwsza skib krzywym pługiem Ceres poruszyła
 
@@ -452,7 +452,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>According to Smith's <em>Dictionary</em>, the Romans received the worship of <ins>Demeter</ins><sup>→ greek/demeter</sup> from Sicily and gave her the name of Ceres.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily
 
@@ -852,7 +852,7 @@ Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ Th
 
 <strong>According to Smith's <em>Dictionary</em>, the Roman dictator Postumius Albinus vowed her first temple in Rome in 496 BC, to avert a famine.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The first temple of Ceres at Rome was vowed by the dictator A. Postumius Albinus, in b. c. 496, for the purpose of averting a famine
 
@@ -884,7 +884,7 @@ Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ Th
 
 <strong>Smith writes that a Greek priestess, usually from Naples or Velia, had care of her worship.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > to a Greek priestess, who was usually taken from Naples or Velia
 
@@ -904,13 +904,13 @@ Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ Th
 
 <strong>Smith reports that her festival, the Cerealia, came directly before 15 April.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Gaea<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 210](https://archive.org/details/dictionaryofgree02smituoft/page/n209/mode/1up) (printed 196)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Gaea<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 210](https://archive.org/details/dictionaryofgree02smituoft/page/n209/mode/1up) (printed 196)
 
   > Her festival was celebrated on the 15th of April, immediately after that of Ceres
 
   ✅ Found word for word on scan page 210.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Memmius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1040](https://archive.org/details/dictionaryofgree02smituoft/page/n1039/mode/1up) (printed 1026)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Memmius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1040](https://archive.org/details/dictionaryofgree02smituoft/page/n1039/mode/1up) (printed 1026)
 
   > The date of the introduction of the Cerealia at Rome
 

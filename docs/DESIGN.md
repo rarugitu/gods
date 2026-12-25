@@ -53,7 +53,7 @@ Every colour, size and space is a custom property on `:root`. Styles use the nam
 | Name | Phone / desktop | Used for |
 |---|---|---|
 | `--text-title` | 75 / 144 px | The god's name. One with a word of more than six letters gets a size that follows the room it has, so that it stays on one line |
-| `--text-part` | 36 / 48 px | Myths, Relatives, Sources |
+| `--text-part` | 36 / 48 px | Myths, Relations, Sources |
 | `--text-story` | 24 / 28 px | The title of a myth |
 | `--text-lead` | 19 / 21 px | The summary |
 | `--text-body` | 17 / 18 px | Text |
@@ -64,20 +64,20 @@ Every colour, size and space is a custom property on `:root`. Styles use the nam
 
 ## 4. The parts of the god page
 
-In the order of reading: pantheon, name and original form; artwork; summary; the quotes of the summary; domains, symbols, other spellings; relatives; myths; other versions; the sections of the pantheon's template (worship, festivals); sources. The numbers of the notes follow this order.
+In the order of reading: pantheon, name and original form; artwork; summary; the quotes of the summary; domains, symbols, other names and spellings; relations; myths; other versions; the sections of the pantheon's template (worship, festivals); sources. The numbers of the notes follow this order.
 
 | Part | Component | Rule |
 |---|---|---|
 | Artwork and label | `Figure.astro` | Title, creator and date, then credit, licence and origin. An AI image says so in bold. The browser picks one of the sizes the build makes (section 6). No image yet: a grey field marked as a placeholder, in the draft build only |
-| Quote | `Quotes.astro`, `Quote.astro` | Set apart by its letters and a rule, never by colour alone, always with its passage. Our own translation is marked |
+| Quote | `Quotes.astro`, `Quote.astro` | Set apart by its letters and a rule, never by colour alone, always with its passage. Our own translation is marked in the brackets that close the passage |
 | Note mark | `NoteMark.astro` | A raised number in the accent colour, read out as "Note 12". It never opens up the lines or starts one |
 | Sources | `Notes.astro` | One note per cited statement; the arrow leads back |
 | Short lists | `LabelList.astro` | A symbol gets its capital from the page, the file stays as it is |
-| Other spellings | `Name.astro` | Names of one language stand together, the language said once |
+| Other names and spellings | `Name.astro` | Names of one language stand together, the language said once |
 | Other versions | `GodPage.astro` | A version without a title of its own gets no heading |
 | Not known | `Part.astro` | "Not known from the sources." in the place of the part |
 
-The family tree (phase 2) has no place marked on the page. It would follow the relatives.
+The family tree (phase 2) has no place marked on the page. It would follow the relations.
 
 ### Lists and search
 
@@ -88,7 +88,7 @@ Styles: `src/styles/lists.css`. Scripts: `public/scripts/`.
 | Menu | `Base.astro` | The list of all gods and the search, beside the site's name. Only when the build has these pages |
 | Card of a god | `GodCards.astro` | The artwork whole on the wall of its pantheon, then name, original form and domains. The name is the link, and the whole card can be clicked. The artwork is silent for a screen reader, because the name follows. An AI image says so here too |
 | List of all gods | `BrowsePage.astro` | One part per pantheon, in its colour. Two filters, pantheon and domain; each choice says how many gods it would show, and one that would show none cannot be chosen |
-| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other spellings, then the mythology, facts and headings, then the text. A mythology is found by all its words, in every ending ("grecki", "greccy bogowie"); when a word names one, the plain pages come last |
+| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other names and spellings, then the mythology, facts and headings, then the text. A mythology is found by all its words, in every ending ("grecki", "greccy bogowie"); when a word names one, the plain pages come last |
 | Mythologies on the start page | `HomePage.astro` | One panel per pantheon with the names of its gods |
 
 - **Without scripts**, or when a script does not load, the list is whole. In the place of the filters and of the search field stands a sentence that says why they are not there, and the search page has the links to the lists.

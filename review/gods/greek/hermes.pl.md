@@ -191,89 +191,89 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Hesiod, *Theogony* 938–939, trans. Evelyn-White | Hezjod, *Teogonia* 938–939, przeł. Evelyn-White |
-| Homer, *Odyssey* 5\.28–29, trans. Murray | Homer, *Odyseja* 5\.28–29, przeł. Murray |
-| Homer, *Iliad* 24\.333–338, trans. Murray | Homer, *Iliada* 24\.333–338, przeł. Murray |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hermes |
-| *Homeric Hymns* 4\.513–517, trans. Evelyn-White | *Hymny homeryckie* 4\.513–517, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.496–498, trans. Evelyn-White | *Hymny homeryckie* 4\.496–498, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.568a–573, trans. Evelyn-White | *Hymny homeryckie* 4\.568a–573, przeł. Evelyn-White |
-| Homer, *Odyssey* 19\.394–398, trans. Murray | Homer, *Odyseja* 19\.394–398, przeł. Murray |
-| Homer, *Odyssey* 24\.1–5, trans. Murray | Homer, *Odyseja* 24\.1–5, przeł. Murray |
-| Homer, *Iliad* 24\.333–342, trans. Murray | Homer, *Iliada* 24\.333–342, przeł. Murray |
-| *Homeric Hymns* 4\.24–25, trans. Evelyn-White | *Hymny homeryckie* 4\.24–25, przeł. Evelyn-White |
-| Homer, *Iliad* 16\.179–186, trans. Murray | Homer, *Iliada* 16\.179–186, przeł. Murray |
-| *Homeric Hymns* 19\.28–36, trans. Evelyn-White | *Hymny homeryckie* 19\.28–36, przeł. Evelyn-White |
-| Apollodorus, *Epitome* 7\.38, trans. Frazer | Apollodoros, *Epitome* 7\.38, przeł. Frazer |
-| *Homeric Hymns* 19\.1–2, trans. Evelyn-White | *Hymny homeryckie* 19\.1–2, przeł. Evelyn-White |
-| Apollodorus, *The Library* 1\.9.16, trans. Frazer | Apollodoros, *Biblioteka* 1\.9.16, przeł. Frazer |
-| Apollodorus, *The Library* 2\.5.8, trans. Frazer | Apollodoros, *Biblioteka* 2\.5.8, przeł. Frazer |
-| Apollodorus, *Epitome* 2\.6, trans. Frazer | Apollodoros, *Epitome* 2\.6, przeł. Frazer |
-| *Homeric Hymns* 4\.1–4, trans. Evelyn-White | *Hymny homeryckie* 4\.1–4, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.17–25, trans. Evelyn-White | *Hymny homeryckie* 4\.17–25, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.506–508, trans. Evelyn-White | *Hymny homeryckie* 4\.506–508, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.523–526, trans. Evelyn-White | *Hymny homeryckie* 4\.523–526, przeł. Evelyn-White |
-| Homer, *Iliad* 24\.677–691, trans. Murray | Homer, *Iliada* 24\.677–691, przeł. Murray |
-| Homer, *Odyssey* 24\.1–14, trans. Murray | Homer, *Odyseja* 24\.1–14, przeł. Murray |
-| *Homeric Hymns* 4\.227–230, trans. Evelyn-White | *Hymny homeryckie* 4\.227–230, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.20–25, trans. Evelyn-White | *Hymny homeryckie* 4\.20–25, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.46–52, trans. Evelyn-White | *Hymny homeryckie* 4\.46–52, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.68–74, trans. Evelyn-White | *Hymny homeryckie* 4\.68–74, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.73–84, trans. Evelyn-White | *Hymny homeryckie* 4\.73–84, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.94–107, trans. Evelyn-White | *Hymny homeryckie* 4\.94–107, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.115–133, trans. Evelyn-White | *Hymny homeryckie* 4\.115–133, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.142–153, trans. Evelyn-White | *Hymny homeryckie* 4\.142–153, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.185–192, trans. Evelyn-White | *Hymny homeryckie* 4\.185–192, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.212–216, trans. Evelyn-White | *Hymny homeryckie* 4\.212–216, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.252–257, trans. Evelyn-White | *Hymny homeryckie* 4\.252–257, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.260–278, trans. Evelyn-White | *Hymny homeryckie* 4\.260–278, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.322–329, trans. Evelyn-White | *Hymny homeryckie* 4\.322–329, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.366–380, trans. Evelyn-White | *Hymny homeryckie* 4\.366–380, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.389–394, trans. Evelyn-White | *Hymny homeryckie* 4\.389–394, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.395–402, trans. Evelyn-White | *Hymny homeryckie* 4\.395–402, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.423–435, trans. Evelyn-White | *Hymny homeryckie* 4\.423–435, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.434–437, trans. Evelyn-White | *Hymny homeryckie* 4\.434–437, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.513–524, trans. Evelyn-White | *Hymny homeryckie* 4\.513–524, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.523–532, trans. Evelyn-White | *Hymny homeryckie* 4\.523–532, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.523–535, trans. Evelyn-White | *Hymny homeryckie* 4\.523–535, przeł. Evelyn-White |
-| *Homeric Hymns* 4\.550–565, trans. Evelyn-White | *Hymny homeryckie* 4\.550–565, przeł. Evelyn-White |
-| *Homeric Hymns* 19\.28–33, trans. Evelyn-White | *Hymny homeryckie* 19\.28–33, przeł. Evelyn-White |
-| *Homeric Hymns* 19\.32–36, trans. Evelyn-White | *Hymny homeryckie* 19\.32–36, przeł. Evelyn-White |
-| *Homeric Hymns* 19\.34–39, trans. Evelyn-White | *Hymny homeryckie* 19\.34–39, przeł. Evelyn-White |
-| *Homeric Hymns* 19\.40–45, trans. Evelyn-White | *Hymny homeryckie* 19\.40–45, przeł. Evelyn-White |
-| *Homeric Hymns* 19\.45–47, trans. Evelyn-White | *Hymny homeryckie* 19\.45–47, przeł. Evelyn-White |
-| Apollodorus, *The Library* 2\.1.3, trans. Frazer | Apollodoros, *Biblioteka* 2\.1.3, przeł. Frazer |
-| *Apollodorus, The Library (Frazer), vol. 1*, p. 133 | *Apollodoros, Biblioteka (Frazer), t. 1*, p. 133 |
-| Homer, *Iliad* 24\.485–502, trans. Murray | Homer, *Iliada* 24\.485–502, przeł. Murray |
-| Homer, *Iliad* 24\.677–684, trans. Murray | Homer, *Iliada* 24\.677–684, przeł. Murray |
-| Homer, *Iliad* 24\.331–338, trans. Murray | Homer, *Iliada* 24\.331–338, przeł. Murray |
-| Homer, *Iliad* 24\.345–371, trans. Murray | Homer, *Iliada* 24\.345–371, przeł. Murray |
-| Homer, *Iliad* 24\.443–447, trans. Murray | Homer, *Iliada* 24\.443–447, przeł. Murray |
-| Homer, *Iliad* 24\.457–461, trans. Murray | Homer, *Iliada* 24\.457–461, przeł. Murray |
-| Homer, *Iliad* 24\.448–469, trans. Murray | Homer, *Iliada* 24\.448–469, przeł. Murray |
-| Homer, *Iliada* 24\.461–462, trans. Dmochowski | Homer, *Iliada* 24\.461–462, przeł. Dmochowski |
-| Homer, *Iliad* 24\.677–697, trans. Murray | Homer, *Iliada* 24\.677–697, przeł. Murray |
-| Homer, *Odyssey* 10\.274–279, trans. Murray | Homer, *Odyseja* 10\.274–279, przeł. Murray |
-| Homer, *Odyssey* 10\.325–332, trans. Murray | Homer, *Odyseja* 10\.325–332, przeł. Murray |
-| Homer, *Odyssey* 10\.287–307, trans. Murray | Homer, *Odyseja* 10\.287–307, przeł. Murray |
-| Homer, *Odyssey* 10\.316–332, trans. Murray | Homer, *Odyseja* 10\.316–332, przeł. Murray |
-| Homer, *Odyssey* 5\.11–17, trans. Murray | Homer, *Odyseja* 5\.11–17, przeł. Murray |
-| Homer, *Odyssey* 5\.85–100, trans. Murray | Homer, *Odyseja* 5\.85–100, przeł. Murray |
-| Homer, *Odyssey* 5\.105–115, trans. Murray | Homer, *Odyseja* 5\.105–115, przeł. Murray |
-| Homer, *Odyssey* 5\.137–150, trans. Murray | Homer, *Odyseja* 5\.137–150, przeł. Murray |
-| Homer, *Odyssey* 24\.167–187, trans. Murray | Homer, *Odyseja* 24\.167–187, przeł. Murray |
-| Homer, *Odyseja* 24 p. 555, trans. Siemieński | Homer, *Odyseja* 24 p. 555, przeł. Siemieński |
-| Apollodorus, *The Library* 3\.10.2, trans. Frazer | Apollodoros, *Biblioteka* 3\.10.2, przeł. Frazer |
-| *Homeric Hymns* 19\.1–5, trans. Evelyn-White | *Hymny homeryckie* 19\.1–5, przeł. Evelyn-White |
-| Apollodorus, *The Library* 3\.10.6, trans. Frazer | Apollodoros, *Biblioteka* 3\.10.6, przeł. Frazer |
-| Apollodorus, *The Library* 1\.4.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.4.1, przeł. Frazer |
-| Apollodorus, *The Library* 2\.1.2, trans. Frazer | Apollodoros, *Biblioteka* 2\.1.2, przeł. Frazer |
+| Hesiod, *Theogony* 938–939, trans. Evelyn-White | Hezjod, *Teogonia* 938–939, przeł. Evelyn-White (ang.) |
+| Homer, *Odyssey* 5\.28–29, trans. Murray | Homer, *Odyseja* 5\.28–29, przeł. Murray (ang.) |
+| Homer, *Iliad* 24\.333–338, trans. Murray | Homer, *Iliada* 24\.333–338, przeł. Murray (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Hermes |
+| *Homeric Hymns* 4\.513–517, trans. Evelyn-White | *Hymny homeryckie* 4\.513–517, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.496–498, trans. Evelyn-White | *Hymny homeryckie* 4\.496–498, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.568a–573, trans. Evelyn-White | *Hymny homeryckie* 4\.568a–573, przeł. Evelyn-White (ang.) |
+| Homer, *Odyssey* 19\.394–398, trans. Murray | Homer, *Odyseja* 19\.394–398, przeł. Murray (ang.) |
+| Homer, *Odyssey* 24\.1–5, trans. Murray | Homer, *Odyseja* 24\.1–5, przeł. Murray (ang.) |
+| Homer, *Iliad* 24\.333–342, trans. Murray | Homer, *Iliada* 24\.333–342, przeł. Murray (ang.) |
+| *Homeric Hymns* 4\.24–25, trans. Evelyn-White | *Hymny homeryckie* 4\.24–25, przeł. Evelyn-White (ang.) |
+| Homer, *Iliad* 16\.179–186, trans. Murray | Homer, *Iliada* 16\.179–186, przeł. Murray (ang.) |
+| *Homeric Hymns* 19\.28–36, trans. Evelyn-White | *Hymny homeryckie* 19\.28–36, przeł. Evelyn-White (ang.) |
+| Apollodorus, *Epitome* 7\.38, trans. Frazer | Apollodoros, *Epitome* 7\.38, przeł. Frazer (ang.) |
+| *Homeric Hymns* 19\.1–2, trans. Evelyn-White | *Hymny homeryckie* 19\.1–2, przeł. Evelyn-White (ang.) |
+| Apollodorus, *The Library* 1\.9.16, trans. Frazer | Apollodoros, *Biblioteka* 1\.9.16, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 2\.5.8, trans. Frazer | Apollodoros, *Biblioteka* 2\.5.8, przeł. Frazer (ang.) |
+| Apollodorus, *Epitome* 2\.6, trans. Frazer | Apollodoros, *Epitome* 2\.6, przeł. Frazer (ang.) |
+| *Homeric Hymns* 4\.1–4, trans. Evelyn-White | *Hymny homeryckie* 4\.1–4, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.17–25, trans. Evelyn-White | *Hymny homeryckie* 4\.17–25, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.506–508, trans. Evelyn-White | *Hymny homeryckie* 4\.506–508, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.523–526, trans. Evelyn-White | *Hymny homeryckie* 4\.523–526, przeł. Evelyn-White (ang.) |
+| Homer, *Iliad* 24\.677–691, trans. Murray | Homer, *Iliada* 24\.677–691, przeł. Murray (ang.) |
+| Homer, *Odyssey* 24\.1–14, trans. Murray | Homer, *Odyseja* 24\.1–14, przeł. Murray (ang.) |
+| *Homeric Hymns* 4\.227–230, trans. Evelyn-White | *Hymny homeryckie* 4\.227–230, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.20–25, trans. Evelyn-White | *Hymny homeryckie* 4\.20–25, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.46–52, trans. Evelyn-White | *Hymny homeryckie* 4\.46–52, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.68–74, trans. Evelyn-White | *Hymny homeryckie* 4\.68–74, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.73–84, trans. Evelyn-White | *Hymny homeryckie* 4\.73–84, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.94–107, trans. Evelyn-White | *Hymny homeryckie* 4\.94–107, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.115–133, trans. Evelyn-White | *Hymny homeryckie* 4\.115–133, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.142–153, trans. Evelyn-White | *Hymny homeryckie* 4\.142–153, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.185–192, trans. Evelyn-White | *Hymny homeryckie* 4\.185–192, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.212–216, trans. Evelyn-White | *Hymny homeryckie* 4\.212–216, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.252–257, trans. Evelyn-White | *Hymny homeryckie* 4\.252–257, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.260–278, trans. Evelyn-White | *Hymny homeryckie* 4\.260–278, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.322–329, trans. Evelyn-White | *Hymny homeryckie* 4\.322–329, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.366–380, trans. Evelyn-White | *Hymny homeryckie* 4\.366–380, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.389–394, trans. Evelyn-White | *Hymny homeryckie* 4\.389–394, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.395–402, trans. Evelyn-White | *Hymny homeryckie* 4\.395–402, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.423–435, trans. Evelyn-White | *Hymny homeryckie* 4\.423–435, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.434–437, trans. Evelyn-White | *Hymny homeryckie* 4\.434–437, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.513–524, trans. Evelyn-White | *Hymny homeryckie* 4\.513–524, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.523–532, trans. Evelyn-White | *Hymny homeryckie* 4\.523–532, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.523–535, trans. Evelyn-White | *Hymny homeryckie* 4\.523–535, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 4\.550–565, trans. Evelyn-White | *Hymny homeryckie* 4\.550–565, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 19\.28–33, trans. Evelyn-White | *Hymny homeryckie* 19\.28–33, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 19\.32–36, trans. Evelyn-White | *Hymny homeryckie* 19\.32–36, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 19\.34–39, trans. Evelyn-White | *Hymny homeryckie* 19\.34–39, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 19\.40–45, trans. Evelyn-White | *Hymny homeryckie* 19\.40–45, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 19\.45–47, trans. Evelyn-White | *Hymny homeryckie* 19\.45–47, przeł. Evelyn-White (ang.) |
+| Apollodorus, *The Library* 2\.1.3, trans. Frazer | Apollodoros, *Biblioteka* 2\.1.3, przeł. Frazer (ang.) |
+| *Apollodorus, The Library (Frazer), vol. 1*, p. 133 | *Apollodoros, Biblioteka (Frazer), t. 1*, s. 133 |
+| Homer, *Iliad* 24\.485–502, trans. Murray | Homer, *Iliada* 24\.485–502, przeł. Murray (ang.) |
+| Homer, *Iliad* 24\.677–684, trans. Murray | Homer, *Iliada* 24\.677–684, przeł. Murray (ang.) |
+| Homer, *Iliad* 24\.331–338, trans. Murray | Homer, *Iliada* 24\.331–338, przeł. Murray (ang.) |
+| Homer, *Iliad* 24\.345–371, trans. Murray | Homer, *Iliada* 24\.345–371, przeł. Murray (ang.) |
+| Homer, *Iliad* 24\.443–447, trans. Murray | Homer, *Iliada* 24\.443–447, przeł. Murray (ang.) |
+| Homer, *Iliad* 24\.457–461, trans. Murray | Homer, *Iliada* 24\.457–461, przeł. Murray (ang.) |
+| Homer, *Iliad* 24\.448–469, trans. Murray | Homer, *Iliada* 24\.448–469, przeł. Murray (ang.) |
+| Homer, *Iliada*, book 24, lines 461–462, trans. Dmochowski (Polish) | Homer, *Iliada*, ks. 24, w. 461–462, przeł. Dmochowski |
+| Homer, *Iliad* 24\.677–697, trans. Murray | Homer, *Iliada* 24\.677–697, przeł. Murray (ang.) |
+| Homer, *Odyssey* 10\.274–279, trans. Murray | Homer, *Odyseja* 10\.274–279, przeł. Murray (ang.) |
+| Homer, *Odyssey* 10\.325–332, trans. Murray | Homer, *Odyseja* 10\.325–332, przeł. Murray (ang.) |
+| Homer, *Odyssey* 10\.287–307, trans. Murray | Homer, *Odyseja* 10\.287–307, przeł. Murray (ang.) |
+| Homer, *Odyssey* 10\.316–332, trans. Murray | Homer, *Odyseja* 10\.316–332, przeł. Murray (ang.) |
+| Homer, *Odyssey* 5\.11–17, trans. Murray | Homer, *Odyseja* 5\.11–17, przeł. Murray (ang.) |
+| Homer, *Odyssey* 5\.85–100, trans. Murray | Homer, *Odyseja* 5\.85–100, przeł. Murray (ang.) |
+| Homer, *Odyssey* 5\.105–115, trans. Murray | Homer, *Odyseja* 5\.105–115, przeł. Murray (ang.) |
+| Homer, *Odyssey* 5\.137–150, trans. Murray | Homer, *Odyseja* 5\.137–150, przeł. Murray (ang.) |
+| Homer, *Odyssey* 24\.167–187, trans. Murray | Homer, *Odyseja* 24\.167–187, przeł. Murray (ang.) |
+| Homer, *Odyseja*, book 24, p. 555, trans. Siemieński (Polish) | Homer, *Odyseja*, pieśń 24, s. 555, przeł. Siemieński |
+| Apollodorus, *The Library* 3\.10.2, trans. Frazer | Apollodoros, *Biblioteka* 3\.10.2, przeł. Frazer (ang.) |
+| *Homeric Hymns* 19\.1–5, trans. Evelyn-White | *Hymny homeryckie* 19\.1–5, przeł. Evelyn-White (ang.) |
+| Apollodorus, *The Library* 3\.10.6, trans. Frazer | Apollodoros, *Biblioteka* 3\.10.6, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 1\.4.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.4.1, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 2\.1.2, trans. Frazer | Apollodoros, *Biblioteka* 2\.1.2, przeł. Frazer (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`s3`](#st-s3)
 
-*Hymny homeryckie* 4\.17–25, przeł. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 421](https://archive.org/details/hesiodhomerichym00hesi_0/page/n420/mode/1up) (printed 365)
+*Hymny homeryckie* 4\.17–25, przeł. Evelyn-White (ang.)<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 421](https://archive.org/details/hesiodhomerichym00hesi_0/page/n420/mode/1up) (printed 365)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -287,7 +287,7 @@ Shown on the Polish page:
 
 #### <a id="quote-2"></a>Quote 2, on [`sent-7`](#st-sent-7)
 
-Homer, *Iliada* 24\.461–462, przeł. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 345](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=345) (printed 338)
+Homer, *Iliada*, ks. 24, w. 461–462, przeł. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 345](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=345) (printed 338)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 
@@ -300,7 +300,7 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 
 #### <a id="quote-3"></a>Quote 3, on [`odyssey-6`](#st-odyssey-6)
 
-Homer, *Odyseja* 24 p. 555, przeł. Siemieński<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 568](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=568) (printed 555)
+Homer, *Odyseja*, pieśń 24, s. 555, przeł. Siemieński<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 568](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=568) (printed 555)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 

@@ -359,7 +359,7 @@ This sheet is the record of the check of the **English** text: every statement w
   > Safe mayst thou go, safe come again,\
   > And safe be the way thou wendest!
 
-- *Edda (1828)*, p. 20, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 13](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=13)
+- *Edda (1828)*, p. 20, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 13](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=13)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -665,7 +665,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>In Saxo's <em>Danish History</em>, the land of the Danes suffers from a famine.</strong>
 
-- Saxo Grammaticus, *Danish History* 8 p. 342–343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 478](https://archive.org/details/firstninebooksof00saxouoft/page/n477/mode/1up) (printed 342), [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
+- Saxo Grammaticus, *Danish History*, book 8, pp. 342–343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 478](https://archive.org/details/firstninebooksof00saxouoft/page/n477/mode/1up) (printed 342), [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
 
   > so that the land lacked victual, and was worn with a weary famine.
 
@@ -681,7 +681,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>The people decide by lot who must leave the country.</strong>
 
-- Saxo Grammaticus, *Danish History* 8 p. 342–343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 478](https://archive.org/details/firstninebooksof00saxouoft/page/n477/mode/1up) (printed 342), [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
+- Saxo Grammaticus, *Danish History*, book 8, pp. 342–343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 478](https://archive.org/details/firstninebooksof00saxouoft/page/n477/mode/1up) (printed 342), [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
 
   > choose by lot men who should quit the country.
 
@@ -697,7 +697,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Those who go sail as far as Gotland.</strong>
 
-- Saxo Grammaticus, *Danish History* 8 p. 343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
+- Saxo Grammaticus, *Danish History*, book 8, p. 343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
 
   > those upon whom it fell were doomed to be banished.
 
@@ -713,7 +713,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>There, as Saxo reports from the writer Paulus, the goddess Frigg prompts them to call themselves Longobards, or Lombards.</strong>
 
-- Saxo Grammaticus, *Danish History* 8 p. 343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
+- Saxo Grammaticus, *Danish History*, book 8, p. 343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
 
   > they came to anchor at Gotland ; where, according to Paulus,1 they are said to have been prompted by the goddess Frigg to take the name of the Longobardi \[Lombards\], whose nation they afterwards founded.
 
@@ -725,7 +725,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>They march on across a great part of the world and at last find a home in Italy.</strong>
 
-- Saxo Grammaticus, *Danish History* 8 p. 343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
+- Saxo Grammaticus, *Danish History*, book 8, p. 343, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 479](https://archive.org/details/firstninebooksof00saxouoft/page/n478/mode/1up) (printed 343)
 
   > began to march overland. They crossed and wasted a great portion of the world ; and at last, finding an abode in Italy, changed the ancient name of the nation for their own.
 
@@ -739,7 +739,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>In Saxo's <em>Danish History</em>, Frigg is the queen of Odin, who is falsely honoured as a god.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 30–31, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 166](https://archive.org/details/firstninebooksof00saxouoft/page/n165/mode/1up) (printed 30), [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31)
+- Saxo Grammaticus, *Danish History*, book 1, pp. 30–31, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 166](https://archive.org/details/firstninebooksof00saxouoft/page/n165/mode/1up) (printed 30), [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31)
 
   > At this time there was one Odin, who was credited over all Europe with the honour, which was false, of godhead
 
@@ -755,7 +755,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>When the kings of the North have a golden image of Odin made, Frigg has smiths strip off its gold for her own finery.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 30–31, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 166](https://archive.org/details/firstninebooksof00saxouoft/page/n165/mode/1up) (printed 30), [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31)
+- Saxo Grammaticus, *Danish History*, book 1, pp. 30–31, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 166](https://archive.org/details/firstninebooksof00saxouoft/page/n165/mode/1up) (printed 30), [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31)
 
   > The kings of the North, desiring more zealously
 
@@ -775,7 +775,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Odin hangs the smiths and sets the image on a pedestal, where it speaks when a mortal touches it.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 31, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31)
+- Saxo Grammaticus, *Danish History*, book 1, p. 31, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31)
 
   > Odin hanged them, and mounted the statue upon a pedestal, which by the marvellous skill of his art he made to speak when a mortal touched it.
 
@@ -787,7 +787,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Frigg takes a servant as her lover, and by his device she breaks the image down.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 31, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31)
+- Saxo Grammaticus, *Danish History*, book 1, p. 31, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31)
 
   > Frigga preferred the splendour of her own apparel to the divine honours of her husband, and submitted herself to the embraces of one of her servants ; and it was by this man's device she broke down the image
 
@@ -799,7 +799,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Odin goes into exile in shame and returns after her death.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 31–32, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31), [scan page 168](https://archive.org/details/firstninebooksof00saxouoft/page/n167/mode/1up) (printed 32)
+- Saxo Grammaticus, *Danish History*, book 1, pp. 31–32, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 167](https://archive.org/details/firstninebooksof00saxouoft/page/n166/mode/1up) (printed 31), [scan page 168](https://archive.org/details/firstninebooksof00saxouoft/page/n167/mode/1up) (printed 32)
 
   > Thus Odin, wounded by the double trespass of his wife
 

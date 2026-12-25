@@ -171,7 +171,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 182.
 
-- *The Poetic Edda (Bellows)*, p. 141–142<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
+- *The Poetic Edda (Bellows)*, pp. 141–142<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
 
   > The youth: Tyr
 
@@ -299,7 +299,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 151.
 
-- *The Younger Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -521,7 +521,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   > <strong>\[O\]f</strong> the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds.
 
-- *Edda (1828)*, p. 117, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 61](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=61)
+- *Edda (1828)*, p. 117, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 61](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=61)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -761,7 +761,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 182.
 
-- *The Poetic Edda (Bellows)*, p. 141–142<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
+- *The Poetic Edda (Bellows)*, pp. 141–142<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
 
   > The youth: Tyr, whose extraordinary grandmother is
 
@@ -837,7 +837,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, p. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Loki’s taunts to the assembled gods and goddesses
 
@@ -914,7 +914,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
   > Ill fares the wolf who shall ever await\
   > In fetters the fall of the gods<strong>.</strong>
 
-- *Edda (1828)*, p. 61, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 33](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=33)
+- *Edda (1828)*, p. 61, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 33](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=33)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 

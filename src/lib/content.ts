@@ -33,7 +33,7 @@ export function viewOptions(lang: string): ViewOptions {
     model,
     state: build.state,
     lang,
-    translatedBy: textsFor(languageOf(lang)).notes.translatedBy,
+    words: textsFor(languageOf(lang)).notes,
     images: servedImages,
   };
 }

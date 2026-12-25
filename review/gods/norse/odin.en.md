@@ -436,7 +436,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Heimdall<sup>→ norse/heimdall</sup></strong>
 
-- *The Poetic Edda (Bellows)*, p. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
   > Heimdall
 
@@ -452,7 +452,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Children: Bragi<sup>→ norse/bragi</sup></strong>
 
-- *The Younger Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
+- *Prose Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
 
   > a son of Odin; the best of skalds
 
@@ -948,7 +948,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
   > With Othin in knowledge now have I striven,\
   > And ever the wiser thou art.
 
-- *Edda (1828)*, p. 25, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
+- *Edda (1828)*, p. 25, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 15](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=15)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -1225,7 +1225,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 145.
 
-- *Edda (1828)*, p. 28, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 17](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=17)
+- *Edda (1828)*, p. 28, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 17](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=17)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -1643,7 +1643,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>Saxo's <em>Danish History</em> tells of one Odin whom all Europe falsely honours as a god.</strong>
 
-- Saxo Grammaticus, *Danish History* 1 p. 30, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 166](https://archive.org/details/firstninebooksof00saxouoft/page/n165/mode/1up) (printed 30)
+- Saxo Grammaticus, *Danish History*, book 1, p. 30, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 166](https://archive.org/details/firstninebooksof00saxouoft/page/n165/mode/1up) (printed 30)
 
   > At this time there was one Odin, who was credited over all Europe with the honour, which was false, of godhead
 
@@ -1701,7 +1701,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>In Saxo's <em>Danish History</em>, the avenger of Baldr is Boe, Odin's son by Rinda.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 99, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 235](https://archive.org/details/firstninebooksof00saxouoft/page/n234/mode/1up) (printed 99)
+- Saxo Grammaticus, *Danish History*, book 3, p. 99, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 235](https://archive.org/details/firstninebooksof00saxouoft/page/n234/mode/1up) (printed 99)
 
   > But Odin, now that he had regained the emblems of godhead
 
@@ -1721,7 +1721,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>He wins, but dies of his wounds the next day.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 100, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 236](https://archive.org/details/firstninebooksof00saxouoft/page/n235/mode/1up) (printed 100)
+- Saxo Grammaticus, *Danish History*, book 3, p. 100, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 236](https://archive.org/details/firstninebooksof00saxouoft/page/n235/mode/1up) (printed 100)
 
   > Boe in battle and was killed ; but small joy the victory gave Boe.
 

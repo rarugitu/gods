@@ -43,7 +43,7 @@ Nothing on this sheet is marked for attention.
 
 #### <a id="g-aegis--g2"></a>`g2`
 
-<strong>The smith Hephaestus<sup>→ greek/hephaestus, no page yet</sup> gave it to Zeus for putting warriors to rout.</strong>
+<strong>The smith <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> gave it to Zeus for putting warriors to rout.</strong>
 
 - Homer, *Iliad* 15\.307–310, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 139](https://archive.org/details/in.ernet.dli.2015.57762/page/n139/mode/1up) (printed 129)
 

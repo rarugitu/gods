@@ -122,34 +122,34 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hestia |
-| Hesiod, *Theogony* 453–458, trans. Evelyn-White | Hezjod, *Teogonia* 453–458, przeł. Evelyn-White |
-| Hesiod, *Works and Days* 667–669, trans. Evelyn-White | Hezjod, *Prace i dni* 667–669, przeł. Evelyn-White |
-| Bulfinch, *The Age of Fable* 1 p. 22 | Bulfinch, *The Age of Fable* 1 p. 22 |
-| *Homeric Hymns* 5\.21–28, trans. Evelyn-White | *Hymny homeryckie* 5\.21–28, przeł. Evelyn-White |
-| *Homeric Hymns* 29\.1–6, trans. Evelyn-White | *Hymny homeryckie* 29\.1–6, przeł. Evelyn-White |
-| Hesiod, *Theogony* 459–467, trans. Evelyn-White | Hezjod, *Teogonia* 459–467, przeł. Evelyn-White |
-| Apollodorus, *The Library* 1\.1.5, trans. Frazer | Apollodoros, *Biblioteka* 1\.1.5, przeł. Frazer |
-| Hesiod, *Theogony* 478–491, trans. Evelyn-White | Hezjod, *Teogonia* 478–491, przeł. Evelyn-White |
-| Hesiod, *Theogony* 493–500, trans. Evelyn-White | Hezjod, *Teogonia* 493–500, przeł. Evelyn-White |
-| *Homeric Hymns* 5\.21–23, trans. Evelyn-White | *Hymny homeryckie* 5\.21–23, przeł. Evelyn-White |
-| *Homeric Hymns* 5\.1–23, trans. Evelyn-White | *Hymny homeryckie* 5\.1–23, przeł. Evelyn-White |
-| *Homeric Hymns* 5\.21–25, trans. Evelyn-White | *Hymny homeryckie* 5\.21–25, przeł. Evelyn-White |
-| *Homeric Hymns* 5\.24–25, trans. Evelyn-White | *Hymny homeryckie* 5\.24–25, przeł. Evelyn-White |
-| *Homeric Hymns* 5\.26–28, trans. Evelyn-White | *Hymny homeryckie* 5\.26–28, przeł. Evelyn-White |
-| *Homeric Hymns* 5\.29–30, trans. Evelyn-White | *Hymny homeryckie* 5\.29–30, przeł. Evelyn-White |
-| *Homeric Hymns* 5\.31–32, trans. Evelyn-White | *Hymny homeryckie* 5\.31–32, przeł. Evelyn-White |
-| *Homeric Hymns* 24\.1–5, trans. Evelyn-White | *Hymny homeryckie* 24\.1–5, przeł. Evelyn-White |
-| *Homeric Hymns* 24\.1–3, trans. Evelyn-White | *Hymny homeryckie* 24\.1–3, przeł. Evelyn-White |
-| *Homeric Hymns* 29\.4–6, trans. Evelyn-White | *Hymny homeryckie* 29\.4–6, przeł. Evelyn-White |
-| *Homeric Hymns* 29\.7–14, trans. Evelyn-White | *Hymny homeryckie* 29\.7–14, przeł. Evelyn-White |
-| Homer, *Iliad* 4\.50–61, trans. Murray | Homer, *Iliada* 4\.50–61, przeł. Murray |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Hestia |
+| Hesiod, *Theogony* 453–458, trans. Evelyn-White | Hezjod, *Teogonia* 453–458, przeł. Evelyn-White (ang.) |
+| Hesiod, *Works and Days* 667–669, trans. Evelyn-White | Hezjod, *Prace i dni* 667–669, przeł. Evelyn-White (ang.) |
+| Bulfinch, *The Age of Fable*, ch. 1, p. 22 | Bulfinch, *The Age of Fable*, rozdz. 1, s. 22 |
+| *Homeric Hymns* 5\.21–28, trans. Evelyn-White | *Hymny homeryckie* 5\.21–28, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 29\.1–6, trans. Evelyn-White | *Hymny homeryckie* 29\.1–6, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 459–467, trans. Evelyn-White | Hezjod, *Teogonia* 459–467, przeł. Evelyn-White (ang.) |
+| Apollodorus, *The Library* 1\.1.5, trans. Frazer | Apollodoros, *Biblioteka* 1\.1.5, przeł. Frazer (ang.) |
+| Hesiod, *Theogony* 478–491, trans. Evelyn-White | Hezjod, *Teogonia* 478–491, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 493–500, trans. Evelyn-White | Hezjod, *Teogonia* 493–500, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 5\.21–23, trans. Evelyn-White | *Hymny homeryckie* 5\.21–23, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 5\.1–23, trans. Evelyn-White | *Hymny homeryckie* 5\.1–23, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 5\.21–25, trans. Evelyn-White | *Hymny homeryckie* 5\.21–25, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 5\.24–25, trans. Evelyn-White | *Hymny homeryckie* 5\.24–25, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 5\.26–28, trans. Evelyn-White | *Hymny homeryckie* 5\.26–28, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 5\.29–30, trans. Evelyn-White | *Hymny homeryckie* 5\.29–30, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 5\.31–32, trans. Evelyn-White | *Hymny homeryckie* 5\.31–32, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 24\.1–5, trans. Evelyn-White | *Hymny homeryckie* 24\.1–5, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 24\.1–3, trans. Evelyn-White | *Hymny homeryckie* 24\.1–3, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 29\.4–6, trans. Evelyn-White | *Hymny homeryckie* 29\.4–6, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 29\.7–14, trans. Evelyn-White | *Hymny homeryckie* 29\.7–14, przeł. Evelyn-White (ang.) |
+| Homer, *Iliad* 4\.50–61, trans. Murray | Homer, *Iliada* 4\.50–61, przeł. Murray (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`s4`](#st-s4)
 
-*Hymny homeryckie* 29\.1–6, przeł. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 511](https://archive.org/details/hesiodhomerichym00hesi_0/page/n510/mode/1up) (printed 455)
+*Hymny homeryckie* 29\.1–6, przeł. Evelyn-White (ang.)<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 511](https://archive.org/details/hesiodhomerichym00hesi_0/page/n510/mode/1up) (printed 455)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -163,7 +163,7 @@ Shown on the Polish page:
 
 #### <a id="quote-2"></a>Quote 2, on [`oath-5`](#st-oath-5)
 
-*Hymny homeryckie* 5\.29–30, przeł. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 465](https://archive.org/details/hesiodhomerichym00hesi_0/page/n464/mode/1up) (printed 409)
+*Hymny homeryckie* 5\.29–30, przeł. Evelyn-White (ang.)<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 465](https://archive.org/details/hesiodhomerichym00hesi_0/page/n464/mode/1up) (printed 409)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 

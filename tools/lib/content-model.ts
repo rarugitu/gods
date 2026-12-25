@@ -23,6 +23,7 @@ import type {
   Variant,
 } from "./content-schema.ts";
 import { citables, citeLists, localise } from "./content-walk.ts";
+import { printedPassage } from "./content-passages.ts";
 import { translatorsOf } from "./content-translators.ts";
 import type { TranslatorPart } from "./content-translators.ts";
 import { formatProblem } from "./content-yaml.ts";
@@ -87,6 +88,8 @@ export interface SourceLabels {
   works: Record<string, { title: LangMap }>;
   /** The translator of the source, but for the parts under `otherTranslators`. */
   translator?: string;
+  /** The language of the translation, by its code. */
+  language?: string;
   otherTranslators?: TranslatorPart[];
 }
 
@@ -496,11 +499,22 @@ export interface CitationParts {
   title?: string;
   /** The title of the work cited, when the source holds several. */
   work?: string;
+  /** The passage in words, in the language asked for ("book 11, p. 284"). */
   passage: string;
   /** The translator of the passage cited; of two, both, joined by a comma. */
   translator?: string;
+  /** The language of the translation, when it is not the one asked for. */
+  language?: string;
   /** True when the source is in a language we translate ourselves. */
   ourTranslation: boolean;
+}
+
+/** The words a citation is printed with, in the language of the page. */
+export interface CitationWords {
+  /** Before the name of a translator. */
+  translatedBy: string;
+  /** The short names of languages, by code, for a translation in another one. */
+  languages?: Readonly<Record<string, string>>;
 }
 
 function groupOf(model: ContentModel, group: string): SourceGroup | undefined {
@@ -549,7 +563,16 @@ export function citationParts(
     source: source.id,
     rank: source.rank,
     group: source.group,
-    passage: localise(cite.passage, lang) ?? "",
+    passage: printedPassage(
+      model.root,
+      {
+        source: source.id,
+        work: cite.work,
+        passage: localise(cite.passage, lang) ?? "",
+        works: Object.keys(labels.works),
+      },
+      lang,
+    ),
     ourTranslation: isOurTranslation(model, cite.source),
   };
   const author = localise(labels.author, lang);
@@ -561,8 +584,8 @@ export function citationParts(
       ? undefined
       : localise(labels.works[cite.work]?.title, lang);
   if (work !== undefined) parts.work = work;
-  // The translator is read from the passage in the default language of the
-  // site: a passage may be written in words of its own for each language.
+  // The translator is read from the stored passage, in the default language
+  // of the site: a passage may be written in words of its own for each language.
   const translators = translatorsOf(
     labels,
     cite.work,
@@ -573,7 +596,12 @@ export function citationParts(
     labels.translator ?? "",
     ...(labels.otherTranslators ?? []).map((part) => part.translator),
   ];
-  if (translators.length > 0) parts.translator = translators.join(", ");
+  if (translators.length > 0) {
+    parts.translator = translators.join(", ");
+    if (labels.language !== undefined && labels.language !== lang) {
+      parts.language = labels.language;
+    }
+  }
   return parts;
 }
 
@@ -613,13 +641,18 @@ const OPENS_WITH_NUMBER = /^\p{Nd}/u;
  * author, title, work and passage, then the translator after the word the
  * caller gives for "translated by" in the language of the page.
  *
+ * One pair of brackets closes the line when there is something to say in it:
+ * the language of a translation that is not in the language of the page, and
+ * the `remark` of the caller, such as the mark of our own translation.
+ *
  * A passage that opens with a number follows the title after a space
  * ("*Theogony* 453–506"); one that opens with a word follows after a comma
- * ("*Odyseja*, pieśń 11, s. 284"). The passage is printed as it is given.
+ * ("*Odyseja*, pieśń 11, s. 284"). The words come from `citationParts`.
  */
 export function formatCitation(
   parts: CitationParts,
-  words: { translatedBy: string },
+  words: CitationWords,
+  remark?: string,
 ): string {
   const titles = citationTitles(parts).map((title) =>
     title.marked ? `*${title.text}*` : title.text,
@@ -639,7 +672,14 @@ export function formatCitation(
     parts.translator === undefined
       ? ""
       : `, ${words.translatedBy} ${parts.translator}`;
-  return `${head.join(", ")}${tail}`;
+  const inBrackets = [
+    parts.language === undefined
+      ? undefined
+      : (words.languages?.[parts.language] ?? parts.language),
+    remark,
+  ].filter((item) => item !== undefined);
+  const end = inBrackets.length === 0 ? "" : ` (${inBrackets.join("; ")})`;
+  return `${head.join(", ")}${tail}${end}`;
 }
 
 /** The rank of a source: 1 is the highest authority. Undefined for an unknown source. */

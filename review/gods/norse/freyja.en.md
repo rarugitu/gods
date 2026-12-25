@@ -200,7 +200,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 243.
 
-- *The Poetic Edda (Bellows)*, p. 162–163<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 202](https://archive.org/details/poeticedda00edda/page/n201/mode/1up) (printed 162), [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
+- *The Poetic Edda (Bellows)*, pp. 162–163<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 202](https://archive.org/details/poeticedda00edda/page/n201/mode/1up) (printed 162), [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
 
   > Thy brother: Freyr; there is no other indication that such a relation existed between these two, but they themselves were the product of such a union
 
@@ -664,7 +664,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 259.
 
-- *The Poetic Edda (Bellows)*, p. 218–219<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218), [scan page 259](https://archive.org/details/poeticedda00edda/page/n258/mode/1up) (printed 219)
+- *The Poetic Edda (Bellows)*, pp. 218–219<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218), [scan page 259](https://archive.org/details/poeticedda00edda/page/n258/mode/1up) (printed 219)
 
   > Freyja, having turned Ottar for purposes of disguise into a boar
 
@@ -954,7 +954,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
   > The half of the dead each day does she choose,\
   > And half does Othin have.
 
-- *Edda (1828)*, p. 27, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 16](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=16)
+- *Edda (1828)*, p. 27, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 16](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=16)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 

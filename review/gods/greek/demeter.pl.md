@@ -189,81 +189,81 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Hesiod, *Works and Days* 388–395, trans. Evelyn-White | Hezjod, *Prace i dni* 388–395, przeł. Evelyn-White |
-| Hesiod, *Works and Days* 465–469, trans. Evelyn-White | Hezjod, *Prace i dni* 465–469, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.470–473, trans. Evelyn-White | *Hymny homeryckie* 2\.470–473, przeł. Evelyn-White |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Demeter |
-| *Homeric Hymns* 2\.470–476, trans. Evelyn-White | *Hymny homeryckie* 2\.470–476, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.47–54, trans. Evelyn-White | *Hymny homeryckie* 2\.47–54, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.4, trans. Evelyn-White | *Hymny homeryckie* 2\.4, przeł. Evelyn-White |
-| Hesiod, *Theogony* 453–458, trans. Evelyn-White | Hezjod, *Teogonia* 453–458, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.75, trans. Evelyn-White | *Hymny homeryckie* 2\.75, przeł. Evelyn-White |
-| Hesiod, *Works and Days* 667–669, trans. Evelyn-White | Hezjod, *Prace i dni* 667–669, przeł. Evelyn-White |
-| Hesiod, *Theogony* 912–914, trans. Evelyn-White | Hezjod, *Teogonia* 912–914, przeł. Evelyn-White |
-| Homer, *Odyssey* 11\.217–218, trans. Murray | Homer, *Odyseja* 11\.217–218, przeł. Murray |
-| Hesiod, *Theogony* 969–974, trans. Evelyn-White | Hezjod, *Teogonia* 969–974, przeł. Evelyn-White |
-| Apollodorus, *The Library* 3\.6.8, trans. Frazer | Apollodoros, *Biblioteka* 3\.6.8, przeł. Frazer |
-| *Homeric Hymns* 2\.470–483, trans. Evelyn-White | *Hymny homeryckie* 2\.470–483, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.77–87, trans. Evelyn-White | *Hymny homeryckie* 2\.77–87, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.302–313, trans. Evelyn-White | *Hymny homeryckie* 2\.302–313, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.349–354, trans. Evelyn-White | *Hymny homeryckie* 2\.349–354, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.296–319, trans. Evelyn-White | *Hymny homeryckie* 2\.296–319, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.4–8, trans. Evelyn-White | *Hymny homeryckie* 2\.4–8, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.54–67, trans. Evelyn-White | *Hymny homeryckie* 2\.54–67, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.30–32, trans. Evelyn-White | *Hymny homeryckie* 2\.30–32, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.77–81, trans. Evelyn-White | *Hymny homeryckie* 2\.77–81, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.38–54, trans. Evelyn-White | *Hymny homeryckie* 2\.38–54, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.66–68, trans. Evelyn-White | *Hymny homeryckie* 2\.66–68, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.24–25, trans. Evelyn-White | *Hymny homeryckie* 2\.24–25, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.51–58, trans. Evelyn-White | *Hymny homeryckie* 2\.51–58, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.59–71, trans. Evelyn-White | *Hymny homeryckie* 2\.59–71, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.74–81, trans. Evelyn-White | *Hymny homeryckie* 2\.74–81, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.78–94, trans. Evelyn-White | *Hymny homeryckie* 2\.78–94, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.313–317, trans. Evelyn-White | *Hymny homeryckie* 2\.313–317, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.91–102, trans. Evelyn-White | *Hymny homeryckie* 2\.91–102, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.96–111, trans. Evelyn-White | *Hymny homeryckie* 2\.96–111, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.178–181, trans. Evelyn-White | *Hymny homeryckie* 2\.178–181, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.212–235, trans. Evelyn-White | *Hymny homeryckie* 2\.212–235, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.160–165, trans. Evelyn-White | *Hymny homeryckie* 2\.160–165, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.235–240, trans. Evelyn-White | *Hymny homeryckie* 2\.235–240, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.242–249, trans. Evelyn-White | *Hymny homeryckie* 2\.242–249, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.250–262, trans. Evelyn-White | *Hymny homeryckie* 2\.250–262, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.268–272, trans. Evelyn-White | *Hymny homeryckie* 2\.268–272, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.275–281, trans. Evelyn-White | *Hymny homeryckie* 2\.275–281, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.296–304, trans. Evelyn-White | *Hymny homeryckie* 2\.296–304, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.305–307, trans. Evelyn-White | *Hymny homeryckie* 2\.305–307, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.310–313, trans. Evelyn-White | *Hymny homeryckie* 2\.310–313, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.313–328, trans. Evelyn-White | *Hymny homeryckie* 2\.313–328, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.324–333, trans. Evelyn-White | *Hymny homeryckie* 2\.324–333, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.334–341, trans. Evelyn-White | *Hymny homeryckie* 2\.334–341, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.377–389, trans. Evelyn-White | *Hymny homeryckie* 2\.377–389, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.384–389, trans. Evelyn-White | *Hymny homeryckie* 2\.384–389, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.387–400, trans. Evelyn-White | *Hymny homeryckie* 2\.387–400, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.390–403, trans. Evelyn-White | *Hymny homeryckie* 2\.390–403, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.347–374, trans. Evelyn-White | *Hymny homeryckie* 2\.347–374, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.411–413, trans. Evelyn-White | *Hymny homeryckie* 2\.411–413, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.441–447, trans. Evelyn-White | *Hymny homeryckie* 2\.441–447, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.459–461, trans. Evelyn-White | *Hymny homeryckie* 2\.459–461, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.470–477, trans. Evelyn-White | *Hymny homeryckie* 2\.470–477, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.476–479, trans. Evelyn-White | *Hymny homeryckie* 2\.476–479, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.480–482, trans. Evelyn-White | *Hymny homeryckie* 2\.480–482, przeł. Evelyn-White |
-| Apollodorus, *The Library* 1\.5.1–2, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.1–2, przeł. Frazer |
-| Apollodorus, *The Library* 1\.5.2, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.2, przeł. Frazer |
-| Hesiod, *Theogony* 969–971, trans. Evelyn-White | Hezjod, *Teogonia* 969–971, przeł. Evelyn-White |
-| Homer, *Odyssey* 5\.116–128, trans. Murray | Homer, *Odyseja* 5\.116–128, przeł. Murray |
-| Apollodorus, *The Library* 1\.3.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.3.1, przeł. Frazer |
-| Apollodorus, *The Library* 1\.5.1–3, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.1–3, przeł. Frazer |
-| Apollodorus, *The Library* 3\.12.1, trans. Frazer | Apollodoros, *Biblioteka* 3\.12.1, przeł. Frazer |
-| Apollodorus, *The Library* 1\.5.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.1, przeł. Frazer |
-| Apollodorus, *The Library* 3\.14.7, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.7, przeł. Frazer |
-| *Homeric Hymns* 2\.318–320, trans. Evelyn-White | *Hymny homeryckie* 2\.318–320, przeł. Evelyn-White |
-| *Homeric Hymns* 2\.470–479, trans. Evelyn-White | *Hymny homeryckie* 2\.470–479, przeł. Evelyn-White |
+| Hesiod, *Works and Days* 388–395, trans. Evelyn-White | Hezjod, *Prace i dni* 388–395, przeł. Evelyn-White (ang.) |
+| Hesiod, *Works and Days* 465–469, trans. Evelyn-White | Hezjod, *Prace i dni* 465–469, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.470–473, trans. Evelyn-White | *Hymny homeryckie* 2\.470–473, przeł. Evelyn-White (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Demeter |
+| *Homeric Hymns* 2\.470–476, trans. Evelyn-White | *Hymny homeryckie* 2\.470–476, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.47–54, trans. Evelyn-White | *Hymny homeryckie* 2\.47–54, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.4, trans. Evelyn-White | *Hymny homeryckie* 2\.4, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 453–458, trans. Evelyn-White | Hezjod, *Teogonia* 453–458, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.75, trans. Evelyn-White | *Hymny homeryckie* 2\.75, przeł. Evelyn-White (ang.) |
+| Hesiod, *Works and Days* 667–669, trans. Evelyn-White | Hezjod, *Prace i dni* 667–669, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 912–914, trans. Evelyn-White | Hezjod, *Teogonia* 912–914, przeł. Evelyn-White (ang.) |
+| Homer, *Odyssey* 11\.217–218, trans. Murray | Homer, *Odyseja* 11\.217–218, przeł. Murray (ang.) |
+| Hesiod, *Theogony* 969–974, trans. Evelyn-White | Hezjod, *Teogonia* 969–974, przeł. Evelyn-White (ang.) |
+| Apollodorus, *The Library* 3\.6.8, trans. Frazer | Apollodoros, *Biblioteka* 3\.6.8, przeł. Frazer (ang.) |
+| *Homeric Hymns* 2\.470–483, trans. Evelyn-White | *Hymny homeryckie* 2\.470–483, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.77–87, trans. Evelyn-White | *Hymny homeryckie* 2\.77–87, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.302–313, trans. Evelyn-White | *Hymny homeryckie* 2\.302–313, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.349–354, trans. Evelyn-White | *Hymny homeryckie* 2\.349–354, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.296–319, trans. Evelyn-White | *Hymny homeryckie* 2\.296–319, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.4–8, trans. Evelyn-White | *Hymny homeryckie* 2\.4–8, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.54–67, trans. Evelyn-White | *Hymny homeryckie* 2\.54–67, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.30–32, trans. Evelyn-White | *Hymny homeryckie* 2\.30–32, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.77–81, trans. Evelyn-White | *Hymny homeryckie* 2\.77–81, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.38–54, trans. Evelyn-White | *Hymny homeryckie* 2\.38–54, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.66–68, trans. Evelyn-White | *Hymny homeryckie* 2\.66–68, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.24–25, trans. Evelyn-White | *Hymny homeryckie* 2\.24–25, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.51–58, trans. Evelyn-White | *Hymny homeryckie* 2\.51–58, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.59–71, trans. Evelyn-White | *Hymny homeryckie* 2\.59–71, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.74–81, trans. Evelyn-White | *Hymny homeryckie* 2\.74–81, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.78–94, trans. Evelyn-White | *Hymny homeryckie* 2\.78–94, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.313–317, trans. Evelyn-White | *Hymny homeryckie* 2\.313–317, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.91–102, trans. Evelyn-White | *Hymny homeryckie* 2\.91–102, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.96–111, trans. Evelyn-White | *Hymny homeryckie* 2\.96–111, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.178–181, trans. Evelyn-White | *Hymny homeryckie* 2\.178–181, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.212–235, trans. Evelyn-White | *Hymny homeryckie* 2\.212–235, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.160–165, trans. Evelyn-White | *Hymny homeryckie* 2\.160–165, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.235–240, trans. Evelyn-White | *Hymny homeryckie* 2\.235–240, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.242–249, trans. Evelyn-White | *Hymny homeryckie* 2\.242–249, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.250–262, trans. Evelyn-White | *Hymny homeryckie* 2\.250–262, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.268–272, trans. Evelyn-White | *Hymny homeryckie* 2\.268–272, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.275–281, trans. Evelyn-White | *Hymny homeryckie* 2\.275–281, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.296–304, trans. Evelyn-White | *Hymny homeryckie* 2\.296–304, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.305–307, trans. Evelyn-White | *Hymny homeryckie* 2\.305–307, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.310–313, trans. Evelyn-White | *Hymny homeryckie* 2\.310–313, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.313–328, trans. Evelyn-White | *Hymny homeryckie* 2\.313–328, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.324–333, trans. Evelyn-White | *Hymny homeryckie* 2\.324–333, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.334–341, trans. Evelyn-White | *Hymny homeryckie* 2\.334–341, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.377–389, trans. Evelyn-White | *Hymny homeryckie* 2\.377–389, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.384–389, trans. Evelyn-White | *Hymny homeryckie* 2\.384–389, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.387–400, trans. Evelyn-White | *Hymny homeryckie* 2\.387–400, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.390–403, trans. Evelyn-White | *Hymny homeryckie* 2\.390–403, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.347–374, trans. Evelyn-White | *Hymny homeryckie* 2\.347–374, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.411–413, trans. Evelyn-White | *Hymny homeryckie* 2\.411–413, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.441–447, trans. Evelyn-White | *Hymny homeryckie* 2\.441–447, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.459–461, trans. Evelyn-White | *Hymny homeryckie* 2\.459–461, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.470–477, trans. Evelyn-White | *Hymny homeryckie* 2\.470–477, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.476–479, trans. Evelyn-White | *Hymny homeryckie* 2\.476–479, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.480–482, trans. Evelyn-White | *Hymny homeryckie* 2\.480–482, przeł. Evelyn-White (ang.) |
+| Apollodorus, *The Library* 1\.5.1–2, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.1–2, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 1\.5.2, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.2, przeł. Frazer (ang.) |
+| Hesiod, *Theogony* 969–971, trans. Evelyn-White | Hezjod, *Teogonia* 969–971, przeł. Evelyn-White (ang.) |
+| Homer, *Odyssey* 5\.116–128, trans. Murray | Homer, *Odyseja* 5\.116–128, przeł. Murray (ang.) |
+| Apollodorus, *The Library* 1\.3.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.3.1, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 1\.5.1–3, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.1–3, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 3\.12.1, trans. Frazer | Apollodoros, *Biblioteka* 3\.12.1, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 1\.5.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.1, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 3\.14.7, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.7, przeł. Frazer (ang.) |
+| *Homeric Hymns* 2\.318–320, trans. Evelyn-White | *Hymny homeryckie* 2\.318–320, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 2\.470–479, trans. Evelyn-White | *Hymny homeryckie* 2\.470–479, przeł. Evelyn-White (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`nurse-7`](#st-nurse-7)
 
-*Hymny homeryckie* 2\.268–272, przeł. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 365](https://archive.org/details/hesiodhomerichym00hesi_0/page/n364/mode/1up) (printed 309)
+*Hymny homeryckie* 2\.268–272, przeł. Evelyn-White (ang.)<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 365](https://archive.org/details/hesiodhomerichym00hesi_0/page/n364/mode/1up) (printed 309)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 
@@ -277,7 +277,7 @@ Shown on the Polish page:
 
 #### <a id="quote-2"></a>Quote 2, on [`mysteries-3`](#st-mysteries-3)
 
-*Hymny homeryckie* 2\.480–482, przeł. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 379](https://archive.org/details/hesiodhomerichym00hesi_0/page/n378/mode/1up) (printed 323)
+*Hymny homeryckie* 2\.480–482, przeł. Evelyn-White (ang.)<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 379](https://archive.org/details/hesiodhomerichym00hesi_0/page/n378/mode/1up) (printed 323)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 

@@ -119,7 +119,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 389.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > Diana was the god- dess of the moon
 
@@ -131,7 +131,7 @@ Name forms that carry a citation:
 
 <strong>Domain: Childbirth</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Lucina<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 839](https://archive.org/details/dictionaryofgree02smituoft/page/n838/mode/1up) (printed 825)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Lucina<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 839](https://archive.org/details/dictionaryofgree02smituoft/page/n838/mode/1up) (printed 825)
 
   > the goddess that presides over the birth of children ; it was therefore used as a surname of Juno and Diana
 
@@ -191,7 +191,7 @@ Name forms that carry a citation:
 
 <strong>Symbol: torch</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Fascelis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 151](https://archive.org/details/dictionaryofgree02smituoft/page/n150/mode/1up) (printed 137)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Fascelis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 151](https://archive.org/details/dictionaryofgree02smituoft/page/n150/mode/1up) (printed 137)
 
   > a surname of Diana in Italy
 
@@ -257,7 +257,7 @@ Name forms that carry a citation:
 
 <strong>Counterparts: Artemis<sup>→ greek/artemis</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > an original Italian divinity, whom the Romans completely identified with the Greek Artemis
 
@@ -321,7 +321,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, she was originally an Italian goddess, whom the Romans identified with the Greek <ins>Artemis</ins><sup>→ greek/artemis</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > an original Italian divinity, whom the Romans completely identified with the Greek Artemis
 
@@ -517,7 +517,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 413.
 
-- Ovid, *Przemiany* 15\.550, trans. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-3` · [scan page 328](https://polona.pl/item-view/26bd5a2f-ff61-41c9-9c38-b4dbf823df28?page=328) (printed 317)
+- Ovid, *Przemiany*, book 15, line 550, trans. Kiciński (Polish)<br>source `przemiany` · rank 12 · group A · volume `przemiany-3` · [scan page 328](https://polona.pl/item-view/26bd5a2f-ff61-41c9-9c38-b4dbf823df28?page=328) (printed 317)
 
   > Niech się odtąd Hipolit Wirbisem nazywa.
 
@@ -833,7 +833,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
 <strong>Smith's <em>Dictionary</em> calls Virbius a mythical king of Aricia and says that Diana called him to life when he had died.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Virbius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1275](https://archive.org/details/dictionaryofgree03smituoft/page/n1274/mode/1up) (printed 1263)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Virbius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1275](https://archive.org/details/dictionaryofgree03smituoft/page/n1274/mode/1up) (printed 1263)
 
   > an ancient mythical king of Aricia and a favcfurite of Diana
 
@@ -917,7 +917,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 171.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Aricina<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 303](https://archive.org/details/dictionaryofgre01smituoft/page/n302/mode/1up) (printed 285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aricina<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 303](https://archive.org/details/dictionaryofgre01smituoft/page/n302/mode/1up) (printed 285)
 
   > the priest of the Arician Artemis was always a run-away slave
 
@@ -927,7 +927,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 303.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Virbius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1275](https://archive.org/details/dictionaryofgree03smituoft/page/n1274/mode/1up) (printed 1263)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Virbius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1275](https://archive.org/details/dictionaryofgree03smituoft/page/n1274/mode/1up) (printed 1263)
 
   > king of Aricia and a favcfurite of Diana
 
@@ -971,7 +971,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 61.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > Servius Tullius, who is said to have dedicated to her a temple on the Aventine, on the ides of Sextilis. (Augustus.)
 
@@ -983,7 +983,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
 <strong>The book adds that slaves, whom she protected, celebrated its dedication every year, as the day of the slaves.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > Diana was the protectress of the slaves, the day on which that temple had been dedicated was afterwards celebrated every year by slaves of both sexes, find was called the day of the slaves
 

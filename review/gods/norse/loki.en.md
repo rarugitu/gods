@@ -619,7 +619,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Loki bets his head with the dwarf Brokk that Brokk's brother Sindri cannot make three treasures as good.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 189–190, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 197](https://archive.org/details/youngereddaalsoc00snoruoft/page/n196/mode/1up) (printed 189), [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 189–190, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 197](https://archive.org/details/youngereddaalsoc00snoruoft/page/n196/mode/1up) (printed 189), [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190)
 
   > Thereupon Loke wagered his head with the dwarf
 
@@ -635,7 +635,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Sindri makes a boar with golden bristles, the ring <ins>Draupnir</ins><sup>→ glossary:draupnir</sup> and <ins>the hammer</ins><sup>→ glossary:mjolnir</sup> of Thor.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 190–191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 190–191, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191)
 
   > That was now a boar, and its bristles were of gold.
 
@@ -1033,7 +1033,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   > Then he struggled so hard that the whole earth shook therewith; and now that is called an earthquake.
 
-- *Edda (1828)*, p. 64, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 35](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=35)
+- *Edda (1828)*, p. 64, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 35](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=35)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -1269,7 +1269,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>It is the work of the dwarf Sindri, and its only fault is a rather short handle.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 190–192, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191), [scan page 200](https://archive.org/details/youngereddaalsoc00snoruoft/page/n199/mode/1up) (printed 192)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 190–192, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 198](https://archive.org/details/youngereddaalsoc00snoruoft/page/n197/mode/1up) (printed 190), [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191), [scan page 200](https://archive.org/details/youngereddaalsoc00snoruoft/page/n199/mode/1up) (printed 192)
 
   > Then Sindre placed iron in the furnace
 
@@ -1293,7 +1293,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>However far Thor throws it, it comes back to his hand.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 191–192, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191), [scan page 200](https://archive.org/details/youngereddaalsoc00snoruoft/page/n199/mode/1up) (printed 192)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 191–192, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 199](https://archive.org/details/youngereddaalsoc00snoruoft/page/n198/mode/1up) (printed 191), [scan page 200](https://archive.org/details/youngereddaalsoc00snoruoft/page/n199/mode/1up) (printed 192)
 
   > Then he gave to Thor the hammer
 

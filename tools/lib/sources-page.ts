@@ -223,6 +223,7 @@ export interface SourcesPageContext {
     readonly id: string;
     readonly author?: LangMap;
     readonly title?: LangMap;
+    readonly language?: string;
   }[];
 }
 
@@ -489,10 +490,21 @@ export function readSourcesPage(
     }
   }
 
-  // An author and a title are named as the citations name them.
+  // An author and a title are named as the citations name them, and the
+  // language of a translation is that of its row.
   for (const labels of context.sourceLabels) {
     const row = tables.sources.find((item) => item.id === labels.id);
     if (row === undefined) continue;
+    const tags = partsOf(row.language).map(
+      (name) => data.languages[name]?.tag ?? name,
+    );
+    if (labels.language !== undefined && !tags.includes(labels.language)) {
+      add(
+        "rule",
+        ["languages"],
+        `citations of "${row.id}" say that the translation is in "${labels.language}" (sources.yaml), and SOURCES.md, line ${row.line}, says ${row.language}`,
+      );
+    }
     for (const code of codes) {
       const own = code === data.writtenIn;
       const work = own

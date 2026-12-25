@@ -162,48 +162,48 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Sterculius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Sterculius |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Saturnus |
-| Ovid, *Fasti* 1\.233–236, trans. Frazer | Owidiusz, *Fasti* 1\.233–236, przeł. Frazer |
-| *Metamorphoses (Miller), vol. 2*, p. 490 | *Metamorfozy (Miller), t. 2*, p. 490 |
-| Ovid, *Metamorphoses* 9\.497–499, trans. Miller | Owidiusz, *Metamorfozy* 9\.497–499, przeł. Miller |
-| Ovid, *Fasti* 6\.285–286, trans. Frazer | Owidiusz, *Fasti* 6\.285–286, przeł. Frazer |
-| Virgil, *Aeneid* 12\.829–830, trans. Fairclough | Wergiliusz, *Eneida* 12\.829–830, przeł. Fairclough |
-| Virgil, *Aeneid* 12\.829–841, trans. Fairclough | Wergiliusz, *Eneida* 12\.829–841, przeł. Fairclough |
-| Ovid, *Fasti* 6\.375–384, trans. Frazer | Owidiusz, *Fasti* 6\.375–384, przeł. Frazer |
-| Virgil, *Aeneid* 5\.779–799, trans. Fairclough | Wergiliusz, *Eneida* 5\.779–799, przeł. Fairclough |
-| Ovid, *Metamorphoses* 6\.126, trans. Miller | Owidiusz, *Metamorfozy* 6\.126, przeł. Miller |
-| Virgil, *Aeneid* 7\.48–49, trans. Fairclough | Wergiliusz, *Eneida* 7\.48–49, przeł. Fairclough |
-| Ovid, *Metamorphoses* 14\.320–321, trans. Miller | Owidiusz, *Metamorfozy* 14\.320–321, przeł. Miller |
-| Ovid, *Fasti* 3\.796, trans. Frazer | Owidiusz, *Fasti* 3\.796, przeł. Frazer |
-| Virgil, *Aeneid* 8\.319–325, trans. Fairclough | Wergiliusz, *Eneida* 8\.319–325, przeł. Fairclough |
-| Ovid, *Fasti* 1\.235–244, trans. Frazer | Owidiusz, *Fasti* 1\.235–244, przeł. Frazer |
-| Virgil, *Aeneid* 8\.308–320, trans. Fairclough | Wergiliusz, *Eneida* 8\.308–320, przeł. Fairclough |
-| Virgil, *Aeneid* 8\.319–322, trans. Fairclough | Wergiliusz, *Eneida* 8\.319–322, przeł. Fairclough |
-| Virgil, *Aeneid* 8\.319–323, trans. Fairclough | Wergiliusz, *Eneida* 8\.319–323, przeł. Fairclough |
-| Ovid, *Fasti* 1\.235–238, trans. Frazer | Owidiusz, *Fasti* 1\.235–238, przeł. Frazer |
-| Virgil, *Eneida* 8\.330–336, trans. Dmochowski | Wergiliusz, *Eneida* 8\.330–336, przeł. Dmochowski |
-| Virgil, *Aeneid* 8\.324–327, trans. Fairclough | Wergiliusz, *Eneida* 8\.324–327, przeł. Fairclough |
-| Ovid, *Fasti* 1\.229–240, trans. Frazer | Owidiusz, *Fasti* 1\.229–240, przeł. Frazer |
-| Ovid, *Fasti* 1\.245–248, trans. Frazer | Owidiusz, *Fasti* 1\.245–248, przeł. Frazer |
-| Ovid, *Fasti* 3\.796–798, trans. Frazer | Owidiusz, *Fasti* 3\.796–798, przeł. Frazer |
-| Ovid, *Fasti* 3\.799–804, trans. Frazer | Owidiusz, *Fasti* 3\.799–804, przeł. Frazer |
-| Ovid, *Fasti* 3\.805–807, trans. Frazer | Owidiusz, *Fasti* 3\.805–807, przeł. Frazer |
-| Ovid, *Fasti* 3\.807–808, trans. Frazer | Owidiusz, *Fasti* 3\.807–808, przeł. Frazer |
-| Hyginus, *Fabulae* 220 p. 130 (our translation) | Hyginus, *Fabulae* 220 p. 130 (przekład własny) |
-| Ovid, *Fasti* 4\.197–206, trans. Frazer | Owidiusz, *Fasti* 4\.197–206, przeł. Frazer |
-| Ovid, *Fasti* 4\.197–202, trans. Frazer | Owidiusz, *Fasti* 4\.197–202, przeł. Frazer |
-| Ovid, *Metamorphoses* 1\.113–114, trans. Miller | Owidiusz, *Metamorfozy* 1\.113–114, przeł. Miller |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augurinus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augurinus |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ops | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Ops |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Martialis | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Martialis |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hostilius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hostilius |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Sterculius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Sterculius |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Saturnus |
+| Ovid, *Fasti* 1\.233–236, trans. Frazer | Owidiusz, *Fasti* 1\.233–236, przeł. Frazer (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 490 | *Metamorfozy (Miller), t. 2*, s. 490 |
+| Ovid, *Metamorphoses* 9\.497–499, trans. Miller | Owidiusz, *Metamorfozy* 9\.497–499, przeł. Miller (ang.) |
+| Ovid, *Fasti* 6\.285–286, trans. Frazer | Owidiusz, *Fasti* 6\.285–286, przeł. Frazer (ang.) |
+| Virgil, *Aeneid* 12\.829–830, trans. Fairclough | Wergiliusz, *Eneida* 12\.829–830, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 12\.829–841, trans. Fairclough | Wergiliusz, *Eneida* 12\.829–841, przeł. Fairclough (ang.) |
+| Ovid, *Fasti* 6\.375–384, trans. Frazer | Owidiusz, *Fasti* 6\.375–384, przeł. Frazer (ang.) |
+| Virgil, *Aeneid* 5\.779–799, trans. Fairclough | Wergiliusz, *Eneida* 5\.779–799, przeł. Fairclough (ang.) |
+| Ovid, *Metamorphoses* 6\.126, trans. Miller | Owidiusz, *Metamorfozy* 6\.126, przeł. Miller (ang.) |
+| Virgil, *Aeneid* 7\.48–49, trans. Fairclough | Wergiliusz, *Eneida* 7\.48–49, przeł. Fairclough (ang.) |
+| Ovid, *Metamorphoses* 14\.320–321, trans. Miller | Owidiusz, *Metamorfozy* 14\.320–321, przeł. Miller (ang.) |
+| Ovid, *Fasti* 3\.796, trans. Frazer | Owidiusz, *Fasti* 3\.796, przeł. Frazer (ang.) |
+| Virgil, *Aeneid* 8\.319–325, trans. Fairclough | Wergiliusz, *Eneida* 8\.319–325, przeł. Fairclough (ang.) |
+| Ovid, *Fasti* 1\.235–244, trans. Frazer | Owidiusz, *Fasti* 1\.235–244, przeł. Frazer (ang.) |
+| Virgil, *Aeneid* 8\.308–320, trans. Fairclough | Wergiliusz, *Eneida* 8\.308–320, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 8\.319–322, trans. Fairclough | Wergiliusz, *Eneida* 8\.319–322, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 8\.319–323, trans. Fairclough | Wergiliusz, *Eneida* 8\.319–323, przeł. Fairclough (ang.) |
+| Ovid, *Fasti* 1\.235–238, trans. Frazer | Owidiusz, *Fasti* 1\.235–238, przeł. Frazer (ang.) |
+| Virgil, *Eneida*, book 8, lines 330–336, trans. Dmochowski (Polish) | Wergiliusz, *Eneida*, ks. 8, w. 330–336, przeł. Dmochowski |
+| Virgil, *Aeneid* 8\.324–327, trans. Fairclough | Wergiliusz, *Eneida* 8\.324–327, przeł. Fairclough (ang.) |
+| Ovid, *Fasti* 1\.229–240, trans. Frazer | Owidiusz, *Fasti* 1\.229–240, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 1\.245–248, trans. Frazer | Owidiusz, *Fasti* 1\.245–248, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 3\.796–798, trans. Frazer | Owidiusz, *Fasti* 3\.796–798, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 3\.799–804, trans. Frazer | Owidiusz, *Fasti* 3\.799–804, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 3\.805–807, trans. Frazer | Owidiusz, *Fasti* 3\.805–807, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 3\.807–808, trans. Frazer | Owidiusz, *Fasti* 3\.807–808, przeł. Frazer (ang.) |
+| Hyginus, *Fabulae*, fab. 220, p. 130 (our translation) | Hyginus, *Fabulae*, fab. 220, s. 130 (przekład własny) |
+| Ovid, *Fasti* 4\.197–206, trans. Frazer | Owidiusz, *Fasti* 4\.197–206, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 4\.197–202, trans. Frazer | Owidiusz, *Fasti* 4\.197–202, przeł. Frazer (ang.) |
+| Ovid, *Metamorphoses* 1\.113–114, trans. Miller | Owidiusz, *Metamorfozy* 1\.113–114, przeł. Miller (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augurinus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Augurinus |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ops | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Ops |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Martialis | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Martialis |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hostilius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Hostilius |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`latium-4`](#st-latium-4)
 
-Wergiliusz, *Eneida* 8\.330–336, przeł. Dmochowski<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 281](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=281) (printed 246), [scan page 282](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=282) (printed 247)
+Wergiliusz, *Eneida*, ks. 8, w. 330–336, przeł. Dmochowski<br>source `eneida` · rank 9 · group A · volume `eneida` · [scan page 281](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=281) (printed 246), [scan page 282](https://polona.pl/item-view/cee76fec-c93a-45f2-9acd-32f41f3bab19?page=282) (printed 247)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 

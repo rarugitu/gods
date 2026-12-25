@@ -364,3 +364,24 @@ function matchesIn(text, words) {
   }
   return matches.sort((a, b) => a.start - b.start || b.end - a.end);
 }
+
+/**
+ * The texts of one line with the space after every short word made a
+ * no-break space, as every page of the site has it (src/lib/short-words.ts).
+ * The texts are read as one: a short word at the end of one of them is bound
+ * to the word that opens the next.
+ * @param {string[]} texts
+ * @param {string[]} words The short words of the language; none, no change.
+ * @returns {string[]}
+ */
+export function bindShortWords(texts, words) {
+  if (words.length === 0) return texts;
+  const pattern = new RegExp(
+    `(?<![\\p{L}\\p{N}])(${words.join("|")})\\s`,
+    "giu",
+  );
+  // One space for one space, so that every text keeps its length.
+  const line = texts.join("").replace(pattern, "$1\u00a0");
+  let at = 0;
+  return texts.map((text) => line.slice(at, (at += text.length)));
+}

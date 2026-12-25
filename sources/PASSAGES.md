@@ -96,7 +96,7 @@ locator  = level *( "." level )            numbers without leading zeros, from 1
 - `originals` opens with the **source** whose original text is meant; the rest is an address of that source.
 - Levels have a top where the scheme knows one (`iliada 25.1` is refused: 24 books).
 
-The display forms come from `formatAddress(source, address, "en" | "pl")`: `Iliada 1.22–47`; `Odyseja, book 11, p. 284` and `Odyseja, pieśń 11, s. 284`; `Theogony 453–506` and `Teogonia 453–506`; `Przemiany 1.76–88 (Latin text)` and `Przemiany 1.76–88 (tekst łaciński)`; `…, s.v. Zeus` and `…, hasło Zeus`. They are defaults for the site to start from; the names of works are in `schemes.json`.
+The display forms come from `formatAddress(source, address, "en" | "pl")`: `Iliada, book 1, lines 22–47` and `Iliada, ks. 1, w. 22–47` (a translator's own line count is given in words); `Odyseja, book 11, p. 284` and `Odyseja, pieśń 11, s. 284`; `Theogony 453–506` and `Teogonia 453–506`; `Przemiany 1.76–88 (Latin text)` and `Przemiany 1.76–88 (tekst łaciński)`; `…, s.v. Zeus` and `…, hasło Zeus`. The names of works and the words are in `schemes.json`: `pageMarks`, `entryMarks`, and on a level `label` and, where a range has another word, `labelRange`. A citation on the site prints the same words without the name of the work, which it takes from `content/data/sources.yaml` (`formatPassage`, called by `tools/lib/content-passages.ts`).
 
 ## The page index
 
@@ -557,7 +557,6 @@ State on 2026-12-23. Every stored volume is indexed, with the modes listed under
 - **An address of `originals` opens with the source** (`hesiod theogony 453–506`), while a content file names a work of `originals` and then the passage. The content check tries the passage as written and then with the work in front of it, which gives a valid address only where the work id is also the source id (`przemiany`, `iliad`, `odyssey`, `aeneid`, `fasti`, `metamorphoses`, `homeric-hymns`). For the originals of `hesiod`, `apollodorus` and `livy` that is not an address, so their passages cannot be checked from a content file yet.
 - **Pieces without a work id cannot be cited:** the other poems and fragments of the Hesiod volume, the fifteen sagas of the Heimskringla after the Ynglinga Saga and Snorri's preface, the Strophenverzeichnis and the grammatical treatise of the German Edda. Their pages are in the indexes as parts of kind `other`.
 - **Breaks that the index cannot explain.** `odyssey-1` lacks a leaf (printed pages 309–310), and the index records the jump like a break in the printed numbering. The Latin numbering of Przemiany has breaks; a break that hides behind misread numbers on both sides would not be found.
-- **Display forms.** `formatAddress` gives each address in words for English and Polish. The site does not print them yet: it prints the stored address (`docs/CONTENT-GUIDE.md`, sections 11 and 17).
 - **Hand indexes** (`edda-lelewel-1807`, `edda-lelewel-1828`) are not rebuilt by `verify`; it checks them against the rules of every index only.
 
 A new kind of volume needs a mode ([Adding a mode](#adding-a-mode)), with tests, before it is used on a real volume. Where a volume resists, write a [hand index](#hand-indexes-and-dictionaries).

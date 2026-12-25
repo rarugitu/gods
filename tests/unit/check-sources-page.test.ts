@@ -36,7 +36,7 @@ const FIXTURE = join(process.cwd(), "tests", "fixtures", "site-content");
 const DATA = "content/data/sources-page.yaml";
 const LIST = "docs/SOURCES.md";
 const model = loadContent(FIXTURE);
-const options = { model, died: { en: "died {year}", pl: "zm. {year}" } };
+const options = { model, died: { en: "died {year}", pl: "zm.\u00a0{year}" } };
 
 // ---------------------------------------------------------------------------
 // The page, written by hand from the list of the fixture
@@ -299,6 +299,12 @@ test("what the file may not hold is an error", () => {
       "Testor, *Próby*",
       "Tester, *Próby*",
       /citations of "testament" say/,
+    ],
+    [
+      "content/data/sources.yaml",
+      "language: pl",
+      "language: en",
+      /citations of "ballad" say that the translation is in "en" \(sources\.yaml\), and SOURCES\.md, line \d+, says Polish/,
     ],
     [DATA, "{{la|Fragmenta", "{{xx|Fragmenta", /unknown language tag "xx"/],
     [DATA, "{died} (limit", "{dead} (limit", /unknown value "\{dead\}"/],

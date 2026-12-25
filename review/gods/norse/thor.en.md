@@ -56,7 +56,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Thunder and lightning</strong>
 
-- Saxo Grammaticus, *Danish History* 8 p. 349–350, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 485](https://archive.org/details/firstninebooksof00saxouoft/page/n484/mode/1up) (printed 349), [scan page 486](https://archive.org/details/firstninebooksof00saxouoft/page/n485/mode/1up) (printed 350)
+- Saxo Grammaticus, *Danish History*, book 8, pp. 349–350, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 485](https://archive.org/details/firstninebooksof00saxouoft/page/n484/mode/1up) (printed 349), [scan page 486](https://archive.org/details/firstninebooksof00saxouoft/page/n485/mode/1up) (printed 350)
 
   > told them that long ago the god Thor
 
@@ -478,7 +478,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 151.
 
-- *The Younger Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -621,7 +621,7 @@ This sheet is the record of the check of the **English** text: every statement w
   > I ne’er saw bride with a broader bite,\
   > Nor a maiden who drank more mead than this<strong>!</strong>
 
-- *Edda (1828)*, p. 44, trans. Brodziński<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 25](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=25)
+- *Edda (1828)*, p. 44, trans. Brodziński (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 25](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=25)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -816,7 +816,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 186.
 
-- *Edda (1828)*, p. 48, trans. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 27](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=27)
+- *Edda (1828)*, p. 48, trans. Lelewel (Polish)<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 27](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=27)
 
   ⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images
 
@@ -1128,7 +1128,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>When the gods name Thor, he is there at once, and Hrungnir challenges him to a duel.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 170–171, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 178](https://archive.org/details/youngereddaalsoc00snoruoft/page/n177/mode/1up) (printed 170), [scan page 179](https://archive.org/details/youngereddaalsoc00snoruoft/page/n178/mode/1up) (printed 171)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 170–171, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 178](https://archive.org/details/youngereddaalsoc00snoruoft/page/n177/mode/1up) (printed 170), [scan page 179](https://archive.org/details/youngereddaalsoc00snoruoft/page/n178/mode/1up) (printed 171)
 
   > they named Thor's name. At once Thor was in the hall
 
@@ -1206,7 +1206,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>The weapon breaks, and one piece strikes Thor's head and stays stuck in it.</strong>
 
-- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 172–174, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 180](https://archive.org/details/youngereddaalsoc00snoruoft/page/n179/mode/1up) (printed 172), [scan page 182](https://archive.org/details/youngereddaalsoc00snoruoft/page/n181/mode/1up) (printed 174)
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 172–174, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 180](https://archive.org/details/youngereddaalsoc00snoruoft/page/n179/mode/1up) (printed 172), [scan page 182](https://archive.org/details/youngereddaalsoc00snoruoft/page/n181/mode/1up) (printed 174)
 
   > They met in the air, and the flint-stone broke.
 
@@ -1418,7 +1418,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>In Saxo's <em>Danish History</em>, Thor fights for <ins>Baldr</ins><sup>→ norse/baldr</sup> with a club in a battle at sea.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 88, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88)
+- Saxo Grammaticus, *Danish History*, book 3, p. 88, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88)
 
   > a naval battle was fought with Balder.
 
@@ -1438,7 +1438,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>When Baldr's enemy Hother cuts the club off at the handle, the gods flee.</strong>
 
-- Saxo Grammaticus, *Danish History* 3 p. 88, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88)
+- Saxo Grammaticus, *Danish History*, book 3, p. 88, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88)
 
   > Hother, though his line had already fallen back, darted up, hewed off the club at the haft, and made it useless. And the gods, when they had lost this weapon, fled incontinently.
 
@@ -1454,7 +1454,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>Saxo's <em>Danish History</em> says that people in Norway, Sweden and Denmark worshipped Thor and prayed to him.</strong>
 
-- Saxo Grammaticus, *Danish History* 6 p. 225, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 361](https://archive.org/details/firstninebooksof00saxouoft/page/n360/mode/1up) (printed 225)
+- Saxo Grammaticus, *Danish History*, book 6, p. 225, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 361](https://archive.org/details/firstninebooksof00saxouoft/page/n360/mode/1up) (printed 225)
 
   > For there were of old certain men versed in sorcery, Thor, namely, and Odin, and many others
 
@@ -1474,7 +1474,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>Saxo himself calls Thor a man skilled in sorcery who claimed to be a god.</strong>
 
-- Saxo Grammaticus, *Danish History* 6 p. 225, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 361](https://archive.org/details/firstninebooksof00saxouoft/page/n360/mode/1up) (printed 225)
+- Saxo Grammaticus, *Danish History*, book 6, p. 225, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 361](https://archive.org/details/firstninebooksof00saxouoft/page/n360/mode/1up) (printed 225)
 
   > For there were of old certain men versed in sorcery, Thor, namely, and Odin, and many others
 
@@ -1490,7 +1490,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 <strong>He adds that a day of the week, Thors-day, was named after Thor.</strong>
 
-- Saxo Grammaticus, *Danish History* 6 p. 225, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 361](https://archive.org/details/firstninebooksof00saxouoft/page/n360/mode/1up) (printed 225)
+- Saxo Grammaticus, *Danish History*, book 6, p. 225, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 361](https://archive.org/details/firstninebooksof00saxouoft/page/n360/mode/1up) (printed 225)
 
   > Hence it has come about that the holy days, in their regular course, are called among us by the names of these men
 

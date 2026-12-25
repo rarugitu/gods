@@ -49,10 +49,11 @@ interface Entry {
   readonly text: string;
 }
 
+/** One space for every space, line break and no-break space. */
+const evenSpaces = (text: string): string => text.replace(/\s+/g, " ").trim();
+
 const textOf = (html: string): string =>
-  decodeCharacterReferences(html.replace(/<[^>]*>/g, ""))
-    .replace(/\s+/g, " ")
-    .trim();
+  evenSpaces(decodeCharacterReferences(html.replace(/<[^>]*>/g, "")));
 
 /** Reads the entries of a page; each ends where the next begins, the last with its list. */
 export function readEntries(html: string): Entry[] {
@@ -215,7 +216,11 @@ function expectedFacts(
     );
     facts.set("printing", rows.map((row) => cell(row.printing)).join("; "));
   }
-  return { facts, links: scans.map((scan) => scan.url) };
+  return {
+    // As the texts of the page are read (`textOf`).
+    facts: new Map([...facts].map(([name, text]) => [name, evenSpaces(text)])),
+    links: scans.map((scan) => scan.url),
+  };
 }
 
 /** Compares one page with SOURCES.md; returns what disagrees, in words. */

@@ -44,6 +44,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
   page={page}
   title={view.name}
   about={view.pantheon.name}
+  description={view.description}
   drafts={view.drafts}
   notes={view.notes}
   pantheon={view.pantheon.id}
@@ -83,7 +84,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
       class="lead"
     />
   </div>
-  <Quotes quotes={view.summary.quotes} language={language} />
+  <Quotes quotes={view.summary.quotes} />
 
   <div class="god-facts">
     <dl class="facts">

@@ -118,8 +118,8 @@
       "pl": "Edda poetycka (Bellows)"
     },
     "prose-edda": {
-      "en": "The Younger Edda (Anderson)",
-      "pl": "Edda młodsza (Anderson)"
+      "en": "Prose Edda (Anderson)",
+      "pl": "Edda prozaiczna (Anderson)"
     },
     "edda-lelewel-1807": {
       "en": "Edda (Lelewel, 1807)",
@@ -131,7 +131,7 @@
     },
     "saxo": {
       "en": "Saxo Grammaticus (Elton)",
-      "pl": "Saxo Grammaticus (Elton)"
+      "pl": "Saxo Gramatyk (Elton)"
     },
     "heimskringla-1": {
       "en": "Heimskringla (Laing), vol. 1",
@@ -251,10 +251,22 @@
           "levels": [
             {
               "name": "book",
-              "max": 24
+              "max": 24,
+              "label": {
+                "en": "book",
+                "pl": "ks."
+              }
             },
             {
-              "name": "line"
+              "name": "line",
+              "label": {
+                "en": "line",
+                "pl": "w."
+              },
+              "labelRange": {
+                "en": "lines",
+                "pl": "w."
+              }
             }
           ]
         }
@@ -437,10 +449,22 @@
           "levels": [
             {
               "name": "book",
-              "max": 12
+              "max": 12,
+              "label": {
+                "en": "book",
+                "pl": "ks."
+              }
             },
             {
-              "name": "line"
+              "name": "line",
+              "label": {
+                "en": "line",
+                "pl": "w."
+              },
+              "labelRange": {
+                "en": "lines",
+                "pl": "w."
+              }
             }
           ]
         }
@@ -518,10 +542,22 @@
           "levels": [
             {
               "name": "book",
-              "max": 15
+              "max": 15,
+              "label": {
+                "en": "book",
+                "pl": "ks."
+              }
             },
             {
-              "name": "line"
+              "name": "line",
+              "label": {
+                "en": "line",
+                "pl": "w."
+              },
+              "labelRange": {
+                "en": "lines",
+                "pl": "w."
+              }
             }
           ]
         }
@@ -1144,7 +1180,7 @@
               "max": 9,
               "label": {
                 "en": "book",
-                "pl": "księga"
+                "pl": "ks."
               }
             },
             {
@@ -1290,7 +1326,7 @@
           "id": "genealogies",
           "names": {
             "en": "Fabulae, the opening genealogies",
-            "pl": "Fabulae, genealogie otwierające"
+            "pl": "Fabulae, genealogie wstępne"
           },
           "levels": [
             {

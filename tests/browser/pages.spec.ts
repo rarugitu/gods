@@ -12,14 +12,14 @@ const EXPECTED = [
     code: "en",
     title: "Numina – coming soon",
     tagline:
-      "The gods of Greek, Roman and Norse mythology, with every statement tied to a passage in a public-domain book.",
+      "The gods of Greek, Roman and Norse mythology, with every statement about them tied to a passage in a public-domain book.",
     skip: "Skip to content",
   },
   {
     code: "pl",
     title: "Numina – wkrótce",
     tagline:
-      "Bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde stwierdzenie jest powiązane z fragmentem książki z domeny publicznej.",
+      "Bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde stwierdzenie o nich jest powiązane z fragmentem książki z domeny publicznej.",
     skip: "Przejdź do treści",
   },
 ] as const;

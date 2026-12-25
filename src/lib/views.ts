@@ -16,6 +16,7 @@ import {
   citationParts,
   citationTitles,
   formatCitation,
+  isOurTranslation,
   languagesOf,
   parseInline,
   pathOf,
@@ -29,6 +30,7 @@ import {
 import type {
   Citation,
   CitationParts,
+  CitationWords,
   Claim,
   ContentDoc,
   ContentModel,
@@ -113,10 +115,11 @@ export function titleLanguages(
  */
 export function citationSegments(
   parts: CitationParts,
-  words: { translatedBy: string },
+  words: CitationWords,
   languages: TitleLanguages = {},
+  remark?: string,
 ): CitationSegment[] {
-  const line = formatCitation(parts, words);
+  const line = formatCitation(parts, words, remark);
   const titles = citationTitles(parts)
     .map((title, index) => ({
       ...title,
@@ -157,7 +160,7 @@ export interface QuoteView {
    * breaks of a stored passage are those of the scan and mean nothing.
    */
   readonly lines: readonly string[];
-  /** True for our own translation, which the page marks as ours. */
+  /** True for our own translation, which the citation marks as ours. */
   readonly ours: boolean;
   readonly citation: readonly CitationSegment[];
 }
@@ -206,12 +209,20 @@ export interface DraftNotice {
   readonly shortfalls: readonly Shortfall[];
 }
 
+/** The words the notes and the quotes of a page are printed with. */
+export interface NoteWords extends CitationWords {
+  /** The mark of what rests on sources we translate ourselves. */
+  readonly ourTranslation: string;
+  /** The mark of a quote we translated, though its source is a translation. */
+  readonly ourQuote: string;
+}
+
 export interface ViewOptions {
   readonly model: ContentModel;
   readonly state: SiteState;
   readonly lang: string;
-  /** The word for "translated by" in the language of the page. */
-  readonly translatedBy: string;
+  /** The words around citations, in the language of the page. */
+  readonly words: NoteWords;
   /** The files the build has of every image it shows, by the id of the image. */
   readonly images: ReadonlyMap<string, ServedImage>;
 }
@@ -225,14 +236,14 @@ class PageBuilder {
   readonly isVisible: Visibility;
   readonly notes: NoteView[] = [];
   readonly drafts: DraftNotice[] = [];
-  private readonly words: { translatedBy: string };
+  private readonly words: NoteWords;
 
   constructor(options: ViewOptions) {
     this.model = options.model;
     this.state = options.state;
     this.lang = options.lang;
     this.images = options.images;
-    this.words = { translatedBy: options.translatedBy };
+    this.words = options.words;
     this.isVisible = visibility(options.model, options.state);
   }
 
@@ -256,13 +267,21 @@ class PageBuilder {
     }
   }
 
-  private citation(cite: Citation): CitationSegment[] {
+  private citation(cite: Citation, remark?: string): CitationSegment[] {
     const parts = citationParts(this.model, cite, this.lang);
     return citationSegments(
       parts,
       this.words,
       titleLanguages(this.model, parts, this.lang),
+      remark,
     );
+  }
+
+  /** How a quote in our own translation is marked, beside its citation. */
+  private markOfOurs(cite: Citation): string {
+    return isOurTranslation(this.model, cite.source)
+      ? this.words.ourTranslation
+      : this.words.ourQuote;
   }
 
   private quotesOf(cites: readonly Citation[] | undefined): QuoteView[] {
@@ -278,7 +297,10 @@ class PageBuilder {
             written[i]?.text === undefined
               ? [quote.text]
               : verseLines(quote.text),
-          citation: this.citation(cite),
+          citation: this.citation(
+            cite,
+            quote.ours ? this.markOfOurs(cite) : undefined,
+          ),
         });
       });
     }
@@ -451,6 +473,8 @@ export interface ImageView {
 
 export interface GodView {
   readonly name: string;
+  /** The first sentence of the summary, without links and marks, for the head of the page. */
+  readonly description: string | undefined;
   /** True when the name needs a smaller size to fit (`isLongName`). */
   readonly longName: boolean;
   readonly group: boolean;
@@ -687,8 +711,11 @@ export function godView(doc: LoadedGodPage, options: ViewOptions): GodView {
     };
   });
 
+  const opening = summary.sentences[0]?.nodes.map((node) => node.text).join("");
+
   return {
     name,
+    description: opening?.replace(/\s+/gu, " ").trim(),
     longName: isLongName(name),
     group: doc.type === "group",
     pantheon: {

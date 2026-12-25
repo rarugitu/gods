@@ -39,7 +39,7 @@ Nothing on this sheet is marked for attention.
 |   | English | Polish |
 |---|---|---|
 | <a id="g-aegis--g1"></a>`g1` | The aegis is a thing that <ins>Zeus</ins><sup>→ greek/zeus</sup> bears: it is fearful, gleams brightly and has a shaggy fringe. | Egida to rzecz, którą nosi <ins>Zeus</ins><sup>→ greek/zeus</sup>: budzi grozę, jasno lśni i ma kosmate frędzle. |
-| <a id="g-aegis--g2"></a>`g2` | The smith Hephaestus<sup>→ greek/hephaestus, no page yet</sup> gave it to Zeus for putting warriors to rout. | Kowal Hefajstos<sup>→ greek/hephaestus, no page yet</sup> dał ją Zeusowi, aby zmuszał nią wojowników do ucieczki. |
+| <a id="g-aegis--g2"></a>`g2` | The smith <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> gave it to Zeus for putting warriors to rout. | Kowal <ins>Hefajstos</ins><sup>→ greek/hephaestus</sup> dał ją Zeusowi, aby zmuszał nią wojowników do ucieczki. |
 | <a id="g-aegis--g3"></a>`g3` | In the <em>Iliad</em>, Zeus takes the aegis, thunders and shakes it. | W <em>Iliadzie</em> Zeus bierze egidę, grzmi i potrząsa nią. |
 
 ## <a id="sec-citations"></a>Citations
@@ -48,9 +48,9 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Homer, *Iliad* 15\.307–310, trans. Murray | Homer, *Iliada* 15\.307–310, przeł. Murray |
-| Homer, *Iliad* 17\.593–596, trans. Murray | Homer, *Iliada* 17\.593–596, przeł. Murray |
-| Homer, *Iliad* 17\.626–627, trans. Murray | Homer, *Iliada* 17\.626–627, przeł. Murray |
+| Homer, *Iliad* 15\.307–310, trans. Murray | Homer, *Iliada* 15\.307–310, przeł. Murray (ang.) |
+| Homer, *Iliad* 17\.593–596, trans. Murray | Homer, *Iliada* 17\.593–596, przeł. Murray (ang.) |
+| Homer, *Iliad* 17\.626–627, trans. Murray | Homer, *Iliada* 17\.626–627, przeł. Murray (ang.) |
 
 ## <a id="approval"></a>Approval
 

@@ -178,80 +178,80 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Homer, *Iliad* 21\.342–349, trans. Murray | Homer, *Iliada* 21\.342–349, przeł. Murray |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Hephaestus |
-| Hesiod, *Theogony* 927–929, trans. Evelyn-White | Hezjod, *Teogonia* 927–929, przeł. Evelyn-White |
-| *Homeric Hymns* 20\.1–3, trans. Evelyn-White | *Hymny homeryckie* 20\.1–3, przeł. Evelyn-White |
-| Homer, *Iliad* 18\.473–477, trans. Murray | Homer, *Iliada* 18\.473–477, przeł. Murray |
-| Homer, *Iliad* 18\.473–476, trans. Murray | Homer, *Iliada* 18\.473–476, przeł. Murray |
-| Homer, *Odyssey* 8\.272–275, trans. Murray | Homer, *Odyseja* 8\.272–275, przeł. Murray |
-| Homer, *Iliad* 18\.468–473, trans. Murray | Homer, *Iliada* 18\.468–473, przeł. Murray |
-| Hesiod, *Theogony* 578–580, trans. Evelyn-White | Hezjod, *Teogonia* 578–580, przeł. Evelyn-White |
-| Hesiod, *Theogony* 945–946, trans. Evelyn-White | Hezjod, *Teogonia* 945–946, przeł. Evelyn-White |
-| Homer, *Iliad* 14\.329–341, trans. Murray | Homer, *Iliada* 14\.329–341, przeł. Murray |
-| Homer, *Iliad* 18\.382–392, trans. Murray | Homer, *Iliada* 18\.382–392, przeł. Murray |
-| Homer, *Odyssey* 8\.308–320, trans. Murray | Homer, *Odyseja* 8\.308–320, przeł. Murray |
-| Apollodorus, *The Library* 3\.14.6, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.6, przeł. Frazer |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Erichthonius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Erichthonius |
-| Apollodorus, *The Library* 3\.16.1, trans. Frazer | Apollodoros, *Biblioteka* 3\.16.1, przeł. Frazer |
-| Homer, *Iliad* 1\.606–608, trans. Murray | Homer, *Iliada* 1\.606–608, przeł. Murray |
-| Homer, *Iliad* 18\.614–617, trans. Murray | Homer, *Iliada* 18\.614–617, przeł. Murray |
-| Homer, *Iliad* 19\.10–18, trans. Murray | Homer, *Iliada* 19\.10–18, przeł. Murray |
-| Homer, *Odyssey* 8\.266–275, trans. Murray | Homer, *Odyseja* 8\.266–275, przeł. Murray |
-| Homer, *Odyssey* 8\.296–299, trans. Murray | Homer, *Odyseja* 8\.296–299, przeł. Murray |
-| Homer, *Iliad* 18\.391–397, trans. Murray | Homer, *Iliada* 18\.391–397, przeł. Murray |
-| Homer, *Iliad* 18\.391–399, trans. Murray | Homer, *Iliada* 18\.391–399, przeł. Murray |
-| Homer, *Iliad* 18\.428–433, trans. Murray | Homer, *Iliada* 18\.428–433, przeł. Murray |
-| Homer, *Iliad* 18\.398–405, trans. Murray | Homer, *Iliada* 18\.398–405, przeł. Murray |
-| *Homeric Hymns* 3\.309–318, trans. Evelyn-White | *Hymny homeryckie* 3\.309–318, przeł. Evelyn-White |
-| Homer, *Iliad* 1\.568–583, trans. Murray | Homer, *Iliada* 1\.568–583, przeł. Murray |
-| Homer, *Iliad* 1\.571–591, trans. Murray | Homer, *Iliada* 1\.571–591, przeł. Murray |
-| Homer, *Iliad* 1\.571–593, trans. Murray | Homer, *Iliada* 1\.571–593, przeł. Murray |
-| Homer, *Iliad* 1\.592–594, trans. Murray | Homer, *Iliada* 1\.592–594, przeł. Murray |
-| Homer, *Iliad* 1\.595–600, trans. Murray | Homer, *Iliada* 1\.595–600, przeł. Murray |
-| Homer, *Iliad* 18\.369–377, trans. Murray | Homer, *Iliada* 18\.369–377, przeł. Murray |
-| Homer, *Iliad* 18\.416–422, trans. Murray | Homer, *Iliada* 18\.416–422, przeł. Murray |
-| Homer, *Iliad* 18\.457–461, trans. Murray | Homer, *Iliada* 18\.457–461, przeł. Murray |
-| Homer, *Iliad* 18\.462–467, trans. Murray | Homer, *Iliada* 18\.462–467, przeł. Murray |
-| Homer, *Iliada* 18\.467–470, trans. Dmochowski | Homer, *Iliada* 18\.467–470, przeł. Dmochowski |
-| Homer, *Iliad* 18\.468–477, trans. Murray | Homer, *Iliada* 18\.468–477, przeł. Murray |
-| Homer, *Iliad* 18\.473–491, trans. Murray | Homer, *Iliada* 18\.473–491, przeł. Murray |
-| Homer, *Iliad* 18\.609–617, trans. Murray | Homer, *Iliada* 18\.609–617, przeł. Murray |
-| Homer, *Iliad* 18\.421–425, trans. Murray | Homer, *Iliada* 18\.421–425, przeł. Murray |
-| Homer, *Iliad* 20\.19–37, trans. Murray | Homer, *Iliada* 20\.19–37, przeł. Murray |
-| Homer, *Iliad* 21\.326–338, trans. Murray | Homer, *Iliada* 21\.326–338, przeł. Murray |
-| Homer, *Iliad* 21\.379–380, trans. Murray | Homer, *Iliada* 21\.379–380, przeł. Murray |
-| Homer, *Iliad* 21\.342–365, trans. Murray | Homer, *Iliada* 21\.342–365, przeł. Murray |
-| Homer, *Iliad* 21\.367–376, trans. Murray | Homer, *Iliada* 21\.367–376, przeł. Murray |
-| Homer, *Iliad* 21\.377–381, trans. Murray | Homer, *Iliada* 21\.377–381, przeł. Murray |
-| Homer, *Odyssey* 8\.262–269, trans. Murray | Homer, *Odyseja* 8\.262–269, przeł. Murray |
-| Homer, *Odyssey* 8\.270–272, trans. Murray | Homer, *Odyseja* 8\.270–272, przeł. Murray |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, Helios | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Helios |
-| Homer, *Odyssey* 8\.272–281, trans. Murray | Homer, *Odyseja* 8\.272–281, przeł. Murray |
-| Homer, *Odyssey* 8\.282–299, trans. Murray | Homer, *Odyseja* 8\.282–299, przeł. Murray |
-| Homer, *Odyssey* 8\.267–268, trans. Murray | Homer, *Odyseja* 8\.267–268, przeł. Murray |
-| Homer, *Odyssey* 8\.297–309, trans. Murray | Homer, *Odyseja* 8\.297–309, przeł. Murray |
-| Homer, *Odyssey* 8\.306–320, trans. Murray | Homer, *Odyseja* 8\.306–320, przeł. Murray |
-| Homer, *Odyssey* 8\.326–332, trans. Murray | Homer, *Odyseja* 8\.326–332, przeł. Murray |
-| Homer, *Odyseja* 8 p. 214, trans. Siemieński | Homer, *Odyseja* 8 p. 214, przeł. Siemieński |
-| Homer, *Odyssey* 8\.354–362, trans. Murray | Homer, *Odyseja* 8\.354–362, przeł. Murray |
-| *Homeric Hymns* 20\.1–4, trans. Evelyn-White | *Hymny homeryckie* 20\.1–4, przeł. Evelyn-White |
-| Hesiod, *Works and Days* 57–71, trans. Evelyn-White | Hezjod, *Prace i dni* 57–71, przeł. Evelyn-White |
-| Hesiod, *Works and Days* 80–82, trans. Evelyn-White | Hezjod, *Prace i dni* 80–82, przeł. Evelyn-White |
-| Apollodorus, *The Library* 1\.7.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.7.1, przeł. Frazer |
-| Apollodorus, *The Library* 1\.3.5, trans. Frazer | Apollodoros, *Biblioteka* 1\.3.5, przeł. Frazer |
-| Homer, *Iliad* 1\.1–2, trans. Murray | Homer, *Iliada* 1\.1–2, przeł. Murray |
-| Homer, *Iliad* 18\.428–437, trans. Murray | Homer, *Iliada* 18\.428–437, przeł. Murray |
-| Homer, *Iliad* 18\.438–440, trans. Murray | Homer, *Iliada* 18\.438–440, przeł. Murray |
-| Homer, *Iliad* 20\.1–3, trans. Murray | Homer, *Iliada* 20\.1–3, przeł. Murray |
-| Apollodorus, *The Library* 3\.12.5, trans. Frazer | Apollodoros, *Biblioteka* 3\.12.5, przeł. Frazer |
-| Apollodorus, *Epitome* 5\.3, trans. Frazer | Apollodoros, *Epitome* 5\.3, przeł. Frazer |
+| Homer, *Iliad* 21\.342–349, trans. Murray | Homer, *Iliada* 21\.342–349, przeł. Murray (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Hephaestus |
+| Hesiod, *Theogony* 927–929, trans. Evelyn-White | Hezjod, *Teogonia* 927–929, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 20\.1–3, trans. Evelyn-White | *Hymny homeryckie* 20\.1–3, przeł. Evelyn-White (ang.) |
+| Homer, *Iliad* 18\.473–477, trans. Murray | Homer, *Iliada* 18\.473–477, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.473–476, trans. Murray | Homer, *Iliada* 18\.473–476, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.272–275, trans. Murray | Homer, *Odyseja* 8\.272–275, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.468–473, trans. Murray | Homer, *Iliada* 18\.468–473, przeł. Murray (ang.) |
+| Hesiod, *Theogony* 578–580, trans. Evelyn-White | Hezjod, *Teogonia* 578–580, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 945–946, trans. Evelyn-White | Hezjod, *Teogonia* 945–946, przeł. Evelyn-White (ang.) |
+| Homer, *Iliad* 14\.329–341, trans. Murray | Homer, *Iliada* 14\.329–341, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.382–392, trans. Murray | Homer, *Iliada* 18\.382–392, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.308–320, trans. Murray | Homer, *Odyseja* 8\.308–320, przeł. Murray (ang.) |
+| Apollodorus, *The Library* 3\.14.6, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.6, przeł. Frazer (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Erichthonius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Erichthonius |
+| Apollodorus, *The Library* 3\.16.1, trans. Frazer | Apollodoros, *Biblioteka* 3\.16.1, przeł. Frazer (ang.) |
+| Homer, *Iliad* 1\.606–608, trans. Murray | Homer, *Iliada* 1\.606–608, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.614–617, trans. Murray | Homer, *Iliada* 18\.614–617, przeł. Murray (ang.) |
+| Homer, *Iliad* 19\.10–18, trans. Murray | Homer, *Iliada* 19\.10–18, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.266–275, trans. Murray | Homer, *Odyseja* 8\.266–275, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.296–299, trans. Murray | Homer, *Odyseja* 8\.296–299, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.391–397, trans. Murray | Homer, *Iliada* 18\.391–397, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.391–399, trans. Murray | Homer, *Iliada* 18\.391–399, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.428–433, trans. Murray | Homer, *Iliada* 18\.428–433, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.398–405, trans. Murray | Homer, *Iliada* 18\.398–405, przeł. Murray (ang.) |
+| *Homeric Hymns* 3\.309–318, trans. Evelyn-White | *Hymny homeryckie* 3\.309–318, przeł. Evelyn-White (ang.) |
+| Homer, *Iliad* 1\.568–583, trans. Murray | Homer, *Iliada* 1\.568–583, przeł. Murray (ang.) |
+| Homer, *Iliad* 1\.571–591, trans. Murray | Homer, *Iliada* 1\.571–591, przeł. Murray (ang.) |
+| Homer, *Iliad* 1\.571–593, trans. Murray | Homer, *Iliada* 1\.571–593, przeł. Murray (ang.) |
+| Homer, *Iliad* 1\.592–594, trans. Murray | Homer, *Iliada* 1\.592–594, przeł. Murray (ang.) |
+| Homer, *Iliad* 1\.595–600, trans. Murray | Homer, *Iliada* 1\.595–600, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.369–377, trans. Murray | Homer, *Iliada* 18\.369–377, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.416–422, trans. Murray | Homer, *Iliada* 18\.416–422, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.457–461, trans. Murray | Homer, *Iliada* 18\.457–461, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.462–467, trans. Murray | Homer, *Iliada* 18\.462–467, przeł. Murray (ang.) |
+| Homer, *Iliada*, book 18, lines 467–470, trans. Dmochowski (Polish) | Homer, *Iliada*, ks. 18, w. 467–470, przeł. Dmochowski |
+| Homer, *Iliad* 18\.468–477, trans. Murray | Homer, *Iliada* 18\.468–477, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.473–491, trans. Murray | Homer, *Iliada* 18\.473–491, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.609–617, trans. Murray | Homer, *Iliada* 18\.609–617, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.421–425, trans. Murray | Homer, *Iliada* 18\.421–425, przeł. Murray (ang.) |
+| Homer, *Iliad* 20\.19–37, trans. Murray | Homer, *Iliada* 20\.19–37, przeł. Murray (ang.) |
+| Homer, *Iliad* 21\.326–338, trans. Murray | Homer, *Iliada* 21\.326–338, przeł. Murray (ang.) |
+| Homer, *Iliad* 21\.379–380, trans. Murray | Homer, *Iliada* 21\.379–380, przeł. Murray (ang.) |
+| Homer, *Iliad* 21\.342–365, trans. Murray | Homer, *Iliada* 21\.342–365, przeł. Murray (ang.) |
+| Homer, *Iliad* 21\.367–376, trans. Murray | Homer, *Iliada* 21\.367–376, przeł. Murray (ang.) |
+| Homer, *Iliad* 21\.377–381, trans. Murray | Homer, *Iliada* 21\.377–381, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.262–269, trans. Murray | Homer, *Odyseja* 8\.262–269, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.270–272, trans. Murray | Homer, *Odyseja* 8\.270–272, przeł. Murray (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Helios | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Helios |
+| Homer, *Odyssey* 8\.272–281, trans. Murray | Homer, *Odyseja* 8\.272–281, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.282–299, trans. Murray | Homer, *Odyseja* 8\.282–299, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.267–268, trans. Murray | Homer, *Odyseja* 8\.267–268, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.297–309, trans. Murray | Homer, *Odyseja* 8\.297–309, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.306–320, trans. Murray | Homer, *Odyseja* 8\.306–320, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.326–332, trans. Murray | Homer, *Odyseja* 8\.326–332, przeł. Murray (ang.) |
+| Homer, *Odyseja*, book 8, p. 214, trans. Siemieński (Polish) | Homer, *Odyseja*, pieśń 8, s. 214, przeł. Siemieński |
+| Homer, *Odyssey* 8\.354–362, trans. Murray | Homer, *Odyseja* 8\.354–362, przeł. Murray (ang.) |
+| *Homeric Hymns* 20\.1–4, trans. Evelyn-White | *Hymny homeryckie* 20\.1–4, przeł. Evelyn-White (ang.) |
+| Hesiod, *Works and Days* 57–71, trans. Evelyn-White | Hezjod, *Prace i dni* 57–71, przeł. Evelyn-White (ang.) |
+| Hesiod, *Works and Days* 80–82, trans. Evelyn-White | Hezjod, *Prace i dni* 80–82, przeł. Evelyn-White (ang.) |
+| Apollodorus, *The Library* 1\.7.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.7.1, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 1\.3.5, trans. Frazer | Apollodoros, *Biblioteka* 1\.3.5, przeł. Frazer (ang.) |
+| Homer, *Iliad* 1\.1–2, trans. Murray | Homer, *Iliada* 1\.1–2, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.428–437, trans. Murray | Homer, *Iliada* 18\.428–437, przeł. Murray (ang.) |
+| Homer, *Iliad* 18\.438–440, trans. Murray | Homer, *Iliada* 18\.438–440, przeł. Murray (ang.) |
+| Homer, *Iliad* 20\.1–3, trans. Murray | Homer, *Iliada* 20\.1–3, przeł. Murray (ang.) |
+| Apollodorus, *The Library* 3\.12.5, trans. Frazer | Apollodoros, *Biblioteka* 3\.12.5, przeł. Frazer (ang.) |
+| Apollodorus, *Epitome* 5\.3, trans. Frazer | Apollodoros, *Epitome* 5\.3, przeł. Frazer (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`arms-4`](#st-arms-4)
 
-Homer, *Iliada* 18\.467–470, przeł. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 188](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=188) (printed 181)
+Homer, *Iliada*, ks. 18, w. 467–470, przeł. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 188](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=188) (printed 181)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 
@@ -264,7 +264,7 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 
 #### <a id="quote-2"></a>Quote 2, on [`net-7`](#st-net-7)
 
-Homer, *Odyseja* 8 p. 214, przeł. Siemieński<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 227](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=227) (printed 214)
+Homer, *Odyseja*, pieśń 8, s. 214, przeł. Siemieński<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 227](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=227) (printed 214)
 
 Shown on the Polish page **as it stands** in the library's text:
 
@@ -274,7 +274,7 @@ Shown on the Polish page **as it stands** in the library's text:
 
 #### <a id="quote-3"></a>Quote 3, on [`crafts-1`](#st-crafts-1)
 
-*Hymny homeryckie* 20\.1–4, przeł. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 503](https://archive.org/details/hesiodhomerichym00hesi_0/page/n502/mode/1up) (printed 447)
+*Hymny homeryckie* 20\.1–4, przeł. Evelyn-White (ang.)<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 503](https://archive.org/details/hesiodhomerichym00hesi_0/page/n502/mode/1up) (printed 447)
 
 **Our own translation**, marked as ours on the page. The passage as the library has it:
 

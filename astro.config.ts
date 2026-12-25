@@ -72,6 +72,7 @@ function contentInDev(): AstroIntegration {
         const watched = [
           join(settings.contentRoot, "content") + sep,
           join(settings.contentRoot, "docs", "SOURCES.md"),
+          join(settings.contentRoot, "sources", "passages", "schemes.json"),
           join(root, "src", "i18n") + sep,
           join(root, "site.config.json"),
         ];

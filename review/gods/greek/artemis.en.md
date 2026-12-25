@@ -106,7 +106,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 89.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Eileithyia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 20](https://archive.org/details/dictionaryofgree02smituoft/page/n19/mode/1up) (printed 6)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Eileithyia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 20](https://archive.org/details/dictionaryofgree02smituoft/page/n19/mode/1up) (printed 6)
 
   > Artemis was believed to avert evil, and to protect what was young and tender, and sometimes she even assisted women in labour.
 
@@ -144,7 +144,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 257.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
 
   > Her attributes are the bow, quiver, and arrows, or a spear, stags, and dogs.
 
@@ -162,7 +162,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 509.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
 
   > Her attributes are the bow, quiver, and arrows, or a spear, stags, and dogs.
 
@@ -214,7 +214,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Diana<sup>→ roman/diana</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
 
   > The Romans iden- tified their goddess Diana with the Greek Artemis
 

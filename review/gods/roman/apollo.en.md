@@ -331,7 +331,7 @@ Name forms that carry a citation:
 
 <strong>Counterparts: Apollo<sup>→ greek/apollo</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > The Romans be- came acquainted with this divinity through the Greeks, and adopted all their notions and ideas about him from the latter people.
 
@@ -397,7 +397,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, the early Romans show no trace of his worship and came to know him through the Greeks.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > In the religion of the early Romans there is no trace of the worship of Apollo. The Romans be- came acquainted with this divinity through the Greeks
 
@@ -529,7 +529,7 @@ Name forms that carry a citation:
 
   **Shown on the English page** as it stands.
 
-- Ovid, *Przemiany* 1\.568–570, trans. Kiciński<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 92](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=92) (printed 41)
+- Ovid, *Przemiany*, book 1, lines 568–570, trans. Kiciński (Polish)<br>source `przemiany` · rank 12 · group A · volume `przemiany-1` · [scan page 92](https://polona.pl/item-view/fc4b7fed-751d-40d6-9929-72f4461191d7?page=92) (printed 41)
 
   > Kiedy nie możesz Dafne zostać moją zoną, Będziesz choć drzewem mojem; twym liściem uwieńczę Kołczany, łuki, liry, i skronie młodzieńcze.
 
@@ -831,7 +831,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
 <strong>Smith's <em>Dictionary</em> tells that Daphne, pursued by Apollo, prays to her mother, the Earth, who takes her in and creates the laurel to console him.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Daphne<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 957](https://archive.org/details/dictionaryofgre01smituoft/page/n956/mode/1up) (printed 939)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Daphne<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 957](https://archive.org/details/dictionaryofgre01smituoft/page/n956/mode/1up) (printed 939)
 
   > loved and pursued by Apollo
 
@@ -841,7 +841,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
   ✅ Found word for word on scan page 957.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Gaea<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 209](https://archive.org/details/dictionaryofgree02smituoft/page/n208/mode/1up) (printed 195)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Gaea<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 209](https://archive.org/details/dictionaryofgree02smituoft/page/n208/mode/1up) (printed 195)
 
   > the personification of the earth
 
@@ -859,7 +859,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
 <strong>His worship in Rome is first heard of, says Smith's <em>Dictionary</em>, when a temple was raised in the 5th century BC to avert a plague.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > But the first time that we hear of the worship of Apollo at Rome is in the year b. c. 430, when, for the purpose of averting a plague, a temple was raised to him
 
@@ -905,7 +905,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
   ✅ Found word for word on scan page 123.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Augustus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augustus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
 
   > AUGUSTUS, the first emperor of the Roman empire
 
@@ -917,7 +917,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
 <strong>According to Smith's <em>Dictionary</em>, Augustus dedicated a temple to him on the Palatine, a hill in Rome, in memory of that battle.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Palatinus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 105](https://archive.org/details/dictionaryofgree03smituoft/page/n104/mode/1up) (printed 93)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Palatinus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 105](https://archive.org/details/dictionaryofgree03smituoft/page/n104/mode/1up) (printed 93)
 
   > a surname of Apollo at Rome, where Augustus, in commemoration of the battle of Actium, dedicated a temple to the god on the Pala- tine hill
 
@@ -955,7 +955,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
 <strong>According to Smith's <em>Dictionary</em>, the <em>ludi Apollinares</em><sup>la</sup>, games in honour of Apollo, were founded in 212 BC.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > in b. c. 212, the ludi ApoUinares were instituted in honour of Apollo
 

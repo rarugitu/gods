@@ -97,9 +97,9 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-theft-1"></a>`theft-1` | Thor wakes and finds that his hammer has been stolen. | Thor budzi się i odkrywa, że skradziono mu młot. |
-| <a id="st-theft-2"></a>`theft-2` | <ins>Loki</ins><sup>→ norse/loki</sup> flies to the land of the giants in the feather-dress of the goddess <ins>Freyja</ins><sup>→ norse/freyja</sup>. | Loki<sup>→ norse/loki, not in Polish yet</sup> leci do krainy olbrzymów w szacie z piór, która należy do bogini <ins>Frei</ins><sup>→ norse/freyja</sup>. |
+| <a id="st-theft-2"></a>`theft-2` | <ins>Loki</ins><sup>→ norse/loki</sup> flies to the land of the giants in the feather-dress of the goddess <ins>Freyja</ins><sup>→ norse/freyja</sup>. | <ins>Loki</ins><sup>→ norse/loki</sup> leci do krainy olbrzymów w szacie z piór, która należy do bogini <ins>Frei</ins><sup>→ norse/freyja</sup>. |
 | <a id="st-theft-3"></a>`theft-3` | Thrym, the king of the giants, has hidden the hammer in the earth and will return it only for Freyja as his wife. | Thrym, król olbrzymów, ukrył młot w ziemi i odda go tylko wtedy, gdy dostanie Freję za żonę. |
-| <a id="st-theft-4"></a>`theft-4` | When Freyja angrily refuses, the god <ins>Heimdall</ins><sup>→ norse/heimdall</sup> advises dressing Thor as the bride. | Gdy Freja gniewnie odmawia, bóg Heimdall<sup>→ norse/heimdall, not in Polish yet</sup> radzi przebrać Thora za pannę młodą. |
+| <a id="st-theft-4"></a>`theft-4` | When Freyja angrily refuses, the god <ins>Heimdall</ins><sup>→ norse/heimdall</sup> advises dressing Thor as the bride. | Gdy Freja gniewnie odmawia, bóg <ins>Heimdall</ins><sup>→ norse/heimdall</sup> radzi przebrać Thora za pannę młodą. |
 | <a id="st-theft-5"></a>`theft-5` | Thor fears that the gods will call him unmanly, but Loki warns that without the hammer the giants will live in <ins>Asgard</ins><sup>→ glossary:asgard</sup>. | Thor boi się, że bogowie nazwą go niemęskim, ale Loki ostrzega, że jeśli zabraknie młota, w <ins>Asgardzie</ins><sup>→ glossary:asgard</sup> zamieszkają olbrzymi. |
 | <a id="st-theft-6"></a>`theft-6` | At the feast Thor eats an ox and eight salmon, and Thrym says that he never saw a bride eat so much. | Na uczcie Thor zjada wołu i osiem łososi, a Thrym mówi, że nigdy nie widział, by panna młoda tyle jadła. |
 | <a id="st-theft-7"></a>`theft-7` | Loki, who has come as the bride's maid, answers that Freyja has eaten nothing for eight nights out of longing. | Loki, który przybył jako służąca panny młodej, odpowiada, że Freja z tęsknoty nic nie jadła przez osiem nocy. |
@@ -110,7 +110,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-kettle-1"></a>`kettle-1` | The giant Aegir has to give the gods a feast, and he asks Thor to bring a kettle for the ale. | Olbrzym Aegir musi urządzić bogom ucztę i prosi Thora, by przyniósł kocioł na piwo. |
-| <a id="st-kettle-2"></a>`kettle-2` | The god <ins>Tyr</ins><sup>→ norse/tyr</sup> says that his father, the giant Hymir, has a kettle a mile deep. | Bóg Tyr<sup>→ norse/tyr, not in Polish yet</sup> mówi, że jego ojciec, olbrzym Hymir, ma kocioł głęboki na milę. |
+| <a id="st-kettle-2"></a>`kettle-2` | The god <ins>Tyr</ins><sup>→ norse/tyr</sup> says that his father, the giant Hymir, has a kettle a mile deep. | Bóg <ins>Tyr</ins><sup>→ norse/tyr</sup> mówi, że jego ojciec, olbrzym Hymir, ma kocioł głęboki na milę. |
 | <a id="st-kettle-3"></a>`kettle-3` | Thor and Tyr go to Hymir's hall, and Thor rows out to sea with the giant. | Thor i Tyr udają się do dworu Hymira, a Thor wypływa z olbrzymem na morze łodzią wiosłową. |
 | <a id="st-kettle-4"></a>`kettle-4` | Thor puts the head of an ox on his hook, and the Midgard serpent, which surrounds the whole earth, takes the bait. | Thor nabija na hak głowę wołu, a wąż Midgardu, który otacza całą ziemię, chwyta przynętę. |
 | <a id="st-kettle-5"></a>`kettle-5` | Thor pulls it up to the boat and strikes its head with his hammer, but it sinks back into the sea. | Thor podciąga węża do łodzi i uderza go młotem w głowę, ale wąż znów pogrąża się w morzu. |
@@ -186,79 +186,79 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
-| Saxo Grammaticus, *Danish History* 8 p. 349–350, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 8 p. 349–350, przeł. Elton |
-| *The Poetic Edda (Bellows)*, p. 12 | *Edda poetycka (Bellows)*, p. 12 |
-| *Poetic Edda*, Harbarthsljoth 9, trans. Bellows | *Edda poetycka*, Harbarthsljoth 9, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 21, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 21, przeł. Anderson |
-| *Poetic Edda*, Hymiskvitha 23–24, trans. Bellows | *Edda poetycka*, Hymiskvitha 23–24, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 57, trans. Bellows | *Edda poetycka*, Lokasenna 57, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 1, trans. Bellows | *Edda poetycka*, Thrymskvitha 1, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 37, przeł. Anderson |
-| *Poetic Edda*, Voluspo 32, trans. Bellows | *Edda poetycka*, Voluspo 32, przeł. Bellows |
-| *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 173, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 173, przeł. Anderson |
-| *Poetic Edda*, Hymiskvitha 35, trans. Bellows | *Edda poetycka*, Hymiskvitha 35, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 58, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 183, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 183, przeł. Anderson |
+| Saxo Grammaticus, *Danish History*, book 8, pp. 349–350, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 8, s. 349–350, przeł. Elton (ang.) |
+| *The Poetic Edda (Bellows)*, p. 12 | *Edda poetycka (Bellows)*, s. 12 |
+| *Poetic Edda*, Harbarthsljoth 9, trans. Bellows | *Edda poetycka*, Harbarthsljoth 9, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 21, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 21, przeł. Anderson (ang.) |
+| *Poetic Edda*, Hymiskvitha 23–24, trans. Bellows | *Edda poetycka*, Hymiskvitha 23–24, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 57, trans. Bellows | *Edda poetycka*, Lokasenna 57, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 1, trans. Bellows | *Edda poetycka*, Thrymskvitha 1, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 37, przeł. Anderson (ang.) |
+| *Poetic Edda*, Voluspo 32, trans. Bellows | *Edda poetycka*, Voluspo 32, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 173, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 173, przeł. Anderson (ang.) |
+| *Poetic Edda*, Hymiskvitha 35, trans. Bellows | *Edda poetycka*, Hymiskvitha 35, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 58, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 183, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 183, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 4 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 4 (przekład własny) |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson |
-| *Poetic Edda*, Harbarthsljoth 22–23, trans. Bellows | *Edda poetycka*, Harbarthsljoth 22–23, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 18–33, trans. Bellows | *Edda poetycka*, Thrymskvitha 18–33, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 2, trans. Bellows | *Edda poetycka*, Thrymskvitha 2, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 56, przeł. Anderson |
-| *The Younger Edda (Anderson)*, p. 286 | *Edda młodsza (Anderson)*, p. 286 |
-| *Poetic Edda*, Thrymskvitha 1–2, trans. Bellows | *Edda poetycka*, Thrymskvitha 1–2, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 174 | *Edda poetycka (Bellows)*, p. 174 |
-| *Poetic Edda*, Thrymskvitha 3–4, trans. Bellows | *Edda poetycka*, Thrymskvitha 3–4, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 7–10, trans. Bellows | *Edda poetycka*, Thrymskvitha 7–10, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 12–15, trans. Bellows | *Edda poetycka*, Thrymskvitha 12–15, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 16–17, trans. Bellows | *Edda poetycka*, Thrymskvitha 16–17, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 24–25, trans. Bellows | *Edda poetycka*, Thrymskvitha 24–25, przeł. Bellows |
-| *Edda (1828)*, p. 44, trans. Brodziński | *Edda (1828)*, p. 44, przeł. Brodziński |
-| *Poetic Edda*, Thrymskvitha 20, trans. Bellows | *Edda poetycka*, Thrymskvitha 20, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 26, trans. Bellows | *Edda poetycka*, Thrymskvitha 26, przeł. Bellows |
-| *Poetic Edda*, Thrymskvitha 30–33, trans. Bellows | *Edda poetycka*, Thrymskvitha 30–33, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 176 | *Edda poetycka (Bellows)*, p. 176 |
-| *Poetic Edda*, Hymiskvitha 1–3, trans. Bellows | *Edda poetycka*, Hymiskvitha 1–3, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 140 | *Edda poetycka (Bellows)*, p. 140 |
-| *Poetic Edda*, Hymiskvitha 4–5, trans. Bellows | *Edda poetycka*, Hymiskvitha 4–5, przeł. Bellows |
-| *Poetic Edda*, Hymiskvitha 10, trans. Bellows | *Edda poetycka*, Hymiskvitha 10, przeł. Bellows |
-| *Poetic Edda*, Hymiskvitha 6–7, trans. Bellows | *Edda poetycka*, Hymiskvitha 6–7, przeł. Bellows |
-| *Poetic Edda*, Hymiskvitha 17–24, trans. Bellows | *Edda poetycka*, Hymiskvitha 17–24, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 145 | *Edda poetycka (Bellows)*, p. 145 |
-| *Poetic Edda*, Hymiskvitha 24–25, trans. Bellows | *Edda poetycka*, Hymiskvitha 24–25, przeł. Bellows |
-| *Edda (1828)*, p. 48, trans. Lelewel | *Edda (1828)*, p. 48, przeł. Lelewel |
-| *Poetic Edda*, Hymiskvitha 33–35, trans. Bellows | *Edda poetycka*, Hymiskvitha 33–35, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 148 | *Edda poetycka (Bellows)*, p. 148 |
-| *Poetic Edda*, Hymiskvitha 36–37, trans. Bellows | *Edda poetycka*, Hymiskvitha 36–37, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 149 | *Edda poetycka (Bellows)*, p. 149 |
-| *Poetic Edda*, Hymiskvitha 40, trans. Bellows | *Edda poetycka*, Hymiskvitha 40, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 45–46, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 45–46, przeł. Anderson |
-| *The Poetic Edda (Bellows)*, p. 179 | *Edda poetycka (Bellows)*, p. 179 |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 46, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 46, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 47, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 47, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 48, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 48, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 170, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 170, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 170–171, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 170–171, przeł. Anderson |
-| *Poetic Edda*, Harbarthsljoth 15, trans. Bellows | *Edda poetycka*, Harbarthsljoth 15, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 171, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 171, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 172, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 172, przeł. Anderson |
-| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 172–174, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, p. 172–174, przeł. Anderson |
-| *Poetic Edda*, Voluspo 55, trans. Bellows | *Edda poetycka*, Voluspo 55, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson |
-| *Poetic Edda*, Voluspo 56, trans. Bellows | *Edda poetycka*, Voluspo 56, przeł. Bellows |
-| *Poetic Edda*, Vafthruthnismol 51, trans. Bellows | *Edda poetycka*, Vafthruthnismol 51, przeł. Bellows |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 49, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 49, przeł. Anderson |
-| *Poetic Edda*, Lokasenna 58, trans. Bellows | *Edda poetycka*, Lokasenna 58, przeł. Bellows |
-| *The Poetic Edda (Bellows)*, p. 170 | *Edda poetycka (Bellows)*, p. 170 |
-| Saxo Grammaticus, *Danish History* 3 p. 88, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 3 p. 88, przeł. Elton |
-| Saxo Grammaticus, *Danish History* 6 p. 225, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 6 p. 225, przeł. Elton |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson (ang.) |
+| *Poetic Edda*, Harbarthsljoth 22–23, trans. Bellows | *Edda poetycka*, Harbarthsljoth 22–23, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 18–33, trans. Bellows | *Edda poetycka*, Thrymskvitha 18–33, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 2, trans. Bellows | *Edda poetycka*, Thrymskvitha 2, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 56, przeł. Anderson (ang.) |
+| *Prose Edda (Anderson)*, p. 286 | *Edda prozaiczna (Anderson)*, s. 286 |
+| *Poetic Edda*, Thrymskvitha 1–2, trans. Bellows | *Edda poetycka*, Thrymskvitha 1–2, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 174 | *Edda poetycka (Bellows)*, s. 174 |
+| *Poetic Edda*, Thrymskvitha 3–4, trans. Bellows | *Edda poetycka*, Thrymskvitha 3–4, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 7–10, trans. Bellows | *Edda poetycka*, Thrymskvitha 7–10, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 12–15, trans. Bellows | *Edda poetycka*, Thrymskvitha 12–15, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 16–17, trans. Bellows | *Edda poetycka*, Thrymskvitha 16–17, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 24–25, trans. Bellows | *Edda poetycka*, Thrymskvitha 24–25, przeł. Bellows (ang.) |
+| *Edda (1828)*, p. 44, trans. Brodziński (Polish) | *Edda (1828)*, s. 44, przeł. Brodziński |
+| *Poetic Edda*, Thrymskvitha 20, trans. Bellows | *Edda poetycka*, Thrymskvitha 20, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 26, trans. Bellows | *Edda poetycka*, Thrymskvitha 26, przeł. Bellows (ang.) |
+| *Poetic Edda*, Thrymskvitha 30–33, trans. Bellows | *Edda poetycka*, Thrymskvitha 30–33, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 176 | *Edda poetycka (Bellows)*, s. 176 |
+| *Poetic Edda*, Hymiskvitha 1–3, trans. Bellows | *Edda poetycka*, Hymiskvitha 1–3, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 140 | *Edda poetycka (Bellows)*, s. 140 |
+| *Poetic Edda*, Hymiskvitha 4–5, trans. Bellows | *Edda poetycka*, Hymiskvitha 4–5, przeł. Bellows (ang.) |
+| *Poetic Edda*, Hymiskvitha 10, trans. Bellows | *Edda poetycka*, Hymiskvitha 10, przeł. Bellows (ang.) |
+| *Poetic Edda*, Hymiskvitha 6–7, trans. Bellows | *Edda poetycka*, Hymiskvitha 6–7, przeł. Bellows (ang.) |
+| *Poetic Edda*, Hymiskvitha 17–24, trans. Bellows | *Edda poetycka*, Hymiskvitha 17–24, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 145 | *Edda poetycka (Bellows)*, s. 145 |
+| *Poetic Edda*, Hymiskvitha 24–25, trans. Bellows | *Edda poetycka*, Hymiskvitha 24–25, przeł. Bellows (ang.) |
+| *Edda (1828)*, p. 48, trans. Lelewel (Polish) | *Edda (1828)*, s. 48, przeł. Lelewel |
+| *Poetic Edda*, Hymiskvitha 33–35, trans. Bellows | *Edda poetycka*, Hymiskvitha 33–35, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 148 | *Edda poetycka (Bellows)*, s. 148 |
+| *Poetic Edda*, Hymiskvitha 36–37, trans. Bellows | *Edda poetycka*, Hymiskvitha 36–37, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 149 | *Edda poetycka (Bellows)*, s. 149 |
+| *Poetic Edda*, Hymiskvitha 40, trans. Bellows | *Edda poetycka*, Hymiskvitha 40, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 45–46, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 45–46, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 179 | *Edda poetycka (Bellows)*, s. 179 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 46, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 46, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 47, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 47, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 48, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 48, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 170, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 170, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 170–171, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 170–171, przeł. Anderson (ang.) |
+| *Poetic Edda*, Harbarthsljoth 15, trans. Bellows | *Edda poetycka*, Harbarthsljoth 15, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 171, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 171, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 172, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 172, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, pp. 172–174, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 172–174, przeł. Anderson (ang.) |
+| *Poetic Edda*, Voluspo 55, trans. Bellows | *Edda poetycka*, Voluspo 55, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson (ang.) |
+| *Poetic Edda*, Voluspo 56, trans. Bellows | *Edda poetycka*, Voluspo 56, przeł. Bellows (ang.) |
+| *Poetic Edda*, Vafthruthnismol 51, trans. Bellows | *Edda poetycka*, Vafthruthnismol 51, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 49, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 49, przeł. Anderson (ang.) |
+| *Poetic Edda*, Lokasenna 58, trans. Bellows | *Edda poetycka*, Lokasenna 58, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 170 | *Edda poetycka (Bellows)*, s. 170 |
+| Saxo Grammaticus, *Danish History*, book 3, p. 88, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 3, s. 88, przeł. Elton (ang.) |
+| Saxo Grammaticus, *Danish History*, book 6, p. 225, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 6, s. 225, przeł. Elton (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
 #### <a id="quote-1"></a>Quote 1, on [`theft-6`](#st-theft-6)
 
-*Edda (1828)*, p. 44, przeł. Brodziński<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 25](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=25)
+*Edda (1828)*, s. 44, przeł. Brodziński<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 25](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=25)
 
 Shown **in other words than the library's text has**: modern spelling, a changed name in square brackets, or a recognition error corrected against the page image. The words that differ are bold.
 
@@ -271,7 +271,7 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 
 #### <a id="quote-2"></a>Quote 2, on [`kettle-5`](#st-kettle-5)
 
-*Edda (1828)*, p. 48, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 27](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=27)
+*Edda (1828)*, s. 48, przeł. Lelewel<br>source `edda-lelewel` · rank 16 · group A · volume `edda-lelewel-1828` · [scan page 27](https://polona.pl/item-view/c0714438-e2d5-4ea5-9245-1a9cfd27cf70?page=27)
 
 Shown on the Polish page **as it stands** in the library's text:
 

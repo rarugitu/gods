@@ -3,6 +3,8 @@ siteName: Numina
 # Wyrazy, które nie mogą zostać na końcu wiersza. Klucz ma tylko język z taką
 # zasadą.
 shortWords: [a, i, o, u, w, z]
+# Skróty, które zostają w jednym wierszu z liczbą przed nimi: „495 r.”.
+afterNumber: [r.]
 skipToContent: Przejdź do treści
 languageNav: Język
 
@@ -10,17 +12,17 @@ comingSoon:
   title: Numina – wkrótce
   description: >-
     Numina: bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde
-    stwierdzenie jest powiązane z fragmentem książki z domeny publicznej.
-    Wkrótce.
+    stwierdzenie o nich jest powiązane z fragmentem książki z domeny
+    publicznej. Wkrótce.
   tagline: >-
     Bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde stwierdzenie
-    jest powiązane z fragmentem książki z domeny publicznej.
-  status: Strona jest w budowie. Zostanie otwarta pod tym adresem, gdy będzie gotowa.
+    o nich jest powiązane z fragmentem książki z domeny publicznej.
+  status: Serwis jest w budowie. Zostanie otwarty pod tym adresem, gdy będzie gotowy.
 
 notFound:
   title: Nie znaleziono strony
   text: Pod tym adresem nie ma żadnej strony.
-  home: Przejdź do strony startowej
+  home: Przejdź do strony głównej
 
 home:
   pantheons: Mitologie
@@ -32,8 +34,8 @@ glossary:
   usedIn: W tych hasłach
 
 sources:
-  translator: Tłumacz lub redaktor
-  died: zm. {year}
+  translator: Tłumacz, redaktor lub autor
+  died: "zm.\u00A0{year}"
   language: Język
   published: Wydano
   covers: Panteon
@@ -77,22 +79,24 @@ browse:
 
 search:
   title: Szukaj
-  label: Imię lub słowo
-  hint: Znajduje imiona, ich inne formy oraz słowa na stronach i w słowniku. Znaki diakrytyczne można pominąć.
+  label: Imię, nazwa lub słowo
+  hint: >-
+    Znajduje imiona i nazwy, także w innych formach, oraz słowa na stronach
+    i w słowniku. Wystarczy początek słowa. Znaki diakrytyczne można pominąć.
   count: "Wyniki dla „{query}”: {count}"
   none: Nic nie znaleziono dla „{query}”.
   loading: Wczytywanie wyszukiwarki…
   failed: Nie udało się wczytać wyszukiwarki. Sprawdź połączenie i spróbuj ponownie.
   without: Wyszukiwarka działa w przeglądarce i wymaga JavaScriptu. Poniższe listy działają bez niego.
-  lists: Wszystko na listach
+  lists: Przeglądaj listy
 
 page:
   pantheon: Mitologia
   original: Forma oryginalna
-  otherNames: Inne formy imienia
+  otherNames: Inne imiona i nazwy
   domains: Domeny
   symbols: Symbole
-  relatives: Krewni
+  relatives: Powiązania
   myths: Mity
   variants: Inne wersje
   otherVersion: w innej wersji
@@ -106,7 +110,10 @@ notes:
   note: Przypis
   back: Wróć do tekstu
   ourTranslation: przekład własny
+  ourQuote: cytat w przekładzie własnym
   translatedBy: przeł.
+  languages:
+    en: ang.
 
 image:
   aiGenerated: Ilustracja wygenerowana przez AI

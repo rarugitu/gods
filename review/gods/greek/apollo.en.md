@@ -158,7 +158,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 409.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Daphnaea<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 956](https://archive.org/details/dictionaryofgre01smituoft/page/n955/mode/1up) (printed 938)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Daphnaea<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 956](https://archive.org/details/dictionaryofgre01smituoft/page/n955/mode/1up) (printed 938)
 
   > a laurel, which was sacred to Apollo.
 
@@ -260,7 +260,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
 <strong>Counterparts: Apollo<sup>→ roman/apollo</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > adopted all their notions and ideas about him from the latter people.
 
@@ -616,7 +616,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, Pytho is the ancient name of <ins>Delphi</ins><sup>→ glossary:delphi</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Pythius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 640](https://archive.org/details/dictionaryofgree03smituoft/page/n639/mode/1up) (printed 628)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Pythius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 640](https://archive.org/details/dictionaryofgree03smituoft/page/n639/mode/1up) (printed 628)
 
   > the Pythian, from Pytho, the ancient name of Delphi
 
@@ -1168,7 +1168,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   > <strong>\[P\]itiful</strong> creatures, that like unto leaves are now full of flaming life, eating the fruit of the field, and now again pine away and perish.
 
-- Homer, *Iliada* 21\.465–476, trans. Dmochowski<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 258](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=258) (printed 251)
+- Homer, *Iliada*, book 21, lines 465–476, trans. Dmochowski (Polish)<br>source `iliada` · rank 3 · group A · volume `iliada-2` · [scan page 258](https://polona.pl/item-view/422bd1c0-8a38-41fc-9d24-1e76de63daf8?page=258) (printed 251)
 
   > Czyż takiey pracy warci biedni śmiertelnicy,\
   > Co raz piękni, iak liście, kiedy się rozwiną,\
@@ -1527,7 +1527,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 417.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Pythius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 640](https://archive.org/details/dictionaryofgree03smituoft/page/n639/mode/1up) (printed 628)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Pythius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 640](https://archive.org/details/dictionaryofgree03smituoft/page/n639/mode/1up) (printed 628)
 
   > the Pythian, from Pytho, the ancient name of Delphi, often occurs as a surname of Apollo, whose oracle was at Delphi.
 

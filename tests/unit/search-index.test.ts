@@ -24,7 +24,7 @@ for (const image of model.images.values()) {
 const indexOf = (state: SiteState, lang: string) =>
   searchIndex(
     sitePages(model, state),
-    { model, state, lang, translatedBy: "trans.", images },
+    { model, state, lang, words: loadInterfaceTexts(lang).notes, images },
     loadInterfaceTexts(lang),
   );
 
@@ -63,8 +63,8 @@ test("an entry has the names, the facts and the texts of its page", () => {
   assert.deepEqual(testus.kin, ["Testian", "Testian gods"]);
   assert.deepEqual(testus.names, [
     ["Original form", "Τέστος", "grc"],
-    ["Other spellings", "Testos", "en"],
-    ["Other spellings", "Probus", "la"],
+    ["Other names and spellings", "Testos", "en"],
+    ["Other names and spellings", "Probus", "la"],
   ]);
   assert.deepEqual(testus.facts.slice(0, 2), [
     ["Domains", "Trials", "Lamps"],

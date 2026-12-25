@@ -113,7 +113,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 35.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
 
   > later writers make her the goddess of all wisdom, knowledge, and art
 
@@ -193,7 +193,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 275.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
 
   > The helmet, which she usually wears on her head
 
@@ -215,7 +215,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 91.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
 
   > Among the things sacred to her we may mention the owl, serpent, cock, and olive-tree
 
@@ -227,7 +227,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: owl</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
 
   > Among the things sacred to her we may mention the owl, serpent, cock, and olive-tree
 
@@ -283,7 +283,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 415](https://archive.org/details/dictionaryofgre01smituoft/page/n414/mode/1up) (printed 397)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 415](https://archive.org/details/dictionaryofgre01smituoft/page/n414/mode/1up) (printed 397)
 
   > as the daughter of Pallas, the winged giant
 
@@ -297,7 +297,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
 
   > calls Athena a daughter of Poseidon and Tritonis
 
@@ -309,7 +309,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 <strong>Counterparts: Minerva<sup>→ roman/minerva</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > the Romans easily identified her with the Greek Athena
 
@@ -1235,7 +1235,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 39.
 
-- Homer, *Odyseja* 13 p. 334, trans. Siemieński<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 347](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=347) (printed 334)
+- Homer, *Odyseja*, book 13, p. 334, trans. Siemieński (Polish)<br>source `odyseja` · rank 5 · group A · volume `odyseja` · [scan page 347](https://polona.pl/item-view/062eb9ac-f91c-4482-8b56-dec602eee69b?page=347) (printed 334)
 
   > Ty dowcipem i wymową płynną\
   > Najpierwszyś między ludźmi; jam u Bogów słynną\
@@ -1441,7 +1441,7 @@ Relatives that belong to this variant: [`parent-pallas`](#st-parent-pallas), [`p
 
 <strong>Smith's <em>Dictionary</em> also reports traditions in which the father of Athena is the winged giant Pallas, or Poseidon.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 415](https://archive.org/details/dictionaryofgre01smituoft/page/n414/mode/1up) (printed 397), [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 415](https://archive.org/details/dictionaryofgre01smituoft/page/n414/mode/1up) (printed 397), [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
 
   > as the daughter of Pallas, the winged giant
 
@@ -1552,7 +1552,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 221.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Perseus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 217](https://archive.org/details/dictionaryofgree03smituoft/page/n216/mode/1up) (printed 205)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Perseus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 217](https://archive.org/details/dictionaryofgree03smituoft/page/n216/mode/1up) (printed 205)
 
   > was a son of Zeus and Danae, and a grandson of Acrisius
 

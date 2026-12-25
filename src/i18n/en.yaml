@@ -7,16 +7,16 @@ comingSoon:
   title: Numina – coming soon
   description: >-
     Numina: the gods of Greek, Roman and Norse mythology, with every statement
-    tied to a passage in a public-domain book. Coming soon.
+    about them tied to a passage in a public-domain book. Coming soon.
   tagline: >-
-    The gods of Greek, Roman and Norse mythology, with every statement tied to
-    a passage in a public-domain book.
+    The gods of Greek, Roman and Norse mythology, with every statement about
+    them tied to a passage in a public-domain book.
   status: The site is being built. It will open at this address when it is ready.
 
 notFound:
   title: Page not found
   text: There is no page at this address.
-  home: Go to the start page
+  home: Go to the home page
 
 home:
   pantheons: Mythologies
@@ -28,7 +28,7 @@ glossary:
   usedIn: In these entries
 
 sources:
-  translator: Translator or editor
+  translator: Translator, editor or author
   died: died {year}
   language: Language
   published: Published
@@ -74,21 +74,23 @@ browse:
 search:
   title: Search
   label: A name or a word
-  hint: Finds names, other spellings and words on the pages and in the glossary. Accents may be left out.
+  hint: >-
+    Finds names, other names and spellings, and words on the pages and in the
+    glossary. The beginning of a word is enough. Accents may be left out.
   count: "Results for “{query}”: {count}"
   none: Nothing was found for “{query}”.
   loading: Loading the search…
   failed: The search could not be loaded. Check the connection and try again.
   without: The search runs in the browser and needs JavaScript. The lists below work without it.
-  lists: Everything in lists
+  lists: Browse the lists
 
 page:
   pantheon: Mythology
   original: Original form
-  otherNames: Other spellings
+  otherNames: Other names and spellings
   domains: Domains
   symbols: Symbols
-  relatives: Relatives
+  relatives: Relations
   myths: Myths
   variants: Other versions
   otherVersion: in another version
@@ -102,7 +104,10 @@ notes:
   note: Note
   back: Back to the text
   ourTranslation: our translation
+  ourQuote: quote in our translation
   translatedBy: trans.
+  languages:
+    pl: Polish
 
 image:
   aiGenerated: AI-generated image
