@@ -1,0 +1,1180 @@
+id: horus
+pantheon: egyptian
+type: god
+name:
+  en: Horus
+original:
+  text: Ḥeru
+  lang: egy-Latn
+otherNames:
+  - text: Hor
+    lang: en
+  - text: Orus
+    lang: en
+  - text: Oros
+    lang: en
+domains:
+  - domain: sky
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 466
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 545
+        quotes:
+          - text: as the personification of the god who made the sky he was called
+          - text: with the god Heru was that he represented the Face of heaven
+      - source: mueller
+        passage: p. 102
+        volume: mythology-of-all-races-12
+        pages:
+          - 128
+        quotes:
+          - text: an original function as god of the sky
+          - text: called "the eyes of Horus "
+  - domain: healing
+    cites:
+      - source: diodorus
+        passage: 1 p. 32
+        volume: diodorus-1
+        pages:
+          - 35
+        quotes:
+          - text: This Orus
+          - text: who being taught by his mother Isis, the art of physic and divination^ was very beneficial to mankind
+  - domain: kingship
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 78 p. 257–258
+        volume: book-of-the-dead-2
+        pages:
+          - 53
+          - 54
+        quotes:
+          - text: Thy son Horus hath risen
+            page: 53
+          - text: He hath become the
+            page: 54
+          - text: Governor of Egypt
+            page: 54
+      - source: herodotus
+        passage: "2.144"
+        volume: herodotus-1
+        pages:
+          - 197
+          - 198
+        quotes:
+          - text: the last of them who was king over Egypt was Oros the son
+            page: 197
+          - text: of Osiris, whom the Hellenes call Apollo
+            page: 198
+symbols:
+  - id: winged-disk
+    name:
+      en: Winged disk
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 75
+        volume: legends-of-the-gods
+        pages:
+          - 201
+        quotes:
+          - text: Let the exalted Winged “ Disk become the amulet of my son Horus
+  - id: hawk
+    name:
+      en: Hawk
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 372
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 488
+        quotes:
+          - text: The Hawk was sacred to Horus
+      - source: mueller
+        passage: p. 24
+        volume: mythology-of-all-races-12
+        pages:
+          - 50
+        quotes:
+          - text: the two most popular forms of the solar deity, Re' and Horus, have the form of a hawk or of a hawk-headed man
+  - id: eye-of-horus
+    name:
+      en: Eye of Horus
+    ref: glossary:eye-of-horus
+    cites:
+      - source: breasted
+        passage: p. 31
+        volume: breasted
+        pages:
+          - 55
+        quotes:
+          - text: made the already sacred Horus- eye doubly revered in the tradition and feeling of the Egyptians
+  - id: crowns
+    name:
+      en: Crowns of the South and North
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 493
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 594
+        quotes:
+          - text: The forms in which Horus, son of Isis, is depicted
+          - text: he wears the crowns of the South and North
+  - id: spear
+    name:
+      en: Spear
+    cites:
+      - source: mueller
+        passage: p. 103
+        volume: mythology-of-all-races-12
+        pages:
+          - 129
+        quotes:
+          - text: In contrast to Horus, whose chief weapon is the spear
+relatives:
+  - id: osiris
+    kind: parent
+    name:
+      en: Osiris
+    ref: osiris
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 19 p. 127
+        volume: book-of-the-dead-1
+        pages:
+          - 235
+        quotes:
+          - text: Horus the son of Isis and son of Osiris
+  - id: isis
+    kind: parent
+    name:
+      en: Isis
+    ref: isis
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 19 p. 127
+        volume: book-of-the-dead-1
+        pages:
+          - 235
+        quotes:
+          - text: Horus the son of Isis and son of Osiris
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+    ref: ra
+    variant: v-ra
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 19 p. 125
+        volume: book-of-the-dead-1
+        pages:
+          - 233
+        quotes:
+          - text: Horus, son of Isis
+          - text: upon the throne of thy (3) father Ra
+  - id: hathor
+    kind: parent
+    name:
+      en: Hathor
+    ref: hathor
+    variant: v-hathor
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 166 p. 545
+        volume: book-of-the-dead-3
+        pages:
+          - 33
+        quotes:
+          - text: Thou art Horus, the
+          - text: son of Hathor
+  - id: ptah
+    kind: parent
+    name:
+      en: Ptah
+    ref: ptah
+    variant: v-hathor
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 170 p. 579
+        volume: book-of-the-dead-3
+        pages:
+          - 67
+        quotes:
+          - text: art Horus, the son of Isis, begotten of
+          - text: Ptah
+  - id: bastet
+    kind: sibling
+    name:
+      en: Bastet
+    ref: bastet
+    cites:
+      - source: herodotus
+        passage: "2.156"
+        volume: herodotus-1
+        pages:
+          - 204
+        quotes:
+          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+          - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+  - id: set
+    kind: sibling
+    name:
+      en: Set
+    ref: set
+    variant: v-set
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 38 p. 165
+        volume: book-of-the-dead-1
+        pages:
+          - 273
+        quotes:
+          - text: the two brother-gods Horus and Set
+  - id: hathor-consort
+    kind: consort
+    name:
+      en: Hathor
+    ref: hathor
+    cites:
+      - source: mueller
+        passage: p. 102
+        volume: mythology-of-all-races-12
+        pages:
+          - 128
+        quotes:
+          - text: The wife of Horus is usually the goddess Hat-hor
+  - id: four-sons
+    kind: child
+    name:
+      en: Four sons of Horus
+    ref: glossary:four-sons-of-horus
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 112 p. 337
+        volume: book-of-the-dead-2
+        pages:
+          - 133
+        quotes:
+          - text: Now the father of Mesthi, Hapi, Tuamautef
+          - text: Qebhsennuf is Horus, and their mother is Isis
+  - id: apollo
+    kind: counterpart
+    name:
+      en: Apollo
+    ref: greek/apollo
+    cites:
+      - source: herodotus
+        passage: "2.144"
+        volume: herodotus-1
+        pages:
+          - 197
+          - 198
+        quotes:
+          - text: the last of them who was king over Egypt was Oros the son
+            page: 197
+          - text: of Osiris, whom the Hellenes call Apollo
+            page: 198
+image: horus-inlay-met
+
+summary:
+  - id: summary-1
+    text:
+      en: Horus is the son of [[egyptian/isis|Isis]] and [[egyptian/osiris|Osiris]] and heir to his father’s throne.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 19 p. 127
+        volume: book-of-the-dead-1
+        pages:
+          - 235
+        quotes:
+          - text: Horus the son of Isis and son of Osiris
+      - source: book-of-the-dead
+        work: chapters
+        passage: 17 p. 107
+        volume: book-of-the-dead-1
+        pages:
+          - 215
+        quotes:
+          - text: the son of Isis, who was appointed to rule in
+          - text: the place of his father (49) Osiris
+  - id: summary-2
+    text:
+      en: The Egyptian texts, the scholar Budge writes, know many forms of Horus, such as Horus the Elder, Horus the Child and Horus of Edfu.
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xxxix
+        volume: legends-of-the-gods
+        pages:
+          - 69
+        quotes:
+          - text: or Horus of Edfa
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 467–473
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 548
+          - 549
+          - 560
+        quotes:
+          - text: The forms of Horus mentioned in Egyptian texts are numerous
+            page: 548
+          - text: HORUS THE ELDER
+            page: 548
+          - text: '"Horus the Younger" (or, the " Child ")'
+            page: 549
+          - text: HORUS OF BEHUTET
+            page: 560
+  - id: summary-3
+    text:
+      en: This page is about the son of Isis and names any other Horus by his fuller name.
+    exempt: Says what the page holds and how it uses the names; states nothing about mythology.
+  - id: summary-4
+    text:
+      en: Plutarch, a Greek writer, tells how he defeats [[egyptian/set|Set]], his father’s brother and murderer, and how the gods judge him to be a lawful son.
+    cites:
+      - source: isis-and-osiris
+        passage: "19"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 312
+          - 313
+        quotes:
+          - text: The fight lasted for many days, and Horus won.
+            page: 312
+          - text: received Typhon in bonds
+            page: 312
+          - text: Horus was judged legitimate by the Gods
+            page: 313
+      - source: diodorus
+        passage: 1 p. 27
+        volume: diodorus-1
+        pages:
+          - 30
+        quotes:
+          - text: was murdered by his wicked brother Typhon
+  - id: summary-5
+    text:
+      en: A hymn in the *Book of the Dead* says that the rule over the world has been given to him.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 183 p. 625–626
+        volume: book-of-the-dead-3
+        pages:
+          - 113
+          - 114
+        quotes:
+          - text: HYMN TO OSIRIS
+            page: 113
+          - text: Thy son Horus is triumphant in
+            page: 114
+          - text: the sovereignty over the world hath been given unto
+            page: 114
+myths:
+  - id: avenger
+    title:
+      en: Trained by his father
+    claims:
+      - id: avenger-1
+        text:
+          en: On the Metternich Stele, an Egyptian stone with spells, a scorpion stings the child Horus and he is healed, as the page of [[egyptian/isis|Isis]] tells.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 183–195
+            volume: legends-of-the-gods
+            pages:
+              - 309
+              - 313
+              - 321
+            quotes:
+              - text: scorpion hath smitten (ie. stung) him
+                page: 309
+              - text: order to heal Horus for his mother
+                page: 313
+              - text: the child to be made
+                page: 321
+              - text: Horus liveth for his mother
+                page: 321
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxi–lxxii
+            volume: legends-of-the-gods
+            pages:
+              - 111
+              - 112
+            quotes:
+              - text: two sides of the Metternich Stele
+                page: 111
+              - text: spells, which are cut in hieroglyphics on all the parts of the stele
+                page: 112
+      - id: avenger-2
+        text:
+          en: Plutarch tells that Osiris comes to Horus from the underworld and trains him for the fight with Set.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 311
+              - 312
+            quotes:
+              - text: Thereafter Osiris, coming to Horus out of
+                page: 311
+              - text: worked through him and trained him for the fight.
+                page: 312
+              - text: received Typhon in bonds
+                page: 312
+          - source: edition-notes
+            work: thrice-greatest-hermes-1
+            passage: p. 290
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: Hades.
+      - id: avenger-3
+        text:
+          en: "Asked what he finds finest, Horus answers: helping a father and mother in trouble."
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: '"What does he consider fairest ? " And when he said : " Help- ing father and mother in ill plight,"'
+              - text: when Horus said
+      - id: avenger-4
+        text:
+          en: As the most useful animal in a fight he names the horse, and Osiris wonders why not the lion.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: '"What animal does he think most useful for those who go out to fight ? "'
+              - text: when Horus said "Horse," he marvelled at him, and was quite puzzled why he did not say " Lion " rather than " Horse."
+              - text: Thus hearing, Osiris rejoiced
+      - id: avenger-5
+        text:
+          en: A lion is needed by someone who wants help, Horus explains, but a horse can scatter a fleeing enemy and destroy him.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: "Accordingly Horus said : "
+              - text: "' Lion ' is a needful thing to one requiring help, but ' Horse ' [can] scatter in pieces the foe in flight and consume him utterly."
+                shown:
+                  en:
+                    text: ‘Lion’ is a needful thing to one requiring help, but ‘Horse’ [can] scatter in pieces the foe in flight and consume him utterly.
+      - id: avenger-6
+        text:
+          en: Osiris is glad that Horus is ready.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: Osiris rejoiced that Horus was fitly prepared
+      - id: avenger-7
+        text:
+          en: Diodorus, another Greek writer, tells that Osiris comes up from the underworld as a wolf to help Isis and Horus against Set.
+        cites:
+          - source: diodorus
+            passage: 1 p. 88
+            volume: diodorus-1
+            pages:
+              - 90
+            quotes:
+              - text: when Isis and her son Oroa were ready to join battle with Typhon
+              - text: Osiris came up from the shades below in the form of a wolf, and assisted them
+  - id: eye
+    title:
+      en: The injured eye
+    claims:
+      - id: eye-1
+        text:
+          en: In the *Book of the Dead* a dead man named Nu says he knows why Horus was given the city of Pe.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 112 p. 336
+            volume: book-of-the-dead-2
+            pages:
+              - 132
+            quotes:
+              - text: Nu, triumphant, saith
+              - text: do ye know (3) for what reason the
+              - text: city of Pe hath been given unto Horus? I, even I,
+              - text: know, though ye know it not
+      - id: eye-2
+        text:
+          en: The sun god [[egyptian/ra|Ra]] tells Horus to look at a black pig, and at once his eye is hurt.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 112 p. 336–337
+            volume: book-of-the-dead-2
+            pages:
+              - 132
+              - 133
+            quotes:
+              - text: Then Ra said (5) to Horus, ‘ Look
+                page: 132
+              - text: at that black pig,’ and he looked, and straightway an
+                page: 133
+              - text: injury was done unto his eye
+                page: 133
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xl
+            volume: legends-of-the-gods
+            pages:
+              - 70
+            quotes:
+              - text: the old Sun- god
+      - id: eye-3
+        text:
+          en: The pig is Set in disguise, who has sent the fiery blow.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 112 p. 337
+            volume: book-of-the-dead-2
+            pages:
+              - 133
+            quotes:
+              - text: Now the black pig was Suti who had transformed
+              - text: he it was who had
+              - text: aimed the blow of fire which was in the eye of Horus
+      - id: eye-4
+        text:
+          en: Ra promises that Horus will recover, and gives him Pe in return for the injury.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 112 p. 336–337
+            volume: book-of-the-dead-2
+            pages:
+              - 132
+              - 133
+            quotes:
+              - text: Behold, Ra gave the
+                page: 132
+              - text: city unto him in return for (4) the injury in his eye
+                page: 132
+              - text: Then said Ra to those gods
+                page: 133
+              - text: Place ye him in his chamber, and he shall do well
+                page: 133
+      - id: eye-5
+        text:
+          en: The scholar Breasted, who follows the old Pyramid Texts, tells of a battle in which Horus loses an eye to Set.
+        cites:
+          - source: breasted
+            passage: p. 31
+            volume: breasted
+            pages:
+              - 55
+            quotes:
+              - text: The battle of Horus with Set
+              - text: lost his eye at the hands of his father's enemy
+              - text: preserved to us in the Pyramid Texts
+      - id: eye-6
+        text:
+          en: When Set is beaten, [[egyptian/thoth|Thoth]] recovers the eye, spits on the wound and heals it.
+        cites:
+          - source: breasted
+            passage: p. 31
+            volume: breasted
+            pages:
+              - 55
+            quotes:
+              - text: When Set was overthrown, and it was finally recovered by Thoth, this wise god spat upon the wound and healed it.
+      - id: eye-7
+        text:
+          en: Horus then seeks his dead father, to raise him and to offer him the [[glossary:eye-of-horus|eye]].
+        cites:
+          - source: breasted
+            passage: p. 31
+            volume: breasted
+            pages:
+              - 55
+            quotes:
+              - text: Horus now seeks his father
+              - text: that he may raise his father from the dead and offer to him the eye
+  - id: suit
+    title:
+      en: Two judgments
+    claims:
+      - id: suit-1
+        text:
+          en: Plutarch tells that Horus overcomes Set after many days, but Isis sets the prisoner free.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: The fight lasted for many days, and Horus won.
+              - text: when I sis received Typhon in bonds
+              - text: unbound him and let him go
+      - id: suit-2
+        text:
+          en: Horus pulls the crown from his mother’s head, as told on the page of [[egyptian/isis|Isis]].
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 313
+            quotes:
+              - text: Horus, however, did not bear this temperately; but, laying hands on his mother, he drew off the crown from her head.
+      - id: suit-3
+        text:
+          en: Set then goes to law against Horus and accuses him of being born out of wedlock.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 313
+            quotes:
+              - text: when Typhon got the chance of bringing a bastardy suit against Horus
+      - id: suit-4
+        text:
+          en: "[[egyptian/thoth|Thoth]] speaks for the defence, and the gods judge Horus to be a lawful son."
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 313
+            quotes:
+              - text: Hermes was counsel for the defence, Horus was judged legitimate by the Gods
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 201
+            volume: legends-of-the-gods
+            pages:
+              - 327
+            quotes:
+              - text: or Thoth
+              - text: the daughter’ of Hermes
+              - text: who invented letters
+      - id: suit-5
+        text:
+          en: In an Egyptian text quoted by Breasted, the earth god Geb makes Set king of Upper Egypt and Horus king of Lower Egypt.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xx
+            volume: legends-of-the-gods
+            pages:
+              - 50
+            quotes:
+              - text: Keb, the Earth- god
+          - source: breasted
+            passage: p. 41–42
+            volume: breasted
+            pages:
+              - 65
+              - 66
+            quotes:
+              - text: An old Memphite document
+                page: 65
+              - text: he installed Set as king of Upper Egypt
+                page: 66
+              - text: Then Geb installed Horus as king of Lower Egypt
+                page: 66
+      - id: suit-6
+        text:
+          en: Then it seems wrong to Geb that the two shares are equal.
+        cites:
+          - source: breasted
+            passage: p. 42
+            volume: breasted
+            pages:
+              - 66
+            quotes:
+              - text: It was evil to the heart of Geb, that the portion of Horus was (only) equal to the portion of Set.
+      - id: suit-7
+        text:
+          en: He gives his heritage to Horus, the son of his first-born son, and Horus unites the land.
+        cites:
+          - source: breasted
+            passage: p. 42
+            volume: breasted
+            pages:
+              - 66
+            quotes:
+              - text: Then Geb gave his heritage to Horus, this son of his first-born son, and Horus stood in the land and united this land.
+  - id: throne
+    title:
+      en: On his father’s throne
+    claims:
+      - id: throne-1
+        text:
+          en: In an Egyptian hymn to Osiris the gods rejoice greatly when Horus comes to the house of Geb.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 97
+            volume: legends-of-the-gods
+            pages:
+              - 223
+            quotes:
+              - text: Homage to thee, Osiris, Lord of eternity
+          - source: legends-of-the-gods
+            passage: p. 105
+            volume: legends-of-the-gods
+            pages:
+              - 231
+            quotes:
+              - text: the house 17 of Keb
+              - text: the Company of the Gods rejoice greatly at the coming of Horus, the son of Osiris, whose heart is firmly stablished, the triumphant one, the son of Isis, the flesh and bone of Osiris.
+                shown:
+                  en: {}
+      - id: throne-2
+        text:
+          en: There he is given the rank and the rule that are his by right.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 105
+            volume: legends-of-the-gods
+            pages:
+              - 231
+            quotes:
+              - text: at the coming of Horus
+              - text: in the House of Keb to bestow the divine rank and dignity upon him to whom it belongeth, and the sovereignty upon him whose it is by right
+      - id: throne-3
+        text:
+          en: In the *Book of the Dead* the scribe Nebseni speaks as Horus and tells Osiris that he has avenged him and killed his attacker.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 173 p. 589–590
+            volume: book-of-the-dead-3
+            pages:
+              - 77
+              - 78
+            quotes:
+              - text: by the scribe Nebseni, who saith
+                page: 77
+              - text: THE SPEECHES OF HoRUS TO HIS DIVINE
+                page: 77
+              - text: thy son Horus come unto thee
+                page: 77
+              - text: I have come, and I have avenged
+                page: 77
+              - text: I have come, and I have slain for thee him that
+                page: 78
+              - text: attacked thee
+                page: 78
+      - id: throne-4
+        text:
+          en: In the Papyrus of Ani Horus brings the dead scribe Ani to Osiris after the [[glossary:weighing-of-the-heart|weighing of the heart]].
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 22–29
+            volume: book-of-the-dead-1
+            pages:
+              - 130
+              - 137
+            quotes:
+              - text: From the Papyrus of Ani
+                page: 130
+              - text: The scribe Ani and his wife Thuthu enter the
+                page: 130
+              - text: Saith Horus the son of Isis
+                page: 137
+              - text: come to thee, O Un-nefer, and I have brought unto
+                page: 137
+              - text: thee the Osiris Ani. His heart is [found] righteous
+                page: 137
+              - text: it hath come forth from the balance
+                page: 137
+      - id: throne-5
+        text:
+          en: Before the throne of Osiris stand the [[glossary:four-sons-of-horus|four sons of Horus]] on a lotus flower.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 26–29
+            volume: book-of-the-dead-1
+            pages:
+              - 134
+              - 137
+            quotes:
+              - text: into the presence of Osiris who is enthroned within a shrine
+                page: 134
+              - text: Before him, standing on a lotus flower
+                page: 137
+              - text: Children of Horus
+                page: 137
+  - id: disk
+    title:
+      en: Horus of Edfu
+    claims:
+      - id: disk-1
+        text:
+          en: A legend cut in the walls of the temple of Edfu tells of Horus of Edfu, whom Ra calls his son.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 57
+            volume: legends-of-the-gods
+            pages:
+              - 183
+            quotes:
+              - text: Then the Majesty of Réa- Harmachis said unto thy divine Ka, O Heru-Behutet
+              - text: O son of Ré, thou exalted one, who didst proceed
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xxxviii–xxxix
+            volume: legends-of-the-gods
+            pages:
+              - 68
+              - 69
+            quotes:
+              - text: "text of this legend i is cut in hieroglyphics on the: walls of the temple of Edfa in Upper Egypt"
+                page: 68
+              - text: or Horus of Edfa
+                page: 69
+      - id: disk-2
+        text:
+          en: When enemies conspire against Ra, he flies up as a great winged disk and attacks them.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 57–59
+            volume: legends-of-the-gods
+            pages:
+              - 183
+              - 185
+            quotes:
+              - text: enemies are conspiring against their
+                page: 183
+              - text: Heru-Behutet flew up into the horizon in the form of the great Winged Disk
+                page: 183
+              - text: he attacked with such terrific force those who opposed him
+                page: 185
+      - id: disk-3
+        text:
+          en: They can no longer see or hear, and each of them kills his fellow.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 59
+            volume: legends-of-the-gods
+            pages:
+              - 185
+            quotes:
+              - text: they could neither see with their eyes nor hear with their ears, and each of them slew his fellow
+      - id: disk-4
+        text:
+          en: Enemies in the shape of crocodiles and hippopotamuses are struck down by him and his followers, metalworkers with iron spears.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 61
+            volume: legends-of-the-gods
+            pages:
+              - 187
+            quotes:
+              - text: they took the forms of [croco- diles and] hippopotami
+              - text: when Heru-Behutet arrived and his followers who were behind him in the forms of workers in metal, each having in his hands an iron spear and a chain, according to his name, they smote the crocodiles and the hippopotami
+      - id: disk-5
+        text:
+          en: He also defeats Set, as told on the page of [[egyptian/set|Set]].
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 71–73
+            volume: legends-of-the-gods
+            pages:
+              - 197
+              - 199
+            quotes:
+              - text: Then Set ruse up and came forth
+                page: 197
+              - text: Behutet did battle with the Enemy
+                page: 199
+              - text: he hurled his iron lance at him, and he threw him down on the ground
+                page: 199
+      - id: disk-6
+        text:
+          en: Isis asks Ra to make the winged disk the amulet of her own son Horus.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 75
+            volume: legends-of-the-gods
+            pages:
+              - 201
+            quotes:
+              - text: Isis, the divine lady, spake before Ra
+              - text: Let the exalted Winged “ Disk become the amulet of my son Horus
+      - id: disk-7
+        text:
+          en: At Ra’s command Thoth puts its image in every temple, so that it may drive evil away.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 93
+            volume: legends-of-the-gods
+            pages:
+              - 219
+            quotes:
+              - text: Thou shalt make this Winged Disk to be in every
+              - text: that it may drive away “the evil ones from their domains
+              - text: Then Thoth made the image of the Winged Disk to be in every sanctuary and in every temple
+variants:
+  - id: v-ra
+    of: summary-1
+    title:
+      en: Son of Ra
+    claims:
+      - id: v-ra-1
+        text:
+          en: One sentence of the *Book of the Dead* calls Horus son of Osiris, yet names Ra as his father.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 19 p. 125
+            volume: book-of-the-dead-1
+            pages:
+              - 233
+            quotes:
+              - text: Horus, son of Isis, for thou, O son of Osiris, sittest
+              - text: upon the throne of thy (3) father Ra to overthrow
+      - id: v-ra-2
+        text:
+          en: The texts, Budge writes, sometimes give Osiris as his father and sometimes Ra.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 487
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 582
+            quotes:
+              - text: the matter of the paternity of Horus
+              - text: his father is sometimes said to be Osiris, and sometimes Ra
+  - id: v-hathor
+    of: summary-1
+    title:
+      en: Son of Hathor or of Ptah
+    claims:
+      - id: v-hathor-1
+        text:
+          en: In two other chapters a dead man is addressed as Horus, the son of [[egyptian/hathor|Hathor]], and as Horus, begotten by [[egyptian/ptah|Ptah]].
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 166 p. 545
+            volume: book-of-the-dead-3
+            pages:
+              - 33
+            quotes:
+              - text: Thou art Horus, the
+              - text: son of Hathor
+          - source: book-of-the-dead
+            work: chapters
+            passage: 170 p. 579
+            volume: book-of-the-dead-3
+            pages:
+              - 67
+            quotes:
+              - text: Hail, Osiris, the am-khent, Nefer-uben-f, thou
+              - text: art Horus, the son of Isis, begotten of
+              - text: Ptah
+  - id: v-set
+    of: summary-1
+    title:
+      en: Brother of Set
+    claims:
+      - id: v-set-1
+        text:
+          en: In a spell of the *Book of the Dead* Horus and Set are “the two brother-gods”.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 38 p. 165
+            volume: book-of-the-dead-1
+            pages:
+              - 273
+            quotes:
+              - text: the two brother-gods Horus and Set
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: The scholar Müller writes that Horus has the form of a hawk or of a man with a hawk’s head.
+        cites:
+          - source: mueller
+            passage: p. 24
+            volume: mythology-of-all-races-12
+            pages:
+              - 50
+            quotes:
+              - text: the two most popular forms of the solar deity, Re' and Horus, have the form of a hawk or of a hawk-headed man
+      - id: worship-2
+        text:
+          en: The centre of the hawk god’s worship, according to Budge, was Hierakonpolis, the “Hawk City”.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 372
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 488
+            quotes:
+              - text: The Hawk was sacred to Horus
+              - text: the centre of the cult of the Hawk-god was Hieraconpolis, or the " Hawk City."
+      - id: worship-3
+        text:
+          en: Egyptians, he writes, kept small stones with a figure of Horus on two crocodiles as protection against harmful animals.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 267
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 375
+            quotes:
+              - text: figures of the god Horus standing upon two crocodiles
+              - text: who placed them in their houses and gardens
+              - text: to protect themselves and their property from the attacks of noxious beasts, and reptiles, and insects of every kind
+      - id: worship-4
+        text:
+          en: Horus the Child, or Harpocrates, was shown with a finger to his lips, a sign of childhood, Müller explains.
+        cites:
+          - source: mueller
+            passage: p. 243
+            volume: mythology-of-all-races-12
+            pages:
+              - 277
+            quotes:
+              - text: The picture of Harpokrates, or "Horus the Child" (p. 117), putting his finger to his lips as a conventional sign of childhood
+      - id: worship-5
+        text:
+          en: The Greek writer Herodotus says that [[greek/apollo|Apollo]] is the Greek name of Horus.
+        cites:
+          - source: herodotus
+            passage: "2.144"
+            volume: herodotus-1
+            pages:
+              - 197
+              - 198
+            quotes:
+              - text: was king over Egypt was Oros the son
+                page: 197
+              - text: of Osiris, whom the Hellenes call Apollo
+                page: 198
+          - source: herodotus
+            passage: "2.156"
+            volume: herodotus-1
+            pages:
+              - 204
+            quotes:
+              - text: in the Egyptian tongue Apollo is Oros
+                shown:
+                  en: {}
+          - source: herodot
+            passage: "2.156"
+            volume: herodot
+            pages:
+              - 209
+            quotes:
+              - text: Po Aegypsku zwią się Apol- lon Oros
+      - id: worship-6
+        text:
+          en: He describes a great temple of the god on Chemmis, an island in a lake near the city of Buto.
+        cites:
+          - source: herodotus
+            passage: "2.156"
+            volume: herodotus-1
+            pages:
+              - 204
+            quotes:
+              - text: the island called Chemmis. This is situated in a deep and broad lake by the side of the temple at Buto
+              - text: dwelling in the city of Buto
+              - text: In this island of which I speak there is a great temple-house 134 of Apollo
+              - text: in the Egyptian tongue Apollo is Oros
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: On the 13th day of the month Epiphi, Plutarch writes, the Egyptians celebrated the Birthday of the Eye of Horus.
+        cites:
+          - source: isis-and-osiris
+            passage: "52"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 353
+            quotes:
+              - text: on the thirteenth of the month of Epiphi 3 they keep with feast the Birthday of the Eye of Horus
+      - id: festivals-2
+        text:
+          en: At the great festival of Horus of Edfu, Budge writes, people stamped on birds and fish that were thought to belong to Set.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xxxix
+            volume: legends-of-the-gods
+            pages:
+              - 69
+            quotes:
+              - text: or Horus of Edfa
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 248
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 348
+            quotes:
+              - text: the great festival of Heru Behutet, large numbers of birds and fish were caught, and those which were considered to be of a Typhonic character were stamped upon with the feet
+              - text: certain animals associated with Set
+      - id: festivals-3
+        text:
+          en: In the play performed at [[glossary:abydos|Abydos]], Breasted writes, Horus overthrew Set and his companions in a great battle.
+        cites:
+          - source: breasted
+            passage: p. 288
+            volume: breasted
+            pages:
+              - 312
+            quotes:
+              - text: near Abydos, the enemies of Osiris, including of course Set and his companions, are overthrown in a great battle by Horus, the son of Osiris
+              - text: the drama presented the chief inci- dents in the myth
+flags:
+  - note: "Horus the Elder is only named here (summary-2) and is not made a form of the son of Isis. The pages of Osiris, Isis and Set list him as a sibling (isis-and-osiris 12), and Budge keeps two gods apart (edition-notes, legends-of-the-gods p. 217). Against it: the Metternich Stele calls the stung child “Horus the Elder, the son of Ra” (legends-of-the-gods p. 177), and Müller writes that the oldest mythology knows only one Horus (p. 117). Recommended: leave him a separate relative on the three pages and only named here."
+    by: drafter
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "v-set hangs on summary-1 (whose son Horus is), though the sentence it contradicts most directly is summary-4 (Set as his father’s brother). summary-4 rests on isis-and-osiris and diodorus, which rank below the Book of the Dead, so the rank rule refuses the variant there. Recommended: keep it on summary-1, because it too gives Horus another place in the family."
+    by: drafter
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
