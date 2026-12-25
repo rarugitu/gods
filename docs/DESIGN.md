@@ -46,7 +46,7 @@ Every colour, size and space is a custom property on `:root`. Styles use the nam
 | `--color-line` | `#82878d` | Rules that carry structure |
 | `--color-hair` | `#d2d6da` | Rules that only decorate |
 
-**Accent, one per pantheon:** `accent-greek` `#1f4b7a` (blue), `accent-roman` `#8a2430` (deep red), `accent-norse` `#245746` (dark green). `content/data/pantheons.yaml` names the colour of each pantheon, and the page carries that name in `data-accent`. A page of no pantheon, or of one whose colour has no value yet, gets a neutral grey. A new colour is one value and one rule in `accents.css`.
+**Accent, one per pantheon:** `accent-greek` `#1f4b7a` (blue), `accent-roman` `#8a2430` (deep red), `accent-norse` `#245746` (dark green), `accent-egyptian` `#7a4a12` (ochre brown; the owner has not seen it yet). `content/data/pantheons.yaml` names the colour of each pantheon, and the page carries that name in `data-accent`. A page of no pantheon, or of one whose colour has no value yet, gets a neutral grey. A new colour is one value and one rule in `accents.css`.
 
 **Type**
 

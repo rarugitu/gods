@@ -9,6 +9,7 @@
   --accent-greek: #1f4b7a;
   --accent-roman: #8a2430;
   --accent-norse: #245746;
+  --accent-egyptian: #7a4a12;
 
   /* Pages of no pantheon, and a pantheon whose colour is not named here. */
   --accent: #45484d;
@@ -24,4 +25,8 @@
 
 [data-accent="accent-norse"] {
   --accent: var(--accent-norse);
+}
+
+[data-accent="accent-egyptian"] {
+  --accent: var(--accent-egyptian);
 }

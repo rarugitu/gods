@@ -70,12 +70,12 @@ notes:
       pl: Cytaty z dawnych polskich przekładów
     text:
       - en: >-
-          The listed Polish translations were printed between 1800 and 1873. On
+          The listed Polish translations were printed between 1800 and 1924. On
           the Polish pages their quotes appear in modern spelling and with the
           modern names of the gods.
         pl: >-
           Wymienione tu polskie przekłady ukazały się drukiem między 1800
-          a 1873 r. Na polskich stronach podajemy cytaty z nich we współczesnej
+          a 1924 r. Na polskich stronach podajemy cytaty z nich we współczesnej
           pisowni i ze współczesnymi imionami bogów.
       - en: >-
           Some translators gave Greek gods Roman names: the *Iliada* of 1800
@@ -157,6 +157,16 @@ basis:
         UE: W. Smith zmarł w 1893 r. Pozostali autorzy pisali przed 1850 r.,
         więc żaden nie mógł umrzeć po {diedLimit} r. USA: wydano najpóźniej
         w 1849 r. (granica: {publishedLimit}).
+    # docs/SOURCES.md, "Notes on editions", row 27.
+    diodorus:
+      en: >-
+        EU: this translation by G. Booth was first printed in 1700, so nobody
+        whose text we use can have died after {diedLimit}. US: published no
+        later than 1814 (limit: {publishedLimit}).
+      pl: >-
+        UE: ten przekład G. Bootha ukazał się po raz pierwszy w 1700 r., więc
+        nikt, z którego tekstu korzystamy, nie mógł umrzeć po {diedLimit} r.
+        USA: wydano najpóźniej w 1814 r. (granica: {publishedLimit}).
     originals:
       en: We use only editions that pass the same rule.
       pl: Korzystamy tylko z wydań, które spełniają te same warunki.
@@ -223,6 +233,32 @@ cells:
     pl: "Hyginus, {{la|Fabulae}}"
   "Snorri Sturluson, *Die jüngere Edda*":
     pl: "Snorri Sturluson, {{de|Die jüngere Edda}}"
+  "*The Book of the Dead*":
+    pl: "*Księga Umarłych*"
+  "*The Egyptian Book of the Dead*":
+    pl: "*Egipska Księga Umarłych*"
+  "*Legends of the Gods*":
+    pl: "{{en|Legends of the Gods}}"
+  "*Egipt starożytny* (Egyptian texts in translation)":
+    pl: "*Egipt starożytny* (przekłady tekstów egipskich)"
+  "Plutarch, *On Isis and Osiris*, in *Thrice-Greatest Hermes*, vol. 1":
+    pl: "Plutarch, *O Izydzie i Ozyrysie*, w: {{en|Thrice-Greatest Hermes}}, t. 1"
+  "Apuleius, *The Golden Ass*, book 11":
+    pl: "Apulejusz, *Złoty osioł*, księga 11"
+  "Herodotus, *History*, book 2":
+    pl: "Herodot, *Dzieje*, księga 2"
+  "Herodotus, *Dzieje*, book 2":
+    pl: "Herodot, *Dzieje*, księga 2"
+  "Diodorus, *Historical Library*, book 1":
+    pl: "Diodor, *Biblioteka historyczna*, księga 1"
+  "E. A. W. Budge, *The Gods of the Egyptians*":
+    pl: "E. A. W. Budge, {{en|The Gods of the Egyptians}}"
+  "J. H. Breasted, *Development of Religion and Thought in Ancient Egypt*":
+    pl: "J. H. Breasted, {{en|Development of Religion and Thought in Ancient Egypt}}"
+  "W. M. Müller, *Egyptian Mythology* (*The Mythology of All Races*, vol. 12)":
+    pl: "W. M. Müller, {{en|Egyptian Mythology}} ({{en|The Mythology of All Races}}, t. 12)"
+  "J. A. Święcicki, *Historya literatury babilońsko-assyryjskiej i egipskiej*":
+    pl: "J. A. Święcicki, *Historia literatury babilońsko-asyryjskiej i egipskiej*"
 
   # Translator or editor (died), and Published
   as above:
@@ -235,6 +271,12 @@ cells:
     pl: G. Neckel (1940), F. Niedner (1934); bez strof w przekładzie F. Genzmera
   1807, revised 1828:
     pl: 1807, wydanie poprawione 1828
+  W. Adlington (translation of 1566), S. Gaselee (1943):
+    pl: W. Adlington (przekład z 1566 r.), S. Gaselee (1943)
+  "G. Booth (translation first printed in 1700)":
+    pl: "G. Booth (przekład wydany po raz pierwszy w 1700 r.)"
+  "about 1901":
+    pl: "około 1901"
 
   # Covers, where it names no pantheon
   all:
@@ -267,6 +309,8 @@ cells:
     pl: przedruk tekstu z 1919 r., wydany w 1967 r.
   1870 printing:
     pl: druk z 1870 r.
+  no year on the title page:
+    pl: bez roku na karcie tytułowej
 checked:
   en:
     date: 2026-12-24

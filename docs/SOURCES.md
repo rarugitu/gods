@@ -47,7 +47,7 @@ Inside group A, for each pantheon:
 | 21 | `legends-of-the-gods` | A | *Legends of the Gods* | English | E. A. W. Budge (1934) | 1912 | Egyptian |
 | 22 | `egipt-starozytny` | A | *Egipt starożytny* (Egyptian texts in translation) | Polish | A. Śmieszek (1943) | 1924 | Egyptian |
 | 23 | `isis-and-osiris` | A | Plutarch, *On Isis and Osiris*, in *Thrice-Greatest Hermes*, vol. 1 | English | G. R. S. Mead (1933) | 1906 | Egyptian |
-| 24 | `golden-ass` | A | Apuleius, *The Golden Ass*, book 11 | English | W. Adlington (16th century), S. Gaselee (1943) | 1915 | Egyptian |
+| 24 | `golden-ass` | A | Apuleius, *The Golden Ass*, book 11 | English | W. Adlington (translation of 1566), S. Gaselee (1943) | 1915 | Egyptian |
 | 25 | `herodotus` | A | Herodotus, *History*, book 2 | English | G. C. Macaulay (1915) | 1890 | Egyptian |
 | 26 | `herodot` | A | Herodotus, *Dzieje*, book 2 | Polish | A. Bronikowski (1884) | 1862 | Egyptian |
 | 27 | `diodorus` | A | Diodorus, *Historical Library*, book 1 | English | G. Booth (translation first printed in 1700) | 1814 | Egyptian |
@@ -56,7 +56,7 @@ Inside group A, for each pantheon:
 | 30 | `bulfinch` | B | T. Bulfinch, *The Age of Fable* | English | T. Bulfinch (1867) | 1855 | Greek, Roman, Norse |
 | 31 | `gods-of-the-egyptians` | B | E. A. W. Budge, *The Gods of the Egyptians* | English | E. A. W. Budge (1934) | 1904 | Egyptian |
 | 32 | `breasted` | B | J. H. Breasted, *Development of Religion and Thought in Ancient Egypt* | English | J. H. Breasted (1935) | 1912 | Egyptian |
-| 33 | `mueller` | B | W. M. Müller, *Egyptian Mythology* (*The Mythology of All Races*, vol. 12) | English | W. M. Müller (1919); editors L. H. Gray (1955), G. F. Moore (1931) | 1918 | Egyptian |
+| 33 | `mueller` | B | W. M. Müller, *Egyptian Mythology* (*The Mythology of All Races*, vol. 12) | English | W. M. Müller (1919), L. H. Gray (1955), G. F. Moore (1931) | 1918 | Egyptian |
 | 34 | `swiecicki` | B | J. A. Święcicki, *Historya literatury babilońsko-assyryjskiej i egipskiej* | Polish | J. A. Święcicki (1932) | about 1901 | Egyptian |
 | 35 | `originals` | C | Original texts of the works above | Greek, Latin, Old Norse | any edition that qualifies | – | all |
 | 36 | `hyginus` | C | Hyginus, *Fabulae* | Latin | M. Schmidt (1888) | 1872 | Greek, Roman |

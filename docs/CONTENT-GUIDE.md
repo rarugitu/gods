@@ -335,11 +335,11 @@ Rules:
 - **Ranges:** en dash, no spaces; the end names only the levels that change: 453–506; 1.6.1–3; 3.9.2–10.1.
 - **Several citations on one sentence:** in rank order, separated by semicolons.
 - **On Polish pages** the author and the work have their Polish names; an English book without a Polish edition keeps its title.
-- **The language of a translation.** "(ang.)" follows an English translator on a Polish page and "(Polish)" a Polish one on an English page, in notes and under quotes alike. The language is the field `language` of the source in `sources.yaml`, the same as in `docs/SOURCES.md`; the short words are interface texts (`notes.languages`). A source that names no translator (rows 19–21) gets no such word, and a source of group C has the mark of our own translation instead.
+- **The language of a translation.** "(ang.)" follows an English translator on a Polish page and "(Polish)" a Polish one on an English page, in notes and under quotes alike. The language is the field `language` of the source in `sources.yaml`, the same as in `docs/SOURCES.md`; the short words are interface texts (`notes.languages`). A source that names no translator (rows 28–34) gets no such word, and a source of group C has the mark of our own translation instead.
 - **Our translation** (group C). The site adds "(our translation)", in Polish „(przekład własny)”, to the note of a statement that rests only on group C, and to a quote from group C. The review sheet marks every group C citation.
 - **A quote we translated from a translation.** On a Polish page a quote from an English edition is shown in our own words. It is marked „cytat w przekładzie własnym” ("quote in our translation"), so that the mark does not contradict the translator named before it. The language and this mark share one pair of brackets: „Hezjod, *Teogonia* 453–506, przeł. Evelyn-White (ang.; cytat w przekładzie własnym)”.
 - **Stored, not shown:** the source ID, the volume and the scan page, which the review sheet links to. Printed page numbers in the library's lists have errors; the scan page is the reliable address.
-- While rule 8 of section 2 holds, rows 3, 5, 9, 12 and 16 are cited only under Polish quotes.
+- While rule 8 of section 2 holds, rows 3, 5, 9, 12, 16, 22, 26 and 34 are cited only under Polish quotes.
 
 The table gives the example address of each scheme and the line the site prints for it today; a test compares the last two columns with the code (`tests/unit/review-data.test.ts`). Every scheme is confirmed by sample citations checked against page images (`sources/PASSAGES.md` for the Polish printings, `sources/passages/checks/<source>.md` for the others), except row 35, which is provisional.
 

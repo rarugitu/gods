@@ -70,7 +70,7 @@ test("every source of the sources list has its citation forms, in every language
     problem.file.startsWith("content/data/"),
   );
   assert.deepEqual(data, [], "the data files pass the format check");
-  assert.equal(model.sources.length, 24);
+  assert.equal(model.sources.length, 37);
   assert.deepEqual(
     model.sourceLabels.map((item) => item.id).sort(),
     model.sources.map((item) => item.id).sort(),
@@ -407,7 +407,7 @@ test("every translation has the language that the sources list gives it", () => 
     assert.equal(names[labels.language ?? ""], listed.get(id), id);
     compared += 1;
   }
-  assert.equal(compared, 18);
+  assert.equal(compared, 27);
 });
 
 test("the Sources page explains the marks that the pages print", () => {

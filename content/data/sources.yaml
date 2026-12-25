@@ -310,6 +310,83 @@ heimskringla:
   translator: Laing
   language: en
 
+# 19. Scheme: see sources/passages/checks/book-of-the-dead.md.
+book-of-the-dead:
+  title:
+    en: "The Book of the Dead"
+    pl: "Księga Umarłych"
+  translator: "Budge"
+  language: en
+
+# 20. Scheme: see sources/passages/checks/book-of-the-dead-renouf.md.
+book-of-the-dead-renouf:
+  title:
+    en: "The Egyptian Book of the Dead"
+    pl: "Egipska Księga Umarłych"
+  translator: "Renouf and Naville"
+  language: en
+
+# 21. Scheme: see sources/passages/checks/legends-of-the-gods.md.
+legends-of-the-gods:
+  title:
+    en: "Legends of the Gods"
+    pl: "Legends of the Gods"
+  translator: "Budge"
+  language: en
+
+# 22. Scheme: see sources/passages/checks/egipt-starozytny.md.
+egipt-starozytny:
+  title:
+    en: "Egipt starożytny"
+    pl: "Egipt starożytny"
+  translator: "Śmieszek"
+  language: pl
+
+# 23. Scheme: see sources/passages/checks/isis-and-osiris.md.
+isis-and-osiris:
+  author: { en: "Plutarch", pl: "Plutarch" }
+  title:
+    en: "On Isis and Osiris"
+    pl: "O Izydzie i Ozyrysie"
+  translator: "Mead"
+  language: en
+
+# 24. Scheme: see sources/passages/checks/golden-ass.md.
+golden-ass:
+  author: { en: "Apuleius", pl: "Apulejusz" }
+  title:
+    en: "The Golden Ass"
+    pl: "Złoty osioł"
+  translator: "Adlington, revised by Gaselee"
+  language: en
+
+# 25. Scheme: see sources/passages/checks/herodotus.md.
+herodotus:
+  author: { en: "Herodotus", pl: "Herodot" }
+  title:
+    en: "History"
+    pl: "Dzieje"
+  translator: "Macaulay"
+  language: en
+
+# 26. Scheme: see sources/passages/checks/herodot.md.
+herodot:
+  author: { en: "Herodotus", pl: "Herodot" }
+  title:
+    en: "Dzieje"
+    pl: "Dzieje"
+  translator: "Bronikowski"
+  language: pl
+
+# 27. Scheme: see sources/passages/checks/diodorus.md.
+diodorus:
+  author: { en: "Diodorus", pl: "Diodor" }
+  title:
+    en: "Historical Library"
+    pl: "Biblioteka historyczna"
+  translator: "Booth"
+  language: en
+
 # 28. Scheme confirmed: the volume and the printed page, or a part of the
 # volume's index (sources/PASSAGES.md). Draft 0.1 of the guide named the
 # editor first ("Evelyn-White, note on Hesiod, Theogony 454, p. N"). An entry
@@ -410,6 +487,50 @@ edition-notes:
       title:
         en: "Heimskringla (Laing), vol. 3"
         pl: "Heimskringla (Laing), t. 3"
+    book-of-the-dead-1:
+      title:
+        en: "The Book of the Dead (Budge), vol. 1"
+        pl: "Księga Umarłych (Budge), t. 1"
+    book-of-the-dead-2:
+      title:
+        en: "The Book of the Dead (Budge), vol. 2"
+        pl: "Księga Umarłych (Budge), t. 2"
+    book-of-the-dead-3:
+      title:
+        en: "The Book of the Dead (Budge), vol. 3"
+        pl: "Księga Umarłych (Budge), t. 3"
+    book-of-the-dead-renouf:
+      title:
+        en: "The Egyptian Book of the Dead (Renouf and Naville)"
+        pl: "Egipska Księga Umarłych (Renouf i Naville)"
+    legends-of-the-gods:
+      title:
+        en: "Legends of the Gods (Budge)"
+        pl: "Legends of the Gods (Budge)"
+    egipt-starozytny:
+      title:
+        en: "Egipt starożytny (Śmieszek)"
+        pl: "Egipt starożytny (Śmieszek)"
+    thrice-greatest-hermes-1:
+      title:
+        en: "Thrice-Greatest Hermes (Mead), vol. 1"
+        pl: "Thrice-Greatest Hermes (Mead), t. 1"
+    golden-ass:
+      title:
+        en: "The Golden Ass (Adlington and Gaselee)"
+        pl: "Złoty osioł (Adlington i Gaselee)"
+    herodotus-1:
+      title:
+        en: "Herodotus (Macaulay), vol. 1"
+        pl: "Herodot (Macaulay), t. 1"
+    herodot:
+      title:
+        en: "Herodotus (Bronikowski)"
+        pl: "Herodot (Bronikowski)"
+    diodorus-1:
+      title:
+        en: "Diodorus (Booth), vol. 1"
+        pl: "Diodor (Booth), t. 1"
     smith-1:
       title: { en: "Smith's Dictionary, vol. 1", pl: "Słownik Smitha, t. 1" }
     smith-2:
@@ -420,6 +541,26 @@ edition-notes:
       title:
         en: The Age of Fable (Bulfinch)
         pl: The Age of Fable (Bulfinch)
+    gods-of-the-egyptians-1:
+      title:
+        en: "The Gods of the Egyptians (Budge), vol. 1"
+        pl: "The Gods of the Egyptians (Budge), t. 1"
+    gods-of-the-egyptians-2:
+      title:
+        en: "The Gods of the Egyptians (Budge), vol. 2"
+        pl: "The Gods of the Egyptians (Budge), t. 2"
+    breasted:
+      title:
+        en: "Development of Religion and Thought in Ancient Egypt (Breasted)"
+        pl: "Development of Religion and Thought in Ancient Egypt (Breasted)"
+    mythology-of-all-races-12:
+      title:
+        en: "Egyptian Mythology (Müller)"
+        pl: "Egyptian Mythology (Müller)"
+    swiecicki:
+      title:
+        en: "Historya literatury babilońsko-assyryjskiej i egipskiej (Święcicki)"
+        pl: "Historia literatury babilońsko-asyryjskiej i egipskiej (Święcicki)"
     hyginus:
       title: { en: Hygini Fabulae (Schmidt), pl: Hygini Fabulae (Schmidt) }
     juengere-edda:
@@ -440,6 +581,43 @@ smith:
 bulfinch:
   author: { en: Bulfinch, pl: Bulfinch }
   title: { en: The Age of Fable, pl: The Age of Fable }
+
+# 31. Scheme: see sources/passages/checks/gods-of-the-egyptians.md.
+gods-of-the-egyptians:
+  author: { en: "Budge", pl: "Budge" }
+  title:
+    en: "The Gods of the Egyptians"
+    pl: "The Gods of the Egyptians"
+  works:
+    vol-1:
+      title:
+        en: "The Gods of the Egyptians, vol. 1"
+        pl: "The Gods of the Egyptians, t. 1"
+    vol-2:
+      title:
+        en: "The Gods of the Egyptians, vol. 2"
+        pl: "The Gods of the Egyptians, t. 2"
+
+# 32. Scheme: see sources/passages/checks/breasted.md.
+breasted:
+  author: { en: "Breasted", pl: "Breasted" }
+  title:
+    en: "Development of Religion and Thought in Ancient Egypt"
+    pl: "Development of Religion and Thought in Ancient Egypt"
+
+# 33. Scheme: see sources/passages/checks/mueller.md.
+mueller:
+  author: { en: "Müller", pl: "Müller" }
+  title:
+    en: "Egyptian Mythology"
+    pl: "Egyptian Mythology"
+
+# 34. Scheme: see sources/passages/checks/swiecicki.md.
+swiecicki:
+  author: { en: "Święcicki", pl: "Święcicki" }
+  title:
+    en: "Historya literatury babilońsko-assyryjskiej i egipskiej"
+    pl: "Historia literatury babilońsko-asyryjskiej i egipskiej"
 
 # 35. The scheme is PROVISIONAL (confirmed for the Latin pages of Przemiany
 # only). An original is cited as the translated work; its works here are the
