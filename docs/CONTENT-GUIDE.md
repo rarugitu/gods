@@ -20,8 +20,8 @@ Examples with "X" and "Y" are schematic. Examples with real names come from the 
 2. **A well-known "fact" that is not in the listed books is left out.** If it seems essential, it is still left out, and the report names it. Do not write it "for now".
 3. **Read the passage, not its reputation.** Hesiod, *Theogony* 453–458 lists the children of Rhea and Cronos as "Hestia, Demeter, and gold-shod Hera and strong Hades [...] and the loud-crashing Earth-Shaker, and wise Zeus". The passage does not name Poseidon. A sentence that says "Poseidon" here needs a second passage that says who the Earth-Shaker is.
 4. **Rank decides.** The order of [`SOURCES.md`](SOURCES.md) decides the main version, the first citation and what the family tree shows.
-5. **Group A** (rows 1–18) carries the myths. **Group B** (rows 19–21: the editors' introductions and notes, Smith's *Dictionary*, Bulfinch) supplies background and fills gaps. It never overrides group A, and it is named in the sentence (section 5). Keep background short and prefer what the ancient texts themselves say.
-6. **Group C** (rows 22–24: the original texts, Hyginus, Neckel and Niedner's German *Edda*) is read in our own translation. It ranks last, is used only where groups A and B are silent or need a cross-check, and is marked "our translation" (section 11).
+5. **Group A** (rows 1–27) carries the myths. **Group B** (rows 28–34: the editors' introductions and notes, Smith's *Dictionary*, Bulfinch, and four books on Egypt) supplies background and fills gaps. It never overrides group A, and it is named in the sentence (section 5). Keep background short and prefer what the ancient texts themselves say.
+6. **Group C** (rows 35–37: the original texts, Hyginus, Neckel and Niedner's German *Edda*) is read in our own translation. It ranks last, is used only where groups A and B are silent or need a cross-check, and is marked "our translation" (section 11).
 7. **Anderson's *Prose Edda* (row 15)** is rated unreliable by a later bibliography (`SOURCES.md`). Every claim whose best support is `prose-edda` is compared with `juengere-edda` or the Old Norse text before it is written. If they agree, cite `prose-edda` and record the cross-check in the evidence file. If they disagree, do not use Anderson's reading: leave the claim out and report it. *(procedure assumed)*
 8. **The Polish printings** (rows 3, 5, 9, 12, 16) supply Polish quotes. Claims are drafted from the English edition of the same work, and a difference between two translations of one work is not a variant. *(assumed)*
 9. **Recognised text has errors.** The stored text of a scan is never edited. A quote that will appear on a page is proofread against the page image, and the image wins (section 10 lists typical errors).
@@ -83,7 +83,7 @@ A part of the template with nothing in the sources is listed in the file's `notK
 | # | Field | What goes in | Target *(assumed)* |
 |---|---|---|---|
 | 1 | Name | Main name in each language, original form with its language, other spellings (section 12) | – |
-| 2 | Pantheon | Greek, Roman or Norse | one value |
+| 2 | Pantheon | Greek, Roman, Norse or Egyptian | one value |
 | 3 | Domains | What the god is god of, as short labels | 2–5, each cited |
 | 4 | Symbols | Animals, plants, objects and attributes the sources give the god | 0–5, each cited |
 | 5 | Relatives | Parents, siblings, consorts, children, as the highest-ranked source gives them | each cited; at most 12 children, those who appear on the page or have a page first |
@@ -100,7 +100,7 @@ Running text of the whole page: 400 to 900 English words, never above 1,000. A t
 
 A Roman page carries the Roman side only (PRD, section 4). It is shorter: 200 to 500 words.
 
-- **Name, domains, symbols, relatives:** only as the Roman sources give them (rows 8–13, and Roman matter in rows 19–21 and 23). Nothing is copied from the Greek page.
+- **Name, domains, symbols, relatives:** only as the Roman sources give them (rows 8–13, and Roman matter in rows 28–30 and 36). Nothing is copied from the Greek page.
 - **Summary:** 2–4 sentences on who the god is for the Romans.
 - **Worship and festivals:** two sections of their own in the Roman page template (`content/data/pantheons.yaml`), each filled or listed in `notKnown`: temples, priests and rites in the first, feast days in the second, 2–6 sentences in all. *(length assumed; draft 0.1 proposed one block among the main myths: section 17)*
 - **Stories found only in Roman sources:** 0–3 blocks, as in 4.1.
@@ -120,6 +120,21 @@ For a group of gods, and for gods too thin for a page of their own. Fields as in
 ### 4.5 Introduction to a mythology
 
 400 to 600 words in four to six headed sections: where the stories come from (which listed works, each statement about a work cited to its edition or to group B), the main gods with links, and how the world and its beginnings are told in the highest-ranked sources. Same rules as a god page: one claim per sentence, every sentence cited. *(shape assumed)*
+
+### 4.6 Egyptian god page
+
+As 4.1, with two sections more: **worship** and **festivals**, as on a Roman page, each filled or listed in `notKnown`. The running text is 400 to 900 words in all, less for a god of whom little is told; 2 to 5 myth blocks are enough. *(this section assumed, 2026-12-25)*
+
+- **Say whose story it is.** The Egyptian texts (rows 19–22) hint at most myths and tell few; the connected stories come from Greek writers (rows 23–27). So the first sentence of a block names the book: "Plutarch, a Greek writer, tells that …", "In the *Book of the Dead* the dead person says that …". A reader must see at any place whether Egypt or a visitor speaks.
+- **Rank decides here too:** an Egyptian text gives the family and the main version where it says anything; Plutarch, Herodotus and Diodorus follow, then the books of group B.
+- **What a Greek writer explains** (the god "is" the Nile, the moon, the corn) is his explanation, never a fact about the god. One such sentence at most, with his name in it.
+- **Spells are spoken by someone.** Most of the *Book of the Dead* is said by or for a dead person, who often speaks as the god. The sentence says so where it matters.
+- **Budge's descriptions of the pictures** in the *Book of the Dead* are printed among the texts. They count as row 19 for what a picture shows, and as his opinion for what it means.
+- **Quotes from Budge:** he sets a quotation mark at the head of every printed line of a speech, and line numbers such as "(4)" stand in the text. Take a quote from one printed line, or two quotes. A mark over a letter that the stored text has lost is restored in a shown quote after a look at the page image; the note `shown-differs` it earns is answered by that.
+- **One story, several pages.** The page of the god who acts tells a part in full, the others in a sentence with a link. Osiris's page has his reign, the chest, the torn body, his return and the judgment of the dead. Isis's page has Byblos, the birth and hiding of Horus, the scorpions, the sting and healing of Horus, and the secret name of Ra; Horus's and Thoth's pages give the healing one sentence each. Horus's and Set's pages share the war and the lawsuit: Horus's has the claim and the victory, Set's the plot and his defeat, and also his place in Ra's boat.
+- **Length:** five myth blocks with worship and festivals reach 900 words. Plan four, and three for the smaller gods.
+- **Budge, Breasted and Müller** are named in the sentence when it rests on them alone. Their datings and theories stay out.
+- **Counterparts:** a relative of the kind `counterpart` and one sentence, only where a listed book itself makes the equation (section 8).
 
 ## 5. Tone and style
 
@@ -212,6 +227,8 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 
 **Norse names.** The main English names are the anglicised forms of the PRD (Odin, Thor, Njord). The page uses them whatever the edition prints: Bellows prints "Othin", Anderson "Loke" and "Balder". For other Norse names follow the same pattern *(assumed)*: *ð* becomes d, *þ* becomes th, accents and *ǫ* are dropped, and the ending *-r* is dropped after a consonant (Heimdall) but kept after a vowel (Freyr) and where it belongs to the stem (Baldr). Bellows states the rule for *-r* in his introduction. The original Old Norse form and the editions' spellings go into the name list.
 
+**Egyptian names.** The page uses the main names of section 12 for the fourteen gods, whatever the book prints: Mead's "Typhon" is Set, Budge's "Amen" is Amun, Macaulay's "Dionysos" is Osiris where Herodotus says that he is. A quote shows the changed name in square brackets. A Greek or Roman god is named on an Egyptian page only in the sentence about the equation, with a link. Where a Greek writer never says which Egyptian god he means (Hephaestus, Hermes, Helios, Aphrodite), the passage is used only if another listed book makes the equation, and the sentence cites both. Other gods and places have these forms, English and Polish (genitive) *(assumed; modern forms, as the PRD asks)*: Geb, Geb (Geba); Nut, Nut (Nut); Shu, Szu (Szu); Tefnut, Tefnut (Tefnut); Nun, Nun (Nuna); Atum, Atum (Atuma); Khepri, Chepri (Chepriego); Apep, Apop (Apopa); Mut, Mut (Mut); Khonsu, Chonsu (Chonsu); Nefertem, Nefertem (Nefertema); Imhotep, Imhotep (Imhotepa); Khnum, Chnum (Chnuma); Ammit, Ammit (Ammit); Heliopolis, Heliopolis (Heliopolis); Memphis, Memfis (Memfis); Thebes, Teby (Teb); Abydos, Abydos (Abydos); Busiris, Busiris (Busiris); Bubastis, Bubastis (Bubastis); Hermopolis, Hermopolis (Hermopolis); Byblos, Byblos (Byblos); Nedyt, Nedyt (Nedyt; Budge prints Netat). Terms: Horus the Elder, Horus Starszy (Horusa Starszego); Un-nefer, Unnefer (Unnefera); Ennead, Enneada (Enneady); djed, dżed (dżedu; the books print Tet); Field of Reeds, Pole Trzcin (Pola Trzcin; Sekhet-Aaru); Field of Peace, Pole Pokoju (Pola Pokoju; Sekhet-hetep); the Two Lands, Oba Kraje (Obu Krajów); the *Book of the Dead*, *Księga Umarłych* (*Księgi Umarłych*); the Papyrus of Ani, Papirus Aniego; the Metternich Stele, Stela Metternicha; the Pyramid Texts, Teksty Piramid (Tekstów Piramid); right and truth, prawość i prawda; the company of the gods, zgromadzenie bogów; words of power, słowa mocy; a spell, zaklęcie; a scribe, skryba (so that *pisarz* stays free for Plutarch and the other writers); the boat of Ra, barka, any other boat, łódź; crook and whip, laska pasterska i bicz. The scribe Ani is Ani (Aniego, Animu, Anim) and does not begin a Polish sentence, because *ani* is also a conjunction; Nu, Usert, Sais, Mendes, Mut-hetep, Kebehet, Anupet, Antajopolis, Kynopolis, Siut, Epifi and Choiak are not declined. Lesser names: Amset (Amseta), Hapi (Hapiego), Duamutef (Duamutefa), Kebehsenuf (Kebehsenufa); Ramzes II (Ramzesa II), Hyksosi (Hyksosów), the king Apepa (Apepy; not the serpent Apop), Nebseni (Nebseniego), Hepzefi (Hepzefiego); Harpokrates (Harpokratesa), Makedon (Makedona), Hermanubis (Hermanubisa), Upuaut (Upuauta), Anteusz (Anteusza); Neb-er-tcher, Neb-er-dżer (not declined); Re-Harachte-Atum (Re-Harachte-Atuma); Hermopolis in Egyptian, Chemennu (not declined); Khepri, instrumental Cheprim; Thot, vocative Thocie. Men's names that end in a consonant are declined (Dżedbastet, Dżedbasteta), women's names are not. Amun-Ra, Amon-Ra (Amona-Ra); Hunefer (Hunefera), Maneton (Manetona), Aton (Atona), Setos (Setosa), Seker (Sekera), Mihos (Mihosa), Bata (Baty), Synaj (Synaju), Apt (Aptu, plural Apty), Stela z Kanopos (Steli z Kanopos); not declined: Ehi, Herakleopolis, Pachet, Sahure, Amonet, Nesi-Chonsu, Nebre, Pepi, Ptah-Seker-Asar, Dendera after "miasto"; the seven Hathors, siedem Hathor, with the verb in the singular. Horus the Child, Horus Dziecko (Horusa Dziecka); the winged disk, uskrzydlona tarcza; *jastrząb* where the book prints "hawk", *sokół* where it prints "falcon". An English mile in the words of a modern scholar is "mila angielska", without conversion; a mile in a myth is "mila". Titles: *The Destruction of Mankind*, *Zagłada ludzkości*; *The Book of Knowing the Evolutions of Ra*, *Księga poznania przemian Ra*; *The Legend of Ra and Isis*, *Legenda o Ra i Izydzie*; the *Book of Breathings*, *Księga Oddychania*. The Ancient (Old) Empire, Stare Państwo; the Fifth Dynasty, V dynastia; the hall of the two Maats, sala dwóch Maat; reed pen and palette, trzcinowe pióro i paleta; to be in Ra's place, zająć miejsce Ra. The books print Seb or Keb for Geb, Tem for Atum, Khepera for Khepri, Amit for Ammit, Annu for Heliopolis, Khensu for Khonsu, Ikhnaton for Akhenaten (Polish Echnaton), Tutenkhamon for Tutankhamun (Tutanchamon), Sanacharib for Sennacherib (Sennacheryb); a page may use the modern form for these without a citation of its own, as with Bellows's "Othin".
+
 **Other figures.** A figure without a page has one main form per language *(assumed)*: in English the form of the highest-ranked English edition that names the figure (so "Cronos", as Evelyn-White prints, not "Cronus"); in Polish the form common in modern Polish.
 
 ## 9. Quotes
@@ -233,7 +250,7 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 
 **Polish pages:**
 
-1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 16, read from the page image).
+1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 16, read from the page image), Śmieszek's Egyptian texts (row 22), the *Dzieje* of Herodotus (row 26). A translation in Święcicki (row 34) is quoted only where it follows a scholar named in `SOURCES.md`, "Notes on editions"; the note then says whom he follows. An Egyptian text for which he names nobody is not quoted (`sources/passages/checks/swiecicki.md` lists whom he follows where).
 2. Otherwise translate the English quote ourselves and mark it as ours (`ours: true`). The site then closes its citation with „cytat w przekładzie własnym”, in one pair of brackets with the language of the translation (section 11).
 3. If the Polish translator left the passage out, or renders it so freely that it no longer shows what the sentence says, use rule 2 and say so in the report. *(assumed)*
 
@@ -246,7 +263,7 @@ The reading from the page image has no field of its own; the review sheet links 
 
 ## 10. Old Polish quotes
 
-The listed Polish printings date from 1800 to 1873. Their quotes are shown in modern spelling and with the gods' modern names (PRD, section 7). **Only spelling changes.** The words, their forms, their order and the verse lines stay.
+The listed Polish printings date from 1800 to 1924. Their quotes are shown in modern spelling and with the gods' modern names (PRD, section 7). **Only spelling changes.** The words, their forms, their order and the verse lines stay.
 
 ### 10.1 Spelling changes that are allowed
 
@@ -262,7 +279,7 @@ This list is closed. Each feature was seen in the scans; "scan" is the scan page
 | 6 | *y*, *j*, *ij* after a consonant in borrowed words and names | Pryama → Priama; tyarę → tiarę; Etyopy → Etiopy; OWIDJUSZA → OWIDIUSZA; Libja → Libia; Dijany → Diany; melodją → melodią | `iliada-1`, scan 24; `odyseja`, scan 57; `przemiany-1`, scans 41, 54, 100 |
 | 7 | Long *s* (ſ) | mnóſtwo → mnóstwo; rycerſkie → rycerskie | `iliada-1`, scan 24 |
 | 8 | Capitals without their mark | Ze → Że; Zaden → Żaden | `iliada-1`, scan 27 |
-| 9 | Soft and nasal marks the old print leaves out | spi → śpi; spiewów → śpiewów; imie → imię | `przemiany-1`, scan 100 |
+| 9 | Soft and nasal marks the old print leaves out; *l* for *ł*, where the same book prints *ł* in the word elsewhere | spi → śpi; spiewów → śpiewów; imie → imię; szczególowo → szczegółowo | `przemiany-1`, scan 100; Bronikowski's Herodotus, 2.171 |
 | 10 | *s* for *z* before a consonant | roskaz → rozkaz; rospaczy → rozpaczy; wynalascy → wynalazcy | `przemiany-1`, scans 42, 45, 100 |
 | 11 | Words written together | niedał → nie dał; niewidział → nie widział; Jużby → Już by; zemną → ze mną | `odyseja`, scans 57, 59; `przemiany-1`, scan 100 |
 | 12 | Words written apart | Dla tego → Dlatego; dla czego → dlaczego | `iliada-1`, scans 27, 28 |
@@ -289,6 +306,7 @@ When in doubt whether a difference is spelling or a different form, keep the pri
 |---|---|---|
 | An old spelling of the same name | Modern form, no mark | Zews → Zeus; Pozejdon → Posejdon; Atene → Atena; Dyonizos → Dionizos (`odyseja`); Dyana, Dijana → Diana (`iliada`, `przemiany`); Wenera → Wenus (`eneida`) |
 | A Roman name for a Greek figure, in a quote on a Greek page | The Greek name in square brackets, in the case the grammar needs | Jowisza → [Zeusa]; Jowiszowi → [Zeusowi]; Juno → [Hera]; Latony → [Leto] (`iliada`) |
+| A Greek name for an Egyptian god, in a quote on an Egyptian page (the *Dzieje*, and the English Herodotus, Plutarch and Diodorus in the same way) | The Egyptian god's main name in square brackets, only where the book itself says which god is meant | Dionyzos → [Ozyrys] (`herodot`) |
 | A byname the original also uses | Kept | Pallas, Feb, Kronid |
 | On a Roman page | Roman names are the gods' own: modern spelling, no brackets | Juno → Junona |
 
@@ -327,7 +345,7 @@ The stored form is copied with its errors, so the quote check always finds it. T
 
 - **Stored.** A citation in a content file holds `source`, `work` (when the source holds several works), `passage`, `volume` and `pages` (`CONTENT-FORMAT.md`, section 5). The passage is written once, the same for every language, in the canonical form of the source's address scheme ([`sources/PASSAGES.md`](../sources/PASSAGES.md); `node tools/sources/passages.ts schemes`). Where an address below opens with a work id (`theogony 453–506`), the id goes into `work` and the rest into `passage`. The content check looks the address up in the passage index: it fails when the address is not on the cited scan page, and warns when the form is not canonical.
 - **Printed.** The site builds the line; nobody writes it by hand. Author, title and work come from `content/data/sources.yaml` in the language of the page; the passage is printed in words where the address alone would not be understood (below); the translator follows "trans." or „przeł.”, and then, in brackets, the language of the translation when it is not the language of the page. The title of a work is in italics; a part of a book that has a title of its own (a poem of the *Poetic Edda*) is plain. A passage that opens with a number follows the title after a space, any other after a comma.
-- **Words for a passage.** A printed page is "p. 284", in Polish „s. 284”, and a range of pages "pp. 45–46", „s. 45–46”. The book, chapter or fable of a source that is cited by page has its word before it ("book 11, p. 284", „pieśń 11, s. 284”), and so has a headword ("s.v. Zeus", „hasło Zeus”). A translator's own line count is given in words ("book 1, lines 22–47", „ks. 1, w. 22–47”), so that it is not taken for the lines of the original. A named part of a volume (row 19) is printed under the heading it has in the book, in the language of the book. Every other address is in figures. The words are data of the address schemes (`sources/passages/schemes.json`), the same that `passages.ts resolve` prints. A word and its number are never parted at the end of a line.
+- **Words for a passage.** A printed page is "p. 284", in Polish „s. 284”, and a range of pages "pp. 45–46", „s. 45–46”. The book, chapter or fable of a source that is cited by page has its word before it ("book 11, p. 284", „pieśń 11, s. 284”), and so has a headword ("s.v. Zeus", „hasło Zeus”). A translator's own line count is given in words ("book 1, lines 22–47", „ks. 1, w. 22–47”), so that it is not taken for the lines of the original. A named part of a volume (row 28) is printed under the heading it has in the book, in the language of the book. Every other address is in figures. The words are data of the address schemes (`sources/passages/schemes.json`), the same that `passages.ts resolve` prints. A word and its number are never parted at the end of a line.
 
 Rules:
 
@@ -335,13 +353,13 @@ Rules:
 - **Ranges:** en dash, no spaces; the end names only the levels that change: 453–506; 1.6.1–3; 3.9.2–10.1.
 - **Several citations on one sentence:** in rank order, separated by semicolons.
 - **On Polish pages** the author and the work have their Polish names; an English book without a Polish edition keeps its title.
-- **The language of a translation.** "(ang.)" follows an English translator on a Polish page and "(Polish)" a Polish one on an English page, in notes and under quotes alike. The language is the field `language` of the source in `sources.yaml`, the same as in `docs/SOURCES.md`; the short words are interface texts (`notes.languages`). A source that names no translator (rows 19–21) gets no such word, and a source of group C has the mark of our own translation instead.
+- **The language of a translation.** "(ang.)" follows an English translator on a Polish page and "(Polish)" a Polish one on an English page, in notes and under quotes alike. The language is the field `language` of the source in `sources.yaml`, the same as in `docs/SOURCES.md`; the short words are interface texts (`notes.languages`). A source that names no translator (rows 28–34) gets no such word, and a source of group C has the mark of our own translation instead.
 - **Our translation** (group C). The site adds "(our translation)", in Polish „(przekład własny)”, to the note of a statement that rests only on group C, and to a quote from group C. The review sheet marks every group C citation.
 - **A quote we translated from a translation.** On a Polish page a quote from an English edition is shown in our own words. It is marked „cytat w przekładzie własnym” ("quote in our translation"), so that the mark does not contradict the translator named before it. The language and this mark share one pair of brackets: „Hezjod, *Teogonia* 453–506, przeł. Evelyn-White (ang.; cytat w przekładzie własnym)”.
 - **Stored, not shown:** the source ID, the volume and the scan page, which the review sheet links to. Printed page numbers in the library's lists have errors; the scan page is the reliable address.
-- While rule 8 of section 2 holds, rows 3, 5, 9, 12 and 16 are cited only under Polish quotes.
+- While rule 8 of section 2 holds, rows 3, 5, 9, 12, 16, 22, 26 and 34 are cited only under Polish quotes.
 
-The table gives the example address of each scheme and the line the site prints for it today; a test compares the last two columns with the code (`tests/unit/review-data.test.ts`). Every scheme is confirmed by sample citations checked against page images (`sources/PASSAGES.md` for the Polish printings, `sources/passages/checks/<source>.md` for the others), except row 22, which is provisional.
+The table gives the example address of each scheme and the line the site prints for it today; a test compares the last two columns with the code (`tests/unit/review-data.test.ts`). Every scheme is confirmed by sample citations checked against page images (`sources/PASSAGES.md` for the Polish printings, `sources/passages/checks/<source>.md` for the others), except row 35, which is provisional.
 
 | # | ID | Stored address | Addressed by | An English page prints | A Polish page prints |
 |---|---|---|---|---|---|
@@ -363,14 +381,27 @@ The table gives the example address of each scheme and the line the site prints 
 | 16 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński (Polish) | *Edda (1828)*, s. 45, przeł. Brodziński |
 | 17 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History*, book 2, p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 2, s. 54, przeł. Elton (ang.) |
 | 18 | `heimskringla` | `ynglinga-saga 4` | Saga, chapter | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing (ang.) |
-| 19 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, s. 159 |
-| 20 | `smith` | `Zeus` | Headword | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Zeus |
-| 21 | `bulfinch` | `3 p. 40` | Chapter, printed page | Bulfinch, *The Age of Fable*, ch. 3, p. 40 | Bulfinch, *The Age of Fable*, rozdz. 3, s. 40 |
-| 22 | `originals` | `przemiany 1.76–88` | As the translated work (provisional) | *Przemiany* 1.76–88 (our translation) | *Przemiany* 1.76–88 (przekład własny) |
-| 23 | `hyginus` | `fabulae 139 p. 17` | Fable, printed page | Hyginus, *Fabulae*, fab. 139, p. 17 (our translation) | Hyginus, *Fabulae*, fab. 139, s. 17 (przekład własny) |
-| 24 | `juengere-edda` | `gylfaginning 26` | Part, chapter | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny) |
+| 19 | `book-of-the-dead` | `chapters 125 p. 360` | Part (`chapters`, `other-texts`), chapter, printed page | *The Book of the Dead*, ch. 125, p. 360, trans. Budge | *Księga Umarłych*, rozdz. 125, s. 360, przeł. Budge (ang.) |
+| 20 | `book-of-the-dead-renouf` | `17 p. 35` | Chapter, printed page | *The Egyptian Book of the Dead*, ch. 17, p. 35, trans. Renouf | *Egipska Księga Umarłych*, rozdz. 17, s. 35, przeł. Renouf (ang.) |
+| 21 | `legends-of-the-gods` | `p. 43` | Printed page | *Legends of the Gods*, p. 43, trans. Budge | *Legends of the Gods*, s. 43, przeł. Budge (ang.) |
+| 22 | `egipt-starozytny` | `p. 8` | Printed page | *Egipt starożytny*, p. 8, trans. Śmieszek (Polish) | *Egipt starożytny*, s. 8, przeł. Śmieszek |
+| 23 | `isis-and-osiris` | `12` | Chapter | Plutarch, *On Isis and Osiris* 12, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.) |
+| 24 | `golden-ass` | `11.5` | Book, chapter | Apuleius, *The Golden Ass* 11.5, trans. Adlington | Apulejusz, *Złoty osioł* 11.5, przeł. Adlington (ang.) |
+| 25 | `herodotus` | `2.42` | Book, chapter | Herodotus, *History* 2.42, trans. Macaulay | Herodot, *Dzieje* 2.42, przeł. Macaulay (ang.) |
+| 26 | `herodot` | `2.42` | Book, chapter | Herodotus, *Dzieje* 2.42, trans. Bronikowski (Polish) | Herodot, *Dzieje* 2.42, przeł. Bronikowski |
+| 27 | `diodorus` | `1 p. 20` | Book, printed page | Diodorus, *Historical Library*, book 1, p. 20, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 20, przeł. Booth (ang.) |
+| 28 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, s. 159 |
+| 29 | `smith` | `Zeus` | Headword | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Zeus |
+| 30 | `bulfinch` | `3 p. 40` | Chapter, printed page | Bulfinch, *The Age of Fable*, ch. 3, p. 40 | Bulfinch, *The Age of Fable*, rozdz. 3, s. 40 |
+| 31 | `gods-of-the-egyptians` | `vol-2 p. 114` | Volume, printed page | Budge, *The Gods of the Egyptians, vol. 2*, p. 114 | Budge, *The Gods of the Egyptians, t. 2*, s. 114 |
+| 32 | `breasted` | `p. 30` | Printed page | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 30 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 30 |
+| 33 | `mueller` | `p. 92` | Printed page | Müller, *Egyptian Mythology*, p. 92 | Müller, *Egyptian Mythology*, s. 92 |
+| 34 | `swiecicki` | `p. 300` | Printed page | Święcicki, *Historya literatury babilońsko-assyryjskiej i egipskiej*, p. 300 | Święcicki, *Historia literatury babilońsko-asyryjskiej i egipskiej*, s. 300 |
+| 35 | `originals` | `przemiany 1.76–88` | As the translated work (provisional) | *Przemiany* 1.76–88 (our translation) | *Przemiany* 1.76–88 (przekład własny) |
+| 36 | `hyginus` | `fabulae 139 p. 17` | Fable, printed page | Hyginus, *Fabulae*, fab. 139, p. 17 (our translation) | Hyginus, *Fabulae*, fab. 139, s. 17 (przekład własny) |
+| 37 | `juengere-edda` | `gylfaginning 26` | Part, chapter | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny) |
 
-Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 2.3` (row 7); `preface 6` (row 13); the prose pieces by printed page, `drap-niflunga p. 448` (row 14) and `poetical-diction p. 175` (row 15); `ed-1807` (row 16); a named part of a volume, `iliada-1 preface` (row 19); `genealogies p. 11` (row 23); `skaldskaparmal 41` (row 24). In row 18 only the Ynglinga Saga has an address. Smith's volume and page are stored, not shown.
+Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 2.3` (row 7); `preface 6` (row 13); the prose pieces by printed page, `drap-niflunga p. 448` (row 14) and `poetical-diction p. 175` (row 15); `ed-1807` (row 16); a named part of a volume, `iliada-1 preface` (row 28); `genealogies p. 11` (row 36); `skaldskaparmal 41` (row 37). In row 18 only the Ynglinga Saga has an address. Smith's volume and page are stored, not shown.
 
 **Where the print is not yet what this guide proposes.** `sources.yaml` holds one author and one title for a source, so the author of an original text and Smith's contributors are not printed (points 18 and 20 of section 17). Until these are built, the table above is what a reader sees.
 
@@ -378,17 +409,17 @@ Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 
 
 - **Eneida (row 9).** Books 10–12 are W. Jakubowski's (`SOURCES.md`), and a citation of them names him.
 - **Lelewel's *Edda* of 1828 (row 16).** Poems V ("För Skirnis") and VI ("Thryms quida"), printed pages 33–45, are verse translations by Kazimierz Brodziński, as their headings say (`checks/edda-lelewel.md`). A citation of these pages names him (the owner, section 17, point 27). Lelewel's own poem VII begins at the foot of page 45: quote it from page 46 on.
-- **The German *Edda* (row 24).** The title page names Neckel and Niedner. A note on printed page 357 divides the work: the prose is Neckel's; the skaldic stanzas of parts 2 and 3 are mostly Niedner's; the stanzas that also stand in the volumes Thule 1 and 2, the stanza on page 49, stanzas 13–16, 58, 59 and 73–75 of part 2 and stanzas 100–102 of part 3 are Felix Genzmer's (`checks/juengere-edda.md`). His stanzas are excluded (the owner, section 17, point 26): the checks refuse a quote from any place listed in `sources/passages/excluded/juengere-edda.json`. A sentence that retells such a stanza without quoting it is for the Checker to find.
+- **The German *Edda* (row 37).** The title page names Neckel and Niedner. A note on printed page 357 divides the work: the prose is Neckel's; the skaldic stanzas of parts 2 and 3 are mostly Niedner's; the stanzas that also stand in the volumes Thule 1 and 2, the stanza on page 49, stanzas 13–16, 58, 59 and 73–75 of part 2 and stanzas 100–102 of part 3 are Felix Genzmer's (`checks/juengere-edda.md`). His stanzas are excluded (the owner, section 17, point 26): the checks refuse a quote from any place listed in `sources/passages/excluded/juengere-edda.json`. A sentence that retells such a stanza without quoting it is for the Checker to find.
 
 The translators of parts are in `sources.yaml` (`otherTranslators`); a citation that crosses a boundary names both.
 
-## 12. Names and spellings of the 42 gods
+## 12. Names and spellings of the 56 gods
 
 Everything in these tables was proposed by Claude. A doubtful form is settled by the recommended option (section 17).
 
 - **Page key:** `<pantheon>/<id>` (`CONTENT-FORMAT.md`, section 2), so the two Apollos are `greek/apollo` and `roman/apollo`. The tables give the id; the heading gives the pantheon.
 - **Main names** are the only forms used in running text. Polish names are declined; the genitive is given as a guide.
-- **Original form:** Greek in Greek script, Latin, or Old Norse in normalised spelling. A source ID after it means that a plain search found the form in the stored Greek or Latin pages of that source, accents and breathings ignored. No name map covers those pages.
+- **Original form:** Greek in Greek script, Latin, Old Norse in normalised spelling, or for an Egyptian god the reading of the hieroglyphs that Budge prints. A source ID after it means that a plain search found the form in the stored Greek or Latin pages of that source, accents and breathings ignored. No name map covers those pages.
 - **Other spellings** are shown on the page and fed to the search. A source ID after a form means that the name map of that source records it, or a case form of it, for this god: found in the stored text and read in context (`sources/names/<source>.json`). "notes" means only in the editor's notes, introduction or index. A form without an ID, in any column, is **not yet verified in a listed source**.
 - A Roman name in a Greek row is there because a listed book prints it for the Greek god. It is never used in the page's text.
 
@@ -438,7 +469,7 @@ Everything in these tables was proposed by Claude. A doubtful form is settled by
 
 ### Norse
 
-Old Norse forms are in normalised spelling and are not yet verified in a listed source: no edition of the Old Norse text has been chosen for row 22. Lelewel's forms are not recorded, because his scans have no recognised text and no name map.
+Old Norse forms are in normalised spelling and are not yet verified in a listed source: no edition of the Old Norse text has been chosen for row 35. Lelewel's forms are not recorded, because his scans have no recognised text and no name map.
 
 | ID | English | Polish (genitive) | Original (non) | Other spellings |
 |---|---|---|---|---|
@@ -556,6 +587,31 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | falcon dress | sokola szata | As „falcon guise” |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
+
+### Egyptian
+
+The hieroglyphs do not write the vowels, so every reading of them is a convention. The original form is the one that Budge prints in *The Gods of the Egyptians* (row 31) at the head of the god's chapter or section, read on the page images; its tag is `egy-Latn`. The introduction to Egyptian mythology says what these forms are. The other spellings are those of the listed books, marks over letters included where the page image shows them.
+
+| ID | English | Polish (genitive) | Original (egy-Latn) | Other spellings |
+|---|---|---|---|---|
+| `ra` | Ra | Ra (Ra) | Rā | Re (`breasted`, `mueller`, `egipt-starozytny`); Re-Harakhte (`breasted`); Rā-Harmachis (`legends-of-the-gods`) |
+| `osiris` | Osiris | Ozyrys (Ozyrysa) | Ȧs-Ȧr | Asar (`isis-and-osiris` notes); Un-nefer (`book-of-the-dead`); Oziris (`egipt-starozytny`); Osiris (as a Polish form: `egipt-starozytny`) |
+| `isis` | Isis | Izyda (Izydy) | Ȧst | Eset, Aset (`mueller`); Izys (`swiecicki`) |
+| `horus` | Horus | Horus (Horusa) | Ḥeru | Hor (`breasted`, `mueller`, `swiecicki`); Orus (`diodorus`); Oros (`herodotus`, `herodot`) |
+| `set` | Set | Set (Seta) | Set | Seth (`mueller`, `isis-and-osiris`); Suti (`book-of-the-dead`); Sutech (`egipt-starozytny`); Typhon (`isis-and-osiris`, `diodorus`) |
+| `nephthys` | Nephthys | Neftyda (Neftydy) | Nebt-ḥet | Nebt-ḥôt (`mueller`); Neftys (`swiecicki`) |
+| `anubis` | Anubis | Anubis (Anubisa) | Ȧnpu | Anupu (`mueller`) |
+| `thoth` | Thoth | Thot (Thota) | Teḥuti | Thout (`mueller`); Thoth (as a Polish form: `swiecicki`) |
+| `hathor` | Hathor | Hathor (Hathor) | Ḥet-Ḥert | Hat-hor (`mueller`); Hator (`swiecicki`) |
+| `ptah` | Ptah | Ptah (Ptaha) | Ptaḥ | – |
+| `amun` | Amun | Amon (Amona) | Ȧmen | Amen (`book-of-the-dead`, `legends-of-the-gods`); Amon (`breasted`, `mueller`); Ammon (`herodotus`, `diodorus`); Ammun (`herodot`) |
+| `sekhmet` | Sekhmet | Sachmet (Sachmet) | Sekhet | Sechit (`book-of-the-dead-renouf`); Sokhmet (`mueller`); Sekhet (as a Polish form: `swiecicki`) |
+| `bastet` | Bastet | Bastet (Bastet) | Bast | Ubastet (`mueller`); Bastat (`swiecicki`); Bubastis (`herodotus`, `herodot`) |
+| `maat` | Maat | Maat (Maat) | Maāt | Mat (`breasted`) |
+
+- Greek and Roman names that the Greek and Latin writers use for these gods (Dionysus for Osiris, Demeter for Isis, Apollo for Horus, Hermes for Thoth, Hephaestus or Vulcan for Ptah) are not other spellings. The page tells the equation as a cited fact and links to the god (PRD, section 7).
+- "Osiris" before a person's name in the *Book of the Dead* is the dead person. "Sekhet" there also opens the names of fields. "Bubastis" in Herodotus is the goddess and her city.
+- Polish forms: Izyda, Neftyda and Ozyrys are printed in `swiecicki`, Sachmet, Thot, Ptah, Amon and Hathor in `egipt-starozytny`; Bastet and Maat follow modern usage.
 
 ## 13. Polish pages
 
@@ -699,8 +755,8 @@ Each is a rule the draft assumed, or a place where the guide and the tools diffe
 16. Chapters of the *Heimskringla* and the German *Edda*: the bare number the site prints ("Ynglinga Saga 4"), as for Livy, or "ch. 4", as draft 0.1 had? *Recommended: the bare number.*
 17. The Homeric Hymns: "*Homeric Hymns* 2.1–3", as the site prints, or "*Homeric Hymn* 2 (to Demeter) 1–3", as draft 0.1 had? *Recommended: as the site prints; naming the god needs a list of the 33 hymns in both languages.*
 18. Smith: the full title, as the data now has it in both languages, or "Smith's *Dictionary*" in English citations? Print the contributor's initials? *Recommended: the full title in citations, the short form in running text; initials when the format can hold them.*
-19. Editors' notes (row 19): by volume and page, as the site prints, or with the editor first ("Evelyn-White, note on Hesiod, *Theogony* 454, p. N"), as draft 0.1 had? *Recommended: by volume and page; the sentence already names the editor, because group B is named in the sentence.*
-20. Original texts (row 22): print the author and the language, "Ovid, *Metamorphoses* … (Latin text; our translation)"? *Recommended: yes, settled with the provisional scheme before the first original is cited; the content check cannot yet look up the original of a source with several works.*
+19. Editors' notes (row 28): by volume and page, as the site prints, or with the editor first ("Evelyn-White, note on Hesiod, *Theogony* 454, p. N"), as draft 0.1 had? *Recommended: by volume and page; the sentence already names the editor, because group B is named in the sentence.*
+20. Original texts (row 35): print the author and the language, "Ovid, *Metamorphoses* … (Latin text; our translation)"? *Recommended: yes, settled with the provisional scheme before the first original is cited; the content check cannot yet look up the original of a source with several works.*
 21. The German *Edda*: "(our translation)", as the site prints, or "(our translation from the German of Neckel and Niedner)", as draft 0.1 had? *Recommended: the short mark.*
 22. "(ang.)" after an English translator on a Polish page and "(Polish)" after a Polish one on an English page? *(marker assumed)* *Recommended: yes; `sources.yaml` needs a field for it.* **Settled by the recommended option (standing rule of the owner, 2026-12-24), and built:** „przeł. Evelyn-White (ang.)”, "trans. Siemieński (Polish)"; the field is `language`.
 23. "Our translation": on every group C citation, as the review sheet marks it, or only on the note of a statement that rests on group C alone, as the site does (the PRD's wording)? *Recommended: on every group C citation.* **It stays as the site does it,** on the note of a statement that rests on group C alone, because that is the wording of the PRD; the review sheet goes on marking every group C citation.

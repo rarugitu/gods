@@ -1,0 +1,726 @@
+god: egyptian/thoth
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/thoth --source
+      book-of-the-dead --content text: 172 hits (165 sure, 7
+      flagged). All were looked at
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: partial
+unread: >-
+  The hits for Thoth outside the parts read whole were read with one
+  to three lines around them, not with the whole chapter: chapters
+  2–14, 19–29, 31–38, 40–41, 43–77, 79–82, 84–107, 109, 118, 120–124,
+  126–127, 129–133, 135–140, 143–144, 146–150, 152–163, 168–170, 172,
+  177–180, 188–190 and other-texts pp. 649–666.
+
+passages:
+  - id: t5
+    work: other-texts
+    passage: "p. 5"
+    volume: book-of-the-dead-1
+    pages: [113]
+    topics: [myth, domains]
+    story: night-voyage-of-ra
+    says: >-
+      Thoth and the goddess Maat write down the course of Ra for
+      him every day.
+    quotes:
+      - text: "The god Thoth"
+        page: 113
+      - text: "Maat have written down [thy course] for thee daily"
+        page: 113
+    names: [Thoth, Maat]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3). 'Thy course' is the translator's addition.
+
+  - id: t6
+    work: other-texts
+    passage: "p. 6"
+    volume: book-of-the-dead-1
+    pages: [114]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      In the boat of the sun Thoth and Maat stand one on each side
+      of Horus the steersman.
+    quotes:
+      - text: "May I see Horus acting as steersman"
+        page: 114
+      - text: "the god Thoth and the goddess Maat, one on each"
+        page: 114
+    names: [Thoth, Maat, Horus]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3).
+
+  - id: t25
+    work: other-texts
+    passage: "p. 25"
+    volume: book-of-the-dead-1
+    pages: [133]
+    topics: [symbols, myth, domains]
+    story: weighing-of-the-heart
+    says: >-
+      In the judgment scene Thoth, the scribe of the gods, stands
+      with reed-pen and palette to record the result of the trial;
+      the dog-headed ape, his companion, sits on the standard of
+      the scales.
+    quotes:
+      - text: "sits the dog-headed ape, the companion of Thoth, the scribe of the gods"
+        page: 133
+      - text: "who holds in his hands his reed-pen and palette with which to record the result of the trial"
+        page: 133
+    names: [Thoth, Anubis, Am-mit]
+    note: >-
+      Budge describes the picture in the Papyrus of Ani; the words
+      are his, printed as part of the scene.
+
+  - id: t26
+    work: other-texts
+    passage: "p. 26"
+    volume: book-of-the-dead-1
+    pages: [134]
+    topics: [myth, domains, worship]
+    story: weighing-of-the-heart
+    says: >-
+      Thoth, judge of Right and Truth of the great company of the
+      gods, gives the judgment: the heart has been weighed in the
+      Great Balance and found true. The gods answer that what
+      comes from his mouth shall be declared true. He dwells in
+      Khemennu (Hermopolis).
+    quotes:
+      - text: "Thoth, the judge of Right and Truth of the great company of the gods"
+        page: 134
+      - text: "it hath been found “true by trial in the Great Balance"
+        page: 134
+      - text: "dwelleth in Khemennu (Hermopolis)"
+        page: 134
+      - text: "cometh forth from thy mouth shall be declared true"
+        page: 134
+    names: [Thoth, Osiris, Khemennu, Hermopolis]
+    note: >-
+      Text of the Papyrus of Ani; Thoth speaks, then the company
+      of the gods.
+
+  - id: c1-41
+    work: chapters
+    passage: "1 p. 41–42"
+    volume: book-of-the-dead-1
+    pages: [149, 150]
+    topics: [myth, domains]
+    story: reign-of-osiris
+    says: >-
+      Thoth, by the command of Ra, made Osiris victorious over his
+      enemies on the day of the weighing of words in the House of
+      the Aged One at Annu.
+    quotes:
+      - text: "over his ‘enemies on the"
+        page: 149
+      - text: "day of the weighing of words"
+        page: 149
+      - text: "over his ‘enemies"
+        page: 149
+      - text: "Ra commanded Thoth to make Osiris victorious"
+        page: 150
+    names: [Thoth, Osiris, Ra, Annu]
+    note: >-
+      The dead Ani speaks, partly as Thoth.
+
+  - id: c15-72
+    work: chapters
+    passage: "15 p. 72"
+    volume: book-of-the-dead-1
+    pages: [180]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      Thoth stands in the bows of the boat of the sun-god to
+      destroy utterly all his foes.
+    quotes:
+      - text: "Thoth is stablished in the bows of thy boat to destroy"
+        page: 180
+      - text: "utterly all thy foes"
+        page: 180
+    names: [Thoth, Heru-khuti, Khepera]
+    note: >-
+      The dead scribe Ani speaks, in a hymn to Ra of his papyrus
+      (sheet 20).
+
+  - id: c17-98
+    work: chapters
+    passage: "17 p. 98"
+    volume: book-of-the-dead-1
+    pages: [206]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Thoth had his part in the combat of Horus and Set, done with
+      his own fingers. When the right Eye of Ra raged, he raised
+      up the hair-cloud and brought the Eye back alive, whole,
+      sound and without defect to its lord.
+    quotes:
+      - text: "Now this Thoth did with his own fingers"
+        page: 206
+      - text: "Thoth raised up the hair[-cloud], and brought the"
+        page: 206
+      - text: "alive, and whole, and sound, and without defect to [its] lord"
+        page: 206
+    names: [Thoth, Horus, Set, Ra]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. 'This'
+      comes after 'when Horus destroyed the members of Set'; the
+      text does not say more plainly what Thoth did.
+
+  - id: c17-100
+    work: chapters
+    passage: "17 p. 100"
+    volume: book-of-the-dead-1
+    pages: [208]
+    topics: [names]
+    says: >-
+      The lords of right and truth are Thoth and Astes, the lord
+      of Amentet.
+    quotes:
+      - text: "These lords of right and truth are Thoth and"
+        page: 208
+      - text: "the lord of Amentet"
+        page: 208
+    names: [Thoth, Astes, Amentet]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c18-115
+    work: chapters
+    passage: "18 p. 115–116"
+    volume: book-of-the-dead-1
+    pages: [223, 224]
+    topics: [other, names]
+    says: >-
+      Thoth made Osiris victorious over his enemies before the
+      princes of Annu (Heliopolis), and the dead call on him to
+      make them victorious in the same way.
+    quotes:
+      - text: "Hail, Thoth, who madest Osiris “victorious"
+        page: 223
+      - text: "over his enemies, make thou the scribe"
+        page: 223
+      - text: "didst make Osiris victorious over his enemies in"
+        page: 223
+      - text: "in Annu (Heliopolis), on the night of"
+        page: 224
+    names: [Thoth, Osiris, Nebseni, Annu, Heliopolis]
+    note: >-
+      The dead Nebseni speaks. The address to Thoth is repeated
+      for each company of gods in the chapter (pp. 116–124).
+
+  - id: c18-120
+    work: chapters
+    passage: "18 p. 120"
+    volume: book-of-the-dead-1
+    pages: [228]
+    topics: [domains, myth]
+    story: weighing-of-the-heart
+    says: >-
+      Thoth is with Osiris, Anubis and Astennu one of the great
+      princes in the judgment of the dead.
+    quotes:
+      - text: "princes in the judgment of the dead"
+        page: 228
+      - text: "are Thoth, Osiris, Anubis, and"
+        page: 228
+    names: [Thoth, Osiris, Anubis, Astennu]
+    note: >-
+      Chapter 18: the dead Ani calls on Thoth; under each address
+      the papyrus names the gods of the place and explains the
+      night. Budge's footnote calls Astennu a form of Thoth.
+
+  - id: c23-133
+    work: chapters
+    passage: "23 p. 133"
+    volume: book-of-the-dead-1
+    pages: [241]
+    topics: [domains]
+    says: >-
+      Thoth, filled and furnished with charms, looses the bandages
+      of Set that fetter the mouth of the dead.
+    quotes:
+      - text: "being filled and furnished with charms"
+        page: 241
+      - text: "come and loose"
+        page: 241
+      - text: "the bandages, even the bandages of Set"
+        page: 241
+    names: [Thoth, Set]
+    note: >-
+      The dead Ani speaks. The name of Thoth ends the line before
+      the first quote.
+
+  - id: c30-149
+    work: chapters
+    passage: "30 p. 149"
+    volume: book-of-the-dead-1
+    pages: [257]
+    topics: [names, appearance, symbols, myth]
+    story: weighing-of-the-heart
+    says: >-
+      The dog-headed ape that watches the tongue of the balance is
+      called Thoth, the lord of the Balance.
+    quotes:
+      - text: "is being scrutinized by a dog-headed ape, seated on a pedestal"
+        page: 257
+      - text: "Thoth, the lord of the Balance"
+        page: 257
+    names: [Thoth, Balance, Khemennu]
+    note: >-
+      Budge's description of the vignettes; the title stands in
+      the papyrus. In others the ape is called lord of Khemennu,
+      the righteous weigher.
+
+  - id: c42-177
+    work: chapters
+    passage: "42 p. 177"
+    volume: book-of-the-dead-1
+    pages: [285]
+    topics: [other]
+    says: >-
+      Thoth shields the whole body of the dead man, whose every
+      member is the member of some god.
+    quotes:
+      - text: "Thoth shieldeth my body"
+        page: 285
+      - text: "altogether"
+        page: 285
+    names: [Thoth, Ra]
+    note: >-
+      The dead man speaks and gives each member of his body to a
+      god.
+
+  - id: c94-290
+    work: chapters
+    passage: "94 p. 290"
+    volume: book-of-the-dead-2
+    pages: [86]
+    topics: [symbols, domains]
+    says: >-
+      The ink-pot and the palette are the objects in the hands of
+      Thoth; there are books of Thoth.
+    quotes:
+      - text: "guardian of the book"
+        page: 86
+      - text: "supplied with the books of Thoth"
+        page: 86
+      - text: "the palette as being the objects which are in"
+        page: 86
+      - text: "the hands"
+        page: 86
+      - text: "of Thoth"
+        page: 86
+    names: [Thoth, Aker, Osiris]
+    note: >-
+      The dead Nu speaks.
+
+  - id: c95-291
+    work: chapters
+    passage: "95 p. 291"
+    volume: book-of-the-dead-2
+    pages: [87]
+    topics: [symbols]
+    says: >-
+      Thoth has a knife in his hand, 'in the powers of rain and
+      thunder'.
+    quotes:
+      - text: "is in the hand of Thoth in the powers of rain and"
+        page: 87
+      - text: "thunder"
+        page: 87
+    names: [Thoth]
+    note: >-
+      The dead Nu speaks.
+
+  - id: c110-323
+    work: chapters
+    passage: "110 p. 323"
+    volume: book-of-the-dead-2
+    pages: [119]
+    topics: [appearance, names, domains]
+    says: >-
+      Thoth is drawn with an ibis head, the symbol of life in his
+      right hand and a sceptre in his left; he is called 'lord of
+      divine words'.
+    quotes:
+      - text: "the god Thoth, ibis-headed, who holds the"
+        page: 119
+      - text: "symbol of life in his right hand, and a sceptre in his left"
+        page: 119
+      - text: "lord of divine words"
+        page: 119
+    names: [Thoth, Anhai]
+    note: >-
+      Budge's description of a vignette in the Papyrus of Anhai;
+      the title stands in the papyrus.
+
+  - id: c116-344
+    work: chapters
+    passage: "116 p. 344"
+    volume: book-of-the-dead-2
+    pages: [140]
+    topics: [worship]
+    says: >-
+      The Souls of Khemennu (Hermopolis) are Thoth, Sa and Tem.
+    quotes:
+      - text: "They are Thoth"
+        page: 140
+      - text: "the Hidden One, and Sa, and Tem"
+        page: 140
+    names: [Thoth, Sa, Tem]
+    note: >-
+      The dead Nu speaks. The chapter is headed 'of knowing the
+      Souls of Khemennu'; the sentence before the quote has 'the
+      Souls of Annu', but Annu's souls are named otherwise on p.
+      343.
+
+  - id: c123-352
+    work: chapters
+    passage: "123 p. 352"
+    volume: book-of-the-dead-2
+    pages: [148]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      Thoth weighed the two divine Fighters and ended their
+      warfare.
+    quotes:
+      - text: "Homage to thee, O Thoth"
+        page: 148
+      - text: "weighed the two divine Fighters"
+        page: 148
+      - text: "have destroyed their warfare"
+        page: 148
+    names: [Thoth, Fighters]
+    note: >-
+      The dead Nu speaks. He speaks as Thoth. The names 'Horus and
+      Set' are the translator's gloss.
+
+  - id: c125-366
+    work: chapters
+    passage: "125 p. 366"
+    volume: book-of-the-dead-2
+    pages: [162]
+    topics: [appearance, symbols, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the Hall of Double Maat Thoth is drawn with an ibis head,
+      seated, painting a large feather of Maat.
+    quotes:
+      - text: "Thoth, ibis-headed, seated upon a pylon-shaped pedestal"
+        page: 162
+      - text: "painting a large feather of Maat"
+        page: 162
+    names: [Thoth, Maat]
+    note: >-
+      Budge's description of the vignette.
+
+  - id: c125-376
+    work: chapters
+    passage: "125 p. 376"
+    volume: book-of-the-dead-2
+    pages: [172]
+    topics: [names, domains, myth]
+    story: weighing-of-the-heart
+    says: >-
+      At the judgment the dead man must name the god that dwells
+      in his hour: Maau-Taui, who is Thoth.
+    quotes:
+      - text: "that dwelleth in his hour"
+        page: 172
+      - text: "He is Thoth"
+        page: 172
+    names: [Maau-Taui, Thoth]
+    note: >-
+      The doorkeeper asks and the dead Nu answers. The translator
+      explains the name as 'he who keepeth the record of the two
+      lands'.
+
+  - id: c134-405
+    work: chapters
+    passage: "134 p. 405"
+    volume: book-of-the-dead-2
+    pages: [201]
+    topics: [parents]
+    says: >-
+      Thoth is called the son of Aner.
+    quotes:
+      - text: "Thoth, the son of Aner, coming forth from the Anerti"
+        page: 201
+      - text: "shall hack them in pieces"
+        page: 201
+    names: [Thoth, Aner, Anerti]
+    note: >-
+      The dead Nu speaks. 'Them' are the fiends that attack the
+      boat of Ra.
+
+  - id: c145-452
+    work: chapters
+    passage: "145 p. 452"
+    volume: book-of-the-dead-2
+    pages: [248]
+    topics: [domains]
+    says: >-
+      Thoth made himself the tchat of Horus.
+    quotes:
+      - text: "the god Thoth washed himself when he made himself"
+        page: 248
+      - text: "of Horus"
+        page: 248
+    names: [Thoth, Horus]
+    note: >-
+      The dead Auf-ankh speaks. 'Tchat' is left untranslated.
+
+  - id: c161-531
+    work: chapters
+    passage: "161 p. 531"
+    volume: book-of-the-dead-3
+    pages: [19]
+    topics: [domains, appearance]
+    says: >-
+      Thoth opens the doors of the four winds, so that the dead
+      may enter heaven.
+    quotes:
+      - text: "The god Thoth opening the doors of the four"
+        page: 19
+    names: [Thoth]
+    note: >-
+      Budge's description of the vignette. The title of the
+      chapter says that Thoth does this for him 'that would enter
+      into the Disk'.
+
+  - id: c167-546
+    work: chapters
+    passage: "167 p. 546"
+    volume: book-of-the-dead-3
+    pages: [34]
+    topics: [domains]
+    says: >-
+      Thoth brought back the Utchat, the Eye, when it had been
+      afflicted by storm, and made it rest.
+    quotes:
+      - text: "The god Thoth hath brought the Utchat"
+        page: 34
+      - text: "he hath made it to rest"
+        page: 34
+      - text: "It was grievously afflicted by"
+        page: 34
+      - text: "made it to be at rest after it"
+        page: 34
+    names: [Thoth, Utchat, Ra]
+    note: >-
+      The scribe Nebseni speaks. Whose Eye it is, is not said; Ra
+      is addressed. Chapter 17 (p. 98) tells the same of the Eye
+      of Ra.
+
+  - id: c175-596
+    work: chapters
+    passage: "175 p. 596–597"
+    volume: book-of-the-dead-3
+    pages: [84, 85]
+    topics: [domains, symbols]
+    says: >-
+      The dead man asks Thoth what has happened to the children of
+      Nut, who have done battle and evil and made slaughter; he
+      calls himself Thoth's writing palette and brings him his
+      ink-jar.
+    quotes:
+      - text: "Hail, Thoth! What is it that hath happened unto"
+        page: 84
+      - text: "the divine children of Nut"
+        page: 84
+      - text: "battle, they have upheld strife, they have done evil"
+        page: 84
+      - text: "I am thy writing palette, O"
+        page: 85
+      - text: "I have brought unto thee thine ink-jar"
+        page: 85
+    names: [Thoth, Nut, Tem]
+    note: >-
+      The dead Ani speaks. Which children of Nut are meant is not
+      said.
+
+  - id: c182-621
+    work: chapters
+    passage: "182 p. 621–622"
+    volume: book-of-the-dead-3
+    pages: [109, 110]
+    topics: [names, domains]
+    says: >-
+      Thoth is the perfect scribe with pure hands, scribe of right
+      and truth, lord of laws, judge of words, whose words triumph
+      over violence; he has scattered the darkness and driven away
+      the storm, and gives air to him in the hidden place by the
+      magic of his words.
+    quotes:
+      - text: "Thoth, the perfect scribe"
+        page: 109
+      - text: "the scribe of right and truth, who"
+        page: 109
+      - text: "the judge of words"
+        page: 109
+      - text: "whose words triumph over violence"
+        page: 109
+      - text: "the guide of heaven, and earth, and the"
+        page: 110
+      - text: "words of my utterance, and Osiris triumphed over his"
+        page: 110
+    names: [Thoth, Neb-er-tcher, Osiris]
+    note: >-
+      Thoth speaks, in the chapter of stablishing Osiris.
+
+  - id: c182-623
+    work: chapters
+    passage: "182 p. 623–624"
+    volume: book-of-the-dead-3
+    pages: [111, 112]
+    topics: [myth, domains]
+    story: judgment-of-horus
+    says: >-
+      Thoth pacified Horus and quieted the two divine Combatants
+      in their season of storm. He protected the shoulder of
+      Osiris and embalmed him.
+    quotes:
+      - text: "I have pacified Horus, and I have"
+        page: 111
+      - text: "divine Combatants in their season"
+        page: 111
+      - text: "shoulder of Osiris"
+        page: 112
+      - text: "have embalmed him"
+        page: 112
+    names: [Thoth, Horus, Osiris]
+    note: >-
+      Thoth speaks, in the chapter of stablishing Osiris.
+
+  - id: c183-625
+    work: chapters
+    passage: "183 p. 625"
+    volume: book-of-the-dead-3
+    pages: [113]
+    topics: [myth, domains]
+    story: judgment-of-horus
+    says: >-
+      Thoth made the two Horus brethren be at peace, put away the
+      wrath in the hearts of the two Combatants, and healed the
+      members of Osiris by the magical power of his words.
+    quotes:
+      - text: "the magical power of the words of his utterance"
+        page: 113
+      - text: "the two Horus brethren to be at peace"
+        page: 113
+      - text: "he hath put away the wrath which"
+        page: 113
+    names: [Thoth, Osiris, Horus]
+    note: >-
+      The dead Hu-nefer speaks to Osiris.
+
+  - id: c183-629
+    work: chapters
+    passage: "183 p. 629"
+    volume: book-of-the-dead-3
+    pages: [117]
+    topics: [domains, names]
+    says: >-
+      Thoth, lord of right and truth, lets the feeble one win and
+      avenges the wretched and the oppressed.
+    quotes:
+      - text: "Thoth, the perfect scribe, whose hands are"
+        page: 117
+      - text: "feeble one to gain the"
+        page: 117
+      - text: "victory"
+        page: 117
+      - text: "the wretched and"
+        page: 117
+      - text: "the oppressed on him"
+        page: 117
+    names: [Thoth, Neb-er-tcher]
+    note: >-
+      Hymn to Osiris of Hu-nefer; the speaker calls himself Thoth.
+
+  - id: c190-643
+    work: chapters
+    passage: "190 p. 643"
+    volume: book-of-the-dead-3
+    pages: [131]
+    topics: [festivals]
+    says: >-
+      There is a festival of Thoth, on which the book is to be
+      recited.
+    quotes:
+      - text: "the festival of Thoth"
+        page: 131
+    names: [Thoth, Osiris, Sekri]
+    note: >-
+      From the rubric; no date is given.
+
+  - id: t659
+    work: other-texts
+    passage: "p. 659"
+    volume: book-of-the-dead-3
+    pages: [147]
+    topics: [domains]
+    says: >-
+      Thoth, lord of Khemennu, writes the Book of Breathings for
+      the dead man with his own fingers.
+    quotes:
+      - text: "Thoth, the most mighty"
+        page: 147
+      - text: "the lord of Khemennu, cometh to thee, and he"
+        page: 147
+      - text: "writeth for thee the"
+        page: 147
+      - text: "his own fingers"
+        page: 147
+    names: [Thoth, Khemennu]
+    note: >-
+      The Book of Breathings of Kerasher.
+
+silent:
+  - topic: siblings
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it.
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: children
+    how: >-
+      No passage read names a child of the god.
+  - topic: birth
+    how: >-
+      No passage read tells of the god's birth.

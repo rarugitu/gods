@@ -1,0 +1,763 @@
+id: maat
+pantheon: egyptian
+type: god
+name:
+  en: Maat
+  pl: Maat
+original:
+  text: Maāt
+  lang: egy-Latn
+otherNames:
+  - text: Mat
+    lang: en
+    cites:
+      - source: breasted
+        passage: p. 255
+        volume: breasted
+        pages:
+          - 279
+        quotes:
+          - text: Mat (Goddess of Truth)
+
+domains:
+  - domain: truth
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+          - text: order, and of moral rectitude, and of right and truth
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xix
+        volume: legends-of-the-gods
+        pages:
+          - 49
+        quotes:
+          - text: the goddess of law, order, and truth
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:bca768646860772a
+  - domain: justice
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: she became the personification of justice
+          - text: in her dual form of Maati
+      - source: mueller
+        passage: p. 135
+        volume: mythology-of-all-races-12
+        pages:
+          - 165
+        quotes:
+          - text: Ma'et, the goddess of justice
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4335f09e13b523f7
+
+symbols:
+  - id: feather
+    name:
+      en: Ostrich feather
+      pl: strusie pióro
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+          - text: Her emblem
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 416
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 467
+        quotes:
+          - text: The type and symbol of this goddess is the ostrich feather
+          - text: The goddess Maa, or Maat
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:3853579675c55df8
+  - id: balance
+    name:
+      en: Scales
+      pl: waga
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: in her dual form of Maati
+          - text: she took at times the form of the Balance itself
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6d93396324571f7e
+
+relatives:
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+      pl: Ra
+    ref: ra
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: Maat is said to be the " daughter of Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9302682e40800a7f
+  - id: thoth
+    kind: consort
+    name:
+      en: Thoth
+      pl: Thot
+    ref: thoth
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: The wife of Thoth, and daughter of Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:fe24ee9f2df40a8c
+
+image: maat-figure-met
+
+summary:
+  - id: summary-1
+    text:
+      en: Maat, the scholar Budge writes, is the Egyptian goddess of law, order and truth.
+      pl: Maat, pisze uczony Budge, jest egipską boginią prawa, porządku i prawdy.
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: the goddess Maat
+          - text: order, and of moral rectitude, and of right and truth
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xix
+        volume: legends-of-the-gods
+        pages:
+          - 49
+        quotes:
+          - text: the goddess of law, order, and truth
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 417
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 468
+        quotes:
+          - text: The goddess Maat was, then, the personification of physical and moral law, and order and truth
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2641e95adfacc4b8
+  - id: summary-2
+    text:
+      en: Her name, he explains, is also the Egyptian word for what is right, true and just.
+      pl: Jej imię, wyjaśnia Budge, jest zarazem egipskim słowem oznaczającym to, co słuszne, prawdziwe i sprawiedliwe.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 416
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 467
+        quotes:
+          - text: the meaning of the word maat
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 417
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 468
+        quotes:
+          - text: right, true, truth, real, genuine, upright, righteous, just
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:40f24e2af9b6f76c
+  - id: summary-3
+    text:
+      en: He calls her the daughter of the sun god [[egyptian/ra|Ra]] and the wife of the god [[egyptian/thoth|Thoth]].
+      pl: Budge nazywa ją córką boga słońca [[egyptian/ra|Ra]] i żoną boga [[egyptian/thoth|Thota]].
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 4
+        volume: book-of-the-dead-1
+        pages:
+          - 112
+        quotes:
+          - text: the goddess Maat
+          - text: The wife of Thoth, and daughter of Ra
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 418
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 469
+        quotes:
+          - text: Sun-god Maat is said to be the " daughter of Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:1f159431b612c3dc
+  - id: summary-4
+    text:
+      en: At the judgment of the dead the heart is weighed against her sign, the ostrich feather.
+      pl: Podczas sądu nad zmarłymi waży się serce, a przeciwwagą jest znak bogini, strusie pióro.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 22
+        volume: book-of-the-dead-1
+        pages:
+          - 130
+        quotes:
+          - text: is to be weighed in the balance against the feather
+          - text: emblematical of Right and Truth
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 30
+        volume: book-of-the-dead-1
+        pages:
+          - 138
+        quotes:
+          - text: and not outweigh the feather of Maat
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 416
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 467
+        quotes:
+          - text: The type and symbol of this goddess is the ostrich feather
+          - text: The goddess Maa, or Maat
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4631dba369f6738a
+
+myths:
+  - id: boat
+    title:
+      en: In the boat of Ra
+      pl: W barce Ra
+    claims:
+      - id: boat-1
+        text:
+          en: In a hymn of the *Book of the Dead* the scribe Ani tells Ra that Maat embraces him in the morning and in the evening.
+          pl: W jednym z hymnów *Księgi Umarłych* skryba Ani mówi bogu Ra, że Maat obejmuje go rano i wieczorem.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 3
+            volume: book-of-the-dead-1
+            pages:
+              - 111
+            quotes:
+              - text: A Hymn or Praise To Ra
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 4
+            volume: book-of-the-dead-1
+            pages:
+              - 112
+            quotes:
+              - text: Ani the scribe
+              - text: and the goddess Maat
+              - text: embraceth thee both at morn and at eve
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8b181e96c1b38cf9
+      - id: boat-2
+        text:
+          en: Thoth and Maat, he says, write down the course of Ra for every day.
+          pl: Thot i Maat, mówi skryba, zapisują drogę Ra na każdy dzień.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 5
+            volume: book-of-the-dead-1
+            pages:
+              - 113
+            quotes:
+              - text: O come and acclaim ye Ra
+              - text: The god Thoth® and the goddess “Maat have written down [thy course] for thee daily
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2a85999f1a3e1916
+      - id: boat-3
+        text:
+          en: He hopes to see [[egyptian/horus|Horus]] steer the boat, with Thoth and Maat one on each side of him.
+          pl: Skryba Ani ma nadzieję zobaczyć, jak [[egyptian/horus|Horus]] steruje barką, mając po jednej stronie Thota, a po drugiej Maat.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 6
+            volume: book-of-the-dead-1
+            pages:
+              - 114
+            quotes:
+              - text: May I see Horus acting as steersman
+              - text: the god Thoth and the goddess Maat, one on each “side of him
+              - text: Osiris Ani
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3d6a74dd0d7f29ad
+      - id: boat-4
+        text:
+          en: A spell of the same book tells the serpent [[glossary:apep|Apep]], the enemy of Ra, that Maat has sent out his destruction.
+          pl: W zaklęciu z tej samej księgi wąż [[glossary:apep|Apop]], wróg Ra, słyszy, że Maat zesłała na niego zagładę.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 39 p. 167–168
+            volume: book-of-the-dead-1
+            pages:
+              - 275
+              - 276
+            quotes:
+              - text: SERPENT REREK
+                page: 275
+              - text: and Maat
+                page: 276
+              - text: hath sent forth thy destruction
+                page: 276
+              - text: depart, O Apep, thou Enemy of Ra
+                page: 276
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:52cc7bdcc502231b
+  - id: hall
+    title:
+      en: The hall of the two Maats
+      pl: Sala dwóch Maat
+    claims:
+      - id: hall-1
+        text:
+          en: In the *Book of the Dead* a dead man named Nu enters the hall of the double Maat, where 42 gods are with [[egyptian/osiris|Osiris]].
+          pl: W *Księdze Umarłych* zmarły imieniem Nu wchodzi do sali podwójnej Maat, w której razem z [[egyptian/osiris|Ozyrysem]] jest 42 bogów.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 360
+            volume: book-of-the-dead-2
+            pages:
+              - 156
+            quotes:
+              - text: HALu (2) oF DOUBLE MAATI
+              - text: T know the name[s] of the two and forty gods who
+              - text: in the presence of the god Un-nefer
+          - source: book-of-the-dead
+            work: chapters
+            passage: 128 p. 387
+            volume: book-of-the-dead-2
+            pages:
+              - 183
+            quotes:
+              - text: Homage to thee, O Osiris Un-nefer, triumphant
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:000865ccdddec6ee
+      - id: hall-2
+        text:
+          en: A picture of the hall shows two goddesses called Maat, each on a throne with a sceptre and the sign of life.
+          pl: Na ilustracji przedstawiającej tę salę widać dwie boginie o imieniu Maat, każdą na tronie, z berłem i znakiem życia.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 366
+            volume: book-of-the-dead-2
+            pages:
+              - 162
+            quotes:
+              - text: The Maati goddesses, each seated upon a throne and holding a sceptre in her right hand, and the emblem of life in her left
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 418
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 469
+            quotes:
+              - text: in her dual form of Maati
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:bfabce564fc157d7
+      - id: hall-3
+        text:
+          en: In the roll of a woman named Anhai the gods sit in two rows, and nearly all of them wear the feather of Maat.
+          pl: Na zwoju kobiety imieniem Anhai bogowie siedzą w dwóch rzędach i prawie wszyscy noszą pióro Maat.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 110 p. 323
+            volume: book-of-the-dead-2
+            pages:
+              - 119
+            quotes:
+              - text: the lady Anhai
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 366
+            volume: book-of-the-dead-2
+            pages:
+              - 162
+            quotes:
+              - text: In the Papyrus of Anhai the gods are seated in a double row
+              - text: nearly all wear the feather of Maat
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:866dce09bc9d901e
+      - id: hall-4
+        text:
+          en: The scribe Nebseni speaks to 42 beings in turn and tells each of them a wrong that he has not done.
+          pl: Skryba Nebseni zwraca się po kolei do 42 istot i każdej z nich mówi o złym czynie, którego nie popełnił.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 366
+            volume: book-of-the-dead-2
+            pages:
+              - 162
+            quotes:
+              - text: The scribe Nebseni, triumphant, saith
+              - text: I have not done iniquity
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 371
+            volume: book-of-the-dead-2
+            pages:
+              - 167
+            quotes:
+              - text: Hail, thou who bringest thine own arm
+              - text: thought scorn of the god who is in my city
+          - source: mueller
+            passage: p. 176
+            volume: mythology-of-all-races-12
+            pages:
+              - 210
+            quotes:
+              - text: forty-two assessors
+              - text: forty-two sins
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cde431ecc0ab4ee7
+      - id: hall-5
+        text:
+          en: He has not stolen, killed or lied, he says.
+          pl: Nebseni mówi, że nie kradł, nie zabijał i nie kłamał.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 366
+            volume: book-of-the-dead-2
+            pages:
+              - 162
+            quotes:
+              - text: The scribe Nebseni, triumphant, saith
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 367
+            volume: book-of-the-dead-2
+            pages:
+              - 163
+            quotes:
+              - text: I have not ‘committed theft
+              - text: have not slain man or woman
+              - text: I have not uttered “ falsehood
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c47e21172d5b2e37
+      - id: hall-6
+        text:
+          en: In the *Book of Breathings*, another text for the dead, the two Maats purify a man named Kerasher in the great hall.
+          pl: W *Księdze Oddychania*, innym tekście dla zmarłych, dwie Maat oczyszczają w wielkiej sali człowieka imieniem Keraszer.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 658
+            volume: book-of-the-dead-3
+            pages:
+              - 146
+            quotes:
+              - text: Osiris Kerasher, the son of Tashenatit
+              - text: purified by the two Maat god-
+              - text: desses in the Great Hall
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8814cf92ca8bb9ce
+  - id: scales
+    title:
+      en: On the scales
+      pl: Na wadze
+    claims:
+      - id: scales-1
+        text:
+          en: In the Papyrus of Ani, a roll of the *Book of the Dead*, the [[glossary:weighing-of-the-heart|heart is weighed]] against the feather of right and truth.
+          pl: W Papirusie Aniego, zwoju *Księgi Umarłych*, [[glossary:weighing-of-the-heart|waży się serce]], a przeciwwagą jest pióro prawości i prawdy.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 22
+            volume: book-of-the-dead-1
+            pages:
+              - 130
+            quotes:
+              - text: From the Papyrus of Ani
+              - text: weighed in the balance against the feather
+              - text: emblematical of Right and Truth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e8c506fc858b7f60
+      - id: scales-2
+        text:
+          en: In other pictures, Budge writes, a figure of the goddess herself often lies in the pan instead of the feather.
+          pl: Na innych ilustracjach, pisze Budge, zamiast pióra na szali często leży figurka samej bogini.
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 30
+            volume: book-of-the-dead-1
+            pages:
+              - 138
+            quotes:
+              - text: which is in one pan of the scales, is often exchanged for the figure of the goddess herself
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ae1a1e6ba9a8de03
+      - id: scales-3
+        text:
+          en: Sometimes, he adds, it is Maat who weighs the heart.
+          pl: Czasem, dodaje Budge, to Maat waży serce.
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 30
+            volume: book-of-the-dead-1
+            pages:
+              - 138
+            quotes:
+              - text: The actual weighing of the heart is performed sometimes by Anubis
+              - text: sometimes by Maat
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7f6fc65bebeb2533
+      - id: scales-4
+        text:
+          en: In some rolls, writes the scholar Breasted, the goddess stands at the entrance and leads the newly arrived soul into the hall.
+          pl: Na niektórych zwojach, pisze uczony Breasted, bogini stoi przy wejściu i wprowadza nowo przybyłą duszę do sali.
+        cites:
+          - source: breasted
+            passage: p. 255
+            volume: breasted
+            pages:
+              - 279
+            quotes:
+              - text: Mat (Goddess of Truth)
+          - source: breasted
+            passage: p. 305
+            volume: breasted
+            pages:
+              - 329
+            quotes:
+              - text: In other rolls we not infrequently find standing at the entrance the goddess "Truth, daughter of Re," who ushers into the hall of judgment the newly arrived soul
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9037552f6035d231
+
+variants:
+  - id: v-sisters
+    of: hall-2
+    title:
+      en: Isis and Nephthys as the two Maats
+      pl: Izyda i Neftyda jako dwie Maat
+    claims:
+      - id: v-sisters-1
+        text:
+          en: The two goddesses with feathers at the judgment, the scholar Müller writes, were in time taken for [[egyptian/isis|Isis]] and [[egyptian/nephthys|Nephthys]].
+          pl: Dwie boginie z piórami, obecne podczas sądu, pisze uczony Müller, zaczęto z czasem uważać za [[egyptian/isis|Izydę]] i [[egyptian/nephthys|Neftydę]].
+        cites:
+          - source: mueller
+            passage: p. 101
+            volume: mythology-of-all-races-12
+            pages:
+              - 127
+            quotes:
+              - text: When this doctrine of the "double justice" became popular, Isis and Nephthys 24 were identified with these two feather- wearing goddesses at the judgement of Osiris
+          - source: mueller
+            passage: p. 135
+            volume: mythology-of-all-races-12
+            pages:
+              - 165
+            quotes:
+              - text: Ma'et, the goddess of justice
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:37b47c251c7c43f1
+        flags:
+          - note: "The title speaks of “the two Maats”, but the cited page (Müller, p. 101) has only “the double justice” and “two feather-wearing goddesses”. Recommended: add after it a citation of Müller, p. 135 (scan page 165), with the quote “Ma'et, the goddess of justice”, where he names her as the goddess of justice with the ostrich feather."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Whoever recited the legend *The Destruction of Mankind* had to have a figure of Maat drawn on his tongue in green ochre.
+          pl: Każdy, kto recytował legendę *Zagłada ludzkości*, musiał mieć na języku postać Maat narysowaną zieloną ochrą.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 35
+            volume: legends-of-the-gods
+            pages:
+              - 161
+            quotes:
+              - text: WHOSOEVER SHALL RECITE the words of
+          - source: legends-of-the-gods
+            passage: p. 37
+            volume: legends-of-the-gods
+            pages:
+              - 163
+            quotes:
+              - text: THE DESTRUCTION OF MANKIND
+              - text: a figure of the goddess Maat shall be drawn upon his tongue with green-coloured ochre
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cc5d5ecea2639ead
+      - id: worship-2
+        text:
+          en: In the *Book of the Dead* a man offers cakes, ale and meat to a long row of gods, among them Maat.
+          pl: W *Księdze Umarłych* pewien człowiek składa długiemu szeregowi bogów, wśród nich Maat, ofiarę z placków, piwa i mięsa.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 142 p. 429
+            volume: book-of-the-dead-2
+            pages:
+              - 225
+            quotes:
+              - text: maketh offerings of cakes, and ale, and oxen, and feathered fowl, and joints of roast meat
+              - text: to Maat
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e0444378f9427651
+      - id: worship-3
+        text:
+          en: At court in the Ancient Empire, an early age of Egypt, Müller writes, Maat was widely worshipped as the principle governing state and dynasty.
+          pl: Na dworze w czasach Starego Państwa, wczesnej epoki Egiptu, pisze Müller, powszechnie czczono Maat jako zasadę rządzącą państwem i dynastią.
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: p. 4
+            volume: mythology-of-all-races-12
+            pages:
+              - 30
+            quotes:
+              - text: the Old Empire (First
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: p. 387
+            volume: mythology-of-all-races-12
+            pages:
+              - 495
+            quotes:
+              - text: The extensive worship of Ma'et ("Justice") at the court of the Ancient Empire
+              - text: which governs state and dynasty
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:29785801f01b9c5c
+        flags:
+          - note: "“Ancient Empire” is not explained, and Müller adds in the next sentence that Justice appears there as the principle that governs state and dynasty. Recommended: “At court in the Ancient Empire, an early age of Egypt, Müller writes, Maat was widely worshipped as the principle governing state and dynasty.”, with a first citation of edition-notes, mythology-of-all-races-12, p. 4 (scan page 30), quote “the Old Empire (First”, before p. 387, and there a second quote, “which governs state and dynasty”."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+
+notKnown:
+  - festivals
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:39c2f45403cb0f777a19c9c7edb754fcab64663a58ce74fb3d065f8675a765ee
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:c19e24f2afae004db905d4e76123d96dea21acdbd8e122812578ba6572bdf705
+    of: sha256:67650e4726989d9d0deb4075d81111e224e5e340f18bdafa9603aa7d247965fa
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:39c2f45403cb0f777a19c9c7edb754fcab64663a58ce74fb3d065f8675a765ee
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:c19e24f2afae004db905d4e76123d96dea21acdbd8e122812578ba6572bdf705

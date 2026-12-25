@@ -1,0 +1,93 @@
+god: egyptian/anubis
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/anubis --source diodorus --content
+      text: 3 hits (3 sure, 0 to read), all read in context.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+coverage: full
+unread: ""
+
+passages:
+  - id: p24
+    passage: "1 p. 24"
+    volume: diodorus-1
+    pages: [27]
+    topics: [parents, siblings, appearance, symbols, myth]
+    story: reign-of-osiris
+    says: >-
+      Anubis and Macedo, two sons of Osiris, both brave men, went with their
+      father on his march. They wore armour covered with the skin of an
+      animal that was like them in courage: Anubis that of a dog, Macedo
+      that of a wolf. For this reason the Egyptians worship these animals.
+    quotes:
+      - text: "two of his sons accompanied their father Osiris"
+        page: 27
+      - text: "one called Anubis^ and the other Macedo, both valiant men"
+        page: 27
+      - text: "Anubis was covered with a dog's"
+        page: 27
+      - text: "religiously adored by the Egyptians"
+        page: 27
+    names: [Anubis, Macedo, Osiris]
+    note: >-
+      The mother is not named.
+
+  - id: p87a
+    passage: "1 p. 87"
+    volume: diodorus-1
+    pages: [89]
+    topics: [appearance, symbols]
+    says: >-
+      The Egyptians show their god Anubis with a dog's head, to signify that
+      a dog was the guard of Osiris and Isis.
+    quotes:
+      - text: "their god whom they call Anubis, they represent with a dog's head, signifying thereby, that a dog was the guard both to Osiris and Isis"
+        page: 89
+    names: [Anubis, Osiris, Isis]
+    note: >-
+      Another reason than the dog's skin on printed p. 24.
+
+  - id: p87b
+    passage: "1 p. 87"
+    volume: diodorus-1
+    pages: [89]
+    topics: [symbols, myth]
+    story: search-of-isis
+    says: >-
+      Others say that dogs guided Isis when Osiris was sought for and by
+      their barking drove off the wild beasts.
+    quotes:
+      - text: "they sought for Osiris, dogs guided Isis, and by their barking and yelling"
+        page: 89
+    names: [Osiris, Isis]
+    note: >-
+      The sentence speaks of dogs and not of Anubis. It gives another reason
+      for what the sentence before says of his dog's head (p87a).
+
+silent:
+  - topic: domains
+    how: >-
+      Nothing is said beyond the guard of Osiris and Isis; the embalming
+      (printed pp. 90–92) is told without him.
+  - topic: consorts
+    how: >-
+      Not named.
+  - topic: children
+    how: >-
+      Not named.
+  - topic: birth
+    how: >-
+      His mother is not named.
+  - topic: worship
+    how: >-
+      Only the honour paid to dogs is told.
+  - topic: festivals
+    how: >-
+      The dogs in the procession of Isis (p. 87) are not called his.

@@ -1,0 +1,468 @@
+god: egyptian/amun
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/amun --source
+      gods-of-the-egyptians --content text --count: 320 hits, some of them
+      personal names such as Amen-hetep
+  - how: >-
+      Read whole: vol. 2 pp. 1–24 (his own chapter), 28–30 (Mut), 33–35
+      (Khensu), 374; vol. 1 pp. 104, 174–175, 322–371
+  - how: >-
+      The sentences of vol. 1 that have the name Amen were looked at in a
+      list made by script
+  - how: >-
+      Left out: magical names from late chapters of the Book of the Dead,
+      vol. 2 pp. 19–21; the history of the priest-kings, pp. 12–13; the link
+      of the Syrian sun-god with Heliopolis, p. 23
+coverage: partial
+unread: >-
+  The hits in vol. 2 after p. 35, apart from p. 374, among them Khensu's
+  journey to Bekhten (pp. 36–41) and Aten (pp. 68–84), and most of those
+  in vol. 1.
+
+passages:
+  - id: n1
+    work: vol-2
+    passage: "p. 1–2"
+    volume: gods-of-the-egyptians-2
+    pages: [21, 22]
+    topics: [names, consorts, domains, other]
+    says: >-
+      Amen and his consort Ament are already named in the Pyramid Texts,
+      after Nau and Nen and beside Shu and Tefnut. Nothing is known of what
+      he was then held to do.
+    quotes:
+      - text: "Amen and his consort Ament"
+        page: 21
+      - text: "Of the attributes ascribed to Amen in the Ancient Empire nothing is known"
+        page: 22
+    names: [Amen, Ament, Nau, Nen, Shu, Tefnut, Temt]
+    note: >-
+      Pyramid Texts, Unas line 558.
+
+  - id: n2
+    work: vol-2
+    passage: "p. 2"
+    volume: gods-of-the-egyptians-2
+    pages: [22]
+    topics: [names, domains]
+    says: >-
+      The root of the name means what is hidden, what cannot be seen. Hymns
+      say that he is hidden to his children and to gods and men, that his
+      name is hidden and his form unknown. In later times the name was
+      linked with a word that means to abide, to last.
+    quotes:
+      - text: "what is not seen,\" \" what cannot be seen,\""
+        page: 22
+      - text: "hidden to his children,\""
+        page: 22
+      - text: "to abide, to be permanent"
+        page: 22
+    names: [Amen]
+    note: >-
+      The meaning 'hidden' is 'usually given' to the name; the second link
+      is late.
+
+  - id: n3
+    work: vol-2
+    passage: "p. 22"
+    volume: gods-of-the-egyptians-2
+    pages: [46]
+    topics: [names, other]
+    says: >-
+      Amen-Ra was made one with Horus, Ra and Osiris in all their forms. He
+      was called the husband of the very old goddesses of South and North
+      and the father of their children.
+    quotes:
+      - text: "Amen-Ra was identified with Horus in all his forms, and Ra in all his forms, and Osiris in all his forms"
+        page: 46
+      - text: "the male counterpart of all the very ancient goddesses of the South and the North"
+        page: 46
+    names: [Amen-Ra, Horus, Ra, Osiris]
+    note: >-
+      The joined god Amen-Ra.
+
+  - id: w1
+    work: vol-2
+    passage: "p. 3"
+    volume: gods-of-the-egyptians-2
+    pages: [25]
+    topics: [worship, domains]
+    says: >-
+      The only important centre of his early worship was Thebes. Until the
+      Twelfth Dynasty he was only a local god; when the princes of Thebes
+      had won the rule of Egypt he became a great god of Upper Egypt.
+    quotes:
+      - text: "the only centre of it of any importance was the city of Thebes"
+        page: 25
+      - text: "Amen was a god of no more than local importance"
+        page: 25
+    names: [Amen]
+
+  - id: w2
+    work: vol-1
+    passage: "p. 104"
+    volume: gods-of-the-egyptians-1
+    pages: [131]
+    topics: [worship, domains]
+    says: >-
+      When the princes of Thebes had beaten the Hyksos and become kings of
+      the south and north, Amen, till then the god of one district, became
+      king of all the gods. Amen-hetep IV disliked him and tried to put the
+      worship of Aten, the Disk, in his place, but with no lasting success.
+    quotes:
+      - text: "he immediately became the king of all the gods of the south and the north"
+        page: 131
+      - text: "extraordinary dislike which Amen-hetep IV. exhibited towards this god"
+        page: 131
+    names: [Amen, Aten, Amen-hetep IV]
+
+  - id: n4
+    work: vol-2
+    passage: "p. 5"
+    volume: gods-of-the-egyptians-2
+    pages: [27]
+    topics: [names, domains]
+    says: >-
+      His priests added the name of Ra to that of Amen and so formed a god
+      who held within himself all that belonged to both. In the Nineteenth
+      and Twentieth Dynasties Amen-Ra was thought of as an unseen creative
+      power, the source of all life, which showed itself in the form of Ra.
+    quotes:
+      - text: "adding his name to that of Amen, and thus forming a great god"
+        page: 27
+      - text: "an invisible creative power which was the source of all life in heaven, and on the earth"
+        page: 27
+    names: [Amen, Amen-Ra, Ra]
+
+  - id: h1
+    work: vol-2
+    passage: "p. 5–6"
+    volume: gods-of-the-egyptians-2
+    pages: [27, 28]
+    topics: [names, domains, other]
+    says: >-
+      A hymn in the Papyrus of Hu-nefer says that Amen-Ra rests on Maat,
+      that he is unknown and no tongue can describe his likeness, that he is
+      One, and that he crosses in a moment spaces that would take millions
+      of years.
+    quotes:
+      - text: "Thou art unknown, and no tongue hath power to declare thy"
+        page: 27
+      - text: "this thou doest in one little moment of time"
+        page: 28
+    names: [Amen-Ra, Maat]
+    note: >-
+      Papyrus of Hu-nefer (British Museum 9,901), written under Seti I.
+
+  - id: h2
+    work: vol-2
+    passage: "p. 6–7"
+    volume: gods-of-the-egyptians-2
+    pages: [28, 29]
+    topics: [names, domains, other]
+    says: >-
+      The great hymn to Amen-Ra calls him bull in Annu, chief of all the
+      gods, lord of the thrones of the two lands, king of heaven, father of
+      the gods, maker of men and women and of animals, and of the plants on
+      which cattle live.
+    quotes:
+      - text: "thou art the chief of all the gods, thou art"
+        page: 28
+      - text: "the lord of Maat, and the father of the gods, and the creator of"
+        page: 28
+      - text: "maker of the herb of the field which giveth life unto cattle"
+        page: 29
+    names: [Amen-Ra]
+    note: >-
+      An ancient hymn, the Boulaq papyrus, probably of the Twentieth or
+      Twenty-first Dynasty, in Budge's translation (pp. 6–11); in none of
+      our other books.
+
+  - id: h3
+    work: vol-2
+    passage: "p. 7"
+    volume: gods-of-the-egyptians-2
+    pages: [29]
+    topics: [parents, variant]
+    says: >-
+      The same hymn calls him the beautiful Sekhem, or power, who was made
+      by Ptah.
+    quotes:
+      - text: "Thou art the beautiful Sekhem who wast made"
+        page: 29
+      - text: "by Ptah, and the beautiful Child who art beloved"
+        page: 29
+    names: [Amen-Ra, Ptah]
+    note: >-
+      Disagrees with the Papyrus of Nesi-Khensu, where he is the first
+      divine matter and nothing existed before him (pp. 13–14).
+
+  - id: h4
+    work: vol-2
+    passage: "p. 9"
+    volume: gods-of-the-egyptians-2
+    pages: [33]
+    topics: [domains, other]
+    says: >-
+      The hymn praises his kindness: he hears the prayer of the oppressed,
+      is kind to whoever calls on him, saves the frightened from the violent
+      and judges between the strong and the weak. He made the races of
+      mankind different in colour and gives life to all of them.
+    quotes:
+      - text: "the prayer of him that is oppressed, thou art kind of heart unto"
+        page: 33
+      - text: "that is afraid \" from him that is violent of heart"
+        page: 33
+      - text: "however many may be the varieties of \" mankind, it is thou that makest them all to live"
+        page: 33
+    names: [Amen-Ra, Temu, Ra]
+    note: >-
+      The great hymn.
+
+  - id: h5
+    work: vol-2
+    passage: "p. 10"
+    volume: gods-of-the-egyptians-2
+    pages: [34]
+    topics: [domains, myth]
+    story: creation
+    says: >-
+      Men came out of his two eyes and the gods from his mouth. He gives
+      fish the rivers and birds the sky, gives breath to what is in the egg,
+      feeds even the rats in their holes, and watches over all men while
+      they sleep.
+    quotes:
+      - text: "came forth from thy two eyes, and the gods sprang into being"
+        page: 34
+      - text: "thou givest the breath of life to that which is in the egg"
+        page: 34
+      - text: "Thou watchest all men as they sleep"
+        page: 34
+    names: [Amen, Amen-Ra]
+    note: >-
+      The great hymn.
+
+  - id: h6
+    work: vol-2
+    passage: "p. 13–14"
+    volume: gods-of-the-egyptians-2
+    pages: [37, 38]
+    topics: [names, domains, birth, other]
+    says: >-
+      The papyrus of Nesi-Khensu, a priest-king's daughter, calls Amen-Ra
+      the holy soul that came into being in the beginning, the first divine
+      matter, the One who made all things, whose births are hidden; no other
+      was there before him.
+    quotes:
+      - text: "who came into being in the beginning"
+        page: 37
+      - text: "whose births are hidden"
+        page: 38
+      - text: "except whom at the beginning none other existed"
+        page: 38
+    names: [Amen-Ra, Khepera]
+    note: >-
+      An ancient text of the Twenty-first Dynasty, in Budge's translation
+      (pp. 13–16) after Maspero; in none of our other books.
+
+  - id: a1
+    work: vol-2
+    passage: "p. 16"
+    volume: gods-of-the-egyptians-2
+    pages: [40]
+    topics: [appearance, symbols]
+    says: >-
+      His commonest form is a strong bearded man with two tall plumes on his
+      head, in stripes of red and green or red and blue, with a wide collar
+      and a tight tunic with a tail hanging from it. He holds the sign of
+      life and a sceptre, sometimes a war knife.
+    quotes:
+      - text: "that of a strong-bearded man who wears upon his head lofty double plumes, the various sections of which are coloured alternately red and green, or red and blue"
+        page: 40
+    names: [Amen-Ra]
+
+  - id: a2
+    work: vol-2
+    passage: "p. 17"
+    volume: gods-of-the-egyptians-2
+    pages: [41]
+    topics: [appearance, symbols]
+    says: >-
+      In many scenes Amen-Ra has the head of a ram, usually with the disk of
+      the sun, plumes and a uraeus; sometimes he has the head of a hawk.
+    quotes:
+      - text: "we find Amen-Ra with the head of a ram"
+        page: 41
+      - text: "At times he is given the head of a hawk"
+        page: 41
+    names: [Amen-Ra]
+    note: >-
+      P. 2 lists other forms of Amen: a man with the head of a frog or of a
+      uraeus, an ape, a lion.
+
+  - id: a3
+    work: vol-2
+    passage: "p. 17–18"
+    volume: gods-of-the-egyptians-2
+    pages: [41, 42]
+    topics: [appearance, names, domains]
+    says: >-
+      Amen-Ra is also shown in the form of Min (Amsu), god of generation,
+      with one arm raised to hold up a whip, and is then called bull of his
+      mother.
+    quotes:
+      - text: "the personification of the power of generation"
+        page: 41
+      - text: "Amen-Ra, the bull of his mother"
+        page: 41
+    names: [Amen-Ra, Amsu, Min]
+
+  - id: s1
+    work: vol-2
+    passage: "p. 18"
+    volume: gods-of-the-egyptians-2
+    pages: [42]
+    topics: [symbols]
+    says: >-
+      The animal sacred to him in many parts of Egypt and all over Nubia was
+      the ram. He was sometimes shown as a goose.
+    quotes:
+      - text: "represented in the form of a goose ; the animal sacred to him in many parts of Egypt, and all over Nubia, was the ram"
+        page: 42
+    names: [Amen-Ra]
+
+  - id: s2
+    work: vol-2
+    passage: "p. 374"
+    volume: gods-of-the-egyptians-2
+    pages: [490]
+    topics: [symbols, names]
+    says: >-
+      A kind of goose was sacred to Amen-Ra. The words over one picture are
+      Amen-Ra, the beautiful Goose; over another the god is called the
+      hearer of entreaty.
+    quotes:
+      - text: "was sacred to Amen-Ra, a fact which is hard to explain"
+        page: 490
+      - text: "Amen-Ra, the hearer of entreaty"
+        page: 490
+    names: [Amen-Ra]
+
+  - id: w3
+    work: vol-2
+    passage: "p. 12"
+    volume: gods-of-the-egyptians-2
+    pages: [36]
+    topics: [worship]
+    says: >-
+      Thebes was called the city of Amen, the No-Amon of the prophet Nahum.
+      The kings gave his temples rich gifts, and in the Twenty-first Dynasty
+      his high priests became kings of Egypt.
+    quotes:
+      - text: "the centre of the worship of Amen-Ra, was rightly called the \"city of Amen,\""
+        page: 36
+      - text: "the high-priest of Amen-Ra became king of Egypt"
+        page: 36
+    names: [Amen, Amen-Ra]
+
+  - id: w4
+    work: vol-2
+    passage: "p. 22"
+    volume: gods-of-the-egyptians-2
+    pages: [46]
+    topics: [worship]
+    says: >-
+      The worship of Amen-Ra spread all over Egypt and into Syria, Nubia and
+      the oases, among them the great oasis of Jupiter Ammon. In Nubia
+      everything was done to make Napata a second Thebes.
+    quotes:
+      - text: "the worship of Amen-Ra spread through all the country both to the north and south of Thebes"
+        page: 46
+      - text: "to make Napata a second Thebes"
+        page: 46
+    names: [Amen-Ra, Jupiter Ammon]
+
+  - id: c1
+    work: vol-2
+    passage: "p. 28"
+    volume: gods-of-the-egyptians-2
+    pages: [54]
+    topics: [consorts, names, appearance]
+    says: >-
+      In the New Empire the principal female counterpart of Amen-Ra was Mut,
+      whose name means mother. She is usually a woman with the crowns of the
+      South and the North, a papyrus sceptre and the sign of life in her
+      hands.
+    quotes:
+      - text: "The principal female counterpart of Amen-Ra, the king of the gods, in the New Empire was Mut"
+        page: 54
+      - text: "a woman wearing on her head the united crowns of the South and the North"
+        page: 54
+    names: [Amen-Ra, Mut]
+    note: >-
+      P. 29: she took the place of Ament, the old female counterpart of
+      Amen. Her temple stood a little south of his at Thebes (p. 30).
+
+  - id: c2
+    work: vol-2
+    passage: "p. 33"
+    volume: gods-of-the-egyptians-2
+    pages: [63]
+    topics: [children, consorts]
+    says: >-
+      The third of the great triad of Thebes was Khensu, the son of Amen-Ra
+      and Mut, a god of the moon. His name seems to mean the traveller.
+    quotes:
+      - text: "declared to be the son of Amen-Ra and Mut"
+        page: 63
+      - text: "The third member of the great triad of Thebes was Khensu"
+        page: 63
+    names: [Khensu, Amen-Ra, Mut]
+    note: >-
+      The meaning of the name is Brugsch's.
+
+  - id: f1
+    work: vol-2
+    passage: "p. 2"
+    volume: gods-of-the-egyptians-2
+    pages: [22]
+    topics: [other]
+    says: >-
+      At Thebes Amen heads a company of nine gods; the other eight are
+      Ament, Nu, Nut, Hehui, Hehet, Kekui, Keket and Hathor.
+    quotes:
+      - text: "he is one of the nine deities who compose the company of the gods of Amen- Ra, the other eight being Ament, Nu, Nut, Hehui, Hehet, Kekui, Keket, and Hathor"
+        page: 22
+    names: [Amen, Amen-Ra, Ament, Nu, Nut, Hehui, Hehet, Kekui, Keket, Hathor]
+    note: >-
+      That he heads it is said on p. 18 ('of which Amen was the chief').
+
+  - id: k1
+    work: vol-2
+    passage: "p. 4"
+    volume: gods-of-the-egyptians-2
+    pages: [26]
+    topics: [worship, symbols, other]
+    says: >-
+      A relief shows the newborn Amen-hetep III and his double being brought
+      to Amen-Ra, lord of the thrones of Egypt, king of the gods.
+    quotes:
+      - text: "Amen-lietep III., when a babe, and bis double, to Amen-Ea, lord of the thrones of Egypt, king of the gods"
+        page: 26
+    names: [Amen-Ra, Horus, Hekau, Amen-hetep III]
+    note: >-
+      The caption of a plate, spoiled in the stored text ('Hekan',
+      'Amen-lietep', 'Amen-Ea').
+
+silent:
+  - topic: siblings
+    how: >-
+      Nothing on the pages read.
+  - topic: festivals
+    how: >-
+      One hymn names him lord of the festival of the new moon (vol. 2 p. 9);
+      no festival of his is described on the pages read.

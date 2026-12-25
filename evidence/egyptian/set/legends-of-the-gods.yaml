@@ -1,0 +1,371 @@
+god: egyptian/set
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/set --source
+      legends-of-the-gods --content text: 82 hits. 27 of them stand in
+      the legends, printed pp. 2–197, and all were read in context; 55
+      stand in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      'The Enemy', 'the evil one', 'this fiend Nehaha-hra' were read as
+      Set only where the same scene names him; 'the enemies' who take
+      the forms of crocodiles and hippopotami are nowhere called Set
+  - how: >-
+      Looked for and not told in the legends of pp. 3–197: that Set
+      killed Osiris. He shut Isis up (p. 157), and the Hymn to Osiris
+      (pp. 97–105) speaks of an enemy without a name
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      In the first version of the History of Creation, Seb and Nut bring
+      forth Osiris, Heru-khent-an-maati, Set, Isis and Nephthys at one
+      birth, one after the other.
+    quotes:
+      - text: "Nut brought forth Osiris, and Heru-khent-an-maati"
+        page: 133
+      - text: "and Set, and [sis, and Nephthys at one birth"
+        page: 133
+    names: [Seb, Nut, Osiris, Heru-khent-an-maati, Set, Nephthys]
+    note: >-
+      Neb-er-tcher speaks (named p. 3). The stored text spoils Isis as
+      '[sis'.
+
+  - id: c2
+    passage: "p. 13"
+    volume: legends-of-the-gods
+    pages: [139]
+    topics: [parents, siblings, variant, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      In the second version of the History of Creation, Shu and Tefnut
+      bring forth Osiris, Heru-khenti-an-maa, Set, Isis and Nephthys.
+    quotes:
+      - text: "Then Shu and Tefnut brought forth Osiris"
+        page: 139
+      - text: "and Heru-khenti-an-maa, and Set, ‘and Isis, and “Nephthys"
+        page: 139
+    names: [Shu, Tefnut, Osiris, Heru-khenti-an-maa, Set, Isis, Nephthys]
+    note: >-
+      Neb-er-tcher speaks (p. 7). Disagrees with version A (p. 7), where
+      Seb and Nut are the parents.
+
+  - id: d1
+    passage: "p. 29"
+    volume: legends-of-the-gods
+    pages: [155]
+    topics: [other]
+    says: >-
+      In the painted figure of the Cow of heaven Set shall stand by her
+      two thighs and keep watch before her two legs.
+    quotes:
+      - text: "Set shall be by her two thighs and shall keep watch before her two legs"
+        page: 155
+    names: [Set, Cow, Shu]
+    note: >-
+      Directions for the figure over which the chapter is said. Here Set
+      guards the Cow who carries Ra.
+
+  - id: w1
+    passage: "p. 69–71"
+    volume: legends-of-the-gods
+    pages: [195, 197]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      The enemies of Ra flee to the water of Mertet to join the enemies
+      who serve Set and are in that region.
+    quotes:
+      - text: "in order to join themselves with the enemies [who serve] Set and who are in this region"
+        page: 195
+      - text: "in order to unite themselves “with the enemies [who serve] Set"
+        page: 197
+    names: [Set, Mertet]
+    note: >-
+      '[who serve]' is the translator's addition.
+
+  - id: w2
+    passage: "p. 71"
+    volume: legends-of-the-gods
+    pages: [197]
+    topics: [names, myth]
+    story: winged-disk
+    says: >-
+      When Heru-Behutet slaughters the enemies, Set rises up and rages
+      loudly with words of cursing and abuse. Ra calls him the fiend
+      Nehaha-hra, who shouts at the top of his voice.
+    quotes:
+      - text: "Then Set ruse up and came forth, and raged loudly with words of cursing and abuse"
+        page: 197
+      - text: "This fiend Nehaha-hra ’ “uttereth words at the. top of his voice"
+        page: 197
+    names: [Set, Nehaha-hra, Heru-Behutet, Ra]
+    note: >-
+      The stored text spoils 'rose' as 'ruse'. The name is not explained
+      in the text; Budge's introduction gives a meaning (scan page 73).
+
+  - id: w3
+    passage: "p. 73"
+    volume: legends-of-the-gods
+    pages: [199]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet fights the Enemy for a time, hurls his iron lance at
+      him and throws him to the ground. He brings him before Ra with the
+      spear in his neck, the chain round his hands and arms, and his
+      mouth closed by the weapon of Horus.
+    quotes:
+      - text: "he hurled his iron lance at him, and he threw him down on the ground"
+        page: 199
+      - text: "his spear was in his neck, and his chain was round his hands and arms"
+        page: 199
+      - text: "had fallen on his mouth and had closed it"
+        page: 199
+    names: [Heru-Behutet, Enemy, Horus, Ra]
+    note: >-
+      'The Enemy' is Set, who came forth and cursed on p. 71; lower on
+      this page Ra gives 'the enemies and Set' to Isis and Horus.
+
+  - id: w4
+    passage: "p. 73–75"
+    volume: legends-of-the-gods
+    pages: [199, 201]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Ra gives Set over to Isis and her son Horus. Horus the son of Isis
+      cuts off the head of the Enemy in the presence of Ra and the gods,
+      and drags him by the feet through his district with the spear
+      driven through his head and back.
+    quotes:
+      - text: "Let the “enemies and Set be given over to Isis and her son “Horus"
+        page: 199
+      - text: "the son of Isis cut off. the head of the Enemy [Set]"
+        page: 199
+      - text: "he dragged him by his feet through his district with his spear driven through his head and back"
+        page: 201
+    names: [Set, Isis, Horus, Enemy, Ra]
+    note: >-
+      '[Set]' is the translator's addition. On p. 77, after this, Set
+      takes the form of a serpent.
+
+  - id: w5
+    passage: "p. 75"
+    volume: legends-of-the-gods
+    pages: [201]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet and Horus, the son of Isis, together slaughter that
+      evil Enemy, his fiends and the inert foes.
+    quotes:
+      - text: "Thus Heru-Behutet and Horus, the son of Isis, slaughtered that evil Enemy, and his fiends"
+        page: 201
+    names: [Heru-Behutet, Horus, Isis, Enemy]
+    note: >-
+      'That evil Enemy' is Set (p. 73).
+
+  - id: w6
+    passage: "p. 77"
+    volume: legends-of-the-gods
+    pages: [203]
+    topics: [symbols, appearance, myth, variant]
+    story: winged-disk
+    says: >-
+      Set takes the form of a hissing serpent and enters into the earth
+      without being seen. Horus the son of Isis, as a hawk-headed staff,
+      is set over the place so that the serpent may never appear again;
+      the district is called Hemhemet.
+    quotes:
+      - text: "Then Set took upon himself the form of a hissing serpent, and he entered into the earth"
+        page: 203
+      - text: "the serpent may never more appear"
+        page: 203
+    names: [Set, Horus, Isis]
+    note: >-
+      Disagrees with pp. 73–75 of the same legend, where Horus has cut
+      off his head and slaughtered him; the text does not explain it.
+      The name of the district is spoiled in part of the stored text.
+
+  - id: w7
+    passage: "p. 77–79"
+    volume: legends-of-the-gods
+    pages: [203, 205]
+    topics: [names, myth]
+    story: winged-disk
+    says: >-
+      Ra shows Heru-Behutet the fighting of the Smai fiend Set on the
+      water of the North. Heru-Behutet pursues them in the boat of Ra
+      and slays them until none of the fiends of Set is left in that
+      place.
+    quotes:
+      - text: "the Smai fiend Set, are upon the water of the"
+        page: 203
+      - text: "of the fiends] of Set in this place"
+        page: 205
+    names: [Set, Smai, Heru-Behutet, Ra]
+    note: >-
+      The restored words in square brackets are the translator's.
+
+  - id: w8
+    passage: "p. 81"
+    volume: legends-of-the-gods
+    pages: [207]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Heru-Behutet keeps watch in An-rut-f to drive away the Enemy and
+      his Smaiu fiends, who come by night from the region of Mertet.
+    quotes:
+      - text: "to drive away the Enemy and his Smaiu fiends at his coming by night from the region of Mertet"
+        page: 207
+    names: [Enemy, Smaiu, An-rut-f, Mertet]
+    note: >-
+      The page does not name Set; 'the Smai fiend Set' is on p. 77.
+
+  - id: x1
+    passage: "p. 149"
+    volume: legends-of-the-gods
+    pages: [275]
+    topics: [other]
+    says: >-
+      The haunches of Horus, the avenger of his father Osiris, shall
+      place Set in the evil which he has wrought.
+    quotes:
+      - text: "they shall place Set in the evil which “he hath wrought"
+        page: 275
+    names: [Set, Horus, Osiris]
+    note: >-
+      From the spell over the Cat, whose haunches are those of Horus.
+
+  - id: x2
+    passage: "p. 153"
+    volume: legends-of-the-gods
+    pages: [279]
+    topics: [names, other]
+    says: >-
+      Neha-her comes against Osiris on the water, and the lords of the
+      Tuat stand up to slay him; Thoth is asked to turn him back.
+    quotes:
+      - text: "let him turn back “from me Neha-her"
+        page: 279
+      - text: "the Lords of the Tuat’ stand up to slay thee “when [thou] comest, O Neha-her, 42 against Osiris"
+        page: 279
+    names: [Neha-her, Osiris, Tuat, Thoth]
+    note: >-
+      The page does not name Set. The Winged Disk legend calls Set 'this
+      fiend Nehaha-hra' (p. 71), and Budge's introduction says that
+      Neha-her is Set (scan page 113).
+
+  - id: x3
+    passage: "p. 157"
+    volume: legends-of-the-gods
+    pages: [283]
+    topics: [siblings, myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Set put his sister Isis into a dwelling (or prison), from which
+      she came out.
+    quotes:
+      - text: "wherein my brother Set placed me"
+        page: 283
+      - text: "I have come forth from the dwelling (or, prison)"
+        page: 283
+    names: [Isis, Set]
+    note: >-
+      Isis speaks.
+
+  - id: x4
+    passage: "p. 177"
+    volume: legends-of-the-gods
+    pages: [303]
+    topics: [other]
+    says: >-
+      Thoth tells Horus that the strength of Set shall not exist against
+      him.
+    quotes:
+      - text: "the strength of Set shall not exist against “thee"
+        page: 303
+    names: [Set, Horus]
+    note: >-
+      Thoth speaks to the stung Horus.
+
+  - id: x5
+    passage: "p. 181"
+    volume: legends-of-the-gods
+    pages: [307]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Isis laments and bids the people think of the enemy and of how
+      long the wrath of his heart lasted against her, when she, the
+      great lady, was in his house.
+    quotes:
+      - text: "Think of the enemy and “of-how prolonged was the wrath of his heart 175 “against me, [when] I, the great lady, was in his house"
+        page: 307
+    names: []
+    note: >-
+      Isis speaks. The page does not name the enemy; p. 157 has 'the
+      dwelling (or, prison) wherein my brother Set placed me'.
+
+  - id: x6
+    passage: "p. 183"
+    volume: legends-of-the-gods
+    pages: [309]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      A lady of the swamps comforts Isis: the bush is hidden and no
+      enemy shall enter it; Set shall not enter this region nor go round
+      about it.
+    quotes:
+      - text: "Set shall not enter into this region, he shall not go “round about it"
+        page: 309
+    names: [Set, Horus, Tem]
+    note: >-
+      The lady of the swamps speaks to Isis; the word of power is that
+      of Tem.
+
+silent:
+  - topic: domains
+    how: >-
+      No passage says what Set is god of.
+  - topic: consorts
+    how: >-
+      No passage of pp. 3–197 names a wife of Set; Nephthys is only his
+      sister (p. 7).
+  - topic: children
+    how: >-
+      No passage of pp. 3–197 names a child of Set.
+  - topic: worship
+    how: >-
+      No passage of pp. 3–197 tells of a temple or a rite of Set.
+      Shas-hetep is named on p. 99 for Osiris; that it was the chief
+      town of the nome of Set stands only in Budge's footnote there.
+  - topic: festivals
+    how: >-
+      No passage of pp. 3–197 names a festival of Set.

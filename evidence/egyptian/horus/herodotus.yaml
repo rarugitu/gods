@@ -1,0 +1,168 @@
+god: egyptian/horus
+source: herodotus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/horus --source herodotus --content
+      text: 11 hits (2 sure, 9 to read), all read in context.
+  - how: >-
+      Book 2 was read whole (herodotus-1, scan pages 129–215), without
+      Macaulay's notes. The summaries printed in the margin stand in the
+      stored text; they are not the words of Herodotus and are not quoted.
+  - how: >-
+      Not kept: Apollo of the Milesians (2.159 and 2.178), who is the Greek
+      god.
+coverage: full
+unread: ""
+
+passages:
+  - id: c83
+    passage: "2.83"
+    volume: herodotus-1
+    pages: [166]
+    topics: [worship]
+    says: >-
+      Among the oracles of Egypt is one of Apollo.
+    quotes:
+      - text: "Oracles of Heracles, of Apollo, of Athene, of Artemis, of Ares, and of Zeus"
+        page: 166
+    names: [Apollo]
+    note: >-
+      Herodotus says Apollo, not Oros. He equates the two in 2.144 ("Oros
+      the son of Osiris, whom the Hellenes call Apollo") and in 2.156 ("in
+      the Egyptian tongue Apollo is Oros").
+
+  - id: c144a
+    passage: "2.144"
+    volume: herodotus-1
+    pages: [197, 198]
+    topics: [names, parents]
+    says: >-
+      Oros is the son of Osiris. The Hellenes call him Apollo.
+    quotes:
+      - text: "Oros the son"
+        page: 197
+      - text: "of Osiris, whom the Hellenes call Apollo"
+        page: 198
+    names: [Oros, Osiris, Apollo]
+    note: >-
+      One sentence over a page break.
+
+  - id: c144b
+    passage: "2.144"
+    volume: herodotus-1
+    pages: [197, 198]
+    topics: [domains, myth]
+    story: horus-and-set
+    says: >-
+      Before the human kings gods ruled in Egypt, one at a time. Oros was
+      the last of them: he became king after he had deposed Typhon.
+    quotes:
+      - text: "the last of them who was king over Egypt was Oros the son"
+        page: 197
+      - text: "he was king over Egypt last, having deposed Typhon"
+        page: 198
+    names: [Oros, Typhon]
+
+  - id: c155
+    passage: "2.155"
+    volume: herodotus-1
+    pages: [203, 204]
+    topics: [worship]
+    says: >-
+      In the city of Buto, in the sacred enclosure of Leto's oracle, is a
+      temple of Apollo and Artemis.
+    quotes:
+      - text: "a temple of Apollo and Artemis; and the temple"
+        page: 204
+    names: [Apollo, Artemis, Leto, Buto]
+    note: >-
+      Herodotus says Apollo, not Oros. He equates the two in 2.144 ("Oros
+      the son of Osiris, whom the Hellenes call Apollo") and in 2.156 ("in
+      the Egyptian tongue Apollo is Oros").
+
+  - id: c156a
+    passage: "2.156"
+    volume: herodotus-1
+    pages: [204]
+    topics: [worship]
+    says: >-
+      By the temple at Buto, in a deep and broad lake, lies the island
+      Chemmis, which the Egyptians say floats. On it are a great temple of
+      Apollo with three altars and many palms and other trees. Herodotus did
+      not see the island move.
+    quotes:
+      - text: "is situated in a deep and broad lake by the side of the temple at Buto"
+        page: 204
+      - text: "of Apollo, and three several altars are set up within"
+        page: 204
+    names: [Apollo, Chemmis, Buto]
+    note: >-
+      Herodotus says Apollo, not Oros. He equates the two in 2.144 ("Oros
+      the son of Osiris, whom the Hellenes call Apollo") and in 2.156 ("in
+      the Egyptian tongue Apollo is Oros").
+
+  - id: c156b
+    passage: "2.156"
+    volume: herodotus-1
+    pages: [204]
+    topics: [names]
+    says: >-
+      In the Egyptian tongue Apollo is Oros.
+    quotes:
+      - text: "in the Egyptian tongue Apollo is Oros"
+        page: 204
+    names: [Apollo, Oros]
+
+  - id: c156c
+    passage: "2.156"
+    volume: herodotus-1
+    pages: [204]
+    topics: [parents, siblings]
+    says: >-
+      The Egyptians say that Apollo and Artemis are the children of Dionysos
+      and Isis.
+    quotes:
+      - text: "they say that Apollo and Artemis are children of Dionysos and of Isis"
+        page: 204
+    names: [Apollo, Artemis, Dionysos, Isis]
+    note: >-
+      Herodotus says Apollo, not Oros. He equates the two in 2.144 ("Oros
+      the son of Osiris, whom the Hellenes call Apollo") and in 2.156 ("in
+      the Egyptian tongue Apollo is Oros"). Artemis is Bubastis by the same
+      chapter; Dionysos is Osiris by 2.42 and 2.144.
+
+  - id: c156d
+    passage: "2.156"
+    volume: herodotus-1
+    pages: [204]
+    topics: [birth, myth]
+    story: birth-of-horus
+    says: >-
+      Leto, one of the first eight gods, who lived at Buto, received Apollo
+      from Isis into her charge. When Typhon came seeking everywhere for the
+      son of Osiris, she hid him on the island, which has floated since
+      then. She was nurse and saviour of Apollo and Artemis.
+    quotes:
+      - text: "received Apollo from Isis as a charge and preserved him, concealing him in the island which is said now to be a floating island, at that time when Typhon came after him seeking everywhere and desiring to find the son of Osiris"
+        page: 204
+      - text: "Leto became their nurse and preserver"
+        page: 204
+    names: [Apollo, Isis, Leto, Typhon, Osiris, Artemis]
+    note: >-
+      Herodotus says Apollo, not Oros. He equates the two in 2.144 ("Oros
+      the son of Osiris, whom the Hellenes call Apollo") and in 2.156 ("in
+      the Egyptian tongue Apollo is Oros"). His birth itself is not told.
+
+silent:
+  - topic: symbols
+    how: >-
+      The hawk is sacred and dead hawks are carried to Buto (2.65, 2.67),
+      but no god is named with it.
+  - topic: festivals
+    how: >-
+      The yearly sacrifice at Buto (2.59, 2.63) is for Leto.
+  - topic: appearance
+    how: >-
+      No image is described.

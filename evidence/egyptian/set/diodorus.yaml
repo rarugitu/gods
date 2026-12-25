@@ -1,0 +1,176 @@
+god: egyptian/set
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/set --source diodorus --content
+      text: 7 hits (7 sure, 0 to read), all read in context. Read as well:
+      "T^plMNi" for Typhon on printed p. 88, which the search cannot find.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+  - how: >-
+      The page images of printed pages 22 and 88 were looked at.
+coverage: full
+unread: ""
+
+passages:
+  - id: p22
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Typhon is one of the five gods born to Jupiter and Juno, one on each
+      of the five days added to the year. The others are Osiris, Isis,
+      Apollo and Venus.
+    quotes:
+      - text: "bora five gods^ one npon every day of the five Egyptian intercahury dayaf. The names of diese gods are Osiris^ Isisj Typhon^ Apollo^ and Venus."
+        page: 25
+    names: [Typhon, Osiris, Isis, Apollo, Venus, Jupiter, Juno]
+    note: >-
+      The page image reads "were born five gods, one upon every day of the
+      five Egyptian intercalary days". The book does not say which god was
+      born on which day.
+
+  - id: p27a
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [siblings, myth]
+    story: murder-of-osiris
+    says: >-
+      Typhon, the wicked brother of Osiris, murdered him while he ruled
+      Egypt with all justice.
+    quotes:
+      - text: "while he governed in Egypt with all justice imaginable, was murdered by his wicked brother Typhon"
+        page: 30
+    names: [Typhon, Osiris]
+    note: >-
+      "He" is Osiris. How he was killed is not told.
+
+  - id: p27b
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      Typhon tore the dead body into twenty-six pieces and gave one to each
+      of his fellow plotters. So all shared the guilt and had to help him to
+      the throne and keep him on it.
+    quotes:
+      - text: "he mangled his dead body into six-and-twenty pieces, and gave to each of his confederates in the treason a piece^"
+        page: 30
+      - text: "to engage them to advance him to tlie throne"
+        page: 30
+    names: [Typhon]
+    note: >-
+      "He" is Typhon, named in the clause before.
+
+  - id: p27c
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Isis and her son Orus avenged the death of Osiris on Typhon and his
+      accomplices in a battle, and Isis took the kingdom.
+    quotes:
+      - text: "revenged his death upon Typhon and his accomplices, and possessed herself of the kingdom of Egypt"
+        page: 30
+    names: [Typhon, Isis, Orus]
+
+  - id: p28
+    passage: "1 p. 28"
+    volume: diodorus-1
+    pages: [31]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      Typhon threw the privy members of Osiris into the river, because none
+      of his partners would take them.
+    quotes:
+      - text: "were thrown into the river by Typhon, because none of his partners would receive them"
+        page: 31
+    names: [Typhon, Osiris]
+
+  - id: p88a
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [appearance, symbols]
+    says: >-
+      Typhon was of a red colour. For this reason red oxen may be
+      sacrificed, and in old times the kings sacrificed men with red hair
+      like his at the tomb of Osiris.
+    quotes:
+      - text: "it is lawful to sacrifice red oxen"
+        page: 90
+      - text: "seemed to be of that colour, who treacherously murdered Osiris^"
+        page: 90
+      - text: "antiently men tliat bad red hair^ like Typhon, were sacrificed by the kings at the sepulchre of Osiris"
+        page: 90
+    names: [Typhon, Osiris]
+    note: >-
+      The page image reads "because Typhon seemed to be of that colour"; the
+      stored text has "T^plMNi".
+
+  - id: p88b
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Isis had Typhon put to death for the murder of her husband.
+    quotes:
+      - text: "and was himself put to death by Isis, for the murder of her"
+        page: 90
+    names: [Typhon, Isis, Osiris]
+    note: >-
+      The subject is Typhon (see p88a).
+
+  - id: p88c
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      When Isis and Orus were about to fight Typhon, Osiris came up from the
+      shades below as a wolf and helped them, and Typhon was killed.
+    quotes:
+      - text: "were ready to join battle with Typhon"
+        page: 90
+      - text: "when Typlion was killed, the conquerors commanded"
+        page: 90
+    names: [Typhon, Isis, Oroa, Osiris]
+    note: >-
+      The victors commanded that the wolf be worshipped.
+
+silent:
+  - topic: names
+    how: >-
+      The book says Typhon only and explains no name.
+  - topic: domains
+    how: >-
+      None is given him.
+  - topic: consorts
+    how: >-
+      Not named.
+  - topic: children
+    how: >-
+      Not named.
+  - topic: worship
+    how: >-
+      No worship is told; red oxen are sacrificed because of him (printed p.
+      88).
+  - topic: festivals
+    how: >-
+      None is named.

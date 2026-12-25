@@ -1,0 +1,909 @@
+god: egyptian/osiris
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/osiris --source
+      gods-of-the-egyptians --content text --count: 1243 hits. Only those on
+      the pages named below were read in context
+  - how: >-
+      Read whole: vol. 2 pp. 113–185 and 195–201 (chapters VI–X and XII),
+      85–87 (the Great Company of Heliopolis), 202–221 and 241–266 (Isis,
+      Set, Nephthys, Anubis); vol. 1 pp. 86–88, 103, 108, 114–115, 121,
+      333–334; vol. 2 pp. 63, 65, 94, 108–109, 353–354, 371, 382
+  - how: >-
+      Every other sentence of the running text that has the name Osiris
+      beside a word of kinship, worship, festival, shrine or symbol was
+      looked at in a list made by script, not on its page
+  - how: >-
+      Not harvested because another source has the text: the Hymn to Osiris
+      of the Paris stele, pp. 146–175 (legends-of-the-gods, pp. 97 ff.); the
+      hymns from the Book of the Dead, pp. 153–159 (book-of-the-dead);
+      Plutarch in Squire's translation, pp. 186–194 and 199–201, and Budge's
+      summary of him, pp. 124–126 (isis-and-osiris)
+  - how: >-
+      The lists of the names of Osiris, pp. 176–185, print only
+      transliterated names beside hieroglyphs, without translation: nothing
+      was taken from them
+coverage: partial
+unread: >-
+  About two fifths of the hits: Osiris in the chapters on the Tuat (vol.
+  1 pp. 170–270), on Ra, Thoth, Hathor and the Horus gods, and in the
+  lists of gods, animals and demons of vol. 2 pp. 275–384, except the
+  pages named under search.
+
+passages:
+  - id: n1
+    work: vol-2
+    passage: "p. 113"
+    volume: gods-of-the-egyptians-2
+    pages: [179]
+    topics: [names]
+    says: >-
+      The god of the dead was called by a name that may be transcribed As-ar
+      or Us-ar, known to us as Osiris. Its oldest and simplest form is
+      written with two signs, a throne and an eye. What the two signs
+      together meant to those who first used them cannot be said.
+    quotes:
+      - text: "called by a name which may be tentatively transcribed As-ar, or Us-ar, who is commonly known to us as \" Osiris.\""
+        page: 179
+      - text: "the first of which represents a \"throne\" and the other an \"eye,\""
+        page: 179
+      - text: "the signification of the name in the minds of those who invented it cannot be said"
+        page: 179
+    names: [Osiris, As-ar, Us-ar]
+    note: >-
+      The form with marks (Budge prints dots and accents) was not taken from
+      the page image; quote the name without them or look at the image.
+
+  - id: n2
+    work: vol-2
+    passage: "p. 113"
+    volume: gods-of-the-egyptians-2
+    pages: [179]
+    topics: [names]
+    says: >-
+      In the late dynastic period the first syllable of the name seems to
+      have been pronounced Aus or Us, and by a pun it was given the meaning
+      of the word usr, strength, might, power; the Egyptians of that time
+      supposed the name to mean something like the strength of the Eye, that
+      is of the Sun-god Ra. Budge says this cannot be the correct meaning.
+    quotes:
+      - text: "by punning it was made to have the meaning of the word usr, \" strength, might, power,\""
+        page: 179
+      - text: "something like the \" strength of the Eye,\" i.e., the strength of the Sun-god Ra"
+        page: 179
+      - text: "it cannot be accepted as the correct signification of the name"
+        page: 179
+    names: [Osiris, As-ar, Ra]
+    note: >-
+      A late Egyptian play on words, as Budge reports it, not the origin of
+      the name.
+
+  - id: n3
+    work: vol-2
+    passage: "p. 114"
+    volume: gods-of-the-egyptians-2
+    pages: [180]
+    topics: [names]
+    says: >-
+      In comparatively late times Osiris was called Un-nefer in religious
+      and mythological texts. A hymn explains the name from words for to
+      open or appear and good things. Budge calls that a play on words and
+      the modern explanations, among them beautiful hare and Good Being,
+      equally unsatisfactory.
+    quotes:
+      - text: "In comparatively late times Osiris was called Un-nefer"
+        page: 180
+      - text: "modern derivations and explanations of the name Un-nefer are equally unsatisfactory"
+        page: 180
+      - text: "the name means \" beautiful hare,\" and according to another the \" Good Being \""
+        page: 180
+    names: [Osiris, Un-nefer]
+    note: >-
+      The hymn is one quoted by Brugsch; Budge does not name it. The two
+      modern meanings stand in his footnote 2 on the same page. On p. 138 he
+      counts Un-nefer and Khent-Amenti as the two commonest titles.
+
+  - id: n4
+    work: vol-2
+    passage: "p. 138"
+    volume: gods-of-the-egyptians-2
+    pages: [216]
+    topics: [names, appearance, symbols]
+    says: >-
+      The two commonest titles of Osiris are Khent-Amenti and Un-nefer. As
+      such he holds in his hands one or two sceptres and the whip or flail,
+      and wears the White Crown.
+    quotes:
+      - text: "The two commonest titles of Osiris are \" Khent-Amenti,\""
+        page: 216
+      - text: "he holds in his hands one or two sceptres and the whip, or flail"
+        page: 216
+      - text: "and wears the White Crown"
+        page: 216
+    names: [Osiris, Khent-Amenti, Un-Nefer]
+    note: >-
+      The stored text spoils the second title ('Un-Ne™'). A stele at Turin
+      gives a longer row of titles (p. 131, a2).
+
+  - id: d1
+    work: vol-2
+    passage: "p. 115"
+    volume: gods-of-the-egyptians-2
+    pages: [183]
+    topics: [domains, other]
+    says: >-
+      The oldest religious texts known call Osiris the great god of the
+      dead. They take for granted that he once had human form and lived on
+      earth, that after his death he gave himself a new life in a new body,
+      and that he ruled as king over a region to which he admitted those who
+      had lived a good life and had been buried with the right ceremonies.
+    quotes:
+      - text: "refer to him as the great god of the dead"
+        page: 183
+      - text: "he once possessed human form and lived upon earth"
+        page: 183
+      - text: "he was able to bestow upon himself after his death a new life which he lived in a new body in a region over which he ruled as king"
+        page: 183
+    names: [Osiris]
+    note: >-
+      Budge sums up the Pyramid Texts and what follows them.
+
+  - id: d2
+    work: vol-2
+    passage: "p. 118–119"
+    volume: gods-of-the-egyptians-2
+    pages: [186, 187]
+    topics: [domains, other]
+    says: >-
+      The reward Osiris gave his followers after death was a life in a
+      region where corn, wine, oil and water were abundant, where the dead
+      man wore white linen and white sandals, did no work, and lived on his
+      own homestead with his parents: a copy of his life on earth.
+    quotes:
+      - text: "the reward which Osiris bestowed after death upon his follower was a life which he led in a region where corn, and wine, and oil, and water were abundant"
+        page: 186
+      - text: "he was not required to do work of any kind"
+        page: 186
+      - text: "nothing but a duplicate of his life upon earth"
+        page: 187
+    names: [Osiris]
+    note: >-
+      Budge's summary of statements in the Pyramid Texts. The region is the
+      Field of Peace, also called Sekhet-Aaru, Field of Reeds (pp. 118,
+      120–121).
+
+  - id: d3
+    work: vol-2
+    passage: "p. 140"
+    volume: gods-of-the-egyptians-2
+    pages: [220]
+    topics: [domains, other]
+    says: >-
+      In the Book of the Dead Osiris is the greatest of the gods and the
+      judge of men after death, who decides their future. He rose so high
+      because he was believed to have been a human being who had died and
+      been dismembered, whose limbs were put together again and who became
+      immortal. His body never decayed.
+    quotes:
+      - text: "In this work Osiris is held to be the greatest of the gods, and it is he who is the judge of men after death"
+        page: 220
+      - text: "once a human being who had died and had been dismembered"
+        page: 220
+      - text: "his body had never decayed like the bodies of ordinary men"
+        page: 220
+    names: [Osiris]
+    note: >-
+      'This work' is the Book of the Dead, named in the sentence before.
+
+  - id: d4
+    work: vol-2
+    passage: "p. 140"
+    volume: gods-of-the-egyptians-2
+    pages: [220]
+    topics: [other]
+    says: >-
+      The body of Osiris was embalmed by Horus, Anubis and Isis, who carried
+      out exactly what Thoth had ordered; their words of power and
+      ceremonies changed it into the god's body in the world beyond the
+      grave. A very ancient tradition said that Thoth himself had acted as
+      priest for Osiris.
+    quotes:
+      - text: "it was embalmed by Horus, and Anubis, and Isis, who carried out with the greatest care and exactitude all the prescriptions which had been ordered by Thoth"
+        page: 220
+      - text: "the god Thoth himself had acted the part of priest for Osiris"
+        page: 220
+    names: [Osiris, Horus, Anubis, Isis, Thoth]
+    note: >-
+      On p. 262 it is Anubis who embalms the body, under the direction of
+      Horus, Isis and Nephthys.
+
+  - id: d5
+    work: vol-2
+    passage: "p. 141"
+    volume: gods-of-the-egyptians-2
+    pages: [221]
+    topics: [domains, parents, variant]
+    says: >-
+      A passage in the pyramid text of King Unas says to the god Tem that
+      Osiris is his son, whom he has given sustenance and who lives; because
+      Osiris lives and does not die, Unas too lives and does not die.
+    quotes:
+      - text: "this is thy son Osiris. Thou hast given"
+        page: 221
+      - text: "he liveth ; he liveth and Unas liveth"
+        page: 221
+      - text: "dieth not, and this Unas dieth not"
+        page: 221
+    names: [Tern, Osiris, Unas]
+    note: >-
+      Pyramid Texts, Unas line 240, spoken for the dead king. Here Osiris is
+      the son of Tem (stored text 'Tern'); the priests of Heliopolis make
+      him the son of Seb and Nut (p. 130, f1).
+
+  - id: f1
+    work: vol-2
+    passage: "p. 130"
+    volume: gods-of-the-egyptians-2
+    pages: [202]
+    topics: [parents]
+    says: >-
+      The priests of Heliopolis declared that Osiris was the son of Seb and
+      Nut.
+    quotes:
+      - text: "The Heliopolitan priests declared that he was the son of Seb and Nut"
+        page: 202
+    names: [Osiris, Seb, Nut]
+    note: >-
+      'He' is Osiris, named in the sentences before. Budge says on p. 94
+      that Brugsch reads the name Seb as Geb or Keb.
+
+  - id: f2
+    work: vol-2
+    passage: "p. 94"
+    volume: gods-of-the-egyptians-2
+    pages: [148]
+    topics: [parents, siblings]
+    says: >-
+      Seb, son of Shu and Tefnut and brother and husband of Nut, was the
+      father of Osiris and Isis, Set and Nephthys, and some say of one of
+      the Horus gods.
+    quotes:
+      - text: "the father of Osiris and Isis, Set and Nephthys, and some say of one of the Horus gods"
+        page: 148
+    names: [Seb, Shu, Tefnut, Nut, Osiris, Isis, Set, Nephthys, Horus]
+
+  - id: f3
+    work: vol-2
+    passage: "p. 85–86"
+    volume: gods-of-the-egyptians-2
+    pages: [135, 136]
+    topics: [siblings, other]
+    says: >-
+      In the pyramid text of Pepi II the Great Company of the gods in Annu
+      (Heliopolis) is Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Set and
+      Nephthys; they are called the offspring of Tem.
+    quotes:
+      - text: "the gods who are declared to form \" the Great Company of the gods who are in Annu\" are: — 1. Tem. 2. Shu. 3. Tefnut. 4. Seb. 5. Nut. 6. Osiris. 7. Isis. 8. Set"
+        page: 135
+      - text: "they are called the \" offspring of Tern"
+        page: 136
+    names: [Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Set, Nephthys]
+    note: >-
+      Pyramid Texts, Pepi II line 665. In the text of Unas (line 240) the
+      list has ten gods and leaves Osiris out (same page). Another list of
+      Pepi II has twelve, among them both Osiris and Osiris-Khent-Amenti (p.
+      86).
+
+  - id: f4
+    work: vol-1
+    passage: "p. 114–115"
+    volume: gods-of-the-egyptians-1
+    pages: [141, 142]
+    topics: [consorts, children, worship]
+    says: >-
+      Triads like that of Osiris, Isis and Horus were worshipped in several
+      places in Egypt.
+    quotes:
+      - text: "and triads like Osiris, Isis, and Horus"
+        page: 141
+      - text: "shipped in several places in Egypt"
+        page: 142
+    names: [Osiris, Isis, Horus]
+    note: >-
+      The word 'worshipped' is broken over the page. On p. 114 Budge
+      explains that a triad is a god, his wife and their son, who succeeds
+      him.
+
+  - id: b1
+    work: vol-2
+    passage: "p. 109"
+    volume: gods-of-the-egyptians-2
+    pages: [175]
+    topics: [birth, siblings, festivals, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      The five children of Nut, Osiris, Horus, Set, Isis and Nephthys, were
+      born on the five days over the year. Osiris was born on the first. The
+      first, third and fifth of these days were unlucky.
+    quotes:
+      - text: "her five children, i.e., Osiris, Horus, Set, Isis, and Nephthys, were born on the five epagomenal days of the year"
+        page: 175
+      - text: "The first, third, and fifth of the epagomenal days were unlucky"
+        page: 175
+    names: [Nut, Osiris, Horus, Heru-ur, Set, Isis, Nephthys]
+    note: >-
+      The Horus born on the second day is Heru-ur, Horus the Elder. Budge
+      gives the days with their hieroglyphs, without naming the text.
+
+  - id: b2
+    work: vol-2
+    passage: "p. 108"
+    volume: gods-of-the-egyptians-2
+    pages: [174]
+    topics: [birth, variant, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      In Thebes Nut was identified with Isis, who was said to have been born
+      in Per-Nubt and to have given birth to her brother Osiris in Thebes,
+      to her son Horus the Elder in Qesqeset and to her sister Nephthys in
+      Het-Seshesh.
+    quotes:
+      - text: "gave birth to her brother Osiris in Thebes"
+        page: 174
+    names: [Nut, Isis, Osiris, Horus, Nephthys]
+    note: >-
+      Disagrees with the usual account, in which Nut bears Osiris (p. 130,
+      f1): here Isis, taken as one with Nut, is his sister and his mother. A
+      local account; Budge cites Brugsch's Dictionnaire géographique.
+
+  - id: m1
+    work: vol-2
+    passage: "p. 241–242"
+    volume: gods-of-the-egyptians-2
+    pages: [339, 340]
+    topics: [myth, other]
+    story: ladder-to-heaven
+    says: >-
+      A legend of early times said that Osiris had difficulty in getting on
+      to the iron plate that was the floor of heaven. He managed it by a
+      ladder that Ra gave him, and Heru-ur and Set, twin gods, helped him
+      up. A pyramid text greets it as the ladder of Set and the ladder of
+      Horus, by which Osiris came forth into heaven.
+    quotes:
+      - text: "Osiris experienced some difficulty in getting on to the iron plate, and that he only succeeded in doing so by means of a ladder with which Ra provided him"
+        page: 339
+      - text: "he was finally helped to ascend it by Heru-ur and Set, who were twin gods"
+        page: 339
+      - text: "Osiris came forth into heaven"
+        page: 340
+    names: [Osiris, Ra, Heru-ur, Set, Horus]
+    note: >-
+      The text is Pepi I line 192. In another passage of Unas (line 579) Ra
+      and Horus set up the ladder for Osiris (p. 242). New story label:
+      ladder-to-heaven.
+
+  - id: m2
+    work: vol-2
+    passage: "p. 126–127"
+    volume: gods-of-the-egyptians-2
+    pages: [198, 199]
+    topics: [myth, worship, variant]
+    story: dismemberment-of-osiris
+    says: >-
+      Plutarch says that Set tore the body of Osiris into fourteen parts;
+      the hieroglyphic texts give sometimes fourteen, sometimes sixteen. The
+      parts were buried in sanctuaries in fourteen places, among them
+      Koptos, Elephantine, Herakleopolis Magna, Kusae, Heliopolis,
+      Letopolis, Sais and Athribis.
+    quotes:
+      - text: "the number of portions into which Set tore the body of Osiris was fourteen, but the hieroglyphic texts give at times fourteen and at others sixteen"
+        page: 198
+      - text: "sanctuaries wherein these were buried"
+        page: 199
+    names: [Set, Osiris]
+    note: >-
+      The number differs within the Egyptian texts; Plutarch has fourteen
+      (isis-and-osiris, chapter 18). The list of places is on p. 127, from
+      Brugsch; footnote 1 there gives another list, by Loret, with Tettu,
+      Abydos and Memphis.
+
+  - id: m4
+    work: vol-2
+    passage: "p. 128"
+    volume: gods-of-the-egyptians-2
+    pages: [200]
+    topics: [myth, worship]
+    story: dismemberment-of-osiris
+    says: >-
+      Hieroglyphic texts say where the parts of Osiris were buried: the head
+      in the sanctuary of Arq-heh in Abydos, the left eye and part of the
+      head in Lower Egypt, the jaw-bones in Upper Egypt, the neck in the
+      Delta, a bone of the back at Heliopolis, the heart at Usekht-Maati.
+      Several cities claimed some of the same parts.
+    quotes:
+      - text: "The hieroglyphic texts tell us that the head of Osiris was buried in the sanctuary of Arq-heh"
+        page: 200
+      - text: "his neck was buried in the Delta"
+        page: 200
+      - text: "the honour of possessing them was claimed by more than one city"
+        page: 200
+    names: [Osiris]
+    note: >-
+      Budge's footnote 1 on p. 128; he does not name the texts.
+
+  - id: w1
+    work: vol-2
+    passage: "p. 116"
+    volume: gods-of-the-egyptians-2
+    pages: [184]
+    topics: [worship]
+    says: >-
+      Osiris was adored as the great god of the dead from the first
+      dynasties to the last. The earliest centres of his worship in dynastic
+      times were Abydos in the south and Tettu in the north. When and where
+      his worship began is not known.
+    quotes:
+      - text: "this god was adored as the great god of the dead by the dynastic Egyptians from first to last"
+        page: 184
+      - text: "situated at Abydos in the South and at Tettu (Mendes) in the North"
+        page: 184
+    names: [Osiris]
+    note: >-
+      Budge calls Tettu Mendes here and Busiris on p. 122 (w4).
+
+  - id: w2
+    work: vol-2
+    passage: "p. 117–118"
+    volume: gods-of-the-egyptians-2
+    pages: [185, 186]
+    topics: [worship]
+    says: >-
+      Tradition said that the head of Osiris was buried at Abydos, and so
+      that city became the most important one for his worshippers. The local
+      god had been An-Her, but his cult was thrust out by that of Osiris,
+      who was adored there under the title Osiris Khent-Amenti.
+    quotes:
+      - text: "Dynastic tradition asserted that the head of Osiris was buried at"
+        page: 185
+      - text: "for this reason that city became of the first importance to worshippers of the god"
+        page: 186
+      - text: "his cult was thrust out by that of Osiris, who was adored under the title of \" Osiris Khent-Amenti"
+        page: 186
+    names: [Osiris, An-Her, Osiris Khent-Amenti]
+    note: >-
+      That Osiris came to Abydos from the north is Budge's inference and is
+      left out here.
+
+  - id: w3
+    work: vol-1
+    passage: "p. 103"
+    volume: gods-of-the-egyptians-1
+    pages: [130]
+    topics: [worship, names]
+    says: >-
+      The most important shrine of Osiris was at Abydos, the sacred city to
+      which his worshippers flocked for countless generations. Everywhere in
+      the texts he is called lord of Abydos, and generally also lord of
+      Tattu.
+    quotes:
+      - text: "his most important shrine was at Abydos"
+        page: 130
+      - text: "the sacred city to which his worshippers flocked for countless generations"
+        page: 130
+      - text: "Everywhere in the texts Osiris is called the \" lord of Abydos,\""
+        page: 130
+      - text: "\" lord of Tattu.\""
+        page: 130
+    names: [Osiris]
+
+  - id: w4
+    work: vol-2
+    passage: "p. 122"
+    volume: gods-of-the-egyptians-2
+    pages: [194]
+    topics: [worship, festivals]
+    says: >-
+      At Tettu, which the Greeks called Busiris, the dismembered body of
+      Osiris was put together again, and every year his backbone was set up
+      there in a solemn ceremony. One tradition said that his backbone was
+      kept in a part of the city, another his jaws.
+    quotes:
+      - text: "in Tettu the reconstruction of the dismembered body of Osiris took place"
+        page: 194
+      - text: "the solemn ceremony of setting up his backbone was performed each year"
+        page: 194
+      - text: "and Busiris by the Greeks"
+        page: 194
+    names: [Osiris]
+    note: >-
+      The Egyptian name of the city, Per-Asar-neb-Tettu, is translated in
+      vol. 1 p. 103, note 1, as 'House of Osiris, the Ram, lord of Tattu'.
+
+  - id: w5
+    work: vol-2
+    passage: "p. 128"
+    volume: gods-of-the-egyptians-2
+    pages: [200]
+    topics: [festivals, worship]
+    says: >-
+      A text at Dendera tells that in the month of Khoiak festivals were
+      held at all the chief sanctuaries of Osiris, with ceremonies that
+      recalled every event of his life, death and resurrection. It gives
+      instructions for making the funeral chest, the model of the god to be
+      buried in it, the incense and the amulets.
+    quotes:
+      - text: "during the month of Khoiak a number of festivals were celebrated at all the chief sanctuaries of Osiris in Egypt"
+        page: 200
+      - text: "in commemoration of every event which took place in the life, death, and resurrection of the god"
+        page: 200
+      - text: "the model of the god which was to be buried in the coffin"
+        page: 200
+    names: [Osiris]
+    note: >-
+      The text is of Ptolemaic times (p. 129). For the days see w6.
+
+  - id: w6
+    work: vol-2
+    passage: "p. 128–129"
+    volume: gods-of-the-egyptians-2
+    pages: [200, 201]
+    topics: [festivals]
+    says: >-
+      In Khoiak the Ploughing of the Earth was kept on the 12th day and the
+      festival of Osiris Khent Amenti on the 16th. On the 24th the model of
+      the god from the year before was buried and the new one embalmed; on
+      the last day the Tet was set up in Tettu. The new Osiris stayed
+      unburied for seven days, because the god was said to have been seven
+      days in the womb of his mother Nut.
+    quotes:
+      - text: "On the xiith day of Khoiak the Festival of the Ploughing of the Earth"
+        page: 200
+      - text: "on the last day of the month the Tet, u, was set up in Tettu"
+        page: 201
+      - text: "the god had remained for seven days in the womb of his mother Nut"
+        page: 201
+    names: [Osiris, Osiris Khent Amenti, Nut]
+    note: >-
+      The text at Dendera (w5). The letter 'u' in the second quote is a
+      misread hieroglyph; cut the quote before it if it is shown.
+
+  - id: w8
+    work: vol-2
+    passage: "p. 63"
+    volume: gods-of-the-egyptians-2
+    pages: [111]
+    topics: [festivals]
+    says: >-
+      The ceremony of ploughing the earth had a double meaning: it
+      commemorated the burial of Osiris, and it stood for the ploughing of
+      the land before the seed of the next crop was sown.
+    quotes:
+      - text: "it commemorated the burial of Osiris, and it symbolized the ploughing of the land throughout the country preparatory to sowing the seed"
+        page: 111
+    names: [Osiris]
+
+  - id: w10
+    work: vol-2
+    passage: "p. 259–260"
+    volume: gods-of-the-egyptians-2
+    pages: [363, 364]
+    topics: [festivals, worship, siblings]
+    says: >-
+      In late times two priestesses played Isis and Nephthys in the temple
+      of Abydos on five days in December and sang verses to Osiris, calling
+      him back to his temple and promising that the two sisters would join
+      his limbs together.
+    quotes:
+      - text: "On five days during the month of December these women took their places in the temple of Abydos"
+        page: 363
+      - text: "Hail, beautiful boy, come to thy temple"
+        page: 363
+      - text: "the two sisters will join thy limbs together"
+        page: 363
+    names: [Osiris, Isis, Nephthys]
+    note: >-
+      Budge translates specimens of the Festival Songs of Isis and Nephthys
+      (pp. 259–260), a late text. The month as he prints it.
+
+  - id: w11
+    work: vol-2
+    passage: "p. 221"
+    volume: gods-of-the-egyptians-2
+    pages: [319]
+    topics: [worship]
+    says: >-
+      In some places in the south of Egypt, such as Philae, the worship of
+      Osiris and Isis held out until the beginning of the fifth century of
+      our era, thanks to the support of the Nubians.
+    quotes:
+      - text: "the worship of Osiris and Isis maintained its own until the beginning of the fifth century of our era"
+        page: 319
+    names: [Osiris, Isis]
+
+  - id: a1
+    work: vol-2
+    passage: "p. 130"
+    volume: gods-of-the-egyptians-2
+    pages: [202]
+    topics: [appearance, symbols]
+    says: >-
+      The common form of Osiris is that of a mummy with a beard, the White
+      Crown on his head and a menat hanging from the back of his neck.
+    quotes:
+      - text: "The common form of the god is that of a mummy, who wears a beard, and has the White Crown"
+        page: 202
+      - text: "hanging from the back of his neck"
+        page: 202
+    names: [Osiris]
+    note: >-
+      The stored text spoils the word menat ('mendt'). On p. 145 Budge calls
+      it an amulet associated with joy and pleasure.
+
+  - id: a2
+    work: vol-2
+    passage: "p. 131"
+    volume: gods-of-the-egyptians-2
+    pages: [205]
+    topics: [appearance, symbols, names]
+    says: >-
+      On a stele at Turin Osiris sits in mummied form, holding the sceptre
+      and the flail or whip, and wears the White Crown with plumes, to which
+      the name Atef is usually given. His titles there are Osiris
+      Khenti-Amentet, Un-nefer, lord of Tatcheser, the great god, king of
+      the living.
+    quotes:
+      - text: "On a stele at Turin1 Osiris appears in mummied form, seated, and holding in his hands the sceptre"
+        page: 205
+      - text: "on his head is the White Crown with plumes, to which the name Atef"
+        page: 205
+      - text: "His titles are \" Osiris Khenti-Amentet, Un-nefer, lord of Tatcheser, the great god, king of the living.\""
+        page: 205
+    names: [Osiris, Osiris Khenti-Amentet, Un-nefer]
+    note: >-
+      The 1 in 'Turin1' is the number of a footnote.
+
+  - id: a3
+    work: vol-2
+    passage: "p. 116–117"
+    volume: gods-of-the-egyptians-2
+    pages: [184, 185]
+    topics: [appearance, worship]
+    says: >-
+      A small wooden plaque of the First Dynasty, made for Hemaka, an
+      official of King Semti, shows the king dancing before a god who wears
+      the crown of the South and sits in a shrine at the top of a flight of
+      steps. Budge takes the god for Osiris, who was later called the god on
+      the top of the steps. The White Crown is always on his head in later
+      pictures too.
+    quotes:
+      - text: "the king is represented in the act of dancing before a deity"
+        page: 184
+      - text: "who wears the crown of the South and is seated within a shrine set upon the top of some steps"
+        page: 185
+      - text: "he was always represented with the White Crown on his head"
+        page: 185
+    names: [Osiris, Semti, Hemaka]
+    note: >-
+      No name is given to the god on the plaque: that it is Osiris is
+      Budge's conclusion ('there is no doubt').
+
+  - id: a4
+    work: vol-2
+    passage: "p. 130–131"
+    volume: gods-of-the-egyptians-2
+    pages: [202, 205]
+    topics: [symbols, appearance]
+    says: >-
+      In one scene Osiris appears as the Tet pillar and is called Osiris
+      Tet. Another common symbol of the god is the box that held his head
+      and hair, kept at Abydos, where they were buried.
+    quotes:
+      - text: "pillar, and is called \" Osiris Tet,\""
+        page: 205
+      - text: "the box which contained the head and hair of Osiris and which was preserved at Abydos"
+        page: 205
+    names: [Osiris, Osiris Tet]
+    note: >-
+      The word Tet stands at the foot of p. 130. In vol. 1 p. 503 and vol. 2
+      p. 125 Budge explains the Tet as the tree trunk that held the body of
+      Osiris; on p. 122 its setting up is that of the god's backbone.
+
+  - id: a5
+    work: vol-2
+    passage: "p. 139"
+    volume: gods-of-the-egyptians-2
+    pages: [219]
+    topics: [domains, appearance, symbols]
+    says: >-
+      In some scenes Osiris is a god of vegetation: in one he is a mummy in
+      the Atef Crown with a row of plants growing from his body, in another
+      a small mound of earth, called Osiris, from which four trees grow.
+    quotes:
+      - text: "Osiris appears as a god of vegetation"
+        page: 219
+      - text: "from his body a row of plants is seen growing"
+        page: 219
+      - text: "he is represented by a small mound of earth, which is called \" Osiris,\""
+        page: 219
+    names: [Osiris]
+
+  - id: a6
+    work: vol-2
+    passage: "p. 131–138"
+    volume: gods-of-the-egyptians-2
+    pages: [205, 206, 209, 210, 211, 212, 215, 216]
+    topics: [appearance, worship, other]
+    says: >-
+      Scenes on the walls of the temple of Dendera show the death and
+      resurrection of Osiris: he lies on his bier with Isis and Nephthys at
+      his head and feet and Anubis beside him, his son Horus stands by, and
+      he raises himself from the bier at the command of Heru-netch-tef-f and
+      rises up with the wings of Isis stretched out around him.
+    quotes:
+      - text: "scenes connected with the story of the death and resurrection of the god"
+        page: 205
+      - text: "in the act of raising himself from his bier at the command of Heru-netch-tef-f"
+        page: 211
+      - text: "behind him stands Isis with her wings stretched out on both sides of him"
+        page: 216
+    names: [Osiris, Isis, Nephthys, Horus, Anubis, Heru-netch-tef-f]
+    note: >-
+      Budge describes twenty-three scenes, after Mariette. He does not
+      translate Heru-netch-tef-f here.
+
+  - id: a7
+    work: vol-2
+    passage: "p. 144–145"
+    volume: gods-of-the-egyptians-2
+    pages: [226, 229]
+    topics: [appearance, domains, consorts, siblings, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the Papyrus of Ani, after the heart has been weighed, Horus son of
+      Isis leads Ani by the hand before Osiris. The god sits enthroned in a
+      shrine shaped like a funeral chest, wearing the Atef crown and holding
+      his emblems of authority, and is titled lord of everlastingness. Isis
+      and Nephthys stand behind him, the four children of Horus before him
+      on a lotus.
+    quotes:
+      - text: "leads Ani by the hand into the presence of Osiris, who is enthroned within a shrine in the form of a funeral chest"
+        page: 226
+      - text: "Osiris has upon his head the Atef crown"
+        page: 226
+      - text: "Behind him stand Isis and Nephthys"
+        page: 229
+      - text: "\" Osiris, lord of everlastingness.\""
+        page: 229
+    names: [Osiris, Horus, Isis, Nephthys, Ani]
+    note: >-
+      Budge describes a picture (vignette) of the Book of the Dead. Horus's
+      speech and Ani's prayer on pp. 145–146 are the text of the Book of the
+      Dead itself, harvested under its own source.
+
+  - id: s1
+    work: vol-2
+    passage: "p. 371"
+    volume: gods-of-the-egyptians-2
+    pages: [487]
+    topics: [symbols]
+    says: >-
+      The Bennu, a bird of the heron kind identified with the phoenix,
+      sprang from the heart of Osiris and was sacred to him.
+    quotes:
+      - text: "The Bennu sprang from the heart of Osiris, and was, in consequence, a most holy bird"
+        page: 487
+      - text: "the dead Sun-god Osiris, from whom it sprang, and to whom it was sacred"
+        page: 487
+    names: [Bennu, Osiris]
+
+  - id: s2
+    work: vol-1
+    passage: "p. 103"
+    volume: gods-of-the-egyptians-1
+    pages: [130]
+    topics: [symbols, worship]
+    says: >-
+      In the Delta stood the shrine of a god worshipped in the form of a ram
+      that was said to hold the soul of Osiris: the ram of Tattu, which the
+      Greeks called Mendes.
+    quotes:
+      - text: "the god who was worshipped in the form of a ram which was said to contain the soul of Osiris"
+        page: 130
+    names: [Osiris, Ba-neb-Tattu]
+    note: >-
+      In vol. 2 p. 353 the same ram, Ba-neb-Tet, is declared to be the soul
+      of Ra.
+
+  - id: s3
+    work: vol-2
+    passage: "p. 196"
+    volume: gods-of-the-egyptians-2
+    pages: [280]
+    topics: [symbols, worship, names]
+    says: >-
+      Bull of the West was one of the commonest names of Osiris. Apis, the
+      bull of Memphis, was believed to be animated by the soul of Osiris and
+      to be Osiris incarnate; each new Apis was a new appearance of Osiris
+      on earth.
+    quotes:
+      - text: "one of the commonest names of Osiris was \"Bull of the West,\""
+        page: 280
+      - text: "believed to be animated by the soul of Osiris, and to be Osiris incarnate"
+        page: 280
+    names: [Osiris, Apis]
+    note: >-
+      Apis was also called the son of Ptah (p. 197).
+
+  - id: s4
+    work: vol-2
+    passage: "p. 195–198"
+    volume: gods-of-the-egyptians-2
+    pages: [279, 280, 281, 282]
+    topics: [names, worship]
+    says: >-
+      Asar-Hapi, in Greek Serapis, joins the names of Osiris and the bull
+      Apis. His worship was widespread in Egypt under the Ptolemies and in
+      many provinces of the Roman Empire. By tradition Ptolemy Soter set it
+      up at Alexandria with a statue brought from Sinope, so that Greeks and
+      Egyptians could worship one god of the Underworld together.
+    quotes:
+      - text: "a deity whose cult was wide- spread in Egypt under the Ptolemies, and in many provinces of the Roman Empire"
+        page: 279
+      - text: "the first part is, of course, nothing but the name Osiris in its Egyptian form"
+        page: 279
+      - text: "some god who could be worshipped both by Greeks and Egyptians at a common shrine"
+        page: 281
+    names: [Asar-Hapi, Serapis, Osiris, Apis]
+    note: >-
+      The dream and the statue are from Plutarch, chapter 28. On p. 127
+      Budge says that Serapis was not Osiris himself but a dead Apis that
+      had become an Osiris.
+
+  - id: o2
+    work: vol-2
+    passage: "p. 139"
+    volume: gods-of-the-egyptians-2
+    pages: [219]
+    topics: [names, worship]
+    says: >-
+      Osiris had a sanctuary in every great religious centre and was known
+      there by the name of a local god: Khnemu in Northern Nubia, Seker in
+      Memphis, Khnemu-ut-em-ankh in Thebes, Ankh and Tem in Heroopolis, Tet
+      or Tettu in Busiris.
+    quotes:
+      - text: "in all great religious centres Osiris, under one name or another, possessed his own sanctuary"
+        page: 219
+      - text: "in Northern Nubia Osiris was known as Khnemu"
+        page: 219
+      - text: "in Memphis as Seker"
+        page: 219
+    names: [Osiris, Khnemu, Seker, Tet, Tettu]
+    note: >-
+      Budge follows Brugsch. The full list on the page has about twenty
+      places; in Cynopolis and Oxyrhynchus it names Anubis.
+
+  - id: o3
+    work: vol-2
+    passage: "p. 122–123"
+    volume: gods-of-the-egyptians-2
+    pages: [194, 195]
+    topics: [other, domains]
+    says: >-
+      Budge thinks that Osiris was at first a water spirit or the god of an
+      arm of the Nile, then a great water-god who stood for the creative and
+      nourishing power of the river and of the Inundation. His opponent in
+      everything was Set, god of the desert, death and destruction.
+    quotes:
+      - text: "it seems that he was originally a water spirit, or the god of some arm of the Nile"
+        page: 194
+      - text: "The natural opponent of Osiris was Set"
+        page: 194
+    names: [Osiris, Set]
+    note: >-
+      Budge's opinion on the origin of the god, with Brugsch and Maspero;
+      not a report of a text. If used at all, it must be given as his view.
+
+silent: []

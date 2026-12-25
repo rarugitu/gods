@@ -1,0 +1,351 @@
+god: egyptian/amun
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/amun --source
+      book-of-the-dead --content text: 85 hits (46 sure, 39
+      flagged). All were read in context. Many are parts of
+      personal names (Amen-hetep, Nekhtu-Amen) or of Amentet. In
+      the decree of pp. 648–656 every paragraph opens with the
+      same titles of Amen-Ra; they were kept once
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      Every hit was read in context. The chapters not named above
+      as read whole were not read where the god has no hit
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: full
+unread: ""
+
+passages:
+  - id: t14
+    work: other-texts
+    passage: "p. 14"
+    volume: book-of-the-dead-1
+    pages: [122]
+    topics: [names, domains]
+    says: >-
+      The hymn to the rising sun greets the god also as Amen-Ra,
+      who rests upon Maat and passes over heaven, seen by every
+      face. He is unknown, and no tongue can declare his likeness;
+      he is One, and lord over men, who praise him and swear by
+      him in his name Ra.
+    quotes:
+      - text: "Homage to thee, 0 Amen-Ra, who dost rest upon"
+        page: 122
+      - text: "Thou “art unknown and no tongue is worthy"
+        page: 122
+      - text: "swear by thee, for thou art lord over them"
+        page: 122
+    names: [Amen-Ra, Maat]
+    note: >-
+      The dead Hu-nefer speaks, in the hymn to Ra of his papyrus
+      (heading p. 12). 'Ra' in 'thy name [Ra]' is the translator's
+      addition. The whole hymn is addressed to Ra.
+
+  - id: c162-535
+    work: chapters
+    passage: "162 p. 535"
+    volume: book-of-the-dead-3
+    pages: [23]
+    topics: [domains, worship]
+    says: >-
+      Amen in heaven is asked to turn his face upon the dead body
+      of his son and make him sound and strong in the underworld.
+    quotes:
+      - text: "who art in heaven, turn thy face upon the dead body of thy"
+        page: 23
+      - text: "son and make him sound and strong in the underworld"
+        page: 23
+    names: [Amen]
+    note: >-
+      Said when the image of a cow is laid at the neck of the
+      dead. 'O Amen, O Amen' stands before the quote; 'son' is the
+      dead man.
+
+  - id: c163-537
+    work: chapters
+    passage: "163 p. 537"
+    volume: book-of-the-dead-3
+    pages: [25]
+    topics: [names, symbols]
+    says: >-
+      Amen is called the divine Bull-Scarab and lord of the divine
+      Utchats.
+    quotes:
+      - text: "Hail, god Amen, thou"
+        page: 25
+      - text: "divine Bull-Scarab"
+        page: 25
+      - text: "thou lord of the divine"
+        page: 25
+      - text: "Utchats"
+        page: 25
+    names: [Amen, Bull-Scarab]
+    note: >-
+      The dead Auf-ankh speaks.
+
+  - id: c165-542
+    work: chapters
+    passage: "165 p. 542–543"
+    volume: book-of-the-dead-3
+    pages: [30, 31]
+    topics: [names, appearance, domains]
+    says: >-
+      Amen is Prince of the gods of the eastern part of heaven;
+      his skin is hidden and his form secret. He is given many
+      strange names; the dead man knows them and asks for a place
+      in the underworld.
+    quotes:
+      - text: "Prince of the gods of the eastern part"
+        page: 30
+      - text: "skin is hidden, whose form is secret"
+        page: 30
+      - text: "is thy"
+        page: 30
+      - text: "name"
+        page: 30
+      - text: "grant thou that I may have peace in the"
+        page: 31
+    names: [Amen, Prince, Tuat]
+    note: >-
+      The dead Auf-ankh speaks. The vignette, in Budge's
+      description, shows an ithyphallic god with the body of a
+      beetle and plumes on his head; the page does not say that it
+      is Amen.
+
+  - id: c168-552
+    work: chapters
+    passage: "168 p. 552"
+    volume: book-of-the-dead-3
+    pages: [40]
+    topics: [domains]
+    says: >-
+      Amen is asked to give the dead man power in the Hall of Seb.
+    quotes:
+      - text: "May Amen"
+        page: 40
+      - text: "give power unto Osiris"
+        page: 40
+      - text: "the Hall of Seb"
+        page: 40
+    names: [Amen, Osiris, Seb]
+    note: >-
+      The translator explains Amen as 'the Hidden one'. 'Osiris'
+      is the title of the dead man.
+
+  - id: c171-580
+    work: chapters
+    passage: "171 p. 580"
+    volume: book-of-the-dead-3
+    pages: [68]
+    topics: [names, domains, worship]
+    says: >-
+      Amen, the lord of the thrones of the two lands, is called
+      upon with the other great gods, beside Menthu the lord of
+      Thebes.
+    quotes:
+      - text: "Amen, the lord of"
+        page: 68
+      - text: "the thrones of the two lands"
+        page: 68
+    names: [Amen, Menthu, Thebes]
+    note: >-
+      Spoken for the dead Amen-hetep.
+
+  - id: t645
+    work: other-texts
+    passage: "p. 645"
+    volume: book-of-the-dead-3
+    pages: [133]
+    topics: [names, domains, birth, myth]
+    story: creation
+    says: >-
+      Amen-Ra is lord of all the gods, lord of the throne of the
+      two lands, governor of Apt. He came into being in the
+      beginning, through him every other god exists, and he made
+      everything since the world was created; his births are
+      hidden.
+    quotes:
+      - text: "the lord of all the gods, Amen-Ra"
+        page: 133
+      - text: "the lord of the throne of the two lands, the governor"
+        page: 133
+      - text: "the holy soul who came into being in the"
+        page: 133
+      - text: "hath made everything which hath come into"
+        page: 133
+      - text: "the being whose births are hidden"
+        page: 133
+    names: [Amen-Ra, Apt, Khepera, Maat]
+    note: >-
+      From the papyrus of Nesi-Khonsu, a priestess of Amen.
+
+  - id: t646
+    work: other-texts
+    passage: "p. 646"
+    volume: book-of-the-dead-3
+    pages: [134]
+    topics: [domains, myth, symbols]
+    story: creation
+    says: >-
+      Amen-Ra made the heavens and the earth by his will. He
+      lights the two lands, crosses the heavens and the Tuat, is
+      an old man who shines young, the greatest of the great, the
+      young Bull with sharp horns.
+    quotes:
+      - text: "though an old man shineth in the"
+        page: 134
+      - text: "form of one that is young"
+        page: 134
+      - text: "made the heavens and the earth by his will"
+        page: 134
+      - text: "the greatest of the great, the mightiest of the mighty"
+        page: 134
+      - text: "Bull with sharp horns, the protector of the two lands"
+        page: 134
+    names: [Tuat, Bull]
+    note: >-
+      From the papyrus of Nesi-Khonsu, a priestess of Amen. The
+      god is named Amen-Ra on pp. 645 and 648.
+
+  - id: t647
+    work: other-texts
+    passage: "p. 647"
+    volume: book-of-the-dead-3
+    pages: [135]
+    topics: [myth, domains, appearance]
+    story: creation
+    says: >-
+      From the divine eyes of Amen-Ra men and women came forth,
+      and at his utterance the gods came into being. He has
+      numberless eyes and ears; at dawn mankind prays to him.
+    quotes:
+      - text: "from whose divine eyes come forth"
+        page: 135
+      - text: "men and women; at whose utterance the gods come"
+        page: 135
+      - text: "into being"
+        page: 135
+      - text: "with myriads of pairs of eyes and"
+        page: 135
+      - text: "numberless pairs of ears"
+        page: 135
+      - text: "make supplication unto him"
+        page: 135
+    names: [men and women]
+    note: >-
+      From the papyrus of Nesi-Khonsu, a priestess of Amen. The
+      god is named Amen-Ra on pp. 645 and 648.
+
+  - id: t648
+    work: other-texts
+    passage: "p. 648"
+    volume: book-of-the-dead-3
+    pages: [136]
+    topics: [names, domains]
+    says: >-
+      Amen-Ra is more hidden than the other gods; his substitute
+      is the divine Disk. He is king of the South and of the
+      North, king of the gods, lord of heaven and of earth and of
+      the deep, and gives long life to those he favours.
+    quotes:
+      - text: "who is more hidden than the"
+        page: 136
+      - text: "substitute is the divine Disk"
+        page: 136
+      - text: "the king of the South and of the North, Amen-Ra"
+        page: 136
+      - text: "the king of the gods, the lord of heaven and of earth"
+        page: 136
+      - text: "years of those unto whom he hath a favour"
+        page: 136
+    names: [Amen-Ra, Khepera]
+    note: >-
+      From the papyrus of Nesi-Khonsu, a priestess of Amen.
+
+  - id: t648b
+    work: other-texts
+    passage: "p. 648–649"
+    volume: book-of-the-dead-3
+    pages: [136, 137]
+    topics: [domains, worship]
+    says: >-
+      Amen-Ra issues an edict that makes the dead priestess
+      Nesi-Khonsu divine in Amentet and in the underworld.
+    quotes:
+      - text: "Amen-Ra, the king of the gods, the great god, the"
+        page: 136
+      - text: "forth his great and holy edict for the deification of"
+        page: 136
+      - text: "I deify her in Neter-khert"
+        page: 137
+      - text: "soul and her body in Neter-khert"
+        page: 137
+    names: [Amen-Ra, Nesi-Khonsu, Amentet, Neter-khert]
+    note: >-
+      From the papyrus of Nesi-Khonsu, a priestess of Amen. The
+      edict runs on to p. 655.
+
+  - id: t658
+    work: other-texts
+    passage: "p. 658–659"
+    volume: book-of-the-dead-3
+    pages: [146, 147]
+    topics: [domains]
+    says: >-
+      Amen is near the dead man to give him air and the breath of
+      life and to make him live again.
+    quotes:
+      - text: "nigh unto thee to give thee air"
+        page: 146
+      - text: "to make thee to live"
+        page: 147
+      - text: "Amen cometh to thee"
+        page: 147
+      - text: "the breath of life"
+        page: 147
+    names: [Amen, Ptah, Ra]
+    note: >-
+      The Book of Breathings of Kerasher.
+
+silent:
+  - topic: parents
+    how: >-
+      No passage read names a father or a mother of the god.
+  - topic: siblings
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it.
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: children
+    how: >-
+      No passage read names a child of the god.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the god.

@@ -393,7 +393,7 @@ test("a file is replaced in one step, and never over an edit made meanwhile", ()
   const root = copyOfSample();
   const file = join(root, MOUNTAIN);
   const before = read(root, MOUNTAIN);
-  const waiting = join(root, "content/glossary/.mock-mountain.yaml.writing");
+  const waiting = join(root, "content/glossary/.mock-mountain.yaml.unfinished");
   replaceFile(file, before, `${before}# new\n`);
   assert.equal(read(root, MOUNTAIN), `${before}# new\n`);
   assert.throws(
@@ -406,7 +406,7 @@ test("a file is replaced in one step, and never over an edit made meanwhile", ()
   writeFileSync(waiting, "");
   assert.throws(
     () => replaceFile(file, `${before}# new\n`, before),
-    /another run is writing this file/,
+    /another run is changing this file/,
   );
   assert.equal(existsSync(waiting), true);
   // The loader does not trip over it.

@@ -32,6 +32,27 @@ test.describe("without scripts", () => {
     await expect(page).toHaveURL(new URL(startPage("pl"), baseURL).href);
     await expect(page.locator("html")).toHaveAttribute("lang", "pl");
   });
+
+  test("tells search engines its versions in every language", async ({
+    page,
+    baseURL,
+  }) => {
+    await page.goto(BARE_ADDRESS);
+    const expected = [
+      ...languages.map((language) => [language.code, startPage(language.code)]),
+      ["x-default", BARE_ADDRESS],
+    ];
+    const alternates = page.locator('head link[rel="alternate"]');
+    await expect(alternates).toHaveCount(expected.length);
+    for (const [code, path] of expected) {
+      const href = await page
+        .locator(`head link[rel="alternate"][hreflang="${code}"]`)
+        .getAttribute("href");
+      expect(new URL(href ?? "").pathname).toBe(
+        new URL(path ?? "", baseURL).pathname,
+      );
+    }
+  });
 });
 
 test.describe("with scripts", () => {

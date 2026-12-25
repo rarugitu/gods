@@ -1,0 +1,320 @@
+god: egyptian/maat
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/maat --source
+      book-of-the-dead --content text: 113 hits (none sure, all
+      flagged). All were read in context: most are the word for
+      right and truth, the hall ('Hall of double Maati') or part
+      of a name, and were left out. The goddess stands in the
+      passages below
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      Every hit was read in context. The chapters not named above
+      as read whole were not read where the god has no hit
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: full
+unread: ""
+
+passages:
+  - id: t4
+    work: other-texts
+    passage: "p. 4"
+    volume: book-of-the-dead-1
+    pages: [112]
+    topics: [other]
+    says: >-
+      The goddess Maat embraces Ra both in the morning and in the
+      evening.
+    quotes:
+      - text: "and the goddess Maat"
+        page: 112
+      - text: "embraceth thee both at morn and at eve"
+        page: 112
+    names: [Maat]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3). 'Thee' is Ra; Manu, named just before, is
+      where he sets.
+
+  - id: t5
+    work: other-texts
+    passage: "p. 5"
+    volume: book-of-the-dead-1
+    pages: [113]
+    topics: [myth, domains]
+    story: night-voyage-of-ra
+    says: >-
+      The goddess Maat and the god Thoth write down the course of
+      Ra for him every day.
+    quotes:
+      - text: "The god Thoth"
+        page: 113
+      - text: "Maat have written down [thy course] for thee daily"
+        page: 113
+    names: [Maat, Thoth]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3). 'Thy course' is the translator's addition.
+
+  - id: t6
+    work: other-texts
+    passage: "p. 6"
+    volume: book-of-the-dead-1
+    pages: [114]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      In the boat of the sun Maat and Thoth stand one on each side
+      of Horus the steersman.
+    quotes:
+      - text: "May I see Horus acting as steersman"
+        page: 114
+      - text: "the god Thoth and the goddess Maat, one on each"
+        page: 114
+    names: [Maat, Thoth, Horus]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3).
+
+  - id: t22
+    work: other-texts
+    passage: "p. 22–23"
+    volume: book-of-the-dead-1
+    pages: [130, 131]
+    topics: [symbols, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the Hall of Double Maat the heart of the dead is weighed
+      in the balance against the feather, which stands for Right
+      and Truth.
+    quotes:
+      - text: "Hall of Double Maat, wherein the heart"
+        page: 130
+      - text: "weighed in the balance against the feather"
+        page: 130
+      - text: "emblematical of Right and Truth"
+        page: 130
+    names: [Maat, Ani, Thuthu]
+    note: >-
+      Budge describes the picture in the Papyrus of Ani; the words
+      are his, printed as part of the scene. The explanation of
+      heart and feather is his. The goddess is not named in the
+      picture's captions (p. 23: 'The feather of Maat').
+
+  - id: t30
+    work: other-texts
+    passage: "p. 30"
+    volume: book-of-the-dead-1
+    pages: [138]
+    topics: [symbols, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In some papyri the feather of Maat in one pan of the scales
+      is replaced by the figure of the goddess herself; her head
+      sometimes crowns the pillar of the balance, and sometimes
+      Maat does the weighing.
+    quotes:
+      - text: "which is in one pan of the scales, is often exchanged for the figure of the goddess herself"
+        page: 138
+      - text: "sometimes by Maat"
+        page: 138
+    names: [Maat, Anubis, Thoth]
+    note: >-
+      Budge's survey of the pictures in the papyri (section
+      'Variant details of the Judgment Scene'), not a papyrus
+      text.
+
+  - id: c39-168
+    work: chapters
+    passage: "39 p. 168"
+    volume: book-of-the-dead-1
+    pages: [276]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      Maat sent forth the destruction of the serpent Apep.
+    quotes:
+      - text: "cast fetters upon thee; and Maat"
+        page: 276
+      - text: "hath sent forth thy destruction"
+        page: 276
+    names: [Maat, Apep, Ra]
+    note: >-
+      The dead man speaks to Apep.
+
+  - id: c97-293
+    work: chapters
+    passage: "97 p. 293"
+    volume: book-of-the-dead-2
+    pages: [89]
+    topics: [symbols, appearance]
+    says: >-
+      Seb offers the feather of Maat to the sun-god Ra in his
+      boat.
+    quotes:
+      - text: "stands Seb offering to the god the feather of Maat"
+        page: 89
+    names: [Seb, Maat, Ra]
+    note: >-
+      Budge's description of the vignette.
+
+  - id: c114-340
+    work: chapters
+    passage: "114 p. 340"
+    volume: book-of-the-dead-2
+    pages: [136]
+    topics: [domains]
+    says: >-
+      The goddess Maat is carried by the arm at the shining of the
+      goddess Neith in the city of Mentchat, when the Eye is
+      weighed.
+    quotes:
+      - text: "The goddess Maat is carried by the arm at the"
+        page: 136
+      - text: "shining of the goddess Neith in the city of Mentchat"
+        page: 136
+      - text: "when it is weighed"
+        page: 136
+    names: [Maat, Neith, Mentchat]
+    note: >-
+      The scribe Nebseni speaks. Chapter 116 (p. 343) has the
+      same, with the city as Matchat; there she is carried by the
+      arm of him who eats the Eye. The lines are obscure.
+
+  - id: c125-366
+    work: chapters
+    passage: "125 p. 366"
+    volume: book-of-the-dead-2
+    pages: [162]
+    topics: [names, appearance, myth]
+    story: weighing-of-the-heart
+    says: >-
+      There are two Maati goddesses in the Hall of Double Maat,
+      each upon a throne with a sceptre in her right hand and the
+      emblem of life in her left.
+    quotes:
+      - text: "The Maati goddesses, each seated upon a throne"
+        page: 162
+      - text: "holding a sceptre in her right hand, and the emblem of life"
+        page: 162
+      - text: "in her left"
+        page: 162
+    names: [Maati, Osiris]
+    note: >-
+      Budge's description of the vignette.
+
+  - id: c142-429
+    work: chapters
+    passage: "142 p. 429"
+    volume: book-of-the-dead-2
+    pages: [225]
+    topics: [worship]
+    says: >-
+      Offerings are made to Maat, in a list with Ra-Harmachis, Nu,
+      the Boat of Ra and Temu.
+    quotes:
+      - text: "to Maat"
+        page: 225
+    names: [Maat, Nu, Temu]
+    note: >-
+      The line reads only '4. to Maat', in the list of gods to
+      whom offerings are made.
+
+  - id: c164-540
+    work: chapters
+    passage: "164 p. 540"
+    volume: book-of-the-dead-3
+    pages: [28]
+    topics: [domains]
+    says: >-
+      Maat is placed in the bows of the boat of the sun.
+    quotes:
+      - text: "Thou hast placed Maat in the bows of his"
+        page: 28
+      - text: "boat"
+        page: 28
+    names: [Maat]
+    note: >-
+      Spoken to the goddess Sekhet-Bast-Ra; 'his' is her divine
+      father's (p. 539).
+
+  - id: c168-569
+    work: chapters
+    passage: "168 p. 569"
+    volume: book-of-the-dead-3
+    pages: [57]
+    topics: [domains]
+    says: >-
+      Maat is asked to grant that the dead man be a lord of the
+      Lake of Maati.
+    quotes:
+      - text: "May Maat grant that Osiris"
+        page: 57
+      - text: "be a lord of the Lake of Maati"
+        page: 57
+    names: [Maat, Osiris, Maati]
+    note: >-
+      'Osiris' is the title of the dead man.
+
+  - id: t658
+    work: other-texts
+    passage: "p. 658"
+    volume: book-of-the-dead-3
+    pages: [146]
+    topics: [domains, names]
+    says: >-
+      The two Maat goddesses purify the dead in the Great Hall.
+    quotes:
+      - text: "Thou art purified by the two Maat"
+        page: 146
+      - text: "in the Great Hall"
+        page: 146
+    names: [Maat]
+    note: >-
+      The Book of Breathings of Kerasher.
+
+silent:
+  - topic: parents
+    how: >-
+      No passage read names a father or a mother of the goddess.
+  - topic: siblings
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it.
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: children
+    how: >-
+      No passage read names a child of the goddess.
+  - topic: birth
+    how: >-
+      No passage read tells of the goddess's birth.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the goddess.

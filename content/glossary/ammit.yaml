@@ -1,0 +1,61 @@
+id: ammit
+kind: being
+term:
+  en: Ammit
+  pl: Ammit
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: Ammit, the “Eater of the Dead”, is a monster who stands behind [[egyptian/thoth|Thoth]] at the [[glossary:weighing-of-the-heart|weighing of the heart]].
+      pl: Ammit, „Pożeraczka Umarłych”, to potwór, który stoi za [[egyptian/thoth|Thotem]] podczas [[glossary:weighing-of-the-heart|ważenia serca]].
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: Behind Thoth stands the monster called either Amam
+          - text: or Am-mit, the “Eater of the Dead.”
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:92eadc89ed42c884
+  - id: g2
+    text:
+      en: Breasted describes a creature with a crocodile’s head, a lion’s forequarters and a hippopotamus’s hindquarters, waiting to devour the unjust soul.
+      pl: Breasted opisuje stwora z głową krokodyla, przodem lwa i zadem hipopotama, który czeka, by pożreć niesprawiedliwą duszę.
+    cites:
+      - source: breasted
+        passage: p. 305
+        volume: breasted
+        pages:
+          - 329
+        quotes:
+          - text: a grotesque monster called the “Devouress,” with the head of a crocodile, fore quarters of a lion and hind quarters of a hippopotamus, waiting to devour the unjust soul
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d8980f257df343f5
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:6599188a44699555ea463e4df22892172f64c5807c9dde83e6b301e0446c4612
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:d6b5e45c32dfd572283d709cce8ca6d160c16d48764573bb426502fe97f00d7e
+    of: sha256:263ceafa5e61b00d793c8e99523cb1d88f17cf80d6cf095aced729a250b0926d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:6599188a44699555ea463e4df22892172f64c5807c9dde83e6b301e0446c4612
+    with: egyptian/osiris
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:d6b5e45c32dfd572283d709cce8ca6d160c16d48764573bb426502fe97f00d7e
+    with: egyptian/osiris

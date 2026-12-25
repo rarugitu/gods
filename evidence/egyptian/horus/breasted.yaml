@@ -1,0 +1,355 @@
+god: egyptian/horus
+source: breasted
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/horus --source breasted
+      --content text: 265 hits (215 sure, 50 to read)
+  - how: >-
+      Read whole: printed pp. 8–48, 82, 97, 120–124, 142–164, 170–175,
+      250–267, 274–279, 285–290, 303–307, 316–323, 338–339, 342–364. The
+      hits on other pages were seen in one line of context
+  - how: >-
+      Breasted quotes ancient texts in his own translation; the note
+      says which. 'Pyr.' in his footnotes means the Pyramid Texts. Where
+      the note says 'Breasted's words', no text is quoted
+coverage: partial
+unread: >-
+  About half of the hits: Horus as helper of the dead king in his
+  ascent (pp. 84–141), seen in one line of context; 'Horus' as a
+  title of the king.
+
+passages:
+  - id: b9
+    passage: "p. 9"
+    volume: breasted
+    pages: [33]
+    topics: [names, appearance, domains, symbols]
+    says: >-
+      As a falcon the Sun-god has the name Hor (Horus) or Harakhte,
+      'Horus of the horizon'. The sun-disk with falcon wings became the
+      commonest sign of Egyptian religion.
+    quotes:
+      - text: "As falcon he bore the name Hor (Horus or Horos), or Harakhte, which means \"Horus of the horizon.\""
+        page: 33
+    names: [Hor, Horus, Horos, Harakhte]
+    note: >-
+      Breasted's words. This is Horus the sun, not at first the son of
+      Osiris.
+
+  - id: b9b
+    passage: "p. 9–10"
+    volume: breasted
+    pages: [33, 34]
+    topics: [names, appearance]
+    says: >-
+      There are four Horuses of the eastern sky: Harakhte, Horus of the
+      Gods, Horus of the East and Horus-shesemti. They are four young
+      men with curly hair who sit on the east side of the sky.
+    quotes:
+      - text: "formed the four Horuses of the eastern sky"
+        page: 33
+      - text: "these four youths with curly hair"
+        page: 34
+    names: [Harakhte, Horus of the Gods, Horus of the East, Horus-shesemti]
+    note: >-
+      Breasted, with the Pyramid Texts § 1105.
+
+  - id: b10
+    passage: "p. 10"
+    volume: breasted
+    pages: [34]
+    topics: [parents, variant]
+    says: >-
+      Horus early became the son of Re, the Sun-god.
+    quotes:
+      - text: "Horus early became the son of Re"
+        page: 34
+    names: [Horus, Re]
+    note: >-
+      Breasted's words. In the story of Osiris he is the son of Osiris
+      (p. 28).
+
+  - id: b14
+    passage: "p. 13–14"
+    volume: breasted
+    pages: [37, 38]
+    topics: [domains]
+    says: >-
+      The oldest hymn to the sun says that Horus made Egypt, founded it
+      and set up its doors, and saved it from every harm that Set did.
+    quotes:
+      - text: "It is he who has founded thee"
+        page: 37
+      - text: "It was he who saved thee from every ill"
+        page: 38
+    names: [Horus, Set]
+    note: >-
+      Quoted: Pyramid Texts §§ 1587–95. 'Thee' is Egypt; Horus is the
+      Sun-god here.
+
+  - id: b28
+    passage: "p. 28–29"
+    volume: breasted
+    pages: [52, 53]
+    topics: [parents, birth, myth]
+    story: birth-of-horus
+    says: >-
+      Isis conceived Horus from the dead Osiris and brought him up
+      alone, hidden in the marshes of the Delta near Khemmis, so that he
+      could avenge his father when his arm grew strong.
+    quotes:
+      - text: "bringing forth an heir, nursing the child in solitude"
+        page: 52
+      - text: "by the city of Khemmis, and there bringing up the youthful Horus"
+        page: 53
+    names: [Horus, Khemmis, Isis]
+    note: >-
+      The first quote is from the hymn on Stela 20 of the Bibliothèque
+      Nationale; the second is Breasted's words.
+
+  - id: b29
+    passage: "p. 29"
+    volume: breasted
+    pages: [53]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Set made many attempts on the child. Even when Horus was grown and
+      eight cubits tall he had to hide from Set in a tiny chapel half a
+      cubit long.
+    quotes:
+      - text: "many were the adventures and escapes which befell the child at the hands of Set"
+        page: 53
+      - text: "in which he conceals himself from Set"
+        page: 53
+    names: [Set]
+    note: >-
+      Breasted's words on scattered texts (Schaefer in his footnote).
+
+  - id: b29b
+    passage: "p. 29"
+    volume: breasted
+    pages: [53]
+    topics: [myth, worship]
+    story: birth-of-horus
+    says: >-
+      Horus comes from Khemmis; the city of Buto rises for him, and he
+      makes himself clean there to avenge his father. As a child he
+      walks through the land on white sandals to see Osiris.
+    quotes:
+      - text: "Horus comes purified that he may avenge his father"
+        page: 53
+      - text: "when he was going through the land on his white sandals, that he might see his father Osiris"
+        page: 53
+    names: [Horus, Khemmis, Buto, Osiris]
+    note: >-
+      Quoted: Pyramid Texts §§ 2190 and 1214.
+
+  - id: b30
+    passage: "p. 29–30"
+    volume: breasted
+    pages: [53, 54]
+    topics: [myth, domains]
+    story: horus-and-set
+    says: >-
+      Horus overthrew Set for his father: he bound him, drove him back
+      and laid him under Osiris, who sits on him.
+    quotes:
+      - text: "Horus hath seized Set, he hath laid him for thee under thee"
+        page: 54
+      - text: "He hath smitten Set for thee, bound"
+        page: 54
+    names: [Horus, Set, Osiris, Thoth]
+    note: >-
+      Quoted: Pyramid Texts §§ 575–589, a hymn spoken to Osiris.
+
+  - id: b31
+    passage: "p. 31"
+    volume: breasted
+    pages: [55]
+    topics: [myth, symbols]
+    story: horus-and-set
+    says: >-
+      In the fight Set tore out an eye of Horus. When Set was beaten,
+      Thoth got the eye back, spat on the wound and healed it. Horus
+      gave the eye to his dead father. So the Horus-eye became the sign
+      of every offering.
+    quotes:
+      - text: "the young god lost his eye at the hands of his father's enemy"
+        page: 55
+      - text: "this wise god spat upon the wound and healed it"
+        page: 55
+      - text: "It became the symbol of all sacrifice"
+        page: 55
+    names: [Horus, Set, Thoth]
+    note: >-
+      Breasted's words, after the Pyramid Texts.
+
+  - id: b32
+    passage: "p. 31–33"
+    volume: breasted
+    pages: [55, 56, 57]
+    topics: [myth, domains]
+    story: horus-and-set
+    says: >-
+      Horus looks for his father, even across the sea, wakes him from
+      death and frees him from his bandages.
+    quotes:
+      - text: "Horus now seeks his father, even crossing the sea in his quest"
+        page: 55
+      - text: "saw Horus when he gave life to his father"
+        page: 56
+      - text: "thy bandages, he throws off thy bonds"
+        page: 57
+    names: [Horus, Osiris]
+    note: >-
+      Breasted's words and Pyramid Texts §§ 1505, 1976–82 and 2201–2.
+
+  - id: b37
+    passage: "p. 37"
+    volume: breasted
+    pages: [61]
+    topics: [domains]
+    says: >-
+      In the story of Horus the Egyptians saw the ideal of a son's
+      devotion.
+    quotes:
+      - text: "the highest ideals of filial devotion found expression in the story of Horus"
+        page: 61
+    names: [Horus]
+    note: >-
+      Breasted's judgment.
+
+  - id: b40
+    passage: "p. 40–41"
+    volume: breasted
+    pages: [64, 65]
+    topics: [siblings, domains, variant]
+    says: >-
+      In the oldest texts Horus and Set stand side by side as equals:
+      Set king of the South, Horus of the North. The falcon and the
+      animal of Set together were the sign of the kingship.
+    quotes:
+      - text: "Set was king of the South on equal terms with Horus as king of the North"
+        page: 64
+      - text: "The oldest royal monuments of Egypt represent the falcon of Horus"
+        page: 65
+    names: [Set, Horus]
+    note: >-
+      Breasted's words on the Pyramid Texts §§ 204–6. That the quarrel
+      was at first a story of the sun, without Osiris, is his view.
+
+  - id: b41
+    passage: "p. 41–42"
+    volume: breasted
+    pages: [65, 66]
+    topics: [myth, parents]
+    story: division-of-egypt
+    says: >-
+      Geb divided Egypt: Upper Egypt to Set, Lower Egypt to Horus. Then
+      it seemed wrong to him that both had the same share, and he gave
+      his whole inheritance to Horus, the son of his first-born son; and
+      Horus united the land.
+    quotes:
+      - text: "installed Horus as king of Lower Egypt, in Lower Egypt"
+        page: 66
+      - text: "Then Geb gave his heritage to Horus, this son of his first-born son"
+        page: 66
+      - text: "Horus stood in the land and united this land"
+        page: 66
+    names: [Horus, Geb, Set]
+    note: >-
+      Quoted: the Memphite text, British Museum Stela 797. The
+      first-born son of Geb is Osiris.
+
+  - id: b146
+    passage: "p. 146–147"
+    volume: breasted
+    pages: [170, 171]
+    topics: [domains]
+    says: >-
+      Horus is the picture of a son's piety. He gathers the limbs of the
+      dead, stands by him in court and puts him at the head of the gods,
+      as he did for Osiris.
+    quotes:
+      - text: "Horus, the personification of filial piety"
+        page: 170
+      - text: "Horus collects for thee thy limbs"
+        page: 171
+    names: [Horus, Osiris]
+    note: >-
+      Breasted's words and Pyramid Texts § 635, spoken to the dead king.
+
+  - id: b157
+    passage: "p. 156–157"
+    volume: breasted
+    pages: [180, 181]
+    topics: [children, domains]
+    says: >-
+      The four sons of Horus take part in the ascent to the sky and
+      carry the body of the dead. Later they guard the inner parts of
+      the dead in the 'Canopic' jars.
+    quotes:
+      - text: "commonly known as the \"four sons of Horus.\""
+        page: 180
+      - text: "genii who had charge of the viscera of the dead"
+        page: 181
+    names: [four sons of Horus]
+    note: >-
+      Breasted's words. The Pyramid Texts call them the offspring of
+      Horus of Letopolis (§ 2078, his footnote).
+
+  - id: b254
+    passage: "p. 254"
+    volume: breasted
+    pages: [278]
+    topics: [domains]
+    says: >-
+      Horus is the champion of the dead before the court: he has them
+      found just against their enemies.
+    quotes:
+      - text: "thy son Horus, I have caused that thou be justified in the council"
+        page: 278
+    names: [Horus]
+    note: >-
+      Quoted: the Coffin Texts, Horus speaks to the dead person. The
+      stored text prints 'lam' for 'I am' at the start.
+
+  - id: b288
+    passage: "p. 288"
+    volume: breasted
+    pages: [312]
+    topics: [festivals, myth]
+    story: horus-and-set
+    says: >-
+      In the play at Abydos Horus beats Set and his companions in a
+      great battle near the water of Nedyt.
+    quotes:
+      - text: "Set and his companions, are overthrown in a great battle by Horus, the son of Osiris"
+        page: 312
+    names: [Set, Horus, Osiris]
+    note: >-
+      Breasted's account of the stela of Ikhernofret.
+
+  - id: b306
+    passage: "p. 306"
+    volume: breasted
+    pages: [330]
+    topics: [myth]
+    story: weighing-of-the-heart
+    says: >-
+      After the weighing 'Horus, son of Isis' leads the dead man by the
+      hand to Osiris and speaks for him.
+    quotes:
+      - text: "is led forward by \"Horus, son of Isis,\" who presents him to Osiris"
+        page: 330
+    names: ["Horus, son of Isis", Osiris]
+    note: >-
+      Breasted on the papyrus of Ani.
+
+silent:
+  - topic: consorts
+    how: >-
+      No wife in the pages read

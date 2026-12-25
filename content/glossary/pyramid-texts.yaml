@@ -1,0 +1,76 @@
+id: pyramid-texts
+kind: object
+term:
+  en: Pyramid Texts
+  pl: Teksty Piramid
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: The Pyramid Texts, Breasted writes, are texts in hieroglyphs on the inner walls of five pyramids at Sakkara in Egypt.
+      pl: Teksty Piramid, pisze Breasted, to teksty hieroglificzne na wewnętrznych ścianach pięciu piramid w Sakkarze w Egipcie.
+    cites:
+      - source: breasted
+        passage: p. 85
+        volume: breasted
+        pages:
+          - 109
+        quotes:
+          - text: Written in hieroglyphic they occupy the walls of the passages, galleries, and chambers in five of the pyramids of Sakkara
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:cc49551e593e07b6
+  - id: g2
+    text:
+      en: He calls them the oldest chapter in human thinking that has survived.
+      pl: Nazywa je najstarszym zachowanym rozdziałem ludzkiego myślenia.
+    cites:
+      - source: breasted
+        passage: p. 84
+        volume: breasted
+        pages:
+          - 108
+        quotes:
+          - text: The Pyramid Texts as a whole furnish us the oldest chapter in human thinking preserved to us
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:bdf33bd46c591409
+  - id: g3
+    text:
+      en: Their main purpose, he explains, was to secure the king’s happiness after death.
+      pl: Ich głównym celem, wyjaśnia, było zapewnienie królowi szczęścia po śmierci.
+    cites:
+      - source: breasted
+        passage: p. 91
+        volume: breasted
+        pages:
+          - 115
+        quotes:
+          - text: their function is essentially to insure the king's felicity in the hereafter
+          - text: The word death never occurs in the Pyramid Texts
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2a83d2b53baeae8d
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:a4c00f80f4cbd44719953c3f0f98d8d5a385c543b4faca6b2c525b0ae4f4ee4d
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:6bae3a6c12f4ed6733b5809e4d6ededfb2bf3bede09584512f81e78d9f7de0f5
+    of: sha256:dc307fc29c6ed719ed41c88368dc827e3a38dc5fc0abc5df4636c6e6dfd7b6b7
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:a4c00f80f4cbd44719953c3f0f98d8d5a385c543b4faca6b2c525b0ae4f4ee4d
+    with: egyptian/ra
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:6bae3a6c12f4ed6733b5809e4d6ededfb2bf3bede09584512f81e78d9f7de0f5
+    with: egyptian/ra

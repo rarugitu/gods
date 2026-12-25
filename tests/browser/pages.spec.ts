@@ -13,11 +13,11 @@ const EXPECTED = [
     code: "en",
     comingSoon: {
       title: "Numina – coming soon",
-      text: "The gods of Greek, Roman and Norse mythology, with every statement about them tied to a passage in a public-domain book.",
+      text: "The gods of Greek, Roman, Norse and Egyptian mythology, with every statement about them tied to a passage in a public-domain book.",
     },
     released: {
       title: "Numina",
-      text: "Numina is about the gods of Greek, Roman and Norse mythology, in English and Polish.",
+      text: "Numina is about the gods of Greek, Roman, Norse and Egyptian mythology, in English and Polish.",
     },
     skip: "Skip to content",
   },
@@ -25,11 +25,11 @@ const EXPECTED = [
     code: "pl",
     comingSoon: {
       title: "Numina – wkrótce",
-      text: "Bogowie mitologii greckiej, rzymskiej i nordyckiej. Każde stwierdzenie o nich jest powiązane z fragmentem książki z domeny publicznej.",
+      text: "Bogowie mitologii greckiej, rzymskiej, nordyckiej i egipskiej. Każde stwierdzenie o nich jest powiązane z fragmentem książki z domeny publicznej.",
     },
     released: {
       title: "Numina",
-      text: "Numina to serwis o bogach mitologii greckiej, rzymskiej i nordyckiej, po polsku i po angielsku.",
+      text: "Numina to serwis o bogach mitologii greckiej, rzymskiej, nordyckiej i egipskiej, po polsku i po angielsku.",
     },
     skip: "Przejdź do treści",
   },

@@ -1,0 +1,213 @@
+god: egyptian/horus
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/horus --source diodorus --content
+      text: 20 hits (11 sure, 9 to read), all read in context.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+  - how: >-
+      Not kept: Apollo in the list of gods who built cities (printed p. 21)
+      and as the giver of laws in Greece (p. 93), the statue of Apollo at
+      Samos (p. 97), and "ORUS" in a running head.
+coverage: full
+unread: ""
+
+passages:
+  - id: p22
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [birth, siblings, variant, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Apollo is one of the five gods born to Jupiter and Juno, one on each
+      of the five days added to the year. The others are Osiris, Isis,
+      Typhon and Venus.
+    quotes:
+      - text: "The names of diese gods are Osiris^ Isisj Typhon^ Apollo^ and Venus."
+        page: 25
+    names: [Apollo, Osiris, Isis, Typhon, Venus, Jupiter, Juno]
+    note: >-
+      Disagrees on the family: on printed p. 32 the book says that Orus, the
+      son of Osiris and Isis, "by interpretation is Apollo". This Apollo is
+      a brother of Osiris. The book never calls him Orus: a page may not use
+      the passage for Horus without saying so.
+
+  - id: p24
+    passage: "1 p. 24–25"
+    volume: diodorus-1
+    pages: [27, 28]
+    topics: [symbols, siblings, variant, myth]
+    story: reign-of-osiris
+    says: >-
+      The brother whom Osiris took on his march was called Apollo by the
+      Greeks. He is said to have found the laurel, which is dedicated to
+      him. He was the head of the nine singing maidens in the train of
+      Osiris, whom the Greeks call Muses.
+    quotes:
+      - text: "liis brother, whom the Greeks called Apollo. This Apollo is reported to have discovered the laurel-tree"
+        page: 27
+      - text: "Apollo was the captain"
+        page: 28
+    names: [Apollo, Osiris, Muses]
+    note: >-
+      Disagrees on the family: on printed p. 32 the book says that Orus, the
+      son of Osiris and Isis, "by interpretation is Apollo". This Apollo is
+      a brother of Osiris. The book never calls him Orus: a page may not use
+      the passage for Horus without saying so.
+
+  - id: p27
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [parents, myth]
+    story: horus-and-set
+    says: >-
+      Orus, the son of Isis, helped her to avenge the death of Osiris on
+      Typhon and his accomplices. The battle is said to have been fought
+      near a river, not far from a town called Antæa in Arabia.
+    quotes:
+      - text: "But Isis, the sister and wife likewise of Osiris, with the assistance of her son Orusf, revenged his death upon Typhon and his accomplices"
+        page: 30
+      - text: "the battle was fought near a river not far off a town now called"
+        page: 30
+    names: [Orus, Isis, Osiris, Typhon, Antæa]
+    note: >-
+      The mark after Orus is Booth's sign for a footnote.
+
+  - id: p31
+    passage: "1 p. 31–32"
+    volume: diodorus-1
+    pages: [34, 35]
+    topics: [parents, myth]
+    story: death-of-horus
+    says: >-
+      Orus, the son of Isis, was killed by the Titans and found dead in the
+      water. His mother brought him back to life with a medicine that raises
+      the dead and made him immortal.
+    quotes:
+      - text: "she not only raised her son Orus, that was killed by the Titans, and found dead in the water"
+        page: 34
+      - text: "him immortal."
+        page: 35
+    names: [Orus, Titans]
+    note: >-
+      "She" is Isis: "The Egyptians report that Isis found out many
+      medicines", printed p. 31. Another account of his death than the sting
+      told in legends-of-the-gods, which has the same label.
+
+  - id: p32a
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [domains, parents]
+    says: >-
+      Orus was the last of the gods who reigned in Egypt, after his father
+      Osiris had been taken from the earth.
+    quotes:
+      - text: "Orus was the last of the gods"
+        page: 35
+      - text: "after the tr/mslation of Osiris his fatlier"
+        page: 35
+    names: [Orus, Osiris]
+    note: >-
+      Printed p. 50 says it again (p50).
+
+  - id: p32b
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [names]
+    says: >-
+      Orus, they say, is by interpretation Apollo.
+    quotes:
+      - text: "by interpretation is Apollo"
+        page: 35
+    names: [Orus, Apollo]
+    note: >-
+      "This Orus, tlicy / Bay, by interpretation is Apollo" in the stored
+      text, for "This Orus, they say". Another Apollo, the brother of
+      Osiris, stands on printed pp. 22 and 24.
+
+  - id: p32c
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [domains]
+    says: >-
+      His mother Isis taught him the arts of healing and divination, and by
+      them he did much good to mankind.
+    quotes:
+      - text: "who being taught by his mother Isis, the art of physic and divination^ was very beneficial to mankind"
+        page: 35
+    names: [Isis, Orus, Apollo]
+    note: >-
+      "Who" is Orus, named at the head of the sentence.
+
+  - id: p33
+    passage: "1 p. 33"
+    volume: diodorus-1
+    pages: [36]
+    topics: [parents]
+    says: >-
+      In the inscription on her pillar at Nysa in Arabia Isis calls herself
+      the mother of king Orus.
+    quotes:
+      - text: "I am the mother of king Orus."
+        page: 36
+    names: [Orus, Isis]
+    note: >-
+      Isis speaks.
+
+  - id: p50
+    passage: "1 p. 50"
+    volume: diodorus-1
+    pages: [53]
+    topics: [parents, domains]
+    says: >-
+      Gods and demigods reigned in Egypt for almost eighteen thousand years.
+      The last of them was Orus, the son of Isis; after him men reigned.
+    quotes:
+      - text: "the gods and demi-gods reigped in Egypt"
+        page: 53
+      - text: "the Jast of whic|i was Orys, the son of Isis"
+        page: 53
+    names: [Orys, Isis]
+    note: >-
+      Diodorus says that the priests "have fabulously reported" it.
+
+  - id: p88
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [parents, myth]
+    story: horus-and-set
+    says: >-
+      When Isis and her son Orus were about to fight Typhon, Osiris came up
+      from the shades below as a wolf and helped them. Typhon was killed,
+      and the victors commanded that the wolf be worshipped.
+    quotes:
+      - text: "when Isis and her son Oroa were ready to join battle with Typhon"
+        page: 90
+      - text: "Osiris came up from the shades below in the form of a wolf, and assisted them"
+        page: 90
+    names: [Oroa, Isis, Osiris, Typhon]
+    note: >-
+      The page image reads "her son Orus".
+
+silent:
+  - topic: worship
+    how: >-
+      No temple, rite or sacred animal of Orus is named.
+  - topic: festivals
+    how: >-
+      None is named.
+  - topic: appearance
+    how: >-
+      He is not described.

@@ -27,7 +27,7 @@ Every page wears the design, the public "coming soon" page included. `npm run de
 | `src/styles/design.css` | The look: it places the parts of a page. Not in a layer, so it wins over the structure |
 | `src/styles/fonts.css` | Which font file draws which characters |
 | `src/fonts/` | The font files, their origin and licences |
-| `public/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The icon: the N of the name on white, over the three accent colours. The SVG is the drawing; the other two are made from it, for browsers that ask for them |
+| `public/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The icon: the N of the name on white, over the four accent colours. The SVG is the drawing; the other two are made from it, for browsers that ask for them |
 | `src/lib/short-words.ts` | Binds short Polish words („w", „z", „i") to the next word in the finished page. The stored texts, their fingerprints and the search do not know of it. Which words they are is in `src/i18n/pl.yaml` |
 
 ## 3. Values
@@ -46,7 +46,7 @@ Every colour, size and space is a custom property on `:root`. Styles use the nam
 | `--color-line` | `#82878d` | Rules that carry structure |
 | `--color-hair` | `#d2d6da` | Rules that only decorate |
 
-**Accent, one per pantheon:** `accent-greek` `#1f4b7a` (blue), `accent-roman` `#8a2430` (deep red), `accent-norse` `#245746` (dark green). `content/data/pantheons.yaml` names the colour of each pantheon, and the page carries that name in `data-accent`. A page of no pantheon, or of one whose colour has no value yet, gets a neutral grey. A new colour is one value and one rule in `accents.css`.
+**Accent, one per pantheon:** `accent-greek` `#1f4b7a` (blue), `accent-roman` `#8a2430` (deep red), `accent-norse` `#245746` (dark green), `accent-egyptian` `#7a4a12` (ochre brown; the owner has not seen it yet). `content/data/pantheons.yaml` names the colour of each pantheon, and the page carries that name in `data-accent`. A page of no pantheon, or of one whose colour has no value yet, gets a neutral grey. A new colour is one value and one rule in `accents.css`.
 
 **Type**
 

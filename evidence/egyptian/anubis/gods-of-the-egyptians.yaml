@@ -1,0 +1,374 @@
+god: egyptian/anubis
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/anubis --source
+      gods-of-the-egyptians --content text --count: 119 hits. At least 79 of
+      them stand on the pages read whole, vol. 2 pp. 85–87, 113–175, 202–221
+      and 241–274 (his own section is pp. 261–266) and vol. 1 pp. 466–499
+  - how: >-
+      Every other sentence of the running text that has the name Anubis or
+      Anpu was looked at in a list made by script; vol. 1 pp. 9, 20, 98, 102
+      and vol. 2 pp. 366–367 were read whole
+  - how: >-
+      Left to their own sources: Plutarch on Anubis (vol. 2 pp. 264–265) and
+      the procession in the Golden Ass (pp. 265–266)
+coverage: partial
+unread: >-
+  The hits in the hours of the Tuat (vol. 1 pp. 190, 210–211) and in the
+  lists of vol. 2 pp. 184–185, 283–345 were seen one sentence at a time
+  only.
+
+passages:
+  - id: n1
+    work: vol-2
+    passage: "p. 261"
+    volume: gods-of-the-egyptians-2
+    pages: [365]
+    topics: [names, parents, variant]
+    says: >-
+      Anpu, or Anubis, was the son of Nephthys. His father was according to
+      some Osiris, according to others Set; from another point of view he
+      was the son of Ra.
+    quotes:
+      - text: "Nephthys gave birth to a son called Anpu"
+        page: 365
+      - text: "his father was, according to some, Osiris, and according to others, Set; from another point of view he was the son of Ra"
+        page: 365
+    names: [Anpu, Anubis, Nephthys, Osiris, Set, Ra]
+    note: >-
+      Three fathers in one sentence; Budge names no texts. On p. 264 he is
+      'often said to be the son of Osiris'.
+
+  - id: s1
+    work: vol-2
+    passage: "p. 261"
+    volume: gods-of-the-egyptians-2
+    pages: [365]
+    topics: [symbols, domains]
+    says: >-
+      The animal of Anubis was the jackal. Budge thinks he was joined with
+      the dead because jackals were seen prowling round the tombs.
+    quotes:
+      - text: "The animal which was at once the type and symbol of the god was the jackal"
+        page: 365
+      - text: "the jackal was generally seen prowling about the tombs"
+        page: 365
+    names: [Anubis]
+    note: >-
+      The reason is Budge's opinion.
+
+  - id: s2
+    work: vol-2
+    passage: "p. 366–367"
+    volume: gods-of-the-egyptians-2
+    pages: [482, 483]
+    topics: [symbols, worship]
+    says: >-
+      The dog, like the jackal, may have been sacred to Anubis, but the
+      texts of all periods show that it was the jackal-god who served Osiris
+      and guided him and the other dead in the Underworld. The chief
+      jackal-gods were Anubis and Ap-uat.
+    quotes:
+      - text: "The dog, like the jackal, may have been sacred to Anubis"
+        page: 482
+      - text: "it was the jackal-god who ministered to Osiris"
+        page: 482
+      - text: "The principal jackal-gods were Anpu (Anubis) and Ap-uat"
+        page: 483
+    names: [Anubis, Anpu, Ap-uat, Osiris]
+    note: >-
+      In vol. 1 p. 102 Budge calls Anpu 'dog-headed' (w2).
+
+  - id: d1
+    work: vol-2
+    passage: "p. 261"
+    volume: gods-of-the-egyptians-2
+    pages: [365]
+    topics: [domains, other]
+    says: >-
+      Already in the pyramid text of Unas Anubis guides the dead to Osiris
+      in the Underworld: the king stands with the spirits and Anubis is told
+      to go onwards into Amenti, onwards to Osiris.
+    quotes:
+      - text: "his duty as the guide of the dead in the Underworld on their way to Osiris"
+        page: 365
+      - text: "onwards, onwards to Osiris"
+        page: 365
+    names: [Anubis, Unas, Osiris]
+    note: >-
+      Pyramid Texts, Unas line 70.
+
+  - id: d2
+    work: vol-2
+    passage: "p. 262"
+    volume: gods-of-the-egyptians-2
+    pages: [366]
+    topics: [domains, myth]
+    story: dismemberment-of-osiris
+    says: >-
+      Tradition said that Anubis embalmed the body of Osiris and wrapped it
+      in the linen that Isis and Nephthys had woven for their brother. Under
+      the guidance of Horus, Isis and Nephthys the work was done so well
+      that the body resisted time and decay.
+    quotes:
+      - text: "Anubis embalmed the body of Osiris, and that he swathed it in the linen swathings which were woven by Isis and Nephthys for their brother"
+        page: 366
+      - text: "it resisted the influences of time and decay"
+        page: 366
+    names: [Anubis, Osiris, Isis, Nephthys, Horus]
+
+  - id: d3
+    work: vol-2
+    passage: "p. 262"
+    volume: gods-of-the-egyptians-2
+    pages: [366]
+    topics: [domains, appearance, other]
+    says: >-
+      In the pictures of the Book of the Dead Anubis receives the mummy at
+      the door of the tomb, and stands beside it on its bier with his
+      protecting hands upon it.
+    quotes:
+      - text: "the mummy is received by Anubis, who stands by the side of the tomb door"
+        page: 366
+      - text: "he lays his protecting hands upon it"
+        page: 366
+    names: [Anubis]
+
+  - id: d4
+    work: vol-2
+    passage: "p. 262"
+    volume: gods-of-the-egyptians-2
+    pages: [366]
+    topics: [domains, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the judgment scene Anubis acts for Osiris. He examines the tongue
+      of the great balance and sees that the beam is exactly level; he
+      brings the heart of the dead man to judgment and takes care that the
+      body is not given by mistake to the Eater of the Dead.
+    quotes:
+      - text: "to examine the tongue of the Great Balance, and to take care that the beam is exactly horizontal"
+        page: 366
+      - text: "shall not be handed over to the \"Eater of the Dead\" by accident"
+        page: 366
+    names: [Anubis, Osiris]
+    note: >-
+      Budge describes the picture of the Book of the Dead. In vol. 1 p. 20
+      he gives Anubis the duty of casting to the Eater of the Dead the
+      hearts that failed.
+
+  - id: d5
+    work: vol-2
+    passage: "p. 262"
+    volume: gods-of-the-egyptians-2
+    pages: [366]
+    topics: [domains, worship]
+    says: >-
+      Various passages show that in one part of Egypt at least Anubis was
+      the great god of the Underworld, as important as Osiris.
+    quotes:
+      - text: "in one part of Egypt at least Anubis was the great god of the Underworld"
+        page: 366
+    names: [Anubis, Osiris]
+    note: >-
+      Budge refers to chapter 53 of the Book of the Dead.
+
+  - id: n2
+    work: vol-2
+    passage: "p. 263"
+    volume: gods-of-the-egyptians-2
+    pages: [369]
+    topics: [names, domains]
+    says: >-
+      Three of his titles come from his work for the dead: Am Ut, dweller in
+      the chamber of embalmment; Khent Sehet, governor of the Hall of the
+      God; and Tep-tu-f, he who is upon his hill, as god of the funeral
+      mountain.
+    quotes:
+      - text: "\" Dweller in the chamber of embalmment"
+        page: 369
+      - text: "\" Governor of the Hall of the God"
+        page: 369
+      - text: "as the god of the funeral mountain was \" Tep-tu-f \""
+        page: 369
+    names: [Anubis, Am Ut, Khent Sehet, Tep-tu-f]
+    note: >-
+      The stored text spoils the second title ('Kiient Sehet') and the
+      translation of the third ('lie wll is upon his hil'); 'Anpu, who is
+      upon his hill' stands further down the page.
+
+  - id: n3
+    work: vol-2
+    passage: "p. 263–264"
+    volume: gods-of-the-egyptians-2
+    pages: [369, 370]
+    topics: [domains, names, variant]
+    says: >-
+      Anubis shared the duty of guiding the souls of the dead with another
+      jackal-god, Ap-uat, the opener of the ways. The two were once taken
+      for one god; Budge holds that they were distinct, Anubis opening the
+      roads of the North and Ap-uat those of the South.
+    quotes:
+      - text: "was shared by Anubis with another god whose type and symbol was a jackal, and whose name was Ap-uat"
+        page: 369
+      - text: "Anubis was the opener of the roads of the North, and Ap-uat the opener of the roads of the South"
+        page: 370
+    names: [Anubis, Ap-uat]
+    note: >-
+      Budge contradicts himself: in vol. 1 p. 493 Anubis and Ap-uat 'are
+      only two forms of one and the same god' and Anubis opens the roads of
+      the South. Do not state either as a fact.
+
+  - id: n4
+    work: vol-1
+    passage: "p. 493"
+    volume: gods-of-the-egyptians-1
+    pages: [594]
+    topics: [names, appearance]
+    says: >-
+      Joined with Horus son of Isis he becomes Heru-em-Anpu, Horus as
+      Anubis, whom Plutarch and Diodorus call Hermanubis: a man with the
+      head of a jackal.
+    quotes:
+      - text: "i.e., Horus as Anubis, and is said to dwell in the"
+        page: 594
+      - text: "This dual god is represented in the form of a man with the head of a jackal"
+        page: 594
+    names: [Anpu, Anubis, Heru-em-Anpu, Hermanubis, Horus]
+
+  - id: a1
+    work: vol-2
+    passage: "p. 143–144"
+    volume: gods-of-the-egyptians-2
+    pages: [225, 226]
+    topics: [appearance, domains, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the Papyrus of Ani Anubis, with the head of a jackal, examines the
+      pointer of the balance to make sure that the beam is exactly level.
+    quotes:
+      - text: "the god Anubis, jackal-headed, examines the pointer to"
+        page: 225
+      - text: "make certain that the beam is exactly horizontal"
+        page: 226
+    names: [Anubis, Ani]
+    note: >-
+      The sentence runs over the page.
+
+  - id: a2
+    work: vol-2
+    passage: "p. 134"
+    volume: gods-of-the-egyptians-2
+    pages: [210]
+    topics: [appearance, symbols]
+    says: >-
+      A scene in the temple of Dendera shows Seker-Osiris on a bier with
+      Anubis beside him, holding a vase of ointment and an instrument used
+      in embalming.
+    quotes:
+      - text: "holding in his hands a vase of unguent, and an instrument used in embalming"
+        page: 210
+    names: [Seker-Osiris, Anubis]
+    note: >-
+      The words 'with Anubis in attendance' stand just before the quote,
+      broken by the line end.
+
+  - id: f1
+    work: vol-2
+    passage: "p. 265"
+    volume: gods-of-the-egyptians-2
+    pages: [373]
+    topics: [other, parents]
+    says: >-
+      Strictly Anubis should be the last member of the Great Company of the
+      gods of Heliopolis, but his place is usually taken by Horus, son of
+      Isis and Osiris.
+    quotes:
+      - text: "Anubis should be reckoned as the last member of the Great Company of the gods of Heliopolis"
+        page: 373
+      - text: "his place is usually taken by Horus, the son of Isis and of Osiris"
+        page: 373
+    names: [Anubis, Horus, Isis, Osiris]
+    note: >-
+      The names of the company on p. 85 (Pepi II) do not include Anubis; a
+      list from the text of Unas on the same page does.
+
+  - id: f2
+    work: vol-1
+    passage: "p. 114–115"
+    volume: gods-of-the-egyptians-1
+    pages: [141, 142]
+    topics: [parents, worship]
+    says: >-
+      Triads like that of Set, Nephthys and Anubis were worshipped in
+      several places in Egypt.
+    quotes:
+      - text: "and triads like Osiris, Isis, and Horus"
+        page: 141
+      - text: "and Anubis"
+        page: 141
+      - text: "shipped in several places in Egypt"
+        page: 142
+    names: [Set, Nephthys, Anubis]
+    note: >-
+      The names stand between hieroglyphs in the stored text: 'and Set,
+      Nephthys, and Anubis'.
+
+  - id: w1
+    work: vol-2
+    passage: "p. 261–262"
+    volume: gods-of-the-egyptians-2
+    pages: [365, 366]
+    topics: [worship]
+    says: >-
+      The worship of Anubis is very old and was general in Egypt even in the
+      earliest times. Places where he was specially worshipped are Abt, the
+      Papyrus Swamps, Saiut (Lycopolis) and Sekhem (Letopolis).
+    quotes:
+      - text: "His worship is very ancient, and there is no doubt that even in the earliest times his cult was general in Egypt"
+        page: 365
+      - text: "The localities in which Anubis was specially worshipped are Abt, the Papyrus Swamps"
+        page: 365
+    names: [Anubis]
+    note: >-
+      The names of the other places are broken up by hieroglyphs. That his
+      worship is older than that of Osiris is Budge's guess.
+
+  - id: w2
+    work: vol-1
+    passage: "p. 102"
+    volume: gods-of-the-egyptians-1
+    pages: [129]
+    topics: [worship, symbols]
+    says: >-
+      The worship of the dog-headed god Anpu at Cynopolis and
+      Alabastronpolis was extremely old. Two nomes of Upper Egypt worshipped
+      him.
+    quotes:
+      - text: "god Anpu at Cynopolis and Alabastronpolis"
+        page: 129
+      - text: "two worshipped Anpu"
+        page: 129
+    names: [Anpu]
+    note: >-
+      'of the dog-headed' stands just before the quote. Elsewhere Budge says
+      jackal.
+
+silent:
+  - topic: consorts
+    how: >-
+      Nothing on the pages read or in the sentences seen.
+  - topic: children
+    how: >-
+      Nothing on the pages read or in the sentences seen.
+  - topic: birth
+    how: >-
+      Only his parents; no story of the birth outside Plutarch, whom
+      isis-and-osiris has.
+  - topic: festivals
+    how: >-
+      One 'Day of Anpu' in a list of vol. 2 p. 322, without a date or a rite
+      that could be read.

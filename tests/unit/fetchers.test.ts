@@ -693,6 +693,31 @@ test("notices: the stamp of a Google scan from a library's copy", () => {
   );
 });
 
+test("notices: the watermark of RCIN is removed, also misread", () => {
+  // Lines of the scan of Bronikowski's Herodotus (volume `herodot`).
+  const { pages, removed } = removeNotices(
+    pagesOf([
+      "HERODOTA\nhttp://rcin.org.pl",
+      "a\nhttp://rcin.org.pl |\nhttp://rein.org.pl\nhttp://rcin.org-pl",
+      "http://rcin.org.pl d-ro\nhttp://rcin.org.pl E\nz http://rcin.org.pl",
+      "http://polona.pl\nHerodot",
+    ]),
+  );
+  assert.deepEqual(
+    pages.map((p) => p.text),
+    [
+      "HERODOTA",
+      "a",
+      "http://rcin.org.pl d-ro\nhttp://rcin.org.pl E\nz http://rcin.org.pl",
+      "http://polona.pl\nHerodot",
+    ],
+  );
+  assert.deepEqual(
+    removed.map((r) => [r.rule, r.pages, r.lines]),
+    [["rcin-watermark", [0, 1], 4]],
+  );
+});
+
 test("notices: text of the book is left alone", () => {
   const texts = [
     "The manuscript was digitized by the monks of the abbey, so the story goes.",
@@ -727,6 +752,7 @@ test("notices: text of the book is left alone", () => {
     "google-library-stamp",
     "digitized-by-line",
     "google-logo-line",
+    "rcin-watermark",
   ]);
 });
 
@@ -1028,8 +1054,8 @@ test("the real fetch plan agrees with SOURCES.md and covers every scan", () => {
   const sources = loadSourcesFile();
   assert.deepEqual(checkPlan(plan, sources), []);
   const volumes = planVolumes(plan);
-  assert.equal(volumes.length, 35);
-  assert.equal(new Set(volumes.map((v) => v.id)).size, 35);
+  assert.equal(volumes.length, 51);
+  assert.equal(new Set(volumes.map((v) => v.id)).size, 51);
   assert.deepEqual(
     volumes.filter((v) => v.text === "none").map((v) => v.id),
     ["edda-lelewel-1807", "edda-lelewel-1828"],
@@ -1060,7 +1086,7 @@ test("checkPlan reports every kind of disagreement with SOURCES.md", () => {
   };
   assert.match(
     change((p) => p.rows.pop()).join("\n"),
-    /the plan has 20 rows, "Where to read" has 21/,
+    /the plan has 33 rows, "Where to read" has 34/,
   );
   assert.match(
     change((p) => {

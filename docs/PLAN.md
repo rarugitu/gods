@@ -72,7 +72,7 @@ These rules go into `CLAUDE.md` (task 0.1), which every session loads on its own
 | Styles | Plain CSS with shared design values (colours, type, spacing); no CSS framework | Claude |
 | Scripts in the browser | Small plain scripts for search, filters and language choice; no interface framework | Claude |
 | Search | An index of our own, one file per language, made by the build and searched in the browser. It took the place of Pagefind in task 4.2: the checks can compare its text word for word with the public pages, and it adds no dependency. A word is found from its beginning, so another case of a Polish word may be missed; the names of the mythologies are found in every ending | Claude |
-| Fonts | Stored in the repository; they must cover Polish, ancient Greek and Old Norse letters | Claude |
+| Fonts | Stored in the repository; they must cover Polish, ancient Greek, Old Norse and Egyptian letters | Claude |
 | Tools and checks | TypeScript scripts in the repository, run by one `check` command, locally and on GitHub | Claude |
 | Tests | Unit tests for the tools; browser tests and accessibility tests on the built site | Claude |
 
@@ -139,7 +139,7 @@ Notes on the status, 2026-12-23:
 
 - **0.3** is done: the "coming soon" page is live at its address. On 2026-12-24 a test failed on purpose on pull request 3: GitHub reported `ci` as failed and as a required check of that pull request, under the active rule for `main`. The state `BLOCKED` alone proves nothing, because the rule also requires one approving review and that was missing too; a merge with the review given and `ci` failing was not tried.
 - **1.3:** 34 volumes were stored, 33 since the owner removed `plutarch` on 2026-12-24. The title pages of four scans differ from `SOURCES.md`, one scan lacks a leaf, and two editions name further translators; these are listed in `sources/FETCH-METHOD.md` and `sources/passages/checks/` and wait for the owner.
-- **1.4:** 23 of the 24 address schemes are confirmed against page images. The scheme for row 22 (original texts) is provisional: it is confirmed only where an original is indexed beside its translation.
+- **1.4:** 23 of the 24 address schemes are confirmed against page images. The scheme for row 35 (original texts; row 22 until 2026-12-25) is provisional: it is confirmed only where an original is indexed beside its translation.
 - **1.5:** every source with stored text has a name map. The original-language pages and Lelewel's *Edda* have none.
 - **2.3:** the owner approved the guide on 2026-12-23 (gate G2), with decisions on three points about translators and reprints (section 17 of the guide).
 
@@ -219,9 +219,9 @@ Decision 11 in section 12. The work of E2 to E5 is done on one branch and merged
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
 | E1 | **Books.** Find books on Egyptian mythology that pass the public-domain rule, with a scan of each | They are listed in `SOURCES.md`, each title page read, each year of death traced or its lack explained | M | done |
-| E2 | **Library.** Store the text of the books, move them into the ranked list, add passage addresses and the name map for the 14 gods. The texts of the Sources page follow | `verify.ts --complete`, `names.ts verify` and `passages.ts verify --complete` pass; ten sample citations per source lead to the right page | L | todo |
+| E2 | **Library.** Store the text of the books, move them into the ranked list, add passage addresses and the name map for the 14 gods. The texts of the Sources page follow | `verify.ts --complete`, `names.ts verify` and `passages.ts verify --complete` pass; ten sample citations per source lead to the right page | L | done |
 | E3 | **Site.** The pantheon as data, an accent colour, the letters that Egyptian names need, the texts that name three mythologies | The draft preview shows an Egyptian section in both languages; the owner has seen the colour | S | todo |
-| E4 | **Pages.** The chain of section 7 for the 14 gods, their images and glossary entries, and the introduction. Osiris first, then rounds of four or five | Every file is approved by the checks in both languages | L | todo |
+| E4 | **Pages.** The chain of section 7 for the 14 gods, their images and glossary entries, and the introduction. Osiris first, then rounds of four or five | Every file is approved by the checks in both languages | L | done |
 | E5 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | todo |
 
 ## 7. The content chain for one page

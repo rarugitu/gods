@@ -75,6 +75,7 @@ Only notices that the digitiser added. Each removal is recorded in the manifest 
 | `google-library-stamp` | The stamp on the pages of a Google scan of a library's copy: a line that names Google and ends with "UNIVERSITY OF MICHIGAN"; a line that holds only "Original from"; a line that holds only "UNIVERSITY OF MICHIGAN", if the page has another part of the stamp |
 | `digitized-by-line` | A line that holds only "Digitized by" and one or two more words (the stamp at the foot of Google and Microsoft scans) |
 | `google-logo-line` | A line that holds only the word "Google"; as the last line of a page also "Go gle", "Gongle" and "Gogle", as the logo was misread |
+| `rcin-watermark` | A line that holds only `http://rcin.org.pl`, the watermark of RCIN, the repository of the institutes of the Polish Academy of Sciences, also where the host was misread by a letter or a sign |
 
 Each rule matches whole lines by an exact pattern taken from the listed scans, and the unit tests quote those lines. A notice that the recognition misread beyond the patterns stays in the text. What was removed from which volume is in `FETCH-METHOD.md`.
 

@@ -1,0 +1,93 @@
+god: egyptian/hathor
+source: herodotus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/hathor --source herodotus
+      --content text: 6 hits (0 sure, 6 to read), all read in context.
+  - how: >-
+      Book 2 was read whole (herodotus-1, scan pages 129–215), without
+      Macaulay's notes. The summaries printed in the margin stand in the
+      stored text; they are not the words of Herodotus and are not quoted.
+  - how: >-
+      Not kept: the Aphrodite of Kyrene, a Greek goddess (2.181).
+coverage: full
+unread: ""
+
+passages:
+  - id: c41
+    passage: "2.41"
+    volume: herodotus-1
+    pages: [149]
+    topics: [worship]
+    says: >-
+      In Atarbechis, a city on the island of Prosopitis in the Delta, stands
+      a holy temple of Aphrodite. From this city boats go out to every town
+      to gather the bones of the dead oxen, which are buried together in one
+      place.
+    quotes:
+      - text: "the name of the city is Atarbechis, and in it there is set up a holy temple of Aphrodite"
+        page: 149
+    names: [Aphrodite, Atarbechis, Prosopitis]
+    note: >-
+      The book says Aphrodite and never gives the Egyptian name of this
+      goddess: that she is Hathor needs another source. The book does not
+      say that the oxen belong to her; cows are "sacred to Isis" in the same
+      chapter.
+
+  - id: c112
+    passage: "2.112"
+    volume: herodotus-1
+    pages: [178]
+    topics: [worship]
+    says: >-
+      At Memphis, in the enclosure of king Proteus, is a temple called that
+      of the foreign Aphrodite. Herodotus takes her for Helen, because no
+      other temple of Aphrodite in Egypt has the word foreign in its name.
+    quotes:
+      - text: "foreign Aphrodite,\" which temple I conjecture"
+        page: 178
+      - text: "for the other temples of Aphrodite"
+        page: 178
+    names: [foreign Aphrodite, Aphrodite, Memphis, Proteus, Helen]
+    note: >-
+      The book says Aphrodite and never gives the Egyptian name of this
+      goddess: that she is Hathor needs another source. By the opinion of
+      Herodotus this temple is not of the goddess. The passage shows only
+      that there were other temples of Aphrodite in Egypt.
+
+silent:
+  - topic: names
+    how: >-
+      No Egyptian name and no equation is given.
+  - topic: domains
+    how: >-
+      Nothing is said.
+  - topic: symbols
+    how: >-
+      Nothing is said.
+  - topic: myth
+    how: >-
+      Nothing is said.
+  - topic: festivals
+    how: >-
+      Nothing is said.
+  - topic: appearance
+    how: >-
+      Nothing is said.
+  - topic: parents
+    how: >-
+      Nothing is said.
+  - topic: siblings
+    how: >-
+      Nothing is said.
+  - topic: consorts
+    how: >-
+      Nothing is said.
+  - topic: children
+    how: >-
+      Nothing is said.
+  - topic: birth
+    how: >-
+      Nothing is said.

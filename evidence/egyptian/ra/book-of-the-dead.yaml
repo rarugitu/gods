@@ -1,0 +1,1124 @@
+god: egyptian/ra
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/ra --source
+      book-of-the-dead --content text: 675 hits (615 sure, 60
+      flagged). The hits in the parts named below were read in
+      context
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      Tem, Khepera and Heru-khuti (Harmachis) are recorded where
+      the text itself joins them with Ra; what the book says of
+      Tem alone was not harvested
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: partial
+unread: >-
+  The hits for Ra outside the parts read whole: chapters 2–14, 19–29,
+  31–38, 40–41, 43–77, 79–82, 84–107, 109, 118, 120–124, 126–127,
+  129–133, 135–140, 143–144, 146–150, 152–163, 168–170, 172, 177–180,
+  188–190 and other-texts pp. 649–666. They were seen only where
+  another god stood on the page.
+
+passages:
+  - id: t4
+    work: other-texts
+    passage: "p. 4"
+    volume: book-of-the-dead-1
+    pages: [112]
+    topics: [domains, names, worship]
+    says: >-
+      In a hymn sung to Ra when he rises in the eastern part of
+      heaven, he is hailed as Khepera, creator of the gods. He
+      rises and shines, makes light in his mother Nut, is crowned
+      king of the gods; Nut does homage to him and Maat embraces
+      him morning and evening.
+    quotes:
+      - text: "hast come as Khepera"
+        page: 112
+      - text: "crowned king of the gods"
+        page: 112
+      - text: "mother Nut doeth an act of homage"
+        page: 112
+      - text: "embraceth thee both at morn and at eve"
+        page: 112
+    names: [Khepera, Nut, Manu, Ra, Maat]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3). 'the goddess Nut' and '[Thy]' are the
+      translator's additions.
+
+  - id: t4b
+    work: other-texts
+    passage: "p. 4"
+    volume: book-of-the-dead-1
+    pages: [112]
+    topics: [parents]
+    says: >-
+      The hymn calls the sky-goddess Nut the mother of Ra: he
+      makes light in his mother.
+    quotes:
+      - text: "thou makest light [in] thy mother"
+        page: 112
+      - text: "mother Nut doeth"
+        page: 112
+    names: [Nut]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3). '[the goddess Nut]' after 'mother' is
+      Budge's addition, but the next line prints 'mother Nut'
+      (with '[Thy]' added). The hymn of Qenna (p. 8) names both
+      parents.
+
+  - id: t5
+    work: other-texts
+    passage: "p. 5"
+    volume: book-of-the-dead-1
+    pages: [113]
+    topics: [domains, names]
+    says: >-
+      Ra is called lord of heaven, the Prince and creator of the
+      gods, to be adored in his beautiful form when he rises in
+      the Atet boat.
+    quotes:
+      - text: "acclaim ye Ra, the lord of heaven"
+        page: 113
+      - text: "adore ye him in his beautiful form"
+        page: 113
+    names: [Ra]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3). The boat's name is spoiled in the stored
+      text ('Afet').
+
+  - id: t5b
+    work: other-texts
+    passage: "p. 5"
+    volume: book-of-the-dead-1
+    pages: [113]
+    topics: [myth, other]
+    story: night-voyage-of-ra
+    says: >-
+      The daily course of Ra is written down for him by Thoth and
+      Maat. His enemy the serpent has been given to the fire; the
+      serpent-fiend Sebau has fallen, his arms bound in chains and
+      his legs hacked off by Ra.
+    quotes:
+      - text: "Maat have written down [thy course] for thee daily"
+        page: 113
+      - text: "Thine enemy the serpent hath been"
+        page: 113
+      - text: "his legs hath Ra hacked off"
+        page: 113
+    names: [Thoth, Maat, Sebau, Ra]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3). 'Thy course' is the translator's addition.
+
+  - id: t6
+    work: other-texts
+    passage: "p. 6"
+    volume: book-of-the-dead-1
+    pages: [114]
+    topics: [myth, domains]
+    story: night-voyage-of-ra
+    says: >-
+      The gods exult when Ra rises and his beams flood the world
+      with light. He is born each day, makes the earth bright, and
+      travels on to the land of Manu, to the place where he was
+      yesterday. The dead man prays to destroy the fiend Apep, and
+      to see the crew of the boat.
+    quotes:
+      - text: "see Ra as he riseth, and when his beams flood"
+        page: 114
+      - text: "he maketh brilliant the earth at his birth"
+        page: 114
+      - text: "he journeyeth on to the place where he"
+        page: 114
+      - text: "may I destroy Apep"
+        page: 114
+    names: [Ra, Manu, Sebau, Apep]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3).
+
+  - id: t8
+    work: other-texts
+    passage: "p. 8"
+    volume: book-of-the-dead-1
+    pages: [116]
+    topics: [parents, myth]
+    story: night-voyage-of-ra
+    says: >-
+      Ra crosses the height of heaven in the Sektet and the Atet
+      boat with fair winds. His father is Nu and his mother is
+      Nut. His enemy has been given over and his head cut off; the
+      mariners of Ra are content.
+    quotes:
+      - text: "advanceth (5) in the Atet boat with fair winds"
+        page: 116
+      - text: "Thy father is Nu, thy"
+        page: 116
+      - text: "mother is Nut"
+        page: 116
+      - text: "his head hath"
+        page: 116
+      - text: "The mariners of Ra have content of"
+        page: 116
+    names: [Ra, Nu, Nut, Sektet, Atet, Ra-Heru-khuti]
+    note: >-
+      The dead merchant Qenna speaks, in a hymn to Ra of his
+      papyrus. 'Enemy' is supplied in brackets; Budge's note says
+      Apep. Gives Nu as father; the hymn of Hu-nefer (p. 13) calls
+      the same god self-begotten.
+
+  - id: t9
+    work: other-texts
+    passage: "p. 9"
+    volume: book-of-the-dead-1
+    pages: [117]
+    topics: [names, appearance]
+    says: >-
+      The sun-god is hailed as Heru-khuti-Temu-Heru-Khepera, a
+      mighty hawk who gladdens, beautiful of face with his two
+      great plumes. Gods and mortals greet him at dawn, and the
+      starry gods adore him in the evening.
+    quotes:
+      - text: "thou mighty hawk, who makest glad the body"
+        page: 117
+      - text: "beautiful of face by reason of thy two"
+        page: 117
+      - text: "at “dawn when the company of the gods and mortals say"
+        page: 117
+    names: [Ra, Nak, Khepera]
+    note: >-
+      The dead merchant Qenna speaks, in a hymn to Ra of his
+      papyrus. The heading (p. 7) calls it a hymn to Ra.
+
+  - id: t11
+    work: other-texts
+    passage: "p. 11–12"
+    volume: book-of-the-dead-1
+    pages: [119, 120]
+    topics: [domains, worship, appearance]
+    says: >-
+      When Ra rises, men and women live and the nations rejoice;
+      the apes of dawn adore him and all beasts praise him. He
+      created the gods. He is a divine youth who created himself;
+      two serpent-goddesses are upon his brow, and he gives laws
+      to the world.
+    quotes:
+      - text: "men and women live"
+        page: 119
+      - text: "the apes of dawn adore"
+        page: 119
+      - text: "when thou didst create"
+        page: 119
+      - text: "divine youth who hast created thyself"
+        page: 120
+      - text: "the giver of laws"
+        page: 120
+    names: [Annu, Pe, Nekhen, Merti]
+    note: >-
+      The dead merchant Qenna speaks, in a hymn to Ra of his
+      papyrus. The hymn's heading (p. 10) names Ra.
+
+  - id: t12
+    work: other-texts
+    passage: "p. 12–13"
+    volume: book-of-the-dead-1
+    pages: [120, 121]
+    topics: [domains, names, birth, myth]
+    story: creation
+    says: >-
+      The god is Ra when he rises and Temu when he sets. He is
+      lord of heaven and earth, the God One who came into being in
+      the beginning of time; he created the earth, fashioned man,
+      made the watery abyss, formed Hapi (the Nile), knit together
+      the mountains and made men and beasts.
+    quotes:
+      - text: "art Ra when thou"
+        page: 120
+      - text: "Temu when thou settest"
+        page: 120
+      - text: "came into being (7) in the beginning of"
+        page: 121
+      - text: "thou didst fashion “man"
+        page: 121
+      - text: "Thou hast knit together the mountains"
+        page: 121
+      - text: "mankind and the beasts of the"
+        page: 121
+    names: [Ra, Temu, Hapi]
+    note: >-
+      The dead Hu-nefer speaks, in the hymn to Ra of his papyrus
+      (heading p. 12). The gloss that Hapi is the god of the Nile
+      is Budge's footnote.
+
+  - id: t13
+    work: other-texts
+    passage: "p. 13–14"
+    volume: book-of-the-dead-1
+    pages: [121, 122]
+    topics: [birth, names]
+    says: >-
+      Ra is called a divine youth, self-begotten, who gave birth
+      to himself; mighty, of myriad forms, king of the world,
+      Prince of Annu (Heliopolis) and lord of eternity.
+    quotes:
+      - text: "thou self-begotten one, O thou who"
+        page: 121
+      - text: "didst give thyself birth"
+        page: 122
+      - text: "of myriad forms and aspects, king of the world"
+        page: 122
+      - text: "Prince of Annu (Heliopolis), lord of eternity"
+        page: 122
+    names: [Ra, Annu]
+    note: >-
+      The dead Hu-nefer speaks, in the hymn to Ra of his papyrus
+      (heading p. 12). Beside this the hymn of Qenna (p. 8) names
+      a father, Nu, and a mother, Nut.
+
+  - id: t14
+    work: other-texts
+    passage: "p. 14"
+    volume: book-of-the-dead-1
+    pages: [122]
+    topics: [names, domains]
+    says: >-
+      The hymn greets him also as Amen-Ra, who rests upon Maat. He
+      passes through millions of years in peace and steers his way
+      across the watery abyss to the place he loves, all in one
+      little moment of time.
+    quotes:
+      - text: "Homage to thee, 0 Amen-Ra, who dost rest upon"
+        page: 122
+      - text: "Millions of years have gone over the"
+        page: 122
+      - text: "thou steerest thy way across the watery"
+        page: 122
+    names: [Amen-Ra, Maat]
+    note: >-
+      The dead Hu-nefer speaks, in the hymn to Ra of his papyrus
+      (heading p. 12). The sentence ends on p. 15 ('in one little
+      moment of time').
+
+  - id: t15
+    work: other-texts
+    passage: "p. 15–16"
+    volume: book-of-the-dead-1
+    pages: [123, 124]
+    topics: [parents, variant, names]
+    says: >-
+      In the hymn of Nekht the sun-god renews himself in the form
+      of the Disk within his mother Hathor. He is called Ra,
+      Harmachis, the divine man-child, heir of eternity,
+      self-begotten and self-born, king of earth and prince of the
+      Tuat, sprung from the god Nu.
+    quotes:
+      - text: "Disk within thy mother Hathor"
+        page: 123
+      - text: "the divine man- “child"
+        page: 124
+      - text: "self-begotten and self-born"
+        page: 124
+      - text: "prince of the Tuat"
+        page: 124
+      - text: "thou hast sprung from the god Nu"
+        page: 124
+    names: [Hathor, Ra, Harmachis, Tuat, Nu]
+    note: >-
+      The royal scribe Nekht speaks, in the hymn to Ra of his
+      papyrus (heading p. 15). Disagrees on the mother: Nut on p.
+      8 and at the end of this same hymn (p. 17).
+
+  - id: t16
+    work: other-texts
+    passage: "p. 16"
+    volume: book-of-the-dead-1
+    pages: [124]
+    topics: [domains, worship]
+    says: >-
+      All men live when Ra shines; he is god of life and lord of
+      love, king of Right and Truth and maker of heaven. The gods
+      and the earth rejoice at his rising, and the peoples long
+      dead come out with cries of joy to see him.
+    quotes:
+      - text: "thou lord of love, all men live when thou"
+        page: 124
+      - text: "king of “Right and Truth"
+        page: 124
+      - text: "that “have been long dead come forth with cries of joy"
+        page: 124
+    names: [Ra, Maat, Nut]
+    note: >-
+      The royal scribe Nekht speaks, in the hymn to Ra of his
+      papyrus (heading p. 15).
+
+  - id: t17
+    work: other-texts
+    passage: "p. 17"
+    volume: book-of-the-dead-1
+    pages: [125]
+    topics: [myth, parents]
+    story: night-voyage-of-ra
+    says: >-
+      Ra passes through the heights of heaven; the Serpent-fiend
+      has fallen, his arms hewn off, and the fiend Nak is
+      condemned to the fire. Isis and Nephthys sing songs of joy
+      at his rising in the boat and protect him with their hands.
+      His mother is Nut and his father Nu.
+    quotes:
+      - text: "hath fallen, his arms are hewn off"
+        page: 125
+      - text: "they protect thee with their hands"
+        page: 125
+      - text: "Thy mother Nut is"
+        page: 125
+      - text: "adjudged to thy father Nu"
+        page: 125
+    names: [Ra, Isis, Nephthys, Nak, Nut, Nu]
+    note: >-
+      The royal scribe Nekht speaks, in the hymn to Ra of his
+      papyrus (heading p. 15).
+
+  - id: c15-63
+    work: chapters
+    passage: "15 p. 63"
+    volume: book-of-the-dead-1
+    pages: [171]
+    topics: [appearance]
+    says: >-
+      The picture before the hymn shows Ra hawk-headed, seated in
+      a boat floating on the sky.
+    quotes:
+      - text: "before Ra, hawk-headed, and seated in a boat floating upon"
+        page: 171
+    names: [Ra, Ani]
+    note: >-
+      Budge's description of the vignette in the Papyrus of Ani;
+      the sentence ends on p. 64 ('the sky').
+
+  - id: c15-64
+    work: chapters
+    passage: "15 p. 64–65"
+    volume: book-of-the-dead-1
+    pages: [172, 173]
+    topics: [names, domains, myth]
+    story: creation
+    says: >-
+      The god is Ra when he rises and Tem when he sets. He shines
+      on the back of his mother, is crowned king of the gods; all
+      forms of life came into being from him, and he dwelt alone
+      in heaven before the earth and the mountains existed.
+    quotes:
+      - text: "thou who art Ra when thou"
+        page: 172
+      - text: "Tem when thou settest"
+        page: 173
+      - text: "from whom all forms of life"
+        page: 173
+      - text: "who didst dwell in heaven before ever the earth and"
+        page: 173
+      - text: "the mountains came into existence"
+        page: 173
+    names: [Ra, Tem, Nut]
+    note: >-
+      The dead scribe Ani speaks, in a hymn to Ra of his papyrus
+      (sheets 18 and 19).
+
+  - id: c15-65
+    work: chapters
+    passage: "15 p. 65"
+    volume: book-of-the-dead-1
+    pages: [173]
+    topics: [domains]
+    says: >-
+      Ra made the things that are and fashioned the tongue of the
+      company of the gods; he sends forth his word and the earth
+      is flooded with silence.
+    quotes:
+      - text: "maker of things which are"
+        page: 173
+      - text: "Thou sendest forth the word, and"
+        page: 173
+      - text: "the earth is flooded with silence"
+        page: 173
+    names: [Ra]
+    note: >-
+      The dead scribe Ani speaks, in a hymn to Ra of his papyrus
+      (sheets 18 and 19).
+
+  - id: c15-72
+    work: chapters
+    passage: "15 p. 72"
+    volume: book-of-the-dead-1
+    pages: [180]
+    topics: [names, myth]
+    story: night-voyage-of-ra
+    says: >-
+      The sun-god is Harmachis and Khepera, the self-created.
+      Thoth stands in the bows of his boat to destroy his foes;
+      the dwellers in the Tuat, the underworld, come out to meet
+      him and bow in homage.
+    quotes:
+      - text: "Heru-khuti (Harmachis), who art the god Khepera"
+        page: 180
+      - text: "the self-created"
+        page: 180
+      - text: "Those who are in the Tuat “ (underworld) come forth to meet thee"
+        page: 180
+    names: [Heru-khuti, Harmachis, Khepera, Thoth, Tuat]
+    note: >-
+      The dead scribe Ani speaks, in a hymn to Ra of his papyrus
+      (sheet 20, heading p. 71).
+
+  - id: c15-74
+    work: chapters
+    passage: "15 p. 74"
+    volume: book-of-the-dead-1
+    pages: [182]
+    topics: [domains]
+    says: >-
+      In one little moment Ra strides over spaces for which a man
+      would need millions of years, and then sinks to rest; he
+      puts an end to the hours of the night and counts them, and
+      the earth becomes light.
+    quotes:
+      - text: "in one little moment pass"
+        page: 182
+      - text: "dost thou sink to rest"
+        page: 182
+      - text: "puttest an end to the hours of the night"
+        page: 182
+      - text: "and thou dost count them"
+        page: 182
+    names: [Ra]
+    note: >-
+      The dead scribe Ani speaks, in a hymn to Ra of his papyrus
+      (sheet 20).
+
+  - id: c15-76
+    work: chapters
+    passage: "15 p. 76"
+    volume: book-of-the-dead-1
+    pages: [184]
+    topics: [birth, domains]
+    says: >-
+      Ra rises like gold and floods the world with light on the
+      day of his birth; his mother gives birth to him upon her
+      hand. He strengthens the generations of men with the
+      Nile-flood.
+    quotes:
+      - text: "like unto gold, and who"
+        page: 184
+      - text: "Thy mother giveth thee birth upon [her] hand"
+        page: 184
+      - text: "strengthen the generations of men with the"
+        page: 184
+    names: [Ani]
+    note: >-
+      The dead scribe Ani speaks, in a hymn to Ra of his papyrus
+      (sheet 20); his mother is named as Nut on p. 75.
+
+  - id: c15-78
+    work: chapters
+    passage: "15 p. 78"
+    volume: book-of-the-dead-1
+    pages: [186]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      When Ra sails with a fair wind and the Sektet boat comes
+      into port, his mariners rejoice, for the enemy has fallen,
+      the joints of his neck and back hacked asunder; the gods
+      rejoice to see Ra coming in peace.
+    quotes:
+      - text: "The mariners of Ra rejoice"
+        page: 186
+      - text: "for the enemy of her lord"
+        page: 186
+      - text: "behold Ra coming in peace"
+        page: 186
+    names: [Ra, Sektet, Horus, Thoth, Maat]
+    note: >-
+      The god speaks to the dead scribe Ani ('And the god saith',
+      p. 77).
+
+  - id: c15-79
+    work: chapters
+    passage: "15 p. 79–82"
+    volume: book-of-the-dead-1
+    pages: [187, 188, 189, 190]
+    topics: [names, domains, myth]
+    story: night-voyage-of-ra
+    says: >-
+      As Ra-Tem the god sets as a living being in the western
+      horizon of Amentet, in his land Manu. He is lord of heaven
+      and governor of Amentet, lord of Maat, loved by those who
+      dwell in the Tuat, on whom he shines there.
+    quotes:
+      - text: "O Ra-Tem, in thy splendid"
+        page: 187
+      - text: "lord of heaven and “governor of Amentet"
+        page: 188
+      - text: "beloved by those who “dwell in the Tuat (underworld)"
+        page: 190
+      - text: "thy beams upon the beings that are therein"
+        page: 190
+    names: [Ra-Tem, Manu, Amentet, Tuat, Maat, Ra]
+    note: >-
+      The dead lady Mut-hetep speaks, in a hymn to the setting sun
+      of her papyrus.
+
+  - id: c15-85
+    work: chapters
+    passage: "15 p. 85–86"
+    volume: book-of-the-dead-1
+    pages: [193, 194]
+    topics: [parents, variant]
+    says: >-
+      In a hymn to the setting sun his mother is Isis, who
+      embraces him and recognises her son in him, and his father
+      is Tatunen, who lifts him up and stretches out both hands
+      behind him.
+    quotes:
+      - text: "Thy mother Isis embraceth thee"
+        page: 193
+      - text: "she recognizeth her son, the lord of fear"
+        page: 194
+      - text: "Thy father Tatunen lifteth “thee up"
+        page: 194
+    names: [Isis, Tatunen, Ra, Tem]
+    note: >-
+      The dead man speaks (Papyrus of Nekhtu-Amen, heading p. 83).
+      Disagrees with Nut and Nu as mother and father (pp. 8 and
+      17) and with Hathor as mother (p. 15). The hymn of Mut-hetep
+      says nearly the same (p. 80).
+
+  - id: c15-87
+    work: chapters
+    passage: "15 p. 87"
+    volume: book-of-the-dead-1
+    pages: [195]
+    topics: [myth, names]
+    story: night-voyage-of-ra
+    says: >-
+      The setting sun is Tem-Harmachis, self-created, the primeval
+      matter from which all things were made. He stretched out the
+      heavens and made the earth a vast chamber. His enemies are
+      overthrown and the legs of Apep carried off.
+    quotes:
+      - text: "thou self-created"
+        page: 195
+      - text: "primeval matter"
+        page: 195
+      - text: "from which all things were made"
+        page: 195
+      - text: "didst “stretch out the heavens"
+        page: 195
+      - text: "hast carried off the legs of Apep"
+        page: 195
+    names: [Tem-Heru-khuti, Tem-Harmachis, Ra, Apep, Nut, Manu]
+    note: >-
+      The dead man speaks (a papyrus at Dublin, heading p. 86: a
+      hymn to Ra-Harmachis when he sets).
+
+  - id: c15-88
+    work: chapters
+    passage: "15 p. 88"
+    volume: book-of-the-dead-1
+    pages: [196]
+    topics: [domains]
+    says: >-
+      When Ra shines in Amentet the lords of the Tuat are glad; he
+      listens to the dead in their coffins, does away with their
+      helplessness and gives breath to their nostrils.
+    quotes:
+      - text: "thy glorious light in Amentet"
+        page: 196
+      - text: "the acclamations of those that are in the funeral “chest"
+        page: 196
+      - text: "Thou givest breath to their nostrils"
+        page: 196
+    names: [Amentet, Tuat, Ra]
+    note: >-
+      The dead man speaks (a papyrus at Dublin, heading p. 86).
+
+  - id: c17-93
+    work: chapters
+    passage: "17 p. 93"
+    volume: book-of-the-dead-1
+    pages: [201]
+    topics: [myth, names, birth]
+    story: creation
+    says: >-
+      The god who rose in the beginning is Ra, when he rose in the
+      city of Suten-henen (Heracleopolis), crowned like a king,
+      before the pillars of Shu were created.
+    quotes:
+      - text: "It is Ra when at the beginning he rose in"
+        page: 201
+      - text: "the city of Suten-henen (Heracleopolis Magna), crowned like a king"
+        page: 201
+      - text: "were not as yet created"
+        page: 201
+    names: [Ra, Tem, Nu, Suten-henen, Heracleopolis Magna, Shu, Khemennu]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. In the
+      line explained, the dead man calls himself Tem and Ra.
+
+  - id: c17-93b
+    work: chapters
+    passage: "17 p. 93"
+    volume: book-of-the-dead-1
+    pages: [201]
+    topics: [children, myth]
+    story: creation
+    says: >-
+      The great god gave birth to himself, and his names became
+      the company of the gods: it is Ra, the creator of the names
+      of his limbs, which came into being as the gods in his
+      train.
+    quotes:
+      - text: "great god who gave birth to himself"
+        page: 201
+      - text: "It is Ra, the creator of the name[s] of his limbs"
+        page: 201
+      - text: "in the form of the gods who are in the train of Ra"
+        page: 201
+    names: [Ra, Nu]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. In the
+      line explained the self-born god is named as Nu.
+
+  - id: c17-94
+    work: chapters
+    passage: "17 p. 94"
+    volume: book-of-the-dead-1
+    pages: [202]
+    topics: [children, variant, names]
+    says: >-
+      Ra is To-day. On that day he establishes his son Horus as
+      prince and ruler; others say it is the festival of the
+      meeting of the dead Osiris with his father Ra.
+    quotes:
+      - text: "To-day is Ra"
+        page: 202
+      - text: "establish as prince and ruler his"
+        page: 202
+      - text: "Horus"
+        page: 202
+      - text: "dead Osiris with his father Ra"
+        page: 202
+    names: [Ra, Horus, Osiris, Neb-er-tcher]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. 'His
+      son Horus' and 'his father Ra' (of Osiris) disagree with
+      Horus as son of Osiris and Isis (p. 107) and Osiris as son
+      of Seb and Nut (p. 18). 'His son' may be read of
+      Neb-er-tcher, named just before; the sentence does not
+      settle it.
+
+  - id: c17-98
+    work: chapters
+    passage: "17 p. 98"
+    volume: book-of-the-dead-1
+    pages: [206]
+    topics: [other, symbols]
+    says: >-
+      The right Eye of Ra raged when he sent it out, and Thoth
+      brought it back whole; others say it is the Eye of Ra when
+      it is sick and weeps, and Thoth cleanses it.
+    quotes:
+      - text: "of Ra, which raged against"
+        page: 206
+      - text: "he sent it forth"
+        page: 206
+      - text: "when it is sick and when it"
+        page: 206
+      - text: "then Thoth standeth up to cleanse it"
+        page: 206
+    names: [Ra, Thoth, Set]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. 'Set'
+      after 'raged against' is the translator's addition in
+      brackets. The stored text spoils 'Eye' as 'Hye' and 'Kye'.
+
+  - id: c17-98b
+    work: chapters
+    passage: "17 p. 98"
+    volume: book-of-the-dead-1
+    pages: [206]
+    topics: [children, myth]
+    story: creation
+    says: >-
+      The gods Hu and Sa came from drops of blood that fell from
+      Ra when he mutilated himself; they follow Ra and accompany
+      Tem daily.
+    quotes:
+      - text: "came forth ' from the phallus of Ra when he went forth to perform mutilation"
+        page: 206
+      - text: "as the gods Hu and Sa, who are in the following"
+        page: 206
+    names: [Ra, Hu, Sa, Tem]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c17-98c
+    work: chapters
+    passage: "17 p. 98–99"
+    volume: book-of-the-dead-1
+    pages: [206, 207]
+    topics: [birth, parents, variant]
+    says: >-
+      Ra was born yesterday from the buttocks of the goddess
+      Meh-urt, who is explained as the watery abyss of heaven or
+      as the Eye of Ra in the morning at his daily birth.
+    quotes:
+      - text: "Ra who was born yesterday from the"
+        page: 206
+      - text: "buttocks of"
+        page: 207
+      - text: "the goddess Meh-urt"
+        page: 207
+      - text: "It is the watery abyss of heaven"
+        page: 207
+      - text: "in the morning at his daily birth"
+        page: 207
+    names: [Ra, Meh-urt]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+      Disagrees on the mother of Ra: Nut (p. 8), Hathor (p. 15),
+      Isis (p. 85).
+
+  - id: c17-102
+    work: chapters
+    passage: "17 p. 102"
+    volume: book-of-the-dead-1
+    pages: [210]
+    topics: [other]
+    says: >-
+      In Tattu the soul of Ra and Osiris met and embraced each
+      other, and divine souls sprang into being.
+    quotes:
+      - text: "findeth there the Soul of Ra; there the one god embraceth"
+        page: 210
+      - text: "the other, and divine souls spring into being"
+        page: 210
+      - text: "the Soul of Ra and the Soul of Osiris"
+        page: 210
+    names: [Ra, Osiris, Tattu]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. The
+      last quote is from the papyrus of Nebseni.
+
+  - id: c17-103
+    work: chapters
+    passage: "17 p. 103"
+    volume: book-of-the-dead-1
+    pages: [211]
+    topics: [myth, symbols, appearance]
+    story: night-voyage-of-ra
+    says: >-
+      The male Cat that fought hard by the Persea tree in Annu
+      (Heliopolis), on the night when the foes of Neb-er-tcher
+      were destroyed, is Ra himself.
+    quotes:
+      - text: "the Cat which fought (?) hard by the Persea"
+        page: 211
+      - text: "in Annu (Heliopolis), on the night when the"
+        page: 211
+      - text: "foes of Neb-er-tcher were destroyed"
+        page: 211
+      - text: "The male Cat is Ra"
+        page: 211
+      - text: "himself, and he is called"
+        page: 211
+    names: [Cat, Annu, Heliopolis, Neb-er-tcher, Ra, Mau, Sa]
+    note: >-
+      Chapter 17, from the Papyrus of Nebseni: the dead man says a
+      line, and the papyrus asks 'Who then is this?' and answers.
+      It also explains the cat's name Mau by a play on words.
+      Budge describes the picture as the Cat, emblem of the sun,
+      cutting off the head of the serpent Apep (p. 92). Another
+      answer names Shu.
+
+  - id: c17-104
+    work: chapters
+    passage: "17 p. 104"
+    volume: book-of-the-dead-1
+    pages: [212]
+    topics: [names, domains]
+    says: >-
+      Ra is he who is in his egg, who shines from his Disk like
+      gold above the sky, without equal among the gods, and blows
+      blasts of fire from his mouth.
+    quotes:
+      - text: "O thou who art in thine egg"
+        page: 212
+      - text: "dost shine like gold above the sky, like unto whom"
+        page: 212
+      - text: "there is none among the gods"
+        page: 212
+      - text: "blasts of fire from thy mouth"
+        page: 212
+    names: [Ra, Shu]
+    note: >-
+      Chapter 17, from the Papyrus of Nebseni: the dead man says a
+      line, and the papyrus asks 'Who then is this?' and answers.
+      The dead man prays; '(i.e., Ra)' is the translator's gloss.
+
+  - id: c39-168
+    work: chapters
+    passage: "39 p. 168–170"
+    volume: book-of-the-dead-1
+    pages: [276, 277, 278]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      The serpent Apep, the Enemy of Ra, is overthrown: the gods
+      of south, north, west and east chain him, his head is
+      pierced and his bones smashed, and Ra triumphs.
+    quotes:
+      - text: "Apep hath fallen through thy drawing them"
+        page: 276
+      - text: "The gods of the south and of the north, of the"
+        page: 276
+      - text: "have fastened chains upon him"
+        page: 276
+      - text: "thy bones are smashed in pieces"
+        page: 277
+      - text: "triumphed over Apep"
+        page: 278
+    names: [Ra, Apep, Seb, Hathor, Nut]
+    note: >-
+      The dead man (papyrus of Mes-em-neter) speaks to Apep and to
+      Ra.
+
+  - id: c42-180
+    work: chapters
+    passage: "42 p. 180"
+    volume: book-of-the-dead-1
+    pages: [288]
+    topics: [appearance]
+    says: >-
+      In the Papyrus of Ani Ra is drawn with the head of a hawk
+      and wearing a disk.
+    quotes:
+      - text: "Ra, hawk-headed, and wearing a disk"
+        page: 288
+    names: [Ra, Ani]
+    note: >-
+      Budge's description of the vignette.
+
+  - id: c108-315
+    work: chapters
+    passage: "108 p. 315–316"
+    volume: book-of-the-dead-2
+    pages: [111, 112]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      In the east, on the Mountain of Bakhau, lives a serpent
+      thirty cubits long. When Ra has stood still, his boat stops,
+      a mighty sleep comes upon him that is in the boat, and the
+      serpent gulps down seven cubits of the great waters. An
+      enchantment drives it back and the boat goes on.
+    quotes:
+      - text: "a serpent on the brow of that Mountain"
+        page: 111
+      - text: "a stoppage of the boat"
+        page: 111
+      - text: "he gulpeth down seven cubits of the"
+        page: 111
+      - text: "the serpent Apep is driven"
+        page: 112
+      - text: "back"
+        page: 112
+    names: [Ra, Suti, Apep, Bakhau]
+    note: >-
+      The dead Nu speaks. The serpent's name is 'Dweller in his
+      fire'; at the end (p. 316) the talk is of driving back the
+      serpent Apep. Who 'he' is that gulps down the waters is not
+      quite plain.
+
+  - id: c112-336
+    work: chapters
+    passage: "112 p. 336–337"
+    volume: book-of-the-dead-2
+    pages: [132, 133]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Ra had Horus look at a black pig, and the look injured his
+      eye. Ra had the gods place him in his chamber, declared the
+      pig an abomination to Horus, and gave him the city of Pe in
+      return for the injury.
+    quotes:
+      - text: "Behold, Ra gave the"
+        page: 132
+      - text: "city unto him in return for"
+        page: 132
+      - text: "Then said Ra to those gods"
+        page: 133
+      - text: "Place ye him in his chamber, and he shall do well"
+        page: 133
+    names: [Ra, Horus, Pe, Suti]
+    note: >-
+      The dead Nu speaks.
+
+  - id: c113-339
+    work: chapters
+    passage: "113 p. 339"
+    volume: book-of-the-dead-2
+    pages: [135]
+    topics: [myth]
+    story: hands-of-horus
+    says: >-
+      Ra gave the city of Nekhen to Horus as a dwelling for his
+      two arms and hands, after Sebek had found them in the water.
+    quotes:
+      - text: "And Ra said"
+        page: 135
+      - text: "I give the city of"
+        page: 135
+      - text: "Nekhen to Horus for the habitation of his two arms"
+        page: 135
+      - text: "and hands"
+        page: 135
+    names: [Ra, Horus, Nekhen, Sebek]
+    note: >-
+      The dead Nu speaks.
+
+  - id: c115-343
+    work: chapters
+    passage: "115 p. 343"
+    volume: book-of-the-dead-2
+    pages: [139]
+    topics: [worship]
+    says: >-
+      The Souls of Annu (Heliopolis) are Ra, Shu and Tefnut.
+    quotes:
+      - text: "I know the Souls of Annu"
+        page: 139
+      - text: "namely, Ra"
+        page: 139
+      - text: "Shu, and Tefnut"
+        page: 139
+    names: [Ra, Shu, Tefnut, Annu]
+    note: >-
+      The dead man speaks.
+
+  - id: c137-422
+    work: chapters
+    passage: "137 p. 422"
+    volume: book-of-the-dead-2
+    pages: [218]
+    topics: [siblings]
+    says: >-
+      Ra has two sisters, upon whose hands the flame goes about
+      heaven in his train.
+    quotes:
+      - text: "about heaven in the train of Ra upon the two"
+        page: 218
+      - text: "hands of thy two sisters, O Ra"
+        page: 218
+    names: [Ra, Eye of Horus]
+    note: >-
+      The dead Nebseni speaks (chapter 137B). The sisters are not
+      named; chapter 137A (p. 415) has 'the two sisters (?) of
+      Ra'.
+
+  - id: c161-532
+    work: chapters
+    passage: "161 p. 532"
+    volume: book-of-the-dead-3
+    pages: [20]
+    topics: [domains]
+    says: >-
+      Of the four winds that enter heaven, the south wind belongs
+      to Ra.
+    quotes:
+      - text: "that of the south wind to Ra"
+        page: 20
+    names: [Ra, Osiris, Isis, Nephthys]
+    note: >-
+      From the rubric, which Budge adds from the Saite recension.
+
+  - id: c169-574
+    work: chapters
+    passage: "169 p. 574"
+    volume: book-of-the-dead-3
+    pages: [62]
+    topics: [children]
+    says: >-
+      Tefnet is the daughter of Ra and made offerings for her
+      father.
+    quotes:
+      - text: "daughter of Ra, hath made offerings on thy behalf"
+        page: 62
+      - text: "even as she did for her father Ra"
+        page: 62
+    names: [Tefnet, Ra]
+    note: >-
+      Addressed to the dead Nefer-uben-f. The name stands at the
+      end of the line before. The next line speaks of 'her father
+      Osiris'.
+
+  - id: c175-598
+    work: chapters
+    passage: "175 p. 598"
+    volume: book-of-the-dead-3
+    pages: [86]
+    topics: [children, variant]
+    says: >-
+      Ra is called the father of Osiris.
+    quotes:
+      - text: "thou hast done for me that which thy father"
+        page: 86
+      - text: "Ra did for thee"
+        page: 86
+    names: [Osiris, Ra]
+    note: >-
+      Chapter 183 (p. 627) also says 'thy father Ra' to Osiris.
+      Disagrees with chapter 128 (p. 387), where Osiris is the son
+      of Seb and Nut.
+
+silent:
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the god.

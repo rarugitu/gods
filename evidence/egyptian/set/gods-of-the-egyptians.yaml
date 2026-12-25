@@ -1,0 +1,675 @@
+god: egyptian/set
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/set --source gods-of-the-egyptians
+      --content text --count: 376 hits. Only those on the pages named below
+      were read in context
+  - how: >-
+      Read whole: vol. 2 pp. 241–254 (the chapter on Set), 85–87, 113–175,
+      202–221, 255–274; vol. 1 pp. 84, 102, 250, 466–499; vol. 2 pp. 31, 59,
+      94, 108–109, 283, 303, 354–355, 359, 366–368
+  - how: >-
+      Every other sentence of the running text that has the name Set, Sut,
+      Suti, Seth or Sutekh was looked at in a list made by script, not on
+      its page
+  - how: >-
+      Not harvested: the defeat of Set in the legend of the winged disk
+      (vol. 1 pp. 477–485) and his hunting of Isis with the scorpions (vol.
+      2 pp. 205–206), which legends-of-the-gods has; Plutarch's chapters
+      quoted in vol. 2 pp. 246–248 and 252–254 (isis-and-osiris); passages
+      Budge takes from the Book of the Dead, vol. 2 pp. 245–246
+      (book-of-the-dead)
+coverage: partial
+unread: >-
+  The hits outside the pages named under search, chiefly in vol. 1 pp.
+  160–260 (the Tuat) and 361–399 and in the lists of vol. 2 pp. 284–345.
+
+passages:
+  - id: n1
+    work: vol-2
+    passage: "p. 243"
+    volume: gods-of-the-egyptians-2
+    pages: [343]
+    topics: [names, domains]
+    says: >-
+      The meaning of the name Set is not easy to settle. Horus means he who
+      is above, and by analogy Set ought to mean something like he who is
+      below; Brugsch compares two Coptic words, above and below.
+    quotes:
+      - text: "The signification of the name of Set is not easy to determine"
+        page: 343
+      - text: "ought to mean something like \" he who is below"
+        page: 343
+    names: [Set, Heru, Horus]
+    note: >-
+      A guess by analogy, which Budge gives as such; if used, as his
+      opinion.
+
+  - id: n2
+    work: vol-2
+    passage: "p. 250"
+    volume: gods-of-the-egyptians-2
+    pages: [352]
+    topics: [names, worship, domains]
+    says: >-
+      At Kom Ombo and in the south Set was commonly called Nubti or
+      Set-Nubti, in the North and South both Nubti and Sutekh. In the Delta
+      he was given all the attributes of the Semitic god Baal.
+    quotes:
+      - text: "a common name of Set was Nubti"
+        page: 352
+      - text: "Set was called both Nubti and Sutekh"
+        page: 352
+      - text: "with all the attributes of the Semitic god Baal"
+        page: 352
+    names: [Set, Nubti, Set-Nubti, Sutekh, Baal, Bar]
+
+  - id: n3
+    work: vol-2
+    passage: "p. 241"
+    volume: gods-of-the-egyptians-2
+    pages: [339]
+    topics: [names, parents, siblings, consorts, children]
+    says: >-
+      In the system of Heliopolis Set was the son of Seb and Nut, the
+      brother of Osiris, Isis and Nephthys, the husband of Nephthys and the
+      father of Anubis. Plutarch calls him Seth, and in late times he was
+      identified with Typhon.
+    quotes:
+      - text: "the son of Seb and Nut, the brother of Osiris, Isis, and Nephthys, the husband of Nephthys, and the father of Anubis"
+        page: 339
+      - text: "the god who was identified with Typhon in late times"
+        page: 339
+    names: [Set, Seb, Nut, Osiris, Isis, Nephthys, Anubis, Typhon]
+    note: >-
+      Others make Osiris the father of Anubis (pp. 254 and 261). The Greek
+      form of the name is spoiled in the stored text; the form Seth is
+      Budge's on p. 247.
+
+  - id: n4
+    work: vol-2
+    passage: "p. 247"
+    volume: gods-of-the-egyptians-2
+    pages: [347]
+    topics: [names]
+    says: >-
+      Smy, a name of Typhon that Plutarch gives, is the Egyptian Smai, the
+      well-known name of Set as the Arch-Fiend. His companions were called
+      Smaiu.
+    quotes:
+      - text: "the well-known Egyptian name for Set as the Arch-Fiend"
+        page: 347
+      - text: "The associates of Set were called Smaiu"
+        page: 347
+    names: [Set, Smai, Smy, Smaiu, Baba, Typhon]
+
+  - id: n5
+    work: vol-2
+    passage: "p. 256"
+    volume: gods-of-the-egyptians-2
+    pages: [360]
+    topics: [names, consorts]
+    says: >-
+      Set-Nubti, the husband of Nephthys, shares with her the title
+      Urt-hekau, mighty one of words of power, and is called the great one
+      of two-fold strength.
+    quotes:
+      - text: "was as much a title of the goddess as of her husband, Set-Nubti, the great one of two-fold strength"
+        page: 360
+    names: [Set-Nubti, Nephthys, Urt-hekau]
+
+  - id: d1
+    work: vol-2
+    passage: "p. 243"
+    volume: gods-of-the-egyptians-2
+    pages: [343]
+    topics: [domains, symbols]
+    says: >-
+      The sign that ends the name of Set is either a stone or the figure of
+      an animal. The stone shows that he stood for the stony or desert land
+      and the regions of death.
+    quotes:
+      - text: "the god was the personification of the stony or desert land and the regions of death"
+        page: 343
+      - text: "has for its determinative either a stone"
+        page: 343
+    names: [Set]
+
+  - id: d2
+    work: vol-2
+    passage: "p. 242–243"
+    volume: gods-of-the-egyptians-2
+    pages: [340, 343]
+    topics: [domains, appearance]
+    says: >-
+      Heru-ur was the god of the sky by day and Set the god of the sky by
+      night. The two are shown as one double god with the head of Horus and
+      the head of Set on one body.
+    quotes:
+      - text: "Heru-ur, as we have already seen, was the god of the sky by day, and Set was the god of the sky by night"
+        page: 340
+      - text: "the head of Heru-ur and the head of Set are seen upon one body"
+        page: 343
+    names: [Heru-ur, Set]
+    note: >-
+      Heru-ur is Horus the Elder.
+
+  - id: d3
+    work: vol-2
+    passage: "p. 244"
+    volume: gods-of-the-egyptians-2
+    pages: [344]
+    topics: [domains]
+    says: >-
+      According to Brugsch Set was held to steal the light from Horus or Ra
+      and to cause clouds, mist, rain, thunder and lightning, hurricanes,
+      earthquakes and eclipses, everything that goes against the order of
+      nature. In moral terms he stood for sin and evil.
+    quotes:
+      - text: "it was declared that he stole the light from Horus or Ra"
+        page: 344
+      - text: "the cause of clouds, mist, rain, thunder and lightning, hurricanes and storms, earthquakes and eclipses"
+        page: 344
+      - text: "he was the personification of sin and evil"
+        page: 344
+    names: [Set, Horus, Ra]
+    note: >-
+      Budge follows Brugsch (Religion, p. 703); no Egyptian text is named.
+
+  - id: d4
+    work: vol-2
+    passage: "p. 122"
+    volume: gods-of-the-egyptians-2
+    pages: [194]
+    topics: [domains]
+    says: >-
+      Set was the natural opponent of Osiris. He stood for death and
+      destruction and was above all others the god of the desert.
+    quotes:
+      - text: "The natural opponent of Osiris was Set"
+        page: 194
+      - text: "who was the god par excellence of the desert"
+        page: 194
+    names: [Set, Osiris]
+    note: >-
+      Part of a passage in which Budge argues that Osiris was a water-god.
+
+  - id: d5
+    work: vol-2
+    passage: "p. 241"
+    volume: gods-of-the-egyptians-2
+    pages: [339]
+    topics: [domains, other]
+    says: >-
+      In the Pyramid Texts Set always appears close to Horus and as a friend
+      and helper of the dead.
+    quotes:
+      - text: "In the Pyramid Texts we find Set associated very closely with Horus"
+        page: 339
+      - text: "a god who is a friend and helper of the dead"
+        page: 339
+    names: [Set, Horus]
+
+  - id: a1
+    work: vol-2
+    passage: "p. 243"
+    volume: gods-of-the-egyptians-2
+    pages: [343]
+    topics: [appearance, symbols]
+    says: >-
+      The animal in which Set was thought to live has not been identified.
+      The pictures show it with a head something like a camel's, curious
+      pricked ears and a straight tail split at the end.
+    quotes:
+      - text: "with a head something like that of a camel, with curious, pricked ears, and a straight tail, bifurcated at the end"
+        page: 343
+      - text: "the animal has not yet been identified"
+        page: 343
+    names: [Set]
+    note: >-
+      That it was a night animal of the desert, hunted until it died out, is
+      Budge's guess (same page) and is left out.
+
+  - id: a2
+    work: vol-2
+    passage: "p. 247"
+    volume: gods-of-the-egyptians-2
+    pages: [347]
+    topics: [appearance, symbols]
+    says: >-
+      Set is also shown as a man with a beard and a tail, holding the usual
+      signs of a god. In one such picture he is called mighty one of
+      two-fold strength and Nephthys is with him.
+    quotes:
+      - text: "he is represented in the form of a man, wearing a beard and a tail, and holding the usual symbols of divinity"
+        page: 347
+    names: [Set, Nephthys]
+
+  - id: a3
+    work: vol-2
+    passage: "p. 250"
+    volume: gods-of-the-egyptians-2
+    pages: [352]
+    topics: [appearance, names]
+    says: >-
+      As Nubti or Set-Nubti he is usually shown with one body and two heads,
+      a hawk's and that of the Set animal.
+    quotes:
+      - text: "represented with one body and two heads, one being that of a hawk, and the other that of the remarkable animal which was the symbol of the god"
+        page: 352
+    names: [Set-Nubti]
+
+  - id: a4
+    work: vol-2
+    passage: "p. 251"
+    volume: gods-of-the-egyptians-2
+    pages: [353]
+    topics: [appearance, worship]
+    says: >-
+      A bronze pendant of Set in the British Museum, once plated with gold,
+      shows him upright with the double crown of the South and the North and
+      a uraeus. It was found bent double, probably by someone who hated the
+      god.
+    quotes:
+      - text: "the god stands upright and wears the double crown of the South and the North and a uraeus"
+        page: 353
+      - text: "When found the figure was bent double"
+        page: 353
+    names: [Set]
+    note: >-
+      Budge puts it 'probably' in the Twentieth Dynasty; that hatred bent it
+      is his guess.
+
+  - id: s1
+    work: vol-2
+    passage: "p. 247"
+    volume: gods-of-the-egyptians-2
+    pages: [347]
+    topics: [symbols]
+    says: >-
+      Animals that lived in or near water were taken as signs of Set and as
+      his dwelling: the serpent Apep, the hippopotamus, the crocodile, the
+      pig, the turtle, the ass, and the fabulous Akhekh, an antelope with a
+      bird's head and wings. Red or reddish-brown animals and even
+      red-haired men were thought to be under his influence.
+    quotes:
+      - text: "the hippopotamus, the crocodile, the pig, the turtle, the ass"
+        page: 347
+      - text: "animals with red, or reddish-brown"
+        page: 347
+      - text: "even red-haired men were supposed to be especially"
+        page: 347
+    names: [Set, Apep, Akhekh]
+
+  - id: s2
+    work: vol-2
+    passage: "p. 368"
+    volume: gods-of-the-egyptians-2
+    pages: [484]
+    topics: [symbols]
+    says: >-
+      The pig had a name for evil in Egypt, and the Egyptians always
+      connected it with Set.
+    quotes:
+      - text: "the Egyptians always associated the animal with Set or Typhon"
+        page: 484
+    names: [Set, Typhon]
+    note: >-
+      Budge gives the reason from the Book of the Dead, chapter 112: Set in
+      the form of a black pig hurt the eye of Horus.
+
+  - id: s3
+    work: vol-2
+    passage: "p. 254"
+    volume: gods-of-the-egyptians-2
+    pages: [356]
+    topics: [appearance, symbols]
+    says: >-
+      A figure from a Demotic papyrus at Leyden shows Set with the head of
+      an ass and his name written on his breast.
+    quotes:
+      - text: "the head of an ass ; on his breast, which is that of a man, is inscribed the name"
+        page: 356
+    names: [Set]
+    note: >-
+      Late times. The god's name in this sentence stands just before the
+      quote ('the figure of Set').
+
+  - id: s4
+    work: vol-2
+    passage: "p. 249–250"
+    volume: gods-of-the-egyptians-2
+    pages: [351, 352]
+    topics: [symbols, domains]
+    says: >-
+      The kingdom of Set was in the northern sky, in the constellation of
+      the Thigh, which is taken to be the Great Bear. The hippopotamus
+      goddess Reret was believed to keep him there on a chain.
+    quotes:
+      - text: "The kingdom of Set was supposed to be placed in the northern sky, and his abode was one of the stars"
+        page: 351
+      - text: "which has been identified with the Great Bear"
+        page: 351
+      - text: "this power of darkness securely fettered by a chain"
+        page: 351
+      - text: "Meskheti is the Thigh of Set"
+        page: 352
+    names: [Set, Reret, Khepesh]
+    note: >-
+      The last quote is from an Egyptian text that Budge takes from
+      Brugsch's Thesaurus.
+
+  - id: m1
+    work: vol-2
+    passage: "p. 241–242"
+    volume: gods-of-the-egyptians-2
+    pages: [339, 340]
+    topics: [myth, domains]
+    story: ladder-to-heaven
+    says: >-
+      Osiris had difficulty in climbing the ladder to the iron floor of
+      heaven and was helped up by Heru-ur and Set, twin gods. The dead man
+      greets it as the ladder of Set and the ladder of Horus; in the text of
+      Unas Horus and Set take the king by the hand and lead him.
+    quotes:
+      - text: "he was finally helped to ascend it by Heru-ur and Set, who were twin gods"
+        page: 339
+      - text: "Ladder of Set ! Stand thou upright"
+        page: 340
+      - text: "Horus and Set take the hand"
+        page: 340
+    names: [Osiris, Heru-ur, Set, Horus, Unas]
+    note: >-
+      Pyramid Texts, Pepi I line 192 and Unas line 493. New story label:
+      ladder-to-heaven.
+
+  - id: m2
+    work: vol-2
+    passage: "p. 242"
+    volume: gods-of-the-egyptians-2
+    pages: [340]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      In other passages Heru-ur and Set are enemies, and only Thoth, who
+      governed their strife, kept one from destroying the other; he was
+      therefore called judge of the two opponent gods.
+    quotes:
+      - text: "the destruction of one god by the other was only prevented by Thoth"
+        page: 340
+      - text: "\"Judge of the two opponent gods,\""
+        page: 340
+    names: [Heru-ur, Set, Thoth]
+    note: >-
+      Horus the Elder, not the son of Isis.
+
+  - id: m3
+    work: vol-2
+    passage: "p. 212"
+    volume: gods-of-the-egyptians-2
+    pages: [304]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Horus and Set fought for three days and three nights, first as men,
+      then as two bears. Horus was winning, but Isis pitied her brother and
+      ordered her son's weapons to fall, and Set was set free.
+    quotes:
+      - text: "For three days and for three nights the fight between them raged, and Horus gained the victory over Set"
+        page: 304
+      - text: "her heart was touched on his account"
+        page: 304
+      - text: "Set was released"
+        page: 304
+    names: [Horus, Set, Isis]
+    note: >-
+      An ancient Egyptian text: the Fourth Sallier Papyrus, told by Budge
+      after Chabas. Horus then cuts off his mother's head (same page).
+
+  - id: m4
+    work: vol-2
+    passage: "p. 244–245"
+    volume: gods-of-the-egyptians-2
+    pages: [344, 345]
+    topics: [myth, symbols]
+    story: horus-and-set
+    says: >-
+      Budge tells four forms of the fight: Horus the Elder against Set; Ra
+      against Set, who as the serpent Apep tries every day to keep the sun
+      from rising and is burnt up by Ra; Osiris against Set, who kills his
+      brother; and Horus, son of Isis, against Set.
+    quotes:
+      - text: "The form which Set assumed on these occasions was that of a monster serpent"
+        page: 345
+      - text: "The name of the serpent was Apep"
+        page: 345
+      - text: "Apep was shrivelled and burnt up by Ra"
+        page: 345
+      - text: "Set slew his brother and persecuted his widow and child"
+        page: 345
+    names: [Heru-ur, Set, Ra, Apep, Osiris, Horus]
+    note: >-
+      Budge's ordering of the texts. That Apep is a form of Set is his
+      statement; in many texts Apep is an enemy of his own.
+
+  - id: m5
+    work: vol-2
+    passage: "p. 59"
+    volume: gods-of-the-egyptians-2
+    pages: [105]
+    topics: [myth, variant]
+    story: horus-and-set
+    says: >-
+      After Horus had beaten and badly wounded him, Set came back to
+      Henen-su. Osiris was believed to have taken a spade and covered the
+      blood of Set and his fiends with earth, and to have buried those whom
+      Horus had killed.
+    quotes:
+      - text: "To this place also returned Set after his defeat by Horus"
+        page: 105
+      - text: "Osiris was believed to have taken a spade and covered over with earth the blood"
+        page: 105
+    names: [Set, Horus, Osiris]
+    note: >-
+      Budge follows Naville on Heracleopolis. Here Osiris is present after
+      the victory, which other accounts put after his death.
+
+  - id: m6
+    work: vol-2
+    passage: "p. 31–32"
+    volume: gods-of-the-egyptians-2
+    pages: [61, 62]
+    topics: [myth, domains]
+    story: division-of-egypt
+    says: >-
+      A text says that when Horus and Set divided the country they stood one
+      on each side of the boundary and agreed on it; the district of An was
+      the neutral border between the South and the North.
+    quotes:
+      - text: "formed the neutral border between the South and the North"
+        page: 61
+      - text: "When Horus and Set were dividing"
+        page: 61
+      - text: "boundary and the other on the other, and they agreed that the"
+        page: 61
+    names: [Horus, Set]
+    note: >-
+      An Egyptian text quoted by Brugsch; Budge does not name it. The
+      sentence ends on p. 32. New story label: division-of-egypt.
+
+  - id: f1
+    work: vol-2
+    passage: "p. 85–86"
+    volume: gods-of-the-egyptians-2
+    pages: [135, 136]
+    topics: [siblings, other]
+    says: >-
+      In the pyramid text of Pepi II Set is one of the Great Company of the
+      gods in Annu (Heliopolis): Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis,
+      Set and Nephthys, the offspring of Tem.
+    quotes:
+      - text: "the gods who are declared to form \" the Great Company of the gods who are in Annu\" are: — 1. Tem. 2. Shu. 3. Tefnut. 4. Seb. 5. Nut. 6. Osiris. 7. Isis. 8. Set"
+        page: 135
+      - text: "they are called the \" offspring of Tern"
+        page: 136
+    names: [Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Set, Nephthys]
+    note: >-
+      Pyramid Texts, Pepi II line 665.
+
+  - id: f2
+    work: vol-1
+    passage: "p. 114–115"
+    volume: gods-of-the-egyptians-1
+    pages: [141, 142]
+    topics: [consorts, children, worship]
+    says: >-
+      Triads like that of Set, Nephthys and Anubis were worshipped in
+      several places in Egypt.
+    quotes:
+      - text: "and triads like Osiris, Isis, and Horus"
+        page: 141
+      - text: "and Anubis"
+        page: 141
+      - text: "shipped in several places in Egypt"
+        page: 142
+    names: [Set, Nephthys, Anubis]
+    note: >-
+      The names of the second triad stand between hieroglyphs in the stored
+      text: 'and Set, Nephthys, and Anubis'.
+
+  - id: b1
+    work: vol-2
+    passage: "p. 109"
+    volume: gods-of-the-egyptians-2
+    pages: [175]
+    topics: [birth, siblings, festivals, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      The five children of Nut were born on the five days over the year; Set
+      was born on the third, an unlucky day.
+    quotes:
+      - text: "her five children, i.e., Osiris, Horus, Set, Isis, and Nephthys, were born on the five epagomenal days of the year"
+        page: 175
+      - text: "The first, third, and fifth of the epagomenal days were unlucky"
+        page: 175
+    names: [Nut, Osiris, Horus, Set, Isis, Nephthys]
+    note: >-
+      That the third day is Set's stands in the same sentence, broken up by
+      hieroglyphs.
+
+  - id: w1
+    work: vol-2
+    passage: "p. 243–244"
+    volume: gods-of-the-egyptians-2
+    pages: [343, 344]
+    topics: [worship, domains]
+    says: >-
+      Set was god of the South, as Heru-ur was god of the North, and both
+      took part in the crowning of kings. A relief at Thebes shows Horus and
+      Set pouring life over the head of Seti I; in another scene they put
+      the double crown on Rameses II and Set says that he fixes the crown on
+      his head and gives him life, strength and health.
+    quotes:
+      - text: "the god Set became, in consequence, the god of the South"
+        page: 343
+      - text: "represents Horus and Set standing one on each side of Seti"
+        page: 343
+      - text: "I stablish the"
+        page: 344
+      - text: "I will give thee all life, and strength, and health"
+        page: 344
+    names: [Set, Heru-ur, Horus, Seti I, Rameses II]
+
+  - id: w2
+    work: vol-2
+    passage: "p. 244"
+    volume: gods-of-the-egyptians-2
+    pages: [344]
+    topics: [worship, other]
+    says: >-
+      In another scene Set teaches King Thothmes III to use the bow.
+    quotes:
+      - text: "we find Set teaching Thothmes III. the use of the bow"
+        page: 344
+    names: [Set, Thothmes III]
+    note: >-
+      Horus teaches him another weapon in the same scene.
+
+  - id: w3
+    work: vol-2
+    passage: "p. 250–251"
+    volume: gods-of-the-egyptians-2
+    pages: [352, 353]
+    topics: [worship]
+    says: >-
+      The worship of Set was widespread in early times and flourished until
+      between the Twelfth and Eighteenth Dynasties. Then the Egyptians began
+      to hate him, for the Hyksos, foreign rulers of the north, had taken
+      him as their own; their king Apepa made him the greatest of his gods
+      at Avaris.
+    quotes:
+      - text: "the Egyptians began to show the greatest detestation for him"
+        page: 352
+      - text: "Apepa made him to be the greatest of all the gods of his dominions"
+        page: 353
+    names: [Set, Apepa]
+    note: >-
+      Budge gives the link with the Hyksos as the reason ('it appears').
+
+  - id: w4
+    work: vol-2
+    passage: "p. 251"
+    volume: gods-of-the-egyptians-2
+    pages: [353]
+    topics: [worship, names]
+    says: >-
+      The worship of Set was revived in the Nineteenth Dynasty, when two
+      kings bore the name Seti after him and had him shown crowning the
+      king. After that his name appears in no royal name and his evil fame
+      grew.
+    quotes:
+      - text: "the cult of Set appears to have been revived under the XlXth Dynasty"
+        page: 353
+      - text: "the figure of Set appears in no cartouche, and his evil reputation increased"
+        page: 353
+    names: [Set, Seti]
+
+  - id: w5
+    work: vol-2
+    passage: "p. 251"
+    volume: gods-of-the-egyptians-2
+    pages: [353]
+    topics: [worship]
+    says: >-
+      In Middle Egypt the centre of the worship of Set was Oxyrhynchus; in
+      the Delta it was Het-uart, or Avaris.
+    quotes:
+      - text: "commonly known as Oxyrhynchus"
+        page: 353
+      - text: "In the Delta the centre of his worship was the famous city Het-uart, or Avaris"
+        page: 353
+    names: [Set]
+
+  - id: w6
+    work: vol-2
+    passage: "p. 248"
+    volume: gods-of-the-egyptians-2
+    pages: [348]
+    topics: [worship, festivals]
+    says: >-
+      At the seasons when his influence was thought strongest offerings were
+      made to Set. To keep him from the full moon of the month Pachons an
+      antelope was sacrificed and a black pig cut up on an altar of sand by
+      the river; on the 26th of Choiak, at the winter solstice, an ass was
+      killed and a model of the serpent-fiend hacked to pieces.
+    quotes:
+      - text: "in order to drive away Set from attacking the full moon of the month Pachons an antelope was sacrificed, and a black pig was hacked in pieces"
+        page: 348
+      - text: "an ass was slain, and a model of the serpent-fiend was hewn in pieces"
+        page: 348
+    names: [Set]
+
+silent: []

@@ -33,9 +33,22 @@ const EXPECTED_IDS = [
   "edda-lelewel",
   "saxo",
   "heimskringla",
+  "book-of-the-dead",
+  "book-of-the-dead-renouf",
+  "legends-of-the-gods",
+  "egipt-starozytny",
+  "isis-and-osiris",
+  "golden-ass",
+  "herodotus",
+  "herodot",
+  "diodorus",
   "edition-notes",
   "smith",
   "bulfinch",
+  "gods-of-the-egyptians",
+  "breasted",
+  "mueller",
+  "swiecicki",
   "originals",
   "hyginus",
   "juengere-edda",
@@ -75,9 +88,9 @@ function failsWith(markdown: string, pattern: RegExp): void {
   );
 }
 
-test("the real SOURCES.md has 24 sources with the expected IDs and ranks", () => {
+test("the real SOURCES.md has 37 sources with the expected IDs and ranks", () => {
   const sources = loadSources();
-  assert.equal(sources.length, 24);
+  assert.equal(sources.length, 37);
   assert.deepEqual(
     sources.map((s) => s.id),
     EXPECTED_IDS,
@@ -99,7 +112,7 @@ test("the real SOURCES.md has 24 sources with the expected IDs and ranks", () =>
 test("rankOf gives the rank and rejects an unknown ID", () => {
   assert.equal(rankOf("hesiod"), 1);
   assert.equal(rankOf("poetic-edda"), 14);
-  assert.equal(rankOf("juengere-edda"), 24);
+  assert.equal(rankOf("juengere-edda"), 37);
   assert.ok(
     rankOf("iliad") < rankOf("iliada"),
     "English Iliad outranks the Polish one",
@@ -118,7 +131,7 @@ test("unknownSourceIds names every ID that is not in the list, once", () => {
 
 test('the real "Where to read" table maps scans to sources', () => {
   const file = loadSourcesFile();
-  assert.equal(file.whereToRead.length, 21);
+  assert.equal(file.whereToRead.length, 34);
   const first = file.whereToRead[0];
   assert.deepEqual(first?.ranks, [1, 6]);
   assert.deepEqual(first?.sourceIds, ["hesiod", "homeric-hymns"]);
@@ -144,8 +157,8 @@ test('the real "Where to read" table maps scans to sources', () => {
   assert.deepEqual(scansOf("originals"), []);
   assert.throws(() => scansOf("zeus"), /unknown source ID/);
   const scans = file.whereToRead.flatMap((r) => r.scans);
-  assert.equal(scans.length, 35);
-  assert.equal(scans.filter((s) => s.provider === "polona").length, 10);
+  assert.equal(scans.length, 51);
+  assert.equal(scans.filter((s) => s.provider === "polona").length, 12);
 });
 
 test("a well-formed fixture parses", () => {
@@ -270,7 +283,7 @@ test("list.ts prints every rank and fails on an unknown ID", () => {
   const list = spawnSync(process.execPath, [tool], { encoding: "utf8" });
   assert.equal(list.status, 0, list.stderr);
   const lines = list.stdout.trim().split("\n");
-  assert.equal(lines.length, 24);
+  assert.equal(lines.length, 37);
   EXPECTED_IDS.forEach((id, i) => {
     assert.match(lines[i] ?? "", new RegExp(`^ ?${i + 1}  ${id} `));
   });

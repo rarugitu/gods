@@ -1,0 +1,1023 @@
+# The introduction to Egyptian mythology. The myths come first, then the cities and their teachings; the books and the
+# spelling of the names stand last.
+id: intro-egyptian
+place: pantheon
+pantheon: egyptian
+subject: mythology
+title:
+  en: Egyptian mythology
+  pl: Mitologia egipska
+flags:
+  - note: "The running text has 609 words; the target is 400 to 600, and the other three introductions keep it. With the additions recommended below it would grow. Recommended: leave out dead-6 (the glossary has it), cities-7 and books-4, and shorten names-2 to “Scholars must often put in vowels of their own choice, he adds, and so rarely agree on a spelling.”"
+    by: checker
+    lang: en
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+body:
+  - type: heading
+    text:
+      en: The beginning of the world
+      pl: Początek świata
+  - type: paragraph
+    claims:
+      - id: begin-1
+        text:
+          en: "*The Book of Knowing the Evolutions of Ra*, an Egyptian text, tells of a time without sky or earth."
+          pl: "*Księga poznania przemian Ra*, egipski tekst, opowiada o czasach, gdy nie było ani nieba, ani ziemi."
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 3
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: OF KNOWING THE EVOLUTIONS
+              - text: RA, AND OF
+              - text: heaven) had not come into being, the earth did not
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:84eada9a291f5ce2
+      - id: begin-2
+        text:
+          en: A creator called Neb-er-tcher raises things up out of Nun, the first waters.
+          pl: Stwórca imieniem Neb-er-dżer wydobywa rzeczy z Nuna, czyli z pierwotnych wód.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 3
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: words which the god Neb-er-tcher spake
+              - text: the creator of everything which came into being
+              - text: myself raised them up from out of Nu
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 3
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: The primeval watery mass which was the source and origin of
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8a142cdfaf13da45
+      - id: begin-3
+        text:
+          en: Without help he brings the god Shu and the goddess Tefnut into being.
+          pl: Bez niczyjej pomocy powołuje do istnienia boga Szu i boginię Tefnut.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 3
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: words which the god Neb-er-tcher spake
+              - text: myself the god Shu
+              - text: myself the goddess Tefnut; and there existed no
+          - source: legends-of-the-gods
+            passage: p. 5
+            volume: legends-of-the-gods
+            pages:
+              - 131
+            quotes:
+              - text: other who could work with me
+              - text: issue in the form of the gods Shu and Tefnut.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ab18a5fc1596c492
+      - id: begin-4
+        text:
+          en: When he weeps, men and women spring from his tears.
+          pl: Gdy płacze, z jego łez powstają mężczyźni i kobiety.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 3
+            volume: legends-of-the-gods
+            pages:
+              - 129
+            quotes:
+              - text: words which the god Neb-er-tcher spake
+          - source: legends-of-the-gods
+            passage: p. 5
+            volume: legends-of-the-gods
+            pages:
+              - 131
+            quotes:
+              - text: and I wept over them
+              - text: and men and women sprang into being from
+              - text: the tears which came forth from my
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d86c6a4fae145d53
+      - id: begin-5
+        text:
+          en: The children of Shu and Tefnut are the earth god Geb and the sky goddess Nut.
+          pl: Dziećmi Szu i Tefnut są bóg ziemi Geb i bogini nieba Nut.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 7
+            volume: legends-of-the-gods
+            pages:
+              - 133
+            quotes:
+              - text: Shu and
+              - text: Tefnut brought forth [Seb and] Nut
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xx
+            volume: legends-of-the-gods
+            pages:
+              - 50
+            quotes:
+              - text: their offspring were Keb, the Earth-god, and Nut, the Sky-goddess.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:415e837222bd31cf
+      - id: begin-6
+        text:
+          en: Geb and Nut are the parents of [[osiris|Osiris]], [[isis|Isis]], [[set|Set]] and [[nephthys|Nephthys]].
+          pl: Geb i Nut są rodzicami [[osiris|Ozyrysa]], [[isis|Izydy]], [[set|Seta]] i [[nephthys|Neftydy]].
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 7
+            volume: legends-of-the-gods
+            pages:
+              - 133
+            quotes:
+              - text: and Seb and
+              - text: Nut brought forth Osiris, and Heru-khent-an-maati
+              - text: and Set, and [sis, and Nephthys at one birth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:458627edb59db29f
+  - type: heading
+    text:
+      en: Ra and his boat
+      pl: Ra i jego barka
+  - type: paragraph
+    claims:
+      - id: ra-1
+        text:
+          en: The sun god [[ra|Ra]] is king of gods and human beings in the legend *The Destruction of Mankind*.
+          pl: W legendzie *Zagłada ludzkości* bóg słońca [[ra|Ra]] jest królem bogów i ludzi.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 15
+            volume: legends-of-the-gods
+            pages:
+              - 141
+            quotes:
+              - text: OF MANKIND,
+              - text: "[Here is the story of Ra,]"
+              - text: sovereignty over men and women, and gods, and
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xxiv
+            volume: legends-of-the-gods
+            pages:
+              - 54
+            quotes:
+              - text: Ra, the Sun-god
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0bd9eb786f02089f
+      - id: ra-2
+        text:
+          en: His Eye goes out as the goddess [[hathor|Hathor]] against people who revile him and kills men and women.
+          pl: Jego Oko wyrusza jako bogini [[hathor|Hathor]] przeciw ludziom, którzy złorzeczą Ra, i zabija mężczyzn i kobiety.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 19
+            volume: legends-of-the-gods
+            pages:
+              - 145
+            quotes:
+              - text: Let thine Eye go forth
+              - text: and let it destroy for thee those who revile thee
+              - text: journeyeth in the form of Hathor
+              - text: this goddess went forth and slew the men and the
+              - text: of Ra said, “I myself will be master over them as
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3147ea25de292dc3
+        flags:
+          - note: "The story stops in the middle: a newcomer is left with the killing, while the legend goes on to save mankind. Recommended: add a sentence after this one, “With beer that makes her drunk Ra saves the others.”, citing legends-of-the-gods p. 21 (scan page 147: “against her.”, “poured out these vases of beer”) and p. 23 (scan page 149: “she became drunk, and she gave no”, “further attention to men and women”)."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: ra-7
+        text:
+          en: "As the scholar Budge reads it, Ra saves the others with beer that makes Hathor drunk."
+          pl: Uczony Budge rozumie ten tekst tak, że Ra ratuje pozostałych piwem, którym Hathor się upija.
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 21"
+            volume: legends-of-the-gods
+            pages:
+              - 147
+            quotes:
+              - text: "the Majesty of Ra said, “It is good, it is"
+              - text: "against her."
+              - text: "poured out these vases of beer"
+          - source: legends-of-the-gods
+            passage: "p. 23"
+            volume: legends-of-the-gods
+            pages:
+              - 149
+            quotes:
+              - text: "she became drunk, and she gave no further attention to men and women"
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. xxvii"
+            volume: legends-of-the-gods
+            pages:
+              - 57
+            quotes:
+              - text: "when Hathor came she saw the"
+              - text: "paid no further attention"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0a8834a097c5c7fd
+      - id: ra-3
+        text:
+          en: In the *Book of the Dead*, a collection of texts for the dead, Ra crosses the sky in a boat.
+          pl: W *Księdze Umarłych*, zbiorze tekstów dla zmarłych, Ra przemierza niebo w barce.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 8
+            volume: book-of-the-dead-1
+            pages:
+              - 116
+            quotes:
+              - text: Thou passest over
+              - text: the height of heaven
+              - text: The Sektet boat draweth on, and [Ra]
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. i
+            volume: book-of-the-dead-1
+            pages:
+              - 13
+            quotes:
+              - text: translations of the Egyptian hymns and religious texts
+              - text: in order to ensure the well-being of their dead in the world beyond the grave
+              - text: are generally known as the Theban Recension of the Book of the Dead
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a2b7dfd98a4b3939
+      - id: ra-4
+        text:
+          en: In its bow stands the god [[thoth|Thoth]], to destroy Ra’s foes.
+          pl: Na jej dziobie stoi bóg [[thoth|Thot]], by niszczyć wrogów Ra.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 15 p. 71
+            volume: book-of-the-dead-1
+            pages:
+              - 179
+            quotes:
+              - text: A Hymn or Praise To RA WHEN HE
+          - source: book-of-the-dead
+            work: chapters
+            passage: 15 p. 72
+            volume: book-of-the-dead-1
+            pages:
+              - 180
+            quotes:
+              - text: Thoth is stablished in the bows of thy boat to destroy
+              - text: utterly all thy foes.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d93018305c8e7d3e
+      - id: ra-5
+        text:
+          en: One of these is the serpent [[glossary:apep|Apep]].
+          pl: Jednym z nich jest wąż [[glossary:apep|Apop]].
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 39 p. 168
+            volume: book-of-the-dead-1
+            pages:
+              - 276
+            quotes:
+              - text: depart, O Apep, thou Enemy of Ra!
+          - source: legends-of-the-gods
+            passage: p. 143
+            volume: legends-of-the-gods
+            pages:
+              - 269
+            quotes:
+              - text: Apep, thou enemy of Ra, thou winding serpent
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:947ce7d77645820f
+      - id: ra-6
+        text:
+          en: "At night, Budge writes, Ra passes through the underworld."
+          pl: Nocą, pisze Budge, Ra przechodzi przez świat podziemny.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 323
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 352
+            quotes:
+              - text: In passing through the Tuat, or underworld, at night Ra was supposed
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e5f2686e3879b089
+  - type: heading
+    text:
+      en: Osiris and his family
+      pl: Ozyrys i jego rodzina
+  - type: paragraph
+    claims:
+      - id: osiris-1
+        text:
+          en: Plutarch, a Greek writer, tells how King Osiris gives the Egyptians laws.
+          pl: Grecki pisarz Plutarch opowiada, jak król Ozyrys nadaje Egipcjanom prawa.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: when Osiris was king, he straightway set free the Egyptians from a life
+              - text: and laying down laws
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:08c57d038e4d9019
+      - id: osiris-2
+        text:
+          en: "Set, the king’s brother, tricks him into lying in a chest; others shut the lid."
+          pl: Set, brat króla, podstępem skłania go, by położył się w skrzyni, a inni zamykają wieko.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 303
+              - 304
+            quotes:
+              - text: "he made with art a wile for him"
+                page: 303
+              - text: "Typhon, in sport, promised to give the chest to him who could make himself exactly equal to it by laying himself down in it."
+                page: 304
+              - text: "Osiris stepped in and laid himself down"
+                page: 304
+              - text: "on the lid, and, after some [of them] had closed it down"
+                page: 304
+          - source: diodorus
+            passage: "1 p. 27"
+            volume: diodorus-1
+            pages:
+              - 30
+            quotes:
+              - text: "was murdered by his wicked brother Typhon"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3a3aa9c3ccb907b0
+        flags:
+          - note: "The page never says that Osiris dies; the first word of it is “murdered” in books-1. Recommended: two sentences. “Set, the king’s brother, tricks him into lying down in a chest; others shut the lid.”, citing isis-and-osiris 13 (with the quote “on the lid, and, after some [of them] had closed it down”, scan page 304), then diodorus 1 p. 27; and “Later Set finds the dead body and tears it to pieces.”, citing isis-and-osiris 18, then diodorus 1 p. 27 (“he mangled his dead body”)."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: osiris-8
+        text:
+          en: "Later Set finds the dead body and tears it to pieces."
+          pl: Później Set znajduje martwe ciało i rozrywa je na części.
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 310
+            quotes:
+              - text: "Typhon, taking"
+              - text: "came upon it"
+              - text: "recognising the body, tore it into fourteen pieces"
+          - source: diodorus
+            passage: "1 p. 27"
+            volume: diodorus-1
+            pages:
+              - 30
+            quotes:
+              - text: "was murdered by his wicked brother Typhon"
+              - text: "he mangled his dead body"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c202c6d3d933a598
+      - id: osiris-3
+        text:
+          en: In an Egyptian hymn Isis, the sister and wife of Osiris, searches until she finds him.
+          pl: W egipskim hymnie Izyda, siostra i żona Ozyrysa, szuka go tak długo, aż go znajduje.
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 97"
+            volume: legends-of-the-gods
+            pages:
+              - 223
+            quotes:
+              - text: "A HYMN TO OSIRIS"
+              - text: "Homage to thee, Osiris"
+          - source: legends-of-the-gods
+            passage: p. 103
+            volume: legends-of-the-gods
+            pages:
+              - 229
+            quotes:
+              - text: Thy sister [Isis] acted as a protectress to thee.
+              - text: seeking for him untiringly
+          - source: legends-of-the-gods
+            passage: p. 105
+            volume: legends-of-the-gods
+            pages:
+              - 231
+            quotes:
+              - text: until she had found him
+              - text: Horus, the son of Osiris
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 17
+            volume: book-of-the-dead-1
+            pages:
+              - 125
+            quotes:
+              - text: The daughter of Seb and Nut, the wife of Osiris, and the mother of Horus.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:84abd638778977ff
+      - id: osiris-4
+        text:
+          en: By him she has a son, [[horus|Horus]], and brings him up in secret.
+          pl: Izyda ma z nim syna, [[horus|Horusa]], którego wychowuje w ukryciu.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 105
+            volume: legends-of-the-gods
+            pages:
+              - 231
+            quotes:
+              - text: she drew from him his essence, and she made therefrom an heir
+              - text: She suckled the child in solitariness and none knew where his place was
+              - text: Horus, the son of Osiris
+              - text: the son of Isis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1d634ef9649f47f6
+      - id: osiris-5
+        text:
+          en: "In the [[glossary:pyramid-texts|Pyramid Texts]], quoted by the scholar Breasted, Nephthys and Isis mourn their brother Osiris."
+          pl: W [[glossary:pyramid-texts|Tekstach Piramid]], które przytacza uczony Breasted, Neftyda i Izyda opłakują swojego brata Ozyrysa.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: Nephthys frequently accompanies her sister in the long search
+              - text: they come embracing their brother, Osiris
+              - text: Weep for thy brother, Isis! Weep for thy brother, Nephthys!
+              - text: Pyr. §§ 1280-2
+          - source: breasted
+            passage: p. 85
+            volume: breasted
+            pages:
+              - 109
+            quotes:
+              - text: they occupy the walls of the passages, galleries, and chambers in five of the pyramids of Sakkara
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:25fecdf6f0446c63
+        flags:
+          - note: "“five pyramids, where Nephthys and Isis mourn” can be read as if the goddesses mourned inside the pyramids. Recommended: “In the [[glossary:pyramid-texts|Pyramid Texts]], quoted by the scholar Breasted, Nephthys and Isis mourn their brother Osiris.” The glossary entry tells of the five pyramids. Both citations stay."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: osiris-6
+        text:
+          en: Horus loses an [[glossary:eye-of-horus|eye]] in battle with Set, Breasted adds, but Set is overthrown and Thoth heals it.
+          pl: W walce z Setem Horus traci [[glossary:eye-of-horus|oko]], dodaje Breasted, ale Set zostaje pokonany, a Thot je uzdrawia.
+        cites:
+          - source: breasted
+            passage: p. 31
+            volume: breasted
+            pages:
+              - 55
+            quotes:
+              - text: The battle of Horus with Set
+              - text: lost his eye at the hands of his father's enemy
+              - text: When Set was overthrown, and it was finally recovered by Thoth, this wise god spat upon the wound and healed it.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0685ba638a482b55
+      - id: osiris-7
+        text:
+          en: Herodotus, another Greek writer, names Horus as the last god to be king of Egypt.
+          pl: Inny grecki pisarz, Herodot, wymienia Horusa jako ostatniego boga, który był królem Egiptu.
+        cites:
+          - source: herodotus
+            passage: "2.144"
+            volume: herodotus-1
+            pages:
+              - 197
+              - 198
+            quotes:
+              - text: gods were the rulers in Egypt
+                page: 197
+              - text: the last of them who was king over Egypt was Oros the son
+                page: 197
+              - text: of Osiris, whom the Hellenes call Apollo
+                page: 198
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4b82743828d3f16c
+  - type: heading
+    text:
+      en: The dead and their judgment
+      pl: Zmarli i sąd nad nimi
+  - type: paragraph
+    claims:
+      - id: dead-1
+        text:
+          en: The dead are judged in the presence of Osiris, their king.
+          pl: Zmarłych sądzi się w obecności Ozyrysa, ich króla.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "125 p. 360"
+            volume: book-of-the-dead-2
+            pages:
+              - 156
+            quotes:
+              - text: "ADDRESS TO OSIRIS"
+              - text: "on the day when the lives of men are taken"
+              - text: "into account in the presence of the god Un-nefer"
+          - source: book-of-the-dead
+            work: other-texts
+            passage: "p. 18"
+            volume: book-of-the-dead-1
+            pages:
+              - 126
+            quotes:
+              - text: "Glory be to Osiris Un-nefer"
+          - source: isis-and-osiris
+            passage: "78"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 384
+            quotes:
+              - text: "this God is ruler and king of the dead"
+              - text: "the truly sacred and holy Osiris"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:330da4af04df4b93
+      - id: dead-2
+        text:
+          en: In a picture from the Papyrus of Ani, the heart of the dead scribe Ani is [[glossary:weighing-of-the-heart|weighed]] against a feather.
+          pl: Na ilustracji z Papirusu Aniego [[glossary:weighing-of-the-heart|waży się]] serce zmarłego skryby Aniego, a przeciwwagą jest pióro.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 22
+            volume: book-of-the-dead-1
+            pages:
+              - 130
+            quotes:
+              - text: The Scene of the Weighing of the Heart of the Dead.
+              - text: From the Papyrus of Ani
+              - text: The scribe Ani and his wife Thuthu enter the
+              - text: is to be weighed in the balance against the feather
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:fb0ba52b59df855f
+      - id: dead-3
+        text:
+          en: It is the sign of [[maat|Maat]], the goddess of right and truth.
+          pl: Pióro jest znakiem [[maat|Maat]], bogini prawości i prawdy.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 22
+            volume: book-of-the-dead-1
+            pages:
+              - 130
+            quotes:
+              - text: against the feather, emblematical of Right and Truth
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 4
+            volume: book-of-the-dead-1
+            pages:
+              - 112
+            quotes:
+              - text: and the goddess Maat
+              - text: and of moral rectitude, and of right and truth. Her emblem is the feather
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:695a1439a16242c5
+      - id: dead-4
+        text:
+          en: "[[anubis|Anubis]], the jackal-headed god, tests the balance, and Thoth is there to record the result."
+          pl: "[[anubis|Anubis]], bóg z głową szakala, sprawdza wagę, a Thot stoi obok, by zapisać wynik."
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 25
+            volume: book-of-the-dead-1
+            pages:
+              - 133
+            quotes:
+              - text: the god Anubis, jackal-headed, tests the tongue of the balance
+              - text: stands Thoth, the scribe of the gods
+              - text: with which to record the result of the trial
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9caf95ab66829fde
+      - id: dead-5
+        text:
+          en: The gods find Ani righteous and grant him a home for ever in the Field of Peace.
+          pl: Bogowie uznają Aniego za prawego i przyznają mu wieczny dom na Polu Pokoju.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 26
+            volume: book-of-the-dead-1
+            pages:
+              - 134
+            quotes:
+              - text: The great company of the gods reply to Thoth
+              - text: the scribe Ani victorious, is holy and righteous
+              - text: unto him, together with a homestead for ever in
+              - text: Sekhet-hetepu
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. lxix
+            volume: book-of-the-dead-1
+            pages:
+              - 81
+            quotes:
+              - text: “Fields of Peace,”
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b9180d63d205c716
+  - type: heading
+    text:
+      en: Many cities, many teachings
+      pl: Wiele miast, wiele nauk
+  - type: paragraph
+    claims:
+      - id: cities-1
+        text:
+          en: The religious texts of Egypt, Budge warns, hold beliefs that conflict with one another.
+          pl: Teksty religijne Egiptu, ostrzega Budge, zawierają wierzenia, które są ze sobą sprzeczne.
+        cites:
+          - source: edition-notes
+            work: gods-of-the-egyptians-1
+            passage: p. xii
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 15
+            quotes:
+              - text: A prolonged study of the religious and mythological texts of ancient Egypt
+              - text: the conflicting beliefs and to harmonize the contradictory statements which are found in them
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c4df98bac613540f
+      - id: cities-2
+        text:
+          en: "Some very old cities, he writes, had their own gods, whom priests made the head of the company of gods."
+          pl: Niektóre bardzo stare miasta, pisze, miały własnych bogów, a kapłani stawiali ich na czele zgromadzenia bogów.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 92"
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 119
+            quotes:
+              - text: "certain very ancient cities had their own special gods"
+              - text: "the priests of these and other cities"
+              - text: "its Great company of gods"
+              - text: "they always made the great local god or goddess the head or"
+              - text: "of the company."
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6e63a95078681f2b
+      - id: cities-3
+        text:
+          en: At [[glossary:heliopolis|Heliopolis]], according to Breasted, the old god Atum stood at the head of nine gods, an [[glossary:ennead|ennead]].
+          pl: W [[glossary:heliopolis|Heliopolis]], według Breasteda, dawny bóg Atum stał na czele dziewięciu bogów, czyli [[glossary:ennead|Enneady]].
+        cites:
+          - source: breasted
+            passage: p. 42
+            volume: breasted
+            pages:
+              - 66
+            quotes:
+              - text: theologians of Heliopolis
+              - text: They built up a group
+              - text: of nine gods (commonly called an ennead), headed by the ancient Atum
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3f5afd0144dd519a
+      - id: cities-4
+        text:
+          en: The priests of Memphis, Breasted adds, taught that [[ptah|Ptah]], the craftsman of the gods, had made all gods, even Atum.
+          pl: Kapłani z Memfis, dodaje Breasted, nauczali, że [[ptah|Ptah]], rzemieślnik wśród bogów, stworzył wszystkich bogów, nawet Atuma.
+        cites:
+          - source: breasted
+            passage: p. 43
+            volume: breasted
+            pages:
+              - 67
+            quotes:
+              - text: It was the priests of Ptah, the master craftsman of the gods, whose temple was at Memphis
+          - source: breasted
+            passage: p. 45
+            volume: breasted
+            pages:
+              - 69
+            quotes:
+              - text: fashioned all gods, even Atum and his ennead
+              - text: Then Ptah was satisfied, after he had made all things and every divine word.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8c1e8de9239a1ae6
+      - id: cities-5
+        text:
+          en: Ptah’s wife, Budge writes, is [[sekhmet|Sekhmet]], who has a lioness’s head.
+          pl: Żoną Ptaha, pisze Budge, jest [[sekhmet|Sachmet]], która ma głowę lwicy.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 514
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 629
+            quotes:
+              - text: The principal female counterpart of Ptah was the goddess Sekhet
+              - text: at once his sister and wife
+              - text: a woman with the head of a lioness
+          - source: mueller
+            passage: p. 145
+            volume: mythology-of-all-races-12
+            pages:
+              - 175
+            quotes:
+              - text: Sokhmet and Nefer-tem were
+              - text: associated with him as wife and son
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9a86cb74d0495eb3
+      - id: cities-6
+        text:
+          en: "[[amun|Amun]], a little-known god of Thebes, gained the chief place, Breasted writes, when a family from that city ruled Egypt."
+          pl: "[[amun|Amon]], mało znany bóg Teb, zdobył pierwsze miejsce, pisze Breasted, gdy Egiptem rządziła rodzina z tego miasta."
+        cites:
+          - source: breasted
+            passage: p. 318
+            volume: breasted
+            pages:
+              - 342
+            quotes:
+              - text: Amon, the old obscure local god of Thebes
+              - text: had by this time gained the chief place in the state theology, owing to the supreme position held by the ruling family of his native town in the Empire
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a9f4ff4f1b8a969d
+      - id: cities-8
+        text:
+          en: Men and women sailed together to Bubastis for the festival of its cat goddess, [[bastet|Bastet]], says Herodotus.
+          pl: Mężczyźni i kobiety, mówi Herodot, płynęli razem do Bubastis na święto tamtejszej bogini kotki, [[bastet|Bastet]].
+        cites:
+          - source: herodotus
+            passage: "2.59"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: hold their solemn assemblies
+              - text: Bubastis for Artemis
+          - source: herodotus
+            passage: "2.60"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: they sail men and women together
+              - text: Bubastis they hold festival celebrating great sacrifices
+          - source: mueller
+            passage: p. 150
+            volume: mythology-of-all-races-12
+            pages:
+              - 180
+            quotes:
+              - text: the cat-goddess of Bubastos
+              - text: the Greeks called her Artemis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:be61cf44066b5a30
+  - type: heading
+    text:
+      en: The books and the names
+      pl: Książki i imiona
+  - type: paragraph
+    claims:
+      - id: books-1
+        text:
+          en: No Egyptian text, says Budge, gives a connected account of why Set murdered Osiris and what followed.
+          pl: Żaden egipski tekst, mówi Budge, nie opowiada w sposób ciągły, dlaczego Set zamordował Ozyrysa i co było potem.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxx
+            volume: legends-of-the-gods
+            pages:
+              - 120
+            quotes:
+              - text: Nowhere, however, have we in Egyptian a connected account of the causes which led to the murder by Set of Osiris, or of the subsequent events
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:599c98328fd69a86
+      - id: books-2
+        text:
+          en: "Plutarch’s book *On Isis and Osiris*, he adds, gives the story as learned men of Plutarch’s own day knew it."
+          pl: Książka Plutarcha *O Izydzie i Ozyrysie*, dodaje Budge, podaje tę opowieść tak, jak znali ją uczeni w czasach Plutarcha.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. lxxx"
+            volume: legends-of-the-gods
+            pages:
+              - 120
+            quotes:
+              - text: "Legend of Isis and Osiris as it was known to the learned men of his day"
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 123
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 195
+            quotes:
+              - text: we find nowhere in Egyptian works a connected narrative
+              - text: sufferings and death, and resurrection of Osiris
+              - text: tolerably accurate account of them in Plutarch's De Iside et
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b30a0444ba8cf398
+        flags:
+          - note: "“he adds” joins two books of Budge that judge Plutarch differently. The page cited for books-1 goes on to say that nothing shows that Plutarch knew the details of the original legend; the praise comes from the older book of 1904. Recommended: “Plutarch’s book *On Isis and Osiris*, he adds, gives the story as the learned men of Plutarch’s own day knew it.”, citing edition-notes, legends-of-the-gods p. lxxx first (scan page 120: “Legend of Isis and Osiris as it was known to the”, “learned men of his day”), then gods-of-the-egyptians vol-2 p. 123 for the title of the book."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: books-3
+        text:
+          en: Yet Breasted finds no trace of the chest in Egyptian sources.
+          pl: Breasted nie znajduje jednak w egipskich źródłach śladu skrzyni.
+        cites:
+          - source: breasted
+            passage: p. 25
+            volume: breasted
+            pages:
+              - 49
+            quotes:
+              - text: there is no trace in the Egyptian sources of Plutarch's story of the chest into which the doomed Osiris was lured
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a2311b6959c6de2a
+      - id: names-1
+        text:
+          en: "Egyptian writing shortens most names so much, the scholar Müller explains, that their vowels stay doubtful unless a later tradition gives the sound."
+          pl: Pismo egipskie tak bardzo skraca większość imion, wyjaśnia uczony Müller, że ich samogłoski pozostają niepewne, chyba że brzmienie przekazała późniejsza tradycja.
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: p. 3
+            volume: mythology-of-all-races-12
+            pages:
+              - 29
+            quotes:
+              - text: names, most of which are written in so abbre viated a fashion that their pronunciation, especially in the case of the vowels, always remains dubious unless we have a good later tradition of their sound
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:eea0563cb0331c8f
+        flags:
+          - note: "The guide (section 11) says that row 22 is cited only under Polish quotes; the first draft of this sentence rested on a remark of Śmieszek (egipt-starozytny p. 8). Recommended by the drafter: keep the citation, with his name in the sentence."
+            by: drafter
+            date: 2026-12-25
+            status: resolved
+            answer: "The rule stands: the sentence rests on Müller's preface, p. 3, instead (standing rule of the owner, 2026-12-24)."
+      - id: names-2
+        text:
+          en: "Scholars must often put in vowels of their own choice, he adds, and so rarely agree on a spelling."
+          pl: Uczeni często muszą wstawiać samogłoski według własnego uznania, dodaje Müller, i dlatego rzadko zgadzają się co do pisowni.
+        cites:
+          - source: edition-notes
+            work: mythology-of-all-races-12
+            passage: p. 4
+            volume: mythology-of-all-races-12
+            pages:
+              - 30
+            quotes:
+              - text: in many instances we must make the words pro nounceable by arbitrarily assigning vowel sounds
+              - text: why any two Egyptologists so rarely agree in their transcriptions
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:40b343ebe74e4def
+      - id: names-4
+        text:
+          en: "The original form on a god’s page is Budge’s reading of the hieroglyphs: for Amun, {{egy-Latn|Ȧmen}}."
+          pl: "Forma oryginalna na stronie danego boga to odczytanie hieroglifów według Budge’a: dla Amona {{egy-Latn|Ȧmen}}."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 1"
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 21
+            quotes:
+              - text: "AMEN AND AMEN-RA"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:041b37132d98eaad
+        flags:
+          - note: "The guide (section 12) says that this page explains the original forms on the pages of the gods, and it does not. Recommended: put this in the place of names-3: “The original form on a god’s page is Budge’s reading of the hieroglyphs: for Amun he writes *Ȧmen*.”, citing gods-of-the-egyptians vol-2 p. 1 alone (gods-of-the-egyptians-2, scan page 21: “AMEN AND AMEN-RA”; the page image shows the dot over the A and the hieroglyphs beside the name)."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:4d46cf8b38b902e3f22ec500f601530eeef8eb451900cd53ea561419fdd40382
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:0cb969545e238e3f252beeb71776485000abaf1aaa7421c6cbea2feefd0c8a9b
+    of: sha256:85c7e572e9b0cf1d4715f66d46215dcbc02d7b485912528a4054a65ffcc33625
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:4d46cf8b38b902e3f22ec500f601530eeef8eb451900cd53ea561419fdd40382
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:0cb969545e238e3f252beeb71776485000abaf1aaa7421c6cbea2feefd0c8a9b

@@ -1,0 +1,315 @@
+god: egyptian/maat
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/maat --source
+      gods-of-the-egyptians --content text --count: 162 hits (9 sure, 153 to
+      read): most of them are the word maat, truth or law, not the goddess
+  - how: >-
+      Read whole: vol. 1 pp. 416–420 (her own section), 400–415, 153, 296,
+      323–324; vol. 2 pp. 92, 143–150
+  - how: >-
+      Every other sentence of the running text that has the name was looked
+      at in a list made by script, not on its page
+  - how: >-
+      The confession and the forty-two judges of the Book of the Dead, vol.
+      1 pp. 418–420, are left to book-of-the-dead
+coverage: partial
+unread: >-
+  The hits outside the pages named under search were seen one sentence
+  at a time only.
+
+passages:
+  - id: n1
+    work: vol-1
+    passage: "p. 416–417"
+    volume: gods-of-the-egyptians-1
+    pages: [467, 468]
+    topics: [names, domains]
+    says: >-
+      The word maat first meant what is straight, and perhaps was the name
+      of the tool that kept a craftsman's work straight. It came to mean
+      right, true, real, upright, just, unchangeable.
+    quotes:
+      - text: "is straight,\" and it was"
+        page: 468
+      - text: "right, true, truth, real, genuine, upright, righteous, just, steadfast, unalterable"
+        page: 468
+    names: [Maat]
+    note: >-
+      On p. 416 Budge says that the first idea under the name is unknown.
+
+  - id: d1
+    work: vol-1
+    passage: "p. 417"
+    volume: gods-of-the-egyptians-1
+    pages: [468]
+    topics: [domains]
+    says: >-
+      The goddess Maat stood for the law, order and truth of the world and
+      of morals. With the Sun-god Ra she stood for the regular rising and
+      setting of the sun and its daily course from east to west.
+    quotes:
+      - text: "the personification of physical and moral law, and order and truth"
+        page: 468
+      - text: "the regularity with which he rose and set in the sky"
+        page: 468
+    names: [Maat, Ra]
+
+  - id: d2
+    work: vol-1
+    passage: "p. 417"
+    volume: gods-of-the-egyptians-1
+    pages: [468]
+    topics: [domains, other]
+    says: >-
+      Hymns say that Maat embraces Ra morning and evening, that Thoth and
+      Maat write down his course for every day, that Ra lives by Maat and
+      Amen-Ra rests on Maat.
+    quotes:
+      - text: "have written down thy daily course for thee every day"
+        page: 468
+      - text: "is declared to \"live by Maat"
+        page: 468
+    names: [Maat, Ra, Thoth, Amen-Ra, Osiris]
+    note: >-
+      Budge quotes hymns from papyri of the Book of the Dead.
+
+  - id: d3
+    work: vol-1
+    passage: "p. 417"
+    volume: gods-of-the-egyptians-1
+    pages: [468]
+    topics: [names, other]
+    says: >-
+      It was said that truth is great and mighty and has never been broken
+      since the time of Osiris.
+    quotes:
+      - text: "it hath never been broken since the time of Osiris"
+        page: 468
+    names: [Osiris]
+    note: >-
+      Here maat is the word truth, not the goddess. Budge does not name the
+      text.
+
+  - id: s1
+    work: vol-1
+    passage: "p. 416"
+    volume: gods-of-the-egyptians-1
+    pages: [467]
+    topics: [symbols, appearance]
+    says: >-
+      Her sign is the ostrich feather, which is always on her head-dress and
+      sometimes in her hand. She is a woman, seated or standing, with a
+      sceptre in one hand and the sign of life in the other; in many
+      pictures she has wings on her arms, and in a few a feather in place of
+      a head.
+    quotes:
+      - text: "The type and symbol of this goddess is the ostrich feather"
+        page: 467
+      - text: "she is provided ivith a pair of wings"
+        page: 467
+      - text: "she has the body of a woman with an ostrich feather for a head"
+        page: 467
+    names: [Maat]
+    note: >-
+      Why the feather was chosen is unknown (same page). 'ivith' is an error
+      of the stored text for 'with'.
+
+  - id: c1
+    work: vol-1
+    passage: "p. 416"
+    volume: gods-of-the-egyptians-1
+    pages: [467]
+    topics: [consorts, birth, myth]
+    story: creation
+    says: >-
+      Maat may be regarded as the feminine counterpart of Thoth. She stood
+      with him in the boat of Ra when the Sun-god rose for the first time
+      above the waters of Nu.
+    quotes:
+      - text: "she may be regarded as the feminine counterpart of the god"
+        page: 467
+      - text: "stood with Thoth in the boat of Ra when the Sun-god rose above the waters of the primeval abyss of Nu for the first time"
+        page: 467
+    names: [Maat, Thoth, Ra, Nu]
+    note: >-
+      'Counterpart' is Budge's term; no text is quoted that calls her the
+      wife of Thoth.
+
+  - id: m1
+    work: vol-1
+    passage: "p. 323"
+    volume: gods-of-the-egyptians-1
+    pages: [352]
+    topics: [domains, myth]
+    story: creation
+    says: >-
+      The course of Ra across the sky was thought to have been laid down by
+      Maat at the creation.
+    quotes:
+      - text: "was thought to have been defined at creation by the goddess called Maat"
+        page: 352
+    names: [Ra, Maat]
+
+  - id: p1
+    work: vol-1
+    passage: "p. 418"
+    volume: gods-of-the-egyptians-1
+    pages: [469]
+    topics: [parents, names]
+    says: >-
+      As the one who kept the path of the Sun-god she is called daughter of
+      Ra and eye of Ra.
+    quotes:
+      - text: "Sun-god Maat is said to be the \" daughter of Ra.\""
+        page: 469
+    names: [Maat, Ra]
+    note: >-
+      Further titles in the same sentence, among them lady of heaven and
+      mistress of the Underworld, are spoiled in the stored text.
+
+  - id: d4
+    work: vol-1
+    passage: "p. 418"
+    volume: gods-of-the-egyptians-1
+    pages: [469]
+    topics: [domains, other, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In a double form, Maati, the Maat of the South and of the North, she
+      was the lady of the Judgment Hall and gave every man his due. In some
+      pictures of the weighing of the heart she takes the form of the
+      balance itself.
+    quotes:
+      - text: "she was the lady of the Judgment Hall"
+        page: 469
+      - text: "who awarded to every man his due"
+        page: 469
+      - text: "the form of the Balance itself"
+        page: 469
+    names: [Maat, Maati]
+
+  - id: d5
+    work: vol-1
+    passage: "p. 418"
+    volume: gods-of-the-egyptians-1
+    pages: [469]
+    topics: [other, symbols]
+    says: >-
+      The hall in which Maat sits in double form to hear the confession of
+      the dead has a cornice of uraei and of feathers of Maat.
+    quotes:
+      - text: "The hall in which Maat sat in double form to hear the"
+        page: 469
+      - text: "that the cornice thereof was formed of uraei and of feathers symbolic of Maat"
+        page: 469
+    names: [Maat]
+    note: >-
+      Budge describes pictures of chapter 125 of the Book of the Dead.
+
+  - id: d6
+    work: vol-2
+    passage: "p. 143"
+    volume: gods-of-the-egyptians-2
+    pages: [225]
+    topics: [myth, symbols]
+    story: weighing-of-the-heart
+    says: >-
+      In the judgment the heart of the dead, or the whole body, was weighed
+      against the feather, the sign of maat. Why the feather was chosen
+      cannot be said.
+    quotes:
+      - text: "Why the feather was chosen as the symbol of"
+        page: 225
+      - text: "is to be weighed in the Balance against the feather, emblematic of Right and Truth"
+        page: 225
+    names: [Ani]
+    note: >-
+      The second quote describes the Papyrus of Ani.
+
+  - id: d7
+    work: vol-1
+    passage: "p. 153"
+    volume: gods-of-the-egyptians-1
+    pages: [180]
+    topics: [other, domains]
+    says: >-
+      In the Hall of Maati forty-two assessors sit in place of the gods and
+      the words and deeds of the dead are examined. The great judge is
+      Osiris. Why they are forty-two is unknown; Budge supposes that each
+      stood for a district of Egypt.
+    quotes:
+      - text: "in the Hall of Maati the Forty-Two Assessors are substituted for the gods"
+        page: 180
+      - text: "Why the Assessors were forty-two in number cannot be said"
+        page: 180
+    names: [Osiris, Maati]
+    note: >-
+      The hall bears the name of the two Maats; the explanation is Budge's
+      opinion.
+
+  - id: o1
+    work: vol-1
+    passage: "p. 421"
+    volume: gods-of-the-egyptians-1
+    pages: [476]
+    topics: [other]
+    says: >-
+      Thoth was joined with Maat, the highest idea of the law and order of
+      the world and of morals that the Egyptians knew.
+    quotes:
+      - text: "highest conception"
+        page: 476
+      - text: "physical and moral law and order known to the Egyptians"
+        page: 476
+    names: [Thoth, Maat]
+    note: >-
+      The sentence is spoiled in the stored text by underlining.
+
+  - id: o3
+    work: vol-2
+    passage: "p. 92"
+    volume: gods-of-the-egyptians-2
+    pages: [146]
+    topics: [domains, other]
+    says: >-
+      The Pyramid Texts know two Maat goddesses. When Tefen and Tefnet weigh
+      King Unas the two Maats listen and Shu bears witness.
+    quotes:
+      - text: "Tefen and Tefnet have weighed Unas"
+        page: 146
+      - text: "goddesses have hearkened, and Shu hath borne witness"
+        page: 146
+    names: [Maat, Tefen, Tefnet, Shu, Unas]
+    note: >-
+      Pyramid Texts, Unas line 453.
+
+  - id: o2
+    work: vol-1
+    passage: "p. 502"
+    volume: gods-of-the-egyptians-1
+    pages: [609]
+    topics: [names, symbols, other]
+    says: >-
+      Ptah bears the title lord of Maat, and he stands on a pedestal in the
+      shape of the sign maat.
+    quotes:
+      - text: "especially in respect of his title \" lord of Maat"
+        page: 609
+    names: [Ptah, Maat, Thoth]
+    note: >-
+      The pedestal is on p. 503. Thoth has the same title (p. 401).
+
+silent:
+  - topic: worship
+    how: >-
+      No temple or place of worship of her own is named on the pages read.
+  - topic: festivals
+    how: >-
+      Nothing on the pages read.
+  - topic: children
+    how: >-
+      Nothing on the pages read.

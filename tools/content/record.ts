@@ -1,6 +1,6 @@
 // What tools/content/stamp.ts and tools/content/approve.ts have in common:
 // the arguments, opening one content file with everything it is judged by,
-// and writing one record into it. Not a command of its own.
+// and putting one record into it. Not a command of its own.
 
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";

@@ -12,9 +12,9 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 28 | 72 | `birth`, `worship`, `festivals` |
 | 17 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-24 | full | 4 | 8 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
 | 18 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 2 | 3 | `names`, `domains`, `symbols`, `parents`, `consorts`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
-| 19 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 22 | 34 | `birth`, `worship`, `festivals`, `appearance` |
-| 21 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 9 | 19 | `names`, `symbols`, `siblings`, `birth`, `worship`, `festivals` |
-| 24 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 10 | 22 | `birth`, `worship`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 22 | 34 | `birth`, `worship`, `festivals`, `appearance` |
+| 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 9 | 19 | `names`, `symbols`, `siblings`, `birth`, `worship`, `festivals` |
+| 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 10 | 22 | `birth`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 

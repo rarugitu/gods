@@ -1,0 +1,108 @@
+god: egyptian/ptah
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/ptah --source
+      legends-of-the-gods --content text: 12 hits. All stand in the
+      legends, printed pp. 2–197, and were read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      Eight hits are the words 'Ptah Nefer-hetep' in the title and the
+      running heads of the legend of the Princess of Bekhten (pp.
+      106–119), a misprint for Khensu Nefer-hetep that Budge corrects in
+      his introduction (scan page 86); the god of that legend is Khensu,
+      and nothing of it is recorded here. One hit is a footnote (p. 96)
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: k1
+    passage: "p. 123"
+    volume: legends-of-the-gods
+    pages: [249]
+    topics: [names, children]
+    says: >-
+      The king remembers the priest I-em-hetep, the son of Ptah of his
+      Southern Wall.
+    quotes:
+      - text: "Kher-heb priest I-em-hetep,? the son of “ Ptah of his Southern Wall"
+        page: 249
+    names: [I-em-hetep, Ptah of his Southern Wall]
+    note: >-
+      King Tcheser writes. The text calls I-em-hetep a priest; Budge's
+      footnote (p. 122) says that he was later made a god.
+
+  - id: x1
+    passage: "p. 149"
+    volume: legends-of-the-gods
+    pages: [275]
+    topics: [domains]
+    says: >-
+      In a spell the heart of the bitten Cat is the heart of the god
+      Ptah, who heals her heart of the evil poison in all her limbs.
+    quotes:
+      - text: "thy heart is the heart of the god Ptah, who “healeth 24 thy heart of the evil poison"
+        page: 275
+    names: [Ptah]
+    note: >-
+      The number in the quote is a line number of the Egyptian text.
+
+  - id: x2
+    passage: "p. 177"
+    volume: legends-of-the-gods
+    pages: [303]
+    topics: [other]
+    says: >-
+      Thoth tells Horus that Ptah has balanced his mouth for him on the
+      day of his birth.
+    quotes:
+      - text: "Ptah hath balanced for thee “thy mouth on the day of 148 thy birth"
+        page: 303
+    names: [Ptah, Horus]
+    note: >-
+      Thoth speaks. The number in the quote is a line number of the
+      Egyptian text.
+
+silent:
+  - topic: symbols
+    how: >-
+      No hit names an animal, a plant or an object as his.
+  - topic: parents
+    how: >-
+      No hit names a father or a mother.
+  - topic: siblings
+    how: >-
+      No hit names a brother or a sister.
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: birth
+    how: >-
+      No hit tells of his birth.
+  - topic: myth
+    how: >-
+      No legend of pp. 3–197 tells a story in which Ptah acts.
+  - topic: worship
+    how: >-
+      No hit in the text tells of his temple or cult; that Ptah was
+      worshipped at the White Wall stands only in Budge's footnote on p.
+      96.
+  - topic: festivals
+    how: >-
+      No hit names a festival of his.
+  - topic: appearance
+    how: >-
+      No hit describes him.

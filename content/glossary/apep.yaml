@@ -1,0 +1,90 @@
+id: apep
+kind: being
+term:
+  en: Apep
+  pl: Apop
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: Apep is a serpent without arms or legs and the enemy of the sun god [[egyptian/ra|Ra]].
+      pl: Apop to wąż bez rąk i nóg, wróg boga słońca [[egyptian/ra|Ra]].
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 143
+        volume: legends-of-the-gods
+        pages:
+          - 269
+        quotes:
+          - text: Get thee back, Apep, thou enemy of Ra, thou winding serpent
+          - text: without arms [and] without legs
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xl
+        volume: legends-of-the-gods
+        pages:
+          - 70
+        quotes:
+          - text: the old Sun- god
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:0b477df552303e47
+  - id: g2
+    text:
+      en: He leads the fiends, Budge writes, and tries to keep the sun god imprisoned in the kingdom of darkness.
+      pl: Przewodzi demonom, pisze Budge, i próbuje utrzymać boga słońca w niewoli w królestwie ciemności.
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. xvi
+        volume: legends-of-the-gods
+        pages:
+          - 46
+        quotes:
+          - text: fiend called Apep
+          - text: the fiends of the Tuat, attempted to keep the Sun-god imprisoned in the kingdom of darkness
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:020f63b05711dc97
+  - id: g3
+    text:
+      en: In the *Book of the Dead* the gods of the south, north, west and east bind him with chains.
+      pl: W *Księdze Umarłych* bogowie południa, północy, zachodu i wschodu pętają go łańcuchami.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 39 p. 168
+        volume: book-of-the-dead-1
+        pages:
+          - 276
+        quotes:
+          - text: Apep hath fallen through thy drawing them
+          - text: The gods of the south and of the north, of the
+          - text: west and of the
+          - text: east have fastened chains upon him
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:fb4fe7fe4c75b839
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:024958634a8e37c5d8246272820acf996d197c75e0b27d45a8a283b61bf9b9eb
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:b5c03a2f2c958bd7a3a79bc434f106033c0073dff3ed7232a772f0b3e7aa272c
+    of: sha256:76c0f6fbc879c0d03a2fcbb2758cf6336cc1a7facbba6b329f40b666c2c23d7d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:024958634a8e37c5d8246272820acf996d197c75e0b27d45a8a283b61bf9b9eb
+    with: egyptian/set
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:b5c03a2f2c958bd7a3a79bc434f106033c0073dff3ed7232a772f0b3e7aa272c
+    with: egyptian/set

@@ -1,0 +1,99 @@
+id: weighing-of-the-heart
+kind: event
+term:
+  en: Weighing of the heart
+  pl: ważenie serca
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: At the judgment of the dead the heart of the dead person is weighed against the feather of [[egyptian/maat|Maat]], that is, of right and truth.
+      pl: Podczas sądu nad zmarłymi serce zmarłego waży się, a przeciwwagą jest pióro [[egyptian/maat|Maat]], czyli prawości i prawdy.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+        quotes:
+          - text: hath in very truth been weighed
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 29–30
+        volume: book-of-the-dead-1
+        pages:
+          - 137
+          - 138
+        quotes:
+          - text: Madt or “Right and Truth.”
+            page: 137
+          - text: make his heart or conscience to just counterbalance, and not outweigh the feather of Maat
+            page: 138
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c2e1381f822366e2
+  - id: g2
+    text:
+      en: "[[egyptian/anubis|Anubis]] tests the balance, and [[egyptian/thoth|Thoth]] writes down the result."
+      pl: "[[egyptian/anubis|Anubis]] sprawdza wagę, a [[egyptian/thoth|Thot]] zapisuje wynik."
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: the god Anubis, jackal-headed, tests the tongue of the balance
+          - text: stands Thoth, the scribe of the gods, who holds in his hands his reed-pen and palette with which to record the result of the trial
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:867249e481a6eb7e
+  - id: g3
+    text:
+      en: In the Papyrus of Ani the scribe Ani is found true and may come before [[egyptian/osiris|Osiris]].
+      pl: W Papirusie Aniego skryba Ani zostaje uznany za prawego i może stanąć przed [[egyptian/osiris|Ozyrysem]].
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 22–26
+        volume: book-of-the-dead-1
+        pages:
+          - 130
+          - 134
+        quotes:
+          - text: From the Papyrus of Ani
+            page: 130
+          - text: The scribe Ani and his wife Thuthu enter the
+            page: 130
+          - text: true by trial in the Great Balance
+            page: 134
+          - text: into the presence of the god Osiris shall be granted
+            page: 134
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4e1b4301bf99b05e
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:8d2921587cb19f26d84c570b00d32a7e9a5c2c07d6fad8f04153bb30c2d8674c
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:f4e1aa501d0cbe583af2faa01c87c1539a689255487f17c82697e0c22e54288f
+    of: sha256:b23bf2b5c303770d5b791cf1116de5a8f9d19d01c5b0ba648744850abe271575
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:8d2921587cb19f26d84c570b00d32a7e9a5c2c07d6fad8f04153bb30c2d8674c
+    with: egyptian/horus
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:f4e1aa501d0cbe583af2faa01c87c1539a689255487f17c82697e0c22e54288f
+    with: egyptian/horus

@@ -11,8 +11,8 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-24 | full | 9 | 14 | `names`, `symbols`, `birth`, `festivals`, `appearance` |
 | 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 8 | 18 | `symbols`, `parents`, `siblings`, `festivals` |
 | 18 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 6 | 10 | `symbols`, `parents`, `birth`, `festivals`, `appearance` |
-| 19 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 8 | 14 | `symbols`, `parents`, `birth`, `worship`, `festivals`, `appearance` |
-| 24 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 5 | 9 | `symbols`, `parents`, `siblings`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 8 | 14 | `symbols`, `parents`, `birth`, `worship`, `festivals`, `appearance` |
+| 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 5 | 9 | `symbols`, `parents`, `siblings`, `festivals` |
 
 Not read, where the coverage is partial:
 

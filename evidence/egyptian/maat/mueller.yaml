@@ -1,0 +1,148 @@
+god: egyptian/maat
+source: mueller
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/maat --source mueller
+      --content text: 29 hits (2 sure, 27 to read); in most of them
+      'justice' is the ordinary word
+  - how: >-
+      Read whole: printed pp. 20–42, 56, 72–130, 135, 140–150, 154–155,
+      162–165, 171, 176, 184, 187, 210–211, 219–226, 232–234, 236,
+      241–243. The hits on other pages were seen in two lines of context
+  - how: >-
+      Müller seldom names his source on the page; where he does, the
+      note says so. Words are often cut at a line end without a hyphen
+      in the stored text; the quotes go round such places
+coverage: full
+unread: ""
+
+passages:
+  - id: m135
+    passage: "p. 135"
+    volume: mythology-of-all-races-12
+    pages: [165]
+    topics: [names, domains, symbols]
+    says: >-
+      Ma'et is the goddess of justice; her sign is an ostrich feather.
+    quotes:
+      - text: "Ma'et, the goddess of justice"
+        page: 165
+      - text: "by an ostrich-feather"
+        page: 165
+    names: [Ma'et]
+    note: >-
+      Müller's words.
+
+  - id: m100
+    passage: "p. 100"
+    volume: mythology-of-all-races-12
+    pages: [126]
+    topics: [parents, names, symbols]
+    says: >-
+      The ostrich feather is the sign for 'justice'. So the figure with
+      the feather was called 'the goddess of justice (or truth), the
+      daughter of the sun-god Re''.
+    quotes:
+      - text: "the daughter of (the sun-god) Re'"
+        page: 126
+      - text: "Since as a hieroglyph the ostrich-feather"
+        page: 126
+    names: [Re']
+    note: >-
+      Müller's words. He thinks that she grew out of the goddess of the
+      West, who wears the same feather; that is his theory.
+
+  - id: m100b
+    passage: "p. 100"
+    volume: mythology-of-all-races-12
+    pages: [126]
+    topics: [domains]
+    says: >-
+      'Justice' often stands in the boat of the sun or near his throne.
+    quotes:
+      - text: "\"Justice\" often stands in the boat of the sun"
+        page: 126
+    names: [Justice]
+    note: >-
+      Müller's words; it must mean that the god is just.
+
+  - id: m100c
+    passage: "p. 100"
+    volume: mythology-of-all-races-12
+    pages: [126]
+    topics: [domains, myth]
+    story: weighing-of-the-heart
+    says: >-
+      She is present at the judgment of the dead before Osiris and at
+      his scales. Sometimes she is instead 'the West', who leads the
+      dead to Osiris.
+    quotes:
+      - text: "presence at Osiris's judgement of the dead and at his balance"
+        page: 126
+    names: [Osiris]
+    note: >-
+      Müller's words.
+
+  - id: m100d
+    passage: "p. 100–101"
+    volume: mythology-of-all-races-12
+    pages: [126, 127]
+    topics: [names, appearance, variant]
+    says: >-
+      In the New Empire the Justice of Osiris is double, two goddesses
+      with feathers; later Isis and Nephthys were taken for the two.
+      Plutarch says that Isis is Justice.
+    quotes:
+      - text: "\"the justice\" of Osiris is double"
+        page: 126
+      - text: "identical with \"Justice or Nemesis.\""
+        page: 126
+    names: [Isis, Osiris, Nephthys]
+    note: >-
+      Müller's words. Usually Ma'et is a goddess of her own (p. 135).
+
+  - id: m184
+    passage: "p. 184"
+    volume: mythology-of-all-races-12
+    pages: [218]
+    topics: [domains, myth]
+    story: weighing-of-the-heart
+    says: >-
+      The dead man says to Osiris: 'Lord of Justice is thy name'; he has
+      brought him justice.
+    quotes:
+      - text: "Lord of Justice is thy name"
+        page: 218
+      - text: "I have brought justice to thee"
+        page: 218
+    names: [Unen-nofer]
+    note: >-
+      Quoted: the Book of the Dead. Justice is the idea here, not the
+      goddess.
+
+  - id: m234
+    passage: "p. 234"
+    volume: mythology-of-all-races-12
+    pages: [268]
+    topics: [names]
+    says: >-
+      Ptah is called 'Lord of Justice'.
+    quotes:
+      - text: "Ptah, the Lord of Justice, is just to me"
+        page: 268
+    names: [Ptah]
+    note: >-
+      Quoted: a stela. Justice is the idea here.
+
+silent:
+  - topic: consorts
+    how: >-
+      None of the hits names a husband
+  - topic: children
+    how: >-
+      None of the hits
+  - topic: festivals
+    how: >-
+      None of the hits

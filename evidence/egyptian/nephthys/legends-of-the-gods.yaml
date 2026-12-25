@@ -1,0 +1,156 @@
+god: egyptian/nephthys
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/nephthys --source
+      legends-of-the-gods --content text: 18 hits. 7 of them stand in
+      the legends, printed pp. 2–197, and all were read in context; 11
+      stand in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      In the first version of the History of Creation, Seb and Nut bring
+      forth Osiris, Heru-khent-an-maati, Set, Isis and Nephthys at one
+      birth, one after the other.
+    quotes:
+      - text: "Nut brought forth Osiris, and Heru-khent-an-maati"
+        page: 133
+      - text: "and Set, and [sis, and Nephthys at one birth"
+        page: 133
+    names: [Seb, Nut, Osiris, Heru-khent-an-maati, Set, Nephthys]
+    note: >-
+      Neb-er-tcher speaks (named p. 3). The stored text spoils Isis as
+      '[sis'.
+
+  - id: c2
+    passage: "p. 13"
+    volume: legends-of-the-gods
+    pages: [139]
+    topics: [parents, siblings, variant, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      In the second version of the History of Creation, Shu and Tefnut
+      bring forth Osiris, Heru-khenti-an-maa, Set, Isis and Nephthys.
+    quotes:
+      - text: "Then Shu and Tefnut brought forth Osiris"
+        page: 139
+      - text: "and Heru-khenti-an-maa, and Set, ‘and Isis, and “Nephthys"
+        page: 139
+    names: [Shu, Tefnut, Osiris, Heru-khenti-an-maa, Set, Isis, Nephthys]
+    note: >-
+      Neb-er-tcher speaks (p. 7). Disagrees with version A (p. 7), where
+      Seb and Nut are the parents.
+
+  - id: k1
+    passage: "p. 129"
+    volume: legends-of-the-gods
+    pages: [255]
+    topics: [worship]
+    says: >-
+      Nephthys is among the gods who dwell in the Divine House of Khnemu
+      at Abu (Elephantine).
+    quotes:
+      - text: "in the Divine House of Khnemu"
+        page: 255
+      - text: "Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        page: 255
+    names: [Nephthys, Isis, Osiris, Khnemu]
+    note: >-
+      Matar's report to the king about the city of Abu.
+
+  - id: x1
+    passage: "p. 151"
+    volume: legends-of-the-gods
+    pages: [277]
+    topics: [domains]
+    says: >-
+      Isis weaves and Nephthys spins against the poison; the woven
+      garment gives strength.
+    quotes:
+      - text: "Isis weaveth and Nephthys spinneth against “the poison"
+        page: 277
+    names: [Isis, Nephthys]
+    note: >-
+      From the spell over the bitten Cat.
+
+  - id: x2
+    passage: "p. 185"
+    volume: legends-of-the-gods
+    pages: [311]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      When Horus lies dead, Nephthys comes shedding tears and crying
+      out, and goes round about through the papyrus swamps. With Serq
+      she tells Isis to pray to heaven, so that the boat of Ra may stop.
+    quotes:
+      - text: "Then came Nephthys 208 shedding tears and uttering cries of lamentation, and going round about through the papyrus swamps"
+        page: 311
+      - text: "Pray then to heaven"
+        page: 311
+    names: [Nephthys, Serq, Horus, Isis]
+    note: >-
+      '[came also and they said]' is the translator's addition, so it is
+      he who makes Nephthys and Serq speak together. The number in the
+      quote is a line number of the Egyptian text.
+
+  - id: x3
+    passage: "p. 189"
+    volume: legends-of-the-gods
+    pages: [315]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Thoth tells Isis and Nephthys not to fear, for he has come from
+      heaven to heal the child.
+    quotes:
+      - text: "not, fear not, O Nephthys"
+        page: 315
+    names: [Nephthys]
+    note: >-
+      '[And Thoth said:]' is the translator's addition. The name of Isis
+      is spoiled in the stored text ('Tsis').
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains her name or gives a by-name.
+  - topic: symbols
+    how: >-
+      No hit names an animal, a plant or an object as hers.
+  - topic: consorts
+    how: >-
+      No hit names a husband; Set is only her brother (p. 7).
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: appearance
+    how: >-
+      No hit describes her.
+  - topic: festivals
+    how: >-
+      No hit names a festival of hers.

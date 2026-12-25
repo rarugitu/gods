@@ -1,0 +1,1258 @@
+id: anubis
+pantheon: egyptian
+type: god
+name:
+  en: Anubis
+  pl: Anubis
+original:
+  text: Ȧnpu
+  lang: egy-Latn
+otherNames:
+  - text: Anupu
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 110
+        volume: mythology-of-all-races-12
+        pages:
+          - 136
+        quotes:
+          - text: Anubis (Egyptian Anupu) was originally a black jackal
+domains:
+  - domain: embalming
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 145 p. 454
+        volume: book-of-the-dead-2
+        pages:
+          - 250
+        quotes:
+          - text: the god Anpu washed when
+          - text: he had performed the office of embalmer and bandager
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 262
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 366
+        quotes:
+          - text: Tradition declared that Anubis embalmed the body of Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:bab7d1d1c22be5a9
+  - domain: dead
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 45 p. 186
+        volume: book-of-the-dead-1
+        pages:
+          - 294
+        quotes:
+          - text: Anubis, jackal-headed, the god of the dead
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:7718a9f57ffd8a33
+  - domain: underworld
+    cites:
+      - source: breasted
+        passage: p. 27
+        volume: breasted
+        pages:
+          - 51
+        quotes:
+          - text: despatches the ancient mortuary god "Anubis
+          - text: lord of the Nether World
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c2c9cae2b24edba8
+  - domain: protection
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 151 p. 504
+        volume: book-of-the-dead-2
+        pages:
+          - 300
+        quotes:
+          - text: Anubis, (2) who is at the head of the divine
+          - text: I have come (4) to
+          - text: Osiris Mut-hetep, triumphant.
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 262
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 366
+        quotes:
+          - text: In the speech which is put into the mouth of Anubis, he says
+          - text: I have come to protect Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ed496aad4802505f
+symbols:
+  - id: jackal
+    name:
+      en: Jackal
+      pl: szakal
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 25
+        volume: book-of-the-dead-1
+        pages:
+          - 133
+        quotes:
+          - text: the god Anubis, jackal-headed
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 261
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 365
+        quotes:
+          - text: Nephthys gave birth to a son called Anpu
+          - text: The animal which was at once the type and symbol of the god was the jackal
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4761ccb014cae7f2
+  - id: dog
+    name:
+      en: Dog
+      pl: pies
+    cites:
+      - source: isis-and-osiris
+        passage: "44"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 344
+        quotes:
+          - text: has been called Anubis, and is likened to a dog
+      - source: diodorus
+        passage: 1 p. 87
+        volume: diodorus-1
+        pages:
+          - 89
+        quotes:
+          - text: their god whom they call Anubis, they represent with a dog's head
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ad2876f59e0cd3be
+  - id: palm-branch
+    name:
+      en: Green palm branch
+      pl: zielona gałąź palmowa
+    cites:
+      - source: golden-ass
+        passage: "11.11"
+        volume: golden-ass
+        pages:
+          - 585
+        quotes:
+          - text: specially Anubis
+          - text: in his right hand the green branch of a palm-tree
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:98756750d54c7646
+  - id: ox-skin
+    name:
+      en: Ox skin on a pole
+      pl: skóra wołu na drągu
+    cites:
+      - source: mueller
+        passage: p. 111
+        volume: mythology-of-all-races-12
+        pages:
+          - 137
+        quotes:
+          - text: pray that Anubis may care for their bodies
+          - text: his emblem
+          - text: the skin of a newly killed ox, spotted black and
+          - text: hanging from a pole
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:92dfa0b763d14588
+relatives:
+  - id: nephthys
+    kind: parent
+    name:
+      en: Nephthys
+      pl: Neftyda
+    ref: nephthys
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: wreath which he had left behind with Nephthys
+          - text: exposed it immediately she bore it
+          - text: being called Anubis
+      - source: isis-and-osiris
+        passage: "38"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 337
+        quotes:
+          - text: but Nephthys Anubis clandestinely
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:aab1d3ac218d8507
+  - id: osiris
+    kind: parent
+    name:
+      en: Osiris
+      pl: Ozyrys
+    ref: osiris
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: wreath which he had left behind with Nephthys
+          - text: being called Anubis
+      - source: diodorus
+        passage: 1 p. 24
+        volume: diodorus-1
+        pages:
+          - 27
+        quotes:
+          - text: two of his sons accompanied their father Osiris
+          - text: one called Anubis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:0bd95fdc88f5ae1f
+  - id: set
+    kind: parent
+    name:
+      en: Set
+      pl: Set
+    ref: set
+    variant: v-set
+    cites:
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 217
+        volume: legends-of-the-gods
+        pages:
+          - 343
+        quotes:
+          - text: Set and Nephthys are regarded as husband and wife in the
+          - text: their offspring was Anubis
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 261
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 365
+        quotes:
+          - text: Nephthys gave birth to a son called Anpu
+          - text: according to others, Set
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:028bf4ea8f125047
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+      pl: Ra
+    ref: ra
+    variant: v-ra
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 261
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 365
+        quotes:
+          - text: Nephthys gave birth to a son called Anpu
+          - text: from another point of view he was the son of Ra
+      - source: breasted
+        passage: p. 27
+        volume: breasted
+        pages:
+          - 51
+        quotes:
+          - text: despatches the ancient mortuary god "Anubis
+          - text: fourth of the sons of Re
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:13839e352bcc67e5
+  - id: macedo
+    kind: sibling
+    name:
+      en: Macedo
+      pl: Makedon
+    variant: v-march
+    cites:
+      - source: diodorus
+        passage: 1 p. 24
+        volume: diodorus-1
+        pages:
+          - 27
+        quotes:
+          - text: two of his sons accompanied their father Osiris
+          - text: one called Anubis
+          - text: and the other Macedo
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5134e7c13e50c753
+  - id: kebehet
+    kind: child
+    name:
+      en: Kebehet
+      pl: Kebehet
+    cites:
+      - source: breasted
+        passage: p. 112
+        volume: breasted
+        pages:
+          - 136
+        quotes:
+          - text: Kebehet, daughter of Anubis
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: Qebhet (Qebhut) was a serpent-goddess, and as "the daughter of Anubis"
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4516c0fc55d10ba3
+
+image: anubis-facsimile-met
+
+summary:
+  - id: summary-1
+    text:
+      en: Anubis is a god of the dead, shown with the head of a jackal.
+      pl: Anubis jest bogiem zmarłych, przedstawianym z głową szakala.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 45 p. 186
+        volume: book-of-the-dead-1
+        pages:
+          - 294
+        quotes:
+          - text: Anubis, jackal-headed, the god of the dead
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4f30ac7ce1dd204f
+  - id: summary-2
+    text:
+      en: He is an embalmer, and at the [[glossary:weighing-of-the-heart|weighing of the heart]] he tests the balance.
+      pl: Jest balsamistą, a podczas [[glossary:weighing-of-the-heart|ważenia serca]] sprawdza wagę.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 125 p. 366
+        volume: book-of-the-dead-2
+        pages:
+          - 162
+        quotes:
+          - text: balance with the heart, symbolizing the conscience of the deceased, in one scale
+          - text: The god Anubis is testing the tongue of the balance
+      - source: book-of-the-dead
+        work: chapters
+        passage: 145 p. 454
+        volume: book-of-the-dead-2
+        pages:
+          - 250
+        quotes:
+          - text: the god Anpu washed when
+          - text: he had performed the office of embalmer and bandager
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c5d114360560b02e
+  - id: summary-3
+    text:
+      en: In a story of Plutarch, a Greek writer, his parents are [[egyptian/nephthys|Nephthys]] and [[egyptian/osiris|Osiris]], but [[egyptian/isis|Isis]] adopts him.
+      pl: W opowieści greckiego pisarza Plutarcha jego rodzicami są [[egyptian/nephthys|Neftyda]] i [[egyptian/osiris|Ozyrys]], ale adoptuje go [[egyptian/isis|Izyda]].
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 306
+        quotes:
+          - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: wreath which he had left behind with Nephthys
+          - text: exposed it immediately she bore it
+          - text: being called Anubis
+      - source: isis-and-osiris
+        passage: "44"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 344
+        quotes:
+          - text: when Nephthys conceives Anubis, Isis adopts him
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:05e36f30cbaeb41f
+  - id: summary-4
+    text:
+      en: An Egyptian text quoted by the scholar Breasted makes him a son of the sun god [[egyptian/ra|Ra]], sent down from the sky to embalm Osiris.
+      pl: Egipski tekst przytoczony przez uczonego Breasteda czyni go synem boga słońca [[egyptian/ra|Ra]], zesłanym z nieba, by zabalsamował Ozyrysa.
+    cites:
+      - source: breasted
+        passage: p. 27
+        volume: breasted
+        pages:
+          - 51
+        quotes:
+          - text: the Sun-god is moved with pity and despatches the ancient mortuary god "Anubis
+          - text: fourth of the sons of Re, who was made to descend from the sky to embalm Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5de9dae9e25dc2ce
+
+myths:
+  - id: found
+    title:
+      en: The child found by dogs
+      pl: Dziecko znalezione przez psy
+    claims:
+      - id: found-1
+        text:
+          en: Plutarch tells that Nephthys bears a child and exposes it at once, for fear of her husband [[egyptian/set|Set]].
+          pl: Plutarch opowiada, że Neftyda rodzi dziecko i zaraz je porzuca ze strachu przed swoim mężem, [[egyptian/set|Setem]].
+        cites:
+          - source: isis-and-osiris
+            passage: 12–14
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+              - 306
+            quotes:
+              - text: Nephthys was married to Typhon
+                page: 302
+              - text: wreath which he had left behind with Nephthys
+                page: 306
+              - text: exposed it immediately she bore it, through fear of Typhon3
+                page: 306
+              - text: being called Anubis
+                page: 306
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6bb4ccf20234f715
+      - id: found-2
+        text:
+          en: The father is [[egyptian/osiris|Osiris]], as told on the page of [[egyptian/nephthys|Nephthys]].
+          pl: Ojcem jest [[egyptian/osiris|Ozyrys]], o czym można przeczytać na stronie [[egyptian/nephthys|Neftydy]].
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: Osiris in ignorance had fallen in love and united him- self with her sister
+              - text: wreath which he had left behind with Nephthys
+              - text: being called Anubis
+          - source: isis-and-osiris
+            passage: "38"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 337
+            quotes:
+              - text: they call it the union of Osiris with Nephthys
+              - text: but Nephthys Anubis clandestinely
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e479d6b5340914a4
+      - id: found-3
+        text:
+          en: "[[egyptian/isis|Isis]], the sister of Nephthys, searches for the child, which is found with toil and trouble."
+          pl: "[[egyptian/isis|Izyda]], siostra Neftydy, szuka dziecka, które zostaje znalezione z trudem i mozołem."
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 305
+              - 306
+            quotes:
+              - text: when [Isis] was aware that
+                page: 305
+              - text: Osiris in ignorance had fallen in love and united him- self with her sister
+                page: 306
+              - text: wreath which he had left behind with Nephthys, she sought for the babe
+                page: 306
+              - text: after it was found with toil and trouble
+                page: 306
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:48d41c1f2bb8fab0
+      - id: found-4
+        text:
+          en: Dogs lead her to it.
+          pl: Do dziecka prowadzą ją psy.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: dogs 4 guiding Isis to it
+              - text: being called Anubis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c6c2a8c6df144e1d
+      - id: found-5
+        text:
+          en: The child is reared, becomes her guard and follower, and is called Anubis.
+          pl: Dziecko zostaje wychowane, staje się strażnikiem i towarzyszem Izydy i otrzymuje imię Anubis.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: guiding Isis to it
+              - text: it was reared and became her guard and follower, being called Anubis, and is said to guard the Gods, as their dogs men.
+                shown:
+                  en: {}
+                  pl:
+                    text: zostało wychowane i stało się jej strażnikiem i towarzyszem, zwanym Anubisem, i mówi się, że strzeże bogów, tak jak ludzi ich psy.
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:dbfdaedb20a6584e
+      - id: found-6
+        text:
+          en: He is said to guard the gods as dogs guard men.
+          pl: Mówi się, że Anubis strzeże bogów, tak jak psy strzegą ludzi.
+        cites:
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+            quotes:
+              - text: being called Anubis, and is said to guard the Gods, as their dogs men.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8fbaa187ac91e8d8
+      - id: found-7
+        text:
+          en: From him Isis learns that the sea has carried the chest with the body of Osiris to [[glossary:byblos|Byblos]].
+          pl: Od niego Izyda dowiaduje się, że morze zaniosło skrzynię z ciałem Ozyrysa do [[glossary:byblos|Byblos]].
+        cites:
+          - source: isis-and-osiris
+            passage: 13–15
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 304
+              - 306
+            quotes:
+              - text: Osiris stepped in and laid himself down
+                page: 304
+              - text: let it go into the Sea
+                page: 304
+              - text: guiding Isis to it
+                page: 306
+              - text: being called Anubis
+                page: 306
+              - text: It was from him she got intelligence about the chest
+                page: 306
+              - text: the Sea to the Byblos6 country
+                page: 306
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:16cd64b330cc5e8c
+  - id: embalmer
+    title:
+      en: The embalmer
+      pl: Balsamista
+    claims:
+      - id: embalmer-1
+        text:
+          en: Breasted quotes an Egyptian coffin on which Anubis comes down from the sky to embalm the dead Osiris.
+          pl: Breasted przytacza napis z egipskiej trumny, w którym Anubis schodzi z nieba, by zabalsamować zmarłego Ozyrysa.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: despatches the ancient mortuary god "Anubis
+              - text: who was made to descend from the sky to embalm Osiris
+              - text: Coffin of Heuui
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c93a5174633261b1
+      - id: embalmer-2
+        text:
+          en: It is the sun god, he writes, who feels pity and sends him.
+          pl: To bóg słońca, pisze Breasted, lituje się i posyła Anubisa.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: the Sun-god is moved with pity and despatches the ancient mortuary god "Anubis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a7c82fbd7cbf7c4e
+      - id: embalmer-3
+        text:
+          en: The scholar Budge gives a tradition that Anubis wraps the body in linen woven by Isis and Nephthys.
+          pl: Uczony Budge podaje tradycję, według której Anubis owija ciało w płótno utkane przez Izydę i Neftydę.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 262
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 366
+            quotes:
+              - text: Tradition declared that Anubis embalmed the body of Osiris, and that he swathed it in the linen swathings which were woven by Isis and Nephthys for their brother
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1f884004f324cd2d
+        flags:
+          - note: "A myth is told in the present tense (guide, section 5), as embalmer-1 and embalmer-2 do. Recommended: “The scholar Budge gives a tradition that Anubis wraps the body in linen woven by Isis and Nephthys.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: embalmer-4
+        text:
+          en: It was believed that Horus, Isis and Nephthys directed the work, and that it withstood time and decay.
+          pl: Wierzono, że dziełem tym kierują Horus, Izyda i Neftyda i że opiera się ono czasowi i rozkładowi.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 262
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 366
+            quotes:
+              - text: Anubis embalmed the body of Osiris
+              - text: it was believed that his work was so thoroughly well performed under the direction of Horus and Isis and Nephthys, that it resisted the influences of time and decay
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:aac7490ba26861d8
+      - id: embalmer-5
+        text:
+          en: In the *Book of the Dead* Anubis lays his two hands on the dead body of the scribe Nebseni.
+          pl: W *Księdze Umarłych* Anubis kładzie obie ręce na martwym ciele skryby Nebseniego.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 151 p. 506
+            volume: book-of-the-dead-2
+            pages:
+              - 302
+            quotes:
+              - text: The god Anpu (Anubis) standing by the mummy
+              - text: placeth his two hands upon the lord of life
+              - text: Nebseni, the scribe and draughtsman of the Temple of Ptah
+          - source: edition-notes
+            work: book-of-the-dead-2
+            passage: p. 506
+            volume: book-of-the-dead-2
+            pages:
+              - 302
+            quotes:
+              - text: the dead body of Nebseni
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f8acb09b28cda47a
+      - id: embalmer-6
+        text:
+          en: In another chapter Nebseni is told that Anubis has given him his winding-sheet.
+          pl: W innym rozdziale Nebseni słyszy, że Anubis dał mu całun.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 172 p. 586
+            volume: book-of-the-dead-3
+            pages:
+              - 74
+            quotes:
+              - text: O Nebseni
+              - text: Anubis hath bestowed upon thee
+              - text: thy winding-sheet
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:14a59c5c470911d6
+      - id: embalmer-7
+        text:
+          en: A picture shows Anubis bending over a mummy, and he says that he has come to protect the dead woman, Mut-hetep.
+          pl: Ilustracja przedstawia Anubisa pochylonego nad mumią, a bóg mówi, że przyszedł chronić zmarłą kobietę imieniem Mut-hetep.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 151 p. 503–504
+            volume: book-of-the-dead-2
+            pages:
+              - 299
+              - 300
+            quotes:
+              - text: the god Anubis, jackal- headed, stands by the side bending over the mummy
+                page: 299
+              - text: my sister Osiris Mut-hetep
+                page: 299
+              - text: Anubis, (2) who is at the head of the divine
+                page: 300
+              - text: I have come (4) to
+                page: 300
+              - text: Osiris Mut-hetep, triumphant.
+                page: 300
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2aa4eb5ab6075324
+  - id: balance
+    title:
+      en: At the door and the balance
+      pl: Przy drzwiach i przy wadze
+    claims:
+      - id: balance-1
+        text:
+          en: In one chapter of the *Book of the Dead* the scribe Ani speaks as he enters the hall of right and truth.
+          pl: W jednym z rozdziałów *Księgi Umarłych* skryba Ani przemawia, wchodząc do sali prawości i prawdy.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 357
+            volume: book-of-the-dead-2
+            pages:
+              - 153
+            quotes:
+              - text: CHAPTER OF ENTERING INTO THE HALL OF DOUBLE MAATI
+              - text: scribe Ani, triumphant, saith
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 29
+            volume: book-of-the-dead-1
+            pages:
+              - 137
+            quotes:
+              - text: Right and Truth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:35c9c1c7e071dfa3
+      - id: balance-8
+        text:
+          en: There Anubis asks him the name of a door.
+          pl: Anubis pyta go tam o nazwę drzwi.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 357–359
+            volume: book-of-the-dead-2
+            pages:
+              - 153
+              - 154
+              - 155
+            quotes:
+              - text: scribe Ani, triumphant, saith
+                page: 153
+              - text: The Majesty of the god Anpu saith
+                page: 154
+              - text: thou the name of this door so as to declare it unto
+                page: 155
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2b1611e1d55b7db0
+      - id: balance-2
+        text:
+          en: He also asks for the names of its upper and lower leaf.
+          pl: Pyta też o nazwy ich górnego i dolnego skrzydła.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 359
+            volume: book-of-the-dead-2
+            pages:
+              - 155
+            quotes:
+              - text: the god Anpu saith, (21) ‘ Knowest thou the name of
+              - text: leaf and of the lower leaf
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e00dee60e8c4a36a
+      - id: balance-3
+        text:
+          en: Ani knows the names, and Anubis lets him pass on.
+          pl: Skryba Ani zna te nazwy i Anubis pozwala mu iść dalej.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 125 p. 359
+            volume: book-of-the-dead-2
+            pages:
+              - 155
+            quotes:
+              - text: Majesty of the god Anpu saith], ‘Since thou knowest
+              - text: pass on, O Osiris the scribe
+              - text: divine offerings of all the gods of Thebes, (28) Ani
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9d3a1ebb5c5f0ae9
+      - id: balance-4
+        text:
+          en: Breasted describes a picture of the judgment in which Ani and his wife enter and Anubis at once calls for Ani’s heart.
+          pl: Breasted opisuje ilustrację przedstawiającą sąd, na której wchodzą Ani i jego żona, a Anubis od razu żąda serca Aniego.
+        cites:
+          - source: breasted
+            passage: p. 304–305
+            volume: breasted
+            pages:
+              - 328
+              - 329
+            quotes:
+              - text: depicts the judgment as effected by the bal- ances
+                page: 328
+              - text: Ani and his wife
+                page: 329
+              - text: enter the fateful hall, and Anubis at once calls for the heart of Ani
+                page: 329
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3a2d0368da2d280d
+      - id: balance-5
+        text:
+          en: While the heart is [[glossary:weighing-of-the-heart|weighed]], Anubis tests the tongue of the balance.
+          pl: Gdy serce jest [[glossary:weighing-of-the-heart|ważone]], Anubis sprawdza języczek wagi.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 25
+            volume: book-of-the-dead-1
+            pages:
+              - 133
+            quotes:
+              - text: the god Anubis, jackal-headed, tests the tongue of the balance
+          - source: breasted
+            passage: p. 305
+            volume: breasted
+            pages:
+              - 329
+            quotes:
+              - text: one side of the balances bears the heart of Ani
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2575c42da675b258
+      - id: balance-6
+        text:
+          en: He takes care, Budge writes, that the body is not handed over by accident to [[glossary:ammit|Ammit]], the Eater of the Dead.
+          pl: Dba o to, pisze Budge, by ciało nie zostało przez przypadek wydane [[glossary:ammit|Ammit]], Pożeraczce Umarłych.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 25
+            volume: book-of-the-dead-1
+            pages:
+              - 133
+            quotes:
+              - text: or Am-mit, the “Eater of the Dead.”
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 262
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 366
+            quotes:
+              - text: Anubis not only produces the heart of the deceased for judgment, but also takes care that the body which has been committed to his charge shall not be handed over to the "Eater of the Dead" by accident
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7b85d1ec6c23b1f9
+      - id: balance-7
+        text:
+          en: In some papyri, Budge adds, Anubis leads the dead person into the hall or weighs the heart himself.
+          pl: W niektórych papirusach, dodaje Budge, Anubis wprowadza zmarłego do sali albo sam waży serce.
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 30
+            volume: book-of-the-dead-1
+            pages:
+              - 138
+            quotes:
+              - text: vary considerably in the papyri of different periods
+              - text: The actual weighing of the heart is performed sometimes by Anubis
+              - text: sometimes he is led in by Anubis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:46021214995a68d7
+
+variants:
+  - id: v-set
+    of: osiris
+    title:
+      en: Son of Set
+      pl: Syn Seta
+    claims:
+      - id: v-set-1
+        text:
+          en: Budge writes that some made Osiris his father and others Set, the husband of Nephthys.
+          pl: Budge pisze, że jedni uważali za jego ojca Ozyrysa, a inni Seta, męża Neftydy.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 217
+            volume: legends-of-the-gods
+            pages:
+              - 343
+            quotes:
+              - text: Set and Nephthys are regarded as husband and wife in the
+              - text: their offspring was Anubis
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 261
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 365
+            quotes:
+              - text: Nephthys gave birth to a son called Anpu
+              - text: his father was, according to some, Osiris, and according to others, Set
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:89dc3df6214e9c48
+  - id: v-ra
+    of: osiris
+    title:
+      en: Son of Ra
+      pl: Syn Ra
+    claims:
+      - id: v-ra-1
+        text:
+          en: The coffin that Breasted quotes calls him the fourth of the sons of Ra.
+          pl: Napis z trumny, który przytacza Breasted, nazywa go czwartym z synów Ra.
+        cites:
+          - source: breasted
+            passage: p. 27
+            volume: breasted
+            pages:
+              - 51
+            quotes:
+              - text: despatches the ancient mortuary god "Anubis
+              - text: fourth of the sons of Re
+              - text: Coffin of Heuui
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4d4aee4f85a1996e
+  - id: v-march
+    of: found
+    title:
+      en: On the march with Osiris
+      pl: Na wyprawie z Ozyrysem
+    claims:
+      - id: v-march-1
+        text:
+          en: Diodorus, a Greek writer, tells that Anubis and Macedo, two brave sons of Osiris, go with their father on his march out of Egypt.
+          pl: Grecki pisarz Diodor opowiada, że Anubis i Makedon, dwaj dzielni synowie Ozyrysa, idą z ojcem na wyprawę poza Egipt.
+        cites:
+          - source: diodorus
+            passage: 1 p. 24
+            volume: diodorus-1
+            pages:
+              - 27
+            quotes:
+              - text: Then marching out of Egypt, he began his expedition
+              - text: two of his sons accompanied their father Osiris in
+              - text: one called Anubis
+              - text: and the other Macedo, both valiant men
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:522f8fc22296ba0b
+      - id: v-march-2
+        text:
+          en: Anubis wears armour covered with the skin of a dog.
+          pl: Anubis nosi zbroję okrytą psią skórą.
+        cites:
+          - source: diodorus
+            passage: 1 p. 24
+            volume: diodorus-1
+            pages:
+              - 27
+            quotes:
+              - text: both of them wore coats of mail
+              - text: Anubis was covered with a dog's
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6d6ae308c2236c55
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: The worship of Anubis was very old, Budge writes, and general in Egypt even in the earliest times.
+          pl: Kult Anubisa był bardzo stary, pisze Budge, i już w najdawniejszych czasach powszechny w Egipcie.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 261
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 365
+            quotes:
+              - text: Nephthys gave birth to a son called Anpu
+              - text: His worship is very ancient, and there is no doubt that even in the earliest times his cult was general in Egypt
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c57006d6977ec352
+      - id: worship-2
+        text:
+          en: At the city of Siut, according to Breasted, his temple stood at the foot of the cliff with the tombs.
+          pl: W mieście Siut jego świątynia stała, według Breasteda, u stóp urwiska z grobowcami.
+        cites:
+          - source: breasted
+            passage: p. 259–260
+            volume: breasted
+            pages:
+              - 283
+              - 284
+            quotes:
+              - text: Hepzefi of Siut
+                page: 283
+              - text: in the temple of Anubis, a well-known Dog- or Jackal- god
+                page: 283
+              - text: Anubis was farther out on the outskirts of the necropolis, at the foot of the cliff
+                page: 283
+              - text: the temple of Anubis at the foot of the cemetery cliff
+                page: 284
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a70773ef562fce30
+      - id: worship-3
+        text:
+          en: At Cynopolis, the scholar Müller writes, a goddess named Anupet was his consort or female form.
+          pl: W Kynopolis, pisze uczony Müller, bogini imieniem Anupet była jego małżonką lub żeńską postacią.
+        cites:
+          - source: mueller
+            passage: p. 131
+            volume: mythology-of-all-races-12
+            pages:
+              - 161
+            quotes:
+              - text: Anupet, once termed
+              - text: consort or female form of Amibis at Kynopolis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7cfc1d5f5fa5cc7d
+      - id: worship-4
+        text:
+          en: Breasted quotes a prayer for a dead king that calls for bread, beer and incense, given by the king and by Anubis.
+          pl: Breasted przytacza modlitwę za zmarłego króla, w której prosi się o chleb, piwo i kadzidło, dawane przez króla i przez Anubisa.
+        cites:
+          - source: breasted
+            passage: p. 131
+            volume: breasted
+            pages:
+              - 155
+            quotes:
+              - text: the dead king receives all that is offered by Egypt to Re
+              - text: We hear the voice calling for the mortuary revenues in his behalf
+              - text: An offering which the king gives! An offering which Anubis gives! Thy thousand of bread! Thy thousand of beer! Thy thousand of incense
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9587df89af59d950
+      - id: worship-5
+        text:
+          en: Plutarch writes that he was sometimes also called Hermanubis, and was offered a white cock under one name and a saffron-coloured one under the other.
+          pl: Plutarch pisze, że boga tego nazywano czasem także Hermanubisem i że pod jednym imieniem ofiarowywano mu białego koguta, a pod drugim szafranowego.
+        cites:
+          - source: isis-and-osiris
+            passage: "61"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 364
+            quotes:
+              - text: is called Anubis, and sometimes also Hermanubis
+              - text: they offer him in his former capacity a white cock
+              - text: and in his latter a saffron-coloured one
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0c616b782a3c3e77
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: At Siut, Breasted writes, priests led the wolf god Upwawet to the temple of Anubis five days before the end of the year.
+          pl: W Siut, pisze Breasted, kapłani prowadzili wilczego boga Upuauta do świątyni Anubisa pięć dni przed końcem roku.
+        cites:
+          - source: breasted
+            passage: p. 259–260
+            volume: breasted
+            pages:
+              - 283
+              - 284
+            quotes:
+              - text: the temple of Upwawet, an ancient Wolf-god of the place
+                page: 283
+              - text: five days before the end of the old year
+                page: 284
+              - text: the priests of Upwawet in procession winding through the streets and bazaars of Siut
+                page: 284
+              - text: they conducted their god to the temple of Anubis
+                page: 284
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c553bd97f6ba6ad0
+      - id: festivals-2
+        text:
+          en: On New Year’s Eve, he adds, the courts of both gods’ temples were lit up.
+          pl: W ostatni wieczór roku, dodaje, oświetlano dziedzińce świątyń obu bogów.
+        cites:
+          - source: breasted
+            passage: p. 261
+            volume: breasted
+            pages:
+              - 285
+            quotes:
+              - text: It is New Year's Eve
+              - text: temple of Anubis
+              - text: They are the courts of the two tem- ples, where the illumination is now in full progress
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1f456438c8ac69d2
+      - id: festivals-3
+        text:
+          en: Breasted pictures these feasts from the contracts that a nobleman, Hepzefi, had inscribed in his tomb.
+          pl: Breasted odmalowuje te święta na podstawie umów, które możnowładca Hepzefi kazał wyryć w swoim grobowcu.
+        cites:
+          - source: breasted
+            passage: p. 259–260
+            volume: breasted
+            pages:
+              - 283
+              - 284
+            quotes:
+              - text: The rich noble Hepzefi of Siut
+                page: 283
+              - text: These contracts, ten in number, were placed by the noble in bold inscriptions on the inner wall of his tomb- chapel
+                page: 284
+              - text: the following imaginative reconstruc- tion
+                page: 284
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a58b511c15ea0fc6
+      - id: festivals-4
+        text:
+          en: In *The Golden Ass*, a book by the Latin writer Apuleius, he walks in the procession of Isis and holds his dog’s head high.
+          pl: W *Złotym ośle*, książce łacińskiego pisarza Apulejusza, Anubis idzie w procesji Izydy i wysoko trzyma swoją psią głowę.
+        cites:
+          - source: golden-ass
+            passage: "11.5"
+            volume: golden-ass
+            pages:
+              - 575
+            quotes:
+              - text: do call me by my true name, Queen Isis
+          - source: golden-ass
+            passage: "11.9"
+            volume: golden-ass
+            pages:
+              - 583
+            quotes:
+              - text: this regal and devout pro- cession
+          - source: golden-ass
+            passage: "11.11"
+            volume: golden-ass
+            pages:
+              - 585
+            quotes:
+              - text: the gods deigned to follow afoot as men do
+              - text: Anubis, the messenger of the gods internal and supernal, tall, with his face sometime black, sometime fair as gold, lifting up on high his dog’s head
+                shown:
+                  en:
+                    text: Anubis, the messenger of the gods infernal and supernal, tall, with his face sometime black, sometime fair as gold, lifting up on high his dog’s head
+                  pl:
+                    text: Anubis, posłaniec bogów podziemnych i niebiańskich, wysoki, o twarzy raz czarnej, raz jasnej jak złoto, wznoszący wysoko swoją psią głowę
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:56e0a144dc35b358
+flags:
+  - note: "The other spelling “Anpu” is the original form without its mark: the Book of the Dead, p. 109, prints “Ȧnpu” (page image), and so does Budge at the head of his chapter. So the page would list one form twice. Recommended: take “Anpu” out of the other spellings; Anupu stays."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:9518b6285f1184af593c100e1d53a0f59c1459a56213bf763e1cc9e9252d35c0
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:6e92755445a180245740c57518fdde3a5a553ded090947288a98aef560a7e148
+    of: sha256:cbb096a2db0533a093c00516fe7e6951e15e04098c1dbae16d0471ef52d2ae59
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:9518b6285f1184af593c100e1d53a0f59c1459a56213bf763e1cc9e9252d35c0
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:6e92755445a180245740c57518fdde3a5a553ded090947288a98aef560a7e148

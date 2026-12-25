@@ -1,0 +1,309 @@
+god: egyptian/nephthys
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/nephthys --source
+      book-of-the-dead --content text: 51 hits (51 sure). All were
+      looked at
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: partial
+unread: >-
+  The hits for Nephthys outside the parts read whole were read with
+  one to three lines around them, not with the whole chapter: chapters
+  2–14, 19–29, 31–38, 40–41, 43–77, 79–82, 84–107, 109, 118, 120–124,
+  126–127, 129–133, 135–140, 143–144, 146–150, 152–163, 168–170, 172,
+  177–180, 188–190 and other-texts pp. 649–666.
+
+passages:
+  - id: t17
+    work: other-texts
+    passage: "p. 17"
+    volume: book-of-the-dead-1
+    pages: [125]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      Nephthys and Isis greet the rising sun, sing songs of joy to
+      him in his boat and protect him with their hands.
+    quotes:
+      - text: "Isis* and Nephthys‘ salute thee"
+        page: 125
+      - text: "they sing unto thee songs of joy at thy rising"
+        page: 125
+      - text: "they protect thee with their hands"
+        page: 125
+    names: [Isis, Nephthys]
+    note: >-
+      The royal scribe Nekht speaks, in the hymn to Ra of his
+      papyrus (heading p. 15).
+
+  - id: t29
+    work: other-texts
+    passage: "p. 29"
+    volume: book-of-the-dead-1
+    pages: [137]
+    topics: [siblings, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the judgment scene Nephthys, the sister of Osiris, stands
+      behind his throne at his right hand; Isis stands at his
+      left.
+    quotes:
+      - text: "Behind him stand Nephthys, his sister, on his right hand and Isis, his sister and wife, on his left"
+        page: 137
+    names: [Nephthys, Isis, Osiris]
+    note: >-
+      Budge describes the picture in the Papyrus of Ani; the words
+      are his, printed as part of the scene. 'His sister' is his
+      word, not the papyrus's.
+
+  - id: c1-39
+    work: chapters
+    passage: "1 p. 39"
+    volume: book-of-the-dead-1
+    pages: [147]
+    topics: [worship, appearance]
+    says: >-
+      Figures of Nephthys and Isis stand at the head and at the
+      foot of the dead in the funeral boat.
+    quotes:
+      - text: "figures of the goddesses Nephthys"
+        page: 147
+      - text: "and Isis stand at the head and foot respectively"
+        page: 147
+    names: [Nephthys, Isis]
+    note: >-
+      Budge's description of the vignette.
+
+  - id: c1-46
+    work: chapters
+    passage: "1 p. 46"
+    volume: book-of-the-dead-1
+    pages: [154]
+    topics: [domains]
+    says: >-
+      Nephthys and Isis are the two divine nursing goddesses who
+      are to receive the dead man.
+    quotes:
+      - text: "may Isis and Nephthys, the two divine"
+        page: 154
+      - text: "nursing goddesses, receive me at the seasons"
+        page: 154
+    names: [Isis, Nephthys]
+    note: >-
+      The dead Ani speaks.
+
+  - id: c16-89
+    work: chapters
+    passage: "16 p. 89"
+    volume: book-of-the-dead-1
+    pages: [197]
+    topics: [siblings, appearance]
+    says: >-
+      In a picture of the sunrise Nephthys and Isis stand beside
+      the pillar of Osiris. The words written there are 'thy
+      sister Nephthys' and 'thy sister Isis, the divine mother'.
+    quotes:
+      - text: "thy sister Nephthys"
+        page: 197
+      - text: "thy sister Isis, the divine mother"
+        page: 197
+    names: [Nephthys, Isis, Osiris]
+    note: >-
+      Words beside the goddesses in the Papyrus of Hu-nefer, given
+      in Budge's description. He says that the pillar stands for
+      the tree-trunk which contained the dead body of Osiris.
+
+  - id: c17-95
+    work: chapters
+    passage: "17 p. 95"
+    volume: book-of-the-dead-1
+    pages: [203]
+    topics: [other]
+    says: >-
+      Isis and Nephthys are the two plumes on the head of Horus,
+      set there as his protectors.
+    quotes:
+      - text: "upon his head are Isis and Nephthys when they go forth to set themselves"
+        page: 203
+      - text: "even as his protectors"
+        page: 203
+    names: [Isis, Nephthys, Horus]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c17-109
+    work: chapters
+    passage: "17 p. 109"
+    volume: book-of-the-dead-1
+    pages: [217]
+    topics: [appearance, names]
+    says: >-
+      The Watchers who give judgment are explained as the apes
+      Isis and Nephthys.
+    quotes:
+      - text: "they are the apes Isis and Nephthys"
+        page: 217
+    names: [Isis, Nephthys]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c18-117
+    work: chapters
+    passage: "18 p. 117"
+    volume: book-of-the-dead-1
+    pages: [225]
+    topics: [other]
+    says: >-
+      Nephthys is with Osiris, Isis and Horus one of the great
+      princes in Tattu, who stand behind Osiris to protect him.
+    quotes:
+      - text: "princes in Tattu are Osiris, Isis, Nephthys"
+        page: 225
+      - text: "these gods stand behind Osiris"
+        page: 225
+    names: [Osiris, Isis, Nephthys, Tattu, Heru-netch]
+    note: >-
+      Chapter 18: the dead Ani calls on Thoth; under each address
+      the papyrus names the gods of the place and explains the
+      night.
+
+  - id: c128-388
+    work: chapters
+    passage: "128 p. 388"
+    volume: book-of-the-dead-2
+    pages: [184]
+    topics: [siblings]
+    says: >-
+      Nephthys is the sister of Isis.
+    quotes:
+      - text: "and unto her sister Nephthys"
+        page: 184
+    names: [Nephthys, Horus]
+    note: >-
+      Hymn to Osiris; 'her' is Isis, named in the line. The stored
+      text prints 'Tsis'.
+
+  - id: c134-405
+    work: chapters
+    passage: "134 p. 405"
+    volume: book-of-the-dead-2
+    pages: [201]
+    topics: [domains, myth]
+    story: birth-of-horus
+    says: >-
+      Nephthys nursed and dandled Horus, whom Isis bore.
+    quotes:
+      - text: "the god Horus to whom his mother the goddess"
+        page: 201
+      - text: "hath given birth"
+        page: 201
+      - text: "Nephthys hath nursed and dandled, even like Horus"
+        page: 201
+    names: [Horus, Nephthys]
+    note: >-
+      The dead Nu is likened to Horus. The stored text prints
+      'Tsis' for Isis.
+
+  - id: c151-503
+    work: chapters
+    passage: "151 p. 503–504"
+    volume: book-of-the-dead-2
+    pages: [299, 300]
+    topics: [domains, appearance]
+    says: >-
+      In the mummy chamber Nephthys kneels at the head of the
+      bier; she goes round behind the dead and protects with her
+      strength for ever.
+    quotes:
+      - text: "head of the bier kneels Nephthys, and at the foot Isis"
+        page: 299
+      - text: "Nephthys saith"
+        page: 299
+      - text: "may protect thee, and my strength which protecteth"
+        page: 299
+      - text: "shall be behind thee for"
+        page: 300
+      - text: "ever and ever"
+        page: 300
+    names: [Nephthys, Isis, Osiris, Mut-hetep]
+    note: >-
+      The first quote is Budge's description of the vignette. She
+      speaks to 'my sister Osiris Mut-hetep', the dead lady.
+
+  - id: c161-532
+    work: chapters
+    passage: "161 p. 532"
+    volume: book-of-the-dead-3
+    pages: [20]
+    topics: [domains]
+    says: >-
+      Of the four winds that enter heaven, the east wind belongs
+      to Nephthys.
+    quotes:
+      - text: "that of the east wind to Nephthys"
+        page: 20
+    names: [Nephthys, Isis, Osiris, Ra]
+    note: >-
+      From the rubric, which Budge adds from the Saite recension.
+
+  - id: c181-618
+    work: chapters
+    passage: "181 p. 618"
+    volume: book-of-the-dead-3
+    pages: [106]
+    topics: [siblings, myth]
+    story: reign-of-osiris
+    says: >-
+      Nephthys and Isis, the two sisters of Osiris, come to him
+      and unite him to life, strength and health.
+    quotes:
+      - text: "sisters Isis and Nephthys come unto thee, and they"
+        page: 106
+      - text: "unite thee unto life, and strength, and health"
+        page: 106
+    names: [Isis, Nephthys, Osiris]
+    note: >-
+      The dead Qenna speaks to Osiris.
+
+silent:
+  - topic: parents
+    how: >-
+      No passage read names a father or a mother of the goddess.
+  - topic: consorts
+    how: >-
+      Not found. The whole translation (printed pp. 3–666) was
+      searched for 'wife', 'spouse', 'consort', 'husband',
+      'sister', 'brother' and 'daughter', and the passages kept
+      here were read for it. What Budge says of it in footnotes is
+      not harvested here.
+  - topic: children
+    how: >-
+      No passage read names a child of the goddess.
+  - topic: birth
+    how: >-
+      No passage read tells of the goddess's birth.
+  - topic: festivals
+    how: >-
+      Not found. The translation was searched for 'festival of'
+      and 'birthday', and no festival is named for the goddess.

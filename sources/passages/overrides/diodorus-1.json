@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "volume": "diodorus-1",
+  "overrides": [
+    {
+      "printed": { "from": 4, "to": 5, "first": null },
+      "reason": "The title page and its back print no page number; the scan library labels them 1 and 2",
+      "seen": "Page images of scan pages 4 and 5 (Internet Archive, 640 pixels wide), 2026-12-25"
+    },
+    {
+      "printed": { "from": 6, "to": 16, "first": 3, "style": "roman" },
+      "reason": "The address to the reader and the preface of Diodorus are paged in small roman numerals, iii to xiii; the scan library labels them 3 to 13 in arabic",
+      "seen": "Page images of scan pages 7, 11, 14 and 16 (Internet Archive, 640 pixels wide), 2026-12-25: they print iv, viii, xi and xiii"
+    },
+    {
+      "printed": { "from": 17, "to": 17, "first": null },
+      "reason": "A blank page between the preface and Book I",
+      "seen": "Page image of scan page 17 (Internet Archive, 640 pixels wide), 2026-12-25"
+    },
+    {
+      "printed": { "from": 28, "to": 73, "first": 25, "style": "arabic" },
+      "reason": "The labels of the scan library are one too high on scan pages 28 to 73 (26 to 71): the pages print 25 to 70. Scan page 27 prints 24 and 28 prints 25, so no page is missing there. Scan page 73 prints 70 and 74 prints 72, where the labels are right again: printed page 71, the end of chapter V, is not in the scan",
+      "seen": "Page images of scan pages 27, 28, 29, 40, 51, 62, 72, 73, 74, 75, 76 and 77 (Internet Archive, 640 pixels wide), 2026-12-25: they print 24, 25, 26, 37, 48, 59, 69, 70, 72, 73, 74 and 75"
+    }
+  ]
+}

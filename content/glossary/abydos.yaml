@@ -1,0 +1,88 @@
+id: abydos
+kind: place
+term:
+  en: Abydos
+  pl: Abydos
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: Abydos was a city in Egypt where, according to Budge, tradition placed the grave of the head of [[egyptian/osiris|Osiris]].
+      pl: Abydos było miastem w Egipcie, w którym według Budge’a tradycja umieszczała grób głowy [[egyptian/osiris|Ozyrysa]].
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 117–118
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 185
+          - 186
+        quotes:
+          - text: Dynastic tradition asserted that the head of Osiris was buried at
+            page: 185
+          - text: Abydos, and for this reason that city became of the first importance to worshippers of the god
+            page: 186
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:bb0cf56ec5d84667
+  - id: g2
+    text:
+      en: Breasted writes that pilgrims of all classes came to a royal tomb there, taken for the god’s own.
+      pl: Breasted pisze, że pielgrzymi ze wszystkich warstw przybywali tam do królewskiego grobowca, który uważano za grób samego boga.
+    cites:
+      - source: breasted
+        passage: p. 285
+        volume: breasted
+        pages:
+          - 309
+        quotes:
+          - text: One of the ancient tombs of the Thinite kings at Abydos
+          - text: come to be regarded as the tomb of Osiris
+          - text: to which all classes pilgrimaged
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ba584ce20502f39f
+  - id: g3
+    text:
+      en: A play of several days, he adds, showed the god’s death and his return, restored to life.
+      pl: Kilkudniowe widowisko, dodaje, ukazywało śmierć boga i jego powrót po przywróceniu do życia.
+    cites:
+      - source: breasted
+        passage: p. 287–288
+        volume: breasted
+        pages:
+          - 311
+          - 312
+        quotes:
+          - text: the drama must have continued for a number of days
+            page: 311
+          - text: god met his death
+            page: 312
+          - text: we behold Osiris, restored to life, entering the Abydos temple in triumphal procession
+            page: 312
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:654fde6a5d046478
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:909eb1a6f9a71b6a76c73334c22a5966265aedc79a1cb9209066c2ca21238e37
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:4d7ac3a9f916335a6e2a66f5995f9370196a7065e5c6004d356beb0215df2d5e
+    of: sha256:eb32ebc428208a22fc639535301e278ec26a97a9dd2eb1d81594ed2e311a4e1c
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:909eb1a6f9a71b6a76c73334c22a5966265aedc79a1cb9209066c2ca21238e37
+    with: egyptian/horus
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:4d7ac3a9f916335a6e2a66f5995f9370196a7065e5c6004d356beb0215df2d5e
+    with: egyptian/horus

@@ -1,0 +1,85 @@
+id: apis
+kind: being
+term:
+  en: Apis bull
+  pl: byk Apis
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: Apis was a sacred bull, worshipped as a god at Memphis.
+      pl: Apis był świętym bykiem, czczonym jako bóg w Memfis.
+    cites:
+      - source: diodorus
+        passage: 1 p. 28
+        volume: diodorus-1
+        pages:
+          - 31
+        quotes:
+          - text: There are two sacred bulls especially, the one called Apis
+          - text: reputed as gods generally by all the Egyptians
+      - source: diodorus
+        passage: 1 p. 86
+        volume: diodorus-1
+        pages:
+          - 88
+        quotes:
+          - text: a god to Memphis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:82273bd775d77a49
+  - id: g2
+    text:
+      en: Plutarch, a Greek writer, reports that most priests saw in him an image of the soul of [[egyptian/osiris|Osiris]].
+      pl: Grecki pisarz Plutarch podaje, że większość kapłanów widziała w nim obraz duszy [[egyptian/osiris|Ozyrysa]].
+    cites:
+      - source: isis-and-osiris
+        passage: "29"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 326
+        quotes:
+          - text: the majority of the priests say
+          - text: teaching that we should look on the Apis as an en-formed image of the soul of Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:03028ea1171c0aea
+  - id: g3
+    text:
+      en: Diodorus, another Greek writer, says that this soul passed from one bull to the next.
+      pl: Inny grecki pisarz, Diodor, mówi, że dusza ta przechodziła z jednego byka w następnego.
+    cites:
+      - source: diodorus
+        passage: 1 p. 86
+        volume: diodorus-1
+        pages:
+          - 88
+        quotes:
+          - text: that the soul of Osiris passed into an ox
+          - text: Osiris is infused into one ox after another
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:af25983be6a0eff5
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:e238f1c682d33897b334acd7d2a6ac1706303a358ae115e7fc7098ba003f85d1
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:d8ce39ecc28fb3f771d3a5a3a780045a7dc30034174d4d168360383aed599951
+    of: sha256:a4974ffc6640b0eea27f1391d7cc2fc7cefdd9db2f3678a2ae14b31142a8764c
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:e238f1c682d33897b334acd7d2a6ac1706303a358ae115e7fc7098ba003f85d1
+    with: egyptian/osiris
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:d8ce39ecc28fb3f771d3a5a3a780045a7dc30034174d4d168360383aed599951
+    with: egyptian/osiris

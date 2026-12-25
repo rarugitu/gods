@@ -1,0 +1,120 @@
+god: egyptian/maat
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/maat --source
+      legends-of-the-gods --content text: 8 hits. 7 of them stand in the
+      legends, printed pp. 2–197, and all were read in context; 1 stand
+      in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      Of the 7 hits in the legends three stand in the name of a king
+      (User-Maat-Ra, pp. 107, 115, 119). Where the translator prints
+      'Truth' (pp. 101, 105, 149) the goddess is not named; those places
+      were read too. On p. 31 'Maat' is only a word to be written beside
+      a painted figure
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 3"
+    volume: legends-of-the-gods
+    pages: [129]
+    topics: [other]
+    says: >-
+      The creator lays the foundation of things by Maat, and makes
+      everything that has form.
+    quotes:
+      - text: "I laid the foundation"
+        page: 129
+      - text: "and I made everything which had form"
+        page: 129
+    names: [Neb-er-tcher]
+    note: >-
+      The word stands between the two quotes and is spoiled in the
+      stored text ('Maiat'). Neb-er-tcher speaks. Budge's footnote on
+      the page takes the word as 'by exact and definite rules', not as
+      the goddess; his introduction (scan page 49) speaks of the
+      goddess.
+
+  - id: d1
+    passage: "p. 37"
+    volume: legends-of-the-gods
+    pages: [163]
+    topics: [worship, symbols]
+    says: >-
+      Whoever recites the words of this legend shall have a figure of
+      the goddess Maat drawn upon his tongue with green-coloured ochre.
+    quotes:
+      - text: "a figure of the goddess Maat shall be drawn upon his tongue with green-coloured ochre"
+        page: 163
+    names: [Maat]
+    note: >-
+      Directions for the use of the legend of the Destruction of
+      Mankind.
+
+  - id: x1
+    passage: "p. 157"
+    volume: legends-of-the-gods
+    pages: [283]
+    topics: [other]
+    says: >-
+      Thoth is the great god, the Chief of Maat in heaven and on the
+      earth.
+    quotes:
+      - text: "Thoth, the great god, the Chief of Maat? [both] in heaven and on the earth"
+        page: 283
+    names: [Thoth, Maat, Isis]
+    note: >-
+      Isis speaks. It is not clear that the goddess is meant: Budge's
+      footnote (p. 156) explains the word as 'Law, or Truth'.
+
+silent:
+  - topic: domains
+    how: >-
+      No hit says what she is goddess of.
+  - topic: names
+    how: >-
+      No hit in the text explains her name; the meaning 'Law, or Truth'
+      is in Budge's footnote on p. 156.
+  - topic: parents
+    how: >-
+      No hit names a father or a mother.
+  - topic: siblings
+    how: >-
+      No hit names a brother or a sister.
+  - topic: consorts
+    how: >-
+      No hit names a husband.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of her birth.
+  - topic: myth
+    how: >-
+      No legend of pp. 3–197 tells a story in which she acts as a
+      person.
+  - topic: festivals
+    how: >-
+      No hit names a festival of hers.
+  - topic: appearance
+    how: >-
+      No hit describes her.

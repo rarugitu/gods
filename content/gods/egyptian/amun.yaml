@@ -1,0 +1,1302 @@
+id: amun
+pantheon: egyptian
+type: god
+name:
+  en: Amun
+  pl: Amon
+original:
+  text: Ȧmen
+  lang: egy-Latn
+otherNames:
+  - text: Amen
+    lang: en
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 107
+        volume: legends-of-the-gods
+        pages:
+          - 233
+        quotes:
+          - text: the son of Amen
+  - text: Amon
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 129
+        volume: mythology-of-all-races-12
+        pages:
+          - 159
+        quotes:
+          - text: Amon (earliest pronunciation
+  - text: Ammon
+    lang: en
+    cites:
+      - source: isis-and-osiris
+        passage: "9"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 295
+        quotes:
+          - text: we by a slight change call Ammon
+  - text: Ammun
+    lang: pl
+    cites:
+      - source: herodot
+        passage: "2.42"
+        volume: herodot
+        pages:
+          - 157
+        quotes:
+          - text: Ammun bowiem Aegypcianie
+domains:
+  - domain: beginnings
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 645
+        volume: book-of-the-dead-3
+        pages:
+          - 133
+        quotes:
+          - text: This holy god, the lord of all the gods, Amen-Ra
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 646
+        volume: book-of-the-dead-3
+        pages:
+          - 134
+        quotes:
+          - text: made the heavens and the earth by his will
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 647
+        volume: book-of-the-dead-3
+        pages:
+          - 135
+        quotes:
+          - text: at whose utterance the gods come
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:f8a3863fa556dead
+  - domain: sun
+    cites:
+      - source: breasted
+        passage: p. 318
+        volume: breasted
+        pages:
+          - 342
+        quotes:
+          - text: Adoration of Amon when he rises as Harakhte
+          - text: to Amon as Sun-god
+      - source: mueller
+        passage: p. 129
+        volume: mythology-of-all-races-12
+        pages:
+          - 159
+        quotes:
+          - text: Amon is an especially clear instance of solarization
+          - text: sun-god he became the highest divinity
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d21770a693514ac3
+  - domain: kingship
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 647
+        volume: book-of-the-dead-3
+        pages:
+          - 135
+        quotes:
+          - text: king who maketh kings to rule
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 648
+        volume: book-of-the-dead-3
+        pages:
+          - 136
+        quotes:
+          - text: Amen-Ra, the king of the gods, the great god
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9a6cc1de9865e476
+  - domain: justice
+    cites:
+      - source: breasted
+        passage: p. 353
+        volume: breasted
+        pages:
+          - 377
+        quotes:
+          - text: O Amon, lend thine ear to him who stands alone in the court (of justice)
+          - text: thou vizier of the poor man, not taking the corrupt reward
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:8d863d028631e7cd
+symbols:
+  - id: ram
+    name:
+      en: Ram
+      pl: baran
+    cites:
+      - source: herodotus
+        passage: "2.42"
+        volume: herodotus-1
+        pages:
+          - 149
+        quotes:
+          - text: The Thebans then do not sacrifice rams but hold them sacred for
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 18
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 42
+        quotes:
+          - text: the animal sacred to him in many parts of Egypt, and all over Nubia, was the ram
+      - source: mueller
+        passage: p. 129
+        volume: mythology-of-all-races-12
+        pages:
+          - 159
+        quotes:
+          - text: after 1600 B. c. it became a ram
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:19bf4eeca73b4121
+    flags:
+      - note: "Herodotus (row 25) says it too and ranks above Budge. Recommended: add as the first citation herodotus 2.42 (herodotus-1, scan page 149), quote “The Thebans then do not sacrifice rams but hold them sacred for”."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: feathers
+    name:
+      en: Two tall feathers
+      pl: dwa wysokie pióra
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 16
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 40
+        quotes:
+          - text: wears upon his head lofty double plumes
+      - source: mueller
+        passage: p. 129
+        volume: mythology-of-all-races-12
+        pages:
+          - 159
+        quotes:
+          - text: wears two very high feathers on his head
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:66b8f578ba873c67
+  - id: goose
+    name:
+      en: Goose
+      pl: gęś
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 374
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 490
+        quotes:
+          - text: was sacred to
+          - text: Amen-Ra, a fact which is hard to explain
+      - source: mueller
+        passage: p. 129
+        volume: mythology-of-all-races-12
+        pages:
+          - 159
+        quotes:
+          - text: sacred animal was a goose
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:34f205051c382118
+relatives:
+  - id: mut
+    kind: consort
+    name:
+      en: Mut
+      pl: Mut
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 28
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 54
+        quotes:
+          - text: The principal female counterpart of Amen-Ra, the king of the
+          - text: gods, in the New Empire was Mut
+      - source: mueller
+        passage: p. 140
+        volume: mythology-of-all-races-12
+        pages:
+          - 170
+        quotes:
+          - text: the later wife of Amon
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:80d369101587ad6b
+  - id: amonet
+    kind: consort
+    name:
+      en: Amonet
+      pl: Amonet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 1
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 21
+        quotes:
+          - text: Amen and his consort Ament
+      - source: mueller
+        passage: p. 130
+        volume: mythology-of-all-races-12
+        pages:
+          - 160
+        quotes:
+          - text: the earlier consort of Amon
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:73347e4ab0ee62ea
+  - id: khonsu
+    kind: child
+    name:
+      en: Khonsu
+      pl: Chonsu
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 33
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 63
+        quotes:
+          - text: The third member of the great triad of Thebes was Khensu
+          - text: declared to be the son of Amen-Ra and Mut
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:eaf9d43b75169b73
+  - id: zeus
+    kind: counterpart
+    name:
+      en: Zeus
+      pl: Zeus
+    ref: greek/zeus
+    cites:
+      - source: isis-and-osiris
+        passage: "9"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 295
+        quotes:
+          - text: name of Zeus with the Egyptians is Amoun
+      - source: herodotus
+        passage: "2.42"
+        volume: herodotus-1
+        pages:
+          - 149
+        quotes:
+          - text: for the Egyptians call Zeus Amun
+      - source: mueller
+        passage: p. 129
+        volume: mythology-of-all-races-12
+        pages:
+          - 159
+        quotes:
+          - text: so that the Greeks called
+      - source: mueller
+        passage: p. 130
+        volume: mythology-of-all-races-12
+        pages:
+          - 160
+        quotes:
+          - text: him Zeus
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:8d0468e59597103d
+  - id: ptah
+    kind: parent
+    name:
+      en: Ptah
+      pl: Ptah
+    ref: ptah
+    variant: v-ptah
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 6
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 28
+        quotes:
+          - text: Homage to thee, 0 Amen-Ra, lord of the thrones of the
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 7
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 29
+        quotes:
+          - text: made (i.e., begotten) by Ptah
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ec3feee4262c26cc
+image: amun-statuette-met
+summary:
+  - id: summary-1
+    text:
+      en: Amun is the hidden god of Thebes, a city that became the capital of Egypt, and the king of the gods.
+      pl: Amon jest królem bogów i ukrytym bogiem Teb, miasta, które stało się stolicą Egiptu.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 648
+        volume: book-of-the-dead-3
+        pages:
+          - 136
+        quotes:
+          - text: and who is more hidden than the [other] gods
+          - text: the king of the gods, the lord of heaven and of earth
+      - source: mueller
+        passage: p. 19
+        volume: mythology-of-all-races-12
+        pages:
+          - 45
+        quotes:
+          - text: the obscure town of Thebes, suddenly becoming the capital of all Egypt
+      - source: mueller
+        passage: p. 129
+        volume: mythology-of-all-races-12
+        pages:
+          - 159
+        quotes:
+          - text: was the chief god of Thebes
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2d7882ec40969cd3
+  - id: summary-2
+    text:
+      en: As Amun-Ra, joined with the sun god [[egyptian/ra|Ra]], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.
+      pl: Pod imieniem Amon-Ra, połączony z bogiem słońca [[egyptian/ra|Ra]], jest w egipskim papirusie wysławiany jako stwórca nieba, ziemi i ludzi.
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 645
+        volume: book-of-the-dead-3
+        pages:
+          - 133
+        quotes:
+          - text: This holy god, the lord of all the gods, Amen-Ra
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 646
+        volume: book-of-the-dead-3
+        pages:
+          - 134
+        quotes:
+          - text: made the heavens and the earth by his will
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 647
+        volume: book-of-the-dead-3
+        pages:
+          - 135
+        quotes:
+          - text: from whose divine eyes come forth
+          - text: men and women
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 5
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 27
+        quotes:
+          - text: every form of the Sun-god Ra by
+          - text: adding his name to that of Amen, and thus forming a great god
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6df91f7028d049ad
+    flags:
+      - note: "Rests only on Budge and Breasted and names neither (guide, sections 4.6 and 5), and the summary has six sentences (target 3 to 5). Recommended: join it with summary-3: “As Amun-Ra, joined with the sun god [[egyptian/ra|Ra]], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.” Citations in this order: book-of-the-dead pp. 645, 646 and 647, then gods-of-the-egyptians vol-2 p. 5."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-4
+    text:
+      en: In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice.
+      pl: W modlitwach, które przełożył uczony Breasted, ludzie proszą Amona o pomoc przeciw chorobie i niesprawiedliwości.
+    cites:
+      - source: breasted
+        passage: p. 350
+        volume: breasted
+        pages:
+          - 374
+        quotes:
+          - text: how Amon, in gracious mercy, had saved his son from sickness
+      - source: breasted
+        passage: p. 351
+        volume: breasted
+        pages:
+          - 375
+        quotes:
+          - text: Thou, O Amon, art the lord of the silent
+          - text: Who cometh at the cry of the poor
+      - source: breasted
+        passage: p. 353
+        volume: breasted
+        pages:
+          - 377
+        quotes:
+          - text: O Amon, lend thine ear to him who stands alone in the court (of justice)
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:59d1d8a0c33e350e
+    flags:
+      - note: "Rests on Breasted alone and does not name him (guide, section 4.6). Recommended: “In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-5
+    text:
+      en: The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.
+      pl: Jego żoną, pisze uczony Budge, jest bogini Mut, a ich synem Chonsu, którego Tebańczycy uważali za boga księżyca.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 28
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 54
+        quotes:
+          - text: The principal female counterpart of Amen-Ra, the king of the
+          - text: gods, in the New Empire was Mut
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 33
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 63
+        quotes:
+          - text: declared to be the son of Amen-Ra and Mut
+          - text: the Thebans with the Moon-god
+      - source: mueller
+        passage: p. 140
+        volume: mythology-of-all-races-12
+        pages:
+          - 170
+        quotes:
+          - text: the later wife of Amon
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6779c834a891e927
+    flags:
+      - note: "Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-6
+    text:
+      en: The Greeks called him [[greek/zeus|Zeus]].
+      pl: Grecy nazywali Amona [[greek/zeus|Zeusem]].
+    cites:
+      - source: herodotus
+        passage: "2.42"
+        volume: herodotus-1
+        pages:
+          - 149
+        quotes:
+          - text: for the Egyptians call Zeus Amun
+      - source: mueller
+        passage: p. 129
+        volume: mythology-of-all-races-12
+        pages:
+          - 159
+        quotes:
+          - text: so that the Greeks called
+      - source: mueller
+        passage: p. 130
+        volume: mythology-of-all-races-12
+        pages:
+          - 160
+        quotes:
+          - text: him Zeus
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ec711ae1645a6e1f
+myths:
+  - id: hidden
+    title:
+      en: The god whom no one knows
+      pl: Bóg, którego nikt nie zna
+    claims:
+      - id: hidden-1
+        text:
+          en: In the *Book of the Dead* a hymn from the papyrus of one Hu-nefer says that every face sees Amun-Ra cross the sky.
+          pl: W *Księdze Umarłych* hymn z papirusu człowieka imieniem Hunefer mówi, że każda twarz widzi, jak Amon-Ra przemierza niebo.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 12
+            volume: book-of-the-dead-1
+            pages:
+              - 120
+            quotes:
+              - text: From the Papyrus of Hu-nefer
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 14
+            volume: book-of-the-dead-1
+            pages:
+              - 122
+            quotes:
+              - text: Homage to thee, 0 Amen-Ra
+              - text: who passest over the heaven, every face
+              - text: seeth thee
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2bb8fc7378f6d94e
+      - id: hidden-2
+        text:
+          en: Yet he is unknown, and no tongue is worthy to tell what he is like.
+          pl: A jednak bóg pozostaje nieznany i żaden język nie jest godny powiedzieć, jaki on jest.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 14
+            volume: book-of-the-dead-1
+            pages:
+              - 122
+            quotes:
+              - text: Homage to thee, 0 Amen-Ra
+              - text: art unknown and no tongue is worthy (?) to declare
+              - text: thy likeness
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a3e4bf75abd8c993
+      - id: hidden-3
+        text:
+          en: The papyrus of Nesi-Khonsu, a priestess of Amun, calls him more hidden than the other gods.
+          pl: Papirus Nesi-Chonsu, kapłanki Amona, nazywa go bogiem bardziej ukrytym niż inni bogowie.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 645
+            volume: book-of-the-dead-3
+            pages:
+              - 133
+            quotes:
+              - text: A PRIESTESS OF AMEN
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 648
+            volume: book-of-the-dead-3
+            pages:
+              - 136
+            quotes:
+              - text: and who is more hidden than the [other] gods
+              - text: Amen-Ra, the king of the gods, the great god
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0845dc57bac19762
+      - id: hidden-4
+        text:
+          en: The divine disk stands for him, it says; he can be seen when he appears, but he cannot be understood.
+          pl: Zastępuje go boska tarcza, mówi papirus; gdy bóg się ukazuje, można go zobaczyć, ale nie można go pojąć.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 648
+            volume: book-of-the-dead-3
+            pages:
+              - 136
+            quotes:
+              - text: substitute is the divine Disk
+              - text: seen in form and observation can be made of him
+              - text: his appearance yet he cannot be understood
+              - text: the king of the South and of the North, Amen-Ra
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:85084e58a2bda6a5
+      - id: hidden-5
+        text:
+          en: Plutarch, a Greek writer, reports that Manetho, an Egyptian priest, explained the name Amun as “hidden”.
+          pl: Grecki pisarz Plutarch podaje, że egipski kapłan Maneton objaśniał imię Amon jako „ukryty”.
+        cites:
+          - source: isis-and-osiris
+            passage: "9"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 295
+            quotes:
+              - text: name of Zeus with the Egyptians is Amoun
+              - text: Manetho, the Sebennyte, considers it His hidden [one]
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 332
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 365
+            quotes:
+              - text: Manetho, the priest of Sebennytus, who wrote a history of
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ced9f128e4e15faf
+  - id: word
+    title:
+      en: Maker of the world
+      pl: Stwórca świata
+    claims:
+      - id: word-1
+        text:
+          en: The same papyrus of Nesi-Khonsu praises Amun-Ra as the maker of everything.
+          pl: Ten sam papirus Nesi-Chonsu wysławia Amona-Ra jako stwórcę wszystkiego.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 645
+            volume: book-of-the-dead-3
+            pages:
+              - 133
+            quotes:
+              - text: This holy god, the lord of all the gods, Amen-Ra
+              - text: hath made everything which hath come into exist
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 646
+            volume: book-of-the-dead-3
+            pages:
+              - 134
+            quotes:
+              - text: PAPYRUS OF NESI-KHONSU
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:58525d1d32cae27e
+      - id: word-2
+        text:
+          en: He makes heaven and earth by his will, and at the beginning no one exists but him.
+          pl: Bóg tworzy niebo i ziemię swoją wolą, a na początku nie istnieje nikt oprócz niego.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 645
+            volume: book-of-the-dead-3
+            pages:
+              - 133
+            quotes:
+              - text: This holy god, the lord of all the gods, Amen-Ra
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 646
+            volume: book-of-the-dead-3
+            pages:
+              - 134
+            quotes:
+              - text: whom at the beginning none other existed
+              - text: made the heavens and the earth by his will
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b045e3cdf8eb83e7
+      - id: word-3
+        text:
+          en: Men and women come out of his eyes; when he speaks, the gods come into being and food is made.
+          pl: Z jego oczu wychodzą mężczyźni i kobiety; gdy bóg przemawia, powstają bogowie i tworzy się pokarm.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 645
+            volume: book-of-the-dead-3
+            pages:
+              - 133
+            quotes:
+              - text: This holy god, the lord of all the gods, Amen-Ra
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 647
+            volume: book-of-the-dead-3
+            pages:
+              - 135
+            quotes:
+              - text: from whose divine eyes come forth
+              - text: men and women; at whose utterance the gods come
+              - text: into being, and food is created
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0c2e160b65b296c8
+      - id: word-4
+        text:
+          en: He is an old man who shines in the form of a young one.
+          pl: Jest starcem, który jaśnieje pod postacią młodzieńca.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 645
+            volume: book-of-the-dead-3
+            pages:
+              - 133
+            quotes:
+              - text: This holy god, the lord of all the gods, Amen-Ra
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 646
+            volume: book-of-the-dead-3
+            pages:
+              - 134
+            quotes:
+              - text: who though an old man shineth in the
+              - text: form of one that is young
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1ec00fce30b18d5e
+      - id: word-5
+        text:
+          en: Then Amun-Ra himself speaks, and he makes Nesi-Khonsu divine in the underworld.
+          pl: Potem przemawia sam Amon-Ra i czyni Nesi-Chonsu boską w świecie podziemnym.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 648
+            volume: book-of-the-dead-3
+            pages:
+              - 136
+            quotes:
+              - text: Amen-Ra, the king of the gods, the great god, the
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 649
+            volume: book-of-the-dead-3
+            pages:
+              - 137
+            quotes:
+              - text: deify Nesi-Khonsu, the daughter of Ta-hennu-
+              - text: I deify her in Neter-khert
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 665
+            volume: book-of-the-dead-3
+            pages:
+              - 153
+            quotes:
+              - text: khert (underworld or tomb)
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:91b104c15316a411
+  - id: painter
+    title:
+      en: Help for the poor and sick
+      pl: Pomoc dla ubogich i chorych
+    claims:
+      - id: painter-1
+        text:
+          en: On a stone at Thebes, which the scholar Breasted translates, the painter Nebre tells how Amun saved his son.
+          pl: Na kamieniu w Tebach, którego napis przełożył uczony Breasted, malarz Nebre opowiada, jak Amon ocalił jego syna.
+        cites:
+          - source: breasted
+            passage: p. 350
+            volume: breasted
+            pages:
+              - 374
+            quotes:
+              - text: these men of Thebes
+              - text: A painter of tomb scenes in the necropolis
+              - text: how Amon, in gracious mercy, had saved his son from sickness
+          - source: breasted
+            passage: p. 351
+            volume: breasted
+            pages:
+              - 375
+            quotes:
+              - text: Nebre, painter of Amon in the necropolis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:67e53ee24a293d92
+      - id: painter-2
+        text:
+          en: The son lies sick to death because of a sin.
+          pl: Syn leży śmiertelnie chory z powodu grzechu.
+        cites:
+          - source: breasted
+            passage: p. 351
+            volume: breasted
+            pages:
+              - 375
+            quotes:
+              - text: the painter Nakht-Amon
+              - text: when he lay sick unto death
+              - text: because of his sin
+              - text: The son of Neb-Re, whose life Amon saves
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:58059f4d85545080
+      - id: painter-3
+        text:
+          en: Nebre promises the god a stone with a hymn on it if he will save his son.
+          pl: Nebre obiecuje bogu kamień z hymnem, jeśli ten ocali jego syna.
+        cites:
+          - source: breasted
+            passage: p. 352
+            volume: breasted
+            pages:
+              - 376
+            quotes:
+              - text: I will make this stela in thy name, and I will record this hymn in writing upon it, if thou wilt save for me the painter Nakht-Amon
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:427690c74d56f42c
+      - id: painter-4
+        text:
+          en: Amun comes as the north wind, with fragrant air before him.
+          pl: Amon przychodzi jako wiatr północny, a przed nim płynie wonne powietrze.
+        cites:
+          - source: breasted
+            passage: p. 352
+            volume: breasted
+            pages:
+              - 376
+            quotes:
+              - text: I found that the lord of gods came as the north wind, while fragrant air was before him
+              - text: lord of Thebes
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:502ca6114893628b
+      - id: painter-5
+        text:
+          en: A servant may sin, the painter writes, but his lord is gracious.
+          pl: Sługa może grzeszyć, pisze malarz, ale jego pan jest łaskawy.
+        cites:
+          - source: breasted
+            passage: p. 352
+            volume: breasted
+            pages:
+              - 376
+            quotes:
+              - text: Though the servant be wont to commit sin, yet is the lord wont to be gracious.
+                shown:
+                  en: {}
+                  pl:
+                    text: Choć sługa zwykł popełniać grzech, to pan zwykł okazywać łaskę.
+                    ours: true
+              - text: Made by the painter, Nebre
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ee6c2adde043b3ef
+      - id: painter-6
+        text:
+          en: In another prayer a poor man stands alone in court against a rich opponent.
+          pl: W innej modlitwie ubogi człowiek stoi w sądzie sam przeciw bogatemu przeciwnikowi.
+        cites:
+          - source: breasted
+            passage: p. 353
+            volume: breasted
+            pages:
+              - 377
+            quotes:
+              - text: O Amon, lend thine ear to him who stands alone in the court (of justice), who is poor while his [opponent] is rich
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:92ab3a6bce5533e0
+      - id: painter-7
+        text:
+          en: Amun turns himself into the vizier, the king’s minister, so that the poor man may win.
+          pl: Amon przemienia się w wezyra, ministra króla, aby ubogi mógł wygrać.
+        cites:
+          - source: breasted
+            passage: p. 66
+            volume: breasted
+            pages:
+              - 90
+            quotes:
+              - text: besides being grand vizier
+              - text: his faithful minister
+          - source: breasted
+            passage: p. 353
+            volume: breasted
+            pages:
+              - 377
+            quotes:
+              - text: But Amon transforms himself into the vizier, that he may cause the poor man to triumph
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f5ef98cbf1afdad8
+  - id: fleece
+    title:
+      en: The ram’s fleece
+      pl: Runo barana
+    claims:
+      - id: fleece-1
+        text:
+          en: Herodotus, a Greek writer, reports a story that the people of Thebes told to explain why they sacrificed no sheep.
+          pl: Grecki pisarz Herodot podaje opowieść, którą mieszkańcy Teb wyjaśniali, dlaczego nie składają w ofierze owiec.
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+            quotes:
+              - text: Now the men of Thebes and those who after their example abstain from sheep, say that this custom was established among them for the cause which follows
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:486f79563ff803c9
+      - id: fleece-2
+        text:
+          en: A god whom he calls Heracles, an old god of Egypt, longs to see Amun, but Amun does not wish to be seen.
+          pl: Bóg, którego Herodot nazywa Heraklesem, dawny bóg Egiptu, bardzo pragnie zobaczyć Amona, ale Amon nie chce, by go widziano.
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+            quotes:
+              - text: Heracles (they say) had an earnest desire to see Zeus, and Zeus did not desire to be seen of him
+              - text: for the Egyptians call Zeus Amun
+          - source: herodotus
+            passage: "2.43"
+            volume: herodotus-1
+            pages:
+              - 150
+            quotes:
+              - text: Heracles is a very ancient Egyptian god
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:66e1e51d41590ce5
+      - id: fleece-3
+        text:
+          en: When Heracles keeps begging, Amun skins a ram and cuts off its head.
+          pl: Gdy Herakles wciąż błaga, Amon zdziera skórę z barana i odcina mu głowę.
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+            quotes:
+              - text: when Heracles was urgent in entreaty Zeus contrived this device, that is to say, he flayed a ram
+              - text: the head of the ram which he had cut off
+              - text: for the Egyptians call Zeus Amun
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1d4fc7d7692d2db4
+      - id: fleece-4
+        text:
+          en: He holds the head in front of him, puts on the fleece and shows himself like that.
+          pl: Trzyma głowę barana przed sobą, wkłada na siebie runo i tak się pokazuje.
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+            quotes:
+              - text: held in front of him the head of the ram which he had cut off, and he put on over him the fleece and then showed himself to him
+              - text: for the Egyptians call Zeus Amun
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d19345830e7cd459
+      - id: fleece-5
+        text:
+          en: That is why, Herodotus says, the Egyptians give the image of Amun the face of a ram.
+          pl: Dlatego, mówi Herodot, Egipcjanie nadają posągowi Amona twarz barana.
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+            quotes:
+              - text: Hence the Egyptians make the image of Zeus with the face of a ram
+              - text: for the Egyptians call Zeus Amun
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a170a2bb4b4663f0
+variants:
+  - id: v-ptah
+    of: word-2
+    title:
+      en: Made by Ptah
+      pl: Stworzony przez Ptaha
+    claims:
+      - id: v-ptah-1
+        text:
+          en: In a hymn that the scholar Budge translates, Amun-Ra is himself made by [[egyptian/ptah|Ptah]].
+          pl: W hymnie, który przełożył uczony Budge, sam Amon-Ra zostaje stworzony przez [[egyptian/ptah|Ptaha]].
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 6
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 28
+            quotes:
+              - text: Homage to thee, 0 Amen-Ra, lord of the thrones of the
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 7
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 29
+            quotes:
+              - text: Thou art the beautiful Sekhem who wast
+              - text: made (i.e., begotten) by Ptah
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9089cfc13179ee43
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Amun was at first a little-known god of Thebes, Breasted writes, and rose when a family from that city ruled Egypt.
+          pl: Amon był początkowo mało znanym bogiem Teb, pisze Breasted, a zyskał znaczenie, gdy Egiptem rządziła rodzina z tego miasta.
+        cites:
+          - source: breasted
+            passage: p. 318
+            volume: breasted
+            pages:
+              - 342
+            quotes:
+              - text: Amon, the old obscure local god of Thebes
+              - text: had by this time gained the chief place in the state theology, owing to the supreme position held by the ruling family of his native town in the Empire
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e6b1819c11aad7c6
+      - id: worship-2
+        text:
+          en: Mut and Khonsu were associated with him, the scholar Müller writes, while an earlier wife, Amonet, was almost forgotten.
+          pl: Łączono z nim Mut i Chonsu, pisze uczony Müller, a wcześniejsza żona, Amonet, została niemal zapomniana.
+        cites:
+          - source: mueller
+            passage: p. 129
+            volume: mythology-of-all-races-12
+            pages:
+              - 159
+            quotes:
+              - text: He was then associated with Mut and Khonsu
+          - source: mueller
+            passage: p. 130
+            volume: mythology-of-all-races-12
+            pages:
+              - 160
+            quotes:
+              - text: the earlier consort of Amon, was, as we
+              - text: almost forgotten in the days of her husband's greatness
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:756bc78d079f410c
+        flags:
+          - note: "Müller is named here for the first time without a word on who he is. Recommended: “Mut and Khonsu were associated with him, the scholar Müller writes, while an earlier wife, Amonet, was almost forgotten.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-3
+        text:
+          en: King Akhenaten, Breasted writes, wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.
+          pl: Król Echnaton, pisze Breasted, chciał, by jedynym bogiem był bóg słońca Aton, i kazał usunąć imię Amona z wielkich monumentów Teb.
+        cites:
+          - source: breasted
+            passage: p. 321
+            volume: breasted
+            pages:
+              - 345
+            quotes:
+              - text: determination on the king's part to make Aton sole god of the Empire and to annihilate Amon
+          - source: breasted
+            passage: p. 322
+            volume: breasted
+            pages:
+              - 346
+            quotes:
+              - text: to "Ikhnaton,"
+              - text: The name of Amon, wherever it occurred on the great monuments of Thebes, was expunged
+              - text: The name of the Sun-god is the only divine name
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4cac5341be70f6e9
+        flags:
+          - note: "Rests on Breasted alone and does not name him (guide, section 4.6). Recommended: “King Ikhnaton, Breasted writes, wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-4
+        text:
+          en: Tutankhamun, one of the kings after him, restored the worship of Amun.
+          pl: Tutanchamon, jeden z królów panujących po nim, przywrócił kult Amona.
+        cites:
+          - source: breasted
+            passage: p. 344
+            volume: breasted
+            pages:
+              - 368
+            quotes:
+              - text: the restoration of Amon by Tutenkhamon, one of Ikhnaton's feeble successors
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:75eff89e2c9b2d63
+      - id: worship-5
+        text:
+          en: Later, Breasted adds, even ordinary cases at law were decided by a nod of the god.
+          pl: Później, dodaje Breasted, nawet zwykłe sprawy sądowe rozstrzygało skinienie boga.
+        cites:
+          - source: breasted
+            passage: p. 364
+            volume: breasted
+            pages:
+              - 388
+            quotes:
+              - text: Amon of Thebes became
+              - text: Even routine legal verdicts were rendered by the nod of the god
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7b0aa1154d5bae98
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: On one day of the year, Herodotus writes, the Thebans skinned a single ram and put its skin on the image of Amun.
+          pl: Jednego dnia w roku, pisze Herodot, Tebańczycy zdzierali skórę z jednego tylko barana i nakładali ją na posąg Amona.
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+              - 150
+            quotes:
+              - text: for the Egyptians call Zeus Amun
+                page: 149
+              - text: on one day however in the year, on the feast of
+                page: 149
+              - text: flay one single ram and cover with its skin the image of Zeus
+                page: 150
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:69addb103ddb2dde
+      - id: festivals-2
+        text:
+          en: Then they brought an image of Heracles to it, mourned the ram and buried it in a sacred tomb.
+          pl: Potem przynosili do tego posągu wizerunek Heraklesa, opłakiwali barana i grzebali go w świętym grobie.
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 150
+            quotes:
+              - text: then they bring up to it another image of Heracles
+              - text: beat themselves in lamentation for the ram, and then they bury it in a sacred tomb
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a5ac8a968863543f
+      - id: festivals-3
+        text:
+          en: An Egyptian legend shows a king at Thebes, praising Amun in the “beautiful Festival of the Southern Apt”.
+          pl: Egipska legenda przedstawia króla, który w Tebach wysławia Amona podczas „pięknego Święta Południowego Aptu”.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 109
+            volume: legends-of-the-gods
+            pages:
+              - 235
+            quotes:
+              - text: His Majesty was in Thebes
+              - text: of Father Amen, the Lord of the thrones of the Two
+              - text: Lands, in his beautiful Festival of the Southern Apt
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6f4421b10cd6a30f
+      - id: festivals-4
+        text:
+          en: “The Apts”, Budge explains, means Thebes, north and south.
+          pl: „Apty”, wyjaśnia Budge, oznaczają Teby, północne i południowe.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 6
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 28
+            quotes:
+              - text: the governor of the Apts (i.e., Thebes, north and south)
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ca9ad494c6b92ddb
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:e55c88cef6ec31d78396728c9e7265343ddc076849c7c04f55bcc124ac9d8e2f
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:54085ac28a7019df39e60902404b39e2c45aa0a7e9675ac2792d46c3bfb6cb07
+    of: sha256:b39f6df855bc1ee8ab178d6fc6547ba91d617e2d24042003418484b258f536d5
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:e55c88cef6ec31d78396728c9e7265343ddc076849c7c04f55bcc124ac9d8e2f
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:54085ac28a7019df39e60902404b39e2c45aa0a7e9675ac2792d46c3bfb6cb07

@@ -12,8 +12,8 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 18 | 37 | `parents`, `siblings` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 24 | 50 | `siblings` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 1 | 1 | `worship`, `festivals` |
-| 20 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 19 | 32 | `parents`, `siblings`, `birth`, `appearance` |
-| 23 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 5 | 10 | `names`, `festivals` |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 19 | 32 | `parents`, `siblings`, `birth`, `appearance` |
+| 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 5 | 10 | `names`, `festivals` |
 
 Not read, where the coverage is partial:
 

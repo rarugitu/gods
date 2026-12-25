@@ -1,0 +1,84 @@
+id: ennead
+kind: being
+term:
+  en: Ennead
+  pl: Enneada
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: An ennead is a group of nine gods; the priests of the city of Heliopolis, Budge writes, believed in three such companies of gods.
+      pl: Enneada to grupa dziewięciu bogów; kapłani miasta Heliopolis, pisze Budge, wierzyli w trzy takie zgromadzenia bogów.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 114
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 141
+        quotes:
+          - text: the group of nine gods took the place of the triad
+          - text: three enneads of Heliopolis
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 85
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 135
+        quotes:
+          - text: priests of Heliopolis believed in the existence of three companies of gods, and that to each company they assigned at least nine gods
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:e2c5134e6d798f48
+  - id: g2
+    text:
+      en: One old list names Atum, Shu, Tefnut, Geb, Nut, [[egyptian/osiris|Osiris]], [[egyptian/isis|Isis]], [[egyptian/set|Set]] and [[egyptian/nephthys|Nephthys]].
+      pl: Pewien stary spis wymienia Atuma, Szu, Tefnut, Geba, Nut, [[egyptian/osiris|Ozyrysa]], [[egyptian/isis|Izydę]], [[egyptian/set|Seta]] i [[egyptian/nephthys|Neftydę]].
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 85–86
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 135
+          - 136
+        quotes:
+          - text: of the gods who are in Annu
+            page: 135
+          - text: Tem. 2. Shu. 3. Tefnut.
+            page: 135
+          - text: 5. Nut. 6. Osiris. 7. Isis. 8. Set
+            page: 135
+          - text: Nephthys
+            page: 136
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:3a19254491553c10
+flags:
+  - note: "The first sentence has 27 words, over the ceiling of 25. Recommended, which also mends its verdict: “An ennead is a group of nine gods; the priests of Heliopolis, Budge writes, believed in three such companies of gods.” (gods-of-the-egyptians vol-1 p. 114, “the group of nine gods”, “the three enneads of Heliopolis”, and vol-2 p. 85.)"
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:0ebd7b6eb20ba20b79d3338dc9e809cb12501a7b183da1a006046e8a97955697
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:047ccaf22056e12381ac6cd87a9b066ea274b62cc7cb2c16569e4c35b918b1f9
+    of: sha256:547a0600e383d4cb1066a603f37e59e4c5e01222b9cf7b27ea161d0d2ae524a3
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:0ebd7b6eb20ba20b79d3338dc9e809cb12501a7b183da1a006046e8a97955697
+    with: egyptian/osiris
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:047ccaf22056e12381ac6cd87a9b066ea274b62cc7cb2c16569e4c35b918b1f9
+    with: egyptian/osiris

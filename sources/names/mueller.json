@@ -1,0 +1,489 @@
+{
+  "format": 1,
+  "source": "mueller",
+  "languages": [
+    "en"
+  ],
+  "note": "Müller writes Rê', Ḥôr(us), Sêth, Thout, Hat-ḥôr, Amon, Sekhmet, Ubastet, Ma'et; the stored text drops his marks (Re', Seth) and often reads the sign at the end of Rê' as *, % or £. He also calls Re' simply \"the sun-god\" (about 140 times, of any solar god): that phrase is not searched. His endnotes are a third of the text. The bibliography (scan pp. 539 to 555), the note on the illustrations and the Indo-Chinese half of the volume are left out of this map.",
+  "volumes": [
+    {
+      "id": "mythology-of-all-races-12",
+      "content": "notes",
+      "pages": [
+        15,
+        24
+      ],
+      "note": "Contents and list of illustrations of the whole volume; the captions of the Indo-Chinese half stand there too."
+    },
+    {
+      "id": "mythology-of-all-races-12",
+      "content": "notes",
+      "pages": [
+        29,
+        31
+      ],
+      "note": "Author's Preface."
+    },
+    {
+      "id": "mythology-of-all-races-12",
+      "content": "text",
+      "pages": [
+        33,
+        279
+      ],
+      "note": "Introduction and chapters I to XIII."
+    },
+    {
+      "id": "mythology-of-all-races-12",
+      "content": "notes",
+      "pages": [
+        469,
+        536
+      ],
+      "note": "Müller's endnotes."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Re",
+          "note": "Also in Amen-Re' and in Re'et, the female sun."
+        },
+        {
+          "form": "Ra",
+          "note": "Only in Ra't-taui (a goddess) and in the title of a French article."
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 50,
+          "how": "The list of contents: \"II. The Worship of the Sun\" (printed p. 24)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 109,
+          "how": "The list of contents: \"IV. Some Cosmic and Cosmogonic Myths\": Isis learns the name of Re' (printed p. 83)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris",
+          "case": "any"
+        },
+        {
+          "form": "Usir"
+        },
+        {
+          "form": "Unen nofer",
+          "kind": "epithet",
+          "note": "By-name of Osiris."
+        },
+        {
+          "form": "Serapis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Osiris-Apis, the god of the Greek period."
+        }
+      ],
+      "ocr": {
+        "Osins": "Osiris"
+      },
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 118,
+          "how": "The list of contents: \"V. The Osirian Cycle\"; first page of the chapter (printed p. 92)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 121,
+          "how": "The running text of chapter V (\"the death of Osiris\"), read from the first page of the chapter on (printed p. 95)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 140,
+          "how": "The myth told as one story, which opens on p. 113 (\"we can obtain the following connected myth\") (printed p. 114)."
+        }
+      ]
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis"
+        },
+        {
+          "form": "Eset"
+        },
+        {
+          "form": "Aset"
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 124,
+          "how": "Chapter V takes the gods of the cycle in turn: Osiris 92, Isis 98, Horus 101, Seth 102, Nephthys 110, Anubis 110 (printed p. 98)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 141,
+          "how": "The connected myth: Isis at Byblos (printed p. 115)."
+        }
+      ]
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Horus",
+          "case": "any"
+        },
+        {
+          "form": "Horuses",
+          "note": "The four Horuses, also the sons of Horus."
+        },
+        {
+          "form": "Hor"
+        },
+        {
+          "form": "Horu"
+        },
+        {
+          "form": "Harpokrates",
+          "note": "Horus the Child."
+        },
+        {
+          "form": "Har akhti",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Horus of the Horizon\", the sun-god; also the planet Mars."
+        },
+        {
+          "form": "Horns",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "Horus misread once (scan p. 502); elsewhere the word \"horns\"."
+        }
+      ],
+      "ocr": {
+        "Honises": "Horuses"
+      },
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 127,
+          "how": "Chapter V takes the gods of the cycle in turn; Horus from p. 101 (printed p. 101)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 147,
+          "how": "The connected myth: the childhood and the fight of Horus (printed p. 117)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "form": "Seth"
+        },
+        {
+          "form": "Suti"
+        },
+        {
+          "form": "Typhon",
+          "kind": "epithet",
+          "note": "Greek name of Seth."
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 128,
+          "how": "Chapter V takes the gods of the cycle in turn; Seth from p. 102 (printed p. 102)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 148,
+          "how": "The connected myth: the judgement between Horus and Seth (printed p. 118)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/nephthys": {
+      "forms": [
+        {
+          "form": "Nephthys"
+        },
+        {
+          "form": "Nebt hot"
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 136,
+          "how": "Chapter V takes the gods of the cycle in turn; Nephthys on p. 110 (printed p. 110)."
+        }
+      ]
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "form": "Anubis"
+        },
+        {
+          "form": "Anupu"
+        },
+        {
+          "form": "Anup"
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 136,
+          "how": "Chapter V takes the gods of the cycle in turn; Anubis on pp. 110-111 (printed p. 110)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 137,
+          "how": "The same paragraph, with the figure of Anubis as embalmer (printed p. 111)."
+        }
+      ]
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "form": "Thout",
+          "note": "Also the month Thout."
+        },
+        {
+          "form": "Dhouti"
+        },
+        {
+          "form": "Zhouti"
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 59,
+          "how": "The list of contents: \"III. Other Gods connected with Nature\"; the chapter opens with the moon and Thout (printed p. 33)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 111,
+          "how": "The list of contents: \"IV. Some Cosmic and Cosmogonic Myths\": Thout made the moon (printed p. 85)."
+        }
+      ]
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "form": "Hat hor"
+        },
+        {
+          "form": "Hat hors",
+          "note": "The seven Hat-hors."
+        },
+        {
+          "form": "Hathor"
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 63,
+          "how": "Cross-references of the book: \"Hat-hor, the mistress of the sky (p. 39)\"; the section on the celestial cow opens on p. 37 (printed p. 37)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 65,
+          "how": "Cross-reference on p. 102: \"Hat-hor, the mistress of the sky (p. 39)\" (printed p. 39)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 101,
+          "how": "The list of contents: \"IV. Some Cosmic and Cosmogonic Myths\": the destruction of men (printed p. 75)."
+        }
+      ]
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "form": "Ptah"
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 174,
+          "how": "Chapter VII lists the gods in alphabetical order: \"Ptah\" (printed p. 144)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 175,
+          "how": "The same entry, continued (printed p. 145)."
+        }
+      ]
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Amon"
+        },
+        {
+          "form": "Amonu"
+        },
+        {
+          "form": "Amanu"
+        },
+        {
+          "form": "Amoni"
+        },
+        {
+          "form": "Amonis"
+        },
+        {
+          "form": "Amen Re"
+        },
+        {
+          "form": "Ammon"
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 159,
+          "how": "Chapter VII lists the gods in alphabetical order: \"Amon\" (printed p. 129)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 258,
+          "how": "Cross-reference in the entry \"Amon\": \"his temporary persecution will be considered in our last chapter (pp. 224-26)\" (printed p. 224)."
+        }
+      ]
+    },
+    "egyptian/sekhmet": {
+      "forms": [
+        {
+          "form": "Sekhmet"
+        },
+        {
+          "form": "Sokhmet"
+        },
+        {
+          "form": "Sekhet"
+        }
+      ],
+      "ocr": {
+        "Sehkmet": "Sekhmet"
+      },
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 176,
+          "how": "Chapter VII lists the gods in alphabetical order: \"Sekhmet\" (printed p. 146)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 101,
+          "how": "Cross-reference in the entry \"Sekhmet\": \"(cf. p. 75)\" (printed p. 75)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/bastet": {
+      "forms": [
+        {
+          "form": "Ubastet"
+        },
+        {
+          "form": "Bast",
+          "note": "The reading that Müller rejects for Ubastet."
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 180,
+          "how": "Chapter VII lists the gods in alphabetical order: \"Ubastet\" (printed p. 150)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 47,
+          "how": "Cross-reference in the entry \"Ubastet\": \"[p. 21]\" (printed p. 21)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/maat": {
+      "forms": [
+        {
+          "form": "Ma'et"
+        },
+        {
+          "form": "Justice",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "initial",
+          "note": "Müller's translation of the name Ma'et (\"the goddess of justice\", \"the double justice\"); also the ordinary word."
+        }
+      ],
+      "known": [
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 165,
+          "how": "Chapter VII lists the gods in alphabetical order: \"Ma'et\" (printed p. 135)."
+        },
+        {
+          "volume": "mythology-of-all-races-12",
+          "page": 126,
+          "how": "Cross-reference in the entry \"Ma'et\": \"(p. 100)\" (printed p. 100)."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "mythology-of-all-races-12",
+      "page": 129,
+      "result": "Read in full (Seth): Seth, Horus, Osiris and Isis all marked, in the caption too. Not searched: \"the son of Nut, great of strength\" (Seth)."
+    },
+    {
+      "volume": "mythology-of-all-races-12",
+      "page": 175,
+      "result": "Read in full (Ptah): Ptah, Osiris, Anubis and \"Sokhmet\" marked. Nothing missed."
+    }
+  ]
+}

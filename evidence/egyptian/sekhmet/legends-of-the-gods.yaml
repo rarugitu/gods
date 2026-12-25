@@ -1,0 +1,119 @@
+god: egyptian/sekhmet
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/sekhmet --source
+      legends-of-the-gods --content text: 7 hits. All stand in the
+      legends, printed pp. 2–197, and were read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      Of the 7 hits three are the goddess, printed 'Sekhet' (pp. 19, 21,
+      153); the others are names of places: Sekhet-hetep and Sekhet-aaru
+      (p. 27), Het-Sekhet (p. 123), Sekhet-An (p. 171). The page images
+      of pp. 19 and 21 were looked at: the print has 'Sekhet' on both
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: d1
+    passage: "p. 19"
+    volume: legends-of-the-gods
+    pages: [145]
+    topics: [names, myth]
+    story: destruction-of-mankind
+    says: >-
+      After the goddess has slain the men on the mountain, Sekhet of the
+      offerings wades about in their blood in the night, beginning at
+      Suten-henen.
+    quotes:
+      - text: "it came to pass that Sekhet of the offerings waded about in the night season in their blood, beginning at Suten-henen"
+        page: 145
+    names: [Sekhet, Suten-henen]
+    note: >-
+      The goddess who slew the men is called Hathor on the same page
+      ('Come, come in peace, O Hathor'). The text does not say that
+      Sekhet and Hathor are one, nor how they are related. Budge's
+      introduction (scan page 56) tells the wading of Hathor.
+
+  - id: d2
+    passage: "p. 21"
+    volume: legends-of-the-gods
+    pages: [147]
+    topics: [worship, myth]
+    story: destruction-of-mankind
+    says: >-
+      Ra gives the mandrakes to Sekhet, the goddess who dwells in Annu
+      (Heliopolis), to crush. They are put into the beer.
+    quotes:
+      - text: "this god gave them to Sekhet, the goddess who dwelleth in Annu (Heliopolis) to crush"
+        page: 147
+      - text: "these mandrakes were placed in the vessels which were to hold the -beer"
+        page: 147
+    names: [Sekhet, Annu, Heliopolis]
+    note: >-
+      So Sekhet helps to make the beer with which the slaughtering
+      goddess is made drunk. That goddess is not named on pp. 21–23
+      ('this goddess', 'O Amit'), and the feast founded for her is 'the
+      festival of Hathor' (p. 23). Budge's introduction (scan page 56)
+      calls the one who crushes 'Sekti, a goddess of Heliopolis'.
+
+  - id: x1
+    passage: "p. 153–155"
+    volume: legends-of-the-gods
+    pages: [279, 281]
+    topics: [domains]
+    says: >-
+      Sekhet stops up the throats of the crocodiles and fish; with Ra,
+      Thoth and Heka she is one of the four great gods who protect
+      Osiris by their magical power.
+    quotes:
+      - text: "Ré shutteth up your mouths, Sekhet stoppeth up “your throats"
+        page: 279
+      - text: "These are the four great"
+        page: 281
+      - text: "protect Osiris by their magical power"
+        page: 281
+    names: [Sekhet, Thoth, Heka, Osiris]
+    note: >-
+      The reciter speaks to the creatures of the water. The name of Ra
+      is spoiled in the stored text ('Ré').
+
+silent:
+  - topic: symbols
+    how: >-
+      No hit names an animal, a plant or an object as hers.
+  - topic: parents
+    how: >-
+      No hit names a father or a mother.
+  - topic: siblings
+    how: >-
+      No hit names a brother or a sister.
+  - topic: consorts
+    how: >-
+      No hit names a husband.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of her birth.
+  - topic: appearance
+    how: >-
+      No hit describes her.
+  - topic: festivals
+    how: >-
+      No hit names a festival of hers; the feast on p. 23 is that of
+      Hathor.

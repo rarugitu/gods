@@ -1,0 +1,86 @@
+id: heliopolis
+kind: place
+term:
+  en: Heliopolis
+  pl: Heliopolis
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: Heliopolis is the Greek name of an Egyptian city that lay, Budge writes, about five miles north-east of Cairo.
+      pl: Heliopolis to grecka nazwa egipskiego miasta, które leżało, pisze Budge, około pięciu mil angielskich na północny wschód od Kairu.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 328
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 357
+        quotes:
+          - text: On by the Hebrews, and Heliopolis by the Greeks
+          - text: which lies about five miles to the north-east of Cairo
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b8929f5c25ef42a7
+  - id: g2
+    text:
+      en: Its own god, he writes, was at first Atum, whom the priests joined with the sun god [[egyptian/ra|Ra]].
+      pl: Bogiem tego miasta, pisze, był początkowo Atum, którego kapłani połączyli z bogiem słońca [[egyptian/ra|Ra]].
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 330
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 361
+        quotes:
+          - text: Originally the local god of the city was Tem
+          - text: they united his attributes to those of Ra and formed the double god Ra-Tem
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5fc0029afaccb6d0
+    flags:
+      - note: "The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended: “Its own god, he writes, was at first Atum, whom the priests joined with the sun god [[egyptian/ra|Ra]].”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: g3
+    text:
+      en: The Egyptians believed, he adds, that Ra bathed every day at sunrise in a pool near by.
+      pl: Egipcjanie wierzyli, dodaje, że Ra co dzień o wschodzie słońca kąpie się w pobliskiej sadzawce.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 328
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 357
+        quotes:
+          - text: the ancient Egyptians also believed that Ra bathed each day at sunrise in a certain lake or pool which was in the neighbourhood
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c97492a9a17026aa
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:062286e05fac2416d8105b34db466bef9d127307d89a9b70961810d760593d9b
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:2e280afe958a1acada7d9838e38be52ed9add0cd46a81300afd270ce8dc661c0
+    of: sha256:eabeccf3124df97719332291d0c5df28cded30c810243cd13e566038ba7e10e2
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:062286e05fac2416d8105b34db466bef9d127307d89a9b70961810d760593d9b
+    with: egyptian/ra
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:2e280afe958a1acada7d9838e38be52ed9add0cd46a81300afd270ce8dc661c0
+    with: egyptian/ra

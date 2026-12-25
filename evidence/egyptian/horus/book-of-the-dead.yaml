@@ -1,0 +1,922 @@
+god: egyptian/horus
+source: book-of-the-dead
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/horus --source
+      book-of-the-dead --content text: 430 hits (342 sure, 88
+      flagged). All were looked at. 'Heru' in the name of a dead
+      person (Heru-em-khebit) is not the god
+  - how: >-
+      Read whole, once for the fourteen Egyptian gods together:
+      printed pp. 3–35 (the hymns to Ra and Osiris and the
+      judgment scene) and chapters 1, 15–18, 30–30B, 39, 42, 78,
+      83, 108, 110–117, 119, 125, 128, 134, 141/142, 145, 151,
+      164–167, 171, 173–176 and 181–187.
+  - how: >-
+      'Osiris' before a personal name is the dead person, not the
+      god; such places were not kept. Budge's introduction (volume
+      1, scan pages before 111), his footnotes and his
+      explanations are not harvested here. His descriptions of the
+      vignettes are kept where they stand in the chapter, each
+      with a note. Many quotes stand in speeches in which the book
+      prints an opening quotation mark at the head of every line
+      and numbers the lines of the papyrus; those marks and
+      numbers stand inside some quotes, because the stored text
+      has them there.
+coverage: partial
+unread: >-
+  The hits for Horus outside the parts read whole were read with one
+  to three lines around them, not with the whole chapter: chapters
+  2–14, 19–29, 31–38, 40–41, 43–77, 79–82, 84–107, 109, 118, 120–124,
+  126–127, 129–133, 135–140, 143–144, 146–150, 152–163, 168–170, 172,
+  177–180, 188–190 and other-texts pp. 649–666.
+
+passages:
+  - id: t6
+    work: other-texts
+    passage: "p. 6"
+    volume: book-of-the-dead-1
+    pages: [114]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      The dead man wishes to see Horus acting as steersman in the
+      boat of the sun, with Thoth and Maat one on each side of
+      him.
+    quotes:
+      - text: "May I see Horus acting as steersman"
+        page: 114
+      - text: "the god Thoth and the goddess Maat, one on each"
+        page: 114
+    names: [Horus, Thoth, Maat]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Ra of his papyrus
+      (heading p. 3). The boats named next are the Sektet and the
+      Atet boat ('Afet' in the stored text).
+
+  - id: t9
+    work: other-texts
+    passage: "p. 9"
+    volume: book-of-the-dead-1
+    pages: [117]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      The dead man wishes to see Horus working the rudder and
+      bringing along the boat of the sun.
+    quotes:
+      - text: "see Horus working the rudder on each side"
+        page: 117
+    names: [Horus]
+    note: >-
+      The dead merchant Qenna speaks, in a hymn to Ra of his
+      papyrus.
+
+  - id: t19
+    work: other-texts
+    passage: "p. 19"
+    volume: book-of-the-dead-1
+    pages: [127]
+    topics: [parents, myth]
+    story: reign-of-osiris
+    says: >-
+      Horus is the son of Osiris and is established upon his
+      father's throne.
+    quotes:
+      - text: "thy son Horus is established"
+        page: 127
+      - text: "upon thy throne"
+        page: 127
+    names: [Horus, Osiris]
+    note: >-
+      The dead scribe Ani speaks, in the hymn to Osiris Un-nefer
+      of his papyrus (heading p. 18). 'Thy' is Osiris Un-nefer,
+      addressed from p. 18 on.
+
+  - id: t29
+    work: other-texts
+    passage: "p. 29"
+    volume: book-of-the-dead-1
+    pages: [137]
+    topics: [myth, parents]
+    story: weighing-of-the-heart
+    says: >-
+      Horus the son of Isis brings the dead man to Un-nefer
+      (Osiris), says that his heart is righteous and came out of
+      the balance, and asks that cakes and ale be given to him.
+    quotes:
+      - text: "Saith Horus the son of Isis"
+        page: 137
+      - text: "I have brought unto “thee the Osiris Ani"
+        page: 137
+      - text: "Grant that cakes and ale"
+        page: 137
+    names: [Horus, Isis, Un-nefer, Thoth, Osiris]
+    note: >-
+      Horus speaks to Osiris. 'The Osiris Ani' is the dead man.
+
+  - id: t29b
+    work: other-texts
+    passage: "p. 29"
+    volume: book-of-the-dead-1
+    pages: [137]
+    topics: [children, appearance]
+    says: >-
+      The four gods who stand on a lotus before Osiris are called
+      the Children of Horus: Mestha with the head of a man, Hapi
+      of an ape, Tuamautef of a jackal, Qebhsennuf of a hawk.
+    quotes:
+      - text: "the Children of Horus"
+        page: 137
+      - text: "Mestha, has the head of a man; the second, Hapi, the head of an ape"
+        page: 137
+      - text: "Tuamautef, the head of a jackal"
+        page: 137
+      - text: "Qebhsennuf, the head of a hawk"
+        page: 137
+    names: [Horus, Osiris, Mestha, Hapi, Tuamautef, Qebhsennuf]
+    note: >-
+      Budge describes the picture in the Papyrus of Ani; the words
+      are his, printed as part of the scene. He adds that they are
+      sometimes called 'Children of Osiris'.
+
+  - id: c15-64
+    work: chapters
+    passage: "15 p. 64"
+    volume: book-of-the-dead-1
+    pages: [172]
+    topics: [appearance, names]
+    says: >-
+      Heru-pa-khrat (Horus the Child) sits on the bows of the boat
+      of Ra with his right hand raised to his mouth, which he
+      touches with one finger.
+    quotes:
+      - text: "On a platform in the bows sits the god Heru-pa-khrat"
+        page: 172
+      - text: "with his right hand raised to his mouth, which he touches with one finger"
+        page: 172
+    names: [Heru-pa-khrat, Harpocrates, Horus]
+    note: >-
+      Budge's description of the vignette in the Papyrus of Ani;
+      that the name means 'Horus the Child', the Harpocrates of
+      the Greeks, is his footnote 1.
+
+  - id: c15-78
+    work: chapters
+    passage: "15 p. 78"
+    volume: book-of-the-dead-1
+    pages: [186]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      The dead man shall see Horus at the pilot's place on the
+      boat of Ra, with Thoth and Maat standing one on each side of
+      him.
+    quotes:
+      - text: "Thou shalt behold Horus"
+        page: 186
+      - text: "standing-place"
+        page: 186
+      - text: "Thoth and Maat shall stand one upon each side of"
+        page: 186
+    names: [Horus, Thoth, Maat, Ra]
+    note: >-
+      The god speaks to the dead scribe Ani ('And the god saith',
+      p. 77).
+
+  - id: c15-82
+    work: chapters
+    passage: "15 p. 82"
+    volume: book-of-the-dead-1
+    pages: [190]
+    topics: [names, parents]
+    says: >-
+      Horus is called the avenger of his father Unnefer-Ra; he is
+      the great god who dwells in his Disk.
+    quotes:
+      - text: "Horus the avenger of his father"
+        page: 190
+      - text: "Unnefer-Ra"
+        page: 190
+    names: [Horus, Unnefer-Ra, Osiris]
+    note: >-
+      The dead lady Mut-hetep speaks, in a hymn to the setting sun
+      of her papyrus.
+
+  - id: c17-95
+    work: chapters
+    passage: "17 p. 95"
+    volume: book-of-the-dead-1
+    pages: [203]
+    topics: [names, parents]
+    says: >-
+      The god Amsu is explained as Horus, the avenger of his
+      father; the two plumes on his head are Isis and Nephthys,
+      who set themselves there as his protectors.
+    quotes:
+      - text: "Amsu is Horus, the avenger"
+        page: 203
+      - text: "of his father"
+        page: 203
+      - text: "upon his head are Isis and Nephthys"
+        page: 203
+      - text: "even as his protectors"
+        page: 203
+    names: [Amsu, Horus, Isis, Nephthys]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+
+  - id: c17-98
+    work: chapters
+    passage: "17 p. 98"
+    volume: book-of-the-dead-1
+    pages: [206]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      On the day of the combat of the two Fighters Horus fought
+      with Set, who cast filth in the face of Horus, and Horus
+      destroyed the members of Set. The Eye, the Utchat, had
+      suffered failure on that day.
+    quotes:
+      - text: "the Utchat after it had suffered failure"
+        page: 206
+      - text: "on the day of the combat of the two Fighters"
+        page: 206
+      - text: "It is the day on which Horus fought with Set"
+        page: 206
+      - text: "who cast filth in the face of Horus, and when Horus destroyed the members"
+        page: 206
+    names: [Horus, Set, Thoth, Utchat]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers.
+      '(i.e., Horus and Set)' after 'Fighters' is the translator's
+      gloss, but the answer names both.
+
+  - id: c17-99
+    work: chapters
+    passage: "17 p. 99"
+    volume: book-of-the-dead-1
+    pages: [207]
+    topics: [children]
+    says: >-
+      The gods in the train of Horus are Mestha, Hapi, Tuamautef
+      and Qebhsennuf.
+    quotes:
+      - text: "The gods who are in the train of Horus are] Mestha, Hapi, Tuamautef, and Qebhsennuf"
+        page: 207
+    names: [Horus, Mestha, Hapi, Tuamautef, Qebhsennuf]
+    note: >-
+      Chapter 17 of the Papyrus of Ani: the dead man says a line,
+      and the papyrus asks 'Who then is this?' and answers. The
+      words in brackets are the translator's, but 'the gods who
+      are in the train of Horus' stands in the line explained.
+      They are not called his children here; see p. 29.
+
+  - id: c17-107
+    work: chapters
+    passage: "17 p. 107"
+    volume: book-of-the-dead-1
+    pages: [215]
+    topics: [parents, myth]
+    story: reign-of-osiris
+    says: >-
+      Horus, the son of Isis, was appointed to rule in the place
+      of his father Osiris.
+    quotes:
+      - text: "the son of Isis, who was appointed to rule in the place of his father"
+        page: 215
+      - text: "OSIRIS"
+        page: 215
+    names: [Horus, Isis, Osiris]
+    note: >-
+      Chapter 17, from the Papyrus of Nebseni: the dead man says a
+      line, and the papyrus asks 'Who then is this?' and answers.
+      '[Horus]' before 'the son of Isis' is supplied by the
+      translator.
+
+  - id: c18-118
+    work: chapters
+    passage: "18 p. 118"
+    volume: book-of-the-dead-1
+    pages: [226]
+    topics: [myth, parents]
+    story: judgment-of-horus
+    says: >-
+      On a night at Pet and Tept the columns of Horus were set up
+      and he was established as heir of the things which belonged
+      to his father Osiris.
+    quotes:
+      - text: "setting up the columns of Horus"
+        page: 226
+      - text: "of making him to be established as"
+        page: 226
+      - text: "heir of the things which belonged to"
+        page: 226
+      - text: "his father Osiris"
+        page: 226
+    names: [Horus, Osiris, Pet, Tept, Set, Isis]
+    note: >-
+      Chapter 18: the dead Ani calls on Thoth; under each address
+      the papyrus names the gods of the place and explains the
+      night. The papyrus adds that 'setting up the columns of
+      Horus' is a command given by Set to his followers.
+
+  - id: c19-125
+    work: chapters
+    passage: "19 p. 125–127"
+    volume: book-of-the-dead-1
+    pages: [233, 234, 235]
+    topics: [parents, domains, myth, worship]
+    story: horus-and-set
+    says: >-
+      Horus, the son of Isis and Osiris, sits upon the throne to
+      overthrow his enemies, and the two lands are ordained for
+      him to their utmost limits. His enemies fall headlong and
+      are cut to pieces, and he celebrates millions of festivals.
+    quotes:
+      - text: "Horus, son of Isis, for thou, O son of Osiris, sittest"
+        page: 233
+      - text: "he hath ordained for thee the two"
+        page: 233
+      - text: "lands to their utmost limits"
+        page: 233
+      - text: "Horus the son of Isis and son of Osiris"
+        page: 235
+      - text: "celebrated in turn millions of festivals"
+        page: 235
+    names: [Horus, Isis, Osiris, Atem]
+    note: >-
+      From the chapter of the chaplet of victory, said for the
+      dead Auf-ankh.
+
+  - id: c19-125b
+    work: chapters
+    passage: "19 p. 125"
+    volume: book-of-the-dead-1
+    pages: [233]
+    topics: [parents, variant]
+    says: >-
+      Ra is called the father of Horus, upon whose throne he sits.
+    quotes:
+      - text: "upon the throne of thy"
+        page: 233
+      - text: "father Ra to overthrow"
+        page: 233
+      - text: "thine enemies"
+        page: 233
+    names: [Horus, Ra, Osiris, Isis]
+    note: >-
+      The same sentence calls him son of Isis and son of Osiris.
+      Chapter 31 (p. 154) also has 'I am Horus, the first-born of
+      Ra'.
+
+  - id: c38-165
+    work: chapters
+    passage: "38 p. 165"
+    volume: book-of-the-dead-1
+    pages: [273]
+    topics: [siblings, variant]
+    says: >-
+      Horus and Set are the two brother-gods.
+    quotes:
+      - text: "the two brother-gods Horus and Set"
+        page: 273
+    names: [Horus, Set]
+    note: >-
+      The dead man speaks, as guide of those who live in their
+      shrines. Chapter 183 (p. 625) also calls the two Combatants
+      brothers. Elsewhere Horus is the son of Osiris and Isis
+      (chapter 19, p. 125) and Set the son of Nut (chapter 86, p.
+      276).
+
+  - id: c66-229
+    work: chapters
+    passage: "66 p. 229"
+    volume: book-of-the-dead-2
+    pages: [25]
+    topics: [domains]
+    says: >-
+      The dead man speaks as Horus, who came forth from the Eye of
+      Horus and perches upon the forehead of Ra in the bows of his
+      boat.
+    quotes:
+      - text: "I am Horus, and"
+        page: 25
+      - text: "and perch"
+        page: 25
+      - text: "myself upon the forehead of Ra in the bows of his"
+        page: 25
+    names: [Horus, Ra]
+    note: >-
+      The dead man speaks as the god. The stored text spoils 'fly'
+      before 'up'.
+
+  - id: c78-257
+    work: chapters
+    passage: "78 p. 257–258"
+    volume: book-of-the-dead-2
+    pages: [53, 54]
+    topics: [parents, myth, domains]
+    story: reign-of-osiris
+    says: >-
+      Horus, the son of Osiris, has risen like the sun upon his
+      father's throne, and all life is with him; the company of
+      the gods serve and fear him. He sprang from his divine
+      father, gathers together his members, is his deliverer, and
+      has become the Governor of Egypt.
+    quotes:
+      - text: "Thy son Horus hath risen"
+        page: 53
+      - text: "upon thy throne, and all life is with"
+        page: 53
+      - text: "of the gods are his servants"
+        page: 54
+      - text: "Horus is [his] deliverer"
+        page: 54
+      - text: "He hath become the"
+        page: 54
+      - text: "Governor of Egypt"
+        page: 54
+    names: [Horus, Osiris, Tem, Egypt]
+    note: >-
+      The dead Nu speaks, in the chapter of making the
+      transformation into a divine hawk. 'The members of' in
+      'gather together [the members of] his divine father' is the
+      translator's addition.
+
+  - id: c83-269
+    work: chapters
+    passage: "83 p. 269"
+    volume: book-of-the-dead-2
+    pages: [65]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      Horus fought against Suti, and Thoth came between them with
+      a judgment, so that a stream lies between them.
+    quotes:
+      - text: "fought against Suti, but the"
+        page: 65
+      - text: "god Thoth cometh between them"
+        page: 65
+      - text: "there is a stream between"
+        page: 65
+      - text: "them"
+        page: 65
+    names: [Horus, Suti, Thoth, Sekhem, Annu]
+    note: >-
+      The dead Nu speaks. The name of Horus is supplied by the
+      translator in brackets ('[Horus, who emitteth light from his
+      divine body. (5) He is] the god [who] fought against Suti').
+
+  - id: c86-276
+    work: chapters
+    passage: "86 p. 276"
+    volume: book-of-the-dead-2
+    pages: [72]
+    topics: [domains, parents, myth]
+    story: reign-of-osiris
+    says: >-
+      Horus has become prince of the Boat of the Sun and has been
+      given the throne of his father Osiris, while Set lies under
+      fetters.
+    quotes:
+      - text: "Horus hath become"
+        page: 72
+      - text: "the divine prince of the Boat of the Sun, and unto him"
+        page: 72
+      - text: "hath been given the throne of his divine father Osiris"
+        page: 72
+      - text: "Set, that son of Nut"
+        page: 72
+    names: [Horus, Osiris, Set, Nut]
+    note: >-
+      The dead man speaks. '[lieth]' before 'under the fetters' is
+      the translator's addition.
+
+  - id: c110-324
+    work: chapters
+    passage: "110 p. 324"
+    volume: book-of-the-dead-2
+    pages: [120]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      In the Field of Peace the dead man frees Horus, of whom Set
+      has taken possession.
+    quotes:
+      - text: "Set hath taken possession of Horus, who looked"
+        page: 120
+      - text: "but I have unfettered Horus"
+        page: 120
+    names: [Horus, Set]
+    note: >-
+      The dead scribe Nebseni speaks.
+
+  - id: c110-327
+    work: chapters
+    passage: "110 p. 327"
+    volume: book-of-the-dead-2
+    pages: [123]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      The god Hetep makes the two divine fighters, Horus and Set,
+      be at peace.
+    quotes:
+      - text: "he maketh the two divine fighters to be"
+        page: 123
+      - text: "at “ peace with those who watch over"
+        page: 123
+    names: [Horus, Set, Hetep]
+    note: >-
+      The dead scribe Nebseni speaks. The names of the fighters
+      are the translator's gloss.
+
+  - id: c110-328
+    work: chapters
+    passage: "110 p. 328"
+    volume: book-of-the-dead-2
+    pages: [124]
+    topics: [appearance, domains]
+    says: >-
+      Horus makes himself strong like the Hawk that is a thousand
+      cubits long, and goes about in the pools and cities of the
+      Field of Peace as his heart wishes.
+    quotes:
+      - text: "The god Horus"
+        page: 124
+      - text: "maketh himself to be strong"
+        page: 124
+      - text: "unto the Hawk which is one thousand cubits in length"
+        page: 124
+    names: [Horus, Hetep]
+    note: >-
+      The dead scribe Nebseni speaks.
+
+  - id: c112-336
+    work: chapters
+    passage: "112 p. 336–337"
+    volume: book-of-the-dead-2
+    pages: [132, 133]
+    topics: [myth, names]
+    story: horus-and-set
+    says: >-
+      Suti turned himself into a black pig and aimed a blow of
+      fire into the eye of Horus when Horus looked at the pig at
+      Ra's word. The pig is therefore an abomination to Horus, and
+      Ra gave him the city of Pe in return for the injury.
+    quotes:
+      - text: "Let me see what"
+        page: 132
+      - text: "an"
+        page: 133
+      - text: "injury was done unto his eye"
+        page: 133
+      - text: "Now the black pig was Suti who had transformed"
+        page: 133
+      - text: "aimed the blow of fire which was in the eye of Horus"
+        page: 133
+      - text: "The pig is an"
+        page: 133
+      - text: "abominable thing unto Horus"
+        page: 133
+    names: [Horus, Suti, Ra, Pe]
+    note: >-
+      The dead Nu speaks. The story explains why Pe belongs to
+      Horus.
+
+  - id: c112-337
+    work: chapters
+    passage: "112 p. 337"
+    volume: book-of-the-dead-2
+    pages: [133]
+    topics: [children, consorts, names, variant]
+    says: >-
+      Horus is the father, and Isis the mother, of Mesthi, Hapi,
+      Tuamautef and Qebhsennuf. He asked Ra for two of them in Pe
+      and two in Nekhen, and his name became Her-uatch-f.
+    quotes:
+      - text: "Now the father of Mesthi, Hapi, Tuamautef"
+        page: 133
+      - text: "Qebhsennuf is Horus, and their mother is Isis"
+        page: 133
+      - text: "Give me two divine brethren in"
+        page: 133
+      - text: "from my body"
+        page: 133
+      - text: "Her-uatch-f"
+        page: 133
+    names: [Horus, Isis, Mesthi, Hapi, Tuamautef, Qebhsennuf, Ra, Nekhen]
+    note: >-
+      The dead Nu speaks. The translator explains the name as
+      'Prince of his emerald stone'. Chapter 137A (p. 416) calls
+      Osiris the 'divine Father' of the four.
+
+  - id: c113-338
+    work: chapters
+    passage: "113 p. 338–339"
+    volume: book-of-the-dead-2
+    pages: [134, 135]
+    topics: [myth, festivals, worship]
+    story: hands-of-horus
+    says: >-
+      The hands and arms of Horus were lost in the water. At his
+      mother's cry Sebek, the lord of the papyrus swamp, fished
+      them out with his net, and they were brought to Horus at the
+      festivals of the month and half month. Ra gave him the city
+      of Nekhen for them.
+    quotes:
+      - text: "the hands and arms"
+        page: 135
+      - text: "Horus for him in the land of fish"
+        page: 135
+      - text: "Then were the hands of Horus"
+        page: 135
+      - text: "brought to him"
+        page: 135
+      - text: "the festivals of the month and half month"
+        page: 135
+      - text: "I give the city of"
+        page: 135
+      - text: "Nekhen to Horus for the habitation of his two arms"
+        page: 135
+    names: [Horus, Sebek, Ra, Nekhen, Remu]
+    note: >-
+      The dead Nu speaks. How the hands were lost is not told.
+
+  - id: c113-340
+    work: chapters
+    passage: "113 p. 340"
+    volume: book-of-the-dead-2
+    pages: [136]
+    topics: [worship]
+    says: >-
+      The Souls of Nekhen are Horus, Tuamautef and Qebhsennuf; the
+      Souls of Pe are Horus, Mesthi and Hapi.
+    quotes:
+      - text: "know the Souls"
+        page: 136
+      - text: "of Nekhen, namely"
+        page: 136
+      - text: "Horus, Tuamautef, and"
+        page: 136
+      - text: "Qebhsennuf"
+        page: 136
+    names: [Horus, Tuamautef, Qebhsennuf, Nekhen]
+    note: >-
+      The dead Nu speaks. The Souls of Pe stand at the end of
+      chapter 112, p. 337.
+
+  - id: c128-388
+    work: chapters
+    passage: "128 p. 388"
+    volume: book-of-the-dead-2
+    pages: [184]
+    topics: [parents, myth, domains]
+    story: horus-and-set
+    says: >-
+      Horus exalts his father Osiris in every shrine, avenges him
+      and strikes down his enemies. The heart of Horus is stronger
+      than that of all the gods.
+    quotes:
+      - text: "The god Horus exalteth his father in every place"
+        page: 184
+      - text: "the heart of Horus is stronger than that"
+        page: 184
+      - text: "of all the gods"
+        page: 184
+      - text: "avenge thy father Osiris"
+        page: 184
+      - text: "for I have struck down for thee all thine"
+        page: 184
+    names: [Horus, Isis, Osiris, Nephthys, Thoth]
+    note: >-
+      Hymn to Osiris; the dead Auf-ankh speaks, partly as Horus.
+
+  - id: c134-404
+    work: chapters
+    passage: "134 p. 404–405"
+    volume: book-of-the-dead-2
+    pages: [200, 201]
+    topics: [birth, parents, appearance, domains]
+    says: >-
+      Horus cuts off the heads of the enemies of the boat of Ra.
+      Isis bore him and Nephthys nursed and dandled him; he
+      repulsed the fiends of Suti and wears the ureret crown. The
+      chapter is said over a hawk with the white crown.
+    quotes:
+      - text: "the god Horus shall cut off their"
+        page: 200
+      - text: "hath given birth"
+        page: 201
+      - text: "Nephthys hath nursed and dandled, even like Horus"
+        page: 201
+      - text: "repulsed the fiends of the god Suti"
+        page: 201
+      - text: "recited over a hawk"
+        page: 201
+      - text: "standing and having the white crown upon his head"
+        page: 201
+    names: [Horus, Nephthys, Suti, Ra]
+    note: >-
+      The dead Nu speaks. He is likened to Horus. The stored text
+      prints the name of Isis as 'Tsis'.
+
+  - id: c145-451
+    work: chapters
+    passage: "145 p. 451"
+    volume: book-of-the-dead-2
+    pages: [247]
+    topics: [domains]
+    says: >-
+      Horus was the Chief Reader and Sa-mer-f for his father
+      Osiris.
+    quotes:
+      - text: "when he made himself the"
+        page: 247
+      - text: "Chief Reader and Sa-mer-f for his father Osiris"
+        page: 247
+    names: [Horus, Osiris, Sa-mer-f]
+    note: >-
+      The dead Auf-ankh speaks. The lines name the water in which
+      Horus washed when he did this office.
+
+  - id: c157-524
+    work: chapters
+    passage: "157 p. 524"
+    volume: book-of-the-dead-2
+    pages: [320]
+    topics: [myth, parents, domains]
+    story: birth-of-horus
+    says: >-
+      Horus comes out of his papyrus swamps with a shoulder in
+      evil case; he is made one of the divine boat, the
+      sovereignty of the whole world is decreed for him, and he
+      has warred mightily. His mother protects him and gives him
+      her power.
+    quotes:
+      - text: "secret habitations of Horus"
+        page: 320
+      - text: "as he emergeth from his papyrus swamps"
+        page: 320
+      - text: "his shoulder which is in evil case"
+        page: 320
+      - text: "the sovereignty of the whole world is decreed for him"
+        page: 320
+      - text: "He hath warred mightily"
+        page: 320
+    names: [Horus]
+    note: >-
+      The dead Auf-ankh speaks. The mother is Isis; the stored
+      text prints 'Tsis cometh and hovereth over the city'.
+
+  - id: c166-545
+    work: chapters
+    passage: "166 p. 545"
+    volume: book-of-the-dead-3
+    pages: [33]
+    topics: [parents, variant]
+    says: >-
+      The dead man is addressed as Horus, the son of Hathor.
+    quotes:
+      - text: "Thou art Horus, the"
+        page: 33
+      - text: "son of Hathor"
+        page: 33
+    names: [Horus, Hathor, Ptah]
+    note: >-
+      Disagrees with the places where Isis is the mother of Horus
+      (chapter 19, p. 125).
+
+  - id: c170-579
+    work: chapters
+    passage: "170 p. 579"
+    volume: book-of-the-dead-3
+    pages: [67]
+    topics: [parents, variant]
+    says: >-
+      The dead man is addressed as Horus, the son of Isis,
+      begotten of Ptah.
+    quotes:
+      - text: "art Horus, the son of Isis, begotten of"
+        page: 67
+      - text: "Ptah"
+        page: 67
+    names: [Horus, Isis, Ptah]
+    note: >-
+      Disagrees with chapter 19 (p. 125), where he is the son of
+      Isis and Osiris. That the dead Nefer-uben-f is addressed may
+      explain the wording; the text does not say.
+
+  - id: c173-589
+    work: chapters
+    passage: "173 p. 589–590"
+    volume: book-of-the-dead-3
+    pages: [77, 78]
+    topics: [parents, myth]
+    story: horus-and-set
+    says: >-
+      Horus tells his father Osiris what he has done for him: he
+      has avenged him, slain his attacker, brought him the fiends
+      of Set in fetters and united the South and the North for
+      him.
+    quotes:
+      - text: "I have avenged"
+        page: 77
+      - text: "unto thee"
+        page: 77
+      - text: "I have slain for thee him that"
+        page: 78
+      - text: "the fiends of Set with their fetters upon them"
+        page: 78
+      - text: "the land of the North"
+        page: 78
+    names: [Horus, Osiris, Set]
+    note: >-
+      The dead scribe Nebseni speaks the words of Horus.
+
+  - id: c175-597
+    work: chapters
+    passage: "175 p. 597–598"
+    volume: book-of-the-dead-3
+    pages: [85, 86]
+    topics: [domains, myth]
+    story: reign-of-osiris
+    says: >-
+      The throne of Osiris has come down to his son Horus, by the
+      decree of Tem; he is seated upon it as his heir.
+    quotes:
+      - text: "throne hath descended unto thy son Horus, and the"
+        page: 85
+      - text: "god Tem hath decreed"
+        page: 85
+      - text: "he shall rule over"
+        page: 85
+      - text: "Thy “throne"
+        page: 85
+      - text: "his son Horus is"
+        page: 86
+      - text: "as his heir"
+        page: 86
+      - text: "Horus is stablished upon his throne"
+        page: 86
+    names: [Horus, Tem, Osiris]
+    note: >-
+      The chapter is a talk between the dead Ani, Thoth and Tem;
+      who speaks is not marked in these lines.
+
+  - id: c177-602
+    work: chapters
+    passage: "177 p. 602"
+    volume: book-of-the-dead-3
+    pages: [90]
+    topics: [appearance]
+    says: >-
+      Horus is called 'of the blue eyes' and 'of the red eyes';
+      the one with the red eyes is sick and must be protected.
+    quotes:
+      - text: "Horus"
+        page: 90
+      - text: "of the blue eyes cometh unto you; protect ye Horus"
+        page: 90
+      - text: "of the red eyes who is sick"
+        page: 90
+    names: [Horus]
+    note: >-
+      Spoken to the children of Serat-Beqet.
+
+  - id: c183-625
+    work: chapters
+    passage: "183 p. 625–626"
+    volume: book-of-the-dead-3
+    pages: [113, 114]
+    topics: [siblings, domains, myth]
+    story: judgment-of-horus
+    says: >-
+      Thoth made peace between the two Horus brethren, the two
+      Combatants. Horus is triumphant before all the gods; the
+      sovereignty of the world and the throne of Seb are adjudged
+      to him, and it is written on an iron tablet.
+    quotes:
+      - text: "the two Horus brethren to be at peace"
+        page: 113
+      - text: "Thy son Horus is triumphant in"
+        page: 114
+      - text: "the sovereignty over the world hath been given unto"
+        page: 114
+      - text: "The throne of the god Seb hath been"
+        page: 114
+      - text: "adjudged unto him"
+        page: 114
+      - text: "inscribed upon an iron tablet"
+        page: 114
+    names: [Horus, Thoth, Seb, Temu, Osiris]
+    note: >-
+      The dead Hu-nefer speaks to Osiris. Set is not named; the
+      other Combatant is only called 'his brother'.

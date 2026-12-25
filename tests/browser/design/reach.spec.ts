@@ -6,15 +6,21 @@ import type { Page } from "@playwright/test";
 
 import { languages } from "../site.ts";
 
-const GODS = ["greek/zeus/", "roman/jupiter/", "norse/odin/"];
+const GODS = [
+  "greek/zeus/",
+  "roman/jupiter/",
+  "norse/odin/",
+  "egyptian/osiris/",
+];
 const PATHS = languages.flatMap(({ code }) =>
   [
     "",
     "gods/",
     "greek/",
     ...GODS,
-    // Has the narrowest name, Hel, in its list of relatives.
+    // Have the narrowest names, Hel and Ra, in their lists of relatives.
     "norse/loki/",
+    "egyptian/thoth/",
     "glossary/",
     "sources/",
     "search/",

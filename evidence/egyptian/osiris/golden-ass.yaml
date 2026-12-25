@@ -1,0 +1,120 @@
+god: egyptian/osiris
+source: golden-ass
+harvested: 2026-12-25
+
+search:
+  - how: "node tools/sources/find.ts egyptian/osiris --source golden-ass --content text: 5 hits (all sure), all read in context; one is the title of Plutarch's treatise in a footnote"
+  - how: "Book 11 was read whole in English (golden-ass, the odd scan pages 567–623); Osiris enters it only in chapters 27–30. The Latin pages were not read"
+  - how: "The story is told by Lucius, whom Isis has turned back from an ass into a man; it shows the worship of Osiris at Rome, not in Egypt. The chapter numbers stand in the Latin margin only; a passage that opens inside an English page was placed by the sense"
+coverage: full
+unread: ""
+
+passages:
+  - id: g27
+    passage: "11.27"
+    volume: golden-ass
+    pages: [615]
+    topics: [names, worship, variant]
+    says: >-
+      Lucius comes to the thought that he has been initiated only into
+      the religion of Isis, not into that of great Osiris, the highest
+      father of all the gods. The two religions are joined, even one,
+      yet their rites differ greatly; so he is to become a servant of
+      Osiris too.
+    quotes:
+      - text: "not yet sacred to the religion of great Osiris, the sovereign father of all the gods"
+        page: 615
+      - text: "although there was a religious concord or even unity, yet there was a great difference of order and ceremony"
+        page: 615
+    names: [Isis, Osiris]
+    note: >-
+      Lucius speaks. "Father of all the gods" is a title of honour; no
+      child is named. Differs in rank from 11.5 (scan pages 573–575),
+      where Isis is the chief of all gods.
+
+  - id: g27b
+    passage: "11.27"
+    volume: golden-ass
+    pages: [615, 617]
+    topics: [worship, myth]
+    story: lucius-and-isis
+    says: >-
+      In the night a priest in linen appears to Lucius with spears
+      wrapped in ivy and other secret things, and tells him of the
+      feast for his initiation. Lucius knows him again by his limping
+      foot: he is one of the Pastophores, named Asinius Marcellus.
+      While this priest was laying garlands on the image of the great
+      god Osiris the night before, he had heard from its mouth, which
+      foretells the fate of all men, that a poor man of Madaura would
+      be sent to him to be initiated.
+    quotes:
+      - text: "holding in his hands spears wrapped in ivy"
+        page: 615
+      - text: "as he dressed the flowers and garlands about the head of the great god Osiris, he understood by the mouth of his image, which told the predestinations of all men"
+        page: 617
+      - text: "send to him a certain poor man of Madaura, to whom he should straightway minister his sacraments"
+        page: 617
+    names: [Pastophores, Osiris, Asinius, Marcellus, Madaura]
+    note: >-
+      The stored text puts a stray "!" after "Asinius".
+
+  - id: g28
+    passage: "11.28"
+    volume: golden-ass
+    pages: [617, 619]
+    topics: [worship]
+    says: >-
+      Lucius is poor, and the god presses him until he sells his
+      clothes to pay for the rites. He eats no meat for ten days,
+      shaves his head and is initiated at night into the rites of the
+      great god. In Rome he earns his living by pleading in the courts
+      of law.
+    quotes:
+      - text: "for ten other days abstain from all animal meats, and did shave my head: then was initiate into the ceremonies of the great god, which were done in the night"
+        page: 619
+      - text: "by the favour of good fortune I gained some money"
+        page: 619
+    names: [god]
+    note: >-
+      "The great god" is Osiris ("the great god Osiris", 11.27, scan
+      page 617).
+
+  - id: g30
+    passage: "11.30"
+    volume: golden-ass
+    pages: [623]
+    topics: [names, domains, worship, myth]
+    story: lucius-and-isis
+    says: >-
+      After a third initiation Osiris himself appears to Lucius in his
+      sleep, not in another shape but in his own being, and speaks to
+      him with his own voice. He is the most powerful of the great
+      gods, the highest of the greater, the greatest of the highest
+      and the ruler of the greatest. He tells Lucius to win fame as an
+      advocate and takes him into the college of the Pastophores.
+    quotes:
+      - text: "the great god Osiris appeared in my sleep, which is the more powerful god of the great gods, the highest of the greater, the greatest of the highest, and the ruler of the greatest"
+        page: 623
+      - text: "not disguised in any other form, but in his own essence and speaking to me with his own venerable voice"
+        page: 623
+      - text: "he chose me to enter the college of the Pastophores"
+        page: 623
+    names: [Osiris, Pastophores]
+
+silent:
+  - topic: symbols
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Osiris."
+  - topic: parents
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Osiris."
+  - topic: siblings
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Osiris."
+  - topic: consorts
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Osiris."
+  - topic: children
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Osiris."
+  - topic: birth
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Osiris."
+  - topic: festivals
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Osiris."
+  - topic: appearance
+    how: "He appears in a dream \"not disguised in any other form, but in his own essence\" (11.30, scan page 623), and no feature is described."

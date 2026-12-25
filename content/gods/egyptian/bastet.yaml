@@ -1,0 +1,1032 @@
+id: bastet
+pantheon: egyptian
+type: god
+name:
+  en: Bastet
+  pl: Bastet
+original:
+  text: Bast
+  lang: egy-Latn
+otherNames:
+  - text: Bubastis
+    lang: en
+    cites:
+      - source: herodotus
+        passage: "2.137"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: Bubastis in the Hellenic tongue is Artemis
+  - text: Ubastet
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 21
+        volume: mythology-of-all-races-12
+        pages:
+          - 47
+        quotes:
+          - text: of the cat-shaped goddess Ubastet
+  - text: Bastat
+    lang: pl
+    cites:
+      - source: swiecicki
+        passage: p. 207
+        volume: swiecicki
+        pages:
+          - 212
+        quotes:
+          - text: Bastat, o głowie kota
+  - text: Bubastis
+    lang: pl
+    cites:
+      - source: herodot
+        passage: "2.137"
+        volume: herodot
+        pages:
+          - 199
+        quotes:
+          - text: Bubastis zaś w mowie Greków
+domains:
+  - domain: fire
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 135 p. 407
+        volume: book-of-the-dead-2
+        pages:
+          - 203
+        quotes:
+          - text: flame of the goddess Bast
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 447
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 520
+        quotes:
+          - text: Sekhet and Bast are goddesses of fire
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c9cde970661979f3
+  - domain: sun
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 447
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 520
+        quotes:
+          - text: a personification of
+          - text: a power of the sun which made itself manifest in the form of heat
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5aa505b3912e2460
+  - domain: childbirth
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 448
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 521
+        quotes:
+          - text: one of the goddesses of the birth-chamber
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5b283ae5eb777e21
+symbols:
+  - id: cat
+    name:
+      en: Cat
+      pl: kot
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 363
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 479
+        quotes:
+          - text: The Cat was sacred to Bast, the goddess of Bubastis
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: the cat-goddess of Bubastos
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:371d6c5223a85cd2
+  - id: lioness-head
+    name:
+      en: Head of a lioness
+      pl: głowa lwicy
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 446
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 519
+        quotes:
+          - text: woman with the head of a cat, but she also has, at times, the head of a lioness
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: She is often identified with
+          - text: head is frequently that of a lioness
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:a5b3e3773542ec7a
+  - id: sistrum
+    name:
+      en: Sistrum
+      pl: sistrum
+    ref: glossary:sistrum
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 446
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 519
+        quotes:
+          - text: The goddess Bast is usually represented
+          - text: in her right hand she holds
+          - text: a sistrum
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:85388df86855b46a
+relatives:
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+      pl: Ra
+    ref: ra
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 164 p. 336
+        volume: book-of-the-dead-renouf
+        pages:
+          - 502
+        quotes:
+          - text: Hail, Sekhet, Bast, daughter of Ra, lady of the gods
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: '"daughter of the sun-god"'
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:13736825696a6bb8
+  - id: nefertem
+    kind: child
+    name:
+      en: Nefertem
+      pl: Nefertem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 520
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 641
+        quotes:
+          - text: or of Ptah and Bast
+      - source: mueller
+        passage: p. 140
+        volume: mythology-of-all-races-12
+        pages:
+          - 170
+        quotes:
+          - text: Nefer-tem, adored at Memphis
+          - text: as the offspring
+          - text: of Ubastet
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:f2e530da7fad871f
+  - id: mihos
+    kind: child
+    name:
+      en: Mi-hos
+      pl: Mihos
+    cites:
+      - source: mueller
+        passage: p. 137
+        volume: mythology-of-all-races-12
+        pages:
+          - 167
+        quotes:
+          - text: Mi-hos (inferior reading
+          - text: as the son of the solar deity Re
+          - text: the cat or lioness Ubastet
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:64b79857553c4f2c
+  - id: artemis
+    kind: counterpart
+    name:
+      en: Artemis
+      pl: Artemida
+    ref: greek/artemis
+    cites:
+      - source: herodotus
+        passage: "2.137"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: Bubastis in the Hellenic tongue is Artemis
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: the Greeks called her Artemis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:62ceb90de2f45194
+  - id: osiris
+    kind: parent
+    name:
+      en: Osiris
+      pl: Ozyrys
+    ref: osiris
+    variant: v-parents
+    cites:
+      - source: herodotus
+        passage: "2.42"
+        volume: herodotus-1
+        pages:
+          - 149
+        quotes:
+          - text: Isis and Osiris (who
+          - text: they say is Dionysos)
+      - source: herodotus
+        passage: "2.156"
+        volume: herodotus-1
+        pages:
+          - 204
+        quotes:
+          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+          - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b02b74c9354b50a1
+  - id: isis
+    kind: parent
+    name:
+      en: Isis
+      pl: Izyda
+    ref: isis
+    variant: v-parents
+    cites:
+      - source: herodotus
+        passage: "2.156"
+        volume: herodotus-1
+        pages:
+          - 204
+        quotes:
+          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+          - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9790792c8ff4e80e
+  - id: horus
+    kind: sibling
+    name:
+      en: Horus
+      pl: Horus
+    ref: horus
+    variant: v-parents
+    cites:
+      - source: herodotus
+        passage: "2.156"
+        volume: herodotus-1
+        pages:
+          - 204
+        quotes:
+          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+          - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c890ae357a26ec1e
+image: bastet-statuette-met
+summary:
+  - id: summary-1
+    text:
+      en: Bastet, the scholar Budge writes, is a goddess with the head of a cat, and at times with the head of a lioness.
+      pl: Bastet, pisze uczony Budge, jest boginią o głowie kota, a czasem o głowie lwicy.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 446
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 519
+        quotes:
+          - text: woman with the head of a cat, but she also has, at times, the head of a lioness
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: the cat-goddess of Bubastos
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c863039c0d1e6756
+    flags:
+      - note: "Rests only on Budge and Müller and names neither (guide, sections 4.6 and 5; compare summary-1 of Sekhmet). Recommended: “Bastet, the scholar Budge writes, is a goddess with the head of a cat, and at times with the head of a lioness.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-2
+    text:
+      en: Her city was Bubastis in the Egyptian Delta.
+      pl: Jej miastem było Bubastis w delcie Nilu w Egipcie.
+    cites:
+      - source: herodotus
+        passage: "2.137"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: there is a temple very well worthy of mention
+          - text: Bubastis in the Hellenic tongue is Artemis
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 444
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 515
+        quotes:
+          - text: Bast was the goddess par excellence of the eastern part of the
+          - text: the centre of her worship was at Per-Bast
+          - text: Bubastis, the capital of the
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ae8ee9ddc9eeceb9
+    flags:
+      - note: "Rests on Budge alone, while Herodotus (row 25) knows her temple in this city. Recommended: keep the sentence and add as the first citation herodotus 2.137 (herodotus-1, scan page 194), quotes “there is a temple very well worthy of mention” and “Bubastis in the Hellenic tongue is Artemis”."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-3
+    text:
+      en: One translation of a spell in the *Book of the Dead* calls her the daughter of the sun god [[egyptian/ra|Ra]].
+      pl: Jeden z przekładów zaklęcia z *Księgi Umarłych* nazywa Bastet córką boga słońca [[egyptian/ra|Ra]].
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 164 p. 336
+        volume: book-of-the-dead-renouf
+        pages:
+          - 502
+        quotes:
+          - text: Hail, Sekhet, Bast, daughter of Ra, lady of the gods
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: '"daughter of the sun-god"'
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:60873450720d6327
+    flags:
+      - note: "Only one translation has these words; in Budge’s the same greeting is the name Sekhet-Bast-Ra, as spells-4 says. Recommended: “One translation of a spell in the *Book of the Dead* calls her the daughter of the sun god [[egyptian/ra|Ra]].”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-4
+    text:
+      en: She and the lioness goddess [[egyptian/sekhmet|Sekhmet]], Budge writes, are closely connected, and both are goddesses of fire.
+      pl: Bastet i bogini lwica [[egyptian/sekhmet|Sachmet]], pisze Budge, są ze sobą blisko związane i obie są boginiami ognia.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 447
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 520
+        quotes:
+          - text: both Bast and Sekhet are described as closely connected forms
+          - text: Sekhet and Bast are goddesses of fire
+      - source: mueller
+        passage: p. 146
+        volume: mythology-of-all-races-12
+        pages:
+          - 176
+        quotes:
+          - text: Sekhmet
+          - text: a leontocephalous goddess
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:cec2efbc24a6c2fd
+    flags:
+      - note: "Rests on Budge alone and does not name him, and “related” can be read as kinship. Recommended: “She and the lioness goddess [[egyptian/sekhmet|Sekhmet]], Budge writes, are closely connected, and both are goddesses of fire.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-5
+    text:
+      en: The Greeks called her [[greek/artemis|Artemis]], and the Greek writer Herodotus describes her temple and her great festival.
+      pl: Grecy nazywali Bastet [[greek/artemis|Artemidą]], a grecki pisarz Herodot opisuje jej świątynię i jej wielkie święto.
+    cites:
+      - source: herodotus
+        passage: "2.60"
+        volume: herodotus-1
+        pages:
+          - 157
+        quotes:
+          - text: Bubastis they hold festival celebrating great sacrifices
+      - source: herodotus
+        passage: "2.137"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: Bubastis in the Hellenic tongue is Artemis
+      - source: herodotus
+        passage: "2.138"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: her temple is ordered thus
+      - source: mueller
+        passage: p. 150
+        volume: mythology-of-all-races-12
+        pages:
+          - 180
+        quotes:
+          - text: the Greeks called her Artemis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c42dbb7852055c07
+    flags:
+      - note: "Recommended: keep the sentence and cite herodotus 2.60 (herodotus-1, scan page 157, quote “Bubastis they hold festival celebrating great sacrifices”) in the place of 2.59, before 2.137 and 2.138; mueller p. 150 stays last."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+myths:
+  - id: spells
+    title:
+      en: In the spells
+      pl: W zaklęciach
+    claims:
+      - id: spells-1
+        text:
+          en: The *Book of the Dead* has a chapter to be recited when the moon renews itself.
+          pl: W *Księdze Umarłych* jest rozdział, który należy recytować, gdy księżyc się odnawia.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 135 p. 406
+            volume: book-of-the-dead-2
+            pages:
+              - 202
+            quotes:
+              - text: ANOTHER CHAPTER TO BE RECITED WHEN
+              - text: THE MOON RENEWETH ITSELF
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:5c39059afc88cca6
+      - id: spells-2
+        text:
+          en: A dead person who knew it on earth, the text says, shall not fall headlong “at the moment of royal flame” of Bastet.
+          pl: Zmarły, który znał ten rozdział na ziemi, mówi tekst, nie runie głową w dół „w chwili królewskiego płomienia” Bastet.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 135 p. 407
+            volume: book-of-the-dead-2
+            pages:
+              - 203
+            quotes:
+              - text: If this chapter be known by the deceased
+              - text: If this chapter be known by him upon earth
+              - text: he shall not fall headlong at the moment of royal
+              - text: flame of the goddess Bast
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8aa12ee15c9564ac
+        flags:
+          - note: "Recommended: “A dead person who knew it on earth, the text says, shall not fall headlong “at the moment of royal flame” of Bastet.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: spells-3
+        text:
+          en: In one translation another chapter greets Sekhmet and Bastet together, with the words “daughter of Ra, lady of the gods”.
+          pl: W jednym z przekładów inny rozdział pozdrawia Sachmet i Bastet razem, słowami „córko Ra, pani bogów”.
+        cites:
+          - source: book-of-the-dead-renouf
+            passage: 164 p. 336
+            volume: book-of-the-dead-renouf
+            pages:
+              - 502
+            quotes:
+              - text: Hail, Sekhet, Bast, daughter of Ra, lady of the gods
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cd4d9f6497240d73
+      - id: spells-4
+        text:
+          en: In the scholar Budge’s translation the greeting has a single joined name, Sekhet-Bast-Ra.
+          pl: W przekładzie uczonego Budge’a w pozdrowieniu jest jedno złożone imię, Sekhet-Bast-Ra.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 164 p. 539
+            volume: book-of-the-dead-3
+            pages:
+              - 27
+            quotes:
+              - text: Homage to thee, O Sekhet-Bast-Ra
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:62101ead61d60618
+      - id: spells-5
+        text:
+          en: A spell on the Metternich Stele, an Egyptian stone, tells Bastet not to fear, for nothing shall gain power over her.
+          pl: Zaklęcie na Steli Metternicha, egipskim kamieniu, mówi Bastet, by się nie bała, bo nic nie zdobędzie nad nią władzy.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 179
+            volume: legends-of-the-gods
+            pages:
+              - 305
+            quotes:
+              - text: fear not, O Bast, the strong of heart
+              - text: nothing shall gain the mastery over thee
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxi
+            volume: legends-of-the-gods
+            pages:
+              - 111
+            quotes:
+              - text: two sides of the Metternich Stele
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxii
+            volume: legends-of-the-gods
+            pages:
+              - 112
+            quotes:
+              - text: spells, which are cut in hieroglyphics on all the parts of the stele
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:093df36b885d51c6
+      - id: spells-6
+        text:
+          en: Then it orders the evil poison to come out of the body of a lion or a cat.
+          pl: Potem nakazuje złej truciźnie wyjść z ciała lwa lub kota.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 179
+            volume: legends-of-the-gods
+            pages:
+              - 305
+            quotes:
+              - text: thou outside, following my speech (or, mouth), O evil
+              - text: poison which is in all the members of the lion
+              - text: (or, cat) which is under the knife
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:60444f1bb3430d67
+  - id: nature
+    title:
+      en: Cat and lioness
+      pl: Kotka i lwica
+    claims:
+      - id: nature-1
+        text:
+          en: Budge writes that the cat was sacred to Bastet and was regarded as her incarnation.
+          pl: Budge pisze, że kot był poświęcony Bastet i że uważano go za jej wcielenie.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 363
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 479
+            quotes:
+              - text: The Cat was sacred to Bast, the goddess of Bubastis, and was regarded as her incarnation
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:dcc5f16eff927873
+      - id: nature-2
+        text:
+          en: Pictures, he adds, usually show her with a cat’s head and a [[glossary:sistrum|sistrum]], a rattle, in her right hand.
+          pl: Wizerunki, dodaje Budge, przedstawiają boginię zwykle z głową kota i z [[glossary:sistrum|sistrum]], czyli grzechotką, w prawej ręce.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 446
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 519
+            quotes:
+              - text: The goddess Bast is usually represented in the form of a woman with the head of a cat
+              - text: in her right hand she holds a sistrum
+          - source: mueller
+            passage: p. 241
+            volume: mythology-of-all-races-12
+            pages:
+              - 275
+            quotes:
+              - text: instrument of Egypt, the sistrum, or
+              - text: rattle
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c69483ac4d1f2895
+      - id: nature-3
+        text:
+          en: The scholar Müller explains that she is often identified with Sekhmet, and so she often has the head of a lioness.
+          pl: Uczony Müller wyjaśnia, że Bastet jest często utożsamiana z Sachmet i dlatego często ma głowę lwicy.
+        cites:
+          - source: mueller
+            passage: p. 150
+            volume: mythology-of-all-races-12
+            pages:
+              - 180
+            quotes:
+              - text: She is often identified with
+              - text: Sekhmet
+              - text: head is frequently that of a lioness
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:706248a336870e58
+      - id: nature-4
+        text:
+          en: Of the two fire goddesses, Budge writes, Bastet has the milder heat, which makes plants grow and seeds sprout.
+          pl: Z dwóch bogiń ognia, pisze Budge, to Bastet ma łagodniejsze ciepło, dzięki któremu rosną rośliny i kiełkują nasiona.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 447
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 520
+            quotes:
+              - text: Bast represented the milder heat which at certain periods of the day and year encouraged the growth of vegetation, and the germination of seeds
+              - text: Sekhet and Bast are goddesses of fire
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:abfaccc636e270d0
+      - id: nature-5
+        text:
+          en: He also counts her among the goddesses of the birth chamber, with a special influence over pregnant women.
+          pl: Budge zalicza ją także do bogiń komnaty porodowej, ze szczególnym wpływem na kobiety w ciąży.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 448
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 521
+            quotes:
+              - text: exercising a special influence over women
+              - text: with child
+              - text: one of the goddesses of the birth-chamber
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:aac08421a4c10c73
+      - id: nature-6
+        text:
+          en: Both scholars name Nefertem as her son, but also as the son of Sekhmet.
+          pl: Obaj uczeni wymieniają Nefertema jako syna Bastet, ale także jako syna Sachmet.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 520
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 641
+            quotes:
+              - text: who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
+          - source: mueller
+            passage: p. 140
+            volume: mythology-of-all-races-12
+            pages:
+              - 170
+            quotes:
+              - text: Ptah and Sekhmet as their son, while as the offspring
+              - text: of Ubastet
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b267566720d823f4
+variants:
+  - id: v-parents
+    of: ra
+    title:
+      en: Child of Isis and Osiris
+      pl: Dziecko Izydy i Ozyrysa
+    claims:
+      - id: v-parents-1
+        text:
+          en: Herodotus reports that Egyptians made her a child of [[egyptian/osiris|Osiris]] and [[egyptian/isis|Isis]] and a sister of [[egyptian/horus|Horus]].
+          pl: Herodot podaje, że Egipcjanie uważali Bastet za dziecko [[egyptian/osiris|Ozyrysa]] i [[egyptian/isis|Izydy]] oraz siostrę [[egyptian/horus|Horusa]].
+        cites:
+          - source: herodotus
+            passage: "2.42"
+            volume: herodotus-1
+            pages:
+              - 149
+            quotes:
+              - text: Isis and Osiris (who
+              - text: they say is Dionysos)
+          - source: herodotus
+            passage: "2.156"
+            volume: herodotus-1
+            pages:
+              - 204
+            quotes:
+              - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+              - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:632b9e42b2e082ac
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Herodotus found no temple more pleasing to look at than that of Bastet at Bubastis, though others were larger and costlier.
+          pl: Herodot nie znalazł świątyni milszej dla oka niż świątynia Bastet w Bubastis, choć inne były większe i kosztowniejsze.
+        cites:
+          - source: herodotus
+            passage: "2.137"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: though there are other temples which are larger and built with more cost, none more than this is a pleasure to the eyes
+                shown:
+                  en: {}
+              - text: Bubastis in the Hellenic tongue is Artemis
+          - source: herodot
+            passage: "2.137"
+            volume: herodot
+            pages:
+              - 199
+            quotes:
+              - text: większe bo inne i bogatsze są bożnice, ale żadna więcćj patrzącemu nie sprawia rozkoszy
+                shown:
+                  pl:
+                    text: większe bo inne i bogatsze są bożnice, ale żadna więcej patrzącemu nie sprawia rozkoszy.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:056a7994dd2006e1
+        flags:
+          - note: "Recommended: “Herodotus found no temple more pleasing to look at than that of Bastet at Bubastis, though others were larger and costlier.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-2
+        text:
+          en: Except at the entrance it was surrounded by water, in channels from the Nile that were shaded by trees.
+          pl: Z wyjątkiem wejścia otaczała ją woda, w kanałach biegnących od Nilu i ocienionych drzewami.
+        cites:
+          - source: herodotus
+            passage: "2.138"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: Except the
+              - text: it is completely surrounded by water
+              - text: channels come in from the Nile
+              - text: each a hundred feet broad and shaded over with trees
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f798e484a900f108
+      - id: worship-3
+        text:
+          en: It stood in the middle of the city, which had been raised higher, so that people could look down into it.
+          pl: Świątynia stała pośrodku miasta, które podwyższono, tak że można było zaglądać do niej z góry.
+        cites:
+          - source: herodotus
+            passage: "2.138"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: This temple is in the middle of the city and is looked down upon from all sides
+              - text: since the city has been banked up to a height
+              - text: it is possible to look down into
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:79d1c5715b030751
+      - id: worship-4
+        text:
+          en: Inside, a grove of very large trees grew round the house that held the image of the goddess.
+          pl: Wewnątrz gaj bardzo dużych drzew otaczał dom, w którym znajdował się posąg bogini.
+        cites:
+          - source: herodotus
+            passage: "2.138"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: within it there is a grove of very large trees planted round a large temple-house, within which is the image of the goddess
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b73e70362e41f2b9
+      - id: worship-5
+        text:
+          en: One of the [[glossary:pyramid-texts|Pyramid Texts]], which the scholar Breasted translates, says that the dead King Pepi does not defame Bastet.
+          pl: Jeden z [[glossary:pyramid-texts|Tekstów Piramid]], w przekładzie uczonego Breasteda, mówi, że zmarły król Pepi nie znieważa Bastet.
+        cites:
+          - source: breasted
+            passage: p. 173
+            volume: breasted
+            pages:
+              - 197
+            quotes:
+              - text: the moral status of the dead Pharaoh
+              - text: it is said of the king
+              - text: This Pepi blasphemes not the king
+              - text: Bastet, he does not make merry in the sanctuary
+              - text: Pyr. Ut. 467
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ac53753396fd7b84
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Of all their festivals, Herodotus writes, the Egyptians kept the one of Bastet at Bubastis with the greatest zeal.
+          pl: Ze wszystkich swoich świąt, pisze Herodot, Egipcjanie z największą gorliwością obchodzili święto Bastet w Bubastis.
+        cites:
+          - source: herodotus
+            passage: "2.59"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: hold their solemn assemblies
+              - text: the greatest zeal and devotion
+              - text: Bubastis for Artemis
+          - source: herodotus
+            passage: "2.137"
+            volume: herodotus-1
+            pages:
+              - 194
+            quotes:
+              - text: Bubastis in the Hellenic tongue is Artemis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7a36517b36e0d57e
+      - id: festivals-2
+        text:
+          en: Men and women sailed there together in crowded boats; some women shook rattles, some men played the flute, and the rest sang and clapped.
+          pl: Mężczyźni i kobiety płynęli tam razem w zatłoczonych łodziach; niektóre kobiety potrząsały grzechotkami, niektórzy mężczyźni grali na fletach, a pozostali śpiewali i klaskali.
+        cites:
+          - source: herodotus
+            passage: "2.60"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: they sail men and women together, and a great multitude of each sex in
+              - text: some of the women have rattles and rattle with them, while some of the men play the flute
+              - text: the rest, both women and men, sing and clap their hands
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9601283088a83a91
+      - id: festivals-3
+        text:
+          en: At Bubastis they offered great sacrifices and drank more wine than in all the rest of the year.
+          pl: W Bubastis składali wielkie ofiary i wypijali więcej wina niż przez całą resztę roku.
+        cites:
+          - source: herodotus
+            passage: "2.60"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: Bubastis they hold festival celebrating great sacrifices, and more wine of grapes is consumed upon that festival than during the whole of the rest of the year
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d6253237a263aa74
+      - id: festivals-4
+        text:
+          en: The people of the place told him that up to 700,000 men and women came, not counting children.
+          pl: Miejscowi mówili Herodotowi, że przybywało nawet 700 000 mężczyzn i kobiet, nie licząc dzieci.
+        cites:
+          - source: herodotus
+            passage: "2.60"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: say the natives
+              - text: number of seventy myriads
+              - text: of men and women, besides children
+          - source: edition-notes
+            work: herodotus-1
+            passage: p. 204
+            volume: herodotus-1
+            pages:
+              - 218
+            quotes:
+              - text: 59a. i.e. 700,000
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:74e01af63f0de4c0
+      - id: festivals-5
+        text:
+          en: According to the Stele of Canopus, an inscribed stone, Budge writes, her chief festivals fell in April and May.
+          pl: Według Steli z Kanopos, kamienia z inskrypcją, pisze Budge, główne święta bogini przypadały w kwietniu i maju.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 448
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 521
+            quotes:
+              - text: According to the Stele of Canopus, the chief festivals of the goddess Bubastis were celebrated in the months of April and May
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4bc769efe0d0cbbd
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:877a871f532f322228957f95514bfb372638987dcaa1f329e36102acb3f4e0b7
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:1426fde5aaee0009ffcfca7e5a8b5d24d0bd56e94b04a7f0ed1b97eda2909c25
+    of: sha256:7e768d3492a41e6d32dd634dd6a6713d1e194b2d9a1711ad0ede3fb5d2dcb810
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:877a871f532f322228957f95514bfb372638987dcaa1f329e36102acb3f4e0b7
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:1426fde5aaee0009ffcfca7e5a8b5d24d0bd56e94b04a7f0ed1b97eda2909c25

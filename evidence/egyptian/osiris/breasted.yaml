@@ -1,0 +1,848 @@
+god: egyptian/osiris
+source: breasted
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/osiris --source breasted
+      --content text: 500 hits (481 sure, 19 to read). Not every hit was
+      read in context
+  - how: >-
+      Read whole: printed pp. 8–48, 59, 79, 82, 97, 120–124, 142–164,
+      170–175, 250–267, 274–279, 285–290, 299–301, 303–307, 316–323,
+      338–339, 342–364, 367. The other hits were seen in one line of
+      context only
+  - how: >-
+      Breasted quotes ancient texts in his own translation. The note of
+      each entry says which text; 'Pyr.' in his footnotes means the
+      Pyramid Texts. Where the note says 'Breasted's words', no text is
+      quoted
+  - how: >-
+      'Osiris' or 'king Osiris' before a royal or a personal name is the
+      dead person; such hits were left aside unless the passage speaks
+      of the god too
+coverage: partial
+unread: >-
+  The hits outside the pages named in search were seen only in one
+  line of context, not read: they speak mostly of the dead as
+  Osiris, of his place beside the Sun-god in the beliefs about the
+  hereafter, and of the running title 'Triumph of Osiris'.
+
+passages:
+  - id: b8
+    passage: "p. 8"
+    volume: breasted
+    pages: [32]
+    topics: [domains]
+    says: >-
+      Two phenomena of nature ruled Egyptian religion, the sun and the
+      Nile. In the Nile the Egyptians saw Osiris; he and the Sun-god are
+      the great gods of Egyptian life and thought.
+    quotes:
+      - text: "the Nile, Osiris, we find the great gods of Egyptian life and thought"
+        page: 32
+    names: [Osiris, Re, Atum, Horus, Khepri]
+    note: >-
+      Breasted's words, not a quoted text.
+
+  - id: b11
+    passage: "p. 11"
+    volume: breasted
+    pages: [35]
+    topics: [parents, siblings, myth]
+    story: creation
+    says: >-
+      Of Shu and Tefnut were born Geb the Earth-god and Nut the goddess
+      of the sky, whose children were the two brothers Osiris and Set
+      and the sisters Isis and Nephthys.
+    quotes:
+      - text: "born Geb the Earth-god, and Nut the goddess of the sky, whose children were the two brothers Osiris and Set, and the sisters Isis and Nephthys"
+        page: 35
+    names: [Geb, Nut, Osiris, Set, Isis, Nephthys, Shu, Tefnut]
+    note: >-
+      Breasted's words; he retells the beliefs of the temples, with
+      footnotes to the Pyramid Texts.
+
+  - id: b18a
+    passage: "p. 18"
+    volume: breasted
+    pages: [42]
+    topics: [domains, names]
+    says: >-
+      In the Pyramid Texts Horus finds his dead father and knows him 'in
+      thy name of Fresh Water'. King Ramses IV says to the god: thou art
+      the Nile; gods and men live by the moisture that is in thee.
+    quotes:
+      - text: "Horus comes, he recognizes his father in thee, youthful in thy name of 'Fresh Water.'"
+        page: 42
+      - text: "Thou art indeed the Nile, great on the fields at the beginning of the seasons; gods and men live by the moisture that is in thee."
+        page: 42
+    names: [Osiris, Horus]
+    note: >-
+      Quoted: Pyramid Texts § 589, and an inscription of Ramses IV
+      (Mariette, Abydos). 'The god' whom Ramses addresses is Osiris: the
+      sentence before speaks of 'the nature of Osiris'.
+
+  - id: b18b
+    passage: "p. 18"
+    volume: breasted
+    pages: [42]
+    topics: [domains]
+    says: >-
+      In the Pyramid Texts Osiris is told that the inundation comes;
+      Geb, the earth-god, says that he has sought him in the field and
+      has smitten the one who did aught against him, that Osiris might
+      live and lift himself up.
+    quotes:
+      - text: "Ho, Osiris, the inundation comes, the overflow moves, Geb (the earth-god) groans"
+        page: 42
+    names: [Osiris, Geb]
+    note: >-
+      Quoted: Pyramid Texts § 2111.
+
+  - id: b20
+    passage: "p. 20"
+    volume: breasted
+    pages: [44]
+    topics: [domains, names, appearance]
+    says: >-
+      The Pyramid Texts call Osiris great and green in his name of Great
+      Green (the sea), and round as the ocean. On the sarcophagus of
+      Seti I he is drawn lying in a ring, his heels touching his head,
+      as 'Osiris, encircling the Nether-World'.
+    quotes:
+      - text: "Thou art great, thou art green, in thy name of Great Green (Sea)"
+        page: 44
+      - text: "lying as it were coiled, with head and heels meeting around a vacancy containing the inscription: \"It is Osiris, encircling the Nether- World.\""
+        page: 44
+    names: [Osiris, Great Green]
+    note: >-
+      Quoted: Pyramid Texts §§ 628–9 and the inscription on the
+      alabaster sarcophagus of Seti I.
+
+  - id: b21
+    passage: "p. 21–22"
+    volume: breasted
+    pages: [45, 46]
+    topics: [domains, names, appearance]
+    says: >-
+      A hymn of the twelfth century B.C. addresses the dead Osiris as
+      lord of the soil, sleeping on his side upon the sand. The Nile
+      comes from the sweat of his hands, houses and temples rest on his
+      back, men live on his breath and eat of the flesh of his body. He
+      is called father and mother of men; his name is 'The Primaeval'.
+    quotes:
+      - text: "sleeping upon his side upon the sand, lord of the soil, mummy with long phallus"
+        page: 45
+      - text: "the Nile comes forth from the sweat of thy hands"
+        page: 45
+      - text: "Thou art the father and mother of men, they live on thy breath, they eat of the flesh of thy body."
+        page: 46
+    names: [Osiris, Primaeval]
+    note: >-
+      Quoted: a hymn to Osiris (Breasted's footnote: Erman, Zeitschrift
+      für ägyptische Sprache 38). Breasted says that its beginning is
+      lost.
+
+  - id: b22
+    passage: "p. 22"
+    volume: breasted
+    pages: [46]
+    topics: [symbols, domains, names]
+    says: >-
+      The Pyramid Texts tie Osiris to plants: trees serve him and bow to
+      him, he is lord of green fields and 'Lord of overflowing wine'.
+    quotes:
+      - text: "O thou lord of green fields"
+        page: 46
+      - text: "he is called \"Lord of overflowing wine.\""
+        page: 46
+      - text: "the nebes-tree bows its head to thee"
+        page: 46
+    names: [Lord of overflowing wine]
+    note: >-
+      Quoted: Pyramid Texts §§ 699, 1019, 1524. The passage says 'him';
+      Osiris is named on p. 21 and again on p. 22 ('sister of Osiris').
+
+  - id: b23
+    passage: "p. 23"
+    volume: breasted
+    pages: [47]
+    topics: [symbols, domains, appearance]
+    says: >-
+      In the Coffin Texts the dead man says that he is Osiris, that he
+      lives and grows as Grain, that he is barley. Pictures show grain
+      sprouting from the body of Osiris or a tree growing out of his
+      tomb or coffin. Mummy figures of the god made of bruised corn and
+      earth were buried with the dead or in the field, to make the
+      harvest plentiful.
+    quotes:
+      - text: "I live as 'Grain,' 1 I grow as 'Grain/ ... I am barley."
+        page: 47
+      - text: "representations showing grain sprouting from the prostrate body of Osiris, or a tree growing out of his tomb or his coffin"
+        page: 47
+      - text: "mummy moulded of bruised corn and earth and buried with the dead, or in the grain-field to insure a plentiful crop"
+        page: 47
+    names: [Osiris, Grain]
+    note: >-
+      Quoted: Coffin Texts of the Middle Kingdom (Breasted's footnote);
+      the pictures and figures are in his own words. The figure 1 in the
+      first quote is his footnote mark.
+
+  - id: b24
+    passage: "p. 24"
+    volume: breasted
+    pages: [48]
+    topics: [parents, domains, myth]
+    story: reign-of-osiris
+    says: >-
+      A hymn to Osiris tells that Geb gave the leadership of the lands
+      to his heir, the son of Nut: land, water, air, plants, herds,
+      birds and the game of the desert. Osiris rose on the throne of his
+      father; he set justice in Egypt, put the son in the seat of the
+      father, and slew his foes.
+    quotes:
+      - text: "\"the heir of Geb,\" who \"assigned to him the leadership of the lands for the good of affairs."
+        page: 48
+      - text: "legally conveyed to the son of Nut (Osiris)."
+        page: 48
+      - text: "established justice in Egypt, putting the son in the seat of the father."
+        page: 48
+    names: [Osiris, Geb, Nut]
+    note: >-
+      Quoted: the Hymn to Osiris on stela 20 of the Bibliothèque
+      Nationale, Eighteenth Dynasty. legends-of-the-gods has the same
+      hymn in Budge's translation (pp. 97–115).
+
+  - id: b24b
+    passage: "p. 24–25"
+    volume: breasted
+    pages: [48, 49]
+    topics: [consorts, siblings, myth]
+    story: reign-of-osiris
+    says: >-
+      Isis, his sister and wife, stood by Osiris in his reign; she
+      protected him and drove away his enemies by the excellence of her
+      speech.
+    quotes:
+      - text: "His sister Isis, who was at the same time his wife, stood"
+        page: 48
+      - text: "protected him, driving away enemies"
+        page: 49
+    names: [Isis, Osiris]
+    note: >-
+      Quoted within Breasted's words: the Hymn to Osiris (stela 20 of
+      the Bibliothèque Nationale).
+
+  - id: b25a
+    passage: "p. 25"
+    volume: breasted
+    pages: [49]
+    topics: [siblings, myth]
+    story: murder-of-osiris
+    says: >-
+      The Pyramid Texts say that his brother Set felled Osiris to the
+      earth in Nedyt, or overthrew him on his side on the far side of
+      the land of Gehesti.
+    quotes:
+      - text: "his brother Set felled him to the earth in Nedyt"
+        page: 49
+      - text: "his brother Set overthrew him upon his side, on the further side of the land of Gehesti"
+        page: 49
+    names: [Set, Osiris, Nedyt, Gehesti]
+    note: >-
+      Quoted: Pyramid Texts §§ 1256 and 972.
+
+  - id: b25b
+    passage: "p. 25"
+    volume: breasted
+    pages: [49]
+    topics: [myth, variant]
+    story: murder-of-osiris
+    says: >-
+      Another document of the Pyramid Age says that Osiris was drowned
+      in his new water.
+    quotes:
+      - text: "Osiris was drowned in his new water (the inundation)."
+        page: 49
+    names: [Osiris]
+    note: >-
+      Quoted: the Memphite text, British Museum stela 797. Disagrees
+      with the Pyramid Texts on the same page (Set felled him to the
+      earth, b25a). The gloss '(the inundation)' is Breasted's.
+
+  - id: b25c
+    passage: "p. 25"
+    volume: breasted
+    pages: [49]
+    topics: [myth, variant]
+    story: murder-of-osiris
+    says: >-
+      The Egyptian sources have no trace of Plutarch's story of the
+      chest into which the conspirators lured Osiris and shut him in to
+      die.
+    quotes:
+      - text: "there is no trace in the Egyptian sources of Plutarch's story of the chest into which the doomed Osiris was lured by the conspirators and then shut in to die"
+        page: 49
+    names: [Osiris]
+    note: >-
+      Breasted's words, on the sources known to him in 1912. The other
+      side is Plutarch, isis-and-osiris 13.
+
+  - id: b26a
+    passage: "p. 25–26"
+    volume: breasted
+    pages: [49, 50]
+    topics: [myth]
+    story: search-of-isis
+    says: >-
+      Isis went through the land seeking the body of Osiris and did not
+      rest until she found him. The Pyramid Texts say that she found him
+      on the shore of Nedyt. Nedyt was later placed at Abydos.
+    quotes:
+      - text: "sadly going through this land, nor stopping until she found him."
+        page: 50
+      - text: "she at last found him \"upon the shore of Nedyt,\""
+        page: 50
+      - text: "it was later localized at Abydos"
+        page: 50
+    names: [Isis, Osiris, Nedyt]
+    note: >-
+      Quoted: the Hymn to Osiris (stela 20 of the Bibliothèque
+      Nationale) and Pyramid Texts § 1008. That Nedyt may be Byblos is a
+      guess of Breasted's and is left out.
+
+  - id: b26b
+    passage: "p. 26–27"
+    volume: breasted
+    pages: [50, 51]
+    topics: [myth, variant]
+    story: search-of-isis
+    says: >-
+      In the version of the drowning, Isis and Nephthys saw Osiris in
+      the water. Horus ordered them in Busiris to seize him and keep him
+      from drowning; they turned his head round and brought him to the
+      land.
+    quotes:
+      - text: "Horus commanded Isis and Nephthys in Busiris, that they seize upon Osiris, and that they prevent him from drowning."
+        page: 50
+      - text: "brought him to the land"
+        page: 51
+    names: [Isis, Nephthys, Horus, Busiris, Osiris]
+    note: >-
+      Quoted: the Memphite text, British Museum stela 797. Here Horus is
+      grown while Osiris is still being saved; the Hymn to Osiris (p.
+      28) has him conceived after the death.
+
+  - id: b27a
+    passage: "p. 27"
+    volume: breasted
+    pages: [51]
+    topics: [myth, siblings]
+    story: search-of-isis
+    says: >-
+      The Pyramid Texts tell that Isis and Nephthys came as two birds,
+      one on the right and one on the left, and found Osiris where Set
+      had felled him. Nephthys said: O my brother, I have sought thee;
+      raise thee up. They weep over him.
+    quotes:
+      - text: "one of them as a het-bird, one of them as a falcon. They have found Osiris, as his brother Set felled him to the earth in Nedyt."
+        page: 51
+      - text: "I have sought thee; raise thee up, O spirit."
+        page: 51
+    names: [Isis, Nephthys, Osiris, Set, Nedyt]
+    note: >-
+      Quoted: Pyramid Texts §§ 1255–6, 2144–5, 1280–2.
+
+  - id: b27b
+    passage: "p. 27"
+    volume: breasted
+    pages: [51]
+    topics: [myth]
+    story: search-of-isis
+    says: >-
+      The two sisters embalm the body of their brother so that it does
+      not perish. Or the Sun-god, moved with pity, sends Anubis down
+      from the sky to embalm Osiris, because he was so worthy in the
+      heart of Re.
+    quotes:
+      - text: "the two sisters embalm the body of their brother to prevent its perishing"
+        page: 51
+      - text: "made to descend from the sky to embalm Osiris, because he was so very worthy in the heart of Re."
+        page: 51
+    names: [Anubis, Osiris, Re]
+    note: >-
+      Breasted's words for the sisters (footnote: Pyramid Texts § 1257);
+      the second is quoted from the coffin of Heuui, Middle Kingdom.
+
+  - id: b28a
+    passage: "p. 27–28"
+    volume: breasted
+    pages: [51, 52]
+    topics: [symbols, myth]
+    story: search-of-isis
+    says: >-
+      When they had laid him in his tomb, a sycomore grew up and
+      enclosed the body of the dead god. In the Pyramid Texts it is
+      hailed as the tree that encloses the god and gives him shade.
+    quotes:
+      - text: "they have laid him in his tomb a sycomore grows up"
+        page: 51
+      - text: "Hail to thee, Sycomore, which encloses the god"
+        page: 52
+      - text: "thy shade over thee, O Osiris"
+        page: 52
+    names: [Osiris]
+    note: >-
+      Quoted: Pyramid Texts §§ 1285–7.
+
+  - id: b28b
+    passage: "p. 28"
+    volume: breasted
+    pages: [52]
+    topics: [children, myth]
+    story: birth-of-horus
+    says: >-
+      Isis came to her dead lord as a bird, made shade with her pinions
+      and wind with her wings, raised the weary limbs of the dead one,
+      received his seed and bore an heir. She nursed the child in
+      solitude, in a place not known, and led him into the Great Hall
+      when his arm grew strong.
+    quotes:
+      - text: "making a shadow with her pinions and causing a wind with her wings"
+        page: 52
+      - text: "receiving his seed, bringing forth an heir, nursing the child in solitude, whose place is not known"
+        page: 52
+    names: [Isis]
+    note: >-
+      Quoted: the Hymn to Osiris (stela 20 of the Bibliothèque
+      Nationale). The lines say 'her dead lord'; Osiris is named in the
+      sentences before, his son Horus too.
+
+  - id: b30
+    passage: "p. 30"
+    volume: breasted
+    pages: [54]
+    topics: [myth, children]
+    story: horus-and-set
+    says: >-
+      The Pyramid Texts sing to Osiris that Horus has come to embrace
+      him and has avenged him: he has smitten Set, laid him under
+      Osiris, taken his eye and given it to Osiris, so that Osiris
+      becomes a soul.
+    quotes:
+      - text: "Horus hath seized Set, he hath laid him for thee under thee"
+        page: 54
+      - text: "He hath taken away his eye from him; he hath given it to thee, that thou mightest become a soul"
+        page: 54
+      - text: "O Osiris, . . . Horus hath avenged thee."
+        page: 54
+    names: [Osiris, Horus, Set, Geb, Thoth]
+    note: >-
+      Quoted: Pyramid Texts §§ 575–582. Whose eye 'his eye' is, is not
+      plain from the lines; on p. 31 Breasted says that Horus lost his
+      own eye to Set and gave it to his father.
+
+  - id: b31
+    passage: "p. 31"
+    volume: breasted
+    pages: [55]
+    topics: [myth, symbols]
+    story: horus-and-set
+    says: >-
+      Horus lost an eye in his battle with Set. Thoth got it back and
+      healed it; Horus sought his father to raise him from the dead and
+      offered him the eye. The Horus-eye became the sign of every
+      offering.
+    quotes:
+      - text: "he may raise his father from the dead and offer to him the eye which he has sacrificed in his father's behalf"
+        page: 55
+      - text: "It became the symbol of all sacrifice"
+        page: 55
+    names: [Horus, Set, Thoth]
+    note: >-
+      Breasted's words; he rests on the Pyramid Texts. The father is
+      Osiris (p. 30).
+
+  - id: b32
+    passage: "p. 32"
+    volume: breasted
+    pages: [56]
+    topics: [myth]
+    story: search-of-isis
+    says: >-
+      A chapter of the Pyramid Texts tells the resurrection of Osiris.
+      The gods of Buto mourn with Isis and Nephthys and say to him:
+      though thou diest, thou livest again; stand up, see what thy son
+      has done for thee. Horus gave life to his father.
+    quotes:
+      - text: "though thou sleepest, thou wakest (again); though thou diest, thou livest (again)."
+        page: 56
+      - text: "Stand up, that thou mayest see what thy son has done for thee."
+        page: 56
+      - text: "Horus when he gave life to his father"
+        page: 56
+    names: [Osiris, Isis, Nephthys, Horus]
+    note: >-
+      Quoted: Pyramid Texts, Utterance 670. The label is that of the
+      search; the passage is the awakening that ends it.
+
+  - id: b33
+    passage: "p. 32–33"
+    volume: breasted
+    pages: [56, 57]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      His two sisters Isis and Nephthys put together his flesh, fastened
+      his limbs and made his two eyes shine again in his head. Elsewhere
+      it is Horus who puts the limbs of the dead god together.
+    quotes:
+      - text: "thy two great and mighty sisters, who have put together thy flesh, who have fastened together thy limbs"
+        page: 57
+      - text: "Horus who puts together the limbs of the dead god"
+        page: 57
+    names: [Isis, Nephthys, Horus, Osiris]
+    note: >-
+      Quoted: Pyramid Texts, Utterance 670; the second in Breasted's
+      words (footnote: Pyramid Texts §§ 617, 634). The passage does not
+      say who had taken the limbs apart; see b152.
+
+  - id: b34
+    passage: "p. 33–34"
+    volume: breasted
+    pages: [57, 58]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      After his defeat Set brought charges against Osiris before the
+      court of the gods at Heliopolis. The Pyramid Texts show the scene:
+      Horus and Thoth raise Osiris before the two Enneads, Set denies
+      the deed. Osiris is justified, and the thrones of Geb go back to
+      him.
+    quotes:
+      - text: "tribunal of the gods at Heliopolis and lodged with them charges against Osiris"
+        page: 57
+      - text: "They lift Osiris from his side; they make him stand up before the two Divine Enneads."
+        page: 58
+      - text: "The Two Truths commanded that the thrones of Geb should revert to him"
+        page: 58
+    names: [Osiris, Set, Horus, Thoth, Geb, Isis, Nephthys, Two Truths]
+    note: >-
+      Quoted: Pyramid Texts §§ 956–960 and 316–318. Here the accused is
+      Osiris, not Horus; the label covers both forms of the trial.
+      Breasted says that no clear account of it survives.
+
+  - id: b35
+    passage: "p. 35–36"
+    volume: breasted
+    pages: [59, 60]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      The penalty of Set was told in several ways. In the Pyramid Texts
+      he must take Osiris on his back and carry him for ever; or he is
+      bound, or cut up like an ox.
+    quotes:
+      - text: "Set was obliged to take Osiris on his back and carry him"
+        page: 59
+      - text: "we shall not permit that Set be free from bearing thee forever"
+        page: 60
+    names: [Set, Osiris]
+    note: >-
+      Breasted's words, then quoted: Pyramid Texts § 1699. In the second
+      quote 'thee' is 'king Osiris', the dead king as the god.
+
+  - id: b36
+    passage: "p. 36"
+    volume: breasted
+    pages: [60]
+    topics: [domains, parents]
+    says: >-
+      The risen Osiris receives sky, earth and cities from Geb, his
+      father. But his realm is not that of the living: he goes down to
+      the Nether World under the earth and is proclaimed king there.
+    quotes:
+      - text: "Geb, the Earth-god and father of Osiris"
+        page: 60
+      - text: "His dominion is the gloomy Nether World beneath the earth, to which he at once descends."
+        page: 60
+    names: [Osiris, Geb]
+    note: >-
+      Breasted's words, with quotations from Pyramid Texts §§ 961 and
+      1033 and the Memphite text (British Museum stela 797).
+
+  - id: b37
+    passage: "p. 37"
+    volume: breasted
+    pages: [61]
+    topics: [domains]
+    says: >-
+      Osiris ruled an underground kingdom of the dead and won his great
+      place in Egyptian religion as the champion and friend of the dead.
+    quotes:
+      - text: "it was as champion and friend of the dead that he gained his great position in Egyptian religion"
+        page: 61
+    names: [Osiris]
+    note: >-
+      Breasted's words.
+
+  - id: b38
+    passage: "p. 38–39"
+    volume: breasted
+    pages: [62, 63]
+    topics: [worship, names, domains]
+    says: >-
+      Osiris had his first home in the Delta, in the city of Dedu, which
+      the Greeks called Busiris. He came to Abydos, where an old god of
+      the dead was known as Khenti-Amentiu, 'First of the Westerners'.
+      Osiris took over the name and became better known as 'Lord of
+      Abydos'.
+    quotes:
+      - text: "his home in the city of Dedu, later called Busiris by the Greeks"
+        page: 62
+      - text: "an archaic mortuary god, known as Khenti-Amentiu, \"First of the Westerners,\" had already preceded Osiris"
+        page: 62
+      - text: "As \"Lord of Abydos,\" Osiris continued his triumphant career"
+        page: 63
+    names: [Osiris, Dedu, Busiris, Abydos, Khenti-Amentiu, First of the Westerners, Lord of Abydos]
+    note: >-
+      Breasted's words, with footnotes to the Pyramid Texts.
+
+  - id: b39
+    passage: "p. 39"
+    volume: breasted
+    pages: [63]
+    topics: [festivals]
+    says: >-
+      At the Sed-Feast, one of the oldest feasts of Egypt, the king wore
+      the dress and the signs of Osiris. One of its rites stood for the
+      resurrection of Osiris.
+    quotes:
+      - text: "king assumed the costume and insignia of Osiris"
+        page: 63
+      - text: "One of the ceremonies of this feast symbolized the resurrection of Osiris"
+        page: 63
+    names: [Osiris, Heb-Sed, Sed-Feast]
+    note: >-
+      Breasted's words. He says that the meaning of the feast is
+      'entirely obscure as yet'.
+
+  - id: b143
+    passage: "p. 143–144"
+    volume: breasted
+    pages: [167, 168]
+    topics: [domains, names]
+    says: >-
+      Osiris took the name of the 'First of the Westerners', and his
+      kingdom was thought to lie in the West or below the western
+      horizon. He became king of a realm of the dead below the earth,
+      hence his title 'Lord of Dewat', the Nether World.
+    quotes:
+      - text: "He became king of a realm of"
+        page: 167
+      - text: "the dead below the earth, and hence his frequent title, \"Lord of Dewat,\" the \"Nether World,\""
+        page: 168
+    names: [Osiris, First of the Westerners, Lord of Dewat]
+    note: >-
+      Breasted's words; footnote to Pyramid Texts § 8 d.
+
+  - id: b152
+    passage: "p. 152"
+    volume: breasted
+    pages: [176]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      In the Osiris myth Set mutilates the body of the dead Osiris and
+      scatters his limbs far and wide.
+    quotes:
+      - text: "the Osiris myth represents Set as mutilating the body of the dead Osiris and scattering his limbs far and wide"
+        page: 176
+    names: [Set, Osiris]
+    note: >-
+      Breasted's words; he names no text here.
+
+  - id: b255
+    passage: "p. 255"
+    volume: breasted
+    pages: [279]
+    topics: [domains]
+    says: >-
+      The Coffin Texts speak of the great council, or court, of Osiris.
+      In one of them Osiris says: I am Osiris, the god who does
+      righteousness, I live in it.
+    quotes:
+      - text: "I am Osiris, the god who does righteousness, I live in it."
+        page: 279
+      - text: "the Great Council (or court of justice) of Osiris"
+        page: 279
+    names: [Osiris]
+    note: >-
+      Quoted: Coffin Texts, Middle Kingdom. That the role of judge was
+      at first the Sun-god's is Breasted's view (pp. 250–251).
+
+  - id: b285
+    passage: "p. 285"
+    volume: breasted
+    pages: [309]
+    topics: [worship]
+    says: >-
+      An old royal tomb at Abydos came to be held to be the tomb of
+      Osiris. All classes made pilgrimages to it, and people wished to
+      be buried near it or at least to set up a memorial stone there.
+    quotes:
+      - text: "come to be regarded as the tomb of Osiris"
+        page: 309
+      - text: "the Holy Sepulchre of Egypt, to which all classes pilgrimaged"
+        page: 309
+    names: [Osiris, Abydos]
+    note: >-
+      Breasted's words, on the time of the Middle Kingdom.
+
+  - id: b288
+    passage: "p. 287–288"
+    volume: breasted
+    pages: [311, 312]
+    topics: [festivals, worship]
+    says: >-
+      At Abydos the story of the god was acted at a yearly season, over
+      several days. The memorial stone of the officer Ikhernofret lists
+      eight acts: Upwawet goes out against the enemies of Osiris; Osiris
+      comes in his barque; the 'Great Procession'; Thoth goes out; the
+      body is made ready; the god is taken to his tomb; Horus defeats
+      the enemies on the shore of Nedyt; Osiris comes back alive to his
+      temple.
+    quotes:
+      - text: "the incidents of the god's myth were dramatically re-enacted"
+        page: 311
+      - text: "Upwawet issuing in procession that he may scatter the enemies of Osiris"
+        page: 312
+      - text: "in the eighth and final act we behold Osiris, restored to life, entering the Abydos temple in triumphal procession"
+        page: 312
+    names: [Osiris, Upwawet, Ikhernofret, Thoth, Horus, Nedyt, Abydos]
+    note: >-
+      Breasted's account of the stela of Ikhernofret, an officer of
+      Sesostris III (Berlin 1204). He adds details that the stone does
+      not state: that Thoth finds the body, that Horus fights. Of the
+      death Ikhernofret says nothing.
+
+  - id: b289
+    passage: "p. 289"
+    volume: breasted
+    pages: [313]
+    topics: [festivals, names]
+    says: >-
+      Ikhernofret says on his stone that he led the way of the god to
+      his tomb in Peker, championed Wennofer on the day of the great
+      battle and overthrew his enemies on the shore of Nedyt, and that
+      the barque of the god landed at Abydos.
+    quotes:
+      - text: "I led the way of the god to his tomb in Peker."
+        page: 313
+      - text: "I championed Wennofer (Osiris) on 'That Day of the Great Battle'; I overthrew all the enemies upon the shore of Nedyt."
+        page: 313
+    names: [Wennofer, Osiris, Peker, Nedyt, Neshmet, Abydos]
+    note: >-
+      Quoted: the stela of Ikhernofret, Berlin 1204. '(Osiris)' is
+      Breasted's addition: Wennofer is a name of Osiris.
+
+  - id: b299
+    passage: "p. 299"
+    volume: breasted
+    pages: [323]
+    topics: [domains, names, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the Book of the Dead the dead man comes to the Hall of Truth
+      and greets the great god, lord of Truth. Forty-two gods are with
+      him, who live on evil-doers on the day of reckoning before
+      Wennofer.
+    quotes:
+      - text: "Hail to thee, great god, lord of Truth."
+        page: 323
+      - text: "the forty-two gods who are with thee in the Hall of Truth"
+        page: 323
+      - text: "before Wennofer (Osiris)"
+        page: 323
+    names: [Wennofer, Osiris]
+    note: >-
+      Quoted: Book of the Dead, chapter 125. The dead man speaks to the
+      god.
+
+  - id: b304
+    passage: "p. 304–306"
+    volume: breasted
+    pages: [328, 329, 330]
+    topics: [domains, appearance, myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the papyrus of Ani Osiris sits enthroned at one end of the
+      judgment hall, Isis and Nephthys behind him. After the weighing
+      Horus leads Ani by the hand to Osiris; Ani kneels, gives his
+      offerings and is received into the kingdom of the god.
+    quotes:
+      - text: "Osiris sitting enthroned at one end of the judgment hall, with Isis and Nephthys standing behind him"
+        page: 328
+      - text: "before the great god, and as he presents a table of offerings is received into his kingdom"
+        page: 330
+    names: [Osiris, Isis, Nephthys, Horus, Ani, Wennofer]
+    note: >-
+      Breasted describes and quotes the papyrus of Ani (British Museum
+      10470), plates iii–iv.
+
+  - id: b367
+    passage: "p. 367"
+    volume: breasted
+    pages: [391]
+    topics: [names, worship]
+    says: >-
+      In the days of the Greek kings the faith of Osiris came to stand
+      above that of the Sun-god; as Osiris-Apis or Serapis he held the
+      first place in the religion of the people and of the state.
+    quotes:
+      - text: "as Osiris-Apis or Serapis, Osiris gained the supreme place in the popular as well as the state religion"
+        page: 391
+    names: [Osiris, Osiris-Apis, Serapis]
+    note: >-
+      Breasted's words.
+
+  - id: b348
+    passage: "p. 348"
+    volume: breasted
+    pages: [372]
+    topics: [domains]
+    says: >-
+      A hymn says to Osiris that he is the father and the mother of men,
+      and that they live from his breath.
+    quotes:
+      - text: "art the father and the mother of men, they live from thy breath"
+        page: 372
+    names: [Osiris]
+    note: >-
+      Quoted: a hymn to Osiris of the time after Ikhnaton.
+
+  - id: b360
+    passage: "p. 360"
+    volume: breasted
+    pages: [384]
+    topics: [names, variant]
+    says: >-
+      In late times one compound god, 'Amon-Re-Wennofer (Osiris)', is
+      called king of Egypt, with his name in a cartouche like a king's.
+    quotes:
+      - text: "as king of Egypt, with his name inclosed in a cartouche"
+        page: 384
+    names: [Osiris]
+    note: >-
+      Breasted on a text of the temple of Hibeh in the oasis of el
+      Khargeh (fifth century B. C.). A late mixture of gods, against the
+      usual picture of Osiris and Amon as separate.
+
+silent:
+  - topic: birth
+    how: >-
+      In the pages read, the birth of the god is told only as the birth
+      of the dead king as Osiris (pp. 145-146: the sky burns, the earth
+      trembles, two mountains divide); there is no story of the birth of
+      Osiris himself

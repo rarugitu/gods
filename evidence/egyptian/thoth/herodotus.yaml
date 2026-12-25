@@ -1,0 +1,71 @@
+god: egyptian/thoth
+source: herodotus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/thoth --source herodotus --content
+      text: 4 hits (0 sure, 4 to read), all read in context.
+  - how: >-
+      Book 2 was read whole (herodotus-1, scan pages 129–215), without
+      Macaulay's notes. The summaries printed in the margin stand in the
+      stored text; they are not the words of Herodotus and are not quoted.
+  - how: >-
+      Not kept: the Greek Hermes (2.51 and 2.145).
+coverage: full
+unread: ""
+
+passages:
+  - id: c138
+    passage: "2.138"
+    volume: herodotus-1
+    pages: [194, 195]
+    topics: [worship]
+    says: >-
+      At Bubastis a paved road, lined with trees as high as heaven, leads
+      from the temple of the goddess Bubastis through the market-place to
+      the temple of Hermes.
+    quotes:
+      - text: "trees of height reaching to heaven : and the road leads to the temple of Hermes"
+        page: 195
+    names: [Hermes]
+    note: >-
+      The book says Hermes and never gives the Egyptian name of this god:
+      that he is Thoth needs another source. The only place where the book
+      names a Hermes of Egypt.
+
+silent:
+  - topic: names
+    how: >-
+      No Egyptian name and no equation is given.
+  - topic: domains
+    how: >-
+      Nothing is said.
+  - topic: symbols
+    how: >-
+      The ibis is honoured, and dead ibises are carried to Hermopolis (2.65,
+      2.67, 2.75–76), but no god is named with it.
+  - topic: myth
+    how: >-
+      No story is told.
+  - topic: festivals
+    how: >-
+      None is named.
+  - topic: appearance
+    how: >-
+      Nothing is said.
+  - topic: parents
+    how: >-
+      Nothing is said.
+  - topic: siblings
+    how: >-
+      Nothing is said.
+  - topic: consorts
+    how: >-
+      Nothing is said.
+  - topic: children
+    how: >-
+      Nothing is said.
+  - topic: birth
+    how: >-
+      Nothing is said.

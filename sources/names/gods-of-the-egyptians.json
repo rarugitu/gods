@@ -1,0 +1,984 @@
+{
+  "format": 1,
+  "source": "gods-of-the-egyptians",
+  "languages": [
+    "en"
+  ],
+  "note": "Budge prints Egyptian names in his own transliteration: Ra, Asar/Osiris, Ast/Isis, Heru/Horus, Set, Nebt-het/Nephthys, Anpu/Anubis, Tehuti/Thoth, Het-Heru/Hathor, Ptah, Amen, Sekhet (Sekhmet), Bast, Maat. The stored text drops his macrons and dots (Rā, Ḥeru, Ṭeḥuti). Hyphenated names are searched as phrases, so \"Amen-Ra\" is a hit for amun (\"Amen Ra\") and for ra (\"Ra\"), and \"Ptah-Seker-Asar\" one for ptah and one for osiris. The recognition often reads R as E (\"Ea\" for Ra) and, in the hieroglyphic lines, makes noise. Vignettes, interlinear texts and lists (the names of Osiris, the gods of the Book of the Dead) stand on text pages. The index of both volumes is at the end of volume 2.",
+  "volumes": [
+    {
+      "id": "gods-of-the-egyptians-1",
+      "content": "notes",
+      "pages": [
+        10,
+        26
+      ],
+      "note": "Preface, contents, lists of plates and illustrations."
+    },
+    {
+      "id": "gods-of-the-egyptians-1",
+      "content": "text",
+      "pages": [
+        28,
+        650
+      ],
+      "note": "Chapters I to XVI, with the plates between the pages."
+    },
+    {
+      "id": "gods-of-the-egyptians-2",
+      "content": "notes",
+      "pages": [
+        15,
+        19
+      ],
+      "note": "Contents, lists of plates and illustrations."
+    },
+    {
+      "id": "gods-of-the-egyptians-2",
+      "content": "text",
+      "pages": [
+        21,
+        502
+      ],
+      "note": "Chapters I to XX, with the plates between the pages."
+    },
+    {
+      "id": "gods-of-the-egyptians-2",
+      "content": "notes",
+      "pages": [
+        503,
+        549
+      ],
+      "note": "Index to both volumes."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Ra",
+          "note": "Also the second part of Amen-Ra, Khnemu-Ra, Sebek-Ra and other joined gods, whose passages are about the joined god. Tem (Temu) and Khepera, which Budge calls forms of the Sun-god, are names of their own and are not listed."
+        },
+        {
+          "form": "Ea",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "Nearly always Ra with R read as E, also in Amen-Ea = Amen-Ra. The Babylonian god Ea is meant in volume 1 on scan pp. 316, 317, 334 and 402 and in the first index entry \"Ea\"."
+        },
+        {
+          "form": "Mer en Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Meri Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Mer Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Men kau Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Nefer ka Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Kha f Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Nefer kheperu Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Sahu Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Usr Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Ra meri",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (a compound with Ra), not the god."
+        },
+        {
+          "form": "Ra neferu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Name of a queen or princess, not the god."
+        },
+        {
+          "form": "Sun god",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "any",
+          "note": "Mostly Ra; also Tem, Khepera, Horus, Aten, Amen-Ra and the Babylonian Shamash."
+        }
+      ],
+      "ocr": {
+        "Rii": "Ra"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 351,
+          "how": "The list of contents: \"IX. Ra, the Sun-god, and his forms, 322\"; first page of the chapter (printed p. 322)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 406,
+          "how": "The list of contents: \"X. The Myths of Ra 359\": the old age of Ra and the plot of mankind follow the introduction of the chapter (printed p. 363)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 415,
+          "how": "The list of contents: \"XI. The Legend of Ra and Isis 372\"; first page of the chapter (printed p. 372)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 4,
+        "note": "The fifth is \"Net-Ra\", the name of a region of the Tuat."
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris",
+          "case": "any",
+          "note": "In the texts of the dead also the dead person (\"Osiris Ani\", \"the Osiris Nu\")."
+        },
+        {
+          "form": "Asar"
+        },
+        {
+          "form": "Ausar"
+        },
+        {
+          "form": "Ausares"
+        },
+        {
+          "form": "Un nefer",
+          "kind": "epithet",
+          "note": "By-name of Osiris: \"Osiris Un-nefer\"."
+        },
+        {
+          "form": "Unnefer",
+          "kind": "epithet",
+          "note": "By-name of Osiris."
+        },
+        {
+          "form": "Unen nefer",
+          "kind": "epithet",
+          "note": "By-name of Osiris."
+        },
+        {
+          "form": "Khent Amenti",
+          "kind": "epithet",
+          "note": "By-name of Osiris, \"Osiris Khent-Amenti\"; at first a separate god of the dead at Abydos."
+        },
+        {
+          "form": "Khenti Amenti",
+          "kind": "epithet",
+          "note": "As Khent Amenti."
+        },
+        {
+          "form": "Khent Amentet",
+          "kind": "epithet",
+          "note": "As Khent Amenti."
+        },
+        {
+          "form": "Khenti Amentet",
+          "kind": "epithet",
+          "note": "As Khent Amenti."
+        },
+        {
+          "form": "Serapis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god of the Ptolemies, whom Budge derives from Asar-Hapi (Osiris-Apis)."
+        },
+        {
+          "form": "Sarapis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "As Serapis."
+        },
+        {
+          "form": "Asar Hapi",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Osiris-Apis, that is Serapis."
+        }
+      ],
+      "ocr": {
+        "Osikis": "Osiris",
+        "Ausaees": "Ausares",
+        "Ausdres": "Ausares"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 179,
+          "how": "The list of contents: \"VI. Osiris 113\"; first page of the chapter (printed p. 113)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 270,
+          "how": "The list of contents: \"XI. Plutarch's Mythological History of Isis and Osiris 186\"; first page (printed p. 186)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 219,
+          "how": "The index (printed page + offset = scan page): \"Osiris … ii. 113 ff.\", \"Tet = Osiris, ii. 139\": the forms of Osiris (printed p. 139)."
+        }
+      ]
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis"
+        },
+        {
+          "form": "Ast",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "The Egyptian name of Isis; also the word \"seat, house\" in place names and other names (Ast-Net, Ast-qerhet, Ast-amhit). Searched only as written: the one tolerant hit was noise from hieroglyphs (volume 1, scan p. 82)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 286,
+          "how": "The list of contents: \"XIII. Ast, Isis 202\"; first page of the chapter (printed p. 202)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 311,
+          "how": "The index (printed page + offset = scan page): \"Isis, blood of, ii. 215\" (printed p. 215)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 292,
+          "how": "The index (printed page + offset = scan page): \"wanderings and troubles of, ii. 206 ff.\" (printed p. 206)."
+        }
+      ]
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Horus",
+          "note": "Budge distinguishes many forms: Horus the Elder, Horus the Child, Horus of Behutet, Horus son of Isis and Osiris. The name alone does not say which is meant; it is also the word for a king's title (\"Horus name\")."
+        },
+        {
+          "form": "Heru",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Egyptian name of Horus, in dozens of names of local forms (Heru-hekennu, Heru-merti) and as part of the names of others."
+        },
+        {
+          "form": "Heru ur",
+          "note": "Horus the Elder."
+        },
+        {
+          "form": "Heru pa khart",
+          "note": "Horus the Child."
+        },
+        {
+          "form": "Heru p khart",
+          "note": "Horus the Child."
+        },
+        {
+          "form": "Harpocrates",
+          "note": "Horus the Child."
+        },
+        {
+          "form": "Aroeris",
+          "note": "Horus the Elder."
+        },
+        {
+          "form": "Aroueris",
+          "note": "Horus the Elder, in Plutarch's story."
+        },
+        {
+          "form": "Orus",
+          "note": "The spelling of the translation of Plutarch in volume 2."
+        },
+        {
+          "form": "Heru sa Ast",
+          "note": "Horus, son of Isis."
+        },
+        {
+          "form": "Heru Behutet",
+          "case": "any",
+          "note": "Horus of Edfu."
+        },
+        {
+          "form": "Heru khuti",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus of the two horizons, a form of the Sun-god; often joined to Ra (\"Ra-Heru-khuti\", \"Amen-Ra-Heru-khuti\"), and then the passage is about Ra or Amen-Ra."
+        },
+        {
+          "form": "Harmachis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Greek form of Heru-khuti: a form of the Sun-god, also the Sphinx."
+        },
+        {
+          "form": "Horus Set",
+          "note": "The double god with the heads of Horus and Set."
+        }
+      ],
+      "ocr": {
+        "Horns": "Horus",
+        "Horiis": "Horus",
+        "JHorus": "Horus",
+        "Sorus": "Horus",
+        "Hoeus": "Horus",
+        "IJeru ur": "Heru ur",
+        "Harpoerates": "Harpocrates",
+        "Heru pa kkart": "Heru pa khart"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 545,
+          "how": "The list of contents: \"XV. The Horus Gods 466\"; first page of the chapter (printed p. 466)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 581,
+          "how": "The index (printed page + offset = scan page): \"Heru-sa-Ast-sa-Asar, i. 486\": Horus, son of Isis and Osiris (printed p. 486)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 197,
+          "how": "The index (printed page + offset = scan page): \"Horus, battle of, with Set, ii. 125\" (printed p. 125)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "form": "Set",
+          "note": "Also a hit in a few places where it is not the god: \"to Set in thy name\" (the verb, volume 2, scan p. 170), \"brother Set in it\" (interlinear, volume 2, scan p. 320), names of towns and nomes, and in chapter V (the Tuat, volume 1, scan pp. 207 and 219) another word in the names of a region, a gate and a snake (\"their Set\", \"Saa-Set\", \"Set-hra\")."
+        },
+        {
+          "form": "Set of millions",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The serpent \"Set of millions of years\" of the Tuat, not the god (called \"Set the everlasting snake\" on the next page)."
+        },
+        {
+          "form": "Set beings",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A class of beings in the Pyramid Texts; Budge connects them with the god only as a possibility."
+        },
+        {
+          "form": "Set qesu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Crusher of Bones\", one of the forty-two assessors."
+        },
+        {
+          "form": "Set kesu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same assessor as Set qesu."
+        },
+        {
+          "form": "Suti"
+        },
+        {
+          "form": "Sut"
+        },
+        {
+          "form": "Seth"
+        },
+        {
+          "form": "Typho",
+          "kind": "epithet",
+          "note": "Greek name of Set, in the translation of Plutarch."
+        },
+        {
+          "form": "Typhon",
+          "kind": "epithet",
+          "note": "Greek name of Set."
+        },
+        {
+          "form": "Sutekh",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Name of Set, and of a god of the Kheta (Hittites) whom Budge calls practically the same god."
+        }
+      ],
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 339,
+          "how": "The list of contents: \"XV. Set and Nephthys 241\"; first page of the chapter (printed p. 241)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 340,
+          "how": "The index (printed page + offset = scan page): \"Set, Ladder of, ii. 242\" (printed p. 242)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 568,
+          "how": "The index (printed page + offset = scan page): \"Set, defeat of, i. 477\": the war of Horus of Behutet (printed p. 477)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 4,
+        "note": "The fifth is \"their Set\", another word (volume 1, scan p. 207)."
+      }
+    },
+    "egyptian/nephthys": {
+      "forms": [
+        {
+          "form": "Nephthys",
+          "case": "any"
+        },
+        {
+          "form": "Nebt het"
+        }
+      ],
+      "ocr": {
+        "Nephthvs": "Nephthys",
+        "Neplithys": "Nephthys"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 356,
+          "how": "The index (printed page + offset = scan page): \"Nephthys … ii. 254-260\" (printed p. 254)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 362,
+          "how": "The index (printed page + offset = scan page): \"Nephthys … ii. 254-260\" (printed p. 258)."
+        }
+      ]
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "form": "Anubis"
+        },
+        {
+          "form": "Anpu",
+          "note": "Also the name of the dog nome (volume 1, scan p. 125, and in the index)."
+        },
+        {
+          "form": "Anep",
+          "flags": [
+            "unsure"
+          ],
+          "note": "A spelling in lists of gods where other texts have Anpu (volume 1, scan p. 504, against volume 2, scan p. 52); Budge does not say that it is Anubis."
+        }
+      ],
+      "ocr": {
+        "Annbis": "Anubis"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 365,
+          "how": "The list of contents: \"XVI. Anpu or Anubis 261\"; first page of the chapter (printed p. 261)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 370,
+          "how": "The index (printed page + offset = scan page): \"Anubis … ii. 261-266\" (printed p. 264)."
+        }
+      ]
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "form": "Thoth",
+          "case": "any",
+          "note": "Also the month Thoth."
+        },
+        {
+          "form": "Tehuti"
+        },
+        {
+          "form": "Hermes",
+          "kind": "epithet",
+          "note": "The Greek name of Thoth, in Plutarch and other Greek writers; once in a book title (\"Hermes Trismegistus\", volume 1, scan p. 466)."
+        }
+      ],
+      "ocr": {
+        "Tehdti": "Tehuti",
+        "Tebuti": "Tehuti",
+        "Tekuti": "Tehuti",
+        "Tboth": "Thoth",
+        "Thotli": "Thoth"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 443,
+          "how": "The list of contents: \"XIII. Thoth (Tehuti), and Maat … 400\"; first page of the chapter (printed p. 400)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 455,
+          "how": "The index (printed page + offset = scan page): \"Thoth … as recording-angel, i. 408\" (printed p. 408)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 465,
+          "how": "The index (printed page + offset = scan page): \"Thoth, Books of, i. 414, 415\" (printed p. 414)."
+        }
+      ]
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "form": "Hathor"
+        },
+        {
+          "form": "Hathors",
+          "note": "The Seven Hathors, or the local forms of the goddess."
+        },
+        {
+          "form": "Het Heru"
+        },
+        {
+          "form": "Het Hert",
+          "case": "any"
+        },
+        {
+          "form": "Het her"
+        }
+      ],
+      "ocr": {
+        "Hathon": "Hathor",
+        "Hatlior": "Hathor"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 489,
+          "how": "The list of contents: \"XIV. Hathor and the Hathor-Goddesses 428\"; first page of the chapter (printed p. 428)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 497,
+          "how": "The index (printed page + offset = scan page): \"Cusae … Hathor of, i. 434\": the Seven Hathors (printed p. 434)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 408,
+          "how": "The index (printed page + offset = scan page): \"Eye of Ra, i. 364, 365\": the destruction of mankind (printed p. 365)."
+        }
+      ]
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "form": "Ptah"
+        },
+        {
+          "form": "Ptah hetep",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The author of the Precepts, a man."
+        },
+        {
+          "form": "Ptah Seker",
+          "note": "A joined god, also Ptah-Seker-Asar: Ptah with Seker and Osiris."
+        }
+      ],
+      "ocr": {
+        "Ptab": "Ptah",
+        "Ptali": "Ptah"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 605,
+          "how": "The list of contents: \"XVI. The Great Triad of Memphis, Ptah, Sekhet, and I-em-hetep 500\"; first page of the chapter (printed p. 500)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 609,
+          "how": "The index (printed page + offset = scan page): \"Ptah … hook of, i. 502\" (printed p. 502)."
+        }
+      ]
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Amen"
+        },
+        {
+          "form": "Amen Ra"
+        },
+        {
+          "form": "Amen Ea",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Amen-Ra with R read as E."
+        },
+        {
+          "form": "Amen hetep",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A king's or a man's name, not the god."
+        },
+        {
+          "form": "Amen lietep",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "The name Amen-hetep, misread."
+        },
+        {
+          "form": "ankh Amen",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "King's name (Tut-ankh-Amen), not the god."
+        },
+        {
+          "form": "Amon",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Only in \"No-Amon\", the biblical name of Thebes, and its index entry."
+        }
+      ],
+      "ocr": {
+        "Ainen": "Amen",
+        "Anien": "Amen",
+        "Arnen": "Amen"
+      },
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 21,
+          "how": "The list of contents: \"I. Amen and Amen-Ra, King of the Gods … 1\"; first page of the book (printed p. 1)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 27,
+          "how": "The index (printed page + offset = scan page): \"Amen-Ra, Hymn to, ii. 5\" (printed p. 5)."
+        }
+      ]
+    },
+    "egyptian/sekhmet": {
+      "forms": [
+        {
+          "form": "Sekhet",
+          "note": "Budge's reading of the name of Sekhmet. A few hits are not the goddess: a town (volume 1, scan p. 519), \"lady of Sekhet\" and Isis as \"Sekhet\", goddess of fields (volume 2, scan pp. 307, 312, 540), and field names that the recognition tears apart (\"Sekhet- Aanru\", \"Sekhet- Sanehemu\", volume 2, scan p. 188)."
+        },
+        {
+          "form": "Sekhet Aaru",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet Aarru",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet Aar",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet Aanre",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet Aarer",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet hetep",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet hetepet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet hetepu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet Sasa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet tcher",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet Saxehemu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet en Peru",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A place name: this \"Sekhet\" is the word for \"field\" (Budge: \"Field of Reeds\", \"Field of Offerings\"), not the goddess."
+        },
+        {
+          "form": "Sekhet hra asht aru",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A guardian of the first hall (Arret), not the goddess."
+        },
+        {
+          "form": "Sekhet hra ash aru",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same guardian."
+        },
+        {
+          "form": "Sekhet metu",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A serpent goddess of the Tuat, not Sekhmet."
+        },
+        {
+          "form": "Sekket",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "Sekhet in the italics of the index; most of these entries are the fields, the bare entry is the goddess."
+        }
+      ],
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 629,
+          "how": "The index (printed page + offset = scan page): \"Sekhet-Bast, i. 514 ff.\": the consort of Ptah (printed p. 514)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 633,
+          "how": "The list of coloured plates: \"46. The goddess Sekhet … 516\" (printed p. 516)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 408,
+          "how": "The index (printed page + offset = scan page): \"Eye of Ra, i. 364, 365\": she wades in the blood of mankind (printed p. 365)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/bastet": {
+      "forms": [
+        {
+          "form": "Bast",
+          "note": "A few hits are \"East\" misread: \"Bast Wind\" and volume 1, scan p. 573. Pakht (Pekhet, Pasht) of Speos Artemidos, whom Budge says Egyptologists confused with Bast, is another goddess and is not listed (volume 1, scan pp. 636, 637)."
+        },
+        {
+          "form": "Bastet"
+        },
+        {
+          "form": "Bestet",
+          "note": "The name in the Pyramid Texts, \"i.e., Bast\"."
+        },
+        {
+          "form": "Bast Wind",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "\"East Wind\" misread."
+        }
+      ],
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 515,
+          "how": "The index (printed page + offset = scan page): \"Bast … i. 444, ff.\" (printed p. 444)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 519,
+          "how": "The index (printed page + offset = scan page): \"Bast, identifications of, i. 446\" (printed p. 446)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/maat": {
+      "forms": [
+        {
+          "form": "Maat",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess, and also the word for truth, right and law (\"lord of Maat\", \"foundation in Maat\"), a piece of names (Neb-Maat-Ra) and the Hall of Maat."
+        },
+        {
+          "form": "goddess Maat"
+        },
+        {
+          "form": "Maat goddesses"
+        },
+        {
+          "form": "Maati",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The two Maat goddesses, mostly in \"Hall of Maati\", the hall of judgement; also a town."
+        },
+        {
+          "form": "Madt",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "Maat (Maāt) misread; at these places the word for truth and right."
+        }
+      ],
+      "known": [
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 467,
+          "how": "The index (printed page + offset = scan page): \"Maat … i. 416-420\" (printed p. 416)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-1",
+          "page": 468,
+          "how": "The index (printed page + offset = scan page): \"Maat … i. 416-420\" (printed p. 417)."
+        },
+        {
+          "volume": "gods-of-the-egyptians-2",
+          "page": 225,
+          "how": "The index (printed page + offset = scan page): \"Maat, feather of, ii. 143\" (printed p. 143)."
+        }
+      ]
+    }
+  },
+  "probes": [
+    {
+      "volume": "gods-of-the-egyptians-2",
+      "page": 356,
+      "result": "Read in full (from Set to Nephthys): every name of a god is marked, the Egyptian forms Heru-ur, Nebt-het, Anpu and Het-Hert too. Nothing missed."
+    },
+    {
+      "volume": "gods-of-the-egyptians-1",
+      "page": 520,
+      "result": "Read in full (Bast and Sekhet): every name is marked. One false mark: \"Set-usert-aa\" is a name of Sekhet, not the god Set."
+    }
+  ]
+}

@@ -19,13 +19,13 @@ body:
     claims:
       - id: a1
         text:
-          en: Numina is a free website about the gods of Greek, Roman and Norse mythology, in English and Polish.
-          pl: Numina to bezpłatny serwis o bogach mitologii greckiej, rzymskiej i nordyckiej, po polsku i po angielsku.
+          en: Numina is a free website about the gods of Greek, Roman, Norse and Egyptian mythology, in English and Polish.
+          pl: Numina to bezpłatny serwis o bogach mitologii greckiej, rzymskiej, nordyckiej i egipskiej, po polsku i po angielsku.
         check:
           verdict: supported
-          note: "PRD, section 1."
-          date: 2026-12-24
-          fingerprint: sha256:de739ac206454d57
+          note: "PRD, sections 1, 2, 4 and 6. The Egyptian pages of phase 1b go public together with this sentence, not before."
+          date: 2026-12-25
+          fingerprint: sha256:65c33f6665b1c4a2
       - id: a2
         text:
           en: It is written for curious adults and assumes no earlier knowledge.
@@ -110,7 +110,7 @@ body:
           pl: Wszystko, co serwis z nich bierze, należy do domeny publicznej zarówno w Unii Europejskiej, jak i w Stanach Zjednoczonych.
         check:
           verdict: supported
-          note: "PRD, section 8, and docs/SOURCES.md, status line and row 24, whose stanzas by F. Genzmer are excluded."
+          note: "PRD, section 8, and docs/SOURCES.md, status line and row 37, whose stanzas by F. Genzmer are excluded."
           date: 2026-12-24
           fingerprint: sha256:d16ebfc009581b17
         flags:
@@ -318,13 +318,24 @@ body:
     claims:
       - id: q1
         text:
-          en: English pages quote the listed English editions as printed.
-          pl: Strony angielskie cytują angielskie wydania z listy tak, jak je wydrukowano.
+          en: English pages quote the listed English editions as printed, except that a changed word stands in square brackets.
+          pl: Strony angielskie cytują angielskie wydania z listy tak, jak je wydrukowano, tyle że zmienione słowo stoi w nawiasie kwadratowym.
         check:
           verdict: supported
-          note: "PRD, section 7, Quotes; content guide, section 9. The English quotes shown differ from the stored text in recognition errors only."
-          date: 2026-12-24
-          fingerprint: sha256:e2d14afd99e98019
+          note: 'PRD, section 7, Quotes, and Egyptian and Greek gods are kept apart; content guide, section 9. "As printed" is the printed page: a corrected recognition error brings the quote back to it. Words left out change no word and show as [...], in brackets too; no English quote has them yet. A bracketed first letter, as in "[H]ear me", fits the exception.'
+          date: 2026-12-25
+          fingerprint: sha256:64007292786d1447
+        flags:
+          - note: >-
+              "As printed" will not hold for the Egyptian pages. By the PRD, section 7, and the content guide, sections
+              9 and 10.3, an English quote also shows a changed name in square brackets, for example [Osiris] for
+              Dionysos in the English Herodotus; the page speaks of brackets for the Polish translations only (q4). No
+              English quote has such a name yet. Recommended: "English pages quote the listed English editions as
+              printed, except that a changed word stands in square brackets."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "The recommended sentence is used. (standing rule of the owner, 2026-12-24)"
       - id: q2
         text:
           en: As a rule, Polish pages quote a listed Polish translation where one has the passage.
@@ -336,22 +347,32 @@ body:
           fingerprint: sha256:d3f71f7d94ecff17
       - id: q3
         text:
-          en: Those translations were printed between 1800 and 1873, so the quotes are given in modern spelling.
-          pl: Przekłady te wydrukowano w latach 1800–1873, dlatego cytaty z nich mają współczesną pisownię.
+          en: Those translations were printed between 1800 and 1924, so the quotes are given in modern spelling.
+          pl: Przekłady te wydrukowano w latach 1800–1924, dlatego cytaty z nich mają współczesną pisownię.
         check:
           verdict: supported
-          note: "PRD, section 7; docs/SOURCES.md, rows 3, 5, 9, 12 and 16: 1800 to 1873."
-          date: 2026-12-24
-          fingerprint: sha256:6052e02f5d984948
+          note: "PRD, section 7; docs/SOURCES.md, rows 3, 5, 9, 12, 16, 22 and 26: from 1800 (row 3) to 1924 (row 22). Row 34, a history of literature with translated passages, lies between them (about 1901)."
+          date: 2026-12-25
+          fingerprint: sha256:68035a0cf7cd37f4
       - id: q4
         text:
-          en: Where such a translation gives a Greek god a Roman name, the quote has the Greek name in square brackets.
-          pl: Jeśli taki przekład nadaje greckiemu bogu rzymskie imię, w cytacie stoi imię greckie w nawiasie kwadratowym.
+          en: Where such a translation calls a god by a name from another mythology, the quote has the god's own name in square brackets.
+          pl: Jeśli taki przekład nazywa boga imieniem z innej mitologii, w cytacie stoi właściwe imię boga w nawiasie kwadratowym.
         check:
           verdict: supported
-          note: "PRD, section 7, Old Polish quotes; content guide, section 10.3."
-          date: 2026-12-24
-          fingerprint: sha256:8a9d6c293c4fcd7e
+          note: "PRD, section 7, Old Polish quotes, and Egyptian and Greek gods are kept apart; content guide, section 10.3: a Roman name for a Greek god and a Greek name for an Egyptian god both give way to the god's own name in square brackets."
+          date: 2026-12-25
+          fingerprint: sha256:cd16edb7fd21703b
+        flags:
+          - note: >-
+              True, but no longer complete: by the PRD, section 7, a quote on an Egyptian page also shows a changed
+              name in square brackets, and the listed Polish Herodotus calls Egyptian gods by Greek names (Zeus of
+              Thebes, Dionysus). Recommended: "Where such a translation calls a god by a name from another mythology,
+              the quote has the god's own name in square brackets."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "The recommended sentence is used. (standing rule of the owner, 2026-12-24)"
       - id: q5
         text:
           en: A translation marked “our translation” or “quote in our translation” was made by AI.
@@ -472,17 +493,17 @@ body:
 checked:
   en:
     date: 2026-12-25
-    fingerprint: sha256:8c77ee9d5b0024c5bfa9192edc01ef488240be0228ba9ae65acb0e475455b653
+    fingerprint: sha256:36d605ce4fe5df1f501b83ff320cc9752d2f32d3a60a6394187ff2844b586505
   pl:
     date: 2026-12-25
-    fingerprint: sha256:15902b4b351a08a56ea9b3d2a1108a7c03c517e5971fe3f0711a3a7b9f17816f
-    of: sha256:8c77ee9d5b0024c5bfa9192edc01ef488240be0228ba9ae65acb0e475455b653
+    fingerprint: sha256:575f874ef5468ca5945a1e2032797b67410c80648999c86461658b879f6d4d85
+    of: sha256:36d605ce4fe5df1f501b83ff320cc9752d2f32d3a60a6394187ff2844b586505
 approvals:
   en:
     by: checks
     date: 2026-12-25
-    fingerprint: sha256:8c77ee9d5b0024c5bfa9192edc01ef488240be0228ba9ae65acb0e475455b653
+    fingerprint: sha256:36d605ce4fe5df1f501b83ff320cc9752d2f32d3a60a6394187ff2844b586505
   pl:
     by: checks
     date: 2026-12-25
-    fingerprint: sha256:15902b4b351a08a56ea9b3d2a1108a7c03c517e5971fe3f0711a3a7b9f17816f
+    fingerprint: sha256:575f874ef5468ca5945a1e2032797b67410c80648999c86461658b879f6d4d85

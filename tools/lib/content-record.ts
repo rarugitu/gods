@@ -198,14 +198,14 @@ export function withRecord(
 export function replaceFile(file: string, before: string, after: string): void {
   const target = realpathSync(file);
   // The loader passes over names that begin with a full stop.
-  const waiting = join(dirname(target), `.${basename(target)}.writing`);
+  const waiting = join(dirname(target), `.${basename(target)}.unfinished`);
   let handle: number;
   try {
     handle = openSync(waiting, "wx");
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== "EEXIST") throw error;
     throw new RecordError(
-      `another run is writing this file; if none is, delete ${waiting}`,
+      `another run is changing this file; if none is, delete ${waiting}`,
     );
   }
   let renamed = false;

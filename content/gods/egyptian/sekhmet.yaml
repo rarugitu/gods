@@ -1,0 +1,1027 @@
+id: sekhmet
+pantheon: egyptian
+type: god
+name:
+  en: Sekhmet
+  pl: Sachmet
+original:
+  text: Sekhet
+  lang: egy-Latn
+otherNames:
+  - text: Sechit
+    lang: en
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 42 p. 96
+        volume: book-of-the-dead-renouf
+        pages:
+          - 166
+        quotes:
+          - text: those of Sechit
+  - text: Sokhmet
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: Sokhmet and Nefer-tem were
+  - text: Sekhet
+    lang: pl
+domains:
+  - domain: sun
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 134
+        volume: book-of-the-dead-1
+        pages:
+          - 242
+        quotes:
+          - text: The goddess of the heat of the sun as a power of destruction
+      - source: mueller
+        passage: p. 146
+        volume: mythology-of-all-races-12
+        pages:
+          - 176
+        quotes:
+          - text: speak of her as a warlike manifestation of the sun
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5dec28434d2c9fbf
+  - domain: fire
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 447
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 520
+        quotes:
+          - text: Sekhet and Bast are goddesses of fire
+      - source: mueller
+        passage: p. 147
+        volume: mythology-of-all-races-12
+        pages:
+          - 177
+        quotes:
+          - text: the fiery one, emitting flames against the
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:e69fc941ce02d3d6
+  - domain: war
+    cites:
+      - source: mueller
+        passage: p. 146
+        volume: mythology-of-all-races-12
+        pages:
+          - 176
+        quotes:
+          - text: speak of her as a warlike manifestation of the sun
+      - source: mueller
+        passage: p. 147
+        volume: mythology-of-all-races-12
+        pages:
+          - 177
+        quotes:
+          - text: the fiery one, emitting flames against the
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5a1b96d03c124a8c
+    flags:
+      - note: "egipt-starozytny (row 22) is cited only under Polish quotes (guide, section 11), and “lwiogłowa bogini wojny” is an addition of the translator in brackets, not the Egyptian text. Recommended: take that citation out, keep mueller p. 146, and add after it mueller p. 147 (scan page 177) with the quote “the fiery one, emitting flames against the”."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - domain: protection
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 153
+        volume: legends-of-the-gods
+        pages:
+          - 279
+        quotes:
+          - text: Sekhet stoppeth up
+      - source: legends-of-the-gods
+        passage: p. 155
+        volume: legends-of-the-gods
+        pages:
+          - 281
+        quotes:
+          - text: These are the four great
+          - text: Who protect Osiris by their magical power
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 515
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 632
+        quotes:
+          - text: a power which protects the good and annihilates the wicked
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:85a7e116446d838a
+symbols:
+  - id: lioness-head
+    name:
+      en: Head of a lioness
+      pl: głowa lwicy
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: a woman with the head of a lioness
+      - source: mueller
+        passage: p. 146
+        volume: mythology-of-all-races-12
+        pages:
+          - 176
+        quotes:
+          - text: Sekhmet
+          - text: a leontocephalous goddess
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b536526f541287d8
+  - id: sun-disk
+    name:
+      en: Sun disk with a serpent
+      pl: tarcza słoneczna z wężem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: surmounted by the solar disk encircled by an uraeus
+      - source: mueller
+        passage: p. 146
+        volume: mythology-of-all-races-12
+        pages:
+          - 176
+        quotes:
+          - text: Generally she wears the solar disk on her head
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:879a853a2719aad4
+  - id: red-garment
+    name:
+      en: Red garment
+      pl: czerwona szata
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 164 p. 336
+        volume: book-of-the-dead-renouf
+        pages:
+          - 502
+        quotes:
+          - text: Hail, Sekhet, Bast
+          - text: the lady of the scarlet garment
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: Sekhet is said to have been draped in a red garment
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:8bd4c68e38c9dd7e
+relatives:
+  - id: ra
+    kind: parent
+    name:
+      en: Ra
+      pl: Ra
+    ref: ra
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: 164 p. 336
+        volume: book-of-the-dead-renouf
+        pages:
+          - 502
+        quotes:
+          - text: Hail, Sekhet, Bast, daughter of Ra
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 515
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 632
+        quotes:
+          - text: on the head of her father Ra
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d0694ff937e31106
+  - id: ptah
+    kind: consort
+    name:
+      en: Ptah
+      pl: Ptah
+    ref: ptah
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: The principal female counterpart of Ptah was the goddess Sekhet
+          - text: at once his sister and wife
+      - source: mueller
+        passage: p. 145
+        volume: mythology-of-all-races-12
+        pages:
+          - 175
+        quotes:
+          - text: Sokhmet and Nefer-tem were
+          - text: associated with him as wife and son
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b42ca5bde8d9c912
+  - id: ptah-sibling
+    kind: sibling
+    name:
+      en: Ptah
+      pl: Ptah
+    ref: ptah
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: The principal female counterpart of Ptah was the goddess Sekhet
+          - text: at once his sister and wife
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2c84b1aa3feb5d5c
+  - id: nefertem
+    kind: child
+    name:
+      en: Nefertem
+      pl: Nefertem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: mother of his son Nefer-Tem
+      - source: mueller
+        passage: p. 140
+        volume: mythology-of-all-races-12
+        pages:
+          - 170
+        quotes:
+          - text: Ptah and Sekhmet as their son
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6aba2c82ad9d368b
+image: sekhmet-statue-met
+summary:
+  - id: summary-1
+    text:
+      en: Sekhmet, the scholar Budge writes, is a goddess with the head of a lioness, who embodies the burning heat of the sun.
+      pl: Sachmet, pisze uczony Budge, jest boginią o głowie lwicy i uosabia palący żar słońca.
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 134
+        volume: book-of-the-dead-1
+        pages:
+          - 242
+        quotes:
+          - text: The goddess of the heat of the sun as a power of destruction
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 447
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 520
+        quotes:
+          - text: personified the burning, fiery, and destructive heat of the sun
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: a woman with the head of a lioness
+      - source: mueller
+        passage: p. 146
+        volume: mythology-of-all-races-12
+        pages:
+          - 176
+        quotes:
+          - text: Sekhmet
+          - text: a leontocephalous goddess
+          - text: speak of her as a warlike manifestation of the sun
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:feabc2cfb6dff0fd
+    flags:
+      - note: "The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-1 of Maat). Recommended: “Sekhmet, the scholar Budge writes, is a goddess with the head of a lioness, who embodies the burning heat of the sun.” The citations stay."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-2
+    text:
+      en: He calls her the wife of [[egyptian/ptah|Ptah]], the god of Memphis, and the mother of Nefertem.
+      pl: Budge nazywa ją żoną [[egyptian/ptah|Ptaha]], boga Memfis, i matką Nefertema.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 514
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 629
+        quotes:
+          - text: The principal female counterpart of Ptah was the goddess Sekhet
+          - text: at once his sister and wife
+          - text: mother of his son Nefer-Tem
+      - source: mueller
+        passage: p. 144
+        volume: mythology-of-all-races-12
+        pages:
+          - 174
+        quotes:
+          - text: the god of Memphis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:4e25b5a9b6c1f860
+    flags:
+      - note: "The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-3 of Maat). Recommended, after the new summary-1: “He calls her the wife of [[egyptian/ptah|Ptah]], the god of Memphis, and the mother of Nefertem.” The citations stay."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: summary-3
+    text:
+      en: In an Egyptian legend she wades by night in the blood of slain human beings.
+      pl: W egipskiej legendzie Sachmet brodzi nocą we krwi zabitych ludzi.
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 19
+        volume: legends-of-the-gods
+        pages:
+          - 145
+        quotes:
+          - text: slew the men and the
+          - text: came to pass that Sekhet of the offerings waded
+          - text: about in the night season in their blood
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9925ad8dcb74e461
+  - id: summary-4
+    text:
+      en: "Yet she also helps: a dead man asks her to raise him up, and she is one of four gods who protect [[egyptian/osiris|Osiris]]."
+      pl: "A jednak bogini także pomaga: zmarły prosi ją, by go podniosła, a wśród czworga bogów, którzy chronią [[egyptian/osiris|Ozyrysa]], jest i ona."
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 26 p. 138
+        volume: book-of-the-dead-1
+        pages:
+          - 246
+        quotes:
+          - text: IN THE UNDERWORLD. He saith
+      - source: book-of-the-dead
+        work: chapters
+        passage: 26 p. 139
+        volume: book-of-the-dead-1
+        pages:
+          - 247
+        quotes:
+          - text: May the goddess
+          - text: Sekhet make me to rise
+      - source: legends-of-the-gods
+        passage: p. 153
+        volume: legends-of-the-gods
+        pages:
+          - 279
+        quotes:
+          - text: Sekhet stoppeth up
+      - source: legends-of-the-gods
+        passage: p. 155
+        volume: legends-of-the-gods
+        pages:
+          - 281
+        quotes:
+          - text: These are the four great
+          - text: Who protect Osiris by their magical power
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:01af5333ee6676f9
+myths:
+  - id: night
+    title:
+      en: The night after the killing
+      pl: Noc po zabiciu ludzi
+    claims:
+      - id: night-1
+        text:
+          en: In the legend *The Destruction of Mankind* the Eye of [[egyptian/ra|Ra]], in the form of [[egyptian/hathor|Hathor]], kills the people on the mountain.
+          pl: W legendzie *Zagłada ludzkości* Oko [[egyptian/ra|Ra]] pod postacią [[egyptian/hathor|Hathor]] zabija ludzi w górach.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 15
+            volume: legends-of-the-gods
+            pages:
+              - 141
+            quotes:
+              - text: OF MANKIND,
+              - text: "[Here is the story of Ra,]"
+          - source: legends-of-the-gods
+            passage: p. 19
+            volume: legends-of-the-gods
+            pages:
+              - 145
+            quotes:
+              - text: Let thine Eye go forth
+              - text: journeyeth in the form of Hathor
+              - text: this goddess went forth and slew the men and the
+              - text: women who were on the mountain (or, desert land).
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d1b495873b698130
+      - id: night-2
+        text:
+          en: Then Sekhmet wades about in their blood by night, beginning at the city of Herakleopolis.
+          pl: Potem Sachmet brodzi nocą w ich krwi, poczynając od miasta Herakleopolis.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 17 p. 93
+            volume: book-of-the-dead-1
+            pages:
+              - 201
+            quotes:
+              - text: city of Suten-henen (Heracleopolis Magna)
+          - source: legends-of-the-gods
+            passage: p. 19
+            volume: legends-of-the-gods
+            pages:
+              - 145
+            quotes:
+              - text: came to pass that Sekhet of the offerings waded
+              - text: about in the night season in their blood, beginning
+              - text: Suten-
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2d987ed2e3bb216f
+      - id: night-3
+        text:
+          en: Ra has mandrakes brought and gives them to Sekhmet, who lives in [[glossary:heliopolis|Heliopolis]], to crush.
+          pl: Ra każe przynieść mandragory i daje je Sachmet, która mieszka w [[glossary:heliopolis|Heliopolis]], by je rozgniotła.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 19
+            volume: legends-of-the-gods
+            pages:
+              - 145
+            quotes:
+              - text: Then the Majesty of
+              - text: “messengers go to Abu
+              - text: “drakes in great numbers
+          - source: legends-of-the-gods
+            passage: p. 21
+            volume: legends-of-the-gods
+            pages:
+              - 147
+            quotes:
+              - text: this god gave them to Sekhet, the goddess who
+              - text: dwelleth in Annu (Heliopolis) to crush
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:33a818281b1e3d6d
+      - id: night-4
+        text:
+          en: They go into the beer with which he saves mankind from “this goddess”; here the text gives no name.
+          pl: Mandragory trafiają do piwa, którym Ra ratuje ludzi przed „tą boginią”; w tym miejscu tekst nie podaje imienia.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 21
+            volume: legends-of-the-gods
+            pages:
+              - 147
+            quotes:
+              - text: these mandrakes were placed in the
+              - text: vessels which were to hold the -beer
+              - text: I must protect men and women
+              - text: when this goddess arrived at
+          - source: legends-of-the-gods
+            passage: p. 23
+            volume: legends-of-the-gods
+            pages:
+              - 149
+            quotes:
+              - text: she gave no
+              - text: further attention to men and women
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:762162b8c25f617a
+      - id: night-5
+        text:
+          en: In the scholar Müller’s translation Ra promises Hathor power over human beings, and the text adds that this was the origin of Sekhmet.
+          pl: W przekładzie uczonego Müllera Ra obiecuje Hathor władzę nad ludźmi, a tekst dodaje, że taki był początek Sachmet.
+        cites:
+          - source: mueller
+            passage: p. 75
+            volume: mythology-of-all-races-12
+            pages:
+              - 101
+            quotes:
+              - text: Welcome, O Hat-hor
+              - text: "Said the Majesty of Re': 'Thou shalt be powerful among them"
+              - text: This was the origin of Sekhmet (i. e. "the Powerful One")
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ce616e7b52cb3dc0
+  - id: helper
+    title:
+      en: A helper in the spells
+      pl: Pomocnica w zaklęciach
+    claims:
+      - id: helper-1
+        text:
+          en: In a spell of the *Book of the Dead* a dead man asks Sekhmet to raise him, so that he may go up to heaven.
+          pl: W jednym z zaklęć *Księgi Umarłych* zmarły prosi Sachmet, by go podniosła, aby mógł wejść do nieba.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 26 p. 138
+            volume: book-of-the-dead-1
+            pages:
+              - 246
+            quotes:
+              - text: IN THE UNDERWORLD. He saith
+          - source: book-of-the-dead
+            work: chapters
+            passage: 26 p. 139
+            volume: book-of-the-dead-1
+            pages:
+              - 247
+            quotes:
+              - text: May the goddess
+              - text: Sekhet make me to rise
+              - text: so that I may ascend unto
+              - text: “heaven
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3119fefcac694834
+      - id: helper-2
+        text:
+          en: Another spell greets a goddess as Sekhet-Bast-Ra, a name that joins Sekhmet with [[egyptian/bastet|Bastet]] and Ra.
+          pl: Inne zaklęcie pozdrawia boginię jako Sekhet-Bast-Ra, a imię to łączy Sachmet z [[egyptian/bastet|Bastet]] i Ra.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 164 p. 539
+            volume: book-of-the-dead-3
+            pages:
+              - 27
+            quotes:
+              - text: Homage to thee, O Sekhet-Bast-Ra
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8d5edc7cdbda6421
+      - id: helper-3
+        text:
+          en: She stands in the bow of her divine father’s boat to overthrow the fiend.
+          pl: Bogini stoi na dziobie barki swojego boskiego ojca, by powalić demona.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 164 p. 539
+            volume: book-of-the-dead-3
+            pages:
+              - 27
+            quotes:
+              - text: O Sekhet-Bast-Ra
+              - text: thou art standing in the bows
+              - text: “of the boat of thy divine father
+              - text: to overthrow the
+          - source: book-of-the-dead
+            work: chapters
+            passage: 164 p. 540
+            volume: book-of-the-dead-3
+            pages:
+              - 28
+            quotes:
+              - text: “Fiend.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b435735300efffee
+      - id: helper-4
+        text:
+          en: The spell compares her to a mighty flame and praises her as mightier than the gods.
+          pl: Zaklęcie porównuje ją do potężnego płomienia i sławi jako potężniejszą od bogów.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 164 p. 540
+            volume: book-of-the-dead-3
+            pages:
+              - 28
+            quotes:
+              - text: Thou art like unto the mighty
+              - text: “flame
+              - text: Praise be to thee, O lady, who art mightier “than the gods
+                shown:
+                  en:
+                    text: Praise be to thee, O lady, who art mightier than the gods
+                  pl:
+                    text: Chwała ci, o pani, która jesteś potężniejsza niż bogowie
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a2328d8015af3e95
+      - id: helper-5
+        text:
+          en: In another translation the greeting runs “Hail, Sekhet, Bast, daughter of Ra”.
+          pl: "W innym przekładzie pozdrowienie brzmi: „Bądź pozdrowiona, Sekhet, Bast, córko Ra”."
+        cites:
+          - source: book-of-the-dead-renouf
+            passage: 164 p. 336
+            volume: book-of-the-dead-renouf
+            pages:
+              - 502
+            quotes:
+              - text: Hail, Sekhet, Bast, daughter of Ra
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cad27e6ea0bcd7b8
+      - id: helper-6
+        text:
+          en: On the Metternich Stele, an Egyptian stone with spells, Sekhmet stops up the throats of crocodiles and fish.
+          pl: Na Steli Metternicha, egipskim kamieniu z zaklęciami, Sachmet zatyka gardła krokodylom i rybom.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 153
+            volume: legends-of-the-gods
+            pages:
+              - 279
+            quotes:
+              - text: Hail, ye who dwell in the water, crocodiles and
+              - text: “fish
+              - text: Sekhet stoppeth up
+              - text: “your throats
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxi
+            volume: legends-of-the-gods
+            pages:
+              - 111
+            quotes:
+              - text: two sides of the Metternich Stele
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxii
+            volume: legends-of-the-gods
+            pages:
+              - 112
+            quotes:
+              - text: spells, which are cut in hieroglyphics on all the parts of the stele
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f24e6a0749d2225a
+      - id: helper-7
+        text:
+          en: There she is one of four great gods who protect Osiris by their magic.
+          pl: Należy tam do czworga wielkich bogów, którzy chronią Ozyrysa swoją magią.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 153
+            volume: legends-of-the-gods
+            pages:
+              - 279
+            quotes:
+              - text: Sekhet stoppeth up
+          - source: legends-of-the-gods
+            passage: p. 155
+            volume: legends-of-the-gods
+            pages:
+              - 281
+            quotes:
+              - text: These are the four great
+              - text: Who protect Osiris by their magical power
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:19f2f44a63ae5816
+  - id: fire
+    title:
+      en: Fire against the enemies
+      pl: Ogień przeciw wrogom
+    claims:
+      - id: fire-1
+        text:
+          en: In the Egyptian *Book of Overthrowing Apep*, which the scholar Budge quotes, Sekhmet burns the serpent [[glossary:apep|Apep]] with the flame of her mouth.
+          pl: W egipskiej *Księdze obalenia Apopa*, którą przytacza uczony Budge, Sachmet pali węża [[glossary:apep|Apopa]] płomieniem swoich ust.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 143
+            volume: legends-of-the-gods
+            pages:
+              - 269
+            quotes:
+              - text: Apep, thou enemy of Ra, thou winding serpent
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 447
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 520
+            quotes:
+              - text: Book of Overthrowing Apep
+              - text: the goddess Sekhet tears out
+              - text: with the flame of her mouth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:871d4dc972829e7c
+      - id: fire-2
+        text:
+          en: In another text that he quotes, she sets fire for millions of cubits between Osiris and his enemy.
+          pl: W innym tekście, który przytacza Budge, Sachmet roznieca ogień na miliony łokci między Ozyrysem a jego wrogiem.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 515
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 632
+            quotes:
+              - text: I set the fierce heat of the fire for a distance of millions
+              - text: of cubits between Osiris and his enemy
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:af2645680bbbf8db
+      - id: fire-3
+        text:
+          en: Budge writes that Sekhmet stands for the destructive heat of the sun, and Bastet for its milder heat.
+          pl: Budge pisze, że Sachmet uosabia niszczący żar słońca, a Bastet jego łagodniejsze ciepło.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 447
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 520
+            quotes:
+              - text: personified the burning, fiery, and destructive heat of the sun, and Bast represented the milder heat
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:40e0fc7170dd31ca
+      - id: fire-4
+        text:
+          en: Bastet, Müller writes, is called the friendly manifestation of Sekhmet.
+          pl: Bastet, pisze Müller, nazywana jest przyjaznym przejawem Sachmet.
+        cites:
+          - source: mueller
+            passage: p. 146
+            volume: mythology-of-all-races-12
+            pages:
+              - 176
+            quotes:
+              - text: Sekhmet
+          - source: mueller
+            passage: p. 147
+            volume: mythology-of-all-races-12
+            pages:
+              - 177
+            quotes:
+              - text: the neighbouring cat, Ubastet, who is termed her friendly
+              - text: manifestation
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:de9bec0b186d8240
+variants:
+  - id: v-sent
+    of: night-1
+    title:
+      en: Sekhmet herself sent out
+      pl: To Sachmet zostaje wysłana
+    claims:
+      - id: v-sent-1
+        text:
+          en: Budge writes that Ra orders Sekhmet herself to destroy mankind for mocking him, and that she sets out from Herakleopolis.
+          pl: Budge pisze, że Ra każe właśnie Sachmet zgładzić ludzi, bo z niego drwili, i że bogini wyrusza z Herakleopolis.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 19
+            volume: legends-of-the-gods
+            pages:
+              - 145
+            quotes:
+              - text: Herakleopolis Magna
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 59
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 105
+            quotes:
+              - text: When Ra ordered the goddess Sekhet to go forth and destroy mankind because they had mocked him
+              - text: she started on her journey from Henen-su
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:380ac60c4ee0702f
+  - id: v-nefertem
+    of: nefertem
+    title:
+      en: The mother of Nefertem
+      pl: Matka Nefertema
+    claims:
+      - id: v-nefertem-1
+        text:
+          en: Budge names Sekhmet, Bastet or the cat or lioness goddess Pakht as the mother of Nefertem; Müller names Sekhmet or Bastet.
+          pl: Jako matkę Nefertema Budge wymienia Sachmet, Bastet albo Pachet, boginię kotkę lub lwicę; Müller wymienia Sachmet albo Bastet.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 517
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 636
+            quotes:
+              - text: the Cat or Lioness deity
+              - text: The name Pekht, or Pakht
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 520
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 641
+            quotes:
+              - text: who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
+          - source: mueller
+            passage: p. 140
+            volume: mythology-of-all-races-12
+            pages:
+              - 170
+            quotes:
+              - text: Ptah and Sekhmet as their son, while as the offspring
+              - text: of Ubastet
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:996f92af4ef5763d
+        flags:
+          - note: "“his mother”: only the title says whose. Recommended: “Budge names Sekhmet, Bastet or the cat or lioness goddess Pakht as the mother of Nefertem; Müller names Sekhmet or Bastet.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: Sekhmet was worshipped at Memphis, Müller writes, and at some other places, chiefly in the Delta.
+          pl: Sachmet czczono w Memfis, pisze Müller, i w kilku innych miejscach, głównie w delcie Nilu.
+        cites:
+          - source: mueller
+            passage: p. 146
+            volume: mythology-of-all-races-12
+            pages:
+              - 176
+            quotes:
+              - text: Sekhmet
+              - text: was adored at Memphis
+              - text: and at some other places, chiefly in the Delta
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c649fbef3222f76c
+      - id: worship-2
+        text:
+          en: The scholar Breasted tells of a figure of her in the pyramid temple of King Sahure.
+          pl: Uczony Breasted opowiada o wizerunku bogini w świątyni przy piramidzie króla Sahure.
+        cites:
+          - source: breasted
+            passage: p. 82
+            volume: breasted
+            pages:
+              - 106
+            quotes:
+              - text: Hence even the priests of Sahure's pyramid
+              - text: a figure of the goddess Sekhmet in the temple
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:50cc55424f05bf4a
+      - id: worship-3
+        text:
+          en: The villages around revered it for centuries, and so a large part of the temple was preserved.
+          pl: Okoliczne wsie czciły ten wizerunek przez stulecia i dzięki temu zachowała się duża część świątyni.
+        cites:
+          - source: breasted
+            passage: p. 82
+            volume: breasted
+            pages:
+              - 106
+            quotes:
+              - text: the local reverence and worship of the surrounding villages, and continued in their favor for centuries
+              - text: the preservation of a large portion of the temple
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7c5a30654885ec92
+      - id: worship-4
+        text:
+          en: At the temple of the goddess Mut in Thebes, Budge writes, stood black statues of Mut in the form of Sekhmet.
+          pl: Przy świątyni bogini Mut w Tebach, pisze Budge, stały czarne posągi Mut pod postacią Sachmet.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 30
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 58
+            quotes:
+              - text: The great temple of Mut at Thebes
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 31
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 61
+            quotes:
+              - text: statues of the goddess Mut, in the form of Sekhet, in black basalt
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:db0a1b15d865ba8c
+notKnown:
+  - festivals
+flags:
+  - note: "The title of the variant v-sent, “Sent out by Ra herself”, joins “herself” to Ra. Recommended: “Sekhmet herself sent out”."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:922af6da29c2fd53a59c2e70fbe88161b95b7342e8af3570bb75354964c165a7
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:87c4dba28ee31f52bb62e7cc2db7d6aaebade4e0dfa399f5ecc38d4436d613d6
+    of: sha256:677c2d77cc7d35b39b2884f5b3bb32c37433da273e4ac891caeee81d531e165e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:922af6da29c2fd53a59c2e70fbe88161b95b7342e8af3570bb75354964c165a7
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:87c4dba28ee31f52bb62e7cc2db7d6aaebade4e0dfa399f5ecc38d4436d613d6

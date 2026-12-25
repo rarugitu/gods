@@ -1,0 +1,343 @@
+god: egyptian/bastet
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/bastet --source
+      gods-of-the-egyptians --content text --count: 76 hits (75 sure, 1 to
+      read)
+  - how: >-
+      Read whole: vol. 1 pp. 444–450 (her own section) and 512–520; vol. 2
+      pp. 28–30, 363
+  - how: >-
+      Every other sentence of the running text that has the name was looked
+      at in a list made by script, not on its page
+  - how: >-
+      Herodotus on the festival and the temple of Bubastis (ii. 60,
+      137–138), which Budge prints in an English translation of 1584, vol. 1
+      pp. 448–449, is not harvested as an account of the Egyptian texts: he
+      is a Greek author with his own book
+coverage: partial
+unread: >-
+  The hits outside the pages named under search were seen one sentence
+  at a time only.
+
+passages:
+  - id: n1
+    work: vol-1
+    passage: "p. 446–447"
+    volume: gods-of-the-egyptians-1
+    pages: [519, 520]
+    topics: [names, domains]
+    says: >-
+      Budge links the name Bast with bes, fire, and takes her for the heat
+      of the sun. In several Egyptian texts Bast and Sekhet are closely
+      joined forms of the heat and light of the Sun-god and destroy his
+      enemies and those of the dead.
+    quotes:
+      - text: "the name Bast in Egyptian we must connect it with the word for"
+        page: 519
+      - text: "both Bast and Sekhet are described as closely connected forms of a female personification of the heat and light of the Sun-god"
+        page: 520
+    names: [Bast, Sekhet]
+    note: >-
+      The derivation is Budge's opinion ('if' and 'must'); the second part
+      he takes from the texts.
+
+  - id: n2
+    work: vol-1
+    passage: "p. 446"
+    volume: gods-of-the-egyptians-1
+    pages: [519]
+    topics: [names, other]
+    says: >-
+      She was made one with Rat, the female counterpart of Ra, and with
+      Temt, the female counterpart of Tem, and is often called eye of Ra,
+      eye of Tem, and Shetat, the hidden one.
+    quotes:
+      - text: "she is often called the \" eye of Ra,\" and the \" eye of Tem,\""
+        page: 519
+      - text: "the female counterpart of Ra, and with Temt"
+        page: 519
+    names: [Bast, Rat, Ra, Temt, Tem, Shetat]
+
+  - id: a1
+    work: vol-1
+    passage: "p. 446"
+    volume: gods-of-the-egyptians-1
+    pages: [519]
+    topics: [appearance, symbols]
+    says: >-
+      Bast is usually a woman with the head of a cat, at times with the head
+      of a lioness with a snake on it. In her right hand she holds a
+      sistrum, in her left an aegis with the head of a cat or lioness on
+      top.
+    quotes:
+      - text: "a woman with the head of a cat, but she also has, at times, the head of a lioness surmounted by a snake"
+        page: 519
+      - text: "in her right hand she holds a sistrum, and in her left an aegis"
+        page: 519
+    names: [Bast]
+    note: >-
+      Budge thinks that in the earliest times she was worshipped as a cat
+      and only later linked with a lioness.
+
+  - id: s1
+    work: vol-2
+    passage: "p. 363"
+    volume: gods-of-the-egyptians-2
+    pages: [479]
+    topics: [symbols]
+    says: >-
+      The cat was sacred to Bast and was held to be the goddess in the
+      flesh.
+    quotes:
+      - text: "The Cat was sacred to Bast, the goddess of Bubastis, and was regarded as her incarnation"
+        page: 479
+    names: [Bast]
+    note: >-
+      The 'male Cat' of the Persea tree on the same page is Ra.
+
+  - id: w1
+    work: vol-1
+    passage: "p. 444"
+    volume: gods-of-the-egyptians-1
+    pages: [515]
+    topics: [worship]
+    says: >-
+      Bast was above all the goddess of the eastern Delta. The centre of her
+      worship was Per-Bast, or Pa-Bast, the Bubastis of the Greeks and the
+      Pibeseth of the Bible; its ruins are at Tell-Basta.
+    quotes:
+      - text: "par excellence of the eastern part of the Delta"
+        page: 515
+      - text: "The site is marked by the ruins at Tell-Basta"
+        page: 515
+    names: [Bast]
+
+  - id: w2
+    work: vol-1
+    passage: "p. 445"
+    volume: gods-of-the-egyptians-1
+    pages: [518]
+    topics: [worship, other]
+    says: >-
+      In his funeral inscription the heart of King Pepi I is said to be the
+      heart of Bast. This shows that her worship was already very old in the
+      Delta by then.
+    quotes:
+      - text: "his heart is said to be the heart of Bestet"
+        page: 518
+      - text: "the Avorship of Bast was already very old in Egypt, at all events in the Delta"
+        page: 518
+    names: [Bast, Bestet, Pepi]
+    note: >-
+      Pyramid Texts, Pepi I line 569. 'Avorship' is an error of the stored
+      text for 'worship'.
+
+  - id: w3
+    work: vol-1
+    passage: "p. 450"
+    volume: gods-of-the-egyptians-1
+    pages: [523]
+    topics: [worship, other]
+    says: >-
+      In the district of Bubastis there were many temples of Bast. One of
+      its towns, Netert, kept a thigh of Osiris in a hidden chest.
+    quotes:
+      - text: "many temples and localities in which the worship of Bast was paramount"
+        page: 523
+      - text: "was preserved a thigh of Osiris"
+        page: 523
+    names: [Bast, Osiris]
+
+  - id: f1
+    work: vol-1
+    passage: "p. 448"
+    volume: gods-of-the-egyptians-1
+    pages: [521]
+    topics: [festivals]
+    says: >-
+      According to the Stele of Canopus her chief festivals were held in
+      April and May.
+    quotes:
+      - text: "the chief festivals of the goddess Bubastis were celebrated in the months of April and May"
+        page: 521
+    names: [Bubastis]
+    note: >-
+      The Stele of Canopus. 'The goddess Bubastis' is Bast. The number of
+      people in the translation of Herodotus printed after this, 7000, was
+      not compared with a Greek text.
+
+  - id: p1
+    work: vol-1
+    passage: "p. 446"
+    volume: gods-of-the-egyptians-1
+    pages: [519]
+    topics: [consorts, children, variant]
+    says: >-
+      At Dendera, as Temt, she was called the mother of the lion-headed god
+      Ari-hes; her husband was then the god An, a form of Osiris.
+    quotes:
+      - text: "she was said to be the mother of the lion-headed god Ari-hes"
+        page: 519
+      - text: "who was a form of Osiris"
+        page: 519
+    names: [Bast, Temt, Ari-hes, An, Osiris]
+    note: >-
+      Differs from the triad of Bubastis, p. 450.
+
+  - id: p2
+    work: vol-1
+    passage: "p. 450"
+    volume: gods-of-the-egyptians-1
+    pages: [523]
+    topics: [consorts, children]
+    says: >-
+      The great triad of Bubastis was Osiris, Bast and their child, called
+      Heru-hekennu or Nefer-Tem.
+    quotes:
+      - text: "the great triad of the city of Bubastis consisted of Osiris, Bast, and their offspring"
+        page: 523
+    names: [Osiris, Bast, Heru-hekennu, Nefer-Tem]
+    note: >-
+      After Brugsch.
+
+  - id: p3
+    work: vol-1
+    passage: "p. 447–448"
+    volume: gods-of-the-egyptians-1
+    pages: [520, 521]
+    topics: [consorts, children, names]
+    says: >-
+      At Thebes Bast was made one with Mut. Mut-Bast is shown as Isis; the
+      god beside her is Amen-Ra, and their child is Khensu.
+    quotes:
+      - text: "Bast is identified with Mut at Thebes"
+        page: 520
+      - text: "the offspring of the two deities is Khensu"
+        page: 520
+    names: [Bast, Mut, Mut-Bast, Isis, Amen-Ra, Khensu]
+    note: >-
+      The joined goddess Mut-Bast.
+
+  - id: p4
+    work: vol-1
+    passage: "p. 520"
+    volume: gods-of-the-egyptians-1
+    pages: [641]
+    topics: [children, consorts, variant]
+    says: >-
+      Nefer-Tem of Memphis is the son of Ptah and Sekhet, or of Ptah and
+      Pakht, or of Ptah and Bast.
+    quotes:
+      - text: "who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast"
+        page: 641
+    names: [Nefer-Tem, Ptah, Sekhet, Pakht, Bast]
+    note: >-
+      The mother changes; Budge names no texts.
+
+  - id: p5
+    work: vol-1
+    passage: "p. 473"
+    volume: gods-of-the-egyptians-1
+    pages: [560]
+    topics: [children]
+    says: >-
+      Heru-hekennu, a form of Horus with a hawk's head, was said to be the
+      son of the goddess Bast.
+    quotes:
+      - text: "He is said to have been the son of the goddess Bast"
+        page: 560
+    names: [Heru-hekennu, Bast]
+
+  - id: o1
+    work: vol-1
+    passage: "p. 446"
+    volume: gods-of-the-egyptians-1
+    pages: [519]
+    topics: [other]
+    says: >-
+      One legend made Bast the soul of Isis, and she was worshipped as such
+      at Bubastis.
+    quotes:
+      - text: "According to one legend Bast was the personification of the soul of Isis"
+        page: 519
+    names: [Bast, Isis]
+    note: >-
+      No text is named.
+
+  - id: d1
+    work: vol-1
+    passage: "p. 447"
+    volume: gods-of-the-egyptians-1
+    pages: [520]
+    topics: [domains]
+    says: >-
+      Bast stood for the mild heat of the sun that at certain times makes
+      plants grow and seeds sprout; Sekhet for the burning, destroying heat.
+    quotes:
+      - text: "Bast represented the milder heat which at certain periods of the day and year encouraged the growth of vegetation"
+        page: 520
+    names: [Bast, Sekhet]
+    note: >-
+      Budge's summary ('speaking generally').
+
+  - id: d2
+    work: vol-1
+    passage: "p. 448"
+    volume: gods-of-the-egyptians-1
+    pages: [521]
+    topics: [domains, symbols]
+    says: >-
+      Budge holds that Bast with the head of a cat was a goddess of the
+      moon, and with the green-painted head of a lioness the sunlight. He
+      refers to Plutarch, who says that a cat's eyes grow large at the full
+      moon.
+    quotes:
+      - text: "she symbolized the sunlight, but when she is given the head of a cat her connexion with the moon is undoubted"
+        page: 521
+    names: [Bast, Khensu]
+    note: >-
+      Budge's opinion; no Egyptian text is quoted for the moon.
+
+  - id: d3
+    work: vol-1
+    passage: "p. 448"
+    volume: gods-of-the-egyptians-1
+    pages: [521]
+    topics: [domains]
+    says: >-
+      Bast had a special care for women who were with child and appears
+      several times as one of the goddesses of the birth chamber.
+    quotes:
+      - text: "one of the goddesses of the birth-chamber"
+        page: 521
+    names: [Bast, Khensu]
+
+  - id: a2
+    work: vol-1
+    passage: "p. 514"
+    volume: gods-of-the-egyptians-1
+    pages: [629]
+    topics: [appearance, domains, other]
+    says: >-
+      In late times Bast and Sekhet were taken for forms of Hathor and for
+      the goddesses of the East and the West. Both have the head of a
+      lioness; Bast is said to be dressed in green, Sekhet in red.
+    quotes:
+      - text: "that of Bast was arrayed in a green garment"
+        page: 629
+    names: [Bast, Sekhet, Hathor]
+    note: >-
+      'East' and 'West' are given in the order Sekhet West, Bast East.
+
+silent:
+  - topic: parents
+    how: >-
+      Nothing on the pages read or in the sentences seen; 'Eye of Ra' is a
+      title.
+  - topic: myth
+    how: >-
+      No story of Bast on the pages read.

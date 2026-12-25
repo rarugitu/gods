@@ -160,6 +160,21 @@ const RULES: readonly Rule[] = [
       );
     },
   },
+  {
+    // The watermark at the foot of the pages of a scan from RCIN, the
+    // repository of the institutes of the Polish Academy of Sciences:
+    // "http://rcin.org.pl", alone on its line. The host is misread in places
+    // ("http://rein.org.pl", "http://rcin.org-pl"). A line with any other
+    // letter or digit on it stays.
+    name: "rcin-watermark",
+    apply(page) {
+      return dropLines(page.text, (line) =>
+        /^[^\p{L}\p{N}]{0,3}http:\/{1,2}r[ceai]in[^\p{L}\p{N}](?:org|erg)[^\p{L}\p{N}][pq]l[^\p{L}\p{N}]{0,3}$/iu.test(
+          line,
+        ),
+      );
+    },
+  },
 ];
 
 export const NOTICE_RULES: readonly string[] = RULES.map((r) => r.name);

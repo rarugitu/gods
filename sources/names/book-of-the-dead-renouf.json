@@ -1,0 +1,636 @@
+{
+  "format": 1,
+  "source": "book-of-the-dead-renouf",
+  "languages": [
+    "en"
+  ],
+  "note": "Renouf prints Rā, Tmu, Chepera, Sut and Sutu (Set), Sechit (Sekhmet), Thoth, Maāt; Naville, from chapter 140 on, also Set, Suti, Sekhet, Amon. The stored text drops most marks over letters, and in italics \"Rā\" becomes \"Rd\". \"The Osiris N\" is the dead person. The translators’ notes stand on the pages of the text and make up a large part of it. Renouf mostly translates the word maat (\"Law\", \"Right\", \"Righteousness\"), and those places are not searched.",
+  "volumes": [
+    {
+      "id": "book-of-the-dead-renouf",
+      "content": "notes",
+      "pages": [
+        1,
+        28
+      ],
+      "note": "Title page, index to the chapters, Naville’s introduction."
+    },
+    {
+      "id": "book-of-the-dead-renouf",
+      "content": "text",
+      "pages": [
+        29,
+        414
+      ],
+      "note": "Chapters 1 to 139, Renouf, with notes."
+    },
+    {
+      "id": "book-of-the-dead-renouf",
+      "content": "text",
+      "pages": [
+        415,
+        550
+      ],
+      "note": "Naville’s introductory note and chapters 140 to 186, with notes."
+    },
+    {
+      "id": "book-of-the-dead-renouf",
+      "content": "notes",
+      "pages": [
+        551,
+        557
+      ],
+      "note": "Blank leaves and cover."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Ra",
+          "tolerant": false,
+          "note": "Also in Ra-Tmu. Too short for the tolerant search."
+        },
+        {
+          "form": "Rd",
+          "flags": [
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "\"Rā\" in italics, as the stored text has it."
+        },
+        {
+          "form": "Ri",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "The same misreading, once (scan page 76)."
+        },
+        {
+          "form": "Harmachis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus of the two horizons, a form of the Sun-god."
+        },
+        {
+          "form": "Sun god",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Mostly Ra; also Tmu, Horus and Osiris."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 58,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 15, \"A Hymn to Ra at his rising\", pp. 22–25. Printed p. 22 (scan page 58)."
+        },
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 265,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 105, p. 175 (scan page 265)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Osiris",
+          "case": "any",
+          "note": "\"The Osiris N\", \"Osiris N\": the dead person. The other mentions are the god, or the dead person made one with him."
+        },
+        {
+          "form": "Osiris N",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The dead person, called by the name of the god."
+        },
+        {
+          "form": "Osiris JV",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The dead person, called by the name of the god."
+        },
+        {
+          "form": "the Osiris",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The dead person, called by the name of the god."
+        },
+        {
+          "form": "Unneferu",
+          "kind": "epithet",
+          "note": "By-name of Osiris."
+        },
+        {
+          "form": "Unnefer",
+          "kind": "epithet",
+          "note": "By-name of Osiris."
+        },
+        {
+          "form": "Chentamenta",
+          "kind": "epithet",
+          "note": "\"Osiris Chentamenta\": he who is in Amenta."
+        },
+        {
+          "form": "Khenta Amenta",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same name; once without \"Osiris\", for a being who brings offerings (chapter 178, scan page 531)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 542,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 182, \"Book of vivifying Osiris\", pp. 370–372. Printed p. 370 (scan page 542)."
+        },
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 383,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 128, \"Invocation of Osiris\", pp. 251, 252. Printed p. 251 (scan page 383)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Isis"
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 490,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 156, \"the buckle of carnelian\", p. 326 (scan page 490): the blood of Isis."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Horus",
+          "case": "any",
+          "note": "Under one name the son of Isis and Osiris, Horus of the two horizons, Horus in the Dark and others. \"The children of Horus\" are four other gods."
+        },
+        {
+          "form": "Harmachis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Horus of the two horizons, a form of the Sun-god."
+        },
+        {
+          "form": "Hor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the notes, in joined names (Hor-sam-ta, Hor-sechauit) and in names of persons."
+        },
+        {
+          "form": "Horns",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "A misreading of \"Horus\"; elsewhere \"the Two Horns\" of a god."
+        }
+      ],
+      "ocr": {
+        "Horu": "Horus",
+        "Borus": "Horus"
+      },
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 518,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 173, \"The addresses of Horus to his father\", pp. 352, 353. Printed p. 352 (scan page 518)."
+        },
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 284,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 113, \"the Powers of Nechen\", pp. 186, 187. Printed p. 186 (scan page 284)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "form": "Sutu"
+        },
+        {
+          "form": "Sut",
+          "tolerant": false
+        },
+        {
+          "form": "Suti",
+          "note": "Naville, chapter 140."
+        },
+        {
+          "form": "Sutii",
+          "note": "In a note; Renouf explains the name there."
+        },
+        {
+          "form": "Sutech",
+          "note": "\"The prison of Sutech\", in a note."
+        },
+        {
+          "form": "Set",
+          "flags": [
+            "ambiguous"
+          ],
+          "tolerant": false,
+          "note": "In two notes of Renouf and in chapter 149. Too short for the tolerant search; the misreadings \"Set Navili.e\" (for \"See Naville\") and \"Set-Bastit\" (the name of a coffin’s owner) are not the god."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 79,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 17, pp. 35–40. Printed p. 39 (scan page 79): \"This god is Sut.\""
+        },
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 268,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 108, pp. 178, 179, the serpent on the hill. Printed p. 178 (scan page 268)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/nephthys": {
+      "forms": [
+        {
+          "form": "Nephthys"
+        }
+      ],
+      "ocr": {
+        "NephthysJ": "Nephthys"
+      },
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "form": "Anubis"
+        },
+        {
+          "form": "Anpu",
+          "note": "Once, in a note."
+        },
+        {
+          "form": "Ap uat",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Opener of the ways\": beside Anubis or Osiris; the notes discuss who he is."
+        },
+        {
+          "form": "Apuat",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "As Ap-uat."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 386,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 128 ends on p. 252; the notes on Ap-uat and Anubis stand on printed p. 254 (scan page 386)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "form": "Thoth",
+          "note": "Once \"the month of Thoth\", in a note."
+        },
+        {
+          "form": "Thoths",
+          "note": "\"The four Thoths, each of whom opens a door\", in a note."
+        }
+      ],
+      "ocr": {
+        "Thoih": "Thoth",
+        "Tholh": "Thoth"
+      },
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 249,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 95, \"the place wherein Thoth resteth\", pp. 163, 164. Printed p. 163 (scan page 249)."
+        },
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 542,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 182, \"through the action of Thoth\", printed p. 370 (scan page 542)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "form": "Hathor"
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 264,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 103, \"the place where Hathor abideth\", p. 174 (scan page 264)."
+        },
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 550,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 186, \"Adoration to Hathor\", p. 376 (scan page 550)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "form": "Ptah",
+          "note": "Also in Ptah-Seker-Osiris."
+        },
+        {
+          "form": "Hat ka Ptah",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The city of Memphis."
+        },
+        {
+          "form": "Pa shere en Ptah",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a person."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 232,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 82, \"the form of Ptah\", pp. 150, 151. Printed p. 150 (scan page 232)."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5
+      }
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Amon",
+          "note": "Naville, chapters 163 to 171 and their notes."
+        },
+        {
+          "form": "Amen",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god on scan pages 486 (a note) and 504 (chapter 165); on scan page 368 a remark on the word."
+        },
+        {
+          "form": "Amen neb",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of the owner of a papyrus."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 504,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 165, pp. 338, 339. Printed p. 338 (scan page 504)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 15,
+        "confirmed": 15,
+        "note": "All sure hits were read, and the six that need reading."
+      }
+    },
+    "egyptian/sekhmet": {
+      "forms": [
+        {
+          "form": "Sechit",
+          "note": "The goddess. The same word means \"field\" and begins the names of places."
+        },
+        {
+          "form": "Sechet"
+        },
+        {
+          "form": "Sekhet",
+          "note": "Once, in chapter 164."
+        },
+        {
+          "form": "Sechit hotepu",
+          "case": "any",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a region or field in the other world, not the goddess."
+        },
+        {
+          "form": "Sechit hotepit",
+          "case": "any",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a region or field in the other world, not the goddess."
+        },
+        {
+          "form": "Sechit hotep",
+          "case": "any",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a region or field in the other world, not the goddess."
+        },
+        {
+          "form": "Sechit Aarru",
+          "case": "any",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a region or field in the other world, not the goddess."
+        },
+        {
+          "form": "Sechet hotepu",
+          "case": "any",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a region or field in the other world, not the goddess."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 502,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 164, pp. 336, 337. Printed p. 336 (scan page 502): \"Hail, Sekhet, Bast, daughter of Ra\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 6,
+        "confirmed": 6,
+        "note": "All sure hits were read; the nine that need reading are names of places."
+      }
+    },
+    "egyptian/bastet": {
+      "forms": [
+        {
+          "form": "Bast",
+          "tolerant": false,
+          "note": "Too short for the tolerant search."
+        },
+        {
+          "form": "Bastit",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Only in the names of two owners of coffins, Sit-Bastit and Set-Bastit."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 502,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 164, pp. 336, 337. Printed p. 336 (scan page 502): \"Hail, Sekhet, Bast, daughter of Ra\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both sure hits were read; the three that need reading are names of persons."
+      }
+    },
+    "egyptian/maat": {
+      "forms": [
+        {
+          "form": "Maat",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess, and the word for law and right; Renouf’s notes discuss which."
+        },
+        {
+          "form": "Maati",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same word in the dual."
+        },
+        {
+          "form": "Maait",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"The Lake of Maait\", in chapter 125."
+        },
+        {
+          "form": "Madt",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "A misreading of \"Maāt\"."
+        }
+      ],
+      "known": [
+        {
+          "volume": "book-of-the-dead-renouf",
+          "page": 286,
+          "how": "The \"Index to the chapters\" at the front (its numbers are printed pages): chapter 114, \"the Powers of Hermopolis\", pp. 188, 189. Printed p. 188 (scan page 286): \"Maat is borne upon the Arm\"."
+        }
+      ],
+      "sample": {
+        "seed": 7,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "Only hits that need reading exist, so the sample was drawn from them (--doubtful). Confirmed as the goddess or the word; the hits do not always show which."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "book-of-the-dead-renouf",
+      "page": 113,
+      "result": "Ra 1, Osiris 4, Isis 2, Horus 2, Maat 1: all found."
+    },
+    {
+      "volume": "book-of-the-dead-renouf",
+      "page": 383,
+      "result": "Osiris 5, Isis 1, Horus 2, Nephthys 1, Thoth 1 (stored as \"Thoih\"): all found."
+    },
+    {
+      "volume": "book-of-the-dead-renouf",
+      "page": 542,
+      "result": "Ra 2, Osiris 6, Thoth 3, one of them stored as \"Tholh\", which was added after this probe: all found."
+    }
+  ]
+}

@@ -1,0 +1,671 @@
+god: egyptian/isis
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/isis --source diodorus --content
+      text: 57 hits (42 sure, 15 to read), all read in context. Read as
+      well: "bis" for Isis on printed p. 31, which the search cannot find.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+  - how: >-
+      The page images of printed pages 22, 31 and 88 were looked at for the
+      names in the quotes from them.
+coverage: full
+unread: ""
+
+passages:
+  - id: p19a
+    passage: "1 p. 19"
+    volume: diodorus-1
+    pages: [22]
+    topics: [names, domains]
+    says: >-
+      The first men in Egypt took the sun and the moon for the two chief,
+      eternal gods. The moon they called Isis. The name means ancient,
+      because the moon has been from everlasting.
+    quotes:
+      - text: "that is to say, the sun and the moon, the first of which they called Osiris, and the other Isis"
+        page: 22
+      - text: "Isis likewise, being interpreted, signifies antient, that name being ascribed to the moon from eternal generations"
+        page: 22
+    names: [Isis, Osiris]
+    note: >-
+      The same book tells of Isis as an early queen who became a goddess
+      (printed pp. 22–33).
+
+  - id: p19b
+    passage: "1 p. 19–20"
+    volume: diodorus-1
+    pages: [22, 23]
+    topics: [appearance, symbols, worship]
+    says: >-
+      She is given horns, because the moon looks like a sickle when it waxes
+      and wanes, and because among the Egyptians an ox is sacrificed to her.
+    quotes:
+      - text: "horns, because her aspect is such ia her increase^ and in her decrease^ representing^ a sickle; and because an ox, among the Egyptians, is offered to her in sacrifice"
+        page: 23
+    names: [Isis]
+    note: >-
+      "Her" is Isis: "Isis likewise, being interpreted, signifies antient",
+      printed p. 19, foot. The words before the quote are "They ad[d]
+      likewise / to her", over the page break.
+
+  - id: p20
+    passage: "1 p. 20"
+    volume: diodorus-1
+    pages: [23]
+    topics: [domains]
+    says: >-
+      Osiris and Isis, the sun and the moon, govern the whole world, cherish
+      all things and divide the year into spring, summer and winter. All
+      things are brought forth and nourished by them; the moon is the moist
+      and cold one.
+    quotes:
+      - text: "They hold that these gods govern the whole world"
+        page: 23
+      - text: "every particular being in the universe is perfected and completed by the sun and moon"
+        page: 23
+    names: [sun, moon]
+    note: >-
+      The names stand on printed p. 19. The text says "the one being of a
+      hot and active nature, the other moist and cold" and does not say
+      outright which is which.
+
+  - id: p22a
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [parents, siblings, variant]
+    says: >-
+      Saturn married his sister Rhea and begot Osiris and Isis. Others say
+      that the parents were Jupiter and Juno, who ruled over all the world.
+    quotes:
+      - text: "begat of her Osiris andlsis; but others say» Jupiter and Juno"
+        page: 25
+    names: [Osiris, Isis, Saturn, Rhea, Jupiter, Juno]
+    note: >-
+      The two accounts stand side by side. In her inscription on p. 33 the
+      father is Saturn. The page image reads "Osiris and Isis; but others
+      say, Jupiter and Juno".
+
+  - id: p22b
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [birth, siblings, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Of Jupiter and Juno five gods were born, one on each of the five days
+      which the Egyptians add to the year: Osiris, Isis, Typhon, Apollo and
+      Venus.
+    quotes:
+      - text: "bora five gods^ one npon every day of the five Egyptian intercahury dayaf. The names of diese gods are Osiris^ Isisj Typhon^ Apollo^ and Venus."
+        page: 25
+    names: [Osiris, Isis, Typhon, Apollo, Venus, Jupiter, Juno]
+    note: >-
+      The page image reads "were born five gods, one upon every day of the
+      five Egyptian intercalary days". The book does not say which god was
+      born on which day.
+
+  - id: p22c
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [names]
+    says: >-
+      Isis was interpreted as Ceres, and Osiris as Bacchus.
+    quotes:
+      - text: "That Osiris was interpieted Bacehosy and Isis pkinly Ceres."
+        page: 25
+    names: [Isis, Ceres, Osiris, Bacchus]
+    note: >-
+      The page image reads "That Osiris was interpreted Bacchus, and Isis
+      plainly Ceres".
+
+  - id: p22d
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [consorts]
+    says: >-
+      Osiris married Isis.
+    quotes:
+      - text: "That Osiris married Isis^"
+        page: 25
+    names: [Osiris, Isis]
+
+  - id: p22e
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [domains, myth]
+    story: reign-of-osiris
+    says: >-
+      Isis found out how to make bread of wheat and barley, which had grown
+      wild among the other plants, their use unknown.
+    quotes:
+      - text: "Isis found out' the way of making of bread of wheat and barley^"
+        page: 25
+    names: [Isis]
+    note: >-
+      Printed p. 50 gives another food to her, bread of lotus.
+
+  - id: p22f
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [worship, festivals]
+    says: >-
+      At harvest the Egyptians offer the first ears of corn, wail over the
+      handfuls and call upon Isis, in thanks for her discovery. In some
+      cities vessels of wheat and barley are carried in procession at the
+      feast of Isis.
+    quotes:
+      - text: "ofier the first fruits of the ears of corn^ howling and wailing about the handfuls they ofier^ and invoking this goddess Isis"
+        page: 25
+      - text: "when they celebrate the feast of Isis, in a pompous procession, they carry about vessels of wheat and barley"
+        page: 25
+    names: [Isis]
+
+  - id: p22g
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [domains, names, myth]
+    story: reign-of-osiris
+    says: >-
+      Isis made many laws for the good of human society, so that fear of
+      punishment kept men from violence. For this the ancient Greeks called
+      Ceres Themophorus, that is, lawgiver.
+    quotes:
+      - text: "Isis made many laws for the good of human society"
+        page: 25
+      - text: "Ceres was called by the ancient Greeks, Themophorus> that is, lawgiver"
+        page: 25
+    names: [Isis, Ceres, Themophorus]
+    note: >-
+      Printed so here; on p. 31 "Thesmophorus".
+
+  - id: p24
+    passage: "1 p. 24"
+    volume: diodorus-1
+    pages: [27]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      When Osiris went on his march through the world, he gave the
+      government of the whole kingdom to his wife Isis, with Mercury as her
+      chief counsellor.
+    quotes:
+      - text: "committed the government of bis whole kingdom to his wife Isis, he joined with her Mercury, as her chief counsellor of state"
+        page: 27
+    names: [Isis, Mercury]
+    note: >-
+      "He" is Osiris, named on printed p. 23, foot.
+
+  - id: p27a
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [myth, worship]
+    story: dismemberment-of-osiris
+    says: >-
+      After the death of Osiris Isis and Mercury held his funeral with
+      sacrifices and divine honours and set up many sacred rites and
+      mystical ceremonies.
+    quotes:
+      - text: "After his death, Isis and Mercury celebrated his funeral with sacrifices and other divine honours, as to one of the gods"
+        page: 30
+    names: [Isis, Mercury]
+
+  - id: p27b
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [siblings, consorts, children, myth]
+    story: horus-and-set
+    says: >-
+      Isis, the sister and wife of Osiris, with the help of her son Orus
+      avenged his death on Typhon and his accomplices and took the kingdom
+      of Egypt.
+    quotes:
+      - text: "But Isis, the sister and wife likewise of Osiris, with the assistance of her son Orusf, revenged his death upon Typhon and his accomplices, and possessed herself of the kingdom of Egypt"
+        page: 30
+    names: [Isis, Osiris, Orus, Typhon]
+
+  - id: p27c
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      She found all the pieces of the body of Osiris except the privy
+      members. She joined them with wax and spices into the shape of a man
+      of his size, because she wished to hide the burial and yet have him
+      honoured as a god by all.
+    quotes:
+      - text: "having a desire to conceal her husband's"
+        page: 30
+      - text: "She found all the pieces of his body, save his privy members"
+        page: 30
+      - text: "cementing them with wax and aromatic spices"
+        page: 30
+    names: [Osiris]
+    note: >-
+      "She" is Isis, the subject of the paragraph ("But Isis, the sister and
+      wife likewise of Osiris").
+
+  - id: p27d
+    passage: "1 p. 27–28"
+    volume: diodorus-1
+    pages: [30, 31]
+    topics: [myth, worship]
+    story: dismemberment-of-osiris
+    says: >-
+      She called the priests one by one, made them swear silence and told
+      each that he alone was given the king's body to bury and to honour as
+      a god. Each was to dedicate an animal to Osiris. To win them she gave
+      them a third of the land for the service of the god.
+    quotes:
+      - text: "she sent for the priests to her, one by one, and swore them all that they should not discover"
+        page: 30
+      - text: "she gave them tlie third part of the couatry"
+        page: 31
+    names: [Osiris]
+    note: >-
+      "She" is Isis. The priests did all "that Isis" enjoined them (printed
+      p. 28).
+
+  - id: p28a
+    passage: "1 p. 28"
+    volume: diodorus-1
+    pages: [31]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      After the death of Osiris Isis vowed never to marry another man. She
+      ruled her subjects with exact justice and surpassed all other princes
+      in kindness to her people.
+    quotes:
+      - text: "Isis made a vow never to marry any other man"
+        page: 31
+      - text: "administration of justice among her subjects, excelling all other princes in her acts of grace and bounty"
+        page: 31
+    names: [Isis, Osiris]
+
+  - id: p28b
+    passage: "1 p. 28"
+    volume: diodorus-1
+    pages: [31]
+    topics: [worship, variant]
+    says: >-
+      After her death she was counted among the gods and buried at Memphis,
+      where her tomb is shown in the grove of Vulcan. Some deny this and say
+      that these gods lie on an island of the Nile near Philae.
+    quotes:
+      - text: "after her death, she was numl^ered among the gods"
+        page: 31
+      - text: "buried at Memphis, where they shew her sepulchre at this day in the grove of Vulcan"
+        page: 31
+      - text: "but near the mountains of Ethiopia, and Egypt, in the isle of Nile, lying near to a place called Philas"
+        page: 31
+    names: [Isis, Memphis, Vulcan, Philas, Holy Field]
+    note: >-
+      Two places within this passage; p. 33 repeats both and adds Nysa in
+      Arabia.
+
+  - id: p28c
+    passage: "1 p. 28–29"
+    volume: diodorus-1
+    pages: [31, 32]
+    topics: [worship, myth]
+    story: dismemberment-of-osiris
+    says: >-
+      Typhon threw the privy members of Osiris into the river, but Isis gave
+      them divine honour: she had an image of this part set up in the
+      temples and held sacred in all the rites of the god.
+    quotes:
+      - text: "yet that they were divinely honoured by Isis; for she commanded an image of this very part to"
+        page: 31
+    names: [Isis, Osiris, Typhon]
+
+  - id: p31a
+    passage: "1 p. 31"
+    volume: diodorus-1
+    pages: [34]
+    topics: [names, birth, variant]
+    says: >-
+      The Egyptians say that the Greeks moved the birth of Isis from Egypt
+      to Argos and made up a story that she was the same as Io.
+    quotes:
+      - text: "the Grecians have transferred from thence the birth of Isis into Argos, inventing a story that she Was the same with lo"
+        page: 34
+    names: [Isis, Io]
+    note: >-
+      The Greek account, which the Egyptians reject. The page image reads
+      "Io, who was metamorphosed into a bull"; so Booth prints.
+
+  - id: p31b
+    passage: "1 p. 31"
+    volume: diodorus-1
+    pages: [34]
+    topics: [names]
+    says: >-
+      There is much dispute about her name: some call the same goddess Isis,
+      others Ceres, Thesmophorus, Luna or Juno, and some by all these names.
+    quotes:
+      - text: "others call her Ceres; some Thesmophorus, others Luna, others Juno, and some by all these names"
+        page: 34
+    names: [Isis, Ceres, Thesmophorus, Luna, Juno]
+    note: >-
+      The page image reads "some call the same goddess Isis, others call her
+      Ceres"; the stored text has "bis" for Isis. In this book Juno is also
+      her mother (printed p. 22).
+
+  - id: p31c
+    passage: "1 p. 31"
+    volume: diodorus-1
+    pages: [34]
+    topics: [domains, worship]
+    says: >-
+      Isis found out many medicines and was very skilled in healing. Now
+      that she is immortal, she still takes pleasure in curing people. She
+      appears in their sleep to those who ask her help. Many whom the
+      physicians had given up, and many blind and lame, were healed by her.
+    quotes:
+      - text: "out many medicines for the recovery of men's health, being very expert in the art of physic"
+        page: 34
+      - text: "their sleep she clearly manifests her presence"
+        page: 34
+      - text: "have been perfectly restored to their former sight, and soundness of body"
+        page: 34
+    names: [Isis]
+    note: >-
+      The stored text has "Isi3 found" before the first quote.
+
+  - id: p31d
+    passage: "1 p. 31–32"
+    volume: diodorus-1
+    pages: [34, 35]
+    topics: [domains, children, myth]
+    story: death-of-horus
+    says: >-
+      Isis found a medicine that raises the dead. Her son Orus was killed by
+      the Titans and found dead in the water. With it she brought him back
+      to life and made him immortal.
+    quotes:
+      - text: "she found out a medicine that would raise the dead to life, with which she not only raised her son Orus, that was killed by the Titans, and found dead in the water"
+        page: 34
+      - text: "him immortal."
+        page: 35
+    names: [Orus, Titans]
+    note: >-
+      "She" is Isis: "The Egyptians report that Isis found out many
+      medicines", same page. Another account of his death than the sting
+      told in legends-of-the-gods, which has the same label.
+
+  - id: p32a
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [children, domains]
+    says: >-
+      She taught her son Orus the arts of healing and divination.
+    quotes:
+      - text: "who being taught by his mother Isis, the art of physic and divination^"
+        page: 35
+    names: [Isis, Orus, Apollo]
+
+  - id: p32b
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [consorts, siblings, myth]
+    story: reign-of-osiris
+    says: >-
+      Egyptian law lets brothers and sisters marry, because the marriage of
+      Isis with her brother Osiris was happy. After his death she vowed to
+      marry no other man, avenged him, reigned justly all her days and did
+      good to everyone.
+    quotes:
+      - text: "the marriage of Isis, who married her brother Osiris, and after his death made a vow never to marry any other man"
+        page: 35
+      - text: "reigned justly all her days"
+        page: 35
+    names: [Isis, Osiris]
+
+  - id: p32c
+    passage: "1 p. 32–33"
+    volume: diodorus-1
+    pages: [35, 36]
+    topics: [other]
+    says: >-
+      For the sake of Isis the Egyptians honour a queen more than a king and
+      give her more power. In marriage contracts the husband promises to
+      obey his wife in all things.
+    quotes:
+      - text: "for her sake it is a custom among"
+        page: 35
+      - text: "that they honour a queen^ and allow her more power and"
+        page: 35
+      - text: "to be obedient to their wives in all things"
+        page: 36
+    names: [Isis]
+    note: >-
+      "Her" is Isis: "the marriage of Isis, who married her brother Osiris",
+      same paragraph.
+
+  - id: p33a
+    passage: "1 p. 33"
+    volume: diodorus-1
+    pages: [36]
+    topics: [worship, variant]
+    says: >-
+      Isis is buried at Memphis, where her shrine is still seen in the grove
+      of Vulcan. Some say that she and Osiris lie on the island at Philae,
+      and some writers name Nysa in Arabia, where each has a pillar with
+      sacred letters.
+    quotes:
+      - text: "Isis was buried at Memphis^ where at this day her shrine is to be seen in the grove of Vulcan"
+        page: 36
+      - text: "some writers say, their sepulchres are at Nysa in Arabia"
+        page: 36
+    names: [Isis, Memphis, Vulcan, Philas, Nysa]
+    note: >-
+      Three places for one tomb: Memphis, Philae, Nysa.
+
+  - id: p33b
+    passage: "1 p. 33"
+    volume: diodorus-1
+    pages: [36]
+    topics: [parents, siblings, consorts, children, myth, variant]
+    story: reign-of-osiris
+    says: >-
+      On her pillar at Nysa Isis says: she is queen of the whole country,
+      taught by Mercury; no one can undo her laws; she is the eldest
+      daughter of Saturn, the youngest god, and wife and sister of king
+      Osiris; she first found out corn for men; she is the mother of king
+      Orus.
+    quotes:
+      - text: "lam Isis, queen of all this country, the scholar of Mercury"
+        page: 36
+      - text: "what laws I have made, none ought to disannul. I am the eldest"
+        page: 36
+      - text: "daughter of the youngest god, Saturn. I am the wife and sister"
+        page: 36
+      - text: "of king Osiris. 1 am she that 6rst found out corn for man's use."
+        page: 36
+      - text: "I am the mother of king Orus."
+        page: 36
+    names: [Isis, Mercury, Saturn, Osiris, Orus]
+    note: >-
+      Isis speaks, in an inscription. The father is Saturn, as in the first
+      account of p. 22 (p22a), not Jupiter.
+
+  - id: p33c
+    passage: "1 p. 33"
+    volume: diodorus-1
+    pages: [36]
+    topics: [symbols, worship]
+    says: >-
+      In the same inscription she says that she rises in the dog-star and
+      that the city Bubastus was built in memory of her. She bids farewell
+      to Egypt, which nursed her.
+    quotes:
+      - text: "I am she that arises in the dog-"
+        page: 36
+      - text: "The city Bubastus was built in memory of me."
+        page: 36
+      - text: "rejoice O Egypt that was my nurse, that brought me up."
+        page: 36
+    names: [Isis, Bubastus]
+    note: >-
+      Isis speaks. The speaker's name stands at the head of the inscription
+      (p33b).
+
+  - id: p35
+    passage: "1 p. 34–35"
+    volume: diodorus-1
+    pages: [37, 38]
+    topics: [worship]
+    says: >-
+      The Egyptians claim that king Erechtheus of Athens came from Egypt and
+      taught the Egyptian rites and mysteries of Ceres at Eleusis, and that
+      the goddess came to Attica when corn was brought there from Egypt in
+      her name. The sacrifices and old ceremonies of Athenians and
+      Egyptians, they say, are the same, and only the Grecians swear by the
+      name of Isis.
+    quotes:
+      - text: "taught the Egyptian rites and mysteries of Ceres in"
+        page: 37
+      - text: "Athenians and Egyptians, are one and the same"
+        page: 38
+      - text: "swear by the name of kis"
+        page: 38
+    names: [Ceres, Isis, Erechtheus]
+    note: >-
+      The page image reads "that only the Grecians swear by the name of
+      Isis"; the stored text has "kis". Diodorus doubts the claim: he puts
+      it down to ambition more than to truth. The passage says Ceres; she is
+      Isis by printed p. 22.
+
+  - id: p50
+    passage: "1 p. 50"
+    volume: diodorus-1
+    pages: [53]
+    topics: [domains, variant]
+    says: >-
+      Some say that Isis found out how to make bread of lotus; others give
+      the discovery to an ancient king.
+    quotes:
+      - text: "bread made of Lotus, which invention some attribute to Isis"
+        page: 53
+    names: [Isis, Lotus]
+    note: >-
+      The disagreement stands in the passage itself (the king is printed
+      "Mepis" in the stored text). On p. 22 her bread is of wheat and
+      barley.
+
+  - id: p86
+    passage: "1 p. 86"
+    volume: diodorus-1
+    pages: [88]
+    topics: [myth, variant]
+    story: dismemberment-of-osiris
+    says: >-
+      Some say that Isis put the members of Osiris, whom Typhon had killed,
+      into an ox made of wood and covered with hides, and that the city
+      Busiris has its name from this.
+    quotes:
+      - text: "the members of Osiris, (who was killed by Typhon), were thrown by Isis into an ox made of wood, covered with ox-hides^"
+        page: 88
+    names: [Isis, Osiris, Typhon, Busiris]
+    note: >-
+      Another account than the figure of wax and spices given to the priests
+      (printed p. 27).
+
+  - id: p87a
+    passage: "1 p. 87"
+    volume: diodorus-1
+    pages: [89]
+    topics: [myth]
+    story: search-of-isis
+    says: >-
+      When Osiris was sought for, dogs guided Isis. By their barking they
+      drove away the wild beasts and turned aside others who were in the
+      way.
+    quotes:
+      - text: "they sought for Osiris, dogs guided Isis, and by their barking and yelling"
+        page: 89
+      - text: "drove away the wild beasts"
+        page: 89
+    names: [Isis, Osiris]
+    note: >-
+      One of two reasons given for the honour paid to dogs ("Others say").
+
+  - id: p87b
+    passage: "1 p. 87"
+    volume: diodorus-1
+    pages: [89]
+    topics: [festivals, symbols]
+    says: >-
+      At the feast of Isis dogs lead the way in the procession, in memory of
+      their help.
+    quotes:
+      - text: "in celebrating the feast of Isis, dogs lead the way in the procession"
+        page: 89
+    names: [Isis]
+
+  - id: p88a
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Typhon, who had treacherously murdered Osiris, was put to death by
+      Isis for the murder of her husband.
+    quotes:
+      - text: "was himself put to death by Isis, for the murder of her"
+        page: 90
+    names: [Isis, Typhon, Osiris]
+    note: >-
+      Typhon is "T^plMNi" in the stored text; the page image reads "because
+      Typhon seemed to be of that colour, who treacherously murdered
+      Osiris".
+
+  - id: p88b
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      When Isis and her son Orus were about to fight Typhon, Osiris came up
+      from the shades below as a wolf and helped them. After the victory
+      they commanded that the wolf be worshipped.
+    quotes:
+      - text: "when Isis and her son Oroa were ready to join battle with Typhon"
+        page: 90
+      - text: "Osiris came up from the shades below in the form of a wolf, and assisted them"
+        page: 90
+    names: [Isis, Oroa, Typhon, Osiris]
+
+  - id: p95
+    passage: "1 p. 95"
+    volume: diodorus-1
+    pages: [97]
+    topics: [names, worship]
+    says: >-
+      The Egyptian priests say that the rites of Isis and of Ceres are one
+      and the same and differ only in the name.
+    quotes:
+      - text: "those of Isis and Ceres are one and the same, differing in nothing but the name"
+        page: 97
+    names: [Isis, Ceres]

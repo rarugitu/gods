@@ -1,0 +1,78 @@
+god: egyptian/bastet
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/bastet --source
+      legends-of-the-gods --content text: 1 hit. It stands in the
+      legends, printed pp. 2–197, and was read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: x1
+    passage: "p. 179"
+    volume: legends-of-the-gods
+    pages: [305]
+    topics: [names, domains]
+    says: >-
+      In a spell Bast is told not to fear. She is the strong of heart,
+      at the head of the holy field, the mighty one among all the gods,
+      and nothing shall gain the mastery over her. The poison shall
+      leave the limbs of the lion (or cat) under the knife.
+    quotes:
+      - text: "Fear not, “fear not, O Bast, the strong of heart, at the head of “the holy field, the mighty one among all the gods, “nothing shall gain the mastery over thee"
+        page: 305
+      - text: "in all the members of the lion (or, cat) which is under the knife"
+        page: 305
+    names: [Bast]
+    note: >-
+      The reciter of the spell speaks to Bast. The text does not say in
+      so many words that the lion or cat is Bast's animal.
+
+silent:
+  - topic: symbols
+    how: >-
+      The one hit stands in a spell for a lion (or cat), but does not
+      say that the animal is hers.
+  - topic: parents
+    how: >-
+      The one hit names no father or mother.
+  - topic: siblings
+    how: >-
+      The one hit names no brother or sister.
+  - topic: consorts
+    how: >-
+      The one hit names no husband.
+  - topic: children
+    how: >-
+      The one hit names no child.
+  - topic: birth
+    how: >-
+      The one hit does not tell of her birth.
+  - topic: myth
+    how: >-
+      No legend of pp. 3–197 tells a story in which Bast acts.
+  - topic: worship
+    how: >-
+      The one hit names no temple or city of hers, only 'the holy
+      field'.
+  - topic: festivals
+    how: >-
+      The one hit names no festival.
+  - topic: appearance
+    how: >-
+      The one hit does not describe her.

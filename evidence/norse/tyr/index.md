@@ -12,9 +12,9 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 9 | 23 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
 | 17 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-24 | full | 0 | 0 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
 | 18 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 0 | 0 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
-| 19 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 15 | 23 | `siblings`, `children`, `birth`, `festivals` |
-| 21 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 2 | 4 | `names`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals` |
-| 24 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 5 | 9 | `symbols`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 15 | 23 | `siblings`, `children`, `birth`, `festivals` |
+| 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 2 | 4 | `names`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals` |
+| 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 5 | 9 | `symbols`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
 
 Not read, where the coverage is partial:
 

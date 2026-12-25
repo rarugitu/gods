@@ -1,0 +1,719 @@
+god: egyptian/isis
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/isis --source
+      gods-of-the-egyptians --content text --count: 591 hits. Only those on
+      the pages named below were read in context
+  - how: >-
+      Read whole: vol. 2 pp. 202–221 (the chapter on Isis), 85–87, 113–175
+      (Osiris), 241–274 (Set, Nephthys, Anubis, the Metternich Stele); vol.
+      1 pp. 86–88, 114–115, 166, 228–232, 328–330; vol. 2 pp. 47, 94,
+      108–109, 358, 374, 377–378
+  - how: >-
+      Every other sentence of the running text that has the name Isis was
+      looked at in a list made by script, not on its page
+  - how: >-
+      Not harvested because legends-of-the-gods has the text: the legend of
+      Ra and Isis (vol. 1 pp. 360–363, 372–387), the scorpions and the death
+      of Horus on the Metternich Stele (vol. 2 pp. 205–211 and, word for
+      word, 222–240), the Hymn to Osiris (vol. 2 pp. 146–175). Apuleius
+      (vol. 2 p. 218) is in golden-ass, Plutarch in isis-and-osiris
+  - how: >-
+      Budge's comparison of Isis with the Virgin Mary (vol. 2 pp. 220–221)
+      and his remarks on a Libyan origin (p. 202) are his theories and were
+      left out
+coverage: partial
+unread: >-
+  The hits on Isis in vol. 1 outside the pages named under search (the
+  Tuat, Hathor, Neith, the Horus gods from p. 466 were read for Horus)
+  and in the lists of vol. 2 pp. 275–384.
+
+passages:
+  - id: n1
+    work: vol-2
+    passage: "p. 202"
+    volume: gods-of-the-egyptians-2
+    pages: [286]
+    topics: [names, symbols]
+    says: >-
+      The Egyptian name of Isis is As or Ast. It is written with a seat or
+      throne. Nothing known connects that sign with her attributes in a way
+      that explains the name; all the derivations proposed are guesses, and
+      the Egyptians themselves knew no more.
+    quotes:
+      - text: "The symbol of the name of Isis in Egyptian is a seat, or throne"
+        page: 286
+      - text: "all the derivations hitherto proposed must be regarded as mere guesses"
+        page: 286
+      - text: "they knew no more about the meaning of her name than we do"
+        page: 286
+    names: [Isis, As, Ast]
+    note: >-
+      In vol. 2 p. 114 Budge notes that the same sign opens the name of
+      Osiris.
+
+  - id: n2
+    work: vol-2
+    passage: "p. 108"
+    volume: gods-of-the-egyptians-2
+    pages: [174]
+    topics: [names, birth, variant, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      The priests of Dendera recorded on their temple that it was the
+      birthplace of Isis. Nut bore her there on the fourth of the five added
+      days, as a dark-skinned child whom she called Khnemet-ankhet, the lady
+      of love. When Nut saw her she cried 'As' (behold), I have become thy
+      mother, and so the name Ast, or Isis, arose.
+    quotes:
+      - text: "wherein Nut brought forth the goddess in the form of a dark-skinned child"
+        page: 174
+      - text: "on the fourth of the five epagomenal days"
+        page: 174
+      - text: "I have become thy mother,\" and this was the origin of the name Ast, or Isis"
+        page: 174
+    names: [Nut, Isis, Ast]
+    note: >-
+      From an inscription of the temple of Dendera, late times. A play on
+      words; it disagrees with p. 202, where the meaning is said to be
+      unknown.
+
+  - id: n3
+    work: vol-2
+    passage: "p. 212–213"
+    volume: gods-of-the-egyptians-2
+    pages: [304, 307]
+    topics: [names, worship]
+    says: >-
+      Isis was worshipped all over Egypt and specially in certain cities.
+      Among her titles are the great lady, the God-mother, giver of life,
+      lady of Abaton, lady of Philae, lady of the countries of the south.
+      She bore a name of her own in many towns: Usert in Thebes, Aat in
+      Heliopolis, Menkhet in Memphis, God-mother in Coptos.
+    quotes:
+      - text: "was specially venerated in certain cities"
+        page: 304
+      - text: "lady of Abaton, lady of"
+        page: 307
+      - text: "Isis was called Usert"
+        page: 307
+      - text: "and \" Hent,\" i.e., \" Queen,\" in every nome"
+        page: 307
+    names: [Isis, Usert, Aat, Menkhet, Hert, Hent]
+    note: >-
+      From lists by Lanzone and Brugsch. A second list on p. 213 gives other
+      names for the same towns.
+
+  - id: n4
+    work: vol-2
+    passage: "p. 213–214"
+    volume: gods-of-the-egyptians-2
+    pages: [307, 308]
+    topics: [names, domains, consorts, variant]
+    says: >-
+      Her general titles include queen of all gods, lady of heaven, lady of
+      the New Year, maker of the sunrise, lady of the North Wind, lady of
+      bread and of beer, lady of joy and gladness, lady of love, maker of
+      kings, lady of words of power, daughter of Seb, child of Nut, wife of
+      Ra.
+    quotes:
+      - text: "the queen of all gods, the female Ra"
+        page: 307
+      - text: "lady of the New Year, maker of the sunrise, lady of heaven"
+        page: 307
+      - text: "lady of love, the maker of kings"
+        page: 308
+      - text: "of words of power, lady of the shuttle, daughter of Seb"
+        page: 308
+    names: [Isis, Seb, Nut, Ra]
+    note: >-
+      The titles come from Egyptian texts of different times, put together
+      by Budge. 'Wife of Ra' (and 'daughter of Neb-er-tcher') disagrees with
+      the usual account, in which she is the wife of Osiris.
+
+  - id: n5
+    work: vol-2
+    passage: "p. 216"
+    volume: gods-of-the-egyptians-2
+    pages: [312]
+    topics: [names, domains]
+    says: >-
+      Isis had a name for each of her powers: Khut as giver of light at the
+      new year, Usert as the mighty earth-goddess, Sati and Sept as the
+      power that sends the Nile flood, Anqet as the one who makes the land
+      fertile, Ankhet as giver of life, Renenet as goddess of the harvest,
+      Ament, the hidden goddess, as lady of the Underworld.
+    quotes:
+      - text: "as the mighty earth-goddess her name was Usert"
+        page: 312
+      - text: "as the producer and giver of life she was Ankhet"
+        page: 312
+      - text: "as the goddess of the harvest she was Renenet"
+        page: 312
+    names: [Isis, Khut, Usert, Sati, Sept, Anqet, Ankhet, Sekhet, Renenet, Tcheft, Ament]
+    note: >-
+      Sekhet here is the goddess of cultivated fields, not Sekhmet. Budge
+      does not name the texts.
+
+  - id: n6
+    work: vol-2
+    passage: "p. 216"
+    volume: gods-of-the-egyptians-2
+    pages: [312]
+    topics: [domains, worship]
+    says: >-
+      Isis took over the attributes of the great early goddesses and of
+      local ones such as Nekhebet, Uatchet, Net, Bast and Hathor. She was
+      water goddess, earth goddess, corn goddess, star goddess, queen of the
+      Underworld, and a woman.
+    quotes:
+      - text: "Isis had absorbed the attributes of all the great primitive goddesses"
+        page: 312
+      - text: "a water goddess, an earth goddess, a corn goddess, a star goddess, a queen of the Underworld, and a woman"
+        page: 312
+    names: [Isis, Nekhebet, Uatchet, Net, Bast, Hathor]
+
+  - id: a1
+    work: vol-2
+    passage: "p. 202"
+    volume: gods-of-the-egyptians-2
+    pages: [286]
+    topics: [appearance, symbols]
+    says: >-
+      Isis is usually shown as a woman with a vulture head-dress and a
+      papyrus sceptre in her hand. The usual crown on her head is a pair of
+      horns with a solar disk between them, sometimes with the sign of her
+      name, the throne, on top.
+    quotes:
+      - text: "Isis is usually depicted in the form of a woman who wears on her head a vulture head-dress, and holds in her hand a papyrus sceptre"
+        page: 286
+      - text: "consists of a pair of horns, between which is a solar disk"
+        page: 286
+    names: [Isis]
+    note: >-
+      That the sign on top is the throne follows from the sentence on the
+      same page that calls the seat the symbol of her name; the stored text
+      spoils the sign itself.
+
+  - id: a2
+    work: vol-2
+    passage: "p. 202–203"
+    volume: gods-of-the-egyptians-2
+    pages: [286, 289]
+    topics: [appearance, symbols]
+    says: >-
+      Sometimes Isis wears the double crown of the South and the North with
+      the feather of Maat at the back, sometimes two plumes with the horns
+      and disk. The horns are usually those of the cow of Hathor. Shown as a
+      woman and not as a goddess she wears an ordinary head-dress, but
+      always the uraeus over her forehead.
+    quotes:
+      - text: "Sometimes she wears the double crowns"
+        page: 286
+      - text: "Her horns are usually those of the cow of Hathor"
+        page: 289
+      - text: "is depicted in the ordinary head-dress of a woman, but even so she has the uraeus over her forehead"
+        page: 289
+    names: [Isis, Hathor]
+
+  - id: d1
+    work: vol-2
+    passage: "p. 203"
+    volume: gods-of-the-egyptians-2
+    pages: [289]
+    topics: [domains, worship]
+    says: >-
+      From the earliest to the latest dynasties Isis was the greatest
+      goddess of Egypt: the great and beneficent goddess and mother, whose
+      love filled heaven, earth and the abode of the dead, and who brought
+      forth, protected and fed every living thing.
+    quotes:
+      - text: "from the earliest to the latest dynasties Isis was the greatest goddess of Egypt"
+        page: 289
+      - text: "Isis was the great and beneficent goddess and mother"
+        page: 289
+    names: [Isis]
+    note: >-
+      Budge's summing-up.
+
+  - id: d2
+    work: vol-2
+    passage: "p. 204"
+    volume: gods-of-the-egyptians-2
+    pages: [290]
+    topics: [domains, other]
+    says: >-
+      She used her power to create new beings and to restore the dead. She
+      was the highest type of a faithful wife and mother, and the Egyptians
+      honoured her most for that.
+    quotes:
+      - text: "the highest type of a faithful and loving wife and mother"
+        page: 290
+      - text: "it was in this capacity that the Egyptians honoured and worshipped her most"
+        page: 290
+    names: [Isis]
+    note: >-
+      'She' is Isis, named on p. 203.
+
+  - id: d3
+    work: vol-2
+    passage: "p. 214"
+    volume: gods-of-the-egyptians-2
+    pages: [308]
+    topics: [domains, other]
+    says: >-
+      Isis had great skill in magic. She knew the words of power and also
+      the way to say them, so that the beings or things they were spoken to
+      had to listen and obey. She seems to have had them from Thoth, lord of
+      divine words.
+    quotes:
+      - text: "Isis possessed great skill in the working of magic"
+        page: 308
+      - text: "would be compelled to listen to them and, having listened, would be obliged to fulfil her behests"
+        page: 308
+      - text: "she appears to have obtained them from Thoth"
+        page: 308
+    names: [Isis, Thoth]
+    note: >-
+      Budge sums up passages of many texts. That the words came from Thoth
+      is said of the words that revived Osiris.
+
+  - id: d4
+    work: vol-2
+    passage: "p. 205"
+    volume: gods-of-the-egyptians-2
+    pages: [291]
+    topics: [domains, other]
+    says: >-
+      Everywhere in the Book of the Dead Isis gives life and food to the
+      dead. She stands behind Osiris in his shrine in the Judgment Hall and
+      in one aspect is one of the two Maat goddesses.
+    quotes:
+      - text: "Isis is regarded as a giver of life and of food to the dead"
+        page: 291
+      - text: "she appears behind the god in the shrine wherein Osiris is seated in the Judgment Hall"
+        page: 291
+      - text: "she is identified with one of the two Maat goddesses"
+        page: 291
+    names: [Isis, Osiris]
+    note: >-
+      Budge's account of the Book of the Dead.
+
+  - id: f1
+    work: vol-2
+    passage: "p. 85–86"
+    volume: gods-of-the-egyptians-2
+    pages: [135, 136]
+    topics: [siblings, other]
+    says: >-
+      In the pyramid text of Pepi II Isis is one of the Great Company of the
+      gods in Annu (Heliopolis): Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis,
+      Set and Nephthys, the offspring of Tem.
+    quotes:
+      - text: "the gods who are declared to form \" the Great Company of the gods who are in Annu\" are: — 1. Tem. 2. Shu. 3. Tefnut. 4. Seb. 5. Nut. 6. Osiris. 7. Isis. 8. Set"
+        page: 135
+      - text: "they are called the \" offspring of Tern"
+        page: 136
+    names: [Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Set, Nephthys]
+    note: >-
+      Pyramid Texts, Pepi II line 665. The ten gods of the list in the text
+      of Unas (line 240) include Isis too (p. 85).
+
+  - id: f2
+    work: vol-2
+    passage: "p. 94"
+    volume: gods-of-the-egyptians-2
+    pages: [148]
+    topics: [parents, siblings]
+    says: >-
+      Seb was the brother and husband of Nut and the father of Osiris and
+      Isis, Set and Nephthys.
+    quotes:
+      - text: "the father of Osiris and Isis, Set and Nephthys"
+        page: 148
+    names: [Seb, Nut, Osiris, Isis, Set, Nephthys]
+
+  - id: f3
+    work: vol-1
+    passage: "p. 114–115"
+    volume: gods-of-the-egyptians-1
+    pages: [141, 142]
+    topics: [consorts, children, worship]
+    says: >-
+      Triads like that of Osiris, Isis and Horus were worshipped in several
+      places in Egypt.
+    quotes:
+      - text: "and triads like Osiris, Isis, and Horus"
+        page: 141
+      - text: "shipped in several places in Egypt"
+        page: 142
+    names: [Osiris, Isis, Horus]
+    note: >-
+      The word 'worshipped' is broken over the page. A triad is a god, his
+      wife and their son (p. 114).
+
+  - id: f4
+    work: vol-1
+    passage: "p. 487"
+    volume: gods-of-the-egyptians-1
+    pages: [582]
+    topics: [consorts, children, variant]
+    says: >-
+      Isis is always the mother of Horus, but the texts do not agree on his
+      father: sometimes it is Osiris, sometimes Ra.
+    quotes:
+      - text: "though Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra"
+        page: 582
+    names: [Isis, Horus, Osiris, Ra]
+    note: >-
+      'His' is Horus, named in the sentence. Disagrees within the Egyptian
+      texts themselves; Budge does not name them.
+
+  - id: b1
+    work: vol-2
+    passage: "p. 109"
+    volume: gods-of-the-egyptians-2
+    pages: [175]
+    topics: [birth, siblings, festivals, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      The five children of Nut were born on the five days over the year;
+      Isis was born on the fourth, which is called a beautiful festival of
+      heaven and earth.
+    quotes:
+      - text: "her five children, i.e., Osiris, Horus, Set, Isis, and Nephthys, were born on the five epagomenal days of the year"
+        page: 175
+      - text: "but the fourth is said to be a \"beautiful festival of heaven and earth,\""
+        page: 175
+    names: [Nut, Osiris, Horus, Set, Isis, Nephthys]
+    note: >-
+      The first, third and fifth days were unlucky (same page).
+
+  - id: m1
+    work: vol-2
+    passage: "p. 212"
+    volume: gods-of-the-egyptians-2
+    pages: [304]
+    topics: [myth]
+    story: flight-of-isis
+    says: >-
+      Set persecuted Isis after her husband's death. Once, hard pressed by
+      him, she changed herself into the cow-goddess Heru-sekha and her son
+      Horus into an Apis bull and went away with him to the temple of Apis,
+      so that he might see his father Osiris, who was there.
+    quotes:
+      - text: "she changed her body into that of the cow-goddess Heru-sekha"
+        page: 304
+      - text: "in order that she might see his father Osiris, who was therein"
+        page: 304
+    names: [Isis, Set, Heru-sekha, Horus, Osiris, Apis]
+    note: >-
+      Budge cites Brugsch (Aegyptische Zeitschrift, 1879) and does not name
+      the text. New story label: flight-of-isis.
+
+  - id: m2
+    work: vol-2
+    passage: "p. 212"
+    volume: gods-of-the-egyptians-2
+    pages: [304]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Horus and Set fought for three days and three nights, first as men,
+      then as two bears. When Isis saw that Set was being overpowered she
+      pitied him and made her son's weapons fall, and Set was released.
+      Horus turned on her like a panther of the south and cut off her head;
+      Thoth by his words of power changed it into a cow's head and set it on
+      her body.
+    quotes:
+      - text: "her heart was touched on his account"
+        page: 304
+      - text: "Set was released"
+        page: 304
+      - text: "Horus cut off his mother's head"
+        page: 304
+      - text: "transformed her head into that of a cow which he attached to her body straightway"
+        page: 304
+    names: [Horus, Set, Isis, Thoth]
+    note: >-
+      An ancient Egyptian text: the Fourth Sallier Papyrus (British Museum),
+      a calendar of days, told by Budge after Chabas. In Plutarch, chapter
+      19, Horus takes only the royal ornament from her head and Thoth gives
+      her a cow-headed helmet.
+
+  - id: m3
+    work: vol-1
+    passage: "p. 232"
+    volume: gods-of-the-egyptians-1
+    pages: [259]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      In the seventh hour of the night the boat of Ra comes to a place with
+      too little water to float in, and the serpent Neha-hra bars the way.
+      Isis, the great enchantress, enters the boat, stands in the bows and
+      says the words that make it go on.
+    quotes:
+      - text: "the boat of Ra has arrived at a shallow place in the celestial stream"
+        page: 259
+      - text: "In this difficulty Isis, the great enchantress, enters the boat, and standing in the bows utters the words which make it proceed on its way"
+        page: 259
+    names: [Isis, Ra, Neha-hra]
+    note: >-
+      Budge's account of the Book Am-Tuat, a text on the walls of royal
+      tombs, with translated passages (pp. 230–232): Ra turns back Apep
+      there 'by means of the magical words of Isis'.
+
+  - id: m4
+    work: vol-1
+    passage: "p. 329"
+    volume: gods-of-the-egyptians-1
+    pages: [360]
+    topics: [myth]
+    story: birth-of-the-three-kings
+    says: >-
+      The Westcar Papyrus tells that the first three kings of the Fifth
+      Dynasty were sons of the god Ra by Rut-tetet, the wife of a priest.
+      Isis, Nephthys, Meskhenet and Heqet and the god Khnemu brought them
+      into the world and decreed that the three boys should rule Egypt.
+    quotes:
+      - text: "were the sons of the god Ra by Rut-tetet, the wife of a priest"
+        page: 360
+      - text: "these were brought into the world by the goddesses Isis, Nephthys, Meskhenet, and Heqet, and by the god Khnemu"
+        page: 360
+    names: [Isis, Nephthys, Meskhenet, Heqet, Khnemu, Ra, Rut-tetet]
+    note: >-
+      An ancient tale, the Westcar Papyrus, summarised by Budge after Erman.
+      New story label: birth-of-the-three-kings.
+
+  - id: m5
+    work: vol-1
+    passage: "p. 166"
+    volume: gods-of-the-egyptians-1
+    pages: [193]
+    topics: [consorts, children, variant, myth]
+    story: birth-of-horus
+    says: >-
+      A pyramid text says that Isis comes to King Teta, who unites with her,
+      and that she conceives like the star Sept and gives birth to Horus
+      Sept.
+    quotes:
+      - text: "Isis is said to come to king Teta, who unites with her, and the goddess having conceived like the star Sept gives birth to Horus Sept"
+        page: 193
+    names: [Isis, Teta, Sept, Horus Sept]
+    note: >-
+      Pyramid Texts, Teta. The dead king stands in the place of Osiris here
+      only by inference: the passage does not say so. Differs from the birth
+      of Horus by Osiris.
+
+  - id: o1
+    work: vol-2
+    passage: "p. 204"
+    volume: gods-of-the-egyptians-2
+    pages: [290]
+    topics: [other, children]
+    says: >-
+      In the Pyramid Texts the dead king breathes the breath of Isis, sails
+      across heaven with her in the Matet Boat, the boat of the rising sun,
+      and is called the son of Isis and of her twin form Nephthys.
+    quotes:
+      - text: "\"to breathe the breath of Isis,\""
+        page: 290
+      - text: "he is declared to be the very son of Isis and of her twin form Nephthys"
+        page: 290
+    names: [Isis, Nephthys]
+    note: >-
+      Pyramid Texts, Unas lines 181 and 293.
+
+  - id: s1
+    work: vol-2
+    passage: "p. 215"
+    volume: gods-of-the-egyptians-2
+    pages: [311]
+    topics: [symbols, other]
+    says: >-
+      The amulet called thet, made of carnelian, was laid on the neck of the
+      dead to put them under the protection of Isis. The chapter spoken over
+      it calls on the blood of Isis, her magical powers and her words of
+      power.
+    quotes:
+      - text: "made of carnelian, which had to be steeped in water of"
+        page: 311
+      - text: "it would place him under the protection of the words of power of Isis"
+        page: 311
+      - text: "Let the blood"
+        page: 311
+    names: [Isis, thet]
+    note: >-
+      Budge describes chapter 156 of the Book of the Dead, whose text is
+      harvested under its own source.
+
+  - id: s2
+    work: vol-2
+    passage: "p. 215"
+    volume: gods-of-the-egyptians-2
+    pages: [311]
+    topics: [symbols, domains, festivals]
+    says: >-
+      The star of Isis was Sept. Its appearance marked the beginning of a
+      new year and announced that the Nile flood was coming. Isis was the
+      companion of Osiris, whose soul lived in the star Sah, that is Orion.
+    quotes:
+      - text: "The symbol of Isis in the heavens was the star Sept"
+        page: 311
+      - text: "not only the beginning of a new year, but also announced the advance of the Inundation of the Nile"
+        page: 311
+      - text: "whose soul dwelt in the star Sah"
+        page: 311
+    names: [Isis, Sept, Osiris, Sah]
+    note: >-
+      On p. 249 Budge gives Sept as Sothis.
+
+  - id: s3
+    work: vol-2
+    passage: "p. 378"
+    volume: gods-of-the-egyptians-2
+    pages: [496]
+    topics: [symbols, worship]
+    says: >-
+      The scorpions of Coptos were deadly, but they respected Isis so much
+      that they never stung the women who went barefoot to her temple to
+      pray. Budge concludes that the scorpion was sacred to Isis.
+    quotes:
+      - text: "they respected Isis so much that they never stung the women who went to the temple of the goddess to pray"
+        page: 496
+      - text: "the scorpion was sacred to Isis"
+        page: 496
+    names: [Isis]
+    note: >-
+      Budge retells Aelian (On the Nature of Animals, 10.19 as he cites it),
+      a writer not on the list of sources.
+
+  - id: s4
+    work: vol-2
+    passage: "p. 374"
+    volume: gods-of-the-egyptians-2
+    pages: [490]
+    topics: [symbols]
+    says: >-
+      The goose is said to have been sacred to Isis.
+    quotes:
+      - text: "The goose is said to have been sacred to Isis"
+        page: 490
+    names: [Isis]
+    note: >-
+      Budge gives no authority. On the same page one species of goose is
+      sacred to Amen-Ra and the gander is linked with Seb.
+
+  - id: w1
+    work: vol-2
+    passage: "p. 219"
+    volume: gods-of-the-egyptians-2
+    pages: [315]
+    topics: [worship, festivals]
+    says: >-
+      Pausanias heard from a Phoenician that the Egyptians hold the festival
+      of Isis when she is said to be mourning for Osiris. The Nile then
+      begins to rise, and people say that the tears of Isis make the river
+      rise and water the fields.
+    quotes:
+      - text: "the Egyptians hold the festival of Isis at the time"
+        page: 315
+      - text: "she is mourning for Osiris"
+        page: 315
+      - text: "it is the tears of Isis that cause the river to rise and water the"
+        page: 315
+    names: [Isis, Osiris]
+    note: >-
+      Budge quotes Pausanias, Description of Greece 10.32, in J. G. Frazer's
+      translation; not otherwise on the list of sources. Quotation marks
+      open every line in the stored text.
+
+  - id: w2
+    work: vol-2
+    passage: "p. 218–219"
+    volume: gods-of-the-egyptians-2
+    pages: [314, 315]
+    topics: [worship, festivals]
+    says: >-
+      The holiest of the sanctuaries of Isis known to the Greeks was at
+      Tithorea, where festivals were held twice a year, in spring and
+      autumn. Rich people offered oxen and deer, poorer ones geese and
+      guinea fowl; the victims were wrapped in linen in the Egyptian way.
+    quotes:
+      - text: "The holiest of all the sanctuaries of Isis known to the Greeks was that at Tithorea"
+        page: 314
+      - text: "held there in honour of the goddess twice a year"
+        page: 315
+      - text: "must wrap the victims in bandages of linen"
+        page: 315
+    names: [Isis]
+    note: >-
+      Pausanias, 10.32, as in w1. About Greek worship of Isis, not Egyptian.
+
+  - id: w3
+    work: vol-2
+    passage: "p. 217–218"
+    volume: gods-of-the-egyptians-2
+    pages: [313, 314]
+    topics: [worship]
+    says: >-
+      The worship of Isis spread from Egypt to western Europe. Priests of
+      Isis called Pastophori formed a college in Rome about 80 BC; her
+      temples were pulled down between 58 and 48 BC, but in 43 BC the
+      triumvirs built her temples again. Her chief temple in Rome stood in
+      the Campus Martius.
+    quotes:
+      - text: "A college of the servants of Isis, who were called Pastophori, was founded in Rome in the time of Sulla"
+        page: 313
+      - text: "the temples of the goddess were pulled down"
+        page: 313
+      - text: "The chief temple of Isis in Rome stood in the Campus Martius"
+        page: 314
+    names: [Isis, Serapis, Isis Campensis]
+    note: >-
+      About Rome, partly after A. Mau's book on Pompeii (1899); the
+      triumvirs' temples were for Isis and Serapis.
+
+  - id: w4
+    work: vol-2
+    passage: "p. 221"
+    volume: gods-of-the-egyptians-2
+    pages: [319]
+    topics: [worship]
+    says: >-
+      In some places in the south of Egypt, such as Philae, the worship of
+      Osiris and Isis held out until the beginning of the fifth century of
+      our era, with the support of the Nubians.
+    quotes:
+      - text: "the worship of Osiris and Isis maintained its own until the beginning of the fifth century of our era"
+        page: 319
+    names: [Osiris, Isis]
+
+  - id: w5
+    work: vol-2
+    passage: "p. 259"
+    volume: gods-of-the-egyptians-2
+    pages: [363]
+    topics: [worship, festivals, siblings]
+    says: >-
+      In late times two priestesses with garlands of ram's wool and
+      tambourines played Isis and Nephthys in the temple of Abydos on five
+      days in December and sang to Osiris. Each wore a fillet on her arm
+      with the name of her goddess.
+    quotes:
+      - text: "The goddesses were personified by two priestesses"
+        page: 363
+      - text: "a fillet inscribed \" to Isis,\""
+        page: 363
+      - text: "On five days during the month of December these women took their places in the temple of Abydos"
+        page: 363
+    names: [Isis, Nephthys, Osiris]
+    note: >-
+      The Festival Songs of Isis and Nephthys, a late text; Budge translates
+      specimens on pp. 259–260.
+
+silent: []

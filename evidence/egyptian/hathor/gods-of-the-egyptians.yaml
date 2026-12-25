@@ -1,0 +1,508 @@
+god: egyptian/hathor
+source: gods-of-the-egyptians
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/hathor --source
+      gods-of-the-egyptians --content text --count: 180 hits, a large part
+      of them on the pages read whole
+  - how: >-
+      Read whole: vol. 1 pp. 428–443 (her own section is pp. 428–438),
+      360–371, 416–427, 466–499; vol. 2 pp. 85–87, 113–175, 202–274
+  - how: >-
+      Every other sentence of the running text that has the name Hathor was
+      looked at in a list made by script; vol. 1 pp. 25, 93, 102, 107, 354
+      and vol. 2 pp. 101, 103, 290 are known from there
+  - how: >-
+      Not harvested: the destruction of mankind (vol. 1 pp. 363–366,
+      388–399; vol. 2 p. 93), which legends-of-the-gods has; passages from
+      the Book of the Dead, vol. 1 pp. 435–437 (book-of-the-dead)
+coverage: partial
+unread: >-
+  The hits in the lists of names of vol. 2 pp. 275–384 and in Plutarch's
+  text (vol. 2 pp. 186–194) were not read; the other pages were seen one
+  sentence at a time only.
+
+passages:
+  - id: n1
+    work: vol-1
+    passage: "p. 428"
+    volume: gods-of-the-egyptians-1
+    pages: [489]
+    topics: [names, domains]
+    says: >-
+      Het-Hert, the name of the goddess, means the house above, that is the
+      sky; another form, Het-Heru, means the house of Horus. She was the
+      house in which Horus the Sun-god lived, the part of the sky through
+      which he passes.
+    quotes:
+      - text: "the region of the sky or heaven"
+        page: 489
+      - text: "which means \" House of Horus,\""
+        page: 489
+      - text: "she was a personification of the house in which Horus the Sun-god dwelt"
+        page: 489
+    names: [Hathor, Het-Hert, Het-Heru, Horus]
+
+  - id: n2
+    work: vol-1
+    passage: "p. 428–429"
+    volume: gods-of-the-egyptians-1
+    pages: [489, 492]
+    topics: [domains]
+    says: >-
+      In the earliest times Hathor was only the part of the sky where Horus,
+      the oldest form of the Sun-god, was conceived and born, in the east;
+      later she came to stand for the whole sky.
+    quotes:
+      - text: "her domain was in the east of the sky ; but at length she came to represent the whole"
+        page: 489
+      - text: "no doubt, absorbed many of the attributes of predynastic goddesses"
+        page: 492
+    names: [Hathor, Horus]
+    note: >-
+      Budge's account of the change; he names no text. Here she is the place
+      of the birth of Horus.
+
+  - id: s1
+    work: vol-1
+    passage: "p. 428"
+    volume: gods-of-the-egyptians-1
+    pages: [489]
+    topics: [symbols, worship]
+    says: >-
+      Hathor is one of the oldest known deities of Egypt. She was worshipped
+      as a cow in very early times: a flint model of a cow's head and horns,
+      her sign, was found among flints of that age.
+    quotes:
+      - text: "Hathor is one of the oldest known deities of Egypt"
+        page: 489
+      - text: "under the form of a cow, she was worshipped in the early part of the archaic period"
+        page: 489
+    names: [Hathor]
+    note: >-
+      British Museum, No. 32,124 (note 1).
+
+  - id: c1
+    work: vol-1
+    passage: "p. 429"
+    volume: gods-of-the-egyptians-1
+    pages: [492]
+    topics: [consorts, myth, variant]
+    story: creation
+    says: >-
+      Hathor was the principal female counterpart of the Sun-god Ra. The
+      priests of Heliopolis made her the mother of the light, whose birth
+      was the first act of creation; then she produced Shu and Tefnut. A
+      very old tradition gives Temu as their begetter.
+    quotes:
+      - text: "of whom she was the principal female counterpart"
+        page: 492
+      - text: "mother of the light,\" the birth of which was the first act of creation"
+        page: 492
+      - text: "according to a very old tradition Temu was their begetter and producer"
+        page: 492
+    names: [Hathor, Ra, Shu, Tefnut, Temu]
+    note: >-
+      After Brugsch. Disagrees with the tradition that Temu alone produced
+      Shu and Tefnut.
+
+  - id: p1
+    work: vol-1
+    passage: "p. 435"
+    volume: gods-of-the-egyptians-1
+    pages: [500]
+    topics: [parents, consorts, birth, variant]
+    says: >-
+      Hathor was both the wife and the daughter of Ra. Nut brought her forth
+      as a child with black or blackish-red skin, who was given the name of
+      the last hour of the day.
+    quotes:
+      - text: "both the wife of Ra, and the daughter of Ra ; she herself was brought forth by the goddess Nut in the form of a black-skinned"
+        page: 500
+    names: [Hathor, Ra, Nut]
+    note: >-
+      After Brugsch, from an inscription on the twelfth hour of the day.
+      Wife and daughter of the same god.
+
+  - id: p2
+    work: vol-1
+    passage: "p. 431"
+    volume: gods-of-the-egyptians-1
+    pages: [494]
+    topics: [parents, children, domains, names]
+    says: >-
+      Hathor was the great mother of the world, the power of nature that
+      conceives, brings forth and rears all things. She was called mother of
+      her father and daughter of her son, and mother of every god and
+      goddess; heaven, earth and Underworld were under her rule.
+    quotes:
+      - text: "the great mother of the world"
+        page: 494
+      - text: "mother of her father, \" and the daughter of her son,\""
+        page: 494
+      - text: "she was the mother of every god and every goddess"
+        page: 494
+    names: [Hathor]
+
+  - id: p3
+    work: vol-1
+    passage: "p. 467"
+    volume: gods-of-the-egyptians-1
+    pages: [548]
+    topics: [children, consorts]
+    says: >-
+      The Egyptian texts call Heru-ur, Horus the Elder, the son of Ra and
+      Hathor.
+    quotes:
+      - text: "According to the Egyptian texts Heru-ur was the son of Ra and Hathor"
+        page: 548
+    names: [Heru-ur, Ra, Hathor]
+    note: >-
+      Horus the Elder; the Hathor of Qesqeset. A second son of hers is
+      Heru-sma-taui, worshipped at Dendera (pp. 472–473).
+
+  - id: p4
+    work: vol-1
+    passage: "p. 472–473"
+    volume: gods-of-the-egyptians-1
+    pages: [557, 560]
+    topics: [children, worship]
+    says: >-
+      Heru-sma-taui, Horus the uniter of the South and North, was said to be
+      the son of Hathor and was worshipped at Denderah.
+    quotes:
+      - text: "He is said to be the son of Hathor"
+        page: 557
+    names: [Heru-sma-taui, Hathor]
+    note: >-
+      The place stands in the sentences before, on pp. 472–473.
+
+  - id: a1
+    work: vol-1
+    passage: "p. 429"
+    volume: gods-of-the-egyptians-1
+    pages: [492]
+    topics: [appearance, symbols]
+    says: >-
+      As chieftainess of Thebes and mistress of Amentet, the land of the
+      dead in the west, Hathor is usually a woman with a pair of horns on
+      her head and the disk of the sun between them. At Dendera she also
+      appears as a lioness, or with the sistrum on her head.
+    quotes:
+      - text: "a woman who wears upon her head a pair of horns within which rests the solar disk"
+        page: 492
+      - text: "she appears m the form of a lioness"
+        page: 492
+    names: [Hathor]
+
+  - id: a2
+    work: vol-1
+    passage: "p. 430"
+    volume: gods-of-the-egyptians-1
+    pages: [493]
+    topics: [appearance, symbols, names]
+    says: >-
+      As lady of the southern sycamore she has the head of a cow; in the
+      turquoise land of Sinai she wears the crown of the north; as lady of
+      the Underworld she is a cow walking out of the mountain of the tombs,
+      or standing in a boat among papyrus plants.
+    quotes:
+      - text: "a cow walking out from the funeral mountain"
+        page: 493
+      - text: "a cow standing in a boat sur- rounded by papyrus plants"
+        page: 493
+    names: [Hathor]
+
+  - id: a3
+    work: vol-1
+    passage: "p. 430"
+    volume: gods-of-the-egyptians-1
+    pages: [493]
+    topics: [symbols, appearance]
+    says: >-
+      The cow of the Underworld wears a long collar, and on the back of her
+      neck the menat, a sign of joy and pleasure. Hathor is also shown as a
+      sphinx with the vulture head-dress, and is then called eye of Ra, lady
+      of heaven, mistress of all the gods.
+    quotes:
+      - text: "an emblem of joy and pleasure"
+        page: 493
+      - text: "she is represented as a sphinx, wearing on her head the vulture head-dress"
+        page: 493
+      - text: "heaven, mistress of all the gods"
+        page: 493
+    names: [Hathor, Ra]
+    note: >-
+      'Menat' is spoiled in the stored text ('Mendt').
+
+  - id: w1
+    work: vol-1
+    passage: "p. 431"
+    volume: gods-of-the-egyptians-1
+    pages: [494]
+    topics: [worship, other]
+    says: >-
+      Hathor was worshipped all over Egypt and had even more shrines than
+      Horus. She was honoured in the shrines of the local goddesses and was
+      made one with them.
+    quotes:
+      - text: "the worship of Hathor was also universal, and that her shrines were even more numerous than those of Horus"
+        page: 494
+      - text: "she always became the chief female counterpart of the head of the company or triad"
+        page: 494
+    names: [Hathor, Horus]
+    note: >-
+      The list of the goddesses on pp. 431–432, after Brugsch, is of late
+      date and spoiled in the stored text.
+
+  - id: w2
+    work: vol-1
+    passage: "p. 432"
+    volume: gods-of-the-egyptians-1
+    pages: [495]
+    topics: [worship, names]
+    says: >-
+      In late times at least Hathor stood for all the great goddesses of
+      Egypt, and shrines were built to her in most great cities.
+    quotes:
+      - text: "Hathor became the representative of all the great goddesses in Egypt, and that shrines in her honour were built in most great cities there"
+        page: 495
+    names: [Hathor]
+
+  - id: w3
+    work: vol-1
+    passage: "p. 102"
+    volume: gods-of-the-egyptians-1
+    pages: [129]
+    topics: [worship]
+    says: >-
+      Hathor was the goddess of five nomes, or districts, in Upper Egypt and
+      one in Lower Egypt.
+    quotes:
+      - text: "Hathor was worshipped in five nomes in Upper Egypt and one in Lower Egypt"
+        page: 129
+    names: [Hathor]
+
+  - id: w4
+    work: vol-2
+    passage: "p. 290"
+    volume: gods-of-the-egyptians-2
+    pages: [400]
+    topics: [worship]
+    says: >-
+      The turquoise mines of Sinai were worked for the kings of Egypt from
+      the Third Dynasty, and Hathor was specially worshipped in Sinai long
+      before the end of the Sixth.
+    quotes:
+      - text: "the goddess Hathor was especially worshipped in the Peninsula of Sinai long before the close of the Vlth Dynasty"
+        page: 400
+    names: [Hathor]
+
+  - id: g1
+    work: vol-1
+    passage: "p. 433–434"
+    volume: gods-of-the-egyptians-1
+    pages: [496, 497]
+    topics: [other, names, worship, appearance]
+    says: >-
+      From the many forms of Hathor seven were chosen. The Seven Hathors
+      worshipped at Dendera were those of Thebes, Heliopolis,
+      Aphroditopolis, Sinai, Momemphis, Herakleopolis and Keset. They are
+      shown as beautiful young women in close-fitting tunics with
+      tambourines in their hands.
+    quotes:
+      - text: "a selection of the Hathors was made, and that it usually contained seven"
+        page: 496
+      - text: "young and handsome women arrayed in close-fitting tunics"
+        page: 496
+      - text: "holding tambourines in their hands"
+        page: 497
+    names: [Hathor]
+    note: >-
+      Other lists name other places, and one text has twelve (p. 434).
+
+  - id: g2
+    work: vol-1
+    passage: "p. 434"
+    volume: gods-of-the-egyptians-1
+    pages: [497]
+    topics: [myth, domains, other]
+    story: tale-of-the-two-brothers
+    says: >-
+      In the Tale of the Two Brothers the Seven Hathors are prophets of
+      fate. They come to look at the wife whom Khnemu had made for Bata, the
+      younger brother, and say with one voice that the knife will kill her.
+    quotes:
+      - text: "the Seven Hathors acting the part of prophetic fairies"
+        page: 497
+      - text: "Her death will be caused by the knife"
+        page: 497
+    names: [Hathor, Khnemu, Bata]
+    note: >-
+      An ancient tale summarised by Budge; in none of our other books. New
+      story label: tale-of-the-two-brothers.
+
+  - id: d1
+    work: vol-1
+    passage: "p. 435"
+    volume: gods-of-the-egyptians-1
+    pages: [500]
+    topics: [domains, names]
+    says: >-
+      The Greeks took Hathor for their Aphrodite. She was the patron of
+      singers, dancers and merry-makers, of beautiful women and love, of
+      artists and their works, of the vine, wine and beer, of joy and
+      happiness.
+    quotes:
+      - text: "The Greeks identified Hathor with, their goddess Aphrodite"
+        page: 500
+      - text: "the patron goddess of all singers, dancers, and merry-makers of every kind, of beautiful women, and of love"
+        page: 500
+      - text: "the vine and wine, and ale and beer"
+        page: 500
+    names: [Hathor, Aphrodite]
+
+  - id: d2
+    work: vol-1
+    passage: "p. 435"
+    volume: gods-of-the-egyptians-1
+    pages: [500]
+    topics: [domains, festivals, symbols]
+    says: >-
+      Hathor was the star Sept, or Sothis, which rises just before the sun
+      on the first day of the Egyptian New Year, and so she was joined with
+      the rising of the Nile. When Ra had entered his boat she went with him
+      and sat on his forehead like a crown.
+    quotes:
+      - text: "She was identified astronomically with the star Sept"
+        page: 500
+      - text: "on the first day of the Egyptian New Year"
+        page: 500
+      - text: "took up her place like a crown upon his forehead"
+        page: 500
+    names: [Hathor, Sothis, Ra]
+    note: >-
+      After Brugsch and Lanzone.
+
+  - id: d3
+    work: vol-1
+    passage: "p. 437"
+    volume: gods-of-the-egyptians-1
+    pages: [504]
+    topics: [domains, other]
+    says: >-
+      Hathor as a cow received the dead when they entered the Underworld and
+      gave them new life and food from heaven. In Roman times the funeral
+      texts made the dead one with Hathor, as earlier they had been made one
+      with Osiris.
+    quotes:
+      - text: "It was Hathor in the form of a cow who received the dead when they entered the Underworld"
+        page: 504
+      - text: "the personality of the deceased is merged in that of the goddess"
+        page: 504
+    names: [Hathor, Osiris]
+    note: >-
+      Budge does not limit this to women.
+
+  - id: d4
+    work: vol-1
+    passage: "p. 437"
+    volume: gods-of-the-egyptians-1
+    pages: [504]
+    topics: [names, domains, other]
+    says: >-
+      A papyrus in the Louvre has the dead man's face covered with the
+      swathing of Hathor. She will open his eye so that he sees every day,
+      enlarge his place in Amentet and make his voice prevail over his
+      enemies.
+    quotes:
+      - text: "swathing of Hathor"
+        page: 504
+      - text: "she shall enlarge thy place in Amentet"
+        page: 504
+    names: [Hathor]
+    note: >-
+      An ancient text quoted from Maspero; in none of our other books.
+
+  - id: d5
+    work: vol-1
+    passage: "p. 437"
+    volume: gods-of-the-egyptians-1
+    pages: [504]
+    topics: [names, worship, other]
+    says: >-
+      In the temple of Der al-Medina, opposite Thebes, Hathor is called
+      Nubt, the Golden One, and is greeted as queen of the gods, the great
+      lady, loved by Ra in her seven forms.
+    quotes:
+      - text: "the \"Golden One,\""
+        page: 504
+      - text: "queen of the gods,\""
+        page: 504
+      - text: "the great lady, the beloved of Ra in [thy] seven forms"
+        page: 504
+    names: [Hathor, Nubt, Ra, Thoth]
+    note: >-
+      A Ptolemaic hymn, quoted by Budge; in none of our other books.
+
+  - id: d6
+    work: vol-2
+    passage: "p. 103"
+    volume: gods-of-the-egyptians-2
+    pages: [165]
+    topics: [symbols, domains, variant]
+    says: >-
+      The form in which Nut stands in a sycamore tree and pours water for
+      the souls of the dead is usually taken to be that of Hathor.
+    quotes:
+      - text: "the form which is usually identified as that of Hathor, that is as a woman standing in a sycamore tree and pouring out water from a vase"
+        page: 165
+    names: [Nut, Hathor]
+    note: >-
+      The page is about Nut: here the tree goddess is Nut, in the Book of
+      the Dead passages of vol. 1 p. 436 the sycamore is Hathor's.
+
+  - id: f1
+    work: vol-1
+    passage: "p. 107"
+    volume: gods-of-the-egyptians-1
+    pages: [134]
+    topics: [other]
+    says: >-
+      The Pyramid Texts and later texts know groups called Souls. The Souls
+      of the West were Tem, Sebek, lord of the Mountain of Sunrise, and
+      Hathor, lady of the evening.
+    quotes:
+      - text: "Souls of the West were Tem, and Sebek, the lord of the Mountain of Sunrise, and Hathor, the lady of the Evening"
+        page: 134
+    names: [Tem, Sebek, Hathor]
+    note: >-
+      Budge refers to chapter 108 of the Book of the Dead.
+
+  - id: m1
+    work: vol-1
+    passage: "p. 365"
+    volume: gods-of-the-egyptians-1
+    pages: [408]
+    topics: [myth, variant]
+    story: destruction-of-mankind
+    says: >-
+      In the legend of the destruction of mankind Ra sends his Eye down in
+      the form of Hathor to kill the people; the goddess who then wades in
+      their blood is called Sekhet.
+    quotes:
+      - text: "descendeth in the form of Hathor"
+        page: 408
+      - text: "it came to pass that Sekhet waded about in the"
+        page: 408
+    names: [Hathor, Sekhet, Ra]
+    note: >-
+      One goddess with two names in the same legend. The full text is in
+      legends-of-the-gods; this entry only records the names.
+
+silent:
+  - topic: siblings
+    how: >-
+      Nothing on the pages read or in the sentences seen.

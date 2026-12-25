@@ -1,0 +1,257 @@
+god: egyptian/ptah
+source: herodotus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/ptah --source herodotus --content
+      text: 18 hits (18 sure, 0 to read), all read in context.
+  - how: >-
+      Book 2 was read whole (herodotus-1, scan pages 129–215), without
+      Macaulay's notes. The summaries printed in the margin stand in the
+      stored text; they are not the words of Herodotus and are not quoted.
+  - how: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source. The passages are kept
+      because they are plainly about the god of the great temple at Memphis.
+  - how: >-
+      Not kept: bare mentions of the temple or its priest as landmarks
+      (2.112, 2.142, 2.147).
+coverage: full
+unread: ""
+
+passages:
+  - id: c3
+    passage: "2.3"
+    volume: herodotus-1
+    pages: [130]
+    topics: [worship]
+    says: >-
+      Hephaistos has priests at Memphis, and Herodotus heard much of his
+      account of Egypt from them.
+    quotes:
+      - text: "priests of that Hephaistos who dwells at Memphis"
+        page: 130
+      - text: "when I had speech with the priests of"
+        page: 130
+    names: [Hephaistos, Memphis]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source.
+
+  - id: c99
+    passage: "2.99"
+    volume: herodotus-1
+    pages: [172, 173]
+    topics: [worship]
+    says: >-
+      Min, the first king of Egypt, founded Memphis and set up in it the
+      great temple of Hephaistos.
+    quotes:
+      - text: "secondly he established in the city the temple of Hephaistos a great work and most worthy of mention"
+        page: 173
+    names: [Hephaistos, Memphis, Min]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source.
+
+  - id: c101
+    passage: "2.101"
+    volume: herodotus-1
+    pages: [173]
+    topics: [worship]
+    says: >-
+      King Moiris left as his memorial the gateway of the temple of
+      Hephaistos that faces the north wind.
+    quotes:
+      - text: "as a memorial of himself the gateway of the temple"
+        page: 173
+      - text: "Hephaistos which is turned towards the North Wind"
+        page: 173
+    names: [Hephaistos, Moiris]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source.
+
+  - id: c108
+    passage: "2.108–110"
+    volume: herodotus-1
+    pages: [176, 177]
+    topics: [worship]
+    says: >-
+      King Sesostris made his captives draw huge stones to the temple of
+      Hephaistos. In front of it he set up two stone statues of himself and
+      his wife, thirty cubits high, and four of his sons, twenty cubits
+      each. Long afterwards the priest of Hephaistos would not let Dareios
+      the Persian set his own statue before them, because Dareios had not
+      done such deeds.
+    quotes:
+      - text: "were brought to the temple of Hephaistos, being of very great size"
+        page: 176
+      - text: "Hephaistos two stone statues of thirty cubits each"
+        page: 177
+      - text: "the priest of Hephaistos refused to permit Dareios the Persian to set up a statue of himself in front of them"
+        page: 177
+    names: [Hephaistos, Sesostris, Dareios]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source.
+
+  - id: c121
+    passage: "2.121"
+    volume: herodotus-1
+    pages: [183]
+    topics: [worship]
+    says: >-
+      King Rhampsinitos left the gateway of the temple of Hephaistos that
+      faces the west. Before it he set two statues twenty-five cubits high.
+      The Egyptians call the northern one Summer and bring it offerings, and
+      the southern one Winter and do the opposite.
+    quotes:
+      - text: "gateway to the temple of Hephaistos which is"
+        page: 183
+      - text: "is called by the Egyptians Summer and the one on the South side Winter"
+        page: 183
+    names: [Hephaistos, Rhampsinitos]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source.
+
+  - id: c136
+    passage: "2.136"
+    volume: herodotus-1
+    pages: [193]
+    topics: [worship]
+    says: >-
+      King Asychis made for Hephaistos the gateway towards the sunrise, by
+      far the most beautiful and the largest of all.
+    quotes:
+      - text: "Asychis became king of Egypt, and he made for Hephaistos"
+        page: 193
+      - text: "the most beautiful and the largest of the gate"
+        page: 193
+    names: [Hephaistos, Asychis]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source.
+
+  - id: c141
+    passage: "2.141"
+    volume: herodotus-1
+    pages: [195, 196]
+    topics: [myth, worship]
+    story: sethos-and-the-mice
+    says: >-
+      Sethos, the priest of Hephaistos, became king and slighted the
+      warriors. When Sanacharib, king of the Arabians and Assyrians, marched
+      on Egypt, they refused to fight. The priest wept before the image of
+      the god and fell asleep. In a dream the god stood by him and promised
+      to send helpers. He went out to Pelusion with shopkeepers and
+      craftsmen. At night field-mice came upon the enemy and ate their
+      quivers, bows and shield-handles, and the next day the enemy fled. The
+      king's statue stands in the temple with a mouse in its hand and the
+      words: let him who looks upon me learn to fear the gods.
+    quotes:
+      - text: "the priest, being driven into a strait, entered into the sanctuary"
+        page: 196
+      - text: "that the god came and stood by him and"
+        page: 196
+      - text: "there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows"
+        page: 196
+      - text: "this king stands in the temple of Hephaistos in stone, holding upon his hand a mouse"
+        page: 196
+    names: [Hephaistos, Sethos, Sanacharib]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source. "The god" is the god whose
+      priest Sethos is.
+
+  - id: c151
+    passage: "2.151"
+    volume: herodotus-1
+    pages: [201, 202]
+    topics: [worship, festivals]
+    says: >-
+      The twelve kings who ruled Egypt together sacrificed in the temple of
+      Hephaistos and poured libations on the last day of the feast. An
+      oracle had said that whoever poured from a bronze cup there would be
+      king of all Egypt. One cup was missing, and Psammetichos used his
+      bronze helmet.
+    quotes:
+      - text: "temple of Hephaistos they were about to make"
+        page: 201
+      - text: "libation on the last day of the feast"
+        page: 201
+      - text: "having held it out to receive the wine he proceeded to make libation"
+        page: 202
+    names: [Hephaistos, Psammetichos]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source. The oracle is told in
+      2.147. The feast has no name.
+
+  - id: c153
+    passage: "2.153"
+    volume: herodotus-1
+    pages: [203]
+    topics: [worship]
+    says: >-
+      King Psammetichos made for Hephaistos at Memphis the gateway that
+      faces the south wind, and opposite it a court where Apis is kept when
+      he appears.
+    quotes:
+      - text: "made for Hephaistos that gateway of the temple at Memphis which is turned towards the South Wind; and he built a court for Apis"
+        page: 203
+    names: [Hephaistos, Memphis, Apis, Psammetichos]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source. The book does not say how
+      Apis belongs to the god; it says that Apis is Epaphos in Greek.
+
+  - id: c176
+    passage: "2.176"
+    volume: herodotus-1
+    pages: [213]
+    topics: [worship]
+    says: >-
+      King Amasis dedicated at Memphis the colossal statue that lies on its
+      back before the temple of Hephaistos. It is seventy-five feet long.
+    quotes:
+      - text: "the colossal statue which lies on its back in front of"
+        page: 213
+      - text: "the temple of Hephaistos, whose length is five -and -seventy feet"
+        page: 213
+    names: [Hephaistos, Amasis, Memphis]
+    note: >-
+      The book says Hephaistos and never gives the Egyptian name of this
+      god: that he is Ptah needs another source.
+
+silent:
+  - topic: names
+    how: >-
+      No Egyptian name and no equation is given.
+  - topic: domains
+    how: >-
+      What he is god of is not said.
+  - topic: symbols
+    how: >-
+      The mouse in the hand of the statue (2.141) belongs to the king, not
+      to the god.
+  - topic: appearance
+    how: >-
+      His image is mentioned (2.141), not described.
+  - topic: parents
+    how: >-
+      Nothing is said.
+  - topic: siblings
+    how: >-
+      Nothing is said.
+  - topic: consorts
+    how: >-
+      Nothing is said.
+  - topic: children
+    how: >-
+      Nothing is said.
+  - topic: birth
+    how: >-
+      Nothing is said.

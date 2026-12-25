@@ -1,0 +1,241 @@
+god: egyptian/thoth
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/thoth --source diodorus --content
+      text: 13 hits (13 sure, 0 to read), all read in context.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+  - how: >-
+      The book calls him Hermes and Mercury; Booth's footnote on printed p.
+      50 says that they are the same. The book does not say that he is
+      Thoth: that needs another source.
+  - how: >-
+      The ibis is honoured (printed p. 87), but no god is named with it.
+  - how: >-
+      Not kept: Mercury as conductor of souls (printed p. 95), the Greek
+      god, whose office Orpheus is said to have taken from the funeral of
+      Apis.
+coverage: full
+unread: ""
+
+passages:
+  - id: p21
+    passage: "1 p. 21"
+    volume: diodorus-1
+    pages: [24]
+    topics: [other]
+    says: >-
+      Mercury is among the ancient gods who built cities in Egypt, and he
+      was the last named of the gods who reigned there as kings.
+    quotes:
+      - text: "many cities built by the antient gods, as by Jupiter^ Sol, Mercury"
+        page: 24
+      - text: "Mercury, reigned in Egypt"
+        page: 24
+    names: [Mercury]
+    note: >-
+      The book does not say that he is Thoth: that needs another source.
+
+  - id: p23a
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [domains]
+    says: >-
+      Hermes, a god of quick invention, first taught men to speak clearly
+      and gave names to many things. He found out letters, set up the
+      worship of the gods, first observed the movements of the stars, and
+      invented music, wrestling, arithmetic and the carving of statues.
+    quotes:
+      - text: "was the first (as they report) that taught how to speak distinctly and articulately, and gave names to many things that had none before"
+        page: 26
+      - text: "letters, and instituted the worship of the gods; and was the first that observed the motion of the stars, and invented music"
+        page: 26
+      - text: "invented arithmetic"
+        page: 26
+    names: [Hermes]
+    note: >-
+      The book does not say that he is Thoth: that needs another source.
+
+  - id: p23b
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [symbols, domains]
+    says: >-
+      He first made the harp, with three strings like the three seasons of
+      the year: the high one for summer, the low one for winter, the middle
+      one for spring.
+    quotes:
+      - text: "He first found out the harp vrith three strings, in resemblance of the three seasons of the year"
+        page: 26
+    names: [Hermes]
+    note: >-
+      "He" is Hermes, the subject of the paragraph. The book does not say
+      that he is Thoth: that needs another source.
+
+  - id: p23c
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [names]
+    says: >-
+      He was the first who taught the Greeks eloquence. For this he is
+      called Hermes, which means a speaker or interpreter.
+    quotes:
+      - text: "He was the first that taught the Greeks eloquence; thence he is called Hermes, a speaker or interpreter"
+        page: 26
+    names: [Hermes]
+    note: >-
+      An explanation from Greek. The book does not say that he is Thoth:
+      that needs another source.
+
+  - id: p23d
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [domains, myth]
+    story: reign-of-osiris
+    says: >-
+      He was the sacred scribe of Osiris, who honoured him above all others,
+      told him all his secrets and followed his advice in everything.
+    quotes:
+      - text: "Above all others he most honoured Hermes"
+        page: 26
+      - text: "Osiris's sacred scribe, to whom he communicated all his secrets, and was chiefly steered by his advice in every thing"
+        page: 26
+    names: [Hermes, Osiris]
+    note: >-
+      The book does not say that he is Thoth: that needs another source.
+
+  - id: p23e
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [domains, symbols, variant]
+    says: >-
+      He, and not Minerva as the Greeks say, found out the use of the
+      olive-tree for making oil.
+    quotes:
+      - text: "He (not Minerva, as the Greeks affirm) found out the use of the olive-tree"
+        page: 26
+    names: [Hermes, Minerva]
+    note: >-
+      The passage itself names the other view, that of the Greeks. The book
+      does not say that he is Thoth: that needs another source.
+
+  - id: p24
+    passage: "1 p. 24"
+    volume: diodorus-1
+    pages: [27]
+    topics: [domains, myth]
+    story: reign-of-osiris
+    says: >-
+      When Osiris left on his march, he gave Isis Mercury as her chief
+      counsellor, because he surpassed all others in wisdom.
+    quotes:
+      - text: "he joined with her Mercury, as her chief counsellor of state, because he far excelled all others in wisdom and prudence"
+        page: 27
+    names: [Mercury, Isis]
+    note: >-
+      "He joined" speaks of Osiris. The book does not say that he is Thoth:
+      that needs another source.
+
+  - id: p27
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      After the death of Osiris Isis and Mercury held his funeral with
+      sacrifices and divine honours and set up many sacred rites.
+    quotes:
+      - text: "After his death, Isis and Mercury celebrated his funeral with sacrifices and other divine honours"
+        page: 30
+    names: [Mercury, Isis]
+    note: >-
+      The book does not say that he is Thoth: that needs another source.
+
+  - id: p33
+    passage: "1 p. 33"
+    volume: diodorus-1
+    pages: [36]
+    topics: [other]
+    says: >-
+      In the inscription on her pillar at Nysa Isis calls herself the
+      scholar of Mercury.
+    quotes:
+      - text: "the scholar of Mercury"
+        page: 36
+    names: [Mercury, Isis]
+    note: >-
+      Isis speaks. The book does not say that he is Thoth: that needs
+      another source.
+
+  - id: p50
+    passage: "1 p. 50"
+    volume: diodorus-1
+    pages: [53]
+    topics: [domains]
+    says: >-
+      The Egyptian priests make Hermes the inventor of all arts and
+      sciences, though they say that their kings found out what is needed
+      for life.
+    quotes:
+      - text: "the priests indeed do make Hermes* the inventor of all arts and sciences"
+        page: 53
+    names: [Hermes]
+    note: >-
+      The star is Booth's sign for the footnote "Mercury". The book does not
+      say that he is Thoth: that needs another source.
+
+  - id: p93
+    passage: "1 p. 93"
+    volume: diodorus-1
+    pages: [95]
+    topics: [domains]
+    says: >-
+      The first man who gave the Egyptians written laws claimed that he had
+      received them from Mercury.
+    quotes:
+      - text: "written laws, feigning tliat he received them from Mercury"
+        page: 95
+    names: [Mercury]
+    note: >-
+      Diodorus calls this a useful pretence, like that of Minos and
+      Lycurgus. The name of the lawgiver is misread in the stored text
+      ("M^$xis>"). The book does not say that he is Thoth: that needs
+      another source.
+
+silent:
+  - topic: appearance
+    how: >-
+      He is not described.
+  - topic: festivals
+    how: >-
+      None is named.
+  - topic: worship
+    how: >-
+      No temple or rite of his is named.
+  - topic: parents
+    how: >-
+      Nothing is said.
+  - topic: siblings
+    how: >-
+      Nothing is said.
+  - topic: consorts
+    how: >-
+      Nothing is said.
+  - topic: children
+    how: >-
+      Nothing is said.
+  - topic: birth
+    how: >-
+      Nothing is said.

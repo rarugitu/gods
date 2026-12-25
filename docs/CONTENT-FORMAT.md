@@ -339,7 +339,7 @@ The site marks "our translation" once per statement, as the PRD words it. The re
 | Case | Written as |
 |---|---|
 | The page prints the words of the edition, in the edition's language | `shown: { en: {} }`. Give `text` when the printed words differ from the stored ones: a recognition error corrected against the page image, which wins |
-| A Polish page prints a listed Polish translation of 1800–1873 | The citation's `text` is **as printed** (the quote check compares it with the library). `shown.pl.text` is the same passage **in modern spelling, with changed names in square brackets**: this is what the page prints |
+| A Polish page prints a listed Polish translation of 1800–1924 | The citation's `text` is **as printed** (the quote check compares it with the library). `shown.pl.text` is the same passage **in modern spelling, with changed names in square brackets**: this is what the page prints |
 | A page prints our own translation, because no listed translation in its language exists | `shown.<lang>: { text: …, ours: true }` |
 
 ```yaml

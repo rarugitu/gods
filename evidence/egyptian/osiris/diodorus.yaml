@@ -1,0 +1,989 @@
+god: egyptian/osiris
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/osiris --source diodorus --content
+      text: 93 hits (76 sure, 17 to read), all read in context.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+  - how: >-
+      The page images of printed pages 22, 31 and 88 were looked at for the
+      names in the quotes from them.
+  - how: >-
+      Not kept: Bacchus and his rites as the Greeks have them (printed pp.
+      95 and 96, except the comparison on p. 95), and the summaries at the
+      head of Booth's chapters.
+coverage: full
+unread: ""
+
+passages:
+  - id: p19a
+    passage: "1 p. 19"
+    volume: diodorus-1
+    pages: [22]
+    topics: [names, domains]
+    says: >-
+      The first men in Egypt, marvelling at the heavens, took the sun and
+      the moon for the two chief, eternal gods. They called the sun Osiris
+      and the moon Isis.
+    quotes:
+      - text: "supposed there were two chief gods that were eternal, that is to say, the sun and the moon, the first of which they called Osiris, and the other Isis"
+        page: 22
+    names: [Osiris, Isis]
+    note: >-
+      The same book tells of Osiris as an early king who became a god
+      (printed pp. 22–27).
+
+  - id: p19b
+    passage: "1 p. 19"
+    volume: diodorus-1
+    pages: [22]
+    topics: [names]
+    says: >-
+      Osiris means in the Greek language a thing with many eyes. That suits
+      the sun, whose rays reach everywhere, as if it viewed the whole land
+      and sea with so many eyes.
+    quotes:
+      - text: "Osiris, in the Greek language, signifies a thing with many eyes"
+        page: 22
+      - text: "sun, darting his rays into every corner"
+        page: 22
+    names: [Osiris]
+    note: >-
+      An explanation of the book, from Greek.
+
+  - id: p19c
+    passage: "1 p. 19"
+    volume: diodorus-1
+    pages: [22]
+    topics: [names, appearance]
+    says: >-
+      Some ancient Greek writers of myths call Osiris Dionysius and surname
+      him Sirius. Some show him clothed in the spotted skin of a fawn, for
+      the many stars around him.
+    quotes:
+      - text: "mythologists call' Osiris ^Dionysius, and surname him Sirius"
+        page: 22
+      - text: "clothed with the spotted skin of a fawn, (called Nebris), from the variety of stars that surround him"
+        page: 22
+    names: [Osiris, Dionysius, Sirius]
+    note: >-
+      What Greek poets say (Eumolpus and Orpheus are quoted), not the
+      Egyptians.
+
+  - id: p20
+    passage: "1 p. 20"
+    volume: diodorus-1
+    pages: [23]
+    topics: [domains]
+    says: >-
+      Osiris and Isis, the sun and the moon, govern the whole world and
+      divide the year into spring, summer and winter. All things are brought
+      forth and nourished by them. The one is hot and active, the other
+      moist and cold.
+    quotes:
+      - text: "They hold that these gods govern the whole world"
+        page: 23
+      - text: "divide the year into three parts, (that is to say, spring, summer, and winter)"
+        page: 23
+      - text: "every particular being in the universe is perfected and completed by the sun and moon"
+        page: 23
+    names: [sun, moon]
+    note: >-
+      The names stand on printed p. 19: the sun "they called Osiris, and the
+      other Isis".
+
+  - id: p22a
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [parents, siblings, variant]
+    says: >-
+      Saturn married his sister Rhea and begot Osiris and Isis. Others say
+      that the parents were Jupiter and Juno, who ruled over all the world.
+    quotes:
+      - text: "begat of her Osiris andlsis; but others say» Jupiter and Juno"
+        page: 25
+    names: [Osiris, Isis, Saturn, Rhea, Jupiter, Juno]
+    note: >-
+      The two accounts stand side by side. Jupiter: also printed pp. 22
+      (five gods) and 23 (his parents, his father whom they call Ammon).
+      Saturn: also the inscription on p. 33. The page image reads "Osiris
+      and Isis; but others say, Jupiter and Juno".
+
+  - id: p22b
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [birth, siblings, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Of Jupiter and Juno five gods were born, one on each of the five days
+      which the Egyptians add to the year: Osiris, Isis, Typhon, Apollo and
+      Venus.
+    quotes:
+      - text: "bora five gods^ one npon every day of the five Egyptian intercahury dayaf. The names of diese gods are Osiris^ Isisj Typhon^ Apollo^ and Venus."
+        page: 25
+    names: [Osiris, Isis, Typhon, Apollo, Venus, Jupiter, Juno]
+    note: >-
+      The page image reads "were born five gods, one upon every day of the
+      five Egyptian intercalary days". The book does not say which god was
+      born on which day.
+
+  - id: p22c
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [names]
+    says: >-
+      Osiris was interpreted as Bacchus, and Isis as Ceres.
+    quotes:
+      - text: "That Osiris was interpieted Bacehosy and Isis pkinly Ceres."
+        page: 25
+    names: [Osiris, Bacchus, Isis, Ceres]
+    note: >-
+      The page image reads "That Osiris was interpreted Bacchus, and Isis
+      plainly Ceres".
+
+  - id: p22d
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [consorts, myth]
+    story: reign-of-osiris
+    says: >-
+      Osiris married Isis, and after he became king he did much for the
+      common good of mankind.
+    quotes:
+      - text: "That Osiris married Isis^ and after he came to the kingdom^ did mach^ and performed many things"
+        page: 25
+    names: [Osiris, Isis]
+
+  - id: p22e
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [domains, myth]
+    story: reign-of-osiris
+    says: >-
+      He was the first who forbade men to eat one another. Isis found out
+      how to make bread of wheat and barley, and Osiris taught men how to
+      till the ground.
+    quotes:
+      - text: "he was th^ first that forbade men eating one another"
+        page: 25
+      - text: "Osiris teaching the way and manner of tillage^ and well management of the fruits"
+        page: 25
+    names: [Osiris, Isis]
+    note: >-
+      "He" is Osiris: "That Osiris married Isis", the sentence before.
+
+  - id: p22f
+    passage: "1 p. 22–23"
+    volume: diodorus-1
+    pages: [25, 26]
+    topics: [myth, variant]
+    story: reign-of-osiris
+    says: >-
+      Osiris built Thebes in Egypt, with a hundred gates, and called it
+      after his mother's name. Later it was called Diospolis and Thebes.
+      Historians and priests doubt who founded it: some say it was built
+      many years later by a king.
+    quotes:
+      - text: "called it after his mother's name: but in following tiases, it was called Diospolis, and Thebes"
+        page: 25
+      - text: "say that it was not built by Osiris, but many years after"
+        page: 25
+    names: [Osiris, Thebes, Diospolis]
+    note: >-
+      Disagrees with printed p. 51, where king Busiris, the last of eight
+      descendants of an older Busiris, builds the city "the Greeks" call
+      Thebes. The mother's name is not printed as such; the parents are
+      Jupiter and Juno here (p. 23).
+
+  - id: p23a
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [parents, myth, worship]
+    story: reign-of-osiris
+    says: >-
+      Osiris built two temples and dedicated them to his parents, Jupiter
+      and Juno. He set up two golden altars, the greater to the great god
+      Jupiter, the other to his father Jupiter, who had reigned there before
+      him and whom they call Ammon. He raised golden altars to other gods
+      too, set up their rites and appointed priests.
+    quotes:
+      - text: "dedicated them to his parents, Jupiter and Juno"
+        page: 26
+      - text: "who bad formerly reigned there^ whom they call Ammon"
+        page: 26
+      - text: "erected golden altars to odier gods^"
+        page: 26
+    names: [Jupiter, Juno, Ammon]
+    note: >-
+      "He" is Osiris: "it was not built by Osiris", printed p. 22, foot; "In
+      the time of Osiris and Isis", p. 23.
+
+  - id: p23b
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [names, parents, birth]
+    says: >-
+      Osiris was given to husbandry. He was the son of Jupiter and was
+      brought up in Nysa, a town of Arabia the happy near Egypt. From his
+      father and the place of his upbringing the Greeks call him Dionysius.
+    quotes:
+      - text: "Osiris was much given to husbandry, that he vras the son of Jupiter, brought op in Nysa, a town of Arabia the happy, near to Egypt"
+        page: 26
+      - text: "from his father, and the place of his education"
+        page: 26
+    names: [Osiris, Jupiter, Nysa, Dionysius]
+    note: >-
+      The stored text has "called by the GredksDionysius" between the two
+      quotes. For the father see p22a.
+
+  - id: p23c
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [domains, symbols, myth]
+    story: reign-of-osiris
+    says: >-
+      Near Nysa Osiris found out the use of the vine. He was the first who
+      planted it and drank wine, and he taught others to plant it, to gather
+      the grapes and to keep the wine.
+    quotes:
+      - text: "he found out the use of the vine, and there planting it, was the first that drank wine; and taught others how to plant it and use it"
+        page: 26
+    names: [Nysa]
+    note: >-
+      "He" is Osiris, "brought up in Nysa", a few lines before.
+
+  - id: p23d
+    passage: "1 p. 23"
+    volume: diodorus-1
+    pages: [26]
+    topics: [other, myth]
+    story: reign-of-osiris
+    says: >-
+      Above all others Osiris honoured Hermes, who was his sacred scribe. He
+      told him all his secrets and followed his advice in everything. In the
+      time of Osiris and Isis skilful craftsmen were held in great esteem.
+    quotes:
+      - text: "Above all others he most honoured Hermes"
+        page: 26
+      - text: "Osiris's sacred scribe, to whom he communicated all his secrets"
+        page: 26
+    names: [Osiris, Hermes]
+
+  - id: p23e
+    passage: "1 p. 23–24"
+    volume: diodorus-1
+    pages: [26, 27]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      Ambitious of glory, Osiris raised a great army to go through all the
+      inhabited world and teach men to plant vines and to sow wheat and
+      barley. He hoped that if he led men out of their beast-like life he
+      would win immortal praise.
+    quotes:
+      - text: "Osiris being a prince of a public spirit, and very ambitious of glory, raised a great army"
+        page: 26
+      - text: "to teach men how to plant vinesi and to sow wheat and barley"
+        page: 27
+      - text: "raise a foundation amongst all mankind, for his immortal praise"
+        page: 27
+    names: [Osiris]
+
+  - id: p24a
+    passage: "1 p. 24"
+    volume: diodorus-1
+    pages: [27]
+    topics: [consorts, myth]
+    story: reign-of-osiris
+    says: >-
+      Before he left he gave the government of the whole kingdom to his wife
+      Isis, with Mercury as her chief counsellor. Hercules, his near
+      kinsman, he left as general of his forces, Busiris over the coasts
+      near Phoenicia, and Anteus over Ethiopia and Libya.
+    quotes:
+      - text: "committed the government of bis whole kingdom to his wife Isis, he joined with her Mercury, as her chief counsellor of state"
+        page: 27
+      - text: "Hercules, his near kinsman, he left general of all his forces"
+        page: 27
+    names: [Isis, Mercury, Hercules, Busiris, Anteus]
+    note: >-
+      "He" is Osiris: "Osiris being a prince of a public spirit", printed p.
+      23, foot.
+
+  - id: p24b
+    passage: "1 p. 24"
+    volume: diodorus-1
+    pages: [27]
+    topics: [symbols]
+    says: >-
+      The finding of the ivy is ascribed to Osiris, and the plant is
+      dedicated to him, as the Greeks dedicate it to Bacchus. In the
+      Egyptian tongue ivy is called Osiris's plant. In sacrifices they
+      prefer it to the vine, because it stays green.
+    quotes:
+      - text: "To Osiris they attribute the finding out of the ivy-tree, and dedicate it to him, as the Greeks do to Bacchus"
+        page: 27
+      - text: "in the Egyptian tongue, they call Ivy, Osiris's plant"
+        page: 27
+    names: [Osiris, Bacchus]
+
+  - id: p24c
+    passage: "1 p. 24"
+    volume: diodorus-1
+    pages: [27]
+    topics: [siblings, children, myth]
+    story: reign-of-osiris
+    says: >-
+      With Osiris marched his brother, whom the Greeks call Apollo, and two
+      of his sons: Anubis, covered with the skin of a dog, and Macedo, with
+      the skin of a wolf. Pan went with them, and men skilled in husbandry:
+      Maro for the vines and Triptolemus for corn.
+    quotes:
+      - text: "liis brother, whom the Greeks called Apollo"
+        page: 27
+      - text: "two of his sons accompanied their father Osiris"
+        page: 27
+      - text: "one called Anubis^ and the other Macedo, both valiant men"
+        page: 27
+      - text: "Maro in the planting of vines, and Triptolemus in sowing of corn"
+        page: 27
+    names: [Osiris, Apollo, Anubis, Macedo, Pan, Maro, Triptolemus]
+
+  - id: p25a
+    passage: "1 p. 25"
+    volume: diodorus-1
+    pages: [28]
+    topics: [myth, worship]
+    story: reign-of-osiris
+    says: >-
+      Osiris vowed to the gods to let his hair grow until he came back to
+      Egypt. For that reason Egyptians who travel abroad let their hair grow
+      until they return home.
+    quotes:
+      - text: "Osiris having vowed to the gods to let his hair grow till lie returned into Egypt"
+        page: 28
+      - text: "those that travel abroad, suffer their hair to grow, till they return home"
+        page: 28
+    names: [Osiris]
+
+  - id: p25b
+    passage: "1 p. 25"
+    volume: diodorus-1
+    pages: [28]
+    topics: [domains, myth]
+    story: reign-of-osiris
+    says: >-
+      Osiris loved mirth, music and dancing. He had musicians with him,
+      among them nine maidens skilled in singing, whom the Greeks call
+      Muses, with Apollo at their head. In Ethiopia satyrs were brought to
+      him and joined the army.
+    quotes:
+      - text: "a man given to mirth and jollity, and tooK great pleasure in music and dancing"
+        page: 28
+      - text: "nine were virgins, most excellent singers"
+        page: 28
+      - text: "a company of satyrs were presented to him"
+        page: 28
+    names: [Osiris, Muses, Apollo, satyrs]
+
+  - id: p25c
+    passage: "1 p. 25"
+    volume: diodorus-1
+    pages: [28]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      Osiris did not come to fight battles. Every country received him as a
+      god for his merits. In Ethiopia he taught the people husbandry, built
+      cities and left governors and collectors of tribute.
+    quotes:
+      - text: "Osiris was not for war"
+        page: 28
+      - text: "the inhabitants in husbandry, and tillage of the ground, and built several stately cities among them"
+        page: 28
+    names: [Osiris]
+    note: >-
+      Printed p. 26 tells that he killed king Lycurgus in Thrace, who
+      opposed him.
+
+  - id: p26a
+    passage: "1 p. 26"
+    volume: diodorus-1
+    pages: [29]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      At the borders of Ethiopia he raised high banks on both sides of the
+      Nile and made flood-gates, so that the river should water the land and
+      not drown it.
+    quotes:
+      - text: "Osiris being come to the borders of Ethiopia, raised high banks on either side of the river"
+        page: 29
+      - text: "made flood-gates to let in the water by degrees"
+        page: 29
+    names: [Osiris]
+
+  - id: p26b
+    passage: "1 p. 26"
+    volume: diodorus-1
+    pages: [29]
+    topics: [symbols, myth]
+    story: reign-of-osiris
+    says: >-
+      He marched through Arabia as far as India and built many cities there,
+      one of which he named Nysa after the place where he was brought up.
+      There he planted ivy. He left so many marks of himself that the
+      Indians believe the god was born in India. He hunted elephants and set
+      up statues of himself everywhere.
+    quotes:
+      - text: "built likewise many cities in India, one of which he called Nysa"
+        page: 29
+      - text: "At this Nysa in India, he planted ivy"
+        page: 29
+      - text: "addicted himself much to hunting of elephants"
+        page: 29
+    names: [Nysa]
+    note: >-
+      "He" is Osiris: "Osiris being come to the borders of Ethiopia", the
+      paragraph before.
+
+  - id: p26c
+    passage: "1 p. 26"
+    volume: diodorus-1
+    pages: [29]
+    topics: [children, myth]
+    story: reign-of-osiris
+    says: >-
+      He led his army over the Hellespont into Europe. In Thrace he killed
+      Lycurgus, king of the barbarians, who opposed him. He set Maro to care
+      for the planters there, made his son Macedo king of Macedonia, and
+      gave Triptolemus the tillage of Attica.
+    quotes:
+      - text: "transported his army through the Hellespont into Europe"
+        page: 29
+      - text: "he killed Lycurgus, king of the barbarians"
+        page: 29
+      - text: "Macedo, his son, he made king of Macedonia"
+        page: 29
+      - text: "To Triptolemus he appointed the culture and tillage"
+        page: 29
+    names: [Lycurgus, Maro, Macedo, Triptolemus]
+    note: >-
+      The sentence after names him: "To conclude, Osiris having travelled
+      through the whole world".
+
+  - id: p26d
+    passage: "1 p. 26–27"
+    volume: diodorus-1
+    pages: [29, 30]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      Osiris travelled through the whole world and did good to all mankind
+      by finding fit food. Where vines would not grow he taught men to make
+      a drink of barley. He came back to Egypt with the most precious things
+      of every place, and by the consent of all men he won immortality and
+      honour equal to the gods.
+    quotes:
+      - text: "Osiris having travelled through the whole world, by finding out food fit and convenient for man's body, was a benefactor to all mankind"
+        page: 29
+      - text: "make drink of barley"
+        page: 29
+      - text: "gained the reward of immortality and honour equal to the heavenly deities"
+        page: 30
+    names: [Osiris]
+
+  - id: p27a
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [worship, myth]
+    story: dismemberment-of-osiris
+    says: >-
+      After his death Isis and Mercury held his funeral with sacrifices and
+      divine honours, as for one of the gods, and set up many sacred rites
+      and mystical ceremonies in his memory.
+    quotes:
+      - text: "After his death, Isis and Mercury celebrated his funeral with sacrifices and other divine honours, as to one of the gods"
+        page: 30
+      - text: "instituted many sacred rites and mystical ceremonies"
+        page: 30
+    names: [Isis, Mercury]
+    note: >-
+      "His" is Osiris: "Osiris having travelled through the whole world",
+      printed p. 26.
+
+  - id: p27b
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [siblings, myth]
+    story: murder-of-osiris
+    says: >-
+      The Egyptian priests long kept the manner of the death of Osiris
+      secret, until some of them told it. While he ruled Egypt with all
+      justice, he was murdered by his wicked brother Typhon.
+    quotes:
+      - text: "priests kept the manner of the death of Osiris secret"
+        page: 30
+      - text: "while he governed in Egypt with all justice imaginable, was murdered by his wicked brother Typhon"
+        page: 30
+    names: [Osiris, Typhon]
+    note: >-
+      How he was killed is not told.
+
+  - id: p27c
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      Typhon tore the dead body into twenty-six pieces and gave one to each
+      of his fellow plotters, to bind them all to the same guilt, so that
+      they would set him on the throne and defend him there.
+    quotes:
+      - text: "he mangled his dead body into six-and-twenty pieces, and gave to each of his confederates in the treason a piece^"
+        page: 30
+    names: [Typhon]
+
+  - id: p27d
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [consorts, siblings, children, myth]
+    story: horus-and-set
+    says: >-
+      Isis, the sister and wife of Osiris, with the help of her son Orus
+      avenged his death on Typhon and his accomplices and took the kingdom
+      of Egypt. The battle is said to have been fought near a town called
+      Antæa in Arabia.
+    quotes:
+      - text: "But Isis, the sister and wife likewise of Osiris, with the assistance of her son Orusf, revenged his death upon Typhon and his accomplices"
+        page: 30
+    names: [Isis, Osiris, Orus, Typhon, Antæa]
+
+  - id: p27e
+    passage: "1 p. 27"
+    volume: diodorus-1
+    pages: [30]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      Isis found all the pieces of his body except the privy members. To
+      hide the burial and still have him honoured by all, she joined the
+      pieces with wax and spices into the shape of a man of the size of
+      Osiris.
+    quotes:
+      - text: "She found all the pieces of his body, save his privy members"
+        page: 30
+      - text: "with wax and aromatic spices, and so brought it to the shape of a man of the bigness of Osiris"
+        page: 30
+    names: [Osiris]
+    note: >-
+      "She closed all the pieces together": the book speaks of one figure.
+      The next lines tell how each order of priests was made to believe that
+      it alone had the body (p27f).
+
+  - id: p27f
+    passage: "1 p. 27–28"
+    volume: diodorus-1
+    pages: [30, 31]
+    topics: [worship, myth]
+    story: dismemberment-of-osiris
+    says: >-
+      She called the priests one by one, made them swear silence and told
+      each that he alone was given the king's body to bury and to honour as
+      a god. Each was to dedicate to Osiris an animal of its choice, to
+      honour it alive as Osiris himself and to mourn it when dead. She gave
+      them a third of the land. So every order of priests still believes
+      that Osiris is buried with it.
+    quotes:
+      - text: "charged them to bury the body in a proper place among themselves, and to pay unto him all divine honour, as to a God"
+        page: 30
+      - text: "one of the beasts bred among them, which of them they pleased"
+        page: 30
+      - text: "every order of the priests at this day are of opinion tliat Osiris is buried among them"
+        page: 31
+    names: [Osiris, Isis]
+
+  - id: p28a
+    passage: "1 p. 28"
+    volume: diodorus-1
+    pages: [31]
+    topics: [symbols, worship]
+    says: >-
+      The priests renew their mourning for Osiris over the graves of the
+      sacred animals. The bulls Apis and Mnevis above all are consecrated to
+      him and held for gods by all the Egyptians, because the ox served
+      those who first found out husbandry.
+    quotes:
+      - text: "renew their mournings for Osiris over the graves of those beasts"
+        page: 31
+      - text: "Apis, and the other Mnevis, that are consecrated to Osiris, and reputed as gods generally by all the Egyptians"
+        page: 31
+    names: [Osiris, Apis, Mnevis]
+
+  - id: p28b
+    passage: "1 p. 28"
+    volume: diodorus-1
+    pages: [31]
+    topics: [worship, variant]
+    says: >-
+      Some deny that these gods are buried at Memphis and place the tomb on
+      an island of the Nile near Philae, called the Holy Field. There stands
+      a tomb of Osiris, honoured by all the priests of Egypt. In it are
+      three hundred and sixty bowls, which priests fill with milk every day
+      while they mourn and call on the gods by name. Only priests may enter
+      the island.
+    quotes:
+      - text: "a sepulchre built and erected to Osiris, religiously reverenced"
+        page: 31
+      - text: "are laid up three hundred and threescore bowls, which certain priests appointed for that purpose, fill every day with milk"
+        page: 31
+    names: [Osiris, Philas, Holy Field]
+    note: >-
+      Disagrees with the tomb of Isis at Memphis (same page, before) and
+      with the priests who each claim the body (p27f). A third place, Nysa
+      in Arabia, is named on p. 33.
+
+  - id: p28c
+    passage: "1 p. 28"
+    volume: diodorus-1
+    pages: [31]
+    topics: [worship]
+    says: >-
+      The people of Thebes hold it the greatest oath, never to be broken,
+      when a man swears by Osiris who lies at Philae.
+    quotes:
+      - text: "a great oath, and by no means to be violated, if a man swear by Osiris that lies buried at Philas"
+        page: 31
+    names: [Osiris, Philas]
+
+  - id: p28d
+    passage: "1 p. 28–29"
+    volume: diodorus-1
+    pages: [31, 32]
+    topics: [worship, myth]
+    story: dismemberment-of-osiris
+    says: >-
+      Typhon threw the privy members of Osiris into the river, because none
+      of his partners would take them. Isis had an image of this part set up
+      in the temples and worshipped. The Greeks, who learnt the feasts of
+      Bacchus from the Egyptians, honour it under the name of Phallus.
+    quotes:
+      - text: "were thrown into the river by Typhon, because none of his partners would receive them"
+        page: 31
+      - text: "she commanded an image of this very part to"
+        page: 31
+      - text: "they adored that member by the name of Phallus"
+        page: 32
+    names: [Osiris, Typhon, Isis, Bacchus, Phallus]
+
+  - id: p29a
+    passage: "1 p. 29–30"
+    volume: diodorus-1
+    pages: [32, 33]
+    topics: [birth, parents, variant]
+    says: >-
+      The Egyptian priests say that it is false that Osiris was born at
+      Thebes in Boeotia of Jupiter and Semele. Orpheus, who had been
+      initiated in Egypt, moved the birth of Bacchus or Osiris to Greece to
+      please the Thebans.
+    quotes:
+      - text: "was born at Thehes in Boeotia, of Jupiter and Semele, relate that which is false"
+        page: 32
+      - text: "transferred the birth of Bacchus or Osiris over into Greece"
+        page: 32
+    names: [Orisis, Bacchus, Dionysius, Jupiter, Semele, Orpheus]
+    note: >-
+      The Greek account, which the priests reject, against the Egyptian
+      births on printed pp. 22, 23 and 33.
+
+  - id: p29b
+    passage: "1 p. 29"
+    volume: diodorus-1
+    pages: [32]
+    topics: [other]
+    says: >-
+      From Osiris and Isis to the reign of Alexander the priests reckon
+      above ten thousand years, or as some write little less than
+      twenty-three thousand.
+    quotes:
+      - text: "From Osiris and Isis, to the reign of Alexander the Great"
+        page: 32
+      - text: "the Egyptian priests reckon abova ten thousand"
+        page: 32
+    names: [Osiris, Isis]
+
+  - id: p31
+    passage: "1 p. 31"
+    volume: diodorus-1
+    pages: [34]
+    topics: [names]
+    says: >-
+      Osiris is sometimes called Serapis, sometimes Dionysius, sometimes
+      Pluto, Ammon or Jupiter, and often Pan. Some say that Serapis is the
+      god whom the Greeks call Pluto.
+    quotes:
+      - text: "They term Osiris sometimes Serapis, sometimes U/onysius, and sometimes Pluto; then again Ammon; sometimes Jupiter, and oftea Pan."
+        page: 34
+      - text: "Serapis is the same whom the Grecians call Pluto"
+        page: 34
+    names: [Osiris, Serapis, Dionysius, Pluto, Ammon, Jupiter, Pan]
+    note: >-
+      The page image reads "sometimes Dionysius" and "often Pan". On p. 23
+      Ammon is the father of Osiris.
+
+  - id: p32a
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [siblings, consorts]
+    says: >-
+      In Egypt brothers and sisters may marry, against the custom of all
+      other nations, because the marriage of Isis with her brother Osiris
+      was happy. After his death she vowed never to marry another man.
+    quotes:
+      - text: "which accordingly was prosperous and successful in the marriage of Isis, who married her brother Osiris"
+        page: 35
+    names: [Isis, Osiris]
+
+  - id: p32b
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [children, other]
+    says: >-
+      Orus, the son of Osiris, was the last of the gods who reigned in Egypt
+      after his father had been taken from the earth.
+    quotes:
+      - text: "the last of the gods"
+        page: 35
+      - text: "after the tr/mslation of Osiris his fatlier"
+        page: 35
+    names: [Orus, Osiris]
+    note: >-
+      The page has "translation of Osiris his father".
+
+  - id: p32c
+    passage: "1 p. 32"
+    volume: diodorus-1
+    pages: [35]
+    topics: [worship, other]
+    says: >-
+      In the temples stand monstrous figures of the giants of the time of
+      Isis, which those who sacrifice to Osiris whip and scourge. Most agree
+      that the giants were all destroyed in the war which they raised
+      against the gods Jupiter and Osiris.
+    quotes:
+      - text: "who are whipt and scourged by them that sacrifice to Osiris"
+        page: 35
+      - text: "against the gods Jupiter and Osiris, they were all destroyed"
+        page: 35
+    names: [Osiris, Jupiter, Giants]
+    note: >-
+      Diodorus counts this among the fables of the Egyptians.
+
+  - id: p33a
+    passage: "1 p. 33"
+    volume: diodorus-1
+    pages: [36]
+    topics: [names, worship, variant]
+    says: >-
+      Some writers say that the tombs of Isis and Osiris are at Nysa in
+      Arabia, where each has a pillar with sacred letters. From this place
+      Dionysius is called Nysseus.
+    quotes:
+      - text: "their sepulchres are at Nysa in Arabia; whence Dionysius is called Nysseus"
+        page: 36
+    names: [Dionysius, Nysseus, Nysa]
+    note: >-
+      Disagrees with Memphis and with Philae (printed pp. 28 and 33).
+
+  - id: p33b
+    passage: "1 p. 33"
+    volume: diodorus-1
+    pages: [36]
+    topics: [parents, myth, variant]
+    story: reign-of-osiris
+    says: >-
+      On his pillar at Nysa Osiris says: his father was Saturn, the youngest
+      of all the gods; he is Osiris, who led an army through all nations, to
+      the deserts of India, to the springs of the Ister and to the ocean; he
+      is the eldest son of Saturn; there is no place where he has not been,
+      and what he found out he has shared with all.
+    quotes:
+      - text: "Saturn, the youngest of all the gods. I am Osiris, that led an"
+        page: 36
+      - text: "army through all the nations, as far as to the deserts of India"
+        page: 36
+      - text: "I am the eldest son of Saturn, a branch of a famous"
+        page: 36
+      - text: "have imparted to all."
+        page: 36
+    names: [Osiris, Saturn]
+    note: >-
+      Osiris speaks, in an inscription. The father is Saturn, as in the
+      first account of p. 22 (p22a), and not Jupiter (pp. 22 and 23).
+
+  - id: p54
+    passage: "1 p. 54"
+    volume: diodorus-1
+    pages: [57]
+    topics: [worship]
+    says: >-
+      In the tomb of king Osymandyas at Thebes were images of all the gods
+      of Egypt. The king made his offering to each, so that Osiris and his
+      companions might know his piety towards the gods and his justice
+      towards men.
+    quotes:
+      - text: "the king was making offerings, peculiarly belonging to each of them^ that Osiris and all his associates"
+        page: 57
+      - text: "understand his piety towards the gods, and his righteousness towards men"
+        page: 57
+    names: [Osiris, Osymandyas]
+
+  - id: p86a
+    passage: "1 p. 86"
+    volume: diodorus-1
+    pages: [88]
+    topics: [symbols]
+    says: >-
+      The Egyptians worship the ox Apis because the soul of Osiris passed
+      into an ox. Whenever a new one is dedicated, the spirit of Osiris
+      passes into it, from one ox to the next.
+    quotes:
+      - text: "the soul of Osiris passed into an ox"
+        page: 88
+      - text: "the spirit of Osiris is infused into one ox after another"
+        page: 88
+    names: [Osiris, Apis]
+    note: >-
+      "This ox" is Apis: "the sacred ox, which they call Apis", printed p.
+      85. Another reason on p. 88 (p88a).
+
+  - id: p86b
+    passage: "1 p. 86"
+    volume: diodorus-1
+    pages: [88]
+    topics: [myth, variant]
+    story: dismemberment-of-osiris
+    says: >-
+      Some say that Isis put the members of Osiris, whom Typhon had killed,
+      into an ox made of wood and covered with hides, and that the city
+      Busiris has its name from this.
+    quotes:
+      - text: "the members of Osiris, (who was killed by Typhon), were thrown by Isis into an ox made of wood, covered with ox-hides^ and from thence the city Busiris was so called"
+        page: 88
+    names: [Osiris, Typhon, Isis, Busiris]
+    note: >-
+      Another account than the figure of wax and spices given to the priests
+      (printed p. 27), and another origin of the name Busiris than on p. 88.
+
+  - id: p87
+    passage: "1 p. 87"
+    volume: diodorus-1
+    pages: [89]
+    topics: [myth]
+    story: search-of-isis
+    says: >-
+      Some say that when Osiris was sought for, dogs guided Isis and by
+      their barking drove off the wild beasts. The dog-headed god Anubis is
+      shown so because a dog was the guard of Osiris and Isis.
+    quotes:
+      - text: "a dog was the guard both to Osiris and Isis"
+        page: 89
+      - text: "when they sought for Osiris, dogs guided Isis"
+        page: 89
+    names: [Osiris, Isis, Anubis]
+
+  - id: p88a
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [symbols, worship, variant]
+    says: >-
+      The Egyptians say that they honour the bulls Apis and Mnevis as gods
+      by the command of Osiris, because oxen are useful in husbandry and to
+      keep the memory of those who first found out corn.
+    quotes:
+      - text: "they honour as gods by the command of -Osiris, both for their usefulness in"
+        page: 90
+      - text: "of those that first found out bread^corn"
+        page: 90
+    names: [Osiris, Apis, Mnevis]
+    note: >-
+      Another reason than the soul of Osiris in the ox (printed p. 86). On
+      pp. 27–28 it is Isis who has beasts dedicated to him.
+
+  - id: p88b
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [names, worship]
+    says: >-
+      In old times the kings sacrificed men with red hair, like Typhon's, at
+      the tomb of Osiris. There never was a king Busiris, of whose cruelty
+      the Greeks tell: Busiris is the Egyptian name of the tomb of Osiris.
+    quotes:
+      - text: "were sacrificed by the kings at the sepulchre of Osiris"
+        page: 90
+      - text: "but Osiris*s sepulchre was so called in the Egyptian"
+        page: 90
+    names: [Osiris, Typhon, Busiris]
+    note: >-
+      Printed p. 24 names a Busiris whom Osiris sets over the coast, and p.
+      51 kings of that name.
+
+  - id: p88c
+    passage: "1 p. 88"
+    volume: diodorus-1
+    pages: [90]
+    topics: [appearance, symbols, myth]
+    story: horus-and-set
+    says: >-
+      When Isis and her son Orus were about to fight Typhon, Osiris came up
+      from the shades below in the form of a wolf and helped them. After the
+      victory they commanded that the wolf be worshipped.
+    quotes:
+      - text: "Osiris came up from the shades below in the form of a wolf, and assisted them"
+        page: 90
+      - text: "when Typlion was killed, the conquerors commanded that beast"
+        page: 90
+    names: [Osiris, Isis, Oroa, Typhon]
+    note: >-
+      The book calls this the most fabulous of the reasons given.
+
+  - id: p95
+    passage: "1 p. 95"
+    volume: diodorus-1
+    pages: [97]
+    topics: [names, worship]
+    says: >-
+      The Egyptian priests say that Orpheus brought his rites from Egypt:
+      the ceremonies of Osiris agree in everything with those of Bacchus.
+    quotes:
+      - text: "the ceremonies and rites of Osiris agree in every thing with those of Bacchus"
+        page: 97
+    names: [Osiris, Bacchus, Orpheus]
+
+silent:
+  - topic: festivals
+    how: >-
+      No feast of his is named; mourning and daily rites are told on printed
+      p. 28.

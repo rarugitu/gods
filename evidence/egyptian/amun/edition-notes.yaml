@@ -1,0 +1,87 @@
+god: egyptian/amun
+source: edition-notes
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      Taken: the notes the other Harvesters reported and the notes that
+      a filter over the footnotes showed. edition-notes has no name map,
+      so find.ts finds nothing under it
+  - how: >-
+      Müller (mythology-of-all-races-12): the endnotes to his
+      Introduction and chapters I to VII, printed pp. 361–410, read
+      whole; the later ones by their hits. Budge (legends-of-the-gods):
+      introduction pp. xvi–xxviii, the notes of pp. 1–197 as reported,
+      his notes to Plutarch pp. 198–248 by a filter. Mead
+      (thrice-greatest-hermes-1): the footnotes of pp. 259–366. Macaulay
+      (herodotus-1) and Booth (diodorus-1): the notes to the Egyptian
+      chapters
+  - how: >-
+      Budge's introduction to legends-of-the-gods, printed pp.
+      xxxviii–xl, xliii, xlvii–lii, lxxi–lxxv and lxxx–lxxxiv, read
+      later, when the index had got its printed pages. Budge's notes in
+      book-of-the-dead-1: pp. 4, 5, 17–19, 42, 43, 51, 57, 69, 93, 116,
+      133, 134, 166 and his introduction to the judgment, pp. 21–24 and
+      30–34
+coverage: partial
+unread: >-
+  Budge's introduction to legends-of-the-gods, pp. xxix–xxxvii,
+  xli–xlii, xliv–xlvi, liii–lxx and lxxvi–lxxix, was not read for
+  these notes, nor were his notes in book-of-the-dead beyond the
+  pages named in search, nor the editors' notes in
+  book-of-the-dead-renouf.
+
+passages:
+  - id: bu-211
+    work: legends-of-the-gods
+    passage: "p. 211"
+    volume: legends-of-the-gods
+    pages: [337]
+    topics: [names]
+    says: >-
+      The name Amen means 'hidden'; he is the 'hidden god'.
+    quotes:
+      - text: "hidden god"
+        page: 337
+    names: [Amen]
+    note: >-
+      Budge's footnote 4 to Plutarch 9; the words between are damaged
+      hieroglyphs.
+
+  - id: me-337
+    work: thrice-greatest-hermes-1
+    passage: "p. 337"
+    volume: thrice-greatest-hermes-1
+    pages: [359]
+    topics: [consorts]
+    says: >-
+      Mut, whose name means 'Mother', is the wife of Amen.
+    quotes:
+      - text: "Mut means"
+        page: 359
+      - text: "the syzygy of Amen"
+        page: 359
+    names: [Mut, Amen]
+    note: >-
+      Mead's footnote 6 to Plutarch 56. 'Syzygy' means partner.
+
+  - id: mu-402
+    work: mythology-of-all-races-12
+    passage: "p. 402"
+    volume: mythology-of-all-races-12
+    pages: [510]
+    topics: [appearance, consorts]
+    says: >-
+      Later he is also shown as the sun hawk, usually with a man's head,
+      very rarely as a crocodile. His wife Amonet was sometimes mixed up
+      with Mut.
+    quotes:
+      - text: "appears as the solar hawk (p. 24), usually with a human head"
+        page: 510
+      - text: "She is thus confused with Mut"
+        page: 510
+    names: [Amon, Mut]
+    note: >-
+      Müller's endnotes 4 and 6 to chapter VII.
+
+silent: []

@@ -1,0 +1,424 @@
+god: egyptian/thoth
+source: legends-of-the-gods
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/thoth --source
+      legends-of-the-gods --content text: 86 hits. 71 of them stand in
+      the legends, printed pp. 2–197, and all were read in context; 15
+      stand in the part after Plutarch (p. 198 to the end), which is not
+      harvested here: the source isis-and-osiris has it. They were left
+      aside
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for the fourteen
+      Egyptian gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      In the legend of the Winged Disk Thoth speaks on nearly every
+      page, to give a place, a boat or a priest its name ('unto this
+      day'); these places were read and are recorded once
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: d1
+    passage: "p. 31"
+    volume: legends-of-the-gods
+    pages: [157]
+    topics: [myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra bids Thoth call the god Seb to him with the utmost speed.
+    quotes:
+      - text: "Let a call go forth for me to the “Majesty of the god Seb"
+        page: 157
+    names: [Seb]
+    note: >-
+      The name of Thoth is spoiled in the stored text ('Tuoru'). Ra is
+      'the Majesty of this god'.
+
+  - id: d2
+    passage: "p. 33–35"
+    volume: legends-of-the-gods
+    pages: [159, 161]
+    topics: [domains, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra calls Thoth to go with him from heaven to the Tuat and the Land
+      of Caves, where he will make light. Thoth shall write down the
+      things there and punish those who have worked iniquity.
+    quotes:
+      - text: "Let us depart to ‘a distance from “heaven"
+        page: 159
+      - text: "Thou shalt write “down"
+        page: 159
+      - text: "punish those who"
+        page: 159
+      - text: "workers who have worked iniquity (or, rebellion)"
+        page: 161
+    names: [Thoth, Tuat, Land of Caves]
+    note: >-
+      Ra speaks.
+
+  - id: d3
+    passage: "p. 35"
+    volume: legends-of-the-gods
+    pages: [161]
+    topics: [names, domains, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra puts Thoth in his own place, in the sight of all who see him
+      and bring him offerings: every being shall praise him who is God.
+      He is therefore called the 'Asti of Ra'.
+    quotes:
+      - text: "Thou shalt be “in my place"
+        page: 161
+      - text: "thou art now in my place in the sight of “all those who see thee and who present offerings to “thee"
+        page: 161
+      - text: "who art God"
+        page: 161
+    names: [Thoth]
+    note: >-
+      Ra speaks. The stored text prints the title as 'Asrt of Ra';
+      Budge's introduction gives it as 'Place of Ra' (scan page 61).
+
+  - id: d4
+    passage: "p. 35"
+    volume: legends-of-the-gods
+    pages: [161]
+    topics: [symbols, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      From the powers that Ra gives Thoth his creatures come into being:
+      from the power to send forth, the Ibis; from the power to lift his
+      hand before the gods, the divine bird tekni; from the power to
+      embrace the two heavens with his rays, the Moon-god; from the
+      power to drive back the Ha-nebu, the dog-headed Ape.
+    quotes:
+      - text: "shall come into being the Ibis (Aabi) bird of Thoth"
+        page: 161
+      - text: "therefore shall come into being the “Moon-god"
+        page: 161
+      - text: "shall come into being the dog-headed Ape"
+        page: 161
+      - text: "of Thoth, and he shall act as governor for me"
+        page: 161
+    names: [Ibis, Moon-god, Ape, Thoth, Ha-nebu]
+    note: >-
+      Ra speaks. Each name plays on an Egyptian word that the translator
+      puts in brackets; the stored text spoils several.
+
+  - id: d5
+    passage: "p. 37"
+    volume: legends-of-the-gods
+    pages: [163]
+    topics: [worship]
+    says: >-
+      When Thoth wishes to recite this composition for Ra, he must
+      purify himself sevenfold for three days, and priests and ordinary
+      men shall do likewise.
+    quotes:
+      - text: "Whensoever Thoth shall wish to recite this composition on behalf of Ra, he must perform a sevenfold (?) purification for three days"
+        page: 163
+    names: [Thoth, Ra, Maat]
+    note: >-
+      Directions for the use of the legend.
+
+  - id: w1
+    passage: "p. 59"
+    volume: legends-of-the-gods
+    pages: [185]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Thoth tells Ra that Behutet has come back as the great Winged
+      Disk, and gives the city Teb its name, the city of Heru-Behutet.
+      Throughout the legend he names places, boats and priests after
+      what has happened there.
+    quotes:
+      - text: "O Lord of the gods, Behutet hath returned"
+        page: 185
+      - text: "The city Teb shall be called the city of “ Heru-Behutet"
+        page: 185
+    names: [Thoth, Ra, Behutet, Teb]
+    note: >-
+      Thoth is in the boat of Ra as his companion. More namings on pp.
+      61–65, 69–93.
+
+  - id: w2
+    passage: "p. 63"
+    volume: legends-of-the-gods
+    pages: [189]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      Thoth calls on the gods of heaven and earth to rejoice at the
+      deeds that Horus has done according to the Book of Slaying the
+      Hippopotamus.
+    quotes:
+      - text: "Let your hearts rejoice, O ye gods of heaven"
+        page: 189
+      - text: "the Book of Slayitg the Hippopotamus"
+        page: 189
+    names: [Thoth, Horus]
+    note: >-
+      Horus is Heru-Behutet here. The stored text spoils 'Slaying' as
+      'Slayitg'.
+
+  - id: w3
+    passage: "p. 89"
+    volume: legends-of-the-gods
+    pages: [215]
+    topics: [domains, myth]
+    story: winged-disk
+    says: >-
+      Thoth recites the Chapters of protecting the Boat of Ra and the
+      boats of the blacksmiths, to calm the sea when a storm rages.
+    quotes:
+      - text: "Then Thoth recited the Chapters .of protecting the Boat [of Ra] and the boats of the blacksmiths"
+        page: 215
+    names: [Thoth]
+    note: >-
+      '[of Ra]' and '[which he used]' are the translator's additions.
+
+  - id: w4
+    passage: "p. 93"
+    volume: legends-of-the-gods
+    pages: [219]
+    topics: [myth]
+    story: winged-disk
+    says: >-
+      At the command of Ra Thoth makes the image of the Winged Disk to
+      be in every sanctuary and temple.
+    quotes:
+      - text: "Then Thoth made the image of the Winged Disk to be in every sanctuary and in every temple"
+        page: 219
+    names: [Thoth, Winged Disk]
+
+  - id: x1
+    passage: "p. 147–149"
+    volume: legends-of-the-gods
+    pages: [273, 275]
+    topics: [names, domains, worship]
+    says: >-
+      In a spell the nose of the Cat is the nose of Thoth, the Twice
+      Great, lord of Khemenu, who puts breath into the nostrils of every
+      person; her breast is the breast of Thoth, the lord of Truth, who
+      has given her breath.
+    quotes:
+      - text: "Thoth, the “Twice Great, Lord of Khemenu (Hermopolis)"
+        page: 273
+      - text: "into the nostrils of every person"
+        page: 273
+      - text: "Thoth, the Lord of Truth, who hath “given to thee breath"
+        page: 275
+    names: [Thoth, Khemenu, Hermopolis]
+    note: >-
+      Spoken over a bitten Cat. '(Hermopolis)' is the translator's
+      addition.
+
+  - id: x2
+    passage: "p. 153–155"
+    volume: legends-of-the-gods
+    pages: [279, 281]
+    topics: [domains]
+    says: >-
+      Thoth cuts out the tongues of the creatures in the water; with Ra,
+      Sekhet and Heka he is one of the four great gods who protect
+      Osiris by their magical power.
+    quotes:
+      - text: "Thoth ‘cutteth out your 43 tongues"
+        page: 279
+      - text: "These are the four great"
+        page: 281
+      - text: "protect Osiris by their magical power"
+        page: 281
+    names: [Thoth, Sekhet, Heka, Osiris]
+    note: >-
+      The reciter speaks to the crocodiles and fish.
+
+  - id: x3
+    passage: "p. 157"
+    volume: legends-of-the-gods
+    pages: [283]
+    topics: [names, myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Thoth, the great god, the Chief of Maat in heaven and on the
+      earth, advises Isis to hide with her son, who will grow up and sit
+      on the throne of his father.
+    quotes:
+      - text: "the god Thoth, the great god, the Chief of Maat? [both] in heaven and on the earth"
+        page: 283
+      - text: "Hide “thou thyself with [thy] son the child"
+        page: 283
+    names: [Thoth, Maat, Isis]
+    note: >-
+      Isis tells it.
+
+  - id: x4
+    passage: "p. 171–173"
+    volume: legends-of-the-gods
+    pages: [297, 299]
+    topics: [domains]
+    says: >-
+      Thoth speaks a hymn of praise to Horus and recites the words of
+      power of Horus against every reptile, lion and crocodile.
+    quotes:
+      - text: "Thoth speaketh and this god reciteth"
+        page: 297
+      - text: "I pronounce “a spell in thine own words"
+        page: 299
+    names: [Thoth, Horus]
+    note: >-
+      The hymn is to be said over the waters and over the land.
+
+  - id: x5
+    passage: "p. 175"
+    volume: legends-of-the-gods
+    pages: [301]
+    topics: [domains, myth]
+    story: death-of-horus
+    says: >-
+      Thoth says that he has come from heaven to protect Horus and to
+      drive the poison of the scorpion out of every limb; he goes
+      through the parts of the body one by one.
+    quotes:
+      - text: "I am Thoth, I have come from heaven to make “ protection of Horus"
+        page: 301
+      - text: "to drive ‘away the poison “of the scorpion"
+        page: 301
+      - text: "Thy head is to thee, Horus"
+        page: 301
+    names: [Thoth, Horus]
+    note: >-
+      Thoth speaks. The list of the parts runs on to p. 179.
+
+  - id: x6
+    passage: "p. 187"
+    volume: legends-of-the-gods
+    pages: [313]
+    topics: [domains, myth]
+    story: death-of-horus
+    says: >-
+      When the Disk stops at the cry of Isis, Thoth comes forth,
+      equipped with his spells and with the great word of command,
+      maa-kheru. He has come in the Divine Boat of the Disk to heal
+      Horus for his mother.
+    quotes:
+      - text: "Then came forth Thoth, who is equipped 208 with his spells (or, words of power), and possesseth the great word of command"
+        page: 313
+      - text: "I have come this day in the Divine Boat of the “Disk"
+        page: 313
+      - text: "order to heal Horus for his mother"
+        page: 313
+    names: [Thoth, Disk, Isis, Horus]
+    note: >-
+      The number in the first quote is a line number of the Egyptian
+      text.
+
+  - id: x7
+    passage: "p. 187"
+    volume: legends-of-the-gods
+    pages: [313]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Isis answers that great things are in the heart of Thoth, but that
+      delay belongs to his plan.
+    quotes:
+      - text: "O Thoth, great things “213 [are in] thy heart, [but] delay belongeth to thy “plan"
+        page: 313
+    names: [Thoth, Isis]
+    note: >-
+      Isis speaks.
+
+  - id: x8
+    passage: "p. 189–191"
+    volume: legends-of-the-gods
+    pages: [315, 317]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Thoth tells Isis and Nephthys not to fear: he has come from heaven
+      with life to heal the child. In a long spell he says that Horus is
+      protected.
+    quotes:
+      - text: "I have come from heaven “having life to heal (?) the child for his mother"
+        page: 315
+      - text: "Wake up, Horus"
+        page: 317
+    names: [Isis, Nephthys, Horus]
+    note: >-
+      '[And Thoth said:]' is the translator's addition; Thoth names
+      himself on p. 193.
+
+  - id: x9
+    passage: "p. 193"
+    volume: legends-of-the-gods
+    pages: [319]
+    topics: [parents, myth]
+    story: death-of-horus
+    says: >-
+      Thoth calls himself the firstborn son, the son of Ra. Tem and the
+      Company of the gods have commanded him to heal Horus for his
+      mother Isis.
+    quotes:
+      - text: "am Thoth,® the firstborn son, the son of Ra"
+        page: 319
+      - text: "Tem and the Company of the gods have commanded"
+        page: 319
+    names: [Thoth, Ra, Tem]
+    note: >-
+      The stored text prints 'T am Thoth'.
+
+  - id: x10
+    passage: "p. 195–197"
+    volume: legends-of-the-gods
+    pages: [321, 323]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Thoth tells the nurses of the city of Pe that Horus lives. He has
+      given gladness to those in the Sektet Boat, the poison has lost
+      its strength, and he will hurl the report of evil back at him who
+      sent it.
+    quotes:
+      - text: "Then spake Thoth unto the great gods who dwell in the Swamp-Land"
+        page: 321
+      - text: "I have given gladness unto “those who are in the Sektet Boat"
+        page: 321
+      - text: "to hurl back the report of evil to him that sent it “forth"
+        page: 323
+    names: [Thoth, Sektet Boat, Horus]
+
+silent:
+  - topic: siblings
+    how: >-
+      No passage of pp. 3–197 names a brother or a sister of Thoth.
+  - topic: consorts
+    how: >-
+      No passage of pp. 3–197 names a wife of Thoth.
+  - topic: children
+    how: >-
+      No passage of pp. 3–197 names a child of Thoth.
+  - topic: birth
+    how: >-
+      Thoth is called the firstborn son of Ra (p. 193); his birth is not
+      told.
+  - topic: festivals
+    how: >-
+      No passage of pp. 3–197 names a festival of Thoth.
+  - topic: appearance
+    how: >-
+      No passage describes the look of Thoth. The Ibis and the
+      dog-headed Ape are creatures of Thoth (p. 35).

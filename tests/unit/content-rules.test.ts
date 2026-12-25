@@ -2894,8 +2894,9 @@ test("the spelling changes of the content guide pass, every example of its table
       )
       .map(({ row, stored }) => `${row} ${stored}`),
     // A nasal mark at the end of a word may be another ending ("wola",
-    // "wolą"): a person looks at it.
-    ["9 imie"],
+    // "wolą"), and an "l" for an "ł" another word ("lata", "łata"): a person
+    // looks at them.
+    ["9 imie", "9 szczególowo"],
   );
   // The changes belong to one language, and to one direction.
   assert.deepEqual(differences("iego", "jego", "en"), ["iego→jego"]);

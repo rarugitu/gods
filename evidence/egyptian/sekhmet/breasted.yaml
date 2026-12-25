@@ -1,0 +1,54 @@
+god: egyptian/sekhmet
+source: breasted
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/sekhmet --source breasted
+      --content text: 1 hit (sure)
+  - how: >-
+      Read whole: printed pp. 8–48, 82, 97, 120–124, 142–164, 170–175,
+      250–267, 274–279, 285–290, 303–307, 316–323, 338–339, 342–364. The
+      hits on other pages were seen in one line of context
+  - how: >-
+      Breasted quotes ancient texts in his own translation; the note
+      says which. 'Pyr.' in his footnotes means the Pyramid Texts. Where
+      the note says 'Breasted's words', no text is quoted
+coverage: full
+unread: ""
+
+passages:
+  - id: b82
+    passage: "p. 82"
+    volume: breasted
+    pages: [106]
+    topics: [worship]
+    says: >-
+      A figure of Sekhmet stood in the temple of King Sahure's pyramid.
+      The villages around honoured it for centuries, and so a large part
+      of the temple was saved from ruin.
+    quotes:
+      - text: "the accidentally acquired sanctity of a figure of the goddess Sekhmet in the temple"
+        page: 106
+      - text: "enjoyed the local reverence and worship of the surrounding villages"
+        page: 106
+    names: [Sekhmet, Sahure]
+    note: >-
+      Breasted's words.
+
+silent:
+  - topic: domains
+    how: >-
+      The only hit says nothing of it
+  - topic: parents
+    how: >-
+      The only hit says nothing of it
+  - topic: consorts
+    how: >-
+      The only hit says nothing of it
+  - topic: appearance
+    how: >-
+      The only hit says nothing of it
+  - topic: myth
+    how: >-
+      The only hit says nothing of it

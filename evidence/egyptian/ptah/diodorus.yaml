@@ -1,0 +1,211 @@
+god: egyptian/ptah
+source: diodorus
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/ptah --source diodorus --content
+      text: 12 hits (12 sure, 0 to read), all read in context.
+  - how: >-
+      Book 1 was read whole (diodorus-1, scan pages 18–100, printed 15–98;
+      printed page 71 is not in the scan). Booth's footnotes are not
+      harvested here. The recognised text is poor: quotes keep its errors,
+      and the page image wins when one is shown to a reader.
+  - how: >-
+      The book says Vulcan and never gives the Egyptian name of this god:
+      that he is Ptah needs another source.
+coverage: full
+unread: ""
+
+passages:
+  - id: p20
+    passage: "1 p. 20"
+    volume: diodorus-1
+    pages: [23]
+    topics: [names, domains]
+    says: >-
+      The Egyptians called fire Vulcan and honoured him as a great god,
+      because fire does much for the birth and growth of all things.
+    quotes:
+      - text: "Fire they called by interpretation Vulcan, and him they had in veneration as a great god"
+        page: 23
+    names: [Vulcan]
+    note: >-
+      The book says Vulcan and never gives the Egyptian name of this god:
+      that he is Ptah needs another source. The passage explains the gods as
+      parts of nature.
+
+  - id: p21a
+    passage: "1 p. 21"
+    volume: diodorus-1
+    pages: [24]
+    topics: [domains, variant]
+    says: >-
+      Vulcan is among the gods who reigned in Egypt as kings. Some priests
+      say that he was the first king of all, chosen because he first found
+      out the use of fire.
+    quotes:
+      - text: "some of the priests who affirm Vulcan to bo the first of their kings"
+        page: 24
+      - text: "being the first that found out the use of fire"
+        page: 24
+    names: [Vulcan]
+    note: >-
+      Disagrees with the sentence before, where Sol is the first king of
+      Egypt. The book says Vulcan and never gives the Egyptian name of this
+      god: that he is Ptah needs another source.
+
+  - id: p21b
+    passage: "1 p. 21–22"
+    volume: diodorus-1
+    pages: [24, 25]
+    topics: [myth]
+    story: discovery-of-fire
+    says: >-
+      Lightning set a tree on fire in the mountains in winter, and the next
+      trees caught fire. Vulcan came to the place and was refreshed by the
+      warmth. When the fire sank he laid on more wood, kept it alive and
+      called other men to enjoy it.
+    quotes:
+      - text: "a tree in the mountains happening to be set on fire by lightning"
+        page: 24
+      - text: "he added more combustible matter to it^ and by that means preserving it, called in other men to enjoy"
+        page: 24
+    names: [Vulcan]
+    note: >-
+      The book says Vulcan and never gives the Egyptian name of this god:
+      that he is Ptah needs another source.
+
+  - id: p28
+    passage: "1 p. 28"
+    volume: diodorus-1
+    pages: [31]
+    topics: [worship]
+    says: >-
+      At Memphis is a grove of Vulcan, where the tomb of Isis is shown.
+    quotes:
+      - text: "Memphis, where they shew her sepulchre at this day in the grove of Vulcan"
+        page: 31
+    names: [Vulcan, Memphis, Isis]
+    note: >-
+      The book says Vulcan and never gives the Egyptian name of this god:
+      that he is Ptah needs another source. Again on printed p. 33.
+
+  - id: p58
+    passage: "1 p. 58"
+    volume: diodorus-1
+    pages: [61]
+    topics: [other]
+    says: >-
+      Some write that Vulcan appeared in a dream to the father of the
+      newborn Sesostris and told him that the child would conquer the whole
+      world.
+    quotes:
+      - text: "appeared to his father in his sleep, and told him that the child then born should be conqueror of the universe"
+        page: 61
+    names: [Vulcan, Sesostris]
+    note: >-
+      The name stands before the quote, broken at a line end: "Vul- / can".
+      The book says Vulcan and never gives the Egyptian name of this god:
+      that he is Ptah needs another source.
+
+  - id: p61
+    passage: "1 p. 61–62"
+    volume: diodorus-1
+    pages: [64, 65]
+    topics: [worship]
+    says: >-
+      King Sesostris set up statues of himself, his wife and his sons in the
+      temple of Vulcan at Memphis. He did it after his brother had tried to
+      burn him in his tent: he escaped and gave thanks to the gods, above
+      all to Vulcan, who had saved him.
+    quotes:
+      - text: "Memphis, in the temple of Vulcan, his and his wife's statues, each of one entire stone, thirty cubits in height"
+        page: 64
+      - text: "especially to Vulcan, as he by whose favour be was so remarkably delivered"
+        page: 65
+    names: [Vulcan, Memphis, Sesostris]
+    note: >-
+      The book says Vulcan and never gives the Egyptian name of this god:
+      that he is Ptah needs another source.
+
+  - id: p69
+    passage: "1 p. 69–70"
+    volume: diodorus-1
+    pages: [72, 73]
+    topics: [worship]
+    says: >-
+      An oracle told the twelve kings that the one who first poured wine
+      from a bronze cup to the god worshipped at Memphis would rule all
+      Egypt. Psammeticus poured from his helmet and became sole king. He
+      built a portico at the east gate of the god's temple and a wall with
+      colossal figures for pillars.
+    quotes:
+      - text: "to the god adored at Memphis, should be sole lord of all Egypt"
+        page: 72
+      - text: "portico to the east gate of tiie temple at Meniphisj in honour of that god"
+        page: 73
+    names: [Memphis, Psammeticus]
+    note: >-
+      The passage does not name the god. Printed p. 61 has "at Memphis, in
+      the temple of Vulcan". The book says Vulcan and never gives the
+      Egyptian name of this god: that he is Ptah needs another source.
+
+  - id: p86
+    passage: "1 p. 86"
+    volume: diodorus-1
+    pages: [88]
+    topics: [worship]
+    says: >-
+      The new Apis is brought to Memphis by ship like a god and is placed in
+      Vulcan's grove.
+    quotes:
+      - text: "transport him as a god to Memphis, and place him in Vulcan's grove"
+        page: 88
+    names: [Vulcan, Apis, Memphis]
+    note: >-
+      The book says Vulcan and never gives the Egyptian name of this god:
+      that he is Ptah needs another source.
+
+  - id: p96
+    passage: "1 p. 96"
+    volume: diodorus-1
+    pages: [98]
+    topics: [worship]
+    says: >-
+      The stately porch of Vulcan at Memphis is said to be the work of
+      Daedalus.
+    quotes:
+      - text: "the stately porch of Vulcan in Memphis, was the handy-work of Daedalus"
+        page: 98
+    names: [Vulcan, Daedalus, Memphis]
+    note: >-
+      The book says Vulcan and never gives the Egyptian name of this god:
+      that he is Ptah needs another source. The Egyptians tell it, as proof
+      that Greek artists learnt in Egypt.
+
+silent:
+  - topic: symbols
+    how: >-
+      None is given.
+  - topic: appearance
+    how: >-
+      He is not described.
+  - topic: festivals
+    how: >-
+      None is named.
+  - topic: parents
+    how: >-
+      Nothing is said.
+  - topic: siblings
+    how: >-
+      Nothing is said.
+  - topic: consorts
+    how: >-
+      Nothing is said.
+  - topic: children
+    how: >-
+      Nothing is said.
+  - topic: birth
+    how: >-
+      Nothing is said.

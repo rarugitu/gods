@@ -1,0 +1,92 @@
+id: field-of-reeds
+kind: place
+term:
+  en: Field of Reeds
+  pl: Pole Trzcin
+pantheons:
+  - egyptian
+claims:
+  - id: g1
+    text:
+      en: The Field of Reeds is the home of the blessed dead, a farmland crossed by canals, as Budge describes it.
+      pl: Pole Trzcin to dom błogosławionych zmarłych, ziemia uprawna poprzecinana kanałami, jak opisuje je Budge.
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. lxix
+        volume: book-of-the-dead-1
+        pages:
+          - 81
+        quotes:
+          - text: A large homestead or farm, intersected with canals, is at once his paradise and the home of the blessed dead
+          - text: This place is called Sekhet-Aaru or “ Field of Reeds,”
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:e804099773dd3b16
+  - id: g2
+    text:
+      en: The dead who know one chapter of the *Book of the Dead* are promised bread, wine and grain fields there.
+      pl: Zmarłym, którzy znają jeden z rozdziałów *Księgi Umarłych*, obiecuje się tam chleb, wino i pola zboża.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 99 p. 302
+        volume: book-of-the-dead-2
+        pages:
+          - 98
+        quotes:
+          - text: If this chapter be known [by the deceased] he shall come forth into Sekhet-Aarru
+          - text: and bread, and wine, and cakes shall be given unto him
+          - text: and an estate [sown] with wheat and barley
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:755b3dd7af98e6f2
+  - id: g3
+    text:
+      en: It is a part of the Field of Peace, where the dead plough, reap, eat and drink as on earth.
+      pl: Jest ono częścią Pola Pokoju, gdzie zmarli orzą, żną, jedzą i piją jak na ziemi.
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 110 p. 324
+        volume: book-of-the-dead-2
+        pages:
+          - 120
+        quotes:
+          - text: HERE BEGIN THE CHAPTERS OF SEKHET- HETEPET
+          - text: OF PLOUGHING THERE; OF REAPING THERE; OF EATING THERE; OF DRINKING THERE
+          - text: EVERYTHING EVEN AS A MAN DOETH UPON EARTH
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. lxix
+        volume: book-of-the-dead-1
+        pages:
+          - 81
+        quotes:
+          - text: Field of Reeds, however, was but a portion of the
+          - text: “Fields of Peace,”
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:72b1e29dc9eb3c28
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:170811eb7463501435c54ac6a4e50f369c5e7bd9d04000accd78ef3ddb2edb78
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:9c73c53311ee538db1ab94c827a4691b33b3a849f8fca09c496d8fc0ad1a047e
+    of: sha256:9c64f7fc3fc1a5fe593715dd2577636230a05bbb470048e96b007b1be34e1a9e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:170811eb7463501435c54ac6a4e50f369c5e7bd9d04000accd78ef3ddb2edb78
+    with: egyptian/osiris
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:9c73c53311ee538db1ab94c827a4691b33b3a849f8fca09c496d8fc0ad1a047e
+    with: egyptian/osiris

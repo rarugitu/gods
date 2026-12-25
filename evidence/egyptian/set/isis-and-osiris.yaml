@@ -1,0 +1,736 @@
+god: egyptian/set
+source: isis-and-osiris
+harvested: 2026-12-25
+
+search:
+  - how: "node tools/sources/find.ts egyptian/set --source isis-and-osiris --content text: 97 hits (93 sure, 4 to read), all read in context"
+  - how: "The whole treatise was read, chapters 1–80 with Mead's footnotes (thrice-greatest-hermes-1, scan pages 283–388)"
+  - how: "The god is printed Typhon almost everywhere. The book itself says who is meant: \"Egyptians always call Typhon Seth\" (41.3, scan page 341), \"a predicate of Seth, as they call Typhon\" (49.5, scan page 351), \"Typhon, as has been said, is called Seth and Bebon and Smu\" (62.2, scan page 365)"
+  - how: "The id of a passage gives the chapter and the paragraph as Mead numbers them (c13-4 is chapter 13, paragraph 4); the paragraph is no part of the address"
+  - how: "Words in square brackets are Mead's additions. His footnotes (among them the hits Bebi) are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  - id: c2-2
+    passage: "2"
+    volume: thrice-greatest-hermes-1
+    pages: [284]
+    topics: [names, other]
+    says: >-
+      Plutarch derives the name Typhon from Greek: he is the enemy of
+      the goddess, "puffed up" by ignorance and deceit, and tears the
+      holy teaching to pieces and makes away with it.
+    quotes:
+      - text: "he's foe unto the Goddess, and is \"puffed up\""
+        page: 284
+      - text: "tears the Holy Reason (Logos) into pieces and makes away with it"
+        page: 284
+    names: [Typhon, Goddess, Holy Reason]
+    note: >-
+      The goddess is Isis, named in the same sentence. An explanation
+      of the Greek name, not of Seth; for Seth see c41-3 and c49-5.
+
+  - id: c8-5
+    passage: "8"
+    volume: thrice-greatest-hermes-1
+    pages: [294]
+    topics: [myth, variant]
+    story: dismemberment-of-osiris
+    says: >-
+      A tale told about eating pig once at the full moon: Typhon,
+      pursuing a pig, found the wooden coffin with the body of Osiris
+      and scattered it in pieces. Not all accept it.
+    quotes:
+      - text: "Typhon when pursuing pig towards full-moon found the wooden coffin in which the body of Osiris lay dead"
+        page: 294
+      - text: "they do not all receive, thinking it is a trifling mis-hearing"
+        page: 294
+    names: [Typhon, Osiris]
+    note: >-
+      Differs from chapter 18 (c18-1), where he finds the chest while
+      out with his dogs.
+
+  - id: c12-6
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [301]
+    topics: [birth, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Typhon was born on the third of the five days added to the year,
+      neither at the right time nor in the right place: he broke
+      through with a blow and leapt out through his mother's side.
+    quotes:
+      - text: "On the third that Typhon, neither in season nor in place, but breaking through with a blow, leapt forth through her side."
+        page: 301
+    names: [Typhon, Osiris, Aroueris]
+    note: >-
+      "Her" is Rhea, printed "Ehea" (12.2, scan page 300).
+
+  - id: c12-7
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [302]
+    topics: [parents, siblings, festivals]
+    says: >-
+      Osiris and Aroueris were from Helios, Isis from Hermes, and
+      Typhon and Nephthys from Kronos. For this reason the kings held
+      the third of the added days to be unlucky, and did no business
+      and did not look after themselves on it until night.
+    quotes:
+      - text: "Typhon and Nephthys from Kronos"
+        page: 302
+      - text: "nefast, used neither to consult nor serve themselves till night."
+        page: 302
+    names: [Osiris, Aroueris, Helios, Isis, Hermes, Typhon, Nephthys, Kronos]
+    note: >-
+      The mother of all five is Rhea (12.2, scan page 300). Mead's
+      note 1 explains the third day as the birthday of Typhon.
+
+  - id: c12-8
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [302]
+    topics: [consorts]
+    says: >-
+      Nephthys was married to Typhon.
+    quotes:
+      - text: "Nephthys was married to Typhon"
+        page: 302
+    names: [Nephthys, Typhon]
+
+  - id: c13-3
+    passage: "13"
+    volume: thrice-greatest-hermes-1
+    pages: [303]
+    topics: [myth]
+    story: murder-of-osiris
+    says: >-
+      While Osiris was away Typhon attempted no revolt, because Isis
+      kept careful guard. When Osiris came back Typhon made a plot
+      against him with seventy-two men and a queen from Ethiopia
+      called Aso.
+    quotes:
+      - text: "while he was away, Typhon attempted no revolution, owing to Isis keeping very careful guard"
+        page: 303
+      - text: "when he [Osiris] came back, he made with art a wile for him, con-juring seventy-two men, and having as co-worker a queen coming out of Ethiopia, whom they call Aso."
+        page: 303
+    names: [Typhon, Isis, Osiris, Aso]
+    note: >-
+      The "he" who made the wile is Typhon.
+
+  - id: c13-4
+    passage: "13"
+    volume: thrice-greatest-hermes-1
+    pages: [303, 304]
+    topics: [myth]
+    story: murder-of-osiris
+    says: >-
+      Typhon secretly measured the body of Osiris, had a beautiful,
+      richly ornamented chest made to that size and brought it to the
+      banquet. In jest he promised to give it to the one who fitted it
+      exactly. Osiris lay down in it; those present ran up, dashed on
+      the lid, fastened it, poured hot lead over it and let it go down
+      the river into the sea.
+    quotes:
+      - text: "after measuring out for himself in secret the body of Osiris"
+        page: 303
+      - text: "Typhon, in sport, promised to give the chest to him who could make himself exactly equal to it by laying himself down in it."
+        page: 304
+      - text: "they who were present running up, dashed on the lid"
+        page: 304
+      - text: "and let it go into the Sea by way of the Tanitic"
+        page: 304
+    names: [Osiris, Typhon]
+
+  - id: c14-6
+    passage: "14"
+    volume: thrice-greatest-hermes-1
+    pages: [306]
+    topics: [other]
+    says: >-
+      Nephthys exposed the child as soon as she had borne it, for fear
+      of Typhon.
+    quotes:
+      - text: "exposed it immediately she bore it, through fear"
+        page: 306
+    names: [Osiris, Typhon]
+    note: >-
+      "Of Typhon" follows, with the number of a note. The child is
+      Anubis, after the union of Nephthys with Osiris (14.6–7). "[N.]"
+      is Mead's addition. In chapter 38 (scan page 337) Typhon himself
+      learns of the wrong done to his bed.
+
+  - id: c18-1
+    passage: "18"
+    volume: thrice-greatest-hermes-1
+    pages: [310]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      While Isis was away with Horus, Typhon, out with his dogs by
+      night towards the moon, came upon the chest. He recognised the
+      body, tore it into fourteen pieces and scattered them.
+    quotes:
+      - text: "out by night towards the moon, came upon it; and recognising the body, tore it into fourteen pieces, and scattered them abroad."
+        page: 310
+    names: [Isis, Horus, Typhon]
+    note: >-
+      "Typhon, taking his dogs" stands just before. The body is that
+      of Osiris (18.3, scan page 311).
+
+  - id: c19-5
+    passage: "19"
+    volume: thrice-greatest-hermes-1
+    pages: [312]
+    topics: [consorts, myth]
+    story: horus-and-set
+    says: >-
+      Many went over to the side of Horus, and Thueris, the concubine
+      of Typhon, came too. A serpent that pursued her was cut in
+      pieces by the men of Horus.
+    quotes:
+      - text: "as many were changing over to the side of Horus, Thueris,"
+        page: 312
+      - text: "Typhon's concubine, came too"
+        page: 312
+      - text: "a certain serpent pursuing after her was cut in pieces by those round Horus."
+        page: 312
+    names: [Horus, Thueris, Typhon]
+    note: >-
+      Mead's note gives the Egyptian name Ta-urt.
+
+  - id: c19-6
+    passage: "19"
+    volume: thrice-greatest-hermes-1
+    pages: [312, 313]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      The fight lasted many days and Horus won. Isis received Typhon
+      in bonds, but did not kill him; she untied him and let him go.
+      Later he was beaten in two more fights.
+    quotes:
+      - text: "The fight lasted for many days, and Horus won."
+        page: 312
+      - text: "received Typhon in bonds, she did not make away with him. Far from it; she unbound him and let him go."
+        page: 312
+      - text: "[afterwards] Typhon was fought under in two other fights."
+        page: 313
+    names: [Horus, Typhon]
+    note: >-
+      "She" is Isis, stored as "I sis".
+
+  - id: c19-8
+    passage: "19"
+    volume: thrice-greatest-hermes-1
+    pages: [313]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      Typhon brought a suit against Horus, saying that he was a
+      bastard. Hermes spoke for Horus, and the gods judged Horus to be
+      legitimate.
+    quotes:
+      - text: "when Typhon got the chance of bringing a bastardy suit against Horus, and Hermes was counsel for the defence, Horus was judged legitimate by the Gods."
+        page: 313
+    names: [Typhon, Horus, Hermes]
+    note: >-
+      Again in chapter 54 (scan page 356) with a philosophical
+      meaning.
+
+  - id: c21-2
+    passage: "21"
+    volume: thrice-greatest-hermes-1
+    pages: [316, 317]
+    topics: [symbols]
+    says: >-
+      The priests say that the souls of the gods shine as stars in
+      heaven; the soul of Typhon is called the Bear.
+    quotes:
+      - text: "their souls shine in heaven as"
+        page: 316
+      - text: "Typhon's Bear."
+        page: 317
+    names: [Horus, Orion, Typhon, Bear]
+
+  - id: c22-2
+    passage: "22"
+    volume: thrice-greatest-hermes-1
+    pages: [317, 318]
+    topics: [appearance]
+    says: >-
+      The Egyptians tell that Typhon was red-skinned, Horus white and
+      Osiris black.
+    quotes:
+      - text: "the Egyptians tell us that Hermes had a short-armed"
+        page: 317
+      - text: "body, that Typhon was red-skinned,"
+        page: 317
+    names: [Hermes, Typhon, Horus, Osiris]
+
+  - id: c27-1
+    passage: "27"
+    volume: thrice-greatest-hermes-1
+    pages: [322, 323]
+    topics: [myth, variant]
+    story: horus-and-set
+    says: >-
+      Out of envy and ill-will Typhon did terrible deeds, threw
+      everything into confusion and filled the whole earth and the sea
+      with evils; afterwards he made amends. The sister and wife of
+      Osiris put an end to his frenzy and rage.
+    quotes:
+      - text: "how that he wrought dire deeds through envy and ill-will, and after throwing all things into confusion and filling the whole earth and sea as well with ills, he afterwards did make amends."
+        page: 322
+      - text: "after she had quenched and laid to rest Typhon's frenzy and fury"
+        page: 323
+    names: [Typhon, Osiris]
+    note: >-
+      Here Isis ("the sister-wife of Osiris", 27.2) ends his rage; in
+      chapter 19 (c19-6) Horus defeats him and Isis lets him go.
+
+  - id: c29-1
+    passage: "29"
+    volume: thrice-greatest-hermes-1
+    pages: [325]
+    topics: [parents, variant]
+    says: >-
+      Phrygian writings call Typhon a son of Aeacus, the son of
+      Heracles. Plutarch says that they are not worth attention.
+    quotes:
+      - text: "Nor [is it worth while] refraining from"
+        page: 325
+      - text: "the Phrygian writings, in which Isis is said to have been the daughter of Charops"
+        page: 325
+      - text: "[also] son of Heracles."
+        page: 325
+    names: [Phrygian, Isis, Typhon, Heracles]
+    note: >-
+      The sentence on Typhon reads "and Typhon [son] of ^Eacus,2
+      [also] son of Heracles"; the stored text garbles Aeacus. Against
+      chapter 12 (c12-7), where he is from Kronos.
+
+  - id: c30-1
+    passage: "30"
+    volume: thrice-greatest-hermes-1
+    pages: [326, 327]
+    topics: [worship, festivals, symbols, appearance]
+    says: >-
+      The power of Typhon is broken and in its last throes, yet they
+      still soothe it with certain offerings. At certain festivals
+      they humiliate it: they roll red-skinned men in the mud, and the
+      people of Koptos drive an ass over a precipice, because Typhon
+      was born with a red skin like an ass. The people of Busiris and
+      Lycopolis use no trumpets, because they sound like an ass. On
+      the cakes offered in the months of Payni and Phaophi they stamp
+      a tied ass.
+    quotes:
+      - text: "the dimmed and shattered power of Typhon, though it is at the last"
+        page: 326
+      - text: "rolling red-skinned men in the mud, and driving an ass over a precipice (as the Koptos folk), because Typhon was born with his skin red and ass-like."
+        page: 327
+      - text: "the ass is not clean, but a daimonic animal, on account of its resemblance to that [god]"
+        page: 327
+      - text: "they stamp on them an \"ass tied.\""
+        page: 327
+    names: [Osiris, Isis, Typhon, Koptos, Busiris, Payni]
+
+  - id: c31-1
+    passage: "31"
+    volume: thrice-greatest-hermes-1
+    pages: [328]
+    topics: [worship, appearance]
+    says: >-
+      Because they believe that Typhon was born red-skinned, the
+      Egyptians offer red oxen in sacrifice, but only after a strict
+      examination: a single black or white hair makes the beast unfit.
+      They curse the head of the victim and cut it off; once they
+      threw it into the river, now they give it to strangers. The
+      priests called Sealers mark the ox with the seal of a man on his
+      knee, hands bound behind him and a sword at his throat.
+    quotes:
+      - text: "as Egyptians believe that Typhon was born red-skinned,"
+        page: 328
+      - text: "they offer in sacrifice even the red ones of the oxen [only] after making the scrutiny so close"
+        page: 328
+      - text: "after uttering imprecations on the head of the victim"
+        page: 328
+    names: [Typhon, Egyptians, Sealers]
+    note: >-
+      Plutarch goes on that what is sacrificed must not be dear to the
+      gods but the contrary, such as beasts into which souls of wicked
+      men have passed. The seal is described after Kastor.
+
+  - id: c31-4
+    passage: "31"
+    volume: thrice-greatest-hermes-1
+    pages: [328, 329]
+    topics: [symbols, names]
+    says: >-
+      The ass is likened to Typhon because it is unwilling to learn
+      and wanton, no less than because of its skin. The Persian king
+      Ochus, whom they hated, they nicknamed "Ass"; he answered that
+      this ass would feast on their ox, and slaughtered the Apis.
+    quotes:
+      - text: "the ass also has the distinction of its resemblance [to Typhon], as has been said, owing to its aversion to being taught and to its wantonness, no less than on account of its skin."
+        page: 328
+      - text: "they gave him the nickname of \"Ass.\""
+        page: 329
+    names: [Typhon, Ochus, Ass, Apis]
+
+  - id: c31-6
+    passage: "31"
+    volume: thrice-greatest-hermes-1
+    pages: [329]
+    topics: [myth, children]
+    story: horus-and-set
+    says: >-
+      Some say that Typhon fled from the fight on an ass for seven
+      days, and that when he was safe he begot sons, Hierosolymus and
+      Judaeus. Plutarch says that they plainly drag Jewish matters
+      into the myth.
+    quotes:
+      - text: "Typhon's flight from the fight on an ass lasted seven days, and that after reaching a place of safety he begat sons — Hierosolymus and Judaeus"
+        page: 329
+      - text: "are instantly convicted of dragging Judaic matters into the myth."
+        page: 329
+    names: [Typhon, Hierosolymus, Judaeus]
+    note: >-
+      Plutarch rejects this. No sons of Typhon are named elsewhere in
+      the treatise.
+
+  - id: c32-2
+    passage: "32"
+    volume: thrice-greatest-hermes-1
+    pages: [329, 330]
+    topics: [domains, worship, other]
+    says: >-
+      In the explanation of the gods by nature Osiris is the Nile and
+      Typhon the sea, into which the Nile falls and vanishes. So the
+      priests hold the sea in abhorrence, call salt "Typhon's foam",
+      may not put salt on the table and do not greet sailors.
+    quotes:
+      - text: "Typhon is the sea, into which Neilos falling vanishes and is dispersed"
+        page: 329
+      - text: "the priests both pronounce the sea expiate and call salt \"Typhon's foam\""
+        page: 330
+    names: [Osiris, Isis, Neilos, Typhon]
+
+  - id: c33-1
+    passage: "33"
+    volume: thrice-greatest-hermes-1
+    pages: [330, 331]
+    topics: [domains, appearance]
+    says: >-
+      The wiser priests call everything dry, fiery and hostile to
+      moisture Typhon. Because they think that he was born with a
+      reddish-yellow, rather pale body, they do not willingly meet or
+      keep company with men who look like this.
+    quotes:
+      - text: "Typhon everything dry and fiery, and of a drying nature generally and one hostile to moisture."
+        page: 331
+      - text: "was born with a reddish-yellow body, somewhat pale"
+        page: 331
+    names: [Osiris, Typhon]
+    note: >-
+      "He [Typhon]" is Mead's addition. Chapter 30 (c30-1) has only
+      "red".
+
+  - id: c39-1
+    passage: "39"
+    volume: thrice-greatest-hermes-1
+    pages: [337, 338]
+    topics: [domains, other]
+    says: >-
+      The conspiracy and tyranny of Typhon was the power of drought,
+      which overcame the moisture that feeds the Nile. His helper, the
+      queen of Ethiopia, stands for the south winds, which stop the
+      rains; then Typhon takes hold and scorches and drives the
+      shrunken Nile out into the sea.
+    quotes:
+      - text: "The conspiracy and despotism of Typhon, moreover, was the power of drought"
+        page: 337
+      - text: "Typhon takes possession and scorches"
+        page: 338
+    names: [Typhon, Nile]
+
+  - id: c40-1
+    passage: "40"
+    volume: thrice-greatest-hermes-1
+    pages: [339]
+    topics: [myth, domains, other]
+    story: horus-and-set
+    says: >-
+      When Isis recovers Osiris and Horus grows strong, Typhon is
+      overcome but not destroyed. She only weakened him, because the
+      world would not be complete without the fiery principle. Horus
+      got the better of him in time, that is, the Nile drove back the
+      sea, which had once covered Egypt.
+    quotes:
+      - text: "Typhon is indeed mastered, but not destroyed."
+        page: 339
+      - text: "Horus in time got the better of Typhon"
+        page: 339
+    names: [Isis, Horus, Typhon, Osiris]
+    note: >-
+      Told as an image of nature: rains and the mud of the Nile
+      against drought and the sea.
+
+  - id: c41-3
+    passage: "41"
+    volume: thrice-greatest-hermes-1
+    pages: [340, 341]
+    topics: [names, domains]
+    says: >-
+      Some give the sun to Typhon and the moon to Osiris, because the
+      sun burns with harsh fire and withers what grows. For this
+      reason the Egyptians always call Typhon Seth, which means "that
+      which oppresses and constrains by force".
+    quotes:
+      - text: "the solar cosmos is called Typhon and the lunar Osiris."
+        page: 340
+      - text: "Egyptians always call Typhon"
+        page: 341
+      - text: "Seth,"
+        page: 341
+      - text: "\"that which oppresses and constrains by force.\""
+        page: 341
+    names: [Typhon, Seth, Egyptians]
+    note: >-
+      The place where the book says that Typhon is Seth. Plutarch
+      rejects the link with the sun in chapters 51 (c51-5) and 52.9
+      (scan page 355).
+
+  - id: c45-2
+    passage: "45"
+    volume: thrice-greatest-hermes-1
+    pages: [345]
+    topics: [domains, other]
+    says: >-
+      Neither drought nor wind nor sea nor darkness is the whole
+      nature of Typhon, but everything in nature that harms and
+      destroys.
+    quotes:
+      - text: "neither drought nor wind nor sea nor darkness is the essential of Typhon, but the whole hurtful and destructive [element] which is in nature."
+        page: 345
+    names: [Typhon]
+    note: >-
+      Plutarch's own conclusion from the explanations before it.
+
+  - id: c49-5
+    passage: "49"
+    volume: thrice-greatest-hermes-1
+    pages: [350, 351]
+    topics: [names, domains]
+    says: >-
+      Typhon is the passionate, unreasoning and impulsive part of the
+      soul of the world; in its body he is what brings death, plague
+      and disorder, bad seasons and the darkening of sun and moon.
+      Seth, as they call Typhon, means "that which oppresses and
+      constrains by force", but often also "turning upside down" and
+      "overleaping". Some say that Bebon was a companion of Typhon;
+      Manethos says that Typhon himself was called Bebon, a name for
+      "holding back" or "hindering".
+    quotes:
+      - text: "Typhon is the passionate and titanic and reasonless and impulsive [aspect] of the Soul"
+        page: 350
+      - text: "the name is a predicate of Seth, as they call Typhon"
+        page: 351
+      - text: "Typhon himself was also called Bebon, and that the name signifies \"holding back\" or \"hindering,\""
+        page: 351
+    names: [Typhon, Seth, Bebon, Manethos]
+
+  - id: c50-1
+    passage: "50"
+    volume: thrice-greatest-hermes-1
+    pages: [351, 352]
+    topics: [symbols, worship, festivals]
+    says: >-
+      Of tame animals they give him the most stubborn, the ass, and of
+      wild ones the most savage, the crocodile and the hippopotamus.
+      In Hermes-city they show an image of Typhon: a hippopotamus on
+      which a hawk stands, fighting a snake. On the seventh of Tybi,
+      the "Arrival of Isis from Phoenicia", they mould a bound
+      hippopotamus on the offering cakes.
+    quotes:
+      - text: "they apportion to him the least tractable — the ass; while of wild ones, the most savage — the crocodile and hippopotamus."
+        page: 351
+      - text: "as image of Typhon, they show us a hippopotamus on which stands"
+        page: 351
+      - text: "they mould on the cakes a bound hippopotamus."
+        page: 352
+    names: [Typhon, "Hermes-city", Tybi]
+
+  - id: c50-4
+    passage: "50"
+    volume: thrice-greatest-hermes-1
+    pages: [352]
+    topics: [myth, worship, symbols]
+    story: horus-and-set
+    says: >-
+      In Apollo-city everyone must eat a piece of crocodile. On one
+      day they hunt and kill as many as they can and throw them down
+      before the temple, saying that Typhon escaped Horus by turning
+      himself into a crocodile. All harmful animals and plants they
+      hold to be the works, parts and movements of Typhon.
+    quotes:
+      - text: "at Apollo-city it is the custom for absolutely everyone to eat a piece of crocodile."
+        page: 352
+      - text: "Typhon escaped Horus by turning himself into a crocodile"
+        page: 352
+      - text: "all animals and plants and experiences that are evil and harmful are Typhon's works and parts and movements."
+        page: 352
+    names: ["Apollo-city", Typhon, Horus]
+
+  - id: c51-5
+    passage: "51"
+    volume: thrice-greatest-hermes-1
+    pages: [353]
+    topics: [domains, variant]
+    says: >-
+      No attention should be paid to those who give the sun to Typhon:
+      nothing bright or healing, no order and no birth belongs to him,
+      but the contrary.
+    quotes:
+      - text: "we should pay no attention to those who assign the sphere of the sun to Typhon"
+        page: 353
+    names: [Typhon, sun]
+    note: >-
+      Against chapter 41 (c41-3), where some call the solar world
+      Typhon.
+
+  - id: c55-1
+    passage: "55"
+    volume: thrice-greatest-hermes-1
+    pages: [357]
+    topics: [myth, appearance]
+    story: horus-and-set
+    says: >-
+      Horus did not destroy Typhon utterly but took over his force; so
+      the statue of Horus at Coptos holds the genitals of Typhon in
+      one hand. The myth also says that Hermes cut out the sinews of
+      Typhon and used them as strings for the lyre.
+    quotes:
+      - text: "who has not destroyed Typhon utterly, but has brought over to his side his efficacy and strength"
+        page: 357
+      - text: "at Coptos grasps in one hand Typhon's virilia."
+        page: 357
+      - text: "Hermes cut out the sinews of Typhon and used them for lyre strings"
+        page: 357
+    names: [Coptos, Typhon, Hermes]
+
+  - id: c55-5
+    passage: "55"
+    volume: thrice-greatest-hermes-1
+    pages: [358]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      They say that Typhon at one time strikes the eye of Horus and at
+      another tears it out and swallows it. The blow stands for the
+      monthly waning of the moon, the blinding for its eclipse.
+    quotes:
+      - text: "Typhon at one time strikes the Eye of Horus, and at another takes it out and swallows it."
+        page: 358
+    names: [Typhon, Eye of Horus]
+
+  - id: c59-3
+    passage: "59"
+    volume: thrice-greatest-hermes-1
+    pages: [362]
+    topics: [consorts, other]
+    says: >-
+      The myth says that Typhon lived with Nephthys but that Osiris
+      knew her in secret. The last parts of matter, called Nephthys
+      and End, are mostly in the hold of the destroying power.
+    quotes:
+      - text: "the myth says that Typhon lived with Nephthys, but that Osiris had knowledge of her secretly."
+        page: 362
+      - text: "are mainly in possession of the destructive power"
+        page: 362
+    names: [Typhon, Nephthys, Osiris]
+
+  - id: c62-2
+    passage: "62"
+    volume: thrice-greatest-hermes-1
+    pages: [365]
+    topics: [names, symbols]
+    says: >-
+      Typhon is called Seth and Bebon and Smu; the names signify a
+      violent checking, opposition or reversal. They call the
+      loadstone "Bone of Horus" and iron the bone of Typhon, as
+      Manethos relates.
+    quotes:
+      - text: "is called Seth and Bebon and Smu, — the names being intended to signify a certain forcible and preventative checking, opposition or reversing."
+        page: 365
+      - text: "they call the loadstone \"Bone of Horus,\""
+        page: 365
+      - text: "of Typhon,\" as Manethos relates"
+        page: 365
+    names: [Typhon, Seth, Bebon, Smu, Horus, Manethos]
+
+  - id: c63-2
+    passage: "63"
+    volume: thrice-greatest-hermes-1
+    pages: [366]
+    topics: [worship]
+    says: >-
+      They say that they turn Typhon aside and drive him off with
+      sistra.
+    quotes:
+      - text: "they turn aside and beat off Typhon with sistra"
+        page: 366
+    names: [Typhon]
+    note: >-
+      The sistrum is the rattle of Isis, described in 63.3–4 on the
+      same page.
+
+  - id: c72-1
+    passage: "72"
+    volume: thrice-greatest-hermes-1
+    pages: [375]
+    topics: [other]
+    says: >-
+      Some explain the worship of animals by saying that the gods, for
+      fear of Typhon, changed themselves into ibises, dogs and hawks
+      and so hid. Plutarch calls this more fantastic than any juggling
+      or story-telling.
+    quotes:
+      - text: "the Gods out of fear of Typhon changed themselves into these animals"
+        page: 375
+    names: [Gods, Typhon]
+
+  - id: c73-1
+    passage: "73"
+    volume: thrice-greatest-hermes-1
+    pages: [376, 377]
+    topics: [worship, symbols]
+    says: >-
+      Many say that the soul of Typhon was divided among the sacred
+      animals, and that they are worshipped to soothe him. When he
+      sends great drought, disease or another disaster, the priests
+      lead some of these animals away in the dark, threaten them and
+      try to scare the first of them away; if it stops, they
+      consecrate and sacrifice it. In one city, as Manethos tells,
+      living men, whom they called Typhoneian, were once burned to
+      ashes in public in the dog-days, and the ashes scattered. Only
+      the Apis and a few others belong to Osiris; most animals are
+      given to Typhon.
+    quotes:
+      - text: "many say that the soul of Typhon himself was parted among these animals"
+        page: 376
+      - text: "to appease and soothe him they pay cult and service to them."
+        page: 377
+      - text: "they used to burn living men to ashes, as Manethos has told us, calling them Typhoneian"
+        page: 377
+      - text: "they assign the majority to him [Typhon]."
+        page: 377
+    names: [Typhon, Apis, Osiris, Manethos]
+    note: >-
+      "In the Goddess-of-child-bed-town" is Mead's rendering of the
+      name of the city. Human sacrifice reported after Manethos:
+      sensitive.
+
+silent: []

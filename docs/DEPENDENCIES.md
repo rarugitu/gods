@@ -2,7 +2,7 @@
 
 Every tool and library the project uses, with the version installed and its licence. The rule is in [`CLAUDE.md`](../CLAUDE.md): a new dependency is named here, with its licence, in the same change that adds it.
 
-Last updated: 2026-12-24 (the fonts cut in task 4.8). The versions are the ones `package-lock.json` pins; licences are read from each package's own `package.json`.
+Last updated: 2026-12-25 (the Egyptian letters). The versions are the ones `package-lock.json` pins; licences are read from each package's own `package.json`.
 
 Nothing in these tables is sent to a visitor's browser, except the pages, styles, fonts and small scripts that Astro builds from this repository. The built site loads nothing from other servers.
 
@@ -27,7 +27,7 @@ Stored in `src/fonts/` with the licence of each family beside its files; not ins
 |---|---|---|---|
 | [Noto Serif Display](https://github.com/notofonts/latin-greek-cyrillic) | Fontsource 5.3.1 | OFL-1.1 | Headings and quotes |
 | [Source Sans 3](https://github.com/adobe-fonts/source-sans) | Fontsource 5.3.2 | OFL-1.1, reserved name "Source" | Text |
-| Numina Letters | Cut out of Source Sans 3 above | OFL-1.1 | The Polish, Latin and Old Norse letters of the text |
+| Numina Letters | Cut out of Source Sans 3 above | OFL-1.1 | The Polish, Latin, Old Norse and Egyptian letters of the text |
 
 `subset-font` 2.10.0 (BSD-3-Clause) was run to cut Noto Serif Display down and to make Numina Letters; `wawoff2` (MIT), which it brings, unpacked the files to change the names in them. Neither is a dependency.
 
