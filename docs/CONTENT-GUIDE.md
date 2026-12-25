@@ -396,13 +396,13 @@ Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 
 
 The translators of parts are in `sources.yaml` (`otherTranslators`); a citation that crosses a boundary names both.
 
-## 12. Names and spellings of the 42 gods
+## 12. Names and spellings of the 56 gods
 
 Everything in these tables was proposed by Claude. A doubtful form is settled by the recommended option (section 17).
 
 - **Page key:** `<pantheon>/<id>` (`CONTENT-FORMAT.md`, section 2), so the two Apollos are `greek/apollo` and `roman/apollo`. The tables give the id; the heading gives the pantheon.
 - **Main names** are the only forms used in running text. Polish names are declined; the genitive is given as a guide.
-- **Original form:** Greek in Greek script, Latin, or Old Norse in normalised spelling. A source ID after it means that a plain search found the form in the stored Greek or Latin pages of that source, accents and breathings ignored. No name map covers those pages.
+- **Original form:** Greek in Greek script, Latin, Old Norse in normalised spelling, or for an Egyptian god the reading of the hieroglyphs that Budge prints. A source ID after it means that a plain search found the form in the stored Greek or Latin pages of that source, accents and breathings ignored. No name map covers those pages.
 - **Other spellings** are shown on the page and fed to the search. A source ID after a form means that the name map of that source records it, or a case form of it, for this god: found in the stored text and read in context (`sources/names/<source>.json`). "notes" means only in the editor's notes, introduction or index. A form without an ID, in any column, is **not yet verified in a listed source**.
 - A Roman name in a Greek row is there because a listed book prints it for the Greek god. It is never used in the page's text.
 
@@ -570,6 +570,31 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | falcon dress | sokola szata | As „falcon guise” |
 
 The rule behind it: *v* becomes *w*, and Old Norse marks are left out. A name that is not declined does not stand right before another name, or before a verb that could seem to belong to it.
+
+### Egyptian
+
+The hieroglyphs do not write the vowels, so every reading of them is a convention. The original form is the one that Budge prints in *The Gods of the Egyptians* (row 31) at the head of the god's chapter or section, read on the page images; its tag is `egy-Latn`. The introduction to Egyptian mythology says what these forms are. The other spellings are those of the listed books, marks over letters included where the page image shows them.
+
+| ID | English | Polish (genitive) | Original (egy-Latn) | Other spellings |
+|---|---|---|---|---|
+| `ra` | Ra | Ra (Ra) | Rā | Re (`breasted`, `mueller`, `egipt-starozytny`) |
+| `osiris` | Osiris | Ozyrys (Ozyrysa) | Ȧs-Ȧr | Asar (`isis-and-osiris` notes); Oziris (`egipt-starozytny`); Osiris (as a Polish form: `egipt-starozytny`) |
+| `isis` | Isis | Izyda (Izydy) | Ȧst | Eset, Aset (`mueller`); Izys (`swiecicki`) |
+| `horus` | Horus | Horus (Horusa) | Ḥeru | Hor (`breasted`, `mueller`, `swiecicki`); Orus (`diodorus`); Oros (`herodotus`, `herodot`) |
+| `set` | Set | Set (Seta) | Set | Seth (`mueller`, `isis-and-osiris`); Suti (`book-of-the-dead`); Sutech (`egipt-starozytny`); Typhon (`isis-and-osiris`, `diodorus`) |
+| `nephthys` | Nephthys | Neftyda (Neftydy) | Nebt-ḥet | Neftys (`swiecicki`) |
+| `anubis` | Anubis | Anubis (Anubisa) | Ȧnpu | Anupu (`mueller`) |
+| `thoth` | Thoth | Thot (Thota) | Teḥuti | Thout (`mueller`); Thoth (as a Polish form: `swiecicki`) |
+| `hathor` | Hathor | Hathor (Hathor) | Ḥet-Ḥert | Athyri (`isis-and-osiris`); Hator (`swiecicki`) |
+| `ptah` | Ptah | Ptah (Ptaha) | Ptaḥ | – |
+| `amun` | Amun | Amon (Amona) | Ȧmen | Amen (`book-of-the-dead`, `legends-of-the-gods`); Amon (`breasted`, `mueller`); Ammon (`herodotus`, `diodorus`); Ammun (`herodot`) |
+| `sekhmet` | Sekhmet | Sachmet (Sachmet) | Sekhet | Sechit (`book-of-the-dead-renouf`); Sekhet (as a Polish form: `swiecicki`) |
+| `bastet` | Bastet | Bastet (Bastet) | Bast | Ubastet (`mueller`); Bastat (`swiecicki`); Bubastis (`herodotus`, `herodot`) |
+| `maat` | Maat | Maat (Maat) | Maāt | Mat (`breasted`) |
+
+- Greek and Roman names that the Greek and Latin writers use for these gods (Dionysus for Osiris, Demeter for Isis, Apollo for Horus, Hermes for Thoth, Hephaestus or Vulcan for Ptah) are not other spellings. The page tells the equation as a cited fact and links to the god (PRD, section 7).
+- "Osiris" before a person's name in the *Book of the Dead* is the dead person. "Sekhet" there also opens the names of fields. "Bubastis" in Herodotus is the goddess and her city.
+- Polish forms: Izyda, Neftyda and Ozyrys are printed in `swiecicki`, Sachmet, Thot, Ptah, Amon and Hathor in `egipt-starozytny`; Bastet and Maat follow modern usage.
 
 ## 13. Polish pages
 

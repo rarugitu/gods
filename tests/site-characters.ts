@@ -110,6 +110,9 @@ export function neededLetters(): string[] {
     if (/\p{L}/u.test(letter)) greek.push(letter);
   }
   const latin =
-    "ÁáÆæǼǽÐðÉéÍíÓóǪǫØøǾǿŒœÖöÚúÝýÞþ" + "ĀāĒēĪīŌōŪū" + "ĄąĆćĘęŁłŃńÓóŚśŹźŻż";
+    "ÁáÆæǼǽÐðÉéÍíÓóǪǫØøǾǿŒœÖöÚúÝýÞþ" +
+    "ĀāĒēĪīŌōŪū" +
+    "ĄąĆćĘęŁłŃńÓóŚśŹźŻż" +
+    "ȦȧḤḥṬṭ";
   return [...greek, ...new Set(latin)];
 }

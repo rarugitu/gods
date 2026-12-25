@@ -10,7 +10,7 @@ A citation on the site names a source and a passage (`iliada`, `1.22–47`). Thi
 sources/
   PASSAGES.md                  this file
   passages/
-    schemes.json               how each of the 24 sources is cited (written by hand)
+    schemes.json               how each of the 37 sources is cited (written by hand)
     profiles/<volume>.json     the shape of one indexed volume (written by hand)
     overrides/<volume>.json    its corrections, each justified by a page image (written by hand)
     index/<volume>.json        the page index of a volume (built by the script, never edited)
@@ -31,7 +31,7 @@ tools/
 
 Profiles, overrides and indexes are **one file per volume**, and every mode is a module of its own, so that several people can index different volumes at the same time without editing the same file. The files that are shared are `schemes.json`, `passages-modes/registry.ts` and this document; see [Working side by side](#working-side-by-side).
 
-State on 2026-12-24: all 24 sources have a scheme, 23 of them confirmed against page images and one, `originals`, provisional. All 35 volumes have a page index: 33 are built from the stored text, and the two scans of Lelewel's *Edda*, which have no recognised text, are indexed by hand. `node tools/sources/passages.ts verify --complete` passes. The Polish printings are described in this file; the sample table of every confirmed source is in `passages/checks/<source>.md`, for the other sources with what the volume showed. (`plutarch`, indexed on 2026-12-23, was removed with its scheme, index and check file when the owner took it off the list on 2026-12-24.)
+State on 2026-12-25: all 37 sources have a scheme, 36 of them confirmed against page images and one, `originals`, provisional. All 51 volumes have a page index: 49 are built from the stored text, and the two scans of Lelewel's *Edda*, which have no recognised text, are indexed by hand. `node tools/sources/passages.ts verify --complete` passes. The Polish printings are described in this file; the sample table of every confirmed source is in `passages/checks/<source>.md`, for the other sources with what the volume showed. (`plutarch`, indexed on 2026-12-23, was removed with its scheme, index and check file when the owner took it off the list on 2026-12-24.)
 
 ## Schemes
 
@@ -57,9 +57,22 @@ One row per source. "Status" is `confirmed` when sample citations were checked a
 | `edda-lelewel` | edition and printed page | `ed-1828 p. 45` | confirmed | `checks/edda-lelewel.md` |
 | `saxo` | book and printed page | `2 p. 54` | confirmed | `checks/saxo.md` |
 | `heimskringla` | saga and chapter; the Ynglinga Saga only | `ynglinga-saga 4` | confirmed | `checks/heimskringla.md` |
+| `book-of-the-dead` | chapter and printed page; the texts outside the chapters by printed page | `chapters 125 p. 360`, `other-texts p. 4` | confirmed | `checks/book-of-the-dead.md` |
+| `book-of-the-dead-renouf` | chapter and printed page | `17 p. 35` | confirmed | `checks/book-of-the-dead-renouf.md` |
+| `legends-of-the-gods` | printed page | `p. 43` | confirmed | `checks/legends-of-the-gods.md` |
+| `egipt-starozytny` | printed page | `p. 8` | confirmed | `checks/egipt-starozytny.md` |
+| `isis-and-osiris` | chapter of the treatise | `12` | confirmed | `checks/isis-and-osiris.md` |
+| `golden-ass` | book and chapter; book 11 only | `11.5` | confirmed | `checks/golden-ass.md` |
+| `herodotus` | book and chapter; book 2 only | `2.42` | confirmed | `checks/herodotus.md` |
+| `herodot` | book and chapter; book 2 only | `2.42` | confirmed | `checks/herodot.md` |
+| `diodorus` | book and printed page; book 1 only | `1 p. 20` | confirmed | `checks/diodorus.md` |
 | `edition-notes` | volume and printed page, or volume and part | `iliada-3 p. 159`, `iliada-1 preface` | confirmed | below, and in the check file of each source |
 | `smith` | headword of the entry | `Zeus` | confirmed | `checks/smith.md` |
 | `bulfinch` | chapter and printed page | `3 p. 40` | confirmed | `checks/bulfinch.md` |
+| `gods-of-the-egyptians` | volume and printed page | `vol-2 p. 114` | confirmed | `checks/gods-of-the-egyptians.md` |
+| `breasted` | printed page | `p. 30` | confirmed | `checks/breasted.md` |
+| `mueller` | printed page | `p. 92` | confirmed | `checks/mueller.md` |
+| `swiecicki` | printed page; the Egyptian half only | `p. 300` | confirmed | `checks/swiecicki.md` |
 | `originals` | the source, then the passage in that source's scheme | `przemiany 1.76–88` | provisional (confirmed for the Latin pages of Przemiany) | below |
 | `hyginus` | number of the fable and printed page; the opening genealogies by printed page | `fabulae 139 p. 17`, `genealogies p. 11` | confirmed | `checks/hyginus.md` |
 | `juengere-edda` | part and chapter | `gylfaginning 26` | confirmed | `checks/juengere-edda.md` |
@@ -279,7 +292,7 @@ A mode is one way a volume can be laid out or numbered. `node tools/sources/pass
 | --- | --- | --- | --- |
 | layout | `layout` | `books`, `dictionary-heads`, `headed-pieces`, `latin-loeb-prose`, `loeb-verse`, `norse-pieces` | turns the block into parts of the index |
 | separator | `separator` | `heading-top`, `latin-half-title`, `notes-head`, `prose`, `prose-after-gap` | finds where the books start |
-| numbering | `numbers` | `latin-facing`, `latin-head-range`, `margin`, `norse-margin-chapters`, `norse-opening`, `norse-printed-page`, `printed-page`, `running-head` | gives the pages of a book their numbers |
+| numbering | `numbers` | `chapters-in-text`, `latin-facing`, `latin-head-range`, `margin`, `margin-chapters`, `norse-margin-chapters`, `norse-opening`, `norse-printed-page`, `numbered-page`, `printed-page`, `running-head` | gives the pages of a book their numbers |
 | running head | `runningHead` | `first-line`, `lines-before` | says what the number in a head means |
 
 One line for each; the opening comment of the module (`tools/lib/passages-modes/<kind>-<name>.ts`) is its documentation, with its keys and what its overrides mean.
@@ -306,6 +319,9 @@ Numbering:
 - `running-head`: a line number in the head of each page; `runningHead` names the reader that says what it means: `first-line` (the number is the first line of the page) or `lines-before` (it counts the lines before the page: the Iliada of 1800).
 - `margin`: a number at the end of every fifth line (`marginEvery` for another step).
 - `printed-page`: no line numbers; the address ends in the printed page.
+- `numbered-page`: as `printed-page`, for a book with plates and tables: every page with a printed number has an address, also one without running text, and a plate without a number has none (Budge's Gods of the Egyptians, Breasted, Müller).
+- `chapters-in-text`: prose chapters whose numbers stand in the running text and are counted on from 1 (Macaulay's Herodotus, Mead's Plutarch).
+- `margin-chapters`: prose chapters whose arabic numbers stand in the outer margin (Bronikowski's Herodotus).
 - `latin-facing`: Latin verse numbered at every fifth line, with the English prose facing it (the Loeb Virgil and Ovid); the translation page takes the lines of the page it faces.
 - `latin-head-range`: Latin verse whose running head names the lines of the page (Frazer's Fasti).
 - `norse-opening`: a number opens each stanza or paragraph, and the units are numbered on from 1 (Bellows's Poetic Edda, Anderson's Younger Edda).
