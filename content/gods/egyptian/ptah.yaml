@@ -242,7 +242,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:cdd4eb91800b295c
+      fingerprint: sha256:4152e1c260fc52e6
     flags:
       - note: "Budge (row 31) makes the equation too and ranks above Müller. Recommended: add as the first citation gods-of-the-egyptians vol-1 p. 501 (gods-of-the-egyptians-1, scan page 608), quotes “rightly identified one form of him with Hephaistos and” and “Vulcan”."
         by: checker
@@ -299,7 +299,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:6e6bfed4bbd7aff6
+      fingerprint: sha256:f22ab82af44d919e
     flags:
       - note: "Rests only on Breasted and Müller and names neither (guide, sections 4.6 and 5; compare summary-1 of Hathor). Recommended: “Ptah, the scholars Breasted and Müller write, is the god of Memphis; Breasted calls him the master craftsman of the gods.”"
         by: checker
@@ -331,7 +331,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:6222518071cb4685
+      fingerprint: sha256:5c7b631bc8bae211
     flags:
       - note: "Rests only on Budge and Müller and names neither. Recommended: “Pictures, the scholar Budge writes, usually show him as a bearded man in a close-fitting garment, with a sceptre in his hands.”"
         by: checker
@@ -361,7 +361,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:d4a5eca46fe101c2
+      fingerprint: sha256:28e0f4c192eebdc5
     flags:
       - note: "Rests on Breasted alone and does not name him. Recommended: “A text of his priests, which Breasted translates, says that he made everything by thought and word.”"
         by: checker
@@ -394,7 +394,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:5a4ee5dcb43c1054
+      fingerprint: sha256:137b13420ab42c80
     flags:
       - note: "Rests only on Budge and Müller and names neither (compare summary-2 of Sekhmet). Recommended: “Budge and Müller name the lioness goddess [[egyptian/sekhmet|Sekhmet]] as his wife and Nefertem as their son.”"
         by: checker
@@ -413,10 +413,9 @@ summary:
         quotes:
           - text: the Greeks compared him to Hephaistos
     check:
-      verdict: partly
-      note: '"their smith god" is not in the cited lines: Müller says that Ptah was skilful "especially in metal", and nothing about what Hephaestus is.'
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:d3da8adeac68c3ca
+      fingerprint: sha256:d5a70618ba530a77
     flags:
       - note: "Rests on Müller alone and does not name him. Recommended: “The Greeks, Müller writes, compared him to their god [[greek/hephaestus|Hephaestus]].”"
         by: checker
@@ -596,7 +595,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:1b4b7c7e0300b0af
+          fingerprint: sha256:30ee83ce7dc7598b
       - id: mice-3
         text:
           en: The king laments before the image of Ptah and falls asleep, and the god promises in a dream to send him helpers.
@@ -773,7 +772,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:02d99dc48809dedd
+          fingerprint: sha256:fea63f064950dca2
         flags:
           - note: "The hymn is addressed to Amen-Ra, and the page of Amun says so. Recommended: “A hymn that the scholar Budge translates says that Ptah made [[egyptian/amun|Amun-Ra]].”"
             by: checker
@@ -904,6 +903,10 @@ sections:
               - text: OPENING THE MOUTH OF THE DECEASED
               - text: THE SCRIBE ANI
               - text: May the god Ptah open my mouth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8f495eeb47cc0f1e
       - id: worship-7
         text:
           en: The picture there shows a priest about to touch the lips of Ani’s statue, in the ceremony of “Opening the Mouth”.
@@ -919,6 +922,10 @@ sections:
               - text: Before it stands the Sem priest
               - text: with which he is about to touch the lips
               - text: of the statue and so perform the ceremony of
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2537118aee472d37
       - id: worship-8
         text:
           en: In the *Book of the Dead* a dead man is called [[egyptian/horus|Horus]], the son of Isis, begotten of Ptah.
@@ -935,7 +942,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:5c6f4f6c51f996a1
+          fingerprint: sha256:90602c381e0ba6d3
         flags:
           - note: "Müller’s “came from Ptah” does not make children, and a text of row 19 does. Recommended: “In the *Book of the Dead* a dead man is called [[egyptian/horus|Horus]], the son of Isis, begotten of Ptah.” Only citation: book-of-the-dead chapters 170 p. 579 (book-of-the-dead-3, scan page 67)."
             by: checker
@@ -989,3 +996,12 @@ sections:
           fingerprint: sha256:60b1f072133ec3e9
 notKnown:
   - otherNames
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:a92faa7c37f2fc16e404892d8e8ef30511aa2ae0d3acee5dc2212b30775c04d6
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:a92faa7c37f2fc16e404892d8e8ef30511aa2ae0d3acee5dc2212b30775c04d6

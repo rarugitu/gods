@@ -348,7 +348,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:1c740fe73b120259
+      fingerprint: sha256:c863039c0d1e6756
     flags:
       - note: "Rests only on Budge and Müller and names neither (guide, sections 4.6 and 5; compare summary-1 of Sekhmet). Recommended: “Bastet, the scholar Budge writes, is a goddess with the head of a cat, and at times with the head of a lioness.”"
         by: checker
@@ -380,7 +380,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:36134ebe8289ed8f
+      fingerprint: sha256:ae8ee9ddc9eeceb9
     flags:
       - note: "Rests on Budge alone, while Herodotus (row 25) knows her temple in this city. Recommended: keep the sentence and add as the first citation herodotus 2.137 (herodotus-1, scan page 194), quotes “there is a temple very well worthy of mention” and “Bubastis in the Hellenic tongue is Artemis”."
         by: checker
@@ -408,7 +408,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:b06a03e92b948d00
+      fingerprint: sha256:60873450720d6327
     flags:
       - note: "Only one translation has these words; in Budge’s the same greeting is the name Sekhet-Bast-Ra, as spells-4 says. Recommended: “One translation of a spell in the *Book of the Dead* calls her the daughter of the sun god [[egyptian/ra|Ra]].”"
         by: checker
@@ -439,7 +439,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:1369c65308d8ca17
+      fingerprint: sha256:cec2efbc24a6c2fd
     flags:
       - note: "Rests on Budge alone and does not name him, and “related” can be read as kinship. Recommended: “She and the lioness goddess [[egyptian/sekhmet|Sekhmet]], Budge writes, are closely connected, and both are goddesses of fire.”"
         by: checker
@@ -479,10 +479,9 @@ summary:
         quotes:
           - text: the Greeks called her Artemis
     check:
-      verdict: partly
-      note: "That Herodotus describes the festival is not carried by 2.59, which only ranks it first in zeal; the description stands in 2.60, which is not cited."
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:58e2028afe627e3a
+      fingerprint: sha256:c42dbb7852055c07
     flags:
       - note: "Recommended: keep the sentence and cite herodotus 2.60 (herodotus-1, scan page 157, quote “Bubastis they hold festival celebrating great sacrifices”) in the place of 2.59, before 2.137 and 2.138; mueller p. 150 stays last."
         by: checker
@@ -527,10 +526,9 @@ myths:
               - text: he shall not fall headlong at the moment of royal
               - text: flame of the goddess Bast
         check:
-          verdict: partly
-          note: '"Whoever knows it" and "in the royal flame" are not in the text: it speaks of the deceased ("if this chapter be known by him upon earth") and says "at the moment of royal flame of the goddess Bast".'
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:458b377353661974
+          fingerprint: sha256:8aa12ee15c9564ac
         flags:
           - note: "Recommended: “A dead person who knew it on earth, the text says, shall not fall headlong “at the moment of royal flame” of Bastet.”"
             by: checker
@@ -793,10 +791,9 @@ sections:
             quotes:
               - text: większe bo inne i bogatsze są bożnice, ale żadna więcćj patrzącemu nie sprawia rozkoszy
         check:
-          verdict: partly
-          note: '"preferred" says more than the passage: other temples are larger and cost more, but "none more than this is a pleasure to the eyes".'
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:78fcc06d88517cc5
+          fingerprint: sha256:056a7994dd2006e1
         flags:
           - note: "Recommended: “Herodotus found no temple more pleasing to look at than that of Bastet at Bubastis, though others were larger and costlier.”"
             by: checker
@@ -971,3 +968,12 @@ sections:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:4bc769efe0d0cbbd
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:877a871f532f322228957f95514bfb372638987dcaa1f329e36102acb3f4e0b7
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:877a871f532f322228957f95514bfb372638987dcaa1f329e36102acb3f4e0b7

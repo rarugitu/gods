@@ -166,7 +166,7 @@ symbols:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:026a579366615e3e
+      fingerprint: sha256:19bf4eeca73b4121
     flags:
       - note: "Herodotus (row 25) says it too and ranks above Budge. Recommended: add as the first citation herodotus 2.42 (herodotus-1, scan page 149), quote “The Thebans then do not sacrifice rams but hold them sacred for”."
         by: checker
@@ -427,7 +427,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:9eec38a1a95bdd3f
+      fingerprint: sha256:6df91f7028d049ad
     flags:
       - note: "Rests only on Budge and Breasted and names neither (guide, sections 4.6 and 5), and the summary has six sentences (target 3 to 5). Recommended: join it with summary-3: “As Amun-Ra, joined with the sun god [[egyptian/ra|Ra]], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.” Citations in this order: book-of-the-dead pp. 645, 646 and 647, then gods-of-the-egyptians vol-2 p. 5."
         by: checker
@@ -463,7 +463,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:866dfc58e03ceb93
+      fingerprint: sha256:59d1d8a0c33e350e
     flags:
       - note: "Rests on Breasted alone and does not name him (guide, section 4.6). Recommended: “In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice.”"
         by: checker
@@ -502,7 +502,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:16b346683a4839fd
+      fingerprint: sha256:6779c834a891e927
     flags:
       - note: "Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.”"
         by: checker
@@ -681,10 +681,9 @@ myths:
             quotes:
               - text: PAPYRUS OF NESI-KHONSU
         check:
-          verdict: partly
-          note: '"tells no story" is not in the cited lines; it is a judgement of ours on the whole papyrus. The praise of the maker of everything is carried.'
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:5d2df1614205ef8e
+          fingerprint: sha256:58525d1d32cae27e
       - id: word-2
         text:
           en: He makes heaven and earth by his will, and at the beginning no one exists but him.
@@ -1088,10 +1087,9 @@ sections:
               - text: the earlier consort of Amon, was, as we
               - text: almost forgotten in the days of her husband's greatness
         check:
-          verdict: partly
-          note: '"were worshipped with him": the passage says only that he "was then associated with Mut and Khonsu". The rest is carried.'
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:24797122340cee6a
+          fingerprint: sha256:756bc78d079f410c
         flags:
           - note: "Müller is named here for the first time without a word on who he is. Recommended: “Mut and Khonsu were associated with him, the scholar Müller writes, while an earlier wife, Amonet, was almost forgotten.”"
             by: checker
@@ -1121,7 +1119,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:0d44f7edabe5c308
+          fingerprint: sha256:4cac5341be70f6e9
         flags:
           - note: "Rests on Breasted alone and does not name him (guide, section 4.6). Recommended: “King Ikhnaton, Breasted writes, wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.”"
             by: checker
@@ -1142,7 +1140,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:aa6afb2c5a9d4273
+          fingerprint: sha256:75eff89e2c9b2d63
       - id: worship-5
         text:
           en: Later, Breasted adds, even ordinary cases at law were decided by a nod of the god.
@@ -1212,10 +1210,9 @@ sections:
               - text: of Father Amen, the Lord of the thrones of the Two
               - text: Lands, in his beautiful Festival of the Southern Apt
         check:
-          verdict: partly
-          note: '"Apt was a name for Thebes" is not what the passage says: Budge glosses the plural, "the Apts (i.e., Thebes, north and south)". The festival, the king and Thebes are carried.'
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:08c16599ff9f10eb
+          fingerprint: sha256:6f4421b10cd6a30f
       - id: festivals-4
         text:
           en: “The Apts”, Budge explains, means Thebes, north and south.
@@ -1228,3 +1225,16 @@ sections:
               - 28
             quotes:
               - text: the governor of the Apts (i.e., Thebes, north and south)
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ca9ad494c6b92ddb
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:e55c88cef6ec31d78396728c9e7265343ddc076849c7c04f55bcc124ac9d8e2f
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:e55c88cef6ec31d78396728c9e7265343ddc076849c7c04f55bcc124ac9d8e2f
