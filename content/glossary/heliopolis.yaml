@@ -9,7 +9,7 @@ claims:
   - id: g1
     text:
       en: Heliopolis is the Greek name of an Egyptian city that lay, Budge writes, about five miles north-east of Cairo.
-      pl: Heliopolis to grecka nazwa egipskiego miasta, które leżało, pisze Budge, około pięciu mil na północny wschód od Kairu.
+      pl: Heliopolis to grecka nazwa egipskiego miasta, które leżało, pisze Budge, około pięciu mil angielskich na północny wschód od Kairu.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -69,9 +69,18 @@ checked:
   en:
     date: 2026-12-25
     fingerprint: sha256:062286e05fac2416d8105b34db466bef9d127307d89a9b70961810d760593d9b
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:2e280afe958a1acada7d9838e38be52ed9add0cd46a81300afd270ce8dc661c0
+    of: sha256:eabeccf3124df97719332291d0c5df28cded30c810243cd13e566038ba7e10e2
 approvals:
   en:
     by: checks
     date: 2026-12-25
     fingerprint: sha256:062286e05fac2416d8105b34db466bef9d127307d89a9b70961810d760593d9b
+    with: egyptian/ra
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:2e280afe958a1acada7d9838e38be52ed9add0cd46a81300afd270ce8dc661c0
     with: egyptian/ra

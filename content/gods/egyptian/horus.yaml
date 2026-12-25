@@ -1462,19 +1462,26 @@ sections:
                 shown:
                   en: {}
           - source: herodot
-            passage: "2.156"
+            passage: "2.144"
             volume: herodot
             pages:
-              - 209
+              - 202
             quotes:
-              - text: Po Aegypsku zwią się Apol- lon Oros
+              - text: Oros syn Ozirisa, którego Apollonem Grecy nazywają
                 shown:
                   pl:
-                    text: Po egipsku zwią się Apollo Oros [...]
+                    text: Oros syn Ozyrysa, którego Apollinem Grecy nazywają
         check:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:fec8f40fc22ee262
+        flags:
+          - note: "The Polish quote is cut after the first of three pairs of names, so the plural „zwią się” hangs in the air and „Apollo Oros” reads like one double name; and „Aegypsku” → „egipsku” (ae → e) is not on the closed list of the guide, section 10.1. The same book has a whole clause that says exactly what the sentence says, 2.144, scan page 202 (printed 161), read on the page image: „Oros syn Ozirisa, którego Apollonem Grecy nazywają”. Recommended: put it in place of 2.156 in the citation of `herodot` (passage 2.144, scan page 202, stored text „Oros syn Ozirisa, którego Apollonem Grecy nazywają”) and show „Oros syn Ozyrysa, którego Apollinem Grecy nazywają”, both names by section 10.3; the sentence and the English quote stay."
+            by: checker
+            lang: pl
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: worship-6
         text:
           en: He describes a great temple of the god on Chemmis, an island in a lake near the city of Buto.
