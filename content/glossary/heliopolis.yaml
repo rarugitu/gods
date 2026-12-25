@@ -18,9 +18,13 @@ claims:
         quotes:
           - text: On by the Hebrews, and Heliopolis by the Greeks
           - text: which lies about five miles to the north-east of Cairo
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b8929f5c25ef42a7
   - id: g2
     text:
-      en: Its own god was at first Atum, whom the priests joined with the sun god [[egyptian/ra|Ra]].
+      en: Its own god, he writes, was at first Atum, whom the priests joined with the sun god [[egyptian/ra|Ra]].
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -31,6 +35,16 @@ claims:
         quotes:
           - text: Originally the local god of the city was Tem
           - text: they united his attributes to those of Ra and formed the double god Ra-Tem
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d42028b8efef46a9
+    flags:
+      - note: "The sentence rests on Budge alone and does not name him (guide, sections 4.6 and 5). Recommended: “Its own god, he writes, was at first Atum, whom the priests joined with the sun god [[egyptian/ra|Ra]].”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: g3
     text:
       en: The Egyptians believed, he adds, that Ra bathed every day at sunrise in a pool near by.
@@ -43,3 +57,7 @@ claims:
           - 357
         quotes:
           - text: the ancient Egyptians also believed that Ra bathed each day at sunrise in a certain lake or pool which was in the neighbourhood
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c97492a9a17026aa
