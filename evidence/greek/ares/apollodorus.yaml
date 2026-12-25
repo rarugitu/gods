@@ -1,0 +1,431 @@
+god: greek/ares
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/ares --source apollodorus --content text: 51 hits; every hit that stands in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read in context. The rest stand in Frazer's footnotes or on the Greek pages; the footnotes are not harvested here"
+  - how: "The English was cut free of the footnotes by line length and read once for Ares, Aphrodite, Hephaestus and Dionysus together: every page with one of the four names or with a word of their stories (Harmonia, Adonis, Anchises, vine, wine, Bacchic, satyr, mad, Areopagus, necklace, Lemnos, Cyprus, Diomedes, Cycnus, Tereus and others), 143 of the 354 pages. The other pages were only searched"
+  - how: "Sections were placed from the range in the head of each English page and by the margin of the Greek page; looked at as images: apollodorus-1, 96, 124, 126, 128, 164, 396; apollodorus-2, 96, 148, 172, 218"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79]
+    topics: [parents, siblings]
+    says: >-
+      Zeus weds Hera and begets Hebe, Ilithyia and Ares.
+    quotes:
+      - text: "Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares"
+        page: 79
+    names: [Zeus, Hera, Hebe, Ilithyia, Ares]
+    note: >-
+      The same three children as in Hesiod, Theogony 921–923.
+
+  - id: a2
+    work: library
+    passage: "1.4.4"
+    volume: apollodorus-1
+    pages: [97]
+    topics: [consorts]
+    says: >-
+      Aphrodite makes Dawn be perpetually in love, because Dawn had bedded with
+      Ares.
+    quotes:
+      - text: "for Aphrodite caused Dawn to be perpetually in love, because she had bedded with Ares"
+        page: 97
+    names: [Aphrodite, Dawn, Ares]
+    note: >-
+      "She" is Dawn. The passage explains why Dawn carried off Orion.
+
+  - id: a3
+    work: library
+    passage: "1.7.4"
+    volume: apollodorus-1
+    pages: [123, 125]
+    topics: [myth]
+    story: sons-of-aloeus
+    says: >-
+      Otus and Ephialtes, the Aloads, who at nine years old resolve to fight
+      against the gods, put Ares in bonds; Hermes rescues him by stealth.
+    quotes:
+      - text: "they resolved to fight against the gods"
+        page: 123
+      - text: "However, Hermes"
+        page: 123
+      - text: "rescued Ares by stealth"
+        page: 125
+    names: [Otus, Ephialtes, Aloads, Ares, Hermes]
+    note: >-
+      Scan page 123 reads "moreover they put Aresin bonds" in the stored text
+      ("Ares in" run together). How long he was bound, and in what, stands only
+      in Frazer's footnote.
+
+  - id: a4
+    work: library
+    passage: "1.7.7"
+    volume: apollodorus-1
+    pages: [125, 127]
+    topics: [consorts, children]
+    says: >-
+      Protogonia, daughter of Calydon, has Oxylus by Ares; Demonice, daughter of
+      Agenor, has Evenus, Molus, Pylus and Thestius by Ares.
+    quotes:
+      - text: "Epicaste and Protogonia, who had Oxylus by Ares"
+        page: 125
+      - text: "Demonice, who had Evenus, Molus, Pylus, and Thestius by Ares"
+        page: 127
+    names: [Protogonia, Oxylus, Ares, Demonice, Evenus, Molus, Pylus, Thestius]
+
+  - id: a5
+    work: library
+    passage: "1.8.2"
+    volume: apollodorus-1
+    pages: [129]
+    topics: [consorts, children, variant]
+    says: >-
+      Althaea has a son Meleager by Oeneus, though they say that he was begotten
+      by Ares.
+    quotes:
+      - text: "Meleager,* by Oeneus, though they say that he was begotten by Ares"
+        page: 129
+    names: [Althaea, Meleager, Oeneus, Ares]
+    note: >-
+      The same sentence names two fathers. In the list of the hunters Meleager
+      is "son of Oeneus" (1.8.2, scan page 131).
+
+  - id: a6
+    work: library
+    passage: "1.8.2"
+    volume: apollodorus-1
+    pages: [131]
+    topics: [children]
+    says: >-
+      Dryas, son of Ares, comes from Calydon to the hunt of the boar.
+    quotes:
+      - text: "Dryas, son of Ares ; these came from Calydon"
+        page: 131
+    names: [Dryas, Ares, Calydon]
+
+  - id: a7
+    work: library
+    passage: "1.9.1"
+    volume: apollodorus-1
+    pages: [143]
+    topics: [worship, myth]
+    story: phrixus-and-helle
+    says: >-
+      Phrixus sacrifices the ram with the golden fleece to Zeus and gives the
+      fleece to Aeetes, who nails it to an oak in a grove of Ares in the land of
+      the Colchians.
+    quotes:
+      - text: "the fleece he gave to Aeetes, who nailed it to an oak in a grove of Ares"
+        page: 143
+    names: [Phrixus, Aeetes, Ares, Colchians]
+
+  - id: a8
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [161]
+    topics: [worship, myth]
+    story: voyage-of-the-argo
+    says: >-
+      The golden fleece that Jason is sent to fetch hangs on an oak in a grove
+      of Ares at Colchis, guarded by a sleepless dragon.
+    quotes:
+      - text: "Now it was at Colchis in a grove of Ares, hanging on an oak and guarded by a sleepless dragon"
+        page: 161
+    names: [Colchis, Ares]
+
+  - id: a9
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [165]
+    topics: [children]
+    says: >-
+      Ascalaphus and Ialmenus, sons of Ares, sail in the Argo.
+    quotes:
+      - text: "Ascalaphus and Ialmenus, sons of Ares"
+        page: 165
+    names: [Ascalaphus, Ialmenus, Ares]
+    note: >-
+      The same two are among the wooers of Helen (3.10.8, apollodorus-2, scan
+      page 39: "Ascalaphus and Ialmenus, sons of Ares").
+
+  - id: a10
+    work: library
+    passage: "2.5.8"
+    volume: apollodorus-1
+    pages: [267]
+    topics: [consorts, children, myth]
+    story: labours-of-heracles
+    says: >-
+      Diomedes the Thracian, king of the war-like Bistones and owner of the
+      man-eating mares, is a son of Ares and Cyrene; Hercules slays him.
+    quotes:
+      - text: "Now this Diomedes was a son of Ares and Cyrene, and he was king of the Bistones, a very war-like Thracian people, and he owned man-eating mares"
+        page: 267
+    names: [Diomedes the Thracian, Ares, Cyrene, Bistones, Hercules]
+
+  - id: a11
+    work: library
+    passage: "2.5.9"
+    volume: apollodorus-1
+    pages: [269]
+    topics: [symbols, myth]
+    story: labours-of-heracles
+    says: >-
+      Hippolyte, queen of the Amazons, a people great in war, has the belt of
+      Ares in token of her superiority to all the rest; Hercules is sent to
+      fetch it.
+    quotes:
+      - text: "Now Hippolyte had the belt of Ares in token of her superiority to all the rest"
+        page: 269
+    names: [Hippolyte, Amazons, Ares, Hercules]
+
+  - id: a12
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [287]
+    topics: [consorts, children, myth]
+    story: heracles-and-cycnus
+    says: >-
+      Cycnus, son of Ares and Pyrene, challenges Hercules to single combat. Ares
+      champions the cause of Cycnus and marshals the combat, but a thunderbolt
+      is hurled between the two and parts them.
+    quotes:
+      - text: "And Cycnus, son of Ares and Pyrene, challenged him to single combat"
+        page: 287
+      - text: "but a thunderbolt was hurled between the two and parted the combatants"
+        page: 287
+    names: [Cycnus, Ares, Pyrene, Hercules]
+    note: >-
+      "Him" is Hercules, on his way to the golden apples, at the river
+      Echedorus. The passage does not say who threw the thunderbolt.
+
+  - id: a13
+    work: library
+    passage: "2.7.7"
+    volume: apollodorus-1
+    pages: [331]
+    topics: [consorts, children, myth, variant]
+    story: heracles-and-cycnus
+    says: >-
+      Hercules is challenged to single combat by Cycnus, a son of Ares and
+      Pelopia, and slays him.
+    quotes:
+      - text: "challenged to single combat by Cycnus a son of Ares and Pelopia; and closing with him Hercules slew him"
+        page: 331
+    names: [Cycnus, Ares, Pelopia, Hercules]
+    note: >-
+      Differs from 2.5.11 (scan page 287): there the mother of Cycnus is Pyrene,
+      Ares is present, and the combatants are parted. The text does not say
+      whether the two are the same man.
+
+  - id: a14
+    work: library
+    passage: "3.4.1"
+    volume: apollodorus-1
+    pages: [381]
+    topics: [children, worship, myth]
+    story: founding-of-thebes
+    says: >-
+      Where Thebes is to stand, Cadmus sends companions for water to the spring
+      of Ares. A dragon, "which some said was the offspring of Ares", guards it
+      and destroys most of them; Cadmus kills it and sows its teeth.
+    quotes:
+      - text: "But a dragon, which some said was the offspring of Ares, guarded the spring and destroyed most of those that were sent"
+        page: 381
+      - text: "to draw water from the spring of Ares"
+        page: 381
+    names: [Cadmus, Ares]
+
+  - id: a15
+    work: library
+    passage: "3.4.2"
+    volume: apollodorus-1
+    pages: [383]
+    topics: [myth]
+    story: founding-of-thebes
+    says: >-
+      To atone for the slaughter Cadmus serves Ares for "an eternal year", which
+      was then equal to eight years.
+    quotes:
+      - text: "But Cadmus, to atone for the slaughter, served Ares for an eternal year; and the year was then equivalent to eight years of our reckoning"
+        page: 383
+    names: [Cadmus, Ares]
+    note: >-
+      "The slaughter" follows on the fight of the men sown from the dragon's
+      teeth; the text does not name the dragon in this sentence.
+
+  - id: a16
+    work: library
+    passage: "3.4.2"
+    volume: apollodorus-1
+    pages: [383]
+    topics: [consorts, children, myth]
+    story: cadmus-and-harmonia
+    says: >-
+      Zeus gives Cadmus to wife Harmonia, daughter of Aphrodite and Ares; all
+      the gods quit the sky and celebrate the marriage in the Cadmea.
+    quotes:
+      - text: "Zeus gave him to wife Harmonia, daughter of Aphrodite and Ares"
+        page: 383
+    names: [Zeus, Cadmus, Harmonia, Aphrodite, Ares]
+    note: >-
+      As in Hesiod, Theogony 933–937. Apollodorus nowhere names Panic and Fear.
+
+  - id: a17
+    work: library
+    passage: "3.5.5"
+    volume: apollodorus-1
+    pages: [403]
+    topics: [consorts, children]
+    says: >-
+      Phlegyas, whom Lycus and Nycteus killed, was a son of Ares and Dotis the
+      Boeotian.
+    quotes:
+      - text: "because they had killed Phlegyas, son of Ares and Dotis the Boeotian"
+        page: 403
+    names: [Phlegyas, Ares, Dotis]
+
+  - id: a18
+    work: library
+    passage: "3.6.7"
+    volume: apollodorus-1
+    pages: [433]
+    topics: [worship, myth]
+    story: seven-against-thebes
+    says: >-
+      Tiresias tells the Thebans that they will be victorious if Menoeceus, son
+      of Creon, offers himself freely as a sacrifice to Ares; Menoeceus slays
+      himself before the gates.
+    quotes:
+      - text: "they should be victorious if Menoeceus, son of Creon, would offer himself freely as a sacrifice to Ares"
+        page: 433
+    names: [Menoeceus, Creon, Ares]
+    note: >-
+      The speaker is Tiresias, named on the same page.
+
+  - id: a19
+    work: library
+    passage: "3.9.2"
+    volume: apollodorus-1
+    pages: [469]
+    topics: [consorts, children, variant]
+    says: >-
+      Atalanta has a son Parthenopaeus by Melanion, or by Ares.
+    quotes:
+      - text: "And by Melanion, or Ares, Atalanta had a son"
+        page: 469
+    names: [Melanion, Ares, Atalanta, Parthenopaeus]
+    note: >-
+      The sentence itself leaves the father open. In 3.6.3 (scan page 423)
+      Parthenopaeus is "son of Melanion".
+
+  - id: a20
+    work: library
+    passage: "3.14.2"
+    volume: apollodorus-2
+    pages: [93]
+    topics: [consorts, children, myth]
+    story: trial-of-ares
+    says: >-
+      Agraulus, daughter of Cecrops, has a daughter Alcippe by Ares.
+      Halirrhothius, son of Poseidon and the nymph Euryte, tries to violate
+      Alcippe and is killed by Ares.
+    quotes:
+      - text: "In attempting to violate Alcippe, Halirrhothius, son of Poseidon and a nymph Euryte, was detected and killed by Ares"
+        page: 93
+      - text: "Agraulus had a daughter"
+        page: 93
+    names: [Agraulus, Alcippe, Ares, Halirrhothius, Poseidon, Euryte]
+    note: >-
+      Before it the stored text has "Agraulus had a daughter Aleippe by Ares",
+      with "Aleippe" for "Alcippe". Both the wife and a daughter of Cecrops are
+      called Agraulus on this page; the sentence follows the list of his
+      daughters.
+
+  - id: a21
+    work: library
+    passage: "3.14.2"
+    volume: apollodorus-2
+    pages: [93]
+    topics: [myth, worship]
+    story: trial-of-ares
+    says: >-
+      Impeached by Poseidon, Ares is tried in the Areopagus before the twelve
+      gods and acquitted.
+    quotes:
+      - text: "Impeached by Poseidon, Ares was tried in the Areopagus before the twelve gods, and was acquitted"
+        page: 93
+    names: [Poseidon, Ares, Areopagus, the twelve gods]
+    note: >-
+      The passage does not explain the name of the Areopagus.
+
+  - id: a22
+    work: library
+    passage: "3.14.8"
+    volume: apollodorus-2
+    pages: [111]
+    topics: [children]
+    says: >-
+      Tereus, son of Ares, from Thrace, helps Pandion of Athens in a war and
+      receives Pandion's daughter Procne in marriage.
+    quotes:
+      - text: "he called in the help of Tereus, son of Ares, from Thrace"
+        page: 111
+    names: [Pandion, Tereus, Ares, Thrace, Procne]
+
+  - id: a23
+    work: epitome
+    passage: "2.5"
+    volume: apollodorus-2
+    pages: [173]
+    topics: [symbols, myth]
+    story: pelops-and-the-chariot
+    says: >-
+      Oenomaus, king of Pisa, has arms and horses given him by Ares; with them
+      he pursues and slays the suitors of his daughter Hippodamia.
+    quotes:
+      - text: "For he had arms and horses given him by Ares"
+        page: 173
+    names: [Ares, Oenomaus, Hippodamia]
+    note: >-
+      "He" is Oenomaus, named further on in the same sentence and at 2.4 (scan
+      page 169). Apollodorus does not call him a son of Ares.
+
+  - id: a24
+    work: epitome
+    passage: "5.1"
+    volume: apollodorus-2
+    pages: [223]
+    topics: [consorts, children, myth]
+    story: trojan-war
+    says: >-
+      Penthesilia, daughter of Otrere and Ares, slays many in battle at Troy and
+      is killed by Achilles.
+    quotes:
+      - text: "Penthesilia, daughter of Otrere and Ares, accidentally killed Hippolyte and was purified by Priam"
+        page: 223
+    names: [Penthesilia, Otrere, Ares, Hippolyte, Priam, Achilles]
+
+silent:
+  - topic: names
+    how: "No by-name is given to him."
+  - topic: domains
+    how: "The Library nowhere says what he is god of; the belt, the arms and the horses are given to warriors (a11, a23)."
+  - topic: birth
+    how: "Only the parents are named (1.3.1)."
+  - topic: festivals
+    how: "Nothing."
+  - topic: appearance
+    how: "Nothing."
+  - topic: other
+    how: "The account of the giants (1.6.1–2) does not name Ares, and the fight of Diomedes at Troy (Epitome 4.2) tells only of the wounding of Aphrodite."

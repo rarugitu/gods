@@ -1,0 +1,566 @@
+god: greek/hermes
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hermes --source apollodorus --content text: 75 hits, of which about 40 lines stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes and were told apart by line length and by eye; they were not read as such and are not harvested here"
+  - how: "The English text was searched once for Athena, Apollo, Artemis and Hermes together, with the footnotes cut off by line length, for the names and for Maia, herald, wand, lyre, Argiphontes, Autolycus, Cephalus and the persons of their stories; at least five lines before and after every place were read. The text was not read whole: a passage that means the god with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the margin of the Greek page; 51 Greek pages were looked at as images for the four gods"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [111]
+    topics: [myth, symbols]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants Hermes, wearing the helmet of Hades, slays
+      Hippolytus.
+    quotes:
+      - text: "And Hermes, wearing the helmet of Hades"
+        page: 111
+      - text: "slew Hippolytus in the fight"
+        page: 111
+    names: [Hermes, Hades, Hippolytus]
+    note: >-
+      Hippolytus is here a giant.
+
+  - id: a2
+    work: library
+    passage: "1.6.3"
+    volume: apollodorus-1
+    pages: [113, 115]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      Typhon has cut out the sinews of Zeus's hands and feet, hidden them in a
+      bearskin in the Corycian cave and set the she-dragon Delphyne to guard
+      them. Hermes and Aegipan steal the sinews and fit them unobserved to Zeus.
+    quotes:
+      - text: "But Hermes and Aegipan stole the sinews"
+        page: 113
+      - text: "and fitted them unobserved to Zeus"
+        page: 115
+    names: [Typhon, Zeus, Corycian cave, Delphyne, Hermes, Aegipan]
+
+  - id: a3
+    work: library
+    passage: "1.7.2"
+    volume: apollodorus-1
+    pages: [119]
+    topics: [myth, domains]
+    story: flood-of-deucalion
+    says: >-
+      When Deucalion has landed and sacrificed, Zeus sends Hermes to him and
+      allows him to choose what he will; he chooses to get men.
+    quotes:
+      - text: "And Zeus sent Hermes to him and allowed him to choose what he would, and he chose to get men"
+        page: 119
+    names: [Deucalion, Zeus, Hermes]
+
+  - id: a4
+    work: library
+    passage: "1.7.4"
+    volume: apollodorus-1
+    pages: [123, 125]
+    topics: [myth]
+    story: sons-of-aloeus
+    says: >-
+      The sons of Aloeus put Ares in bonds; Hermes rescues him by stealth.
+    quotes:
+      - text: "However, Hermes"
+        page: 123
+      - text: "rescued Ares by stealth"
+        page: 125
+    names: [Ares, Hermes, Aloads]
+
+  - id: a5
+    work: library
+    passage: "1.9.1"
+    volume: apollodorus-1
+    pages: [141]
+    topics: [myth]
+    story: phrixus-and-helle
+    says: >-
+      Nephele gives Phrixus and her daughter a ram with a golden fleece which
+      she had received from Hermes; it bears them through the sky.
+    quotes:
+      - text: "gave them a ram with a golden fleece, which she had received from Hermes"
+        page: 141
+    names: [Nephele, Phrixus, Hermes]
+
+  - id: a6
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [163]
+    topics: [children]
+    says: >-
+      Among the Argonauts are Autolycus, son of Hermes, and Eurytus, son of
+      Hermes.
+    quotes:
+      - text: "Autolycus, son of Hermes"
+        page: 163
+      - text: "Eurytus, son of Hermes"
+        page: 163
+    names: [Autolycus, Eurytus, Hermes]
+    note: >-
+      Autolycus steals cattle in 2.6.2 (scan page 305); that passage does not
+      name Hermes.
+
+  - id: a7
+    work: library
+    passage: "2.1.3"
+    volume: apollodorus-1
+    pages: [199]
+    topics: [myth, names]
+    story: io
+    says: >-
+      Hera sets Argus the All-seeing to guard Io, turned into a cow. Zeus orders
+      Hermes to steal her; as he cannot do it secretly because Hierax has
+      blabbed, he kills Argus by the cast of a stone, "whence he was called
+      Argiphontes".
+    quotes:
+      - text: "But Zeus ordered Hermes to steal the cow, and as Hermes could not do it secretly because Hierax had blabbed, he killed Argus by the cast of a stone"
+        page: 199
+      - text: "whence he was called Argiphontes"
+        page: 199
+    names: [Hera, Argus the All-seeing, Io, Zeus, Hermes, Hierax, Argiphontes]
+
+  - id: a8
+    work: library
+    passage: "2.1.5"
+    volume: apollodorus-1
+    pages: [209]
+    topics: [myth]
+    story: danaids
+    says: >-
+      Athena and Hermes, at the command of Zeus, purify the daughters of Danaus
+      who have killed their bridegrooms.
+    quotes:
+      - text: "Athena and Hermes purified them at the command of Zeus"
+        page: 209
+    names: [Athena, Hermes, Zeus, Danaus]
+
+  - id: a9
+    work: library
+    passage: "2.4.2"
+    volume: apollodorus-1
+    pages: [221, 223]
+    topics: [myth]
+    story: perseus-and-medusa
+    says: >-
+      Under the guidance of Hermes and Athena Perseus makes his way to the
+      daughters of Phorcus. From Hermes he also receives an adamantine sickle.
+    quotes:
+      - text: "So under the guidance of Hermes and Athena he made his way to the daughters of Phorcus"
+        page: 221
+      - text: "And having received also from Hermes an adamantine sickle he flew to the ocean"
+        page: 223
+    names: [Hermes, Athena, Phorcus, Perseus]
+    note: >-
+      The winged sandals, the wallet and the cap of Hades come from the nymphs,
+      not from Hermes (page 223).
+
+  - id: a10
+    work: library
+    passage: "2.4.3"
+    volume: apollodorus-1
+    pages: [227]
+    topics: [myth]
+    story: perseus-and-medusa
+    says: >-
+      Perseus gives the sandals, the wallet and the cap to Hermes, who restores
+      them to the nymphs.
+    quotes:
+      - text: "he gave back the sandals and the wallet"
+        page: 227
+      - text: "Hermes restored the aforesaid things to the nymphs"
+        page: 227
+    names: [Perseus, Hermes]
+
+  - id: a11
+    work: library
+    passage: "2.4.11"
+    volume: apollodorus-1
+    pages: [249]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      Hercules receives a sword from Hermes, beside gifts from Apollo,
+      Hephaestus and Athena.
+    quotes:
+      - text: "Hercules received a sword from Hermes"
+        page: 249
+    names: [Hercules, Hermes, Apollo, Hephaestus, Athena]
+
+  - id: a12
+    work: library
+    passage: "2.5.8"
+    volume: apollodorus-1
+    pages: [267]
+    topics: [children]
+    says: >-
+      Abderus, whom the mares of Diomedes kill, is a son of Hermes, a native of
+      Opus in Locris; Hercules founds the city Abdera beside his grave.
+    quotes:
+      - text: "he committed the mares to the guardianship of Abderus, who was a son of Hermes, a native of Opus in Locris"
+        page: 267
+    names: [Abderus, Hermes, Opus, Hercules, Diomedes, Abdera]
+
+  - id: a13
+    work: library
+    passage: "2.5.12"
+    volume: apollodorus-1
+    pages: [301]
+    topics: [myth, domains]
+    story: labours-of-heracles
+    says: >-
+      In Hades Hercules draws his sword against the Gorgon Medusa as if she were
+      alive, but learns from Hermes that she is an empty phantom.
+    quotes:
+      - text: "but he learned from Hermes that she was an empty phantom"
+        page: 301
+    names: [Hercules, Gorgon Medusa, Hermes, Hades]
+
+  - id: a14
+    work: library
+    passage: "2.6.3"
+    volume: apollodorus-1
+    pages: [307]
+    topics: [myth]
+    story: heracles-and-the-tripod
+    says: >-
+      After the oracle has declared that he must be sold and serve for three
+      years, Hermes sells Hercules, and Omphale buys him.
+    quotes:
+      - text: "After the delivery of the oracle, Hermes sold Hercules, and he was bought by Omphale"
+        page: 307
+    names: [Hermes, Hercules, Omphale]
+
+  - id: a15
+    work: library
+    passage: "3.2.1"
+    volume: apollodorus-1
+    pages: [373, 375]
+    topics: [myth, consorts]
+    story: apemosyne
+    says: >-
+      Hermes loves Apemosyne, daughter of Catreus. She flees, and he cannot
+      catch her, for she excels him in speed of foot; so he spreads fresh hides
+      on the path, on which she slips, and he violates her. Her brother
+      Althaemenes does not believe her and kills her.
+    quotes:
+      - text: "For Hermes loved her, and as she fled from him and he could not catch her, because she excelled him in speed of foot, he spread fresh hides on the path"
+        page: 375
+      - text: "she slipped and so was deflowered"
+        page: 375
+    names: [Hermes, Catreus, Apemosyne, Althaemenes]
+    note: >-
+      "Her" is Apemosyne, named on scan page 373 as a daughter of Catreus and
+      sister of Althaemenes.
+
+  - id: a16
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [385]
+    topics: [myth]
+    story: birth-of-dionysus
+    says: >-
+      When Zeus has given birth to Dionysus, he entrusts him to Hermes, who
+      brings him to Ino and Athamas and persuades them to rear him as a girl.
+    quotes:
+      - text: "gave birth to Dionysus, and entrusted him to Hermes. And he conveyed him to Ino and Athamas, and persuaded them to rear him as a girl"
+        page: 385
+    names: [Zeus, Dionysus, Hermes, Ino, Athamas]
+
+  - id: a17
+    work: library
+    passage: "3.4.3"
+    volume: apollodorus-1
+    pages: [387]
+    topics: [myth]
+    story: birth-of-dionysus
+    says: >-
+      Zeus turns Dionysus into a kid to elude Hera's wrath, and Hermes brings
+      him to the nymphs who dwell at Nysa in Asia.
+    quotes:
+      - text: "Hermes took him and brought him to the nymphs who dwelt at Nysa in Asia"
+        page: 387
+    names: [Zeus, Dionysus, Hera, Hermes, Nysa]
+
+  - id: a18
+    work: library
+    passage: "3.5.5"
+    volume: apollodorus-1
+    pages: [405]
+    topics: [other]
+    says: >-
+      Amphion practises minstrelsy, for Hermes has given him a lyre; the stones
+      follow it when he and Zethus fortify the city.
+    quotes:
+      - text: "but Amphion practised minstrelsy, for Hermes had given"
+        page: 405
+    names: [Amphion, Zethus, Hermes]
+    note: >-
+      The stored text is damaged after "given" ("hima ἴντα"); the page image,
+      looked at, reads "him a lyre".
+
+  - id: a19
+    work: library
+    passage: "3.10.2"
+    volume: apollodorus-2
+    pages: [17]
+    topics: [myth, birth, parents]
+    story: birth-of-hermes
+    says: >-
+      Maia, the eldest daughter of Atlas, bears Hermes to Zeus in a cave of
+      Cyllene. He is laid in swaddling-bands on the winnowing fan.
+    quotes:
+      - text: "Maia, the eldest, as the fruit of her intercourse with Zeus, gave birth to Hermes in a cave of Cyllene"
+        page: 17
+      - text: "He was laid in swaddling-bands on the winnowing"
+        page: 17
+    names: [Maia, Zeus, Hermes, Cyllene, Atlas]
+    note: >-
+      Hesiod, Theogony 938–939, has the same parents, without a place.
+
+  - id: a20
+    work: library
+    passage: "3.10.2"
+    volume: apollodorus-2
+    pages: [17, 19, 21]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Still a babe, Hermes slips out, makes his way to Pieria and steals the
+      kine which Apollo is herding. He puts shoes on their feet so as not to be
+      found by the tracks, brings them to Pylus and hides them in a cave; two he
+      sacrifices.
+    quotes:
+      - text: "but he slipped out and made his way to Pieria"
+        page: 17
+      - text: "and stole the kine which Apollo was herding"
+        page: 19
+      - text: "shoes on their feet and brought them to Pylus, and hid the rest in a cave; but two he sacrificed"
+        page: 21
+    names: [Hermes, Pieria, Apollo, Pylus]
+
+  - id: a21
+    work: library
+    passage: "3.10.2"
+    volume: apollodorus-2
+    pages: [21]
+    topics: [myth, symbols, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      Before the cave at Cyllene he finds a tortoise browsing, cleans it out,
+      strings the shell with chords made from the kine he has sacrificed, and so
+      makes a lyre; he also invents a plectrum.
+    quotes:
+      - text: "And before the cave he found a tortoise browsing. He cleaned it out, strung the shell with chords made from the kine he had sacrificed, and having thus produced a lyre he invented also a plectrum"
+        page: 21
+    names: [Cyllene]
+    note: >-
+      "He" is Hermes, named on scan page 17 and again on this page. The lyre is
+      made after the theft; Frazer's footnote 2 says that in the Homeric Hymn to
+      Hermes it comes before.
+
+  - id: a22
+    work: library
+    passage: "3.10.2"
+    volume: apollodorus-2
+    pages: [21]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo finds out the thief by divination and accuses Hermes; Maia shows
+      him the child in his swaddling-bands. Before Zeus Hermes denies that he
+      has the kine, but is not believed, leads Apollo to Pylus and restores
+      them. When Apollo hears the lyre, he gives the kine in exchange for it.
+    quotes:
+      - text: "But she showed him the child in his swaddling-bands"
+        page: 21
+      - text: "Hermes denied that he had them, but not being believed he led Apollo to Pylus and restored the kine"
+        page: 21
+      - text: "when Apollo heard the lyre, he gave the kine in exchange for it"
+        page: 21
+    names: [Apollo, Maia, Cyllene, Hermes, Zeus, Pylus]
+
+  - id: a23
+    work: library
+    passage: "3.10.2"
+    volume: apollodorus-2
+    pages: [21, 23]
+    topics: [myth, symbols, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      While he pastures the kine Hermes makes a shepherd's pipe. For it Apollo
+      offers the golden wand which he owned while he herded cattle; Hermes asks
+      for the art of divination as well, gives the pipe and learns to divine by
+      pebbles.
+    quotes:
+      - text: "And while Hermes pastured them, he again made himself a shepherd’s pipe"
+        page: 21
+      - text: "But Hermes wished both to get the wand for the pipe and to acquire the art of divination. So he gave the pipe and learned the art of divining by pebbles"
+        page: 23
+    names: [Hermes, Apollo]
+
+  - id: a24
+    work: library
+    passage: "3.10.2"
+    volume: apollodorus-2
+    pages: [23]
+    topics: [domains]
+    says: >-
+      Zeus appoints Hermes herald to himself and to the infernal gods.
+    quotes:
+      - text: "And Zeus appointed him herald to himself and to the infernal gods"
+        page: 23
+    names: [Zeus]
+    note: >-
+      "Him" is Hermes, named two sentences before (same page).
+
+  - id: a25
+    work: library
+    passage: "3.14.3"
+    volume: apollodorus-2
+    pages: [95]
+    topics: [children, consorts, variant]
+    says: >-
+      Herse has by Hermes a son Cephalus, whom Dawn loves and carries off.
+    quotes:
+      - text: "Herse had by Hermes a son Cephalus, whom Dawn loved and carried off"
+        page: 95
+    names: [Herse, Hermes, Cephalus, Dawn]
+    note: >-
+      Herse is a daughter of Cecrops (3.14.2, scan page 93). In 1.9.4 (volume
+      apollodorus-1, scan page 145) the Cephalus whom Dawn carries off is a son
+      of Deion and husband of Procris.
+
+  - id: e1
+    work: epitome
+    passage: "2.6"
+    volume: apollodorus-2
+    pages: [173]
+    topics: [children]
+    says: >-
+      Myrtilus, charioteer of Oenomaus, who helps Pelops to win Hippodamia, is a
+      son of Hermes.
+    quotes:
+      - text: "and persuaded Myrtilus, son of Hermes, to help him; for Myrtilus was charioteer to Oenomaus"
+        page: 173
+    names: [Hippodamia, Pelops, Myrtilus, Hermes, Oenomaus]
+
+  - id: e2
+    work: epitome
+    passage: "2.12"
+    volume: apollodorus-2
+    pages: [177]
+    topics: [myth, domains]
+    story: atreus-and-thyestes
+    says: >-
+      Zeus sends Hermes to Atreus and tells him to agree with Thyestes that
+      Atreus shall be king if the sun should go backward.
+    quotes:
+      - text: "But Zeus sent Hermes to Atreus"
+        page: 177
+    names: [Zeus, Hermes, Atreus, Thyestes]
+
+  - id: e3
+    work: epitome
+    passage: "3.2"
+    volume: apollodorus-2
+    pages: [185]
+    topics: [myth, domains]
+    story: judgement-of-paris
+    says: >-
+      Zeus commands Hermes to lead Hera, Athena and Aphrodite to Alexander on
+      Ida, to be judged by him.
+    quotes:
+      - text: "Zeus commanded Hermes to lead them to Alexander on Ida in order to be judged by him"
+        page: 185
+    names: [Zeus, Hermes, Hera, Athena, Aphrodite, Alexander, Ida]
+
+  - id: e4
+    work: epitome
+    passage: "3.5"
+    volume: apollodorus-2
+    pages: [187]
+    topics: [myth]
+    story: trojan-war
+    says: >-
+      Some say that Hermes, in obedience to the will of Zeus, stole Helen and
+      carried her to Egypt, to Proteus, and that Alexander came to Troy with a
+      phantom of her fashioned out of clouds.
+    quotes:
+      - text: "But some say that Hermes, in obedience to the will of Zeus, stole Helen and carried her to Egypt"
+        page: 187
+    names: [Hermes, Zeus, Helen, Egypt, Proteus, Alexander, Troy]
+    note: >-
+      Apollodorus sets this beside the main account, in which Alexander himself
+      brings Helen to Troy (3.3–4).
+
+  - id: e5
+    work: epitome
+    passage: "3.30"
+    volume: apollodorus-2
+    pages: [211, 213]
+    topics: [myth, domains]
+    story: protesilaus
+    says: >-
+      The gods pity Laodamia, who loves her husband Protesilaus even after his
+      death, and Hermes brings him up from Hades; when he is carried back, she
+      kills herself.
+    quotes:
+      - text: "The gods had pity on her, and Hermes brought up Protesilaus from Hades"
+        page: 211
+    names: [Laodamia, Protesilaus, Hermes, Hades]
+
+  - id: e6
+    work: epitome
+    passage: "7.16"
+    volume: apollodorus-2
+    pages: [299, 301]
+    topics: [myth]
+    story: odysseus-and-circe
+    says: >-
+      Ulysses goes to Circe with moly, which he has received from Hermes; he
+      throws it among her enchantments, drinks, and alone is not enchanted.
+    quotes:
+      - text: "which he had received from Hermes, and throwing the moly among her enchantments, he drank and alone was not enchanted"
+        page: 301
+    names: [Ulysses, Circe, Hermes]
+
+  - id: e7
+    work: epitome
+    passage: "7.38"
+    volume: apollodorus-2
+    pages: [317]
+    topics: [children, consorts, variant]
+    says: >-
+      Some say that Penelope was sent away by Ulysses to her father, and that at
+      Mantinea in Arcadia she bore Pan to Hermes.
+    quotes:
+      - text: "when she came to Mantinea in Arcadia she bore Pan to Hermes"
+        page: 317
+    names: [Penelope, Ulysses, Icarius, Mantinea, Pan, Hermes]
+    note: >-
+      Disagrees within the book on the parents of Pan: in Library 1.4.1 (volume
+      apollodorus-1, scan page 91) he is a son of Zeus and Hybris. Frazer's
+      footnote there says that a scholiast tells the two Pans apart.
+
+silent:
+  - topic: worship
+    how: "No passage names a temple, a sacrifice or a rite of his."
+  - topic: festivals
+    how: "No passage names a feast of his."
+  - topic: appearance
+    how: "No passage describes him; winged sandals and cap belong to the nymphs in the story of Perseus (Library 2.4.2–3)."
+  - topic: siblings
+    how: "No passage read names another child of Maia."

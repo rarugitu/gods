@@ -1,0 +1,1000 @@
+# The introduction to Greek mythology. The main line follows Hesiod's Theogony, the highest-ranked source.
+id: intro-greek
+place: pantheon
+pantheon: greek
+subject: mythology
+title:
+  en: Greek mythology
+  pl: "Mitologia grecka"
+flags:
+  - note: >-
+      Which order do the sections take? The content guide names the books first. Recommended: begin with the
+      beginning of the world, as a newcomer would, and put the books last; the text names its book wherever a
+      story starts.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: The books stand last. (standing rule of the owner, 2026-12-24)
+  - note: >-
+      Does the page name a fixed number of chief gods? Hesiod and Homer give none in the passages read for it;
+      Smith's Dictionary lists twelve. Recommended: give the number once, as the word of Smith's Dictionary, and
+      say that Hades and Dionysus are not on that list.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: The number is given once, as Smith's. (standing rule of the owner, 2026-12-24)
+  - note: >-
+      Is "castrates" the right word for what Cronos does to Heaven (world-7)? The page of Aphrodite says that he
+      "cuts off the members of his father". Recommended: the one neutral word here, without any detail; the
+      page of Aphrodite stays as it is.
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: The one neutral word stands. (standing rule of the owner, 2026-12-24)
+  - note: >-
+      The running text has 601 words; the content guide (section 4.5) sets 400 to 600 for an introduction.
+      Recommended: leave out the last two words of life-1: "In the *Iliad*, the gods have palaces on Olympus that
+      Hephaestus has built." The cited lines carry it as well, and the page then has 599 words.
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "The sentence ends at “has built”, and the page has 599 words (standing rule of the owner, 2026-12-24)."
+body:
+  - type: heading
+    text:
+      en: How the world begins
+      pl: "Jak zaczyna się świat"
+  - type: paragraph
+    claims:
+      - id: world-1
+        text:
+          en: In Hesiod's poem *Theogony*, Chaos comes to be first, then Earth.
+          pl: "W poemacie Hezjoda *Teogonia* najpierw powstaje Chaos, a potem Ziemia."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 116–118
+            volume: hesiod-hymns
+            pages:
+              - 143
+            quotes:
+              - text: Verily at the first Eiiog came to be, but next wide-bosomed Earth
+                shown:
+                  en:
+                    text: Verily at the first Chaos came to be, but next wide-bosomed Earth
+                  pl:
+                    text: Zaiste, najpierw powstał Chaos, a potem Ziemia o szerokiej piersi
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a19dcab907a6e523
+      - id: world-2
+        text:
+          en: Chaos, says Smith's *Dictionary*, is the empty space before the creation of the world.
+          pl: "Chaos, jak mówi *Słownik* Smitha, to pusta przestrzeń sprzed stworzenia świata."
+        cites:
+          - source: smith
+            passage: Chaos
+            volume: smith-1
+            pages:
+              - 699
+            quotes:
+              - text: the vacant and infinite space
+              - text: previous to the creation of the world
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:024021953a1624a5
+      - id: world-3
+        text:
+          en: Earth bears Heaven, to cover her on every side.
+          pl: "Ziemia rodzi Niebo, aby okrywało ją ze wszystkich stron."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 126–128
+            volume: hesiod-hymns
+            pages:
+              - 143
+              - 145
+            quotes:
+              - text: first bare starry Heaven, equal to herself, to cover her on every
+                page: 143
+              - text: and to be an ever-sure abiding-place for the
+                page: 145
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:199469ab6393ac4e
+      - id: world-4
+        text:
+          en: Earth and Heaven have children, among them Rhea and Cronos.
+          pl: "Ziemia i Niebo mają dzieci, wśród nich Reę i Kronosa."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 126–138
+            volume: hesiod-hymns
+            pages:
+              - 143
+              - 145
+            quotes:
+              - text: first bare starry Heaven, equal to herself, to cover her on every
+                page: 143
+              - text: Heaven and bare deep-swirling Oceanus
+                page: 145
+              - text: Theia and Rhea
+                page: 145
+              - text: After them was born Cronos
+                page: 145
+              - text: the wily, youngest and most terrible of her children
+                page: 145
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c3a9ed0c36051529
+      - id: world-5
+        text:
+          en: Heaven hides children of his in a secret place of Earth as soon as each is born.
+          pl: "Niebo ukrywa swoje dzieci w tajemnym miejscu Ziemi, gdy tylko któreś się urodzi."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 154–159
+            volume: hesiod-hymns
+            pages:
+              - 147
+            quotes:
+              - text: And he used to hide them all away
+              - text: in a secret place of Earth so soon as each was
+              - text: "born, and would not suffer them to come up into the light : and Heaven rejoiced in his evil doing"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6a468f757d2c3071
+      - id: world-6
+        text:
+          en: Earth makes a great sickle and asks her sons to punish their father.
+          pl: "Ziemia robi wielki sierp i prosi synów, by ukarali ojca."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 159–166
+            volume: hesiod-hymns
+            pages:
+              - 147
+            quotes:
+              - text: vast Earth groaned within, being straitened
+              - text: shaped a great sickle, and told her plan to her dear sons
+              - text: we should punish the vile outrage of your father
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:189f3d77792708e4
+      - id: world-7
+        text:
+          en: They are all afraid, but Cronos takes courage and castrates Heaven with the sickle.
+          pl: "Wszyscy się boją, ale Kronos zdobywa się na odwagę i kastruje Niebo sierpem."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 167–182
+            volume: hesiod-hymns
+            pages:
+              - 147
+              - 149
+            quotes:
+              - text: fear seized them all, and none of them uttered a word. But great Cronos the wily took courage
+                page: 147
+              - text: And Heaven came, bringing on night
+                page: 147
+              - text: long sickle with jagged teeth, and swiftly lopped off
+                page: 149
+              - text: his own father’s members
+                page: 149
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:eab7ab1189174ab4
+      - id: world-8
+        text:
+          en: Later, [[aphrodite|Aphrodite]] grows in white foam on the sea.
+          pl: "Później w białej pianie na morzu wyrasta [[aphrodite|Afrodyta]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 188–198
+            volume: hesiod-hymns
+            pages:
+              - 149
+            quotes:
+              - text: into the surging sea, they were swept away over the main a long time
+              - text: a white foam spread around them from the immortal flesh, and in it there grew
+              - text: Her gods and men call Aphrodite, and the foam-born goddess
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:93fbbeee82e4a3bf
+  - type: heading
+    text:
+      en: How Zeus comes to rule
+      pl: "Jak Zeus zdobywa władzę"
+  - type: paragraph
+    claims:
+      - id: rule-1
+        text:
+          en: Cronos is now king of the gods and has children by Rhea.
+          pl: "Kronos jest teraz królem bogów i ma dzieci z Reą."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 453–458
+            volume: hesiod-hymns
+            pages:
+              - 169
+            quotes:
+              - text: But Rhea was subject in love to Cronos and bare
+              - text: splendid children
+          - source: hesiod
+            work: theogony
+            passage: 485–491
+            volume: hesiod-hymns
+            pages:
+              - 171
+            quotes:
+              - text: but to the mightily ruling son of Heaven, the earlier king of the gods
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:58fdfd15b10bb8ea
+      - id: rule-2
+        text:
+          en: He has learned that his own son will overcome him, so he swallows each child at birth.
+          pl: "Dowiedział się, że pokona go własny syn, więc połyka każde dziecko zaraz po narodzinach."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 459–467
+            volume: hesiod-hymns
+            pages:
+              - 169
+            quotes:
+              - text: These great Cronos swallowed as each came forth from the womb to his
+              - text: For he learned from Earth and starry Heaven that he was destined to be overcome by his own son, strong though he was
+              - text: watched and swallowed down his children
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a1a33e412107245b
+      - id: rule-3
+        text:
+          en: When Rhea bears [[zeus|Zeus]], the youngest, in Crete, Earth gives Cronos a wrapped stone to swallow instead.
+          pl: "Gdy Rea rodzi na Krecie najmłodszego, [[zeus|Zeusa]], Ziemia daje Kronosowi do połknięcia owinięty kamień zamiast dziecka."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 477–491
+            volume: hesiod-hymns
+            pages:
+              - 171
+            quotes:
+              - text: So they sent her to Lyctus, to the rich land of Crete, when she was ready to bear great Zeus, the youngest of her children.
+              - text: Him did vast Earth receive from Rhea in wide Crete
+              - text: to the mightily ruling son of Heaven, the earlier king of the gods, she gave a great stone wrapped in swaddling clothes
+              - text: Then he took it in his hands and thrust it down into his belly
+              - text: in place of the stone his son was left behind
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4e87f2f7f1d96c9d
+      - id: rule-4
+        text:
+          en: Years later Zeus vanquishes his father, who brings up the stone and the other children.
+          pl: "Po latach Zeus pokonuje ojca, a ten zwraca kamień i pozostałe dzieci."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 492–500
+            volume: hesiod-hymns
+            pages:
+              - 171
+            quotes:
+              - text: And as the years rolled on, great Cronos the wily
+              - text: suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son
+              - text: he vomited up first the stone which he had swallowed last. And Zeus set it fast
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:db4ffc02acafdd99
+      - id: rule-5
+        text:
+          en: For ten years the gods born of Cronos and Rhea fight the [[glossary:titans|Titans]], sons of Heaven.
+          pl: "Przez dziesięć lat bogowie zrodzeni z Kronosa i Rei walczą z [[glossary:titans|Tytanami]], synami Nieba."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 207–210
+            volume: hesiod-hymns
+            pages:
+              - 151
+            quotes:
+              - text: But these sons whom he begot himself great
+              - text: need to call Titans (Strainers) in reproach
+          - source: hesiod
+            work: theogony
+            passage: 629–638
+            volume: hesiod-hymns
+            pages:
+              - 181
+            quotes:
+              - text: Titans from high Othrys, but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus
+              - text: fighting continually with one another at that time for ten full years
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3330f949a22f1e97
+      - id: rule-6
+        text:
+          en: The Titans lose and are hidden in [[glossary:tartarus|Tartarus]], as far beneath the earth as heaven is above.
+          pl: "Tytani przegrywają i zostają ukryci w [[glossary:tartarus|Tartarze]], tak głęboko pod ziemią, jak wysoko nad nią jest niebo."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 713–731
+            volume: hesiod-hymns
+            pages:
+              - 187
+              - 189
+            quotes:
+              - text: bound them in bitter chains when they had conquered them by their strength
+                page: 187
+              - text: as far beneath the earth as heaven is above earth; for so far is it from earth to Tartarus
+                page: 187
+              - text: There by the counsel of Zeus who drives the clouds the Titan gods are hidden under misty gloom
+                page: 189
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f91ff053cfab123b
+      - id: rule-7
+        text:
+          en: Then the gods urge Zeus to rule over them, and he divides their honours among them.
+          pl: "Wtedy bogowie nakłaniają Zeusa, by nad nimi panował, a on rozdziela między nich zaszczyty."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 881–885
+            volume: hesiod-hymns
+            pages:
+              - 199
+            quotes:
+              - text: But when the blessed gods had finished their toil
+              - text: the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting. So he divided their dignities amongst them
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:864a8d9e367b872f
+  - type: heading
+    text:
+      en: The family of Zeus
+      pl: "Rodzina Zeusa"
+  - type: paragraph
+    claims:
+      - id: family-1
+        text:
+          en: Zeus has three sisters, [[hestia|Hestia]], [[demeter|Demeter]] and [[hera|Hera]], and two brothers, [[hades|Hades]] and [[poseidon|Poseidon]].
+          pl: "Zeus ma trzy siostry – [[hestia|Hestię]], [[demeter|Demeter]] i [[hera|Herę]] – oraz dwóch braci, [[hades|Hadesa]] i [[poseidon|Posejdona]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 453–458
+            volume: hesiod-hymns
+            pages:
+              - 169
+            quotes:
+              - text: But Rhea was subject in love to Cronos and bare
+              - text: splendid children, Hestia
+              - text: Demeter, and gold-shod
+              - text: Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker
+              - text: and wise Zeus, father of gods and men, by whose thunder the wide earth is shaken
+          - source: hesiod
+            work: works-and-days
+            passage: 667–669
+            volume: hesiod-hymns
+            pages:
+              - 109
+            quotes:
+              - text: Poseidon the Earth-Shaker be set upon it, or Zeus,
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2447633dd8a4b905
+      - id: family-2
+        text:
+          en: "Poseidon says in the *Iliad* that the brothers drew lots: he won the sea, Hades the darkness and Zeus the heaven."
+          pl: "W *Iliadzie* Posejdon mówi, że bracia ciągnęli losy: jemu przypadło morze, Hadesowi mrok, a Zeusowi niebo."
+        cites:
+          - source: iliad
+            passage: 15.187–193
+            volume: iliad-2
+            pages:
+              - 131
+            quotes:
+              - text: For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades, that is lord of the dead below
+              - text: when the lots were shaken, won for my portion the grey sea to be my habitation for ever, and Hades won the murky darkness, while Zeus won the broad heaven amid the air and the clouds
+          - source: iliad
+            passage: 15.205–206
+            volume: iliad-2
+            pages:
+              - 131
+            quotes:
+              - text: Then answered her again Poseidon, the Shaker of Earth
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:03f3aba006ae29ef
+      - id: family-3
+        text:
+          en: Hera is also the wife of Zeus, and [[ares|Ares]] is their son.
+          pl: "Hera jest także żoną Zeusa, a [[ares|Ares]] jest ich synem."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 921–923
+            volume: hesiod-hymns
+            pages:
+              - 203
+            quotes:
+              - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+          - source: iliad
+            passage: "18.356"
+            volume: iliad-2
+            pages:
+              - 325
+            quotes:
+              - text: but Zeus spake unto Hera, his sister and his wife
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b09980cd1b39db16
+      - id: family-4
+        text:
+          en: Angry with Zeus, she bears the craftsman [[hephaestus|Hephaestus]] without him, but in the *Iliad* Zeus is his father.
+          pl: "Rozgniewana na Zeusa, rodzi bez niego rzemieślnika [[hephaestus|Hefajstosa]], ale w *Iliadzie* jego ojcem jest Zeus."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 927–929
+            volume: hesiod-hymns
+            pages:
+              - 203
+            quotes:
+              - text: But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus, who is skilled in crafts more than all the sons of Heaven
+          - source: iliad
+            passage: 14.329–341
+            volume: iliad-2
+            pages:
+              - 101
+            quotes:
+              - text: Then with crafty mind the queenly Hera spake unto him
+              - text: thou hast a chamber, that thy dear son Hephaestus fashioned for thee
+              - text: Then in answer to her spake Zeus
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d724e4581aa59ea3
+      - id: family-5
+        text:
+          en: "[[athena|Athena]] is born from the head of Zeus himself."
+          pl: "[[athena|Atena]] rodzi się z głowy samego Zeusa."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 924–926
+            volume: hesiod-hymns
+            pages:
+              - 203
+            quotes:
+              - text: But Zeus himself gave birth from his own head to bright-eyed Tritogeneia
+          - source: homeric-hymns
+            passage: 28.4–16
+            volume: hesiod-hymns
+            pages:
+              - 511
+            quotes:
+              - text: But Athena sprang quickly from the immortal head and stood before Zeus who holds the aegis, shaking a sharp spear
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e51a09148d9dfb0b
+      - id: family-6
+        text:
+          en: The goddess Leto bears him [[apollo|Apollo]] and [[artemis|Artemis]].
+          pl: "Bogini Leto rodzi mu [[apollo|Apollina]] i [[artemis|Artemidę]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 918–920
+            volume: hesiod-hymns
+            pages:
+              - 201
+            quotes:
+              - text: And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis
+          - source: homeric-hymns
+            passage: 3.79–84
+            volume: hesiod-hymns
+            pages:
+              - 387
+            quotes:
+              - text: sware a great oath, goddess
+              - text: And Leto sware the great oath of the gods
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d158bd504c787774
+      - id: family-7
+        text:
+          en: Zeus has [[hermes|Hermes]], the herald of the gods, by the nymph Maia.
+          pl: "Z nimfą Mają Zeus ma [[hermes|Hermesa]], herolda bogów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 938–939
+            volume: hesiod-hymns
+            pages:
+              - 205
+            quotes:
+              - text: And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods
+          - source: homeric-hymns
+            passage: 4.1–4
+            volume: hesiod-hymns
+            pages:
+              - 419
+              - 421
+            quotes:
+              - text: sing of Hermes, the son of Zeus and Maia
+                page: 419
+              - text: whom Maia bare, the rich-tressed nymph
+                page: 419
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:199e2638de611c5d
+      - id: family-8
+        text:
+          en: "[[dionysus|Dionysus]] is the son of Zeus and a mortal woman, [[glossary:semele|Semele]]."
+          pl: "[[dionysus|Dionizos]] jest synem Zeusa i śmiertelnej kobiety, [[glossary:semele|Semele]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 938–942
+            volume: hesiod-hymns
+            pages:
+              - 205
+            quotes:
+              - text: bare to Zeus glorious Hermes
+              - text: And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous
+              - text: Dionysus,—a mortal woman an immortal son
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1d5082761d4eee98
+      - id: family-9
+        text:
+          en: Smith's *Dictionary* counts twelve great gods of [[glossary:olympus|Olympus]]; Hades and Dionysus are not among them.
+          pl: "*Słownik* Smitha wymienia dwunastu wielkich bogów [[glossary:olympus|Olimpu]]; nie ma wśród nich Hadesa ani Dionizosa."
+        cites:
+          - source: smith
+            passage: Zeus
+            volume: smith-3
+            pages:
+              - 1335
+            quotes:
+              - text: great gods of Olympus, Zeus (the head of them all), Poseidon, Apollo, Ares, Hermes, Hephaestus, Hestia, De- meter, Hera, Athena, Aphrodite, and Artemis. These twelve Olympian gods
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7a6a87aa2dc6b62f
+  - type: heading
+    text:
+      en: How the gods live
+      pl: "Jak żyją bogowie"
+  - type: paragraph
+    claims:
+      - id: life-1
+        text:
+          en: In the *Iliad*, the gods have palaces on Olympus that Hephaestus has built.
+          pl: "W *Iliadzie* bogowie mają na Olimpie pałace, które zbudował Hefajstos."
+        cites:
+          - source: iliad
+            passage: 1.606–608
+            volume: iliad-1
+            pages:
+              - 75
+            quotes:
+              - text: they went each to his own house to take their rest, where for each one a palace had been builded with cunning skill by the famed Hephaestus
+          - source: iliad
+            passage: 11.75–83
+            volume: iliad-1
+            pages:
+              - 513
+            quotes:
+              - text: abode in peace in their own halls, where for each one a fair palace was builded amid the folds of Olympus
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ec0dfaf87cd29779
+      - id: life-3
+        text:
+          en: Hades, the lord of the dead, lives under the earth.
+          pl: "Hades, pan zmarłych, mieszka pod ziemią."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 453–458
+            volume: hesiod-hymns
+            pages:
+              - 169
+            quotes:
+              - text: strong Hades, pitiless in heart, who dwells under the earth
+          - source: iliad
+            passage: 15.187–193
+            volume: iliad-2
+            pages:
+              - 131
+            quotes:
+              - text: Hades, that is lord of the dead below
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3cc261a017c5d527
+      - id: life-4
+        text:
+          en: The gods eat nectar and ambrosia.
+          pl: "Bogowie jedzą nektar i ambrozję."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 639–642
+            volume: hesiod-hymns
+            pages:
+              - 181
+            quotes:
+              - text: nectar and ambrosia which the gods themselves eat
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a88763a6ad705904
+      - id: life-5
+        text:
+          en: Because they eat no bread and drink no wine, says the *Iliad*, they have no blood and are called immortals.
+          pl: "Ponieważ nie jedzą chleba i nie piją wina, mówi *Iliada*, nie mają krwi i nazywa się ich nieśmiertelnymi."
+        cites:
+          - source: iliad
+            passage: 5.339–342
+            volume: iliad-1
+            pages:
+              - 245
+              - 247
+            quotes:
+              - text: such as floweth in the blessed gods ; for they eat not bread neither drink flaming
+                page: 245
+              - text: wine, wherefore they are bloodless, and are called immortals
+                page: 247
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b42172820c5a2530
+      - id: life-6
+        text:
+          en: At a feast in this poem, they laugh without end to see Hephaestus puffing through the palace.
+          pl: "Podczas uczty w tym poemacie śmieją się bez końca na widok Hefajstosa, który zasapany chodzi po pałacu."
+        cites:
+          - source: iliad
+            passage: 1.597–602
+            volume: iliad-1
+            pages:
+              - 75
+            quotes:
+              - text: And laughter unquenchable arose among the blessed gods, as they saw Hephaestus puffing through the palace.
+              - text: Thus the whole day long till set of sun they feasted
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e447fab502196132
+      - id: life-7
+        text:
+          en: Yet many who live on Olympus, says the goddess Dione there, have suffered at the hands of men.
+          pl: "Jednak wielu mieszkańców Olimpu, mówi tam bogini Dione, ucierpiało z rąk ludzi."
+        cites:
+          - source: iliad
+            passage: 5.381–384
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: To her then made answer Dione, the fair goddess
+              - text: for full many of us that have dwellings on Olympus have suffered at the hands of men
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:138535395d82cfe1
+  - type: heading
+    text:
+      en: Gods and human beings
+      pl: "Bogowie i ludzie"
+  - type: paragraph
+    claims:
+      - id: people-1
+        text:
+          en: Gods and people sprang from one source, says Hesiod in his *Works and Days*.
+          pl: "Bogowie i ludzie wywodzą się z jednego źródła, mówi Hezjod w *Pracach i dniach*."
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: 106–108
+            volume: hesiod-hymns
+            pages:
+              - 67
+            quotes:
+              - text: how the gods and mortal men sprang from one source
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:707f178aa0494199
+      - id: people-2
+        text:
+          en: In that poem, Zeus ordains a punishment for violence and cruel deeds.
+          pl: "W tym poemacie Zeus wyznacza karę za przemoc i okrutne czyny."
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: 238–239
+            volume: hesiod-hymns
+            pages:
+              - 77
+            quotes:
+              - text: But for those who practise violence and cruel deeds far-seeing Zeus, the son of Cronos, ordains a punishment
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:73234d38b987c66d
+      - id: people-3
+        text:
+          en: In the *Iliad*, old Phoenix tells the warrior [[glossary:achilles|Achilles]] that vows and offerings turn the gods from wrath.
+          pl: "W *Iliadzie* stary Fojniks mówi wojownikowi [[glossary:achilles|Achillesowi]], że ślubowania i ofiary odwracają bogów od gniewu."
+        cites:
+          - source: iliad
+            passage: 9.432–437
+            volume: iliad-1
+            pages:
+              - 439
+            quotes:
+              - text: the old horseman Phoenix
+              - text: glorious Achilles, the purpose of returning
+          - source: iliad
+            passage: 9.496–501
+            volume: iliad-1
+            pages:
+              - 445
+            quotes:
+              - text: Wherefore Achilles, do thou master thy proud spirit
+              - text: Nay, even the very gods can bend
+              - text: Their hearts by incense and reverent vows and libations and the savour of sacrifice do men turn from wrath with supplication
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:48d8a539544b8f04
+      - id: people-5
+        text:
+          en: In the war of that poem, Hera and Athena help the Achaeans, Ares and Aphrodite the [[glossary:troy|Trojans]].
+          pl: "W wojnie, o której opowiada ten poemat, Hera i Atena pomagają Achajom, a Ares i Afrodyta [[glossary:troy|Trojanom]]."
+        cites:
+          - source: iliad
+            passage: 20.23–40
+            volume: iliad-2
+            pages:
+              - 383
+            quotes:
+              - text: come among the Trojans and Achaeans, and bear aid to this side or that
+              - text: Hera gat her to the gathering of the ships, and with her Pallas Athene
+              - text: unto the Trojans went Ares
+              - text: and laughter-loving - Aphrodite
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:35224a77c2efebe5
+      - id: people-6
+        text:
+          en: In the *Odyssey*, Poseidon keeps [[glossary:odysseus|Odysseus]] wandering, while Athena pleads with Zeus for him.
+          pl: "W *Odysei* Posejdon każe [[glossary:odysseus|Odyseuszowi]] się tułać, a Atena wstawia się za nim u Zeusa."
+        cites:
+          - source: odyssey
+            passage: 1.44–62
+            volume: odyssey-1
+            pages:
+              - 31
+            quotes:
+              - text: Athene, answered him
+              - text: But my heart is torn for wise Odysseus, hapless man, who far from his friends has long been suffering woes in a sea-girt isle
+              - text: Yet thy heart doth not regard it, Olympian
+              - text: O Zeus
+          - source: odyssey
+            passage: 1.74–75
+            volume: odyssey-1
+            pages:
+              - 33
+            quotes:
+              - text: From that time forth Poseidon, the earth-shaker, does not indeed slay Odysseus, but makes him a wanderer from his native land
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fed29d27e3ee59f6
+      - id: people-7
+        text:
+          en: "[[glossary:heracles|Heracles]], a son of Zeus, finishes his toils and then lives among the gods, untroubled and ageless."
+          pl: "[[glossary:heracles|Herakles]], syn Zeusa, kończy swoje trudy, a potem żyje wśród bogów, wolny od trosk i starości."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 943–944
+            volume: hesiod-hymns
+            pages:
+              - 205
+            quotes:
+              - text: was joined in love with Zeus who drives the clouds and bare mighty Heracles
+          - source: hesiod
+            work: theogony
+            passage: 950–955
+            volume: hesiod-hymns
+            pages:
+              - 205
+              - 207
+            quotes:
+              - text: And mighty Heracles
+                page: 205
+              - text: when he had finished his grievous toils
+                page: 205
+              - text: amongst the undying gods, untroubled and unageing all his days
+                page: 207
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bf3c22ebb84d3553
+  - type: heading
+    text:
+      en: The books that tell it
+      pl: "Książki, które o tym opowiadają"
+  - type: paragraph
+    claims:
+      - id: books-1
+        text:
+          en: Homer's *Iliad* sings of the wrath of Achilles and the woes it brings upon the Achaeans.
+          pl: "*Iliada* Homera opiewa gniew Achillesa i nieszczęścia, które ten gniew sprowadza na Achajów."
+        cites:
+          - source: iliad
+            passage: 1.1–7
+            volume: iliad-1
+            pages:
+              - 29
+            quotes:
+              - text: wrath do thou sing, O goddess, of Peleus’ son, Achilles, that baneful wrath which brought countless yoes upon the Achaeans
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:528c07d664fd6a16
+      - id: books-2
+        text:
+          en: His *Odyssey* tells how Odysseus wanders after he has sacked Troy.
+          pl: "Jego *Odyseja* opowiada o wędrówkach Odyseusza po tym, jak złupił on Troję."
+        cites:
+          - source: odyssey
+            passage: 1.1–13
+            volume: odyssey-1
+            pages:
+              - 27
+            quotes:
+              - text: of the man of many devices, who wandered full many ways after he had sacked the sacred citadel of Troy
+              - text: but Odysseus alone, filled with longing for his return
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6637e8375e74d09d
+      - id: books-4
+        text:
+          en: The *Theogony*, says its translator Evelyn-White, traces the families of the gods from the beginning of things.
+          pl: "*Teogonia*, mówi jej tłumacz Evelyn-White, przedstawia rody bogów od początku wszystkiego."
+        cites:
+          - source: edition-notes
+            work: hesiod-hymns
+            passage: p. xx
+            volume: hesiod-hymns
+            pages:
+              - 28
+            quotes:
+              - text: poem of the genealogical group is the Theogony, which traces from the beginning of things the descent
+              - text: and vicissitudes of the families of the gods
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:24cd7ace8a3f2185
+      - id: books-5
+        text:
+          en: The *Homeric Hymns*, says the same translator, are 33 hymns ascribed to Homer.
+          pl: "*Hymny homeryckie*, mówi ten sam tłumacz, to 33 hymny przypisywane Homerowi."
+        cites:
+          - source: edition-notes
+            work: hesiod-hymns
+            passage: p. xxxiv
+            volume: hesiod-hymns
+            pages:
+              - 42
+            quotes:
+              - text: The collection of thirty-three Hymns,ascribed to
+              - text: Homer, is the last considerable work of the
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c74d961f1b4b2e48
+      - id: books-6
+        text:
+          en: The *Library* of Apollodorus, says its translator Frazer, is a plain summary of Greek myths and heroic legends.
+          pl: "*Biblioteka* Apollodorosa, mówi jej tłumacz Frazer, to proste streszczenie greckich mitów i legend o herosach."
+        cites:
+          - source: edition-notes
+            work: apollodorus-1
+            passage: p. xvii
+            volume: apollodorus-1
+            pages:
+              - 21
+            quotes:
+              - text: as a plain unvarnished summary of Greek myths and heroic legends, as these were recorded in literature
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3f5fc2ed983f33a3
+      - id: books-7
+        text:
+          en: "The books do not always agree: Hesiod has Aphrodite grow in foam, but in Homer the goddess Dione is her mother."
+          pl: "Książki nie zawsze są ze sobą zgodne: u Hezjoda Afrodyta wyrasta w pianie, ale u Homera jej matką jest bogini Dione."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 188–198
+            volume: hesiod-hymns
+            pages:
+              - 149
+            quotes:
+              - text: Her gods and men call Aphrodite, and the foam-born goddess
+              - text: because she grew amid the foam
+          - source: iliad
+            passage: 5.370–381
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: fair Aphrodite flung
+              - text: herself upon the knees of her mother Dione
+              - text: To her then made answer Dione, the fair goddess
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7cbf0277b99ad946
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:a4e9ffdf6c595fad6bfb9761d11837f6e7472e5036e7a5fcb16712d0c540f793
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:14f6410a95592d157ddcd71ac398dafbdf71f2906d801af3561619aa6680c028
+    of: sha256:a8010387427decb06c4caf037adda4c363c6cacacc0cfd3465104a280f6d0017
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:a4e9ffdf6c595fad6bfb9761d11837f6e7472e5036e7a5fcb16712d0c540f793
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:14f6410a95592d157ddcd71ac398dafbdf71f2906d801af3561619aa6680c028

@@ -1,0 +1,111 @@
+id: cadmus
+kind: person
+term:
+  en: Cadmus
+  pl: "Kadmos"
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: In Apollodorus, Cadmus follows a cow until it sinks down where the city of Thebes now stands.
+      pl: "U Apollodorosa Kadmos idzie za krową, aż ta osuwa się na ziemię w miejscu, w którym teraz stoi miasto Teby."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: 3.4.1
+        volume: apollodorus-1
+        pages:
+          - 381
+        quotes:
+          - text: falling in with a cow among the herds of Pelagon, he followed it behind
+          - text: it sank down where is now the city of Thebes
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:818f3eac70d5d0f2
+  - id: g2
+    text:
+      en: He kills a dragon that guards the spring of [[greek/ares|Ares]] there, and later becomes king.
+      pl: "Zabija tam smoka, który strzeże źródła [[greek/ares|Aresa]], a później zostaje królem."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: 3.4.1–2
+        volume: apollodorus-1
+        pages:
+          - 381
+          - 383
+        quotes:
+          - text: guarded the spring
+            page: 381
+          - text: Cadmus killed the dragon
+            page: 381
+          - text: After his servitude Athena procured for him the kingdom
+            page: 383
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3cbfcd37d951d326
+  - id: g3
+    text:
+      en: His wife is Harmonia, the daughter of Ares and [[greek/aphrodite|Aphrodite]].
+      pl: "Jego żoną jest Harmonia, córka Aresa i [[greek/aphrodite|Afrodyty]]."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: 3.4.2
+        volume: apollodorus-1
+        pages:
+          - 383
+        quotes:
+          - text: Zeus gave him to wife Harmonia, daughter of Aphrodite and Ares.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a88e64a5f86a9949
+  - id: g4
+    text:
+      en: Their daughter [[glossary:semele|Semele]] is the mother of [[greek/dionysus|Dionysus]].
+      pl: "Ich córka [[glossary:semele|Semele]] jest matką [[greek/dionysus|Dionizosa]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 940–942
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous
+          - text: Dionysus
+      - source: hesiod
+        work: theogony
+        passage: 975–978
+        volume: hesiod-hymns
+        pages:
+          - 207
+        quotes:
+          - text: And Harmonia, the daughter of golden Aphrodite, bare to Cadmus Ino and Semele
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b74c56fc701cb43d
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:3d1e21a557fbd102e11a999164b84af094bcbb582a376b13c9eecc82aef3118f
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:074364f632f173187d33c3b27be51d485a958b3a20ab23f46c18255a7563f610
+    of: sha256:cb7ca60f38d34b66338686d9d62e7de05c634b6da7d7955ca727fae8c1a490c7
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:3d1e21a557fbd102e11a999164b84af094bcbb582a376b13c9eecc82aef3118f
+    with: greek/aphrodite
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:074364f632f173187d33c3b27be51d485a958b3a20ab23f46c18255a7563f610
+    with: greek/aphrodite

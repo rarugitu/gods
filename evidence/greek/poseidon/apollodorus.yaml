@@ -1,0 +1,1084 @@
+god: greek/poseidon
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/poseidon --source apollodorus --content text: 127 hits, of which about 85 stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes and were looked at only far enough to see what they are; they are not harvested here"
+  - how: "Apollodorus's English text was searched once for Hera, Poseidon, Demeter, Hestia and Hades together, with the footnotes cut off by line length, for the names and for Pluto, Persephone, the Maid, Amphitrite, Iasion, Arion, Eleusis, Triptolemus and the trident; at least six lines before and after every place were read. The text was not read whole: a passage that means the god with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the order of the story; the section numbers in the Greek margin are mostly lost in the stored text. Where a page holds a doubtful break the number was read on the image of the Greek page (32 pages looked at, among them apollodorus-1, 78, 96, 126, 150, 200, 204, 224, 370; apollodorus-2, 92, 122, 140, 162, 164, 168, 186, 258, 290)"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.1.5"
+    volume: apollodorus-1
+    pages: [71]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Cronus weds his sister Rhea. Earth and Sky foretell that his own son will
+      dethrone him, so he swallows his children at birth: first Hestia, then
+      Demeter and Hera, and after them Pluto and Poseidon.
+    quotes:
+      - text: "he used to swallow his offspring at birth"
+        page: 71
+      - text: "His first-born Hestia he swallowed, then Demeter and Hera, and after them Pluto and Poseidon"
+        page: 71
+    names: [Cronus, Rhea, Hestia, Demeter, Hera, Pluto, Poseidon]
+    note: >-
+      The 'he' is Cronus, named in the sentence before (1.1.4, same page). The
+      mother is Rhea. Zeus is named as the next child in 1.1.6.
+
+  - id: a2
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [73]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Metis, daughter of Ocean, gives Cronus a drug that forces him to disgorge
+      first the stone and then the children he had swallowed. With their aid
+      Zeus wages the war against Cronus and the Titans.
+    quotes:
+      - text: "she gave Cronus a drug to swallow, which forced him to disgorge first the stone and then the children whom he had"
+        page: 73
+      - text: "and with their aid Zeus waged the war against Cronus and the Titans"
+        page: 73
+    names: [Zeus, Metis, Cronus, Titans]
+    note: >-
+      The sentence names none of the children; they are listed in 1.1.5 (scan
+      page 71). Hesiod, Theogony 493–497, has no drug and no Metis: Cronos is
+      beguiled by Earth.
+
+  - id: a3
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [75]
+    topics: [myth, symbols]
+    story: titanomachy
+    says: >-
+      The Cyclopes, freed from Tartarus, give Zeus thunder, lightning and a
+      thunderbolt; on Pluto they bestow a helmet and on Poseidon a trident.
+      Armed with these weapons the gods overcome the Titans and shut them up in
+      Tartarus.
+    quotes:
+      - text: "on Pluto they bestowed a helmet and on Poseidon a trident. Armed with these weapons the gods overcame the Titans, shut them up in Tartarus"
+        page: 75
+    names: [Cyclopes, Zeus, Pluto, Poseidon, Titans]
+    note: >-
+      Hesiod, Theogony 729–735, makes Poseidon fix the gates of bronze behind
+      the Titans.
+
+  - id: a4
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [75]
+    topics: [domains, siblings, myth]
+    story: division-of-the-world
+    says: >-
+      The gods cast lots for the sovereignty: to Zeus falls the dominion of the
+      sky, to Poseidon the dominion of the sea, and to Pluto the dominion in
+      Hades.
+    quotes:
+      - text: "they themselves cast lots for the sovereignty, and to Zeus was allotted the dominion of the sky, to Poseidon the dominion of the sea, and to Pluto the dominion in Hades"
+        page: 75
+    names: [Zeus, Poseidon, Pluto, Hades]
+    note: >-
+      'Hades' is the place here, 'Pluto' the god. Hesiod, Theogony 881–885,
+      tells of no lots: Zeus divides the dignities himself.
+
+  - id: a5
+    work: library
+    passage: "1.2.2"
+    volume: apollodorus-1
+    pages: [75, 77]
+    topics: [consorts, variant]
+    says: >-
+      Among the Oceanids, the daughters of Ocean and Tethys, are Doris,
+      Eurynome, Amphitrite and Metis.
+    quotes:
+      - text: "to Ocean and Tethys were born Oceanids, to wit, Asia, Styx"
+        page: 75
+      - text: "Electra, Doris, Eurynome, Amphitrite, and Metis"
+        page: 77
+    names: [Ocean, Tethys, Amphitrite]
+    note: >-
+      The lines do not name Poseidon; they are kept for the parents of
+      Amphitrite, whom he weds in 1.4.5. Disagrees with 1.2.7 (scan page 79),
+      where an Amphitrite is one of the Nereids, and with Hesiod, Theogony
+      240–243.
+
+  - id: a6
+    work: library
+    passage: "1.2.7"
+    volume: apollodorus-1
+    pages: [79]
+    topics: [consorts, variant]
+    says: >-
+      Among the Nereids, the daughters of Nereus and Doris, are Amphitrite and
+      Thetis.
+    quotes:
+      - text: "To Nereus and Doris were born the Nereids"
+        page: 79
+      - text: "Erato, Sao, Amphitrite, Eunice, Thetis"
+        page: 79
+    names: [Nereus, Doris, Amphitrite, Thetis]
+    note: >-
+      The lines do not name Poseidon. Disagrees with 1.2.2 and 1.4.5, where
+      Amphitrite is a daughter of Ocean.
+
+  - id: a7
+    work: library
+    passage: "1.4.3"
+    volume: apollodorus-1
+    pages: [95]
+    topics: [children, myth, variant]
+    story: orion
+    says: >-
+      Orion is said to be of gigantic stature and born of the earth; but
+      Pherecydes says that he is a son of Poseidon and Euryale. Poseidon bestows
+      on him the power of striding across the sea.
+    quotes:
+      - text: "but Pherecydes says that he was a son of Poseidon and Euryale"
+        page: 95
+      - text: "Poseidon bestowed on him the power of striding across the sea"
+        page: 95
+    names: [Orion, Pherecydes, Poseidon, Euryale]
+    note: >-
+      Two accounts of Orion's birth side by side: born of the earth, or a son of
+      Poseidon.
+
+  - id: a8
+    work: library
+    passage: "1.4.4"
+    volume: apollodorus-1
+    pages: [97]
+    topics: [myth]
+    story: orion
+    says: >-
+      Healed of his blindness, Orion hastens against Oenopion; but Poseidon has
+      made ready for Oenopion a house under the earth, constructed by
+      Hephaestus.
+    quotes:
+      - text: "But for him Poseidon had made ready a house under the earth constructed by Hephaestus"
+        page: 97
+    names: [Oenopion, Poseidon, Hephaestus, Orion]
+    note: >-
+      'Him' is Oenopion, named in the sentence before. Section 4 begins with
+      this sentence (margin of the Greek page, scan page 96, looked at).
+
+  - id: a9
+    work: library
+    passage: "1.4.5"
+    volume: apollodorus-1
+    pages: [99]
+    topics: [consorts, children]
+    says: >-
+      Poseidon weds Amphitrite, daughter of Ocean. Triton and Rhode are born to
+      him; Rhode is married to the Sun.
+    quotes:
+      - text: "Poseidon wedded Amphitrite, daughter of Ocean, and there were born to him Triton"
+        page: 99
+      - text: "and Rhode, who was married to the Sun"
+        page: 99
+    names: [Poseidon, Amphitrite, Ocean, Triton, Rhode, the Sun]
+    note: >-
+      Hesiod, Theogony 240–243, makes Amphitrite a daughter of Nereus and Doris;
+      Theogony 930–933 names Triton only. A third child, Benthesicyme, stands in
+      3.15.4.
+
+  - id: a10
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [111]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      Poseidon chases the giant Polybotes through the sea to Cos, breaks off the
+      piece of the island that is called Nisyrum, and throws it on him.
+    quotes:
+      - text: "Polybotes was chased through the sea by Poseidon and came to Cos; and Poseidon, breaking off that piece of the island which is called Nisyrum, threw it on him"
+        page: 111
+    names: [Polybotes, Poseidon, Cos, Nisyrum]
+
+  - id: a11
+    work: library
+    passage: "1.7.4"
+    volume: apollodorus-1
+    pages: [123]
+    topics: [children, consorts]
+    says: >-
+      Canace has Hopleus, Nireus, Epopeus, Aloeus and Triops by Poseidon.
+    quotes:
+      - text: "Canace had by Poseidon Hopleus and Nireus and Epopeus and Aloeus and Triops"
+        page: 123
+    names: [Canace, Poseidon, Hopleus, Nireus, Epopeus, Aloeus, Triops]
+    note: >-
+      Canace is a daughter of Aeolus (scan page 121).
+
+  - id: a12
+    work: library
+    passage: "1.7.4"
+    volume: apollodorus-1
+    pages: [123]
+    topics: [children, consorts, myth]
+    story: sons-of-aloeus
+    says: >-
+      Iphimedia, wife of Aloeus, falls in love with Poseidon; she often goes to
+      the sea, draws up the waves with her hands and pours them into her lap.
+      Poseidon meets her and begets Otus and Ephialtes, the Aloads. They resolve
+      to fight the gods and pile Pelion on Ossa and Ossa on Olympus.
+    quotes:
+      - text: "she fell in love with Poseidon, and often going to the sea she would draw up the waves with her hands and pour them into her lap"
+        page: 123
+      - text: "Poseidon met her and begat two sons, Otus and Ephialtes, who are called the Aloads"
+        page: 123
+    names: [Aloeus, Iphimedia, Poseidon, Otus, Ephialtes, Aloads]
+
+  - id: a13
+    work: library
+    passage: "1.7.8"
+    volume: apollodorus-1
+    pages: [127]
+    topics: [myth, symbols]
+    story: idas-and-marpessa
+    says: >-
+      Idas carries off Marpessa, whom Apollo woos, in a winged chariot that he
+      received from Poseidon.
+    quotes:
+      - text: "but Idas, son of Aphareus, carried her off in a winged chariot which he received from Poseidon"
+        page: 127
+    names: [Marpessa, Apollo, Idas, Aphareus, Poseidon]
+    note: >-
+      3.10.3 (apollodorus-2, scan page 25) says that according to many Idas was
+      a son of Poseidon.
+
+  - id: a14
+    work: library
+    passage: "1.9.8"
+    volume: apollodorus-1
+    pages: [147, 149]
+    topics: [myth, children, consorts]
+    story: tyro
+    says: >-
+      Tyro, daughter of Salmoneus, loves the river Enipeus. Poseidon lies with
+      her in the likeness of Enipeus, and she secretly bears twin sons and
+      exposes them: Pelias and Neleus.
+    quotes:
+      - text: "But Poseidon in the likeness of Enipeus lay with her"
+        page: 149
+      - text: "and she secretly gave birth to twin sons, whom she exposed"
+        page: 149
+      - text: "one with the livid (pelion) mark he called Pelias, and the other Neleus"
+        page: 149
+    names: [Tyro, Salmoneus, Enipeus, Poseidon, Pelias, Neleus]
+
+  - id: a15
+    work: library
+    passage: "1.9.9"
+    volume: apollodorus-1
+    pages: [151]
+    topics: [myth]
+    story: heracles-at-pylos
+    says: >-
+      Poseidon grants Periclymenus, son of Neleus, the power of changing his
+      shape. When Hercules ravages Pylus, Periclymenus turns into a lion, a
+      snake and a bee, but is slain.
+    quotes:
+      - text: "Nestor and Periclymenus, whom Poseidon granted the power of changing his shape"
+        page: 151
+    names: [Neleus, Periclymenus, Poseidon, Hercules, Pylus]
+
+  - id: a16
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [161]
+    topics: [worship, myth]
+    story: voyage-of-the-argo
+    says: >-
+      Pelias, king of Iolcus, offers a sacrifice to Poseidon at the sea and
+      sends for Jason among many others; Jason comes with only one sandal.
+    quotes:
+      - text: "offering a sacrifice at the sea to Poseidon, he sent for Jason, among many others, to participate in it"
+        page: 161
+      - text: "instigated by the angry Hera in order that Medea should prove a curse to Pelias, who did not honour Hera"
+        page: 161
+    names: [Pelias, Poseidon, Jason, Hera, Medea, Golden Fleece]
+
+  - id: a17
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [163]
+    topics: [children]
+    says: >-
+      Among those who sail with Jason are Euphemus and Erginus, sons of
+      Poseidon.
+    quotes:
+      - text: "son of Poseidon; Poeas, son of Thaumacus"
+        page: 163
+      - text: "Erginus, son of Poseidon"
+        page: 163
+    names: [Euphemus, Erginus, Poseidon]
+    note: >-
+      The name Euphemus is cut at the line end in the print ('Euphe-/mus, son of
+      Poseidon').
+
+  - id: a18
+    work: library
+    passage: "1.9.20"
+    volume: apollodorus-1
+    pages: [169]
+    topics: [children]
+    says: >-
+      Amycus, king of the Bebryces, is a son of Poseidon and a Bithynian nymph.
+      He compels strangers to box and so kills them; Pollux kills him.
+    quotes:
+      - text: "King Amycus, son of Poseidon and a Bithynian nymph"
+        page: 169
+    names: [Amycus, Poseidon, Pollux, Bebryces]
+
+  - id: a19
+    work: library
+    passage: "1.9.21"
+    volume: apollodorus-1
+    pages: [169, 171]
+    topics: [children, myth, variant]
+    story: phineus
+    says: >-
+      Some say that the blind seer Phineus is a son of Agenor, others that he is
+      a son of Poseidon. He is variously said to have been blinded by the gods,
+      by Boreas and the Argonauts, or by Poseidon, because he revealed to the
+      children of Phrixus how they could sail from Colchis to Greece.
+    quotes:
+      - text: "but others that he was a son of Poseidon"
+        page: 171
+      - text: "by Poseidon, because he revealed to the children of Phrixus how they could sail from Colchis to Greece"
+        page: 171
+    names: [Phineus, Agenor, Poseidon, Boreas, Phrixus]
+    note: >-
+      Several accounts side by side, of his father and of the one who blinded
+      him.
+
+  - id: a20
+    work: library
+    passage: "1.9.27"
+    volume: apollodorus-1
+    pages: [187]
+    topics: [worship, myth]
+    story: voyage-of-the-argo
+    says: >-
+      Jason sails with the chiefs to the Isthmus and dedicates the ship Argo to
+      Poseidon.
+    quotes:
+      - text: "At that time he sailed with the chiefs to the Isthmus and dedicated the ship to Poseidon"
+        page: 187
+    names: [Jason, the Isthmus, Poseidon]
+
+  - id: a21
+    work: library
+    passage: "3.1.1"
+    volume: apollodorus-1
+    pages: [363]
+    topics: [children, consorts]
+    says: >-
+      Libya has two sons by Poseidon, Belus and Agenor. Belus reigns over the
+      Egyptians; Agenor goes to Phoenicia and becomes the father of Europa,
+      Cadmus, Phoenix and Cilix.
+    quotes:
+      - text: "Libya had by Poseidon two sons, Belus and Agenor"
+        page: 363
+    names: [Libya, Poseidon, Belus, Agenor, Europa, Cadmus, Phoenix, Cilix]
+    note: >-
+      Told first in 2.1.4 (scan page 201), where Libya is a daughter of Epaphus;
+      the stored text there runs the words together ('Poseidontwin sons').
+
+  - id: a22
+    work: library
+    passage: "2.1.4"
+    volume: apollodorus-1
+    pages: [203, 205]
+    topics: [myth]
+    story: inachus-and-the-land-of-argos
+    says: >-
+      The country of Argos is waterless: Poseidon has dried up even the springs
+      out of anger at Inachus for testifying that the land belongs to Hera.
+    quotes:
+      - text: "because Poseidon had dried up even the springs out of anger at Inachus for testifying that the land belonged to Hera"
+        page: 205
+    names: [Poseidon, Inachus, Hera]
+    note: >-
+      Argos is named on scan page 203 ('he came to Argos'). The text says no
+      more of the strife of the two gods over the land.
+
+  - id: a23
+    work: library
+    passage: "2.1.4"
+    volume: apollodorus-1
+    pages: [205]
+    topics: [myth, consorts]
+    story: amymone
+    says: >-
+      Amymone, a daughter of Danaus, searches for water. A satyr whom she wakes
+      desires to force her; Poseidon appears, the satyr flees, Amymone lies with
+      Poseidon, and he reveals to her the springs at Lerna.
+    quotes:
+      - text: "but Poseidon appearing on the scene, the satyr fled, and Amymone lay with Poseidon, and he revealed to her the springs at Lerna"
+        page: 205
+    names: [Danaus, Amymone, Poseidon, Lerna]
+
+  - id: a24
+    work: library
+    passage: "2.1.5"
+    volume: apollodorus-1
+    pages: [209]
+    topics: [children, consorts]
+    says: >-
+      Amymone has a son Nauplius by Poseidon.
+    quotes:
+      - text: "Amymone had a son Nauplius by Poseidon"
+        page: 209
+    names: [Amymone, Nauplius, Poseidon]
+
+  - id: a25
+    work: library
+    passage: "2.4.2"
+    volume: apollodorus-1
+    pages: [225]
+    topics: [children, consorts, symbols, myth]
+    story: birth-of-pegasus
+    says: >-
+      When Perseus has cut off Medusa's head, the winged horse Pegasus and
+      Chrysaor, the father of Geryon, spring from the Gorgon; she had them by
+      Poseidon.
+    quotes:
+      - text: "there sprang from the Gorgon the winged horse Pegasus and Chrysaor, the father of Geryon ; these she had by Poseidon"
+        page: 225
+    names: [Perseus, Gorgon, Medusa, Pegasus, Chrysaor, Geryon, Poseidon]
+    note: >-
+      2.3.2 (scan page 219) also calls Pegasus the 'offspring of Medusa and
+      Poseidon'.
+
+  - id: a26
+    work: library
+    passage: "2.4.3"
+    volume: apollodorus-1
+    pages: [225]
+    topics: [myth]
+    story: perseus-and-andromeda
+    says: >-
+      Cassiepea, wife of king Cepheus of Ethiopia, boasts that she is more
+      beautiful than all the Nereids. Poseidon shares their wrath and sends a
+      flood and a monster to invade the land; her daughter Andromeda is set out
+      as its prey.
+    quotes:
+      - text: "and Poseidon, sharing their wrath, sent a flood and a monster to invade the land"
+        page: 225
+    names: [Cassiepea, Cepheus, Nereids, Poseidon, Andromeda, Ammon]
+
+  - id: a27
+    work: library
+    passage: "2.4.5"
+    volume: apollodorus-1
+    pages: [231]
+    topics: [children, consorts, myth]
+    story: pterelaus
+    says: >-
+      Poseidon carries off Hippothoe to the Echinadian Islands and begets
+      Taphius, who colonizes Taphos. He makes Pterelaus, son of Taphius,
+      immortal by planting a golden hair in his head.
+    quotes:
+      - text: "carried off by Poseidon, who brought her to the Echinadian Islands, and there had intercourse with her, and begat Taphius"
+        page: 231
+      - text: "whom Poseidon made immortal by implanting a golden hair in his head"
+        page: 231
+    names: [Hippothoe, Poseidon, Taphius, Taphos, Pterelaus]
+
+  - id: a28
+    work: library
+    passage: "2.4.11"
+    volume: apollodorus-1
+    pages: [245]
+    topics: [worship]
+    says: >-
+      Clymenus, king of the Minyans, is wounded with a stone in a precinct of
+      Poseidon at Onchestus.
+    quotes:
+      - text: "in a precinct of Poseidon at Onchestus"
+        page: 245
+    names: [Clymenus, Poseidon, Onchestus]
+
+  - id: a29
+    work: library
+    passage: "2.5.4"
+    volume: apollodorus-1
+    pages: [259, 261]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      Poseidon receives the rest of the centaurs who flee from Hercules at
+      Eleusis and hides them in a mountain.
+    quotes:
+      - text: "The rest of them Poseidon received at Eleusis and"
+        page: 259
+      - text: "hid them in a mountain"
+        page: 261
+    names: [centaurs, Poseidon, Eleusis, Hercules]
+
+  - id: a30
+    work: library
+    passage: "2.5.7"
+    volume: apollodorus-1
+    pages: [265]
+    topics: [myth, variant]
+    story: labours-of-heracles
+    says: >-
+      Some say that the Cretan Bull, the seventh labour of Hercules, is the bull
+      that Poseidon sent up from the sea when Minos promised to sacrifice to him
+      what should appear out of the sea. Minos sacrificed another, and the god
+      was angry and made the bull savage.
+    quotes:
+      - text: "but some say it was the bull that Poseidon sent up from the sea when Minos promised to sacrifice to Poseidon what should appear out of the sea"
+        page: 265
+      - text: "at which the god was angry and made the bull savage"
+        page: 265
+    names: [Cretan Bull, Poseidon, Minos, Hercules, Acusilaus]
+    note: >-
+      Disagrees with Acusilaus in the same section: there it is the bull that
+      carried Europa for Zeus. The story of Minos stands in 3.1.3–4 (scan page
+      371).
+
+  - id: a31
+    work: library
+    passage: "2.5.9"
+    volume: apollodorus-1
+    pages: [271, 273]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      To put the wantonness of Laomedon to the proof, Apollo and Poseidon take
+      the likeness of men and fortify Pergamum for wages. When he will not pay
+      them, Apollo sends a pestilence and Poseidon a sea monster, which snatches
+      away the people of the plain. Laomedon exposes his daughter Hesione to it.
+    quotes:
+      - text: "the city was then in distress consequently on the wrath of Apollo and Poseidon"
+        page: 271
+      - text: "Apollo and Poseidon assumed the likeness of men and undertook to fortify Pergamum for wages. But when they had fortified it, he would not pay them their wages"
+        page: 273
+      - text: "and Poseidon a sea monster, which, carried up by a flood, snatched away the people of the plain"
+        page: 273
+    names: [Laomedon, Apollo, Poseidon, Pergamum, Hesione, Troy]
+    note: >-
+      The city is Troy ('touched at Troy', scan page 271). Hercules kills the
+      monster (scan page 275).
+
+  - id: a32
+    work: library
+    passage: "2.5.9"
+    volume: apollodorus-1
+    pages: [275]
+    topics: [children]
+    says: >-
+      Hercules kills Sarpedon, son of Poseidon and brother of Poltys, on the
+      Aenian beach, and at Torone the wrestlers Polygonus and Telegonus, sons of
+      Proteus, son of Poseidon.
+    quotes:
+      - text: "Sarpedon, son of Poseidon and brother of Poltys"
+        page: 275
+      - text: "Polygonus and Telegonus, sons of Proteus, son of Poseidon, he killed them in the wrestling match"
+        page: 275
+    names: [Sarpedon, Poseidon, Poltys, Polygonus, Telegonus, Proteus, Hercules]
+
+  - id: a33
+    work: library
+    passage: "2.5.10"
+    volume: apollodorus-1
+    pages: [281, 283]
+    topics: [children]
+    says: >-
+      Hercules kills Ialebion and Dercynus, sons of Poseidon, in Liguria, when
+      they try to rob him of the kine, and Eryx, king of the Elymi and a son of
+      Poseidon, in wrestling.
+    quotes:
+      - text: "where Ialebion and Dercynus, sons of Poseidon, attempted to rob him of the kine"
+        page: 281
+      - text: "he mingled the bull with his own herds"
+        page: 283
+    names: [Ialebion, Dercynus, Eryx, Poseidon, Hercules]
+    note: >-
+      Scan page 283 opens the sentence 'Now Eryx was a son of Poseidon'.
+
+  - id: a34
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [289, 291]
+    topics: [children, consorts]
+    says: >-
+      Two sons of Poseidon kill strangers and are met by Hercules: Antaeus, king
+      of Libya, who forces them to wrestle, and Busiris, king of Egypt, son of
+      Poseidon by Lysianassa, who sacrifices them on an altar of Zeus.
+    quotes:
+      - text: "ruled by Antaeus, son of Poseidon"
+        page: 289
+      - text: "a son of Poseidon by Lysianassa, daughter of Epaphus"
+        page: 291
+    names: [Antaeus, Busiris, Poseidon, Lysianassa, Hercules]
+    note: >-
+      Some said that Antaeus was a son of Earth (same page 289).
+
+  - id: a35
+    work: library
+    passage: "2.7.1–2"
+    volume: apollodorus-1
+    pages: [313, 315]
+    topics: [children, consorts, variant]
+    says: >-
+      Eurypylus, king of Cos, whom Hercules slays, is a son of Poseidon by
+      Astypalaea. Eurytus and Cteatus, two men joined in one, are sons of Actor
+      by Molione, though their father was said to be Poseidon.
+    quotes:
+      - text: "son of Poseidon by Astypalaea"
+        page: 313
+      - text: "though their father was said to be Poseidon; now Actor was a brother of Augeas"
+        page: 315
+    names: [Eurypylus, Poseidon, Astypalaea, Eurytus, Cteatus, Actor, Molione]
+    note: >-
+      Two fathers side by side for Eurytus and Cteatus: Actor, or Poseidon.
+
+  - id: a36
+    work: library
+    passage: "3.1.3–4"
+    volume: apollodorus-1
+    pages: [369, 371]
+    topics: [myth, worship]
+    story: minos-and-the-bull
+    says: >-
+      To prove that the gods gave him the kingdom of Crete, Minos sacrifices to
+      Poseidon and prays that a bull may appear from the depths, promising to
+      sacrifice it. Poseidon sends up a fine bull; Minos obtains the kingdom but
+      sacrifices another. In anger Poseidon makes the animal savage and
+      contrives that Pasiphae conceives a passion for it.
+    quotes:
+      - text: "And in sacrificing to Poseidon he prayed that a bull might appear from the depths, promising to sacrifice it when it appeared"
+        page: 371
+      - text: "But angry at him for not sacrificing the bull, Poseidon made the animal savage, and contrived that Pasiphae should conceive a passion for it"
+        page: 371
+    names: [Minos, Poseidon, Crete, Pasiphae]
+
+  - id: a37
+    work: library
+    passage: "3.6.8"
+    volume: apollodorus-1
+    pages: [435]
+    topics: [children]
+    says: >-
+      Euripides says that Parthenopaeus is slain at Thebes by Periclymenus, son
+      of Poseidon.
+    quotes:
+      - text: "Parthenopaeus was slain by Periclymenus, son of Poseidon"
+        page: 435
+    names: [Euripides, Parthenopaeus, Periclymenus, Poseidon]
+    note: >-
+      Not the Periclymenus of 1.9.9, who is a son of Neleus.
+
+  - id: a38
+    work: library
+    passage: "3.6.8"
+    volume: apollodorus-1
+    pages: [439]
+    topics: [myth, children, consorts]
+    story: birth-of-the-horse-arion
+    says: >-
+      Of the Seven, Adrastus alone is saved, by his horse Arion. Poseidon begot
+      that horse on Demeter, when in the likeness of a Fury she consorted with
+      him.
+    quotes:
+      - text: "Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter, when in the likeness of a Fury she consorted with him"
+        page: 439
+    names: [Adrastus, Arion, Poseidon, Demeter]
+    note: >-
+      The horse, not the singer Arion.
+
+  - id: a39
+    work: library
+    passage: "3.10.1"
+    volume: apollodorus-2
+    pages: [17]
+    topics: [children, consorts]
+    says: >-
+      Of the Pleiades, the daughters of Atlas, Poseidon has intercourse with
+      Celaeno, who bears Lycus, whom he makes to dwell in the Islands of the
+      Blest, and with Alcyone, who bears Aethusa, Hyrieus and Hyperenor.
+    quotes:
+      - text: "first with Celaeno, by whom he had Lycus, whom Poseidon made to dwell in the Islands of the Blest, and second with Alcyone, who bore a daughter, Aethusa"
+        page: 17
+    names: [Poseidon, Celaeno, Lycus, Alcyone, Aethusa, Hyrieus, Hyperenor]
+
+  - id: a40
+    work: library
+    passage: "3.10.3"
+    volume: apollodorus-2
+    pages: [25]
+    topics: [children, variant]
+    says: >-
+      Lynceus, Idas and Pisus are sons of Aphareus and Arene; but according to
+      many, Idas was begotten by Poseidon.
+    quotes:
+      - text: "but according to many, Idas is said to have been gotten by Poseidon"
+        page: 25
+    names: [Idas, Aphareus, Arene, Poseidon]
+    note: >-
+      Two fathers side by side: Aphareus, or Poseidon. In 1.7.8 Idas is the son
+      of Aphareus and has his winged chariot from Poseidon.
+
+  - id: a41
+    work: library
+    passage: "3.12.6"
+    volume: apollodorus-2
+    pages: [63]
+    topics: [children, consorts, variant]
+    says: >-
+      The river Asopus is a son of Ocean and Tethys, or, as Acusilaus says, of
+      Pero and Poseidon, or, according to some, of Zeus and Eurynome.
+    quotes:
+      - text: "as Acusilaus says, of Pero and Poseidon"
+        page: 63
+    names: [Asopus, Ocean, Tethys, Acusilaus, Pero, Poseidon, Zeus, Eurynome]
+    note: >-
+      Three accounts side by side of the parents of Asopus.
+
+  - id: a42
+    work: library
+    passage: "3.12.7"
+    volume: apollodorus-2
+    pages: [69, 71]
+    topics: [children, consorts]
+    says: >-
+      Cychreus, king of Salamis, who kills a snake that ravages the island, is a
+      son of Poseidon and Salamis, daughter of Asopus.
+    quotes:
+      - text: "son of Poseidon and Salamis, daughter of Asopus"
+        page: 71
+    names: [Cychreus, Poseidon, Salamis, Asopus]
+
+  - id: a43
+    work: library
+    passage: "3.13.5"
+    volume: apollodorus-2
+    pages: [79, 81]
+    topics: [myth, symbols]
+    story: zeus-and-thetis
+    says: >-
+      Zeus and Poseidon are rivals for the hand of Thetis, daughter of Nereus;
+      when Themis prophesies that the son born of her will be mightier than his
+      father, they withdraw. At her marriage with Peleus Poseidon gives him the
+      immortal horses Balius and Xanthus.
+    quotes:
+      - text: "for whose hand Zeus and Poseidon had been rivals; but when Themis prophesied that the son born of Thetis would be mightier than his father, they"
+        page: 79
+      - text: "and Poseidon gave him horses, Balius and Xanthus, and these were immortal"
+        page: 81
+    names: [Zeus, Poseidon, Thetis, Nereus, Themis, Peleus, Balius, Xanthus]
+
+  - id: a44
+    work: library
+    passage: "3.14.1"
+    volume: apollodorus-2
+    pages: [89, 91]
+    topics: [myth, worship, symbols]
+    story: contest-for-attica
+    says: >-
+      In the time of Cecrops the gods resolve to take possession of cities in
+      which each is to receive his own peculiar worship. Poseidon is the first
+      to come to Attica; with a blow of his trident on the middle of the
+      acropolis he produces a sea, now called Erechtheis. After him Athena
+      plants an olive-tree.
+    quotes:
+      - text: "So Poseidon was the first that came to Attica, and with a blow of his trident on the middle of the acropolis, he produced a sea which they now call Erechtheis"
+        page: 91
+      - text: "taking possession, she planted an olive-tree"
+        page: 91
+    names: [Cecrops, Poseidon, Attica, Erechtheis, Athena]
+
+  - id: a45
+    work: library
+    passage: "3.14.1"
+    volume: apollodorus-2
+    pages: [91, 93]
+    topics: [myth]
+    story: contest-for-attica
+    says: >-
+      When the two strive for the country, Zeus appoints the twelve gods as
+      arbiters. They adjudge it to Athena, because Cecrops bears witness that
+      she was the first to plant the olive. In hot anger Poseidon floods the
+      Thriasian plain and lays Attica under the sea.
+    quotes:
+      - text: "in accordance with their verdict the country was adjudged to Athena, because Cecrops bore witness that she had been the first to plant the olive"
+        page: 93
+      - text: "and Poseidon in hot anger flooded the Thriasian plain and laid Attica under the sea"
+        page: 93
+    names: [Zeus, the twelve gods, Athena, Cecrops, Poseidon, Thriasian plain, Attica]
+    note: >-
+      'Not, as some have affirmed, Cecrops and Cranaus, nor yet Erysichthon'
+      were the arbiters: the text itself rejects two other accounts.
+
+  - id: a46
+    work: library
+    passage: "3.14.2"
+    volume: apollodorus-2
+    pages: [93]
+    topics: [children, consorts, myth]
+    story: trial-of-ares
+    says: >-
+      Halirrhothius, son of Poseidon and a nymph Euryte, is killed by Ares while
+      attempting to violate Alcippe, the daughter of Ares. Impeached by
+      Poseidon, Ares is tried in the Areopagus before the twelve gods and
+      acquitted.
+    quotes:
+      - text: "son of Poseidon and a nymph Euryte, was detected and killed by Ares. Impeached by Poseidon, Ares was tried in the Areopagus before the twelve gods, and was acquitted"
+        page: 93
+    names: [Halirrhothius, Poseidon, Euryte, Ares, Alcippe, Areopagus]
+
+  - id: a47
+    work: library
+    passage: "3.15.1"
+    volume: apollodorus-2
+    pages: [113]
+    topics: [worship, names]
+    says: >-
+      When the sons of Pandion divide their father's inheritance, Butes gets the
+      priesthood of Athena and Poseidon Erechtheus.
+    quotes:
+      - text: "Butes got the priesthood of Athena and Poseidon Erechtheus"
+        page: 113
+    names: [Butes, Athena, Poseidon Erechtheus]
+    note: >-
+      Erechtheus is also the name of his brother, the king.
+
+  - id: a48
+    work: library
+    passage: "3.15.4"
+    volume: apollodorus-2
+    pages: [119, 121]
+    topics: [children, consorts, myth]
+    story: eumolpus-and-erechtheus
+    says: >-
+      Chione bears Eumolpus to Poseidon in secret and flings him into the deep.
+      Poseidon picks him up, conveys him to Ethiopia and gives him to
+      Benthesicyme, his own daughter by Amphitrite, to bring up.
+    quotes:
+      - text: "Chione had connexion with Poseidon"
+        page: 119
+      - text: "But Poseidon picked him up and conveyed him to Ethiopia, and gave him to Benthesicyme (a daughter of his own by Amphitrite) to bring up"
+        page: 121
+    names: [Chione, Poseidon, Eumolpus, Benthesicyme, Amphitrite, Ethiopia]
+
+  - id: a49
+    work: library
+    passage: "3.15.4–5"
+    volume: apollodorus-2
+    pages: [121, 123]
+    topics: [myth]
+    story: eumolpus-and-erechtheus
+    says: >-
+      In the war between the Athenians and the Eleusinians Erechtheus kills
+      Eumolpus, who fights for the Eleusinians. Poseidon destroys Erechtheus and
+      his house.
+    quotes:
+      - text: "Erechtheus killed Eumolpus"
+        page: 123
+      - text: "and his house, Cecrops, the eldest of the sons of Erechtheus, succeeded to the throne"
+        page: 123
+    names: [Erechtheus, Eumolpus, Poseidon, Cecrops]
+    note: >-
+      The words that carry it, 'But Poseidon having destroyed Erech-/theus', are
+      cut at a line end and by a footnote number between the two quotes.
+
+  - id: a50
+    work: library
+    passage: "3.15.7"
+    volume: apollodorus-2
+    pages: [127]
+    topics: [children, consorts, myth]
+    story: birth-of-theseus
+    says: >-
+      Pittheus makes Aegeus drunk and causes him to lie with his daughter
+      Aethra. In the same night Poseidon also has connexion with her.
+    quotes:
+      - text: "But in the same night Poseidon also had connexion with her"
+        page: 127
+    names: [Pittheus, Aegeus, Aethra, Poseidon]
+    note: >-
+      The passage does not call Theseus a son of Poseidon; 3.16.1 says that
+      Aethra bore Theseus to Aegeus.
+
+  - id: e1
+    work: epitome
+    passage: "1.2"
+    volume: apollodorus-2
+    pages: [141]
+    topics: [children, variant]
+    says: >-
+      Sciron, who holds the Scironian rocks in the Megarian territory and kicks
+      passers-by into the deep, is the son of Pelops, or, as some say, of
+      Poseidon.
+    quotes:
+      - text: "or, as some say, of Poseidon. He in the Megarian territory held the rocks called after him"
+        page: 141
+    names: [Sciron, Pelops, Poseidon]
+    note: >-
+      Two fathers side by side: Pelops, or Poseidon. Theseus throws him into the
+      sea (1.3, same page).
+
+  - id: e2
+    work: epitome
+    passage: "1.18–19"
+    volume: apollodorus-2
+    pages: [157, 159]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      Theseus believes the false charge of Phaedra and prays to Poseidon that
+      his son Hippolytus may perish. When Hippolytus drives beside the sea,
+      Poseidon sends up a bull from the surf; the horses take fright and he is
+      dragged to death.
+    quotes:
+      - text: "Theseus believed her and prayed to Poseidon that Hippolytus might perish. So, when Hippolytus was riding in his chariot and driving beside the sea, Poseidon sent up a bull from the surf"
+        page: 157
+      - text: "was dragged to death"
+        page: 159
+    names: [Theseus, Phaedra, Poseidon, Hippolytus]
+
+  - id: e3
+    work: epitome
+    passage: "1.22"
+    volume: apollodorus-2
+    pages: [163]
+    topics: [myth, consorts]
+    story: caeneus
+    says: >-
+      Caeneus was formerly a woman. After Poseidon has had intercourse with her,
+      she asks to become an invulnerable man.
+    quotes:
+      - text: "Caeneus was formerly a woman, but after that Poseidon had intercourse with her, she asked to become an invulnerable man"
+        page: 163
+    names: [Caeneus, Poseidon]
+
+  - id: e4
+    work: epitome
+    passage: "2.3"
+    volume: apollodorus-2
+    pages: [169]
+    topics: [myth, symbols]
+    story: pelops-and-the-chariot
+    says: >-
+      On account of his surpassing beauty Pelops becomes a minion of Poseidon,
+      who gives him a winged chariot whose axles are not wet even when it runs
+      through the sea.
+    quotes:
+      - text: "on account of his surpassing beauty he became a minion of Poseidon, who gave him a winged chariot, such that even when it ran through the sea the axles were not wet"
+        page: 169
+    names: [Pelops, Poseidon]
+
+  - id: e5
+    work: epitome
+    passage: "6.6"
+    volume: apollodorus-2
+    pages: [259]
+    topics: [myth, symbols]
+    story: returns-from-troy
+    says: >-
+      Ajax, shipwrecked by Athena, makes his way to a rock and declares that he
+      is saved in spite of her. Poseidon smites the rock with his trident and
+      splits it, and Ajax falls into the sea and perishes.
+    quotes:
+      - text: "smote the rock with his trident and split it, and Ajax fell into the sea and perished"
+        page: 259
+    names: [Ajax, Athena, Poseidon]
+    note: >-
+      The god's name is cut at the line end just before the quote ('But
+      Posei-/don smote').
+
+  - id: e6
+    work: epitome
+    passage: "7.4–9"
+    volume: apollodorus-2
+    pages: [293, 295, 297]
+    topics: [children, consorts, myth]
+    story: polyphemus
+    says: >-
+      Polyphemus the Cyclops is a son of Poseidon and the nymph Thoösa, a huge,
+      wild, cannibal man with one eye on his forehead. Ulysses blinds him, and
+      from that time Poseidon is wroth with Ulysses.
+    quotes:
+      - text: "who was a son of Poseidon and the nymph"
+        page: 295
+      - text: "From that time Poseidon was wroth with Ulysses"
+        page: 297
+    names: [Polyphemus, Poseidon, Thoösa, Ulysses]
+    note: >-
+      The stored text has 'Thodsa' for the nymph's name; the page image (scan
+      page 295, looked at) prints 'Thoösa'.
+
+  - id: e7
+    work: epitome
+    passage: "7.24"
+    volume: apollodorus-2
+    pages: [307]
+    topics: [myth]
+    story: return-of-odysseus
+    says: >-
+      When Ulysses sails from the island of Calypso, his raft is broken in
+      pieces on the high sea by the wrath of Poseidon, and he is washed up naked
+      on the shore of the Phaeacians.
+    quotes:
+      - text: "But on the high sea the raft was broken in pieces by the wrath of Poseidon, and Ulysses was washed up naked on the shore of the Phaeacians"
+        page: 307
+    names: [Ulysses, Calypso, Poseidon, Phaeacians]
+
+  - id: e8
+    work: epitome
+    passage: "7.25"
+    volume: apollodorus-2
+    pages: [307, 309]
+    topics: [myth]
+    story: phaeacian-ship
+    says: >-
+      The Phaeacians send Ulysses home with a convoy. Poseidon is wroth with
+      them, turns the ship to stone and envelops the city with a mountain.
+    quotes:
+      - text: "But Poseidon was wroth with the Phaeacians, and he turned the ship to stone and enveloped the city with a mountain"
+        page: 309
+    names: [Ulysses, Poseidon, Phaeacians]
+
+  - id: e9
+    work: epitome
+    passage: "7.34"
+    volume: apollodorus-2
+    pages: [313]
+    topics: [myth, worship]
+    story: return-of-odysseus
+    says: >-
+      Ulysses sacrifices to Hades, Persephone and Tiresias, journeys on foot
+      through Epirus to the Thesprotians, offers sacrifice there according to
+      the directions of Tiresias, and so propitiates Poseidon.
+    quotes:
+      - text: "And after sacrificing to Hades, and Persephone, and Tiresias, he journeyed on foot through Epirus"
+        page: 313
+      - text: "he propitiated Poseidon"
+        page: 313
+    names: [Hades, Persephone, Tiresias, Ulysses, Thesprotians, Poseidon]
+
+silent:
+  - topic: festivals
+    how: "No passage ties a feast to Poseidon. The Isthmian games are instituted in honour of Melicertes (Library 3.4.3)."
+  - topic: appearance
+    how: "No passage describes him; he takes the likeness of the river Enipeus (Library 1.9.8) and of a man (2.5.9)."

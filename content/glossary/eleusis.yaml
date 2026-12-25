@@ -1,0 +1,83 @@
+id: eleusis
+kind: place
+term:
+  en: Eleusis
+  pl: Eleusis
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "Eleusis is a place in Attica where King Celeus welcomes [[greek/demeter|Demeter]]."
+      pl: "Eleusis to miejsce w Attyce, w którym król Keleos przyjmuje [[greek/demeter|Demeter]]."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.5.1"
+        volume: apollodorus-1
+        pages: [101]
+        quotes:
+          - text: Celeus, who at that time reigned over the Eleusinians
+      - source: apollodorus
+        work: library
+        passage: "3.14.7"
+        volume: apollodorus-2
+        pages: [107]
+        quotes:
+          - text: whose time Demeter and Dionysus came to Attica
+          - text: But Demeter was welcomed by Celeus at Eleusis
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f17fe643a9e8742f
+  - id: g2
+    text:
+      en: "In the *Homeric Hymns*, she has a temple there."
+      pl: "W *Hymnach homeryckich* bogini ma tam świątynię."
+    cites:
+      - source: homeric-hymns
+        passage: "2.318–320"
+        volume: hesiod-hymns
+        pages: [367]
+        quotes:
+          - text: She came to the stronghold of fragrant Eleusis, and there finding dark-cloaked Demeter in her temple
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:865891f0c34b293d
+  - id: g3
+    text:
+      en: She teaches Celeus and other kings her mysteries, secret rites that nobody may speak of.
+      pl: "Uczy Keleosa i innych królów swoich misteriów, tajemnych obrzędów, o których nikomu nie wolno mówić."
+    cites:
+      - source: homeric-hymns
+        passage: "2.470–479"
+        volume: hesiod-hymns
+        pages: [379]
+        quotes:
+          - text: rich-crowned Demeter did not refuse
+          - text: Eumolpus and Celeus, leader of the people, she showed the conduct of her rites and taught them all her mysteries
+          - text: awful mysteries which no one may in any way transgress or pry into or utter
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:16e4d631c61838f8
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:e06502c9864bf825b9f79934255a7da556870359e15737e76b600de495d402c5
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:f73b882fa81c51de877113495d8cbdda16157a07e6bb51eff1c5947cae96c0e8
+    of: sha256:e6eb3b0b9b805750e14953a93f6818b6b1466a37177bc409a33ac9375c4e167e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:e06502c9864bf825b9f79934255a7da556870359e15737e76b600de495d402c5
+    with: greek/demeter
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:f73b882fa81c51de877113495d8cbdda16157a07e6bb51eff1c5947cae96c0e8
+    with: greek/demeter

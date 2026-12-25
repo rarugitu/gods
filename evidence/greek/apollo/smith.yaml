@@ -1,0 +1,1113 @@
+god: greek/apollo
+source: smith
+harvested: 2026-12-24
+
+# Address = headword of the article. The articles used here are signed "L. S."
+# (Leonhard Schmitz) unless the note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text; numbers in them can
+# be misread. Greek words are noise in the stored text; where a note gives
+# one, it was read on the page image (scan page 248 of smith-1).
+search:
+  - how: "node tools/sources/find.ts greek/apollo --source smith --content text: 857 hits (824 sure, 33 to read)"
+  - how: "The article Apollo (smith-1, scan pages 248–250) was read whole. Its last part, on the worship of Apollo at Rome, belongs to roman/apollo and is not harvested here. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the god"
+  - how: "Other articles were read whole or in the part that concerns him, and used only where they say something the article Apollo does not. By-names that only repeat the name of a town were left out"
+coverage: partial
+unread: >-
+  Most of the hits in articles on heroes, seers, places, artists and writers
+  were seen only as a line in the search; of his many sons only those named
+  here were looked up; Praxiteles, Helios, Orestes and Aesculapius were read
+  only where they speak of the god.
+
+passages:
+  - id: apollo-1
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [parents, siblings]
+    says: >-
+      Apollo is one of the great divinities of the Greeks. Homer calls him the
+      son of Zeus and Leto; Hesiod says the same and adds that Artemis was his
+      sister.
+    quotes:
+      - text: "the son of Zeus and Leto"
+        page: 248
+      - text: "Apollo's sister was Artemis."
+        page: 248
+    names: [Apollo, Zeus, Leto, Artemis]
+    note: "Refs: Hom. Il. i. 21, 36; Hes. Theog. 918. Neither poet names a birthplace."
+
+  - id: apollo-2
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [birth, variant]
+    says: >-
+      Several places claimed his birth: the Ephesians said that he and Artemis
+      were born in the grove of Ortygia near Ephesus; Tegyra in Boeotia and
+      Zoster in Attica claimed the same honour.
+    quotes:
+      - text: "were bom in the grove of Ortygia near Ephesus"
+        page: 248
+      - text: "inhabitants of Tegyra in Boeotia and of Zoster in Attica"
+        page: 248
+    names: [Artemis, Ortygia, Ephesus, Tegyra, Boeotia, Zoster, Attica]
+    note: "Variant: against his birth on Delos (apollo-4). Refs: Tacit. Annal. iii. 61; Steph. Byz."
+
+  - id: apollo-3
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [parents, variant]
+    says: >-
+      The Egyptians made him a son of Dionysus and Isis.
+    quotes:
+      - text: "made out that he was a son of Dionysus and Isis."
+        page: 248
+    names: [Dionysus, Isis]
+    note: "Variant: against Zeus and Leto (apollo-1). Refs: Herod. ii. 156; Cic. de Nat. Deor. iii. 23."
+
+  - id: apollo-4
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [birth, myth, siblings]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The belief most widely held was that Apollo was born on the island of
+      Delos together with Artemis. Jealous Hera chased Leto from land to land
+      and tried to keep her from finding a place to give birth.
+    quotes:
+      - text: "was bom in the island of Delos, together with his sister Artemis"
+        page: 248
+      - text: "Hera in her jealousy pursued Leto from land to land and from isle to isle"
+        page: 248
+    names: [Apollo, Zeus, Leto, Delos, Artemis, Hera]
+    note: "Refs: the Homeric hymn on Apollo; Callimachus on Delos; Apollod. i. 4. § 1; Hygin. Fab. 140."
+
+  - id: apollo-5
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [birth, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      On Delos Leto was kindly received, and after nine days' labour she bore
+      Apollo under a palm or an olive tree at the foot of Mount Cynthus. All
+      the goddesses helped her except Hera and Eileithyia, but Eileithyia came
+      too as soon as she heard.
+    quotes:
+      - text: "after nine days' labour she gave birth to Apollo under a palm or an olive tree"
+        page: 248
+      - text: "She was assisted by all the goddesses, except Hera and Eileithyia"
+        page: 248
+    names: [Leto, Apollo, Delos, Hera, Eileithyia, Cynthus]
+    note: "\"Cynthus\" is stored \"CjTithus\"."
+
+  - id: apollo-6
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [birth, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Delos had floated on the sea or lay under its waves. Now it stood still
+      and was fastened to the roots of the earth.
+    quotes:
+      - text: "now became stationary, and was fastened to the roots of the earth."
+        page: 248
+    names: [Delos]
+    note: "Ref: Virg. Aen. iii. 75."
+
+  - id: apollo-7
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [birth, symbols, worship, festivals]
+    says: >-
+      He was believed to have been born on the seventh day of the month. Some
+      made him a seven months' child. The number seven was sacred to him:
+      sacrifices were offered to him on the seventh of every month, and his
+      festivals usually fell on a seventh.
+    quotes:
+      - text: "The day of Apollo's birth was believed to have been the seventh of the month"
+        page: 248
+      - text: "The number seven was sacred to the god ; on the seventh of every month sacrifices were offered to him"
+        page: 248
+      - text: "his festivals usually fell on the seventh of a month."
+        page: 248
+    names: [Apollo]
+    note: "The article Hebdomagetes has another ground for the name: seven boys and seven maidens led his processions. Refs: Plut. Sympos. 8; Aeschyl. Sept. 802; Callim. Hymn. in Del. 250."
+
+  - id: apollo-8
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [birth, myth, domains, symbols]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      As soon as he was born Themis fed him with ambrosia and nectar. He
+      sprang up, asked for a lyre and a bow and declared that he would tell
+      men the will of Zeus. Delos rejoiced and covered itself with golden
+      flowers.
+    quotes:
+      - text: "was fed with ambrosia and nectar by Themis, and no sooner had he tasted the divine food, than he sprang up and demanded a lyre and a bow"
+        page: 248
+      - text: "he would declare to men the will of Zeus. Delos exulted with joy, and covered herself with golden flowers."
+        page: 248
+    names: [Themis, Zeus, Delos]
+    note: "Refs: Theognis, 5, &c.; Eurip. Hecub. 457, &c."
+
+  - id: apollo-9
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [domains, symbols]
+    says: >-
+      He is the god who punishes and destroys the wicked and overbearing, with
+      bow and arrows that Hephaestus gave him. He hits from far away and never
+      misses. Sudden deaths of men, as a punishment or a reward, were the work
+      of his arrows, and with them he sent the plague into the Greek camp.
+    quotes:
+      - text: "the god with bow and arrows, the gift of Hephaestus."
+        page: 248
+      - text: "All sudden deaths of men, whether they were regarded as a punishment or a reward, were believed to be the effect of the arrows of Apollo"
+        page: 248
+      - text: "he sent the plague into the camp of the Greeks."
+        page: 248
+    names: [Apollo, Hephaestus]
+    note: "Refs: Hom. Il. i. 42, xxiv. 605; Od. xi. 318, xv. 410, &c.; Pind. Pyth. iii. 15."
+
+  - id: apollo-10
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [myth]
+    story: apollo-and-the-dragon
+    says: >-
+      Hyginus tells that four days after his birth Apollo went to Mount
+      Parnassus and killed the dragon Python, who had pursued his mother on
+      her wanderings.
+    quotes:
+      - text: "four days after his birth, Apollo went to mount Parnassus, and there killed the dragon Python, who had pursued his mother during her wanderings"
+        page: 248
+    names: [Apollo, Parnassus, Python]
+    note: "Ref: Hygin. Fab. 140."
+
+  - id: apollo-11
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      He is said to have helped Zeus in his fight with the giants.
+    quotes:
+      - text: "He is also said to have assisted Zeus in his contest with the giants."
+        page: 248
+    names: [Zeus]
+    note: "Ref: Apollod. i. 6. § 2."
+
+  - id: apollo-12
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [names]
+    says: >-
+      Some ancients connected his name with a Greek word meaning "to destroy".
+      Some modern writers take it to mean the god who drives away evil.
+    quotes:
+      - text: "which they connected"
+        page: 248
+      - text: "\"to destroy.\""
+        page: 248
+      - text: "signifies the god who drives away evil"
+        page: 248
+    names: [Apollo]
+    note: "The Greek verb, on the page image, is apollymi. Refs: Aeschyl. Agam. 1081. The second view is that of modern scholars."
+
+  - id: apollo-13
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [domains, names, children]
+    says: >-
+      He is the god who helps and wards off evil. As he could send plagues, so
+      he could free men from them if he was properly appeased, or tell them by
+      his oracles how to end them. This seems to be why he was made the father
+      of Asclepius, the god of healing.
+    quotes:
+      - text: "he was also able to deliver men from them, if duly propitiated"
+        page: 248
+      - text: "made him the father of Asclepius, the god of the healing art"
+        page: 248
+    names: [Asclepius, Paeeon]
+    note: "The epithets are printed in Greek; on the page image akesios, akestor, alexikakos, soter, apotropaios, epikourios, iatromantis. Refs: Paus. i. 3. § 3, vi. 24. § 5, viii. 41. § 5; Aeschyl. Eum. 62."
+
+  - id: apollo-14
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248, 249]
+    topics: [domains]
+    says: >-
+      He is the god of prophecy, in his many oracles and above all in that of
+      Delphi. The source of his power is Zeus, and he is called "the prophet
+      of his father Zeus". He could give the gift of prophecy to gods and men,
+      and all the old seers stand in some relation to him.
+    quotes:
+      - text: "Apollo exercised this power in his numerous oracles, and especially in that of Delphi"
+        page: 248
+      - text: "\"the prophet of his father Zeus.\""
+        page: 249
+      - text: "the power of communicating the gift of prophecy both to gods and men"
+        page: 249
+    names: [Apollo, Delphi, Zeus]
+    note: "Apollodorus has him receive the art of prophecy from Pan. Refs: Aeschyl. Eum. 19; Hom. Il. i. 72; Hymn. in Merc. 3, 471."
+
+  - id: apollo-15
+    passage: "Apollo"
+    volume: smith-1
+    pages: [249]
+    topics: [myth, variant]
+    story: apollo-and-the-dragon
+    says: >-
+      How he came to own the oracle of Delphi is told in different ways. In
+      Apollodorus it had belonged to Themis, and Python guarded the chasm
+      until Apollo killed him. In Hyginus Python himself owned it; in
+      Pausanias it belonged to Gaea and Poseidon together.
+    quotes:
+      - text: "the oracle had previously been in the possession of Themis, and the dragon Python guarded the mysterious chasm"
+        page: 249
+      - text: "Python himself possessed the oracle"
+        page: 249
+      - text: "it belonged to Gaea and Poseidon in common."
+        page: 249
+    names: [Apollo, Delphi, Themis, Python, Gaea, Poseidon]
+    note: "Variant within the passage: three former owners. Refs: Paus. x. 3. § 5; Eurip. Iphig. Taur. 1246; Ov. Met. i. 439."
+
+  - id: apollo-16
+    passage: "Apollo"
+    volume: smith-1
+    pages: [249]
+    topics: [domains, symbols]
+    says: >-
+      He is the god of song and music. In the Iliad he delights the gods at
+      table with his playing. Later traditions let him invent the flute and
+      the lyre, but the common one is that he got the lyre from Hermes.
+    quotes:
+      - text: "delighting the immortal gods with his play on the phonninx during their repast"
+        page: 249
+      - text: "the more common tradition was, that he received the lyre from Hermes."
+        page: 249
+    names: [Apollo, Muses, Hermes]
+    note: "Stored \"phonninx\" is phorminx, a kind of lyre. Refs: Il. i. 603; Od. viii. 488; Callim. Hymn. in Del. 253."
+
+  - id: apollo-17
+    passage: "Apollo"
+    volume: smith-1
+    pages: [249]
+    topics: [domains, myth]
+    story: alcestis
+    says: >-
+      He is the god who protects flocks and cattle. The idea is at its height
+      in the story that he tended the flocks of Admetus at Pherae in Thessaly,
+      by the river Amphrysus.
+    quotes:
+      - text: "the story of Apollo tending the flocks of Admetus at Pherae in Thessaly"
+        page: 249
+    names: [Apollo, Admetus, Pherae, Thessaly]
+    note: "Refs: Apollod. i. 9. § 15; Eurip. Alcest. 8; Tibull. ii. 3. 11; Virg. Georg. iii. 2."
+
+  - id: apollo-18
+    passage: "Apollo"
+    volume: smith-1
+    pages: [249]
+    topics: [myth, domains]
+    story: laomedon
+    says: >-
+      At the order of Zeus he guarded the cattle of Laomedon in the valleys of
+      Mount Ida.
+    quotes:
+      - text: "Apollo guarded the cattle of Laomedon in the valleys of mount Ida."
+        page: 249
+    names: [Zeus, Apollo, Laomedon, Ida]
+    note: "Ref: Il. xxi. 488."
+
+  - id: apollo-19
+    passage: "Apollo"
+    volume: smith-1
+    pages: [249]
+    topics: [domains, names]
+    says: >-
+      He delights in the founding of towns and in civil order. The Greeks
+      never founded a town or a colony without asking an oracle of Apollo, so
+      he became their spiritual leader. Pindar calls him the leader of the
+      Dorians on their way to the Peloponnese.
+    quotes:
+      - text: "a town or a colony was never founded by the Greeks without consulting an oracle of Apollo"
+        page: 249
+      - text: "leader of the Dorians in their migration to Peloponnesus"
+        page: 249
+    names: [Apollo, Dorians, Peloponnesus]
+    note: "The title is Archegetes (archegetes-1). Ref: Pind. Pyth. v. 80."
+
+  - id: apollo-20
+    passage: "Apollo"
+    volume: smith-1
+    pages: [249]
+    topics: [domains, other]
+    says: >-
+      Almost all later poets and philosophers took Apollo for the same as
+      Helios, the Sun. In Homer and for some centuries after him the two are
+      quite distinct.
+    quotes:
+      - text: "Apollo was identical with Helios, or the Sun. In Homer and for some centuries after his time Apollo and Helios arc perfectly distinct."
+        page: 249
+    names: [Apollo, Helios, Homer]
+    note: "Whether the identity is old or late was disputed when the article was written; the writer gives both views. Ref: Paus. vii. 23. § 6."
+
+  - id: apollo-21
+    passage: "Apollo"
+    volume: smith-1
+    pages: [249]
+    topics: [worship]
+    says: >-
+      The Hyperboreans, a happy people beyond the north wind, are said to
+      worship him more eagerly than anyone else; they are all his priests. In
+      one hymn Hyperboreans founded the oracle of Delphi, and Leto too was
+      said to have come from them to Delos.
+    quotes:
+      - text: "worship Apollo more zealously than any other people ; they are all priests of Apollo"
+        page: 249
+      - text: "Leto, too, is said to have come from the Hyperboreans to Delos"
+        page: 249
+    names: [Hyperboreans, Apollo, Delphi, Leto, Delos]
+    note: "Refs: Diod. ii. 47; Paus. x. 5. § 4; Herod. iv. 33, &c.; Pind. Pyth. x. 55."
+
+  - id: apollo-22
+    passage: "Apollo"
+    volume: smith-1
+    pages: [250]
+    topics: [worship, other]
+    says: >-
+      Apollo, his worship, his festivals and his oracles had more influence on
+      the Greeks than any other god. The writer says that the Greeks would
+      never have become what they were without him.
+    quotes:
+      - text: "Apollo and his worship, his festivals and oracles, had more influence upon the Greeks than any other god."
+        page: 250
+      - text: "in him the brightest side of the Grecian mind is reflected."
+        page: 250
+    names: [Apollo, Greeks]
+    note: "The writer's judgement. For the festivals the article sends the reader to the Dictionary of Antiquities (Thargelia and others)."
+
+  - id: apollo-23
+    passage: "Apollo"
+    volume: smith-1
+    pages: [250]
+    topics: [appearance]
+    says: >-
+      In art he grew from a rude wooden image into the perfect ideal of
+      youthful manliness. The most famous figures are the Apollo of Belvedere
+      in Rome, calm and majestic, with a high forehead, a pair of locks on it
+      and the rest of the hair flowing down on the neck, and the Apollino in
+      Florence.
+    quotes:
+      - text: "from a rude wooden image to the perfect ideal of youthful manliness"
+        page: 250
+      - text: "the god is represented with commanding but serene majesty"
+        page: 250
+      - text: "the rest of his hair flows freely down on his neck."
+        page: 250
+    names: [Apollo, Belvedere]
+    note: "Ref: Plin. H. N. xxxvi. 4. § 10."
+
+  - id: phoebe-1
+    passage: "Phoebe"
+    volume: smith-3
+    pages: [355]
+    topics: [worship, variant]
+    says: >-
+      Phoebe, daughter of Uranus and Ge and mother of Leto, owned the oracle
+      of Delphi after Themis and before Apollo, according to Aeschylus.
+    quotes:
+      - text: "in possession of the Delphic oracle after Themis, and prior to Apollo."
+        page: 355
+    names: [Phoebe, Uranus, Ge, Leto, Delphi, Themis, Apollo]
+    note: "Variant: a further former owner beside those in apollo-15. Ref: Aeschyl. Eum. 6."
+
+  - id: phoebus-1
+    passage: "Phoebus"
+    volume: smith-3
+    pages: [355]
+    topics: [names]
+    says: >-
+      Phoebus, "the shining, pure or bright", is an epithet and a name of
+      Apollo as god of the sun. Some ancients derived it from his grandmother
+      Phoebe.
+    quotes:
+      - text: "the shining, pure or bright, occurs both as an epithet and a name of Apollo"
+        page: 355
+      - text: "Some ancients derived the name from Apollo's grandmother Phoebe."
+        page: 355
+    names: [Phoebus, Apollo, Phoebe]
+    note: "Refs: Hom. Il. i. 43, 443; Aeschyl. Eum. 8."
+
+  - id: pythius-1
+    passage: "Pythius"
+    volume: smith-3
+    pages: [640]
+    topics: [names, worship]
+    says: >-
+      Pythius, from Pytho, the old name of Delphi, is a common surname of
+      Apollo, whose oracle was there.
+    quotes:
+      - text: "the ancient name of Delphi, often occurs as a surname of Apollo, whose oracle was at Delphi."
+        page: 640
+    names: [Pythius, Pytho, Delphi, Apollo]
+    note: "Refs: Hom. Hymn. in Apoll. 373; Aeschyl. Agam. 521."
+
+  - id: python-1
+    passage: "Python"
+    volume: smith-3
+    pages: [641]
+    topics: [myth]
+    story: apollo-and-the-dragon
+    says: >-
+      Python, the dragon that guarded the oracle of Delphi, was a son of Gaea
+      and lived in the caves of Mount Parnassus. Apollo killed him and took
+      the oracle.
+    quotes:
+      - text: "but was killed by Apollo, who then took possession of the oracle."
+        page: 641
+    names: [Python, Delphi, Gaea, Parnassus, Apollo]
+    note: "Refs: Apollod. i. 4. § 1; Strab. ix. p. 422."
+
+  - id: smintheus-1
+    passage: "Smintheus"
+    volume: smith-3
+    pages: [858]
+    topics: [names, symbols, worship, appearance]
+    says: >-
+      The surname Smintheus is derived from a word for mouse or from the town
+      of Sminthe in the Troad. The mouse was a symbol of the power of
+      prophecy. In his temple at Chryse stood a statue by Scopas with a mouse
+      under its foot, and coins show him with a mouse in his hand.
+    quotes:
+      - text: "as the symbol of prophetic povver."
+        page: 858
+      - text: "there was a statue of the god by Scopas, with a mouse under its foot"
+        page: 858
+    names: [Smintheus, Apollo, Chryse, Scopas]
+    note: "Festivals called Smintheia were held in several places. Refs: Hom. Il. i. 39; Strab. xiii. p. 604."
+
+  - id: lyceius-1
+    passage: "Lyceius"
+    volume: smith-2
+    pages: [858]
+    topics: [names, symbols, worship]
+    says: >-
+      The meaning of Lyceius is not certain: "the wolf-slayer", "the giver of
+      light", or "the Lycian". Wolves come up in nearly every place where he
+      has this name: Leto came to Delos as a she-wolf, and an iron wolf stood
+      by the great altar at Delphi.
+    quotes:
+      - text: "\"the wolf-slayer;\""
+        page: 858
+      - text: "\"the giver of light ; \""
+        page: 858
+      - text: "near tlie great altar at Delphi there stood an iron wolf with inscriptions."
+        page: 858
+    names: [Lyceius, Apollo, Lycia, Latona, Delos, Delphi]
+    note: "Refs: Paus. ii. 9. § 7, 19. § 3, i. 19. § 4, x. 14. § 4; Soph. Elect. 7."
+
+  - id: carneius-1
+    passage: "Carneius"
+    volume: smith-1
+    pages: [633]
+    topics: [names, worship, festivals]
+    says: >-
+      As Carneius he was worshipped above all in the Peloponnese, at Sparta
+      and Sicyon, and in Thera, Cyrene and Magna Graecia. One account says
+      that he sent a plague because his soothsayer Carnus had been murdered,
+      and that this worship was set up to appease him. His festival was the
+      Carneia.
+    quotes:
+      - text: "under which he was worshipped in various parts of Greece, especially in Peloponnesus, as at Sparta"
+        page: 633
+      - text: "Respecting the festival of the Carneia"
+        page: 633
+    names: [Carneius, Apollo, Sparta, Carnus, Hippotes, Carneia]
+    note: "The writer thinks the worship older than the coming of the Dorians. Refs: Paus. iii. 13. § 2, 3; Pind. Pyth. v. 106."
+
+  - id: delphinius-1
+    passage: "Delphinia"
+    volume: smith-1
+    pages: [974]
+    topics: [names, worship, symbols]
+    says: >-
+      The surname Delphinius comes from his killing the dragon Delphine,
+      usually called Python, or from his showing Cretan settlers the way to
+      Delphi, riding on a dolphin or in a dolphin's shape. He had temples
+      under this name at Athens, Cnossus, Didyma and Massilia.
+    quotes:
+      - text: "while riding on a dolphin or metamorphosing himself into a dolphin."
+        page: 974
+      - text: "Under this name Apollo had temples at Athens, Cnossus in Crete, Didyma, and Massilia."
+        page: 974
+    names: [Delphinius, Apollo, Delphine, Python, Delphi, Athens, Cnossus, Didyma, Massilia]
+    note: "The headword is the feminine Delphinia, a surname of Artemis at Athens. Refs: Tzetz. ad Lycoph. 208; Paus. i. 19. § 1; Plut. Thes. 14."
+
+  - id: alexicacus-1
+    passage: "Alexicacus"
+    volume: smith-1
+    pages: [146]
+    topics: [names, domains, worship]
+    says: >-
+      The Athenians worshipped him as Alexicacus, the averter of evil, because
+      he was believed to have stopped the plague in the Peloponnesian war.
+    quotes:
+      - text: "he was believed to have stopped the plague which raged at Athens in the time of the Peloponnesian war"
+        page: 146
+    names: [Alexicacus, Apollo, Athens]
+    note: "The headword is stored \"ALEX rC AC US\". Refs: Paus. i. 3. § 3, viii. 41. § 5."
+
+  - id: epicurius-1
+    passage: "Epicurius"
+    volume: smith-2
+    pages: [47]
+    topics: [names, worship]
+    says: >-
+      As Epicurius, the helper, he was worshipped at Bassae in Arcadia,
+      because he had once freed the country from a plague. Every year a wild
+      boar was sacrificed to him there.
+    quotes:
+      - text: "Every year a wild boar was sacrificed to him in his temple on mount Lycaeus."
+        page: 47
+      - text: "he had at one time delivered the country from a pestilence."
+        page: 47
+    names: [Epicurius, Apollo, Bassae, Arcadia, Lycaeus]
+    note: "Ref: Paus. viii. 38. § 6, 41. § 5."
+
+  - id: paean-1
+    passage: "Paean"
+    volume: smith-3
+    pages: [94, 95]
+    topics: [names, worship]
+    says: >-
+      Paean, "the healing", is in Homer the physician of the gods and later a
+      surname of Asclepius. It was given to Apollo as one who frees men from
+      pain. From him the name passed to the hymns sung to him to turn away an
+      evil and to the songs before or in battle.
+    quotes:
+      - text: "Paean was transferred to the song dedicated to him"
+        page: 95
+    names: [Paean, Asclepius, Apollo]
+    note: "Refs: Hom. Il. v. 401, 899; Soph. Oed. Tyr. 154; Eustath. ad Hom. p. 137."
+
+  - id: agyieus-1
+    passage: "Agyieus"
+    volume: smith-1
+    pages: [101]
+    topics: [names, domains, worship]
+    says: >-
+      As Agyieus he protects the streets and public places. He was worshipped
+      so at Acharnae, Mycenae and Tegea.
+    quotes:
+      - text: "describing him as the protector of the streets and public places."
+        page: 101
+    names: [Agyieus, Apollo, Acharnae, Mycenae, Tegea]
+    note: "Refs: Paus. i. 31. § 3, ii. 19. § 7, viii. 53. § 1."
+
+  - id: archegetes-1
+    passage: "Archegetes"
+    volume: smith-1
+    pages: [278]
+    topics: [names, domains]
+    says: >-
+      Archegetes calls him the leader and protector of colonies, or the
+      founder of towns. He was worshipped under it at Naxos in Sicily and at
+      Megara.
+    quotes:
+      - text: "the leader and protector of colonies"
+        page: 278
+    names: [Archegetes, Apollo, Naxos, Megara]
+    note: "Refs: Thuc. vi. 3; Pind. Pyth. v. 80; Paus. i. 42. § 5."
+
+  - id: boedromius-1
+    passage: "Boedromius"
+    volume: smith-1
+    pages: [512, 513]
+    topics: [names, festivals, worship]
+    says: >-
+      At Athens he was Boedromius, the helper in distress. He had helped the
+      Athenians against the Amazons, who were beaten on the seventh of
+      Boedromion, the day on which the Boedromia were later held; or he had
+      told them to rush on the enemy with a war-shout.
+    quotes:
+      - text: "the helper in distress, a surname of Apollo at Athens"
+        page: 512
+      - text: "the day on which the Boedromia were afterwards celebrated."
+        page: 513
+    names: [Boedromius, Apollo, Athens, Amazons, Boedromia]
+    note: "Refs: Plut. Thes. 27; Harpocrat.; Callim. Hymn. in Apoll. 69."
+
+  - id: clarius-1
+    passage: "Clarius"
+    volume: smith-1
+    pages: [778]
+    topics: [names, worship]
+    says: >-
+      As Clarius he had a famous temple at Claros in Asia Minor, founded by
+      Manto, the daughter of Teiresias.
+    quotes:
+      - text: "temple at Claros in Asia Minor, which had been founded by Manto, the daughter of Teiresias"
+        page: 778
+    names: [Clarius, Apollo, Claros, Manto, Teiresias]
+    note: "Refs: Paus. vii. 3. § 1, ix. 33. § 1; Tacit. Ann. ii. 54."
+
+  - id: patareus-1
+    passage: "Patareus"
+    volume: smith-3
+    pages: [146]
+    topics: [names, worship]
+    says: >-
+      At Patara in Lycia, as Patareus, he had an oracle, and Servius says that
+      he spent the six winter months of every year there.
+    quotes:
+      - text: "the god used to spend the six winter months in every year."
+        page: 146
+    names: [Patareus, Apollo, Patara, Lycia]
+    note: "Refs: Serv. ad Aen. iv. 143; Hor. Carm. iii. 4. 64; Herod. i. 182 (stored \"162\")."
+
+  - id: ismenius-1
+    passage: "Ismenius"
+    volume: smith-2
+    pages: [646]
+    topics: [names, worship, festivals]
+    says: >-
+      At Thebes he had a temple on the river Ismenus, and there the
+      Daphnephoria was held.
+    quotes:
+      - text: "The sanctuary of the god, at which the Daphnephoria was celebrated, bore the name of Ismenium"
+        page: 646
+    names: [Ismenius, Apollo, Thebes, Ismenus, Daphnephoria]
+    note: "Ref: Paus. ii. 10. § 4, iv. 27. § 4, ix. 10."
+
+  - id: amyclaeus-1
+    passage: "Amyclaeus"
+    volume: smith-1
+    pages: [171]
+    topics: [names, worship, appearance]
+    says: >-
+      At Amyclae in Laconia he had a famous sanctuary with a colossal, very
+      old statue, about thirty cubits high. Except for the head, hands and
+      feet it looked more like a bronze pillar. It wore a helmet and held a
+      spear and a bow. The women of Amyclae made a new tunic for the god every
+      year.
+    quotes:
+      - text: "the whole resembled more a brazen pillar than a statue."
+        page: 171
+      - text: "wore a helmet, and in his hands he held a spear and a bow."
+        page: 171
+    names: [Amyclaeus, Apollo, Amyclae, Laconia]
+    note: "The word for the garment is printed in Greek; the article calls the place of its making the Chiton. Ref: Paus. iii. 19. § 2, 16. § 2, 18. § 6."
+
+  - id: acersecomes-1
+    passage: "Acersecomes"
+    volume: smith-1
+    pages: [25]
+    topics: [names, appearance]
+    says: >-
+      Acersecomes is a surname for his beautiful hair, which was never cut.
+    quotes:
+      - text: "his beautiful hair which was never cut or shorn."
+        page: 25
+    names: [Acersecomes, Apollo]
+    note: "Refs: Hom. Il. xx. 39; Pind. Pyth. iii. 26. The article Intonsus explains it by his eternal youth."
+
+  - id: daphnaeus-1
+    passage: "Daphnaea"
+    volume: smith-1
+    pages: [956]
+    topics: [names, symbols]
+    says: >-
+      Daphnaeus, a surname of Apollo, comes from the laurel, which was sacred
+      to him.
+    quotes:
+      - text: "a laurel, which was sacred to Apollo."
+        page: 956
+    names: [Daphnaeus, Apollo]
+    note: "The headword reads \"Daphnaea and Daphnaeus\". Refs: Paus. iii. 24. § 6; Strab. xvi. p. 750."
+
+  - id: parnopius-1
+    passage: "Parnopius"
+    volume: smith-3
+    pages: [140]
+    topics: [names, worship]
+    says: >-
+      As Parnopius, who drives out locusts, he had a statue on the acropolis
+      of Athens.
+    quotes:
+      - text: "the expeller of locusts"
+        page: 140
+    names: [Parnopius, Apollo, Athens]
+    note: "Ref: Paus. i. 24. § 8."
+
+  - id: spodius-1
+    passage: "Spodius"
+    volume: smith-3
+    pages: [908]
+    topics: [names, worship]
+    says: >-
+      At Thebes he was Spodius because his altar was made of the ashes of the
+      victims sacrificed to him.
+    quotes:
+      - text: "his altar consisted of the ashes of the victims which had been sacrificed to him."
+        page: 908
+    names: [Spodius, Apollo, Thebes]
+    note: "Ref: Paus. ix. 11. § 5."
+
+  - id: branchus-1
+    passage: "Branchus"
+    volume: smith-1
+    pages: [520]
+    topics: [worship, myth, consorts]
+    story: branchus
+    says: >-
+      Apollo loved the boy Branchus for his beauty and gave him the power of
+      prophecy. Branchus founded the oracle at Didyma near Miletus, whose
+      priests, the Branchidae, came from him.
+    quotes:
+      - text: "endowed him with prophetic power, which he exercised at Didyma, near Miletus."
+        page: 520
+    names: [Branchus, Apollo, Didyma, Miletus, Branchidae]
+    note: "Branchus is also called a son of Apollo. Refs: Herod. i. 157; Strab. xiv. p. 634; Conon, Narrat. 33."
+
+  - id: daphne-1
+    passage: "Daphne"
+    volume: smith-1
+    pages: [957]
+    topics: [myth, symbols, consorts, variant]
+    story: daphne
+    says: >-
+      Daphne was very beautiful, and Apollo loved and pursued her. When he had
+      almost caught her she prayed to her mother Ge, who opened the earth and
+      took her in, and to console Apollo made the evergreen laurel, from whose
+      boughs he made himself a wreath. In Ovid she is herself changed into the
+      laurel.
+    quotes:
+      - text: "she prayed to her mother, Ge, who opened the earth and received her, and in order to console Apollo she created the ever-green laurel-tree"
+        page: 957
+      - text: "Daphne in her flight from Apollo was metamorphosed herself into a laurel-tree."
+        page: 957
+    names: [Daphne, Apollo, Ge]
+    note: "Variant within the article: the laurel in place of Daphne, or Daphne as the laurel. Her father is Ladon, Peneius or Amyclas. Refs: Paus. viii. 20. § 1; Ov. Met. i. 452; Hygin. Fab. 203."
+
+  - id: hyacinthus-1
+    passage: "Hyacinthus"
+    volume: smith-2
+    pages: [546]
+    topics: [myth, consorts, festivals]
+    story: hyacinthus
+    says: >-
+      Hyacinthus, a very beautiful youth, son of the Spartan king Amyclas, was
+      loved by Apollo, who killed him by accident in a game of discus. Some
+      say that jealous Boreas or Zephyrus blew the discus against his head.
+      The flower hyacinth sprang from his blood. He was worshipped at Amyclae
+      as a hero, with a great festival, the Hyacinthia.
+    quotes:
+      - text: "beloved by Thamyris and Apollo, who unintentionally killed him during a game of discus."
+        page: 546
+      - text: "From the blood of Hyacinthus there sprang the flower of the same name"
+        page: 546
+      - text: "a great festival, Hyacinthia, was celebrated in his honour."
+        page: 546
+    names: [Hyacinthus, Apollo, Amyclas, Zephyrus, Boreas, Amyclae, Hyacinthia]
+    note: "Refs: Apollod. i. 3. § 3, iii. 10. § 3; Lucian, Dial. Deor. 14; Ov. Met. x. 184; Paus. iii. 1. § 3."
+
+  - id: cyparissus-1
+    passage: "Cyparissus"
+    volume: smith-1
+    pages: [930]
+    topics: [myth, consorts]
+    story: cyparissus
+    says: >-
+      Cyparissus, a youth of Cea whom Apollo loved, killed his favourite stag
+      by mistake, grieved beyond measure and was changed into a cypress.
+    quotes:
+      - text: "was beloved by Apollo and Zephyrus"
+        page: 930
+      - text: "metamorphosed into a cypress."
+        page: 930
+    names: [Cyparissus, Apollo, Zephyrus]
+    note: "Ref: Ov. Met. x. 120, &c."
+
+  - id: cassandra-1
+    passage: "Cassandra"
+    volume: smith-1
+    pages: [639]
+    topics: [myth, consorts, variant]
+    story: cassandra
+    says: >-
+      Cassandra, daughter of Priam, spent a night in Apollo's temple. He tried
+      to surprise her, she resisted, and he punished her by causing no one to
+      believe her true prophecies. In another version he taught her prophecy
+      on condition that she gave herself to him; she promised and broke her
+      word.
+    quotes:
+      - text: "he punished her by causing iier prophecies, though true, to be disbelieved by men."
+        page: 639
+      - text: "Apollo initiated her in the art of prophecy on condition of her yielding to his desires."
+        page: 639
+    names: [Cassandra, Priam, Hecabe, Apollo]
+    note: "Variant within the article: a refusal, or a broken promise. In a third story serpents cleaned her ears in his temple when she was a child. Refs: Hygin. Fab. 93; Aeschyl. Agam. 1207; Apollod. iii. 12. § 5."
+
+  - id: aesculapius-1
+    passage: "Aesculapius"
+    volume: smith-1
+    pages: [62, 63]
+    topics: [myth, children, consorts, siblings, variant]
+    story: coronis
+    says: >-
+      Coronis, with child by Apollo, fell in love with Ischys. A raven that
+      Apollo had set to watch her told him, or he knew it by his own power. He
+      sent his sister Artemis, who killed Coronis; in Ovid he killed her
+      himself. When her body was to be burnt, Apollo, or Hermes, saved the
+      child Aesculapius from the flames and took him to Cheiron, who taught
+      him healing.
+    quotes:
+      - text: "sent his sister Artemis to kill Coronis."
+        page: 62
+      - text: "it was Apollo himself who killed Coronis and Ischys."
+        page: 62
+      - text: "carried it to Cheiron"
+        page: 63
+    names: [Coronis, Apollo, Ischys, Artemis, Aesculapius, Cheiron]
+    note: "Variant within the article: who kills Coronis and who saves the child. Refs: Pind. Pyth. iii.; Ov. Met. ii. 605, &c.; Apollod. iii. 10. § 3; Paus. ii. 26. § 5."
+
+  - id: marsyas-1
+    passage: "Marsyas"
+    volume: smith-2
+    pages: [977]
+    topics: [myth, domains]
+    story: marsyas
+    says: >-
+      Marsyas, playing the flute that Athena had thrown away, challenged
+      Apollo. The winner was to do with the loser as he pleased. Apollo played
+      the cithara and won only when he added his voice. He tied Marsyas to a
+      tree and flayed him alive. The river Marsyas sprang from his blood.
+    quotes:
+      - text: "it was not till the former added his voice to the music of"
+        page: 977
+      - text: "Apollo bound him to a tree, and flayed him alive."
+        page: 977
+    names: [Marsyas, Athena, Apollo, Muses]
+    note: "The writer calls the punishment \"just\". The judges were the Muses or the Nysaeans."
+
+  - id: midas-1
+    passage: "Midas"
+    volume: smith-2
+    pages: [1098]
+    topics: [myth]
+    story: midas
+    says: >-
+      Pan and Apollo held a contest on flute and lyre. Tmolus gave the victory
+      to Apollo, and all agreed but King Midas. Apollo changed his ears into
+      those of an ass.
+    quotes:
+      - text: "Tmolus decided in favour of Apollo, and all agreed in it except Midas. To punish him for this, Apollo changed his ears into those of an ass."
+        page: 1098
+    names: [Pan, Apollo, Tmolus, Midas]
+    note: "In Hyginus the contest is with Marsyas. Refs: Ov. Met. xi. 146, &c.; Hygin. Fab. 191."
+
+  - id: niobe-1
+    passage: "Niobe"
+    volume: smith-2
+    pages: [1218]
+    topics: [myth, siblings]
+    story: niobe
+    says: >-
+      Niobe of Thebes, proud of her six sons and six daughters, held herself
+      above Leto, who had only two children. Apollo and Artemis killed all of
+      Niobe's children.
+    quotes:
+      - text: "Apollo and Artemis, indignant at such presumption, slew all the children of Niobe."
+        page: 1218
+    names: [Niobe, Leto, Apollo, Artemis]
+    note: "The number of the children varies in other authors. Refs: Hom. Il. xxiv. 603–617; Apollod. iii. 5. § 6; Ov. Met. vi. 155."
+
+  - id: laomedon-1
+    passage: "Laomedon"
+    volume: smith-2
+    pages: [734]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      Poseidon and Apollo had rebelled against Zeus and had to serve King
+      Laomedon of Troy for wages. Poseidon built the walls, Apollo tended the
+      king's flocks on Mount Ida. Laomedon refused the reward and drove them
+      out.
+    quotes:
+      - text: "Apollo attended to the king's flocks on Mount Ida."
+        page: 734
+      - text: "Laomedon refused them the reward he had promised them, and expelled them from his dominions."
+        page: 734
+    names: [Poseidon, Apollo, Zeus, Laomedon, Troy, Ida]
+    note: "Refs: Hom. Il. xxi. 441, &c.; Apollod. ii. 5. § 9 (stored \"ii. 59\"), where the gods come of their own accord to try him."
+
+  - id: admetus-1
+    passage: "Admetus"
+    volume: smith-1
+    pages: [37]
+    topics: [myth]
+    story: alcestis
+    says: >-
+      Admetus had to come for his bride Alcestis in a chariot drawn by lions
+      and boars, and Apollo helped him. Apollo served him out of affection, or
+      because he had to serve a mortal for a year for killing the Cyclops. He
+      also got the Fates to spare Admetus at the hour of his death if his
+      father, mother or wife would die for him; Alcestis did.
+    quotes:
+      - text: "he was obliged to serve a mortal for one year for having slain the Cyclops."
+        page: 37
+      - text: "induced the Moirae to grant to Admetus deliverance from death"
+        page: 37
+    names: [Admetus, Alcestis, Apollo, Cyclops, Moirae]
+    note: "Refs: Apollod. i. 9. § 15, iii. 10. § 4; Callim. h. in Apoll. 46."
+
+  - id: idas-1
+    passage: "Idas"
+    volume: smith-2
+    pages: [575]
+    topics: [myth, consorts]
+    story: idas-and-marpessa
+    says: >-
+      Idas carried off Marpessa, whom Apollo also wanted. Apollo took her from
+      him in Messene and the two fought, until Zeus parted them and let her
+      choose. She chose Idas, for fear that Apollo would leave her when she
+      grew old.
+    quotes:
+      - text: "The two lovers fought for her possession, but Zeus separated them, and left the decision with Marpessa, who chose Idas"
+        page: 575
+    names: [Idas, Marpessa, Apollo, Zeus, Messene]
+    note: "Refs: Apollod. i. 7. § 8; Hom. Il. ix. 561; Paus. iv. 2. § 5."
+
+  - id: tityus-1
+    passage: "Tityus"
+    volume: smith-3
+    pages: [1173]
+    topics: [myth]
+    story: tityus
+    says: >-
+      The giant Tityus attacked Leto or Artemis on the way to Pytho and was
+      killed by the arrows of Artemis or Apollo, or by the lightning of Zeus.
+    quotes:
+      - text: "was killed by the arrows of Artemis or Apollo"
+        page: 1173
+    names: [Tityus, Leto, Artemis, Apollo, Zeus]
+    note: "Refs: Hygin. Fab. 55; Paus. iii. 18. § 9; Pind. Pyth. iv. 160."
+
+  - id: orestes-1
+    passage: "Orestes"
+    volume: smith-3
+    pages: [54]
+    topics: [domains]
+    says: >-
+      Orestes asked the oracle of Delphi about avenging his father, and it
+      strengthened him in his plan.
+    quotes:
+      - text: "he consulted the oracle of Delphi, which strengthened him in his plan."
+        page: 54
+    names: [Orestes, Delphi]
+    note: "The god is not named at this place. Refs: Soph. Elect. 11, &c.; Eurip. Elect. 1245, Orest. 162."
+
+  - id: creusa-1
+    passage: "Creusa"
+    volume: smith-1
+    pages: [908]
+    topics: [children, consorts]
+    says: >-
+      Creusa, mother of Ion, is said to have been loved by Apollo, and Ion is
+      called her son by him in the Ion of Euripides.
+    quotes:
+      - text: "beloved by Apollo"
+        page: 908
+      - text: "as in the \"Ion\" of Euripides."
+        page: 908
+    names: [Creusa, Apollo, Ion]
+    note: "Another father of Ion is named in the same article. Ref: Paus. i. 28. § 4."
+
+  - id: ion-1
+    passage: "Ion"
+    volume: smith-2
+    pages: [619, 620]
+    topics: [children, consorts, myth]
+    story: ion
+    says: >-
+      Apollo visited Creusa in a cave below the Propylaea. She left the son
+      she bore in the same cave, and the god had him brought to Delphi, where
+      a priestess raised him. When Creusa and her husband Xuthus asked the
+      oracle for an heir, Xuthus was told to take the first human being he met
+      on leaving the temple as his son. He met Ion. Creusa, who did not know
+      him, tried to poison him, until a priestess explained the matter.
+    quotes:
+      - text: "Apollo had visited Creusa in a cave below the Propylaea"
+        page: 619
+      - text: "conveyed to Delphi, and there had him educated by a priestess."
+        page: 619
+    names: [Apollo, Creusa, Delphi, Xuthus, Ion]
+    note: "The article tells it from the Ion of Euripides. Ref: Apollod. i. 7. § 3."
+
+  - id: philammon-1
+    passage: "Philammon"
+    volume: smith-3
+    pages: [273]
+    topics: [children, worship, festivals]
+    says: >-
+      Philammon, a mythical poet and musician, was a son of Apollo by the
+      nymph Chione, Philonis or Leuconoe. He is said to have set up the
+      choruses of girls who sang at Delphi of the births of Latona, Artemis
+      and Apollo.
+    quotes:
+      - text: "was said to have been the son of Apollo and the"
+        page: 273
+      - text: "the births of Latona, Artemis, and Apollo"
+        page: 273
+    names: [Philammon, Apollo, Chione, Leuconoe, Delphi, Latona, Artemis]
+    note: "Refs: Hygin. Fab. 161; Ovid, Met. xi. 317."
+
+  - id: helios-1
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [domains, appearance]
+    says: >-
+      Helios, who knows everything, seems for this reason to have been taken
+      for Apollo, though the two were first quite distinct. No Greek poet has
+      Apollo ride in the chariot of Helios. Pictures of Apollo with rays round
+      his head belong to the Roman empire.
+    quotes:
+      - text: "no Greek poet ever made Apollo ride in the chariot of Helios through the heavens"
+        page: 389
+      - text: "The representations of Apollo with rays around his head"
+        page: 389
+    names: [Helios, Apollo]
+    note: ""
+
+  - id: praxiteles-1
+    passage: "Praxiteles"
+    volume: smith-3
+    pages: [533]
+    topics: [appearance]
+    says: >-
+      One of the most famous statues of Praxiteles was a bronze Apollo as the
+      Lizard-slayer. Many copies exist.
+    quotes:
+      - text: "the bronze figure of Apollo"
+        page: 533
+      - text: "Numerous copies of it exist"
+        page: 533
+    names: [Apollo, Praxiteles]
+    note: "Not signed by L. S. in the part read. \"The Lizard-slayer\" is stored \"tlie Lizard-slayer\"; Pliny gives the Greek name as Sauroctonos. Refs: Plin. H. N. xxxiv. 8. s. 19. § 10; Martial, Ep. xiv. 172."
+
+silent: []

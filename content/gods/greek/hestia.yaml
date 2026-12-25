@@ -1,0 +1,701 @@
+# Hestia. Approved by the checks in both languages, 2026-12-24.
+id: hestia
+pantheon: greek
+type: god
+name:
+  en: Hestia
+  pl: Hestia
+original:
+  text: Ἑστία
+  lang: grc
+otherNames:
+  - text: Vesta
+    lang: en
+domains:
+  - domain: hearth
+    cites:
+      - source: smith
+        passage: Hestia
+        volume: smith-2
+        pages: [458]
+        quotes:
+          - text: "the goddess of the hearth, or rather the fire burning on the hearth, was regarded as one of the twelve great gods"
+          - text: "so Hestia was the goddess of domestic life"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:84e80486ab681091
+relatives:
+  - id: parent-cronos
+    kind: parent
+    name: { en: Cronos, pl: Kronos }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bb2c12f0bc8ff4fa
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea, pl: Rea }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fdfac74dded63fbb
+  - id: sibling-demeter
+    kind: sibling
+    name: { en: Demeter, pl: Demeter }
+    ref: demeter
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+          - text: "Demeter, and gold-shod"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6932d61b4cf9369e
+  - id: sibling-hera
+    kind: sibling
+    name: { en: Hera, pl: Hera }
+    ref: hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:31708bc2f80f2cfe
+  - id: sibling-hades
+    kind: sibling
+    name: { en: Hades, pl: Hades }
+    ref: hades
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1871d1fcfea9e1f0
+  - id: sibling-poseidon
+    kind: sibling
+    name: { en: Poseidon, pl: Posejdon }
+    ref: poseidon
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus,"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:99d0fd67ceda8969
+  - id: sibling-zeus
+    kind: sibling
+    name: { en: Zeus, pl: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+          - text: "and wise Zeus, father of gods and men"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ae8cfe08a5fe591b
+  - id: counterpart-vesta
+    kind: counterpart
+    name: { en: Vesta, pl: Westa }
+    ref: roman/vesta
+    cites:
+      - source: smith
+        passage: Hestia
+        volume: smith-2
+        pages: [459]
+        quotes:
+          - text: "worshipped the same goddess, or rather the same ideas embodied in her, under the name of Vesta, .which is in reality identical with Hestia"
+      - source: bulfinch
+        passage: "1 p. 22"
+        volume: bulfinch
+        pages: [34]
+        quotes:
+          - text: "Vesta (the Hestia of the Greeks)"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d09b68994e02ac7d
+
+image: hestia-engraving-rijksmuseum
+summary:
+  - id: s1
+    text:
+      en: "Hestia is a daughter of Cronos and Rhea and a sister of [[zeus|Zeus]]."
+      pl: "Hestia jest córką Kronosa i Rei oraz siostrą [[zeus|Zeusa]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+          - text: "and wise Zeus, father of gods and men"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:50b1fe83d3dbe393
+  - id: s2
+    text:
+      en: According to Smith's *Dictionary*, she is the goddess of the hearth, or rather of the fire that burns on it.
+      pl: "Według *Słownika* Smitha jest boginią ogniska domowego, a właściwie ognia, który na nim płonie."
+    cites:
+      - source: smith
+        passage: Hestia
+        volume: smith-2
+        pages: [458]
+        quotes:
+          - text: "the goddess of the hearth, or rather the fire burning on the hearth, was regarded as one of the twelve great gods"
+          - text: "so Hestia was the goddess of domestic life"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2379b2a93fdae873
+  - id: s3
+    text:
+      en: She refuses to marry and swears to remain a maiden.
+      pl: "Odmawia wyjścia za mąż i przysięga, że pozostanie dziewicą."
+    cites:
+      - source: homeric-hymns
+        passage: "5.21–28"
+        volume: hesiod-hymns
+        pages: [463, 465]
+        quotes:
+          - text: "Nor yet does the pure maiden Hestia love Aphrodite’s works"
+            page: 463
+          - text: "stubbornly refused"
+            page: 465
+          - text: "sware a great oath which has in truth been fulfilled, that she would be a maiden all her days"
+            page: 465
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5c7bce4a2c2475fd
+  - id: s4
+    text:
+      en: In the *Homeric Hymns*, she has an everlasting place and the highest honour in the dwellings of gods and mortals.
+      pl: "W *Hymnach homeryckich* ma wieczne miejsce i najwyższą cześć w domach bogów i śmiertelnych."
+    cites:
+      - source: homeric-hymns
+        passage: "29.1–6"
+        volume: hesiod-hymns
+        pages: [511]
+        quotes:
+          - text: "Hestia, in the high dwellings of all, both deathless gods and men who walk on earth, you have gained an everlasting abode and highest honour : glorious is your portion and your right."
+            shown:
+              en:
+                text: "Hestia, in the high dwellings of all, both deathless gods and men who walk on earth, you have gained an everlasting abode and highest honour: glorious is your portion and your right."
+              pl:
+                text: "Hestio, w wysokich domach wszystkich, i nieśmiertelnych bogów, i ludzi, którzy chodzą po ziemi, zyskałaś wieczną siedzibę i najwyższą cześć: chwalebny jest twój udział i twoje prawo."
+                ours: true
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:85c463c8b7e1563b
+
+myths:
+  - id: birth
+    title:
+      en: First-born and youngest
+      pl: Pierworodna i najmłodsza
+    claims:
+      - id: birth-1
+        text:
+          en: The *Theogony* names Hestia first among the children whom Rhea bears to Cronos.
+          pl: "*Teogonia* wymienia Hestię jako pierwszą wśród dzieci, które Rea rodzi Kronosowi."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "453–458"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "But Rhea was subject in love to Cronos and bare"
+              - text: "splendid children, Hestia,! Demeter, and gold-shod"
+              - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:308965b7c3590672
+      - id: birth-2
+        text:
+          en: Cronos swallows his children as each of them is born.
+          pl: "Kronos połyka swoje dzieci, każde zaraz po przyjściu na świat."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "459–467"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "These great Cronos swallowed as each came forth from the womb to his"
+              - text: "watched and swallowed down his children"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7be4c1fea20956e7
+      - id: birth-3
+        text:
+          en: Apollodorus calls Hestia his first-born and has her swallowed first.
+          pl: "Apollodoros nazywa Hestię pierworodną Kronosa i pisze, że to ona zostaje połknięta pierwsza."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.1.5"
+            volume: apollodorus-1
+            pages: [71]
+            quotes:
+              - text: "committed the sovereignty to Cronus"
+              - text: "His first-born Hestia he swallowed, then Demeter and Hera"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:14bc0ee9e6d9cbdf
+      - id: birth-4
+        text:
+          en: "In the *Theogony*, Zeus alone escapes, because Cronos is given a stone to swallow in his place."
+          pl: "W *Teogonii* tylko Zeus unika tego losu, ponieważ zamiast niego Kronos dostaje do połknięcia kamień."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "478–491"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: "ready to bear great Zeus, the youngest of her children"
+              - text: "the earlier king of the gods, she gave a great stone wrapped in swaddling clothes. Then he took it in his hands and thrust it down into his belly"
+              - text: "in place of the stone his son was left behind"
+          - source: hesiod
+            work: theogony
+            passage: "459–467"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "These great Cronos swallowed as each came forth from the womb to his"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:539b095b20c6481c
+      - id: birth-5
+        text:
+          en: Vanquished by Zeus, Cronos later brings his children up again, and the stone that he swallowed last comes first.
+          pl: "Później Kronos, pokonany przez Zeusa, zwraca swoje dzieci, a pierwszy wychodzi kamień, który połknął na końcu."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "493–500"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: "great Cronos the wily"
+              - text: "brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last. And Zeus set it fast"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:99db1534fe7f30df
+      - id: birth-6
+        text:
+          en: The *Homeric Hymns* call Hestia the first-born child of Cronos and the youngest too, by the will of Zeus.
+          pl: "*Hymny homeryckie* nazywają Hestię pierworodnym dzieckiem Kronosa, a zarazem najmłodszym – z woli Zeusa."
+        cites:
+          - source: homeric-hymns
+            passage: "5.21–23"
+            volume: hesiod-hymns
+            pages: [463]
+            quotes:
+              - text: "Nor yet does the pure maiden Hestia love Aphrodite’s works. She was the first-born child of wily Cronos and youngest too,! by will of Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a80441b6aecbcd60
+  - id: oath
+    title:
+      en: The oath of Hestia
+      pl: Przysięga Hestii
+    claims:
+      - id: oath-1
+        text:
+          en: "In the *Homeric Hymns*, [[aphrodite|Aphrodite]], who stirs up passion in the gods, cannot bend the heart of Hestia."
+          pl: "W *Hymnach homeryckich* [[aphrodite|Afrodyta]], która budzi w bogach namiętność, nie potrafi nagiąć serca Hestii."
+        cites:
+          - source: homeric-hymns
+            passage: "5.1–23"
+            volume: hesiod-hymns
+            pages: [463]
+            quotes:
+              - text: "Aphrodite the Cyprian, who stirs up sweet passion in the gods"
+              - text: "Yet there are three hearts that she cannot bend nor yet ensnare"
+              - text: "Nor yet does the pure maiden Hestia love Aphrodite’s works"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:39c96e5c14352adc
+      - id: oath-2
+        text:
+          en: "[[poseidon|Poseidon]] and [[apollo|Apollo]] both seek to marry Hestia."
+          pl: "O rękę Hestii starają się zarówno [[poseidon|Posejdon]], jak i [[apollo|Apollo]]."
+        cites:
+          - source: homeric-hymns
+            passage: "5.21–25"
+            volume: hesiod-hymns
+            pages: [463, 465]
+            quotes:
+              - text: "Nor yet does the pure maiden Hestia love Aphrodite’s works"
+                page: 463
+              - text: "a queenly maid whom"
+                page: 463
+              - text: "Poseidon and Apollo sought to wed"
+                page: 465
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:805a0db89435cdb3
+      - id: oath-3
+        text:
+          en: She is wholly unwilling and stubbornly refuses.
+          pl: "Ona wcale tego nie chce i uparcie odmawia."
+        cites:
+          - source: homeric-hymns
+            passage: "5.24–25"
+            volume: hesiod-hymns
+            pages: [465]
+            quotes:
+              - text: "Poseidon and Apollo sought to wed. But she was"
+              - text: "wholly unwilling, nay, stubbornly refused"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:869aae64366fb25d
+      - id: oath-4
+        text:
+          en: Touching the head of Zeus, she swears a great oath to be a maiden all her days, and she keeps it.
+          pl: "Dotykając głowy Zeusa, składa wielką przysięgę, że przez wszystkie swoje dni pozostanie dziewicą, i dotrzymuje jej."
+        cites:
+          - source: homeric-hymns
+            passage: "5.26–28"
+            volume: hesiod-hymns
+            pages: [465]
+            quotes:
+              - text: "touching the head of father Zeus who holds the aegis, she, that fair goddess, sware a great oath which has in truth been fulfilled, that she would be a maiden all her days"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4fdd3d6f10a06ee4
+      - id: oath-5
+        text:
+          en: "Zeus gives her a high honour instead of marriage: a place in the midst of the house and the richest portion."
+          pl: "Zamiast małżeństwa Zeus daje jej wielki zaszczyt: miejsce pośrodku domu i najbogatszy udział."
+        cites:
+          - source: homeric-hymns
+            passage: "5.29–30"
+            volume: hesiod-hymns
+            pages: [465]
+            quotes:
+              - text: "So Zeus the Father gave her an high honour instead of marriage, and she has her place in the midst of the house and has the richest portion."
+                shown:
+                  en: {}
+                  pl:
+                    text: "Tak więc Zeus Ojciec dał jej wielki zaszczyt zamiast małżeństwa, a ona ma swoje miejsce pośrodku domu i ma najbogatszy udział."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:42e63f45774157c6
+      - id: oath-6
+        text:
+          en: She also has a share of honour in all the temples of the gods.
+          pl: "Ma też udział w czci we wszystkich świątyniach bogów."
+        cites:
+          - source: homeric-hymns
+            passage: "5.31–32"
+            volume: hesiod-hymns
+            pages: [465]
+            quotes:
+              - text: "In all the temples of the gods she has a share of honour"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5d5cfb784bc9e3bc
+  - id: house
+    title:
+      en: Hestia in the hymns
+      pl: Hestia w hymnach
+    claims:
+      - id: house-1
+        text:
+          en: "Two of the *Homeric Hymns* are addressed to Hestia."
+          pl: "Dwa z *Hymnów homeryckich* są skierowane do Hestii."
+        cites:
+          - source: homeric-hymns
+            passage: "24.1–5"
+            volume: hesiod-hymns
+            pages: [505]
+            quotes:
+              - text: "TO HESTIA"
+          - source: homeric-hymns
+            passage: "29.1–6"
+            volume: hesiod-hymns
+            pages: [511]
+            quotes:
+              - text: "TO HESTIA"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0826b31ecfe0c0e1
+      - id: house-2
+        text:
+          en: One of them says that she tends the holy house of Apollo at Pytho, and that soft oil drips from her hair.
+          pl: "Jeden z nich mówi, że opiekuje się ona świętym domem Apollina w Pyto, a z jej włosów kapie delikatna oliwa."
+        cites:
+          - source: homeric-hymns
+            passage: "24.1–3"
+            volume: hesiod-hymns
+            pages: [505]
+            quotes:
+              - text: "Hestia, you who tend the holy house of the lord Apollo, the Far-shooter at goodly Pytho, with soft oil dripping ever from your locks"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:34e33ba061a4d51e
+      - id: house-3
+        text:
+          en: The other says that mortals hold no banquet without pouring wine to her both first and last.
+          pl: "Drugi mówi, że żadna uczta śmiertelnych nie odbywa się bez ulania dla niej wina na początku i na końcu."
+        cites:
+          - source: homeric-hymns
+            passage: "29.4–6"
+            volume: hesiod-hymns
+            pages: [511]
+            quotes:
+              - text: "For without you mortals hold no banquet,—where one does not duly pour sweet wine in offering to Hestia both first and last"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8ed65eae4880d8ce
+      - id: house-4
+        text:
+          en: "It asks her and [[hermes|Hermes]] to live together in the house in friendship."
+          pl: "Prosi ją i [[hermes|Hermesa]], by mieszkali razem w domu w przyjaźni."
+        cites:
+          - source: homeric-hymns
+            passage: "29.7–14"
+            volume: hesiod-hymns
+            pages: [511, 513]
+            quotes:
+              - text: "be favourable and help us, you and Hestia, the worshipful and dear. Come and"
+                page: 511
+              - text: "dwell in this glorious house in friendship together"
+                page: 513
+              - text: "Hail, Daughter of Cronos, and you also, Hermes"
+                page: 513
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:418e8608b16527ef
+
+variants:
+  - id: v-eldest
+    of: birth
+    title:
+      en: The eldest daughter
+      pl: Najstarsza córka
+    claims:
+      - id: v-eldest-1
+        text:
+          en: "In the *Iliad*, [[hera|Hera]] says that she herself is the eldest daughter of Cronos."
+          pl: "W *Iliadzie* [[hera|Hera]] mówi, że to ona jest najstarszą córką Kronosa."
+        cites:
+          - source: iliad
+            passage: "4.50–61"
+            volume: iliad-1
+            pages: [183]
+            quotes:
+              - text: "Then in answer to him spake ox-eyed, queenly Hera"
+              - text: "Cronos begat me as the most honoured of his daughters in twofold wise, for that I am eldest, and am called thy wife"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6376c412e2b1302d
+        flags:
+          - note: "The variant hangs on the wrong statement. birth-1 only says that the Theogony names Hestia first; what Hera's claim contradicts is that Hestia is the first-born (birth-3 and birth-6). Recommended: “of: birth”, the whole story, whose title is “First-born and youngest”."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The variant now belongs to the whole story “birth”. (standing rule of the owner, 2026-12-24)"
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, Hestia was invoked first at sacrifices and received the first part of them.
+          pl: "Według *Słownika* Smitha przy ofiarach wzywano Hestię jako pierwszą i jej przypadała pierwsza część ofiary."
+        cites:
+          - source: smith
+            passage: Hestia
+            volume: smith-2
+            pages: [459]
+            quotes:
+              - text: "Hence when sacrifices were offered, she was invoked first, and the first part of the sacrifice was offered to her"
+              - text: "sanctuary of the goddess"
+              - text: "separate temple of Hestia"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:08708a1d9c86035a
+      - id: worship-2
+        text:
+          en: Smith writes that a town had a sacred hearth of its own, usually in the building where the goddess had her sanctuary.
+          pl: "Smith pisze, że miasto miało własne święte ognisko, zwykle w budynku, w którym bogini miała swoje sanktuarium."
+        cites:
+          - source: smith
+            passage: Hestia
+            volume: smith-2
+            pages: [459]
+            quotes:
+              - text: "A town or city is only an extended family, and therefore had likewise its sacred hearth"
+              - text: "This public hearth usually existed in the prytaneiura of a town, where the goddess had her especial sanctuary"
+              - text: "Hestia pro- tected the suppliants"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5ab7490a77d9f094
+      - id: worship-3
+        text:
+          en: By his account, the state usually received its guests and foreign ambassadors at this public hearth.
+          pl: "Według niego przy tym publicznym ognisku państwo zwykle przyjmowało swoich gości i obcych posłów."
+        cites:
+          - source: smith
+            passage: Hestia
+            volume: smith-2
+            pages: [459]
+            quotes:
+              - text: "As this public hearth was the sacred asylum in every town, the state usually received its guests and foreign ambassadors there"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3db11803f372fe5a
+      - id: worship-4
+        text:
+          en: He adds that people who left to found a colony took the fire for their new hearth from the mother town.
+          pl: "Dodaje, że ludzie, którzy wyruszali założyć kolonię, brali ogień do swojego nowego ogniska z miasta macierzystego."
+        cites:
+          - source: smith
+            passage: Hestia
+            volume: smith-2
+            pages: [459]
+            quotes:
+              - text: "When a colony was sent out, the emigrants took the fire which was to burn on the hearth of their new home from that of the mother town"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:541da8fe0045fdbd
+      - id: worship-5
+        text:
+          en: Smith knows few separate temples of Hestia; the one at Hermione held an altar but no image of her.
+          pl: "Smith zna niewiele osobnych świątyń Hestii; w tej, która stała w Hermione, był ołtarz, ale nie było wizerunku bogini."
+        cites:
+          - source: smith
+            passage: Hestia
+            volume: smith-2
+            pages: [459]
+            quotes:
+              - text: "but few special temples of Hestia in Greece"
+              - text: "a separate temple of Hestia at Hermione, though it contained no image of her, but only an altar"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:086f792ece3771b3
+
+notKnown: [symbols]
+
+flags:
+  - note: "Who is the first-born? Hesiod only names Hestia first; the Homeric Hymns (5.22) and Apollodorus (1.1.5) call her the first-born; in the Iliad (4.58–60), which ranks above both, Hera calls herself the eldest of the daughters of Cronos. Which stands in the story? Recommended: Hesiod's order opens it, the Hymns and Apollodorus are named as sources, and Hera's claim is the variant, given as her own words."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "So done. (standing rule of the owner, 2026-12-24)"
+  - note: "The Greek page template has no worship section, but most of what Smith tells of Hestia is worship. May the page carry the optional section “Worship”? Recommended: yes; the format allows it, and the text would be out of place under the myths."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "The section stays. (standing rule of the owner, 2026-12-24)"
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:55fb63ae25b1449825c4594ec896f63de313b8050755e928b849b4f5c03c4781
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:daad8decb896f818bc2cd37a55870d9e067c2208a3ae16dcc85ed5aff7164b6e
+    of: sha256:7fb129de70021e684ce90a4cb40bc74ce2c6a54d466089addb5da062adc0360f
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:55fb63ae25b1449825c4594ec896f63de313b8050755e928b849b4f5c03c4781
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:daad8decb896f818bc2cd37a55870d9e067c2208a3ae16dcc85ed5aff7164b6e

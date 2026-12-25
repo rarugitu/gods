@@ -1,0 +1,103 @@
+god: greek/hades
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the names Hyginus has (Pluto, Proserpina, Ceres, Jupiter).
+# `names` gives the printed forms with the recognition errors undone; they
+# were not compared with the page images. Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/hades --source hyginus --content text: 10 hits (9 sure, 1 to read), under the forms Pluto, Pluton, Plutonem, Plutone, Plutoni; all read in context. The one flagged hit (scan page 75, Pluto daughter of Himas) is not the god"
+  - how: "Orcus (stored \"Orcum\") was looked for on the pages read for these gods and found in fabulae 139"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      From Saturn and Ops: Vesta, Ceres, Juno, Pluto, Neptune, Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: [Pluto, Saturno, Ope, Vesta, Ceres, Iuno, Neptunus, Iupiter]
+    note: "Stored \"luno\" and \"lupiter\" are Iuno and Iupiter."
+
+  - id: f139
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [birth, names, myth, variant]
+    story: birth-of-zeus
+    says: >-
+      Saturn had cast Orcus down under Tartarus and Neptune under the waves,
+      because he knew that a son of his would drive him from his rule.
+    quotes:
+      - text: "quoniam Saturnus Orcum sub tartara deiecerat et Neptunum sub undas"
+        page: 79
+    names: [Orcum, Neptunum, Saturnus]
+    note: "Variant: here Saturn does not swallow the two but casts them down. That Orcus is the one called Pluto in the list (g1) is not said; it follows only from his place beside Neptune as a son of Saturn."
+
+  - id: f146
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [consorts, myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      Pluto asked Jupiter for Proserpina, his daughter by Ceres, as his wife.
+      Jupiter said that Ceres would not bear her daughter to be in gloomy
+      Tartarus, but told him to carry her off while she gathered flowers on
+      Mount Etna in Sicily. Pluto came with a four-horse chariot and seized
+      her as she gathered flowers with Venus, Diana and Minerva. Ceres
+      afterwards obtained from Jupiter that she should be half the year with
+      her and half with Pluto.
+    quotes:
+      - text: "Pluton petit ab love Proserpinam filiam eius et Cereris in coniugium [daret]."
+        page: 82
+      - text: "sed iubet eum raperò eam flores legentem in monte Aetna, qui est in Sicilia"
+        page: 82
+      - text: "Pluton quadrigis venit et eam"
+        page: 82
+      - text: "anni apud se, dimidia apud Plutonem esset."
+        page: 82
+    names: [Pluton, Plutonem, Iove, Iovis, Proserpinam, Cereris, Venere, Diana, Minerva]
+    note: "Stored \"raperò\" is \"rapere\". The half year disagrees with the third of Apollodorus. The editor's apparatus says that one scholar rejected the whole chapter."
+
+  - id: f79
+    work: fabulae
+    passage: "79 p. 81"
+    volume: hyginus
+    pages: [143]
+    topics: [myth, consorts]
+    story: theseus-and-pirithous
+    says: >-
+      At Jupiter's command in a dream Theseus and Pirithous went to ask Pluto
+      for Proserpina as a wife for Pirithous. They went down to the lower
+      world at Taenarum and told Pluto why they had come; the Furies laid them
+      out and tore them for a long time. When Hercules came for the
+      three-headed dog they begged his protection, and he obtained them from
+      Pluto and brought them out unharmed.
+    quotes:
+      - text: "peterent ambo a Plutone Pirithoo Proserpinam in coniugium."
+        page: 143
+      - text: "re venissent indicarent Plutoni, a furiis strati diuque lacerati sunt."
+        page: 143
+      - text: "qui a Plutone impetravit eosque incolumes"
+        page: 143
+    names: [Plutone, Plutoni, Pirithoo, Proserpinam, Hercules]
+    note: "The place is badly stored (\"per finsulam Taenarìara\"): Taenarum is the harvester's reading. Here both men are freed; the Smith article Theseus says Pirithous perished."
+
+silent:
+  - topic: worship
+    how: "No hit names a cult, a temple, a festival or a sacrifice of the god."
+  - topic: appearance
+    how: "No hit describes him; the only object is the four-horse chariot (f146)."
+  - topic: children
+    how: "No hit names a child of Pluto."

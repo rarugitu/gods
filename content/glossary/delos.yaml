@@ -1,0 +1,72 @@
+id: delos
+kind: place
+term:
+  en: Delos
+  pl: Delos
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "Delos is a rocky island on which the goddess Leto bears [[greek/apollo|Apollo]], the son of [[greek/zeus|Zeus]]."
+      pl: "Delos to skalista wyspa, na której bogini Leto rodzi [[greek/apollo|Apollina]], syna [[greek/zeus|Zeusa]]."
+    cites:
+      - source: homeric-hymns
+        passage: "3.1–29"
+        volume: hesiod-hymns
+        pages: [381, 383]
+        quotes:
+          - text: "But Leto alone stays by the side of Zeus"
+            page: 381
+          - text: "the Father gives him nectar in a golden cup wel- coming his dear son"
+            page: 381
+          - text: "Rejoice, blessed Leto, for you bare glorious chil- dren, the lord Apollo and Artemis who delights in arrows; her in Ortygia, and him in rocky Delos"
+            page: 381
+          - text: "in that rocky isle, in sea-girt Delos"
+            page: 383
+      - source: homeric-hymns
+        passage: "3.79–84"
+        volume: hesiod-hymns
+        pages: [387]
+        quotes:
+          - text: "sware a great oath, goddess"
+          - text: "And Leto sware the great oath of the gods"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:50958e23843971f3
+  - id: g2
+    text:
+      en: "In the *Homeric Hymns*, the Ionians gather there with their children and wives and delight the god with boxing, dancing and song."
+      pl: "W *Hymnach homeryckich* Jonowie zbierają się tam z dziećmi i żonami i radują boga walką na pięści, tańcem i śpiewem."
+    cites:
+      - source: homeric-hymns
+        passage: "3.140–155"
+        volume: hesiod-hymns
+        pages: [391]
+        quotes:
+          - text: "yet in Delos do you most delight your heart; for there the long robed Ionians gather in your honour with their children and shy wives"
+          - text: "they delight you with boxing and dancing and song"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:14d802edfbf7696d
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:c6c0efe33adbd1e7f5f69fe5f1f15e1f96bcc4de192e46018d1e8979b561734c
+    of: sha256:657876eba666f1952d39f89a80de0adf815ee23c8ee867f6616127139366bbb9
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe
+    with: greek/apollo
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:c6c0efe33adbd1e7f5f69fe5f1f15e1f96bcc4de192e46018d1e8979b561734c
+    with: greek/apollo

@@ -1,8 +1,10 @@
 // The layout of a Loeb volume of prose that is cited by chapter and
 // section: the original on the left page, the English translation on the
-// right (Livy, book 1; Plutarch's Lives). The running head of a translation
-// page names the chapters and sections of the opening: "BOOK I. iv. 9-v. 5",
-// "ROMULUS, ii. 3-6". The head of the original page names only the author.
+// right (Livy, book 1; until 2026-12-24, when that source was removed, also
+// Plutarch's Lives, from which some examples here come). The running head of
+// a translation page names the chapters and sections of the opening:
+// "BOOK I. iv. 9-v. 5", "ROMULUS, ii. 3-6". The head of the original page
+// names only the author.
 //
 // The profile names every division (a book, a Life, a preface) with its
 // translation pages; the layout does not look for them. What it reads:

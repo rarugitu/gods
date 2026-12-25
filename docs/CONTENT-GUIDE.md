@@ -20,10 +20,10 @@ Examples with "X" and "Y" are schematic. Examples with real names come from the 
 2. **A well-known "fact" that is not in the listed books is left out.** If it seems essential, it is still left out, and the report names it. Do not write it "for now".
 3. **Read the passage, not its reputation.** Hesiod, *Theogony* 453–458 lists the children of Rhea and Cronos as "Hestia, Demeter, and gold-shod Hera and strong Hades [...] and the loud-crashing Earth-Shaker, and wise Zeus". The passage does not name Poseidon. A sentence that says "Poseidon" here needs a second passage that says who the Earth-Shaker is.
 4. **Rank decides.** The order of [`SOURCES.md`](SOURCES.md) decides the main version, the first citation and what the family tree shows.
-5. **Group A** (rows 1–19) carries the myths. **Group B** (rows 20–22: the editors' introductions and notes, Smith's *Dictionary*, Bulfinch) supplies background and fills gaps. It never overrides group A, and it is named in the sentence (section 5). Keep background short and prefer what the ancient texts themselves say.
-6. **Group C** (rows 23–25: the original texts, Hyginus, Neckel and Niedner's German *Edda*) is read in our own translation. It ranks last, is used only where groups A and B are silent or need a cross-check, and is marked "our translation" (section 11).
-7. **Anderson's *Prose Edda* (row 16)** is rated unreliable by a later bibliography (`SOURCES.md`). Every claim whose best support is `prose-edda` is compared with `juengere-edda` or the Old Norse text before it is written. If they agree, cite `prose-edda` and record the cross-check in the evidence file. If they disagree, do not use Anderson's reading: leave the claim out and report it. *(procedure assumed)*
-8. **The Polish printings** (rows 3, 5, 9, 12, 17) supply Polish quotes. Claims are drafted from the English edition of the same work, and a difference between two translations of one work is not a variant. *(assumed)*
+5. **Group A** (rows 1–18) carries the myths. **Group B** (rows 19–21: the editors' introductions and notes, Smith's *Dictionary*, Bulfinch) supplies background and fills gaps. It never overrides group A, and it is named in the sentence (section 5). Keep background short and prefer what the ancient texts themselves say.
+6. **Group C** (rows 22–24: the original texts, Hyginus, Neckel and Niedner's German *Edda*) is read in our own translation. It ranks last, is used only where groups A and B are silent or need a cross-check, and is marked "our translation" (section 11).
+7. **Anderson's *Prose Edda* (row 15)** is rated unreliable by a later bibliography (`SOURCES.md`). Every claim whose best support is `prose-edda` is compared with `juengere-edda` or the Old Norse text before it is written. If they agree, cite `prose-edda` and record the cross-check in the evidence file. If they disagree, do not use Anderson's reading: leave the claim out and report it. *(procedure assumed)*
+8. **The Polish printings** (rows 3, 5, 9, 12, 16) supply Polish quotes. Claims are drafted from the English edition of the same work, and a difference between two translations of one work is not a variant. *(assumed)*
 9. **Recognised text has errors.** The stored text of a scan is never edited. A quote that will appear on a page is proofread against the page image, and the image wins (section 10 lists typical errors).
 10. **Typed-out copies** (Project Gutenberg) only help to find a passage. Claims and quotes come from the scan.
 11. **Names and addresses come from the tools.** `node tools/sources/find.ts <pantheon>/<id>` lists where a source names a god, under every form it prints ([`sources/NAMES.md`](../sources/NAMES.md)); `node tools/sources/passages.ts resolve <source> "<address>"` gives the scan page of an address ([`sources/PASSAGES.md`](../sources/PASSAGES.md)).
@@ -34,7 +34,7 @@ What the checks of the library found. The files named are in `sources/`; `checks
 
 | Edition | What to know | Written down in |
 |---|---|---|
-| `plutarch-1` | The scan is a reprint of 1959, later than `SOURCES.md` names, and its text differs from the printing of 1914 in at least one place. By the owner's decision (section 17, point 29) it is not quoted until it is replaced or the owner decides. The two *Metamorphoses* volumes were replaced by printings of 1929 on 2026-12-23 | `FETCH-METHOD.md`, "Printing statements on the title pages" |
+| `metamorphoses-1`, `metamorphoses-2` | Replaced on 2026-12-23 by scans of printings of 1929 | `FETCH-METHOD.md`, "Printing statements on the title pages" |
 | `bulfinch` | Replaced on 2026-12-23 by a scan whose title page is dated 1855 | the same |
 | `odyssey-1` | A leaf is missing, printed pages 309–310: no English of 9.76–104, no Greek of 9.105–131 | `checks/odyssey.md` |
 | `hesiod-hymns`, `odyssey-2` | The Greek was recognised as noise. It can be read on the page image only, and no file can hold it as a checked quote yet (section 17) | `FETCH-METHOD.md`, "What the recognised text is like"; `checks/hesiod.md`, `checks/odyssey.md` |
@@ -100,7 +100,7 @@ Running text of the whole page: 400 to 900 English words, never above 1,000. A t
 
 A Roman page carries the Roman side only (PRD, section 4). It is shorter: 200 to 500 words.
 
-- **Name, domains, symbols, relatives:** only as the Roman sources give them (rows 8–14, and Roman matter in rows 20–22 and 24). Nothing is copied from the Greek page.
+- **Name, domains, symbols, relatives:** only as the Roman sources give them (rows 8–13, and Roman matter in rows 19–21 and 23). Nothing is copied from the Greek page.
 - **Summary:** 2–4 sentences on who the god is for the Romans.
 - **Worship and festivals:** two sections of their own in the Roman page template (`content/data/pantheons.yaml`), each filled or listed in `notKnown`: temples, priests and rites in the first, feast days in the second, 2–6 sentences in all. *(length assumed; draft 0.1 proposed one block among the main myths: section 17)*
 - **Stories found only in Roman sources:** 0–3 blocks, as in 4.1.
@@ -206,7 +206,7 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 
 1. **Rome and Italy.** The passage is about Roman worship, a festival, a temple, a rite, a day of the calendar, or about Roman and Italian people and places → Roman page.
 2. **Told in a Greek work too.** The same story (same persons, same event) is told in a listed Greek work (rows 1–7) → it is a shared myth. It goes on the Greek page under the Greek names; the Greek work gives the main version, and what Virgil or Ovid tells differently is a variant there. The Roman page gets one line and a link.
-3. **Told only in Roman sources** (rows 8–14 and 24) → Roman page, under the Roman names, even when the story is set in Greece. This follows the PRD's words "stories found only in Roman sources"; see question 6 in section 17. The Greek page may carry one cited line and a link to it. *(assumed)*
+3. **Told only in Roman sources** (rows 8–13 and 23) → Roman page, under the Roman names, even when the story is set in Greece. This follows the PRD's words "stories found only in Roman sources"; see question 6 in section 17. The Greek page may carry one cited line and a link to it. *(assumed)*
 
 **The two Apollos.** The Greek and the Roman god share a name and have separate pages, `greek/apollo` and `roman/apollo` (section 12). They differ in content: the Roman page holds what rules 1 and 3 give it. A reference from another pantheon's page names the pantheon.
 
@@ -233,7 +233,7 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 
 **Polish pages:**
 
-1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 17, read from the page image).
+1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 16, read from the page image).
 2. Otherwise translate the English quote ourselves and mark it as ours (`ours: true`). The site then prints „(przekład własny)” after its citation; the guide proposes the words „cytat w przekładzie własnym” for this case (section 17). *(wording assumed)*
 3. If the Polish translator left the passage out, or renders it so freely that it no longer shows what the sentence says, use rule 2 and say so in the report. *(assumed)*
 
@@ -336,9 +336,9 @@ Rules:
 - **On Polish pages** the author and the work have their Polish names; an English book without a Polish edition keeps its title.
 - **Our translation** (group C). The site adds "(our translation)", in Polish „(przekład własny)”, to the note of a statement that rests only on group C, and to a quote shown in our own translation. The review sheet marks every group C citation, which is what this guide proposes (section 17).
 - **Stored, not shown:** the source ID, the volume and the scan page, which the review sheet links to. Printed page numbers in the library's lists have errors; the scan page is the reliable address.
-- While rule 8 of section 2 holds, rows 3, 5, 9, 12 and 17 are cited only under Polish quotes.
+- While rule 8 of section 2 holds, rows 3, 5, 9, 12 and 16 are cited only under Polish quotes.
 
-The table gives the example address of each scheme and the line the site prints for it today; a test compares the last two columns with the code (`tests/unit/review-data.test.ts`). Every scheme is confirmed by sample citations checked against page images (`sources/PASSAGES.md` for the Polish printings, `sources/passages/checks/<source>.md` for the others), except row 23, which is provisional.
+The table gives the example address of each scheme and the line the site prints for it today; a test compares the last two columns with the code (`tests/unit/review-data.test.ts`). Every scheme is confirmed by sample citations checked against page images (`sources/PASSAGES.md` for the Polish printings, `sources/passages/checks/<source>.md` for the others), except row 22, which is provisional.
 
 | # | ID | Stored address | Addressed by | An English page prints | A Polish page prints |
 |---|---|---|---|---|---|
@@ -355,28 +355,27 @@ The table gives the example address of each scheme and the line the site prints 
 | 11 | `metamorphoses` | `1.1–7` | Book, line of the Latin | Ovid, *Metamorphoses* 1.1–7, trans. Miller | Owidiusz, *Metamorfozy* 1.1–7, przeł. Miller |
 | 12 | `przemiany` | `1.105–112` | Book, Kiciński's own line | Ovid, *Przemiany* 1.105–112, trans. Kiciński | Owidiusz, *Przemiany* 1.105–112, przeł. Kiciński |
 | 13 | `livy` | `history 1.4.2` | Book, chapter, section | Livy, *History of Rome* 1.4.2, trans. Foster | Liwiusz, *Dzieje Rzymu* 1.4.2, przeł. Foster |
-| 14 | `plutarch` | `romulus 2.3–6` | Life, chapter, section | Plutarch, *Romulus* 2.3–6, trans. Perrin | Plutarch, *Romulus* 2.3–6, przeł. Perrin |
-| 15 | `poetic-edda` | `voluspo 45–46` | Poem, stanza in Bellows's numbering | *Poetic Edda*, Voluspo 45–46, trans. Bellows | *Edda poetycka*, Voluspo 45–46, przeł. Bellows |
-| 16 | `prose-edda` | `gylfe 20–22` | Part, Anderson's paragraph | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20–22, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson |
-| 17 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński | *Edda (1828)*, p. 45, przeł. Brodziński |
-| 18 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History* 2 p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 2 p. 54, przeł. Elton |
-| 19 | `heimskringla` | `ynglinga-saga 4` | Saga, chapter | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing |
-| 20 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, p. 159 |
-| 21 | `smith` | `Zeus` | Headword | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus |
-| 22 | `bulfinch` | `3 p. 40` | Chapter, printed page | Bulfinch, *The Age of Fable* 3 p. 40 | Bulfinch, *The Age of Fable* 3 p. 40 |
-| 23 | `originals` | `przemiany 1.76–88` | As the translated work (provisional) | *Przemiany* 1.76–88 (our translation) | *Przemiany* 1.76–88 (przekład własny) |
-| 24 | `hyginus` | `fabulae 139 p. 17` | Fable, printed page | Hyginus, *Fabulae* 139 p. 17 (our translation) | Hyginus, *Fabulae* 139 p. 17 (przekład własny) |
-| 25 | `juengere-edda` | `gylfaginning 26` | Part, chapter | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny) |
+| 14 | `poetic-edda` | `voluspo 45–46` | Poem, stanza in Bellows's numbering | *Poetic Edda*, Voluspo 45–46, trans. Bellows | *Edda poetycka*, Voluspo 45–46, przeł. Bellows |
+| 15 | `prose-edda` | `gylfe 20–22` | Part, Anderson's paragraph | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20–22, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20–22, przeł. Anderson |
+| 16 | `edda-lelewel` | `ed-1828 p. 45` | Edition, printed page | *Edda (1828)*, p. 45, trans. Brodziński | *Edda (1828)*, p. 45, przeł. Brodziński |
+| 17 | `saxo` | `2 p. 54` | Book, printed page | Saxo Grammaticus, *Danish History* 2 p. 54, trans. Elton | Saxo Gramatyk, *Gesta Danorum* 2 p. 54, przeł. Elton |
+| 18 | `heimskringla` | `ynglinga-saga 4` | Saga, chapter | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing |
+| 19 | `edition-notes` | `iliada-3 p. 159` | Volume, printed page | *Iliada (Dmochowski), vol. 3*, p. 159 | *Iliada (Dmochowski), t. 3*, p. 159 |
+| 20 | `smith` | `Zeus` | Headword | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus |
+| 21 | `bulfinch` | `3 p. 40` | Chapter, printed page | Bulfinch, *The Age of Fable* 3 p. 40 | Bulfinch, *The Age of Fable* 3 p. 40 |
+| 22 | `originals` | `przemiany 1.76–88` | As the translated work (provisional) | *Przemiany* 1.76–88 (our translation) | *Przemiany* 1.76–88 (przekład własny) |
+| 23 | `hyginus` | `fabulae 139 p. 17` | Fable, printed page | Hyginus, *Fabulae* 139 p. 17 (our translation) | Hyginus, *Fabulae* 139 p. 17 (przekład własny) |
+| 24 | `juengere-edda` | `gylfaginning 26` | Part, chapter | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (przekład własny) |
 
-Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 2.3` (row 7); `preface 6` (row 13); `numa` and the two comparisons, `theseus-romulus 4.1`, `lycurgus-numa 2.6` (row 14); the prose pieces by printed page, `drap-niflunga p. 448` (row 15) and `poetical-diction p. 175` (row 16); `ed-1807` (row 17); a named part of a volume, `iliada-1 preface` (row 20); `genealogies p. 11` (row 24); `skaldskaparmal 41` (row 25). In row 19 only the Ynglinga Saga has an address. Smith's volume and page are stored, not shown.
+Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 2.3` (row 7); `preface 6` (row 13); the prose pieces by printed page, `drap-niflunga p. 448` (row 14) and `poetical-diction p. 175` (row 15); `ed-1807` (row 16); a named part of a volume, `iliada-1 preface` (row 19); `genealogies p. 11` (row 23); `skaldskaparmal 41` (row 24). In row 18 only the Ynglinga Saga has an address. Smith's volume and page are stored, not shown.
 
 **Where the print is not yet what this guide proposes.** The site prints the stored address as it stands, and `sources.yaml` holds one author and one title for a source. So a printed page keeps the English "p." on a Polish page, a book or a chapter has no word before it, a translator's own line count looks like the original's, and the language of a translation, the author of an original text and Smith's contributors are not printed. The proposals for each are questions 14 to 28 of section 17; until they are settled and built, the table above is what a reader sees.
 
 **Translators by part.** Three sources have more than one translator:
 
 - **Eneida (row 9).** Books 10–12 are W. Jakubowski's (`SOURCES.md`), and a citation of them names him.
-- **Lelewel's *Edda* of 1828 (row 17).** Poems V ("För Skirnis") and VI ("Thryms quida"), printed pages 33–45, are verse translations by Kazimierz Brodziński, as their headings say (`checks/edda-lelewel.md`). A citation of these pages names him (the owner, section 17, point 27). Lelewel's own poem VII begins at the foot of page 45: quote it from page 46 on.
-- **The German *Edda* (row 25).** The title page names Neckel and Niedner. A note on printed page 357 divides the work: the prose is Neckel's; the skaldic stanzas of parts 2 and 3 are mostly Niedner's; the stanzas that also stand in the volumes Thule 1 and 2, the stanza on page 49, stanzas 13–16, 58, 59 and 73–75 of part 2 and stanzas 100–102 of part 3 are Felix Genzmer's (`checks/juengere-edda.md`). His stanzas are excluded (the owner, section 17, point 26): the checks refuse a quote from any place listed in `sources/passages/excluded/juengere-edda.json`. A sentence that retells such a stanza without quoting it is for the Checker to find.
+- **Lelewel's *Edda* of 1828 (row 16).** Poems V ("För Skirnis") and VI ("Thryms quida"), printed pages 33–45, are verse translations by Kazimierz Brodziński, as their headings say (`checks/edda-lelewel.md`). A citation of these pages names him (the owner, section 17, point 27). Lelewel's own poem VII begins at the foot of page 45: quote it from page 46 on.
+- **The German *Edda* (row 24).** The title page names Neckel and Niedner. A note on printed page 357 divides the work: the prose is Neckel's; the skaldic stanzas of parts 2 and 3 are mostly Niedner's; the stanzas that also stand in the volumes Thule 1 and 2, the stanza on page 49, stanzas 13–16, 58, 59 and 73–75 of part 2 and stanzas 100–102 of part 3 are Felix Genzmer's (`checks/juengere-edda.md`). His stanzas are excluded (the owner, section 17, point 26): the checks refuse a quote from any place listed in `sources/passages/excluded/juengere-edda.json`. A sentence that retells such a stanza without quoting it is for the Checker to find.
 
 The translators of parts are in `sources.yaml` (`otherTranslators`); a citation that crosses a boundary names both.
 
@@ -432,11 +431,11 @@ Everything in these tables was proposed by Claude. A doubtful form is settled by
 | `saturn` | Saturn | Saturn (Saturna) | Saturnus (`aeneid`, `fasti`) | – |
 
 - "Pallas" in the *Aeneid*, the *Eneida* and the *Metamorphoses* is also a man of that name, and the form is flagged `ambiguous` there. "Mavors" and "Mulciber" are recorded as bynames in `aeneid` and `metamorphoses`.
-- Not named (`absent` in the name maps): Ceres, Minerva, Mercury and Saturn in Livy, book 1; Minerva and Diana in Plutarch's two Lives; Janus in Hyginus.
+- Not named (`absent` in the name maps): Ceres, Minerva, Mercury and Saturn in Livy, book 1; Janus in Hyginus.
 
 ### Norse
 
-Old Norse forms are in normalised spelling and are not yet verified in a listed source: no edition of the Old Norse text has been chosen for row 23. Lelewel's forms are not recorded, because his scans have no recognised text and no name map.
+Old Norse forms are in normalised spelling and are not yet verified in a listed source: no edition of the Old Norse text has been chosen for row 22. Lelewel's forms are not recorded, because his scans have no recognised text and no name map.
 
 | ID | English | Polish (genitive) | Original (non) | Other spellings |
 |---|---|---|---|---|
@@ -626,23 +625,23 @@ Each is a rule the draft assumed, or a place where the guide and the tools diffe
 
 14. Print the words the passage tool gives for pages, books, chapters and headwords (`passages.ts resolve`) instead of the stored address: "*Odyseja*, book 11, p. 284" and „*Odyseja*, pieśń 11, s. 284”; "ch. 3, p. 40" and „rozdz. 3, s. 40”; "s.v. Zeus" and „hasło Zeus”? *Recommended: yes.*
 15. The translators' own line counts (rows 3, 9, 12): in words („*Iliada*, ks. 1, w. 22–47”), or in figures as the site prints (*Iliada* 1.22–47)? *Recommended: in words, so that they are not taken for the lines of the original.*
-16. Chapters of the *Heimskringla* and the German *Edda*: the bare number the site prints ("Ynglinga Saga 4"), as for Livy and Plutarch, or "ch. 4", as draft 0.1 had? *Recommended: the bare number.*
+16. Chapters of the *Heimskringla* and the German *Edda*: the bare number the site prints ("Ynglinga Saga 4"), as for Livy, or "ch. 4", as draft 0.1 had? *Recommended: the bare number.*
 17. The Homeric Hymns: "*Homeric Hymns* 2.1–3", as the site prints, or "*Homeric Hymn* 2 (to Demeter) 1–3", as draft 0.1 had? *Recommended: as the site prints; naming the god needs a list of the 33 hymns in both languages.*
 18. Smith: the full title, as the data now has it in both languages, or "Smith's *Dictionary*" in English citations? Print the contributor's initials? *Recommended: the full title in citations, the short form in running text; initials when the format can hold them.*
-19. Editors' notes (row 20): by volume and page, as the site prints, or with the editor first ("Evelyn-White, note on Hesiod, *Theogony* 454, p. N"), as draft 0.1 had? *Recommended: by volume and page; the sentence already names the editor, because group B is named in the sentence.*
-20. Original texts (row 23): print the author and the language, "Ovid, *Metamorphoses* … (Latin text; our translation)"? *Recommended: yes, settled with the provisional scheme before the first original is cited; the content check cannot yet look up the original of a source with several works.*
+19. Editors' notes (row 19): by volume and page, as the site prints, or with the editor first ("Evelyn-White, note on Hesiod, *Theogony* 454, p. N"), as draft 0.1 had? *Recommended: by volume and page; the sentence already names the editor, because group B is named in the sentence.*
+20. Original texts (row 22): print the author and the language, "Ovid, *Metamorphoses* … (Latin text; our translation)"? *Recommended: yes, settled with the provisional scheme before the first original is cited; the content check cannot yet look up the original of a source with several works.*
 21. The German *Edda*: "(our translation)", as the site prints, or "(our translation from the German of Neckel and Niedner)", as draft 0.1 had? *Recommended: the short mark.*
 22. "(ang.)" after an English translator on a Polish page and "(Polish)" after a Polish one on an English page? *(marker assumed)* *Recommended: yes; `sources.yaml` needs a field for it.*
 23. "Our translation": on every group C citation, as the review sheet marks it, or only on the note of a statement that rests on group C alone, as the site does (the PRD's wording)? *Recommended: on every group C citation.*
 24. Our own Polish version of a quote from an English edition: „cytat w przekładzie własnym”, or „(przekład własny)” as for group C, which the site prints today? *Recommended: „cytat w przekładzie własnym”, so that „przeł. Evelyn-White” and „przekład własny” do not stand side by side unexplained.*
-25. Names the checks chose themselves: „Porównanie Tezeusza z Romulusem”, „Porównanie Likurga z Numą”, „Dzieje Rzymu, przedmowa”, *Epitome*; and the English titles of the Edda poems and parts on Polish pages ("Voluspo", "The Fooling of Gylfe")? *Recommended: yes to all.*
+25. Names the checks chose themselves: „Dzieje Rzymu, przedmowa”, *Epitome*; and the English titles of the Edda poems and parts on Polish pages ("Voluspo", "The Fooling of Gylfe")? *Recommended: yes to all.*
 
 **Citations: translators and editions**
 
 26. Felix Genzmer translated a set of stanzas in the German *Edda* (section 11); `SOURCES.md` does not name him. May they be used? The year of his death is **to be verified**: 1959 was recalled in the session and has not been checked in any catalogue. *Recommended: the owner checks it against the public-domain rule (PRD, section 8); until then nothing of these stanzas is quoted or translated.* **Decided by the owner, 2026-12-23:** Genzmer's stanzas are excluded. The book stays in use for the prose of Neckel and Niedner; the stanzas the note on its printed page 357 gives to Genzmer are never quoted, translated or used as evidence.
 27. Kazimierz Brodziński translated poems V and VI of Lelewel's *Edda* of 1828; `SOURCES.md` names Lelewel alone. May they be quoted under his name? *Recommended: yes, once the owner has confirmed that the public-domain rule holds for him.* **Decided by the owner, 2026-12-23:** yes; a quote from printed pages 33–45 names Brodziński as its translator.
 28. Extend `sources.yaml` to name the translator of a work or a range (*Eneida* 10–12, Lelewel's poems V and VI)? *Recommended: yes, before the first quote from such a part.*
-29. The scans of `metamorphoses-1`, `metamorphoses-2` and `plutarch-1` are reprints of 1951, 1958 and 1959, and Bulfinch's title page has no year. Keep them, or fetch other scans? *Recommended: the owner decides against the public-domain rule; this guide assumes nothing.* **Decided by the owner, 2026-12-23:** the four scans are replaced by scans of printings from before 1931 with a dated title page. Where no such scan is found, the volume is not quoted until the owner decides.
+29. The scans of `metamorphoses-1`, `metamorphoses-2` and `plutarch-1` are reprints of 1951, 1958 and 1959, and Bulfinch's title page has no year. Keep them, or fetch other scans? *Recommended: the owner decides against the public-domain rule; this guide assumes nothing.* **Decided by the owner, 2026-12-23:** the four scans are replaced by scans of printings from before 1931 with a dated title page. Where no such scan is found, the volume is not quoted until the owner decides. **Decided by the owner, 2026-12-24:** none was found for `plutarch-1`, and the source `plutarch` is removed from the list.
 30. `odyssey-1` lacks the English of *Odyssey* 9.76–104. Accept the gap? *Recommended: yes, until a page needs those lines.*
 31. Allow `fromImage` for the Greek pages of `hesiod-hymns` and `odyssey-2`, whose recognised text is noise? Today the mark is only for a volume without recognised text. *Recommended: yes, when the first original from them is cited.*
 

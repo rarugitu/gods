@@ -4,7 +4,7 @@
 // The schemas check shape only: which keys a file may hold and what kind of
 // value each one takes. Unknown keys are errors. Everything that depends on
 // other files (languages, pantheons, domains, sources, references) is checked
-// by the loader in content.ts, which also words the messages.
+// by the loader in content.ts, which also words the notices.
 //
 // No pantheon, language, domain or kind of relation is named in this file:
 // they are data (content/data/).

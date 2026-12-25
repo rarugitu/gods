@@ -1,0 +1,78 @@
+id: medusa
+kind: being
+term:
+  en: Medusa
+  pl: Meduza
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Medusa is one of the Gorgons, who dwell beyond Ocean in the land towards Night.
+      pl: "Meduza jest jedną z Gorgon, które mieszkają za Okeanosem, w krainie położonej ku Nocy."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "274–276"
+        volume: hesiod-hymns
+        pages: [155]
+        quotes:
+          - text: "the Gorgons who dwell beyond glorious Ocean in the frontier land towards Night"
+          - text: "Sthenno, and Euryale, and Medusa who suffered a woeful fate"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d377e03f00be9f41
+  - id: g2
+    text:
+      en: She is mortal, while the two other Gorgons are undying and do not grow old.
+      pl: "Jest śmiertelna, podczas gdy dwie pozostałe Gorgony nie umierają i się nie starzeją."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "274–278"
+        volume: hesiod-hymns
+        pages: [155]
+        quotes:
+          - text: "the Gorgons who dwell beyond glorious Ocean"
+          - text: "and Medusa who suffered a woeful fate: she was mortal, but the two were undying and grew not old"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0f95c881a056d84b
+  - id: g3
+    text:
+      en: In Apollodorus, the Gorgons turn to stone those who look at them.
+      pl: "U Apollodorosa Gorgony zamieniają w kamień tych, którzy na nie spojrzą."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.4.2"
+        volume: apollodorus-1
+        pages: [223]
+        quotes:
+          - text: "But the Gorgons had heads twined about with the scales of dragons"
+          - text: "they turned to stone such as beheld them"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1ee5b38e9964fba2
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:501aae193331b43cf474bbce31170f94227d8cc4c270f3141553a0a4d9c35b4a
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:150e919dad0381491063d0b1c24ed23fc74c19a26079add64f5e6bc7f60ed2e8
+    of: sha256:eaed68ae8d49624c3c1daf0ecd63f764948fb623bd6eba08268c783b6fa6a001
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:501aae193331b43cf474bbce31170f94227d8cc4c270f3141553a0a4d9c35b4a
+    with: greek/poseidon
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:150e919dad0381491063d0b1c24ed23fc74c19a26079add64f5e6bc7f60ed2e8
+    with: greek/poseidon

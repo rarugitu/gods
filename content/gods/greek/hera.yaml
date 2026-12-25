@@ -1,0 +1,1544 @@
+# Hera. Approved by the checks in both languages, 2026-12-24.
+id: hera
+pantheon: greek
+type: god
+name:
+  en: Hera
+  pl: Hera
+original:
+  text: Ἥρα
+  lang: grc
+otherNames:
+  - text: Juno
+    lang: en
+  - text: Here
+    lang: en
+  - text: Junona
+    lang: pl
+domains:
+  - domain: marriage
+    cites:
+      - source: smith
+        passage: Hera
+        volume: smith-2
+        pages: [399]
+        quotes:
+          - text: "Hera was the only really married goddess among the Olympians"
+          - text: "goddess ^of marriage and of the birth of children."
+      - source: smith
+        passage: Zygia
+        volume: smith-3
+        pages: [1347]
+        quotes:
+          - text: "surnames of Hera and Zeus, describing them as presiding over marriage"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0b8b4cd808d35d32
+  - domain: childbirth
+    cites:
+      - source: smith
+        passage: Hera
+        volume: smith-2
+        pages: [399]
+        quotes:
+          - text: "Hera was the only really married goddess among the Olympians"
+          - text: "goddess ^of marriage and of the birth of children."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5e47073bbac80896
+symbols:
+  - id: peacock
+    name: { en: peacock, pl: paw }
+    cites:
+      - source: smith
+        passage: Hera
+        volume: smith-2
+        pages: [400]
+        quotes:
+          - text: "We still possess several representations of Hera."
+          - text: "the diadem, veil, sceptre, and peacock are her ordinary attributes."
+      - source: smith
+        passage: Argus
+        volume: smith-1
+        pages: [300]
+        quotes:
+          - text: "Hera transplanted his eyes to the tail of the peacock, her favourite bird."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a454312441b219ff
+  - id: diadem
+    name: { en: diadem, pl: diadem }
+    cites:
+      - source: smith
+        passage: Hera
+        volume: smith-2
+        pages: [400]
+        quotes:
+          - text: "We still possess several representations of Hera."
+          - text: "the diadem, veil, sceptre, and peacock are her ordinary attributes."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6bb5a9d1c23acddf
+  - id: veil
+    name: { en: veil, pl: welon }
+    cites:
+      - source: smith
+        passage: Hera
+        volume: smith-2
+        pages: [400]
+        quotes:
+          - text: "We still possess several representations of Hera."
+          - text: "the diadem, veil, sceptre, and peacock are her ordinary attributes."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:196f213d13080c7e
+  - id: sceptre
+    name: { en: sceptre, pl: berło }
+    cites:
+      - source: smith
+        passage: Hera
+        volume: smith-2
+        pages: [400]
+        quotes:
+          - text: "We still possess several representations of Hera."
+          - text: "the diadem, veil, sceptre, and peacock are her ordinary attributes."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4697ec26060d4763
+  - id: cuckoo
+    name: { en: cuckoo, pl: kukułka }
+    cites:
+      - source: smith
+        passage: Polycleitus
+        volume: smith-3
+        pages: [469]
+        quotes:
+          - text: "a sceptre, surmounted by a cuckoo, a bird sacred to Hera"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:265cdff72421fd8a
+relatives:
+  - id: parent-cronos
+    kind: parent
+    name: { en: Cronos, pl: Kronos }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3b184644a9c9df73
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea, pl: Rea }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:55cc491474dc6fcb
+  - id: sibling-hestia
+    kind: sibling
+    name: { en: Hestia, pl: Hestia }
+    ref: hestia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:42b9b83d4e294944
+  - id: sibling-demeter
+    kind: sibling
+    name: { en: Demeter, pl: Demeter }
+    ref: demeter
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Demeter, and gold-shod"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b06176e8327ef7b6
+  - id: sibling-hades
+    kind: sibling
+    name: { en: Hades, pl: Hades }
+    ref: hades
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8726f6e4c7816c90
+  - id: sibling-poseidon
+    kind: sibling
+    name: { en: Poseidon, pl: Posejdon }
+    ref: poseidon
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus,"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b7c144f315cde835
+  - id: sibling-zeus
+    kind: sibling
+    name: { en: Zeus, pl: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+          - text: "and wise Zeus, father of gods and men"
+      - source: iliad
+        passage: "18.356"
+        volume: iliad-2
+        pages: [325]
+        quotes:
+          - text: "but Zeus spake unto Hera, his sister and his wife"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:41d3775f86f25932
+  - id: consort-zeus
+    kind: consort
+    name: { en: Zeus, pl: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men"
+      - source: iliad
+        passage: "18.356"
+        volume: iliad-2
+        pages: [325]
+        quotes:
+          - text: "but Zeus spake unto Hera, his sister and his wife"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bf0101423d84aa3c
+  - id: child-ares
+    kind: child
+    name: { en: Ares, pl: Ares }
+    ref: ares
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:66a2d4fa72af3420
+  - id: child-hephaestus
+    kind: child
+    name: { en: Hephaestus, pl: Hefajstos }
+    ref: hephaestus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "927–929"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0c2fe660ac01d842
+  - id: child-hebe
+    kind: child
+    name: { en: Hebe, pl: Hebe }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1263f8ddb1b1a815
+  - id: child-eileithyia
+    kind: child
+    name: { en: Eileithyia, pl: Ejlejtyja }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+      - source: apollodorus
+        work: library
+        passage: "1.3.1"
+        volume: apollodorus-1
+        pages: [79]
+        quotes:
+          - text: "Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:810ceca0e8b7a998
+  - id: child-typhaon
+    kind: child
+    name: { en: Typhaon, pl: Tyfaon }
+    cites:
+      - source: homeric-hymns
+        passage: "3.305–309"
+        volume: hesiod-hymns
+        pages: [401, 403]
+        quotes:
+          - text: "from gold-throned Hera and brought up fell, cruel Typhaon to be a plague to men. Once on a time Hera bare him because she was angry with father"
+            page: 401
+          - text: "Zeus, when the Son of Cronos bare"
+            page: 403
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cb833b861f74204b
+  - id: counterpart-juno
+    kind: counterpart
+    name: { en: Juno, pl: Junona }
+    ref: roman/juno
+    cites:
+      - source: smith
+        passage: Hera
+        volume: smith-2
+        pages: [400]
+        quotes:
+          - text: "identified their goddess Juno with the Greek Hera"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5ba62c7d7d9bf6ed
+
+image: hera-drachm-chicago
+summary:
+  - id: s1
+    text:
+      en: "Hera, a daughter of Cronos and Rhea, is the sister and the wife of [[zeus|Zeus]]."
+      pl: "Hera, córka Kronosa i Rei, jest siostrą i żoną [[zeus|Zeusa]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+      - source: iliad
+        passage: "18.356"
+        volume: iliad-2
+        pages: [325]
+        quotes:
+          - text: "but Zeus spake unto Hera, his sister and his wife"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:366c027ab6f35c81
+  - id: s3
+    text:
+      en: The *Homeric Hymns* call her the queen of the immortals, who surpasses all in beauty.
+      pl: "*Hymny homeryckie* nazywają ją królową nieśmiertelnych, która wszystkich przewyższa pięknością."
+    cites:
+      - source: homeric-hymns
+        passage: "12.1–5"
+        volume: hesiod-hymns
+        pages: [493]
+        quotes:
+          - text: "of golden-throned Hera whom Rhea bare. Queen of the immortals is she, surpassing all in beauty"
+          - text: "Queen of the immortals is she, surpassing all in beauty: she is the sister and the wife of loud- thundering. Zeus,—the glorious one whom all the blessed throughout high Olympus reverence and honour even as Zeus who delights in thunder."
+            shown:
+              en:
+                text: "Queen of the immortals is she, surpassing all in beauty: she is the sister and the wife of loud-thundering Zeus,—the glorious one whom all the blessed throughout high Olympus reverence and honour even as Zeus who delights in thunder."
+              pl:
+                text: "Jest królową nieśmiertelnych i wszystkich przewyższa pięknością: jest siostrą i żoną głośno grzmiącego Zeusa – ona, wspaniała, którą wszyscy błogosławieni na całym wysokim Olimpie wielbią i czczą na równi z Zeusem, który rozkoszuje się gromem."
+                ours: true
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:85894eddf0119278
+  - id: s4
+    text:
+      en: According to Smith's *Dictionary*, she is the goddess of marriage and of the birth of children.
+      pl: "Według *Słownika* Smitha jest boginią małżeństwa i narodzin dzieci."
+    cites:
+      - source: smith
+        passage: Hera
+        volume: smith-2
+        pages: [399]
+        quotes:
+          - text: "Hera was the only really married goddess among the Olympians"
+          - text: "goddess ^of marriage and of the birth of children."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e4cf9aeec8149c48
+  - id: s5
+    text:
+      en: In her anger with [[glossary:heracles|Heracles]], a son of Zeus, she brings up the Hydra of Lerna.
+      pl: "Rozgniewana na [[glossary:heracles|Heraklesa]], syna Zeusa, wychowuje Hydrę z Lerny."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "313–318"
+        volume: hesiod-hymns
+        pages: [159]
+        quotes:
+          - text: "Hydra of Lerna, whom the goddess, white-armed"
+          - text: "Hera nourished, being angry beyond measure with the mighty Heracles. And her Heracles, the son of Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1d2f7c33efbc0ac1
+  - id: s6
+    text:
+      en: In the *Iliad*, she hates [[glossary:troy|Troy]] and goes to the side of the Achaeans, who are at war with it.
+      pl: "W *Iliadzie* nienawidzi [[glossary:troy|Troi]] i staje po stronie Achajów, którzy prowadzą wojnę z tym miastem."
+    cites:
+      - source: iliad
+        passage: "20.23–34"
+        volume: iliad-2
+        pages: [383]
+        quotes:
+          - text: "among the Trojans and Achaeans, and bear aid to this side or that"
+          - text: "Hera gat her to the gathering of the ships"
+      - source: iliad
+        passage: "24.25–30"
+        volume: iliad-2
+        pages: [575]
+        quotes:
+          - text: "unto Hera or Poseidon or the flashing-eyed maiden, but they continued even as when at the first sacred Ilios became hateful in their eyes"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:35fd38b6f9d17ff0
+
+myths:
+  - id: marriage
+    title:
+      en: Childhood and marriage
+      pl: Dzieciństwo i małżeństwo
+    claims:
+      - id: marriage-1
+        text:
+          en: Cronos swallows each of his children by Rhea as it is born, Hera among them.
+          pl: "Kronos połyka dzieci, które rodzi mu Rea, każde zaraz po przyjściu na świat, a wśród nich Herę."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "453–467"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "But Rhea was subject in love to Cronos and bare"
+              - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth"
+              - text: "These great Cronos swallowed as each came forth from the womb to his"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2f753e5b347b2578
+      - id: marriage-2
+        text:
+          en: Later he is vanquished by Zeus and brings them up again.
+          pl: "Później, pokonany przez Zeusa, zwraca połknięte dzieci."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "493–500"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: "great Cronos the wily"
+              - text: "brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last. And Zeus set it fast"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:efe532ec2125f566
+      - id: marriage-3
+        text:
+          en: In the *Iliad*, Hera says that she is the eldest daughter of Cronos.
+          pl: "W *Iliadzie* Hera mówi, że jest najstarszą córką Kronosa."
+        cites:
+          - source: iliad
+            passage: "4.50–61"
+            volume: iliad-1
+            pages: [183]
+            quotes:
+              - text: "Then in answer to him spake ox-eyed, queenly Hera"
+              - text: "Cronos begat me as the most honoured of his daughters in twofold wise, for that I am eldest, and am called thy wife"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ce87a60b18e02ae3
+      - id: marriage-4
+        text:
+          en: She also says that Oceanus, from whom the gods are sprung, and Tethys took her from Rhea and lovingly nursed her.
+          pl: "Mówi też, że Okeanos, od którego pochodzą bogowie, i Tetys wzięli ją od Rei i z miłością pielęgnowali."
+        cites:
+          - source: iliad
+            passage: "14.197–204"
+            volume: iliad-2
+            pages: [91]
+            quotes:
+              - text: "Then with crafty thought spake to her queenly Hera"
+              - text: "Oceanus, from whom the gods are sprung, and mother Tethys, even them that lovingly nursed and cherished me in their halls, when they had taken me from Rhea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3fc1750bd287e422
+      - id: marriage-5
+        text:
+          en: In the *Theogony*, Hera is the last goddess whom Zeus makes his wife.
+          pl: "W *Teogonii* Hera jest ostatnią boginią, którą Zeus bierze za żonę."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "918–923"
+            volume: hesiod-hymns
+            pages: [201, 203]
+            quotes:
+              - text: "And Leto was joined in love with Zeus who holds the aegis"
+                page: 201
+              - text: "Lastly, he made Hera his blooming wife"
+                page: 203
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:65b55de8be137127
+      - id: marriage-6
+        text:
+          en: "She bears him Hebe, [[ares|Ares]] and Eileithyia, the goddess of childbirth."
+          pl: "Rodzi mu Hebe, [[ares|Aresa]] i Ejlejtyję, boginię porodów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "921–923"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+          - source: iliad
+            passage: "19.103–105"
+            volume: iliad-2
+            pages: [355]
+            quotes:
+              - text: "Eileithyia, the goddess of childbirth"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e8e7879afa84e2ed
+  - id: anger
+    title:
+      en: Hephaestus and Typhaon
+      pl: Hefajstos i Tyfaon
+    claims:
+      - id: anger-1
+        text:
+          en: "Angry and at odds with Zeus, Hera bears [[hephaestus|Hephaestus]] without union with him."
+          pl: "Rozgniewana na Zeusa i skłócona z nim Hera, nie łącząc się z mężem, rodzi [[hephaestus|Hefajstosa]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "927–929"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6eb8732ced4f39e4
+      - id: anger-2
+        text:
+          en: In the *Iliad*, Hephaestus says that he fell far by the will of his mother, who wished to hide him because he was lame.
+          pl: "W *Iliadzie* Hefajstos mówi, że spadł daleko – z woli swojej matki, która chciała go ukryć, ponieważ był kulawy."
+        cites:
+          - source: iliad
+            passage: "18.391–397"
+            volume: iliad-2
+            pages: [327]
+            quotes:
+              - text: "and she called to Hephaestus, the famed craftsman"
+              - text: "I had fallen afar through the will of my shameless mother, that was fain to hide me away by reason of my lameness"
+          - source: iliad
+            passage: "1.571–572"
+            volume: iliad-1
+            pages: [73]
+            quotes:
+              - text: "Hephaestus, the famed craftsman, was first to speak, doing pleasure to his dear mother, -white-armed Hera"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:80b57948e0f20cc1
+      - id: anger-3
+        text:
+          en: "He adds that Thetis, a daughter of the old man of the sea, and Eurynome, a daughter of Oceanus, took him in."
+          pl: "Dodaje, że przygarnęły go Tetyda, córka morskiego starca, i Eurynome, córka Okeanosa."
+        cites:
+          - source: iliad
+            passage: "18.394–399"
+            volume: iliad-2
+            pages: [327]
+            quotes:
+              - text: "Then had I suffered woes in heart, had not Eurynome and Thetis received me into their bosom"
+              - text: "Eurynome, daughter of backward-flowing Oceanus"
+          - source: iliad
+            passage: "1.536–538"
+            volume: iliad-1
+            pages: [69]
+            quotes:
+              - text: "how that silver-footed Thetis, daughter of the old"
+              - text: "man of the sea, had taken counsel with him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:360555f88322fecf
+      - id: anger-4
+        text:
+          en: "In the *Homeric Hymns*, Hera complains to the gods that Zeus has given birth to [[athena|Athena]] apart from her."
+          pl: "W *Hymnach homeryckich* Hera skarży się bogom, że Zeus wydał na świat [[athena|Atenę]] bez niej."
+        cites:
+          - source: homeric-hymns
+            passage: "3.309–315"
+            volume: hesiod-hymns
+            pages: [403]
+            quotes:
+              - text: "Thereupon queenly Hera was angry and spoke thus among the assembled gods"
+              - text: "cloud- gathering Zeus begins to dishonour me wantonly, when he has made me his true-hearted wife. See now, apart from me he has given birth to bright-eyed Athena"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7931b043e2ee33bc
+      - id: anger-5
+        text:
+          en: "She strikes the ground and prays to Earth, Heaven and the [[glossary:titans|Titans]] for a child stronger than Zeus."
+          pl: "Uderza w ziemię i modli się do Ziemi, Nieba i [[glossary:titans|Tytanów]] o dziecko silniejsze od Zeusa."
+        cites:
+          - source: homeric-hymns
+            passage: "3.331–339"
+            volume: hesiod-hymns
+            pages: [403, 405]
+            quotes:
+              - text: "queenly Hera prayed, striking the ground flatwise with her hand"
+                page: 403
+              - text: "Hear now, I pray, Earth and wide Heaven above"
+                page: 405
+              - text: "and you Titan gods who dwell beneath the earth"
+                page: 405
+              - text: "grant that I may bear a child apart from Zeus, no wit lesser than him in strength—nay, let him be as much stronger than Zeus as all-seeing Zeus than Cronos"
+                page: 405
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7496b93fd22447af
+      - id: anger-6
+        text:
+          en: "For a full year she keeps away from the bed of Zeus, and then she bears Typhaon, a plague to men."
+          pl: "Przez cały rok nie zbliża się do łoża Zeusa, a potem rodzi Tyfaona, plagę dla ludzi."
+        cites:
+          - source: homeric-hymns
+            passage: "3.343–352"
+            volume: hesiod-hymns
+            pages: [405]
+            quotes:
+              - text: "she never came to the bed of wise Zeus for a full year"
+              - text: "large-eyed queenly Hera. But when the months and days were fulfilled"
+              - text: "she bare one neither like the gods nor mortal men, fell, cruel Typhaon, to be a plague to men"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a5a46db037a65b39
+      - id: anger-7
+        text:
+          en: "She gives him to a she-dragon, whom [[apollo|Apollo]] later kills with his bow."
+          pl: "Oddaje go smoczycy, którą [[apollo|Apollo]] później zabija z łuku."
+        cites:
+          - source: homeric-hymns
+            passage: "3.353–358"
+            volume: hesiod-hymns
+            pages: [405]
+            quotes:
+              - text: "queenly Hera took him and bringing one evil thing to another such, gave him to the dragoness"
+              - text: "until the lord Apollo, who deals death from afar, shot a strong arrow at her"
+          - source: homeric-hymns
+            passage: "3.300–306"
+            volume: hesiod-hymns
+            pages: [401]
+            quotes:
+              - text: "with his strong bow the lord, the son of Zeus, killed the bloated, great she-dragon"
+              - text: "She it was who once received from gold-throned Hera and brought up fell, cruel Typhaon"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f2c7f47f0a311c2f
+  - id: io
+    title:
+      en: Io and Argus
+      pl: Io i Argus
+    claims:
+      - id: io-1
+        text:
+          en: "In Apollodorus, Hera detects Zeus's union with Io, a woman who holds her priesthood."
+          pl: "U Apollodorosa Hera odkrywa, że Zeus połączył się z Io, kobietą, która jest jej kapłanką."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [199]
+            quotes:
+              - text: "Zeus seduced her while she held the priesthood of Hera, but being detected by Hera he by a touch turned Io into a white cow"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ca153fa2c27ce8bd
+        flags:
+          - note: "Sensitive content (guide, section 6). Frazer prints “Zeus seduced her”. The guide does not accept “seduces” where force may be meant, and this passage says nothing of force or of consent. Is “Zeus's union with Io” right? Recommended: yes, the neutral word."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "The neutral word “union” is used. (standing rule of the owner, 2026-12-24)"
+      - id: io-2
+        text:
+          en: With a touch Zeus turns Io into a white cow and swears that he has not known her.
+          pl: "Zeus dotknięciem zamienia Io w białą krowę i przysięga, że z nią nie obcował."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [199]
+            quotes:
+              - text: "Zeus seduced her while she held the priesthood of Hera, but being detected by Hera he by a touch turned Io into a white cow"
+              - text: "and swore that he had not known her"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4402697b15b94b20
+      - id: io-3
+        text:
+          en: Hera asks for the cow and sets [[glossary:argus|Argus]] the All-seeing to guard it.
+          pl: "Hera prosi o krowę i stawia przy niej na straży [[glossary:argus|Argusa]] Wszystkowidzącego."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [199]
+            quotes:
+              - text: "But Hera requested the cow from Zeus for herself and set Argus the All-seeing to guard it"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:655bfd027dedeae8
+      - id: io-4
+        text:
+          en: "Zeus orders [[hermes|Hermes]] to steal the cow, and Hermes kills Argus with a stone."
+          pl: "Zeus każe [[hermes|Hermesowi]] wykraść krowę, a Hermes zabija Argusa kamieniem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [199]
+            quotes:
+              - text: "But Zeus ordered Hermes to steal the cow, and as Hermes could not do it secretly because Hierax had blabbed, he killed Argus by the cast of a stone"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:53fe01e7ff70abef
+      - id: io-5
+        text:
+          en: "According to Smith's *Dictionary*, Hera moves the eyes of Argus to the tail of the peacock, her favourite bird."
+          pl: "Według *Słownika* Smitha Hera przenosi oczy Argusa na ogon pawia, swojego ulubionego ptaka."
+        cites:
+          - source: smith
+            passage: Argus
+            volume: smith-1
+            pages: [300]
+            quotes:
+              - text: "Hermes accomplished the task, according to some accounts, by stoning Argus to death"
+              - text: "Hera transplanted his eyes to the tail of the peacock, her favourite bird."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0ba05925b02fbe2b
+      - id: io-6
+        text:
+          en: "Hera sends a gadfly against the cow, which wanders through Europe and Asia and comes at last to Egypt."
+          pl: "Hera nasyła na krowę gza, a ta błąka się po Europie i Azji i w końcu dociera do Egiptu."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [199, 201]
+            quotes:
+              - text: "Hera next sent a gadfly to infest the cow"
+                page: 199
+              - text: "she wandered over great tracts of land and swam wide stretches of sea both in Europe and Asia until at last"
+                page: 199
+              - text: "she came to Egypt, where she recovered her original form"
+                page: 201
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:939a37af379f8665
+      - id: io-7
+        text:
+          en: "There Io regains her own form and bears a son, Epaphus, beside the Nile."
+          pl: "Tam Io odzyskuje własną postać i nad Nilem rodzi syna, Epafosa."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [199, 201]
+            quotes:
+              - text: "turned Io into a white cow"
+                page: 199
+              - text: "she came to Egypt, where she recovered her original form and gave birth to a son Epaphus beside the river Nile"
+                page: 201
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ecb415e804322d37
+      - id: io-8
+        text:
+          en: "Hera has the child taken away, but Io goes in search of him and finds him."
+          pl: "Hera każe zabrać dziecko, ale Io wyrusza na poszukiwanie syna i odnajduje go."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [201]
+            quotes:
+              - text: "gave birth to a son Epaphus"
+              - text: "Him Hera besought the Curetes to make away with, and make away with him they did"
+              - text: "set out in search of the child"
+              - text: "having found Epaphus she came to Egypt"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8c0f134f491ae1e7
+  - id: heracles
+    title:
+      en: Hera and Heracles
+      pl: Hera i Herakles
+    claims:
+      - id: heracles-1
+        text:
+          en: "In the *Iliad*, king Agamemnon tells how Hera beguiled Zeus on the day when Alcmene was to bear Heracles."
+          pl: "W *Iliadzie* król Agamemnon opowiada, jak Hera zwiodła Zeusa w dniu, w którym Alkmena miała urodzić Heraklesa."
+        cites:
+          - source: iliad
+            passage: "19.76–99"
+            volume: iliad-2
+            pages: [353, 355]
+            quotes:
+              - text: "king of men, Agamemnon, even from the place where he sat"
+                page: 353
+              - text: "yet even him Hera"
+                page: 353
+              - text: "that was but a woman, beguiled in her craftiness on the day when Alemene in fair-crowned Thebe was to bring forth the mighty Heracles"
+                page: 355
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ec546d454492ad80
+      - id: heracles-2
+        text:
+          en: "She has Zeus swear that a man of his blood, born on that day, will be lord of all who live round about."
+          pl: "Nakłania Zeusa do przysięgi, że człowiek z jego krwi, który urodzi się tego dnia, będzie panem wszystkich mieszkających dokoła."
+        cites:
+          - source: iliad
+            passage: "19.106–113"
+            volume: iliad-2
+            pages: [355]
+            quotes:
+              - text: "But with crafty mind the queenly Hera spake unto him"
+              - text: "swear me now a mighty oath that in very truth that man shall be lord of all them that dwell round about, whoso this day shall fall between a woman’s feet, even one of those men who are of the blood of thy stock"
+              - text: "Zeus in no wise marked her craftiness, but sware a great oath"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4a317085a13ae597
+      - id: heracles-3
+        text:
+          en: "Then she holds back the birth of Heracles and brings Eurystheus into the world before his time, to rule the Argives."
+          pl: "Potem wstrzymuje narodziny Heraklesa, a Eurysteusza sprowadza na świat przed czasem, by panował nad Argiwami."
+        cites:
+          - source: iliad
+            passage: "19.114–124"
+            volume: iliad-2
+            pages: [355]
+            quotes:
+              - text: "This child Hera brought forth to the light even before the full tale of the months, but stayed Alcmene’s bearing, and held back the Eileithyiae"
+              - text: "even now is born a valiant man that shall be lord over the Argives, even Eurystheus, son of Sthenelus"
+          - source: iliad
+            passage: "19.97–99"
+            volume: iliad-2
+            pages: [355]
+            quotes:
+              - text: "was to bring forth the mighty Heracles"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f4666986305106d4
+      - id: heracles-4
+        text:
+          en: "In Apollodorus, she sends two huge serpents against Heracles when he is eight months old, and he strangles them."
+          pl: "U Apollodorosa nasyła na ośmiomiesięcznego Heraklesa dwa ogromne węże, a on je dusi."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.8"
+            volume: apollodorus-1
+            pages: [241]
+            quotes:
+              - text: "When the child was eight months old, Hera desired the destruction of the babe and sent two huge serpents to the bed"
+              - text: "Hercules arose and killed the serpents by strangling them with both his hands"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3281b59bccb6000d
+      - id: heracles-5
+        text:
+          en: "Later her jealousy drives him mad, and he throws his own children into the fire."
+          pl: "Później jej zazdrość wpędza go w obłęd i Herakles wrzuca własne dzieci do ognia."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.12"
+            volume: apollodorus-1
+            pages: [249]
+            quotes:
+              - text: "Hercules was driven mad through the jealousy of Hera and flung his own children, whom he had by Megara, and two children of Iphicles into the fire"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9f3913e7016292e9
+        flags:
+          - note: "Sensitive content (guide, section 6): the killing of the children. Keep the sentence as it stands? Recommended: yes; it names the act once, in the words of the passage, without detail."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "Kept as it stands. (standing rule of the owner, 2026-12-24)"
+      - id: heracles-6
+        text:
+          en: "In the *Theogony*, Hera also brings up the Nemean lion, a plague to men, which Heracles overcomes."
+          pl: "W *Teogonii* Hera wychowuje także lwa nemejskiego, plagę dla ludzi, a Herakles go pokonuje."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "326–332"
+            volume: hesiod-hymns
+            pages: [159]
+            quotes:
+              - text: "and the Nemean lion, which Hera, the good wife of Zeus, brought up and made to haunt the hills of"
+              - text: "a plague to men"
+              - text: "yet the strength of stout Heracles overcame him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c82c7f0636a7cfc4
+      - id: heracles-7
+        text:
+          en: "In the *Iliad*, Zeus reminds Hera that he hung her up amid the clouds when she drove Heracles over the sea with the North Wind."
+          pl: "W *Iliadzie* Zeus przypomina Herze, że zawiesił ją wśród chmur, gdy z pomocą Wiatru Północnego pognała Heraklesa przez morze."
+        cites:
+          - source: iliad
+            passage: "15.4–28"
+            volume: iliad-2
+            pages: [117, 119]
+            quotes:
+              - text: "Zeus awoke on the peaks of Ida beside Hera of the golden throne"
+                page: 117
+              - text: "of men and gods had pity, and with a dread glance from beneath his brows he spake to Hera"
+                page: 117
+              - text: "Dost thou not remember when thou wast hung from on high"
+                page: 117
+              - text: "in the air amid the clouds thou didst hang"
+                page: 117
+              - text: "godlike Heraeles, whom thou when thou hadst leagued thee with the North Wind and suborned his blasts, didst send over the unresting sea"
+                page: 119
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0e736d52b4479a66
+      - id: heracles-8
+        text:
+          en: "In the end Heracles becomes immortal, is reconciled to Hera and marries her daughter Hebe."
+          pl: "W końcu Herakles staje się nieśmiertelny, godzi się z Herą i żeni się z jej córką Hebe."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.7.7"
+            volume: apollodorus-1
+            pages: [337, 339]
+            quotes:
+              - text: "Thereafter he obtained immortality, and being reconciled to Hera he married her daughter"
+                page: 337
+              - text: "Hebe,1 by whom he had sons"
+                page: 339
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:54002e1e2ee30555
+  - id: troy
+    title:
+      en: The enemy of Troy
+      pl: Nieprzyjaciółka Troi
+    claims:
+      - id: troy-1
+        text:
+          en: "Strife throws an apple as a prize of beauty, for which Hera, Athena and [[aphrodite|Aphrodite]] contend."
+          pl: "Niezgoda rzuca jabłko, które ma być nagrodą za piękność, a ubiegają się o nie Hera, Atena i [[aphrodite|Afrodyta]]."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.2"
+            volume: apollodorus-2
+            pages: [185]
+            quotes:
+              - text: "Strife threw an apple as a prize of beauty to be contended for by Hera, Athena, and Aphrodite"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:25f04bdcf23510c1
+      - id: troy-2
+        text:
+          en: "Hera promises the judge, Alexander or Paris, the kingdom over all men, but he decides in favour of Aphrodite."
+          pl: "Sędziemu, Aleksandrowi, czyli Parysowi, Hera obiecuje władzę królewską nad wszystkimi ludźmi, on jednak rozstrzyga na korzyść Afrodyty."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.2"
+            volume: apollodorus-2
+            pages: [185]
+            quotes:
+              - text: "Zeus commanded Hermes to lead them to Alexander on Ida in order to be judged by him"
+              - text: "Hera said that if she were preferred to all women, she would give him the kingdom over all men"
+              - text: "he decided in favour of Aphrodite"
+          - source: apollodorus
+            work: library
+            passage: "3.12.5"
+            volume: apollodorus-2
+            pages: [59]
+            quotes:
+              - text: "brought it up as his own son on his farm, and named him Paris"
+              - text: "was afterwards surnamed Alexander"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:52576d70d29a6fdd
+      - id: troy-3
+        text:
+          en: "In the *Iliad*, this insult by Alexander makes her hate Troy, its king Priam and his people."
+          pl: "W *Iliadzie* ta zniewaga ze strony Aleksandra sprawia, że Hera nienawidzi Troi, jej króla Priama i jego ludu."
+        cites:
+          - source: iliad
+            passage: "24.25–30"
+            volume: iliad-2
+            pages: [575]
+            quotes:
+              - text: "unto Hera or Poseidon or the flashing-eyed maiden, but they continued even as when at the first sacred Ilios became hateful in their eyes and Priam and his folk, by reason of the sin of Alexander, for that he put reproach upon those goddesses when they came to his steading"
+          - source: iliad
+            passage: "4.18–19"
+            volume: iliad-1
+            pages: [179]
+            quotes:
+              - text: "then might the city of king Priam still be an habitation"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8b6e6459cafe7659
+      - id: troy-4
+        text:
+          en: "When Zeus speaks of peace, she grants him in return for Troy her three dearest cities, to lay waste if he comes to hate them."
+          pl: "Gdy Zeus mówi o pokoju, Hera w zamian za Troję oddaje mu trzy najdroższe sobie miasta, by je spustoszył, jeśli je znienawidzi."
+        cites:
+          - source: iliad
+            passage: "4.14–19"
+            volume: iliad-1
+            pages: [179]
+            quotes:
+              - text: "whether we shall again rouse evil war and the dread din of battle, or put friendship between the hosts"
+          - source: iliad
+            passage: "4.40–63"
+            volume: iliad-1
+            pages: [181, 183]
+            quotes:
+              - text: "I too have yielded to thee"
+                page: 181
+              - text: "of these sacred Ilios was most honoured of my heart, and Priam and the people of Priam"
+                page: 181
+              - text: "Verily have I three cities that are far dearest in my sight, Argos and Sparta and broad- wayed Mycenae; these do thou lay waste when- soe’er they shall be hateful to thy heart."
+                page: 183
+                shown:
+                  en:
+                    text: "Verily have I three cities that are far dearest in my sight, Argos and Sparta and broad-wayed Mycenae; these do thou lay waste whensoe’er they shall be hateful to thy heart."
+              - text: "Nay then, let us yield one to the other herein, I to thee and thou to me"
+                page: 183
+          - source: iliada
+            passage: "4.50–52"
+            volume: iliada-1
+            pages: [110]
+            quotes:
+              - text: "We trzech sob! cm nay więcey miastach podobała, W Argach, w Spareie. w Mic«nach, co wielkością' słyną; Ale gdy gniew twóy ściągną, niechay marnie zginą."
+                shown:
+                  pl:
+                    text: |-
+                      We trzech sobiem najwięcej miastach podobała,
+                      W Argach, w Sparcie, w Micenach, co wielkością słyną;
+                      Ale gdy gniew twój ściągną, niechaj marnie zginą.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7396b3e2b9753025
+      - id: troy-5
+        text:
+          en: "Zeus agrees, and at her word he sends Athena to make the Trojans break their oaths."
+          pl: "Zeus się zgadza i na jej słowo posyła Atenę, by skłoniła Trojan do złamania przysiąg."
+        cites:
+          - source: iliad
+            passage: "4.62–72"
+            volume: iliad-1
+            pages: [183]
+            quotes:
+              - text: "bid Athene go her way into the dread din of battle of Trojans and Achaeans"
+              - text: "failed not to hearken"
+              - text: "contrive how that the Trojans may be first in defiance of their oaths to work evil upon the Achaeans"
+          - source: iliad
+            passage: "4.30–31"
+            volume: iliad-1
+            pages: [181]
+            quotes:
+              - text: "spake to her Zeus, the cloud-gatherer"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c6be69499bbee618
+  - id: deception
+    title:
+      en: The deception of Zeus
+      pl: Podstęp wobec Zeusa
+    claims:
+      - id: deception-1
+        text:
+          en: "From [[glossary:olympus|Olympus]], Hera is glad to see [[poseidon|Poseidon]] help the Achaeans, and she plans to put Zeus to sleep."
+          pl: "Hera z radością patrzy z [[glossary:olympus|Olimpu]], jak [[poseidon|Posejdon]] pomaga Achajom, i zamierza uśpić Zeusa."
+        cites:
+          - source: iliad
+            passage: "14.150–165"
+            volume: iliad-2
+            pages: [89]
+            quotes:
+              - text: "the Shaker of Earth, send forth from his breasts and in the heart of each man of the Achaeans he put great strength"
+              - text: "Now Hera of the golden throne, standing on a peak of Olympus, therefrom had sight of him"
+              - text: "and she was glad at heart. And Zeus she marked"
+              - text: "she might shed a warm and gentle sleep upon his eye- lids and his cunning mind"
+          - source: iliad
+            passage: "14.357–360"
+            volume: iliad-2
+            pages: [103]
+            quotes:
+              - text: "Poseidon, do thou bear aid to the Danaans"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9d187d280b86cd4d
+      - id: deception-2
+        text:
+          en: "She plaits her hair and puts on a robe that Athena made, golden brooches and a veil as white as the sun."
+          pl: "Splata włosy i stroi się w szatę wykonaną przez Atenę, złote zapinki i welon biały jak słońce."
+        cites:
+          - source: iliad
+            passage: "14.175–185"
+            volume: iliad-2
+            pages: [89, 91]
+            quotes:
+              - text: "with her hands plaited the bright tresses"
+                page: 89
+              - text: "which Athene had wrought for her with cunning skill"
+                page: 91
+              - text: "she pinned it upon her breast with brooches of gold"
+                page: 91
+              - text: "a fair veil, all glistering, and white was it as the sun"
+                page: 91
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bb8002d134b5c408
+        flags:
+          - note: "Wrong address of one quote. “Now Hera of the golden throne” is line 14.153, outside the cited 14.175–185; the other quotes are inside. The sentence is supported without it, since deception-1 names Hera in the same scene. Recommended: take this quote out."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The quote is taken out. (standing rule of the owner, 2026-12-24)"
+      - id: deception-3
+        text:
+          en: "With a false story she obtains from Aphrodite an embroidered band that holds love and desire."
+          pl: "Dzięki zmyślonej opowieści dostaje od Afrodyty haftowaną przepaskę, w której kryją się miłość i pożądanie."
+        cites:
+          - source: iliad
+            passage: "14.197–221"
+            volume: iliad-2
+            pages: [91, 93]
+            quotes:
+              - text: "Then with crafty thought spake to her queenly Hera: “ Give me now love and desire"
+                page: 91
+              - text: "laughter-loving Aphrodite"
+                page: 93
+              - text: "loosed from her bosom the broidered zone, curiously-wrought, wherein are fashioned all manner of allurements; therein is love, therein desire"
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cd939462a9ef26f8
+      - id: deception-4
+        text:
+          en: "She wins over Sleep, the brother of Death, by promising him one of the Graces as his wife."
+          pl: "Zjednuje sobie Sen, brata Śmierci, obiecując mu za żonę jedną z Charyt."
+        cites:
+          - source: iliad
+            passage: "14.231–276"
+            volume: iliad-2
+            pages: [93, 95, 97]
+            quotes:
+              - text: "There she met Sleep, the brother of Death"
+                page: 93
+              - text: "To him then spake again ox-eyed, queenly Hera"
+                page: 97
+              - text: "I will give thee one of the youthful Graces to wed, to be called thy wife"
+                page: 97
+              - text: "So spake she, and Sleep waxed glad"
+                page: 97
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1fb20c074e05f9df
+      - id: deception-5
+        text:
+          en: "On Mount Ida, Zeus takes her in his arms within a golden cloud and falls asleep."
+          pl: "Na górze Ida, w złotym obłoku, Zeus bierze ją w ramiona i zasypia."
+        cites:
+          - source: iliad
+            passage: "14.342–353"
+            volume: iliad-2
+            pages: [103]
+            quotes:
+              - text: "Therewith the son of Cronos clasped his wife in his arms"
+              - text: "were clothed about with a cloud, fair and golden"
+              - text: "Thus in quiet slept the Father on topmost Gargarus, by sleep and love overmastered"
+          - source: iliad
+            passage: "14.292–293"
+            volume: iliad-2
+            pages: [99]
+            quotes:
+              - text: "But Hera swiftly drew nigh to topmost Gargarus, the peak of lofty Ida, and Zeus, the cloud-gatherer, beheld her"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b324908876e07574
+      - id: deception-6
+        text:
+          en: "He wakes to see the Trojans in flight with Poseidon among their pursuers, and he threatens Hera with a whipping."
+          pl: "Po przebudzeniu widzi Trojan w ucieczce, a wśród ścigających Posejdona, i grozi Herze chłostą."
+        cites:
+          - source: iliad
+            passage: "15.4–17"
+            volume: iliad-2
+            pages: [117]
+            quotes:
+              - text: "and Zeus awoke on the peaks of Ida beside Hera of the golden throne. Then he sprang up, and stood, and saw Trojans alike and Achaeans, these in rout, and the Argives driving them on from the rear, and amid them the lord Poseidon"
+              - text: "I shall scourge thee with stripes"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d5a5e1fe63f85a08
+      - id: deception-7
+        text:
+          en: "She swears that Poseidon does not act by her will, and Zeus has word sent to Poseidon to leave the war."
+          pl: "Hera przysięga, że Posejdon nie działa z jej woli, a Zeus każe przekazać Posejdonowi, by wycofał się z wojny."
+        cites:
+          - source: iliad
+            passage: "15.34–42"
+            volume: iliad-2
+            pages: [119]
+            quotes:
+              - text: "the ox-eyed, queenly Hera shuddered"
+              - text: "not by my will doth Poseidon, the Shaker of Earth, work harm to the Trojans and Hector"
+          - source: iliad
+            passage: "15.47–58"
+            volume: iliad-2
+            pages: [121]
+            quotes:
+              - text: "go thou now among the tribes of gods and call Iris to come hither"
+              - text: "Poseidon that he cease from war, and get him to his own house"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1ef7b3842d291aee
+
+variants:
+  - id: v-eldest
+    of: marriage-3
+    title:
+      en: The eldest daughter
+      pl: Najstarsza córka
+    claims:
+      - id: v-eldest-1
+        text:
+          en: "In the *Homeric Hymns* and in Apollodorus, the first-born child of Cronos is [[hestia|Hestia]]."
+          pl: "W *Hymnach homeryckich* i u Apollodorosa pierworodnym dzieckiem Kronosa jest [[hestia|Hestia]]."
+        cites:
+          - source: homeric-hymns
+            passage: "5.21–23"
+            volume: hesiod-hymns
+            pages: [463]
+            quotes:
+              - text: "Nor yet does the pure maiden Hestia love Aphrodite’s works. She was the first-born child of wily Cronos"
+          - source: apollodorus
+            work: library
+            passage: "1.1.5"
+            volume: apollodorus-1
+            pages: [71]
+            quotes:
+              - text: "committed the sovereignty to Cronus"
+              - text: "His first-born Hestia he swallowed, then Demeter and Hera"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:78639c300a27be81
+  - id: v-hephaestus
+    of: anger-1
+    title:
+      en: The father of Hephaestus
+      pl: Ojciec Hefajstosa
+    claims:
+      - id: v-hephaestus-1
+        text:
+          en: "Elsewhere the *Theogony* calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One."
+          pl: "Gdzie indziej *Teogonia* nazywa Zeusa ojcem Utykającego Boga, a Hefajstosa Kulawym."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "578–580"
+            volume: hesiod-hymns
+            pages: [177]
+            quotes:
+              - text: "which the very famous Limping God made himself and worked with his own hands as a favour to Zeus his father"
+          - source: hesiod
+            work: theogony
+            passage: "945–946"
+            volume: hesiod-hymns
+            pages: [205]
+            quotes:
+              - text: "And Hephaestus, the famous Lame One, made Aglaea, youngest of the Graces, his buxom wife"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:35c84a8dea550fbf
+      - id: v-hephaestus-2
+        text:
+          en: "In the *Iliad*, Hephaestus too calls Zeus his father."
+          pl: "W *Iliadzie* także Hefajstos nazywa Zeusa swoim ojcem."
+        cites:
+          - source: iliad
+            passage: "1.571–578"
+            volume: iliad-1
+            pages: [73]
+            quotes:
+              - text: "Hephaestus, the famed craftsman, was first to speak"
+              - text: "to do pleasure to our dear father Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ca817e234f6250c5
+  - id: v-fall
+    of: anger-2
+    title:
+      en: The fall of Hephaestus
+      pl: Upadek Hefajstosa
+    claims:
+      - id: v-fall-1
+        text:
+          en: "Elsewhere in the *Iliad*, Hephaestus says that Zeus threw him from heaven when he wished to save his mother."
+          pl: "W innym miejscu *Iliady* Hefajstos mówi, że gdy chciał ratować matkę, Zeus zrzucił go z nieba."
+        cites:
+          - source: iliad
+            passage: "1.571–593"
+            volume: iliad-1
+            pages: [73]
+            quotes:
+              - text: "Hephaestus, the famed craftsman, was first to speak, doing pleasure to his dear mother, -white-armed Hera"
+              - text: "Be of good cheer, my mother"
+              - text: "a hard"
+              - text: "is the Olympian to meet in strife"
+              - text: "when I was fain to save thee, he"
+              - text: "me by the foot and hurled me from the heavenly threshold"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d7a050ed6ebd19b8
+      - id: v-fall-2
+        text:
+          en: "In the *Homeric Hymns*, Hera says that she cast him out with her own hands and he fell into the sea."
+          pl: "W *Hymnach homeryckich* Hera mówi, że wyrzuciła go własnymi rękami, a on wpadł do morza."
+        cites:
+          - source: homeric-hymns
+            passage: "3.309–318"
+            volume: hesiod-hymns
+            pages: [403]
+            quotes:
+              - text: "Thereupon queenly Hera was angry and spoke thus among the assembled gods"
+              - text: "But my son Hephaestus whom I bare was weakly"
+              - text: "whom I my- self took in my hands and cast out so that he fell in the great sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:68c0d2516de5a4dc
+  - id: v-serpents
+    of: heracles-4
+    title:
+      en: The serpents
+      pl: Węże
+    claims:
+      - id: v-serpents-1
+        text:
+          en: "Apollodorus adds that another writer, Pherecydes, says that Alcmene's husband Amphitryon put the serpents in the bed."
+          pl: "Apollodoros dodaje, że według innego pisarza, Ferekydesa, węże włożył do łóżka mąż Alkmeny, Amfitrion."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.4.8"
+            volume: apollodorus-1
+            pages: [241]
+            quotes:
+              - text: "But when Amphitryon arrived and saw that he was not welcomed by his wife"
+              - text: "Alcmena called Amphitryon to her help"
+              - text: "Pherecydes says that it was Amphitryon who put the serpents in the bed"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5e572a25cbad2077
+        flags:
+          - note: "First mention not explained: the reader is not told who Pherecydes is. Recommended: “Apollodorus adds that another writer, Pherecydes, says that Alcmene's husband Amphitryon put the serpents in the bed.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The sentence is written as recommended. (standing rule of the owner, 2026-12-24)"
+
+flags:
+  - note: "The domains rest on Smith's Dictionary alone. Hesiod, Homer, the Homeric Hymns and Apollodorus do not say what Hera is goddess of. Are “marriage” and “childbirth” right on this footing? Recommended: yes; the summary names Smith as the source."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Both domains stand, cited to Smith. (standing rule of the owner, 2026-12-24)"
+  - note: "The two falls of Hephaestus stand in the same work, the Iliad (1.590–594 and 18.394–397), so rank does not choose between them. Which is the main version on this page? Recommended: 18.394–397, where Hera is the one who acts; the other is the variant, and the sentence says that it stands in the same work."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "18.394–397 is the main version here, 1.590–594 the variant. (standing rule of the owner, 2026-12-24)"
+  - note: "Typhaon in the Homeric Hymn to Apollo and Typhoeus in the Theogony, whom Earth bears (820–822): one figure or two? The index of the edition lists them as two. Recommended: keep the name Typhaon, attribute the story to the Hymns, and do not equate him with the Typhoeus of the page of Zeus."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Typhaon is kept apart from Typhoeus, and the story is attributed to the Hymns. (standing rule of the owner, 2026-12-24)"
+  - note: "Polish names that the guide does not list: Tetys (Tethys) beside Tetyda (Thetis), Argus or Argos, Charyty or Gracje (the Graces), Niezgoda or Eris (Strife), Sen or Hypnos (Sleep), Wiatr Północny or Boreasz (the North Wind), Tyfaon (Typhaon). Which forms? Recommended: the first of each pair. Argus, Charyty and Niezgoda also stand in the listed Polish printings; Niezgoda, Sen and Wiatr Północny say what the English says; Tyfaon stays apart from Tyfon."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Tetys, Argus, Charyty, Niezgoda, Sen, Wiatr Północny and Tyfaon; Thetis is always Tetyda. Later Greek pages follow this (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:d7dae10786ca3a42be08c26318f3b3628dc675a581283ece541dd6db32371e4f
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:ccc782baf6af6f49250ccc46aa46059a9c50995731b7812a1af14176a26e2e98
+    of: sha256:22be328bfd632ed99fb143f6e56625075a651a0a9c3c04ccfc3c21c0918c6b58
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:d7dae10786ca3a42be08c26318f3b3628dc675a581283ece541dd6db32371e4f
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:ccc782baf6af6f49250ccc46aa46059a9c50995731b7812a1af14176a26e2e98

@@ -1,0 +1,84 @@
+id: trident
+kind: object
+term:
+  en: trident
+  pl: trójząb
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en:
+        Smith's *Dictionary* explains the trident as a spear with three points and the symbol
+        of the power of [[greek/poseidon|Poseidon]].
+      pl: "*Słownik* Smitha wyjaśnia, że trójząb to włócznia o trzech ostrzach i symbol potęgi [[greek/poseidon|Posejdona]]."
+    cites:
+      - source: smith
+        passage: "Poseidon"
+        volume: smith-3
+        pages: [518]
+        quotes:
+          - text: "The symbol of Poseidon's power was the trident"
+          - text: "a spear with three points"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:76a62622fce8dc86
+  - id: g2
+    text:
+      en: In Apollodorus, the [[glossary:cyclopes|Cyclopes]] give it to him.
+      pl: "U Apollodorosa dają mu go [[glossary:cyclopes|Cyklopi]]."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.2.1"
+        volume: apollodorus-1
+        pages: [75]
+        quotes:
+          - text: "And the Cyclopes then gave Zeus thunder and lightning and a thunderbolt"
+          - text: "on Pluto they bestowed a helmet and on Poseidon a trident"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6542b9099c5ce507
+  - id: g3
+    text:
+      en: In the *Odyssey*, he splits a rock with it.
+      pl: "W *Odysei* bóg rozłupuje nim skałę."
+    cites:
+      - source: odyssey
+        passage: "4.505–507"
+        volume: odyssey-1
+        pages: [167]
+        quotes:
+          - text: "and Poseidon heard his boastful speech"
+          - text: "straightway took his trident in his mighty hands, and smote the rock of Gyrae and clove it in sunder"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:904a5ba8ccf0fe1b
+    flags:
+      - note: "The second quote (“Upon the great rocks of Gyrae Poseidon at first drove him”) is Odyssey 4.500–501, outside the address 4.505–507. The cited lines name Poseidon themselves. Recommended: keep 4.505–507 and replace that quote by “and Poseidon heard his boastful speech”."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "The quote is replaced as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:36eb977df51e3335dd78ec39367148782f8cfacc7d99e6a3b4efd674a34fa1b9
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:479567e8e87706dee3a4a40d760b6b1dffe7ee513a19efd585d37628c7700c15
+    of: sha256:a538e164ce2f90af1d59d1c18dae08526f0765b587d57ef7296996621fa430b5
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:36eb977df51e3335dd78ec39367148782f8cfacc7d99e6a3b4efd674a34fa1b9
+    with: greek/poseidon
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:479567e8e87706dee3a4a40d760b6b1dffe7ee513a19efd585d37628c7700c15
+    with: greek/poseidon

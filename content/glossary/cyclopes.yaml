@@ -1,0 +1,91 @@
+id: cyclopes
+kind: being
+term:
+  en: Cyclopes
+  pl: Cyklopi
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "In the *Theogony*, the Cyclopes are three children of Earth and Heaven, with a single eye in the middle of the forehead."
+      pl: "W *Teogonii* Cyklopi to troje dzieci Ziemi i Nieba, z jednym okiem pośrodku czoła."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "132–149"
+        volume: hesiod-hymns
+        pages: [145]
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: And again, she bare the Cyclopes, overbearing in spirit, Brontes, and Steropes and stubborn-hearted
+          - text: but one eye only was set in the midst of their foreheads
+          - text: And again, three other sons were born of Earth and Heaven
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c0d7bf84a93725e6
+    flags:
+      - note: "The citation is too narrow for its last quote. Recommended: cite Theogony 132–149."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Theogony is cited as 132–149 (standing rule of the owner, 2026-12-24)."
+  - id: g2
+    text:
+      en: "They give [[greek/zeus|Zeus]] the thunder and make the thunderbolt."
+      pl: "Dają [[greek/zeus|Zeusowi]] grom i sporządzają piorun."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "139–141"
+        volume: hesiod-hymns
+        pages: [145]
+        quotes:
+          - text: And again, she bare the Cyclopes
+          - text: who gave Zeus the thunder and made the thunderbolt
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6b4c2d93c3386760
+  - id: g4
+    text:
+      en: "In the *Odyssey*, the Cyclopes are an overweening and lawless folk who live in caves on the mountains."
+      pl: "W *Odysei* Cyklopi to butny i nieznający praw lud, który mieszka w jaskiniach w górach."
+    cites:
+      - source: odyssey
+        passage: "9.105–115"
+        volume: odyssey-1
+        pages: [333]
+        quotes:
+          - text: came to the land of the Cyclopes, an overweening and lawless folk
+          - text: "they dwell on the peaks of lofty: mountains in hollow caves"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f1d585f2e8310d50
+flags:
+  - note: "The entry knows only the three sons of Earth and Heaven, but the entry on Polyphemus links here and calls him the mightiest of the Cyclopes and a son of Poseidon. A reader who follows the link finds a Cyclops who does not fit. Recommended: add a sentence on the Cyclopes of the Odyssey, for example “In the *Odyssey*, the Cyclopes are an overweening and lawless folk who live in caves on the mountains.” (Odyssey 9.105–115, scan page 333), and take out g3, which the entry on the trident and the pages of Hades and Poseidon already tell, so that the entry keeps three sentences."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "The sentence on the Cyclopes of the Odyssey is added as g4, and g3 is taken out (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:b690e0119a9c16f3e60b54f4ad8a31a3fdef46e37101587acc269fdcf9c3ed70
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:de027ae17d036a250d8be2f78ffa464eaae967f3dd15fc94c9a41d36ce93dc2e
+    of: sha256:87dad61e7bfcd24a7836b1bb74c3e5b7fb153bb5fd1c6985069e73d8fc4dea01
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:b690e0119a9c16f3e60b54f4ad8a31a3fdef46e37101587acc269fdcf9c3ed70
+    with: greek/hades
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:de027ae17d036a250d8be2f78ffa464eaae967f3dd15fc94c9a41d36ce93dc2e
+    with: greek/hades

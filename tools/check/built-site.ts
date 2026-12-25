@@ -495,6 +495,17 @@ export function searchableTexts(
   return texts;
 }
 
+/**
+ * The name under which browsers ask for the picture of a saved page: of the
+ * link in every head, and of the file. It is no text of the site, but it holds
+ * the word "apple", which a god may have for a symbol.
+ */
+const TOUCH_ICON = "apple-touch-icon";
+
+/** Without that name, and with every other word as it stands. */
+const withoutTouchIcon = (text: string): string =>
+  text.replaceAll(TOUCH_ICON, "touch-icon");
+
 const holdsHiddenText = (needle: Needle): string =>
   `holds a text of ${needle.key} that must not be public (${needle.kind}): ${JSON.stringify(needle.text)}`;
 
@@ -519,10 +530,13 @@ export function findTexts(
   for (const file of listFiles(directory)) {
     // The name of a file can give a text away as well as its content.
     const texts = [
-      normaliseForSearch(file),
+      normaliseForSearch(withoutTouchIcon(file)),
       ...(BUILT_FONT.test(file)
         ? []
-        : searchableTexts(file, readFileSync(join(directory, file), "utf8"))),
+        : searchableTexts(
+            file,
+            withoutTouchIcon(readFileSync(join(directory, file), "utf8")),
+          )),
     ];
     for (const needle of unique.values()) {
       if (texts.some((text) => holdsText(text, needle.text))) {
@@ -556,7 +570,8 @@ export function withoutAllowed(
 
 /**
  * The texts of a public file that the search must find in a language: what
- * its page prints, but for the source notes and the image. That is every
+ * its page prints, but for the source notes and the image, and the other
+ * words for its mythology, which no page need print. That is every
  * name, title, sentence and shown quote of the file, and the labels of the
  * data files it names by their ids.
  */
@@ -570,8 +585,14 @@ function searchedTexts(
     list: readonly { id: string; label: Readonly<Record<string, string>> }[],
     id: string,
   ): string | undefined => list.find((item) => item.id === id)?.label[lang];
+  const pantheon = (id: string | undefined) =>
+    model.pantheons.find((item) => item.id === id);
   const mythology = (id: string | undefined): string | undefined =>
-    model.pantheons.find((item) => item.id === id)?.mythology[lang];
+    pantheon(id)?.mythology[lang];
+  const adjective = (id: string | undefined): string | undefined =>
+    pantheon(id)?.name[lang];
+  const gods = (id: string | undefined): string | undefined =>
+    pantheon(id)?.gods[lang];
 
   for (const site of textSites(doc)) {
     if (site.path[site.path.length - 1] === "passage") continue;
@@ -600,6 +621,7 @@ function searchedTexts(
   }
   if (doc.fileType === "god-page") {
     texts.push(mythology(doc.pantheon));
+    texts.push(adjective(doc.pantheon), gods(doc.pantheon));
     for (const { domain } of doc.domains ?? []) {
       texts.push(labelOf(model.domains, domain));
     }
@@ -611,8 +633,18 @@ function searchedTexts(
     }
   } else if (doc.fileType === "glossary") {
     texts.push(...(doc.pantheons ?? []).map(mythology));
+    texts.push(...(doc.pantheons ?? []).map(adjective));
   } else if (doc.fileType === "plain-page") {
-    texts.push(mythology(doc.pantheon));
+    texts.push(mythology(doc.pantheon), adjective(doc.pantheon));
+    // The page of a mythology speaks of its gods when one has a page.
+    const hasGods = allDocs(model).some(
+      (other) =>
+        other.fileType === "god-page" &&
+        other.pantheon === doc.pantheon &&
+        pathOf(other, lang) !== null &&
+        isPublic(model, other),
+    );
+    if (hasGods) texts.push(gods(doc.pantheon));
   }
   return new Set(
     texts
@@ -634,8 +666,8 @@ export interface EntryTexts {
  * What the index of a language holds on the public site: the address of
  * every public page the search finds, and the texts of its entry. It may hold
  * the texts of the public file behind that address, whatever a page shows of
- * them, and `words`, which the site prints anyway; it must hold those that
- * the page prints (`searchedTexts`).
+ * them, and `words`, which the site prints anyway; what it must hold is
+ * worked out in `searchedTexts`.
  */
 export function publicSearchTexts(
   model: ContentModel,
@@ -661,13 +693,13 @@ export function publicSearchTexts(
     // The page of its pantheon is there too, with or without a text.
     if (doc.fileType === "god-page") {
       const list = `/${lang}/${doc.pantheon}/`;
-      const name = model.pantheons.find((item) => item.id === doc.pantheon)
-        ?.mythology[lang];
+      const pantheon = model.pantheons.find(({ id }) => id === doc.pantheon);
+      const names = [pantheon?.mythology, pantheon?.name, pantheon?.gods];
       if (!found.has(list)) {
         found.set(list, {
           allowed: new Set(fixed),
           required: new Set(
-            name === undefined ? [] : [normaliseForSearch(name)],
+            names.flatMap((name) => name?.[lang] ?? []).map(normaliseForSearch),
           ),
         });
       }
@@ -676,11 +708,12 @@ export function publicSearchTexts(
   return found;
 }
 
-/** The texts of an entry that a reader can see. */
+/** The texts of an entry, all that a reader can see or find. */
 function textsOfEntry(entry: SearchEntry): string[] {
   return [
     entry.name,
     ...entry.about,
+    ...entry.kin,
     ...entry.names.flatMap(([label, form]) => [label, form]),
     ...entry.facts.flat(),
     ...entry.text.flat(),

@@ -17,6 +17,7 @@ const entry = (
   path: `/en/${fold(name).trim()}/`,
   name,
   about: [],
+  kin: [],
   names: [],
   facts: [],
   text: [],
@@ -105,14 +106,19 @@ test("names come before facts, facts before text, whole words before beginnings"
 });
 
 test("who names a mythology gets what belongs to it before a plain page", () => {
+  const kin = ["testyjski", "Bogowie testyjscy"];
   const site = prepare([
     entry("Testus", {
       about: ["Mitologia testyjska"],
-      text: [["", "Testus to testyjski bóg.", "Umbra to testyjska bogini."]],
+      kin,
+      text: [["", "Testus to testyjski bóg.", "Jego jest lampa."]],
     }),
-    entry("Mitologia testyjska", { text: [["", "Bóg testyjski to Testus."]] }),
+    entry("Mitologia testyjska", {
+      kin,
+      text: [["", "Bóg testyjski to Testus."]],
+    }),
     entry("O serwisie", {
-      text: [["Bóg testyjski", "Testyjska jest też mitologia."]],
+      text: [["Bóg testyjski i lampa", "Testyjska jest też mitologia."]],
     }),
   ]);
   const order = (query: string) =>
@@ -124,9 +130,63 @@ test("who names a mythology gets what belongs to it before a plain page", () => 
   ]);
   // In another ending than the name of the mythology has.
   assert.equal(order("testyjski bóg").at(-1), "O serwisie");
-  // Its own name, or no mythology in the query: as good as it is.
+  // Who looks for gods wants them, and first the page that lists them.
+  for (const query of ["bóg", "bogowie", "bogowie testyjscy", "testyjski"]) {
+    assert.deepEqual(
+      order(query).slice(0, 2),
+      ["Mitologia testyjska", "Testus"],
+      query,
+    );
+  }
+  assert.equal(order("bóg").at(-1), "O serwisie");
+  // Its own name, or neither in the query: as good as it is.
   assert.equal(order("serwis testyjski")[0], "O serwisie");
-  assert.equal(order("bóg")[0], "O serwisie");
+  assert.equal(order("lampa")[0], "O serwisie");
+});
+
+test("a mythology is found in every ending of its name", () => {
+  const kin = ["testyjski", "Bogowie testyjscy"];
+  const site = prepare([
+    entry("O serwisie", { text: [["", "Testyjski bóg i testyjscy bogowie."]] }),
+    entry("Lampa", {
+      about: ["Mitologia testyjska", "Słowniczek"],
+      kin: ["testyjski"],
+      text: [["", "Lampa prób."]],
+    }),
+    entry("Umbra", {
+      about: ["Mitologia testyjska"],
+      kin,
+      text: [["", "Umbra chodzi za lampą."]],
+    }),
+    // After the gods, as in the index of the site.
+    entry("Mitologia testyjska", { kin, text: [["", "Od początku."]] }),
+    entry("Probus", {
+      about: ["Mitologia atrapowa"],
+      kin: ["atrapowy", "Bogowie atrapowi"],
+      text: [["", "Probus odwiedza testyjskiego gościa."]],
+    }),
+  ]);
+  const order = (query: string) =>
+    find(site, query).map((result) => result.entry.name);
+  const gods = ["Mitologia testyjska", "Umbra"];
+  assert.deepEqual(order("testyjscy bogowie"), [...gods, "O serwisie"]);
+  // Whose text only names the mythology comes after what belongs to it.
+  assert.deepEqual(order("testyjski bóg"), [...gods, "Probus", "O serwisie"]);
+  assert.deepEqual(order("testyjskich bogów"), gods);
+  assert.deepEqual(order("mitologii testyjskiej"), [
+    "Mitologia testyjska",
+    "Lampa",
+    "Umbra",
+  ]);
+  // Any other text is still found from the beginning of a word only.
+  assert.deepEqual(order("lampie"), []);
+  // What only the mythology led to shows how the page begins, and never a
+  // word that no reader sees on it.
+  const snippet = find(site, "testyjscy bogowie")[1]?.snippet;
+  assert.equal(
+    snippet?.pieces.map((piece) => piece.text).join(""),
+    "Umbra chodzi za lampą.",
+  );
 });
 
 test("every word must be on the page, wherever it stands there", () => {
@@ -277,4 +337,37 @@ test("a page is found by its mythology, alone and beside other words", () => {
   };
   assert.deepEqual(label("mock shade"), ["Domains", "Shade"]);
   assert.deepEqual(label("mock"), ["", "Umbra walks behind the lamp."]);
+});
+
+test("a name beside its mythology finds the god, not the page about the mythology", () => {
+  const about = ["Mock mythology"];
+  const entries = [
+    entry("Mock mythology", { text: [["", "Umbra rules the mock gods."]] }),
+    entry("Testus", { about, facts: [["Siblings", "Umbra"]] }),
+    entry("Umbra", { about }),
+  ];
+  assert.equal(order("umbra mock mythology", ...entries)[0], "Umbra");
+  // The mythology alone, in any order of its words, finds its own page first.
+  assert.equal(order("mock mythology", ...entries)[0], "Mock mythology");
+  assert.equal(order("mythology mock", ...entries)[0], "Mock mythology");
+});
+
+test("a heading that happens to hold a word does not beat the page about the mythology", () => {
+  const about = ["Mock mythology"];
+  const entries = [
+    entry("Testus", {
+      about,
+      facts: [["Domains", "Shade"]],
+      text: [["The birth of Testus", "Testus is a god."]],
+    }),
+    entry("Mock mythology", {
+      text: [["", "A god has a birth, and some gods love the shade."]],
+    }),
+    entry("Umbra", { about, text: [["The shade", "Umbra is a god."]] }),
+  ];
+  const first = (query: string) => order(query, ...entries)[0];
+  assert.equal(first("mock mythology birth"), "Mock mythology");
+  assert.equal(first("mock god"), "Mock mythology");
+  // A domain is what a page is about: it beats both.
+  assert.deepEqual(order("mock shade", ...entries).slice(0, 1), ["Testus"]);
 });

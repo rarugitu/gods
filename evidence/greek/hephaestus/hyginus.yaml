@@ -1,0 +1,198 @@
+god: greek/hephaestus
+source: hyginus
+harvested: 2026-12-24
+
+# Latin compendium in Schmidt's edition: `says` is our own English and keeps
+# the Latin names (Vulcan is Hephaestus, Juno Hera, Liber Dionysus, Jupiter
+# Zeus). The stored text is badly recognised: quotes are cut around damaged
+# words and line-end hyphens and give the text exactly as stored; `names` have
+# recognition errors undone. The critical apparatus at the foot of the page is
+# the editor's and was not harvested.
+search:
+  - how: "node tools/sources/find.ts greek/hephaestus --source hyginus --content text: 19 hits, all sure; each read in its context"
+  - how: "Second search of scan pages 71–215 for misread or divided forms of Vulcanus and for Hephaestus: no further passage"
+coverage: full
+unread: ""
+
+passages:
+  - id: genealogies
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, birth, variant]
+    says: >-
+      Vulcan is born of Juno without a father, as Minerva is born from the
+      head of Jupiter.
+    quotes:
+      - text: "Ex lovis capite Minerva ex lunone sine patre Vulcanus"
+        page: 74
+    names: [Jupiter, Minerva, Juno, Vulcan]
+    note: "Variant: against Hephaestus as the son of Zeus and Hera (smith/hephaestus-1). Stored \"lovis\", \"lunone\" are Iovis, Iunone."
+
+  - id: f158
+    work: fabulae
+    passage: "158 p. 14"
+    volume: hyginus
+    pages: [76]
+    topics: [children]
+    says: >-
+      The list of the sons of Vulcan, among them Palaemon, Cecrops,
+      Erichthonius, Corynetes, Cercyon and Spinther.
+    quotes:
+      - text: "Palaemon f Cecrops Erichthonius Corynetes Cercyon Philottus"
+        page: 76
+    names: [Palaemon, Cecrops, Erichthonius, Corynetes, Cercyon, Philottus, Spinther]
+    note: "The printed \"f\" is the editor's dagger: Cecrops is marked as corrupt. Do not use Philottus and Spinther without another source. Corynetes, the club-bearer, is Periphetes. Erichthonius is again his son in the list of the kings of Athens, 48 p. 72."
+
+  - id: f166-chair
+    work: fabulae
+    passage: "166 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [myth, symbols]
+    story: hephaestus-binds-hera
+    says: >-
+      Vulcan made golden chairs for Jupiter and the other gods. When Juno sat
+      down in hers, she suddenly hung in the air. Vulcan was sent for to free
+      his mother, whom he had bound. Angry because he had been thrown down from
+      heaven, he said that he had no mother. Father Liber brought him drunk
+      into the council of the gods, and then he could not refuse his duty as a
+      son. Jupiter gave him leave to ask for whatever he wished.
+    quotes:
+      - text: "Inno cum sedisset subito in aere pendere coepit"
+        page: 81
+      - text: "iratus quod de coelo praecipitatus erat negat se matrem"
+        page: 81
+      - text: "quem cum Liber pater ebrium in concilio deorum"
+        page: 81
+      - text: "pietati negare non potuit"
+        page: 81
+    names: [Vulcan, Jupiter, Juno, Liber]
+    note: "Stored \"Inno\" is Iuno. The old edition has golden shoes or sandals (\"soleas\"), corrected by the editor to chairs (\"solia\"); \"aurea ex adamante\", golden and of adamant, is as printed."
+
+  - id: f166-erichthonius
+    work: fabulae
+    passage: "166 p. 19–20"
+    volume: hyginus
+    pages: [81, 82]
+    topics: [myth, children]
+    story: birth-of-erichthonius
+    says: >-
+      Neptune, an enemy of Minerva, urged Vulcan to ask for Minerva as his wife
+      as the granted wish. It was granted, but when he came to the bridal
+      chamber she defended her virginity with weapons, on Jupiter's advice.
+      As they struggled his seed fell on the earth, and from it a boy was born
+      whose lower part was a snake's: Erichthonius, named from the Greek words
+      for strife and earth.
+    quotes:
+      - text: "Minervae erat infestus, instigavit Vulcanum"
+        page: 82
+      - text: "monitu lovis virginitatem suam armis defendit"
+        page: 82
+      - text: "ex semine eius quod in terram decidit natus est puer, qui"
+        page: 82
+    names: [Neptune, Vulcan, Minerva, Jupiter, Erichthonius]
+    note: ""
+
+  - id: f148
+    work: fabulae
+    passage: "148 p. 21–22"
+    volume: hyginus
+    pages: [83, 84]
+    topics: [myth, consorts]
+    story: ares-and-aphrodite
+    says: >-
+      Vulcan learned that Venus lay with Mars in secret, and that he could not
+      withstand the strength of Mars. He made a chain of adamant and set it
+      round the bed to catch him by cunning. Mars fell with Venus into the
+      snare. The Sun reported it to Vulcan, who saw them lying naked and called
+      all the gods together. Harmonia was born of that union; Minerva and
+      Vulcan gave her a robe dipped in crimes, and so her descendants became
+      wicked.
+    quotes:
+      - text: "et se virtuti eius obsistere non posse, catenam ex adamante fecit"
+        page: 84
+      - text: "et circa lectam posuit, ut Martem astutia deciperet"
+        page: 84
+      - text: "Minerva et Vulcanus vestem sceleribus tinctam"
+        page: 84
+    names: [Vulcan, Venus, Mars, Sol, Harmonia, Minerva]
+    note: "Stored \"lectam\" is lectum."
+
+  - id: f142
+    work: fabulae
+    passage: "142 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth]
+    story: pandora
+    says: >-
+      At Jupiter's order Vulcan made the figure of a woman out of clay.
+      Minerva gave her a soul and the other gods each a gift, and so they named
+      her Pandora.
+    quotes:
+      - text: "iussu ex luto mulierìs effigiem fecit, cui Minerva"
+        page: 85
+    names: [Prometheus, Vulcan, Jupiter, Minerva, Pandora, Epimetheus]
+    note: "Before it: Prometheus was the first to form men out of clay."
+
+  - id: f140
+    work: fabulae
+    passage: "140 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [myth]
+    story: apollo-and-the-dragon
+    says: >-
+      Vulcan gave arrows to the newborn Apollo and Diana as a gift. On the
+      fourth day after his birth Apollo killed Python with them.
+    quotes:
+      - text: "quibus Vulcanus sagittas dedit donum."
+        page: 80
+    names: [Vulcan, Apollo, Diana, Python]
+    note: ""
+
+  - id: f106
+    work: fabulae
+    passage: "106 p. 97"
+    volume: hyginus
+    pages: [159]
+    topics: [myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      When Achilles went out unarmed against Hector, his mother Thetis got
+      arms for him from Vulcan, and the Nereids brought them over the sea.
+    quotes:
+      - text: "contra Hectorem cum inermis prodisset, Thetis mater a Vulcano"
+        page: 159
+      - text: "arma ei impetravit, quae Nereides per mare attulerunt."
+        page: 159
+    names: [Achilles, Hector, Thetis, Vulcan, Nereids]
+    note: ""
+
+  - id: f38
+    work: fabulae
+    passage: "38 p. 69"
+    volume: hyginus
+    pages: [131]
+    topics: [children]
+    says: >-
+      Cercyon, whom Theseus killed in a fight, is a son of Vulcan.
+    quotes:
+      - text: "Cercyonem Vulcani filium armis"
+        page: 131
+    names: [Cercyon, Vulcan, Theseus]
+    note: "So also in 158 p. 14 and 238 p. 133."
+
+silent:
+  - topic: worship
+    how: "All 19 hits read: no temple, no offering, no place of worship"
+  - topic: festivals
+    how: "All 19 hits read"
+  - topic: domains
+    how: "All 19 hits read: his works are told, but fire and the smith's craft are not named as his field"
+  - topic: appearance
+    how: "All 19 hits read: his lameness is not mentioned"
+  - topic: names
+    how: "All 19 hits read: no by-name"

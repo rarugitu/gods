@@ -1,0 +1,102 @@
+id: delphi
+kind: place
+term:
+  en: Delphi
+  pl: Delfy
+otherNames:
+  - text: Pytho
+    lang: en
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "Delphi, whose ancient name is Pytho according to Smith's *Dictionary*, is the place where [[greek/apollo|Apollo]] has his temple and his oracle."
+      pl: "Delfy, których dawna nazwa według *Słownika* Smitha brzmi Pyto, to miejsce, w którym [[greek/apollo|Apollo]] ma swoją świątynię i wyrocznię."
+    cites:
+      - source: homeric-hymns
+        passage: "3.516–523"
+        volume: hesiod-hymns
+        pages: [417]
+        quotes:
+          - text: "So the Cretans followed him to Pytho"
+          - text: "There Apollo brought them and showed them his most holy sanctuary and rich temple."
+      - source: smith
+        passage: "Pythius"
+        volume: smith-3
+        pages: [640]
+        quotes:
+          - text: "the Pythian, from Pytho, the ancient name of Delphi, often occurs as a surname of Apollo, whose oracle was at Delphi."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1ae92ba7dc5f8583
+    flags:
+      - note: "Missing attribution (guide, section 5): that Pytho is the ancient name of Delphi rests on Smith alone, and the sentence does not name him; the page of Apollo does (delphi-4). Recommended: “Delphi, whose ancient name is Pytho according to Smith's *Dictionary*, is the place where Apollo has his temple and his oracle.”, with Homeric Hymns 3.516–523 for the temple in place of 27.11–15."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Changed as recommended (standing rule of the owner, 2026-12-24)."
+  - id: g2
+    text:
+      en: "In the *Homeric Hymns*, the temple stands at Mount Parnassus, and Cretans whom the god has brought there keep it."
+      pl: "W *Hymnach homeryckich* świątynia stoi przy górze Parnas, a opiekują się nią Kreteńczycy, których bóg tam sprowadził."
+    cites:
+      - source: homeric-hymns
+        passage: "3.474–485"
+        volume: hesiod-hymns
+        pages: [415]
+        quotes:
+          - text: "I am the son of Zeus; Apollo is my name: but you I brought here over the wide gulf of the sea"
+          - text: "here you shall keep my rich temple that is greatly honoured among men"
+      - source: homeric-hymns
+        passage: "3.516–523"
+        volume: hesiod-hymns
+        pages: [417]
+        quotes:
+          - text: "So the Cretans followed him to Pytho"
+          - text: "Parnassus and the lovely place where they were to dwell honoured by many men. There Apollo brought them and showed them his most holy sanctuary and rich temple."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:56b792c81a80191e
+  - id: g3
+    text:
+      en: "In Apollodorus, [[glossary:heracles|Heracles]] asks the god there where he should live, and the Pythian priestess answers him."
+      pl: "U Apollodorosa [[glossary:heracles|Herakles]] pyta tam boga, gdzie ma zamieszkać, a odpowiada mu pytyjska kapłanka."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.4.12"
+        volume: apollodorus-1
+        pages: [249, 251]
+        quotes:
+          - text: "repairing to Delphi he inquired of the god where he should dwell"
+            page: 249
+          - text: "The Pythian priestess then first called him Hercules"
+            page: 249
+          - text: "And she told him to dwell in Tiryns"
+            page: 251
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7e91e93a47b6e8d7
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:1226f3003c63bb4e97cdf10177461a0ea4de9957cb5c7c6fdfa4adb3165222d0
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:2a135310c1b5ed723f4dd2903cb43f359553d89f35418c2d5595a0082cc61476
+    of: sha256:58c52b18ec559f2cc842ad77aca961510fef611ce93463d348ba4c72bdf1ab69
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1226f3003c63bb4e97cdf10177461a0ea4de9957cb5c7c6fdfa4adb3165222d0
+    with: greek/apollo
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2a135310c1b5ed723f4dd2903cb43f359553d89f35418c2d5595a0082cc61476
+    with: greek/apollo

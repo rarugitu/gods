@@ -1,0 +1,699 @@
+god: greek/apollo
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the names Hyginus has (Jupiter, Juno, Latona, Diana,
+# Hercules). "Lay with" renders "concubuit"; "compressit", "vellet
+# comprimere" and "gravidam fecisset" are rendered in the plain sense, and the
+# note says so where it matters. `names` gives the printed forms with the
+# recognition errors undone; they were not compared with the page images.
+# Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/apollo --source hyginus --content text: 109 hits, all under forms shared with roman/apollo (Apollo, Apollinis, Apollini, Apollinem, Apolline); all read in context, each fable in which the god acts from its heading to its end"
+  - how: "The text pages (scan pages 71–215) were searched a second time for divided or misread forms of the name and for Pythius, Delphi and Phoebus"
+  - how: "Read and not kept: mere descent of heroes already given in f161, places (a rock of Apollo in fabulae 141), priests of his who act without him, and oracles at Delphi that do not name him. Hits in the critical apparatus are the editor's words and are not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, siblings]
+    says: >-
+      From Jupiter and Latona, Apollo and Diana.
+    quotes:
+      - text: "ex love et Latona Apollo et Diana"
+        page: 74
+    names: [Apollo, Diana, Iove, Latona]
+    note: "Stored \"love\" is Iove."
+
+  - id: f161
+    work: fabulae
+    passage: "161 p. 15"
+    volume: hyginus
+    pages: [77]
+    topics: [children, consorts]
+    says: >-
+      The sons of Apollo: Delphus; Asclepius by Coronis, daughter of Phlegyas;
+      Agreus by Euboea; Philammon by Leuconoe; Lycoreus by a Corycian nymph;
+      Linus by the Muse Urania; Aristaeus by Cyrene, daughter of Peneus.
+    quotes:
+      - text: "Asclepius ex Coronide Phlegyae filia."
+        page: 77
+      - text: "Philammon ex Leuconoe Luciferi filia."
+        page: 77
+      - text: "Linus ex Urania musa. Aristaeus ex Cyrene Penei filia."
+        page: 77
+    names: [Apollinis, Delphus, Asclepius, Coronide, Agreus, Euboea, Philammon, Leuconoe, Lycoreus, Linus, Urania, Aristaeus, Cyrene]
+    note: "The list has gaps and corrupt places marked by the editor (a mother of Delphus is missing; \"Eurypides\" by Cleobula is doubtful). In fabulae 200 Philammon's mother is Chione or Philonis."
+
+  - id: f140a
+    work: fabulae
+    passage: "140 p. 17–18"
+    volume: hyginus
+    pages: [79, 80]
+    topics: [myth, variant]
+    story: apollo-and-the-dragon
+    says: >-
+      Python, a huge serpent, son of Earth, gave oracles on Mount Parnassus
+      before Apollo. It was fated that Latona's child would kill him. When
+      Python learned that Latona was with child by Jupiter he hunted her to
+      kill her.
+    quotes:
+      - text: "Python Terrae filius draco ingens, hic ante ApoUinem ex"
+        page: 79
+      - text: "in monte Pamasso responsa dare solitus erat."
+        page: 79
+      - text: "persegui coepìt ut eam interficeret"
+        page: 80
+    names: [Python, Apollinem, Latona, Terrae]
+    note: "Stored \"Pamasso\" is Parnasso. Variant: Python is male, and he pursues Latona before the birth because of a prophecy."
+
+  - id: f140b
+    work: fabulae
+    passage: "140 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [birth, myth, siblings]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Juno had brought it about that Latona should give birth where the sun
+      did not come. At Jupiter's order the wind Aquilo carried her to Neptune,
+      who brought her to the island Ortygia and covered it with waves. When
+      Python had gone, Neptune raised the island again; it was later called
+      Delos. There, holding an olive tree, Latona bore Apollo and Diana, and
+      Vulcan gave them arrows.
+    quotes:
+      - text: "quae postea insula Delos est appellata, ibi Latona oleam tenens parit ÀpoUinem et Dianam, quibus Vulcanus sagittas dedit donum."
+        page: 80
+    names: [Latona, Apollinem, Dianam, Neptunus, Delos, Ortygiam, Vulcanus]
+    note: "The tree is an olive here. Told again in fabulae 53 (f53)."
+
+  - id: f140c
+    work: fabulae
+    passage: "140 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [names, festivals, myth, symbols]
+    story: apollo-and-the-dragon
+    says: >-
+      On the fourth day after his birth Apollo avenged his mother. He came to
+      Parnassus and killed Python with arrows, and so is called Pythius. He
+      put the bones in a cauldron and set it in his temple, and held funeral
+      games for Python, which are called the Pythian games.
+    quotes:
+      - text: "Apollo matris poenas executus est. nam Parnassum"
+        page: 80
+      - text: "et Pythonem sagittis interfecit, unde Pythius est dictus"
+        page: 80
+      - text: "funebres ei fecit, qui ludi Pythia dicuntur."
+        page: 80
+    names: [Apollo, Pythonem, Pythius, Parnassum, Pythia]
+    note: "\"Post diem quartum\": after the fourth day from the birth. \"Cortina\" is a cauldron, the word used for the vessel of the Delphic tripod."
+
+  - id: f165
+    work: fabulae
+    passage: "165 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [myth, domains, symbols]
+    story: marsyas
+    says: >-
+      Marsyas, practising on the flute Minerva had thrown away, challenged
+      Apollo and his cithara to a contest, with the Muses as judges. When
+      Marsyas was about to win, Apollo turned the cithara over and it sounded
+      the same, which Marsyas could not do with the flute. Apollo tied the
+      beaten Marsyas to a tree and handed him to a Scythian, who parted him
+      limb by limb. From his blood the river Marsyas has its name.
+    quotes:
+      - text: "Apollo citharam versabat idemque sonus erat; quod Marsya tibiis facere non potuit."
+        page: 81
+      - text: "Apollo victum Marsyan ad arborem religatum Scythae tradidit"
+        page: 81
+      - text: "e cuius sanguine"
+        page: 81
+    names: [Apollo, Marsyas, Musas, Scythae, Olympo]
+    note: "The verb is stored \"fseparavit\" and marked as corrupt by the editor; the notes at the foot of the page record conjectures that name the skin (\"cutem ei separavit\"), so flaying is meant or lost here, but the text as printed does not say it."
+
+  - id: f150
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      When the Titans tried to climb into heaven, Jupiter with Minerva, Apollo
+      and Diana threw them down into Tartarus.
+    quotes:
+      - text: "lovis cum Minerva et Apolline et Diana in tartarum deiecit"
+        page: 87
+    names: [Apolline, Diana, Minerva, Iovis, Titanosque]
+    note: "Variant in the time of the war: it comes after Epaphus is born, and the younger gods fight in it."
+
+  - id: f9
+    work: fabulae
+    passage: "9 p. 42"
+    volume: hyginus
+    pages: [104]
+    topics: [myth, appearance]
+    story: niobe
+    says: >-
+      Niobe, daughter of Tantalus, had seven sons and seven daughters by
+      Amphion. She set her children above Latona's and spoke with contempt of
+      Apollo and Diana, mocking his long robe and his hair. Apollo killed her
+      sons with arrows as they hunted in a wood, and Diana the daughters in
+      the palace, all but Chloris. Later Amphion tried to storm Apollo's
+      temple, and Apollo shot him too.
+    quotes:
+      - text: "Quem partum Niobe Latonae anteposuit superbiusque locuta est in Apollinem et Dianam"
+        page: 104
+      - text: "ob id Apollo filios eius in Silva venantes sagittìs"
+        page: 104
+      - text: "cum templum ApoUinis expugnare vellet ab Apolline sagittìs est interfectus."
+        page: 104
+    names: [Niobe, Latonae, Apollinem, Dianam, Amphion, Chloridem]
+    note: "The mocking words are partly corrupt. \"In monte Sipylo\" after \"venantes\" is bracketed by the editor. The fable begins: at Apollo's order Amphion and Zethus put a wall round Thebes (\"iussu Apollinis\")."
+
+  - id: f10
+    work: fabulae
+    passage: "10 p. 43"
+    volume: hyginus
+    pages: [105]
+    topics: [myth]
+    story: niobe
+    says: >-
+      By Apollo's favour Nestor is said to have lived three ages: the years
+      Apollo had taken from the brothers of Chloris he granted to Nestor, her
+      son.
+    quotes:
+      - text: "qui tria secala vixisse dicitar beneficio ApoUinis."
+        page: 105
+      - text: "eripuerat, Nestori concessit."
+        page: 105
+    names: [Apollinis, Nestor, Chloris]
+    note: "\"Chloris et fratrum [Apollo]\" stands between the quotes and is marked as corrupt. The son of Chloris and Neleus is Nestor."
+
+  - id: f14a
+    work: fabulae
+    passage: "14 p. 45"
+    volume: hyginus
+    pages: [107]
+    topics: [domains]
+    says: >-
+      Mopsus, son of Ampycus, one of the Argonauts, had been taught augury by
+      Apollo.
+    quotes:
+      - text: "hic augurio doctus ab Apolline"
+        page: 107
+    names: [Mopsus, Apolline]
+    note: "A bracketed clause after Clytius and Iphitus, sons of Eurytus, says that \"he\", granted the knowledge of arrows by Apollo, contended with the giver of the gift; who is meant is not clear."
+
+  - id: f19
+    work: fabulae
+    passage: "19 p. 51"
+    volume: hyginus
+    pages: [113]
+    topics: [domains, myth]
+    story: phineus
+    says: >-
+      Phineus, son of Agenor, a Thracian, was given the art of augury by
+      Apollo. He made known the counsels of the gods and was blinded by
+      Jupiter.
+    quotes:
+      - text: "augurium dicitur dedisse,"
+        page: 113
+    names: [Phineus, Apolline, Iovis]
+    note: ""
+
+  - id: f28
+    work: fabulae
+    passage: "28 p. 57"
+    volume: hyginus
+    pages: [119]
+    topics: [myth, siblings]
+    story: sons-of-aloeus
+    says: >-
+      Otos and Ephialtes tried to climb to heaven by piling mountains. Apollo
+      found and killed them. Other writers say that they could not be hurt by
+      iron, that they wished to violate Diana, and that Apollo sent a hind
+      between them; trying to hit it with their javelins, they killed each
+      other.
+    quotes:
+      - text: "Hi cum Dianam comprìmere voluissent"
+        page: 119
+      - text: "Apollo inter eos"
+        page: 119
+    names: [Apollo, Diana, Otos, Ephialtes]
+    note: "\"Comprimere\" is rendered \"violate\". The lines are damaged: \"qui ab Apolline tDa.cti sunt interfecti\" (inventi, found) and \"cei^vam misit\" (cervam misit, sent a hind)."
+
+  - id: f49
+    work: fabulae
+    passage: "49 p. 57"
+    volume: hyginus
+    pages: [119]
+    topics: [myth]
+    story: death-of-asclepius
+    says: >-
+      Aesculapius, son of Apollo, is said to have given back life to Glaucus,
+      son of Minos, and for that Jupiter struck him with a thunderbolt. Apollo
+      could not hurt Jupiter, so he killed the makers of the thunderbolts, the
+      Cyclopes. For this he was given as a slave to Admetus, king of Thessaly.
+    quotes:
+      - text: "quod lovi nocere non potuit, eos qui fulmina fecerant, id est"
+        page: 119
+      - text: "Quod ob factum Apollo datus est in servitutem Admeto regi Thessaliae."
+        page: 119
+    names: [Aesculapius, Apollinis, Apollo, Iupiter, Glauco, Cyclopes, Admeto]
+    note: "\"Cyclopes , interfecit\" (he killed the Cyclopes) follows the first quote, broken by a printed line number. \"[Sive Hippolyto]\" (\"or to Hippolytus\") is bracketed by the editor."
+
+  - id: f51
+    work: fabulae
+    passage: "51 p. 58"
+    volume: hyginus
+    pages: [120]
+    topics: [myth]
+    story: alcestis
+    says: >-
+      Admetus asked Apollo to help him win Alcestis, daughter of Pelias, whom
+      her father would give to the suitor who yoked wild beasts to a chariot.
+      Because Admetus had received him kindly in his slavery, Apollo gave him
+      a boar and a lion yoked together, and with them he won Alcestis. He also
+      received from Apollo that another might die for him of free will. When
+      neither his father nor his mother would, his wife Alcestis offered
+      herself and died in his place. Later Hercules called her back from the
+      dead.
+    quotes:
+      - text: "quod ab eo in servitutem liberaliter esset acceptus aprum et leonem ei iunctos tradìdit, quibus ille Alcestim avexit"
+        page: 120
+      - text: "Et illud ab Apolline accepit, ut prò se alius voluntarie moreretur."
+        page: 120
+      - text: "uxor se Alcestis obtulit et prò eo vicaria morte interiit"
+        page: 120
+    names: [Apollo, Apolline, Admetus, Alcestis, Hercules]
+    note: "Fabulae 50 tells the winning of Alcestis in nearly the same words; the two fables are printed side by side in two columns (scan pages 119 and 120)."
+
+  - id: f53
+    work: fabulae
+    passage: "53 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [birth, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Asterie, daughter of Titan, was changed into a quail and thrown into the
+      sea, and from her an island arose, called Ortygia. It floated. Later the
+      north wind carried Latona there at Jupiter's order, when Python was
+      pursuing her, and holding an olive she bore Apollo and Diana. The island
+      was afterwards called Delos.
+    quotes:
+      - text: "Haec mobilis fuit: quo postea Latona ab Aquilone vento"
+        page: 121
+      - text: "oleam tenens Latona peperit Apollinem et Dianam."
+        page: 121
+      - text: "quae insula postea Delos est appellata."
+        page: 121
+    names: [Latona, Apollinem, Dianam, Pythonem, Delos, Ortygia]
+    note: "The story of Asterie begins on p. 58; she fled Jupiter's love."
+
+  - id: f32
+    work: fabulae
+    passage: "32 p. 66"
+    volume: hyginus
+    pages: [128]
+    topics: [myth, symbols]
+    story: heracles-and-the-tripod
+    says: >-
+      After killing Megara and his sons Hercules asked Apollo how he might be
+      purified. Apollo would not give him an oracle, so in anger he carried
+      off the tripod from the temple; later, at Jupiter's order, he gave it
+      back and he ordered Apollo, against his will, to give the answer. For
+      this Mercury gave Hercules as a slave to Omphale.
+    quotes:
+      - text: "Cui Apollo sortem quod reddere noluit, Hercules iratus de fano eius trìpodem sustulit,"
+        page: 128
+    names: [Apollo, Hercules, Iovis]
+    note: "The words on the return (\"quem postea lovis iussu reddidit\") stand in round brackets in the text. By the grammar it is Hercules who orders the unwilling Apollo (\"nolentem sortem dare iussit\"); an uncertain reading."
+
+  - id: f66
+    work: fabulae
+    passage: "66 p. 72"
+    volume: hyginus
+    pages: [134]
+    topics: [domains, myth]
+    story: oedipus
+    says: >-
+      Apollo had warned Laius, son of Labdacus, to beware of death at his
+      son's hand. When his wife Jocasta bore a son, Laius had him exposed.
+    quotes:
+      - text: "Laio Labdaci filio ab Apolline erat responsum, de filii sui manu mortem ut"
+        page: 134
+    names: [Apolline, Laio, Labdaci, Iocasta]
+    note: "Stored \"caverei\" is caveret. \"Responsum\": an oracle."
+
+  - id: f89
+    work: fabulae
+    passage: "89 p. 86"
+    volume: hyginus
+    pages: [148]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      Neptune and Apollo are said to have put the wall round Troy. King
+      Laomedon had vowed them the cattle born that year in his kingdom and
+      cheated them, out of greed; others say he had promised too little.
+      Neptune sent a sea monster against Troy. Asked for counsel, the angry
+      Apollo answered that the plague would end if Trojan girls were bound out
+      for the monster.
+    quotes:
+      - text: "Neptunus et Apollo dicuntur Troiam muro cinxisse."
+        page: 148
+      - text: "Apollo iratus ita respondit: si Troianorum virgines ceto religatae fuissent finem pestilentiae futuram."
+        page: 148
+    names: [Neptunus, Apollo, Laomedon, Hesiones, Troiam]
+    note: ""
+
+  - id: f93
+    work: fabulae
+    passage: "93 p. 88"
+    volume: hyginus
+    pages: [150]
+    topics: [myth, consorts]
+    story: cassandra
+    says: >-
+      Cassandra, daughter of Priam and Hecuba, is said to have fallen asleep
+      in Apollo's temple, tired from play. Apollo wanted to force her and she
+      did not yield her body. So he brought it about that, though she foretold
+      the truth, no one believed her.
+    quotes:
+      - text: "Cassandra Priami et Hecubae filia in ApoUinis fano ludendo lassa obdormisse dicitur."
+        page: 150
+      - text: "ob quam rem Apollo fecit ut, cum vera vaticinaretur , fidem non"
+        page: 150
+    names: [Cassandra, Apollinis, Apollo, Priami, Hecubae]
+    note: "\"Cum vellet comprimere\" is rendered \"wanted to force her\"; the word can also mean only to lie with. The gift of prophecy is not said here to be his. Stored \"haberei\" is haberet."
+
+  - id: f101
+    work: fabulae
+    passage: "101 p. 94"
+    volume: hyginus
+    pages: [156]
+    topics: [domains, myth]
+    story: telephus
+    says: >-
+      Telephus, wounded by Achilles' spear, asked Apollo what would heal him
+      and was told that nothing could but the spear that had wounded him.
+      Ulysses explained that Apollo meant not Achilles but the spear, the
+      maker of the wound; they scraped it and he was healed.
+    quotes:
+      - text: "petit sortem ab Apolline , quod esset remedium"
+        page: 156
+      - text: "non te dicit Apollo, sed"
+        page: 156
+    names: [Telephus, Apolline, Apollo, Achille, Ulysses]
+    note: "The editor marks the words on the spear in the oracle as corrupt."
+
+  - id: f106
+    work: fabulae
+    passage: "106 p. 96–97"
+    volume: hyginus
+    pages: [158]
+    topics: [myth, names]
+    story: wrath-of-achilles
+    says: >-
+      Agamemnon took Briseis from Achilles at the time when he gave back
+      Chryseis to Chryses, the priest of Apollo Zminthius.
+    quotes:
+      - text: "quo Chryseida Chrysi sacerdoti Apollinis"
+        page: 158
+    names: [Chryseida, Chrysi, Apollinis Zminthei, Briseidam]
+    note: "The by-name is divided over the page break (\"Zmin-/thei\"), so the quote stops before it."
+
+  - id: f121
+    work: fabulae
+    passage: "121 p. 104"
+    volume: hyginus
+    pages: [166]
+    topics: [myth]
+    story: wrath-of-achilles
+    says: >-
+      Achilles carried off Chryseis, daughter of Apollo's priest, and gave her
+      to Agamemnon. When her father Chryses begged for her in vain, Apollo
+      destroyed almost the whole army, partly by hunger and partly by plague.
+      Agamemnon sent her back pregnant; she said that she was untouched by him
+      and had conceived by Apollo.
+    quotes:
+      - text: "ob id Apollo exercitum eius partim fame"
+        page: 166
+      - text: "prope totum consumpsit."
+        page: 166
+      - text: "dixit se ab Apolline concepisse."
+        page: 166
+    names: [Apollo, Chryses, Chryseidam, Agamemnon, Achilles]
+    note: "\"Partim morbo\" (partly by disease) is the editor's addition, between the first two quotes. The child was Agamemnon's."
+
+  - id: f107
+    work: fabulae
+    passage: "107 p. 97"
+    volume: hyginus
+    pages: [159]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      When Achilles boasted before the walls of Troy that he alone had taken
+      the city, the angry Apollo took the shape of Alexander Paris, shot him
+      in the heel, which is said to have been mortal, and killed him.
+    quotes:
+      - text: "Apollo iratus Alexandrum Parin se simulans talum , quem mortalem habuisse dicitur,"
+        page: 159
+      - text: "sagitta percussit et occidit."
+        page: 159
+    names: [Apollo, Achilles, Alexandrum, Parin]
+    note: "Fabulae 113 repeats it: \"Achillem Apollo Alexandri figura\" (scan page 162)."
+
+  - id: f112
+    work: fabulae
+    passage: "112 p. 100"
+    volume: hyginus
+    pages: [162]
+    topics: [myth]
+    story: apollo-as-agenor
+    says: >-
+      In the list of duels at Troy: Achilles against Agenor; Apollo saved
+      Agenor.
+    quotes:
+      - text: "Agenorem 'servavit Apollo'."
+        page: 162
+    names: [Achilles, Agenorem, Apollo]
+    note: "The first words are as the editor prints them."
+
+  - id: f135
+    work: fabulae
+    passage: "135 p. 115"
+    volume: hyginus
+    pages: [177]
+    topics: [myth]
+    story: laocoon
+    says: >-
+      Laocoon, priest of Apollo, had married and had children against Apollo's
+      will. When he was chosen by lot to sacrifice to Neptune on the shore,
+      Apollo sent two serpents over the sea from Tenedos to kill his sons
+      Antiphates and Thymbraeus, and when Laocoon tried to help them they
+      killed him too. The Trojans thought it was because he had thrown his
+      spear at the Trojan horse.
+    quotes:
+      - text: "contra voluntatem Apollinis cum uxorem duxisset"
+        page: 177
+      - text: "Apollo occasione data"
+        page: 177
+      - text: "per fluctus maris dracones"
+        page: 177
+      - text: "Laocoon cum auxilium ferre vellet, ipsum quoque nexum necaverunt."
+        page: 177
+    names: [Laocoon, Apollinis, Apollo, Neptuno, Antiphaten, Thymbraeum]
+    note: "\"Tenedo\" is stored \"a Tene do\". \"Misit\" (sent) is stored \"misìt\". Laocoon is \"Acoetis filius\", brother of Anchises."
+
+  - id: f191
+    work: fabulae
+    passage: "191 p. 122"
+    volume: hyginus
+    pages: [184]
+    topics: [myth]
+    story: midas
+    says: >-
+      King Midas was a judge when Apollo contended with Marsyas. Tmolus gave
+      the victory to Apollo, but Midas said it should go to Marsyas. The angry
+      Apollo told him he should have ears to match his heart, and gave him
+      ass's ears.
+    quotes:
+      - text: "quale cor in indicando habuisti, tales et auriculas habebis"
+        page: 184
+      - text: "ut asininas haberet aures."
+        page: 184
+    names: [Midas, Apollo, Marsya, Tymolus]
+    note: "\"Vel Pane fistula\" (\"or with Pan and his pipe\") is bracketed by the editor. Compare f165, where the Muses judge."
+
+  - id: f194
+    work: fabulae
+    passage: "194 p. 124–125"
+    volume: hyginus
+    pages: [186, 187]
+    topics: [myth, domains]
+    story: arion
+    says: >-
+      Arion of Methymna was a master of the cithara. When his slaves and the
+      sailors planned to kill him, Apollo came to him in his sleep and told
+      him to sing in his robe and wreath and to trust those who came to his
+      help. Dolphins carried him ashore. Apollo set Arion and the dolphin
+      among the stars for his skill on the cithara.
+    quotes:
+      - text: "eique dixit ut ornatu suo et corona decantaret"
+        page: 186
+      - text: "Apollo autem propter artem citharae Arionem et delphinum in astris posuit."
+        page: 187
+    names: [Apollo, Arion, Periandrus, delphini]
+    note: "\"Cui Apollo in quie-/tem venit\" (Apollo came to him in his sleep) stands before the first quote, broken by a printed line number."
+
+  - id: f200
+    work: fabulae
+    passage: "200 p. 127"
+    volume: hyginus
+    pages: [189]
+    topics: [children, consorts, myth]
+    story: chione
+    says: >-
+      Apollo and Mercury are said to have lain in one night with Chione, or
+      Philonis, daughter of Daedalion. She bore Philammon to Apollo and
+      Autolycus to Mercury. Diana shot her for a proud word, and her father
+      Daedalion, weeping for her, was turned by Apollo into a hawk.
+    quotes:
+      - text: "Apollo et Mercurius una nocte concubuisse dicitur."
+        page: 189
+      - text: "ex Apolline Philammonem"
+        page: 189
+      - text: "Daedalion unicam filiam flendo ab Apolline est"
+        page: 189
+    names: [Apollo, Mercurius, Chione, Philonide, Philammonem, Daedalion, Dianam]
+    note: "The hawk (\"accipiter\") is stored with a bracketed gloss \"avem daedalionem id est\"."
+
+  - id: f202
+    work: fabulae
+    passage: "202 p. 128"
+    volume: hyginus
+    pages: [190]
+    topics: [myth, children, consorts]
+    story: coronis
+    says: >-
+      Apollo had made Coronis, daughter of Phlegyas, pregnant and set a raven
+      to guard her. Ischys, son of Elatus, lay with her and was killed by
+      Jupiter's thunderbolt. Apollo struck and killed the pregnant Coronis,
+      took Asclepius from her womb and brought him up. He changed the raven,
+      which had guarded her, from white to black.
+    quotes:
+      - text: "Apollo cum Coronida Pblegyae filiam gravìdam fecisset"
+        page: 190
+      - text: "cuìus ex utero exsectum Asclepium"
+        page: 190
+      - text: "qui custodiam praebuerat ex albo in nìgrum commutavit"
+        page: 190
+    names: [Apollo, Coronida, Phlegyae, Ischys, Asclepium, corvum]
+    note: "Stored \"lOeducavit\" is \"educavit\" with a printed line number. \"Corvus\" is the raven, or a crow."
+
+  - id: f203
+    work: fabulae
+    passage: "203 p. 128"
+    volume: hyginus
+    pages: [190]
+    topics: [myth, symbols]
+    story: daphne
+    says: >-
+      Apollo pursued the maiden Daphne, daughter of the river Peneus. She
+      begged Earth for help, and Earth took her in and changed her into a
+      laurel tree. Apollo broke a branch from it and set it on his head.
+    quotes:
+      - text: "in arborem laurum commutavit"
+        page: 190
+      - text: "Apollo inde ramum fregit et in caput"
+        page: 190
+    names: [Apollo, Daphnen, Terra]
+    note: "The verb stored \"imposuìt\" (put on) follows the last quote on the next line, after a printed line number. Earth changes her here, not Apollo."
+
+  - id: f271
+    work: fabulae
+    passage: "271 p. 146"
+    volume: hyginus
+    pages: [208]
+    topics: [consorts]
+    says: >-
+      In the list of the most beautiful youths: Hyacinthus, son of Oebalus,
+      whom Apollo loved.
+    quotes:
+      - text: "Apollo amavit"
+        page: 208
+    names: [Hyacinthus, Oebali, Apollo]
+    note: "The name is stored \"Hyadnthus\"."
+
+  - id: f273
+    work: fabulae
+    passage: "273 p. 147"
+    volume: hyginus
+    pages: [209]
+    topics: [children]
+    says: >-
+      At the games that Acastus gave for his father Pelias, Linus, son of
+      Apollo, won with song.
+    quotes:
+      - text: "Linus Apollinis filius"
+        page: 209
+    names: [Linus, Apollinis]
+    note: "The word for his art stands on the next page (stored \"canta\", read as cantu)."
+
+  - id: f274
+    work: fabulae
+    passage: "274 p. 150"
+    volume: hyginus
+    pages: [212]
+    topics: [domains]
+    says: >-
+      In the list of inventors: Apollo first made the medicine of the eyes.
+    quotes:
+      - text: "Apollo artem oculariam"
+        page: 212
+    names: [Apollo, Asclepius, Chiron]
+    note: "\"Artem oculariam medicinam\". Chiron is named first with surgery by herbs, and Asclepius third with bedside medicine."
+
+  - id: f275
+    work: fabulae
+    passage: "275 p. 151"
+    volume: hyginus
+    pages: [213]
+    topics: [other]
+    says: >-
+      In the list of founders of towns: Apollo, son of Jupiter, founded Arnae.
+    quotes:
+      - text: "Apollo Io vis filius"
+        page: 213
+    names: [Apollo, Iovis, Arnas]
+    note: "Stored \"Io vis\" is Iovis. The editor marks a gap."
+
+  - id: f277
+    work: fabulae
+    passage: "277 p. 153"
+    volume: hyginus
+    pages: [215]
+    topics: [domains, symbols]
+    says: >-
+      In the list of inventors: Apollo on the cithara added the others.
+    quotes:
+      - text: "Apollo in cithara"
+        page: 215
+    names: [Apollo, cithara]
+    note: "The passage is broken: the letters of the alphabet come just before, and what \"the others\" (\"caeteras\") are is not clear; the editor's note proposes a lost sentence on the lyre."
+
+silent:
+  - topic: worship
+    how: "Beyond his temple at Delphi in the stories (f32, f140), no hit describes his worship."

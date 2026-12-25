@@ -1,0 +1,446 @@
+god: greek/aphrodite
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/aphrodite --source iliad --content text --count: 36 hits, all read with their whole page"
+  - how: "The scenes in which Aphrodite acts were read whole: 3.367–446, 5.311–430, 14.179–233, 20.21–45, 21.407–433, 23.182–208"
+  - how: "A search of the English pages for 'Cypr', 'Dione', 'laughter-loving', 'Cythera', 'Paphos', 'Graces', 'girdle' and 'zone' found no further statement about Aphrodite. One passage that does not name her was kept, 24.25–30"
+  - how: "Pages without a hit and outside these scenes were only searched, not read"
+  - how: "The first and last line of most passages were looked up in the stored Greek of the facing page by counting its verses"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-819
+    passage: "2.819–821"
+    volume: iliad-1
+    pages: [137]
+    topics: [consorts, children, myth]
+    story: aphrodite-and-anchises
+    says: >-
+      Aeneas, captain of the Dardanians, is the son of Anchises; Aphrodite
+      conceived him on the spurs of Ida, a goddess lying with a mortal man.
+    quotes:
+      - text: "Aeneas, whom fair Aphrodite conceived to Anchises amid the spurs of Ida, a goddess couched with a mortal man"
+        page: 137
+    names: [fair Aphrodite, Aeneas, Anchises]
+  - id: b3-54
+    passage: "3.54–55"
+    volume: iliad-1
+    pages: [147]
+    topics: [domains]
+    says: >-
+      Hector tells Paris that his lyre, his locks and his comeliness, the gifts
+      of Aphrodite, will not help him against Menelaus.
+    quotes:
+      - text: "Then will thy lyre help thee not, neither the gifts of Aphrodite, thy locks and thy comeliness"
+        page: 147
+    names: [Aphrodite]
+    note: "Paris answers as 'godlike Alexander' (3.58, same page)."
+  - id: b3-64
+    passage: "3.64–66"
+    volume: iliad-1
+    pages: [147]
+    topics: [names, domains]
+    says: >-
+      Paris answers that the lovely gifts of golden Aphrodite must not be
+      thrown in his teeth: what the gods give is not to be flung aside, and no
+      man could win it by his own will.
+    quotes:
+      - text: "cast not in my teeth the lovely gifts of golden Aphrodite"
+        page: 147
+    names: [golden Aphrodite]
+  - id: b3-373
+    passage: "3.373–382"
+    volume: iliad-1
+    pages: [171]
+    topics: [myth, parents]
+    story: duel-of-paris-and-menelaus
+    says: >-
+      Menelaus is dragging Paris away by the helmet when Aphrodite, daughter
+      of Zeus, breaks the strap. As he attacks again she snatches Paris up,
+      hides him in thick mist and sets him down in his fragrant chamber.
+    quotes:
+      - text: "had not Aphrodite, daughter of Zeus, been quick to see, and to his cost broken in twain the thong"
+        page: 171
+      - text: "him Aphrodite snatched up, full easily as a goddess may, and shrouded him in thick mist, and set him down in his fragrant, vaulted"
+        page: 171
+    names: ["Aphrodite, daughter of Zeus"]
+  - id: b3-383
+    passage: "3.383–398"
+    volume: iliad-1
+    pages: [171, 173]
+    topics: [myth, appearance]
+    story: duel-of-paris-and-menelaus
+    says: >-
+      Aphrodite goes to Helen on the wall in the likeness of an old
+      wool-comber and calls her to Paris. Helen knows the goddess by her
+      beauteous neck, lovely bosom and flashing eyes, and is amazed.
+    quotes:
+      - text: "spake to her in the likeness of an ancient dame, a wool-comber"
+        page: 171
+      - text: "when she marked the beauteous neck of the goddess, her lovely bosom, and her flashing eyes, then amazement seized her"
+        page: 173
+    names: [fair Aphrodite]
+  - id: b3-399
+    passage: "3.399–420"
+    volume: iliad-1
+    pages: [173, 175]
+    topics: [myth]
+    story: duel-of-paris-and-menelaus
+    says: >-
+      Helen accuses the goddess of beguiling her, tells her to leave the way of
+      the gods and sit by Paris herself, and refuses to go. Aphrodite grows
+      angry and threatens to desert and hate her as much as she now loves her.
+      Helen is seized with fear and follows her in silence.
+    quotes:
+      - text: "Strange goddess, why art thou minded to beguile me thus?"
+        page: 173
+      - text: "Provoke me not, rash woman, lest I wax wroth and desert thee, and hate thee, even as now I love thee wondrously"
+        page: 173
+      - text: "the goddess"
+        page: 175
+      - text: "led the way"
+        page: 175
+    names: [fair Aphrodite]
+  - id: b3-424
+    passage: "3.424–426"
+    volume: iliad-1
+    pages: [175]
+    topics: [myth, names]
+    story: duel-of-paris-and-menelaus
+    says: >-
+      In the chamber laughter-loving Aphrodite sets a chair for Helen before
+      the face of Paris.
+    quotes:
+      - text: "the goddess, laughter-loving Aphrodite, took for her a chair, and set it before the face of Alexander"
+        page: 175
+    names: [laughter-loving Aphrodite]
+  - id: b4-10
+    passage: "4.10–12"
+    volume: iliad-1
+    pages: [179]
+    topics: [myth, names]
+    story: duel-of-paris-and-menelaus
+    says: >-
+      Zeus mocks Hera: two goddesses help Menelaus and only look on, but
+      laughter-loving Aphrodite always stands by the other man, keeps fate from
+      him and has just saved him from death.
+    quotes:
+      - text: "by the side of that other laughter-loving Aphrodite ever standeth, and wardeth from him fate, and but now she saved him"
+        page: 179
+    names: [laughter-loving Aphrodite]
+    note: "'That other' is Paris (Alexander), whom she carried off at 3.380–382 (scan page 171)."
+  - id: b5-131
+    passage: "5.131–132"
+    volume: iliad-1
+    pages: [231]
+    topics: [myth, parents]
+    story: wounding-of-aphrodite
+    says: >-
+      Athene forbids Diomedes to fight any immortal god except Aphrodite,
+      daughter of Zeus: her he shall strike if she enters the battle.
+    quotes:
+      - text: "save only if Aphrodite, daughter of Zeus, shall enter the battle, her do thou smite with a thrust of the sharp bronze"
+        page: 231
+    names: ["Aphrodite, daughter of Zeus"]
+    note: "Diomedes repeats the order at 5.819–821 (scan page 281)."
+  - id: b5-247
+    passage: "5.247–248"
+    volume: iliad-1
+    pages: [239]
+    topics: [children, consorts]
+    says: >-
+      Aeneas claims to be the son of Anchises, and his mother is Aphrodite.
+    quotes:
+      - text: "Aeneas avoweth himself to be born of peerless Anchises, and his mother is Aphrodite"
+        page: 239
+    names: [Aphrodite, Aeneas, Anchises]
+    note: "Sthenelus speaks to Diomedes. Aeneas says the same of himself at 20.208–209 (scan page 397)."
+  - id: b5-311
+    passage: "5.311–318"
+    volume: iliad-1
+    pages: [243, 245]
+    topics: [myth, children, consorts]
+    story: rescue-of-aeneas
+    says: >-
+      Aeneas, struck by a stone of Diomedes, would have died, had not Aphrodite
+      seen it, his mother, who conceived him to Anchises as he tended his cattle.
+      She puts her white arms round him, spreads a fold of her bright garment
+      against the missiles and carries him out of the battle.
+    quotes:
+      - text: "had not the daughter of Zeus, Aphrodite, been quick to mark, even his mother, that conceived him to Anchises as he tended his kine"
+        page: 243
+      - text: "dear son she flung her white arms, and before him she spread a fold of her bright garment to be a shelter against missiles"
+        page: 245
+    names: ["the daughter of Zeus, Aphrodite"]
+  - id: b5-330
+    passage: "5.330–342"
+    volume: iliad-1
+    pages: [245, 247]
+    topics: [myth, names]
+    story: wounding-of-aphrodite
+    says: >-
+      Diomedes pursues Cypris, knowing her for a weakling goddess and not one
+      of those who are lords in battle. He pierces the flesh of her hand above
+      the palm, through the robe that the Graces had made for her. Ichor, the
+      blood of the gods, flows out.
+    quotes:
+      - text: "pursuit of Cypris with his pitiless bronze, discerning that she was a weakling goddess, and not one of those that lord it in the battle of warriors"
+        page: 245
+      - text: "wounded the surface of her delicate hand"
+        page: 245
+      - text: "through the ambrosial raiment that the Graces themselves had wrought for her"
+        page: 245
+      - text: "forth flowed the immortal blood of the goddess, the ichor"
+        page: 245
+    names: [Cypris]
+    note: "Cypris is Aphrodite: 'the daughter of Zeus, Aphrodite' at 5.312 (scan page 243), 'fair Aphrodite' at 5.370 (scan page 249). The poem does not explain the name."
+  - id: b5-343
+    passage: "5.343–351"
+    volume: iliad-1
+    pages: [247]
+    topics: [myth, domains]
+    story: wounding-of-aphrodite
+    says: >-
+      With a loud cry she lets her son fall, and Phoebus Apollo saves him in a
+      dark cloud. Diomedes shouts at her to keep away from war: is it not
+      enough that she beguiles weakling women?
+    quotes:
+      - text: "She then with a loud cry let fall her son, and Phoebus Apollo took him in his arms"
+        page: 247
+      - text: "Keep thee away, daughter of Zeus, from war and"
+        page: 247
+      - text: "Sufficeth it not that thou beguilest weakling women?"
+        page: 247
+    names: [daughter of Zeus]
+    note: "'She' is Aphrodite, called Cypris at 5.330 (scan page 245)."
+  - id: b5-352
+    passage: "5.352–367"
+    volume: iliad-1
+    pages: [247]
+    topics: [myth, siblings]
+    story: wounding-of-aphrodite
+    says: >-
+      Iris leads her out of the throng in pain. She falls on her knees before
+      Ares, calls him dear brother and asks for his horses, and drives with
+      Iris to Olympus.
+    quotes:
+      - text: "wind-footed Iris took her and led her forth from out the throng, racked with pain"
+        page: 247
+      - text: "with instant prayer begged for her dear brother’s horses with frontlets of gold"
+        page: 247
+      - text: "Dear brother, save me, and give me thy horses"
+        page: 247
+    names: []
+    note: "The lines print no name for her: she is Cypris of 5.330 (scan page 245) and 'fair Aphrodite' of 5.370 (scan page 249)."
+  - id: b5-370
+    passage: "5.370–384"
+    volume: iliad-1
+    pages: [249]
+    topics: [parents, myth, variant]
+    story: wounding-of-aphrodite
+    says: >-
+      On Olympus Aphrodite throws herself on the knees of her mother Dione, who
+      takes her daughter in her arms. She says that Diomedes wounded her as she
+      carried off her son Aeneas, dearest of all men to her. Dione consoles her:
+      many gods have suffered at the hands of men.
+    quotes:
+      - text: "fair Aphrodite flung"
+        page: 249
+      - text: "herself upon the knees of her mother Dione"
+        page: 249
+      - text: "my dear son Aeneas, who is in my eyes far the dearest of all men"
+        page: 249
+    names: [fair Aphrodite, "laughter-loving", Dione, Aeneas]
+    note: "With 'Aphrodite, daughter of Zeus' (3.374, 5.131, 5.312, 14.193) this gives her Zeus and Dione as parents. Disagrees with Hesiod, Theogony 188–206, where she grows from the foam around the severed members of Heaven."
+  - id: b5-416
+    passage: "5.416–417"
+    volume: iliad-1
+    pages: [251]
+    topics: [myth]
+    story: wounding-of-aphrodite
+    says: >-
+      Dione wipes the ichor from her daughter's arm with both hands; the arm is
+      healed and the pain eased.
+    quotes:
+      - text: "with both her hands wiped the ichor from the arm; the arm was restored, and the grievous pains assuaged"
+        page: 251
+    names: []
+    note: "'She' is Dione (5.381, scan page 249); the arm is Aphrodite's."
+  - id: b5-418
+    passage: "5.418–430"
+    volume: iliad-1
+    pages: [251, 253]
+    topics: [domains, myth, names]
+    story: wounding-of-aphrodite
+    says: >-
+      Athene jests to Zeus that Cypris must have scratched her hand on a golden
+      brooch while urging some Achaean woman to follow the Trojans. Zeus smiles
+      and tells golden Aphrodite that not works of war but the lovely works of
+      marriage are given to her.
+    quotes:
+      - text: "Cypris has been urging some one of the women of Achaea to follow after the Trojans"
+        page: 251
+      - text: "Not unto thee, my child, are given works of war ; nay, follow thou after the lovely works of marriage"
+        page: 253
+    names: [Cypris, golden Aphrodite]
+  - id: b9-388
+    passage: "9.388–391"
+    volume: iliad-1
+    pages: [437]
+    topics: [appearance]
+    says: >-
+      Achilles would not marry Agamemnon's daughter even if she vied in beauty
+      with golden Aphrodite.
+    quotes:
+      - text: "not though she vied in beauty with golden Aphrodite"
+        page: 437
+    names: [golden Aphrodite]
+    note: "Two women are compared with her for their looks: Briseis is 'like unto golden Aphrodite' (19.282, scan page 367), Cassandra 'peer of golden Aphrodite' (24.699, scan page 625)."
+  - id: b14-187
+    passage: "14.187–196"
+    volume: iliad-2
+    pages: [91]
+    topics: [myth, parents]
+    story: deception-of-zeus
+    says: >-
+      Hera, adorned to beguile Zeus, calls Aphrodite apart and asks whether she
+      will refuse her out of anger, since Hera helps the Danaans and she the
+      Trojans. Aphrodite, daughter of Zeus, offers to do what she can.
+    quotes:
+      - text: "being angered at heart for that I give aid to the Danaans and thou to the Trojans"
+        page: 91
+      - text: "Then made answer to her Aphrodite, daughter of Zeus"
+        page: 91
+    names: ["Aphrodite, daughter of Zeus"]
+    note: "Hera calls her 'dear child' (14.190, same page); nothing in the poem makes Hera her mother, who is Dione (5.370–371)."
+  - id: b14-197
+    passage: "14.197–199"
+    volume: iliad-2
+    pages: [91]
+    topics: [domains]
+    says: >-
+      Hera asks her for the love and desire with which she subdues all
+      immortals and mortal men.
+    quotes:
+      - text: "Give me now love and desire, wherewith thou art wont to subdue all immortals and mortal men"
+        page: 91
+    names: []
+    note: "Hera speaks to Aphrodite, who is named at 14.188 and 14.193 (same page)."
+  - id: b14-211
+    passage: "14.211–224"
+    volume: iliad-2
+    pages: [93]
+    topics: [symbols, domains, myth]
+    story: deception-of-zeus
+    says: >-
+      Laughter-loving Aphrodite looses from her bosom a broidered zone that
+      holds love, desire and dalliance, which steals the wits even of the wise.
+      She gives it to Hera to lay in her own bosom and promises that she will
+      gain what she desires. Then she goes to her house.
+    quotes:
+      - text: "loosed from her bosom the broidered zone, curiously-wrought, wherein are fashioned all manner of allurements"
+        page: 93
+      - text: "therein is love, therein desire, therein dalliance—beguilement that steals the wits even of the wise"
+        page: 93
+    names: [laughter-loving, Aphrodite]
+  - id: b20-38
+    passage: "20.38–40"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth, names]
+    story: battle-of-the-gods
+    says: >-
+      When Zeus lets the gods join the war, laughter-loving Aphrodite goes to
+      the Trojans with Ares, Phoebus, Artemis, Leto and Xanthus.
+    quotes:
+      - text: "unto the Trojans went Ares, of the flashing helm, and with him Phoebus, of the unshorn locks, and Artemis, the archer, and Leto and Xanthus and laughter-loving"
+        page: 383
+    names: [laughter-loving, Aphrodite]
+    note: "'Aphrodite' follows on the next line, after a stray dash in the stored text."
+  - id: b20-105
+    passage: "20.105–107"
+    volume: iliad-2
+    pages: [389]
+    topics: [children, parents]
+    says: >-
+      Apollo encourages Aeneas against Achilles: men say that he was born of
+      Aphrodite, daughter of Zeus, while Achilles comes from a lesser goddess.
+    quotes:
+      - text: "of thee too men say that thou wast born of Aphrodite, daughter of Zeus, while he is sprung from a lesser goddess"
+        page: 389
+    names: ["Aphrodite, daughter of Zeus"]
+    note: "The lesser goddess is a daughter 'of the old man of the sea' (20.107, same page); Aeneas names her as Thetis at 20.207 (scan page 397)."
+  - id: b21-415
+    passage: "21.415–433"
+    volume: iliad-2
+    pages: [449]
+    topics: [myth, names]
+    story: battle-of-the-gods
+    says: >-
+      Aphrodite takes the beaten Ares by the hand to lead him away. Hera calls
+      her a dog-fly and sends Athene after her. Athene strikes her on the breast
+      with her hand; her knees give way, and she and Ares lie on the ground
+      while Athene mocks the helpers of the Trojans.
+    quotes:
+      - text: "Him then the daughter of Zeus, Aphrodite, took by the hand, and sought to lead away"
+        page: 449
+      - text: "she smote Aphrodite on the breast with her stout hand; and her knees were loosened where she stood"
+        page: 449
+      - text: "Aphrodite came to bear aid to Ares, and braved my might"
+        page: 449
+    names: ["the daughter of Zeus, Aphrodite", the dog-fly]
+    note: "Ares gives Athene the same name, 'thou dog-fly' (21.394, scan page 447)."
+  - id: b22-470
+    passage: "22.470–472"
+    volume: iliad-2
+    pages: [499]
+    topics: [domains]
+    says: >-
+      Hector's wife casts from her head the veil that golden Aphrodite had given
+      her on the day when Hector led her home as his bride.
+    quotes:
+      - text: "the veil that golden Aphrodite had given her on the day when Hector of the flashing helm led her as his bride forth from the house of Eétion"
+        page: 499
+    names: [golden Aphrodite]
+    note: "The page calls her only his wife ('my husband', 22.450–451); Hector names Andromache, daughter of Eëtion, and calls himself her husband at 8.187–190 (scan page 379)."
+  - id: b23-184
+    passage: "23.184–187"
+    volume: iliad-2
+    pages: [519]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      Aphrodite, daughter of Zeus, keeps the dogs from Hector's body day and
+      night and anoints it with ambrosial, rose-sweet oil, so that Achilles may
+      not tear it as he drags it.
+    quotes:
+      - text: "the daughter of Zeus, Aphrodite, kept dogs from him by day alike and by night, and with oil anointed she him, rose-sweet, ambrosial"
+        page: 519
+    names: ["the daughter of Zeus, Aphrodite"]
+  - id: b24-25
+    passage: "24.25–30"
+    volume: iliad-2
+    pages: [575]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      Hera, Poseidon and the flashing-eyed maiden still hate Troy because
+      Alexander put reproach on the goddesses who came to his steading and
+      gave precedence to the one who furthered his fatal lustfulness.
+    quotes:
+      - text: "he put reproach upon those goddesses when they came to his steading,’ and gave precedence to her who furthered his fatal lustfulness"
+        page: 575
+    names: []
+    note: "The goddess he preferred is not named, and no hit for Aphrodite tells this story. That she is Aphrodite needs another source. The sign after 'steading,' is a misread footnote mark."
+
+silent:
+  - topic: birth
+    how: "Zeus is her father and Dione her mother; no hit tells how she was born."
+  - topic: worship
+    how: "No hit names a temple, a priest, a sacrifice or a prayer of a worshipper to her."
+  - topic: festivals
+    how: "No hit names a festival."

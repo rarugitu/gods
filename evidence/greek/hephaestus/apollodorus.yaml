@@ -1,0 +1,411 @@
+god: greek/hephaestus
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hephaestus --source apollodorus --content text: 40 hits; every hit that stands in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read in context. The rest stand in Frazer's footnotes or on the Greek pages; the footnotes are not harvested here"
+  - how: "The English was cut free of the footnotes by line length and read once for Ares, Aphrodite, Hephaestus and Dionysus together: every page with one of the four names or with a word of their stories (Harmonia, Adonis, Anchises, vine, wine, Bacchic, satyr, mad, Areopagus, necklace, Lemnos, Cyprus, smithy, wrought, Talos and others), 143 of the 354 pages. The other pages were only searched"
+  - how: "Sections were placed from the range in the head of each English page and by the margin of the Greek page; looked at as images: apollodorus-1, 96, 124, 126, 128, 164, 396; apollodorus-2, 96, 148, 172, 218"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.3.5"
+    volume: apollodorus-1
+    pages: [85, 87]
+    topics: [parents, birth, myth, variant]
+    story: birth-of-hephaestus
+    says: >-
+      Hera gives birth to Hephaestus without intercourse with the other sex; but
+      according to Homer he was one of her children by Zeus.
+    quotes:
+      - text: "Hera gave birth to Hephaestus without intercourse with the other sex"
+        page: 85
+      - text: "one of her children by Zeus"
+        page: 87
+    names: [Hera, Hephaestus, Homer, Zeus]
+    note: >-
+      Apollodorus himself sets the two accounts side by side. The first agrees
+      with Hesiod, Theogony 927–929; for the second he names Homer. He gives no
+      reason why Hera bore him alone.
+
+  - id: a2
+    work: library
+    passage: "1.3.5"
+    volume: apollodorus-1
+    pages: [87]
+    topics: [myth]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Zeus casts Hephaestus out of heaven because he came to the rescue of Hera
+      in her bonds: Zeus had hung her from Olympus for sending a storm after
+      Hercules, when he had taken Troy and was at sea.
+    quotes:
+      - text: "Him Zeus cast out of heaven, because he came to the rescue of Hera in her bonds"
+        page: 87
+      - text: "so Zeus hung her from Olympus"
+        page: 87
+    names: [Zeus, Hera, Hercules, Troy, Olympus]
+    note: >-
+      "Him" is Hephaestus, named in the sentence before (scan page 85) and in the
+      one after.
+
+  - id: a3
+    work: library
+    passage: "1.3.5"
+    volume: apollodorus-1
+    pages: [87]
+    topics: [myth, appearance]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hephaestus falls on Lemnos and is lamed of his legs, but Thetis saves him.
+    quotes:
+      - text: "Hephaestus fell on Lemnos and was lamed of his legs, but Thetis saved him"
+        page: 87
+    names: [Hephaestus, Lemnos, Thetis]
+    note: >-
+      Here the lameness comes from the fall. Hesiod calls him the Lame One
+      without a reason.
+
+  - id: a4
+    work: library
+    passage: "1.3.6"
+    volume: apollodorus-1
+    pages: [89]
+    topics: [myth, variant]
+    story: birth-of-athena
+    says: >-
+      When the time comes for the birth, Prometheus or, as others say,
+      Hephaestus strikes the head of Zeus with an axe, and Athena, fully armed,
+      leaps up from the top of his head.
+    quotes:
+      - text: "Prometheus or, as others say, Hephaestus, smote the head of Zeus with an axe, and Athena, fully armed, leaped up from the top of his head"
+        page: 89
+    names: [Prometheus, Hephaestus, Zeus, Athena]
+    note: >-
+      The sentence names two helpers. Hesiod, Theogony 924–929, has none, and
+      there Hephaestus is born after Athena.
+
+  - id: a5
+    work: library
+    passage: "1.4.3"
+    volume: apollodorus-1
+    pages: [97]
+    topics: [domains, myth]
+    story: orion
+    says: >-
+      The blinded Orion goes to "the smithy of Hephaestus", snatches up a lad,
+      sets him on his shoulders and has himself led to the sunrise, where he is
+      healed.
+    quotes:
+      - text: "But he went to the smithy of Hephaestus, and snatching up a lad set him on his shoulders and bade him lead him to the sunrise"
+        page: 97
+    names: [Hephaestus]
+    note: >-
+      "He" is Orion, blinded by Oenopion. In the Greek the name Hephaestus
+      stands in angle brackets as a conjecture of Heyne (critical note on scan
+      page 96): the manuscripts have only "the smithy".
+
+  - id: a6
+    work: library
+    passage: "1.4.4"
+    volume: apollodorus-1
+    pages: [97]
+    topics: [domains, myth]
+    story: orion
+    says: >-
+      Poseidon had made ready for Oenopion a house under the earth, constructed
+      by Hephaestus.
+    quotes:
+      - text: "Poseidon had made ready a house under the earth constructed by Hephaestus"
+        page: 97
+    names: [Poseidon, Hephaestus, Oenopion]
+
+  - id: a7
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [109]
+    topics: [myth, symbols]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants Hephaestus kills Mimas with missiles of
+      red-hot metal.
+    quotes:
+      - text: "and Mimas by Hephaestus with missiles of red-hot metal"
+        page: 109
+    names: [Mimas, Hephaestus]
+
+  - id: a8
+    work: library
+    passage: "1.7.1"
+    volume: apollodorus-1
+    pages: [115, 117]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      When Zeus learns that Prometheus has given men fire, he orders Hephaestus
+      to nail his body to Mount Caucasus.
+    quotes:
+      - text: "he ordered Hephaestus to nail his body to Mount Caucasus"
+        page: 117
+      - text: "gave them"
+        page: 115
+    names: [Zeus, Hephaestus, Prometheus, Mount Caucasus]
+    note: >-
+      Prometheus and the theft of fire stand on scan page 115. Hesiod, Theogony
+      521–525, has Zeus bind Prometheus and does not name Hephaestus.
+
+  - id: a9
+    work: library
+    passage: "1.9.16"
+    volume: apollodorus-1
+    pages: [163]
+    topics: [children, variant]
+    says: >-
+      Palaemon, one of the Argonauts, is a son of Hephaestus or of Aetolus.
+    quotes:
+      - text: "Palaemon, son of Hephaestus or of Aetolus"
+        page: 163
+    names: [Palaemon, Hephaestus, Aetolus]
+    note: >-
+      The passage itself leaves the father open.
+
+  - id: a10
+    work: library
+    passage: "1.9.23"
+    volume: apollodorus-1
+    pages: [175]
+    topics: [domains, myth]
+    story: voyage-of-the-argo
+    says: >-
+      The two wild bulls that Jason must yoke for Aeetes are a gift of
+      Hephaestus: they have brazen feet and puff fire from their mouths.
+    quotes:
+      - text: "These were two wild bulls that he had, of enormous size, a gift of Hephaestus; they had brazen feet and puffed fire from their mouths"
+        page: 175
+    names: [Hephaestus, Aeetes, Jason]
+    note: >-
+      "He" is Aeetes.
+
+  - id: a11
+    work: library
+    passage: "1.9.26"
+    volume: apollodorus-1
+    pages: [185]
+    topics: [domains, myth, variant]
+    story: voyage-of-the-argo
+    says: >-
+      Talos, the brazen man who guards Crete by running round it three times a
+      day, was given to Minos by Hephaestus, some say; others say that he was a
+      man of the Brazen Race, and some that he was a bull.
+    quotes:
+      - text: "Some say that he was a man of the Brazen Race, others that he was given to Minos by Hephaestus"
+        page: 185
+    names: [Talos, Minos, Hephaestus]
+    note: >-
+      The passage itself gives the accounts side by side. It does not say that
+      Hephaestus made him.
+
+  - id: a12
+    work: library
+    passage: "2.4.11"
+    volume: apollodorus-1
+    pages: [249]
+    topics: [domains, myth]
+    story: labours-of-heracles
+    says: >-
+      Hercules receives a golden breastplate from Hephaestus, beside gifts of
+      Hermes, Apollo and Athena.
+    quotes:
+      - text: "a golden breastplate from Hephaestus"
+        page: 249
+    names: [Hercules, Hephaestus, Hermes, Apollo, Athena]
+
+  - id: a13
+    work: library
+    passage: "2.5.6"
+    volume: apollodorus-1
+    pages: [265]
+    topics: [domains, myth]
+    story: labours-of-heracles
+    says: >-
+      To drive the birds from the wood Athena gives Hercules brazen castanets,
+      which she had received from Hephaestus.
+    quotes:
+      - text: "Athena gave him brazen castanets, which she had received from Hephaestus"
+        page: 265
+    names: [Athena, Hephaestus, Hercules]
+
+  - id: a14
+    work: library
+    passage: "2.5.10"
+    volume: apollodorus-1
+    pages: [283]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      In Sicily Hercules entrusts the kine of Geryon to Hephaestus while he
+      hurries away in search of the bull that broke loose.
+    quotes:
+      - text: "So Hercules entrusted the kine to Hephaestus and hurried away in search of the bull"
+        page: 283
+    names: [Hercules, Hephaestus]
+
+  - id: a15
+    work: library
+    passage: "3.4.2"
+    volume: apollodorus-1
+    pages: [383]
+    topics: [domains, myth, variant]
+    story: cadmus-and-harmonia
+    says: >-
+      Cadmus gives Harmonia a robe and the necklace wrought by Hephaestus. Some
+      say that Hephaestus gave it to Cadmus; Pherecydes says that Europa gave
+      it, who had received it from Zeus.
+    quotes:
+      - text: "Cadmus gave her a robe and the necklace wrought by Hephaestus, which some say was given to Cadmus by Hephaestus"
+        page: 383
+    names: [Cadmus, Harmonia, Hephaestus, Pherecydes, Europa, Zeus]
+    note: >-
+      The passage itself gives two givers; the maker is Hephaestus in both.
+
+  - id: a16
+    work: library
+    passage: "3.14.6"
+    volume: apollodorus-2
+    pages: [101]
+    topics: [children, consorts, variant]
+    says: >-
+      Some say that Erichthonius was a son of Hephaestus and Atthis, daughter of
+      Cranaus, and some that he was a son of Hephaestus and Athena.
+    quotes:
+      - text: "Some say that this Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus"
+        page: 101
+    names: [Erichthonius, Hephaestus, Atthis, Cranaus, Athena]
+    note: >-
+      The passage itself gives two mothers. The story of the second follows
+      (a17, a18), and there he springs from the ground, not from Athena.
+
+  - id: a17
+    work: library
+    passage: "3.14.6"
+    volume: apollodorus-2
+    pages: [101, 103]
+    topics: [consorts, domains, appearance, myth, variant]
+    story: birth-of-erichthonius
+    says: >-
+      Athena comes to Hephaestus, desirous of fashioning arms. He, "being
+      forsaken by Aphrodite", falls in love with her and pursues her; she flees.
+      He gets near her with much ado, for he is lame, and tries to embrace her.
+    quotes:
+      - text: "Athena came to Hephaestus, desirous of fashioning arms. But he, being forsaken by Aphrodite, fell in love with Athena, and began to pursue"
+        page: 101
+      - text: "When he got near her with much ado (for he was lame), he attempted to embrace her"
+        page: 103
+    names: [Athena, Hephaestus, Aphrodite]
+    note: >-
+      The only place in Apollodorus that joins Hephaestus and Aphrodite; it does
+      not say that they were married. In Hesiod his wife is Aglaea, the youngest
+      of the Graces (Theogony 945–946).
+
+  - id: a18
+    work: library
+    passage: "3.14.6"
+    volume: apollodorus-2
+    pages: [103]
+    topics: [children, myth]
+    story: birth-of-erichthonius
+    says: >-
+      Athena, a chaste virgin, does not submit to him, and he drops his seed on
+      her leg. In disgust she wipes it off with wool and throws it on the ground;
+      from the seed on the ground Erichthonius is produced.
+    quotes:
+      - text: "she, being a chaste virgin, would not submit to him, and he dropped his seed on the leg of the goddess"
+        page: 103
+      - text: "and as she fled and the seed fell on the ground, Erichthonius was produced"
+        page: 103
+    names: [Erichthonius]
+    note: >-
+      "She" is Athena and "he" Hephaestus, named on scan page 101.
+
+  - id: a19
+    work: library
+    passage: "3.16.1"
+    volume: apollodorus-2
+    pages: [135]
+    topics: [consorts, children]
+    says: >-
+      Periphetes, son of Hephaestus and Anticlia, surnamed the Clubman, is
+      "crazy on his legs" and kills passers-by at Epidaurus with an iron club;
+      Theseus slays him.
+    quotes:
+      - text: "he slew Periphetes, son of Hephaestus and Anticlia, who was surnamed the Clubman from the club which he carried"
+        page: 135
+      - text: "For being crazy on his legs he carried an iron club"
+        page: 135
+    names: [Periphetes, Hephaestus, Anticlia, the Clubman, Theseus]
+    note: >-
+      "He slew" is said of Theseus.
+
+  - id: a20
+    work: epitome
+    passage: "2.9"
+    volume: apollodorus-2
+    pages: [175]
+    topics: [myth, worship]
+    story: pelops-and-the-chariot
+    says: >-
+      After throwing Myrtilus into the sea Pelops reaches the Ocean and is
+      cleansed by Hephaestus; then he returns to Pisa and takes the kingdom of
+      Oenomaus.
+    quotes:
+      - text: "When Pelops had reached the Ocean and been cleansed by Hephaestus"
+        page: 175
+    names: [Pelops, Hephaestus, Myrtilus, Oenomaus]
+
+  - id: a21
+    work: epitome
+    passage: "4.7"
+    volume: apollodorus-2
+    pages: [221]
+    topics: [domains, myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Achilles lays aside his anger; a suit of armour is brought him from
+      Hephaestus, and he puts it on and goes forth to the war.
+    quotes:
+      - text: "And a suit of armour having been brought him from Hephaestus, he donned the armour"
+        page: 221
+    names: [Achilles, Hephaestus]
+
+  - id: a22
+    work: epitome
+    passage: "4.7"
+    volume: apollodorus-2
+    pages: [221]
+    topics: [myth, domains]
+    story: battle-of-the-gods
+    says: >-
+      The river Scamander rushes at Achilles in fury, but Hephaestus dries up
+      its streams, chasing them with a mighty flame.
+    quotes:
+      - text: "and the river rushed at him in fury. But Hephaestus dried up the streams of the river, after chasing them with a mighty flame"
+        page: 221
+    names: [Hephaestus, Achilles, Scamander]
+    note: >-
+      "Him" is Achilles; the Scamander is named in the same sentence. The
+      Epitome tells the fight of Hephaestus with the river without the battle of
+      the other gods.
+
+silent:
+  - topic: names
+    how: "No by-name is given to him; he is \"lame\" at 1.3.5 and 3.14.6."
+  - topic: siblings
+    how: "Hera's children by Zeus are Hebe, Ilithyia and Ares (1.3.1); no passage calls them his brother or sisters."
+  - topic: festivals
+    how: "Nothing."
+  - topic: other
+    how: "Pandora is \"the first woman fashioned by the gods\" (1.7.2, scan page 117); Hephaestus is not named there."

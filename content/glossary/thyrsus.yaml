@@ -1,0 +1,76 @@
+id: thyrsus
+kind: object
+term:
+  en: thyrsus
+  pl: "tyrs"
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: The thyrsus is a staff entwined with ivy and headed with a pine-cone, according to Smith's *Dictionary*.
+      pl: "Według *Słownika* Smitha tyrs to laska opleciona bluszczem i zwieńczona szyszką sosny."
+    cites:
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1066]
+        quotes:
+          - text: "carrying in their hands thyrsus-staffs (entwined with ivy, and headed with pine-cones)"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e03a9dac96f7bd08
+  - id: g2
+    text:
+      en: In works of art, the women who follow [[greek/dionysus|Dionysus]] carry it in their hands.
+      pl: "W dziełach sztuki niosą go w rękach kobiety, które idą za [[greek/dionysus|Dionizosem]]."
+    cites:
+      - source: smith
+        passage: Dionysus
+        volume: smith-1
+        pages: [1066]
+        quotes:
+          - text: "by Bacchantic women"
+          - text: "all of whom are represented in works of art as raging with madness or enthusiasm"
+          - text: "carrying in their hands thyrsus-staffs (entwined with ivy, and headed with pine-cones)"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:75fed3d6d51cc7ca
+  - id: g3
+    text:
+      en: In Apollodorus, Dionysus kills the giant Eurytus with a thyrsus.
+      pl: "U Apollodorosa Dionizos zabija tyrsem olbrzyma Eurytosa."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.6.2"
+        volume: apollodorus-1
+        pages: [109]
+        quotes:
+          - text: "As for the other giants"
+          - text: "Eurytus was killed by Dionysus with a thyrsus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a187b1c075f1fa5d
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:d4a32c27ee1a011a91ba8035241cb8832d299660a1a82e102328baa583c36ba7
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:a1cab33117d8014cbe0b7d06664b07040f19d7eafb9b393d22d9259dd8cf4653
+    of: sha256:7d32d31597472a305c17ca17a204ed3ca6856912c89a303a3b24adc291fa1e78
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:d4a32c27ee1a011a91ba8035241cb8832d299660a1a82e102328baa583c36ba7
+    with: greek/dionysus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:a1cab33117d8014cbe0b7d06664b07040f19d7eafb9b393d22d9259dd8cf4653
+    with: greek/dionysus

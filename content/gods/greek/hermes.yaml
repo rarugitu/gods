@@ -1,0 +1,1528 @@
+# Hermes. Approved by the checks in both languages, 2026-12-24.
+id: hermes
+pantheon: greek
+type: god
+name:
+  en: Hermes
+  pl: Hermes
+original:
+  text: Ἑρμῆς
+  lang: grc
+otherNames:
+  - text: Mercury
+    lang: en
+  - text: Merkury
+    lang: pl
+  - text: Hermejas
+    lang: pl
+domains:
+  - domain: messages
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–939"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods"
+      - source: odyssey
+        passage: "5.28–29"
+        volume: odyssey-1
+        pages: [197]
+        quotes:
+          - text: "He spoke, and said to Hermes, his dear son"
+          - text: "seeing that thou art at other times our messenger"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:abef112c06c37d58
+  - domain: travel
+    cites:
+      - source: iliad
+        passage: "24.333–338"
+        volume: iliad-2
+        pages: [597]
+        quotes:
+          - text: "Hermes, seeing thou lovest above all others to companion a man"
+      - source: smith
+        passage: Hermes
+        volume: smith-2
+        pages: [426]
+        quotes:
+          - text: "as the god of roads, who protected travellers, and punished those who refused to assist travellers who had mistaken their way."
+          - text: "offered sacrifices to Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fc11fe957295e009
+  - domain: trade
+    cites:
+      - source: homeric-hymns
+        passage: "4.513–517"
+        volume: hesiod-hymns
+        pages: [457]
+        quotes:
+          - text: "Then the son of Leto said to Hermes"
+          - text: "you have an office from Zeus, to establish deeds of barter amongst men throughout the fruitful earth"
+      - source: smith
+        passage: Hermes
+        volume: smith-2
+        pages: [426]
+        quotes:
+          - text: "he was the promoter of social intercourse and of commerce among men"
+          - text: "offered sacrifices to Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5370183d9540ea5f
+  - domain: herds
+    cites:
+      - source: homeric-hymns
+        passage: "4.496–498"
+        volume: hesiod-hymns
+        pages: [455]
+        quotes:
+          - text: "put his shining whip in Hermes’ hand, and ordained him keeper of herds"
+      - source: homeric-hymns
+        passage: "4.568a–573"
+        volume: hesiod-hymns
+        pages: [461]
+        quotes:
+          - text: "commanded that glorious Hermes should be lord over all birds of omen and grim-eyed lions, and boars with gleaming tusks, and over dogs and all flocks that the wide earth nourishes"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:49e350a7a318327b
+  - domain: theft
+    cites:
+      - source: odyssey
+        passage: "19.394–398"
+        volume: odyssey-2
+        pages: [269]
+        quotes:
+          - text: "who excelled all men in thievery and in oaths. It was a god himself that had given him this skill, even Hermes"
+      - source: smith
+        passage: Hermes
+        volume: smith-2
+        pages: [426]
+        quotes:
+          - text: "both in words and actions, and even fraud, perjury, and the inclination to steal ; but acts of this kind were committed by Hermes always with a certain skill, dexterity, and even gracefulness."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2217acbf956632f7
+symbols:
+  - id: golden-wand
+    name: { en: golden wand, pl: złota różdżka }
+    ref: glossary:golden-wand
+    cites:
+      - source: odyssey
+        passage: "24.1–5"
+        volume: odyssey-2
+        pages: [415]
+        quotes:
+          - text: "Cyllenian Hermes called forth the spirits of the wooers. He held in his hands his wand, a fair wand of gold"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:878ae4ad0a8616f1
+  - id: golden-sandals
+    name: { en: golden sandals, pl: złote sandały }
+    cites:
+      - source: iliad
+        passage: "24.333–342"
+        volume: iliad-2
+        pages: [597]
+        quotes:
+          - text: "forthwith spake to Hermes, his dear son"
+          - text: "Straightway he bound beneath his feet his beautiful sandals, immortal, golden, which were wont to bear him over the waters of the sea and over the boundless land"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0ed6cda61d17759a
+  - id: tortoise
+    name: { en: tortoise, pl: żółw }
+    cites:
+      - source: homeric-hymns
+        passage: "4.24–25"
+        volume: hesiod-hymns
+        pages: [421]
+        quotes:
+          - text: "he found a tortoise there and gained endless delight. For it was Hermes who first made the tortoise a singer."
+      - source: smith
+        passage: Hermes
+        volume: smith-2
+        pages: [427]
+        quotes:
+          - text: "Among the things sacred to him we may mention the palm tree, the tortoise, the number four, and several kinds of fish"
+          - text: "The principal attributes of Hermes are"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f77fd9af695cd390
+  - id: travelling-hat
+    name: { en: travelling hat, pl: kapelusz podróżny }
+    cites:
+      - source: smith
+        passage: Hermes
+        volume: smith-2
+        pages: [427]
+        quotes:
+          - text: "The principal attributes of Hermes are : 1. A travelling hat, with a broad brim"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e78e1fa0d64e4778
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name: { en: Zeus, pl: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–939"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:04773b583ddd5d68
+  - id: parent-maia
+    kind: parent
+    name: { en: Maia, pl: Maja }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–939"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9c746fa0652f03ef
+  - id: consort-polymele
+    kind: consort
+    name: { en: Polymele, pl: Polimela }
+    cites:
+      - source: iliad
+        passage: "16.179–186"
+        volume: iliad-2
+        pages: [187, 189]
+        quotes:
+          - text: "him did Poitymele, fair in the dance, daughter of Phylas, bear. Of her the strong Argeiphontes became enamoured"
+            page: 187
+          - text: "Hermes the helper, and she gave him a goodly son, Eudorus"
+            page: 189
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:160f54d4e21f593f
+  - id: consort-daughter-of-dryops
+    kind: consort
+    name: { en: The daughter of Dryops, pl: Córka Dryopsa }
+    cites:
+      - source: homeric-hymns
+        passage: "19.28–36"
+        volume: hesiod-hymns
+        pages: [501]
+        quotes:
+          - text: "melting desire to wed the rich-tressed daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ef1993d2784067cd
+  - id: consort-penelope
+    kind: consort
+    name: { en: Penelope, pl: Penelopa }
+    variant: v-pan
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "7.38"
+        volume: apollodorus-2
+        pages: [317]
+        quotes:
+          - text: "But some say that Penelope was seduced by Antinous and sent away by Ulysses to her father Icarius, and that when she came to Mantinea in Arcadia she bore Pan to Hermes."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6ac5b6bd6a96f618
+  - id: child-eudorus
+    kind: child
+    name: { en: Eudorus, pl: Eudoros }
+    cites:
+      - source: iliad
+        passage: "16.179–186"
+        volume: iliad-2
+        pages: [187, 189]
+        quotes:
+          - text: "Hermes the helper, and she gave him a goodly son, Eudorus, pre-eminent in speed of foot and as a warrior"
+            page: 189
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:eb4b74500ff86f3d
+  - id: child-pan
+    kind: child
+    name: { en: Pan, pl: Pan }
+    cites:
+      - source: homeric-hymns
+        passage: "19.1–2"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e87f019a8a60ac3e
+  - id: child-autolycus
+    kind: child
+    name: { en: Autolycus, pl: Autolykos }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.9.16"
+        volume: apollodorus-1
+        pages: [163]
+        quotes:
+          - text: "Autolycus, son of Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:78166838d3b9c599
+  - id: child-abderus
+    kind: child
+    name: { en: Abderus, pl: Abderos }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.5.8"
+        volume: apollodorus-1
+        pages: [267]
+        quotes:
+          - text: "Abderus, who was a son of Hermes, a native of Opus in Locris"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:063e139af9fbc46c
+  - id: child-myrtilus
+    kind: child
+    name: { en: Myrtilus, pl: Myrtilos }
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "2.6"
+        volume: apollodorus-2
+        pages: [173]
+        quotes:
+          - text: "and persuaded Myrtilus, son of Hermes, to help him"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5c33e8c705a6b82b
+  - id: counterpart-mercury
+    kind: counterpart
+    name: { en: Mercury, pl: Merkury }
+    ref: roman/mercury
+    cites:
+      - source: smith
+        passage: Hermes
+        volume: smith-2
+        pages: [427]
+        quotes:
+          - text: "The Romans identified him with Mercury."
+          - text: "The principal attributes of Hermes are"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3791907133264c47
+image: hermes-ring-met
+
+summary:
+  - id: s1
+    text:
+      en: "Hermes is the son of [[zeus|Zeus]] and the nymph Maia."
+      pl: "Hermes jest synem [[zeus|Zeusa]] i nimfy Mai."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–939"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods"
+      - source: homeric-hymns
+        passage: "4.1–4"
+        volume: hesiod-hymns
+        pages: [419, 421]
+        quotes:
+          - text: "sing of Hermes, the son of Zeus and Maia"
+            page: 419
+          - text: "whom Maia bare, the rich-tressed nymph"
+            page: 419
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:08afad049b695ec4
+  - id: s2
+    text:
+      en: The *Theogony* calls him the herald of the gods.
+      pl: "*Teogonia* nazywa go heroldem bogów."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "938–939"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "glorious Hermes, the herald of the deathless gods"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bc199d9e01c8062e
+  - id: s3
+    text:
+      en: "In the *Homeric Hymns*, he plays the lyre and steals the cattle of [[apollo|Apollo]] on the day he is born."
+      pl: "W *Hymnach homeryckich* już w dniu narodzin gra na lirze i kradnie bydło [[apollo|Apollina]]."
+    cites:
+      - source: homeric-hymns
+        passage: "4.17–25"
+        volume: hesiod-hymns
+        pages: [421]
+        quotes:
+          - text: "Born with the dawning, at mid-day he played on the lyre, and in the evening he stole the cattle of far-shooting Apollo on the fourth day of the month ; for on that day queenly Maia bare him."
+            shown:
+              en:
+                text: "Born with the dawning, at mid-day he played on the lyre, and in the evening he stole the cattle of far-shooting Apollo on the fourth day of the month; for on that day queenly Maia bare him."
+              pl:
+                text: "Urodzony o świcie, w południe grał na lirze, a wieczorem skradł bydło daleko strzelającego Apollina, czwartego dnia miesiąca; tego bowiem dnia urodziła go królewska Maja."
+                ours: true
+          - text: "For it was Hermes who first made the tortoise a singer."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9afbd98eb6a90ff5
+  - id: s4
+    text:
+      en: Zeus afterwards makes the two gods friends.
+      pl: "Potem Zeus sprawia, że obaj bogowie zostają przyjaciółmi."
+    cites:
+      - source: homeric-hymns
+        passage: "4.506–508"
+        volume: hesiod-hymns
+        pages: [457]
+        quotes:
+          - text: "Then wise Zeus was glad and made them both friends. And Hermes loved the son of Leto continually"
+      - source: homeric-hymns
+        passage: "4.523–526"
+        volume: hesiod-hymns
+        pages: [457]
+        quotes:
+          - text: "but Apollo, son of Leto, swore to be fellow and friend to Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:eb670edcd306f782
+  - id: s5
+    text:
+      en: In the *Iliad* he guides king Priam on a journey by night, and in the *Odyssey* he leads spirits of the dead.
+      pl: "W *Iliadzie* jest przewodnikiem króla Priama w nocnej podróży, a w *Odysei* prowadzi duchy zmarłych."
+    cites:
+      - source: iliad
+        passage: "24.677–691"
+        volume: iliad-2
+        pages: [623, 625]
+        quotes:
+          - text: "Now all the other gods and men, lords of chariots, slumbered the whole night through"
+            page: 623
+          - text: "but not upon the helper Hermes might sleep lay hold, as he pondered in mind how he should guide king Priam forth from the ships"
+            page: 623
+          - text: "himself lightly drave them through the camp"
+            page: 625
+      - source: odyssey
+        passage: "24.1–14"
+        volume: odyssey-2
+        pages: [415]
+        quotes:
+          - text: "Hermes, the Helper, led them down the dank ways"
+          - text: "where the spirits dwell, phantoms of men who have done with toils"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ab4196d98ffc6df7
+
+myths:
+  - id: first-day
+    title:
+      en: The first day
+      pl: Pierwszy dzień
+    claims:
+      - id: day-1
+        text:
+          en: In the *Homeric Hymns*, Maia bears Hermes in a deep-shadowed cave on the mountain of Cyllene.
+          pl: "W *Hymnach homeryckich* Maja rodzi Hermesa w głęboko zacienionej jaskini na górze Kyllene."
+        cites:
+          - source: homeric-hymns
+            passage: "4.1–4"
+            volume: hesiod-hymns
+            pages: [419, 421]
+            quotes:
+              - text: "sing of Hermes, the son of Zeus and Maia"
+                page: 419
+              - text: "whom Maia bare, the rich-tressed nymph"
+                page: 419
+          - source: homeric-hymns
+            passage: "4.227–230"
+            volume: hesiod-hymns
+            pages: [437]
+            quotes:
+              - text: "came to the forest-clad mountain of Cyllene and the deep-shadowed cave in the rock where the divine nymph brought forth the child of Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2a7c187829ecc6a2
+      - id: day-2
+        text:
+          en: He soon leaves his cradle, and at the threshold he finds a tortoise.
+          pl: "Hermes szybko opuszcza kołyskę i na progu znajduje żółwia."
+        cites:
+          - source: homeric-hymns
+            passage: "4.20–25"
+            volume: hesiod-hymns
+            pages: [421]
+            quotes:
+              - text: "he lay not long waiting in his holy cradle, but he sprang up"
+              - text: "But as he stepped over the threshold of the high-roofed"
+              - text: "he found a tortoise there and gained endless delight. For it was Hermes who first made the tortoise a singer."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c827b99eaa98c16c
+      - id: day-3
+        text:
+          en: From its shell, with reeds, ox hide and seven strings of sheep-gut, he makes a lyre.
+          pl: "Z jego skorupy, trzcin, wołowej skóry i siedmiu strun z owczych jelit robi lirę."
+        cites:
+          - source: homeric-hymns
+            passage: "4.46–52"
+            volume: hesiod-hymns
+            pages: [423]
+            quotes:
+              - text: "Hermes planned both thought and deed at once"
+              - text: "He cut stalks of reed to measure and fixed them, fastening their ends across the back and through the shell of the tortoise, and then stretched ox hide all over it by his skill"
+              - text: "stretched seven strings of sheep-gut. And when he had finished the lyre, a lovely play-thing"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7bedc032224c4c74
+      - id: day-4
+        text:
+          en: At sunset he comes to the mountains of Pieria and takes 50 cows from the cattle of the gods that graze there.
+          pl: "O zachodzie słońca przybywa w góry Pierii i zabiera 50 krów ze stad bogów, które się tam pasą."
+        cites:
+          - source: homeric-hymns
+            passage: "4.68–74"
+            volume: hesiod-hymns
+            pages: [425]
+            quotes:
+              - text: "The Sun was going down beneath the earth"
+              - text: "when Hermes came hurrying to the shadowy mountains of Pieria, where the divine cattle of the blessed gods had their steads and grazed the pleasant, unmown meadows"
+              - text: "Argus then cut off from the herd fifty loud-lowing kine"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7f69beae548f10f8
+      - id: day-5
+        text:
+          en: He reverses their hoof-marks, the front behind and the hind before, and ties sandals of woven twigs under his own feet.
+          pl: "Odwraca ślady ich kopyt, tak że przednie są z tyłu, a tylne z przodu, a sobie przywiązuje do stóp sandały uplecione z gałązek."
+        cites:
+          - source: homeric-hymns
+            passage: "4.73–84"
+            volume: hesiod-hymns
+            pages: [425]
+            quotes:
+              - text: "Of these the Son of Maia, the sharp-eyed slayer of"
+              - text: "reversed the marks of their hoofs, making the front behind and the hind before"
+              - text: "Then he wove sandals with wicker-work"
+              - text: "he mixed together tamarisk and myrtle-twigs"
+              - text: "tied them, leaves and all securely under his feet as light sandals"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4fa818184c118cfd
+      - id: day-6
+        text:
+          en: Through the night he drives the cattle to the river Alpheus and into a byre.
+          pl: "Przez noc pędzi bydło nad rzekę Alfejos i zapędza je do obory."
+        cites:
+          - source: homeric-hymns
+            passage: "4.94–107"
+            volume: hesiod-hymns
+            pages: [427]
+            quotes:
+              - text: "glorious Hermes drove them. And now the divine night, his dark ally, was mostly passed"
+              - text: "strong Son of Zeus drove the wide-browed cattle of Phoebus Apollo to the river Alpheus"
+              - text: "driven them into the byre"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9de5595135f9db61
+      - id: day-7
+        text:
+          en: There he kills two of them and divides the meat into 12 portions, but he eats none of it.
+          pl: "Tam zabija dwie krowy i dzieli mięso na 12 porcji, ale sam nic z niego nie je."
+        cites:
+          - source: homeric-hymns
+            passage: "4.115–133"
+            volume: hesiod-hymns
+            pages: [429]
+            quotes:
+              - text: "he dragged out two lowing, horned cows close to the fire"
+              - text: "pierced their vital chord"
+              - text: "Next glad-hearted Hermes dragged the rich meats he had prepared and put them on a smooth, flat stone, and divided them into twelve portions distributed by lot"
+              - text: "nevertheless his proud heart was not prevailed upon to devour the flesh, although he greatly desired"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fb99e22a4e442f88
+      - id: day-8
+        text:
+          en: At dawn he slips home through the key-hole and lies down in his cradle like a feeble babe.
+          pl: "O świcie wślizguje się do domu przez dziurkę od klucza i kładzie się w kołysce jak słabe niemowlę."
+        cites:
+          - source: homeric-hymns
+            passage: "4.142–153"
+            volume: hesiod-hymns
+            pages: [431]
+            quotes:
+              - text: "Then the god went straight back again at dawn to the bright crests of Cyllene"
+              - text: "passed edgeways through the key-hole of the hall like"
+              - text: "Then glorious Hermes went hurriedly to his cradle, wrapping his swaddling clothes about his shoulders as though he were a feeble babe"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ea39eb5e7ed3b30f
+  - id: quarrel
+    title:
+      en: The quarrel before Zeus
+      pl: Spór przed Zeusem
+    claims:
+      - id: quarrel-1
+        text:
+          en: "The cows are from the herd of [[apollo|Apollo]], another son of Zeus, who comes in search of them."
+          pl: "Krowy pochodzą ze stada [[apollo|Apollina]], innego syna Zeusa, który przybywa ich szukać."
+        cites:
+          - source: homeric-hymns
+            passage: "4.185–192"
+            volume: hesiod-hymns
+            pages: [433]
+            quotes:
+              - text: "when Apollo, as he went, came to Onchestus"
+              - text: "come here from Pieria seeking cattle, cows all of them, all with curving horns, from my herd"
+          - source: homeric-hymns
+            passage: "4.227–230"
+            volume: hesiod-hymns
+            pages: [437]
+            quotes:
+              - text: "the lord Apollo, the Son of Zeus hastened on"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8c4ed9d120e94aa8
+      - id: quarrel-2
+        text:
+          en: He sees a long-winged bird and knows by this omen that the thief is the child of Zeus.
+          pl: "Apollo widzi długoskrzydłego ptaka i z tego znaku poznaje, że złodziejem jest dziecko Zeusa."
+        cites:
+          - source: homeric-hymns
+            passage: "4.212–216"
+            volume: hesiod-hymns
+            pages: [435]
+            quotes:
+              - text: "And when Apollo heard this report"
+              - text: "seeing a long-winged bird, he knew at once by that omen that the thief was the child of Zeus the son of Cronos"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a1058d833e14ca35
+      - id: quarrel-3
+        text:
+          en: "He finds Hermes in the cradle and threatens to cast him into [[glossary:tartarus|Tartarus]]."
+          pl: "Znajduje Hermesa w kołysce i grozi, że wtrąci go do [[glossary:tartarus|Tartaru]]."
+        cites:
+          - source: homeric-hymns
+            passage: "4.252–257"
+            volume: hesiod-hymns
+            pages: [437, 439]
+            quotes:
+              - text: "after the Son of Leto had searched out the recesses of the great house, he spake to glorious Hermes"
+                page: 437
+              - text: "Child, lying in the cradle, make haste and tell me of my cattle"
+                page: 439
+              - text: "take and cast you into dusky Tartarus"
+                page: 439
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:88a6d02adac9c83f
+      - id: quarrel-4
+        text:
+          en: Hermes answers that he was born yesterday and knows cows only by hearsay.
+          pl: "Hermes odpowiada, że urodził się wczoraj i zna krowy tylko ze słyszenia."
+        cites:
+          - source: homeric-hymns
+            passage: "4.260–278"
+            volume: hesiod-hymns
+            pages: [439]
+            quotes:
+              - text: "Then Hermes answered him with crafty words"
+              - text: "I was born yesterday, and my feet are soft"
+              - text: "whatever cows may be; for I know them only by hearsay"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4911666919b83810
+      - id: quarrel-5
+        text:
+          en: "The two go to [[glossary:olympus|Olympus]] and stand before their father Zeus."
+          pl: "Obaj udają się na [[glossary:olympus|Olimp]] i stają przed swoim ojcem, Zeusem."
+        cites:
+          - source: homeric-hymns
+            passage: "4.322–329"
+            volume: hesiod-hymns
+            pages: [443]
+            quotes:
+              - text: "these lovely children of Zeus, to the top of fragrant Olympus, to their father, the Son of Cronos"
+              - text: "Then Hermes and Apollo of the Silver Bow stood at the knees of Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ac5b6a8dddece015
+      - id: quarrel-6
+        text:
+          en: There Hermes says that he cannot tell a lie and that he did not drive the cows to his house.
+          pl: "Tam Hermes mówi, że nie umie kłamać i że nie zapędził krów do swojego domu."
+        cites:
+          - source: homeric-hymns
+            passage: "4.366–380"
+            volume: hesiod-hymns
+            pages: [447]
+            quotes:
+              - text: "But Hermes on his part answered and said"
+              - text: "I am truthful and I cannot tell a lie"
+              - text: "that I did not drive his cows to my house"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cccb11e29170c5b2
+      - id: quarrel-7
+        text:
+          en: Zeus laughs out loud at his child and tells him to show where the cattle are hidden.
+          pl: "Zeus głośno śmieje się ze swojego dziecka i każe mu pokazać, gdzie ukryte jest bydło."
+        cites:
+          - source: homeric-hymns
+            passage: "4.389–394"
+            volume: hesiod-hymns
+            pages: [447, 449]
+            quotes:
+              - text: "But Zeus laughed out loud to see his"
+                page: 447
+              - text: "evil-plotting child well and cunningly denying guilt about the cattle"
+                page: 449
+              - text: "guiding Hermes to lead the way and, without mischievousness of heart, to show the place where now he had hidden the strong cattle"
+                page: 449
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1b4d78add87c62b1
+      - id: quarrel-8
+        text:
+          en: Hermes obeys, and at the Alpheus he drives the cattle out again.
+          pl: "Hermes okazuje posłuszeństwo i nad Alfejosem wypędza bydło z powrotem na zewnątrz."
+        cites:
+          - source: homeric-hymns
+            passage: "4.395–402"
+            volume: hesiod-hymns
+            pages: [449]
+            quotes:
+              - text: "goodly Hermes obeyed him"
+              - text: "reached the ford of Alpheus"
+              - text: "Hermes went to the cave in the rock and began to drive out the strong cattle"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:35171a0e011ead11
+  - id: gifts
+    title:
+      en: The lyre for the cattle
+      pl: Lira za bydło
+    claims:
+      - id: gifts-1
+        text:
+          en: Then Hermes plays the lyre before Apollo and sings of how the gods came to be.
+          pl: "Potem Hermes gra przed Apollinem na lirze i śpiewa o tym, jak powstali bogowie."
+        cites:
+          - source: homeric-hymns
+            passage: "4.423–435"
+            volume: hesiod-hymns
+            pages: [451]
+            quotes:
+              - text: "Then the son of Maia, harping sweetly upon his lyre, took courage and stood at the left hand of Phoebus Apollo"
+              - text: "He sang the story of the deathless gods and of the dark earth, how at the first they came to be"
+              - text: "he opened his mouth and spoke winged words to Hermes"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4215ad0bef57706d
+      - id: gifts-2
+        text:
+          en: Apollo says that this song is worth 50 cows.
+          pl: "Apollo mówi, że ta pieśń jest warta 50 krów."
+        cites:
+          - source: homeric-hymns
+            passage: "4.434–437"
+            volume: hesiod-hymns
+            pages: [451]
+            quotes:
+              - text: "But Apollo was seized with a longing not to be allayed, and he opened his mouth and spoke winged words to Hermes"
+              - text: "this song of yours is worth fifty cows"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3d4fef8adc2682f6
+      - id: gifts-3
+        text:
+          en: Hermes gives him the lyre, and Apollo hands Hermes his whip and makes him keeper of herds.
+          pl: "Hermes daje mu lirę, a Apollo wręcza Hermesowi swój bicz i czyni go opiekunem stad."
+        cites:
+          - source: homeric-hymns
+            passage: "4.496–498"
+            volume: hesiod-hymns
+            pages: [455]
+            quotes:
+              - text: "When Hermes had said this, he held out the lyre: and Phoebus Apollo took it, and readily put his shining whip in Hermes’ hand, and ordained him keeper of herds"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d95aefd364f4db00
+      - id: gifts-4
+        text:
+          en: Zeus is glad and makes them both friends.
+          pl: "Zeus cieszy się i sprawia, że obaj zostają przyjaciółmi."
+        cites:
+          - source: homeric-hymns
+            passage: "4.506–508"
+            volume: hesiod-hymns
+            pages: [457]
+            quotes:
+              - text: "Then wise Zeus was glad and made them both friends. And Hermes loved the son of Leto continually"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:35bb98e84df3d96e
+      - id: gifts-5
+        text:
+          en: Hermes promises that he will never steal anything that Apollo owns.
+          pl: "Hermes obiecuje, że nigdy nie ukradnie niczego, co należy do Apollina."
+        cites:
+          - source: homeric-hymns
+            passage: "4.513–524"
+            volume: hesiod-hymns
+            pages: [457]
+            quotes:
+              - text: "Then the son of Leto said to Hermes"
+              - text: "promised that he would never steal anything of all the Far-shooter possessed, and would never go near his strong house; but Apollo, son of Leto, swore to be fellow and friend to Hermes"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9c2903efee2c9b8a
+      - id: gifts-6
+        text:
+          en: Apollo says that he will give Hermes a golden staff with three branches.
+          pl: "Apollo mówi, że da Hermesowi złotą laskę o trzech gałązkach."
+        cites:
+          - source: homeric-hymns
+            passage: "4.523–532"
+            volume: hesiod-hymns
+            pages: [457]
+            quotes:
+              - text: "but Apollo, son of Leto, swore to be fellow and friend to Hermes"
+              - text: "I will give you a splendid staff of riches and wealth: it is of gold, with three branches"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2cca8b2873bc3c23
+      - id: gifts-7
+        text:
+          en: He says too that no other god may learn soothsaying, but he gives Hermes three winged sisters who teach divination.
+          pl: "Mówi też, że żadnemu innemu bogu nie wolno uczyć się przepowiadania przyszłości, ale daje Hermesowi trzy skrzydlate siostry, które uczą wróżenia."
+        cites:
+          - source: homeric-hymns
+            passage: "4.523–535"
+            volume: hesiod-hymns
+            pages: [457, 459]
+            quotes:
+              - text: "but Apollo, son of Leto, swore to be fellow and friend to Hermes"
+                page: 457
+              - text: "it is not lawful for you to learn it, nor for any other of the deathless gods: only the mind of Zeus knows that"
+                page: 459
+          - source: homeric-hymns
+            passage: "4.550–565"
+            volume: hesiod-hymns
+            pages: [459, 461]
+            quotes:
+              - text: "But I will tell you another thing, Son of all-glorious Maia and Zeus"
+                page: 459
+              - text: "sisters born—three virgins! gifted with wings"
+                page: 459
+              - text: "These are teachers of divination apart from me"
+                page: 459
+              - text: "These, then, I give you"
+                page: 461
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:33cefef9c98b5a4e
+      - id: gifts-8
+        text:
+          en: "Zeus makes Hermes lord over all flocks and the only appointed messenger to [[hades|Hades]]."
+          pl: "Zeus czyni Hermesa panem wszystkich stad i jedynym wyznaczonym posłańcem do [[hades|Hadesa]]."
+        cites:
+          - source: homeric-hymns
+            passage: "4.568a–573"
+            volume: hesiod-hymns
+            pages: [461]
+            quotes:
+              - text: "from heaven father Zeus himself gave confirmation to his words, and commanded that glorious Hermes should be lord over all birds of omen"
+              - text: "and over dogs and all flocks that the wide earth nourishes"
+              - text: "also that he only should be the appointed messenger to Hades"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a9c95dd74470ed51
+  - id: pan
+    title:
+      en: The birth of Pan
+      pl: Narodziny boga Pana
+    claims:
+      - id: pan-1
+        text:
+          en: The *Homeric Hymns* tell that Hermes, though a god, tends the sheep of a mortal man in Arcadia, a land of many springs.
+          pl: "*Hymny homeryckie* opowiadają, że Hermes, choć jest bogiem, pasie owce śmiertelnego człowieka w Arkadii, krainie wielu źródeł."
+        cites:
+          - source: homeric-hymns
+            passage: "19.28–33"
+            volume: hesiod-hymns
+            pages: [501]
+            quotes:
+              - text: "Hermes above the rest"
+              - text: "how he came to Arcadia, the land of many springs and mother of flocks"
+              - text: "though a god, he used to tend curly-fleeced sheep in the service of a mortal man"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:77f286a07035dc22
+      - id: pan-2
+        text:
+          en: He does so out of desire for a bride whom the hymn names only as the daughter of Dryops.
+          pl: "Robi to, ponieważ pragnie pojąć za żonę kobietę, którą hymn nazywa jedynie córką Dryopsa."
+        cites:
+          - source: homeric-hymns
+            passage: "19.32–36"
+            volume: hesiod-hymns
+            pages: [501]
+            quotes:
+              - text: "because there fell on him and waxed strong melting desire to wed the rich-tressed daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a128e2a022827aac
+      - id: pan-3
+        text:
+          en: She bears him a son with goat's feet, two horns and a full beard, and the nurse runs away in fear.
+          pl: "Rodzi mu ona syna z kozimi nogami, dwoma rogami i gęstą brodą, a piastunka ucieka ze strachu."
+        cites:
+          - source: homeric-hymns
+            passage: "19.34–39"
+            volume: hesiod-hymns
+            pages: [501]
+            quotes:
+              - text: "daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son who from his birth was marvellous to look upon, with goat's feet and two horns"
+              - text: "But when the nurse saw his uncouth face and full beard, she was afraid and sprang up and fled and left the child"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:24dab3fa13fcabf8
+      - id: pan-4
+        text:
+          en: Hermes is glad of the child, wraps him in the skins of hares and shows him to the gods.
+          pl: "Hermes cieszy się z dziecka, owija je w zajęcze skóry i pokazuje bogom."
+        cites:
+          - source: homeric-hymns
+            passage: "19.40–45"
+            volume: hesiod-hymns
+            pages: [501]
+            quotes:
+              - text: "Then luck-bringing Hermes received him and took him in his arms: very glad in his heart was the god"
+              - text: "carrying his son wrapped in warm skins of mountain hares, and set him down beside Zeus and showed him to the rest of the gods"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:377a8db32b49cc94
+      - id: pan-5
+        text:
+          en: They call the boy Pan, because he delights the hearts of them all.
+          pl: "Nadają chłopcu imię Pan, ponieważ raduje on serca ich wszystkich."
+        cites:
+          - source: homeric-hymns
+            passage: "19.45–47"
+            volume: hesiod-hymns
+            pages: [501, 503]
+            quotes:
+              - text: "Then all the immortals were glad in heart"
+                page: 501
+              - text: "they called the boy Pan"
+                page: 503
+              - text: "because he delighted all their hearts"
+                page: 503
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:46216b4cb757bb22
+  - id: sent
+    title:
+      en: Sent by Zeus
+      pl: Wysłany przez Zeusa
+    claims:
+      - id: sent-1
+        text:
+          en: "In Apollodorus, Zeus orders Hermes to steal Io, a woman turned into a cow, from [[glossary:argus|Argus]], whom [[hera|Hera]] has set to guard her."
+          pl: "U Apollodorosa Zeus każe Hermesowi wykraść Io, kobietę zamienioną w krowę, [[glossary:argus|Argusowi]], którego [[hera|Hera]] postawiła przy niej na straży."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [199]
+            quotes:
+              - text: "Zeus seduced her while she held the priesthood of Hera, but being detected by Hera he by a touch turned Io into a white cow"
+              - text: "But Hera requested the cow from Zeus for herself and set Argus the All-seeing to guard it"
+              - text: "But Zeus ordered Hermes to steal the cow"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:477d0e6842199f78
+      - id: sent-2
+        text:
+          en: Hermes kills Argus with a stone and is therefore called Argiphontes, which the translator Frazer explains as "slayer of Argus".
+          pl: "Hermes zabija Argusa kamieniem i dlatego nazywany jest Argejfontesem, co tłumacz Frazer objaśnia jako „zabójca Argusa”."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.1.3"
+            volume: apollodorus-1
+            pages: [199]
+            quotes:
+              - text: "But Zeus ordered Hermes to steal the cow, and as Hermes could not do it secretly because Hierax had blabbed, he killed Argus by the cast of a stone"
+              - text: "whence he was called Argiphontes"
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 133"
+            volume: apollodorus-1
+            pages: [199]
+            quotes:
+              - text: "That is, slayer of Argus."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2a55fdf543c15734
+      - id: sent-3
+        text:
+          en: "In the *Iliad*, king Priam of [[glossary:troy|Troy]] goes to his enemies, the Achaeans, to ransom his son Hector from [[glossary:achilles|Achilles]], who killed him."
+          pl: "W *Iliadzie* Priam, król [[glossary:troy|Troi]], udaje się do swoich nieprzyjaciół, Achajów, by wykupić syna, Hektora, od [[glossary:achilles|Achillesa]], który go zabił."
+        cites:
+          - source: iliad
+            passage: "24.485–502"
+            volume: iliad-2
+            pages: [609]
+            quotes:
+              - text: "But Priam made entreaty, and spake to him, saying"
+              - text: "in the broad land of Troy"
+              - text: "him thou slewest but now as he fought for his country, even Hector. For his sake am I now come to the ships of the Achaeans to win him back from thee, and I bear with me ransom past counting"
+          - source: iliad
+            passage: "24.677–684"
+            volume: iliad-2
+            pages: [623]
+            quotes:
+              - text: "how he should guide king Priam forth from the ships"
+              - text: "sleepest thus amid foemen, for that Achilles has spared thee"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ec959e21c7711213
+        flags:
+          - note: "This sentence and sent-4 say “the Greeks” and “no Greek”, where the lines have the Achaeans and the Danaans; the other Greek pages say “the Achaeans” when they tell the Iliad. Recommended: “king Priam of Troy goes to his enemies, the Achaeans, to ransom his son Hector from Achilles, who killed him” here, with the second citation widened to Iliad 24.677–684 (“amid foemen”), and “no Achaean sees him” in sent-4."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Both sentences are written as recommended, and the second citation of sent-3 is Iliad 24.677–684. (standing rule of the owner, 2026-12-24)"
+      - id: sent-4
+        text:
+          en: Zeus pities the old man on his way and sends Hermes to guide him so that no Achaean sees him.
+          pl: "Zeus lituje się nad starcem, który jest już w drodze, i posyła Hermesa, by prowadził go tak, żeby nie zobaczył go żaden Achaj."
+        cites:
+          - source: iliad
+            passage: "24.331–338"
+            volume: iliad-2
+            pages: [597]
+            quotes:
+              - text: "as he saw the old man he had pity, and forthwith spake to Hermes, his dear son"
+              - text: "guide Priam unto the hollow ships of the Achaeans in such wise that no man may see him or be ware of him among all the Danaans"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b02adce9575098d9
+      - id: sent-5
+        text:
+          en: Hermes comes in the likeness of a young prince, takes Priam's hand and promises to defend him.
+          pl: "Hermes przychodzi pod postacią młodego księcia, bierze Priama za rękę i obiecuje, że będzie go bronił."
+        cites:
+          - source: iliad
+            passage: "24.345–371"
+            volume: iliad-2
+            pages: [599, 601]
+            quotes:
+              - text: "in the likeness of a young man that is a prince"
+                page: 599
+              - text: "Then the herald looked and was ware of Hermes hard at hand, and he spake to Priam"
+                page: 599
+              - text: "But of himself the Helper drew nigh, and took the old man’s hand"
+                page: 599
+              - text: "I will even defend thee against another"
+                page: 601
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7c3f2bd54506281a
+      - id: sent-6
+        text:
+          en: He puts the guards of the ships to sleep and opens the gates.
+          pl: "Usypia strażników okrętów i otwiera bramy."
+        cites:
+          - source: iliad
+            passage: "24.443–447"
+            volume: iliad-2
+            pages: [605]
+            quotes:
+              - text: "when they were come to the walls and the trench that guarded the ships, even as the watchers were but now busying them about their supper, upon all of these the messenger Argeiphontes shed sleep, and forthwith opened the gates"
+          - source: iliad
+            passage: "24.457–461"
+            volume: iliad-2
+            pages: [607]
+            quotes:
+              - text: "then verily the helper Hermes opened the door for the old man"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5cc6e165e34a7527
+      - id: sent-7
+        text:
+          en: At the hut of Achilles he tells Priam who he is and goes back to Olympus.
+          pl: "Przy chacie Achillesa wyjawia Priamowi, kim jest, i wraca na Olimp."
+        cites:
+          - source: iliad
+            passage: "24.448–469"
+            volume: iliad-2
+            pages: [607]
+            quotes:
+              - text: "But when they were come to the hut of Peleus’ son"
+              - text: "I that am come to thee am an immortal god, even Hermes; for the Father sent me to guide thee on thy way."
+                shown:
+                  en: {}
+              - text: "neither come within Achilles’ sight"
+              - text: "So spake Hermes, and departed unto high Olympus; and Priam leapt from his chariot to the ground"
+          - source: iliada
+            passage: "24.461–462"
+            volume: iliada-2
+            pages: [345]
+            quotes:
+              - text: "Jam Merkury: przyszedłem z rozkazu Jowisza, Abym ci w twoiey drodze był za towarzysza"
+                shown:
+                  pl:
+                    text: |-
+                      Jam [Hermes]: przyszedłem z rozkazu [Zeusa],
+                      Abym ci w twojej drodze był za towarzysza
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f2d9fa0be943acf0
+      - id: sent-8
+        text:
+          en: Later that night he wakes Priam and drives him unseen out of the camp, with Hector's body.
+          pl: "Później tej samej nocy budzi Priama i niepostrzeżenie wywozi go z obozu wraz z ciałem Hektora."
+        cites:
+          - source: iliad
+            passage: "24.677–697"
+            volume: iliad-2
+            pages: [623, 625]
+            quotes:
+              - text: "slumbered the whole night through"
+                page: 623
+              - text: "but not upon the helper Hermes might sleep lay hold, as he pondered in mind how he should guide king Priam forth"
+                page: 623
+              - text: "made the herald to arise. And Hermes yoked for them the horses and mules, and himself lightly drave them through the camp, neither had any man knowledge thereof"
+                page: 625
+              - text: "and the mules bare the dead"
+                page: 625
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f1106b5761de1ea7
+  - id: odyssey
+    title:
+      en: Helping Odysseus
+      pl: Pomoc Odyseuszowi
+    claims:
+      - id: odyssey-1
+        text:
+          en: "In the *Odyssey*, [[glossary:odysseus|Odysseus]] tells how Hermes met him on the way to the house of the sorceress Circe."
+          pl: "W *Odysei* [[glossary:odysseus|Odyseusz]] opowiada, jak szedł do domu czarodziejki Kirke i po drodze spotkał go Hermes."
+        cites:
+          - source: odyssey
+            passage: "10.274–279"
+            volume: odyssey-1
+            pages: [387]
+            quotes:
+              - text: "I was about to come to the great house of the sorceress, Circe, then Hermes, of the golden wand, met me as"
+          - source: odyssey
+            passage: "10.325–332"
+            volume: odyssey-1
+            pages: [391]
+            quotes:
+              - text: "Surely thou art Odysseus, the man of ready device"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:797eaf6ca91a6efa
+      - id: odyssey-2
+        text:
+          en: Against her drugs Hermes gave him moly, a herb with a black root and a flower like milk.
+          pl: "Przeciw jej miksturom Hermes dał mu moly, ziele o czarnym korzeniu i kwiecie jak mleko."
+        cites:
+          - source: odyssey
+            passage: "10.287–307"
+            volume: odyssey-1
+            pages: [387, 389]
+            quotes:
+              - text: "She will mix thee a potion, and cast drugs into the food; but"
+                page: 387
+              - text: "the potent herb that I shall give thee will not suffer it"
+                page: 389
+              - text: "Argeiphontes gave me the herb"
+                page: 389
+              - text: "At the root it was black, but its flower was like milk. Moly the gods call it"
+                page: 389
+              - text: "Hermes then departed to high Olympus"
+                page: 389
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d293fb2390523c71
+      - id: odyssey-3
+        text:
+          en: Odysseus drank Circe's potion and was not bewitched.
+          pl: "Odyseusz wypił napój Kirke i nie uległ czarom."
+        cites:
+          - source: odyssey
+            passage: "10.316–332"
+            volume: odyssey-1
+            pages: [389, 391]
+            quotes:
+              - text: "And she prepared me a potion in a golden cup"
+                page: 389
+              - text: "But when she had given it me, and I had drunk it off, yet was not bewitched"
+                page: 391
+              - text: "Surely thou art Odysseus, the man of ready device"
+                page: 391
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8d7a33231eadea3d
+      - id: odyssey-4
+        text:
+          en: Zeus sends Hermes over the sea to the nymph Calypso, who keeps Odysseus on her island against his will.
+          pl: "Zeus posyła Hermesa przez morze do nimfy Kalipso, która trzyma Odyseusza na swojej wyspie wbrew jego woli."
+        cites:
+          - source: odyssey
+            passage: "5.11–17"
+            volume: odyssey-1
+            pages: [195]
+            quotes:
+              - text: "no one remembers divine Odysseus"
+              - text: "He verily abides in an island suffering grievous pains, in the halls of the nymph Calypso, who keeps him perforce"
+          - source: odyssey
+            passage: "5.85–100"
+            volume: odyssey-1
+            pages: [201]
+            quotes:
+              - text: "And Calypso, the beautiful goddess, questioned Hermes"
+              - text: "It was Zeus who bade me come hither against my will. Who of his own will would speed over so great space of salt sea-water"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2d5d249b2275ddd7
+      - id: odyssey-5
+        text:
+          en: He tells her that Zeus bids her send Odysseus on his way, and Calypso gives in.
+          pl: "Hermes mówi jej, że Zeus każe wyprawić Odyseusza w drogę, a Kalipso ustępuje."
+        cites:
+          - source: odyssey
+            passage: "5.105–115"
+            volume: odyssey-1
+            pages: [201, 203]
+            quotes:
+              - text: "He says that there is here with thee a man most wretched above all those warriors"
+                page: 201
+              - text: "Him now Zeus bids thee to send on his way with all speed"
+                page: 203
+          - source: odyssey
+            passage: "5.137–150"
+            volume: odyssey-1
+            pages: [205]
+            quotes:
+              - text: "let him go his way, if Zeus thus orders and commands"
+              - text: "the queenly nymph went to the great-hearted Odysseus, when she had heard the message of Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f51ca7cf16dbf3e6
+      - id: odyssey-6
+        text:
+          en: When Odysseus has killed the men who wooed his wife, Hermes leads their spirits down to the meadow where the dead dwell.
+          pl: "Gdy Odyseusz zabił już mężczyzn, którzy zalecali się do jego żony, Hermes prowadzi ich duchy w dół, na łąkę, gdzie mieszkają zmarli."
+        cites:
+          - source: odyssey
+            passage: "24.1–14"
+            volume: odyssey-2
+            pages: [415]
+            quotes:
+              - text: "Cyllenian Hermes called forth the spirits of the wooers"
+              - text: "He held in his hands his wand, a fair wand of gold, wherewith he lulls to sleep the eyes of whom he will, while others again he wakens even out of slumber"
+                shown:
+                  en: {}
+              - text: "Hermes, the Helper, led them down the dank ways"
+              - text: "quickly came to the mead of asphodel, where the spirits dwell, phantoms of men who have done with toils"
+          - source: odyssey
+            passage: "24.167–187"
+            volume: odyssey-2
+            pages: [427]
+            quotes:
+              - text: "Then in his great cunning he bade his wife set before the wooers his bow"
+              - text: "the much-enduring, goodly Odysseus"
+              - text: "Thus we perished, Agamemnon, and even now our bodies still lie uncared-for in the halls of Odysseus"
+          - source: odyseja
+            passage: "24 p. 555"
+            volume: odyseja
+            pages: [568]
+            quotes:
+              - text: "Miał on lśniącą złotem W reku laskę: niech dotknie nią śmiertelnych ludzi Kogo chce snem umorzy, albo ze snu zbudzi."
+                shown:
+                  pl:
+                    text: |-
+                      Miał on lśniącą złotem
+                      W ręku laskę: niech dotknie nią śmiertelnych ludzi
+                      Kogo chce snem umorzy, albo ze snu zbudzi.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:793394ba748eb96b
+
+variants:
+  - id: v-lyre
+    of: day-3
+    title:
+      en: The lyre made after the theft
+      pl: Lira zrobiona po kradzieży
+    claims:
+      - id: v-lyre-1
+        text:
+          en: In Apollodorus, Hermes makes the lyre only after he has stolen Apollo's cattle, with strings from two cows that he has sacrificed.
+          pl: "U Apollodorosa Hermes robi lirę dopiero po kradzieży bydła Apollina, ze strunami z dwóch krów, które złożył w ofierze."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.2"
+            volume: apollodorus-2
+            pages: [17, 19, 21]
+            quotes:
+              - text: "gave birth to Hermes in a cave of Cyllene"
+                page: 17
+              - text: "and stole the kine which Apollo was herding"
+                page: 19
+              - text: "hid the rest in a cave; but two he sacrificed"
+                page: 21
+              - text: "strung the shell with chords made from the kine he had sacrificed, and having thus produced a lyre"
+                page: 21
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:76018ca58d652223
+  - id: v-divination
+    of: gifts-7
+    title:
+      en: Hermes learns divination
+      pl: Hermes uczy się wróżenia
+    claims:
+      - id: v-divination-1
+        text:
+          en: In Apollodorus, Apollo offers Hermes his [[glossary:golden-wand|golden wand]] for a shepherd's pipe that Hermes has made.
+          pl: "U Apollodorosa Apollo proponuje Hermesowi swoją [[glossary:golden-wand|złotą różdżkę]] za pasterską piszczałkę, którą Hermes zrobił."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.2"
+            volume: apollodorus-2
+            pages: [21, 23]
+            quotes:
+              - text: "And while Hermes pastured them, he again made himself a shepherd’s pipe"
+                page: 21
+              - text: "wishing to get the pipe also, Apollo offered to give him the golden wand"
+                page: 23
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f68fdabe805eeeef
+      - id: v-divination-2
+        text:
+          en: Hermes wants the art of divination as well, so he gives the pipe and learns to divine by pebbles.
+          pl: "Hermes chce posiąść także sztukę wróżenia, więc oddaje piszczałkę i uczy się wróżyć z kamyków."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.2"
+            volume: apollodorus-2
+            pages: [23]
+            quotes:
+              - text: "But Hermes wished both to get the wand for the pipe and to acquire the art of divination"
+              - text: "So he gave the pipe and learned the art of divining by pebbles"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:43c06c58ebee7127
+        flags:
+          - note: "The title of this variant, “Apollo teaches Hermes divination”, says more than its sentences and the passage: Hermes gives the pipe and “learned the art of divining by pebbles”, and nobody is said to teach him. Recommended: “Hermes learns divination”."
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The title is “Hermes learns divination”. (standing rule of the owner, 2026-12-24)"
+  - id: v-pan
+    of: child-pan
+    title:
+      en: Other parents of Pan
+      pl: Inni rodzice boga Pana
+    claims:
+      - id: v-pan-1
+        text:
+          en: Apollodorus reports that, as some say, the goat-footed god Pan was born to Hermes by Penelope, the wife of Odysseus.
+          pl: "Apollodoros podaje, że według niektórych koźlonogiego boga Pana urodziła Hermesowi Penelopa, żona Odyseusza."
+        cites:
+          - source: homeric-hymns
+            passage: "19.1–5"
+            volume: hesiod-hymns
+            pages: [499]
+            quotes:
+              - text: "tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns"
+              - text: "calling upon Pan, the shepherd-god"
+          - source: apollodorus
+            work: library
+            passage: "3.10.6"
+            volume: apollodorus-2
+            pages: [35]
+            quotes:
+              - text: "Icarius and Periboea, a Naiad nymph"
+              - text: "a daughter Penelope, whom Ulysses married"
+          - source: apollodorus
+            work: epitome
+            passage: "7.38"
+            volume: apollodorus-2
+            pages: [317]
+            quotes:
+              - text: "But some say that Penelope was seduced by Antinous and sent away by Ulysses to her father Icarius, and that when she came to Mantinea in Arcadia she bore Pan to Hermes."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cd93d98b6f5cd043
+      - id: v-pan-2
+        text:
+          en: In the *Library*, Apollodorus calls Pan the son of Zeus and Hybris.
+          pl: "W *Bibliotece* Apollodoros nazywa Pana synem Zeusa i Hybris."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [91]
+            quotes:
+              - text: "Apollo learned the art of prophecy from Pan, theson of Zeus and Hybris"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7e8b7ed342050e08
+
+flags:
+  - note: "Is Apollo listed as a brother of Hermes? The hymn has him say “my brother” (4.539), and both are sons of Zeus, but the finished pages list only full brothers and sisters. Recommended: no entry; the text says that Apollo is another son of Zeus."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "No entry among the relatives. (standing rule of the owner, 2026-12-24)"
+  - note: "Which domains? The sources give Hermes more than five. Recommended: messages, travel, trade, herds and theft; that he leads the dead stands in the summary and in the last story."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "These five domains. (standing rule of the owner, 2026-12-24)"
+  - note: "Do the sandals and the hat have wings? Homer says only that the sandals are golden, and Smith's Dictionary says that Homer nowhere gives them wings; artists added them. Recommended: “golden sandals” and “travelling hat”, without wings."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "No wings on the page. (standing rule of the owner, 2026-12-24)"
+  - note: "Apollodorus (Library 3.2.1) tells how Hermes violates Apemosyne, a daughter of Catreus, and how her brother kills her. No other listed source of the evidence has the story. Does the page need it? Recommended: leave it out for length, and name it in the report."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Left out for length. (standing rule of the owner, 2026-12-24)"
+  - note: "Polish names that the guide does not list: Kyllene, Pieria, Alfejos, Dryops, Polimela, Eudoros, Autolykos, Abderos, Myrtilos, Hybris, Kirke, Argejfontes (Argiphontes) and moly. Which forms? Recommended: these; Polimela also stands in Dmochowski’s *Iliada*, and Kirke is on the page of Hades. „Pan” is also the Polish word for “lord” and “sir”, so „Narodziny Pana” could be misread. Recommended: „boga Pana” in the two titles."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken, with „boga Pana” in the titles; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
+  - note: "The wand of Hermes in Polish: „różdżka” or „laska”? Siemieński’s *Odyseja* has „laska”, and the entry must tell the wand from the herald's staff. Recommended: „złota różdżka” for “golden wand”, „laska” for “staff”: the herald's staff, the magic staff of Smith's *Dictionary* and the staff with three branches."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "„Różdżka” for the wand, „laska” for the staff. (standing rule of the owner, 2026-12-24)"
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb
+    of: sha256:d7956261e27d4632a7f2e40d89bc1ea08b7bee6cfe6a90f66da29398b84edae2
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb

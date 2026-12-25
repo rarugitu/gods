@@ -1,0 +1,105 @@
+god: greek/hera
+source: odyssey
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hera --source odyssey --content text: 18 hits, all read in context. Seven name the goddess ('Hera' at 4.513; 'Here' at 8.465, 11.604, 12.72, 15.112, 15.180 and 20.70); the other eleven are the adverb 'here'"
+  - how: "The pages with the hits were read whole; the other pages were only searched"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text (the numbers at every fifth line)"
+coverage: full
+unread: ""
+
+passages:
+  - id: o1
+    passage: "4.512–513"
+    volume: odyssey-1
+    pages: [169]
+    topics: [myth, names]
+    story: returns-from-troy
+    says: >-
+      On the voyage home from Troy Agamemnon escaped the fates with his hollow
+      ships, for queenly Hera saved him.
+    quotes:
+      - text: "thy brother escaped, indeed, the fates and shunned them with his hollow ships, for queenly Hera saved him"
+        page: 169
+    names: [queenly Hera]
+    note: "Proteus, the old man of the sea, speaks to Menelaus (4.385, scan page 159); 'thy brother' is Agamemnon, named a few lines on (same page)."
+
+  - id: o2
+    passage: "8.465"
+    volume: odyssey-1
+    pages: [315]
+    topics: [consorts]
+    says: >-
+      Odysseus calls Zeus the loud-thundering lord of Here.
+    quotes:
+      - text: "so may Zeus grant, the loud-thundering lord of Here"
+        page: 315
+    names: [Here, Zeus]
+    note: "'Here' is Murray's spelling of Hera. The same words stand at 15.112 (Menelaus) and 15.180 (Telemachus), odyssey-2, scan pages 95 and 99."
+
+  - id: o3
+    passage: "11.601–604"
+    volume: odyssey-1
+    pages: [451]
+    topics: [children, consorts, names]
+    says: >-
+      Among the immortal gods Heracles has as his wife Hebe of the fair
+      ankles, daughter of great Zeus and of Here of the golden sandals.
+    quotes:
+      - text: "has to wife Hebe, of the fair ankles, daughter of great Zeus and of Here, of the golden sandals"
+        page: 451
+    names: ["Here, of the golden sandals", Hebe, Zeus, Heracles]
+    note: "Odysseus tells what he saw in the house of Hades. A note on the Greek page (scan page 450) says that some ancient critics rejected lines 602–604 as inserted."
+
+  - id: o4
+    passage: "12.69–72"
+    volume: odyssey-1
+    pages: [459]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      Only one ship, the Argo, on her voyage from Aeetes, has passed the
+      Planctae; the wave would have dashed her against the crags had not Here
+      sent her through, because Jason was dear to her.
+    quotes:
+      - text: "even her the wave would speedily have dashed there against the great crags, had not Here sent her through, for that Jason was dear to her"
+        page: 459
+    names: [Here, Argo, Jason, Aeetes]
+    note: "Circe speaks to Odysseus. The Planctae are the rocks of 12.59–61 (same page)."
+
+  - id: o5
+    passage: "20.66–71"
+    volume: odyssey-2
+    pages: [291]
+    topics: [myth]
+    story: daughters-of-pandareus
+    says: >-
+      The gods killed the parents of the daughters of Pandareus. Aphrodite
+      tended the orphans, Here gave them beauty and wisdom above all women,
+      and Artemis gave them stature.
+    quotes:
+      - text: "Here gave them beauty and wisdom above all women, and chaste Artemis gave them stature"
+        page: 291
+    names: [Here, Aphrodite, Artemis, Pandareus]
+    note: "Penelope tells it in her prayer to Artemis. Storm-winds carried the maidens off (20.77–78)."
+
+silent:
+  - topic: parents
+    how: "No hit names a parent."
+  - topic: siblings
+    how: "No hit names a brother or sister; Zeus is only 'lord of Here'."
+  - topic: birth
+    how: "No hit speaks of her birth."
+  - topic: domains
+    how: "No hit says what she rules."
+  - topic: symbols
+    how: "No hit gives her an animal, a plant or an object beyond the golden sandals of her by-name."
+  - topic: worship
+    how: "No hit names a temple, a sacrifice or a prayer to her."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes her beyond the by-name 'of the golden sandals'."
+  - topic: variant
+    how: "No two passages disagree."

@@ -1,0 +1,318 @@
+god: greek/demeter
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/demeter --source apollodorus --content text: 47 hits, of which 12 stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes and were looked at only far enough to see what they are; they are not harvested here"
+  - how: "Apollodorus's English text was searched once for Hera, Poseidon, Demeter, Hestia and Hades together, with the footnotes cut off by line length, for the names and for Pluto, Persephone, the Maid, Amphitrite, Iasion, Arion, Eleusis, Triptolemus and the trident; at least six lines before and after every place were read. The text was not read whole: a passage that means the god with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the order of the story; the section numbers in the Greek margin are mostly lost in the stored text. Where a page holds a doubtful break the number was read on the image of the Greek page (32 pages looked at, among them apollodorus-1, 78, 96, 126, 150, 200, 204, 224, 370; apollodorus-2, 92, 122, 140, 162, 164, 168, 186, 258, 290)"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.1.5"
+    volume: apollodorus-1
+    pages: [71]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Cronus weds his sister Rhea. Earth and Sky foretell that his own son will
+      dethrone him, so he swallows his children at birth: first Hestia, then
+      Demeter and Hera, and after them Pluto and Poseidon.
+    quotes:
+      - text: "he used to swallow his offspring at birth"
+        page: 71
+      - text: "His first-born Hestia he swallowed, then Demeter and Hera, and after them Pluto and Poseidon"
+        page: 71
+    names: [Cronus, Rhea, Hestia, Demeter, Hera, Pluto, Poseidon]
+    note: >-
+      The 'he' is Cronus, named in the sentence before (1.1.4, same page). The
+      mother is Rhea. Zeus is named as the next child in 1.1.6.
+
+  - id: a2
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [73]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Metis, daughter of Ocean, gives Cronus a drug that forces him to disgorge
+      first the stone and then the children he had swallowed. With their aid
+      Zeus wages the war against Cronus and the Titans.
+    quotes:
+      - text: "she gave Cronus a drug to swallow, which forced him to disgorge first the stone and then the children whom he had"
+        page: 73
+      - text: "and with their aid Zeus waged the war against Cronus and the Titans"
+        page: 73
+    names: [Zeus, Metis, Cronus, Titans]
+    note: >-
+      The sentence names none of the children; they are listed in 1.1.5 (scan
+      page 71). Hesiod, Theogony 493–497, has no drug and no Metis: Cronos is
+      beguiled by Earth.
+
+  - id: a3
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79, 81]
+    topics: [children, variant]
+    says: >-
+      By Styx Zeus has Persephone.
+    quotes:
+      - text: "by Styx he had Persephone"
+        page: 81
+    names: [Styx, Persephone]
+    note: >-
+      'He' is Zeus ('Now Zeus wedded Hera', scan page 79). The passage does not
+      name Demeter. Disagrees with Hesiod, Theogony 912–914, where Demeter bears
+      Persephone to Zeus, and with Apollodorus himself: in 1.5.1–3 Demeter seeks
+      Persephone, and 1.5.3 calls her the Maid's mother.
+
+  - id: a4
+    work: library
+    passage: "1.5.1"
+    volume: apollodorus-1
+    pages: [99]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      Pluto falls in love with Persephone and with the help of Zeus carries her
+      off secretly. Demeter goes about seeking her over the whole earth with
+      torches by night and day, and learns from the people of Hermion that Pluto
+      has carried her off.
+    quotes:
+      - text: "Pluto fell in love with Persephone and with the help of Zeus carried her off secretly. But Demeter went about seeking her all over the earth with torches by night and day"
+        page: 99
+      - text: "learning from the people of Hermion that Pluto had carried her off"
+        page: 99
+    names: [Pluto, Persephone, Zeus, Demeter, Hermion]
+
+  - id: a5
+    work: library
+    passage: "1.5.1"
+    volume: apollodorus-1
+    pages: [99, 101]
+    topics: [myth, worship, festivals]
+    story: abduction-of-persephone
+    says: >-
+      Wroth with the gods, Demeter leaves heaven and comes to Eleusis in the
+      likeness of a woman. She sits down on the rock called Laughless after her,
+      beside the Well of the Fair Dances, and goes to Celeus, king of the
+      Eleusinians. An old crone, Iambe, jokes and makes her smile; for that
+      reason, they say, the women break jests at the Thesmophoria.
+    quotes:
+      - text: "she was wroth with the gods and quitted heaven, and came in the likeness of a woman to Eleusis"
+        page: 101
+      - text: "Laughless after her, beside what is called the Well of the Fair Dances"
+        page: 101
+      - text: "old crone, Iambe, joked the goddess and made her smile"
+        page: 101
+      - text: "For that reason they say that the women break jests at the Thesmophoria"
+        page: 101
+    names: [Eleusis, Laughless, Well of the Fair Dances, Celeus, Iambe, Thesmophoria]
+    note: >-
+      'She' is Demeter, named on scan page 99. The passage gives no date for the
+      Thesmophoria and does not say in so many words that it is Demeter's feast.
+
+  - id: a6
+    work: library
+    passage: "1.5.1"
+    volume: apollodorus-1
+    pages: [101, 103]
+    topics: [myth]
+    story: demeter-at-eleusis
+    says: >-
+      Demeter takes the child of Metanira, wife of Celeus, to nurse. Wishing to
+      make it immortal, she sets it on the fire at night and strips off its
+      mortal flesh. Praxithea watches, finds the child in the fire and cries
+      out; the babe, Demophon, is consumed by the fire and the goddess reveals
+      herself.
+    quotes:
+      - text: "Demeter received it to nurse, and wishing to make it immortal she set the babe of nights on the fire and stripped off its mortal flesh"
+        page: 101
+      - text: "Praxithea watched, and discovering him buried in the fire she cried out; wherefore the babe was consumed by the fire"
+        page: 103
+    names: [Metanira, Celeus, Demeter, Demophon, Praxithea]
+    note: >-
+      The stored text cuts 'revealed her-5611' for 'revealed herself'. The
+      Homeric Hymn to Demeter tells the end otherwise: the goddess says that the
+      child can now 'in no way escape death and the fates' but will have honour
+      (hesiod-hymns, scan page 363), so there he is not burnt.
+
+  - id: a7
+    work: library
+    passage: "1.5.2"
+    volume: apollodorus-1
+    pages: [103]
+    topics: [myth, domains, symbols]
+    story: triptolemus
+    says: >-
+      For Triptolemus, the elder of Metanira's children, Demeter makes a chariot
+      of winged dragons and gives him wheat, with which, wafted through the sky,
+      he sows the whole inhabited earth.
+    quotes:
+      - text: "But for Triptolemus, the elder of Metanira’s children, she made a chariot of winged dragons, and gave him wheat, with which, wafted through the sky, he sowed the whole inhabited earth"
+        page: 103
+    names: [Triptolemus, Metanira]
+    note: >-
+      'She' is the goddess of the sentence before, Demeter (named on scan page
+      101).
+
+  - id: a8
+    work: library
+    passage: "1.5.2"
+    volume: apollodorus-1
+    pages: [103]
+    topics: [variant]
+    says: >-
+      Panyasis says that Triptolemus is a son of Eleusis, for Demeter came to
+      him; Pherecydes says that he is a son of Ocean and Earth.
+    quotes:
+      - text: "affirms that Triptolemus was a son of Eleusis, for he says that Demeter came to him"
+        page: 103
+      - text: "says that he was a son of Ocean and Earth"
+        page: 103
+    names: [Panyasis, Triptolemus, Eleusis, Demeter, Pherecydes, Ocean, Earth]
+    note: >-
+      Disagrees with the sentence before, where Triptolemus is the elder child
+      of Metanira. Eleusis is a man here, not the town.
+
+  - id: a9
+    work: library
+    passage: "1.5.3"
+    volume: apollodorus-1
+    pages: [103, 105]
+    topics: [myth, children, symbols]
+    story: abduction-of-persephone
+    says: >-
+      Zeus orders Pluto to send up the Maid. Pluto gives her a seed of a
+      pomegranate to eat, so that she may not stay long with her mother, and she
+      swallows it. Persephone is compelled to remain a third of every year with
+      Pluto and the rest of the time with the gods.
+    quotes:
+      - text: "But when Zeus ordered Pluto to send up the Maid, Pluto gave her a seed of a pomegranate to eat, in order that she might not tarry long with her mother"
+        page: 103
+      - text: "But Persephone was compelled to remain a third of every year with Pluto and the rest of the time with the gods"
+        page: 105
+    names: [Zeus, Pluto, the Maid, Persephone]
+    note: >-
+      The Maid is Persephone (footnote 4 of Frazer on scan page 103 says so; the
+      text joins them by the story). Her mother is not named in this sentence;
+      it is Demeter who seeks her in 1.5.1.
+
+  - id: a10
+    work: library
+    passage: "1.5.3"
+    volume: apollodorus-1
+    pages: [105]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Ascalaphus, son of Acheron and Gorgyra, bears witness against Persephone,
+      and Demeter lays a heavy rock on him in Hades.
+    quotes:
+      - text: "because Ascalaphus, son of Acheron and Gorgyra, bore witness against her, Demeter laid a heavy rock on him in Hades"
+        page: 105
+    names: [Ascalaphus, Acheron, Gorgyra, Demeter]
+    note: >-
+      What he bears witness to is that she had swallowed the pomegranate seed.
+      Continued in 2.5.12 (scan page 303).
+
+  - id: a11
+    work: library
+    passage: "2.1.3"
+    volume: apollodorus-1
+    pages: [201]
+    topics: [names, worship]
+    says: >-
+      Io sets up in Egypt an image of Demeter, whom the Egyptians call Isis; and
+      Io likewise they call by the name of Isis.
+    quotes:
+      - text: "And she set up an image of Demeter, whom the Egyptians called Isis"
+        page: 201
+    names: [Demeter, Isis, Io]
+    note: >-
+      'She' is Io ('Io likewise', same sentence).
+
+  - id: a12
+    work: library
+    passage: "2.5.12"
+    volume: apollodorus-1
+    pages: [303]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Hercules rolls away the stone of Ascalaphus in Hades; but Demeter turns
+      Ascalaphus into a short-eared owl.
+    quotes:
+      - text: "rolled away also the stone of Ascalaphus"
+        page: 303
+      - text: "Demeter turned Ascalaphus into a short-eared owl"
+        page: 303
+    names: [Ascalaphus, Demeter, Hercules]
+    note: >-
+      The stone is the one Demeter laid on him in 1.5.3 (scan page 105).
+
+  - id: a13
+    work: library
+    passage: "3.6.8"
+    volume: apollodorus-1
+    pages: [439]
+    topics: [myth, children, consorts]
+    story: birth-of-the-horse-arion
+    says: >-
+      Of the Seven, Adrastus alone is saved, by his horse Arion. Poseidon begot
+      that horse on Demeter, when in the likeness of a Fury she consorted with
+      him.
+    quotes:
+      - text: "Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter, when in the likeness of a Fury she consorted with him"
+        page: 439
+    names: [Adrastus, Arion, Poseidon, Demeter]
+    note: >-
+      The horse, not the singer Arion.
+
+  - id: a14
+    work: library
+    passage: "3.12.1"
+    volume: apollodorus-2
+    pages: [47]
+    topics: [myth, variant]
+    story: demeter-and-iasion
+    says: >-
+      Iasion, son of Electra and Zeus, loves Demeter, and in an attempt to
+      defile the goddess he is killed by a thunderbolt. His brother Dardanus
+      leaves Samothrace in grief.
+    quotes:
+      - text: "Now Iasion loved Demeter, and in an attempt to defile the goddess he was killed by a thunderbolt"
+        page: 47
+    names: [Iasion, Demeter, Dardanus, Electra, Zeus, Samothrace]
+    note: >-
+      Disagrees with Hesiod, Theogony 969–974, where Demeter is joined with
+      Iasion in love and bears Plutus. The passage does not say who throws the
+      thunderbolt.
+
+  - id: a15
+    work: library
+    passage: "3.14.7"
+    volume: apollodorus-2
+    pages: [107]
+    topics: [myth, worship]
+    story: demeter-comes-to-attica
+    says: >-
+      In the time of king Pandion Demeter and Dionysus come to Attica. Demeter
+      is welcomed by Celeus at Eleusis.
+    quotes:
+      - text: "whose time Demeter and Dionysus came to Attica"
+        page: 107
+      - text: "But Demeter was welcomed by Celeus at Eleusis"
+        page: 107
+    names: [Pandion, Demeter, Dionysus, Attica, Celeus, Eleusis]
+    note: >-
+      The visit to Celeus is told in 1.5.1 (apollodorus-1, scan page 101).
+
+silent:
+  - topic: appearance
+    how: "No passage describes her; she comes to Eleusis in the likeness of a woman (Library 1.5.1) and consorts with Poseidon in the likeness of a Fury (3.6.8)."

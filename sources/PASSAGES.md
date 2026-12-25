@@ -10,7 +10,7 @@ A citation on the site names a source and a passage (`iliada`, `1.22–47`). Thi
 sources/
   PASSAGES.md                  this file
   passages/
-    schemes.json               how each of the 25 sources is cited (written by hand)
+    schemes.json               how each of the 24 sources is cited (written by hand)
     profiles/<volume>.json     the shape of one indexed volume (written by hand)
     overrides/<volume>.json    its corrections, each justified by a page image (written by hand)
     index/<volume>.json        the page index of a volume (built by the script, never edited)
@@ -31,7 +31,7 @@ tools/
 
 Profiles, overrides and indexes are **one file per volume**, and every mode is a module of its own, so that several people can index different volumes at the same time without editing the same file. The files that are shared are `schemes.json`, `passages-modes/registry.ts` and this document; see [Working side by side](#working-side-by-side).
 
-State on 2026-12-23: all 25 sources have a scheme, 24 of them confirmed against page images and one, `originals`, provisional. All 36 volumes have a page index: 34 are built from the stored text, and the two scans of Lelewel's *Edda*, which have no recognised text, are indexed by hand. `node tools/sources/passages.ts verify --complete` passes. The Polish printings are described in this file; the sample table of every confirmed source is in `passages/checks/<source>.md`, for the other sources with what the volume showed.
+State on 2026-12-24: all 24 sources have a scheme, 23 of them confirmed against page images and one, `originals`, provisional. All 35 volumes have a page index: 33 are built from the stored text, and the two scans of Lelewel's *Edda*, which have no recognised text, are indexed by hand. `node tools/sources/passages.ts verify --complete` passes. The Polish printings are described in this file; the sample table of every confirmed source is in `passages/checks/<source>.md`, for the other sources with what the volume showed. (`plutarch`, indexed on 2026-12-23, was removed with its scheme, index and check file when the owner took it off the list on 2026-12-24.)
 
 ## Schemes
 
@@ -52,7 +52,6 @@ One row per source. "Status" is `confirmed` when sample citations were checked a
 | `metamorphoses` | book and line of the Latin text | `1.1–7` | confirmed | `checks/metamorphoses.md` |
 | `przemiany` | book and line of Kiciński's Polish | `1.105–112` | confirmed | below |
 | `livy` | book, chapter, section; the preface by section | `history 1.4.2`, `preface 6` | confirmed | `checks/livy.md` |
-| `plutarch` | life, chapter, section; a comparison by its own chapters | `romulus 2.3–6`, `theseus-romulus 4.1` | confirmed | `checks/plutarch.md` |
 | `poetic-edda` | poem and stanza, in Bellows's numbering; two prose pieces by printed page | `voluspo 45–46`, `drap-niflunga p. 448` | confirmed | `checks/poetic-edda.md` |
 | `prose-edda` | part and Anderson's paragraph number; parts without numbers by printed page | `gylfe 20–22`, `poetical-diction p. 175` | confirmed | `checks/prose-edda.md` |
 | `edda-lelewel` | edition and printed page | `ed-1828 p. 45` | confirmed | `checks/edda-lelewel.md` |
@@ -289,7 +288,7 @@ Layouts:
 
 - **`books`**: a work in numbered books that follow one another (Iliada, Odyseja, Eneida, Przemiany; with the Latin numbering modes also the Loeb Virgil and Ovid and Frazer's Fasti). A separator finds the books, a numbering mode numbers their pages. Its keys: `pages` (first and last scan page of the books), `books` (first and last book number), `bookTitle`, `separator`, `numbers`, `translators` (who translated which books), and optionally `sides` (the language tag of each side where the original faces the translation), `argument` and `notes` (titles of the parts before and after each book). It fails when it does not find exactly the books the profile states; it never guesses a book that is not there.
 - **`loeb-verse`**: a Loeb volume of verse with the English prose facing the original (Iliad, Odyssey, Hesiod, the Homeric Hymns). The profile names every division with its pages; a translation page is given the lines of the original page it faces.
-- **`latin-loeb-prose`**: a Loeb volume of prose cited by chapter and section (Livy, Plutarch). The running head of a translation page names the chapters and sections of the opening.
+- **`latin-loeb-prose`**: a Loeb volume of prose cited by chapter and section (Livy). The running head of a translation page names the chapters and sections of the opening.
 - **`norse-pieces`**: a row of pieces that the profile names one by one (the poems of the Poetic Edda, the parts of the Younger Edda, the books of Saxo, the sagas of the Heimskringla). Nothing is searched for; a numbering mode numbers each piece.
 - **`headed-pieces`**: short numbered pieces, each under a heading of a roman numeral and a title, not always in the order of their numbers (Schmidt's Hyginus). The address is the number of the piece and the printed page.
 - **`dictionary-heads`**: a dictionary in two columns, each under a running head (Smith). The index maps headwords to the scan pages the entry stands on. A headword is taken on two readings that agree: the line that opens the entry, and either the running head of the page or the running text of the volume, which has the name in ordinary letters.
@@ -555,7 +554,7 @@ The shared helpers (`passages-pages.ts`, `passages-fit.ts`, `line-fit.ts`) and t
 State on 2026-12-23. Every stored volume is indexed, with the modes listed under [Modes](#modes). What is still open:
 
 - **`originals` is provisional.** The Latin pages of Przemiany are confirmed. The original pages of the Loeb volumes are in the indexes (`"side": "original"`); `schemes.json` still lists them as to confirm for this source. Where the recognition gave no Greek letters (`hesiod-hymns`, `odyssey-2`), the pages are indexed by counting lines, and a quote from them must be read from the page image.
-- **An address of `originals` opens with the source** (`hesiod theogony 453–506`), while a content file names a work of `originals` and then the passage. The content check tries the passage as written and then with the work in front of it, which gives a valid address only where the work id is also the source id (`przemiany`, `iliad`, `odyssey`, `aeneid`, `fasti`, `metamorphoses`, `homeric-hymns`). For the originals of `hesiod`, `apollodorus`, `livy` and `plutarch` that is not an address, so their passages cannot be checked from a content file yet.
+- **An address of `originals` opens with the source** (`hesiod theogony 453–506`), while a content file names a work of `originals` and then the passage. The content check tries the passage as written and then with the work in front of it, which gives a valid address only where the work id is also the source id (`przemiany`, `iliad`, `odyssey`, `aeneid`, `fasti`, `metamorphoses`, `homeric-hymns`). For the originals of `hesiod`, `apollodorus` and `livy` that is not an address, so their passages cannot be checked from a content file yet.
 - **Pieces without a work id cannot be cited:** the other poems and fragments of the Hesiod volume, the fifteen sagas of the Heimskringla after the Ynglinga Saga and Snorri's preface, the Strophenverzeichnis and the grammatical treatise of the German Edda. Their pages are in the indexes as parts of kind `other`.
 - **Breaks that the index cannot explain.** `odyssey-1` lacks a leaf (printed pages 309–310), and the index records the jump like a break in the printed numbering. The Latin numbering of Przemiany has breaks; a break that hides behind misread numbers on both sides would not be found.
 - **Display forms.** `formatAddress` gives each address in words for English and Polish. The site does not print them yet: it prints the stored address (`docs/CONTENT-GUIDE.md`, sections 11 and 17).

@@ -629,14 +629,14 @@ export function collector(input: RuleInput): {
   return { findings, add };
 }
 
-/** `"a", "b" and "c"` for messages. */
+/** `"a", "b" and "c"` for notices. */
 export function quoted(values: Iterable<string>): string {
   const all = [...values].map((value) => `"${value}"`);
   if (all.length <= 1) return all.join("");
   return `${all.slice(0, -1).join(", ")} and ${all[all.length - 1] ?? ""}`;
 }
 
-/** The first words of a text, for messages. */
+/** The first words of a text, for notices. */
 export function excerpt(text: string, length: number = 60): string {
   const line = text.replace(/\s+/g, " ").trim();
   return line.length <= length ? line : `${line.slice(0, length - 1)}…`;

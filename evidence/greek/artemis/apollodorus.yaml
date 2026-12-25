@@ -1,0 +1,437 @@
+god: greek/artemis
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/artemis --source apollodorus --content text: 57 hits, of which about 29 lines stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes and were told apart by line length and by eye; they were not read as such and are not harvested here"
+  - how: "The English text was searched once for Athena, Apollo, Artemis and Hermes together, with the footnotes cut off by line length, for the names and for Latona, Delos, Orion, Niobe, Iphigenia, oracle, goddess and the persons of their stories; at least five lines before and after every place were read. The text was not read whole: a passage that means the goddess with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the margin of the Greek page; 51 Greek pages were looked at as images for the four gods"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.2.2"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [parents]
+    says: >-
+      Asteria and Latona are born to Coeus and Phoebe.
+    quotes:
+      - text: "to Coeus and Phoebe were born Asteria and"
+        page: 77
+    names: [Coeus, Phoebe, Asteria, Latona]
+    note: >-
+      The lines do not name Artemis; Latona is her mother (1.4.1). The name is
+      divided at the line end in the stored text ("La- / tona ;"). Agrees with
+      Hesiod, Theogony 404–410.
+
+  - id: a2
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [89]
+    topics: [myth, birth, parents, siblings, domains]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Because of her intrigue with Zeus Latona is hunted by Hera over the whole
+      earth, till she comes to Delos and brings forth first Artemis, by the help
+      of whose midwifery she then gives birth to Apollo.
+    quotes:
+      - text: "But Latona for her intrigue with Zeus was hunted by Hera over the whole earth"
+        page: 89
+      - text: "brought forth first Artemis, by the help of whose midwifery she afterwards gave birth to Apollo"
+        page: 89
+    names: [Latona, Zeus, Hera, Delos, Artemis, Apollo]
+    note: >-
+      Hesiod, Theogony 918–920, has the same parents, but neither the place nor
+      the order nor Hera's anger.
+
+  - id: a3
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [91]
+    topics: [domains]
+    says: >-
+      Artemis devotes herself to the chase and remains a maid.
+    quotes:
+      - text: "Now Artemis devoted herself to the chase and remained a maid"
+        page: 91
+    names: [Artemis]
+
+  - id: a4
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [91, 93]
+    topics: [myth, symbols]
+    story: tityus
+    says: >-
+      When Latona comes to Delphi, Tityus is overpowered by lust and draws her
+      to him. She calls her children to her aid, and they shoot him down with
+      their arrows; vultures eat his heart in Hades.
+    quotes:
+      - text: "When Latona came to Delphi, Tityus beheld her, and overpowered by lust drew her to him. But she called her children to her aid, and they shot him down with their arrows"
+        page: 93
+    names: [Latona, Delphi, Tityus]
+    note: >-
+      The lines do not name the children; they are Artemis and Apollo (1.4.1,
+      scan page 89). The sentence that opens the story says that Apollo slew
+      Tityus (page 91).
+
+  - id: a5
+    work: library
+    passage: "1.4.3"
+    volume: apollodorus-1
+    pages: [95]
+    topics: [myth]
+    story: orion
+    says: >-
+      Artemis slays Orion in Delos. He is said to be of gigantic stature and
+      born of the earth; Pherecydes says that he was a son of Poseidon and
+      Euryale.
+    quotes:
+      - text: "And Artemis slew Orion in Delos"
+        page: 95
+      - text: "They say that he was of gigantic stature and born of the earth"
+        page: 95
+    names: [Artemis, Orion, Delos, Pherecydes, Poseidon, Euryale]
+
+  - id: a6
+    work: library
+    passage: "1.4.5"
+    volume: apollodorus-1
+    pages: [97]
+    topics: [myth, variant]
+    story: orion
+    says: >-
+      Some say that Orion was killed for challenging Artemis to a match at
+      quoits, others that Artemis shot him for offering violence to Opis, one of
+      the maidens who had come from the Hyperboreans.
+    quotes:
+      - text: "But Orion was killed, as some say, for challenging Artemis to a match at quoits"
+        page: 97
+      - text: "some say he was shot by Artemis for offering violence to Opis, one of the maidens who had come from the Hyperboreans"
+        page: 97
+    names: [Orion, Artemis, Opis, Hyperboreans]
+    note: >-
+      Two reasons side by side; Apollodorus does not choose. Dawn had carried
+      Orion off to Delos (1.4.4, same page).
+
+  - id: a7
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [111]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants Artemis slays Gration.
+    quotes:
+      - text: "and Artemis slew Gration"
+        page: 111
+    names: [Artemis, Gration]
+
+  - id: a8
+    work: library
+    passage: "1.7.4"
+    volume: apollodorus-1
+    pages: [123, 125]
+    topics: [myth]
+    story: sons-of-aloeus
+    says: >-
+      Of the two Aloads who fight against the gods, Ephialtes woos Hera and Otus
+      woos Artemis. Artemis kills them in Naxos by a ruse: she changes herself
+      into a deer and leaps between them, and in their eagerness to hit the
+      quarry they throw their darts at each other.
+    quotes:
+      - text: "Ephialtes wooed Hera, and Otus wooed Artemis"
+        page: 123
+      - text: "Artemis killed the Aloads in Naxos by a ruse. For she changed herself into a deer and leaped between them, and in their eagerness to hit the quarry they threw their darts at each other"
+        page: 125
+    names: [Ephialtes, Hera, Otus, Artemis, Aloads, Naxos]
+
+  - id: a9
+    work: library
+    passage: "1.8.2"
+    volume: apollodorus-1
+    pages: [129, 131]
+    topics: [myth, worship]
+    story: calydonian-boar
+    says: >-
+      Sacrificing the first fruits of the country to all the gods, Oeneus of
+      Calydon forgets Artemis alone. In her wrath she sends a boar of
+      extraordinary size and strength, which prevents the land from being sown
+      and destroys cattle and people.
+    quotes:
+      - text: "Oeneus forgot Artemis alone. But she in her wrath sent a boar of extraordinary size and strength, which prevented the land from being sown and destroyed the cattle and the people that fell in with it"
+        page: 131
+      - text: "the annual crops of the country to all the gods"
+        page: 131
+    names: [Oeneus, Artemis]
+    note: >-
+      Calydon is named as the realm of Oeneus on scan page 127 (1.8.1).
+
+  - id: a10
+    work: library
+    passage: "1.9.15"
+    volume: apollodorus-1
+    pages: [159]
+    topics: [myth, worship]
+    story: alcestis
+    says: >-
+      At his marriage with Alcestis Admetus forgets to sacrifice to Artemis, and
+      finds the marriage chamber full of coiled snakes. Apollo bids him appease
+      the goddess.
+    quotes:
+      - text: "he forgot to sacrifice to Artemis ; therefore when he opened the marriage chamber he found it full of coiled snakes"
+        page: 159
+      - text: "Apollo bade him appease the goddess"
+        page: 159
+    names: [Admetus, Alcestis, Artemis, Apollo]
+
+  - id: a11
+    work: library
+    passage: "2.5.3"
+    volume: apollodorus-1
+    pages: [257]
+    topics: [myth, symbols]
+    story: labours-of-heracles
+    says: >-
+      The Cerynitian hind has golden horns and is sacred to Artemis. Hercules
+      hunts it a whole year, shoots it at the river Ladon and carries it off.
+      Artemis with Apollo meets him, would wrest the hind from him and rebukes
+      him for attempting to kill her sacred animal; pleading necessity and
+      blaming Eurystheus, he appeases her anger.
+    quotes:
+      - text: "it had golden horns and was sacred to Artemis"
+        page: 257
+      - text: "But Artemis with Apollo met him, and would have wrested the hind from him, and rebuked him for attempting to kill her sacred animal"
+        page: 257
+      - text: "he appeased the anger of the goddess and carried the beast alive to Mycenae"
+        page: 257
+    names: [Cerynitian hind, Artemis, Hercules, Apollo, Eurystheus]
+
+  - id: a12
+    work: library
+    passage: "3.4.4"
+    volume: apollodorus-1
+    pages: [389]
+    topics: [myth]
+    story: actaeon
+    says: >-
+      Actaeon, bred by Chiron to be a hunter, is devoured on Cithaeron by his
+      own dogs. According to Acusilaus Zeus was angry at him for wooing Semele;
+      according to the more general opinion it was because he saw Artemis
+      bathing. She transforms him into a deer and drives mad the fifty dogs in
+      his pack.
+    quotes:
+      - text: "according to the more general opinion, it was because he saw Artemis bathing"
+        page: 389
+      - text: "the goddess at once transformed him into a deer, and drove mad the fifty dogs in his pack, which devoured him unwittingly"
+        page: 389
+    names: [Actaeon, Chiron, Acusilaus, Zeus, Semele, Artemis, Cithaeron]
+    note: >-
+      Two reasons side by side; only the second makes Artemis act.
+
+  - id: a13
+    work: library
+    passage: "3.5.6"
+    volume: apollodorus-1
+    pages: [407, 409]
+    topics: [myth]
+    story: niobe
+    says: >-
+      Niobe says that she is more blessed with children than Latona. Stung,
+      Latona incites Artemis and Apollo against them; Artemis shoots down the
+      females in the house, and Apollo kills all the males as they hunt on
+      Cithaeron. Of the males Amphion alone is saved, of the females Chloris the
+      elder. Niobe is turned into a stone from which tears flow.
+    quotes:
+      - text: "Niobe said that she was more blessed with children than Latona"
+        page: 409
+      - text: "Latona incited Artemis and Apollo against them, and Artemis shot down the females in the house, and Apollo killed all the males together"
+        page: 409
+    names: [Niobe, Latona, Artemis, Apollo, Amphion, Chloris]
+    note: >-
+      Apollodorus reports several numbers of the children: seven sons and seven
+      daughters, ten and ten (Hesiod), two and three (Herodorus), six and six
+      (Homer). Telesilla has Amyclas and Meliboea saved, and Amphion shot by the
+      two gods as well.
+
+  - id: a14
+    work: library
+    passage: "3.8.2"
+    volume: apollodorus-1
+    pages: [461, 463]
+    topics: [myth]
+    story: callisto
+    says: >-
+      Callisto is a companion of Artemis in the chase, wears the same garb and
+      swears to her to remain a maid. Zeus, in the likeness of Artemis or, as
+      others say, of Apollo, shares her bed against her will and turns her into
+      a bear to escape Hera's notice. Hera persuades Artemis to shoot her down
+      as a wild beast; some say Artemis shot her because she did not keep her
+      maidenhood.
+    quotes:
+      - text: "She was a companion of Artemis in the chase, wore the same garb, and swore to her to remain"
+        page: 461
+      - text: "But Hera persuaded Artemis to shoot her down as a wild beast"
+        page: 461
+      - text: "Artemis shot her down because she did not keep her"
+        page: 461
+    names: [Callisto, Artemis, Zeus, Apollo, Hera]
+    note: >-
+      Two reasons side by side for the shot. "Maidenhood" is the first word of
+      scan page 463.
+
+  - id: a15
+    work: library
+    passage: "3.10.6"
+    volume: apollodorus-2
+    pages: [35]
+    topics: [other]
+    says: >-
+      Artemis makes Phylonoe, a daughter of Tyndareus and Leda, immortal.
+    quotes:
+      - text: "whom Artemis made immortal"
+        page: 35
+    names: [Tyndareus, Leda, Phylonoe, Artemis]
+
+  - id: a16
+    work: library
+    passage: "3.14.4"
+    volume: apollodorus-2
+    pages: [97]
+    topics: [myth]
+    story: adonis
+    says: >-
+      Adonis, while still a boy, is wounded and killed in hunting by a boar
+      through the anger of Artemis.
+    quotes:
+      - text: "Adonis, while still a boy, was wounded and killed in hunting by a boar through the anger of Artemis"
+        page: 97
+    names: [Adonis, Artemis]
+    note: >-
+      The passage gives no reason for her anger. The death is told
+      again on scan page 101, without Artemis.
+
+  - id: e1
+    work: epitome
+    passage: "2.2"
+    volume: apollodorus-2
+    pages: [167, 169]
+    topics: [other]
+    says: >-
+      Broteas, a hunter, does not honour Artemis and says that even fire could
+      not hurt him; he goes mad and throws himself into fire.
+    quotes:
+      - text: "Broteas, a hunter, did not honour Artemis"
+        page: 167
+      - text: "So he went mad and threw himself into fire"
+        page: 169
+    names: [Broteas, Artemis]
+    note: >-
+      The passage does not say outright that Artemis made him mad.
+
+  - id: e2
+    work: epitome
+    passage: "2.10"
+    volume: apollodorus-2
+    pages: [177]
+    topics: [myth, worship]
+    story: atreus-and-thyestes
+    says: >-
+      Atreus vows to sacrifice to Artemis the finest of his flocks; but when a
+      golden lamb appears, he neglects to perform the vow.
+    quotes:
+      - text: "Atreus once vowed to sacrifice to Artemis the finest of his flocks; but when a golden lamb appeared, they say that he neglected to perform his vow"
+        page: 177
+    names: [Atreus, Artemis]
+    note: >-
+      Epitome 3.21 makes this one of the two causes of her anger with Agamemnon.
+
+  - id: e3
+    work: epitome
+    passage: "3.21"
+    volume: apollodorus-2
+    pages: [203]
+    topics: [myth, worship]
+    story: sacrifice-of-iphigenia
+    says: >-
+      At Aulis the fleet is wind-bound, and Calchas says it cannot sail unless
+      the fairest of Agamemnon's daughters is presented as a sacrifice to
+      Artemis. The goddess is angry because, on shooting a deer, he had said
+      that Artemis herself could not do it better, and because Atreus had not
+      sacrificed to her the golden lamb.
+    quotes:
+      - text: "Calchas said that they could not sail unless the fairest of Agamemnon’s daughters were presented as a sacrifice to Artemis"
+        page: 203
+      - text: "the goddess was angry with Agamemnon, both because, on shooting a deer, he had said"
+        page: 203
+      - text: "because Atreus had not sacrificed to her the golden lamb"
+        page: 203
+    names: [Aulis, Calchas, Agamemnon, Artemis, Atreus]
+
+  - id: e4
+    work: epitome
+    passage: "3.22"
+    volume: apollodorus-2
+    pages: [203, 205]
+    topics: [myth, worship, variant]
+    story: sacrifice-of-iphigenia
+    says: >-
+      Agamemnon sets Iphigenia beside the altar and is about to slaughter her,
+      when Artemis carries her off to the Taurians and appoints her to be her
+      priestess, substituting a deer for her at the altar; some say that Artemis
+      made her immortal.
+    quotes:
+      - text: "was about to slaughter her, when Artemis carried her off to the Taurians"
+        page: 203
+      - text: "and appointed her to be her priestess, substituting a deer for her at the altar; but some say that Artemis made her immortal"
+        page: 205
+    names: [Agamemnon, Iphigenia, Artemis, Taurians]
+    note: >-
+      Two endings side by side: priestess among the Taurians, or immortal.
+
+  - id: e5
+    work: epitome
+    passage: "6.26–27"
+    volume: apollodorus-2
+    pages: [285, 287, 289]
+    topics: [myth, worship, names]
+    story: iphigenia-among-the-taurians
+    says: >-
+      The god tells Orestes that he will be rid of his disorder if he fetches
+      the wooden image that is in the land of the Taurians, who murder strangers
+      and throw them into the sacred fire of the precinct. His sister,
+      priestess there, recognizes him, and they flee with the image. It is
+      conveyed to Athens and is now called the image of Tauropolus; some say it
+      was dedicated on Rhodes.
+    quotes:
+      - text: "he should fetch the wooden image that was in the land of the Taurians"
+        page: 285
+      - text: "being recognized by his sister, who acted as priestess among the Taurians, he fled with her, carrying off the wooden image"
+        page: 287
+      - text: "now called the image of Tauropolus"
+        page: 287
+      - text: "the image was dedicated in a fortification wall"
+        page: 289
+    names: [Taurians, Orestes, Pylades, Thoas, Athens, Tauropolus, Rhodes]
+    note: >-
+      The lines do not name Artemis or Iphigenia. That Artemis made Iphigenia
+      her priestess among the Taurians stands in 3.22 (scan pages 203–205);
+      Frazer's footnote on page 287 speaks of the ritual of Artemis at Halae or
+      Brauron.
+
+silent:
+  - topic: consorts
+    how: "She remains a maid (Library 1.4.1); no passage names a consort."
+  - topic: children
+    how: "No passage names a child of hers."
+  - topic: festivals
+    how: "No passage names a feast of hers."
+  - topic: appearance
+    how: "No passage describes her; Callisto 'wore the same garb' as she (Library 3.8.2), and it is not described."

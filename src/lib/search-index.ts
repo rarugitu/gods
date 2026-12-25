@@ -61,6 +61,16 @@ export function searchIndex(
   const { lang, model } = options;
   const mythology = (id: string): string =>
     model.pantheons.find((item) => item.id === id)?.mythology[lang] ?? id;
+  // Where a language has an ending for each of them, a reader may type any:
+  // the word for one god, for all of them, or for the mythology.
+  const adjective = (id: string): string[] => {
+    const found = model.pantheons.find((item) => item.id === id);
+    return found === undefined ? [] : [found.name[lang] ?? ""].filter(Boolean);
+  };
+  const kinOf = (id: string): string[] => {
+    const found = model.pantheons.find((item) => item.id === id);
+    return [...adjective(id), found?.gods[lang] ?? ""].filter(Boolean);
+  };
 
   const entriesOf = (page: SitePage): SearchEntry[] => {
     switch (page.kind) {
@@ -107,6 +117,7 @@ export function searchIndex(
               mythology(page.doc.pantheon),
               ...(view.group ? [texts.page.group] : []),
             ],
+            kin: kinOf(page.doc.pantheon),
             names: [
               ...names(texts.page.original, original),
               ...names(texts.page.otherNames, filled(view.otherNames)),
@@ -123,6 +134,8 @@ export function searchIndex(
             path: page.path,
             name: mythology(page.pantheon.id),
             about: [],
+            // Without a page of a god it speaks of no gods.
+            kin: (page.pages.length > 0 ? kinOf : adjective)(page.pantheon.id),
             names: [],
             facts: [],
             text: blocks(plainView(page.intro, options)),
@@ -137,6 +150,8 @@ export function searchIndex(
               ...(page.entries[index]?.pantheons ?? []).map(mythology),
               texts.glossary.title,
             ],
+            // No god: found by "Greek", not by "Greek gods".
+            kin: (page.entries[index]?.pantheons ?? []).flatMap(adjective),
             names: [
               ...names(
                 texts.page.original,
@@ -157,6 +172,7 @@ export function searchIndex(
                 path: page.path,
                 name: view.title,
                 about: [],
+                kin: [],
                 names: [],
                 facts: [],
                 text: blocks(view),

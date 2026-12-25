@@ -1,0 +1,1029 @@
+god: greek/demeter
+source: smith
+harvested: 2026-12-24
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz), except Onatas. `note` gives the ancient authors the
+# article names, read from the stored text with its plain recognition errors
+# put right; they were not compared with the page image.
+search:
+  - how: "node tools/sources/find.ts greek/demeter --source smith --content text: 240 hits"
+  - how: "The article DEMETER was read whole (smith-1, scan pages 977–979), and PERSEPHONE (smith-3, scan pages 216–217)"
+  - how: "The stored text of all three volumes was searched for the words surname, epithet or by-name near the name Demeter; the short articles found so were read whole: Achaea, Anesidora, Antaea, Azesia, Calligeneia, Carpophori, Chamyne, Chloe, Chthonia, Cidaria, Despoena, Eleusina, Hercyna, Mycalessia, Mysia, Panachaea, Pelasga, Rharias, Sito, Telphusa, Thesmia"
+  - how: "The other hits were searched for words of worship, art, symbols, marriage and festivals and seen with about 130 letters on either side; of the articles found so Arion, Ascalabus, Ascalaphus, Baubo, Celeus, Demophon, Erysichthon, Hecate, Iacchus, Iambe, Iasion, Mecon, Mintha, Onatas, Oncus, Pelops and Triptolemus were read as far as they speak of Demeter"
+coverage: partial
+unread: >-
+  The hits outside the articles named under `search` were not read in full
+  context: those near a word of worship, art, symbols, marriage or festivals
+  were seen in a line or two, the others only counted. Not read in
+  particular: Eumolpus, Tantalus, Melissa, Cychreus and Pandareus, to which
+  the article DEMETER points, and the articles Ceres and Cabeiri. The last two
+  paragraphs of DEMETER on the Roman Ceres are not harvested here.
+
+passages:
+  # --------------------------------------------------------------- DEMETER
+  - id: demeter-1
+    passage: "Demeter"
+    volume: smith-1
+    pages: [977, 978]
+    topics: [names, domains]
+    says: >-
+      Demeter is one of the great divinities of the Greeks. Some take the name
+      as "mother earth"; others connect it with a Cretan word for barley, so
+      that she is the mother or giver of barley or of food in general. The two
+      do not change the character of the goddess.
+    quotes:
+      - text: "one of the great divinities of the Greeks."
+        page: 977
+      - text: "mother earth, while others consider Deo, which is synonymous with Demeter"
+        page: 977
+      - text: "mother or giver of barley or of food generally."
+        page: 977
+      - text: "of the goddess, but leave it essentially the same."
+        page: 978
+    names: [Demeter, Deo]
+    note: "Two etymologies, given as opinions. The Greek words are noise in the stored text. Ref: Il. v. 500."
+
+  - id: demeter-2
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [parents, siblings]
+    says: >-
+      Demeter was the daughter of Cronus and Rhea and sister of Hestia, Hera,
+      Aides, Poseidon and Zeus.
+    quotes:
+      - text: "Demeter was the daughter of Cronus and Rhea, and sister of Hestia, Hera, Aides, Poseidon, and Zeus."
+        page: 978
+    names: [Demeter, Cronus, Rhea, Hestia, Hera, Aides, Poseidon, Zeus]
+    note: ""
+
+  - id: demeter-3
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Like the other children of Cronus she was devoured by her father, but he
+      gave her forth again after taking the emetic which Metis had given him.
+    quotes:
+      - text: "Like the other children of Cronus she was devoured by her father, but he gave her forth again after taking the emetic which Metis had given him."
+        page: 978
+    names: [Cronus, Metis]
+    note: "Refs: Hes. Theog. 452, &c.; Apollod. i. 2. § 1."
+
+  - id: demeter-4
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [consorts, children]
+    says: >-
+      By her brother Zeus she became the mother of Persephone and Dionysus,
+      and by Poseidon of Despoena and the horse Arion.
+    quotes:
+      - text: "By her brother Zeus, Demeter became the mother of Persephone (Proserpina) and Dionysus"
+        page: 978
+      - text: "and the horse Arion."
+        page: 978
+    names: [Zeus, Demeter, Persephone, Dionysus, Poseidon, Despoena, Arion]
+    note: "Despoena is stored as \"Dcspoena\". Refs: Hes. Theog. 912; Diod. iii. 62; Apollod. iii. 6. § 8; Paus. viii. 37. § 6. The article Iacchus distinguishes this son from the Theban Dionysus (iacchus-1)."
+
+  - id: demeter-5
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      The rape of Persephone by Pluto is the most prominent part of her myth.
+      Without Demeter's knowledge Zeus had promised Persephone to Pluto. While
+      she was gathering flowers, which Zeus had made grow to tempt her, the
+      earth opened and she was carried off. Only Hecate and Helios heard her
+      cries.
+    quotes:
+      - text: "The most prominent part in the mythus of Demeter is the rape of her daughter Persephone by Pluto"
+        page: 978
+      - text: "the earth suddenly opened and she was carried off by Aidoneus (Pluto). Her cries of anguish were heard only by Hecate and Helios."
+        page: 978
+    names: [Demeter, Persephone, Pluto, Aidoneus, Zeus, Hecate, Helios]
+    note: "The article gives the whole story \"as it is contained in the Homeric hymn\"."
+
+  - id: demeter-6
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      The place of the abduction differs. The common story has Sicily, near
+      Enna, on Mount Aetna or between the wells Cyane and Arethusa; others
+      name Erineus near Eleusis, Colonus in Attica, an island near Spain,
+      Hermione, Crete, Pisa, Pheneus in Arcadia or Cyzicus; the Homeric hymn
+      has the plain of Nysa in Asia. The Sicilian one is certainly not the
+      original tradition, says the article.
+    quotes:
+      - text: "the common story places it in Sicily, in the neighbourhood of Enna, on mount Aetna, or between the wells Cyane and Arethusa."
+        page: 978
+      - text: "certainly not the original tradition, since the worship of Demeter was introduced into Sicily by colonists from Megara and Corinth."
+        page: 978
+      - text: "while the Homeric hymn on Demeter places it in the plain of Nysa in Asia."
+        page: 978
+    names: [Persephone, Demeter]
+    note: "Variants of the place. Refs: Hygin. Fab. 146, 274; Ov. Met. v. 385, Fast. iv. 422; Diod. v. 3; Cic. in Verr. iv. 48; Pind. Nem. i. 17; Orph. Hymn. 17. 15; Schol. ad Soph. Oed. Col. 1590; Orph. Argon. 1190; Apollod. i. 5. § 1; Strab. viii. p. 373; Schol. ad Hesiod. Theog. 914; Paus. vi. 21. § 1; Conon, Narr. 15; Propert. iii. 21. 4."
+
+  - id: demeter-7
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter wandered for nine days in search of her daughter without nectar,
+      ambrosia or bathing. On the tenth she met Hecate, and together they went
+      to Helios, who told them that Pluto had taken her with the consent of
+      Zeus.
+    quotes:
+      - text: "Demeter wandered about in search of her daughter for nine days, without taking any nectar or ambrosia, and without bathing. On the tenth she met Hecate"
+        page: 978
+      - text: "Pluto had been the ravisher, and with the consent of Zeus."
+        page: 978
+    names: [Demeter, Hecate, Helios, Pluto, Zeus]
+    note: ""
+
+  - id: demeter-8
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      In her anger Demeter avoided Olympus and lived on earth among men, gave
+      gifts where she was kindly received and punished those who repulsed her.
+      So she came to Celeus at Eleusis.
+    quotes:
+      - text: "Demeter in her anger at this news avoided Olympus, and dwelt upon earth among men, conferring presents and blessings wherever she was kindly received"
+        page: 978
+      - text: "In this manner she came to Celeus at Eleusis."
+        page: 978
+    names: [Demeter, Olympus, Celeus]
+    note: ""
+
+  - id: demeter-9
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth, domains]
+    story: abduction-of-persephone
+    says: >-
+      She let the fields bear no fruit and there was famine. Zeus sent Iris
+      and then all the gods with entreaties and presents, but she vowed not to
+      return or to restore the earth's fertility until she had seen her
+      daughter again.
+    quotes:
+      - text: "produced famine on the earth by not allowing the fields to produce any fruit"
+        page: 978
+      - text: "she vowed not to return to Olympus, nor to restore the fertility of the earth, till she had seen her daughter again."
+        page: 978
+    names: [Zeus, Iris, Olympus]
+    note: "Ref: comp. Paus. viii. 42. § 2."
+
+  - id: demeter-10
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sent Hermes to Erebus. Aidoneus let Persephone go but gave her part
+      of a pomegranate to eat, so that she should not always stay with
+      Demeter. Hermes brought her to her mother at Eleusis in Pluto's chariot.
+      Persephone was to spend the winter in the dark below and the rest of the
+      year with her mother.
+    quotes:
+      - text: "gave her a part of a pomegranate to eat, in order that she might not always remain with Demeter."
+        page: 978
+      - text: "in subterraneous darkness, and that during the rest of the year she should remain with her mother"
+        page: 978
+    names: [Zeus, Hermes, Aidoneus, Persephone, Demeter, Pluto]
+    note: "The article explains \"only a part of the year\" as \"i. e. the winter\". The article Persephone says one third, later one half. Refs: comp. Ov. Met. v. 565, Fast. iv. 614; Hygin. Fab. 146."
+
+  - id: demeter-11
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth, worship]
+    story: abduction-of-persephone
+    says: >-
+      Rhea came down to the Rharian plain near Eleusis and reconciled Demeter,
+      who let the fruits of the fields grow again. Before she left Eleusis she
+      taught Triptolemus, Diocles, Eumolpus and Celeus the mode of her worship
+      and the mysteries.
+    quotes:
+      - text: "conciliated Demeter, who now again allowed the fruits of the fields to grow."
+        page: 978
+      - text: "Eumolpus, and Celeus in the mode of her worship and in the mysteries."
+        page: 978
+    names: [Rhea, Demeter, Triptolemus, Diocles, Eumolpus, Celeus]
+    note: "Diocles is stored as \"Diodes\"."
+
+  - id: demeter-12
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [domains]
+    says: >-
+      Demeter was the goddess of the earth, above all as producing fruit, and
+      so of agriculture. Homer calls bread the gift of Demeter.
+    quotes:
+      - text: "Demeter was the goddess of the earth"
+        page: 978
+      - text: "producing fruit, and consequently of agriculture, whence human food or bread is called by Homer"
+        page: 978
+      - text: "the gift of Demeter"
+        page: 978
+    names: [Demeter]
+    note: "Refs: Eurip. Bacch. 276; Il. xiii. 322."
+
+  - id: demeter-13
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [domains, worship]
+    says: >-
+      Her fertility was extended to fertility in general, so she was also
+      looked on as the goddess of marriage and was worshipped especially by
+      women. Her priestess initiated young married people into their duties.
+    quotes:
+      - text: "accordingly was looked upon also as the goddess of marriage"
+        page: 978
+      - text: "was worshipped especially by women."
+        page: 978
+    names: []
+    note: "Refs: Serv. ad Aen. iv. 58; Plut. de Off. conj. 1."
+
+  - id: demeter-14
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [domains, names]
+    says: >-
+      As goddess of the earth she was also a subterraneous divinity. As
+      agriculture is the basis of an ordered society, she is also the friend
+      of peace and a law-giving goddess.
+    quotes:
+      - text: "subterraneous divinity, who worked in the regions inaccessible to the rays of Helios."
+        page: 978
+      - text: "As agriculture is the basis of a well-regulated social condition, Demeter is represented also as the friend of peace"
+        page: 978
+      - text: "as a law-giving goddess"
+        page: 978
+    names: [Demeter, Helios]
+    note: "The Greek epithet is noise in the stored text; the article Thesmia prints it in Latin letters, Thesmophoros. Refs: Callim. Hymn. in Cer. 138; Orph. Hymn. 39. 4; Virg. Aen. iv. 58; Il. v. 500; Ov. Met. v. 341; Paus. viii. 15. § 1."
+
+  - id: demeter-15
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [other]
+    says: >-
+      The article explains the myth of Demeter and her daughter: the
+      productive powers of the earth rest or are hidden in winter. Later
+      philosophers, and perhaps the mysteries, referred it to the burial of
+      the body and the immortality of the soul.
+    quotes:
+      - text: "embodies the idea, that the productive powers of the earth or nature rest or are concealed during the winter season"
+        page: 978
+      - text: "to the burial of the body of man and the immortality of his soul."
+        page: 978
+    names: [Demeter, Persephone, Cora]
+    note: "An interpretation, by the writer and by later antiquity, not a story."
+
+  - id: demeter-16
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978, 979]
+    topics: [worship, festivals]
+    says: >-
+      She was worshipped in Crete, Delos, Argolis, Attica, western Asia,
+      Sicily and Italy, in great part with orgic mysteries. Of her many
+      festivals the Thesmophoria and Eleusinia were the principal ones.
+    quotes:
+      - text: "Demeter was worshipped in Crete, Delos, Argolis, Attica, the western coast of Asia, Sicily"
+        page: 978
+      - text: "her worship consisted in a great measure in orgic mysteries."
+        page: 979
+      - text: "Eleusinia were the principal ones."
+        page: 979
+    names: [Demeter]
+    note: "\"Thesmophoria\" is stored as \"Thesmo- / pboria\". The article also points to the articles Chloia, Haloa, Megalartia and Chthonia of the Dictionary of Antiquities."
+
+  - id: demeter-17
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [worship, symbols]
+    says: >-
+      Pigs, the symbol of fertility, bulls, cows, honey-cakes and fruits were
+      offered to her. Her temples were called Megara and often stood in groves
+      near towns.
+    quotes:
+      - text: "offered to her consisted of pigs, the symbol of fertility, bulls, cows"
+        page: 979
+      - text: "were called Megara, and were often built in groves in the neighbourhood of towns."
+        page: 979
+    names: []
+    note: "Refs: Macrob. Sat. i. 12, iii. 11; Diod. v. 4; Paus. ii. 35. § 4, viii. 42, in fin.; Ov. Fast. iv. 545; Paus. i. 39. § 4, 40. § 5, vii. 26. § 4, viii. 54. § 5, ix. 25. § 5; Strab. viii. p. 344, ix. p. 435."
+
+  - id: demeter-18
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [appearance, symbols]
+    says: >-
+      Praxiteles seems to have brought her image to ideal perfection. It was
+      like Hera's in its motherly character, but softer, with eyes less widely
+      open. She sits, walks or rides in a chariot drawn by horses or dragons,
+      always fully dressed. She wears a garland of corn-ears or a ribband and
+      holds a sceptre, corn-ears or a poppy, sometimes a torch and the mystic
+      basket.
+    quotes:
+      - text: "Her image resembled that of Hera, in its maternal character, but had a softer expression, and her eyes were less widely opened."
+        page: 979
+      - text: "sometimes riding in a chariot drawn by horses or dragons, but always in full attire."
+        page: 979
+      - text: "she wore a garland of corn-ears or a simple ribband, and in her hand she held a sceptre, corn-ears or a poppy, sometimes also a torch and the mystic basket."
+        page: 979
+    names: [Praxiteles, Hera]
+    note: "Refs: Paus. i. 2. § 4, iii. 19. § 4, viii. 31. § 1, 42. § 4; Plin. H. N. xxxiv. 8. s. 19. The article adds that scarcely one entire statue is preserved and that she appears most often on gems and vases."
+
+  - id: demeter-19
+    passage: "Demeter"
+    volume: smith-1
+    pages: [979]
+    topics: [names]
+    says: >-
+      The Romans received the worship of Demeter from Sicily and called her
+      Ceres.
+    quotes:
+      - text: "The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily."
+        page: 979
+    names: [Demeter, Ceres]
+    note: "Ref: Val. Max. i. 1. § 1. The rest of the paragraph belongs to the Roman goddess."
+
+  # --------------------------------------------------------------- by-names
+  - id: achaea-1
+    passage: "Achaea"
+    volume: smith-1
+    pages: [26]
+    topics: [names, worship]
+    says: >-
+      Achaea is a surname of Demeter, under which the Gephyraeans, who had
+      come from Boeotia, worshipped her at Athens.
+    quotes:
+      - text: "a surname of Demeter by which she was worshipped at Athens by the"
+        page: 26
+    names: [Demeter]
+    note: "The headword is stored \"ACH AEA\". Refs: Herod. v. 61; Plut. Is. et Osir. p. 378, d."
+
+  - id: anesidora-1
+    passage: "Anesidora"
+    volume: smith-1
+    pages: [195]
+    topics: [names, worship]
+    says: >-
+      Anesidora, the spender of gifts, is a surname of Gaea and of Demeter,
+      who had a temple under this name at Phlius in Attica.
+    quotes:
+      - text: "given to Gaea and to Demeter"
+        page: 195
+      - text: "had a temple under this name at Phlius in Attica."
+        page: 195
+    names: [Gaea, Demeter]
+    note: "Refs: Paus. i. 31. § 2; Hesych.; Plut. Sympos. p. 745. \"Phlius\" is as printed."
+
+  - id: antaea-1
+    passage: "Antaea"
+    volume: smith-1
+    pages: [199]
+    topics: [names]
+    says: >-
+      Antaea, a surname of Demeter, Rhea and Cybele, probably means a goddess
+      whom man may approach in prayers.
+    quotes:
+      - text: "Rhea, and Cybele, probably signifies a goddess"
+        page: 199
+    names: [Demeter, Rhea, Cybele]
+    note: "The meaning is the writer's opinion. Refs: Orph. Hymn. 40. 1; Apollon. i. 1141; Hesych."
+
+  - id: azesia-1
+    passage: "Azesia"
+    volume: smith-1
+    pages: [467]
+    topics: [names]
+    says: >-
+      Azesia is a surname of Demeter and Persephone, derived either from a
+      word for drying fruits or from a word for seeking.
+    quotes:
+      - text: "a surname of Demeter and Persephone, which is derived either from"
+        page: 467
+    names: [Demeter, Persephone]
+    note: "The entry runs over the page's column foot, where the running title breaks in; its references were not found in the stored text."
+
+  - id: calligeneia-1
+    passage: "Calligeneia"
+    volume: smith-1
+    pages: [588]
+    topics: [names]
+    says: >-
+      Calligeneia is a surname of Demeter, or of her nurse and companion, or
+      of Gaea.
+    quotes:
+      - text: "Demeter or of her nurse and companion, or of Gaea."
+        page: 588
+    names: [Demeter, Gaea]
+    note: "Refs: Aristoph. Thesm. 300, with the Schol.; Hesych.; Phot. Lex."
+
+  - id: carpophori-1
+    passage: "Carpophori"
+    volume: smith-1
+    pages: [633]
+    topics: [names, worship]
+    says: >-
+      Demeter and Cora were worshipped at Tegea as Carpophori, the
+      fruitbearers. Demeter Carpophoros seems to have been worshipped in Paros
+      too.
+    quotes:
+      - text: "a surname of Demeter and Cora, under which they were worshipped at Tegea."
+        page: 633
+      - text: "Demeter Carpophoros appears to have been worshipped in Paros also."
+        page: 633
+    names: [Demeter, Cora]
+    note: "Refs: Paus. viii. 53. § 3; Ross, Reisen auf den Griech. Inseln, i. p. 49."
+
+  - id: chamyne-1
+    passage: "Chamyne"
+    volume: smith-1
+    pages: [699]
+    topics: [names, worship]
+    says: >-
+      Chamyne is a surname of Demeter in Elis, either because the earth opened
+      there to receive Pluto, or from Chamynus, to whom the building of a
+      temple of Demeter at Elis was ascribed.
+    quotes:
+      - text: "in Elis, which was derived either from the earth having opened"
+        page: 699
+      - text: "of a temple of Demeter at Elis was ascribed."
+        page: 699
+    names: [Demeter, Pluto, Chamynus]
+    note: "Ref: Paus. vi. 21. § 1."
+
+  - id: chloe-1
+    passage: "Chloe"
+    volume: smith-1
+    pages: [713]
+    topics: [names, worship, domains]
+    says: >-
+      Chloe, the blooming, is a surname of Demeter as the protectress of the
+      green fields. She had a sanctuary at Athens together with Ge
+      Curotrophos.
+    quotes:
+      - text: "the protectress of the green fields, who had a sanctuary at Athens conjointly with Ge Curotrophos."
+        page: 713
+    names: [Demeter, Ge]
+    note: "Refs: Paus. i. 22. § 3; Eustath. ad Hom. p. 772; Soph. Oed. Col. 1600; Aristoph. Lysist. 815. The article points to the festival Chloeia."
+
+  - id: chthonia-1
+    passage: "Chthonia"
+    volume: smith-1
+    pages: [724]
+    topics: [names, worship, festivals, myth]
+    story: demeter-chthonia
+    says: >-
+      Chthonia, the subterraneous or the goddess of the earth, is a surname
+      especially of Demeter. In an Argive legend Colontas received her badly
+      on her wanderings. She burnt him and his house and carried his daughter
+      Chthonia, who had disapproved, to Hermione, where Chthonia built her a
+      sanctuary and instituted the festival of the Chthonia.
+    quotes:
+      - text: "may mean the subterraneous, or the goddess of the earth, that is, the protectress of the fields"
+        page: 724
+      - text: "but especially of Demeter."
+        page: 724
+      - text: "where she built a sanctuary to Demeter"
+        page: 724
+    names: [Demeter, Colontas, Chthonia]
+    note: "Refs: Herod. ii. 123; Orph. Hymn. 39. 12; Artemid. ii. 35; Apollon. Rhod. iv. 987; Paus. ii. 35. § 3. Another account there: Clymenus and Chthonia, children of Phoroneus, founded the sanctuary at Hermione."
+
+  - id: cidaria-1
+    passage: "Cidaria"
+    volume: smith-1
+    pages: [766]
+    topics: [names, worship]
+    says: >-
+      Cidaria is a surname of the Eleusinian Demeter at Pheneus in Arcadia,
+      from an Arcadian dance or from a royal head-dress of that name.
+    quotes:
+      - text: "Demeter at Pheneus, in Arcadia, derived either from an Arcadian dance"
+        page: 766
+    names: [Demeter]
+    note: "Ref: Paus. viii. 15. § 1."
+
+  - id: despoena-1
+    passage: "Despoena"
+    volume: smith-1
+    pages: [1012]
+    topics: [names]
+    says: >-
+      Despoena, the ruling goddess or the mistress, is a surname of several
+      divinities, among them Demeter and Persephone.
+    quotes:
+      - text: "the mistress, occurs as a surname of several divinities"
+        page: 1012
+    names: [Demeter, Persephone, Aphrodite]
+    note: "Refs: Aristoph. Thesm. 286 (Demeter); Paus. viii. 37. § 6."
+
+  - id: eleusina-1
+    passage: "Eleusina"
+    volume: smith-2
+    pages: [23]
+    topics: [names, worship]
+    says: >-
+      Eleusina or Eleusinia is a surname of Demeter and Persephone, from
+      Eleusis in Attica, the principal seat of their worship.
+    quotes:
+      - text: "a surname of Demeter and Persephone, derived from Eleusis in Attica, the principal seat of their worship."
+        page: 23
+    names: [Demeter, Persephone]
+    note: "Refs: Virg. Georg. i. 163; Phornut. N. D. 27; Steph. Byz."
+
+  - id: hercyna-1
+    passage: "Hercyna"
+    volume: smith-2
+    pages: [420]
+    topics: [names, worship]
+    says: >-
+      Hercyna, daughter of Trophonius, founded the worship of Demeter at
+      Lebadeia, and Demeter has the surname Hercyna from her.
+    quotes:
+      - text: "at Lebadeia, who hence received the surname of Hercyna."
+        page: 420
+    names: [Demeter, Hercyna, Trophonius]
+    note: "Ref: Lycoph. 153, with the note of Tzetzes."
+
+  - id: mycalessia-1
+    passage: "Mycalessia"
+    volume: smith-2
+    pages: [1142]
+    topics: [names, worship]
+    says: >-
+      Mycalessia is a surname of Demeter from Mycalessus in Boeotia, where she
+      had a sanctuary.
+    quotes:
+      - text: "derived from Mycalessus in Boeotia, where the goddess had a sanctuary."
+        page: 1142
+    names: [Demeter]
+    note: "Ref: Paus. ix. 19. § 4."
+
+  - id: mysia-1
+    passage: "Mysia"
+    volume: smith-2
+    pages: [1147]
+    topics: [names, worship]
+    says: >-
+      Mysia is a surname of Demeter, who had a temple between Argos and
+      Mycenae and at Pellene. It is said to come from an Argive, Mysius, who
+      received her kindly on her wanderings and built her a sanctuary.
+    quotes:
+      - text: "Mysius, who received her kindly during her wanderings, and built a sanctuary to her."
+        page: 1147
+    names: [Demeter, Mysius]
+    note: "Refs: Paus. ii. 18. § 3, 35. § 3, vii. 27. § 4."
+
+  - id: panachaea-1
+    passage: "Panachaea"
+    volume: smith-3
+    pages: [119]
+    topics: [names, worship]
+    says: >-
+      Panachaea, the goddess of all the Achaeans, is a surname of Demeter at
+      Aegae in Achaia.
+    quotes:
+      - text: "goddess of all the Achaeans, occurs as a surname of Demeter, at Aegae, in Achaia"
+        page: 119
+    names: [Demeter]
+    note: "Ref: Paus. vii. 24. § 2. Athena bore it too, at Laphiria."
+
+  - id: pelasga-1
+    passage: "Pelasga"
+    volume: smith-3
+    pages: [189]
+    topics: [names, worship]
+    says: >-
+      As Pelasga or Pelasgis Demeter had a temple at Argos. The surname was
+      believed to come from Pelasgus, son of Triopas, who founded the
+      sanctuary.
+    quotes:
+      - text: "Demeter, who, under this name, had a temple at Argos"
+        page: 189
+    names: [Demeter, Pelasgus, Triopas]
+    note: "Ref: Paus. ii. 22. § 2. Also a surname of the Thessalian Hera."
+
+  - id: rharias-1
+    passage: "Rharias"
+    volume: smith-3
+    pages: [659]
+    topics: [names, worship]
+    says: >-
+      Rharias is a surname of Demeter from the Rharian plain near Eleusis, the
+      principal seat of her worship.
+    quotes:
+      - text: "derived from the Rharian plain in the neighbourhood of Eleusis, the principal seat of her worship."
+        page: 659
+    names: [Demeter]
+    note: "Refs: Paus. i. 38. § 6; Steph. Byz.; Suid."
+
+  - id: sito-1
+    passage: "Sito"
+    volume: smith-3
+    pages: [856]
+    topics: [names, domains]
+    says: >-
+      Sito is a surname of Demeter that describes her as the giver of food or
+      corn.
+    quotes:
+      - text: "a surname of Demeter, describing her as the giver of food or corn."
+        page: 856
+    names: [Demeter]
+    note: "Refs: Athen. x. p. 416, iii. p. 109; Aelian, V. H. i. 27; Eustath. ad Hom. p. 265."
+
+  - id: telphusa-1
+    passage: "Telphusa"
+    volume: smith-3
+    pages: [1006]
+    topics: [names]
+    says: >-
+      Telphussaea or Tilphussaea is a surname of Demeter Erinnys, from a town
+      Telphussion.
+    quotes:
+      - text: "occurs as a surname of Demeter Erinnys, derived from a town Telphussion."
+        page: 1006
+    names: [Demeter]
+    note: "Refs: Schol. ad Soph. Antig. 117; Callim. Fragm. 207."
+
+  - id: thesmia-1
+    passage: "Thesmia"
+    volume: smith-3
+    pages: [1112]
+    topics: [names, worship, festivals]
+    says: >-
+      Thesmia or Thesmophoros, "the law-giver", is a surname of Demeter and
+      Persephone. The Thesmophoria were celebrated in their honour at Athens
+      in the month of Pyanepsion, and they had sanctuaries at Megara,
+      Troezene, Pheneos and other places.
+    quotes:
+      - text: "Thesmophoria were celebrated at Athens"
+        page: 1112
+      - text: "month of Pyanepsion"
+        page: 1112
+      - text: "were also erected at Megara, Troezene"
+        page: 1112
+    names: [Demeter, Persephone]
+    note: "Refs: Herod. ii. 171, vi. 16; Aristoph. Thesm. 303; Paus. i. 42. § 7, ii. 32. § 7, viii. 15. § 1, ix. 16. § 3, x. 33, in fin."
+
+  # ----------------------------------------------------- stories and worship
+  - id: persephone-1
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      When Demeter found that her daughter was gone she searched for her all
+      over the earth with torches, until she found where she was. Her anger
+      obliged Zeus to ask Pluto to send Persephone back.
+    quotes:
+      - text: "searched for her all over the earth with torches, until at length she discovered the place of her abode."
+        page: 216
+    names: [Demeter, Zeus, Pluto, Persephone]
+    note: "Refs: Apollod. i. 5. § 1, &c.; Ov. Met. v. 565."
+
+  - id: persephone-2
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216, 217]
+    topics: [consorts, children, worship]
+    says: >-
+      Persephone was the daughter of Zeus and Demeter. In Arcadia she was
+      worshipped as Despoena and called a daughter of Poseidon Hippius and
+      Demeter. The Eleusinian mysteries belonged to Demeter and Cora in
+      common.
+    quotes:
+      - text: "the daughter of Zeus and Demeter."
+        page: 216
+      - text: "the name of Despoena, and was called a daughter of"
+        page: 216
+      - text: "belonged to Demeter and Cora in common"
+        page: 217
+    names: [Zeus, Demeter, Persephone, Despoena, Poseidon, Cora]
+    note: "Refs: Il. xiv. 326, Od. xi. 216; Hes. Theog. 912, &c.; Apollod. i. 5. § 1; Paus. viii. 37. §§ 3, 6, 25. § 5. \"Mysteries\" is stored as \"in3'steries\"."
+
+  - id: hecate-1
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      In the Homeric hymn Hecate, a torch in her hand, went with Demeter in
+      the search for Persephone, and stayed with Persephone afterwards as her
+      companion.
+    quotes:
+      - text: "With a torch in her hand, she accompanied Demeter in the search after Persephone"
+        page: 378
+    names: [Hecate, Demeter, Persephone]
+    note: "Others call Hecate herself a daughter of Zeus and Demeter (Schol. ad Theocrit. ii. 12)."
+
+  - id: celeus-1
+    passage: "Celeus"
+    volume: smith-1
+    pages: [677]
+    topics: [myth]
+    story: demeter-at-eleusis
+    says: >-
+      At Eleusis Demeter stayed in the house of king Celeus. She wished to
+      make his son Demophon immortal and put him into the fire at night; his
+      mother Metaneira screamed, and he was destroyed by the flames. To make
+      up for it Demeter gave great favours to Triptolemus, the other son.
+    quotes:
+      - text: "wished to make his son Demophon immortal, and, in order to destroy his mortal parts, she put him at night into the fire"
+        page: 677
+      - text: "Demophon was destroyed by the flames. Demeter, to make up for the loss, bestowed great favours upon Triptolemus"
+        page: 677
+    names: [Demeter, Celeus, Metaneira, Demophon, Triptolemus]
+    note: "Ref: Apollod. i. 5. § 1. The article Demophon (smith-1, scan page 996) tells the same and adds that she fed him with her own milk and ambrosia."
+
+  - id: celeus-2
+    passage: "Celeus"
+    volume: smith-1
+    pages: [677]
+    topics: [worship]
+    says: >-
+      Celeus is described as the first priest of Demeter at Eleusis and his
+      daughters as her priestesses.
+    quotes:
+      - text: "is described as the first priest of Demeter at Eleusis, and his daughters as priestesses of the goddess."
+        page: 677
+    names: [Celeus, Demeter]
+    note: "Refs: Hom. Hymn. in Dem. 101, &c.; Paus. i. 38. § 3, ii. 14. § 2."
+
+  - id: triptolemus-1
+    passage: "Triptolemus"
+    volume: smith-3
+    pages: [1187]
+    topics: [myth, symbols]
+    story: triptolemus
+    says: >-
+      Triptolemus was the favourite of Demeter and the inventor of the plough
+      and of agriculture. To make up for Demophon the goddess gave him a
+      chariot with winged dragons and seeds of wheat, and he rode in it all
+      over the earth to teach the blessings of agriculture.
+    quotes:
+      - text: "was the favourite of Demeter, and the inventor of the plough and agriculture"
+        page: 1187
+      - text: "the goddess gave to Triptolemus a chariot with winged dragons and seeds of wheat."
+        page: 1187
+      - text: "earth, making man acquainted with the blessings of agriculture."
+        page: 1187
+    names: [Triptolemus, Demeter, Demophon]
+    note: "Refs: Plin. H. N. vii. 56; Callim. Hymn. in Cer. 22; Virg. Georg. i. 19; Apollodorus; Paus. vii. 18. § 2, viii. 4. § 1; Ov. Met. v. 646, &c."
+
+  - id: triptolemus-2
+    passage: "Triptolemus"
+    volume: smith-3
+    pages: [1187, 1188]
+    topics: [myth, festivals, variant]
+    story: triptolemus
+    says: >-
+      In Hyginus Triptolemus himself, son of king Eleusis, is the boy whom
+      Demeter wished to make immortal; she killed Eleusis, who was watching
+      her. Celeus wanted to kill Triptolemus but had to give up his country to
+      him, and Triptolemus established the worship of Demeter and instituted
+      the Thesmophoria. In the Homeric hymn he is only one of the nobles whom
+      she teaches her worship.
+    quotes:
+      - text: "Eleusis, who was watching her, was discovered by her and punished with instant death."
+        page: 1187
+      - text: "He now established the worship of Demeter, and instituted the Thesmophoria."
+        page: 1188
+    names: [Demeter, Triptolemus, Eleusis, Celeus]
+    note: "Variant: against celeus-1 and triptolemus-1, where the boy is Demophon, son of Celeus. Refs: Hygin. Fab. 147; Dionys. Hal. i. 12; Ov. Fast. iv. 507, &c.; Hom. Hymn. in Cer. 123, 474, &c."
+
+  - id: iambe-1
+    passage: "Iambe"
+    volume: smith-2
+    pages: [562]
+    topics: [myth, festivals]
+    story: demeter-at-eleusis
+    says: >-
+      The hilarity at the festivals of Demeter in Attica was traced to Iambe,
+      a Thracian slave of Metaneira, who cheered the mournful goddess by her
+      jokes when she came to Attica.
+    quotes:
+      - text: "The extravagant hilarity displayed at the festivals of Demeter in Attica was traced to her"
+        page: 562
+      - text: "cheered the mournful goddess by her jokes"
+        page: 562
+    names: [Demeter, Iambe, Metaneira]
+    note: "Refs: Hom. Hymn. in Cer. 202; Apollod. i. 5. § 1; Diod. v. 4. Stored \"lambe\" is Iambe."
+
+  - id: baubo-1
+    passage: "Baubo"
+    volume: smith-1
+    pages: [496]
+    topics: [myth, variant]
+    story: demeter-at-eleusis
+    says: >-
+      Baubo of Eleusis received Demeter and offered her a drink. When she
+      refused in her grief, Baubo made such a strange gesture that the goddess
+      smiled and accepted it.
+    quotes:
+      - text: "Baubo made such a strange gesture, that the goddess smiled and accepted the draught."
+        page: 496
+    names: [Demeter, Baubo]
+    note: "Variant: in iambe-1 it is Iambe who cheers her, with jokes. Ref: Clem. Alex. Cohort. p. 17."
+
+  - id: ascalabus-1
+    passage: "Ascalabus"
+    volume: smith-1
+    pages: [398]
+    topics: [myth]
+    story: ascalabus
+    says: >-
+      Misme in Attica gave the thirsty Demeter something to drink. Her son
+      Ascalabus laughed because the goddess emptied the vessel at one draught,
+      and she sprinkled the last drops on him and turned him into a lizard.
+    quotes:
+      - text: "her vessel upon him and thereby changed him into a lizard."
+        page: 398
+    names: [Demeter, Misme, Ascalabus]
+    note: "Refs: Antonin. Lib. 24; Ov. Met. v. 447 (without the names)."
+
+  - id: ascalaphus-1
+    passage: "Ascalaphus"
+    volume: smith-1
+    pages: [398]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      Ascalaphus declared that Persephone had eaten of a pomegranate. By
+      Apollodorus Demeter buried him under a huge stone, and when Heracles
+      removed it she changed him into an owl. By Ovid Persephone herself did
+      so.
+    quotes:
+      - text: "punished him by burying him under a huge stone, and when subsequently this stone was removed by Heracles, she changed Ascalaphus into an owl."
+        page: 398
+      - text: "According to Ovid, Persephone herself changed him into an owl"
+        page: 398
+    names: [Demeter, Persephone, Ascalaphus, Heracles]
+    note: "Variant on who made him an owl. Refs: Apollod. i. 5. § 3, ii. 5. § 12; Ov. Met. v. 540."
+
+  - id: iasion-1
+    passage: "Iasion"
+    volume: smith-2
+    pages: [566]
+    topics: [consorts, children, myth]
+    story: demeter-and-iasion
+    says: >-
+      At the wedding of his sister Harmonia Demeter fell in love with Iasion.
+      In a thrice-ploughed field in Crete she bore him Pluton or Plutus, and
+      Zeus killed him with a flash of lightning.
+    quotes:
+      - text: "Demeter fell in love with him, and in a thrice-ploughed field"
+        page: 566
+      - text: "in Crete, in consequence of which Zeus killed him with a flash of lightning."
+        page: 566
+    names: [Demeter, Iasion, Harmonia, Plutus, Zeus]
+    note: "Refs: Od. v. 125, &c.; Hes. Theog. 969; Apollod. iii. 12. § 1; Diod. v. 49, 77; Tzetz. ad Lycoph. 29; Conon, Narrat. 21."
+
+  - id: iasion-2
+    passage: "Iasion"
+    volume: smith-2
+    pages: [566]
+    topics: [consorts, variant]
+    says: >-
+      Other accounts of Iasion: slain by Dardanus, killed by his own horses,
+      or living to an advanced age as the husband of Demeter.
+    quotes:
+      - text: "whereas others represent him as living to an advanced age as the husband of Demeter."
+        page: 566
+    names: [Iasion, Dardanus, Demeter]
+    note: "Variant: against iasion-1 (Zeus's lightning). Refs: Serv. ad Aen. iii. 167; Hygin. Fab. 250; Ov. Met. ix. 421, &c."
+
+  - id: arion-1
+    passage: "Arion"
+    volume: smith-1
+    pages: [305]
+    topics: [consorts, children, myth]
+    story: birth-of-the-horse-arion
+    says: >-
+      Demeter turned herself into a mare to escape Poseidon, who deceived her
+      in the shape of a horse. She bore the horse Arion and a daughter whose
+      name was unknown to the uninitiated.
+    quotes:
+      - text: "the goddess had metamorphosed herself into a mare, and Poseidon deceived her by assuming the figure of a horse."
+        page: 305
+      - text: "gave birth to the horse Arion, and a daughter whose name remained unknown to the uninitiated."
+        page: 305
+    names: [Demeter, Poseidon, Arion]
+    note: "No. 2 of the article. Ref: Paus. viii. 25. § 4. Others name other parents of the horse. The article Oncus (smith-3, scan page 40) says she mixed among the herds of Oncus in Arcadia and gave him the horse."
+
+  - id: erysichthon-1
+    passage: "Erysichthon"
+    volume: smith-2
+    pages: [66]
+    topics: [myth]
+    story: erysichthon
+    says: >-
+      Erysichthon, son of Triopas, cut down trees in a grove sacred to
+      Demeter, and the goddess punished him with fearful hunger.
+    quotes:
+      - text: "cut down trees in a grove sacred to Demeter, for which he was punished by the goddess with fearful hunger."
+        page: 66
+    names: [Erysichthon, Triopas, Demeter]
+    note: "Refs: Callim. Hymn. in Cer. 34, &c.; Ov. Met. viii. 738, &c."
+
+  - id: mecon-1
+    passage: "Mecon"
+    volume: smith-2
+    pages: [1017]
+    topics: [consorts, symbols]
+    says: >-
+      Mecon, whose name means poppy, is said to have been an Athenian whom
+      Demeter loved and who was turned into a poppy plant.
+    quotes:
+      - text: "a poppy, is said to have been the name of an Athenian whom Demeter loved, and who was metamorphosed into a poppy plant."
+        page: 1017
+    names: [Mecon, Demeter]
+    note: "Refs: Serv. ad Virg. Georg. i. 212; Callim. Hymn. in Cer. 45; Theocrit. vii. in fin."
+
+  - id: pelops-1
+    passage: "Pelops"
+    volume: smith-3
+    pages: [193]
+    topics: [myth]
+    story: pelops
+    says: >-
+      Tantalus served his son Pelops to the gods. Demeter alone, absorbed in
+      grief for her lost daughter, ate of him, and consumed the shoulder. When
+      Pelops was restored to life she supplied its place by one of ivory.
+    quotes:
+      - text: "Demeter alone being absorbed by her grief about her lost daughter"
+        page: 193
+      - text: "Demeter supplied its place by one made of ivory"
+        page: 193
+    names: [Demeter, Pelops, Tantalus]
+    note: "Others name Thetis instead of Demeter (Schol. ad Pind. Ol. i. 37). Refs: Pind. Ol. i. 37, &c.; Tzetz. ad Lyc. 152; Hygin. Fab. 83; Virg. Georg."
+
+  - id: onatas-1
+    passage: "Onatas"
+    volume: smith-3
+    pages: [39]
+    topics: [appearance, symbols, worship]
+    says: >-
+      In a cave near Phigaleia stood a wooden image of the Black Demeter: like
+      a woman, but with the head and mane of a horse, dragons and other beasts
+      growing from the head, in a tunic down to the feet, with a dolphin in the
+      right hand and a dove in the left. When it had burnt and the crops
+      failed, Onatas made a bronze one.
+    quotes:
+      - text: "had dedicated in it a wooden image, like a woman, except that it had the head and mane of a horse"
+        page: 39
+      - text: "bore on the right hand a dolphin, and on the left a dove."
+        page: 39
+    names: [Demeter, Onatas]
+    note: "Ref: Paus. viii. 42."
+
+  - id: iacchus-1
+    passage: "Iacchus"
+    volume: smith-2
+    pages: [559]
+    topics: [children, festivals, worship]
+    says: >-
+      In the Eleusinian mysteries Iacchus was looked on as a child, the son of
+      Demeter and Zeus and brother of Cora. At the great Eleusinia, for
+      Demeter, Persephone and Iacchus, his statue was carried on the sixth
+      day, the 20th of Boedromion, from the temple of Demeter to Eleusis in a
+      riotous procession of the initiated.
+    quotes:
+      - text: "the son of Demeter (Deo or Calligeneia) and Zeus, and as the brother of Cora"
+        page: 559
+      - text: "from the temple of Demeter across the Thriasian plain to Eleusis"
+        page: 559
+      - text: "procession of the initiated, who sang the"
+        page: 559
+    names: [Demeter, Zeus, Cora, Persephone, Iacchus]
+    note: "Stored \"lacchus\" is Iacchus. The article says the ancients distinguished him from the Theban Bacchus, son of Zeus and Semele. Refs: Aristoph. Ran. 338; Soph. Antig. 1121, &c.; Orph. Hymn. 51, 11; Schol. ad Pind. Isthm. vii. 3; Plut. Themist. 15, Camill. 19; Herod. viii. 65."
+
+silent: []

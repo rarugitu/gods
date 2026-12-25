@@ -1,0 +1,127 @@
+god: greek/apollo
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/apollo --source hesiod --content text: 5 hits, all read in context"
+  - how: "Both poems read whole in the English (Theogony, hesiod-hymns, odd scan pages 135–211; Works and Days, 59–121), once for Athena, Apollo, Artemis and Hermes together"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces; within a page the lines were set by the order of the sentences. For 918–920 the Greek was compared on the page image of scan page 200"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "11–14"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [names]
+    says: >-
+      The Heliconian Muses praise Phoebus Apollo in their song, between
+      bright-eyed Athene and Artemis who delights in arrows.
+    quotes:
+      - text: "bright-eyed Athene, and Phoebus Apollo, and Artemis who"
+        page: 135
+    names: [Phoebus Apollo, Athene, Artemis]
+
+  - id: th2
+    work: theogony
+    passage: "94–96"
+    volume: hesiod-hymns
+    pages: [141]
+    topics: [domains, names]
+    says: >-
+      It is through the Muses and far-shooting Apollo that there are singers and
+      harpers upon the earth; but princes are of Zeus.
+    quotes:
+      - text: "For it is through the Muses and far-shooting Apollo that there are singers and harpers upon the earth; but princes are of Zeus"
+        page: 141
+    names: [Muses, far-shooting Apollo, Zeus]
+
+  - id: th3
+    work: theogony
+    passage: "346–348"
+    volume: hesiod-hymns
+    pages: [161]
+    topics: [domains]
+    says: >-
+      The daughters of Tethys and Ocean have youths in their keeping, together
+      with the lord Apollo and the Rivers; Zeus gave them this charge.
+    quotes:
+      - text: "daughters! who with the lord Apollo and the Rivers have youths in their keeping"
+        page: 161
+      - text: "to this charge Zeus appointed them"
+        page: 161
+    names: [the lord Apollo, Rivers, Zeus]
+    note: >-
+      The sign after "daughters" is the misread mark of a footnote.
+
+  - id: th4
+    work: theogony
+    passage: "404–408"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [parents]
+    says: >-
+      Phoebe and Coeus are the parents of dark-gowned Leto, always mild, kind to
+      men and to the deathless gods, gentlest in all Olympus.
+    quotes:
+      - text: "Phoebe came to the desired embrace of Coeus"
+        page: 165
+      - text: "brought forth dark-gowned Leto, always mild, kind to men and to the deathless gods, mild from the beginning, gentlest in all Olympus"
+        page: 165
+    names: [Phoebe, Coeus, Leto]
+    note: >-
+      The lines do not name Apollo. Leto is his mother (918–920).
+
+  - id: th5
+    work: theogony
+    passage: "918–920"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [parents, siblings, birth]
+    says: >-
+      Leto is joined in love with Zeus who holds the aegis and bears Apollo and
+      Artemis delighting in arrows, children lovely above all the sons of Heaven.
+    quotes:
+      - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis delighting in arrows, children lovely above all the sons of Heaven"
+        page: 201
+    names: [Leto, Zeus, Apollo, Artemis]
+    note: >-
+      The lines give no place of birth, do not call the two twins and say
+      nothing of Hera's anger. Leto stands sixth among the wives and loves of
+      Zeus, before Hera (921). Apollodorus, Library 1.4.1, has Hera hunt her.
+
+  - id: wd1
+    work: works-and-days
+    passage: "770–771"
+    volume: hesiod-hymns
+    pages: [115]
+    topics: [birth, parents, worship, symbols]
+    says: >-
+      The first, the fourth and the seventh day of the month are holy; on the
+      seventh Leto bore Apollo with the blade of gold.
+    quotes:
+      - text: "To begin with, the first, the fourth, and"
+        page: 115
+      - text: "on which Leto bare Apollo with the"
+        page: 115
+      - text: "blade of gold"
+        page: 115
+      - text: "each is a holy day"
+        page: 115
+    names: [Leto, Apollo]
+    note: >-
+      The days are those of the month (765–769, same page). The lines name no
+      festival.
+
+silent:
+  - topic: consorts
+    how: "No line of the two poems names a consort or a love of Apollo."
+  - topic: children
+    how: "No line of the two poems names a child of Apollo; Asclepius is not named in them."
+  - topic: festivals
+    how: "The seventh day is called holy, but no festival is named."
+  - topic: appearance
+    how: "He and Artemis are called lovely above all the sons of Heaven (Theogony 918–920); there is no other description."

@@ -12,7 +12,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 10 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 227; 227 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:9271497b055a9065a6ef1edb0cab65341c9ad2c239bccdeb5ab57bae67581d95`
+- **Fingerprint of the English text and its evidence:** `sha256:6d79c12534108175df256adfbd8315a5838fd4cf61b296223f6e59a0abe8330d`
 
 ## <a id="contents"></a>Contents
 
@@ -42,7 +42,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`titans-5`](#st-titans-5)<br>Myth: The war with the Titans | Cottus, Briareos and Gyes fight among the foremost, hurl the Titans beneath the earth and bind them in chains. | **Flag, answered** (checker, 2026-12-23): The passage prints “Cottus and Briareos and Gyes”; titans-3 and titans-6 print “Obriareus”, as lines 617 and 734 do. No cited passage says that Briareos and Obriareus are one figure: the sequence of the story implies it, and the index of the edition equates them (“Obriareus (= Briareus, q.v.)”). Also, “These three” follows a sentence about Zeus (titans-4), two sentences after the three were named. **Answer:** The sentence now names Cottus, Briareos and Gyes itself, as the cited lines do, and the page writes “Briareos” everywhere, as answered at titans-9 (settled by the checker, 2026-12-24). |
 | [`prometheus-6`](#st-prometheus-6)<br>Myth: Prometheus, fire and Pandora | In <em>Works and Days</em>, she is called Pandora because all who dwell on Olympus each give a gift. | **Flag, answered** (checker, 2026-12-23): Missing attribution. The sentence explains a name (“She is called Pandora, because …”). Guide, section 5, rule 2 of “When the sentence must name its source”: a sentence that gives an explanation or the meaning of a name says whose it is, whichever book it comes from. The explanation is Hesiod’s, in Works and Days 80–82, and the sentence does not say so. **Answer:** The sentence now opens with “In \*Works and Days\*”, so it names the source of the explanation (settled by the checker, 2026-12-24). |
 | [`prometheus-8`](#st-prometheus-8)<br>Myth: Prometheus, fire and Pandora | Zeus binds Prometheus in chains and sets on him an eagle that eats his liver. | **Flag, answered** (drafter, 2026-12-23): Sensitive content (guide, section 6): "an eagle that eats his liver" names the act once, as Hesiod does ("which used to eat his immortal liver"). Is this wording acceptable, or should the sentence stop at the eagle? **Answer:** Keep the sentence as it is (owner, 2026-12-24). |
-| [`athena-7`](#st-athena-7)<br>Myth: The birth of Athena | Hera<sup>→ greek/hera, no page yet</sup>, angry with Zeus, bears Hephaestus without union with him. | **Flag, answered** (checker, 2026-12-23): The same work seems to disagree with itself. Theogony 927–929 (cited) says that Hera bore Hephaestus “without union with Zeus”. At about lines 578–580 (hesiod-hymns, scan page 177) the same translation says that “the very famous Limping God” made the crown “as a favour to Zeus his father”. Guide, section 7, rule 5: two passages of one work that disagree are both cited, and the sentence says so. The variant v-hephaestus-1 gives Zeus as his father to Homer only. For the owner: is the second passage to be cited here or in the variant? **Answer:** Keep both sentences, athena-7 and athena-8, at the end of the Athena story (owner, 2026-12-24). |
+| [`athena-7`](#st-athena-7)<br>Myth: The birth of Athena | <ins>Hera</ins><sup>→ greek/hera</sup>, angry with Zeus, bears Hephaestus without union with him. | **Flag, answered** (checker, 2026-12-23): The same work seems to disagree with itself. Theogony 927–929 (cited) says that Hera bore Hephaestus “without union with Zeus”. At about lines 578–580 (hesiod-hymns, scan page 177) the same translation says that “the very famous Limping God” made the crown “as a favour to Zeus his father”. Guide, section 7, rule 5: two passages of one work that disagree are both cited, and the sentence says so. The variant v-hephaestus-1 gives Zeus as his father to Homer only. For the owner: is the second passage to be cited here or in the variant? **Answer:** Keep both sentences, athena-7 and athena-8, at the end of the Athena story (owner, 2026-12-24). |
 | [`v-lots-1`](#st-v-lots-1)<br>Variant: v-lots | In the <em>Iliad</em>, Poseidon says that he, Zeus and Hades cast lots for their portions. | **Flag, answered** (checker, 2026-12-23): The casting of lots is told by Poseidon, in an angry speech to Iris in which he claims equal honour with Zeus (Iliad 15.184–199); the narrator does not tell it. “In the Iliad” is true, but the sentence reads as narration. Apollodorus 1.2.1, cited on v-lots-2, tells of the lots in his own voice. Should the sentence name the speaker? **Answer:** The sentence now names the speaker: “In the \*Iliad\*, Poseidon says that …” (settled by the checker, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
@@ -221,7 +221,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 271.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
 
   > At Dodona Zeus was mainly a prophetic god, and the oaktree was sacred to him
 
@@ -267,7 +267,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-hestia"></a>`sibling-hestia`
 
-<strong>Siblings: Hestia<sup>→ greek/hestia, no page yet</sup></strong>
+<strong>Siblings: Hestia<sup>→ greek/hestia</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -287,7 +287,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-demeter"></a>`sibling-demeter`
 
-<strong>Siblings: Demeter<sup>→ greek/demeter, no page yet</sup></strong>
+<strong>Siblings: Demeter<sup>→ greek/demeter</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -307,7 +307,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-hera"></a>`sibling-hera`
 
-<strong>Siblings: Hera<sup>→ greek/hera, no page yet</sup></strong>
+<strong>Siblings: Hera<sup>→ greek/hera</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -327,7 +327,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-hades"></a>`sibling-hades`
 
-<strong>Siblings: Hades<sup>→ greek/hades, no page yet</sup></strong>
+<strong>Siblings: Hades<sup>→ greek/hades</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -347,7 +347,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-poseidon"></a>`sibling-poseidon`
 
-<strong>Siblings: Poseidon<sup>→ greek/poseidon, no page yet</sup></strong>
+<strong>Siblings: Poseidon<sup>→ greek/poseidon</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -373,7 +373,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-hera"></a>`consort-hera`
 
-<strong>Unions: Hera<sup>→ greek/hera, no page yet</sup></strong>
+<strong>Unions: Hera<sup>→ greek/hera</sup></strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -439,7 +439,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-demeter"></a>`consort-demeter`
 
-<strong>Unions: Demeter<sup>→ greek/demeter, no page yet</sup></strong>
+<strong>Unions: Demeter<sup>→ greek/demeter</sup></strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -531,7 +531,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-athena"></a>`child-athena`
 
-<strong>Children: Athena<sup>→ greek/athena, no page yet</sup></strong>
+<strong>Children: Athena<sup>→ greek/athena</sup></strong>
 
 - Hesiod, *Theogony* 11–13, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 135](https://archive.org/details/hesiodhomerichym00hesi_0/page/n134/mode/1up) (printed 79)
 
@@ -543,7 +543,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-apollo"></a>`child-apollo`
 
-<strong>Children: Apollo<sup>→ greek/apollo, no page yet</sup></strong>
+<strong>Children: Apollo<sup>→ greek/apollo</sup></strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -555,7 +555,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-artemis"></a>`child-artemis`
 
-<strong>Children: Artemis<sup>→ greek/artemis, no page yet</sup></strong>
+<strong>Children: Artemis<sup>→ greek/artemis</sup></strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -567,7 +567,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-ares"></a>`child-ares`
 
-<strong>Children: Ares<sup>→ greek/ares, no page yet</sup></strong>
+<strong>Children: Ares<sup>→ greek/ares</sup></strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -585,7 +585,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-hermes"></a>`child-hermes`
 
-<strong>Children: Hermes<sup>→ greek/hermes, no page yet</sup></strong>
+<strong>Children: Hermes<sup>→ greek/hermes</sup></strong>
 
 - Hesiod, *Theogony* 938–939, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -597,7 +597,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-dionysus"></a>`child-dionysus`
 
-<strong>Children: Dionysus<sup>→ greek/dionysus, no page yet</sup></strong>
+<strong>Children: Dionysus<sup>→ greek/dionysus</sup></strong>
 
 - Hesiod, *Theogony* 940–942, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -619,7 +619,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-hephaestus"></a>`child-hephaestus`
 
-<strong>Children: Hephaestus<sup>→ greek/hephaestus, no page yet</sup></strong>
+<strong>Children: Hephaestus<sup>→ greek/hephaestus</sup></strong>
 
 Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main version.
 
@@ -717,7 +717,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 <strong>Counterparts: Jupiter<sup>→ roman/jupiter</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
 
   > were recognised not only by the Greeks, but were adopted also by the Romans, who, in particular, identified their Jupiter with the Greek Zeus.
 
@@ -773,7 +773,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-s3"></a>`s3`
 
-<strong>His sister Hera<sup>→ greek/hera, no page yet</sup> is his wife.</strong>
+<strong>His sister <ins>Hera</ins><sup>→ greek/hera</sup> is his wife.</strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -1397,7 +1397,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-prometheus-5"></a>`prometheus-5`
 
-<strong>As the price of fire, Zeus has Hephaestus<sup>→ greek/hephaestus, no page yet</sup> shape a maiden out of earth, in Hesiod's words "an evil thing for men".</strong>
+<strong>As the price of fire, Zeus has <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> shape a maiden out of earth, in Hesiod's words "an evil thing for men".</strong>
 
 - Hesiod, *Theogony* 570–572, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 177](https://archive.org/details/hesiodhomerichym00hesi_0/page/n176/mode/1up) (printed 121)
 
@@ -1515,7 +1515,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-athena-2"></a>`athena-2`
 
-<strong>When she is about to bear Athena<sup>→ greek/athena, no page yet</sup>, Zeus deceives her with words and puts her in his own belly.</strong>
+<strong>When she is about to bear <ins>Athena</ins><sup>→ greek/athena</sup>, Zeus deceives her with words and puts her in his own belly.</strong>
 
 - Hesiod, *Theogony* 886–893, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 199](https://archive.org/details/hesiodhomerichym00hesi_0/page/n198/mode/1up) (printed 143), [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -1593,7 +1593,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-athena-7"></a>`athena-7`
 
-<strong>Hera<sup>→ greek/hera, no page yet</sup>, angry with Zeus, bears Hephaestus without union with him.</strong>
+<strong><ins>Hera</ins><sup>→ greek/hera</sup>, angry with Zeus, bears Hephaestus without union with him.</strong>
 
 - Hesiod, *Theogony* 927–929, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -1741,7 +1741,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-thetis-5"></a>`thetis-5`
 
-<strong>Zeus wills victory for the Trojans, to give glory to Thetis and her son Achilles.</strong>
+<strong>Zeus wills victory for the Trojans, to give glory to Thetis and her son <ins>Achilles</ins><sup>→ glossary:achilles</sup>.</strong>
 
 - Homer, *Iliad* 13\.345–357, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 39](https://archive.org/details/in.ernet.dli.2015.57762/page/n39/mode/1up) (printed 29)
 
@@ -1749,7 +1749,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 39.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1781,7 +1781,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 #### <a id="st-v-birth-order-1"></a>`v-birth-order-1`
 
-<strong>In the <em>Iliad</em>, Zeus is the elder brother of Poseidon<sup>→ greek/poseidon, no page yet</sup>.</strong>
+<strong>In the <em>Iliad</em>, Zeus is the elder brother of <ins>Poseidon</ins><sup>→ greek/poseidon</sup>.</strong>
 
 - Homer, *Iliad* 13\.345–357, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 39](https://archive.org/details/in.ernet.dli.2015.57762/page/n39/mode/1up) (printed 29)
 
@@ -1801,7 +1801,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 ### <a id="var-v-hephaestus"></a>Variant `v-hephaestus`
 
-Differs from [`athena-7`](#st-athena-7) (Myth: The birth of Athena): Hera<sup>→ greek/hera, no page yet</sup>, angry with Zeus, bears Hephaestus without union with him.
+Differs from [`athena-7`](#st-athena-7) (Myth: The birth of Athena): <ins>Hera</ins><sup>→ greek/hera</sup>, angry with Zeus, bears Hephaestus without union with him.
 
 Main version: rank 1 (`hesiod`). This variant: rank 1 (`hesiod`). Both rest on the same source.
 
@@ -1859,7 +1859,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 #### <a id="st-v-lots-2"></a>`v-lots-2`
 
-<strong>Zeus wins the sky, Poseidon the sea and Hades<sup>→ greek/hades, no page yet</sup> the murky darkness.</strong>
+<strong>Zeus wins the sky, Poseidon the sea and <ins>Hades</ins><sup>→ greek/hades</sup> the murky darkness.</strong>
 
 - Homer, *Iliad* 15\.187–193, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 131](https://archive.org/details/in.ernet.dli.2015.57762/page/n131/mode/1up) (printed 121)
 
@@ -1899,7 +1899,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The m
 
   ✅ Found word for word on scan page 113.
 
-- *Apollodorus, The Library (Frazer), vol. 1*, p. 47<br>source `edition-notes` · rank 20 · group B · volume `apollodorus-1` · [scan page 111](https://archive.org/details/apollodoruslibra01apol/page/n110/mode/1up) (printed 47)
+- *Apollodorus, The Library (Frazer), vol. 1*, p. 47<br>source `edition-notes` · rank 19 · group B · volume `apollodorus-1` · [scan page 111](https://archive.org/details/apollodoruslibra01apol/page/n110/mode/1up) (printed 47)
 
   > As to Typhon, or Typhoeus, as he is also called
 
@@ -1909,7 +1909,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The m
 
 #### <a id="st-v-typhon-2"></a>`v-typhon-2`
 
-<strong>Hermes<sup>→ greek/hermes, no page yet</sup> and a companion steal the sinews back, and Zeus at last casts Mount Etna on Typhon.</strong>
+<strong><ins>Hermes</ins><sup>→ greek/hermes</sup> and a companion steal the sinews back, and Zeus at last casts Mount Etna on Typhon.</strong>
 
 - Apollodorus, *The Library* 1\.6.3, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 113](https://archive.org/details/apollodoruslibra01apol/page/n112/mode/1up) (printed 49), [scan page 115](https://archive.org/details/apollodoruslibra01apol/page/n114/mode/1up) (printed 51)
 
@@ -1994,7 +1994,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-aegis--g2"></a>`g2`
 
-<strong>The smith Hephaestus<sup>→ greek/hephaestus, no page yet</sup> gave it to Zeus for putting warriors to rout.</strong>
+<strong>The smith <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> gave it to Zeus for putting warriors to rout.</strong>
 
 - Homer, *Iliad* 15\.307–310, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 139](https://archive.org/details/in.ernet.dli.2015.57762/page/n139/mode/1up) (printed 129)
 
@@ -2046,7 +2046,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-olympus--g2"></a>`g2`
 
-<strong>In the <em>Iliad</em>, Hera<sup>→ greek/hera, no page yet</sup> finds <ins>Zeus</ins><sup>→ greek/zeus</sup> sitting on its topmost peak, apart from the other gods.</strong>
+<strong>In the <em>Iliad</em>, <ins>Hera</ins><sup>→ greek/hera</sup> finds <ins>Zeus</ins><sup>→ greek/zeus</sup> sitting on its topmost peak, apart from the other gods.</strong>
 
 - Homer, *Iliad* 5\.753–756, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 275](https://archive.org/details/iliadmurray01homeuoft/page/n274/mode/1up) (printed 249)
 
@@ -2068,7 +2068,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>According to Smith's <em>Dictionary</em>, the Homeric poems place the gods on Mount Olympus in Thessaly.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 21 · group B · volume `smith-3` · [scan page 1334](https://archive.org/details/dictionaryofgree03smituoft/page/n1333/mode/1up) (printed 1322)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1334](https://archive.org/details/dictionaryofgree03smituoft/page/n1333/mode/1up) (printed 1322)
 
   > According to the Homeric account Zeus, like the other Olympian gods, dwelt on Mount Olympus in Thessaly, which was believed to penetrate with its lofty summit into heaven itself
 
@@ -2157,6 +2157,10 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 **Flag, answered** (checker, 2026-12-23): Guide, section 4.4, says “Gods do not get entries”, and the Theogony calls these beings “the Titan gods” (629–638, cited on g2). May the Titans have a glossary entry all the same, or should the page explain them in a few words of its own? **Answer:** Yes: a group of gods without a page of its own may have an entry (owner, 2026-12-24).
 
+Entries this page links to that are reviewed on another sheet:
+
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
@@ -2181,7 +2185,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/zeus` | `en` | `sha256:9271497b055a9065a6ef1edb0cab65341c9ad2c239bccdeb5ab57bae67581d95` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/zeus` | `en` | `sha256:6d79c12534108175df256adfbd8315a5838fd4cf61b296223f6e59a0abe8330d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:aegis` | `en` | `sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:tartarus` | `en` | `sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

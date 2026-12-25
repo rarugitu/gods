@@ -1,0 +1,316 @@
+god: greek/poseidon
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/poseidon --source hesiod --content text: 10 hits, all read in context; one, on scan page 155, is a footnote of the editor"
+  - how: "Both poems were read whole in the English (Works and Days, hesiod-hymns scan pages 59–121; Theogony, 135–211, odd pages), once for the five gods Hera, Poseidon, Demeter, Hestia and Hades, so that lines which mean the god without the name were read too"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme (sources/passages/checks/hesiod.md) and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces; within a page the lines were set by the order of the sentences. One page image was looked at, scan page 195"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "15"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [names, domains]
+    says: >-
+      The Heliconian Muses praise in their song Poseidon the earth-holder, who
+      shakes the earth.
+    quotes:
+      - text: "Poseidon the earth-holder who shakes the earth"
+        page: 135
+    names: [Poseidon the earth-holder]
+
+  - id: th2
+    work: theogony
+    passage: "240–243"
+    volume: hesiod-hymns
+    pages: [153]
+    topics: [consorts, variant]
+    says: >-
+      Amphitrite is one of the daughters born to Nereus and rich-haired Doris,
+      the daughter of Ocean.
+    quotes:
+      - text: "And of Nereus and rich-haired Doris, daughter of Ocean the perfect river, were born children"
+        page: 153
+      - text: "and Amphitrite, and Eudora, and Thetis, Galene"
+        page: 153
+    names: [Nereus, Doris, Ocean, Amphitrite]
+    note: >-
+      The lines do not name Poseidon. They are kept for the parents of
+      Amphitrite, who bears Triton to him in 930–933. Disagrees with
+      Apollodorus, Library 1.4.5, where the Amphitrite whom Poseidon weds is a
+      daughter of Ocean.
+
+  - id: th3
+    work: theogony
+    passage: "252–254"
+    volume: hesiod-hymns
+    pages: [155]
+    topics: [consorts]
+    says: >-
+      Amphitrite, with Cymodoce and Cymatolege, easily calms the waves upon the
+      misty sea and the blasts of raging winds.
+    quotes:
+      - text: "Amphitrite easily calms the waves upon the misty"
+        page: 155
+    names: [Amphitrite, Cymodoce, Cymatolege]
+    note: >-
+      The lines do not name Poseidon. Amphitrite is here one of the daughters of
+      Nereus; she bears Triton to the Earth-Shaker in 930–933.
+
+  - id: th4
+    work: theogony
+    passage: "276–283"
+    volume: hesiod-hymns
+    pages: [155, 157]
+    topics: [myth, consorts, children, names, appearance]
+    story: birth-of-pegasus
+    says: >-
+      The Dark-haired One lies with Medusa, the mortal one of the Gorgons, in a
+      soft meadow amid spring flowers. When Perseus cuts off her head, great
+      Chrysaor and the horse Pegasus spring forth. Pegasus is so called because
+      he was born near the springs of Ocean, Chrysaor because he held a golden
+      blade.
+    quotes:
+      - text: "With her lay the Dark-haired One"
+        page: 155
+      - text: "in a soft meadow amid spring flowers. And when Perseus cut off her"
+        page: 155
+      - text: "head, there sprang forth great Chrysaor and the horse"
+        page: 157
+      - text: "Pegasus who is so called because he was born near"
+        page: 157
+    names: [the Dark-haired One, Medusa, Perseus, Chrysaor, Pegasus]
+    note: >-
+      The lines do not print the name Poseidon. The editor's footnote 2 on scan
+      page 155 says '4.e, Poseidon' of the Dark-haired One. Apollodorus, Library
+      2.4.2, says in so many words that the Gorgon had Pegasus and Chrysaor by
+      Poseidon.
+
+  - id: th5
+    work: theogony
+    passage: "440–443"
+    volume: hesiod-hymns
+    pages: [167]
+    topics: [worship, domains, names]
+    says: >-
+      People whose work is on the grey sea pray to Hecate and to the
+      loud-crashing Earth-Shaker; the goddess easily gives them a great catch
+      and easily takes it away.
+    quotes:
+      - text: "to those whose business is in the grey discomfortable sea, and who pray to Hecate and the loud-crashing Earth-Shaker"
+        page: 167
+    names: [the loud-crashing Earth-Shaker, Hecate]
+    note: >-
+      The by-name stands alone. The Works and Days, 667, prints both together:
+      'Poseidon the Earth-Shaker'.
+
+  - id: th6
+    work: theogony
+    passage: "453–458"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [parents, siblings, names]
+    says: >-
+      Rhea bears splendid children to Cronos: Hestia, Demeter, gold-shod Hera,
+      strong Hades, pitiless in heart, who dwells under the earth, the
+      loud-crashing Earth-Shaker, and wise Zeus.
+    quotes:
+      - text: "But Rhea was subject in love to Cronos and bare"
+        page: 169
+      - text: "splendid children, Hestia"
+        page: 169
+      - text: "Demeter, and gold-shod"
+        page: 169
+      - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+        page: 169
+      - text: "and wise Zeus, father of gods and men"
+        page: 169
+    names: [Rhea, Cronos, Hestia, Demeter, Hera, Hades, Earth-Shaker, Zeus]
+    note: >-
+      One sentence, quoted in parts because stray signs of the recognition stand
+      at the line starts. It does not name Poseidon: it prints 'the
+      loud-crashing Earth-Shaker'; the Works and Days, 667, has 'Poseidon the
+      Earth-Shaker'.
+
+  - id: th7
+    work: theogony
+    passage: "459–467"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [myth, birth]
+    story: birth-of-zeus
+    says: >-
+      Great Cronos swallows each of these children as it comes from the womb, so
+      that no other of the sons of Heaven should hold the kingly office among
+      the gods: he had learned from Earth and Heaven that his own son was to
+      overcome him. Rhea is seized by unceasing grief.
+    quotes:
+      - text: "These great Cronos swallowed as each came forth from the womb to his"
+        page: 169
+      - text: "he learned from Earth and starry Heaven that he was destined to be overcome by his own son"
+        page: 169
+      - text: "watched and swallowed down his children: and unceasing grief seized Rhea"
+        page: 169
+    names: [Cronos, Earth, Heaven, Rhea]
+    note: >-
+      'These' are the children named in the sentence before (453–458, same
+      page): Hestia, Demeter, Hera, Hades, the Earth-Shaker and Zeus. Zeus alone
+      escapes: a stone is swallowed in his place (485–491).
+
+  - id: th8
+    work: theogony
+    passage: "493–497"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      As the years roll on, Cronos is beguiled by the deep suggestions of Earth
+      and brings up his offspring again, vanquished by the arts and might of his
+      own son. First he vomits up the stone, which he had swallowed last.
+    quotes:
+      - text: "was beguiled by the deep suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last"
+        page: 171
+    names: [Cronos, Earth]
+    note: >-
+      'His offspring' are the children he swallowed (453–467, scan page 169);
+      the lines name none of them. 'His own son' is Zeus (named 498, same page).
+      Apollodorus, Library 1.2.1, tells it differently: Metis gives Cronus a
+      drug.
+
+  - id: th9
+    work: theogony
+    passage: "629–638"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The gods whom Rhea bore to Cronos fight from Olympus against the Titans,
+      who fight from high Othrys, for ten full years; neither side can end the
+      war.
+    quotes:
+      - text: "but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus"
+        page: 181
+      - text: "were fighting continually with one another at that time for ten full years"
+        page: 181
+    names: [Rhea, Cronos, Titans, Olympus, Othrys]
+    note: >-
+      The lines name none of the children singly. Who the children of Rhea and
+      Cronos are stands in 453–458 (scan page 169).
+
+  - id: th10
+    work: theogony
+    passage: "729–735"
+    volume: hesiod-hymns
+    pages: [189]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The beaten Titans are hidden under misty gloom in a dank place at the ends
+      of the earth. They may not go out, for Poseidon has fixed gates of bronze
+      upon it, and a wall runs round it on every side.
+    quotes:
+      - text: "And they may not go out; for Poseidon fixed gates of bronze upon it, and a wall runs all round it on every side"
+        page: 189
+    names: [Poseidon, Titans, Zeus]
+    note: >-
+      The place is Tartarus (721–725, scan page 187). Gyes, Cottus and Obriareus
+      are its warders.
+
+  - id: th11
+    work: theogony
+    passage: "815–819"
+    volume: hesiod-hymns
+    pages: [195]
+    topics: [children, myth]
+    story: titanomachy
+    says: >-
+      The deep-roaring Earth-Shaker makes Briareos his son-in-law, because he is
+      goodly, and gives him his daughter Cymopolea to wed.
+    quotes:
+      - text: "but Briareos, being goodly, the deep-roaring"
+        page: 195
+      - text: "made his son-in-law, giving him"
+        page: 195
+    names: [the deep-roaring Earth-Shaker, Briareos, Cymopolea, Cottus, Gyes]
+    note: >-
+      Damaged text: the page as stored has 'EKarth-Shaker' and, for the name of
+      the daughter, 'proper?'. The page image (scan page 195, looked at) reads
+      'the deep-roaring Earth-Shaker made his son-in-law, giving him Cymopolea
+      his daughter to wed'. Briareos is one of the hundred-armed allies of Zeus.
+
+  - id: th12
+    work: theogony
+    passage: "881–885"
+    volume: hesiod-hymns
+    pages: [199]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      When the gods have settled their struggle with the Titans, they press Zeus
+      to reign and rule over them, by Earth's prompting. He divides their
+      dignities amongst them.
+    quotes:
+      - text: "the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting. So he divided their dignities amongst them"
+        page: 199
+    names: [Olympian Zeus, Earth, Titans]
+    note: >-
+      The lines name neither Poseidon nor Hades. Disagrees with Apollodorus,
+      Library 1.2.1, where Zeus, Poseidon and Pluto cast lots for the
+      sovereignty: in Hesiod Zeus divides the honours himself, and no line tells
+      of lots or of three shares.
+
+  - id: th13
+    work: theogony
+    passage: "930–933"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [consorts, children]
+    says: >-
+      Of Amphitrite and the loud-roaring Earth-Shaker is born great, wide-ruling
+      Triton. He owns the depths of the sea and lives with his dear mother and
+      the lord his father in their golden house.
+    quotes:
+      - text: "And of Amphitrite and the loud-roaring"
+        page: 205
+      - text: "great, wide-ruling Triton, and he owns the depths of the sea, living with his dear mother and the lord his father in their golden house"
+        page: 205
+    names: [Amphitrite, Earth-Shaker, Triton]
+    note: >-
+      The lines print the by-name only, cut at a line end ('Earth-/Shaker was
+      born'). They do not call Amphitrite his wife.
+
+  - id: wd1
+    work: works-and-days
+    passage: "663–669"
+    volume: hesiod-hymns
+    pages: [107, 109]
+    topics: [domains]
+    says: >-
+      Fifty days after the solstice is the right time to sail. The sea will not
+      destroy the sailors then, unless Poseidon the Earth-Shaker is set upon it,
+      or Zeus, the king of the deathless gods, wishes to slay them: the issues
+      of good and evil alike are with them.
+    quotes:
+      - text: "nor will the sea destroy the sailors, unless"
+        page: 107
+      - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+        page: 109
+      - text: "the king of the deathless gods, wish to slay them"
+        page: 109
+      - text: "for the issues of good and evil alike are with them"
+        page: 109
+    names: [Poseidon the Earth-Shaker, Zeus]
+
+silent:
+  - topic: symbols
+    how: "The two poems name no trident and no animal of his; the horse Pegasus is born of Medusa (Theogony 276–283) and is not called his."
+  - topic: festivals
+    how: "No line names a feast of Poseidon."

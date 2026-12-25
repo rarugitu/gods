@@ -1,0 +1,78 @@
+god: greek/artemis
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/artemis --source hesiod --content text: 2 hits, both read in context"
+  - how: "Both poems read whole in the English (Theogony, hesiod-hymns, odd scan pages 135–211; Works and Days, 59–121), once for Athena, Apollo, Artemis and Hermes together"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces; within a page the lines were set by the order of the sentences. For 918–920 the Greek was compared on the page image of scan page 200"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "11–14"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [domains, symbols]
+    says: >-
+      The Heliconian Muses praise in their song Artemis who delights in arrows,
+      after Phoebus Apollo.
+    quotes:
+      - text: "and Phoebus Apollo, and Artemis who"
+        page: 135
+      - text: "delights in arrows"
+        page: 135
+    names: [Artemis, Phoebus Apollo]
+
+  - id: th2
+    work: theogony
+    passage: "404–408"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [parents]
+    says: >-
+      Phoebe and Coeus are the parents of dark-gowned Leto, always mild, kind to
+      men and to the deathless gods, gentlest in all Olympus.
+    quotes:
+      - text: "Phoebe came to the desired embrace of Coeus"
+        page: 165
+      - text: "brought forth dark-gowned Leto, always mild, kind to men and to the deathless gods, mild from the beginning, gentlest in all Olympus"
+        page: 165
+    names: [Phoebe, Coeus, Leto]
+    note: >-
+      The lines do not name Artemis. Leto is her mother (918–920).
+
+  - id: th3
+    work: theogony
+    passage: "918–920"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [parents, siblings, birth, symbols, appearance]
+    says: >-
+      Leto is joined in love with Zeus who holds the aegis and bears Apollo and
+      Artemis delighting in arrows, children lovely above all the sons of Heaven.
+    quotes:
+      - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis delighting in arrows, children lovely above all the sons of Heaven"
+        page: 201
+    names: [Leto, Zeus, Apollo, Artemis]
+    note: >-
+      The lines give no place of birth, do not call the two twins and do not say
+      who was born first. Apollodorus, Library 1.4.1, has Artemis born first, on
+      Delos.
+
+silent:
+  - topic: names
+    how: "The two hits print the name Artemis alone, with 'who delights in arrows' and 'delighting in arrows'; no by-name stands without it."
+  - topic: consorts
+    how: "No line of the two poems names a consort of Artemis; none calls her a maiden either."
+  - topic: children
+    how: "No line of the two poems names a child of Artemis."
+  - topic: myth
+    how: "No story of the two poems has her act; Hecate, who is a nurse of the young and aids men (Theogony 411–452), is nowhere there connected with her."
+  - topic: worship
+    how: "Neither hit speaks of a temple, a sacrifice or a rite."
+  - topic: festivals
+    how: "Neither hit names a feast; the days of the Works and Days (765–828) do not name her."

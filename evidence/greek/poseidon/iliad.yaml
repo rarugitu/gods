@@ -1,0 +1,655 @@
+god: greek/poseidon
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/poseidon --source iliad --content text --count: 104 hits (103 sure, 1 to read), all read with their whole page. The flagged one is 'the two mighty sons of Cronos' (13.345), Zeus and Poseidon together"
+  - how: "Every scene in which Poseidon acts or speaks was read whole, with the pages between the hits: 7.431–482; 8.185–238; 12.1–50; 13.1–178, 13.206–259, 13.342–366; 14.123–178, 14.342–396; 15.1–233; 20.1–150, 20.287–340; 21.271–324, 21.434–488; 24.23–73"
+  - how: "A search of the English pages for 'horse-taming god', 'dark-hair', 'Helic', 'Neptune', 'god of the sea', 'trident', 'Amphitrite' and 'Enipeus' found no place that the name map does not list"
+  - how: "Pages without a hit and outside these scenes were only searched, not read"
+  - how: "The first and last line of each passage were looked up in the stored Greek of the facing page by counting its verses"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-396
+    passage: "1.396–406"
+    volume: iliad-1
+    pages: [59]
+    topics: [myth]
+    story: plot-to-bind-zeus
+    says: >-
+      Poseidon, Hera and Pallas Athene once wished to put Zeus in bonds;
+      Thetis saved him by calling up the hundred-handed Briareus, whom men
+      call Aegaeon and who is mightier than his father.
+    quotes:
+      - text: "were fain to put him in bonds, even Hera and Poseidon and Pallas Athene"
+        page: 59
+    names: [Poseidon]
+    note: "Achilles speaks to his mother Thetis. The father of Briareus is not named in the text; a footnote of Murray says he was Poseidon (edition-notes)."
+  - id: b2-477
+    passage: "2.477–479"
+    volume: iliad-1
+    pages: [113]
+    topics: [appearance]
+    says: >-
+      Agamemnon is described as like Zeus in eyes and head, like Ares in
+      the waist and like Poseidon in the breast.
+    quotes:
+      - text: "his waist like unto Ares, and his breast unto Poseidon"
+        page: 113
+    names: [Poseidon]
+    note: "A comparison: it describes Agamemnon, and the god only through him."
+  - id: b2-506
+    passage: "2.506"
+    volume: iliad-1
+    pages: [115]
+    topics: [worship]
+    says: >-
+      Holy Onchestus in Boeotia is the bright grove of Poseidon.
+    quotes:
+      - text: "holy Onchestus, the bright grove of Poseidon"
+        page: 115
+    names: [Poseidon]
+    note: "The town stands in the list of the Boeotians (2.494–510)."
+  - id: b7-443
+    passage: "7.443–463"
+    volume: iliad-1
+    pages: [361, 363]
+    topics: [myth, names]
+    story: wall-of-the-achaeans
+    says: >-
+      Poseidon, the Shaker of Earth, complains that the Achaeans built
+      their wall without offerings to the gods, and that men will forget
+      the wall he and Apollo built for Laomedon. Zeus lets him sweep it
+      into the sea once the Achaeans have sailed.
+    quotes:
+      - text: "men will forget the wall that I and Phoebus Apollo built with toil for the warrior Laomedon"
+        page: 361
+      - text: "then do thou burst apart the wall and sweep it all into the sea"
+        page: 363
+    names: ["Poseidon, the Shaker of Earth", "thou Shaker of Earth, wide of sway"]
+  - id: b7-452
+    passage: "7.452–453"
+    volume: iliad-1
+    pages: [361]
+    topics: [myth, variant]
+    story: laomedon
+    says: >-
+      Poseidon says that he and Phoebus Apollo built the wall for
+      Laomedon together.
+    quotes:
+      - text: "the wall that I and Phoebus Apollo built with toil for the warrior Laomedon"
+        page: 361
+    names: [Poseidon]
+    note: "Disagrees with 21.446–449, where Poseidon says he built the wall and Apollo herded the cattle."
+  - id: b8-200
+    passage: "8.200–211"
+    volume: iliad-1
+    pages: [379]
+    topics: [worship, myth]
+    story: zeus-forbids-the-gods
+    says: >-
+      Hera reminds Poseidon that the Danaans bring him many gifts at
+      Helice and Aegae, and asks him to help them against the will of
+      Zeus. He refuses, since Zeus is far mightier.
+    quotes:
+      - text: "in thine honour do they bring to Helice and Aegae offerings many and gracious"
+        page: 379
+      - text: "It is not I that were fain to see us all at strife with Zeus, son of Cronos, for he verily is mightier far"
+        page: 379
+    names: ["the mighty god Poseidon", "the lord, the Shaker of Earth"]
+  - id: b8-440
+    passage: "8.440–441"
+    volume: iliad-1
+    pages: [397]
+    topics: [other]
+    says: >-
+      When Zeus returns to Olympus, the Shaker of Earth unyokes his horses
+      and covers his chariot with a cloth.
+    quotes:
+      - text: "for him the famed Shaker of Earth both unyoked his horses and set the car upon a stand"
+        page: 397
+    names: ["the famed Shaker of Earth"]
+  - id: b9-182
+    passage: "9.182–184"
+    volume: iliad-1
+    pages: [421]
+    topics: [worship, names]
+    says: >-
+      Walking along the shore to Achilles, the envoys pray to the god that
+      holds the earth and shakes it, that they may persuade him.
+    quotes:
+      - text: "with many an instant prayer to the god that holdeth the earth and shaketh it"
+        page: 421
+    names: ["the god that holdeth the earth and shaketh it"]
+    note: "The name Poseidon is not printed; the by-name is his (\"the Enfolder and Shaker of Earth\", 13.43)."
+  - id: b9-362
+    passage: "9.362–363"
+    volume: iliad-1
+    pages: [435]
+    topics: [domains]
+    says: >-
+      Achilles says that if the great Shaker of the Earth gives him a good
+      voyage, he will reach Phthia on the third day.
+    quotes:
+      - text: "if so be the great Shaker of the Earth grants me fair voyaging, on the third day shall I reach deep-soiled Phthia"
+        page: 435
+    names: ["the great Shaker of the Earth"]
+  - id: b11-727
+    passage: "11.727–729"
+    volume: iliad-1
+    pages: [561]
+    topics: [worship]
+    says: >-
+      At the river Alpheius the men of Pylos sacrifice to Zeus, a bull to
+      Alpheius, a bull to Poseidon and a heifer to Athene.
+    quotes:
+      - text: "a bull to Alpheius, and a bull to Poseidon"
+        page: 561
+    names: [Poseidon]
+    note: "Nestor tells of his youth."
+  - id: b11-750
+    passage: "11.750–752"
+    volume: iliad-1
+    pages: [563]
+    topics: [children]
+    says: >-
+      The Shaker of Earth, father of the two Moliones, saved them from
+      Nestor in battle by hiding them in thick mist.
+    quotes:
+      - text: "the two Moliones, of the blood of Actor, but that their father, the wide-"
+        page: 563
+      - text: "Shaker of Earth, saved them from war, and shrouded them in thick mist"
+        page: 563
+    names: ["Shaker of Earth", Moliones]
+    note: "Nestor speaks. \"wide-ruling\" is broken at the line end. The lines call them both \"of the blood of Actor\" and sons of the god."
+  - id: b12-17
+    passage: "12.17–33"
+    volume: iliad-1
+    pages: [571, 573]
+    topics: [myth, symbols]
+    story: wall-of-the-achaeans
+    says: >-
+      After the fall of Troy Poseidon and Apollo destroy the wall of the
+      Achaeans: Apollo turns the rivers of Ida against it for nine days,
+      Zeus rains, and the Shaker of Earth, trident in hand, sweeps the
+      foundations into the waves and covers the beach with sand.
+    quotes:
+      - text: "did Poseidon and Apollo take counsel to sweep"
+        page: 571
+      - text: "the Shaker of Earth, bearing his trident in his hands, was himself the leader, and swept forth upon the waves all the foundations of beams and stones"
+        page: 573
+    names: [Poseidon, "the Shaker of Earth"]
+  - id: b13-10
+    passage: "13.10–16"
+    volume: iliad-2
+    pages: [13]
+    topics: [myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      While Zeus looks away, Poseidon watches the battle from the highest
+      peak of wooded Samothrace. He pities the Achaeans and is angry with
+      Zeus.
+    quotes:
+      - text: "he sat marvelling at the war and the battle, high on the topmost peak of wooded Samothrace"
+        page: 13
+      - text: "he had pity on the Achaeans that they were overcome by the Trojans, and against Zeus was he mightily wroth"
+        page: 13
+    names: ["the lord, the Shaker of Earth"]
+  - id: b13-17
+    passage: "13.17–31"
+    volume: iliad-2
+    pages: [13, 15]
+    topics: [domains, symbols, appearance, myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      Mountains and woods tremble as Poseidon strides in four steps to
+      Aegae, where his golden, imperishable palace stands in the depths.
+      Clad in gold he drives bronze-hooved, golden-maned horses over the
+      waves; the sea-beasts play beneath him, knowing their lord, and the
+      sea parts.
+    quotes:
+      - text: "the high mountains trembled and the woodland beneath the immortal feet of Poseidon as he went"
+        page: 13
+      - text: "even Aegae, where was his famous palace builded in the depths of the mere, golden and gleaming, imperishable for ever"
+        page: 15
+      - text: "Then gambolled the sea-beasts beneath him on every side from out the deeps, for well they knew their lord, and in gladness the sea parted before him"
+        page: 15
+    names: [Poseidon]
+  - id: b13-32
+    passage: "13.32–38"
+    volume: iliad-2
+    pages: [15]
+    topics: [symbols, myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      Poseidon leaves his horses in a wide cavern deep in the sea between
+      Tenedos and Imbros, feeds them ambrosia and hobbles their feet with
+      gold.
+    quotes:
+      - text: "There is a wide cavern in the depths of the deep mere, midway between Tenedos and rugged Imbros"
+        page: 15
+      - text: "about their feet he put hobbles of gold, neither to be broken nor loosed"
+        page: 15
+    names: ["Poseidon, the Shaker of Earth"]
+  - id: b13-43
+    passage: "13.43–65"
+    volume: iliad-2
+    pages: [15, 17]
+    topics: [names, symbols, myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      Poseidon, the Enfolder and Shaker of Earth, comes to the Achaeans in
+      the likeness of the seer Calchas. He strikes the two Aiantes with
+      his staff, fills them with strength and is gone like a hawk.
+    quotes:
+      - text: "Poseidon, the Enfolder and Shaker of Earth, set him to urge on the Argives, when he had come forth from the deep sea, in the likeness of Calchas"
+        page: 15
+      - text: "smote the twain with his staff, and filled them with valorous strength"
+        page: 17
+    names: ["Poseidon, the Enfolder and Shaker of Earth"]
+    note: "The Aias who is son of Oïleus sees that it was a god (13.66–72). The poet calls Calchas \"the seer\" through Aias's words at 13.69–70."
+  - id: b13-83
+    passage: "13.83–125"
+    volume: iliad-2
+    pages: [19, 21]
+    topics: [myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      The Enfolder of Earth goes among the tired Achaeans, who weep at the
+      sight of the Trojans, shames them for their slackness and puts them
+      back in line around the two Aiantes.
+    quotes:
+      - text: "the Enfolder of Earth roused the Achaeans that were in the rear beside the swift ships"
+        page: 19
+      - text: "arouse the Achaeans with his word of command"
+        page: 21
+    names: ["the Enfolder of Earth", "the Shaker of Earth"]
+  - id: b13-206
+    passage: "13.206–239"
+    volume: iliad-2
+    pages: [29, 31]
+    topics: [children, myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      Angry because his son's son has fallen in the fight, Poseidon takes
+      the voice of Thoas and sends Idomeneus back into the battle.
+    quotes:
+      - text: "Poseidon waxed mightily wroth at heart when his son’s son fell in the dread conflict"
+        page: 29
+      - text: "likening his voice to that of Andraemon’s son Thoas"
+        page: 29
+    names: [Poseidon, "Poseidon, the Shaker of Earth"]
+    note: "The grandson is not named in these lines. The man just killed is Amphimachus, \"son of Cteatus, the son of Actor\" (13.185–186, scan page 27); compare the two Moliones \"of the blood of Actor\" at 11.750–752."
+  - id: b13-345
+    passage: "13.345–360"
+    volume: iliad-2
+    pages: [39]
+    topics: [parents, siblings, myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      The two sons of Cronos pull the war in two directions. Poseidon has
+      the same parents as Zeus, but Zeus is older and wiser, so Poseidon
+      helps the Argives only in secret, in the likeness of a man.
+    quotes:
+      - text: "Both the twain verily were of one stock and of one parentage, but Zeus was the elder born and the wiser"
+        page: 39
+      - text: "Poseidon avoided to give open aid, but secretly sought ever to rouse the Argives throughout the host"
+        page: 39
+    names: [Poseidon, "the two mighty sons of Cronos"]
+  - id: b13-434
+    passage: "13.434–436"
+    volume: iliad-2
+    pages: [45]
+    topics: [myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      Poseidon casts a spell on the eyes of the Trojan Alcathous and holds
+      his limbs, so that Idomeneus can kill him.
+    quotes:
+      - text: "Poseidon subdue beneath Idomeneus, for he cast a spell upon his bright eyes and ensnared his glorious limbs"
+        page: 45
+    names: [Poseidon]
+  - id: b13-554
+    passage: "13.554–563"
+    volume: iliad-2
+    pages: [53, 55]
+    topics: [myth, names, appearance]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      Poseidon, the dark-haired god, guards Antilochus, Nestor's son, and
+      makes the spear of Adamas fail against him.
+    quotes:
+      - text: "mightily did Poseidon, the Shaker of Earth, guard Nestor’s son"
+        page: 53
+      - text: "Poseidon, the dark-haired god, who begrudged it the life of Antilochus"
+        page: 55
+    names: ["Poseidon, the Shaker of Earth", "Poseidon, the dark-haired god"]
+  - id: b14-135
+    passage: "14.135–152"
+    volume: iliad-2
+    pages: [87, 89]
+    topics: [myth]
+    story: poseidon-aids-the-achaeans
+    says: >-
+      Disguised as an old man, the Shaker of Earth takes Agamemnon's hand
+      and comforts him; then he shouts as loud as nine or ten thousand
+      warriors and puts strength into every Achaean.
+    quotes:
+      - text: "went with them in likeness of an old man, and he laid hold of the right hand of Agamemnon"
+        page: 87
+      - text: "even so mighty a shout did the lord, the Shaker of Earth, send forth from his breasts"
+        page: 89
+    names: ["the famed Shaker of Earth", "the lord, the Shaker of Earth"]
+  - id: b14-354
+    passage: "14.354–392"
+    volume: iliad-2
+    pages: [103, 105]
+    topics: [myth, symbols]
+    story: deception-of-zeus
+    says: >-
+      Sleep tells Poseidon that Zeus is asleep in Hera's arms. The god
+      rearranges the Argive ranks and leads them with a dread sword like
+      lightning, against Hector; the sea surges up to the ships.
+    quotes:
+      - text: "do thou bear aid to the Danaans, and vouchsafe them glory, though it be for a little space, while yet Zeus sleepeth"
+        page: 103
+      - text: "led them, bearing in his strong hand a dread sword, long of edge"
+        page: 105
+      - text: "the sea surged up to the huts and ships of the Argives"
+        page: 105
+    names: ["the Enfolder and Shaker of Earth", Poseidon, "dark-haired Poseidon"]
+    note: "Hera's part is in her own file (14.153–353). At 14.508–510 (scan page 115) \"the famed Shaker of Earth had turned the battle\"."
+  - id: b15-41
+    passage: "15.41–58"
+    volume: iliad-2
+    pages: [119, 121]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      Hera swears that Poseidon harms the Trojans of his own will, out of
+      pity for the Achaeans. Zeus sends for Iris, to bid Poseidon leave
+      the war and go to his own house.
+    quotes:
+      - text: "it is his own soul that urgeth and biddeth him on"
+        page: 119
+      - text: "bid the lord Poseidon that he cease from war, and get him to his own house"
+        page: 121
+    names: ["Poseidon, the Shaker of Earth", "the lord Poseidon"]
+  - id: b15-158
+    passage: "15.158–167"
+    volume: iliad-2
+    pages: [129]
+    topics: [siblings, myth]
+    story: division-of-the-world
+    says: >-
+      Zeus sends Iris to order Poseidon to leave the war for the company
+      of the gods or the bright sea, and claims to be far stronger and
+      the elder.
+    quotes:
+      - text: "Bid him cease from war and battle, and go to join the tribes of gods, or into the bright sea"
+        page: 129
+      - text: "I avow me to be better far than he in might, and the elder born"
+        page: 129
+    names: ["the lord Poseidon"]
+    note: "Iris gives the message at 15.174–183 and calls him \"O Earth-Enfolder, thou dark-haired god\"."
+  - id: b15-184
+    passage: "15.184–199"
+    volume: iliad-2
+    pages: [131]
+    topics: [parents, siblings, domains, myth]
+    story: division-of-the-world
+    says: >-
+      Poseidon answers that he is equal in honour to Zeus. Three brothers,
+      Zeus, Poseidon and Hades, sons of Cronos and Rhea, cast lots for the
+      world: he won the grey sea as his home for ever, Hades the darkness,
+      Zeus the heaven; earth and Olympus belong to all. Zeus should
+      threaten his own children.
+    quotes:
+      - text: "three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades"
+        page: 131
+      - text: "when the lots were shaken, won for my portion the grey sea to be my habitation for ever"
+        page: 131
+      - text: "the earth and high Olympus remain yet common to us all"
+        page: 131
+    names: ["the glorious Shaker of Earth"]
+    note: "Poseidon speaks to Iris."
+  - id: b15-200
+    passage: "15.200–219"
+    volume: iliad-2
+    pages: [131, 133]
+    topics: [myth]
+    story: division-of-the-world
+    says: >-
+      Iris reminds him that the Erinyes side with the elder-born, and
+      Poseidon yields, but threatens lasting anger if Zeus spares Ilios.
+      He leaves the Achaeans and plunges into the sea.
+    quotes:
+      - text: "Howbeit for this present will I yield, despite mine indignation"
+        page: 133
+      - text: "left the host of the Achaeans, and fared to the sea and plunged therein"
+        page: 133
+    names: ["O Earth-Enfolder, thou dark-haired god", "Poseidon, the Shaker of Earth"]
+    note: "At 15.222–228 Zeus tells Apollo that it was better so: otherwise the fight would have cost sweat."
+  - id: b20-13
+    passage: "20.13–18"
+    volume: iliad-2
+    pages: [381]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      Called by Themis, the Shaker of Earth comes from the sea to the
+      assembly in the house of Zeus, sits in the midst and asks why Zeus
+      has summoned the gods.
+    quotes:
+      - text: "came forth from the sea to join their company ; and he sate him in the midst, and made question concerning the purpose of Zeus"
+        page: 381
+    names: ["the Shaker of Earth"]
+  - id: b20-34
+    passage: "20.33–34"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      When the gods divide, Poseidon goes to the ships of the Achaeans
+      with Hera, Athene, Hermes and Hephaestus.
+    quotes:
+      - text: "with her Pallas Athene, and Poseidon, the Shaker of Earth, and the helper Hermes"
+        page: 383
+    names: ["Poseidon, the Shaker of Earth"]
+  - id: b20-57
+    passage: "20.57–68"
+    volume: iliad-2
+    pages: [385]
+    topics: [domains, myth]
+    story: battle-of-the-gods
+    says: >-
+      Poseidon makes the whole earth and the mountains quake, from the
+      roots of Ida to the ships, so that the lord of the shades fears the
+      ground will split. Against Poseidon stands Apollo with his arrows.
+    quotes:
+      - text: "from beneath did Poseidon cause the vast earth to quake, and the steep crests of the mountains"
+        page: 385
+      - text: "against king Poseidon stood Phoebus Apollo with his winged arrows"
+        page: 385
+    names: [Poseidon, "Poseidon, the Shaker of Earth", "king Poseidon"]
+  - id: b20-132
+    passage: "20.132–150"
+    volume: iliad-2
+    pages: [391]
+    topics: [myth, names, appearance]
+    story: battle-of-the-gods
+    says: >-
+      Poseidon calms Hera and advises the gods to sit apart unless Ares or
+      Apollo begins the fight. The dark-haired god leads them to the wall
+      of Heracles, built for him by the Trojans and Athene as a refuge
+      from the sea monster.
+    quotes:
+      - text: "I verily were not fain to make gods clash with gods in strife"
+        page: 391
+      - text: "the dark-haired god led the way to the heaped-up wall of godlike Heracles"
+        page: 391
+    names: ["Poseidon, the Shaker of Earth", "the dark-haired god"]
+    note: "The passage does not say who sent the monster."
+  - id: b20-288
+    passage: "20.288–308"
+    volume: iliad-2
+    pages: [403]
+    topics: [myth]
+    story: poseidon-saves-aeneas
+    says: >-
+      Poseidon pities Aeneas, whom Achilles is about to kill: he is
+      guiltless and always gives the gods welcome gifts, and it is
+      ordained that he escape, so that the race of Dardanus does not die
+      out. Aeneas and his sons' sons shall rule the Trojans.
+    quotes:
+      - text: "it is ordained unto him to escape, that the race of Dardanus perish not without seed"
+        page: 403
+      - text: "now verily shall the mighty Aeneas be king among the Trojans, and his sons’ sons that shall be born in days to come"
+        page: 403
+    names: ["Poseidon, the Shaker of Karth"]
+    note: "\"Karth\" is a recognition error for \"Earth\". Poseidon speaks to the gods; Hera answers at 20.309–317."
+  - id: b20-318
+    passage: "20.318–339"
+    volume: iliad-2
+    pages: [405]
+    topics: [myth]
+    story: poseidon-saves-aeneas
+    says: >-
+      Poseidon sheds mist over the eyes of Achilles, lifts Aeneas over the
+      ranks to the edge of the battle and warns him not to face Achilles
+      again; after Achilles' death no other Achaean will kill him.
+    quotes:
+      - text: "he shed a mist over the eyes of Achilles"
+        page: 405
+      - text: "Aeneas he lifted up and swung him on high from off the ground"
+        page: 405
+    names: ["Poseidon, the Shaker of Earth"]
+  - id: b20-403
+    passage: "20.403–405"
+    volume: iliad-2
+    pages: [411]
+    topics: [worship, names]
+    says: >-
+      In a comparison, young men drag a bellowing bull about the altar of
+      the lord of Helice; in such the Shaker of Earth delights.
+    quotes:
+      - text: "when young men drag him about the altar of the lord of Helice"
+        page: 411
+      - text: "for in such doth the Shaker of Earth delight"
+        page: 411
+    names: ["the lord of Helice", "the Shaker of Earth"]
+  - id: b21-284
+    passage: "21.284–297"
+    volume: iliad-2
+    pages: [439]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      When the river nearly drowns Achilles, Poseidon and Pallas Athene
+      come to him in the form of men and take his hand. Poseidon tells him
+      he is not fated to die by a river and will win glory over Hector.
+    quotes:
+      - text: "Poseidon and Pallas Athene drew nigh and stood by his side, being likened in form to mortal men"
+        page: 439
+      - text: "is it not thy doom to be vanquished by a river"
+        page: 439
+    names: [Poseidon, "Poseidon, the Shaker of Earth"]
+  - id: b21-435
+    passage: "21.435–445"
+    volume: iliad-2
+    pages: [451]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      Poseidon challenges Apollo to begin the fight, since he himself is
+      the elder and knows more, and calls him a fool for forgetting what
+      the two of them suffered at Ilios.
+    quotes:
+      - text: "Begin, since thou art the younger ; it were not meet for me"
+        page: 451
+    names: ["the lord Poseidon, the Shaker of Earth"]
+  - id: b21-441
+    passage: "21.441–457"
+    volume: iliad-2
+    pages: [451]
+    topics: [myth, variant]
+    story: laomedon
+    says: >-
+      At the bidding of Zeus Poseidon and Apollo served Laomedon for a
+      year at a fixed wage. Poseidon built a wall around the city, Apollo
+      herded the cattle on Ida. Laomedon kept back the pay and threatened
+      to bind them, sell them overseas and cut off their ears.
+    quotes:
+      - text: "we came at the bidding of Zeus and served the lordly Laomedon for a year’s space at a fixed wage"
+        page: 451
+      - text: "I verily built for the Trojans round about their city a wall, wide and exceeding fair, that the city might never be broken"
+        page: 451
+      - text: "wroth for the hire he promised but gave us not"
+        page: 451
+    names: ["the lord Poseidon"]
+    note: "Poseidon speaks to Apollo. At 7.452–453 he says that he and Apollo built the wall."
+  - id: b21-462
+    passage: "21.462–469"
+    volume: iliad-2
+    pages: [453]
+    topics: [siblings, myth]
+    story: battle-of-the-gods
+    says: >-
+      Apollo will not fight Poseidon for the sake of wretched mortals, and
+      is ashamed to come to blows with his father's brother.
+    quotes:
+      - text: "he had shame to deal in blows with his father’s brother"
+        page: 453
+    names: ["Shaker of Earth"]
+  - id: b23-276
+    passage: "23.276–278"
+    volume: iliad-2
+    pages: [525]
+    topics: [domains, symbols]
+    says: >-
+      The immortal horses of Achilles were given by Poseidon to his father
+      Peleus, who gave them to him.
+    quotes:
+      - text: "it was Poseidon that gave them to my father Peleus"
+        page: 525
+    names: [Poseidon]
+    note: "Achilles speaks at the games for Patroclus."
+  - id: b23-306
+    passage: "23.306–308"
+    volume: iliad-2
+    pages: [527]
+    topics: [domains]
+    says: >-
+      Nestor tells his son Antilochus that Zeus and Poseidon loved him and
+      taught him every kind of horsemanship.
+    quotes:
+      - text: "yet have Zeus and Poseidon loved thee and taught thee all manner of"
+        page: 527
+    names: [Poseidon]
+    note: "The next word, \"horseman-ship\", is broken at the line end. The son is Antilochus, named just before."
+  - id: b24-25
+    passage: "24.25–28"
+    volume: iliad-2
+    pages: [575]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      Poseidon, Hera and Athene refuse to let Hector's body be stolen from
+      Achilles; they still hate Ilios, Priam and his people.
+    quotes:
+      - text: "not unto Hera or Poseidon or the flashing-eyed maiden, but they continued even as when at the first sacred Ilios became hateful in their eyes"
+        page: 575
+    names: [Poseidon]
+    note: "The cause given (24.28–30) is Alexander's insult to the goddesses, not Poseidon's own grievance; see 21.441–457 for that."
+
+silent:
+  - topic: consorts
+    how: "No hit names a wife or a loved one of Poseidon; a search for 'Amphitrite' found nothing."
+  - topic: birth
+    how: "Only his parents are named (15.187); no hit tells of his birth or childhood."
+  - topic: festivals
+    how: "No hit names a festival; the bull at the altar of the lord of Helice (20.403–405) has no name or date."

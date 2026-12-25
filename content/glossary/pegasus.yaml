@@ -1,0 +1,97 @@
+id: pegasus
+kind: being
+term:
+  en: Pegasus
+  pl: Pegaz
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en:
+        Pegasus is a horse that springs from [[glossary:medusa|Medusa]] when the warrior Perseus
+        cuts off her head.
+      pl: "Pegaz to koń, który wyskakuje z [[glossary:medusa|Meduzy]], gdy wojownik Perseusz odcina jej głowę."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "276–281"
+        volume: hesiod-hymns
+        pages: [155, 157]
+        quotes:
+          - text: "and Medusa who suffered a woeful fate"
+            page: 155
+          - text: "And when Perseus cut off her"
+            page: 155
+          - text: "head, there sprang forth great Chrysaor and the horse"
+            page: 157
+          - text: "Pegasus who is so called because he was born near"
+            page: 157
+      - source: iliad
+        passage: "14.319–320"
+        volume: iliad-2
+        pages: [101]
+        quotes:
+          - text: "Perseus, pre-eminent above all warriors"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7b9d4006c26560fe
+    flags:
+      - note: "Perseus is named without a word on who he is (guide, section 3, “Say who someone is at first mention”). Recommended: “the warrior Perseus”, with Iliad 14.319–320 added, as on the page of Poseidon (horses-2)."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "“The warrior Perseus” is taken, with Iliad 14.319–320 added (standing rule of the owner, 2026-12-24)."
+  - id: g2
+    text:
+      en: He dwells in the house of [[greek/zeus|Zeus]] and brings him the thunder and lightning.
+      pl: "Mieszka w domu [[greek/zeus|Zeusa]] i przynosi mu grom i błyskawicę."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "284–286"
+        volume: hesiod-hymns
+        pages: [157]
+        quotes:
+          - text: "Pegasus flew away and left the earth"
+          - text: "dwells in the house of Zeus and brings to wise Zeus the thunder and lightning"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:221ebc4461b97d2c
+  - id: g3
+    text:
+      en: Apollodorus calls him a winged horse, the offspring of [[glossary:medusa|Medusa]] and [[greek/poseidon|Poseidon]].
+      pl: "Apollodoros nazywa go skrzydlatym koniem, potomkiem [[glossary:medusa|Meduzy]] i [[greek/poseidon|Posejdona]]."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.3.2"
+        volume: apollodorus-1
+        pages: [219]
+        quotes:
+          - text: "his winged steed Pegasus, offspring of Medusa and Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d59c07c82410d998
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:915bd4153b3a7fbafacf41f38ecbcb23d63c96c0d8de3490742cd70acaf852d7
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:1c28a48428cc12fd0c6cfd35e6fbec50776b455f8abc76402b7288b10a25ee78
+    of: sha256:f5abf43e01b8a24de75b3b44d031bb7b172eed54789f77fe22da6f5d0b3270de
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:915bd4153b3a7fbafacf41f38ecbcb23d63c96c0d8de3490742cd70acaf852d7
+    with: greek/poseidon
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1c28a48428cc12fd0c6cfd35e6fbec50776b455f8abc76402b7288b10a25ee78
+    with: greek/poseidon

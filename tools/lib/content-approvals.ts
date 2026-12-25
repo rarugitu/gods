@@ -232,7 +232,7 @@ export function stampState(doc: ContentDoc, lang: string): StampState {
   return "current";
 }
 
-/** The state of a stamp in words, without the file: for messages and sheets. */
+/** The state of a stamp in words, without the file: for notices and sheets. */
 export function stampWords(doc: ContentDoc, lang: string): string {
   const date = doc.checked?.[lang]?.date ?? "";
   switch (stampState(doc, lang)) {

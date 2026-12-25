@@ -1,0 +1,976 @@
+god: greek/hera
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hera --source iliad --content text --count: 126 hits (126 sure, 0 to read). 123 were read with their whole page; the other three (2.69, the Dream's words repeated from 2.14; 10.329, 'the loud-thundering lord of Hera' in an oath; 21.6–7, where Hera spreads a mist before the fleeing Trojans) in a window of about six lines"
+  - how: "Every scene in which Hera acts or speaks was read whole, with the pages between the hits: 1.514–611; 2.155–182; 4.1–72; 5.369–423, 5.701–838, 5.867–909; 8.185–238, 8.348–507; 14.123–396; 15.1–233; 16.424–451; 18.158–186, 18.348–400; 19.76–151; 20.1–150, 20.287–340; 21.325–540; 24.23–73, 24.101–128"
+  - how: "A search of the English pages for 'white-armed', 'ox-eyed', 'golden throned' without the name beside it found one more place: 18.239–240, where the name stands on the next page"
+  - how: "Pages without a hit and outside these scenes were only searched, not read. The poem was searched for 'peacock', 'cow', 'Samos' and 'temple of': no hit that concerns Hera"
+  - how: "The first and last line of each passage were looked up in the stored Greek of the facing page by counting its verses. The Greek of 19.115–124 (iliad-2, scan page 354) is recognised as noise; those addresses were set by the sense of the English"
+# partial: three short mentions were read in a window, not with the whole page.
+coverage: partial
+unread: >-
+  No hit was left unread. Three hits (2.69, 10.329, 21.6) are
+  one-line mentions, read with a few lines around them only. Pages without a hit outside the scenes
+  listed under `search` were not read, so a place where Hera is meant
+  only by "she" or "the goddess" there may be missing. Murray's
+  footnotes and index were not harvested (rule 6).
+
+passages:
+  - id: b1-54
+    passage: "1.54–56"
+    volume: iliad-1
+    pages: [33]
+    topics: [myth]
+    story: wrath-of-achilles
+    says: >-
+      On the tenth day of the plague Achilles calls the Achaeans to
+      assembly. Hera put it in his heart, because she pitied the Danaans
+      when she saw them dying.
+    quotes:
+      - text: "for so had the goddess, wlite-armed Hera, put it in his heart; since she pitied the Danaans, for that she saw them dying"
+        page: 33
+    names: ["wlite-armed Hera"]
+    note: "\"wlite-armed\" is a recognition error of the stored text for \"white-armed\"."
+  - id: b1-194
+    passage: "1.194–196"
+    volume: iliad-1
+    pages: [43]
+    topics: [myth]
+    story: wrath-of-achilles
+    says: >-
+      As Achilles draws his sword against the son of Atreus, Athene comes
+      from heaven, sent by Hera, who loves and cares for both men alike.
+    quotes:
+      - text: "Athene came from heaven, sent forth of the goddess, white-armed Hera, for in her heart she loved them both alike and had care of them"
+        page: 43
+    names: ["white-armed Hera"]
+    note: "Athene says the same to Achilles at 1.208–209 (scan page 45)."
+  - id: b1-396
+    passage: "1.396–406"
+    volume: iliad-1
+    pages: [59]
+    topics: [myth]
+    story: plot-to-bind-zeus
+    says: >-
+      Hera, Poseidon and Pallas Athene once wished to put Zeus in bonds.
+      Thetis freed him by calling the hundred-handed Briareus to Olympus,
+      and the gods were afraid and did not bind him.
+    quotes:
+      - text: "were fain to put him in bonds, even Hera and Poseidon and Pallas Athene"
+        page: 59
+      - text: "the blessed gods were seized with fear of him, and bound not Zeus"
+        page: 59
+    names: [Hera, Poseidon, "Pallas Athene"]
+    note: "Achilles speaks to his mother Thetis; he says he often heard her tell it. She is addressed as \"goddess\" here and named elsewhere in the scene."
+  - id: b1-517
+    passage: "1.517–523"
+    volume: iliad-1
+    pages: [69]
+    topics: [consorts, myth]
+    story: promise-to-thetis
+    says: >-
+      Zeus fears that Thetis's request will set him at strife with Hera,
+      who, he says, always upbraids him among the gods and declares that
+      he helps the Trojans.
+    quotes:
+      - text: "Even now is she wont ever to upbraid me among the immortal gods, and to declare that I give aid to the Trojans in battle"
+        page: 69
+    names: [Hera]
+    note: "Zeus speaks to Thetis."
+  - id: b1-536
+    passage: "1.536–550"
+    volume: iliad-1
+    pages: [69, 71]
+    topics: [consorts, myth]
+    story: promise-to-thetis
+    says: >-
+      Hera notices that Zeus has taken counsel with Thetis and mocks him
+      for deciding things in secret. Zeus answers that she must not hope
+      to know all his thoughts, although she is his wife.
+    quotes:
+      - text: "but Hera saw, and failed not to mark how that silver-footed Thetis"
+        page: 69
+      - text: "Hera, think not that thou shalt know all my words : hard will they prove for thee, my wife though thou art"
+        page: 71
+    names: [Hera]
+  - id: b1-551
+    passage: "1.551–569"
+    volume: iliad-1
+    pages: [71, 73]
+    topics: [consorts, myth, names]
+    story: promise-to-thetis
+    says: >-
+      Ox-eyed, queenly Hera guesses that Zeus has promised Thetis to
+      honour Achilles. Zeus orders her to sit down in silence and
+      threatens to lay his hands on her; she is afraid and obeys.
+    quotes:
+      - text: "lest all the gods that are in Olympus avail thee not against my drawing near, whenso I put forth upon thee my irresistible hands"
+        page: 73
+      - text: "ox-eyed, queenly Hera was seized with fear, and sate her down in silence, curbing her heart"
+        page: 73
+    names: ["ox-eyed, queenly Hera"]
+  - id: b1-571
+    passage: "1.571–589"
+    volume: iliad-1
+    pages: [73]
+    topics: [children, myth]
+    story: promise-to-thetis
+    says: >-
+      Hephaestus comforts his dear mother Hera: he begs her to speak
+      gently to Zeus, puts the double cup in her hand and says that he
+      could not help her if she were struck.
+    quotes:
+      - text: "Hephaestus, the famed craftsman, was first to speak, doing pleasure to his dear mother, -white-armed Hera"
+        page: 73
+      - text: "lest, dear as thou art to me, mine eyes behold thee smitten, and then I shall in no wise be able to succour thee for all my sorrow"
+        page: 73
+    names: ["white-armed Hera", Hephaestus]
+  - id: b1-590
+    passage: "1.590–596"
+    volume: iliad-1
+    pages: [73, 75]
+    topics: [children, myth, variant]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hephaestus recalls that once, when he wanted to save his mother,
+      Zeus caught him by the foot and threw him from heaven; he fell on
+      Lemnos. Hera smiles and takes the cup from her son.
+    quotes:
+      - text: "when I was fain to save thee, he"
+        page: 73
+      - text: "the goddess, white-armed Hera, smiled, and smiling took in her hand the cup from her son"
+        page: 75
+    names: ["white-armed Hera"]
+    note: "\"He\" is the Olympian (Zeus) of the sentence before. Compare 18.394–397, where Hephaestus says he fell through the will of his mother, who wished to hide him because he was lame."
+  - id: b2-155
+    passage: "2.155–165"
+    volume: iliad-1
+    pages: [87, 89]
+    topics: [myth]
+    story: dream-of-agamemnon
+    says: >-
+      When the Argives rush to their ships to sail home, Hera sends
+      Athene to hold them back, so that Helen and the boast are not left
+      to Priam and the Trojans.
+    quotes:
+      - text: "Is it thus indeed that the Argives are to flee to their dear native land over the broad back of the sea?"
+        page: 89
+      - text: "gentle words seek thou to restrain every man, neither suffer them to draw into the sea their curved ships"
+        page: 89
+    names: [Hera, Athena]
+    note: "The flight follows Agamemnon's testing of the army after the dream (2.1–40); the label is that of the dream."
+  - id: b4-5
+    passage: "4.5–12"
+    volume: iliad-1
+    pages: [179]
+    topics: [names, myth]
+    story: bargain-over-troy
+    says: >-
+      Zeus, to provoke Hera, says that Menelaus has two goddesses for
+      helpers, Argive Hera and Alalcomenean Athene, who only sit apart
+      and look on.
+    quotes:
+      - text: "Twain of the goddesses hath Menelaus for helpers, even Argive Hera"
+        page: 179
+    names: ["Argive Hera"]
+  - id: b4-20
+    passage: "4.20–29"
+    volume: iliad-1
+    pages: [179, 181]
+    topics: [myth]
+    story: bargain-over-troy
+    says: >-
+      Hera and Athene, sitting side by side, plan ill for the Trojans.
+      Hera cannot hold back her anger at the thought of peace: she has
+      toiled and wearied her horses to gather the host against Priam and
+      his sons.
+    quotes:
+      - text: "who sat side by side, and were devising ills for the Trojans"
+        page: 181
+      - text: "my horses twain waxed weary with my summoning the host for the bane of Priam and his sons"
+        page: 181
+    names: [Hera]
+  - id: b4-30
+    passage: "4.30–49"
+    volume: iliad-1
+    pages: [181, 183]
+    topics: [myth]
+    story: bargain-over-troy
+    says: >-
+      Zeus asks what wrong Priam and his sons have done to Hera that she
+      rages to destroy Ilios; only eating them raw would heal her anger.
+      He yields, but claims the right to destroy in turn a city dear to
+      her.
+    quotes:
+      - text: "to devour Priam raw and the sons of Priam and all the Trojans besides, then perchance mightest thou heal thine anger"
+        page: 181
+    names: ["Strange queen"]
+    note: "Hera is not named in the lines; Zeus answers her speech of 4.25–29 (\"Hera's breast contained not her anger\", 4.24)."
+  - id: b4-50
+    passage: "4.50–56"
+    volume: iliad-1
+    pages: [183]
+    topics: [other, myth]
+    story: bargain-over-troy
+    says: >-
+      Hera says that three cities are by far the dearest to her: Argos,
+      Sparta and Mycenae. Zeus may lay them waste when they become
+      hateful to him; she will not defend them.
+    quotes:
+      - text: "Verily have I three cities that are far dearest in my sight, Argos and Sparta and broad-"
+        page: 183
+      - text: "Not in their defence do I stand forth, nor account them too greatly"
+        page: 183
+    names: ["ox-eyed, queenly Hera"]
+    note: "The lines name no temple or rite. \"broad-wayed Mycenae\" is broken at the line end."
+  - id: b4-57
+    passage: "4.57–61"
+    volume: iliad-1
+    pages: [183]
+    topics: [parents, siblings, consorts]
+    says: >-
+      Hera says that she is a god of the same stock as Zeus; Cronos begat
+      her as the most honoured of his daughters, because she is the
+      eldest and because she is called the wife of Zeus.
+    quotes:
+      - text: "for that I am eldest, and am called thy wife, whilst thou art king among all the immortals"
+        page: 183
+    names: [Cronos]
+    note: "Hera speaks to Zeus (named as \"ox-eyed, queenly Hera\" at 4.50). She says nearly the same at 18.364–366. Poseidon calls Zeus the elder born (13.354–355, 15.166); whether Hera means the eldest of the daughters or of all is not said."
+  - id: b4-62
+    passage: "4.62–72"
+    volume: iliad-1
+    pages: [183]
+    topics: [myth]
+    story: bargain-over-troy
+    says: >-
+      Hera proposes that she and Zeus yield to each other, and that Athene
+      be sent to make the Trojans break their oaths first. Zeus does as
+      she says.
+    quotes:
+      - text: "let us yield one to the other herein, I to thee and thou to me"
+        page: 183
+      - text: "contrive how that the Trojans may be first in defiance of their oaths to work evil upon the Achaeans"
+        page: 183
+    names: []
+    note: "Hera speaks (named at 4.50 on the same page)."
+  - id: b5-392
+    passage: "5.392–394"
+    volume: iliad-1
+    pages: [249]
+    topics: [myth]
+    story: heracles-wounds-the-gods
+    says: >-
+      The mighty son of Amphitryon once shot Hera in the right breast with
+      a three-barbed arrow, and she suffered pain that could not be
+      soothed.
+    quotes:
+      - text: "So suffered Hera, when the mighty son of Amphitryon smote her on the right breast with a three-barbed arrow"
+        page: 249
+    names: [Hera]
+    note: "Dione speaks to Aphrodite. The man is not named; 5.396 calls the same man the son of Zeus."
+  - id: b5-711
+    passage: "5.711–718"
+    volume: iliad-1
+    pages: [273]
+    topics: [myth]
+    story: wounding-of-ares
+    says: >-
+      Hera sees Hector and Ares slaughtering the Argives and calls on
+      Athene to join the fight: they promised Menelaus that he would sack
+      Ilios.
+    quotes:
+      - text: "it was for naught that we pledged our word to Menelaus, that not until he had sacked well-walled Ilios should he get him home"
+        page: 273
+    names: ["white-armed Hera"]
+  - id: b5-719
+    passage: "5.719–732"
+    volume: iliad-1
+    pages: [273, 275]
+    topics: [other, names, parents]
+    says: >-
+      Hera, daughter of great Cronos, harnesses her horses with golden
+      frontlets; Hebe fits the bronze wheels to the car, which has golden
+      felloes, silver naves and a silver pole, and Hera puts the horses
+      under the golden yoke.
+    quotes:
+      - text: "Then Hera, the queenly goddess, daughter of great Cronos, went to and fro harnessing the horses of golden frontlets, and Hebe quickly put to the car on either side the curved wheels of bronze"
+        page: 273
+      - text: "Hera led beneath the yoke the swift-footed horses, and was eager for strife and the war-cry"
+        page: 275
+    names: ["Hera, the queenly goddess, daughter of great Cronos", Hebe]
+    note: "A chariot and horses are described; the page does not call them her symbol. The passage does not say whose daughter Hebe is."
+  - id: b5-748
+    passage: "5.748–766"
+    volume: iliad-1
+    pages: [275, 277]
+    topics: [myth]
+    story: wounding-of-ares
+    says: >-
+      Hera drives with Athene through the gates of heaven, which the Hours
+      keep, and asks Zeus on the peak of Olympus whether he will be angry
+      if she drives Ares from the battle. Zeus tells her to set Athene on
+      him.
+    quotes:
+      - text: "Hera swiftly touched the horses with the lash, and self-bidden groaned upon their hinges the gates of heaven which the Hours had in their keeping"
+        page: 275
+      - text: "wilt thou in any wise be wroth with me if I smite Ares in sorry fashion and drive him out of the battle"
+        page: 277
+    names: ["white-armed Hera"]
+  - id: b5-767
+    passage: "5.767–792"
+    volume: iliad-1
+    pages: [277, 279]
+    topics: [myth, appearance]
+    story: wounding-of-ares
+    says: >-
+      Hera drives to Troy and hides her horses in mist where Simois and
+      Scamander meet. The two goddesses walk like timorous doves; Hera
+      takes the likeness of Stentor, whose voice is as loud as fifty
+      men's, and shames the Argives into fighting.
+    quotes:
+      - text: "the goddesses twain went their way with steps like those of timorous doves"
+        page: 277
+      - text: "stood and shouted in the likeness of great-hearted Stentor of the brazen voice, whose voice is as the voice of fifty other men"
+        page: 279
+    names: ["white-armed Hera", Hera]
+  - id: b5-892
+    passage: "5.892–894"
+    volume: iliad-1
+    pages: [285]
+    topics: [children, consorts]
+    says: >-
+      Zeus tells Ares that he has the unyielding spirit of his mother
+      Hera, whom Zeus can hardly control with words.
+    quotes:
+      - text: "Thou hast the unbearable, unyielding spirit of thy mother, even of Hera; her can I scarce control by my words"
+        page: 285
+    names: [Hera]
+    note: "Zeus speaks to Ares (named at 5.868) and calls him his own child at 5.896."
+  - id: b8-198
+    passage: "8.198–207"
+    volume: iliad-1
+    pages: [379]
+    topics: [myth]
+    story: zeus-forbids-the-gods
+    says: >-
+      Angered by Hector's boast, Hera shakes on her throne so that Olympus
+      quakes, and tries to win Poseidon over: together, she says, the
+      gods who help the Danaans could hold Zeus back.
+    quotes:
+      - text: "she shook herself on her throne and made high Olympus to quake"
+        page: 379
+      - text: "in vexation of spirit, would he sit alone there upon Ida"
+        page: 379
+    names: ["queenly Hera"]
+    note: "Poseidon refuses (8.208–211)."
+  - id: b8-350
+    passage: "8.350–356"
+    volume: iliad-1
+    pages: [391]
+    topics: [myth]
+    story: zeus-forbids-the-gods
+    says: >-
+      Hera pities the Danaans, whom Hector is destroying, and asks Athene
+      whether they shall not think of them one last time.
+    quotes:
+      - text: "shall not we twain any more take thought of the Danaans that are perishing, even for this last time?"
+        page: 391
+    names: ["white-armed Hera"]
+    note: "At 8.218–219 (scan page 381) queenly Hera also puts it in Agamemnon's mind to rouse the Achaeans."
+  - id: b8-381
+    passage: "8.381–408"
+    volume: iliad-1
+    pages: [393, 395]
+    topics: [myth, consorts]
+    story: zeus-forbids-the-gods
+    says: >-
+      Hera harnesses the horses again and drives out with Athene. Zeus,
+      seeing them from Ida, sends Iris to turn them back with a threat of
+      the thunderbolt; against Hera he is less angry, because she always
+      thwarts what he decrees.
+    quotes:
+      - text: "against Hera have I not so great indignation nor wrath, seeing she is ever wont to thwart me in whatsoe’er I have decreed"
+        page: 395
+    names: ["white-armed Hera", "Hera, the queenly goddess, daughter of great Cronos"]
+  - id: b8-426
+    passage: "8.426–437"
+    volume: iliad-1
+    pages: [397]
+    topics: [myth]
+    story: zeus-forbids-the-gods
+    says: >-
+      Hera gives way: she will no longer make war on Zeus for the sake of
+      mortals. She turns back, the Hours unyoke the horses, and the two
+      goddesses sit down in grief on golden thrones among the gods.
+    quotes:
+      - text: "I verily will no more suffer that we twain seek to wage war against Zeus for mortals’ sake"
+        page: 397
+      - text: "the goddesses sate them down upon golden thrones amid the other gods, with sore grief at heart"
+        page: 397
+    names: [Hera]
+  - id: b8-457
+    passage: "8.457–484"
+    volume: iliad-1
+    pages: [399, 401]
+    topics: [myth, consorts]
+    story: zeus-forbids-the-gods
+    says: >-
+      Hera tells Zeus that they pity the Danaans; they will keep out of
+      the battle but give the Argives counsel. Zeus foretells worse to
+      come until Achilles rises, and says he does not care for her anger.
+      She does not answer.
+    quotes:
+      - text: "will we refrain us from battle, if so thou biddest ; howbeit counsel will we offer to the Argives which shall be for their profit"
+        page: 399
+      - text: "seeing there is naught more shameless than thou"
+        page: 401
+      - text: "white-armed Hera spake no word in answer"
+        page: 401
+    names: [Hera, "ox-eyed, queenly Hera", "white-armed Hera"]
+  - id: b9-254
+    passage: "9.254–256"
+    volume: iliad-1
+    pages: [427]
+    topics: [domains]
+    says: >-
+      Peleus told his son Achilles that Athene and Hera would give him
+      strength if they chose.
+    quotes:
+      - text: "strength shall Athene and Hera give thee if they be so minded"
+        page: 427
+    names: [Hera]
+    note: "Odysseus repeats to Achilles what Peleus said when he sent him to Agamemnon."
+  - id: b10-5
+    passage: "10.5"
+    volume: iliad-1
+    pages: [463]
+    topics: [names, appearance, consorts]
+    says: >-
+      Zeus, who sends lightning, is called the lord of fair-haired Hera.
+    quotes:
+      - text: "Even as when the lord of fair-haired Hera lighteneth"
+        page: 463
+    names: ["fair-haired Hera"]
+    note: "Elsewhere the formula is \"the loud-thundering lord of Hera\" (7.411, 10.329, 13.154, 16.88)."
+  - id: b11-45
+    passage: "11.45–46"
+    volume: iliad-1
+    pages: [509]
+    topics: [other]
+    says: >-
+      Athene and Hera thunder to honour Agamemnon, king of Mycenae, as he
+      arms.
+    quotes:
+      - text: "thereat Athene and Hera thundered, doing honour to the king of Mycenae, rich in gold"
+        page: 509
+    names: [Hera]
+    note: "Agamemnon is not named in the sentence; the arming is his (11.15 ff.)."
+  - id: b11-269
+    passage: "11.269–271"
+    volume: iliad-1
+    pages: [527]
+    topics: [children, domains]
+    says: >-
+      The Eilithyiae, the goddesses of childbirth, who send the sharp
+      pains of labour, are daughters of Hera.
+    quotes:
+      - text: "the Eilithyiae, the goddesses of childbirth, send—even the daughters of Hera that have in their keeping bitter pangs"
+        page: 527
+    names: [Hera, Eilithyiae]
+    note: "A comparison for the pain of Agamemnon's wound. The domain belongs to her daughters; of Hera the lines say only that she is their mother. See 19.114–124, where she holds the Eileithyiae back."
+  - id: b14-153
+    passage: "14.153–165"
+    volume: iliad-2
+    pages: [89]
+    topics: [siblings, consorts, myth]
+    story: deception-of-zeus
+    says: >-
+      From Olympus Hera sees Poseidon, her own brother and her husband's,
+      helping the Achaeans, and is glad; the sight of Zeus on Ida is
+      hateful to her. She decides to adorn herself, lie with him and pour
+      sleep on his eyes.
+    quotes:
+      - text: "her own brother and her lord’s withal ; and she was glad at heart"
+        page: 89
+      - text: "how she might beguile the mind of Zeus that beareth the aegis"
+        page: 89
+    names: ["Hera of the golden throne", "ox-eyed, queenly Hera"]
+    note: "The brother is Poseidon: \"the lord, the Shaker of Earth\" in the sentence before (14.150)."
+  - id: b14-166
+    passage: "14.166–187"
+    volume: iliad-2
+    pages: [89, 91]
+    topics: [appearance, myth, children]
+    story: deception-of-zeus
+    says: >-
+      In the chamber her son Hephaestus made, with a secret bolt, Hera
+      washes with ambrosia, anoints herself with fragrant oil and plaits
+      her hair. She puts on a robe Athene made, golden brooches, a girdle
+      with a hundred tassels, ear-rings, a veil bright as the sun and
+      sandals.
+    quotes:
+      - text: "her chamber, that her dear son Hephaestus had fashioned for her"
+        page: 89
+      - text: "with her hands plaited the bright tresses, fair and ambrosial, that streamed from her immortal head"
+        page: 89
+      - text: "with a veil over all did the bright goddess veil herself, a fair veil, all glistering, and white was it as the sun"
+        page: 91
+    names: ["the bright goddess"]
+    note: "\"She\" is Hera, named at 14.153 and 14.159 on scan page 89."
+  - id: b14-188
+    passage: "14.188–223"
+    volume: iliad-2
+    pages: [91, 93]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      Hera asks Aphrodite for love and desire, pretending that she wants
+      to reconcile Oceanus and Tethys. Aphrodite gives her the broidered
+      zone that holds all allurements, and Hera smiles and lays it in her
+      bosom.
+    quotes:
+      - text: "Give me now love and desire, wherewith thou art wont to subdue all immortals and mortal men"
+        page: 91
+      - text: "ox-eyed, queenly Hera smiled, and smiling laid the zone in her bosom"
+        page: 93
+    names: [Hera, "queenly Hera", "ox-eyed, queenly Hera", "Hera, queenly goddess, daughter of great Cronos"]
+  - id: b14-200
+    passage: "14.200–204"
+    volume: iliad-2
+    pages: [91]
+    topics: [birth, parents]
+    says: >-
+      Hera says that Oceanus and mother Tethys lovingly nursed her in
+      their halls, having taken her from Rhea when Zeus thrust Cronos
+      down beneath the earth and the sea.
+    quotes:
+      - text: "mother Tethys, even them that lovingly nursed and cherished me in their halls, when they had taken me from Rhea, what time Zeus, whose voice is borne afar, thrust Cronos down"
+        page: 91
+    names: [Oceanus, Tethys, Rhea, Cronos]
+    note: "Hera speaks to Aphrodite and repeats it to Zeus at 14.301–304. The passage does not say outright that Rhea is her mother. The visit is a pretext; the nursing is told as a fact."
+  - id: b14-225
+    passage: "14.225–241"
+    volume: iliad-2
+    pages: [93, 95]
+    topics: [myth, children]
+    story: deception-of-zeus
+    says: >-
+      Hera goes from Olympus over the Thracian mountains and the sea to
+      Lemnos, finds Sleep, the brother of Death, and asks him to put Zeus
+      to sleep. She offers a golden throne that her son Hephaestus will
+      make.
+    quotes:
+      - text: "Hera darted down and left the peak of Olympus"
+        page: 93
+      - text: "Lull me to sleep the bright eyes of Zeus beneath his brows, so soon as I shall have lain me by his side in love"
+        page: 95
+      - text: "Hephaestus, mine own son, the god of the two strong arms"
+        page: 95
+    names: [Hera, Hephaestus]
+  - id: b14-249
+    passage: "14.249–256"
+    volume: iliad-2
+    pages: [95]
+    topics: [myth]
+    story: hera-hung-from-olympus
+    says: >-
+      Sleep recalls that he once put Zeus to sleep at Hera's bidding, when
+      the son of Zeus was sailing from Ilios after sacking it; Hera raised
+      cruel winds and drove him to Cos, far from his kin.
+    quotes:
+      - text: "thou didst devise evil in thy heart against his son, when thou hadst roused the blasts of cruel winds over the face of the deep"
+        page: 95
+    names: ["Hera, queenly goddess, daughter of great Cronos"]
+    note: "Sleep speaks to Hera. The son is named as Heracles by Hera at 14.266 (scan page 97). The punishment is told at 15.18–30."
+  - id: b14-263
+    passage: "14.263–280"
+    volume: iliad-2
+    pages: [97]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      Hera wins Sleep over by promising him one of the young Graces,
+      Pasithea, as his wife. She swears it by the water of Styx, calling
+      by name the gods below Tartarus, the Titans.
+    quotes:
+      - text: "I will give thee one of the youthful Graces to wed, to be called thy wife, even Pasithea"
+        page: 97
+      - text: "invoked by name all the gods below Tartarus, that are called Titans"
+        page: 97
+    names: ["ox-eyed, queenly Hera", "white-armed Hera"]
+    note: "She swears by Styx because Sleep asks it (14.271–276)."
+  - id: b14-292
+    passage: "14.292–312"
+    volume: iliad-2
+    pages: [99]
+    topics: [myth, consorts]
+    story: deception-of-zeus
+    says: >-
+      Hera comes to Zeus on Gargarus, the peak of Ida, and he desires her
+      as when they first lay together without their parents' knowledge.
+      She tells him she is on her way to Oceanus and Tethys.
+    quotes:
+      - text: "even as when at the first they had gone to the couch and had dalliance together in love, their dear parents knowing naught thereof"
+        page: 99
+      - text: "Then with crafty mind the queenly Hera spake unto him"
+        page: 99
+    names: [Hera, "the queenly Hera"]
+  - id: b14-313
+    passage: "14.313–353"
+    volume: iliad-2
+    pages: [101, 103]
+    topics: [myth, consorts]
+    story: deception-of-zeus
+    says: >-
+      Zeus says that no goddess or woman ever stirred him so, naming those
+      he loved. Hera feigns shame at being seen; he hides them in a golden
+      cloud, the earth puts out grass, lotus, crocus and hyacinth beneath
+      them, and he falls asleep with his wife in his arms.
+    quotes:
+      - text: "never yet did desire for goddess or mortal woman so shed itself about me"
+        page: 101
+      - text: "the son of Cronos clasped his wife in his arms, and beneath them the divine earth made fresh-sprung grass to grow, and dewy lotus, and crocus, and hyacinth"
+        page: 103
+      - text: "by sleep and love overmastered, and clasped in his arms his wife"
+        page: 103
+    names: [Hera, "the queenly Hera"]
+    note: "The list of loves (14.317–327) is in the evidence of Zeus."
+  - id: b15-4
+    passage: "15.4–17"
+    volume: iliad-2
+    pages: [117]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      Zeus wakes on Ida beside Hera, sees the Trojans in flight and Hector
+      hurt, and blames Hera's evil wiles; she may be the first to pay for
+      them with a whipping.
+    quotes:
+      - text: "it is the craft of thine evil wiles that hath stayed goodly Hector from the fight"
+        page: 117
+      - text: "thou shalt yet be the first to reap the fruits of thy wretched ill-contriving, and I shall scourge thee with stripes"
+        page: 117
+    names: ["Hera of the golden throne", Hera]
+  - id: b15-18
+    passage: "15.18–30"
+    volume: iliad-2
+    pages: [117, 119]
+    topics: [myth]
+    story: hera-hung-from-olympus
+    says: >-
+      Zeus reminds Hera how he hung her from on high amid the clouds, with
+      two anvils at her feet and a golden band about her wrists, and threw
+      down any god who tried to free her: she had driven Heracles over the
+      sea to Cos with the North Wind.
+    quotes:
+      - text: "thou wast hung from on high, and from thy feet I suspended two anvils, and about thy wrists cast a band of gold that might not be broken"
+        page: 117
+      - text: "when thou hadst leagued thee with the North Wind and suborned his blasts, didst send over the unresting sea, by thine evil devising"
+        page: 119
+    names: []
+    note: "Zeus speaks to Hera (named at 15.13–14). The stored text prints \"godlike Heraeles\" (recognition error)."
+  - id: b15-34
+    passage: "15.34–46"
+    volume: iliad-2
+    pages: [119]
+    topics: [myth, consorts]
+    story: deception-of-zeus
+    says: >-
+      Frightened, Hera swears by Earth, Heaven, Styx, the head of Zeus and
+      their marriage bed that Poseidon does not harm the Trojans by her
+      will.
+    quotes:
+      - text: "the couch of us twain, couch of our wedded love, whereby I verily would never forswear myself"
+        page: 119
+      - text: "by my will doth Poseidon, the Shaker of Earth, work harm to the Trojans and Hector"
+        page: 119
+    names: ["the ox-eyed, queenly Hera"]
+    note: "The word \"not\" stands before \"by my will\", after a dash at the line start (\"—not by my will\"). Her oath concerns Poseidon only; Sleep did send word to him (14.354–360)."
+  - id: b15-78
+    passage: "15.78–112"
+    volume: iliad-2
+    pages: [123, 125]
+    topics: [myth]
+    story: plan-of-zeus
+    says: >-
+      Hera flies to Olympus as quick as a thought. The gods rise and offer
+      her their cups, and she takes that of Themis. Laughing with her lips
+      only, she calls it folly to resist Zeus and tells Ares that his son
+      Ascalaphus is dead.
+    quotes:
+      - text: "she laughed with her lips, but her"
+        page: 123
+      - text: "Fools, that in our witlessness are wroth against Zeus!"
+        page: 125
+      - text: "Even now I deem that sorrow hath been wrought for Ares"
+        page: 125
+    names: ["white-armed Hera", "the queenly Hera", "queenly Hera"]
+  - id: b16-431
+    passage: "16.431–457"
+    volume: iliad-2
+    pages: [207, 209]
+    topics: [siblings, consorts, myth]
+    story: death-of-sarpedon
+    says: >-
+      Zeus asks Hera, his sister and his wife, whether to save his son
+      Sarpedon. She answers that a mortal is doomed by fate, that the
+      other gods would not approve and might want to save their own sons.
+    quotes:
+      - text: "spake to Hera, his sister and his wife"
+        page: 207
+      - text: "A man that is mortal, doomed long since by fate, art thou minded to deliver again from dolorous death ?"
+        page: 207
+    names: ["Hera, his sister and his wife", "ox-eyed queenly Hera"]
+  - id: b18-117
+    passage: "18.117–119"
+    volume: iliad-2
+    pages: [307]
+    topics: [other]
+    says: >-
+      Achilles says that even Heracles did not escape death: fate overcame
+      him, and the dread wrath of Hera.
+    quotes:
+      - text: "fate overcame him, and the dread wrath of Hera"
+        page: 307
+    names: [Hera, Heracles]
+    note: "Achilles speaks to his mother Thetis."
+  - id: b18-165
+    passage: "18.165–186"
+    volume: iliad-2
+    pages: [311]
+    topics: [myth, consorts]
+    story: wrath-of-achilles
+    says: >-
+      Without the knowledge of Zeus and the other gods, Hera, the glorious
+      wife of Zeus, sends Iris to rouse Achilles to save the body of
+      Patroclus.
+    quotes:
+      - text: "all unknown of Zeus and the other gods, for Hera sent her forth"
+        page: 311
+      - text: "Hera sent me forth, the glorious wife of Zeus"
+        page: 311
+    names: [Hera, "the glorious wife of Zeus"]
+  - id: b18-239
+    passage: "18.239–242"
+    volume: iliad-2
+    pages: [315, 317]
+    topics: [other]
+    says: >-
+      Hera sends the unwearying sun, against his will, down to the stream
+      of Ocean, and so ends the day's battle.
+    quotes:
+      - text: "Then was the unwearying sun sent by ox-eyed"
+        page: 315
+      - text: "queenly Hera to go his way, full loath, to the stream of Ocean"
+        page: 317
+    names: ["ox-eyed, queenly Hera"]
+  - id: b18-356
+    passage: "18.356–367"
+    volume: iliad-2
+    pages: [325]
+    topics: [siblings, consorts, myth]
+    story: wrath-of-achilles
+    says: >-
+      Zeus tells Hera, his sister and wife, that the Achaeans must be her
+      own children, since she has roused Achilles. She calls herself the
+      highest of goddesses, as the eldest and as the wife of Zeus.
+    quotes:
+      - text: "In good sooth must the long-haired Achaeans be children of thine own womb"
+        page: 325
+      - text: "that avow me to be highest of goddesses in twofold wise, for that I am eldest and am called thy wife"
+        page: 325
+    names: ["Hera, his sister and his wife", "ox-eyed, queenly Hera"]
+    note: "Zeus mocks; the lines do not make her the mother of the Achaeans."
+  - id: b18-394
+    passage: "18.394–397"
+    volume: iliad-2
+    pages: [327]
+    topics: [children, myth, variant]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hephaestus says that he fell far through the will of his shameless
+      mother, who wanted to hide him because he was lame; Thetis and
+      Eurynome took him in.
+    quotes:
+      - text: "I had fallen afar through the will of my shameless mother, that was fain to hide me away by reason of my lameness"
+        page: 327
+    names: [Hephaestus]
+    note: "Disagrees with 1.590–594, where Zeus throws him out because he wanted to help his mother. The mother is not named here; Hephaestus is called the son of Hera at 1.571–572, 14.166–167, 14.239 and 21.330."
+  - id: b19-95
+    passage: "19.95–113"
+    volume: iliad-2
+    pages: [353, 355]
+    topics: [myth]
+    story: birth-of-heracles
+    says: >-
+      On the day Alcmene was to bear Heracles in Thebe, Zeus boasted that
+      a man of his blood would be born that day to rule all around him.
+      Hera, planning a trick, made him swear a great oath to it.
+    quotes:
+      - text: "yet even him Hera"
+        page: 353
+      - text: "whoso this day shall fall between a woman’s feet, even one of those men who are of the blood of thy stock"
+        page: 355
+      - text: "Zeus in no wise marked her craftiness, but sware a great oath"
+        page: 355
+    names: [Hera, "the queenly Hera"]
+    note: "Agamemnon tells the story to Achilles. The stored text prints \"Alemene\" (recognition error)."
+  - id: b19-114
+    passage: "19.114–124"
+    volume: iliad-2
+    pages: [355]
+    topics: [myth, domains]
+    story: birth-of-heracles
+    says: >-
+      Hera hurries to Argos and brings the child of Sthenelus's wife to
+      light in the seventh month, but delays Alcmene's labour and holds
+      back the Eileithyiae. She tells Zeus that Eurystheus is born, who
+      shall rule the Argives.
+    quotes:
+      - text: "This child Hera brought forth to the light even before the full tale of the months, but stayed Alcmene’s bearing, and held back the Eileithyiae"
+        page: 355
+      - text: "even now is born a valiant man that shall be lord over the Argives, even Eurystheus, son of Sthenelus"
+        page: 355
+    names: [Hera, Eileithyiae]
+    note: "The first and last line were set by the sense; the stored Greek of the page is noise. Zeus's anger and the labours follow at 19.125–133 (scan page 357)."
+  - id: b19-404
+    passage: "19.404–407"
+    volume: iliad-2
+    pages: [377]
+    topics: [other]
+    says: >-
+      Hera gives speech to Xanthus, the horse of Achilles.
+    quotes:
+      - text: "the goddess, white-armed Hera, gave him speech"
+        page: 377
+    names: ["white-armed Hera"]
+  - id: b20-33
+    passage: "20.33–34"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      When Zeus lets the gods join the war, Hera goes to the ships of the
+      Achaeans with Athene and Poseidon; Hermes and Hephaestus go with
+      them.
+    quotes:
+      - text: "Hera gat her to the gathering of the ships, and with her Pallas Athene, and Poseidon, the Shaker of Earth"
+        page: 383
+    names: [Hera]
+    note: "At 20.70–71 (scan page 385) Artemis stands against her. At 20.112–131 (scan pages 389–391) she urges Poseidon and Athene to protect Achilles from Aeneas."
+  - id: b20-309
+    passage: "20.309–317"
+    volume: iliad-2
+    pages: [403, 405]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      Hera leaves it to Poseidon to save Aeneas: she and Pallas Athene
+      have often sworn before the gods never to keep the day of evil from
+      the Trojans, not even when Troy burns.
+    quotes:
+      - text: "have sworn oaths full many among all the immortals never to ward off from the Trojans the day of evil"
+        page: 405
+    names: ["the ox-eyed, queenly Hera"]
+  - id: b21-328
+    passage: "21.328–341"
+    volume: iliad-2
+    pages: [443]
+    topics: [children, myth]
+    story: battle-of-the-gods
+    says: >-
+      Fearing that the river Xanthus will sweep Achilles away, Hera calls
+      her son Hephaestus, the Crook-foot, to burn the river, and will
+      herself raise the West Wind and the South from the sea.
+    quotes:
+      - text: "forthwith she spake unto Hephaestus, her dear son"
+        page: 443
+      - text: "I will hasten and rouse from the sea a fierce blast of the West Wind and the white South"
+        page: 443
+    names: [Hera, Hephaestus]
+  - id: b21-367
+    passage: "21.367–384"
+    volume: iliad-2
+    pages: [445, 447]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      The burning river begs Hera for mercy and swears never to help the
+      Trojans. She tells Hephaestus to stop: it is not right to strike a
+      god so for the sake of mortals.
+    quotes:
+      - text: "it is nowise seemly thus to smite an immortal god for mortals’ sake"
+        page: 445
+    names: [Hera, "white-armed Hera"]
+  - id: b21-479
+    passage: "21.479–496"
+    volume: iliad-2
+    pages: [453, 455]
+    topics: [myth, names]
+    story: battle-of-the-gods
+    says: >-
+      The revered wife of Zeus scolds Artemis for standing against her,
+      seizes both her wrists with one hand, takes her bow and beats her
+      about the ears with it, smiling, until Artemis flees weeping.
+    quotes:
+      - text: "the revered wife of Zeus waxed wroth, and chid the archer queen with words of reviling"
+        page: 453
+      - text: "with these self-same weapons, smiling the while, she beat her about the ears"
+        page: 455
+    names: ["the revered wife of Zeus"]
+    note: "Hera is not named in the lines; Artemis names her at 21.512 (\"even white-armed Hera\")."
+  - id: b21-511
+    passage: "21.511–513"
+    volume: iliad-2
+    pages: [455]
+    topics: [consorts, myth]
+    story: battle-of-the-gods
+    says: >-
+      Artemis complains to Zeus that his wife Hera beat her, and says that
+      strife among the immortals comes from Hera.
+    quotes:
+      - text: "white-armed Hera, from whom strife and contention have been made fast upon the immortals"
+        page: 455
+    names: ["white-armed Hera"]
+  - id: b24-25
+    passage: "24.25–30"
+    volume: iliad-2
+    pages: [575]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      Hera, Poseidon and Athene still hate Ilios, Priam and his people:
+      Alexander insulted the goddesses when they came to his steading and
+      preferred the one who furthered his lust.
+    quotes:
+      - text: "by reason of the sin of Alexander, for that he put reproach upon those goddesses when they came to his steading"
+        page: 575
+    names: [Hera, "the flashing-eyed maiden"]
+    note: "The goddess he preferred is not named. They refuse that Hector's body be stolen away (24.23–26, story ransom-of-hector)."
+  - id: b24-55
+    passage: "24.55–63"
+    volume: iliad-2
+    pages: [577]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      Hera protests that Hector must not have the same honour as Achilles,
+      the child of a goddess whom she herself fostered and gave in
+      marriage to Peleus; all the gods came to the wedding.
+    quotes:
+      - text: "Achilles is the child of a goddess that I mine own self fostered and reared, and gave to a warrior to be his wife, even to Peleus"
+        page: 577
+    names: ["white-armed Hera"]
+    note: "Hera answers Apollo (\"Lord of the silver bow\"). The goddess is Thetis; she is not named in the lines. At 24.101–102 (scan page 581) Hera gives Thetis a golden cup and kind words."
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as Hera's own sign; her golden throne, chariot and horses are described (5.719–732). A search for 'peacock' found nothing."
+  - topic: worship
+    how: "No hit names a temple, a sacrifice or a priest of Hera. The three cities dearest to her (4.51–52) are the nearest thing (topic `other`)."
+  - topic: festivals
+    how: "No hit names a festival of Hera."

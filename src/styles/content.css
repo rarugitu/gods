@@ -130,10 +130,12 @@
   text-decoration: underline;
 }
 
-/* In a list the marks stand under each other: as high as a line, no more. */
+/* In a list the marks stand under each other: as high as a line, no more. The
+   mark is raised, so its room lies below it: above, it would cover the link in
+   the line before. */
 .fact-list .note-mark a {
   margin-right: -0.95em;
-  padding: 0.4em 1.2em 0.4em 0.4em;
+  padding: 0.05em 1.2em 0.75em 0.4em;
 }
 
 /* Before other words of its line it keeps its own room, so that they do not

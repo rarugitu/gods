@@ -1,0 +1,671 @@
+god: greek/hades
+source: smith
+harvested: 2026-12-24
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) where the signature was read. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/hades --source smith --content text: 209 hits (8 sure, 201 to read: the name is also the name of the lower world)"
+  - how: "The article HADES or PLUTON was read whole (smith-2, scan pages 332–333), also PLUTON (smith-3, scan page 444) and PERSEPHONE (smith-3, scan pages 216–217). The epithets printed in Greek on scan page 333 were read on the page image"
+  - how: "The stored text of all three volumes was searched for the words surname, epithet or by-name near Hades and Pluto; the short articles found so were read whole: Agesander, Eubuleus, Eubulus, Isodetes, Polydegmon"
+  - how: "Every other hit was seen with about 130 letters on either side, except the plain phrases of place (\"in Hades\", \"into Hades\", \"from Hades\"); of the articles found so Aesculapius, Aidoneus, Ascalaphus, Chamyne, Cyclopes, Leuce, Mintha, Sisyphus and Theseus were read as far as they speak of the god"
+coverage: partial
+unread: >-
+  The hits that are phrases of place, and the rest of the articles seen in a
+  line or two only. Not read: the articles on the figures of the lower world
+  (Cerberus, Charon, Erinnyes, Minos as a judge), Peirithous, Orpheus,
+  Alcestis and Heracles as far as they speak of the god, and the Roman Dis and
+  Orcus.
+
+passages:
+  # ----------------------------------------------------------------- HADES
+  - id: hades-1
+    passage: "Hades"
+    volume: smith-2
+    pages: [332]
+    topics: [names, domains]
+    says: >-
+      Hades or Pluton, by the poets also Aides, Aidoneus and Pluteus, is the
+      god of the lower world. Plato observes that people preferred to call him
+      Pluton, the giver of wealth, rather than pronounce the dreaded name of
+      Hades. In ordinary life and in the mysteries Pluton became the usual
+      name; the poets preferred Aides or Pluteus.
+    quotes:
+      - text: "observes that people preferred calling him Pluton (the giver of wealth) to pronouncing the dreaded name of Hades or Aides."
+        page: 332
+      - text: "in ordinary life and in the mysteries the name Pluton became generally established, while the poets preferred the ancient name Aides or the form Pluteus."
+        page: 332
+    names: [Hades, Pluton, Aides, Pluteus]
+    note: "The headword is \"HADES or PLUTON\"; the poetical forms stand in Greek there and are noise in the stored text (Aidoneus is read from \"'Ai'Swi/eus\"). Ref: Plato, Cratyl. p. 403."
+
+  - id: hades-2
+    passage: "Hades"
+    volume: smith-2
+    pages: [332]
+    topics: [names]
+    says: >-
+      The etymology of Hades is uncertain: "the god who makes invisible", or
+      "the all-embracer", "all-receiver". The Roman poets use Dis, Orcus and
+      Tartarus for the god of the lower world.
+    quotes:
+      - text: "The etymology of Hades is uncertain"
+        page: 332
+      - text: "god who makes invisible,"
+        page: 332
+      - text: "The Roman poets use the names Dis, Orcus, and Tartarus as synonymous with Pluton, for the god of the lower world."
+        page: 332
+    names: [Hades, Dis, Orcus, Tartarus, Pluton]
+    note: "Etymologies given as opinions of \"some\" and \"others\"."
+
+  - id: hades-3
+    passage: "Hades"
+    volume: smith-2
+    pages: [332]
+    topics: [parents, siblings, consorts]
+    says: >-
+      Hades is a son of Cronus and Rhea and a brother of Zeus and Poseidon. He
+      was married to Persephone, the daughter of Demeter.
+    quotes:
+      - text: "Hades is a son of Cronus and Rhea, and a brother of Zeus and Poseidon. He was married to Persephone, the daughter of Demeter."
+        page: 332
+    names: [Hades, Cronus, Rhea, Zeus, Poseidon, Persephone, Demeter]
+    note: ""
+
+  - id: hades-4
+    passage: "Hades"
+    volume: smith-2
+    pages: [332]
+    topics: [domains, myth]
+    story: division-of-the-world
+    says: >-
+      When the three brothers divided the world, Hades obtained the darkness
+      of night, the abode of the shades, over which he rules.
+    quotes:
+      - text: "In the division of the world among the three brothers, Hades obtained"
+        page: 332
+      - text: "the abode of the shades, over which he rules."
+        page: 332
+    names: [Hades]
+    note: "Ref: Apollod. i. 1. § 5, 2. § 1 (the reference runs over the page break)."
+
+  - id: hades-5
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [names, domains]
+    says: >-
+      He is called the infernal Zeus and the king of the shades.
+    quotes:
+      - text: "Hence he is called the infernal Zeus"
+        page: 333
+      - text: "or the king of the shades"
+        page: 333
+    names: [Zeus]
+    note: "The epithets were read on the page image: Ζεὺς καταχθόνιος (Zeus katachthonios) and ἄναξ ἐνέρων (anax eneron). Refs: Il. ix. 457, xx. 61, xv. 187, &c."
+
+  - id: hades-6
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [myth, other]
+    story: heracles-at-pylos
+    says: >-
+      Earth and Olympus belonged to the three brothers in common, so Hades
+      might go up to Olympus, as he did when Heracles had wounded him.
+    quotes:
+      - text: "he might ascend Olympus, as he did at the time when he was wounded by Heracles."
+        page: 333
+    names: [Olympus, Heracles]
+    note: "The article does not name the place where he was wounded; the label follows the entry of apollodorus. Refs: Il. v. 395; comp. Paus. vi. 25. § 3; Apollod. ii. 7. § 3; Pind. Ol. ix. 31."
+
+  - id: hades-7
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [domains, other]
+    says: >-
+      In his own kingdom he did not know what was going on on earth or in
+      Olympus. Only the oaths and curses of men reached his ears.
+    quotes:
+      - text: "he was quite unaware of what was going on either on earth or in Olympus"
+        page: 333
+      - text: "it was only the oaths and curses of men that reached his ears, as they reached those of the Erinnyes."
+        page: 333
+    names: [Hades, Olympus, Erinnyes]
+    note: "Ref: Il. xx. 61, &c."
+
+  - id: hades-8
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [symbols]
+    says: >-
+      He had a helmet which made its wearer invisible. Later traditions said
+      that the Cyclopes gave it to him after they were freed from Tartarus.
+      Gods and men were sometimes allowed to use it for a time.
+    quotes:
+      - text: "He possessed a helmet which rendered the wearer invisible"
+        page: 333
+      - text: "this helmet was given him as a present by the Cyclopes after their delivery from Tartarus."
+        page: 333
+    names: [Cyclopes, Tartarus]
+    note: "Refs: Il. v. 845; Apollod. i. 2. § 1, i. 6. § 2, ii. 4. § 2. The article Cyclopes (smith-1, scan page 927) says the same."
+
+  - id: hades-9
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [other]
+    says: >-
+      He is described as fierce and inexorable, and of all the gods mortals
+      hated him most.
+    quotes:
+      - text: "His character is described as fierce and inexorable, whence of all the gods he was most hated by mortals."
+        page: 333
+    names: []
+    note: "\"His\" is Hades. Ref: Il. ix. 158."
+
+  - id: hades-10
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [names, domains, symbols]
+    says: >-
+      He kept the gates of the lower world closed, so that no shade might
+      escape or return to the light, and has a by-name from this.
+    quotes:
+      - text: "He kept the gates of the lower world closed"
+        page: 333
+      - text: "that no shade might be able to escape or return to the region of light."
+        page: 333
+    names: []
+    note: "The by-name is divided at the line end and was read in part on the page image: Πυλάρτης (Pylartes). Refs: Il. viii. 367; comp. Paus. v. 20. § 1; Orph. Hymn. 17. 4."
+
+  - id: hades-11
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [worship]
+    says: >-
+      Those who invoked him struck the earth with their hands. The sacrifices
+      to him and Persephone were black male and female sheep, and the one who
+      sacrificed had to turn away his face.
+    quotes:
+      - text: "When mortals invoked him, they struck the earth with their hands"
+        page: 333
+      - text: "consisted of black male and female sheep"
+        page: 333
+      - text: "had to turn away his face."
+        page: 333
+    names: [Persephone]
+    note: "Refs: Il. ix. 567; Od. x. 527; Serv. ad Virg. Georg. ii. 380."
+
+  - id: hades-12
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [symbols, domains]
+    says: >-
+      The ensign of his power was a staff, with which he drove the shades into
+      the lower world. There he had his palace and shared his throne with
+      Persephone.
+    quotes:
+      - text: "The ensign of his power was a staff"
+        page: 333
+      - text: "shared his throne with his consort Persephone."
+        page: 333
+    names: [Persephone]
+    note: "The article compares the staff with that of Hermes. Ref: Pind. Ol. ix. 35."
+
+  - id: hades-13
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [symbols, myth]
+    story: abduction-of-persephone
+    says: >-
+      When he carried off Persephone from the upper world he rode in a golden
+      chariot drawn by four black immortal horses.
+    quotes:
+      - text: "When he carried off Persephone from the upper world, he rode in a golden chariot drawn by four black"
+        page: 333
+    names: [Persephone]
+    note: "\"Immortal\" is stored as \"inmiortal\". Refs: Orph. Argon. 1192, Hymn. 17. 14; Ov. Met. v. 404; Hom. Hymn. in Cer. 19; Claudian."
+
+  - id: hades-14
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [other]
+    says: >-
+      He was also believed to have herds of oxen in the lower world and in the
+      island of Erytheia, tended by Menoetius.
+    quotes:
+      - text: "he was also believed to have herds of oxen in the lower world and in the island of Erytheia, which were attended to by Menoetius."
+        page: 333
+    names: [Menoetius]
+    note: "Ref: Apollod. ii. 5. §§ 10, 12."
+
+  - id: hades-15
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [children]
+    says: >-
+      The Furies are called his daughters.
+    quotes:
+      - text: "the Furies are called his daughters"
+        page: 333
+    names: [Furies]
+    note: "Ref: Serv. ad Aen. i. 86. See persephone-4."
+
+  - id: hades-16
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [consorts, myth]
+    story: minthe
+    says: >-
+      He loved the nymph Mintho, and Persephone turned her into the plant
+      called mint.
+    quotes:
+      - text: "Mintho, whom he loved, was metamorphosed by Persephone into the plant called mint"
+        page: 333
+    names: [Mintho, Persephone]
+    note: "Refs: Strab. viii. p. 344; Ov. Met. x. 728. The article Mintha differs (mintha-1)."
+
+  - id: hades-17
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [consorts, myth]
+    story: leuce
+    says: >-
+      He was also in love with the nymph Leuce. After her death he changed her
+      into a white poplar and moved it to Elysium.
+    quotes:
+      - text: "was changed by him after her death into a white poplar, and transferred to Elysium."
+        page: 333
+    names: [Leuce]
+    note: "Ref: Serv. ad Virg. Eclog. vii. 61. The article Leuce adds that she was a daughter of Oceanus and was carried off by Pluto (leuce-1)."
+
+  - id: hades-18
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [names, domains]
+    says: >-
+      As king of the lower world he is the giver of all blessings that come
+      from the earth. He owns and gives the metals in the earth, and hence his
+      name Pluton.
+    quotes:
+      - text: "giver of all the blessings that come from the earth : he is the possessor and giver of all the metals contained in the earth, and hence his name Pluton."
+        page: 333
+    names: [Pluton]
+    note: "Refs: Hes. Op. et Dies, 435; Aeschyl. Prom. 805; Strab. iii. p. 147; Lucian, Tim. 21."
+
+  - id: hades-19
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [names]
+    says: >-
+      Several surnames refer to his gathering all mortals into his kingdom and
+      bringing them to rest and peace: Polydegmon, Polydectes and Clymenus,
+      and one more.
+    quotes:
+      - text: "referring to his ultimately assembling all mortals in his kingdom, and bringing them to rest and peace"
+        page: 333
+    names: [Polydegmon, Polydectes, Clymenus]
+    note: "The fourth name was read on the page image: Παγκοίτης (Pankoites). \"Clymenus\" is stored as \"Clyraenus\". Refs: Hom. Hymn. in Cer. 9; Aeschyl. Prom. 153; Soph. Antig. 811; Paus. ii. 35. § 7."
+
+  - id: hades-20
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [worship]
+    says: >-
+      Hades was worshipped throughout Greece and Italy. In Elis he had a
+      sacred enclosure and a temple opened only once a year. He also had
+      temples at Pylos Triphyliacus, between Tralles and Nysa, at Athens in
+      the grove of the Erinnyes, and at Olympia.
+    quotes:
+      - text: "Hades was worshipped throughout Greece and Italy."
+        page: 333
+      - text: "a sacred enclosure and a temple, which was opened only once in every year"
+        page: 333
+      - text: "at Athens in the grove of the Erinnyes"
+        page: 333
+    names: [Hades, Erinnyes]
+    note: "The sentence runs over a column break. Refs: Paus. vi. 25. § 3; Strab. iii. p. 344 (so printed; the article Mintha has viii.), xiv. p. 649; Paus. i. 28. § 6, v. 20. § 1."
+
+  - id: hades-21
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [appearance, symbols]
+    says: >-
+      Few representations of him are left. He looks like his brothers Zeus and
+      Poseidon, but his hair falls down his forehead and his majesty is dark
+      and gloomy. His ordinary attributes are the key of Hades and Cerberus.
+    quotes:
+      - text: "We possess few representations of this divinity"
+        page: 333
+      - text: "except that his hair falls down his forehead, and that the majesty of his appearance is dark and gloomy. His ordinary attributes are the key of Hades and Cerberus."
+        page: 333
+    names: [Zeus, Poseidon, Hades, Cerberus]
+    note: "Ref: Hirt, Mythol. Bilderb. i. p. 72, &c."
+
+  - id: hades-22
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [names]
+    says: >-
+      In Homer Aides is always the name of the god. Later it was transferred
+      to his house and kingdom and became a name of the lower world itself.
+    quotes:
+      - text: "In Homer Aides is invariably the name of the god"
+        page: 333
+      - text: "it became a name for the lower world itself."
+        page: 333
+    names: [Aides]
+    note: ""
+
+  # --------------------------------------------------------------- by-names
+  - id: pluton-1
+    passage: "Pluton"
+    volume: smith-3
+    pages: [444]
+    topics: [names]
+    says: >-
+      Pluton, the giver of wealth, was at first a surname of Hades and later
+      the real name of the god, first so in Euripides.
+    quotes:
+      - text: "the giver of wealth, at first a surname of Hades, the god of the lower world, and afterwards also used as the real name of the god."
+        page: 444
+    names: [Pluton, Hades]
+    note: "Refs: Eurip. Herc. Fur. 1104; comp. Lucian, Tim. 21."
+
+  - id: agesander-1
+    passage: "Agesander"
+    volume: smith-1
+    pages: [86]
+    topics: [names]
+    says: >-
+      Agesander or Agesilaus is a surname of Pluto or Hades and describes him
+      as the god who carries away all men.
+    quotes:
+      - text: "describing him as the god who carries away all men."
+        page: 86
+    names: [Agesander, Agesilaus, Pluto, Hades]
+    note: "Refs: Callim. Hymn. in Pallad. 130; Hesych.; Aeschyl. ap. Athen. iii. p. 99. Nicander uses another form, noise in the stored text."
+
+  - id: eubuleus-1
+    passage: "Eubuleus"
+    volume: smith-2
+    pages: [74]
+    topics: [names]
+    says: >-
+      Eubuleus is a surname of several divinities, among them Hades, and
+      describes them as gods of good counsel.
+    quotes:
+      - text: "describes them as gods of good counsel, such as Hades and Dionysus."
+        page: 74
+    names: [Hades, Dionysus]
+    note: "Refs: Schol. ad Nicand. Alex. 14; Orph. Hymn. 71. 3; Macrob. Sat. i. 18; Plut. Sympos. vii. 9."
+
+  - id: eubulus-1
+    passage: "Eubulus"
+    volume: smith-2
+    pages: [75]
+    topics: [names]
+    says: >-
+      Eubulus too is a surname of gods of good counsel or good will; applied
+      to Hades it is, like Eubuleus, a mere euphemism.
+    quotes:
+      - text: "to Hades, it is, like Eubuleus, a mere euphemism."
+        page: 75
+    names: [Hades]
+    note: "Ref: Orph. Hymn. 17. 12, 29. 6, 55. 3."
+
+  - id: isodetes-1
+    passage: "Isodetes"
+    volume: smith-2
+    pages: [647]
+    topics: [names]
+    says: >-
+      Isodetes, the god who binds all equally, is a surname of Pluto that
+      expresses his impartiality.
+    quotes:
+      - text: "the god who binds all equally, is used as a surname of Pluto, to express his impartiality"
+        page: 647
+    names: [Pluto]
+    note: "Ref: Hesych. s. v. Apollo bore it too."
+
+  - id: polydegmon-1
+    passage: "Polydegmon"
+    volume: smith-3
+    pages: [473]
+    topics: [names]
+    says: >-
+      Polydegmon or Polydectes, the one who receives many, is a surname of
+      Hades.
+    quotes:
+      - text: "the one who receives many,"
+        page: 473
+    names: [Hades]
+    note: "Refs: Hom. Hymn. in Cer. 431; Aeschyl. Prom. 153."
+
+  # --------------------------------------------------------- other articles
+  - id: persephone-1
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [consorts, domains]
+    says: >-
+      Homer describes Persephone as the wife of Hades and the majestic queen
+      of the shades, who with her husband carries out the curses of men upon
+      the souls of the dead. He does not mention that Pluto carried her off.
+    quotes:
+      - text: "along with her husband."
+        page: 216
+      - text: "The story of her being carried off by Pluto, against her will, is not mentioned by Homer, who simply describes her as his wife and queen ; and her abduction is first mentioned by Hesiod"
+        page: 216
+    names: [Persephone, Hades, Pluto]
+    note: "Refs: Od. x. 494, xi. 226, 385, 634, Il. ix. 457, 569; comp. Apollod. i. 9. § 15; Hes. Theog. 914. In the quoted sentence \"her\" is Persephone."
+
+  - id: persephone-2
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [consorts, myth]
+    story: abduction-of-persephone
+    says: >-
+      Pluto was in love with Persephone, and Zeus advised him to carry her
+      off, as Demeter was not likely to let her go down to Hades. He carried
+      her off while she was gathering flowers with Artemis and Athena.
+    quotes:
+      - text: "advised Pluto, who was in love with the beautiful Persephone, to carry her off, as her mother, Demeter, was not likely to allow her daughter to go down to Hades."
+        page: 216
+      - text: "carried her off while she was gathering flowers with Artemis and Athena"
+        page: 216
+    names: [Zeus, Pluto, Persephone, Demeter, Artemis, Athena]
+    note: "Refs: comp. Hygin. Fab. 146; comp. Diod. v. 3."
+
+  - id: persephone-3
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [consorts, myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      Asked by Zeus to send Persephone back, Pluto agreed, but first gave her
+      a kernel of a pomegranate to eat. So she was to spend one third of every
+      year in Hades with Pluto, later writers say one half, and the rest with
+      the gods above.
+    quotes:
+      - text: "complied with the request, but first gave"
+        page: 216
+      - text: "third (later writers say"
+        page: 216
+      - text: "of every year in Hades with Pluto, and the remaining two thirds with the gods above."
+        page: 216
+    names: [Pluto, Zeus, Persephone]
+    note: "Variant on the share of the year: one third (Apollod. i. 5. § 1, &c.), one half (later writers; Ov. Met. v. 565). The article Demeter says \"the winter\"."
+
+  - id: persephone-4
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [children]
+    says: >-
+      The Erinnyes are said to have been daughters of Persephone by Pluto.
+    quotes:
+      - text: "the Erinnyes are said to have been daughters of her by Pluto."
+        page: 216
+    names: [Erinnyes, Pluto]
+    note: "Ref: Orph. Hymn. 29. 6, 70. 3."
+
+  - id: mintha-1
+    passage: "Mintha"
+    volume: smith-2
+    pages: [1105]
+    topics: [consorts, worship, myth, variant]
+    story: minthe
+    says: >-
+      Mintha or Mentha, a nymph loved by Hades, was changed by Demeter or
+      Persephone into mint; or she was changed into dust, from which Hades
+      made the mint plant grow. Near Pylos there was a hill called after her,
+      with a temple of Pluto and a grove of Demeter at its foot.
+    quotes:
+      - text: "beloved by Hades, was metamorphosed by Demeter or Persephone into a plant called after"
+        page: 1105
+      - text: "changed into dust, from which Hades caused the mint plant to grow"
+        page: 1105
+      - text: "foot there was a temple of Pluto, and a grove of Demeter"
+        page: 1105
+    names: [Mintha, Mentha, Hades, Demeter, Persephone, Pluto]
+    note: "Variant: in hades-16 Persephone alone does it. Refs: Strab. viii. p. 344; Ov. Met. x. 729; Oppian, Hal. iii. 486; Schol. ad Nicand. Alex. 374."
+
+  - id: leuce-1
+    passage: "Leuce"
+    volume: smith-2
+    pages: [787]
+    topics: [consorts, myth]
+    story: leuce
+    says: >-
+      Leuce, a nymph and daughter of Oceanus, was carried off by Pluto and
+      after her death changed into a white poplar in Elysium.
+    quotes:
+      - text: "who was carried off by Pluto ; and after her death, was changed into a white poplar in Elysium."
+        page: 787
+    names: [Leuce, Oceanus, Pluto]
+    note: "Ref: Serv. ad Virg. Eclog. vii. 61."
+
+  - id: chamyne-1
+    passage: "Chamyne"
+    volume: smith-1
+    pages: [699]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      Chamyne, a surname of Demeter in Elis, was derived either from the earth
+      having opened there to receive Pluto, or from Chamynus, who built the
+      temple.
+    quotes:
+      - text: "at that place to receive Pluto, or from one Chamynus"
+        page: 699
+    names: [Demeter, Pluto, Chamynus]
+    note: "Variant on the place of the abduction (Elis). Ref: Paus. vi. 21. § 1."
+
+  - id: ascalaphus-1
+    passage: "Ascalaphus"
+    volume: smith-1
+    pages: [398]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Pluto gave Persephone permission to return to the upper world if she had
+      not eaten anything. Ascalaphus declared that she had eaten part of a
+      pomegranate, and was turned into an owl.
+    quotes:
+      - text: "to return to the upper, provided she had not eaten anything, Ascalaphus"
+        page: 398
+      - text: "declared that she had eaten part of a pomegranate."
+        page: 398
+    names: [Pluto, Persephone, Ascalaphus]
+    note: "No. 2 of the article. Demeter (Apollodorus) or Persephone (Ovid) made him an owl: see demeter/smith. Refs: Apollod. i. 5. § 3, ii. 5. § 12; Ov. Met. v. 540."
+
+  - id: aesculapius-1
+    passage: "Aesculapius"
+    volume: smith-1
+    pages: [63]
+    topics: [myth]
+    story: death-of-asclepius
+    says: >-
+      One account of why Zeus killed Aesculapius is that Pluto had complained
+      that he diminished the number of the dead too much.
+    quotes:
+      - text: "because Pluto had complained of Aesculapius diminishing the number of"
+        page: 63
+    names: [Pluto, Aesculapius, Zeus]
+    note: "Refs: Diod. iv. 71; comp. Schol. ad Pind. Pyth. iii. 102. Other accounts say that Zeus feared men might escape death altogether."
+
+  - id: sisyphus-1
+    passage: "Sisyphus"
+    volume: smith-3
+    pages: [855]
+    topics: [myth]
+    story: sisyphus
+    says: >-
+      Sisyphus, whom his wife had left unburied at his own wish, complained in
+      the lower world and asked Pluto or Persephone to let him go up and
+      punish her. When it was granted he refused to come back, until Hermes
+      carried him off by force.
+    quotes:
+      - text: "desired Pluto, or Persephone, to allow him to return to the upper world to punish his wife."
+        page: 855
+    names: [Sisyphus, Pluto, Persephone, Hermes]
+    note: "Refs: Eustath. ad Hom. pp. 631, 1702; Theogn. 700, &c.; Schol. ad Pind. Isthm. i. 97."
+
+  - id: aidoneus-1
+    passage: "Aidoneus"
+    volume: smith-1
+    pages: [106]
+    topics: [names, other]
+    says: >-
+      Aidoneus is a lengthened form of the god's name. A mythical king of the
+      Molossians in Epirus, husband of Persephone and father of Core, also
+      bore it; Peirithous and Theseus went to him for his daughter.
+    quotes:
+      - text: "A mythical king of the Molossians, in Epeirus, who is represented as the husband of Persephone, and father of Core."
+        page: 106
+    names: [Aidoneus, Persephone, Core, Theseus, Peirithous]
+    note: "The king is not the god: the article Theseus (smith-3, scan page 1112) says that later writers tried to turn the legend of Persephone into history in this way (Plut. Thes. 31)."
+
+  - id: theseus-1
+    passage: "Theseus"
+    volume: smith-3
+    pages: [1112]
+    topics: [myth]
+    story: theseus-and-pirithous
+    says: >-
+      Theseus helped Peirithous in his attempt to carry off Persephone from
+      the lower world. Peirithous perished in it, and Theseus was kept a
+      prisoner until Hercules freed him.
+    quotes:
+      - text: "assisted Peirithous in his attempt to carry off Persephone from the lower world."
+        page: 1112
+    names: [Theseus, Peirithous, Persephone, Hercules]
+    note: "The article does not name Hades here. Its signature was not read."
+
+silent:
+  - topic: festivals
+    how: "The article HADES names no festival; only the yearly opening of his temple in Elis (hades-20)."
+  - topic: birth
+    how: "The article HADES says only that he is a son of Cronus and Rhea; it does not tell that he was swallowed."

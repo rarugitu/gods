@@ -1,0 +1,1743 @@
+id: aphrodite
+pantheon: greek
+type: god
+name:
+  en: Aphrodite
+  pl: "Afrodyta"
+original:
+  text: Ἀφροδίτη
+  lang: grc
+otherNames:
+  - text: Venus
+    lang: en
+  - text: Cytherea
+    lang: en
+  - text: Cypris
+    lang: en
+  - text: Wenus
+    lang: pl
+  - text: Wenera
+    lang: pl
+  - text: Cypryda
+    lang: pl
+domains:
+  - domain: love
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 195–206
+        volume: hesiod-hymns
+        pages:
+          - 149
+          - 151
+        quotes:
+          - text: Her gods and men call Aphrodite
+            page: 149
+          - text: this is the portion allotted to her amongst men and undying gods,—the whisperings of maidens and smiles and deceits with sweet delight and love and graciousness
+            page: 151
+      - source: iliad
+        passage: 14.193–199
+        volume: iliad-2
+        pages:
+          - 91
+        quotes:
+          - text: Then made answer to her Aphrodite, daughter of Zeus
+          - text: Give me now love and desire, wherewith thou art wont to subdue all immortals and mortal men
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7beca4fd1537c3cd
+  - domain: beauty
+    cites:
+      - source: smith
+        passage: Aphrodite
+        volume: smith-1
+        pages:
+          - 246
+        quotes:
+          - text: was, according to the popular and poetical notions of the Greeks, the goddess of love and beauty
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:afef8404b51ae8ee
+  - domain: marriage
+    cites:
+      - source: iliad
+        passage: 5.426–430
+        volume: iliad-1
+        pages:
+          - 253
+        quotes:
+          - text: calling to him golden Aphrodite, said
+          - text: nay, follow thou after the lovely works of marriage
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ad3c64912330ad21
+symbols:
+  - id: band
+    name:
+      en: embroidered band
+      pl: "haftowana przepaska"
+    cites:
+      - source: iliad
+        passage: 14.211–217
+        volume: iliad-2
+        pages:
+          - 93
+        quotes:
+          - text: To her again spake in answer laughter-loving Aphrodite
+          - text: loosed from her bosom the broidered zone, curiously-wrought, wherein are fashioned all manner of allurements; therein is love, therein desire
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f3cb8937c12d1ec7
+  - id: dove
+    name:
+      en: dove
+      pl: "gołębica"
+    cites:
+      - source: smith
+        passage: Aphrodite
+        volume: smith-1
+        pages:
+          - 246
+          - 247
+        quotes:
+          - text: The animals sacred to her, which are often mentioned as drawing her
+            page: 246
+          - text: chariot or serving as her messengers, are the spar- row, the dove, the swan
+            page: 247
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:63c848fafaddbd33
+  - id: rose
+    name:
+      en: rose
+      pl: "róża"
+    cites:
+      - source: smith
+        passage: Aphrodite
+        volume: smith-1
+        pages:
+          - 246
+        quotes:
+          - text: In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0e6f297a93ac0cbf
+  - id: myrtle
+    name:
+      en: myrtle
+      pl: "mirt"
+    cites:
+      - source: smith
+        passage: Aphrodite
+        volume: smith-1
+        pages:
+          - 246
+        quotes:
+          - text: In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5c7ce0504b0769ef
+  - id: apple
+    name:
+      en: apple
+      pl: "jabłko"
+    cites:
+      - source: smith
+        passage: Aphrodite
+        volume: smith-1
+        pages:
+          - 246
+        quotes:
+          - text: In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2b3340f5cd0bb3d3
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name:
+      en: Zeus
+      pl: "Zeus"
+    ref: greek/zeus
+    variant: v-birth
+    cites:
+      - source: iliad
+        passage: 5.311–313
+        volume: iliad-1
+        pages:
+          - 243
+        quotes:
+          - text: had not the daughter of Zeus, Aphrodite, been quick to mark
+      - source: apollodorus
+        work: library
+        passage: 1.3.1
+        volume: apollodorus-1
+        pages:
+          - 79
+          - 81
+        quotes:
+          - text: Now Zeus wedded Hera
+            page: 79
+          - text: by Dione he had
+            page: 79
+          - text: Aphrodite ;1 by Eurynome, daughter of Ocean
+            page: 81
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1610b2e63ed17b1e
+  - id: parent-dione
+    kind: parent
+    name:
+      en: Dione
+      pl: "Dione"
+    variant: v-birth
+    cites:
+      - source: iliad
+        passage: 5.370–381
+        volume: iliad-1
+        pages:
+          - 249
+        quotes:
+          - text: fair Aphrodite flung
+          - text: herself upon the knees of her mother Dione
+          - text: To her then made answer Dione, the fair goddess
+      - source: apollodorus
+        work: library
+        passage: 1.3.1
+        volume: apollodorus-1
+        pages:
+          - 79
+          - 81
+        quotes:
+          - text: by Dione he had
+            page: 79
+          - text: Aphrodite ;1 by Eurynome, daughter of Ocean
+            page: 81
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f2d9826a678451a9
+  - id: consort-ares
+    kind: consort
+    name:
+      en: Ares
+      pl: "Ares"
+    ref: greek/ares
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 195–198
+        volume: hesiod-hymns
+        pages:
+          - 149
+        quotes:
+          - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1e85b832d3cea205
+  - id: consort-anchises
+    kind: consort
+    name:
+      en: Anchises
+      pl: "Anchizes"
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 1008–1010
+        volume: hesiod-hymns
+        pages:
+          - 209
+        quotes:
+          - text: And Cytherea with the beautiful crown was joined in sweet love with the hero Anchises and bare Aeneas on the peaks of Ida
+      - source: iliad
+        passage: 2.819–821
+        volume: iliad-1
+        pages:
+          - 137
+        quotes:
+          - text: Aeneas, whom fair Aphrodite conceived to Anchises amid the spurs of Ida, a goddess couched with a mortal man
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d9d53df403025c73
+  - id: consort-hephaestus
+    kind: consort
+    name:
+      en: Hephaestus
+      pl: "Hefajstos"
+    ref: greek/hephaestus
+    variant: v-husband
+    cites:
+      - source: odyssey
+        passage: 8.306–320
+        volume: odyssey-1
+        pages:
+          - 305
+        quotes:
+          - text: Aphrodite, daugh- ter of Zeus, scorns me
+          - text: all the gifts of wooing that I gave him for the sake of his shameless girl
+      - source: smith
+        passage: Aphrodite
+        volume: smith-1
+        pages:
+          - 246
+        quotes:
+          - text: Aphrodite was married to Hephaestus
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8d0b444828d4f0f1
+  - id: child-panic
+    kind: child
+    name:
+      en: Panic
+      pl: "Panika"
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 195–198
+        volume: hesiod-hymns
+        pages:
+          - 149
+        quotes:
+          - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:af18ff5a05647b45
+  - id: child-fear
+    kind: child
+    name:
+      en: Fear
+      pl: "Strach"
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 195–198
+        volume: hesiod-hymns
+        pages:
+          - 149
+        quotes:
+          - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f97a7c243fbcb8ee
+  - id: child-harmonia
+    kind: child
+    name:
+      en: Harmonia
+      pl: "Harmonia"
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+      - source: hesiod
+        work: theogony
+        passage: 975–978
+        volume: hesiod-hymns
+        pages:
+          - 207
+        quotes:
+          - text: And Harmonia, the daughter of golden Aphrodite, bare to Cadmus Ino
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fc9397be73c51aee
+  - id: child-aeneas
+    kind: child
+    name:
+      en: Aeneas
+      pl: "Eneasz"
+    ref: glossary:aeneas
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 1008–1010
+        volume: hesiod-hymns
+        pages:
+          - 209
+        quotes:
+          - text: And Cytherea with the beautiful crown was joined in sweet love with the hero Anchises and bare Aeneas on the peaks of Ida
+      - source: iliad
+        passage: 2.819–821
+        volume: iliad-1
+        pages:
+          - 137
+        quotes:
+          - text: Aeneas, whom fair Aphrodite conceived to Anchises amid the spurs of Ida, a goddess couched with a mortal man
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cb41224b5c265542
+  - id: child-eros
+    kind: child
+    name:
+      en: Eros
+      pl: "Eros"
+    variant: v-eros
+    cites:
+      - source: smith
+        passage: Eros
+        volume: smith-2
+        pages:
+          - 64
+        quotes:
+          - text: generally described as a son of Aphrodite
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:023549117bb2b00c
+  - id: counterpart-venus
+    kind: counterpart
+    name:
+      en: Venus
+      pl: "Wenus"
+    ref: roman/venus
+    cites:
+      - source: smith
+        passage: Venus
+        volume: smith-3
+        pages:
+          - 1251
+        quotes:
+          - text: VENUS, the goddess of love among the Ro- mans
+          - text: Pre- viously to her identification with the Greek Aphrodite
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e4518193bcb5e99c
+image: aphrodite-statuette-met
+summary:
+  - id: s1
+    text:
+      en: Hesiod says that love, sweet delight, smiles and deceits are the portion of Aphrodite among gods and people.
+      pl: "Hezjod mówi, że wśród bogów i ludzi Afrodycie przypadły w udziale miłość, słodka rozkosz, uśmiechy i podstępy."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 195–206
+        volume: hesiod-hymns
+        pages:
+          - 149
+          - 151
+        quotes:
+          - text: Her gods and men call Aphrodite
+            page: 149
+          - text: this is the portion allotted to her amongst men and undying gods,—the whisperings of maidens and smiles and deceits with sweet delight and love and graciousness
+            page: 151
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:164c839a793c7641
+  - id: s2
+    text:
+      en: In his *Theogony*, she grows in the foam of the sea and comes to Cyprus.
+      pl: "W jego *Teogonii* wyrasta ona w morskiej pianie i przybywa na Cypr."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 188–198
+        volume: hesiod-hymns
+        pages:
+          - 149
+        quotes:
+          - text: a white foam spread around them from the immortal flesh, and in it there grew amaiden.
+          - text: she came to sea-girt Cyprus, and came forth an awful and lovely goddess
+          - text: Her gods and men call Aphrodite
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fb4aeefd7adaab47
+  - id: s3
+    text:
+      en: In the *Homeric Hymns*, only the hearts of [[athena|Athena]], [[artemis|Artemis]] and [[hestia|Hestia]] withstand her.
+      pl: "W *Hymnach homeryckich* opierają się jej tylko serca [[athena|Ateny]], [[artemis|Artemidy]] i [[hestia|Hestii]]."
+    cites:
+      - source: homeric-hymns
+        passage: 5.7–35
+        volume: hesiod-hymns
+        pages:
+          - 463
+          - 465
+        quotes:
+          - text: Yet there are three hearts that she cannot bend nor yet ensnare.
+            page: 463
+          - text: bright-eyed Athene; for she has no pleasure in the deeds of golden Aphrodite
+            page: 463
+          - text: Nor does laughter-loving Aphrodite ever tame in love Artemis
+            page: 463
+          - text: Nor yet does the pure maiden Hestia love Aphrodite’s works.
+            page: 463
+          - text: But of all others there is nothing among the blessed gods or among mortal men that has escaped Aphrodite.
+            page: 465
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3b335ce9774d7d7c
+  - id: s4
+    text:
+      en: With [[ares|Ares]] she has the children Panic, Fear and Harmonia.
+      pl: "Z [[ares|Aresem]] ma dzieci: Panikę, Strach i Harmonię."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 195–198
+        volume: hesiod-hymns
+        pages:
+          - 149
+        quotes:
+          - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+      - source: hesiod
+        work: theogony
+        passage: 933–937
+        volume: hesiod-hymns
+        pages:
+          - 205
+        quotes:
+          - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6cbfe83e1b1bffc3
+  - id: s5
+    text:
+      en: To the mortal Anchises she bears [[glossary:aeneas|Aeneas]], whom she tries to save in the war at [[glossary:troy|Troy]].
+      pl: "Śmiertelnikowi Anchizesowi rodzi [[glossary:aeneas|Eneasza]], którego próbuje ocalić w wojnie pod [[glossary:troy|Troją]]."
+    cites:
+      - source: iliad
+        passage: 2.815–821
+        volume: iliad-1
+        pages:
+          - 137
+        quotes:
+          - text: There on this day did the Trojans and their allies separate their companies.
+          - text: Aeneas, whom fair Aphrodite conceived to Anchises amid the spurs of Ida, a goddess couched with a mortal man
+      - source: iliad
+        passage: 5.311–318
+        volume: iliad-1
+        pages:
+          - 243
+          - 245
+        quotes:
+          - text: had not the daughter of Zeus, Aphrodite, been quick to mark, even his mother
+            page: 243
+          - text: She then was bearing her dear son forth from out the battle
+            page: 245
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ac01dad6900f9417
+myths:
+  - id: birth
+    title:
+      en: Born from the foam
+      pl: "Zrodzona z piany"
+    claims:
+      - id: birth-1
+        text:
+          en: In the *Theogony*, Cronos cuts off the members of his father Heaven with a sickle and throws them into the sea.
+          pl: "W *Teogonii* Kronos odcina sierpem członki swojego ojca, Nieba, i wrzuca je do morza."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 168–189
+            volume: hesiod-hymns
+            pages:
+              - 147
+              - 149
+            quotes:
+              - text: But great Cronos the wily took courage and answered his dear mother
+                page: 147
+              - text: And Heaven came, bringing on night and longing for love
+                page: 147
+              - text: in his right took the great
+                page: 149
+              - text: long sickle with jagged teeth, and swiftly lopped off his own father’s members
+                page: 149
+              - text: cast them from the land into the surging sea
+                page: 149
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4c30944add9617f1
+      - id: birth-2
+        text:
+          en: White foam spreads around the immortal flesh, and in the foam a maiden grows.
+          pl: "Wokół nieśmiertelnego ciała rozchodzi się biała piana, a w tej pianie rośnie dziewczyna."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 188–192
+            volume: hesiod-hymns
+            pages:
+              - 149
+            quotes:
+              - text: a white foam spread around them from the immortal flesh, and in it there grew amaiden.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1e2c329cea938072
+      - id: birth-3
+        text:
+          en: She first draws near the island of Cythera and then steps ashore on Cyprus, where grass grows up beneath her feet.
+          pl: "Najpierw zbliża się do wyspy Cytera, a potem wychodzi na brzeg Cypru, gdzie pod jej stopami wyrasta trawa."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 192–195
+            volume: hesiod-hymns
+            pages:
+              - 149
+            quotes:
+              - text: First she drew near holy Cythera, and from there, afterwards, she came to sea-girt Cyprus, and came forth an awful and lovely goddess, and grass grew up about her beneath her shapely feet.
+                shown:
+                  en: {}
+                  pl:
+                    text: "Najpierw zbliżyła się do świętej Cytery, a stamtąd przybyła potem na oblany morzem Cypr i ukazała się jako bogini budząca cześć i pełna uroku, a wokół niej, pod jej kształtnymi stopami, wyrosła trawa."
+                    ours: true
+          - source: smith
+            passage: Cythera
+            volume: smith-1
+            pages:
+              - 943
+            quotes:
+              - text: from the island of Cythera, where the goddess was said to have first landed
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ef746e79b816901f
+      - id: birth-4
+        text:
+          en: Gods and people call her Aphrodite, Hesiod explains, because she grew amid the foam, and Cytherea because she reached Cythera.
+          pl: "Bogowie i ludzie, wyjaśnia Hezjod, nazywają ją Afrodytą, ponieważ wyrosła wśród piany, a Cytereą, ponieważ dotarła do Cytery."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 195–198
+            volume: hesiod-hymns
+            pages:
+              - 149
+            quotes:
+              - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc1e0cdc8b2a14b8
+      - id: birth-5
+        text:
+          en: Eros, or Love, one of the first beings of all, goes with her, and Desire follows her into the assembly of the gods.
+          pl: "Towarzyszy jej Eros, czyli Miłość, jedna z pierwszych wśród wszystkich istot, a Pożądanie idzie za nią na zgromadzenie bogów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 116–122
+            volume: hesiod-hymns
+            pages:
+              - 143
+            quotes:
+              - text: came to be, but next wide-bosomed Earth
+              - text: and Eros (Love), fairest among
+          - source: hesiod
+            work: theogony
+            passage: 195–202
+            volume: hesiod-hymns
+            pages:
+              - 149
+              - 151
+            quotes:
+              - text: Her gods and men call Aphrodite
+                page: 149
+              - text: And with her went
+                page: 151
+              - text: Eros, and comely Desire followed her at her birth at the first and as she went into the assembly of the gods.
+                page: 151
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5b3c1c3e5c0ea2a1
+      - id: birth-6
+        text:
+          en: In the *Homeric Hymns*, the west wind carries her over the sea in soft foam to Cyprus.
+          pl: "W *Hymnach homeryckich* wiatr zachodni niesie ją przez morze w miękkiej pianie na Cypr."
+        cites:
+          - source: homeric-hymns
+            passage: 6.1–5
+            volume: hesiod-hymns
+            pages:
+              - 483
+            quotes:
+              - text: stately Aphrodite, gold-crowned and beautiful, whose dominion is the walled cities of all sea-set Cyprus
+              - text: the moist breath of the western wind wafted her over the waves of the loud- moaning sea in soft foam
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:655885ed396f4039
+      - id: birth-7
+        text:
+          en: There the Hours, daughters of [[zeus|Zeus]], clothe her, put a crown of gold on her head and bring her to the gods.
+          pl: "Tam Hory, córki [[zeus|Zeusa]], ubierają ją, wkładają jej na głowę złotą koronę i prowadzą ją do bogów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 899–902
+            volume: hesiod-hymns
+            pages:
+              - 201
+            quotes:
+              - text: But Zeus put her into his own belly first
+              - text: Next he married bright Themis who bare the Horae (Hours)
+          - source: homeric-hymns
+            passage: 6.5–15
+            volume: hesiod-hymns
+            pages:
+              - 483
+            quotes:
+              - text: "there the gold- filleted Hours welcomed her joyously. They clothed her with heavenly garments: on her head they put a fine, well-wrought crown of gold"
+              - text: they brought her to the gods, who welcomed her when they saw her
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2c79de7958682e1b
+      - id: birth-8
+        text:
+          en: Each of the gods prays that he may lead her home as his wife.
+          pl: "Każdy z bogów modli się, by móc zabrać ją do domu jako żonę."
+        cites:
+          - source: homeric-hymns
+            passage: 6.16–18
+            volume: hesiod-hymns
+            pages:
+              - 483
+            quotes:
+              - text: Each one of them prayed that he might lead her home to be his wedded wife, so greatly were they amazed at the beauty of violet-crowned Cytherea.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0bed14c54d3ae724
+  - id: anchises
+    title:
+      en: Aphrodite and Anchises
+      pl: "Afrodyta i Anchizes"
+    claims:
+      - id: anchises-1
+        text:
+          en: In the *Homeric Hymns*, Aphrodite beguiles even Zeus and mates him with mortal women.
+          pl: "W *Hymnach homeryckich* Afrodyta zwodzi nawet Zeusa i łączy go ze śmiertelnymi kobietami."
+        cites:
+          - source: homeric-hymns
+            passage: 5.34–40
+            volume: hesiod-hymns
+            pages:
+              - 465
+            quotes:
+              - text: Even the heart of Zeus, who delights in thunder, is led astray by her
+              - text: she beguiles even his wise heart whensoever she pleases, and mates him with morta! women
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c562eeab037eab14
+      - id: anchises-2
+        text:
+          en: So that she cannot mock the gods for such loves, Zeus makes her desire a mortal herself.
+          pl: "Aby nie mogła drwić z bogów z powodu takich miłości, Zeus sprawia, że i ona pragnie śmiertelnika."
+        cites:
+          - source: homeric-hymns
+            passage: 5.45–52
+            volume: hesiod-hymns
+            pages:
+              - 465
+            quotes:
+              - text: But upon Aphrodite herself Zeus cast sweet
+              - text: desire to be joined in love with a mortal man
+              - text: lest laughter-loving Aphrodite should one day softly smile and say mockingly among all the gods that she had joined the gods in love with mortal women
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5be3a35701887c95
+      - id: anchises-3
+        text:
+          en: He is Anchises, who tends cattle on the hills of Ida.
+          pl: "Jest nim Anchizes, który pasie bydło na wzgórzach Idy."
+        cites:
+          - source: homeric-hymns
+            passage: 5.53–68
+            volume: hesiod-hymns
+            pages:
+              - 467
+            quotes:
+              - text: he put in her heart sweet desire for Anchises who was tending cattle at that time among the steep hills of many-fountained Ida
+              - text: So she came to many-fountained Ida
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:20073f3bb2d51f74
+      - id: anchises-4
+        text:
+          en: Aphrodite comes to him like a young maiden and says that she is a mortal, the daughter of Otreus, who rules Phrygia.
+          pl: "Afrodyta przychodzi do niego pod postacią młodej dziewczyny i mówi, że jest śmiertelniczką, córką Otreusa, który włada Frygią."
+        cites:
+          - source: homeric-hymns
+            passage: 5.81–112
+            volume: hesiod-hymns
+            pages:
+              - 467
+              - 469
+              - 471
+            quotes:
+              - text: And Aphrodite, the daughter of Zeus stood before him, being like a pure maiden in height and mien
+                page: 467
+              - text: Now when Anchises saw her
+                page: 469
+              - text: Nay, I am but a mortal, and a woman was the mother that bare me. Otreus of famous name is my father
+                page: 469
+              - text: he reigns over all Phrygia
+                page: 471
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0ada62cdf9909d00
+      - id: anchises-5
+        text:
+          en: Anchises lies with her, not clearly knowing what he does.
+          pl: "Anchizes łączy się z nią, nie zdając sobie jasno sprawy z tego, co robi."
+        cites:
+          - source: homeric-hymns
+            passage: 5.155–167
+            volume: hesiod-hymns
+            pages:
+              - 473
+            quotes:
+              - text: And laughter-loving Aphrodite, with face turned away
+              - text: Then by the will of the gods and destiny he lay with her, a mortal man with an immortal goddess, not clearly knowing what he did.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a0134cb7e7ef261b
+      - id: anchises-6
+        text:
+          en: Then she appears to him as a goddess, and he hides his face in fear.
+          pl: "Potem ukazuje mu się ona jako bogini, a on ze strachu zakrywa twarz."
+        cites:
+          - source: homeric-hymns
+            passage: 5.172–183
+            volume: hesiod-hymns
+            pages:
+              - 475
+            quotes:
+              - text: her head reached to the well-hewn roof-tree
+              - text: But when he saw the neck and lovely eyes of Aphrodite, he was afraid and turned his eyes aside another way, hiding his comely face with his cloak.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cd484a0f1d729fe8
+      - id: anchises-7
+        text:
+          en: She tells him that they will have a son, Aeneas, who shall reign among the Trojans.
+          pl: "Mówi mu, że będą mieli syna, Eneasza, który będzie królował wśród Trojan."
+        cites:
+          - source: homeric-hymns
+            passage: 5.191–198
+            volume: hesiod-hymns
+            pages:
+              - 475
+            quotes:
+              - text: "Then Aphrodite the daughter of Zeus answered him: “ Anchises, most glorious of mortal men"
+              - text: you shall have a dear son who shall reign among the Trojans, and children’s children after him, springing up continually. His name shall be Aeneas
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9a3226f6728db048
+      - id: anchises-8
+        text:
+          en: If Anchises boasts of her love, she warns, Zeus will strike him with a thunderbolt.
+          pl: "Ostrzega, że jeśli Anchizes będzie się chełpił jej miłością, Zeus uderzy go piorunem."
+        cites:
+          - source: homeric-hymns
+            passage: 5.191–192
+            volume: hesiod-hymns
+            pages:
+              - 475
+            quotes:
+              - text: "Then Aphrodite the daughter of Zeus answered him: “ Anchises, most glorious of mortal men"
+          - source: homeric-hymns
+            passage: 5.286–290
+            volume: hesiod-hymns
+            pages:
+              - 483
+            quotes:
+              - text: tell all and foolishly boast that you lay with
+              - text: Aphrodite, Zeus will smite you in his anger with a smoking thunderbolt.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ad5ec1b3eb579473
+  - id: paris
+    title:
+      en: Paris and Helen
+      pl: "Parys i Helena"
+    claims:
+      - id: paris-1
+        text:
+          en: In Apollodorus, Paris, a son of the king of Troy, judges the beauty of [[hera|Hera]], [[athena|Athena]] and Aphrodite.
+          pl: "U Apollodorosa Parys, jeden z synów króla Troi, ocenia piękność [[hera|Hery]], [[athena|Ateny]] i Afrodyty."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.12.5
+            volume: apollodorus-2
+            pages:
+              - 57
+              - 59
+            quotes:
+              - text: Ilium was captured by Hercules
+                page: 57
+              - text: Podarces, who was called Priam, came to the throne
+                page: 57
+              - text: Priam handed over Arisbe to Hyrtacus and married a second wife Hecuba
+                page: 57
+              - text: named him Paris
+                page: 59
+              - text: was afterwards surnamed Alexander
+                page: 59
+          - source: apollodorus
+            work: epitome
+            passage: "3.2"
+            volume: apollodorus-2
+            pages:
+              - 185
+            quotes:
+              - text: Strife threw an apple as a prize of beauty to be contended for by Hera, Athena, and Aphrodite; and Zeus commanded Hermes to lead them to Alexander on Ida in order to be judged by him
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6c968491153e87d6
+      - id: paris-2
+        text:
+          en: Aphrodite promises him the hand of Helen, and he decides in her favour.
+          pl: "Afrodyta obiecuje mu rękę Heleny, a on rozstrzyga na jej korzyść."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "3.2"
+            volume: apollodorus-2
+            pages:
+              - 185
+            quotes:
+              - text: they promised to give Alexander gifts
+              - text: Aphrodite the hand of Helen. And he decided in favour of Aphrodite
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3ea4129f4236e89b
+      - id: paris-3
+        text:
+          en: He takes Helen, the wife of King Menelaus, from Sparta to Troy.
+          pl: "Zabiera Helenę, żonę króla Menelaosa, ze Sparty do Troi."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "2.16"
+            volume: apollodorus-2
+            pages:
+              - 183
+            quotes:
+              - text: And Menelaus married Helen and reigned over Sparta
+          - source: apollodorus
+            work: epitome
+            passage: 3.3–4
+            volume: apollodorus-2
+            pages:
+              - 185
+              - 187
+            quotes:
+              - text: Alexander persuaded Helen to go off
+                page: 185
+              - text: he came to Troy with Helen
+                page: 187
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c85578cf67c8e3ee
+      - id: paris-4
+        text:
+          en: In the *Iliad*, Paris and Menelaus fight man to man for her, and Menelaus begins to drag Paris off by the helmet.
+          pl: "W *Iliadzie* Parys i Menelaos walczą o nią w pojedynku, a Menelaos chwyta Parysa za hełm i zaczyna go wlec."
+        cites:
+          - source: iliad
+            passage: 3.67–70
+            volume: iliad-1
+            pages:
+              - 147
+            quotes:
+              - text: Menelaus, dear to Ares, to do battle for Helen and all her possessions
+          - source: iliad
+            passage: 3.369–373
+            volume: iliad-1
+            pages:
+              - 171
+            quotes:
+              - text: he sprang upon him, and seized him by the helmet with thick crest of horse-hair, and whirling him about began to drag him towards the well-greaved Achaeans; and Paris was choked
+              - text: And now would Menelaus have dragged him away
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3f095a92bd3a0e5e
+      - id: paris-5
+        text:
+          en: Aphrodite breaks the strap of the helmet, hides Paris in thick mist and sets him down in his chamber.
+          pl: "Afrodyta zrywa rzemień hełmu, okrywa Parysa gęstą mgłą i przenosi go do jego komnaty."
+        cites:
+          - source: iliad
+            passage: 3.371–382
+            volume: iliad-1
+            pages:
+              - 171
+            quotes:
+              - text: Paris was choked by the richly-broidered strap
+              - text: had not Aphrodite, daughter of Zeus, been quick to see, and to his cost broken in twain the thong
+              - text: But him Aphrodite snatched up, full easily as a goddess may, and shrouded him in thick mist, and set him down in his fragrant, vaulted
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:00e48c4f3e9b10d6
+      - id: paris-6
+        text:
+          en: In the likeness of an old wool-comber, she calls Helen to him, but Helen knows her and refuses.
+          pl: "Pod postacią starej kobiety czeszącej wełnę wzywa do niego Helenę, ale Helena ją poznaje i odmawia."
+        cites:
+          - source: iliad
+            passage: 3.383–410
+            volume: iliad-1
+            pages:
+              - 171
+              - 173
+            quotes:
+              - text: herself went to summon Helen
+                page: 171
+              - text: spake to her in the likeness of an ancient dame, a wool-comber
+                page: 171
+              - text: when she marked the beauteous neck of the goddess
+                page: 173
+              - text: But thither will I not
+                page: 173
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7499c17926ab8a8b
+      - id: paris-7
+        text:
+          en: Then the goddess threatens to hate Helen as much as she now loves her, and Helen follows in silence.
+          pl: "Wtedy bogini grozi, że znienawidzi Helenę tak mocno, jak teraz ją kocha, i Helena w milczeniu idzie za nią."
+        cites:
+          - source: iliad
+            passage: 3.413–420
+            volume: iliad-1
+            pages:
+              - 173
+              - 175
+            quotes:
+              - text: "Then stirred to wrath fair Aphrodite spake to her: “ Provoke me not, rash woman, lest I wax wroth and desert thee, and hate thee, even as now I love thee wondrously"
+                page: 173
+              - text: So spake she, and Helen, sprung from Zeus, was seized with fear
+                page: 173
+              - text: in silence; and she was unseen of the Trojan women ; and the goddess
+                page: 175
+              - text: led the way
+                page: 175
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:88dc351f93febb36
+  - id: diomedes
+    title:
+      en: Wounded by Diomedes
+      pl: "Zraniona przez Diomedesa"
+    claims:
+      - id: diomedes-1
+        text:
+          en: In the *Iliad*, [[glossary:diomedes|Diomedes]] strikes Aeneas down with a stone in battle.
+          pl: "W *Iliadzie* [[glossary:diomedes|Diomedes]] powala w bitwie Eneasza uderzeniem kamienia."
+        cites:
+          - source: iliad
+            passage: "5.243"
+            volume: iliad-1
+            pages:
+              - 239
+            quotes:
+              - text: Diomedes, son of Tydeus, dear to my heart
+          - source: iliad
+            passage: 5.302–313
+            volume: iliad-1
+            pages:
+              - 243
+            quotes:
+              - text: the son of Tydeus grasped in his hand a stone
+              - text: Therewith he smote
+              - text: Aeneas on the hip
+              - text: Then the warrior fell upon his knees
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a0511220b185bba1
+      - id: diomedes-2
+        text:
+          en: Aphrodite throws her arms round her son, shelters him with a fold of her robe and carries him out of the battle.
+          pl: "Afrodyta otacza syna ramionami, osłania go fałdą swojej szaty i wynosi z bitwy."
+        cites:
+          - source: iliad
+            passage: 5.311–318
+            volume: iliad-1
+            pages:
+              - 243
+              - 245
+            quotes:
+              - text: had not the daughter of Zeus, Aphrodite, been quick to mark, even his mother
+                page: 243
+              - text: dear son she flung her white arms, and before him she spread a fold of her bright garment to be a shelter against missiles
+                page: 245
+              - text: She then was bearing her dear son forth from out the battle
+                page: 245
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:98e95749738defda
+      - id: diomedes-3
+        text:
+          en: Athena has told Diomedes to strike Aphrodite if she enters the battle.
+          pl: "Atena kazała Diomedesowi ugodzić Afrodytę, jeśli wkroczy ona do bitwy."
+        cites:
+          - source: iliad
+            passage: 5.131–143
+            volume: iliad-1
+            pages:
+              - 231
+            quotes:
+              - text: save only if Aphrodite, daughter of Zeus, shall enter the battle, her do thou smite with a thrust of the sharp bronze
+              - text: the goddess, flashing- eyed Athene, departed, and the son of Tydeus returned again
+              - text: in such fury did mighty Diomedes mingle with the Trojans
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6aaf07d446be31db
+      - id: diomedes-8
+        text:
+          en: He pursues her and wounds her hand with his spear.
+          pl: "Diomedes ściga boginię i rani ją włócznią w dłoń."
+        cites:
+          - source: iliad
+            passage: 5.330–340
+            volume: iliad-1
+            pages:
+              - 245
+            quotes:
+              - text: pursuit of Cypris with his pitiless bronze
+              - text: then the son of great-souled Tydeus thrust with his sharp spear and leapt upon her, and wounded the surface of her delicate hand
+          - source: iliad
+            passage: 5.375–378
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: To her then made answer laughter-loving Aphro-
+              - text: Diomedes high of heart
+              - text: wounded me, for that I was bearing forth from out
+              - text: the war my dear son Aeneas
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2211e4458d0f1687
+      - id: diomedes-4
+        text:
+          en: She lets Aeneas fall, but [[apollo|Apollo]] saves him in a dark cloud.
+          pl: "Ona upuszcza Eneasza, ale [[apollo|Apollo]] ocala go w ciemnej chmurze."
+        cites:
+          - source: iliad
+            passage: 5.343–346
+            volume: iliad-1
+            pages:
+              - 247
+            quotes:
+              - text: She then with a loud cry let fall her son, and Phoebus Apollo took him in his arms and saved him in a dark cloud
+          - source: iliad
+            passage: 5.375–378
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: To her then made answer laughter-loving Aphro-
+              - text: Diomedes high of heart
+              - text: wounded me, for that I was bearing forth from out
+              - text: the war my dear son Aeneas
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9f51952acb4b25a9
+      - id: diomedes-5
+        text:
+          en: Ares, whom she calls her dear brother, gives her his horses, and the goddess Iris drives her to [[glossary:olympus|Olympus]].
+          pl: "Ares, którego nazywa ona drogim bratem, daje jej swoje konie, a bogini Iris wiezie ją na [[glossary:olympus|Olimp]]."
+        cites:
+          - source: iliad
+            passage: 5.355–371
+            volume: iliad-1
+            pages:
+              - 247
+              - 249
+            quotes:
+              - text: Dear brother, save me, and give me thy horses
+                page: 247
+              - text: So spake she, and Ares gave her his horses with frontlets of gold
+                page: 247
+              - text: beside her mounted Iris and took the reins in her hand
+                page: 247
+              - text: Straightway then they came to the abode of the gods, to steep Olympus
+                page: 247
+              - text: fair Aphrodite flung
+                page: 249
+          - source: iliad
+            passage: "18.182"
+            volume: iliad-2
+            pages:
+              - 311
+            quotes:
+              - text: Goddess Iris, who of the gods sent thee a messenger
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4e810f789769da02
+      - id: diomedes-6
+        text:
+          en: There the goddess Dione, who is her mother in the *Iliad*, wipes her daughter's arm, and it is healed.
+          pl: "Tam bogini Dione, która w *Iliadzie* jest jej matką, ociera ramię córki, a ono zostaje uleczone."
+        cites:
+          - source: iliad
+            passage: 5.370–381
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: fair Aphrodite flung
+              - text: herself upon the knees of her mother Dione
+              - text: To her then made answer Dione, the fair goddess
+          - source: iliad
+            passage: 5.416–417
+            volume: iliad-1
+            pages:
+              - 251
+            quotes:
+              - text: with both her hands wiped the ichor from the arm; the arm was restored, and the grievous pains assuaged
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d8b94ec789bcc390
+      - id: diomedes-7
+        text:
+          en: Zeus smiles and tells Aphrodite to leave war to Ares and Athena.
+          pl: "Zeus uśmiecha się i mówi Afrodycie, by zostawiła wojnę Aresowi i Atenie."
+        cites:
+          - source: iliad
+            passage: 5.421–430
+            volume: iliad-1
+            pages:
+              - 251
+              - 253
+            quotes:
+              - text: Father Zeus, wilt thou anywise be wroth with me
+                page: 251
+              - text: So spake she, but the father of men and gods smiled, and calling to him golden Aphrodite, said
+                page: 253
+              - text: Not unto thee, my child, are given works of war ; nay, follow thou after the lovely works of marriage
+                page: 253
+                shown:
+                  en:
+                    text: Not unto thee, my child, are given works of war; nay, follow thou after the lovely works of marriage
+              - text: all these things shall be the business of swift Ares and Athene
+                page: 253
+          - source: iliada
+            passage: 5.430–431
+            volume: iliada-1
+            pages:
+              - 148
+            quotes:
+              - text: "Wcale ci, rzecze, córo, nie przyftoi woyna: Kleić związki miłosne, oto dzieło twoie"
+                shown:
+                  pl:
+                    text: |-
+                      Wcale ci, rzecze, córo, nie przystoi wojna:
+                      Kleić związki miłosne, oto dzieło twoje
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:aab4d7125c3b4fd0
+  - id: adonis
+    title:
+      en: Aphrodite and Adonis
+      pl: "Afrodyta i Adonis"
+    claims:
+      - id: adonis-1
+        text:
+          en: Apollodorus repeats a story of the poet Panyasis about Smyrna, an Assyrian king's daughter who does not honour Aphrodite.
+          pl: "Apollodoros powtarza opowieść poety Panyasisa o Smyrnie, córce asyryjskiego króla, która nie oddaje czci Afrodycie."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 97
+              - 99
+            quotes:
+              - text: Panyasis says that he was a son
+                page: 97
+              - text: of Thias, king of Assyria, who had a daughter Smyrna
+                page: 99
+              - text: for she did not honour the goddess
+                page: 99
+          - source: smith
+            passage: Adonis
+            volume: smith-1
+            pages:
+              - 38
+            quotes:
+              - text: cyclic poet Panyasis
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:505fe6b1952a860a
+      - id: adonis-2
+        text:
+          en: Through the wrath of the goddess, Smyrna conceives a passion for her own father and shares his bed without his knowledge.
+          pl: "Gniew bogini sprawia, że Smyrna zaczyna pałać namiętnością do własnego ojca i dzieli z nim łoże bez jego wiedzy."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 99
+            quotes:
+              - text: In consequence of the wrath of Aphrodite, for she did not honour the goddess, this Smyrna con- ceived a passion for her father, and with the complicity of her nurse she shared her father’s bed without his knowledge
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6752e80710464933
+      - id: adonis-3
+        text:
+          en: When he finds out, he pursues her with a sword, and the gods turn her into a myrrh tree, from which Adonis is born.
+          pl: "Gdy ojciec to odkrywa, ściga ją z mieczem, a bogowie zamieniają ją w drzewo mirrowe, z którego rodzi się Adonis."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 99
+            quotes:
+              - text: But when he was aware of it, he drew his sword and pursued her
+              - text: the gods in compassion turned her into the tree which they call smyrna (myrrh)
+              - text: Ten months afterwards the tree burst and Adonis, as he is called, was born
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c53c87be2421f465
+      - id: adonis-4
+        text:
+          en: Because the child is beautiful, Aphrodite hides him in a chest and entrusts him to Persephone, whom [[hades|Hades]] once carried off.
+          pl: "Ponieważ dziecko jest piękne, Afrodyta ukrywa je w skrzyni i powierza Persefonie, którą niegdyś porwał [[hades|Hades]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 912–914
+            volume: hesiod-hymns
+            pages:
+              - 201
+            quotes:
+              - text: she bare white-armed Persephone whom Aidoneus carried off from her mother
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 99
+            quotes:
+              - text: for the sake of his beauty, while he was still an infant, Aphrodite hid in a chest unknown to the gods and entrusted to Per- sephone
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1c89fd8709ca61b9
+      - id: adonis-5
+        text:
+          en: Persephone will not give him back, and the case comes before Zeus.
+          pl: "Persefona nie chce oddać Adonisa i sprawa trafia przed Zeusa."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 99
+            quotes:
+              - text: But when Persephone beheld him, she would not give him back. The case being tried before Zeus
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9ab95f7022403d61
+      - id: adonis-6
+        text:
+          en: "He divides the year into three parts: Adonis is to spend one with Persephone, one with Aphrodite and one by himself."
+          pl: "Dzieli on rok na trzy części: jedną Adonis ma spędzać z Persefoną, jedną z Afrodytą, a jedną sam."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 99
+            quotes:
+              - text: The case being tried before Zeus, the year was divided into three parts, and the god ordained that Adonis should stay by himself for one part of the year, with Persephone for one part, and with Aphrodite for the remainder
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1f494c6350e01174
+      - id: adonis-7
+        text:
+          en: Adonis gives his own share to Aphrodite too, but later a boar kills him while he is hunting.
+          pl: "Adonis oddaje Afrodycie także swoją własną część, ale później, podczas polowania, zabija go dzik."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 101
+            quotes:
+              - text: However Adonis made over to Aphrodite his own share in addition ; but afterwards in hunting he was gored and killed by a boar.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:345a4a8cf3137cc3
+      - id: adonis-8
+        text:
+          en: After his death, Smith's *Dictionary* adds, he is allowed to spend six months of every year with her in the upper world.
+          pl: "Po śmierci, dodaje *Słownik* Smitha, wolno mu spędzać z nią sześć miesięcy każdego roku na powierzchni ziemi."
+        cites:
+          - source: smith
+            passage: Adonis
+            volume: smith-1
+            pages:
+              - 38
+            quotes:
+              - text: On his death Adonis was obliged to descend into the lower world, but he was allowed to spend six months out of every year with his beloved Aphrodite in the upper world.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:92b85cf953640d58
+  - id: ares
+    title:
+      en: Ares and Hephaestus
+      pl: "Ares i Hefajstos"
+    claims:
+      - id: ares-1
+        text:
+          en: In the *Theogony*, Aphrodite bears Ares two terrible gods, Panic and Fear, who drive ranks of men in disorder in war.
+          pl: "W *Teogonii* Afrodyta rodzi Aresowi dwa straszne bóstwa, Panikę i Strach, które na wojnie wprawiają szeregi wojowników w bezład."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 195–198
+            volume: hesiod-hymns
+            pages:
+              - 149
+            quotes:
+              - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+          - source: hesiod
+            work: theogony
+            passage: 933–937
+            volume: hesiod-hymns
+            pages:
+              - 205
+            quotes:
+              - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:373d7f65d08e9e08
+      - id: ares-2
+        text:
+          en: Their daughter Harmonia becomes the wife of [[glossary:cadmus|Cadmus]].
+          pl: "Harmonia, córka Afrodyty i Aresa, zostaje żoną [[glossary:cadmus|Kadmosa]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 195–198
+            volume: hesiod-hymns
+            pages:
+              - 149
+            quotes:
+              - text: Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera
+          - source: hesiod
+            work: theogony
+            passage: 933–937
+            volume: hesiod-hymns
+            pages:
+              - 205
+            quotes:
+              - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e7969a48e9ca3cec
+      - id: ares-3
+        text:
+          en: "[[hephaestus|Hephaestus]] marries Aglaea in this poem, a daughter of Zeus and the youngest of the Graces."
+          pl: "[[hephaestus|Hefajstos]] poślubia w tym poemacie Aglaję, córkę Zeusa i najmłodszą z Charyt."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 907–914
+            volume: hesiod-hymns
+            pages:
+              - 201
+            quotes:
+              - text: bare him three fair-cheeked Charites (Graces), Aglaea
+              - text: wise Zeus gave her to him
+          - source: hesiod
+            work: theogony
+            passage: 945–946
+            volume: hesiod-hymns
+            pages:
+              - 205
+            quotes:
+              - text: And Hephaestus, the famous Lame One, made Aglaea, youngest of the Graces, his buxom wife.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f37dc66e8fd2081c
+      - id: ares-4
+        text:
+          en: In the *Odyssey*, however, the minstrel Demodocus sings how Hephaestus catches Aphrodite in bed with Ares in unbreakable bonds.
+          pl: "W *Odysei* natomiast pieśniarz Demodokos śpiewa o tym, jak Hefajstos chwyta Afrodytę w łożu z Aresem w więzy nie do zerwania."
+        cites:
+          - source: odyssey
+            passage: 8.261–299
+            volume: odyssey-1
+            pages:
+              - 301
+              - 303
+            quotes:
+              - text: bearing the clear-toned lyre for Demodocus
+                page: 301
+              - text: sang of the love of Ares and Aphrodite of the fair crown, how first they lay together in the house of Hephaestus secretly
+                page: 301
+              - text: forged bonds which might not be broken or loosed
+                page: 301
+              - text: So they two went to the couch, and lay them down to sleep, and about them clung
+                page: 303
+              - text: the cunning bonds of the wise Hephaestus
+                page: 303
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f39c7ca621d93f90
+      - id: ares-5
+        text:
+          en: When he lets them go, she goes to her altar at Paphos on Cyprus, where the Graces bathe her and clothe her.
+          pl: "Gdy ich uwalnia, bogini udaje się do swojego ołtarza w Pafos na Cyprze, gdzie Charyty kąpią ją i ubierają."
+        cites:
+          - source: odyssey
+            passage: 8.359–366
+            volume: odyssey-1
+            pages:
+              - 309
+            quotes:
+              - text: So saying the mighty Hephaestus loosed the bonds
+              - text: but she, the laughter-loving Aphro- dite, went to Cyprus, to Paphos, where is her demesne and fragrant altar. There the Graces bathed her
+              - text: And they clothed her in lovely raiment
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b28c280d2e9c103b
+variants:
+  - id: v-birth
+    of: birth-2
+    title:
+      en: The daughter of Zeus and Dione
+      pl: "Córka Zeusa i Dione"
+    claims:
+      - id: v-birth-1
+        text:
+          en: In the *Iliad*, Aphrodite is a daughter of Zeus, and the goddess Dione is her mother.
+          pl: "W *Iliadzie* Afrodyta jest córką Zeusa, a jej matką jest bogini Dione."
+        cites:
+          - source: iliad
+            passage: 5.311–313
+            volume: iliad-1
+            pages:
+              - 243
+            quotes:
+              - text: had not the daughter of Zeus, Aphrodite, been quick to mark
+          - source: iliad
+            passage: 5.370–381
+            volume: iliad-1
+            pages:
+              - 249
+            quotes:
+              - text: fair Aphrodite flung
+              - text: herself upon the knees of her mother Dione
+              - text: To her then made answer Dione, the fair goddess
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c2df4faca7d77938
+      - id: v-birth-2
+        text:
+          en: Apollodorus too says that she is a daughter of Zeus by Dione.
+          pl: "Także Apollodoros mówi, że jest ona córką Zeusa i Dione."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.3.1
+            volume: apollodorus-1
+            pages:
+              - 79
+              - 81
+            quotes:
+              - text: Now Zeus wedded Hera
+                page: 79
+              - text: by Dione he had
+                page: 79
+              - text: Aphrodite ;1 by Eurynome, daughter of Ocean
+                page: 81
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5f2cfc09761b40bb
+  - id: v-husband
+    of: ares-3
+    title:
+      en: Hephaestus as the husband of Aphrodite
+      pl: "Hefajstos jako mąż Afrodyty"
+    claims:
+      - id: v-husband-1
+        text:
+          en: In the *Odyssey*, Aphrodite is married to Hephaestus, who says that he gave her father Zeus gifts of wooing for her.
+          pl: "W *Odysei* Afrodyta jest żoną Hefajstosa, który mówi, że starając się o jej rękę, dał jej ojcu Zeusowi dary."
+        cites:
+          - source: odyssey
+            passage: 8.306–320
+            volume: odyssey-1
+            pages:
+              - 305
+            quotes:
+              - text: Aphrodite, daugh- ter of Zeus, scorns me
+              - text: until her father pays back to me all the gifts of wooing that I gave him for the sake of his shameless girl
+          - source: smith
+            passage: Aphrodite
+            volume: smith-1
+            pages:
+              - 246
+            quotes:
+              - text: Aphrodite was married to Hephaestus
+              - text: she was caught by the ingenuity of her husband, are beautifully de- scribed in the Odyssey
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c7eb6753514da4c9
+  - id: v-eros
+    of: birth-5
+    title:
+      en: Eros as the son of Aphrodite
+      pl: "Eros jako syn Afrodyty"
+    claims:
+      - id: v-eros-1
+        text:
+          en: Later poets, says Smith's *Dictionary*, make Eros one of the youngest gods, and he is generally described as a son of Aphrodite.
+          pl: "Późniejsi poeci, mówi *Słownik* Smitha, czynią Erosa jednym z najmłodszych bogów, a zwykle opisuje się go jako syna Afrodyty."
+        cites:
+          - source: smith
+            passage: Eros
+            volume: smith-2
+            pages:
+              - 64
+            quotes:
+              - text: The Eros of later poets, on the other hand
+              - text: is one of the youngest of all the gods
+              - text: generally described as a son of Aphrodite
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9b7443e213bab0c5
+flags:
+  - note: "The main version, Hesiod's, gives Aphrodite no parent: she grows in the foam round the members of Heaven, and the poem does not call her his daughter. Who stands under the parents? Recommended: only Zeus and Dione, marked as the other version of the Iliad and of Apollodorus; nobody for Hesiod."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: Zeus and Dione stand under the parents as the variant v-birth, and Heaven is not listed. (standing rule of the owner, 2026-12-24)
+  - note: "Is Hephaestus her husband in the main version? The Odyssey (rank 4) marries them; the Theogony (rank 1) gives Hephaestus another wife, Aglaea. Recommended: the marriage is a variant, and the main text tells the song of Demodocus as what the Odyssey sings."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: The marriage is the variant v-husband, and Hephaestus stands under the unions as that version. (standing rule of the owner, 2026-12-24)
+  - note: "Polish names that the guide does not list, on this page and in the entries on Aeneas, Diomedes and Cadmus: Cytera and Cyterea, Dione, Anchizes, Eneasz, Otreus, Ida, Parys, Helena, Menelaos, Panyasis, Smyrna, Adonis, Hory (the Hours), Pożądanie (Desire), Panika and Strach (Panic and Fear), Aglaja, Demodokos, Pafos, Kadmos, Dardanowie, Tiryns, Teby. Which forms? Recommended: these. Cytera is the usual Polish name of the island and keeps the tie to the byname visible; Hory is the usual Polish name of these goddesses, like Charyty, and „Godziny” would say something else; Panika and Strach say what the English says and stay apart from the names of the *Iliada*; Dione is not declined, like Niobe and Klio."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:46ce87364d1a26f1660b5c6c006bcfe8f9e882738af40248d6302597a1e5dd38
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:8f0990ae557752731b512a36f3d06249670afe5e19e437d2296e802cfa1749e5
+    of: sha256:d4b35279626887dc61c95666c335c5924b2df34de0c3f59fb532274c9926f0a5
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:46ce87364d1a26f1660b5c6c006bcfe8f9e882738af40248d6302597a1e5dd38
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:8f0990ae557752731b512a36f3d06249670afe5e19e437d2296e802cfa1749e5

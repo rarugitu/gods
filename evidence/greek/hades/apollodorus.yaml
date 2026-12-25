@@ -1,0 +1,416 @@
+god: greek/hades
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hades --source apollodorus --content text: 59 hits, of which about 42 (30 'Hades', 12 'Pluto') stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes and were looked at only far enough to see what they are; they are not harvested here"
+  - how: "Apollodorus's English text was searched once for Hera, Poseidon, Demeter, Hestia and Hades together, with the footnotes cut off by line length, for the names and for Pluto, Persephone, the Maid, Amphitrite, Iasion, Arion, Eleusis, Triptolemus and the trident; at least six lines before and after every place were read. The text was not read whole: a passage that means the god with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the order of the story; the section numbers in the Greek margin are mostly lost in the stored text. Where a page holds a doubtful break the number was read on the image of the Greek page (32 pages looked at, among them apollodorus-1, 78, 96, 126, 150, 200, 204, 224, 370; apollodorus-2, 92, 122, 140, 162, 164, 168, 186, 258, 290)"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.1.5"
+    volume: apollodorus-1
+    pages: [71]
+    topics: [parents, siblings, birth, myth]
+    story: birth-of-zeus
+    says: >-
+      Cronus weds his sister Rhea. Earth and Sky foretell that his own son will
+      dethrone him, so he swallows his children at birth: first Hestia, then
+      Demeter and Hera, and after them Pluto and Poseidon.
+    quotes:
+      - text: "he used to swallow his offspring at birth"
+        page: 71
+      - text: "His first-born Hestia he swallowed, then Demeter and Hera, and after them Pluto and Poseidon"
+        page: 71
+    names: [Cronus, Rhea, Hestia, Demeter, Hera, Pluto, Poseidon]
+    note: >-
+      The 'he' is Cronus, named in the sentence before (1.1.4, same page).
+      Frazer's translation calls the god 'Pluto' here and 'Hades' elsewhere
+      (2.7.3, Epitome 1.24).
+
+  - id: a2
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [73]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Metis, daughter of Ocean, gives Cronus a drug that forces him to disgorge
+      first the stone and then the children he had swallowed. With their aid
+      Zeus wages the war against Cronus and the Titans.
+    quotes:
+      - text: "she gave Cronus a drug to swallow, which forced him to disgorge first the stone and then the children whom he had"
+        page: 73
+      - text: "and with their aid Zeus waged the war against Cronus and the Titans"
+        page: 73
+    names: [Zeus, Metis, Cronus, Titans]
+    note: >-
+      The sentence names none of the children; they are listed in 1.1.5 (scan
+      page 71). Hesiod, Theogony 493–497, has no drug and no Metis: Cronos is
+      beguiled by Earth.
+
+  - id: a3
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [75]
+    topics: [myth, symbols]
+    story: titanomachy
+    says: >-
+      The Cyclopes, freed from Tartarus, give Zeus thunder, lightning and a
+      thunderbolt; on Pluto they bestow a helmet and on Poseidon a trident.
+      Armed with these weapons the gods overcome the Titans and shut them up in
+      Tartarus.
+    quotes:
+      - text: "on Pluto they bestowed a helmet and on Poseidon a trident. Armed with these weapons the gods overcame the Titans, shut them up in Tartarus"
+        page: 75
+    names: [Cyclopes, Zeus, Pluto, Poseidon, Titans]
+    note: >-
+      The passage does not say what the helmet does. 1.6.2 (scan page 111) has
+      Hermes wear 'the helmet of Hades', 2.4.2 (scan page 223) tells of 'the cap
+      of Hades' that makes Perseus unseen.
+
+  - id: a4
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [75]
+    topics: [domains, siblings, myth]
+    story: division-of-the-world
+    says: >-
+      The gods cast lots for the sovereignty: to Zeus falls the dominion of the
+      sky, to Poseidon the dominion of the sea, and to Pluto the dominion in
+      Hades.
+    quotes:
+      - text: "they themselves cast lots for the sovereignty, and to Zeus was allotted the dominion of the sky, to Poseidon the dominion of the sea, and to Pluto the dominion in Hades"
+        page: 75
+    names: [Zeus, Poseidon, Pluto, Hades]
+    note: >-
+      'Hades' is the place here, 'Pluto' the god. Hesiod, Theogony 881–885,
+      tells of no lots: Zeus divides the dignities himself.
+
+  - id: a5
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79, 81]
+    topics: [consorts, variant]
+    says: >-
+      By Styx Zeus has Persephone.
+    quotes:
+      - text: "by Styx he had Persephone"
+        page: 81
+    names: [Styx, Persephone]
+    note: >-
+      'He' is Zeus ('Now Zeus wedded Hera', scan page 79). Kept for the parents
+      of Persephone. Disagrees with Hesiod, Theogony 912–914, where Demeter
+      bears her to Zeus, and with 1.5.3, which calls Demeter the Maid's mother.
+
+  - id: a6
+    work: library
+    passage: "1.3.2"
+    volume: apollodorus-1
+    pages: [81, 83]
+    topics: [myth]
+    story: orpheus-and-eurydice
+    says: >-
+      Orpheus goes down to Hades to bring up his dead wife Eurydice and
+      persuades Pluto to send her up. The god promises to do so if Orpheus does
+      not turn round on the way until he comes to his own house. Orpheus
+      disobeys and turns, and she turns back.
+    quotes:
+      - text: "persuaded Pluto to send her up. The god promised to do so, if on the way Orpheus would not turn round until he should be come to his own house"
+        page: 83
+      - text: "But he disobeyed and turning round beheld his wife; so she turned back"
+        page: 83
+    names: [Orpheus, Eurydice, Pluto, Hades]
+    note: >-
+      Eurydice is named on scan page 81: 'when his wife Eurydice died, bitten by
+      a snake, he went down to Hades'.
+
+  - id: a7
+    work: library
+    passage: "1.5.1"
+    volume: apollodorus-1
+    pages: [99]
+    topics: [myth, consorts]
+    story: abduction-of-persephone
+    says: >-
+      Pluto falls in love with Persephone and with the help of Zeus carries her
+      off secretly. Demeter goes about seeking her over the whole earth with
+      torches by night and day, and learns from the people of Hermion that Pluto
+      has carried her off.
+    quotes:
+      - text: "Pluto fell in love with Persephone and with the help of Zeus carried her off secretly. But Demeter went about seeking her all over the earth with torches by night and day"
+        page: 99
+      - text: "learning from the people of Hermion that Pluto had carried her off"
+        page: 99
+    names: [Pluto, Persephone, Zeus, Demeter, Hermion]
+
+  - id: a8
+    work: library
+    passage: "1.5.3"
+    volume: apollodorus-1
+    pages: [103, 105]
+    topics: [myth, consorts, symbols]
+    story: abduction-of-persephone
+    says: >-
+      Zeus orders Pluto to send up the Maid. Pluto gives her a seed of a
+      pomegranate to eat, so that she may not stay long with her mother, and she
+      swallows it. Persephone is compelled to remain a third of every year with
+      Pluto and the rest of the time with the gods.
+    quotes:
+      - text: "But when Zeus ordered Pluto to send up the Maid, Pluto gave her a seed of a pomegranate to eat, in order that she might not tarry long with her mother"
+        page: 103
+      - text: "But Persephone was compelled to remain a third of every year with Pluto and the rest of the time with the gods"
+        page: 105
+    names: [Zeus, Pluto, the Maid, Persephone]
+    note: >-
+      The Maid is Persephone (footnote 4 of Frazer on scan page 103 says so; the
+      text joins them by the story). Her mother is not named in this sentence;
+      it is Demeter who seeks her in 1.5.1.
+
+  - id: a9
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [111]
+    topics: [symbols, myth]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants Hermes, wearing the helmet of Hades, slays
+      Hippolytus.
+    quotes:
+      - text: "And Hermes, wearing the helmet of Hades"
+        page: 111
+      - text: "slew Hippolytus in the fight"
+        page: 111
+    names: [Hermes, helmet of Hades, Hippolytus]
+    note: >-
+      The helmet that the Cyclopes give to Pluto stands in 1.2.1 (scan page 75).
+      Hades himself is not said to fight.
+
+  - id: a10
+    work: library
+    passage: "1.9.15"
+    volume: apollodorus-1
+    pages: [159]
+    topics: [myth, variant]
+    story: alcestis
+    says: >-
+      Alcestis dies in the stead of her husband Admetus. The Maiden sends her up
+      again, or, as some say, Hercules fights with Hades and brings her up to
+      him.
+    quotes:
+      - text: "But the Maiden"
+        page: 159
+      - text: "sent her up again, or, as some say, Hercules fought with Hades and brought her up to him"
+        page: 159
+    names: [Alcestis, Admetus, the Maiden, Hercules, Hades]
+    note: >-
+      Two accounts side by side: the Maiden (Persephone) sends her back, or
+      Hercules wins her from Hades by a fight. The text does not say who the
+      Maiden is; 1.5.3 calls Persephone 'the Maid'.
+
+  - id: a11
+    work: library
+    passage: "2.4.2–3"
+    volume: apollodorus-1
+    pages: [223, 225]
+    topics: [symbols, myth]
+    story: perseus-and-medusa
+    says: >-
+      The nymphs have the cap of Hades. Perseus gets it from them and puts it
+      on: wearing it, he sees whom he pleases but is not seen by others. After
+      he has beheaded Medusa the Gorgons cannot see him, for the cap hides him.
+    quotes:
+      - text: "They had also the cap of Hades"
+        page: 223
+      - text: "put the cap on his head. Wearing it, he saw whom he pleased, but was not seen by"
+        page: 223
+      - text: "him on account of the cap, for he was hidden by it"
+        page: 225
+    names: [cap of Hades, Perseus, Gorgons]
+    note: >-
+      Frazer writes 'helmet' in 1.2.1 and 1.6.2 and 'cap' here.
+
+  - id: a12
+    work: library
+    passage: "2.5.10"
+    volume: apollodorus-1
+    pages: [281]
+    topics: [symbols, myth]
+    story: labours-of-heracles
+    says: >-
+      Menoetes, who pastures the kine of Hades in Erythia, reports to Geryon
+      that Hercules has killed the herdsman and the dog.
+    quotes:
+      - text: "But Menoetes, who was there pasturing the kine of Hades, reported to Geryon what had occurred"
+        page: 281
+    names: [Menoetes, kine of Hades, Geryon, Hercules, Erythia]
+
+  - id: a13
+    work: library
+    passage: "2.5.12"
+    volume: apollodorus-1
+    pages: [299, 301]
+    topics: [myth, symbols]
+    story: labours-of-heracles
+    says: >-
+      The twelfth labour is to bring Cerberus from Hades: he has three heads of
+      dogs, the tail of a dragon, and on his back the heads of all sorts of
+      snakes. The mouth of the descent to Hades is at Taenarum in Laconia.
+    quotes:
+      - text: "Now this Cerberus had three heads of dogs, the tail of a dragon, and on his back the heads of all sorts of snakes"
+        page: 299
+      - text: "where is the mouth of the descent to Hades, he descended through it"
+        page: 301
+    names: [Cerberus, Hades, Hercules, Taenarum]
+    note: >-
+      'Hades' is the place here. Hesiod, Theogony 310–312, gives the hound fifty
+      heads.
+
+  - id: a14
+    work: library
+    passage: "2.5.12"
+    volume: apollodorus-1
+    pages: [301]
+    topics: [myth]
+    story: theseus-and-pirithous
+    says: >-
+      Near the gates of Hades Hercules finds Theseus and Pirithous, who wooed
+      Persephone in wedlock and was therefore bound fast. He raises Theseus up;
+      when he would bring up Pirithous, the earth quakes and he lets go.
+    quotes:
+      - text: "he found Theseus and"
+        page: 301
+      - text: "him who wooed Persephone in wedlock and was therefore bound fast"
+        page: 301
+    names: [Theseus, Pirithous, Persephone, Hercules]
+    note: >-
+      The end of the story stands at the top of scan page 303; how they were
+      bound, in Epitome 1.24.
+
+  - id: a15
+    work: library
+    passage: "2.5.12"
+    volume: apollodorus-1
+    pages: [303]
+    topics: [myth, symbols]
+    story: labours-of-heracles
+    says: >-
+      Hercules slaughters one of the kine of Hades and wrestles with their
+      herdsman Menoetes, who is let off at the request of Persephone. Pluto lets
+      him take Cerberus if he masters him without the use of his weapons. He
+      grips the brute until it yields, shows it to Eurystheus and carries it
+      back to Hades.
+    quotes:
+      - text: "he slaughtered one of the kine of Hades"
+        page: 303
+      - text: "When Hercules asked Pluto for Cerberus, Pluto ordered him to take the animal provided he mastered him without the use of the weapons which he carried"
+        page: 303
+    names: [Hercules, kine of Hades, Menoetes, Persephone, Pluto, Cerberus, Eurystheus]
+    note: >-
+      One page prints both names of the god: 'the kine of Hades' and 'Pluto'.
+
+  - id: a16
+    work: library
+    passage: "2.7.3"
+    volume: apollodorus-1
+    pages: [317]
+    topics: [myth]
+    story: heracles-at-pylos
+    says: >-
+      In the fight at Pylus Hercules also wounds Hades, who is siding with the
+      Pylians.
+    quotes:
+      - text: "In the fight he also wounded Hades, who was siding with the Pylians"
+        page: 317
+    names: [Hercules, Hades, Pylians]
+
+  - id: a17
+    work: library
+    passage: "3.1.2"
+    volume: apollodorus-1
+    pages: [369]
+    topics: [other]
+    says: >-
+      Since his departure from the world Rhadamanthys acts as judge in Hades
+      along with Minos.
+    quotes:
+      - text: "since his departure from the world he acts as judge in Hades along with Minos"
+        page: 369
+    names: [Rhadamanthys, Minos, Hades]
+    note: >-
+      'Hades' is the place; the god is not spoken of.
+
+  - id: a18
+    work: library
+    passage: "3.12.6"
+    volume: apollodorus-2
+    pages: [67, 69]
+    topics: [other]
+    says: >-
+      Even after his death Aeacus is honoured in the abode of Pluto, and keeps
+      the keys of Hades.
+    quotes:
+      - text: "Aeacus is honoured in the abode of Pluto, and keeps the keys of Hades"
+        page: 69
+    names: [Aeacus, Pluto, Hades]
+    note: >-
+      'Pluto' is the god, 'Hades' the place.
+
+  - id: e1
+    work: epitome
+    passage: "1.23–24"
+    volume: apollodorus-2
+    pages: [165]
+    topics: [myth]
+    story: theseus-and-pirithous
+    says: >-
+      To win Persephone as a bride for Pirithous, Theseus goes down with him to
+      Hades. On the pretence that they are to share good cheer, Hades bids them
+      first be seated on the Chair of Forgetfulness, to which they grow and are
+      held fast by coils of serpents. Pirithous remains bound for ever, but
+      Hercules brings Theseus up.
+    quotes:
+      - text: "in the endeavour to win Persephone as a bride for Pirithous he went down to Hades"
+        page: 165
+      - text: "Hades bade them first be seated on the Chair of Forgetfulness, to which they grew and were held fast by coils of serpents"
+        page: 165
+    names: [Pirithous, Theseus, Persephone, Hades, Chair of Forgetfulness, Hercules]
+    note: >-
+      The page prints 'Hades' for the place and for the god ('Hades bade them').
+
+  - id: e2
+    work: epitome
+    passage: "7.34"
+    volume: apollodorus-2
+    pages: [313]
+    topics: [myth, worship]
+    story: return-of-odysseus
+    says: >-
+      Ulysses sacrifices to Hades, Persephone and Tiresias, journeys on foot
+      through Epirus to the Thesprotians, offers sacrifice there according to
+      the directions of Tiresias, and so propitiates Poseidon.
+    quotes:
+      - text: "And after sacrificing to Hades, and Persephone, and Tiresias, he journeyed on foot through Epirus"
+        page: 313
+      - text: "he propitiated Poseidon"
+        page: 313
+    names: [Hades, Persephone, Tiresias, Ulysses, Thesprotians, Poseidon]
+
+silent:
+  - topic: names
+    how: "The two names 'Pluto' and 'Hades' are used side by side; no passage explains either or gives a by-name."
+  - topic: children
+    how: "No passage gives him a child."
+  - topic: festivals
+    how: "No passage names a feast of Hades."
+  - topic: appearance
+    how: "No passage describes him."

@@ -377,7 +377,7 @@ test("the originals of the repository are checked by work and passage", () => {
     ["history", "1.7.1–3", "livy history 1.7.1–3"],
     ["aeneid", "1.1–7", "aeneid 1.1–7"],
     ["library", "1.6.1", "apollodorus library 1.6.1"],
-    ["romulus", "2.3", "plutarch romulus 2.3"],
+    ["epitome", "2.3", "apollodorus epitome 2.3"],
     ["przemiany", "1.76–88", "przemiany 1.76–88"],
   ];
   for (const [work, passage, address] of cases) {

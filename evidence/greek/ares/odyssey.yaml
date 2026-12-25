@@ -1,0 +1,217 @@
+god: greek/ares
+source: odyssey
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/ares --source odyssey --content text: 18 hits (odyssey-1 and odyssey-2), all read in context"
+  - how: "The song of Demodocus, 8.266–366, was read whole (odyssey-1, scan pages 301–309)"
+  - how: "Not kept: 8.518 (Odysseus 'like Ares'), 15.169 ('Menelaus, dear to Ares')"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: od1
+    passage: "8.115–117"
+    volume: odyssey-1
+    pages: [291]
+    topics: [names, domains]
+    says: >-
+      Euryalus, a young Phaeacian, is called the peer of man-destroying Ares.
+    quotes:
+      - text: "Euryalus, the peer of man-destroying Ares"
+        page: 291
+    names: [man-destroying Ares, Euryalus]
+
+  # ------------------------------------------------ The song of Demodocus
+  - id: od2
+    passage: "8.266–270"
+    volume: odyssey-1
+    pages: [301]
+    topics: [myth, consorts]
+    story: ares-and-aphrodite
+    says: >-
+      The minstrel sings of the love of Ares and Aphrodite: how they first
+      lay together in secret in the house of Hephaestus, and how Ares gave
+      her many gifts and shamed the bed of Hephaestus.
+    quotes:
+      - text: "sang of the love of Ares and Aphrodite of the fair crown, how first they lay together in the house of Hephaestus secretly; and Ares gave her many gifts, and shamed the bed of the lord Hephaestus"
+        page: 301
+    names: [Ares, Aphrodite, Hephaestus]
+    note: "The minstrel is Demodocus (8.262, same page), singing to the Phaeacians and Odysseus."
+
+  - id: od3
+    passage: "8.270–281"
+    volume: odyssey-1
+    pages: [301, 303]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      Helius tells Hephaestus. In his wrath against Ares he forges bonds
+      which cannot be broken or loosed, and spreads them round the bed, fine
+      as spiders' webs, so that not even a god could see them.
+    quotes:
+      - text: "when he had fashioned the snare in his wrath against Ares, he"
+        page: 301
+      - text: "fine as spiders’ webs, so that no one even of the blessed gods could see them"
+        page: 303
+    names: [Ares, Helius, Hephaestus]
+
+  - id: od4
+    passage: "8.285–295"
+    volume: odyssey-1
+    pages: [303]
+    topics: [myth, names]
+    story: ares-and-aphrodite
+    says: >-
+      Ares of the golden rein sees Hephaestus leave, goes to his house, eager
+      for the love of Cytherea, clasps her hand and calls her to bed, for
+      Hephaestus has gone to Lemnos.
+    quotes:
+      - text: "no blind watch did Ares of the golden rein keep, when he saw Hephaestus, famed for his handicraft, departing"
+        page: 303
+      - text: "And Ares came into the house and clasped her hand and spoke and addressed her"
+        page: 303
+    names: [Ares of the golden rein, Ares, Hephaestus, Cytherea]
+
+  - id: od5
+    passage: "8.295–299"
+    volume: odyssey-1
+    pages: [303]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      The two lie down, and the bonds of Hephaestus cling about them so that
+      they can neither stir nor raise their limbs and see that there is no
+      escape.
+    quotes:
+      - text: "So they two went to the couch, and lay them down to sleep, and about them clung"
+        page: 303
+      - text: "Then at length they learned that there was no more escaping."
+        page: 303
+    names: [Hephaestus]
+    note: "'They two' are Ares and Aphrodite ('Ares came into the house', 'the love of Cytherea', 8.288–291, same page)."
+
+  - id: od6
+    passage: "8.308–311"
+    volume: odyssey-1
+    pages: [305]
+    topics: [appearance, names]
+    says: >-
+      Hephaestus says that Aphrodite loves destructive Ares because he is
+      comely and strong of limb, while he himself is lame.
+    quotes:
+      - text: "destructive Ares because he is comely and strong"
+        page: 305
+    names: [destructive Ares, Aphrodite]
+    note: "Hephaestus speaks to the gods."
+
+  - id: od7
+    passage: "8.326–332"
+    volume: odyssey-1
+    pages: [305, 307]
+    topics: [myth, appearance]
+    story: ares-and-aphrodite
+    says: >-
+      The gods laugh, and say to one another that the slow catches the swift:
+      Hephaestus, slow and lame, has caught Ares by craft, though he is the
+      swiftest of the gods who hold Olympus, and Ares owes the fine of the
+      adulterer.
+    quotes:
+      - text: "The slow catches the swift"
+        page: 305
+      - text: "Ares for all that he is the swiftest of the"
+        page: 307
+      - text: "he has caught him by craft, wherefore Ares owes the fine of the adulterer"
+        page: 307
+    names: [Ares, Hephaestus]
+
+  - id: od8
+    passage: "8.344–358"
+    volume: odyssey-1
+    pages: [307]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      Poseidon does not laugh but begs Hephaestus to set Ares free and
+      promises that Ares will pay. Hephaestus doubts it; Poseidon says that he
+      will pay himself if Ares flees the debt, and Hephaestus gives way.
+    quotes:
+      - text: "Yet Poseidon laughed not, but ever besought Hephaestus, the famous craftsman, to set Ares free"
+        page: 307
+      - text: "even if Ares shall avoid the debt and flee away, I will myself pay thee this"
+        page: 307
+    names: [Ares, Poseidon, Hephaestus]
+
+  - id: od9
+    passage: "8.359–361"
+    volume: odyssey-1
+    pages: [309]
+    topics: [myth, other]
+    story: ares-and-aphrodite
+    says: >-
+      Hephaestus loosens the bonds; the two spring up, and Ares departs to
+      Thrace.
+    quotes:
+      - text: "when they were freed from that bond so strong, sprang up straightway. And Ares departed to Thrace"
+        page: 309
+    names: [Ares, Hephaestus]
+
+  # ------------------------------------------------ War
+  - id: od10
+    passage: "11.533–537"
+    volume: odyssey-1
+    pages: [447]
+    topics: [domains]
+    says: >-
+      The son of Achilles left Troy unwounded, though wounds often befall in
+      war; for Ares rages confusedly.
+    quotes:
+      - text: "as often befalls in war; for Ares rages confusedly"
+        page: 447
+    names: [Ares]
+    note: "Odysseus speaks to the spirit of Achilles."
+
+  - id: od11
+    passage: "14.216–218"
+    volume: odyssey-2
+    pages: [63]
+    topics: [domains]
+    says: >-
+      A warrior says that Ares and Athene gave him courage and strength that
+      breaks the ranks of men.
+    quotes:
+      - text: "Ares and Athene gave me courage, and strength that breaks the ranks of men"
+        page: 63
+    names: [Ares, Athene]
+    note: "Odysseus speaks to the swineherd in the invented story of a Cretan."
+
+  - id: od12
+    passage: "16.267–269"
+    volume: odyssey-2
+    pages: [147]
+    topics: [domains]
+    says: >-
+      Odysseus speaks of the coming fight with the wooers as the time when
+      the might of Ares is put to the test.
+    quotes:
+      - text: "when between the wooers and us in my halls the might of Ares is put to the test"
+        page: 147
+    names: [Ares]
+    note: "Odysseus speaks to Telemachus; the god's name stands for the fighting."
+
+silent:
+  - topic: parents
+    how: "No hit names a father or mother of Ares; in the song only Hermes, Apollo and Aphrodite have a father named."
+  - topic: siblings
+    how: "No hit names one."
+  - topic: children
+    how: "No hit names one."
+  - topic: birth
+    how: "No hit tells of it."
+  - topic: symbols
+    how: "No hit gives him an animal, plant or object, except the golden rein of the by-name (8.285)."
+  - topic: worship
+    how: "No temple, altar or sacrifice is named for him; Thrace (8.361) is only where he goes."
+  - topic: festivals
+    how: "None named."

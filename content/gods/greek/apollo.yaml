@@ -1,0 +1,1409 @@
+id: apollo
+pantheon: greek
+type: god
+name:
+  en: Apollo
+  pl: Apollo
+original:
+  text: Ἀπόλλων
+  lang: grc
+otherNames:
+  - text: Phoebus
+    lang: en
+  - text: Feb
+    lang: pl
+  - text: Apollon
+    lang: pl
+domains:
+  - domain: prophecy
+    cites:
+      - source: homeric-hymns
+        passage: "3.127–139"
+        volume: hesiod-hymns
+        pages: [389]
+        quotes:
+          - text: "Forth- with Phoebus Apollo spoke out among the deathless goddesses"
+          - text: "will declare to men the unfailing will of Zeus."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9ac70ad6209d1b3a
+  - domain: music
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "94–97"
+        volume: hesiod-hymns
+        pages: [141]
+        quotes:
+          - text: "it is through the Muses and far-shooting Apollo that there are singers and harpers upon the earth"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:147bc8d61556f474
+  - domain: archery
+    cites:
+      - source: odyssey
+        passage: "21.258–268"
+        volume: odyssey-2
+        pages: [335]
+        quotes:
+          - text: "that we may lay thigh-pieces on the altar of Apollo, the famed archer"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:79b87ee07d1b1c2b
+  - domain: healing
+    cites:
+      - source: iliad
+        passage: "16.513–531"
+        volume: iliad-2
+        pages: [213]
+        quotes:
+          - text: "So spake he in prayer, and Phoebus Apollo heard him. Forthwith he made his pains to cease, and staunched the black blood"
+      - source: homeric-hymns
+        passage: "3.486–501"
+        volume: hesiod-hymns
+        pages: [415]
+        quotes:
+          - text: "pray to me as Apollo Delphinius"
+          - text: "come with me singing the hymn Ie Paean (Hail, Healer!)"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:288ade0465c16301
+symbols:
+  - id: bow
+    name:
+      en: bow
+      pl: łuk
+    cites:
+      - source: homeric-hymns
+        passage: "3.127–139"
+        volume: hesiod-hymns
+        pages: [389]
+        quotes:
+          - text: "Forth- with Phoebus Apollo spoke out among the deathless goddesses"
+          - text: "The lyre and the curved bow shall ever be dear to me"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2f9a833b0798d0ce
+  - id: lyre
+    name:
+      en: lyre
+      pl: lira
+    cites:
+      - source: homeric-hymns
+        passage: "3.127–139"
+        volume: hesiod-hymns
+        pages: [389]
+        quotes:
+          - text: "Forth- with Phoebus Apollo spoke out among the deathless goddesses"
+          - text: "The lyre and the curved bow shall ever be dear to me"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8025d42a6797b640
+  - id: laurel
+    name:
+      en: laurel
+      pl: wawrzyn
+    cites:
+      - source: homeric-hymns
+        passage: "3.388–403"
+        volume: hesiod-hymns
+        pages: [409]
+        quotes:
+          - text: "Phoebus Apollo, bearer of the golden blade, speaks in answer from his laurel tree"
+      - source: smith
+        passage: "Daphnaea"
+        volume: smith-1
+        pages: [956]
+        quotes:
+          - text: "a laurel, which was sacred to Apollo."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ace9e198bcc1e5de
+  - id: hawk
+    name:
+      en: hawk
+      pl: jastrząb
+    cites:
+      - source: odyssey
+        passage: "15.525–534"
+        volume: odyssey-2
+        pages: [125]
+        quotes:
+          - text: "a hawk, the swift messenger of Apollo."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:af2b891f2f5a29c1
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name:
+      en: Zeus
+      pl: Zeus
+    ref: greek/zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:491b783dd1c8e981
+  - id: parent-leto
+    kind: parent
+    name:
+      en: Leto
+      pl: Leto
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:34c1d24866e36a5c
+  - id: sibling-artemis
+    kind: sibling
+    name:
+      en: Artemis
+      pl: Artemida
+    ref: greek/artemis
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fedd294943912f72
+  - id: consort-coronis
+    kind: consort
+    name:
+      en: Coronis
+      pl: Koronis
+    cites:
+      - source: homeric-hymns
+        passage: "16.1–4"
+        volume: hesiod-hymns
+        pages: [497]
+        quotes:
+          - text: "Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:fe1208af6b1a4536
+  - id: consort-arsinoe
+    kind: consort
+    variant: v-mother
+    name:
+      en: Arsinoe
+      pl: Arsinoe
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.10.3"
+        volume: apollodorus-2
+        pages: [25]
+        quotes:
+          - text: "Leucippus begat Arsinoe: with her Apollo had intercourse, and she bore Aesculapius."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a575da0d6319122a
+  - id: child-asclepius
+    kind: child
+    name:
+      en: Asclepius
+      pl: Asklepios
+    ref: glossary:asclepius
+    cites:
+      - source: homeric-hymns
+        passage: "16.1–4"
+        volume: hesiod-hymns
+        pages: [497]
+        quotes:
+          - text: "Asclepius, son of Apollo and healer of sicknesses."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:11dd2f66bd8bfbb3
+  - id: counterpart-apollo
+    kind: counterpart
+    name:
+      en: Apollo
+      pl: Apollo
+    ref: roman/apollo
+    cites:
+      - source: smith
+        passage: "Apollo"
+        volume: smith-1
+        pages: [250]
+        quotes:
+          - text: "adopted all their notions and ideas about him from the latter people."
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:399966358ac1d602
+image: apollo-fragment-cleveland
+summary:
+  - id: s1
+    text:
+      en: "Apollo is a son of [[zeus|Zeus]] and the goddess Leto and the brother of [[artemis|Artemis]]."
+      pl: "Apollo jest synem [[zeus|Zeusa]] i bogini Leto oraz bratem [[artemis|Artemidy]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+      - source: homeric-hymns
+        passage: "3.79–90"
+        volume: hesiod-hymns
+        pages: [387]
+        quotes:
+          - text: "sware a great oath, goddess"
+          - text: "And Leto sware the great oath of the gods"
+          - text: "surely Phoebus shall have here his fragrant altar"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c2804e9a36dc74b9
+  - id: s2
+    text:
+      en: "The *Theogony* says that there are singers and harpers on earth through him and the Muses, the daughters of Zeus."
+      pl: "*Teogonia* mówi, że za sprawą jego i Muz, córek Zeusa, są na ziemi śpiewacy i harfiarze."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "94–97"
+        volume: hesiod-hymns
+        pages: [141]
+        quotes:
+          - text: "it is through the Muses and far-shooting Apollo that there are singers and harpers upon the earth"
+      - source: hesiod
+        work: theogony
+        passage: "75–79"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus, nine daughters begotten by great Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a8e44bd28ed4038b
+  - id: s3
+    text:
+      en: "In the *Homeric Hymns*, the newborn god says that lyre and bow will always be dear to him and promises to declare Zeus's will."
+      pl: "W *Hymnach homeryckich* nowo narodzony bóg mówi, że lira i łuk zawsze będą mu drogie, i obiecuje oznajmiać wolę Zeusa."
+    cites:
+      - source: homeric-hymns
+        passage: "3.115–139"
+        volume: hesiod-hymns
+        pages: [389]
+        quotes:
+          - text: "Then the child leaped forth to the light"
+          - text: "Forth- with Phoebus Apollo spoke out among the deathless goddesses"
+          - text: "The lyre and the curved bow shall ever be dear to me, and | will declare to men the unfailing will of Zeus."
+            shown:
+              en:
+                text: "The lyre and the curved bow shall ever be dear to me, and I will declare to men the unfailing will of Zeus."
+              pl:
+                text: "Lira i wygięty łuk zawsze będą mi drogie, a ludziom będę oznajmiał niezawodną wolę Zeusa."
+                ours: true
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:23f86d423ea9a51f
+  - id: s4
+    text:
+      en: "Below Mount Parnassus he founds his temple and oracle."
+      pl: "Pod górą Parnas zakłada swoją świątynię i wyrocznię."
+    cites:
+      - source: homeric-hymns
+        passage: "3.277–299"
+        volume: hesiod-hymns
+        pages: [401]
+        quotes:
+          - text: "came to Crisa beneath snowy Parnassus"
+          - text: "Phoebus Apollo resolved to make his lovely temple"
+          - text: "to be an oracle for men"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:115a7b150ce64b26
+  - id: s5
+    text:
+      en: "In the *Iliad*, he sends a plague upon the Achaeans, who attack [[glossary:troy|Troy]], and saves Hector, the leader of the Trojans."
+      pl: "W *Iliadzie* zsyła zarazę na Achajów, którzy atakują [[glossary:troy|Troję]], i ratuje Hektora, wodza Trojan."
+    cites:
+      - source: iliad
+        passage: "1.43–67"
+        volume: iliad-1
+        pages: [33]
+        quotes:
+          - text: "Phoebus Apollo heard him. Down from the peaks of Olympus he strode, wroth at heart"
+          - text: "war and pestilence alike are to waste the Achaeans"
+      - source: iliad
+        passage: "2.129–141"
+        volume: iliad-1
+        pages: [87]
+        quotes:
+          - text: "the sons of the Achaeans outnumber the Trojans that dwell in the city"
+          - text: "for no more is there hope that we shall take broad-wayed Troy."
+      - source: iliad
+        passage: "20.441–451"
+        volume: iliad-2
+        pages: [413]
+        quotes:
+          - text: "But Apollo snatched up Hector full easily, as a god may"
+      - source: iliad
+        passage: "2.816–818"
+        volume: iliad-1
+        pages: [137]
+        quotes:
+          - text: "The Trojans were led by great Hector of the flashing helm"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6b9d2aae3dcc5c73
+myths:
+  - id: birth
+    title:
+      en: The birth on Delos
+      pl: Narodziny na Delos
+    claims:
+      - id: birth-1
+        text:
+          en: "In the *Homeric Hymns*, Leto, soon to bear Apollo, roams over lands and islands to find a home for him."
+          pl: "W *Hymnach homeryckich* Leto, która wkrótce ma urodzić Apollina, wędruje przez lądy i wyspy, by znaleźć dla niego dom."
+        cites:
+          - source: homeric-hymns
+            passage: "3.30–50"
+            volume: hesiod-hymns
+            pages: [383, 385]
+            quotes:
+              - text: "so far roamed Leto in travail with the god who shoots afar, to see if any land would be willing to make a dwelling for her son."
+                page: 383
+              - text: "to be the abode of my son Phoebus Apollo"
+                page: 385
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:71f8ed77abcd543a
+      - id: birth-2
+        text:
+          en: "All tremble, and none dares receive him until she comes to [[glossary:delos|Delos]]."
+          pl: "Wszystkie drżą i żadne z nich nie ma odwagi go przyjąć, aż Leto przybywa na [[glossary:delos|Delos]]."
+        cites:
+          - source: homeric-hymns
+            passage: "3.30–50"
+            volume: hesiod-hymns
+            pages: [383, 385]
+            quotes:
+              - text: "But they greatly trembled and feared, and none, not even the richest of them, dared receive"
+                page: 383
+              - text: "Phoebus, until queenly Leto set foot on Delos"
+                page: 385
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:61c3e95785aa5a56
+      - id: birth-3
+        text:
+          en: "The island fears that the child will scorn its rocky soil and thrust it down into the sea."
+          pl: "Wyspa boi się, że dziecko wzgardzi jej skalistą ziemią i wepchnie ją w głąb morza."
+        cites:
+          - source: homeric-hymns
+            passage: "3.61–82"
+            volume: hesiod-hymns
+            pages: [385]
+            quotes:
+              - text: "And Delos rejoiced and answered and said"
+              - text: "he will scorn this island"
+              - text: "hard, rocky soil—and overturn me and thrust me down with his feet in the depths of the sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8cc1ae4d2cbd1750
+      - id: birth-4
+        text:
+          en: "Leto swears a great oath that he will have his altar there and will honour Delos above all."
+          pl: "Leto składa wielką przysięgę, że syn będzie miał tam swój ołtarz i będzie czcił Delos ponad wszystko."
+        cites:
+          - source: homeric-hymns
+            passage: "3.83–90"
+            volume: hesiod-hymns
+            pages: [387]
+            quotes:
+              - text: "And Leto sware the great oath of the gods"
+              - text: "surely Phoebus shall have here his fragrant altar"
+              - text: "and precinct, and you he shall honour above all."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:357f93cdb68b1737
+      - id: birth-5
+        text:
+          en: "She is in labour for nine days and nights, while [[hera|Hera]], out of envy, keeps Eileithyia, the goddess of childbirth, on [[glossary:olympus|Olympus]]."
+          pl: "Przez dziewięć dni i nocy ma bóle porodowe, a tymczasem [[hera|Hera]] z zawiści zatrzymuje na [[glossary:olympus|Olimpie]] Ejlejtyję, boginię porodów."
+        cites:
+          - source: homeric-hymns
+            passage: "3.91–101"
+            volume: hesiod-hymns
+            pages: [387]
+            quotes:
+              - text: "But Leto was racked nine days and nine nights with pangs beyond wont."
+              - text: "Only Eilithyia, goddess of sore travail"
+              - text: "on the top of Olympus beneath golden clouds by white-armed Hera’s contriving, who kept her close through envy"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:386dcf31cc0eda3d
+      - id: birth-6
+        text:
+          en: "The other goddesses send swift Iris, who fetches Eileithyia with the promise of a necklace."
+          pl: "Pozostałe boginie posyłają szybką Iris, a ta sprowadza Ejlejtyję, obiecując jej naszyjnik."
+        cites:
+          - source: homeric-hymns
+            passage: "3.102–114"
+            volume: hesiod-hymns
+            pages: [387, 389]
+            quotes:
+              - text: "But the goddesses sent out Iris from the well-set isle to bring Hilithyia, promising her a great neck- lace"
+                page: 387
+              - text: "When swift Iris, fleet of foot as the wind, had heard all this"
+                page: 387
+              - text: "and they went their way, like shy wild-doves in their going"
+                page: 389
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:14eda2d2e910c82a
+      - id: birth-7
+        text:
+          en: "Leto clasps a palm tree and kneels on the meadow, and the child leaps into the light."
+          pl: "Leto obejmuje palmę i klęka na łące, a dziecko wyskakuje na światło."
+        cites:
+          - source: homeric-hymns
+            passage: "3.115–122"
+            volume: hesiod-hymns
+            pages: [389]
+            quotes:
+              - text: "the pains of birth seized Leto"
+              - text: "arms about a palm tree and kneeled on the soft meadow"
+              - text: "Then the child leaped forth to the light, and all the goddesses raised a cry."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0316c70d8b16ce55
+      - id: birth-8
+        text:
+          en: "The goddess Themis feeds him nectar and ambrosia, and at once golden bands can no longer hold him."
+          pl: "Bogini Temida karmi je nektarem i ambrozją i od tej chwili złote więzy nie mogą go już utrzymać."
+        cites:
+          - source: homeric-hymns
+            passage: "3.120–129"
+            volume: hesiod-hymns
+            pages: [389]
+            quotes:
+              - text: "but Themis duly poured nectar and ambrosia with her divine hands"
+              - text: "divine heavenly food, O Phoebus, you could no longer then be held by golden cords nor confined with bands"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5eda4ac2b0b10fb1
+  - id: delphi
+    title:
+      en: The oracle at Delphi
+      pl: Wyrocznia w Delfach
+    claims:
+      - id: delphi-1
+        text:
+          en: "In the *Homeric Hymns*, Apollo lays out the foundations of a temple for his oracle at Crisa, beneath Mount Parnassus."
+          pl: "W *Hymnach homeryckich* Apollo wytycza fundamenty świątyni dla swojej wyroczni w Krisie, pod górą Parnas."
+        cites:
+          - source: homeric-hymns
+            passage: "3.277–299"
+            volume: hesiod-hymns
+            pages: [401]
+            quotes:
+              - text: "came to Crisa beneath snowy Parnassus"
+              - text: "Phoebus Apollo laid out all the foundations throughout"
+              - text: "In this place I am minded to build a glorious ‘temple to be an oracle for men"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:907b47646c667a31
+      - id: delphi-2
+        text:
+          en: "At a spring there he kills with his bow a great she-dragon that does much harm to people."
+          pl: "Przy tamtejszym źródle zabija z łuku wielką smoczycę, która wyrządza ludziom wiele zła."
+        cites:
+          - source: homeric-hymns
+            passage: "3.300–304"
+            volume: hesiod-hymns
+            pages: [401]
+            quotes:
+              - text: "But near by was a sweet flowing spring, and there with his strong bow the lord, the son of Zeus, killed the bloated, great she-dragon"
+              - text: "to do great mischief to men upon earth, to men them- selves and to their thin-shanked sheep"
+          - source: homeric-hymns
+            passage: "3.355–362"
+            volume: hesiod-hymns
+            pages: [405]
+            quotes:
+              - text: "until the lord Apollo, who deals death from afar, shot a strong arrow at her."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4800989cccea12a8
+      - id: delphi-3
+        text:
+          en: "Her body rots there, and so the place is called Pytho and the god Pythian."
+          pl: "Jej ciało gnije tam i dlatego to miejsce nazywane jest Pyto, a bóg Pytyjskim."
+        cites:
+          - source: homeric-hymns
+            passage: "3.362–374"
+            volume: hesiod-hymns
+            pages: [407]
+            quotes:
+              - text: "Helios made her rot away there; wherefore the place is now called Pytho"
+              - text: "Apollo by another name, Pythian"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:758613829689d0f5
+      - id: delphi-4
+        text:
+          en: "According to Smith's *Dictionary*, Pytho is the ancient name of [[glossary:delphi|Delphi]]."
+          pl: "Według *Słownika* Smitha Pyto to dawna nazwa [[glossary:delphi|Delf]]."
+        cites:
+          - source: smith
+            passage: "Pythius"
+            volume: smith-3
+            pages: [640]
+            quotes:
+              - text: "the Pythian, from Pytho, the ancient name of Delphi"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a92e2321865e5d07
+      - id: delphi-5
+        text:
+          en: "Seeking men to serve him, he springs in the shape of a dolphin on a ship from Crete."
+          pl: "Szukając ludzi, którzy by mu służyli, wskakuje pod postacią delfina na statek z Krety."
+        cites:
+          - source: homeric-hymns
+            passage: "3.388–403"
+            volume: hesiod-hymns
+            pages: [409]
+            quotes:
+              - text: "men he should bring in to be his ministers in sacrifice and to serve him in rocky Pytho"
+              - text: "in which were many men and goodly, Cretans from Cnossos"
+              - text: "But Phoebus Apollo met them"
+              - text: "he sprang upon their swift ship, like a dolphin in shape"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:cc2ec0fa3f7e1a92
+      - id: delphi-6
+        text:
+          en: "He guides it to Crisa and shows himself to the sailors as a young man."
+          pl: "Prowadzi go do Krisy i ukazuje się żeglarzom jako młody mężczyzna."
+        cites:
+          - source: homeric-hymns
+            passage: "3.418–451"
+            volume: hesiod-hymns
+            pages: [411, 413]
+            quotes:
+              - text: "the lord Apollo, son of Zeus, led them on until they reached far-seen Crisa"
+                page: 411
+              - text: "bearing the form of a man, brisk and sturdy, in the prime of his youth"
+                page: 413
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:57bb0053fa4a42e6
+      - id: delphi-7
+        text:
+          en: "Playing the lyre, he leads them to Pytho, to guard his temple and show his will to people."
+          pl: "Grając na lirze, prowadzi ich do Pyto, by strzegli jego świątyni i ukazywali ludziom jego wolę."
+        cites:
+          - source: homeric-hymns
+            passage: "3.513–523"
+            volume: hesiod-hymns
+            pages: [417]
+            quotes:
+              - text: "they started out with the lord Apollo, the son of Zeus, to lead them, holding a lyre in his hands, and playing sweetly"
+              - text: "So the Cretans followed him to Pytho"
+          - source: homeric-hymns
+            passage: "3.531–539"
+            volume: hesiod-hymns
+            pages: [419]
+            quotes:
+              - text: "Then Apollo, the son of Zeus, smiled upon them"
+              - text: "guard you my temple and receive the tribes of men that gather to this place, and especially show mortal men my will"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a309bd5dc8ee9588
+  - id: contests
+    title:
+      en: The lyre and the challengers
+      pl: Lira i rywale
+    claims:
+      - id: contests-1
+        text:
+          en: "[[hermes|Hermes]], another son of Zeus, steals Apollo's cattle on the day of his own birth and later gives him the lyre."
+          pl: "[[hermes|Hermes]], inny syn Zeusa, w dniu swoich narodzin kradnie bydło Apollina, a później daje mu lirę."
+        cites:
+          - source: homeric-hymns
+            passage: "4.1–19"
+            volume: hesiod-hymns
+            pages: [419, 421]
+            quotes:
+              - text: "sing of Hermes, the son of Zeus and Maia"
+                page: 419
+              - text: "Born with the dawning"
+                page: 421
+              - text: "in the evening he stole the cattle of far-shooting Apollo on the fourth day of the month ; for on that day queenly Maia bare him."
+                page: 421
+          - source: homeric-hymns
+            passage: "4.490–502"
+            volume: hesiod-hymns
+            pages: [455]
+            quotes:
+              - text: "I will give you this lyre, glorious son of Zeus"
+              - text: "When Hermes had said this, he held out the lyre: and Phoebus Apollo took it"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a9903c26e5dd818c
+      - id: contests-2
+        text:
+          en: "In Apollodorus, a certain Marsyas finds the pipes that [[athena|Athena]] has thrown away and enters a musical contest with Apollo."
+          pl: "U Apollodorosa niejaki Marsjasz znajduje piszczałki, które wyrzuciła [[athena|Atena]], i staje do zawodów muzycznych z Apollinem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.2"
+            volume: apollodorus-1
+            pages: [93, 95]
+            quotes:
+              - text: "For Marsyas, having found the pipes which Athena had thrown away because they disfigured her face"
+                page: 93
+              - text: "engaged in a musical contest with Apollo."
+                page: 95
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ca54dec06989415e
+      - id: contests-3
+        text:
+          en: "They agree that the winner may do as he likes with the loser."
+          pl: "Umawiają się, że zwycięzca może zrobić z pokonanym, co zechce."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.2"
+            volume: apollodorus-1
+            pages: [95]
+            quotes:
+              - text: "They agreed that the victor should work his will on the vanquished"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:da7dcdf83c03a5f2
+      - id: contests-4
+        text:
+          en: "Apollo turns his lyre upside down and tells Marsyas to do the same; Marsyas cannot and loses."
+          pl: "Apollo odwraca swoją lirę do góry nogami i każe Marsjaszowi zrobić to samo; Marsjasz nie potrafi i przegrywa."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.2"
+            volume: apollodorus-1
+            pages: [95]
+            quotes:
+              - text: "Apollo turned his lyre upside down in the competition and bade Marsyas do the same. But Marsyas could not, So Apollo was judged the victor"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d06abefbe5a09f81
+      - id: contests-5
+        text:
+          en: "The god hangs him on a pine tree and flays him."
+          pl: "Bóg wiesza go na sośnie i obdziera ze skóry."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.2"
+            volume: apollodorus-1
+            pages: [95]
+            quotes:
+              - text: "So Apollo was judged the victor and despatched Marsyas by hanging him on a tall pine tree and stripping off his skin."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b8f4f98099c53b66
+      - id: contests-6
+        text:
+          en: "Together with [[artemis|Artemis]] he kills the children of Niobe, a woman who set herself above Leto; the page of Artemis tells it."
+          pl: "Razem z [[artemis|Artemidą]] zabija dzieci Niobe, kobiety, która wywyższała się nad Leto; można o tym przeczytać na stronie Artemidy."
+        cites:
+          - source: iliad
+            passage: "24.602–609"
+            volume: iliad-2
+            pages: [617]
+            quotes:
+              - text: "The sons Apollo slew with shafts from his silver bow, being wroth against Niobe, and the daughters the archer Artemis, for that Niobe had matched her with fair-cheeked Leto"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d35cd7b0eda4caab
+  - id: asclepius
+    title:
+      en: Asclepius and the year of service
+      pl: Asklepios i rok służby
+    claims:
+      - id: asclepius-1
+        text:
+          en: "Coronis, the daughter of King Phlegyas, bears Apollo a son, the healer [[glossary:asclepius|Asclepius]]."
+          pl: "Koronis, córka króla Flegyasa, rodzi Apollinowi syna, uzdrowiciela [[glossary:asclepius|Asklepiosa]]."
+        cites:
+          - source: homeric-hymns
+            passage: "16.1–4"
+            volume: hesiod-hymns
+            pages: [497]
+            quotes:
+              - text: "Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2fd799737d7f62df
+      - id: asclepius-2
+        text:
+          en: "Some, says Apollodorus, tell that she prefers a man named Ischys to the god."
+          pl: "Niektórzy, mówi Apollodoros, opowiadają, że woli ona od boga mężczyznę imieniem Ischys."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.3"
+            volume: apollodorus-2
+            pages: [25, 27]
+            quotes:
+              - text: "But some affirm that Aesculapius was not a son of Arsinoe, daughter of Leucippus, but that he was a son of Coronis"
+                page: 25
+              - text: "And they say that Apollo loved her"
+                page: 27
+              - text: "preferred and cohabited with Ischys"
+                page: 27
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:efdbfd68378c5663
+      - id: asclepius-3
+        text:
+          en: "Apollo turns the raven that brings him the news from white to black, and kills Coronis."
+          pl: "Apollo sprawia, że biały kruk, który przynosi mu tę wieść, staje się czarny, i zabija Koronis."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.3"
+            volume: apollodorus-2
+            pages: [27]
+            quotes:
+              - text: "Apollo cursed the raven that brought the tidings and made him black instead of white, as he had been before; but he killed Coronis."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:70f5834af26d32e4
+      - id: asclepius-4
+        text:
+          en: "He snatches the child from her pyre and brings him to the centaur Chiron, who teaches him healing."
+          pl: "Wyrywa dziecko z jej stosu pogrzebowego i zanosi je do centaura Chirona, który uczy je sztuki leczenia."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.3"
+            volume: apollodorus-2
+            pages: [27, 29]
+            quotes:
+              - text: "he killed Coronis. As she was burning, he snatched the babe from the pyre and brought it to Chiron, the centaur"
+                page: 27
+              - text: "he was brought up and taught the arts of healing and hunting."
+                page: 29
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6ed0611d3690ac58
+      - id: asclepius-5
+        text:
+          en: "Asclepius even raises the dead, and Zeus, fearing that people may learn the art, kills him with a thunderbolt."
+          pl: "Asklepios wskrzesza nawet zmarłych, a Zeus z obawy, że ludzie mogliby nauczyć się tej sztuki, zabija go piorunem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.3–4"
+            volume: apollodorus-2
+            pages: [25, 29, 31]
+            quotes:
+              - text: "Aesculapius was not a son of Arsinoe"
+                page: 25
+              - text: "even raised up the dead"
+                page: 29
+              - text: "But Zeus, fearing that men might acquire the healing art from him and so come to the rescue of each other, smote him with a thunderbolt."
+                page: 31
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:746b0fe55256ce41
+      - id: asclepius-6
+        text:
+          en: "In anger Apollo kills the [[glossary:cyclopes|Cyclopes]], who made the thunderbolt."
+          pl: "W gniewie Apollo zabija [[glossary:cyclopes|Cyklopów]], którzy sporządzili ten piorun."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.4"
+            volume: apollodorus-2
+            pages: [31]
+            quotes:
+              - text: "Angry on that account, Apollo slew the Cyclopes who had fashioned the thunderbolt for Zeus."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d08041083201cd2f
+      - id: asclepius-7
+        text:
+          en: "Zeus would hurl him into [[glossary:tartarus|Tartarus]], but Leto pleads for him, and so he must serve a man as a slave for a year."
+          pl: "Zeus wtrąciłby go do [[glossary:tartarus|Tartaru]], ale Leto wstawia się za nim i dlatego Apollo musi przez rok służyć człowiekowi jako niewolnik."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.4"
+            volume: apollodorus-2
+            pages: [31, 33]
+            quotes:
+              - text: "But Zeus would have hurled him to Tartarus"
+                page: 31
+              - text: "at the intercession of Latona he ordered him to serve as a thrall to a man for a year."
+                page: 33
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3cd4605b358a6a82
+        flags:
+          - note: "Softened wording (guide, section 6, Slavery): the passage says that Zeus “ordered him to serve as a thrall to a man for a year”; the sentence says only that he must serve a man. Recommended: “Zeus would hurl him into Tartarus, but Leto pleads for him, and so he must serve a man as a slave for a year.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "Changed as recommended (standing rule of the owner, 2026-12-24)."
+      - id: asclepius-8
+        text:
+          en: "He herds cattle for Admetus, the king of Pherae, and makes all the cows bear twins."
+          pl: "Pasie bydło Admetowi, królowi Feraj, i sprawia, że wszystkie krowy rodzą bliźnięta."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.4"
+            volume: apollodorus-2
+            pages: [31, 33]
+            quotes:
+              - text: "Apollo slew the Cyclopes"
+                page: 31
+              - text: "So he went to Admetus, son of Pheres, at Pherae, and served him as a herdsman, and caused all the cows to drop twins."
+                page: 33
+          - source: apollodorus
+            work: library
+            passage: "1.9.15"
+            volume: apollodorus-1
+            pages: [157]
+            quotes:
+              - text: "When Admetus reigned over Pherae, Apollo served him as his thrall"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6b9136b4dad59940
+  - id: loves
+    title:
+      en: Hyacinth, Marpessa and Cassandra
+      pl: Hiacynt, Marpessa i Kasandra
+    claims:
+      - id: loves-1
+        text:
+          en: "In Apollodorus, Apollo loves Hyacinth, a son of the Muse Clio, and kills him by accident with a quoit."
+          pl: "U Apollodorosa Apollo kocha Hiacynta, syna Muzy Klio, i przypadkiem zabija go dyskiem."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "75–79"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "the Muses sang who dwell on Olympus, nine daughters begotten by great Zeus, Cleio and Euterpe"
+          - source: apollodorus
+            work: library
+            passage: "1.3.3"
+            volume: apollodorus-1
+            pages: [83]
+            quotes:
+              - text: "Clio fell in love with Pierus"
+              - text: "she bore him a son Hyacinth"
+              - text: "But afterwards Apollo loved Hyacinth and killed him involuntarily by the cast of a quoit."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5b8adeb2ff1bf344
+      - id: loves-2
+        text:
+          en: "He also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot."
+          pl: "Stara się też o rękę kobiety imieniem Marpessa, ale mężczyzna imieniem Idas porywa ją skrzydlatym rydwanem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.8"
+            volume: apollodorus-1
+            pages: [127]
+            quotes:
+              - text: "Evenus begat Marpessa, who was wooed by Apollo, but Idas, son of Aphareus, carried her off in a winged chariot"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bf3beaf07bbc6869
+      - id: loves-3
+        text:
+          en: "When the two fight over her, Zeus parts them and lets her choose."
+          pl: "Gdy obaj walczą o nią, Zeus ich rozdziela i pozwala jej wybrać."
+        cites:
+          - source: iliad
+            passage: "9.553–572"
+            volume: iliad-1
+            pages: [449]
+            quotes:
+              - text: "Marpessa of the fair ankles"
+              - text: "Idas that was mightiest of men that were then upon the face of earth; who also took his bow to face the king Phoebus Apollo for the sake of the fair-ankled maid"
+          - source: apollodorus
+            work: library
+            passage: "1.7.9"
+            volume: apollodorus-1
+            pages: [127]
+            quotes:
+              - text: "But Idas came to Messene, and Apollo, falling in with him, would have robbed him of the damsel. As they fought for the girl’s hand, Zeus parted them and allowed the maiden herself to choose"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ff415d35c613ca51
+      - id: loves-4
+        text:
+          en: "She takes Idas, for fear that Apollo may leave her when she is old."
+          pl: "Ona wybiera Idasa z obawy, że Apollo mógłby ją opuścić, gdy się zestarzeje."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.9"
+            volume: apollodorus-1
+            pages: [127]
+            quotes:
+              - text: "because she feared that Apollo might desert her in her old age, chose Idas for her husband."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5f64c4857be273ba
+      - id: loves-5
+        text:
+          en: "To win the favour of Cassandra, a daughter of Priam, the king of Troy, Apollo promises to teach her prophecy."
+          pl: "Aby zyskać względy Kasandry, córki Priama, króla Troi, Apollo obiecuje nauczyć ją wieszczenia."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.12.5"
+            volume: apollodorus-2
+            pages: [57, 59, 61]
+            quotes:
+              - text: "Ilium was captured by Hercules"
+                page: 57
+              - text: "Podarces, who was called Priam, came to the throne"
+                page: 57
+              - text: "a second wife Hecuba"
+                page: 57
+              - text: "After him Hecuba gave birth to daughters"
+                page: 59
+              - text: "Polyxena, and Cassandra. Wishing to gain Cassandra’s favours, Apollo promised to teach her"
+                page: 61
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3cdbf4c270379d51
+      - id: loves-6
+        text:
+          en: "She learns the art but refuses him, and he takes from her prophecy the power to persuade."
+          pl: "Ona uczy się tej sztuki, ale go odtrąca, a on odbiera jej proroctwom moc przekonywania."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.12.5"
+            volume: apollodorus-2
+            pages: [61]
+            quotes:
+              - text: "she learned the art but refused her favours; hence Apollo deprived her prophecy of power to persuade."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7ed57a5974a47643
+  - id: troy
+    title:
+      en: The war at Troy
+      pl: Wojna pod Troją
+    claims:
+      - id: troy-1
+        text:
+          en: "In the *Iliad*, Agamemnon, the king who leads the Achaeans, refuses to give back the daughter of Chryses, a priest of Apollo."
+          pl: "W *Iliadzie* Agamemnon, król, który dowodzi Achajami, odmawia oddania córki Chryzesa, kapłana Apollina."
+        cites:
+          - source: iliad
+            passage: "1.22–32"
+            volume: iliad-1
+            pages: [31]
+            quotes:
+              - text: "yet the thing pleased not the heart of Agamemnon, son of Atreus, but he sent him away"
+              - text: "But her will I not set free"
+          - source: iliad
+            passage: "1.369–379"
+            volume: iliad-1
+            pages: [57]
+            quotes:
+              - text: "Chryses, priest of Apollo, that smiteth afar, came to the swift ships of the brazen-coated Achaeans, to win freedom for his daughter"
+              - text: "the two sons of Atreus, the marshallers of the host"
+          - source: iliad
+            passage: "1.442–445"
+            volume: iliad-1
+            pages: [63]
+            quotes:
+              - text: "Agamemnon, king of men, sent me forth"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ec7458010e7664d6
+      - id: troy-2
+        text:
+          en: "The priest prays, and Apollo comes down from Olympus like the night and shoots his arrows into the camp for nine days."
+          pl: "Kapłan modli się, a Apollo schodzi z Olimpu niczym noc i przez dziewięć dni śle strzały w obóz."
+        cites:
+          - source: iliad
+            passage: "1.35–53"
+            volume: iliad-1
+            pages: [31, 33]
+            quotes:
+              - text: "the old man pray to the prince, Apollo"
+                page: 31
+              - text: "So he spake in prayer, and Phoebus Apollo heard him. Down from the peaks of Olympus he strode"
+                page: 33
+              - text: "his coming was like the night."
+                page: 33
+              - text: "For nine days’ space did the missiles of the god fare throughout the host"
+                page: 33
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:51e1186fcfb6fe80
+      - id: troy-3
+        text:
+          en: "When [[glossary:odysseus|Odysseus]] brings the girl back with a sacrifice, the god hears her father's prayer to end the plague."
+          pl: "Gdy [[glossary:odysseus|Odyseusz]] odwozi dziewczynę wraz z ofiarą, bóg wysłuchuje modlitwy jej ojca o koniec zarazy."
+        cites:
+          - source: iliad
+            passage: "1.438–457"
+            volume: iliad-1
+            pages: [63]
+            quotes:
+              - text: "Forth they brought the hecatomb for Apollo"
+              - text: "Her then did Odysseus of many wiles lead to the altar, and place in the arms of her dear father"
+              - text: "ward thou off now from the Danaans the loathly pestil- ence."
+              - text: "So he spake in prayer, and Phoebus Apollo heard him."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0fc7f27908c04e5c
+      - id: troy-4
+        text:
+          en: "Hidden in mist, he strikes the Achaean Patroclus from behind, and Hector then kills Patroclus."
+          pl: "Ukryty we mgle, uderza od tyłu Achaja Patroklesa, którego potem zabija Hektor."
+        cites:
+          - source: iliad
+            passage: "16.780–805"
+            volume: iliad-2
+            pages: [233]
+            quotes:
+              - text: "their portion the Achaeans proved the better."
+              - text: "for enfolded in thick mist did he meet him; and Apollo took his stand behind him, and smote his back and broad shoulders with the flat of his hand"
+          - source: iliad
+            passage: "16.818–829"
+            volume: iliad-2
+            pages: [235]
+            quotes:
+              - text: "when he beheld great-souled Patroclus drawing back"
+              - text: "did Hector, Priam’s son, take life away"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e0b3761967f8985c
+      - id: troy-5
+        text:
+          en: "When the gods fight one another, he tells [[poseidon|Poseidon]] that it would be senseless to fight him for the sake of mortals."
+          pl: "Gdy bogowie walczą między sobą, Apollo mówi [[poseidon|Posejdonowi]], że byłoby bezsensem walczyć z nim ze względu na śmiertelnych."
+        cites:
+          - source: iliad
+            passage: "21.435–469"
+            volume: iliad-2
+            pages: [451, 453]
+            quotes:
+              - text: "But unto Apollo spake the lord Poseidon, the Shaker of Earth"
+                page: 451
+              - text: "It beseemeth not, seeing others have begun."
+                page: 451
+              - text: "as nowise sound of mind wouldest thou count me, if I should war with thee for the sake of mortals"
+                page: 453
+              - text: "pitiful creatures, that like unto leaves are now full of flaming life, eating the fruit of the field, and now again pine away and perish."
+                page: 453
+                shown:
+                  en:
+                    text: "[P]itiful creatures, that like unto leaves are now full of flaming life, eating the fruit of the field, and now again pine away and perish."
+          - source: iliada
+            passage: "21.465–476"
+            volume: iliada-2
+            pages: [258]
+            quotes:
+              - text: |-
+                  Czyż takiey pracy warci biedni śmiertelnicy,
+                  Co raz piękni, iak liście, kiedy się rozwiną,
+                  Znowu, iak liście zwiędłe, padaią i giną?
+                shown:
+                  pl:
+                    text: |-
+                      Czyż takiej pracy warci biedni śmiertelnicy,
+                      Co raz piękni, jak liście, kiedy się rozwiną,
+                      Znowu, jak liście zwiędłe, padają i giną?
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f585dcd12cc39ebb
+      - id: troy-6
+        text:
+          en: "When Hector flees from the warrior [[glossary:achilles|Achilles]], Apollo gives him strength until his fate sinks in the scales of Zeus."
+          pl: "Gdy Hektor ucieka przed wojownikiem [[glossary:achilles|Achillesem]], Apollo dodaje mu sił, aż na wadze Zeusa opada szala z jego losem."
+        cites:
+          - source: iliad
+            passage: "22.188–221"
+            volume: iliad-2
+            pages: [479, 481]
+            quotes:
+              - text: "But hard upon Hector pressed swift Achilles in ceaseless pursuit."
+                page: 479
+              - text: "but that Apollo, albeit for the last and latest time, drew nigh him to rouse his strength and make swift his knees"
+                page: 479
+              - text: "the Father lifted on high his golden scales"
+                page: 481
+              - text: "down sank the day of doom of Hector, and departed unto Hades"
+                page: 481
+              - text: "and Phoebus Apollo left him."
+                page: 481
+              - text: "grovelling before T’ather Zeus, that beareth the aegis"
+                page: 481
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:59536924e97cc650
+      - id: troy-7
+        text:
+          en: "The dying Hector foretells to Achilles that Apollo and Paris, another son of Priam, will kill him at the Scaean gate."
+          pl: "Umierający Hektor przepowiada Achillesowi, że Apollo i Parys, inny syn Priama, zabiją go przy Bramie Skajskiej."
+        cites:
+          - source: iliad
+            passage: "22.355–360"
+            volume: iliad-2
+            pages: [491]
+            quotes:
+              - text: "Then even in dying spake unto him Hector"
+              - text: "on the day when Paris and Phoebus Apollo shall slay thee, valorous though thou art, at the Scaean gate."
+          - source: apollodorus
+            work: library
+            passage: "3.12.5"
+            volume: apollodorus-2
+            pages: [57, 59]
+            quotes:
+              - text: "But Priam handed over Arisbe to Hyrtacus and married a second wife Hecuba"
+                page: 57
+              - text: "The first son born to her was Hector; and when a second"
+                page: 57
+              - text: "babe was about to be born Hecuba dreamed"
+                page: 59
+              - text: "When the babe was born Priam gave it to a servant"
+                page: 59
+              - text: "named him Paris."
+                page: 59
+              - text: "was afterwards surnamed Alexander"
+                page: 59
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:4aa034d10b7bb57d
+      - id: troy-8
+        text:
+          en: "In Apollodorus, their arrow hits Achilles in the ankle."
+          pl: "U Apollodorosa ich strzała trafia Achillesa w kostkę."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "5.3"
+            volume: apollodorus-2
+            pages: [225, 227]
+            quotes:
+              - text: "Having chased the Trojans also, Achilles"
+                page: 225
+              - text: "was shot with an arrow in the ankle by Alexander and Apollo at the Scaean gate."
+                page: 227
+          - source: apollodorus
+            work: library
+            passage: "3.12.5"
+            volume: apollodorus-2
+            pages: [59]
+            quotes:
+              - text: "Paris excelled many in beauty and strength, and was afterwards surnamed Alexander"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8ec47178f1150dcf
+variants:
+  - id: v-python
+    of: delphi-2
+    title:
+      en: The snake Python at Delphi
+      pl: Wąż Pyton w Delfach
+    claims:
+      - id: v-python-1
+        text:
+          en: "In Apollodorus, Apollo learns prophecy from Pan, a son of Zeus, and comes to Delphi, where Themis gives the oracles."
+          pl: "U Apollodorosa Apollo uczy się wieszczenia od boga Pana, syna Zeusa, i przybywa do Delf, gdzie wyrocznie wygłasza Temida."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [91]
+            quotes:
+              - text: "but Apollo learned the art of prophecy from Pan"
+              - text: "and came to Delphi, where Themis at that time used to deliver oracles"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:32c3b133c63bb222
+      - id: v-python-2
+        text:
+          en: "The snake Python, which guards the oracle, bars his way; he kills it and takes the oracle over."
+          pl: "Wąż Pyton, który strzeże wyroczni, zagradza mu drogę; Apollo zabija go i przejmuje wyrocznię."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [91]
+            quotes:
+              - text: "when the snake Python, which guarded the oracle, would have hindered him from approaching the chasm"
+              - text: "he killed it and took over the oracle."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a84d2836166b0fc1
+  - id: v-mother
+    of: asclepius-1
+    title:
+      en: The mother of Asclepius
+      pl: Matka Asklepiosa
+    claims:
+      - id: v-mother-1
+        text:
+          en: "Apollodorus first names Arsinoe, the daughter of Leucippus, as the mother of Apollo's son Asclepius; some name Coronis."
+          pl: "Apollodoros najpierw wymienia Arsinoe, córkę Leukipposa, jako matkę Asklepiosa, syna Apollina; niektórzy wymieniają Koronis."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.3"
+            volume: apollodorus-2
+            pages: [25]
+            quotes:
+              - text: "Leucippus begat Arsinoe: with her Apollo had intercourse, and she bore Aesculapius."
+              - text: "But some affirm that Aesculapius was not a son of Arsinoe, daughter of Leucippus, but that he was a son of Coronis"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a5f81fc866944af6
+flags:
+  - note: "Niobe belongs to Apollo and to Artemis alike. Where does her story stand? Recommended: on Artemis' page, with one sentence and a link here (contests-6); Apollo's page is full, and the page of Artemis has room for the whole of Achilles' account."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "On Artemis' page, one sentence here (standing rule of the owner, 2026-12-24)."
+  - note: "Who is the mother of Asclepius? The Homeric Hymns and some of Apollodorus' sources name Coronis; Apollodorus himself puts Arsinoe first. Recommended: Coronis in the main text, by the order of the sources, and Arsinoe as a variant."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Coronis in the main text, Arsinoe as a variant (standing rule of the owner, 2026-12-24)."
+  - note: "Daphne, whom Apollo pursues and who becomes a laurel, is told by Ovid, Hyginus and Smith, not by the sources of the first ranks. Recommended: leave her for the Roman page of Apollo."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Left for the Roman page (standing rule of the owner, 2026-12-24)."
+  - note: "Sensitive content (guide, section 6): the flaying of Marsyas (contests-5). Keep it? Recommended: yes; the sentence names the act once, in the words of the passage, without detail."
+    by: drafter
+    date: 2026-12-24
+    status: resolved
+    answer: "Kept as it stands (standing rule of the owner, 2026-12-24)."
+  - note: "On the former variant v-midwife: Not a variant of birth-7: that Artemis helps at the birth contradicts neither the palm tree nor the coming of Eileithyia, and this page does not say where Artemis was born, so “both her children on Delos” departs from nothing here. Recommended: take the variant out of this page; the birthplace stands already as v-birth on the page of Artemis, and her help at the birth can be added to that sentence, with the same passage (Library 1.4.1)."
+    by: checker
+    date: 2026-12-24
+    status: resolved
+    answer: "Taken out here; her help at the birth stands in v-birth-1 on the page of Artemis (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list, on this page and in the entries on Delphi, Delos and Asclepius: Koronis, Flegyas, Ischys, Chiron, Arsinoe, Leukippos, Asklepios, Podalejrios, Machaon, Admet, Feraj, Marsjasz, Niobe, Hiacynt, Klio, Marpessa, Idas, Kasandra, Chryzes, Patrokles, Brama Skajska, Krisa, Pyton, Delfy, Jonowie. Which forms? Recommended: these. Where modern Polish has a common form it is taken (Admet, Hiacynt, Patrokles), otherwise one close to the Greek; Niobe, Koronis, Klio, Arsinoe and Feraj are not declined."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:7437fa9ad2d8e738b649bfd0161f76017ac6e2555cb73e77a062190e772f646f
+    of: sha256:d6762672f2c5038510af86c833a1271a7d34dde5dc54845329b626f9b1371765
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:7437fa9ad2d8e738b649bfd0161f76017ac6e2555cb73e77a062190e772f646f

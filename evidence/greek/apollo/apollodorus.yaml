@@ -1,0 +1,827 @@
+god: greek/apollo
+source: apollodorus
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/apollo --source apollodorus --content text: 205 hits, of which about 65 lines stand in Apollodorus's own text in Frazer's English (the upper part of the odd scan pages: apollodorus-1, 67–469; apollodorus-2, 15–319) and were all read in context. The rest stand in Frazer's footnotes (many name Apollonius or Apollodorus) and were told apart by line length and by eye; they were not read as such and are not harvested here"
+  - how: "The English text was searched once for Athena, Apollo, Artemis and Hermes together, with the footnotes cut off by line length, for the names and for Latona, Delos, Delphi, Python, Pythia, oracle, prophecy, lyre, bow, Aesculapius, Hyacinth, Niobe and the persons of their stories; at least five lines before and after every place were read. The text was not read whole: a passage that means the god with none of these words within reach could have been missed"
+  - how: "Sections were placed from the range in the head of each English page and by the margin of the Greek page; 51 Greek pages were looked at as images for the four gods"
+  - how: "Many heroes ask 'the oracle' or 'the god' at Delphi (Library 1.9.2, 2.8.2, 3.5.7, 3.7.5, 3.9.1, 3.15.6 and others). Only the places that say something of the god or the shrine were kept"
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.2.2"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [parents]
+    says: >-
+      Asteria and Latona are born to Coeus and Phoebe.
+    quotes:
+      - text: "to Coeus and Phoebe were born Asteria and"
+        page: 77
+    names: [Coeus, Phoebe, Asteria, Latona]
+    note: >-
+      The lines do not name Apollo; Latona is his mother (1.4.1). The name is
+      divided at the line end in the stored text ("La- / tona ;"). Agrees with
+      Hesiod, Theogony 404–410.
+
+  - id: a2
+    work: library
+    passage: "1.3.2"
+    volume: apollodorus-1
+    pages: [81]
+    topics: [children, consorts]
+    says: >-
+      Calliope bears to Oeagrus or, nominally, to Apollo a son Linus, whom
+      Hercules slays, and another son, Orpheus, who practises minstrelsy and by
+      his songs moves stones and trees.
+    quotes:
+      - text: "Now Calliope bore to Oeagrus or, nominally, to Apollo, a son Linus"
+        page: 81
+      - text: "another son, Orpheus"
+        page: 81
+    names: [Calliope, Oeagrus, Apollo, Linus, Hercules, Orpheus]
+    note: >-
+      The father is left in doubt: Oeagrus or, nominally, Apollo.
+
+  - id: a3
+    work: library
+    passage: "1.3.3"
+    volume: apollodorus-1
+    pages: [83]
+    topics: [myth, consorts]
+    story: hyacinthus
+    says: >-
+      Hyacinth is a son of the Muse Clio and of Pierus. Apollo loves him and
+      kills him involuntarily by the cast of a quoit.
+    quotes:
+      - text: "But afterwards Apollo loved Hyacinth and killed him involuntarily by the cast of a quoit"
+        page: 83
+    names: [Clio, Pierus, Hyacinth, Apollo]
+    note: >-
+      Told again in 3.10.3 with other parents: there Hyacinth is a son of
+      Amyclas and Diomede.
+
+  - id: a4
+    work: library
+    passage: "1.3.4"
+    volume: apollodorus-1
+    pages: [85]
+    topics: [children, consorts]
+    says: >-
+      Thalia has by Apollo the Corybantes.
+    quotes:
+      - text: "Thalia had by Apollo the Corybantes"
+        page: 85
+    names: [Thalia, Apollo, Corybantes]
+    note: >-
+      Thalia is one of the Muses (1.3.1, scan page 81).
+
+  - id: a5
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [89]
+    topics: [myth, birth, parents, siblings]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Because of her intrigue with Zeus Latona is hunted by Hera over the whole
+      earth, till she comes to Delos and brings forth first Artemis, by the help
+      of whose midwifery she then gives birth to Apollo.
+    quotes:
+      - text: "But Latona for her intrigue with Zeus was hunted by Hera over the whole earth"
+        page: 89
+      - text: "brought forth first Artemis, by the help of whose midwifery she afterwards gave birth to Apollo"
+        page: 89
+    names: [Latona, Zeus, Hera, Delos, Artemis, Apollo]
+    note: >-
+      Hesiod, Theogony 918–920, has the same parents, but neither the place nor
+      the order nor Hera's anger.
+
+  - id: a6
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [91]
+    topics: [myth, domains, worship]
+    story: apollo-and-the-dragon
+    says: >-
+      Apollo learns the art of prophecy from Pan, son of Zeus and Hybris, and
+      comes to Delphi, where Themis then used to deliver oracles. The snake
+      Python, which guards the oracle, would hinder him from approaching the
+      chasm; he kills it and takes over the oracle.
+    quotes:
+      - text: "but Apollo learned the art of prophecy from Pan"
+        page: 91
+      - text: "and came to Delphi, where Themis at that time used to deliver oracles"
+        page: 91
+      - text: "he killed it and took over the oracle"
+        page: 91
+    names: [Apollo, Pan, Zeus, Hybris, Delphi, Themis, Python]
+
+  - id: a7
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [91, 93]
+    topics: [myth, symbols]
+    story: tityus
+    says: >-
+      Not long afterwards Apollo slays Tityus, a son of Zeus and Elare. When
+      Latona came to Delphi, Tityus drew her to him; she called her children to
+      her aid, and they shot him down with their arrows. Vultures eat his heart
+      in Hades.
+    quotes:
+      - text: "Not long afterwards he slew also Tityus, who was a son of Zeus and Elare"
+        page: 91
+      - text: "But she called her children to her aid, and they shot him down with their arrows"
+        page: 93
+    names: [Tityus, Zeus, Elare, Latona, Delphi]
+    note: >-
+      "He" is Apollo, named in the sentence before (page 91). "Her children" are
+      Artemis and Apollo (scan page 89).
+
+  - id: a8
+    work: library
+    passage: "1.4.2"
+    volume: apollodorus-1
+    pages: [93, 95]
+    topics: [myth, symbols, domains]
+    story: marsyas
+    says: >-
+      Marsyas, son of Olympus, has found the pipes which Athena threw away and
+      engages in a musical contest with Apollo; the victor is to work his will
+      on the vanquished. Apollo turns his lyre upside down and bids Marsyas do
+      the same, which he cannot. Apollo wins, hangs Marsyas on a tall pine tree
+      and strips off his skin.
+    quotes:
+      - text: "Apollo also slew Marsyas, the son of Olympus"
+        page: 93
+      - text: "engaged in a musical contest with Apollo"
+        page: 95
+      - text: "Apollo turned his lyre upside down in the competition and bade Marsyas do the same"
+        page: 95
+      - text: "hanging him on a tall pine tree and stripping off his skin"
+        page: 95
+    names: [Apollo, Marsyas, Olympus, Athena]
+
+  - id: a9
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [109]
+    topics: [myth, symbols]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants Apollo shoots Ephialtes with an arrow in his
+      left eye, and Hercules in his right.
+    quotes:
+      - text: "Ephialtes was shot by Apollo with"
+        page: 109
+      - text: "an arrow in his left eye and by Hercules in his right"
+        page: 109
+    names: [Ephialtes, Apollo, Hercules]
+
+  - id: a10
+    work: library
+    passage: "1.7.6"
+    volume: apollodorus-1
+    pages: [125]
+    topics: [children, consorts]
+    says: >-
+      Dorus, Laodocus and Polypoetes are the sons of Phthia and Apollo; Aetolus
+      kills them, though they were his hosts, and names the country Aetolia.
+    quotes:
+      - text: "the sons of Phthia and Apollo, and called the country Aetolia after himself"
+        page: 125
+    names: [Dorus, Laodocus, Polypoetes, Phthia, Apollo, Aetolus, Aetolia]
+
+  - id: a11
+    work: library
+    passage: "1.7.8–9"
+    volume: apollodorus-1
+    pages: [127]
+    topics: [myth, consorts]
+    story: idas-and-marpessa
+    says: >-
+      Apollo woos Marpessa, daughter of Evenus, but Idas carries her off in a
+      winged chariot which he got from Poseidon. In Messene Apollo falls in with
+      him and would rob him of her. As they fight, Zeus parts them and lets the
+      maiden choose; fearing that Apollo might desert her in her old age, she
+      chooses Idas.
+    quotes:
+      - text: "Evenus begat Marpessa, who was wooed by Apollo, but Idas, son of Aphareus, carried her off in a winged chariot"
+        page: 127
+      - text: "Zeus parted them and allowed the maiden herself to choose"
+        page: 127
+      - text: "because she feared that Apollo might desert her in her old age, chose Idas for her husband"
+        page: 127
+    names: [Evenus, Marpessa, Apollo, Idas, Poseidon, Zeus]
+
+  - id: a12
+    work: library
+    passage: "1.9.11"
+    volume: apollodorus-1
+    pages: [153]
+    topics: [domains]
+    says: >-
+      Melampus, who understands the voices of birds, falls in with Apollo at the
+      Alpheus and is ever after an excellent soothsayer.
+    quotes:
+      - text: "having fallen in with Apollo at the Alpheus he was ever after an excellent soothsayer"
+        page: 153
+    names: [Apollo, Alpheus]
+    note: >-
+      "He" is Melampus, named at the head of the same page. The section was
+      placed by the head of the page (1.9.11–12) and the order of the story.
+
+  - id: a13
+    work: library
+    passage: "1.9.15"
+    volume: apollodorus-1
+    pages: [157, 159]
+    topics: [myth]
+    story: alcestis
+    says: >-
+      While Admetus reigns over Pherae, Apollo serves him as his thrall. Pelias
+      will give his daughter Alcestis to him who yokes a lion and a boar to a
+      car; Apollo yokes them for Admetus. He also obtains of the Fates that
+      Admetus may be released from death if someone will die for him; Alcestis
+      does.
+    quotes:
+      - text: "Pherae, Apollo served him as his thrall"
+        page: 157
+      - text: "Apollo yoked and gave them to Admetus, who brought them to Pelias and so obtained Alcestis"
+        page: 159
+      - text: "obtained as a favour of the Fates that, when Admetus should be about to die, he might be released from death if someone should choose voluntarily to die for him"
+        page: 159
+    names: [Admetus, Pelias, Alcestis, Apollo, Artemis, Fates, Pherae]
+    note: >-
+      Why Apollo serves Admetus stands in 3.10.4.
+
+  - id: a14
+    work: library
+    passage: "1.9.26"
+    volume: apollodorus-1
+    pages: [183]
+    topics: [myth, worship, names, symbols]
+    story: voyage-of-the-argo
+    says: >-
+      When a violent storm falls on the Argonauts by night, Apollo takes his
+      stand on the Melantian ridges and flashes lightning down, shooting a shaft
+      into the sea. They see an island close at hand, name it Anaphe and found
+      an altar of Radiant Apollo; at the sacrifice women still jest.
+    quotes:
+      - text: "and Apollo, taking his stand on the Melantian ridges, flashed lightning down, shooting a shaft into the sea"
+        page: 183
+      - text: "founded an altar of Radiant Apollo"
+        page: 183
+      - text: "it is still customary for the women to jest at the sacrifice"
+        page: 183
+    names: [Apollo, Melantian ridges, Anaphe, Radiant Apollo]
+
+  - id: a15
+    work: library
+    passage: "2.4.11"
+    volume: apollodorus-1
+    pages: [249]
+    topics: [myth, symbols]
+    story: labours-of-heracles
+    says: >-
+      Hercules receives a sword from Hermes, a bow and arrows from Apollo, a
+      golden breastplate from Hephaestus and a robe from Athena.
+    quotes:
+      - text: "Hercules received a sword from Hermes, a bow and arrows from Apollo"
+        page: 249
+    names: [Hercules, Hermes, Apollo, Hephaestus, Athena]
+
+  - id: a16
+    work: library
+    passage: "2.4.12"
+    volume: apollodorus-1
+    pages: [249, 251]
+    topics: [worship]
+    says: >-
+      Hercules, who has killed his children, repairs to Delphi and asks the god
+      where he should dwell. The Pythian priestess then first calls him
+      Hercules, and tells him to dwell in Tiryns, serve Eurystheus for twelve
+      years and perform the labours.
+    quotes:
+      - text: "repairing to Delphi he inquired of the god where he should dwell"
+        page: 249
+      - text: "The Pythian priestess then first called him Hercules"
+        page: 249
+    names: [Hercules, Delphi, Pythian priestess, Tiryns, Eurystheus]
+    note: >-
+      "The god" is not named in the lines; Apollo holds the oracle at Delphi
+      (1.4.1, scan page 91).
+
+  - id: a17
+    work: library
+    passage: "2.5.3"
+    volume: apollodorus-1
+    pages: [257]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      Artemis with Apollo meets Hercules as he carries off the Cerynitian hind,
+      which is sacred to Artemis, and would wrest it from him.
+    quotes:
+      - text: "But Artemis with Apollo met him, and would have wrested the hind from him"
+        page: 257
+    names: [Artemis, Apollo, Hercules, Cerynitian hind]
+
+  - id: a18
+    work: library
+    passage: "2.5.9"
+    volume: apollodorus-1
+    pages: [271, 273]
+    topics: [myth]
+    story: laomedon
+    says: >-
+      To put the wantonness of Laomedon to the proof, Apollo and Poseidon take
+      the likeness of men and undertake to fortify Pergamum for wages. He does
+      not pay them; Apollo sends a pestilence, and Poseidon a sea monster.
+    quotes:
+      - text: "Apollo and Poseidon assumed the likeness of men and undertook to fortify Pergamum for wages"
+        page: 273
+      - text: "Apollo sent a pestilence, and Poseidon a sea monster"
+        page: 273
+    names: [Laomedon, Apollo, Poseidon, Pergamum]
+
+  - id: a19
+    work: library
+    passage: "2.6.2"
+    volume: apollodorus-1
+    pages: [305, 307]
+    topics: [myth, symbols, worship]
+    story: heracles-and-the-tripod
+    says: >-
+      Sick after the murder of Iphitus, Hercules asks at Delphi how he may be
+      rid of the disease. When the Pythian priestess does not answer him, he
+      would plunder the temple, and carries off the tripod to institute an
+      oracle of his own. Apollo fights him, and Zeus throws a thunderbolt
+      between them.
+    quotes:
+      - text: "carrying off the tripod, to institute an oracle of his own. But Apollo fought him"
+        page: 307
+      - text: "and Zeus threw a thunderbolt between them"
+        page: 307
+    names: [Hercules, Delphi, Pythian priestess, Apollo, Zeus, Iphitus]
+
+  - id: a20
+    work: library
+    passage: "3.1.2"
+    volume: apollodorus-1
+    pages: [367]
+    topics: [children, consorts]
+    says: >-
+      Miletus, a boy for whose love the sons of Europa quarrel, is a son of
+      Apollo by Aria, daughter of Cleochus.
+    quotes:
+      - text: "they loved a boy called Miletus, son of Apollo by Aria, daughter of Cleochus"
+        page: 367
+    names: [Miletus, Apollo, Aria, Cleochus, Europa]
+
+  - id: a21
+    work: library
+    passage: "3.5.6"
+    volume: apollodorus-1
+    pages: [407, 409]
+    topics: [myth]
+    story: niobe
+    says: >-
+      Niobe says that she is more blessed with children than Latona. Stung,
+      Latona incites Artemis and Apollo against them; Artemis shoots down the
+      females in the house, and Apollo kills all the males together as they hunt
+      on Cithaeron. According to Telesilla the two gods also shot Amphion, their
+      father.
+    quotes:
+      - text: "Niobe said that she was more blessed with children than Latona"
+        page: 409
+      - text: "Apollo killed all the males together as they were hunting on Cithaeron"
+        page: 409
+    names: [Niobe, Latona, Artemis, Apollo, Cithaeron, Telesilla, Amphion]
+    note: >-
+      Apollodorus reports several numbers of the children: seven sons and seven
+      daughters, ten and ten (Hesiod), two and three (Herodorus), six and six
+      (Homer).
+
+  - id: a22
+    work: library
+    passage: "3.7.4"
+    volume: apollodorus-1
+    pages: [447]
+    topics: [worship]
+    says: >-
+      After the capture of Thebes the Argives send a portion of the booty to
+      Apollo at Delphi and with it Manto, daughter of Tiresias, for they had
+      vowed to dedicate to him the fairest of the spoils.
+    quotes:
+      - text: "But they sent a portion of the booty to Apollo at Delphi and with it Manto, daughter of Tiresias"
+        page: 447
+    names: [Argives, Apollo, Delphi, Manto, Tiresias, Thebes]
+
+  - id: a23
+    work: library
+    passage: "3.10.1"
+    volume: apollodorus-2
+    pages: [17]
+    topics: [children, consorts]
+    says: >-
+      Aethusa, daughter of Poseidon and Alcyone, is the mother of Eleuther by
+      Apollo.
+    quotes:
+      - text: "Aethusa, the mother of Eleuther by Apollo"
+        page: 17
+    names: [Poseidon, Alcyone, Aethusa, Eleuther, Apollo]
+
+  - id: a24
+    work: library
+    passage: "3.10.2"
+    volume: apollodorus-2
+    pages: [17, 19, 21]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      The child Hermes slips out of his swaddling-bands and steals the kine
+      which Apollo is herding. Apollo comes to Pylus in search of them and finds
+      out the thief by divination. He accuses Hermes before Maia at Cyllene and
+      brings him to Zeus. Hermes denies the theft, but in the end restores the
+      kine.
+    quotes:
+      - text: "and stole the kine which Apollo was herding"
+        page: 19
+      - text: "Apollo came to Maia at Cyllene and accused Hermes"
+        page: 21
+      - text: "So Apollo brought him to Zeus, and claimed the kine"
+        page: 21
+    names: [Hermes, Apollo, Pylus, Maia, Cyllene, Zeus]
+
+  - id: a25
+    work: library
+    passage: "3.10.2"
+    volume: apollodorus-2
+    pages: [21, 23]
+    topics: [myth, symbols, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      When Apollo hears the lyre that Hermes has made, he gives the kine in
+      exchange for it. Wishing to get the shepherd's pipe also, he offers the
+      golden wand which he owned while he herded cattle; Hermes gives the pipe
+      for the wand and learns the art of divining by pebbles.
+    quotes:
+      - text: "when Apollo heard the lyre, he gave the kine in exchange for it"
+        page: 21
+      - text: "Apollo offered to give him the golden wand which he owned while he herded cattle"
+        page: 23
+    names: [Apollo, Hermes]
+
+  - id: a26
+    work: library
+    passage: "3.10.3"
+    volume: apollodorus-2
+    pages: [23, 25]
+    topics: [myth, consorts, variant]
+    story: hyacinthus
+    says: >-
+      Hyacinth, a son of Amyclas and Diomede, is said to have been beloved of
+      Apollo and killed by him involuntarily with the cast of a quoit.
+    quotes:
+      - text: "They say that this Hyacinth was beloved of Apollo and killed by him involuntarily with the"
+        page: 23
+      - text: "Amyclas and Diomede"
+        page: 23
+    names: [Amyclas, Diomede, Hyacinth, Apollo]
+    note: >-
+      Disagrees within the book on the parents: in 1.3.3 (volume apollodorus-1,
+      scan page 83) Hyacinth is a son of Clio and Pierus.
+
+  - id: a27
+    work: library
+    passage: "3.10.3"
+    volume: apollodorus-2
+    pages: [25]
+    topics: [children, consorts, variant]
+    says: >-
+      Apollo has intercourse with Arsinoe, daughter of Leucippus, and she bears
+      Aesculapius. But some affirm that Aesculapius was a son of Coronis,
+      daughter of Phlegyas in Thessaly.
+    quotes:
+      - text: "Leucippus begat Arsinoe: with her Apollo had intercourse, and she bore Aesculapius"
+        page: 25
+      - text: "Aesculapius was not a son of Arsinoe, daughter of Leucippus, but that he was a son of Coronis, daughter of Phlegyas in Thessaly"
+        page: 25
+    names: [Leucippus, Arsinoe, Apollo, Aesculapius, Coronis, Phlegyas]
+    note: >-
+      Two mothers side by side: Arsinoe, or Coronis "some affirm". Apollo is the
+      father in both.
+
+  - id: a28
+    work: library
+    passage: "3.10.3"
+    volume: apollodorus-2
+    pages: [27, 29]
+    topics: [myth, consorts, children, symbols]
+    story: coronis
+    says: >-
+      Apollo loves Coronis, but against her father's judgment she prefers and
+      cohabits with Ischys. Apollo curses the raven that brings the tidings and
+      makes him black instead of white; he kills Coronis. As she is burning he
+      snatches the babe from the pyre and brings it to the centaur Chiron, who
+      brings him up and teaches him the arts of healing and hunting.
+    quotes:
+      - text: "Apollo cursed the raven that brought the tidings and made him black instead of white, as he had been before; but he killed Coronis"
+        page: 27
+      - text: "As she was burning, he snatched the babe from the pyre and brought it to Chiron, the centaur"
+        page: 27
+      - text: "he was brought up and taught the arts of healing and hunting"
+        page: 29
+    names: [Apollo, Coronis, Ischys, Chiron]
+    note: >-
+      The babe is Aesculapius (page 25). "Her" in the first line of page 27 is
+      Coronis, named at the end of page 25.
+
+  - id: a29
+    work: library
+    passage: "3.10.4"
+    volume: apollodorus-2
+    pages: [31, 33]
+    topics: [myth]
+    story: death-of-asclepius
+    says: >-
+      Fearing that men might learn the healing art from him, Zeus kills
+      Aesculapius with a thunderbolt. In anger Apollo slays the Cyclopes who had
+      made the thunderbolt. Zeus would have hurled him to Tartarus, but at the
+      intercession of Latona orders him to serve a man as a thrall for a year.
+      Apollo serves Admetus at Pherae as a herdsman and makes all the cows drop
+      twins.
+    quotes:
+      - text: "Angry on that account, Apollo slew the Cyclopes who had fashioned the thunderbolt for Zeus"
+        page: 31
+      - text: "at the intercession of Latona he ordered him to serve as a thrall to a man for a year"
+        page: 33
+      - text: "served him as a herdsman, and caused all the cows to drop twins"
+        page: 33
+    names: [Zeus, Apollo, Cyclopes, Tartarus, Latona, Admetus, Pheres, Pherae]
+    note: >-
+      The one smitten is Aesculapius, named on scan page 25.
+
+  - id: a30
+    work: library
+    passage: "3.12.5"
+    volume: apollodorus-2
+    pages: [61]
+    topics: [myth, domains, consorts]
+    story: cassandra
+    says: >-
+      To gain the favours of Cassandra, daughter of Hecuba, Apollo promises to
+      teach her the art of prophecy. She learns it but refuses him; so he takes
+      from her prophecy the power to persuade.
+    quotes:
+      - text: "she learned the art but refused her favours; hence Apollo deprived her prophecy of power to persuade"
+        page: 61
+      - text: "Apollo promised to teach her"
+        page: 61
+    names: [Hecuba, Cassandra, Apollo]
+
+  - id: a31
+    work: library
+    passage: "3.12.5"
+    volume: apollodorus-2
+    pages: [61]
+    topics: [children, consorts]
+    says: >-
+      Of the sons of Hecuba, Troilus is one that she is said to have had by
+      Apollo.
+    quotes:
+      - text: "Troilus: this last she is said to have had by Apollo"
+        page: 61
+    names: [Hecuba, Troilus, Apollo]
+
+  - id: e1
+    work: epitome
+    passage: "3.10"
+    volume: apollodorus-2
+    pages: [191]
+    topics: [children]
+    says: >-
+      Anius is a son of Apollo; his daughters Elais, Spermo and Oeno are called
+      the Wine-growers.
+    quotes:
+      - text: "The daughters of Anius, the son of Apollo"
+        page: 191
+    names: [Anius, Apollo]
+    note: >-
+      The names of the daughters stand at the head of scan page 193.
+
+  - id: e2
+    work: epitome
+    passage: "3.15"
+    volume: apollodorus-2
+    pages: [197]
+    topics: [myth, worship]
+    story: portent-at-aulis
+    says: >-
+      At Aulis, after a sacrifice to Apollo, a serpent darts from the altar to a
+      plane-tree, consumes eight sparrows and their mother and is turned to
+      stone. Calchas says that the sign was given by the will of Zeus: Troy will
+      be taken in ten years.
+    quotes:
+      - text: "after a sacrifice to Apollo, a serpent darted from the altar beside the neighbouring plane-tree"
+        page: 197
+      - text: "Calchas said that this sign was given them by the will of Zeus"
+        page: 197
+    names: [Aulis, Apollo, Calchas, Zeus, Troy]
+
+  - id: e3
+    work: epitome
+    passage: "3.20"
+    volume: apollodorus-2
+    pages: [201]
+    topics: [myth, domains]
+    story: telephus
+    says: >-
+      Apollo has told Telephus, whose wound does not heal, that he will be cured
+      when the one who wounded him turns physician; Achilles heals him with the
+      rust of his spear.
+    quotes:
+      - text: "Apollo had told him that he would be cured when the one who wounded him should turn physician"
+        page: 201
+    names: [Telephus, Apollo, Achilles]
+
+  - id: e4
+    work: epitome
+    passage: "3.23"
+    volume: apollodorus-2
+    pages: [205]
+    topics: [children, variant]
+    says: >-
+      Tenes, ruler of Tenedos, is a son of Cycnus and Proclia, but according to
+      some a son of Apollo.
+    quotes:
+      - text: "It was ruled by Tenes, son of Cycnus and Proclia, but according to some, he was a son of Apollo"
+        page: 205
+    names: [Tenes, Cycnus, Proclia, Apollo, Tenedos]
+    note: >-
+      Two fathers side by side.
+
+  - id: e5
+    work: epitome
+    passage: "3.26"
+    volume: apollodorus-2
+    pages: [207]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      Achilles kills Tenes, though Thetis had forewarned him that he would die
+      by the hand of Apollo if he slew him.
+    quotes:
+      - text: "he himself would die by the hand of Apollo if he slew Tenes"
+        page: 207
+    names: [Achilles, Tenes, Thetis, Apollo]
+
+  - id: e6
+    work: epitome
+    passage: "3.32"
+    volume: apollodorus-2
+    pages: [213]
+    topics: [worship, names]
+    says: >-
+      Achilles waylays Troilus and slaughters him in the sanctuary of Thymbraean
+      Apollo.
+    quotes:
+      - text: "Achilles waylaid Troilus and slaughtered him in the sanctuary of Thymbraean Apollo"
+        page: 213
+    names: [Achilles, Troilus, Thymbraean Apollo]
+    note: >-
+      The passage does not connect this with the death of Achilles.
+
+  - id: e7
+    work: epitome
+    passage: "5.3"
+    volume: apollodorus-2
+    pages: [225, 227]
+    topics: [myth, symbols]
+    story: death-of-achilles
+    says: >-
+      Achilles is shot with an arrow in the ankle by Alexander and Apollo at the
+      Scaean gate.
+    quotes:
+      - text: "was shot with an arrow in the ankle by Alexander and Apollo at the Scaean gate"
+        page: 227
+    names: [Alexander, Apollo, Scaean gate]
+    note: >-
+      The subject, Achilles, stands at the end of scan page 225.
+
+  - id: e8
+    work: epitome
+    passage: "5.18"
+    volume: apollodorus-2
+    pages: [245]
+    topics: [myth]
+    story: laocoon
+    says: >-
+      When the Trojans have decided to spare the wooden horse, Apollo sends them
+      a sign: two serpents swim through the sea from the neighbouring islands
+      and devour the sons of Laocoon.
+    quotes:
+      - text: "Apollo sent them a sign; for two serpents swam through the sea from the neighbouring islands and devoured the sons of Laocoon"
+        page: 245
+    names: [Apollo, Laocoon]
+
+  - id: e9
+    work: epitome
+    passage: "6.3–4"
+    volume: apollodorus-2
+    pages: [255, 257]
+    topics: [children, consorts, domains]
+    says: >-
+      The diviner Mopsus is a son of Apollo and Manto; he beats Calchas in the
+      art of divination and says that as their son he is rich in the sharp sight
+      of exact divination.
+    quotes:
+      - text: "the diviner Mopsus, who was a son of Apollo and Manto"
+        page: 255
+      - text: "as a son of Apollo and Manto, am extremely rich in the sharp sight which comes of exact divination"
+        page: 257
+    names: [Mopsus, Apollo, Manto, Calchas]
+    note: >-
+      The second quote is said by Mopsus to Calchas.
+
+  - id: e10
+    work: epitome
+    passage: "6.14"
+    volume: apollodorus-2
+    pages: [265, 267]
+    topics: [worship]
+    says: >-
+      Neoptolemus is slain at Delphi by Orestes; but some say that he went there
+      to demand satisfaction from Apollo for the death of his father, rifled the
+      votive offerings and set fire to the temple, and was slain for that by
+      Machaereus the Phocian.
+    quotes:
+      - text: "to demand satisfaction from Apollo for the death"
+        page: 267
+      - text: "he rifled the votive offerings and set fire to the temple, and was on that account slain by Machaereus the Phocian"
+        page: 267
+    names: [Neoptolemus, Orestes, Delphi, Apollo, Machaereus]
+
+  - id: e11
+    work: epitome
+    passage: "6.15b"
+    volume: apollodorus-2
+    pages: [273]
+    topics: [worship, names]
+    says: >-
+      Philoctetes settles in Crimissa in Italy, founds a sanctuary of Apollo the
+      Wanderer (Alaios), and dedicates his bow to him, as Euphorion says.
+    quotes:
+      - text: "he founded a sanctuary of Apollo the Wanderer (Alaios), to whom also he dedicated his bow, as Euphorion"
+        page: 273
+    names: [Philoctetes, Crimissa, Apollo the Wanderer, Alaios, Euphorion]
+    note: >-
+      The head of the page reads 6.15b–15c; the passage stands before the one on
+      the Navaethus, which opens a new paragraph.
+
+  - id: e12
+    work: epitome
+    passage: "6.24–25"
+    volume: apollodorus-2
+    pages: [283]
+    topics: [worship, domains]
+    says: >-
+      At Delphi Orestes asks the god whether he should take vengeance on his
+      father's murderers; the god gives him leave, and he kills his mother and
+      Aegisthus.
+    quotes:
+      - text: "he repaired to Delphi and asked the god whether he should take vengeance on his father’s murderers. The god gave him leave"
+        page: 283
+    names: [Orestes, Delphi, Mycenae, Pylades, Aegisthus]
+    note: >-
+      "The god" is not named in the lines; Apollo holds the oracle at Delphi
+      (Library 1.4.1). In 6.26 (page 285) the god bids Orestes fetch the image
+      from the land of the Taurians.
+
+  - id: e13
+    work: epitome
+    passage: "7.2"
+    volume: apollodorus-2
+    pages: [293]
+    topics: [worship]
+    says: >-
+      When Ulysses pillages Ismarus, a city of the Cicones, he spares Maro
+      alone, who is priest of Apollo.
+    quotes:
+      - text: "sparing Maro alone, who was priest of Apollo"
+        page: 293
+    names: [Ismarus, Cicones, Ulysses, Maro, Apollo]
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast of his; the sacrifice at Anaphe (Library 1.9.26) is described, not named."
+  - topic: appearance
+    how: "No passage describes him."

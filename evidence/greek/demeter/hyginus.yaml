@@ -1,0 +1,237 @@
+god: greek/demeter
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the names Hyginus has (Ceres, Proserpina, Jupiter).
+# `names` gives the printed forms with the recognition errors undone (stored
+# "Geres", "Gererì" are printed Ceres, Cereri); they were not compared with
+# the page images. Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/demeter --source hyginus --content text: 26 hits, all sure, all under forms shared with roman/ceres (Ceres, Cereris, Cereri, Cererem, Cerere); all read in context, each fable from its heading to its end"
+  - how: "Hits in the critical apparatus at the foot of a page are the editor's words and are not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      From Saturn and Ops: Vesta, Ceres, Juno, Pluto, Neptune, Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: [Ceres, Saturno, Ope, Vesta, Iuno, Pluto, Neptunus, Iupiter]
+    note: "Stored \"luno\" and \"lupiter\" are Iuno and Iupiter."
+
+  - id: g2
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      From Jupiter and Ceres, Proserpina.
+    quotes:
+      - text: "ex love et Cerere Proserpina"
+        page: 74
+    names: [Cerere, Iove, Proserpina]
+    note: ""
+
+  - id: f146
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      When Pluto asked for Proserpina, Jupiter said that Ceres would not bear
+      her daughter to be in gloomy Tartarus, and told him to carry her off
+      from Mount Etna in Sicily. Afterwards Ceres obtained from Jupiter that
+      Proserpina should be half the year with her and half with Pluto.
+    quotes:
+      - text: "lovis negavit Cererem passuram ut filia sua in tartaro tenebricoso sit"
+        page: 82
+      - text: "quod postea Ceres ab love impetravit, ut dimidia parte"
+        page: 82
+      - text: "anni apud se, dimidia apud Plutonem esset."
+        page: 82
+    names: [Ceres, Cererem, Iovis, Iove, Proserpina, Plutonem]
+    note: "The half year disagrees with the third of Apollodorus. The editor's apparatus says that one scholar rejected the whole chapter."
+
+  - id: f147a
+    work: fabulae
+    passage: "147 p. 21"
+    volume: hyginus
+    pages: [83]
+    topics: [myth, variant]
+    story: triptolemus
+    says: >-
+      Searching for Proserpina, Ceres came to king Eleusinus, whose wife
+      Cothonea had borne the boy Triptolemus, and pretended to be a nurse. By
+      day she fed him with divine milk, by night she secretly buried him in
+      the fire to make him immortal. The parents watched her; the father took
+      fright, and in anger she struck Eleusinus dead.
+    quotes:
+      - text: "Cum Ceres Proserpinam filiam suam quaereret devenit ad"
+        page: 83
+      - text: "seque nutricem lactantem simulavit."
+        page: 83
+      - text: "illa irata Eleusinum exanimavit"
+        page: 83
+    names: [Ceres, Proserpinam, Cothonea, Triptolemum, Eleusinum]
+    note: "Variant: the boy in the fire is Triptolemus, son of Eleusinus; in Apollodorus and in the Smith article Celeus he is Demophon, son of Celeus."
+
+  - id: f147b
+    work: fabulae
+    passage: "147 p. 21"
+    volume: hyginus
+    pages: [83]
+    topics: [myth, symbols, festivals, worship]
+    story: triptolemus
+    says: >-
+      Ceres gave Triptolemus a chariot yoked with dragons to spread the crops,
+      and he sowed the whole earth with them. When he came home Celeus ordered
+      him killed, but at Ceres' command gave him the kingdom. Triptolemus
+      named it Eleusinus after his father and founded the rite of Ceres called
+      in Greek thesmophoria.
+    quotes:
+      - text: "propagatum currum draconibus iunctum tradidit"
+        page: 83
+      - text: "orbem terrarum frugibus obsevit."
+        page: 83
+      - text: "Cererique sacra * instituit, quae thesmophorìa graece dicuntur."
+        page: 83
+    names: [Ceres, Cereri, Cereris, Triptolemo, Celeus]
+    note: "The text is damaged at the end (the editor's asterisks), so who founded the rite rests on the sense."
+
+  - id: f141
+    work: fabulae
+    passage: "141 p. 22"
+    volume: hyginus
+    pages: [84]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      The Sirens, wandering after the abduction of Proserpina, came to the
+      rock of Apollo, and there by the will of Ceres were made winged, because
+      they had not helped Proserpina.
+    quotes:
+      - text: "quod Proserpinae auxilium non tulerant, volaticae sunt factae."
+        page: 84
+    names: [Cereris, Proserpinae, Sirenes, Apollinis]
+    note: "The word for \"will\" is stored \"Yoluntate\" (Voluntate). Stored \"Froserpinae\" is Proserpinae."
+
+  - id: f83
+    work: fabulae
+    passage: "83 p. 83"
+    volume: hyginus
+    pages: [145]
+    topics: [myth]
+    story: pelops
+    says: >-
+      Tantalus killed Pelops at a feast of the gods, and Ceres ate his arm.
+      When the gods gave him back his life the shoulder was not whole, and
+      Ceres fitted one of ivory in its place.
+    quotes:
+      - text: "epulis deorum a Tantalo caesus, brachium eius Geres qonsumpsit."
+        page: 145
+      - text: "ebumeum eius loco Ceres aptavit."
+        page: 145
+    names: [Ceres, Pelops, Tantalo]
+    note: "Stored \"ebumeum\" is \"eburneum\"."
+
+  - id: f251
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      In the list of those who came back from the lower world by leave of the
+      Fates: Ceres, seeking her daughter Proserpina.
+    quotes:
+      - text: "Ceres Proserpinam filiam suam quaerens."
+        page: 201
+    names: [Ceres, Proserpinam]
+    note: "The meaning comes from the heading of the list (\"Qui licentia Parcarum ab inferis redierunt\")."
+
+  - id: f259
+    work: fabulae
+    passage: "259 p. 144"
+    volume: hyginus
+    pages: [206]
+    topics: [myth]
+    story: triptolemus
+    says: >-
+      Lyncus, king of Sicily, received Triptolemus, whom Ceres had sent to
+      show men the grain, and planned to kill him to have the glory himself.
+      In anger Ceres turned him into a lynx.
+    quotes:
+      - text: "qui missum a Cerere Triptolemum ut"
+        page: 206
+      - text: "Ceres eum convertit in lyncem varii colorìs"
+        page: 206
+    names: [Cerere, Ceres, Lyncus, Triptolemum]
+    note: "The editor brackets the whole chapter as a later addition. A weak passage."
+
+  - id: f270
+    work: fabulae
+    passage: "270 p. 145"
+    volume: hyginus
+    pages: [207]
+    topics: [consorts]
+    says: >-
+      In the list of the most beautiful: Iasion, whom Ceres is said to have
+      loved.
+    quotes:
+      - text: "quem Ceres dicitur amasse, quod ipsum historiis creditur."
+        page: 207
+    names: [Ceres, Iasion]
+    note: "Iasion is stored \"lasion\"; his father's name is marked doubtful by the editor (\"fUithii\")."
+
+  - id: f274
+    work: fabulae
+    passage: "274 p. 150"
+    volume: hyginus
+    pages: [212]
+    topics: [domains]
+    says: >-
+      In the list of inventors: Ceres was the first to find grain, in Sicily.
+    quotes:
+      - text: "[in Sicilia frumentum Geres prìma invenit]"
+        page: 212
+    names: [Ceres]
+    note: "Bracketed by the editor as a later addition."
+
+  - id: f277
+    work: fabulae
+    passage: "277 p. 153"
+    volume: hyginus
+    pages: [215]
+    topics: [domains, worship]
+    says: >-
+      Ceres showed men how to tame oxen and taught her foster-child
+      Triptolemus to sow crops. When he had sown and a pig dug up the seed, he
+      seized it, led it to the altar of Ceres, put grain on its head and
+      sacrificed it to her. From this came the custom of putting salted meal
+      on victims.
+    quotes:
+      - text: "et alumno suo Triptolemo fruges serere demonstravit."
+        page: 215
+      - text: "duxit ad aram Gereris et frugibus super caput eius positis eidem Gererì immolavit."
+        page: 215
+    names: [Ceres, Cereris, Cereri, Triptolemo]
+    note: "\"[fruges serere]\" before \"boves domare\" is bracketed by the editor."
+
+silent:
+  - topic: names
+    how: "Hyginus uses only the Roman name Ceres; no by-name stands in a hit."
+  - topic: appearance
+    how: "No hit describes her."

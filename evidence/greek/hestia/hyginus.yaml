@@ -1,0 +1,29 @@
+god: greek/hestia
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the name Hyginus has, Vesta. Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/hestia --source hyginus --content text: 1 hit, under the form shared with roman/vesta (Vesta); read in context"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      From Saturn and Ops: Vesta, Ceres, Juno, Pluto, Neptune, Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: [Vesta, Saturno, Ope, Ceres, Iuno, Pluto, Neptunus, Iupiter]
+    note: "Stored \"luno\" and \"lupiter\" are Iuno and Iupiter. The passage only lists the children; that Vesta stands first is not said to mean she is the eldest."
+
+silent:
+  - topic: other
+    how: "The name occurs once in the whole source, in this list: nothing on her worship, by-names, symbols, stories or festivals."

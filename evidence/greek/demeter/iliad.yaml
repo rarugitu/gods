@@ -1,0 +1,79 @@
+god: greek/demeter
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/demeter --source iliad --content text: 5 hits, all read with their whole page. They are the five places the poem's index of names lists (sources/names/iliad.json)"
+  - how: "The poem was searched for 'Persephone': two places (9.457, 9.569), neither of which names Demeter"
+  - how: "The line of each passage was looked up in the stored Greek of the facing page by counting its verses"
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-695
+    passage: "2.695–696"
+    volume: iliad-1
+    pages: [129]
+    topics: [worship]
+    says: >-
+      In the list of the Achaean ships, flowery Pyrasus is called the
+      sanctuary of Demeter.
+    quotes:
+      - text: "they that held Phylace and flowery Pyrasus, the sanctuary of Demeter"
+        page: 129
+    names: [Demeter]
+    note: "The men of these towns were led by Protesilaus (2.698). The passage describes no rite."
+  - id: b5-499
+    passage: "5.499–502"
+    volume: iliad-1
+    pages: [257]
+    topics: [domains, appearance]
+    says: >-
+      In a comparison, fair-haired Demeter separates the grain from the
+      chaff in the wind, while men winnow on the sacred threshing-floors.
+    quotes:
+      - text: "fair-haired Demeter amid the driving blasts of wind separates the grain from the chaff"
+        page: 257
+    names: ["fair-haired Demeter"]
+    note: "The Achaeans, white with dust, are compared to the heaps of chaff. The stored text of the line before is damaged (\"even sath wind carrieth chaff\")."
+  - id: b13-322
+    passage: "13.321–322"
+    volume: iliad-2
+    pages: [37]
+    topics: [domains]
+    says: >-
+      A mortal man is one who eats the grain of Demeter.
+    quotes:
+      - text: "to any man that is mortal, and eateth the grain of Demeter"
+        page: 37
+    names: [Demeter]
+    note: "Idomeneus speaks to Meriones, about Aias. Lycaon says \"the grain of Demeter\" too when he recalls the first meal he ate at Achilles' table (21.76, scan page 425)."
+  - id: b14-326
+    passage: "14.326"
+    volume: iliad-2
+    pages: [101]
+    topics: [consorts, names]
+    says: >-
+      Zeus names Demeter, the fair-tressed queen, among those he has
+      loved.
+    quotes:
+      - text: "nor of Demeter, the fair-tressed queen"
+        page: 101
+    names: ["Demeter, the fair-tressed queen"]
+    note: "Zeus speaks to Hera and lists his loves (14.317–327); the list names no child of Demeter."
+
+silent:
+  - topic: children
+    how: "None of the five hits names a child of Demeter; Persephone is named twice (9.457, 9.569) without a mother."
+  - topic: parents
+    how: "No hit names her parents."
+  - topic: siblings
+    how: "No hit names a brother or sister. At 15.187–193 Poseidon lists only the three brothers."
+  - topic: birth
+    how: "No hit tells of her birth."
+  - topic: myth
+    how: "No hit tells a story in which Demeter acts."
+  - topic: symbols
+    how: "No hit gives her an attribute; the grain is called hers (kept under `domains`)."
+  - topic: festivals
+    how: "No hit names a festival."

@@ -1,0 +1,1368 @@
+# Hephaestus. English draft, 2026-12-24.
+id: hephaestus
+pantheon: greek
+type: god
+name:
+  en: Hephaestus
+  pl: "Hefajstos"
+original:
+  text: Ἥφαιστος
+  lang: grc
+otherNames:
+  - text: Hephaistos
+    lang: en
+  - text: Vulcan
+    lang: en
+  - text: Wulkan
+    lang: pl
+  - text: Hefajst
+    lang: pl
+domains:
+  - domain: fire
+    cites:
+      - source: iliad
+        passage: "21.342–349"
+        volume: iliad-2
+        pages: [443]
+        quotes:
+          - text: "Hephaestus made ready wondrous-blazing fire"
+          - text: "against the River he turned his gleaming flame"
+      - source: smith
+        passage: Hephaestus
+        volume: smith-2
+        pages: [398]
+        quotes:
+          - text: "Hephaestus is the god of fire"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:562283edb99fa052
+  - domain: craft
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "927–929"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "famous Hephaestus, who is skilled in crafts more than all the sons of Heaven"
+      - source: homeric-hymns
+        passage: "20.1–3"
+        volume: hesiod-hymns
+        pages: [503]
+        quotes:
+          - text: "Hephaestus famed for inventions. With bright-eyed Athene he taught men glorious crafts throughout the world"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ccc8d7e6fb2e314f
+symbols:
+  - id: hammer
+    name: { en: hammer, pl: młot }
+    cites:
+      - source: iliad
+        passage: "18.473–477"
+        volume: iliad-2
+        pages: [333]
+        quotes:
+          - text: "Hephaestus might wish and his work go on"
+          - text: "took in one hand a massive hammer"
+      - source: smith
+        passage: Hephaestus
+        volume: smith-2
+        pages: [398]
+        quotes:
+          - text: "is characterised by his hammer or some other instrument, his oval cap"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d04d019bdbf937c7
+  - id: anvil
+    name: { en: anvil, pl: kowadło }
+    cites:
+      - source: iliad
+        passage: "18.473–476"
+        volume: iliad-2
+        pages: [333]
+        quotes:
+          - text: "Hephaestus might wish and his work go on"
+          - text: "he set on the anvil-block a great anvil"
+      - source: odyssey
+        passage: "8.272–275"
+        volume: odyssey-1
+        pages: [301]
+        quotes:
+          - text: "when Hephaestus heard the grievous tale, he went his way to his smithy"
+          - text: "set on the anvil block the great anvil"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1d758cd2a0f51e4a
+  - id: tongs
+    name: { en: tongs, pl: kleszcze }
+    cites:
+      - source: iliad
+        passage: "18.473–477"
+        volume: iliad-2
+        pages: [333]
+        quotes:
+          - text: "Hephaestus might wish and his work go on"
+          - text: "in the other took he the tongs"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:de63169fcf372dc6
+  - id: bellows
+    name: { en: bellows, pl: miechy }
+    cites:
+      - source: iliad
+        passage: "18.468–473"
+        volume: iliad-2
+        pages: [333]
+        quotes:
+          - text: "went unto his bellows, and he turned these toward the fire and bade them work"
+          - text: "Hephaestus might wish and his work go on"
+      - source: smith
+        passage: Hephaestus
+        volume: smith-2
+        pages: [398]
+        quotes:
+          - text: "twenty bellows, which worked spontaneously at his bidding"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7404a69c3b788901
+  - id: oval-cap
+    name: { en: oval cap, pl: owalna czapka }
+    cites:
+      - source: smith
+        passage: Hephaestus
+        volume: smith-2
+        pages: [398]
+        quotes:
+          - text: "is characterised by his hammer or some other instrument, his oval cap"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d22dc7b3dfcd2f89
+relatives:
+  - id: parent-hera
+    kind: parent
+    name: { en: Hera, pl: Hera }
+    ref: hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "927–929"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:13952101304c556b
+  - id: parent-zeus
+    kind: parent
+    name: { en: Zeus, pl: Zeus }
+    ref: zeus
+    variant: v-father
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "578–580"
+        volume: hesiod-hymns
+        pages: [177]
+        quotes:
+          - text: "a crown of gold which the very famous Limping God made himself and worked with his own hands as a favour to Zeus his father"
+      - source: hesiod
+        work: theogony
+        passage: "945–946"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Hephaestus, the famous Lame One"
+      - source: iliad
+        passage: "14.329–341"
+        volume: iliad-2
+        pages: [101]
+        quotes:
+          - text: "Then with crafty mind the queenly Hera spake unto him"
+          - text: "thou hast a chamber, that thy dear son Hephaestus fashioned for thee"
+          - text: "Then in answer to her spake Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e0eb46b6b8372567
+  - id: consort-aglaea
+    kind: consort
+    name: { en: Aglaea, pl: Aglaja }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "945–946"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Hephaestus, the famous Lame One, made Aglaea, youngest of the Graces, his buxom wife"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9c5c1bb24cd595a0
+  - id: consort-charis
+    kind: consort
+    name: { en: Charis, pl: Charis }
+    variant: v-wife
+    cites:
+      - source: iliad
+        passage: "18.382–392"
+        volume: iliad-2
+        pages: [327]
+        quotes:
+          - text: "fair Charis, whom the famed god of the two strong arms had wedded"
+          - text: "she called to Hephaestus, the famed craftsman"
+          - text: "the famous god of the two strong arms answered her"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3fcb3478c771e958
+  - id: consort-aphrodite
+    kind: consort
+    name: { en: Aphrodite, pl: Afrodyta }
+    ref: aphrodite
+    variant: v-wife
+    cites:
+      - source: odyssey
+        passage: "8.308–320"
+        volume: odyssey-1
+        pages: [305]
+        quotes:
+          - text: "where these two have gone up into my bed"
+          - text: "her father pays back to me all the gifts of wooing that I gave him for the sake of his shameless girl"
+      - source: smith
+        passage: Hephaestus
+        volume: smith-2
+        pages: [398]
+        quotes:
+          - text: "The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e9eea53d5bdc42c4
+  - id: child-erichthonius
+    kind: child
+    name: { en: Erichthonius, pl: Erichtonios }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.14.6"
+        volume: apollodorus-2
+        pages: [101]
+        quotes:
+          - text: "Some say that this Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus, and some that he was ason of Hephaestus and Athena"
+      - source: smith
+        passage: Erichthonius
+        volume: smith-2
+        pages: [62]
+        quotes:
+          - text: "The story of Erichthonius is related thus: When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cb36d14e1605696f
+    flags:
+      - note: "Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say."
+        by: drafter
+        date: 2026-12-24
+        status: resolved
+        answer: "Yes, he stands in the main line, and the text gives the two accounts with their hedge (standing rule of the owner, 2026-12-24)."
+  - id: child-periphetes
+    kind: child
+    name: { en: Periphetes, pl: Perifetes }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.16.1"
+        volume: apollodorus-2
+        pages: [135]
+        quotes:
+          - text: "he slew Periphetes, son of Hephaestus and Anticlia"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:bcc5727e7563be64
+  - id: counterpart-vulcan
+    kind: counterpart
+    name: { en: Vulcan, pl: Wulkan }
+    ref: roman/vulcan
+    cites:
+      - source: smith
+        passage: Hephaestus
+        volume: smith-2
+        pages: [399]
+        quotes:
+          - text: "The Romans, when speaking of the Greek Hephaestus, call him Vulcaniis, although Vulcanus was an original Italian divinity"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:608c28f4a6dbf3ed
+
+image: hephaestus-etching-met
+summary:
+  - id: s1
+    text:
+      en: Hephaestus, the lame god, is skilled in crafts more than all the sons of Heaven.
+      pl: "Hefajstos, kulawy bóg, przewyższa biegłością w rzemiosłach wszystkich synów Nieba."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "927–929"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "famous Hephaestus, who is skilled in crafts more than all the sons of Heaven"
+      - source: hesiod
+        work: theogony
+        passage: "945–946"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And Hephaestus, the famous Lame One"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b9a5d96907fd3c1d
+  - id: s2
+    text:
+      en: According to Smith's *Dictionary*, he is the god of fire, especially of the fire of volcanic lands and of the arts.
+      pl: "Według *Słownika* Smitha jest bogiem ognia, zwłaszcza ognia krain wulkanicznych i ognia, którym posługują się sztuki i rzemiosła."
+    cites:
+      - source: smith
+        passage: Hephaestus
+        volume: smith-2
+        pages: [398]
+        quotes:
+          - text: "Hephaestus is the god of fire, especially in so far as it manifests itself as a power of physical nature in volcanic districts, and in so far as it is the indispensable means in arts and manufactures"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:793240ed4076453c
+  - id: s3
+    text:
+      en: "[[hera|Hera]] bears him without union with her husband [[zeus|Zeus]]."
+      pl: "[[hera|Hera]] rodzi go, nie łącząc się ze swoim mężem, [[zeus|Zeusem]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "927–929"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b29a6b51206e2368
+  - id: s4
+    text:
+      en: In the *Iliad*, he builds palaces for the gods and forges the armour of [[glossary:achilles|Achilles]].
+      pl: "W *Iliadzie* buduje bogom pałace i wykuwa zbroję [[glossary:achilles|Achillesa]]."
+    cites:
+      - source: iliad
+        passage: "1.606–608"
+        volume: iliad-1
+        pages: [75]
+        quotes:
+          - text: "for each one a palace had been builded with cunning skill by the famed Hephaestus, the god of the two strong arms"
+      - source: iliad
+        passage: "18.614–617"
+        volume: iliad-2
+        pages: [345]
+        quotes:
+          - text: "when the glorious god of the two strong arms had fashioned all the armour, he took and laid it before the mother of Achilles"
+      - source: iliad
+        passage: "19.10–18"
+        volume: iliad-2
+        pages: [347]
+        quotes:
+          - text: "But receive thou from Hephaestus glorious armour, exceeding fair"
+          - text: "So saying the goddess set down the arms in front of Achilles"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d75e121ba7dc46de
+  - id: s5
+    text:
+      en: In the *Odyssey*, he catches [[aphrodite|Aphrodite]] and [[ares|Ares]] together in bonds that cannot be broken.
+      pl: "W *Odysei* chwyta [[aphrodite|Afrodytę]] i [[ares|Aresa]] razem w więzy, których nie da się zerwać."
+    cites:
+      - source: odyssey
+        passage: "8.266–275"
+        volume: odyssey-1
+        pages: [301]
+        quotes:
+          - text: "sang of the love of Ares and Aphrodite of the fair crown"
+          - text: "when Hephaestus heard the grievous tale"
+          - text: "forged bonds which might not be broken or loosed"
+      - source: odyssey
+        passage: "8.296–299"
+        volume: odyssey-1
+        pages: [303]
+        quotes:
+          - text: "the cunning bonds of the wise Hephaestus, nor could they in any wise stir their limbs"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:29895f1e8f8cb6b7
+
+myths:
+  - id: birth
+    title:
+      en: Cast out by his mother
+      pl: "Wyrzucony przez matkę"
+    claims:
+      - id: birth-1
+        text:
+          en: Very angry and at odds with [[zeus|Zeus]], her husband, [[hera|Hera]] bears Hephaestus without union with Zeus.
+          pl: "[[hera|Hera]], bardzo rozgniewana na swojego męża, [[zeus|Zeusa]], i skłócona z nim, rodzi Hefajstosa, nie łącząc się z Zeusem."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "927–929"
+            volume: hesiod-hymns
+            pages: [203]
+            quotes:
+              - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b4cfd0172ce85578
+      - id: birth-2
+        text:
+          en: In the *Iliad*, Hephaestus says that he fell far by the will of his mother, who wished to hide him because he was lame.
+          pl: "W *Iliadzie* Hefajstos mówi, że spadł daleko – z woli swojej matki, która chciała go ukryć, ponieważ był kulawy."
+        cites:
+          - source: iliad
+            passage: "18.391–397"
+            volume: iliad-2
+            pages: [327]
+            quotes:
+              - text: "she called to Hephaestus, the famed craftsman"
+              - text: "the famous god of the two strong arms answered her"
+              - text: "after I had fallen afar through the will of my shameless mother, that was fain to hide me away by reason of my lameness"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0b8385b4ac8be018
+      - id: birth-3
+        text:
+          en: The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Oceanus, took him in, he says.
+          pl: "Mówi, że przygarnęły go bogini Tetyda, jedna z córek morza, i Eurynome, córka Okeanosa."
+        cites:
+          - source: iliad
+            passage: "18.391–399"
+            volume: iliad-2
+            pages: [327]
+            quotes:
+              - text: "she called to Hephaestus, the famed craftsman"
+              - text: "a dread and honoured goddess is within my halls, even she that saved me"
+              - text: "had not Eurynome and Thetis received me into their"
+              - text: "Eurynome, daughter of backward-flowing Oceanus"
+          - source: iliad
+            passage: "18.428–433"
+            volume: iliad-2
+            pages: [331]
+            quotes:
+              - text: "And Thetis made answer to him"
+              - text: "Of all the daughters of the sea he subdued me alone to a mortal"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:380fa7d52921fd2f
+      - id: birth-4
+        text:
+          en: For nine years, he says, unknown to other gods and to mortals, he forged brooches and necklaces with them in their cave.
+          pl: "Jak opowiada, przez dziewięć lat bez wiedzy innych bogów i śmiertelnych wykuwał u nich w jaskini zapinki i naszyjniki."
+        cites:
+          - source: iliad
+            passage: "18.398–405"
+            volume: iliad-2
+            pages: [327, 329]
+            quotes:
+              - text: "had not Eurynome and Thetis received me into their"
+                page: 327
+              - text: "With them then for nine years’ space I"
+                page: 327
+              - text: "forged much cunning handiwork, brooches, and spiral arm-bands, and rosettes and necklaces"
+                page: 329
+              - text: "within their hollow cave"
+                page: 329
+              - text: "Neither did any other know thereof, either of gods or of mortal men, but Thetis knew and Eurynome"
+                page: 329
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e5c198283d614614
+      - id: birth-5
+        text:
+          en: In the *Homeric Hymns*, Hera says that she cast him out with her own hands, and that he fell into the great sea.
+          pl: "W *Hymnach homeryckich* Hera mówi, że wyrzuciła go własnymi rękami, a on wpadł do wielkiego morza."
+        cites:
+          - source: homeric-hymns
+            passage: "3.309–318"
+            volume: hesiod-hymns
+            pages: [403]
+            quotes:
+              - text: "Thereupon queenly Hera was angry and spoke thus among the assembled gods"
+              - text: "my son Hephaestus whom I bare was weakly"
+              - text: "whom I myself took in my hands and cast out so that he fell in the great sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:457d8c41b2910a9c
+      - id: birth-6
+        text:
+          en: Smith's *Dictionary* reports accounts in which he punishes his mother with a golden chair and releases her only when [[dionysus|Dionysus]] persuades him.
+          pl: "*Słownik* Smitha przytacza przekazy, w których karze on matkę złotym krzesłem i uwalnia ją dopiero wtedy, gdy nakłoni go do tego [[dionysus|Dionizos]]."
+        cites:
+          - source: smith
+            passage: Hephaestus
+            volume: smith-2
+            pages: [398]
+            quotes:
+              - text: "It was, according to some accounts, during this period that he made the golden chair by which he punished his mother for her want of affection, and from which he would not release her, till he was prevailed upon by Dionysus"
+              - text: "Although Hephaestus afterwards remembered the cruelty of his mother"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c8b5fd942b135920
+  - id: fall
+    title:
+      en: Hurled from heaven by Zeus
+      pl: "Zrzucony z nieba przez Zeusa"
+    claims:
+      - id: fall-1
+        text:
+          en: In the *Iliad*, when Zeus and Hera quarrel, Hephaestus advises his mother to speak gently to Zeus.
+          pl: "W *Iliadzie*, gdy Zeus i Hera się kłócą, Hefajstos radzi matce, by przemawiała do Zeusa łagodnie."
+        cites:
+          - source: iliad
+            passage: "1.568–583"
+            volume: iliad-1
+            pages: [73]
+            quotes:
+              - text: "queenly Hera was seized with fear"
+              - text: "Hephaestus, the famed craftsman, was first to speak, doing pleasure to his dear mother"
+              - text: "if ye twain are to wrangle thus"
+              - text: "do pleasure to our dear father Zeus"
+              - text: "bespeak thou him with gentle words"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8f86cd6f4bed6aad
+      - id: fall-2
+        text:
+          en: Once, he reminds her, he wished to save her, and Zeus seized him by the foot and hurled him from heaven.
+          pl: "Przypomina jej, że kiedyś chciał ją ratować, a Zeus chwycił go za stopę i zrzucił z nieba."
+        cites:
+          - source: iliad
+            passage: "1.571–591"
+            volume: iliad-1
+            pages: [73]
+            quotes:
+              - text: "Hephaestus, the famed craftsman, was first to speak, doing pleasure to his dear mother"
+              - text: "our dear father Zeus"
+              - text: "What and if the Olympian, the lord of the lightning"
+              - text: "is the Olympian to meet in strife"
+              - text: "when I was fain to save thee, he"
+              - text: "me by the foot and hurled me from the heavenly threshold"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8f1c0c4aca2e628e
+      - id: fall-3
+        text:
+          en: He says that he fell the whole day long and came down at sunset on the island of Lemnos, with little life left in him.
+          pl: "Mówi, że leciał w dół przez cały dzień, a o zachodzie słońca spadł na wyspę Lemnos i niewiele zostało w nim życia."
+        cites:
+          - source: iliad
+            passage: "1.571–593"
+            volume: iliad-1
+            pages: [73, 75]
+            quotes:
+              - text: "Hephaestus, the famed craftsman, was first to speak"
+                page: 73
+              - text: "the whole day long was I borne headlong, and at set of sun I fell in Lemnos, and"
+                page: 73
+              - text: "but little life was in me"
+                page: 75
+          - source: smith
+            passage: Hephaestus
+            volume: smith-2
+            pages: [398]
+            quotes:
+              - text: "the island of Lemnos"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:625e443de872b91f
+      - id: fall-4
+        text:
+          en: There, he says, the Sintian folk made haste to tend him.
+          pl: "Tam, jak mówi, lud Sintyjczyków szybko się nim zaopiekował."
+        cites:
+          - source: iliad
+            passage: "1.592–594"
+            volume: iliad-1
+            pages: [73, 75]
+            quotes:
+              - text: "at set of sun I fell in Lemnos"
+                page: 73
+              - text: "There did the Sintian folk make haste to tend me for my fall"
+                page: 75
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:08b6e601afa60541
+      - id: fall-5
+        text:
+          en: Hephaestus then pours nectar for the gods, who laugh without end as they see him puffing through the palace.
+          pl: "Potem Hefajstos nalewa bogom nektar, a oni śmieją się bez końca na jego widok, gdy zasapany chodzi po pałacu."
+        cites:
+          - source: iliad
+            passage: "1.595–600"
+            volume: iliad-1
+            pages: [75]
+            quotes:
+              - text: "Then he poured wine for all the other gods from left to right, drawing forth sweet nectar from the bowl"
+              - text: "laughter unquenchable arose among the blessed gods, as they saw Hephaestus puffing through the palace"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c81080c58654f5dd
+  - id: arms
+    title:
+      en: The armour of Achilles
+      pl: "Zbroja Achillesa"
+    claims:
+      - id: arms-1
+        text:
+          en: Later in the *Iliad*, Thetis finds Hephaestus making tripods that can go by themselves, on golden wheels, to the gathering of the gods.
+          pl: "W dalszej części *Iliady* Tetyda zastaje Hefajstosa przy wyrobie trójnogów, które na złotych kołach potrafią same jeździć na zgromadzenie bogów."
+        cites:
+          - source: iliad
+            passage: "18.369–377"
+            volume: iliad-2
+            pages: [325, 327]
+            quotes:
+              - text: "silver-footed Thetis came unto the house of Hephaestus"
+                page: 325
+              - text: "Him she found sweating with toil as he moved to and fro about his bellows in eager haste; for he was fashioning tripods, twenty in all"
+                page: 325
+              - text: "golden wheels had he set beneath the base of each that of themselves they might enter the gathering of the gods at his wish"
+                page: 327
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:19c17d2531cec3a7
+      - id: arms-2
+        text:
+          en: Handmaids of gold, who have understanding, speech and strength, support him as he limps towards Thetis.
+          pl: "Gdy utykając, idzie do Tetydy, podtrzymują go służące ze złota, które mają rozum, mowę i siłę."
+        cites:
+          - source: iliad
+            passage: "18.416–422"
+            volume: iliad-2
+            pages: [329]
+            quotes:
+              - text: "there moved swiftly to support their lord handmaidens wrought of gold in the semblance of living maids"
+              - text: "In them is understanding in their hearts, and in them speech and strength"
+              - text: "limping nigh to where Thetis was"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:90d8f0b8b69bc054
+      - id: arms-3
+        text:
+          en: Thetis asks him for armour for her son [[glossary:achilles|Achilles]], whose own was lost when the Trojans killed his comrade.
+          pl: "Tetyda prosi go o zbroję dla swojego syna, [[glossary:achilles|Achillesa]], któremu własna przepadła, gdy Trojanie zabili jego towarzysza."
+        cites:
+          - source: iliad
+            passage: "18.457–461"
+            volume: iliad-2
+            pages: [333]
+            quotes:
+              - text: "if so be thou wilt be minded to give my son, that is doomed to a speedy death, shield and helmet, and goodly greaves fitted with ankle-pieces, and corselet"
+              - text: "the harness that was his aforetime his trusty comrade lost, when he was slain by the Trojans"
+          - source: iliad
+            passage: "18.614–617"
+            volume: iliad-2
+            pages: [345]
+            quotes:
+              - text: "laid it before the mother of Achilles"
+              - text: "bearing the flashing armour from Hephaestus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6b48537b4098202a
+      - id: arms-4
+        text:
+          en: Hephaestus promises it, and wishes that he could as surely hide Achilles from death.
+          pl: "Hefajstos ją obiecuje i żałuje, że nie może równie pewnie ukryć Achillesa przed śmiercią."
+        cites:
+          - source: iliad
+            passage: "18.462–467"
+            volume: iliad-2
+            pages: [333]
+            quotes:
+              - text: "Then the famous god of the two strong arms answered her"
+              - text: "Would that I might so surely avail to hide him afar from dolorous death, when dread fate cometh upon him, as verily goodly armour shall be his"
+                shown:
+                  en: {}
+          - source: iliad
+            passage: "18.614–617"
+            volume: iliad-2
+            pages: [345]
+            quotes:
+              - text: "when the glorious god of the two strong arms had fashioned all the armour, he took and laid it before the mother of Achilles"
+              - text: "bearing the flashing armour from Hephaestus"
+          - source: iliada
+            passage: "18.467–470"
+            volume: iliada-2
+            pages: [188]
+            quotes:
+              - text: "Obym tak mógł zatrzymać srogą śmierć w zapędzie, Kiedy go niezbłagany wyrok ścigać będzie ; Jak mu wyrobię zbroię, która, nakształt cudu, Ełyszczyć sie będzie w oczach zdziwionego ludu."
+                shown:
+                  pl:
+                    text: |-
+                      Obym tak mógł zatrzymać srogą śmierć w zapędzie,
+                      Kiedy go niezbłagany wyrok ścigać będzie;
+                      Jak mu wyrobię zbroję, która, na kształt cudu,
+                      Błyszczyć się będzie w oczach zdziwionego ludu.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:063361818cd7b9f2
+      - id: arms-5
+        text:
+          en: Twenty bellows blow as he wishes, and he takes up a hammer and tongs.
+          pl: "Dwadzieścia miechów dmie tak, jak on chce, a on bierze do rąk młot i kleszcze."
+        cites:
+          - source: iliad
+            passage: "18.468–477"
+            volume: iliad-2
+            pages: [333]
+            quotes:
+              - text: "the bellows, twenty in all, blew upon the melting-vats"
+              - text: "in whatsoever way Hephaestus might wish"
+              - text: "took in one hand a massive hammer, and in the other took he the tongs"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bb27d7115dbc8680
+      - id: arms-6
+        text:
+          en: On a great shield he shows the earth, the heavens, the sea, the constellations and two cities of mortal men.
+          pl: "Na wielkiej tarczy przedstawia ziemię, niebo, morze, gwiazdozbiory i dwa miasta śmiertelnych ludzi."
+        cites:
+          - source: iliad
+            passage: "18.473–491"
+            volume: iliad-2
+            pages: [333, 335]
+            quotes:
+              - text: "in whatsoever way Hephaestus might wish"
+                page: 333
+              - text: "First fashioned he a shield, great and sturdy"
+                page: 333
+              - text: "Therein he wrought the earth, therein the heavens"
+                page: 333
+              - text: "therein the sea, and the unwearied sun, and the moon at the full, and therein all the constellations"
+                page: 335
+              - text: "Therein fashioned he also two cities of mortal men exceeding fair"
+                page: 335
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:165a01284db0e52c
+      - id: arms-7
+        text:
+          en: He adds a corselet, a helmet and greaves, and Thetis carries the armour down from [[glossary:olympus|Olympus]].
+          pl: "Dodaje pancerz, hełm i nagolenice, a Tetyda znosi zbroję z [[glossary:olympus|Olimpu]]."
+        cites:
+          - source: iliad
+            passage: "18.609–617"
+            volume: iliad-2
+            pages: [343, 345]
+            quotes:
+              - text: "But when he had wrought the shield"
+                page: 343
+              - text: "then wrought he for him a corselet brighter than the blaze of fire, and he wrought for him a heavy helmet"
+                page: 345
+              - text: "he wrought him greaves of pliant tin"
+                page: 345
+              - text: "like a falcon she sprang down from snowy Olympus, bearing the flashing armour from Hephaestus"
+                page: 345
+          - source: iliad
+            passage: "18.421–425"
+            volume: iliad-2
+            pages: [329]
+            quotes:
+              - text: "Wherefore, long-robed Thetis, art thou come to our house"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f7e9837ed4f2d7d1
+  - id: river
+    title:
+      en: Fire against the river
+      pl: "Ogień przeciw rzece"
+    claims:
+      - id: river-1
+        text:
+          en: When Zeus lets the gods take sides at [[glossary:troy|Troy]], Hephaestus goes to the ships of the Achaeans, who fight the Trojans.
+          pl: "Gdy Zeus pozwala bogom stanąć po jednej lub drugiej stronie pod [[glossary:troy|Troją]], Hefajstos idzie do okrętów Achajów, którzy walczą z Trojanami."
+        cites:
+          - source: iliad
+            passage: "20.19–37"
+            volume: iliad-2
+            pages: [381, 383]
+            quotes:
+              - text: "Then Zeus, the cloud-gatherer, answered him"
+                page: 381
+              - text: "do ye others all go forth till ye be come among the Trojans and Achaeans, and bear aid to this side or that, even as the mind of each may be"
+                page: 383
+              - text: "Hera gat her to the gathering of the ships"
+                page: 383
+              - text: "together with these went Hephaestus, exulting in his might"
+                page: 383
+              - text: "but unto the Trojans went Ares"
+                page: 383
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c45c87f99cb522dd
+      - id: river-2
+        text:
+          en: When the river Xanthus, a god, is about to sweep Achilles away, Hera tells her son to burn the trees on its banks.
+          pl: "Gdy rzeka Ksantos, która jest bogiem, ma już porwać Achillesa, Hera każe synowi spalić drzewa na jej brzegach."
+        cites:
+          - source: iliad
+            passage: "21.326–338"
+            volume: iliad-2
+            pages: [443]
+            quotes:
+              - text: "was at point to overwhelm the son of Peleus"
+              - text: "But Hera called aloud, seized with fear for Achilles, lest the great deep-eddying River should sweep him away"
+              - text: "she spake unto Hephaestus, her dear son"
+              - text: "along the banks of Xanthus burn up his trees, and beset him about with fire"
+          - source: iliad
+            passage: "21.379–380"
+            volume: iliad-2
+            pages: [445]
+            quotes:
+              - text: "Hephaestus, withhold thee, my glorious son; it is nowise seemly thus to smite an immortal god for mortals’ sake"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7da1529c825f88c1
+      - id: river-3
+        text:
+          en: Hephaestus burns the dead on the plain and then the trees, and the water of the river boils.
+          pl: "Hefajstos pali poległych na równinie, a potem drzewa, i woda w rzece wrze."
+        cites:
+          - source: iliad
+            passage: "21.342–365"
+            volume: iliad-2
+            pages: [443, 445]
+            quotes:
+              - text: "Hephaestus made ready wondrous-blazing fire. First on the plain was the fire kindled, and burned the dead"
+                page: 443
+              - text: "then against the River he turned his gleaming flame. Burned were the elms and the willows and the tamarisks"
+                page: 443
+              - text: "so burned in fire his fair streams, and the water boiled"
+                page: 445
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f442c85e6f86e546
+      - id: river-4
+        text:
+          en: The river begs Hera for relief and offers to swear never to help the Trojans again.
+          pl: "Rzeka błaga Herę o ulgę i jest gotowa przysiąc, że już nigdy nie pomoże Trojanom."
+        cites:
+          - source: iliad
+            passage: "21.367–376"
+            volume: iliad-2
+            pages: [445]
+            quotes:
+              - text: "Then with instant prayer he spake winged words unto Hera"
+              - text: "wherefore hath thy son beset my stream to afflict it beyond all others"
+              - text: "let him also refrain. And I will furthermore swear this oath, never to ward off from the Trojans the day of evil"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:43f12b3759c9bb38
+      - id: river-5
+        text:
+          en: Hera tells Hephaestus not to strike a god for the sake of mortals, and he puts out his fire.
+          pl: "Hera mówi Hefajstosowi, by nie godził w boga ze względu na śmiertelnych, a on gasi swój ogień."
+        cites:
+          - source: iliad
+            passage: "21.377–381"
+            volume: iliad-2
+            pages: [445, 447]
+            quotes:
+              - text: "But when the goddess, white-armed Hera, heard this plea, forthwith she spake unto Hephaestus"
+                page: 445
+              - text: "it is nowise seemly thus to smite an immortal god for mortals’ sake"
+                page: 445
+              - text: "Hephaestus quenched his wondrous-blazing fire"
+                page: 447
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ac392f77b7bbf02c
+  - id: net
+    title:
+      en: The bonds of Ares and Aphrodite
+      pl: "Więzy Aresa i Afrodyty"
+    claims:
+      - id: net-1
+        text:
+          en: In the *Odyssey*, the minstrel Demodocus sings of [[ares|Ares]] and [[aphrodite|Aphrodite]], who lie together secretly in the house of her husband Hephaestus.
+          pl: "W *Odysei* pieśniarz Demodokos śpiewa o [[ares|Aresie]] i [[aphrodite|Afrodycie]], którzy potajemnie dzielą łoże w domu jej męża, Hefajstosa."
+        cites:
+          - source: odyssey
+            passage: "8.262–269"
+            volume: odyssey-1
+            pages: [301]
+            quotes:
+              - text: "bearing the clear-toned lyre for Demodocus"
+              - text: "But the minstrel struck the chords in prelude to his sweet lay and sang of the love of Ares and Aphrodite of the fair crown, how first they lay together in the house of Hephaestus secretly"
+          - source: smith
+            passage: Hephaestus
+            volume: smith-2
+            pages: [398]
+            quotes:
+              - text: "The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:98d1aeb0020bcde5
+      - id: net-2
+        text:
+          en: Helius, the god of the sun, has seen them and brings Hephaestus the news.
+          pl: "Widział ich Helios, bóg słońca, i przynosi Hefajstosowi tę wieść."
+        cites:
+          - source: odyssey
+            passage: "8.270–272"
+            volume: odyssey-1
+            pages: [301]
+            quotes:
+              - text: "But straightway one came to him with tidings, even Helius, who had marked them as they lay"
+              - text: "when Hephaestus heard the grievous tale"
+          - source: smith
+            passage: Helios
+            volume: smith-2
+            pages: [389]
+            quotes:
+              - text: "that is, the sun, or the god of the sun"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2b17472e0c723a45
+      - id: net-3
+        text:
+          en: Hephaestus forges bonds that cannot be broken and hangs them about his bed, so fine that not even a god can see them.
+          pl: "Hefajstos wykuwa więzy, których nie da się zerwać, i rozwiesza je wokół swojego łoża – tak cienkie, że nawet bóg nie może ich zobaczyć."
+        cites:
+          - source: odyssey
+            passage: "8.272–281"
+            volume: odyssey-1
+            pages: [301, 303]
+            quotes:
+              - text: "when Hephaestus heard the grievous tale, he went his way to his smithy"
+                page: 301
+              - text: "forged bonds which might not be broken or loosed"
+                page: 301
+              - text: "round about the bed-posts he spread the"
+                page: 303
+              - text: "fine as spiders’ webs, so that no one even of the blessed gods could see them"
+                page: 303
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:33ba665c8b8a72e7
+      - id: net-4
+        text:
+          en: He pretends to leave for Lemnos, and when Ares and Aphrodite lie down, the bonds hold them so that they cannot stir.
+          pl: "Udaje, że wyrusza na Lemnos, a gdy Ares i Afrodyta się kładą, więzy trzymają ich tak, że nie mogą się poruszyć."
+        cites:
+          - source: odyssey
+            passage: "8.282–299"
+            volume: odyssey-1
+            pages: [303]
+            quotes:
+              - text: "he made as though he would go to Lemnos"
+              - text: "no blind watch did Ares of the golden rein keep, when he saw Hephaestus, famed for his handicraft, departing"
+              - text: "eager for the love of Cytherea of the fair crown"
+              - text: "the cunning bonds of the wise Hephaestus, nor could they in any wise stir their limbs"
+          - source: odyssey
+            passage: "8.267–268"
+            volume: odyssey-1
+            pages: [301]
+            quotes:
+              - text: "sang of the love of Ares and Aphrodite of the fair crown"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7ba89b395fe12832
+      - id: net-5
+        text:
+          en: Hephaestus calls the gods to look, and says that Aphrodite scorns him because he is lame.
+          pl: "Hefajstos wzywa bogów, by popatrzyli, i mówi, że Afrodyta gardzi nim, ponieważ jest kulawy."
+        cites:
+          - source: odyssey
+            passage: "8.297–309"
+            volume: odyssey-1
+            pages: [303, 305]
+            quotes:
+              - text: "the cunning bonds of the wise Hephaestus"
+                page: 303
+              - text: "terribly he cried out and called to all the gods"
+                page: 305
+              - text: "come hither that ye may see a laughable matter"
+                page: 305
+              - text: "how Aphrodite, daughter of Zeus, scorns me"
+                page: 305
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:9d2df820d31e587b
+      - id: net-6
+        text:
+          en: The bonds will hold the two, he says, until her father Zeus pays back the gifts of wooing that Hephaestus gave for her.
+          pl: "Mówi, że więzy będą trzymać tych dwoje, aż jej ojciec Zeus zwróci dary, które Hefajstos dał, starając się o jej rękę."
+        cites:
+          - source: odyssey
+            passage: "8.306–320"
+            volume: odyssey-1
+            pages: [305]
+            quotes:
+              - text: "how Aphrodite, daughter of Zeus, scorns me"
+              - text: "the snare and the bonds shall hold them until her father pays back to me all the gifts of wooing that I gave him for the sake of his shameless girl"
+              - text: "as they saw the craft of wise Hephaestus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:fd223650dda733ab
+      - id: net-7
+        text:
+          en: The gods laugh and say that lame Hephaestus has caught Ares, the swiftest of the gods, by craft.
+          pl: "Bogowie śmieją się i mówią, że kulawy Hefajstos podstępem schwytał Aresa, najszybszego z bogów."
+        cites:
+          - source: odyssey
+            passage: "8.326–332"
+            volume: odyssey-1
+            pages: [305, 307]
+            quotes:
+              - text: "unquenchable laughter arose among the blessed gods as they saw the craft of wise Hephaestus"
+                page: 305
+              - text: "even as now Hephaestus, slow though he is"
+                page: 305
+              - text: "Ares for all that he is the swiftest of the"
+                page: 307
+              - text: "Lame though he is, he has caught him by craft, wherefore Ares owes the fine of the adulterer."
+                page: 307
+                shown:
+                  en: {}
+          - source: odyseja
+            passage: "8 p. 214"
+            volume: odyseja
+            pages: [227]
+            quotes:
+              - text: "Złapał sztuką, choć chromy. Masz cudzołożniku!"
+                shown:
+                  pl: {}
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5ee66a1dd1640457
+      - id: net-8
+        text:
+          en: When [[poseidon|Poseidon]] promises to pay if Ares does not, Hephaestus looses the bonds, and the two leave.
+          pl: "Gdy [[poseidon|Posejdon]] obiecuje zapłacić, jeśli Ares tego nie zrobi, Hefajstos rozwiązuje więzy i tamtych dwoje odchodzi."
+        cites:
+          - source: odyssey
+            passage: "8.354–362"
+            volume: odyssey-1
+            pages: [307, 309]
+            quotes:
+              - text: "Then again Poseidon, the earth-shaker, answered"
+                page: 307
+              - text: "even if Ares shall avoid the debt and flee away, I will myself pay thee this"
+                page: 307
+              - text: "So saying the mighty Hephaestus loosed the bonds"
+                page: 309
+              - text: "Ares departed to Thrace, but she, the laughter-loving Aphrodite, went to Cyprus"
+                page: 309
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d218ffa2d19f581b
+  - id: crafts
+    title:
+      en: Works for gods and mortals
+      pl: "Dzieła dla bogów i śmiertelnych"
+    claims:
+      - id: crafts-1
+        text:
+          en: In the *Homeric Hymns*, Hephaestus and [[athena|Athena]] teach crafts to people, who before then lived in caves like wild beasts.
+          pl: "W *Hymnach homeryckich* Hefajstos i [[athena|Atena]] uczą rzemiosł ludzi, którzy przedtem żyli w jaskiniach jak dzikie zwierzęta."
+        cites:
+          - source: homeric-hymns
+            passage: "20.1–4"
+            volume: hesiod-hymns
+            pages: [503]
+            quotes:
+              - text: "Hephaestus famed for inventions"
+              - text: "With bright-eyed Athene he taught men glorious crafts throughout the world,—men who before used to dwell in caves in the mountains like wild beasts."
+                shown:
+                  en: {}
+                  pl:
+                    text: "Wraz z jasnooką Ateną uczył ludzi na całym świecie wspaniałych rzemiosł – ludzi, którzy przedtem mieszkali w górskich jaskiniach jak dzikie zwierzęta."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a529532f4dcf5469
+      - id: crafts-2
+        text:
+          en: According to Smith's *Dictionary*, the two gods had temples and festivals in common at Athens.
+          pl: "Według *Słownika* Smitha oboje bogowie mieli w Atenach wspólne świątynie i święta."
+        cites:
+          - source: smith
+            passage: Hephaestus
+            volume: smith-2
+            pages: [398]
+            quotes:
+              - text: "Hephaestus is among the male what Athena is among the female deities"
+              - text: "At Athens they had temples and festivals in common."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3a2a1b57e3a1b7b9
+      - id: crafts-3
+        text:
+          en: Zeus has him shape a maiden, Pandora, out of earth as an evil for men; the story is told on the page of [[zeus|Zeus]].
+          pl: "Zeus każe mu ulepić z ziemi dziewczynę, Pandorę, jako zło dla ludzi; można o tym przeczytać na stronie [[zeus|Zeusa]]."
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "57–71"
+            volume: hesiod-hymns
+            pages: [63]
+            quotes:
+              - text: "But I will give men as the price for fire an evil thing"
+              - text: "he bade famous Hephaestus make haste and mix earth with water"
+              - text: "they obeyed the lord Zeus the son of Cronos. Forthwith the famous Lame God moulded clay in the likeness of a modest maid"
+          - source: hesiod
+            work: works-and-days
+            passage: "80–82"
+            volume: hesiod-hymns
+            pages: [65]
+            quotes:
+              - text: "Pandora.! because all they"
+              - text: "gave each a gift, a plague to men who eat"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b2b48a78233a7fb2
+      - id: crafts-4
+        text:
+          en: In Apollodorus, Zeus also orders him to nail Prometheus, who has given men fire, to Mount Caucasus.
+          pl: "U Apollodorosa Zeus każe mu też przybić do góry Kaukaz Prometeusza, który dał ludziom ogień."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.1"
+            volume: apollodorus-1
+            pages: [115, 117]
+            quotes:
+              - text: "Prometheus moulded men out of water and"
+                page: 115
+              - text: "gave them"
+                page: 115
+              - text: "Zeus learned of it, he ordered Hephaestus to nail his body to Mount Caucasus"
+                page: 117
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:89e8074088f11b2c
+      - id: crafts-5
+        text:
+          en: Some, Apollodorus says, call Erichthonius, a king of Athens, a son of Hephaestus and Atthis, others of Hephaestus and [[athena|Athena]].
+          pl: "Niektórzy, mówi Apollodoros, nazywają Erichtoniosa, króla Aten, synem Hefajstosa i Attydy, a inni synem Hefajstosa i [[athena|Ateny]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [101, 105]
+            quotes:
+              - text: "Some say that this Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus, and some that he was ason of Hephaestus and Athena"
+                page: 101
+              - text: "Erichthonius expelled Amphictyon and became king of Athens"
+                page: 105
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b48aa08f1fd33a7c
+
+variants:
+  - id: v-father
+    of: birth-1
+    title:
+      en: Zeus as the father of Hephaestus
+      pl: "Zeus jako ojciec Hefajstosa"
+    claims:
+      - id: v-father-1
+        text:
+          en: Elsewhere the *Theogony* calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One.
+          pl: "Gdzie indziej *Teogonia* nazywa Zeusa ojcem Utykającego Boga, a Hefajstosa Kulawym."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "578–580"
+            volume: hesiod-hymns
+            pages: [177]
+            quotes:
+              - text: "a crown of gold which the very famous Limping God made himself and worked with his own hands as a favour to Zeus his father"
+          - source: hesiod
+            work: theogony
+            passage: "945–946"
+            volume: hesiod-hymns
+            pages: [205]
+            quotes:
+              - text: "And Hephaestus, the famous Lame One"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d22d8c2bd6f232fd
+      - id: v-father-2
+        text:
+          en: In the *Iliad*, Hera too, speaking to Zeus, calls Hephaestus his dear son.
+          pl: "W *Iliadzie* także Hera, mówiąc do Zeusa, nazywa Hefajstosa jego drogim synem."
+        cites:
+          - source: iliad
+            passage: "14.329–341"
+            volume: iliad-2
+            pages: [101]
+            quotes:
+              - text: "Then with crafty mind the queenly Hera spake unto him"
+              - text: "Most dread son of Cronos"
+              - text: "thou hast a chamber, that thy dear son Hephaestus fashioned for thee"
+              - text: "Then in answer to her spake Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b45ed3956856d869
+  - id: v-wife
+    of: consort-aglaea
+    title:
+      en: The wife of Hephaestus
+      pl: "Żona Hefajstosa"
+    claims:
+      - id: v-wife-1
+        text:
+          en: Hesiod calls Aglaea, the youngest of the Graces, the wife of Hephaestus, but in the *Iliad* his wife is Charis.
+          pl: "Hezjod nazywa żoną Hefajstosa Aglaję, najmłodszą z Charyt, ale w *Iliadzie* jego żoną jest Charis."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "945–946"
+            volume: hesiod-hymns
+            pages: [205]
+            quotes:
+              - text: "And Hephaestus, the famous Lame One, made Aglaea, youngest of the Graces, his buxom wife"
+          - source: iliad
+            passage: "18.382–392"
+            volume: iliad-2
+            pages: [327]
+            quotes:
+              - text: "fair Charis, whom the famed god of the two strong arms had wedded"
+              - text: "she called to Hephaestus, the famed craftsman"
+              - text: "the famous god of the two strong arms answered her"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f4472761e7c4daa5
+      - id: v-wife-2
+        text:
+          en: In the *Odyssey* it is [[aphrodite|Aphrodite]], for whom he has given her father gifts of wooing.
+          pl: "W *Odysei* jest nią [[aphrodite|Afrodyta]], której ojcu dał on dary, starając się o jej rękę."
+        cites:
+          - source: odyssey
+            passage: "8.308–320"
+            volume: odyssey-1
+            pages: [305]
+            quotes:
+              - text: "how Aphrodite, daughter of Zeus, scorns me"
+              - text: "her father pays back to me all the gifts of wooing that I gave him"
+          - source: smith
+            passage: Hephaestus
+            volume: smith-2
+            pages: [398]
+            quotes:
+              - text: "The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:176f75ae2ed50b65
+  - id: v-lame
+    of: birth-2
+    title:
+      en: How Hephaestus becomes lame
+      pl: "Jak Hefajstos staje się kulawy"
+    claims:
+      - id: v-lame-1
+        text:
+          en: In Apollodorus, Zeus casts Hephaestus out of heaven, and it is the fall on Lemnos that lames him.
+          pl: "U Apollodorosa Zeus zrzuca Hefajstosa z nieba i to od upadku na Lemnos bóg staje się kulawy."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.5"
+            volume: apollodorus-1
+            pages: [87]
+            quotes:
+              - text: "Him Zeus cast out of heaven, because he came to the rescue of Hera in her bonds"
+              - text: "Hephaestus fell on Lemnos and was lamed of his legs"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2fb48540a923174d
+flags:
+  - note: "Polish names that the guide does not list, besides those of the earlier Greek pages: Charis (not declined, like Koronis), Perifetes, Sintyjczycy (the Sintian folk), Lemnos, Ksantos (the river Xanthus), Kaukaz. Which forms? Recommended: these. Ksantos stands with the word „rzeka”, so its verb is feminine; Dmochowski’s „Xant” is an old form."
+    by: translator
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:b11c8067190cbdf839330f4534937ea12c7dc9be9cc234f6157bf88078fa0832
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:22a7b293be569d952cac1ef2835ca95b732e33cab2771f814ff304d8d27b8bab
+    of: sha256:9f99832ffc7296462739ef0a7d822f2f5f67bc868815526054c22407d464f537
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:b11c8067190cbdf839330f4534937ea12c7dc9be9cc234f6157bf88078fa0832
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:22a7b293be569d952cac1ef2835ca95b732e33cab2771f814ff304d8d27b8bab

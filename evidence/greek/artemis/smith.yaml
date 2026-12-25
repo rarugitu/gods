@@ -1,0 +1,1040 @@
+god: greek/artemis
+source: smith
+harvested: 2026-12-24
+
+# Address = headword of the article. The articles used here are signed "L. S."
+# (Leonhard Schmitz). `note` gives the ancient authors the article names, read
+# from the stored text; numbers in them can be misread. Greek words are noise
+# in the stored text and were not read on the page images for this goddess.
+# The article Artemis keeps four goddesses apart: the sister of Apollo, the
+# Arcadian, the Taurian and the Ephesian; `says` tells which one is meant.
+search:
+  - how: "node tools/sources/find.ts greek/artemis --source smith --content text: 403 hits, all sure"
+  - how: "The article Artemis (smith-1, scan pages 393–394) was read whole. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the goddess"
+  - how: "Other articles were read whole or in the part that concerns her, and used only where they say something the article Artemis does not. By-names that only repeat the name of a town were left out"
+coverage: partial
+unread: >-
+  Most of the hits in articles on heroes, places, artists and writers were
+  seen only as a line in the search; Diana belongs to roman/diana and was not
+  read for this file; Meleager, Orion, Iphigeneia, Hecate, Selene and
+  Eileithyia were read only where they speak of the goddess.
+
+passages:
+  - id: artemis-1
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [names]
+    says: >-
+      Her name is usually derived from a Greek word for uninjured, healthy,
+      vigorous. By this she would be the goddess who is herself unharmed and
+      strong, and who gives strength and health to others.
+    quotes:
+      - text: "Her name is usually derived from"
+        page: 393
+      - text: "uninjured, healthy, vigorous"
+        page: 393
+      - text: "the goddess who is herself inviolate and vigorous, and also grants strength and health to others."
+        page: 393
+    names: [Artemis]
+    note: "Refs: Plat. Cratyl. p. 406, b.; Strab. xiv. p. 635; Eustath. ad Hom."
+
+  - id: artemis-2
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [parents, siblings, birth]
+    says: >-
+      In Homer and Hesiod she is the daughter of Zeus and Leto. She was the
+      sister of Apollo, born at the same time as he on the island of Delos.
+    quotes:
+      - text: "she was the daughter of Zeus and Leto"
+        page: 393
+      - text: "She was the sister of Apollo, and born with him at the same time in the island of Delos."
+        page: 393
+    names: [Zeus, Leto, Apollo, Delos]
+    note: "Ref: Hes. Theog. 918."
+
+  - id: artemis-3
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [parents, variant]
+    says: >-
+      Pausanias found in Aeschylus that Artemis was a daughter of Demeter and
+      not of Leto. An Egyptian story made her the daughter of Dionysus and
+      Isis, with Leto only as her nurse.
+    quotes:
+      - text: "Artemis was a daughter of Demeter, and not of Leto"
+        page: 393
+      - text: "she was the daughter of Dionysus and I sis, and Leto was only her nurse."
+        page: 393
+    names: [Artemis, Demeter, Leto, Dionysus, Isis]
+    note: "Variant: against artemis-2. Refs: Paus. viii. 37. § 3; Herod. ii. 156. The writer explains it by the mixing of Artemis with other goddesses."
+
+  - id: artemis-4
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [birth, variant]
+    says: >-
+      Her birthplace is told in different ways: the grove of Ortygia near
+      Ephesus, or Crete. Others say that she was born somewhat earlier than
+      Apollo, so that she could help Leto to give birth to him.
+    quotes:
+      - text: "it was the grove of Ortygia near Ephesus"
+        page: 393
+      - text: "born somewhat earlier, so that she was able to assist Leto in giving birth to Apollo."
+        page: 393
+    names: [Ortygia, Ephesus, Crete, Apollo, Leto]
+    note: "Variant: against artemis-2 (Delos, at the same time). Refs: Tacit. Annal. iii. 61; Diod. v. 72; Orph. Hymn. 34. 5; Spanheim, ad Callim. p. 476."
+
+  - id: artemis-5
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [siblings, consorts, variant]
+    says: >-
+      As the sister of Apollo she is a kind of female Apollo. There seems to
+      have been a tradition that made her his wife.
+    quotes:
+      - text: "Artemis as the sister of Apollo, is a kind of female Apollo"
+        page: 393
+      - text: "there seems to have been a tradition which actually described Artemis as the wife of Apollo."
+        page: 393
+    names: [Artemis, Apollo]
+    note: "Variant: against her being unmarried (artemis-10). Ref: Eustath. ad Hom. p. 1197."
+
+  - id: artemis-6
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [domains, symbols]
+    says: >-
+      Like her brother she has a bow, a quiver and arrows and sends plague and
+      death among men and animals. Sudden deaths, above all of women, are the
+      effect of her arrows.
+    quotes:
+      - text: "armed with a bow, quiver, and iirrows, and sends plague and death among men and animals"
+        page: 393
+      - text: "more especially those of women, are described as the effect of her arrows."
+        page: 393
+    names: [Artemis]
+    note: "Refs: Hom. Il. vi. 205, 427, xix. 59, xxi. 483; Od. xi. 172, 324, xv. 478, xviii. 202, xx. 61, v. 124."
+
+  - id: artemis-7
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [domains]
+    says: >-
+      She also cured and eased the sufferings of mortals. She healed Aeneas
+      when he was carried wounded into the temple of Apollo.
+    quotes:
+      - text: "she cured and alleviated the sufferings of mortals."
+        page: 393
+      - text: "she healed Aeneas, when he was wounded and carried into the temple of Apollo."
+        page: 393
+    names: [Aeneas, Apollo]
+    note: "Ref: Il. v. 447."
+
+  - id: artemis-8
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [myth]
+    story: trojan-war
+    says: >-
+      In the Trojan war she sided with the Trojans, like Apollo.
+    quotes:
+      - text: "In the Trojan war she sided, like Apollo, with the Trojans."
+        page: 393
+    names: [Apollo]
+    note: ""
+
+  - id: artemis-9
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [domains, names]
+    says: >-
+      She above all protected the young. Aeschylus calls her the protectress
+      of sucking young animals and of the game in the mountain forests. So she
+      came to be the goddess of flocks and of the chase, the huntress among
+      the immortals, called the stag-killer and the lover of the noise of the
+      chase.
+    quotes:
+      - text: "She was more especially the protectress of the young"
+        page: 393
+      - text: "the goddess of the flocks and the chase : she is the huntress among the immortals ; she is called the stag-killer"
+        page: 393
+    names: [Artemis, Aeschylus]
+    note: "The epithets are printed in Greek. Refs: Diod. v. 73; Aeschyl. Agam. 142; Il. xxi. 511, 485; Hom. Hymn. in Dian. 10."
+
+  - id: artemis-10
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [consorts, worship]
+    says: >-
+      She is unmarried, a maiden goddess never conquered by love. Her priests
+      and priestesses had to live in purity, and breaking the vow was severely
+      punished.
+    quotes:
+      - text: "she is a maidendivinity never conquered by love."
+        page: 393
+      - text: "trangressions of their vows of chastity were severely punished."
+        page: 393
+    names: [Artemis]
+    note: "Refs: Soph. Elect. 1220; Paus. vii. 19. § 1, viii. 13. § 1."
+
+  - id: artemis-11
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [worship, symbols]
+    says: >-
+      In several places she was worshipped together with her brother. Their
+      worship was believed to have come from the Hyperboreans, whose maidens
+      brought offerings to Delos. The laurel was sacred to both, and both
+      founded and protected towns and streets.
+    quotes:
+      - text: "the worship of both divinities was believed to have come from the Hyperboreans, and Hyperborean maidens brought sacrifices to Delos."
+        page: 393
+      - text: "The laurel was sacred to both divinities, and both were regarded as the founders and protectors of towns and streets."
+        page: 393
+    names: [Hyperboreans, Delos]
+    note: "Refs: Herod. ii. 32, 35 (as stored; the book number may be misread); Paus. i. 38. § 6, iii. 24. § 6, viii. 36; Aeschyl. Sept. 450; Callim. Hymn. in Dian. 34."
+
+  - id: artemis-12
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [domains]
+    says: >-
+      Unlike Apollo she has nothing to do with music or poetry and gives no
+      oracles.
+    quotes:
+      - text: "she has nothing to do with music or poetry, nor is there any trace of her having been regarded as an omcular divinity like Apollo."
+        page: 393
+    names: [Artemis, Apollo]
+    note: "The article Sarpedonia names a temple with an oracle in Cilicia (Strab. xiv. p. 676)."
+
+  - id: artemis-13
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [domains]
+    says: >-
+      When Apollo was taken for the sun, his sister was taken for Selene, the
+      moon, and so Artemis is the goddess of the moon, at least in later
+      times. This holds only for the sister of Apollo, not for the Arcadian,
+      Taurian or Ephesian Artemis.
+    quotes:
+      - text: "the Greek Artemis is, at least in later times, the goddess of the moon."
+        page: 393
+      - text: "is not applicable to the Arcadian, Taurian, or Ephesian Artemis."
+        page: 393
+    names: [Artemis, Apollo, Helios, Selene]
+    note: ""
+
+  - id: artemis-14
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [worship, domains]
+    says: >-
+      The Arcadian Artemis is a goddess of the nymphs, worshipped in Arcadia
+      in very early times. She had more sanctuaries there than anywhere else
+      in Greece.
+    quotes:
+      - text: "Arcadian Artemis is a goddess of the nymphs"
+        page: 393
+      - text: "Her sanctuaries and temples were more numerous in this country than in any other part of Greece."
+        page: 393
+    names: [Artemis, Arcadia]
+    note: ""
+
+  - id: artemis-15
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [domains, symbols, appearance]
+    says: >-
+      In Arcadia she hunted with her nymphs on Taygetus, Erymanthus and
+      Maenalus. Twenty nymphs went with her in the chase, and with sixty
+      others, daughters of Oceanus, she danced in the forests. Hephaestus made
+      her bow, quiver and arrows, and Pan gave her dogs. Four stags with
+      golden antlers drew her chariot.
+    quotes:
+      - text: "twenty nymphs accompanied her during the chase, and with sixty others, daughters of Oceanus, she held her dances in the forests of the mountains."
+        page: 393
+      - text: "were made by Hephaestus, and Pan provided her with dogs. Her chariot was drawn by four stags with golden antlers."
+        page: 393
+    names: [Taygetus, Maenalus, Oceanus, Hephaestus, Pan]
+    note: "Refs: Callim. Hymn. in Dian. 13, 81, 90, &c.; Apollod. ii. 5. § 3; Pind. Ol. iii. 51."
+
+  - id: artemis-16
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393, 394]
+    topics: [worship, names, symbols]
+    says: >-
+      Her temples in Arcadia usually stood near lakes or rivers, and she took
+      a by-name from the lake. There were often sacred wells in her precincts.
+      Fish were sacred to her.
+    quotes:
+      - text: "Her temples and siinctuaries in Arcadia were usually near lakes or rivers"
+        page: 393
+      - text: "In the precincts of her sanctuaries there were often sacred wells, as at Corinth."
+        page: 394
+      - text: "it is intelligible why fish were sacred to her."
+        page: 394
+    names: [Arcadia, Corinth]
+    note: "The by-name is printed in Greek; the article Limnaea gives it. Refs: Paus. ii. 7. § 6, iii. 23. § 6, ii. 3. § 5; Diod. v. 3."
+
+  - id: artemis-17
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [worship, myth]
+    story: iphigenia-among-the-taurians
+    says: >-
+      In Tauris there was a goddess whom the Greeks identified with Artemis.
+      All strangers thrown on that coast were sacrificed to her. Iphigeneia
+      and Orestes brought her image from there and landed at Brauron in
+      Attica.
+    quotes:
+      - text: "to whom all strangers that were thrown on the coast of Tauris, were sacrificed."
+        page: 394
+      - text: "Iphigeneia and Orestes brought her image from thence, and landed at Brauron in Attica"
+        page: 394
+    names: [Tauris, Artemis, Iphigeneia, Orestes, Brauron, Attica]
+    note: "Refs: Eurip. Iph. Taur. 36; Paus. i. 23. § 9, 33. § 1, iii. 16."
+
+  - id: artemis-18
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [worship, names]
+    says: >-
+      At Sparta boys were scourged at her altar until it was sprinkled with
+      their blood. Lycurgus was believed to have brought in this rite in place
+      of human sacrifice. Her name there was Orthia.
+    quotes:
+      - text: "the boys were scourged at her altar in such a manner that it became sprinkled with their blood."
+        page: 394
+      - text: "introduced by Lycurgus, instead of the human sacrifices which had until then been offered to her."
+        page: 394
+      - text: "Her name at Sparta was Orthia"
+        page: 394
+    names: [Sparta, Lycurgus, Orthia]
+    note: "The article explains the name by the phallus \"or because her statue stood erect\"."
+
+  - id: artemis-19
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [worship, myth, variant]
+    story: iphigenia-among-the-taurians
+    says: >-
+      In another tradition Orestes and Iphigeneia hid the image of the Taurian
+      goddess in a bundle of brushwood and carried it to Aricia in Latium.
+    quotes:
+      - text: "concealed the image of the Taurian goddess in a bundle of brushwood, and carried it to Aricia in Latium."
+        page: 394
+    names: [Orestes, Iphigeneia, Aricia, Latium]
+    note: "Variant: against artemis-17, where the image comes to Brauron."
+
+  - id: artemis-20
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [other, worship]
+    says: >-
+      Iphigeneia was later identified with the goddess, who was worshipped in
+      some places, as at Hermione, under the name of Iphigeneia. Some said
+      that Artemis made her immortal as Hecate.
+    quotes:
+      - text: "was worshipped in some parts of Greece, as at Hermione, under the name of Iphigeneia."
+        page: 394
+      - text: "Artemis made Iphigeneia immortal, in the character of Hecate"
+        page: 394
+    names: [Iphigeneia, Hermione, Artemis, Hecate]
+    note: "Refs: Herod. iv. 103; Paus. i. 43. § 1, ii. 35. § 1."
+
+  - id: artemis-21
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [worship, other]
+    says: >-
+      The Ephesian Artemis was a goddess quite distinct from the Greek one, it
+      seems the nourishing power of nature: an old goddess of Asia to whom the
+      Greek settlers in Ionia gave the name of Artemis.
+    quotes:
+      - text: "Artemis was a divinity totally distinct from the Greek goddess of the same name."
+        page: 394
+      - text: "she was an ancient Asiatic divinity whose worship the Greeks found established in Ionia"
+        page: 394
+    names: [Artemis, Ephesus, Ionia]
+    note: "The writer calls this \"an opinion almost universally adopted\"."
+
+  - id: artemis-22
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [appearance, symbols, worship]
+    says: >-
+      Her image in the magnificent temple of Ephesus had many breasts. Her
+      figure was like a mummy, her head bore a crown shaped like a city wall,
+      and her body ended in a point and was covered with animals. Her sign was
+      a bee and her priests were eunuchs.
+    quotes:
+      - text: "her priests were eunuchs, and that her image in the magnificent temple of Ephesus represented her"
+        page: 394
+      - text: "with many breasts"
+        page: 394
+      - text: "head Avas surmounted with a mural crown"
+        page: 394
+      - text: "The symbol of this divinity was a bee"
+        page: 394
+    names: [Ephesus]
+    note: "The Ephesian Artemis only. Refs: Strab. xiv. p. 641; Paus. iv. 31. § 6, vii. 5. § 2."
+
+  - id: artemis-23
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [worship]
+    says: >-
+      The Amazons were said to have founded her worship at Ephesus.
+    quotes:
+      - text: "Her worship was said to have been established at Ephesus by the Amazons."
+        page: 394
+    names: [Ephesus, Amazons]
+    note: "Refs: Paus. ii. 7. § 4, viii. 12. § 1; Hesych.; Suid."
+
+  - id: artemis-24
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [worship]
+    says: >-
+      Artemis was worshipped in all Greece, in Delos, Crete, Sicily and
+      southern Italy, but above all in Arcadia and the whole Peloponnese.
+    quotes:
+      - text: "Artemis was universal in all Greece, in Delos, Crete, Sicilj', and southern Italy, but more especially in Arcadia and the whole of the Peloponnesus."
+        page: 394
+    names: [Artemis, Delos, Crete, Arcadia, Peloponnesus]
+    note: ""
+
+  - id: artemis-25
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [worship]
+    says: >-
+      Stags and goats were sacrificed to the Brauronian Artemis; in Thrace
+      dogs were offered to her.
+    quotes:
+      - text: "The sacrifices offered to the Brauronian Artemis consisted of stags and goats ; in Thrace dogs were offered to Artemis."
+        page: 394
+    names: [Artemis, Thrace]
+    note: ""
+
+  - id: artemis-26
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [symbols]
+    says: >-
+      The stag, the boar and the dog, among other animals, were sacred to her,
+      and so was the fir-tree.
+    quotes:
+      - text: "the stag, boar, dog, and others ; the fir-tree was likewise sacred to her."
+        page: 394
+    names: [Artemis]
+    note: ""
+
+  - id: artemis-27
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [appearance, symbols]
+    says: >-
+      As huntress in art she is tall and nimble with small hips, a high
+      forehead and hair tied up behind with a few locks falling on her neck.
+      Her legs are bare to the knee. Her marks are the bow, quiver and arrows,
+      or a spear, stags and dogs.
+    quotes:
+      - text: "As the huntress, she is tall, nimble, and hsis small hips"
+        page: 394
+      - text: "the legs up to the knees are naked"
+        page: 394
+      - text: "Her attributes are the bow, quiver, and arrows, or a spear, stags, and dogs."
+        page: 394
+    names: []
+    note: ""
+
+  - id: artemis-28
+    passage: "Artemis"
+    volume: smith-1
+    pages: [394]
+    topics: [appearance, symbols]
+    says: >-
+      As goddess of the moon she wears a long robe to her feet and a veil over
+      her head, the crescent of the moon rises above her forehead, and she
+      often holds a torch.
+    quotes:
+      - text: "she wears a long robe which reaches down to her feet, a veil covers her head, and above her forehead rises the crescent of the moon."
+        page: 394
+      - text: "she often appears holding a torch."
+        page: 394
+    names: []
+    note: ""
+
+  - id: agrotera-1
+    passage: "Agrotera"
+    volume: smith-1
+    pages: [101]
+    topics: [names, worship]
+    says: >-
+      As Agrotera, the huntress, she had a temple at Agrae on the Ilissus,
+      with a statue carrying a bow. She was believed to have hunted there
+      first after she came from Delos.
+    quotes:
+      - text: "the huntress, a surname of Artemis."
+        page: 101
+      - text: "Artemis Agrotera had a temple with a statue carrying a bow."
+        page: 101
+    names: [Agrotera, Artemis, Agrae, Ilissus, Delos]
+    note: "Refs: Hom. Il. xxi. 471; Paus. i. 19. § 7, vii. 26. § 2."
+
+  - id: brauronia-1
+    passage: "Brauronia"
+    volume: smith-1
+    pages: [521]
+    topics: [names, worship, appearance]
+    says: >-
+      Her surname Brauronia comes from Brauron in Attica. She had a sanctuary
+      under it on the acropolis of Athens, with a statue by Praxiteles. The
+      image at Brauron was believed to be the oldest, brought from Tauris by
+      Orestes and Iphigeneia.
+    quotes:
+      - text: "the goddess had a sanctuary on the Acropolis of Athens, which contained a statue of her made by Praxiteles."
+        page: 521
+    names: [Brauronia, Artemis, Brauron, Praxiteles, Orestes, Iphigeneia, Tauris]
+    note: "Ref: Paus. i. 23. § 8."
+
+  - id: munychia-1
+    passage: "Munychia"
+    volume: smith-2
+    pages: [1134]
+    topics: [names, worship, festivals]
+    says: >-
+      As Munychia she had a temple in the Attic harbour town Munychia. Her
+      festival was held at Athens in the month of Munychion.
+    quotes:
+      - text: "derived from the Attic port-town of Munychia, where she had a temple. Her festival was celebrated at Athens in the month of Munychion."
+        page: 1134
+    names: [Munychia, Artemis, Athens, Munychion]
+    note: "Refs: Paus. i. 1. § 4; Strab. xiii. p. 639; Eustath. ad Hom. p. 331."
+
+  - id: laphria-1
+    passage: "Laphria"
+    volume: smith-2
+    pages: [734]
+    topics: [names, worship, festivals]
+    says: >-
+      As Laphria she was worshipped by the Calydonians, and from them at
+      Naupactus and Patrae. At Patrae, from the time of Augustus, there was a
+      great yearly festival.
+    quotes:
+      - text: "a surname of Artemis among the Calydonians"
+        page: 734
+      - text: "it became the occasion of a great annual festival."
+        page: 734
+    names: [Laphria, Artemis, Naupactus, Patrae, Augustus]
+    note: "Refs: Paus. iv. 31. § 6, vii. 18. § 6, &c."
+
+  - id: caryatis-1
+    passage: "Caryatis"
+    volume: smith-1
+    pages: [636]
+    topics: [names, worship, festivals]
+    says: >-
+      At Caryae in Laconia her statue stood in the open air, and maidens held
+      a festival for her every year with dances.
+    quotes:
+      - text: "the statue of the goddess stood in the open air. and maidens celebrated a festival to her every year with dances."
+        page: 636
+    names: [Caryatis, Artemis, Laconia]
+    note: "The headword is stored \"GARY A'TIS\". Refs: Paus. iii. 10. § 8, iv. 16. § 5."
+
+  - id: corythallia-1
+    passage: "Corythallia"
+    volume: smith-1
+    pages: [881]
+    topics: [names, festivals]
+    says: >-
+      At Sparta, as Corythallia, she had the festival of the Tithenidia, at
+      which the Spartan boys were carried into her sanctuary.
+    quotes:
+      - text: "at whose festival of the Tithenidia the Spartan boys were carried into her sanctuary."
+        page: 881
+    names: [Corythallia, Artemis, Sparta, Tithenidia]
+    note: "The headword is stored \"COKYTHA'LLIA\". Ref: Athen. iv. p. 139."
+
+  - id: saronis-1
+    passage: "Saronis"
+    volume: smith-3
+    pages: [724]
+    topics: [names, festivals]
+    says: >-
+      At Troezene a yearly festival, the Saronia, was held for her as Saronis.
+    quotes:
+      - text: "where an annual festival was celebrated in honour of her under the name of Saronia."
+        page: 724
+    names: [Saronis, Artemis, Troezene, Saronia]
+    note: "Ref: Paus. ii. 30. § 7, 32. § 9."
+
+  - id: chitone-1
+    passage: "Chitone"
+    volume: smith-1
+    pages: [713]
+    topics: [names, appearance, worship]
+    says: >-
+      As Chitone she was shown as a huntress with her tunic girt up. Others
+      explained the name by an Attic village, or because the clothes of
+      newborn children were sacred to her.
+    quotes:
+      - text: "represented as a huntress with her chiton girt up."
+        page: 713
+      - text: "the clothes in which newly-born children were dressed being sacred to her."
+        page: 713
+    names: [Chitone, Artemis]
+    note: "The headword is stored \"CIIITO'NE\". Ref: Callim. Hymn. in Dian. 225. The article names a festival Chitonia."
+
+  - id: orthia-1
+    passage: "Orthia"
+    volume: smith-3
+    pages: [75]
+    topics: [names, worship]
+    says: >-
+      As Orthia she was also called Iphigeneia or Lygodesma. The scourging of
+      the Spartan boys took place at her altar. She also had temples at
+      Brauron, at Athens, in Elis and on the coast of Byzantium.
+    quotes:
+      - text: "It was at the altar of Artemis Orthia that Spartan boys had to undergo the diamastigosis"
+        page: 75
+    names: [Orthia, Artemis, Iphigeneia, Lygodesma, Brauron, Athens, Elis]
+    note: "Diamastigosis is the scourging. The article Lygodesma says that her statue was found upright in a bush of willows (Paus. iii. 16. § 7)."
+
+  - id: hymnia-1
+    passage: "Hymnia"
+    volume: smith-2
+    pages: [551]
+    topics: [names, worship]
+    says: >-
+      As Hymnia she was worshipped in all Arcadia and had a temple between
+      Orchomenus and Mantineia.
+    quotes:
+      - text: "under which she was worshipped throughout Arcadia."
+        page: 551
+    names: [Hymnia, Artemis, Arcadia, Orchomenus, Mantineia]
+    note: "Her priestess was at first always a virgin, later a married woman. Ref: Paus. viii. 5. § 8, 12. § 3, 13."
+
+  - id: eurynome-1
+    passage: "Eurynome"
+    volume: smith-2
+    pages: [126]
+    topics: [names, worship, appearance]
+    says: >-
+      At Phigalea in Arcadia she was called Eurynome. Her sanctuary among
+      cypresses was opened only once a year, when sacrifices were offered. She
+      was shown as half woman and half fish.
+    quotes:
+      - text: "Her sanctuary which was surrounded by cypresses, was opened only once in every year"
+        page: 126
+      - text: "She was represented half woman and half fish."
+        page: 126
+    names: [Eurynome, Artemis, Phigalea, Arcadia]
+    note: "Ref: Paus. viii. 41. § 4."
+
+  - id: locheia-1
+    passage: "Locheia"
+    volume: smith-2
+    pages: [810]
+    topics: [names, domains]
+    says: >-
+      Locheia, the protectress of women in childbed, is one of her surnames.
+    quotes:
+      - text: "in childbed, occurs as a surname of Artemis."
+        page: 810
+    names: [Locheia, Artemis]
+    note: "Refs: Plut. Sympos. iii. 10; Orph. Hymn. 35. 3. Lysizona (\"who loosens the girdle\") is a like surname, shared with Eileithyia."
+
+  - id: leucophryne-1
+    passage: "Leucophryne"
+    volume: smith-2
+    pages: [788]
+    topics: [names, worship]
+    says: >-
+      As Leucophryne she had a splendid temple at Leucophrys and at Magnesia
+      on the Maeander. The sons of Themistocles dedicated a statue to her on
+      the acropolis of Athens.
+    quotes:
+      - text: "as well as at Magnesia on the Maeander, she had a splendid temple."
+        page: 788
+    names: [Leucophryne, Artemis, Magnesia, Themistocles]
+    note: "Refs: Xenoph. Hellen. iii. 2. § 19; Strab. xiv. p. 647; Paus. i. 26. § 4."
+
+  - id: aricina-1
+    passage: "Aricina"
+    volume: smith-1
+    pages: [303]
+    topics: [names, worship]
+    says: >-
+      At Aricia in Latium she was believed to be the Taurian Artemis, with the
+      statue Orestes had brought. Her priest was always a runaway slave. A
+      slave who broke a branch from a certain tree in the grove might fight
+      him, and if he killed him he became priest in his place.
+    quotes:
+      - text: "the priest of the Arician Artemis was always a run-away slave"
+        page: 303
+      - text: "the victorious slave became his successor"
+        page: 303
+    names: [Aricina, Aricia, Latium, Artemis, Orestes]
+    note: "Belongs in part to Diana of Aricia. Another tradition has Hippolytus dedicate the grove to her (Paus. ii. 27. § 4). Refs: Strab. v. p. 239; Hygin. Fab. 261; Sueton. Calig. 35; Ovid, Fast. iii. 260."
+
+  - id: cynthia-1
+    passage: "Cynthia"
+    volume: smith-1
+    pages: [930]
+    topics: [names, birth]
+    says: >-
+      Cynthia and Cynthius are surnames of Artemis and Apollo, from Mount
+      Cynthus on Delos, their birthplace.
+    quotes:
+      - text: "which they derived from mount Cynthus ill the island of Delos, their birthplace."
+        page: 930
+    names: [Cynthia, Cynthius, Artemis, Apollo, Cynthus, Delos]
+    note: "The headword reads \"Cynthia and Cynthius\" and is stored \"rVNTIIIA\". Refs: Callim. Hymn. in Del. 10; Hor. Carm. i. 21. 2."
+
+  - id: phoebe-1
+    passage: "Phoebe"
+    volume: smith-3
+    pages: [355]
+    topics: [names, domains]
+    says: >-
+      As goddess of the moon she has the surname Phoebe.
+    quotes:
+      - text: "A surname of Artemis in her capacity as the"
+        page: 355
+      - text: "goddess of the moon"
+        page: 355
+    names: [Phoebe, Artemis, Luna]
+    note: "Refs: Virg. Georg. i. 431, Aen. x. 215; Ov. Heroid. xx. 229."
+
+  - id: alpheius-1
+    passage: "Alpheius"
+    volume: smith-1
+    pages: [151]
+    topics: [myth, names]
+    story: alpheius-and-artemis
+    says: >-
+      The river-god Alpheius loved Artemis and pursued her. She fled to
+      Letrini in Elis and covered her face and the faces of her nymphs with
+      mud, so that he could not tell which she was.
+    quotes:
+      - text: "she fled to Letrini in Elis, and here she covered her face and those of her companions (nymphs) with mud"
+        page: 151
+    names: [Alpheius, Artemis, Letrini, Elis]
+    note: "The article Alphaea derives her surname Alphaea, Alpheaea or Alpheiusa from him (Paus. vi. 22. § 5)."
+
+  - id: alpheius-2
+    passage: "Alpheius"
+    volume: smith-1
+    pages: [151]
+    topics: [myth]
+    story: alpheius-and-arethusa
+    says: >-
+      When Alpheius pursued the nymph Arethusa, who had bathed in his river,
+      Artemis pitied her and changed her into a well that flowed under the
+      earth to the island of Ortygia.
+    quotes:
+      - text: "Artemis took pity upon her and changed her into a well"
+        page: 151
+    names: [Alpheius, Artemis, Arethusa, Ortygia]
+    note: "Ref: Ovid, Met. v. 572, &c."
+
+  - id: britomartis-1
+    passage: "Britomartis"
+    volume: smith-1
+    pages: [524]
+    topics: [myth, names]
+    story: britomartis
+    says: >-
+      Britomartis, a Cretan nymph and huntress, was loved by Artemis. Minos
+      pursued her for nine months, until she threw herself into the nets of
+      fishermen or leaped into the sea. Artemis saved her and made her a
+      goddess. In Crete she was called Dictynna, from the net. In the end she
+      and Artemis were taken for one.
+    quotes:
+      - text: "was saved by Artemis, who now made her a goddess."
+        page: 524
+      - text: "in the end the two divinities became completel}' identified"
+        page: 524
+    names: [Britomartis, Artemis, Minos, Dictynna, Crete]
+    note: "Refs: Callim. Hymn. in Dian. 189; Paus. ii. 30. § 3; Diod. v. 76."
+
+  - id: callisto-1
+    passage: "Callisto"
+    volume: smith-1
+    pages: [595]
+    topics: [myth, variant]
+    story: callisto
+    says: >-
+      Callisto was a huntress and companion of Artemis. Zeus lay with her and
+      changed her into a she-bear to hide it from Hera, but Hera contrived
+      that Artemis killed her in the chase. In Hyginus Artemis herself changed
+      her, when she found her pregnant in the bath.
+    quotes:
+      - text: "Callisto was slain by Artemis during the chase, through the contrivance of Hera."
+        page: 595
+      - text: "Artemis herself metimorphosed Callisto"
+        page: 595
+    names: [Callisto, Artemis, Zeus, Hera]
+    note: "Variant within the article: Zeus, Artemis or (in Ovid) Hera changes her. The article says Zeus \"enjoyed her charms\". Refs: Apollod. iii. 8. § 2; Hygin. Poet. Astr. ii. 1; Ovid, Met. ii. 410."
+
+  - id: actaeon-1
+    passage: "Actaeon"
+    volume: smith-1
+    pages: [34]
+    topics: [myth]
+    story: actaeon
+    says: >-
+      Actaeon was a hunter, son of Aristaeus and Autonoe, trained by Cheiron.
+      He saw Artemis bathing in the vale of Gargaphia, and she changed him
+      into a stag, which his own dogs tore to pieces.
+    quotes:
+      - text: "he had seen Artemis while she was bathing in the vale cf Gargaphia"
+        page: 34
+      - text: "the goddess changed him into a stag, in which form he was torn to pieces by his own dogs."
+        page: 34
+    names: [Actaeon, Aristaeus, Autonoe, Artemis, Gargaphia]
+    note: "Refs: Ov. Met. iii. 155, &c.; Hygin. Fab. 181; Callim. h. in Pallad. 110."
+
+  - id: actaeon-2
+    passage: "Actaeon"
+    volume: smith-1
+    pages: [34]
+    topics: [myth, variant]
+    story: actaeon
+    says: >-
+      Others say that he boasted he was the better hunter, or used for a feast
+      the game meant for a sacrifice to her. A third account says that his
+      dogs killed him at the command of Zeus, because he sued for Semele.
+    quotes:
+      - text: "his boasting that he excelled her in hunting, or by his using for a feast the game which was destined as a sacrifice to her."
+        page: 34
+      - text: "he was killed by his dogs at the command of Zeus, because he sued for the hand of Semele."
+        page: 34
+    names: [Actaeon, Zeus, Semele]
+    note: "Variant: against actaeon-1 in the cause. \"Her\" is Artemis. Refs: Eurip. Bacch. 320; Diod. iv. 81; Apollod. iii. 4. § 4."
+
+  - id: iphigeneia-1
+    passage: "Iphigeneia"
+    volume: smith-2
+    pages: [632]
+    topics: [myth]
+    story: sacrifice-of-iphigenia
+    says: >-
+      Agamemnon had killed a stag in the grove of Artemis, or boasted that the
+      goddess could not hit better, or failed to keep a vow to sacrifice the
+      most beautiful thing the year would bring. The Greek fleet lay becalmed
+      at Aulis, and Calchas said that only the sacrifice of Iphigeneia would
+      win Artemis over. She was fetched with the promise of marriage to
+      Achilles. As she was about to be sacrificed Artemis carried her in a
+      cloud to Tauris and made her priestess, and a stag was sacrificed in her
+      place.
+    quotes:
+      - text: "Agamemnon had once killed a stag in the grove of Artemis, or had boasted that the goddess herself could not hit better"
+        page: 632
+      - text: "Artemis carried her in a cloud to Tauris, where she was made to serve the goddess as her priestess"
+        page: 632
+    names: [Iphigeneia, Agamemnon, Artemis, Calchas, Achilles, Tauris]
+    note: "Others say a she-bear, a bull or an old woman took her place. Refs: Eurip. Iphig. Taur. 10–30, 783, Iphig. Aul. 1540, &c."
+
+  - id: orion-1
+    passage: "Orion"
+    volume: smith-3
+    pages: [67]
+    topics: [myth, variant]
+    story: orion
+    says: >-
+      Orion hunted with Artemis in Crete. His death is told in several ways.
+      When Eos carried him off and the gods were angry, Artemis shot him in
+      Ortygia. Or Artemis loved him, and Apollo tricked her into hitting a far
+      point in the sea, which was Orion's head. Or he desired her, challenged
+      her to a game of discus, or violated Upis, and she shot him or sent a
+      scorpion.
+    quotes:
+      - text: "Artemis killed him with an arrow in Ortygia"
+        page: 67
+      - text: "the point was the head of Orion, who had been swimming in the sea."
+        page: 67
+      - text: "sent a monstrous scorpion which killed him."
+        page: 67
+    names: [Orion, Artemis, Eos, Apollo, Ortygia, Upis]
+    note: "Variant within the article. Refs: Hom. Od. v. 121; Ov. Fast. v. 537; Serv. ad Aen. i. 539; Horat. Carm. ii. 4. 72; Apollod. i. 4. § 5."
+
+  - id: niobe-1
+    passage: "Niobe"
+    volume: smith-2
+    pages: [1218]
+    topics: [myth, siblings]
+    story: niobe
+    says: >-
+      Niobe, married to Amphion of Thebes, had six sons and six daughters and
+      held herself above Leto, who had only two children. Apollo and Artemis
+      killed all her children. They lay unburied for nine days, until the gods
+      buried them on the tenth. Niobe was changed into stone on Mount Sipylus.
+    quotes:
+      - text: "Apollo and Artemis, indignant at such presumption, slew all the children of Niobe."
+        page: 1218
+    names: [Niobe, Amphion, Leto, Apollo, Artemis, Sipylus]
+    note: "The numbers of the children vary from author to author; later writers have a son or a daughter saved. Refs: Hom. Il. xxiv. 603–617; Apollod. iii. 5. § 6; Ov. Met. vi. 155."
+
+  - id: meleager-1
+    passage: "Meleager"
+    volume: smith-2
+    pages: [1030]
+    topics: [myth]
+    story: calydonian-boar
+    says: >-
+      Oeneus, king of Calydon, once neglected a sacrifice to Artemis, and in
+      anger she sent a monstrous boar into the fields. Meleager killed it with
+      a band of heroes. Artemis then stirred up a quarrel over its head and
+      skin between the Calydonians and the Curetes.
+    quotes:
+      - text: "once neglected to offer up a sacrifice to Artemis, whereupon the angry goddess sent a monstrous boar into the fields of Calydon"
+        page: 1030
+      - text: "created a dispute about the animal's head and skin"
+        page: 1030
+    names: [Oeneus, Artemis, Calydon, Meleager, Curetes]
+    note: "Refs: Hom. Il. ix. 527–600; Apollod. i. 8. § 2; Ov. Met. viii. 300."
+
+  - id: tityus-1
+    passage: "Tityus"
+    volume: smith-3
+    pages: [1173]
+    topics: [myth, siblings]
+    story: tityus
+    says: >-
+      The giant Tityus, stirred up by Hera, attacked Leto or Artemis on the
+      way to Pytho. The arrows of Artemis or Apollo killed him, or the
+      lightning of Zeus.
+    quotes:
+      - text: "he made an assault upon Leto or Artemis, when she passed through Panopaeus to Pytho, but was killed by the arrows of Artemis or Apollo"
+        page: 1173
+    names: [Tityus, Hera, Leto, Artemis, Apollo, Zeus]
+    note: "Refs: Hygin. Fab. 55; Paus. iii. 18. § 9; Pind. Pyth. iv. 160; Hom. Od. xi. 576, &c."
+
+  - id: admetus-1
+    passage: "Admetus"
+    volume: smith-1
+    pages: [37]
+    topics: [myth]
+    story: alcestis
+    says: >-
+      On the day he married Alcestis, Admetus forgot to sacrifice to Artemis,
+      and in the evening he found his bridal chamber full of coiled snakes.
+      Apollo reconciled her to him.
+    quotes:
+      - text: "Admetus neglected to offer a sacrifice to Artemis"
+        page: 37
+      - text: "Apollo, however, reconciled Artemis to him"
+        page: 37
+    names: [Admetus, Alcestis, Artemis, Apollo]
+    note: "Ref: Apollod. i. 9. § 15."
+
+  - id: hippolytus-1
+    passage: "Hippolytus"
+    volume: smith-2
+    pages: [504]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      After Asclepius had brought Hippolytus back to life, Italian traditions
+      said, Artemis placed him in the grove of Aricia under the name of
+      Virbius, in the care of the nymph Egeria.
+    quotes:
+      - text: "under the name of Virbius, under the protection of the nymph Egeria, in the grove of Aricia, in Latium"
+        page: 504
+    names: [Hippolytus, Asclepius, Artemis, Virbius, Egeria, Aricia]
+    note: "Refs: Hygin. Fab. 47, 49; Apollod. iii. 10. § 3; Ov. Met. xv. 490, &c."
+
+  - id: selene-1
+    passage: "Selene"
+    volume: smith-3
+    pages: [780]
+    topics: [domains, appearance]
+    says: >-
+      In later times Selene was identified with Artemis and their worship ran
+      together. In art the two are usually kept apart: Selene's face is fuller
+      and rounder, her figure less tall, and she always wears a long robe.
+    quotes:
+      - text: "In later times Selene was identified with Artemis, and the worship of the two became amalgamated"
+        page: 780
+    names: [Selene, Artemis]
+    note: "Refs: Callim. Hymn. in Dian. 114, 141; Soph. Oed. Tyr. 207; Plut. Sympos.; Catull. 34. 16."
+
+  - id: hecate-1
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [domains]
+    says: >-
+      Hecate, as a huntress and the protector of youth, was taken for the same
+      as Artemis.
+    quotes:
+      - text: "being a huntress and the protector of youth, she is the same as Artemis"
+        page: 378
+    names: [Hecate, Artemis]
+    note: ""
+
+  - id: eileithyia-1
+    passage: "Eileithyia"
+    volume: smith-2
+    pages: [20]
+    topics: [domains]
+    says: >-
+      Artemis and Eileithyia, the goddess of birth, were first very different,
+      but later almost one. Artemis protected what was young and tender and
+      sometimes helped women in labour.
+    quotes:
+      - text: "sometimes she even assisted women in labour."
+        page: 20
+    names: [Artemis, Eileithyia]
+    note: ""
+
+  - id: bubastis-1
+    passage: "Bubastis"
+    volume: smith-1
+    pages: [533]
+    topics: [other]
+    says: >-
+      The Greeks identified the Egyptian goddess Bubastis with Artemis. She
+      was shown as a cat, or with a cat's head. It was told that when the gods
+      fled from Typhon she hid in the shape of a cat.
+    quotes:
+      - text: "an Egyptian divinity whom the Greeks used to identify with their own Artemis"
+        page: 533
+    names: [Bubastis, Artemis, Typhon]
+    note: "Refs: Herod. ii. 137, 156; Ov. Met. v. 329."
+
+silent:
+  - topic: children
+    how: "No article read gives her a child."

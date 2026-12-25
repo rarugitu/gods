@@ -1,0 +1,83 @@
+id: cerberus
+kind: being
+term:
+  en: Cerberus
+  pl: Cerber
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "Cerberus is the hound of [[greek/hades|Hades]] and a child of Echidna, who is half nymph and half snake."
+      pl: "Cerber jest psem [[greek/hades|Hadesa]] i dzieckiem Echidny, która jest w połowie nimfą, a w połowie wężem."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "295–312"
+        volume: hesiod-hymns
+        pages: [157, 159]
+        quotes:
+          - text: the goddess fierce Echidna who is half a nymph with glancing eyes and fair cheeks, and half again a huge snake
+            page: 157
+          - text: Cerberus who eats raw flesh, the brazen-
+            page: 157
+          - text: voiced hound of Hades, fifty-headed, relentless and strong
+            page: 159
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:dedbb6200677b83f
+  - id: g2
+    text:
+      en: Hesiod gives him fifty heads.
+      pl: "Hezjod przypisuje mu 50 głów."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "310–312"
+        volume: hesiod-hymns
+        pages: [157, 159]
+        quotes:
+          - text: Cerberus who eats raw flesh, the brazen-
+            page: 157
+          - text: voiced hound of Hades, fifty-headed, relentless and strong
+            page: 159
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:df1ebaeb7cce0df7
+  - id: g3
+    text:
+      en: "In Apollodorus he has three heads of dogs, the tail of a dragon, and snakes’ heads on his back."
+      pl: "U Apollodorosa ma trzy psie głowy, ogon smoka, a na grzbiecie głowy węży."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.5.12"
+        volume: apollodorus-1
+        pages: [299]
+        quotes:
+          - text: Now this Cerberus had three heads of dogs, the tail of a dragon, and on his back the heads of all sorts of snakes
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:843a62e2e10d50bb
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:dc8e3277bc3a3ac81888da57c7f5bd42306822812af10098c4387817591bf44f
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:10fc708b7b440e471a8af4de7c3725ff4ab36107885979e4a794545627c0430b
+    of: sha256:b2d522c24a5d9212ad153253a15fe5bf9f474e6b1797b094ad4cea7850651d84
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:dc8e3277bc3a3ac81888da57c7f5bd42306822812af10098c4387817591bf44f
+    with: greek/hades
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:10fc708b7b440e471a8af4de7c3725ff4ab36107885979e4a794545627c0430b
+    with: greek/hades

@@ -1,0 +1,519 @@
+god: greek/hera
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the names as Hyginus has them (Juno, Jupiter, Vulcan).
+# `names` gives the printed forms with the recognition errors undone (stored
+# "luno", "Inno", "lune", "lano" are printed Iuno; "lovis", "love" Iovis,
+# Iove); they were not compared with the page images. Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/hera --source hyginus --content text: 55 hits, all sure, all under forms shared with roman/juno (Iuno, Iunonis, Iunoni, Iunonem, Iunone). All were read in context, each fable from its heading to its end"
+  - how: "Hits in the critical apparatus at the foot of a page are the editor's words and are not harvested"
+  - how: "Pages without a hit were not read for this file, except where a fable runs on"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      From Saturn and Ops: Vesta, Ceres, Juno, Pluto, Neptune, Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: [Iuno, Saturno, Ope, Vesta, Ceres, Pluto, Neptunus, Iupiter]
+    note: ""
+
+  - id: g2
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [children]
+    says: >-
+      From Jupiter and Juno, Mars; from Juno without a father, Vulcan; from
+      Jupiter again and Juno, Youth and Liberty.
+    quotes:
+      - text: "ex love et lunone Mars"
+        page: 74
+      - text: "ex lunone sine patre Vulcanus"
+        page: 74
+      - text: "ex love rursus et lunone"
+        page: 74
+    names: [Iove, Iunone, Mars, Vulcanus, Iuventus, Libertas]
+    note: "Stored \"luven- / 5 tus Libertas\": a margin number stands inside the word Iuventus. The editor doubts \"Libertas\" in his apparatus."
+
+  - id: f139
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [myth, variant]
+    story: birth-of-zeus
+    says: >-
+      When Ops had borne Jupiter to Saturn, Juno asked her to give him to her,
+      for Saturn had cast Orcus down under Tartarus and Neptune under the
+      waves. Juno carried Jupiter to the island of Crete.
+    quotes:
+      - text: "Postquam Opis lovem ex Saturno peperit, petit luno ut sibi"
+        page: 79
+      - text: "luno autem lovem in"
+        page: 79
+      - text: "in arbore suspendit"
+        page: 79
+    names: [Iuno, Iovem, Opis, Saturno, Orcum, Neptunum]
+    note: "Variant: here Juno, not her mother, hides the child, and she herself has not been swallowed. The Smith article Hera (hera-4) says Cronos swallowed her like his other children. The nurse Amalthea hangs the cradle in a tree (third quote). The word for Crete is stored \"Greten[si]\"."
+
+  - id: f140
+    work: fabulae
+    passage: "140 p. 17–18"
+    volume: hyginus
+    pages: [79, 80]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      When Juno learned that Jupiter had lain with Latona, she brought it
+      about that Latona should give birth where the sun did not come. Neptune
+      took care not to undo what Juno had done, and carried Latona to the
+      island Ortygia, which he covered with waves.
+    quotes:
+      - text: "hoc cum luno resciit, facit ut Latona ibi parerei,"
+        page: 79
+      - text: "quo Sol non accederet."
+        page: 80
+      - text: "sed ne rescinderet lunonis factum, in ìnsulam eam"
+        page: 80
+    names: [Iuno, Iunonis, Latona, Sol]
+    note: "Stored \"parerei\" is \"pareret\". The sentence runs over the page break."
+
+  - id: f165
+    work: fabulae
+    passage: "165 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [other]
+    says: >-
+      Juno and Venus laughed at Minerva when she played the pipes at a banquet
+      of the gods, because she was grey-eyed and puffed out her cheeks.
+    quotes:
+      - text: "lune et Venus cum eam ìrriderent, quod et caesia erat et buccas inflaret"
+        page: 81
+    names: [Iuno, Venus, Minerva]
+    note: "\"Eam\" is Minerva, named in the sentence before. \"Caesia\" (grey-eyed, blue-eyed) is said of Minerva."
+
+  - id: f166
+    work: fabulae
+    passage: "166 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [myth, children]
+    story: hephaestus-binds-hera
+    says: >-
+      Vulcan made golden chairs for Jupiter and the other gods. When Juno sat
+      down she was suddenly hanging in the air. Asked to free his mother whom
+      he had bound, Vulcan, angry that he had been thrown from heaven, said he
+      had no mother. Liber brought him drunk into the council of the gods, and
+      he could no longer refuse.
+    quotes:
+      - text: "Inno cum sedisset subito in aere pendere coepit"
+        page: 81
+      - text: "ut matrem quam ligaverat solveret, iratus quod de coelo praecipitatus erat negat se matrem uUam habere."
+        page: 81
+      - text: "quem cum Liber pater ebrium in concilio deorum"
+        page: 81
+    names: [Iuno, Vulcanus, Iovi, Liber]
+    note: "\"Solia aurea ex adamante\" (golden seats out of adamant) is an uncertain text. Stored \"uUam\" is \"ullam\"."
+
+  - id: f167
+    work: fabulae
+    passage: "167 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: birth-of-dionysus
+    says: >-
+      Juno changed herself into Beroe, Semele's nurse, and urged Semele to ask
+      Jupiter to come to her as he came to Juno. Semele asked and was struck
+      by the thunderbolt.
+    quotes:
+      - text: "Inno in Beroen nutricem Semeles se commutavit"
+        page: 82
+      - text: "pete a love ut sic ad te veniat, quem ad modum"
+        page: 82
+      - text: "Illa autem instigata petit ab love, et fulmine est icta."
+        page: 82
+    names: [Iuno, Iunonem, Beroen, Semeles, Iove]
+    note: "The same trick is told again in fabulae 179 p. 35 (scan page 97: \"specie immutata in Beroen nutricem ad eam venit\")."
+
+  - id: f143
+    work: fabulae
+    passage: "143 p. 24"
+    volume: hyginus
+    pages: [86]
+    topics: [worship]
+    says: >-
+      Phoroneus was the first to make sacred rites to Juno; for this service
+      he received the beginning of kingship.
+    quotes:
+      - text: "itaque exordium regnandi tradidit Phoroneo. ob id beneficium"
+        page: 86
+      - text: "lunoni sacra primus fecit."
+        page: 86
+    names: [Iunoni, Phoroneo]
+    note: "The subject of \"tradidit\" is Jupiter (\"quod Iovi placitum non est\" stands just before). The word between the quotes is bracketed by the editor (\"[qaod]\"), and it decides whether the rite is the reason or the thanks. The parallels are f225 and f274."
+
+  - id: f145
+    work: fabulae
+    passage: "145 p. 24"
+    volume: hyginus
+    pages: [86]
+    topics: [myth]
+    story: io
+    says: >-
+      Jupiter turned Io into a cow so that Juno should not know her. When Juno
+      found out, she sent Argus, who had shining eyes on all sides, to guard
+      her. After Mercury had killed him, Juno sent a terror on Io, which drove
+      her to throw herself into the sea.
+    quotes:
+      - text: "figuram convertit, ne Inno eam cognosceret. id Inno cum rescivit Argum, cui undique oculi refulgebant, custodem ei misit"
+        page: 86
+      - text: "at Inno formidinem ei"
+        page: 86
+      - text: "exagitatam coegit eam ut se in mare praecipitaret"
+        page: 86
+    names: [Iuno, Io, Argum, Mercurius]
+    note: ""
+
+  - id: f150
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      When Juno saw such royal power in Epaphus, the son of her husband's
+      mistress, she had him killed while hunting and urged the Titans to drive
+      Jupiter from his rule and restore Saturn. Jupiter, with Minerva, Apollo
+      and Diana, threw them into Tartarus.
+    quotes:
+      - text: "curat, in venata ut Epaphus necetur, Titanosque hortatur, lovem ut regno pellant Satumoque restituant."
+        page: 87
+    names: [Iuno, Epaphus, Titanos, Iovem, Saturno]
+    note: "Variant within the source and against others: here the war of the Titans comes after the birth of Epaphus and is Juno's work. Stored \"Satumoque\" is \"Saturnoque\"; the reading \"in venatu\" is stored \"in venata\"."
+
+  - id: f177
+    work: fabulae
+    passage: "177 p. 30"
+    volume: hyginus
+    pages: [92]
+    topics: [myth, birth]
+    story: callisto
+    says: >-
+      Callisto is said to have been turned into a bear through Juno's anger,
+      because she had lain with Jupiter. As stars she never sets, for Tethys,
+      wife of Ocean and Juno's nurse, forbids it.
+    quotes:
+      - text: "Callisto Lycaonis filia ursa dicitur facta esse ob iram lunonis quod cum love concubuit."
+        page: 92
+      - text: "Tethys enim Oceani uxor nutrix lunonis prohibet"
+        page: 92
+    names: [Iunonis, Callisto, Iove, Tethys, Oceani]
+    note: ""
+
+  - id: f13
+    work: fabulae
+    passage: "13 p. 44"
+    volume: hyginus
+    pages: [106]
+    topics: [myth, worship]
+    story: jason-carries-hera
+    says: >-
+      Juno turned herself into an old woman and stood by the river Euhenus to
+      test the minds of men, whether they would carry her across. No one would
+      until Jason did. Angry with Pelias, who had neglected to sacrifice to
+      her, she made Jason leave one shoe in the mud.
+    quotes:
+      - text: "luno cum ad flumen Euhenum in anum se convertisset et"
+        page: 106
+      - text: "Ea autem irata Peliae, quod sibi sacrum intermiserat facere"
+        page: 106
+      - text: "ut lason unam crepidam in limo relìnqueret."
+        page: 106
+    names: [Iuno, Iason, Peliae]
+    note: "The fable before (12 p. 43) says that Pelias had been warned of a man with one shoe. Smith's article Iason names the river Anaurus (scan page 567)."
+
+  - id: f21
+    work: fabulae
+    passage: "21 p. 52–53"
+    volume: hyginus
+    pages: [114, 115]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      By the will of Juno the Argonauts were carried to an island where they
+      found the shipwrecked sons of Phrixus and Chalciope. When Medea later
+      saw Jason, she recognised the man she had loved in a dream by Juno's
+      prompting.
+    quotes:
+      - text: "lunonis delati sunt"
+        page: 114
+      - text: "agnovìt quem in somnìis adamaverat lunonìs impulsu."
+        page: 115
+    names: [Iunonis, Medea, Iasonem, Chalciope, Phrixi]
+    note: "\"She\" is Medea: at the foot of scan page 114 Chalciope tells her sister Medea, and brings her (\"eam\") to Jason. The name of the island is badly stored (\"instdam Ainam\"); the word \"voluntate\" before the quote is stored with a margin number stuck to it."
+
+  - id: f22
+    work: fabulae
+    passage: "22 p. 53"
+    volume: hyginus
+    pages: [115]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      Juno always wished Jason to be safe, because he had carried her over a
+      river when she tested men in the shape of an old woman. Knowing that he
+      could not do his tasks without Medea's counsel, she asked Venus to put
+      love into Medea.
+    quotes:
+      - text: "anum se simulavit et rogavit ut se transferre|n|t."
+        page: 115
+      - text: "sciret lasonem sine Medeae Consilio imperata perficere non posse, petit a Venere ut Medeae amorem ini[i]ceret."
+        page: 115
+    names: [Iuno, Iasonem, Medeae, Venere]
+    note: "The words from \"Iasonem ob id semper voluit\" to \"itaque\" are bracketed by the editor."
+
+  - id: f52
+    work: fabulae
+    passage: "52 p. 58"
+    volume: hyginus
+    pages: [120]
+    topics: [myth]
+    story: aegina
+    says: >-
+      For fear of Juno, Jupiter carried Aegina to the island Oenone, and
+      Aeacus was born. When Juno found out she sent a serpent into the water, which
+      poisoned it.
+    quotes:
+      - text: "detulit eam in insulam Oenonen et gravidam fecit"
+        page: 120
+      - text: "Hoc lano cum rescisset serpentem in aquam misit quae eam venenavit."
+        page: 120
+    names: [Iuno, Iunonem, Iupiter, Aeginam, Aeacus]
+    note: "The apparatus gives another reading for Oenone (\"delon F\")."
+
+  - id: f55
+    work: fabulae
+    passage: "55 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth]
+    story: tityus
+    says: >-
+      Because Latona had lain with Jupiter, Juno ordered Tityus, a son of
+      Earth of huge size, to violate her. Jupiter killed him with the
+      thunderbolt.
+    quotes:
+      - text: "Latona quod cum love concubuerat, Inno Tityo Terrae filio immani magnitudine iusserat, ut Latonae vim afferret"
+        page: 121
+    names: [Iuno, Latona, Iove, Tityo, Terrae]
+    note: ""
+
+  - id: f62
+    work: fabulae
+    passage: "62 p. 61"
+    volume: hyginus
+    pages: [123]
+    topics: [myth]
+    story: ixion
+    says: >-
+      Ixion tried to force Juno. At Jupiter's command she put a cloud in her
+      place, which Ixion took for her likeness.
+    quotes:
+      - text: "conatus est lunonem comprìmere. Inno"
+        page: 123
+      - text: "lovis iussu nubem supposuit, quam Ixion lunonis simulac[h]rum esse"
+        page: 123
+    names: [Iuno, Iunonem, Iunonis, Iovis, Ixion]
+    note: ""
+
+  - id: f30
+    work: fabulae
+    passage: "30 p. 63–64"
+    volume: hyginus
+    pages: [125, 126]
+    topics: [myth]
+    story: birth-of-heracles
+    says: >-
+      Hercules as an infant killed with his two hands the two serpents which
+      Juno had sent.
+    quotes:
+      - text: "Infans cum esset dracones duabus manibus necavit quos Inno"
+        page: 125
+      - text: "miserat"
+        page: 126
+    names: [Iuno, Hercules]
+    note: "The editor brackets the sentence as a later addition. It runs over the page break."
+
+  - id: f32
+    work: fabulae
+    passage: "32 p. 66"
+    volume: hyginus
+    pages: [128]
+    topics: [myth]
+    story: madness-of-heracles
+    says: >-
+      Juno sent madness on Hercules, and he killed Megara and his sons
+      Therimachus and Diopithes.
+    quotes:
+      - text: "postea ab lunone insania obìecta Megaram et filios"
+        page: 128
+    names: [Iunone, Hercules, Megaram]
+    note: ""
+
+  - id: f75
+    work: fabulae
+    passage: "75 p. 79–80"
+    volume: hyginus
+    pages: [141, 142]
+    topics: [myth]
+    story: tiresias
+    says: >-
+      Jupiter and Juno disputed in jest whether man or woman has more pleasure
+      in love, and took Tiresias, who had been both, as judge. He decided for
+      Jupiter, and Juno in anger blinded him.
+    quotes:
+      - text: "Inter lovem et lunonem fuit iocosa altercatio, quis magis de re venerea voluptatem caperet"
+        page: 141
+      - text: "cum secundum lovem iudicasset, Inno irata"
+        page: 141
+      - text: "caecavit. at lovis ob id fecit ut septem aetates viveret"
+        page: 142
+    names: [Iuno, Iunonem, Iovem, Tiresiam]
+    note: "The word \"excaecavit\" is divided by the page break. Jupiter made him live seven ages and be a prophet."
+
+  - id: f92
+    work: fabulae
+    passage: "92 p. 87–88"
+    volume: hyginus
+    pages: [149, 150]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      At the wedding of Thetis, Discordia threw an apple for the most
+      beautiful. Juno, Venus and Minerva claimed it. Mercury led them to
+      Alexander Paris on Mount Ida. Juno promised that he would rule in all
+      lands and be rich above all others. He judged for Venus, and so Juno and
+      Minerva were hostile to the Trojans.
+    quotes:
+      - text: "lune Venus Minerva formam sibi vindicare coeperunt."
+        page: 149
+      - text: "Cui luno, si secundum se iudicasset, pollicita est in omnibus terrìs eum regnaturum"
+        page: 150
+      - text: "Inno et Minerva Troianis fuerunt infestae."
+        page: 150
+    names: [Iuno, Venus, Minerva, Paridem, Mercurio]
+    note: "The word on wealth is marked doubtful by the editor (\"tdivi- / tem\")."
+
+  - id: f102
+    work: fabulae
+    passage: "102 p. 94"
+    volume: hyginus
+    pages: [156]
+    topics: [myth]
+    story: philoctetes
+    says: >-
+      Juno sent the snake that bit Philoctetes on Lemnos, angry with him
+      because he alone had dared to build Hercules' pyre.
+    quotes:
+      - text: "coluber eius pedem percussit, quem serpentem Inno miserat, irata ei ob id quia solus praeter"
+        page: 156
+    names: [Iuno, Herculis]
+    note: ""
+
+  - id: f225
+    work: fabulae
+    passage: "225 p. 133"
+    volume: hyginus
+    pages: [195]
+    topics: [worship]
+    says: >-
+      Phoroneus, son of Inachus, was the first to make a temple to Juno at
+      Argos.
+    quotes:
+      - text: "templum Argis Inno ni primus fecit."
+        page: 195
+    names: [Iunoni, Phoroneus, Inachi]
+    note: "Stored \"Inno ni\" is \"Iunoni\". The name Phoroneus is divided at the line end above."
+
+  - id: f254
+    work: fabulae
+    passage: "254 p. 141"
+    volume: hyginus
+    pages: [203]
+    topics: [worship, myth]
+    story: cleobis-and-biton
+    says: >-
+      Cydippe, priestess of the Argive Juno, had sent the oxen to pasture and
+      they did not appear in time to bring the sacred things to the temple on
+      the mountain. Her sons Cleops and Bitias yoked themselves instead. She
+      prayed to Juno for the best a mortal can have, and they fell asleep.
+      Cydippe understood that nothing is better for mortals than to die.
+    quotes:
+      - text: "Cydippe sacerdos lunonis Argivae"
+        page: 203
+      - text: "Cydippe precata est lunonem, si sacra eius caste coluisset"
+        page: 203
+      - text: "agnovit nibil esse melius mortalibus quam mori"
+        page: 203
+    names: [Iunonis, Iunonem, Cydippe, Cleops, Bitias]
+    note: "The apparatus says the names Cleobis and Biton stand in Herodotus i. 31. The text says that a priestess who was late with the rite was killed. Something is lost after \"acquieverunt\" (the death of the sons)."
+
+  - id: f273
+    work: fabulae
+    passage: "273 p. 146"
+    volume: hyginus
+    pages: [208]
+    topics: [festivals]
+    says: >-
+      Lynceus made games at Argos to the Argive Juno. The victor receives a
+      shield instead of a crown, because Lynceus took down from the temple of
+      the Argive Juno the shield that Danaus had carried in his youth and had
+      consecrated to her, and gave it to his son Abas.
+    quotes:
+      - text: "quos fecit Lynceus Aegypti filius lunoni Argivae"
+        page: 208
+      - text: "quibus ludis qui vicit accipit prò corona clipeum"
+        page: 208
+      - text: "detraxit clipeum quod Danaus in inventa gesserat"
+        page: 208
+    names: [Iunoni, Iunonis, Lynceus, Danaus, Abas]
+    note: "\"In inventa\" is \"in iuventa\". The Greek name of the games (the shield at Argos) is noise. Fabulae 170 p. 34 (scan page 96) tells the same and says the games are held \"quinto quoque anno\" (every fifth year, counted inclusively)."
+
+  - id: f274
+    work: fabulae
+    passage: "274 p. 149"
+    volume: hyginus
+    pages: [211]
+    topics: [worship]
+    says: >-
+      Phoroneus, son of Inachus, was the first to make arms for Juno, and for
+      that reason was the first to have the power of ruling.
+    quotes:
+      - text: "Phoroneus Inachi filius arma lunoni primus"
+        page: 211
+      - text: "qui ob eam caussam primus regnandi potestatem habuit."
+        page: 211
+    names: [Iunoni, Phoroneus, Inachi]
+    note: "Stored \"feeit\" is \"fecit\"."
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as the goddess's own; the shield of the Argive games is a prize (f273)."
+  - topic: appearance
+    how: "No hit describes her, except as an old woman in disguise (f13)."

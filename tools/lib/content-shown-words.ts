@@ -93,7 +93,7 @@ export function spellingOf(lang: string): Spelling {
 
 interface Word {
   kind: "word";
-  /** As it is written, with a hyphen at its end, for messages. */
+  /** As it is written, with a hyphen at its end, for notices. */
   written: string;
   /** Letters, digits and the apostrophes between them. */
   text: string;

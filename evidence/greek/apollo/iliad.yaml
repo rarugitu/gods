@@ -1,0 +1,960 @@
+god: greek/apollo
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/apollo --source iliad --content text --count: 199 hits (199 sure, 0 to read), all read with their whole page"
+  - how: "The scenes in which Apollo acts were read whole, with this page that the name map does not list: 19.394–418"
+  - how: "A search of the English pages without a hit for 'Leto', 'archer', 'smitest', 'god of', 'oracle', 'prophe', 'Pytho', 'Muses', 'Chrys', 'Tenedos' and 'unshorn' found only 19.413 (kept) and formulas"
+  - how: "Pages without a hit and outside these scenes were only searched, not read"
+  - how: "The first and last line of each passage were looked up in the stored Greek of the facing page by counting its verses"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-8
+    passage: "1.8–12"
+    volume: iliad-1
+    pages: [29]
+    topics: [parents, myth]
+    story: wrath-of-achilles
+    says: >-
+      The god who set Agamemnon and Achilles at strife was the son of Leto
+      and Zeus. In anger that Agamemnon had dishonoured his priest Chryses
+      he sent a pestilence through the army.
+    quotes:
+      - text: "The son of Leto and"
+        page: 29
+      - text: "for he in wrath against the king"
+        page: 29
+      - text: "an evil pestilence, and the folk"
+        page: 29
+    names: [son of Leto]
+    note: "The left edge of this page is covered in the scan: the stored text reads 'eus' for 'Zeus'. The page image has 'The son of Leto and Zeus', the Z half covered (looked at). Zeus is his father also at 1.21 (scan page 31: 'the son of Zeus, Apollo')."
+  - id: b1-12
+    passage: "1.12–21"
+    volume: iliad-1
+    pages: [29, 31]
+    topics: [worship, myth]
+    story: wrath-of-achilles
+    says: >-
+      Chryses, the priest, comes to the ships to buy back his daughter. He
+      carries the fillets of Apollo on a golden staff and asks the Achaeans
+      to respect Apollo, son of Zeus.
+    quotes:
+      - text: "on a staff of gold"
+        page: 29
+      - text: "out of awe for the son of Zeus, Apollo"
+        page: 31
+    names: [Apollo]
+    note: "Told again at 1.370–375 (scan page 57): 'Chryses, priest of Apollo', with 'the fillets of Apollo, that smiteth afar, on a staff of gold'; that page is clean."
+  - id: b1-35
+    passage: "1.35–42"
+    volume: iliad-1
+    pages: [31, 33]
+    topics: [names, worship, parents, symbols, myth]
+    story: wrath-of-achilles
+    says: >-
+      Sent away by Agamemnon, Chryses prays to Apollo, son of fair-haired
+      Leto, as lord of the silver bow, guardian of Chryse and Cilla, ruler
+      of Tenedos and 'Sminthian'. He reminds him of the shrine he roofed and
+      the thighs of bulls and goats he burned, and asks him to make the
+      Danaans pay with his arrows.
+    quotes:
+      - text: "haired Leto bare"
+        page: 31
+      - text: "who dost stand over Chryse and holy Cilla, and dost rule mightily over Tenedos, thou Sminthian"
+        page: 31
+      - text: "let the Danaans pay for my tears by thy shafts"
+        page: 33
+    names: [Apollo, thou of the silver bow, Sminthian]
+    note: "The text does not explain 'Sminthian'; a footnote of Murray does (edition-notes, scan pages 30–31)."
+  - id: b1-43
+    passage: "1.43–53"
+    volume: iliad-1
+    pages: [33]
+    topics: [myth, appearance, symbols, domains]
+    story: wrath-of-achilles
+    says: >-
+      Phoebus Apollo comes down from Olympus in anger, like the night, with
+      bow and quiver on his shoulders and the arrows rattling. He sits apart
+      from the ships and shoots, first the mules and dogs, then the men; for
+      nine days the pyres burn.
+    quotes:
+      - text: "Down from the peaks of Olympus he strode, wroth at heart, bearing on his shoulders his bow and covered quiver"
+        page: 33
+      - text: "his coming was like the night"
+        page: 33
+      - text: "terrible was the twang of the silver bow"
+        page: 33
+    names: [Phoebus Apollo]
+  - id: b1-69
+    passage: "1.69–72"
+    volume: iliad-1
+    pages: [35]
+    topics: [domains]
+    says: >-
+      Calchas, far the best of diviners, knew what is, what will be and what
+      has been. Phoebus Apollo had given him the gift of soothsaying, by
+      which he guided the Achaean ships to Ilios.
+    quotes:
+      - text: "had knowledge of all things that were, and that were to be, and that had been before"
+        page: 35
+      - text: "by his soothsaying that Phoebus Apollo had bestowed upon him"
+        page: 35
+    names: [Phoebus Apollo]
+  - id: b1-93
+    passage: "1.93–100"
+    volume: iliad-1
+    pages: [35, 37]
+    topics: [myth, worship]
+    story: wrath-of-achilles
+    says: >-
+      Calchas explains the pestilence: the god is angry for his priest. It
+      will end only when the girl is given back without ransom and a hecatomb
+      is taken to Chryse.
+    quotes:
+      - text: "because of the priest to whom Agamemnon did dishonour"
+        page: 37
+      - text: "For this cause the god that smiteth afar has given woes, yea, and will give them"
+        page: 37
+    names: [the god that smiteth afar]
+    note: "The god is named at 1.86, Phoebus Apollo at 1.72 (scan page 35)."
+  - id: b1-313
+    passage: "1.313–317"
+    volume: iliad-1
+    pages: [53]
+    topics: [worship, myth]
+    story: wrath-of-achilles
+    says: >-
+      The army purifies itself, throws the defilement into the sea and
+      offers Apollo hecatombs of bulls and goats by the shore.
+    quotes:
+      - text: "they purified themselves, and cast the defilement into the sea, and offered to Apollo acceptable hecatombs of bulls and goats"
+        page: 53
+    names: [Apollo]
+  - id: b1-438
+    passage: "1.438–457"
+    volume: iliad-1
+    pages: [63]
+    topics: [worship, myth]
+    story: wrath-of-achilles
+    says: >-
+      Odysseus brings the girl back to her father at the altar in Chryse with
+      a hecatomb for Apollo. Chryses prays to the god to take the pestilence
+      away, and Apollo hears him.
+    quotes:
+      - text: "to offer to Phoebus a holy hecatomb on the Danaans’ behalf"
+        page: 63
+      - text: "ward thou off now from the Danaans the loathly pestilence"
+        page: 63
+      - text: "So he spake in prayer, and Phoebus Apollo heard him"
+        page: 63
+    names: [Apollo, Phoebus, thou of the silver bow, Phoebus Apollo]
+  - id: b1-458
+    passage: "1.458–474"
+    volume: iliad-1
+    pages: [63, 65]
+    topics: [worship, domains, myth]
+    story: wrath-of-achilles
+    says: >-
+      After the sacrifice and the feast the young Achaeans spend the whole
+      day appeasing the god with song, singing the paean; he hears it with a
+      glad heart.
+    quotes:
+      - text: "to appease the god with song, singing the beautiful"
+        page: 65
+      - text: "and his heart was glad, as he"
+        page: 65
+    names: []
+    note: "The lines call him 'the god that worketh afar'; Phoebus Apollo is named at 1.457 (scan page 63). Stray signs stand in the margin of scan page 65, between 'beautiful' and 'paean'."
+  - id: b1-601
+    passage: "1.601–604"
+    volume: iliad-1
+    pages: [75]
+    topics: [symbols, domains]
+    says: >-
+      At the feast of the gods on Olympus Apollo holds the beautiful lyre and
+      the Muses sing in turn.
+    quotes:
+      - text: "the beauteous lyre, that Apollo held, nor yet of the Muses, that sang"
+        page: 75
+    names: [Apollo]
+  - id: b2-763
+    passage: "2.763–767"
+    volume: iliad-1
+    pages: [133]
+    topics: [other]
+    says: >-
+      The best horses at Troy after those of Achilles were the two mares of
+      Eumelus, swift as birds; Apollo of the silver bow had reared them in
+      Pereia.
+    quotes:
+      - text: "These had Apollo of the silver bow reared in Pereia, both of them mares"
+        page: 133
+    names: [Apollo of the silver bow]
+    note: "That the horses of Achilles were better stands at 2.769–770 (same page)."
+  - id: b2-826
+    passage: "2.826–827"
+    volume: iliad-1
+    pages: [137]
+    topics: [domains, variant]
+    says: >-
+      Pandarus, son of Lycaon, had his bow from Apollo himself.
+    quotes:
+      - text: "to whom Apollo himself gave the bow"
+        page: 137
+    names: [Apollo]
+    note: "Disagrees, if the same bow is meant, with 4.105–111 (scan page 187): there the bow of Pandarus is made by a worker in horn from the horns of an ibex that he shot himself."
+  - id: b4-101
+    passage: "4.101–121"
+    volume: iliad-1
+    pages: [187]
+    topics: [names, worship, domains]
+    says: >-
+      Pandarus is told to vow a hecatomb of firstling lambs to Apollo, the
+      'wolf-born' god, famed for his bow, and makes the vow before he shoots.
+    quotes:
+      - text: "famed for his bow, that thou wilt sacrifice a glorious hecatomb of firstling lambs"
+        page: 187
+      - text: "made a vow to Apollo, the wolf-born god, famed for his bow"
+        page: 187
+    names: [Apollo, the wolf-born god]
+    note: "Athene gives the advice, in the shape of Laodocus (4.86–104). A footnote of Murray says the meaning of 'wolf-born' is disputed (edition-notes, scan page 186)."
+  - id: b5-343
+    passage: "5.343–346"
+    volume: iliad-1
+    pages: [247]
+    topics: [myth]
+    story: rescue-of-aeneas
+    says: >-
+      When the wounded Aphrodite drops her son Aeneas, Phoebus Apollo takes
+      him in his arms and hides him in a dark cloud.
+    quotes:
+      - text: "Phoebus Apollo took him in his arms and saved him in a dark cloud"
+        page: 247
+    names: [Phoebus Apollo]
+  - id: b5-431
+    passage: "5.431–453"
+    volume: iliad-1
+    pages: [253, 255]
+    topics: [myth, worship]
+    story: rescue-of-aeneas
+    says: >-
+      Three times Diomedes attacks Aeneas in Apollo's arms and is thrown
+      back; the fourth time the god warns him that gods and men are not of one
+      kind, and he gives way. Apollo takes Aeneas to his temple in sacred
+      Pergamus, where Leto and Artemis heal him, and leaves a wraith of him
+      for the armies to fight over.
+    quotes:
+      - text: "in no wise of like sort is the race of immortal gods and that of men who walk upon the earth"
+        page: 253
+      - text: "in sacred Pergamus where was his temple builded"
+        page: 253
+      - text: "fashioned a wraith in the likeness of Aeneas’ self"
+        page: 253
+    names: [Apollo, Apollo that worketh afar, Apollo that smiteth afar, Apollo of the silver bow]
+  - id: b5-454
+    passage: "5.454–460"
+    volume: iliad-1
+    pages: [255]
+    topics: [myth]
+    story: wounding-of-ares
+    says: >-
+      Phoebus Apollo sends Ares back into the battle to drive Diomedes off,
+      and sits down himself on the height of Pergamus.
+    quotes:
+      - text: "wilt thou not now enter into the battle and withdraw this man therefrom"
+        page: 255
+      - text: "himself sate him down upon the height of Pergamus"
+        page: 255
+    names: [Phoebus Apollo]
+  - id: b5-508
+    passage: "5.508–518"
+    volume: iliad-1
+    pages: [259]
+    topics: [myth, symbols]
+    story: rescue-of-aeneas
+    says: >-
+      Ares does the bidding of 'Phoebus Apollo of the golden sword'. Apollo
+      sends Aeneas back from the rich sanctuary, whole and full of courage.
+    quotes:
+      - text: "the behest of Phoebus Apollo of the golden sword"
+        page: 259
+      - text: "Apollo himself sent Aeneas forth from out the rich sanctuary"
+        page: 259
+    names: [Phoebus Apollo of the golden sword, Apollo, he of the silver bow]
+  - id: b7-20
+    passage: "7.20–43"
+    volume: iliad-1
+    pages: [329, 331]
+    topics: [myth, parents]
+    story: duel-of-hector-and-aias
+    says: >-
+      Apollo, son of Zeus, sees Athene come down to Troy and meets her at the
+      oak. He proposes to end the day's battle by having Hector challenge one
+      of the Danaans to single combat, and she agrees.
+    quotes:
+      - text: "the king Apollo, son of Zeus"
+        page: 331
+      - text: "let us now stay the war and fighting for this day"
+        page: 331
+    names: [Apollo, thou god that workest afar]
+    note: "7.58–61 (scan page 333): he and Athene then sit in the likeness of vultures on the oak of Zeus to watch. In the duel he sets the fallen Hector on his feet (7.272, scan page 349)."
+  - id: b7-81
+    passage: "7.81–83"
+    volume: iliad-1
+    pages: [335]
+    topics: [worship]
+    says: >-
+      Hector promises that if Apollo gives him the victory he will hang the
+      armour of the dead man on Apollo's temple in Ilios.
+    quotes:
+      - text: "hang it upon the temple of Apollo, the god that smiteth afar"
+        page: 335
+    names: [Apollo]
+  - id: b7-452
+    passage: "7.452–453"
+    volume: iliad-1
+    pages: [361]
+    topics: [myth, variant]
+    story: laomedon
+    says: >-
+      Poseidon says that he and Phoebus Apollo built the wall for Laomedon
+      together.
+    quotes:
+      - text: "the wall that I and Phoebus Apollo built with toil for the warrior Laomedon"
+        page: 361
+    names: [Phoebus Apollo]
+    note: "Disagrees with 21.446–449 (scan page 451), where Poseidon alone builds the wall and Apollo herds the cattle."
+  - id: b9-404
+    passage: "9.404–405"
+    volume: iliad-1
+    pages: [437]
+    topics: [worship]
+    says: >-
+      Achilles names, as an example of great wealth, all that the marble
+      threshold of the archer Phoebus Apollo encloses in rocky Pytho.
+    quotes:
+      - text: "all that the marble threshold of the Archer Phoebus Apollo encloseth in rocky Pytho"
+        page: 437
+    names: [Archer Phoebus Apollo]
+  - id: b9-555
+    passage: "9.555–564"
+    volume: iliad-1
+    pages: [449]
+    topics: [myth]
+    story: idas-and-marpessa
+    says: >-
+      Idas, the mightiest man then on earth, took up his bow against Phoebus
+      Apollo for the sake of Marpessa. Her daughter by Idas, Cleopatra, was
+      called Halcyone at home, because the mother wept like the halcyon-bird
+      when Apollo snatched her child away.
+    quotes:
+      - text: "bow to face the king Phoebus Apollo for the sake of the fair-ankled maid"
+        page: 449
+      - text: "wept because Apollo that worketh afar had snatched her child away"
+        page: 449
+    names: [Phoebus Apollo, Apollo that worketh afar]
+    note: "Phoenix speaks. The lines do not tell how the quarrel ended; a footnote of Murray does (edition-notes, scan pages 448–449). In this translation it is 'her child' that Apollo snatches away; the lines do not say that he took Marpessa herself."
+  - id: b10-515
+    passage: "10.515–522"
+    volume: iliad-1
+    pages: [501]
+    topics: [myth]
+    story: death-of-rhesus
+    says: >-
+      Apollo of the silver bow sees Athene with Diomedes. Angry with her, he
+      goes among the Trojans and wakes Hippocoon, the kinsman of Rhesus.
+    quotes:
+      - text: "But no blind watch did Apollo of the silver bow keep"
+        page: 501
+      - text: "he entered the great throng of the Trojans, and aroused a counsellor of the Thracians"
+        page: 501
+    names: [Apollo of the silver bow]
+  - id: b11-352
+    passage: "11.352–364"
+    volume: iliad-1
+    pages: [533]
+    topics: [myth]
+    story: trojan-war
+    says: >-
+      The helmet that Phoebus Apollo gave Hector stops the spear of Diomedes.
+      Diomedes shouts that Apollo has saved Hector again and that he must
+      surely pray to him before he goes to battle.
+    quotes:
+      - text: "which Phoebus Apollo had bestowed upon him"
+        page: 533
+      - text: "once more hath Phoebus Apollo saved thee, to whom of a surety thou must make prayer"
+        page: 533
+    names: [Phoebus Apollo]
+  - id: b12-17
+    passage: "12.17–33"
+    volume: iliad-1
+    pages: [571, 573]
+    topics: [myth]
+    story: wall-of-the-achaeans
+    says: >-
+      After the fall of Troy Poseidon and Apollo destroy the wall of the
+      Achaeans. Apollo turns the mouths of all the rivers of Ida together and
+      drives the flood against it for nine days.
+    quotes:
+      - text: "of all these did Phoebus Apollo turn the mouths together, and for nine days’ space he drave their flood against the wall"
+        page: 573
+    names: [Apollo, Phoebus Apollo]
+  - id: b15-220
+    passage: "15.220–235"
+    volume: iliad-2
+    pages: [133, 135]
+    topics: [myth, symbols]
+    story: plan-of-zeus
+    says: >-
+      Zeus sends his 'dear Phoebus' to Hector and gives him the tasselled
+      aegis to shake over the Achaeans, so that they flee to their ships.
+    quotes:
+      - text: "But do thou take in thine hands the tasselled aegis, and shake it fiercely over the Achaean warriors"
+        page: 133
+      - text: "let glorious Hector be thy care"
+        page: 133
+    names: [Apollo, Phoebus]
+  - id: b15-236
+    passage: "15.236–259"
+    volume: iliad-2
+    pages: [135]
+    topics: [myth, symbols, appearance, parents]
+    story: plan-of-zeus
+    says: >-
+      Obedient to his father, Apollo flies down from Ida like a falcon, finds
+      Hector weak from a blow and tells him who he is: Phoebus Apollo of the
+      golden sword, who has long protected him and the citadel.
+    quotes:
+      - text: "nor was Apollo disobedient to his father’s bidding, but went down from the hills of Ida, like a fleet falcon, the slayer of doves"
+        page: 135
+      - text: "Phoebus Apollo of the golden sword, that of old ever protect thee, thyself and the steep citadel withal"
+        page: 135
+    names: [Apollo, Apollo that worketh afar, Phoebus Apollo of the golden sword]
+  - id: b15-306
+    passage: "15.306–327"
+    volume: iliad-2
+    pages: [139, 141]
+    topics: [myth, appearance]
+    story: plan-of-zeus
+    says: >-
+      Phoebus Apollo goes before the Trojans, his shoulders wrapped in cloud,
+      with the aegis that Hephaestus gave to Zeus. While he holds it still,
+      both sides fight on; when he shakes it at the Danaans and shouts, they
+      flee in panic.
+    quotes:
+      - text: "before him went Phoebus Apollo, his shoulders wrapped in cloud, bearing the fell aegis"
+        page: 139
+      - text: "upon them Apollo had sent panic, and unto the Trojans and Hector was he giving glory"
+        page: 141
+    names: [Phoebus Apollo, Apollo]
+  - id: b15-355
+    passage: "15.355–366"
+    volume: iliad-2
+    pages: [143]
+    topics: [myth]
+    story: plan-of-zeus
+    says: >-
+      Apollo kicks in the banks of the trench to make a broad path and throws
+      down the wall of the Achaeans as easily as a boy scatters sand by the
+      sea.
+    quotes:
+      - text: "Phoebus Apollo lightly dashed down with his feet the banks of the deep trench"
+        page: 143
+      - text: "even as when a boy scattereth the sand by the sea"
+        page: 143
+    names: [Phoebus Apollo, Apollo, archer Phoebus]
+    note: "12.17–33 tells that the wall was swept away wholly only after the war."
+  - id: b15-440
+    passage: "15.440–441"
+    volume: iliad-2
+    pages: [149]
+    topics: [domains]
+    says: >-
+      Phoebus Apollo gave the archer Teucer his bow.
+    quotes:
+      - text: "the bow that Phoebus Apollo gave thee"
+        page: 149
+    names: [Phoebus Apollo]
+    note: "Aias speaks to his brother Teucer."
+  - id: b16-91
+    passage: "16.91–96"
+    volume: iliad-2
+    pages: [181]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      Achilles warns Patroclus not to go on to Ilios, for a god might step in:
+      Apollo loves the Trojans dearly.
+    quotes:
+      - text: "right dearly doth Apollo, that worketh afar, love them"
+        page: 181
+    names: [Apollo that worketh afar]
+  - id: b16-513
+    passage: "16.513–531"
+    volume: iliad-2
+    pages: [213]
+    topics: [domains, worship, myth]
+    story: death-of-sarpedon
+    says: >-
+      The wounded Glaucus prays to Apollo, who may be in Lycia or in Troy but
+      can hear a man in sorrow anywhere. Apollo stops his pain, dries the
+      blood and gives him strength.
+    quotes:
+      - text: "that art haply in the rich land of Lycia or haply in Troy, but everywhere hast power to hearken unto a man that is in sorrow"
+        page: 213
+      - text: "Forthwith he made his pains to cease, and staunched the black blood"
+        page: 213
+    names: [Apollo that smiteth afar, Phoebus Apollo]
+  - id: b16-666
+    passage: "16.666–683"
+    volume: iliad-2
+    pages: [223, 225]
+    topics: [myth]
+    story: death-of-sarpedon
+    says: >-
+      At the bidding of his father Zeus Apollo carries the dead Sarpedon out
+      of the battle, washes him in the river, anoints him with ambrosia,
+      dresses him in immortal clothes and gives him to the twins Sleep and
+      Death, who take him to Lycia.
+    quotes:
+      - text: "Up now, dear Phoebus, go cleanse from Sarpedon the dark blood"
+        page: 223
+      - text: "bathed him in the streams of the river, and anointed him with ambrosia, and clothed him about with immortal raiment"
+        page: 225
+      - text: "even to the twin brethren, Sleep and Death, who set him speedily in the rich land of wide Lycia"
+        page: 225
+    names: [Apollo, Phoebus]
+  - id: b16-698
+    passage: "16.698–711"
+    volume: iliad-2
+    pages: [227]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      Phoebus Apollo stands on the wall of Troy and throws Patroclus back
+      three times. The fourth time he tells him that neither he nor Achilles
+      is fated to take the city, and Patroclus retreats.
+    quotes:
+      - text: "thrice did Apollo fling him back, thrusting against the bright shield with his immortal hands"
+        page: 227
+      - text: "It is not fated, I tell thee, that by thy spear the city of the lordly Trojans shall be laid waste"
+        page: 227
+    names: [Phoebus Apollo, Apollo, Apollo that smiteth afar]
+  - id: b16-715
+    passage: "16.715–730"
+    volume: iliad-2
+    pages: [227, 229]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      In the likeness of Asius, Hector's uncle, Apollo sends Hector against
+      Patroclus, then goes into the throng and spreads panic among the
+      Argives.
+    quotes:
+      - text: "in the likeness of a young man and a strong, even of Asius"
+        page: 227
+      - text: "sent an evil panic upon the Argives, and vouchsafed glory to the Trojans and to Hector"
+        page: 229
+    names: [Apollo, son of Zeus]
+    note: "The stored text of scan page 227 prints 'Phoebus Apollv'."
+  - id: b16-787
+    passage: "16.787–805"
+    volume: iliad-2
+    pages: [233]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      Hidden in thick mist, Apollo comes up behind Patroclus and strikes him
+      on the back with the flat of his hand. He knocks off his helmet, his
+      spear breaks, his shield falls, and the god loosens his corselet, so
+      that he stands dazed.
+    quotes:
+      - text: "smote his back and broad shoulders with the flat of his hand"
+        page: 233
+      - text: "his corselet did Apollo loose"
+        page: 233
+    names: [Phoebus, Apollo, Phoebus Apollo]
+  - id: b16-844
+    passage: "16.844–850"
+    volume: iliad-2
+    pages: [237]
+    topics: [myth, parents]
+    story: death-of-patroclus
+    says: >-
+      The dying Patroclus tells Hector that Zeus and Apollo overcame him: Fate
+      and the son of Leto killed him, then the man Euphorbus, and Hector is
+      only the third.
+    quotes:
+      - text: "Fate and the son of Leto that slew me, and of men Euphorbus, while thou art the third in my slaying"
+        page: 237
+    names: [Apollo, son of Leto]
+    note: "So too 18.454–456 (Thetis: 'Apollo slew him', scan page 331) and 19.413–414 (the horse Xanthus, scan page 377)."
+  - id: b17-322
+    passage: "17.322–334"
+    volume: iliad-2
+    pages: [265]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      Over the body of Patroclus Apollo, in the form of the old herald
+      Periphas, spurs Aeneas on; Aeneas looks him in the face and knows the
+      god.
+    quotes:
+      - text: "Aeneas knew Apollo that smiteth afar, when he looked upon his face"
+        page: 265
+    names: [Apollo, son of Zeus, Apollo that smiteth afar]
+    note: "At 17.582–590 (scan page 285) he speaks to Hector as Phaenops, son of Asius."
+  - id: b19-408
+    passage: "19.408–417"
+    volume: iliad-2
+    pages: [377]
+    topics: [myth, parents]
+    story: death-of-achilles
+    says: >-
+      The horse Xanthus tells Achilles that the best of the gods, whom
+      fair-haired Leto bore, killed Patroclus, and that Achilles himself is
+      fated to be killed by a god and a mortal.
+    quotes:
+      - text: "far the best of gods, even he that fair-haired Leto bare"
+        page: 377
+      - text: "fated to be slain in fight by a god and a mortal"
+        page: 377
+    names: []
+    note: "The lines do not name Apollo: he is Leto's son at 1.9 and 1.36, and 16.849–850 says that the son of Leto slew Patroclus."
+  - id: b20-38
+    passage: "20.38–40"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth, appearance, names]
+    story: battle-of-the-gods
+    says: >-
+      Phoebus 'of the unshorn locks' goes to the side of the Trojans with
+      Ares, Artemis, Leto, Xanthus and Aphrodite.
+    quotes:
+      - text: "with him Phoebus, of the unshorn locks, and Artemis, the archer, and Leto"
+        page: 383
+    names: [Phoebus of the unshorn locks]
+  - id: b20-67
+    passage: "20.67–71"
+    volume: iliad-2
+    pages: [385]
+    topics: [myth, siblings, symbols]
+    story: battle-of-the-gods
+    says: >-
+      In the battle of the gods Phoebus Apollo with his winged arrows stands
+      against Poseidon. The archer Artemis is the sister of the god that
+      smites afar.
+    quotes:
+      - text: "against king Poseidon stood Phoebus Apollo with his winged arrows"
+        page: 385
+      - text: "the archer Artemis, sister of the god that smiteth afar"
+        page: 385
+    names: [Phoebus Apollo, the god that smiteth afar]
+  - id: b20-79
+    passage: "20.79–111"
+    volume: iliad-2
+    pages: [387, 389]
+    topics: [myth, names]
+    story: battle-of-the-gods
+    says: >-
+      Apollo, 'rouser of hosts', takes the voice and likeness of Lycaon, son
+      of Priam, and sends Aeneas to face Achilles, reminding him that his
+      mother is a greater goddess than the mother of Achilles.
+    quotes:
+      - text: "did Apollo, rouser of hosts, make to go forth to face the son of Peleus"
+        page: 387
+      - text: "he likened his own voice to that of Lycaon, son of Priam"
+        page: 387
+    names: [Apollo, Apollo rouser of hosts, son of Zeus]
+    note: "Poseidon, who then saves Aeneas, says that Apollo will not save him (20.293–297, scan page 403)."
+  - id: b20-443
+    passage: "20.443–451"
+    volume: iliad-2
+    pages: [413]
+    topics: [myth]
+    story: death-of-hector
+    says: >-
+      Apollo snatches Hector away from Achilles and hides him in thick mist;
+      Achilles strikes the mist three times.
+    quotes:
+      - text: "Apollo snatched up Hector full easily, as a god may, and shrouded him in thick mist"
+        page: 413
+    names: [Apollo, Phoebus Apollo]
+    note: "An earlier meeting of the two on the same day; Hector is killed in book 22."
+  - id: b21-275
+    passage: "21.275–278"
+    volume: iliad-2
+    pages: [439]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      Achilles says that his mother foretold he would die under the wall of
+      Troy by the swift missiles of Apollo.
+    quotes:
+      - text: "I should perish by the swift missiles of Apollo"
+        page: 439
+    names: [Apollo]
+    note: "His mother is Thetis. Hector's dying words name Paris and Phoebus Apollo together (22.358–360)."
+  - id: b21-435
+    passage: "21.435–460"
+    volume: iliad-2
+    pages: [451]
+    topics: [myth, variant]
+    story: laomedon
+    says: >-
+      Poseidon reminds Apollo of the year in which Zeus made them both serve
+      Laomedon for a wage. Poseidon built the wall of Troy, Phoebus herded the
+      cattle on Ida; Laomedon refused the pay and threatened to bind them,
+      sell them overseas and cut off their ears. Poseidon calls himself the
+      elder.
+    quotes:
+      - text: "we came at the bidding of Zeus and served the lordly Laomedon for a year’s space at a fixed wage"
+        page: 451
+      - text: "didst herd the sleek kine of shambling gait amid the spurs of wooded Ida"
+        page: 451
+      - text: "Begin, since thou art the younger"
+        page: 451
+    names: [Apollo, Phoebus]
+    note: "Disagrees with 7.452–453 (iliad-1, scan page 361), where Poseidon says that both built the wall."
+  - id: b21-461
+    passage: "21.461–477"
+    volume: iliad-2
+    pages: [451, 453]
+    topics: [myth, siblings]
+    story: battle-of-the-gods
+    says: >-
+      Apollo will not fight Poseidon for the sake of mortals, who live and
+      fade like leaves, and is ashamed to come to blows with his father's
+      brother. His sister Artemis calls him a coward; he does not answer her.
+    quotes:
+      - text: "for the sake of mortals, pitiful creatures, that like unto leaves are now full of flaming life"
+        page: 453
+      - text: "he had shame to deal in blows with his father’s brother"
+        page: 453
+      - text: "But his sister railed at him hotly"
+        page: 453
+    names: [Apollo that worketh afar, thou god that workest afar]
+  - id: b21-538
+    passage: "21.538–549"
+    volume: iliad-2
+    pages: [457, 459]
+    topics: [myth]
+    story: apollo-as-agenor
+    says: >-
+      To save the fleeing Trojans Apollo gives Agenor the courage to face
+      Achilles and stands beside him by the oak, wrapped in mist.
+    quotes:
+      - text: "But Apollo leapt forth to face Achilles, that so he might ward off ruin from the Trojans"
+        page: 457
+      - text: "In his heart he put courage, and himself stood by his side"
+        page: 459
+    names: [Apollo, Phoebus Apollo]
+  - id: b21-595
+    passage: "21.595–605"
+    volume: iliad-2
+    pages: [463]
+    topics: [myth]
+    story: apollo-as-agenor
+    says: >-
+      Apollo carries Agenor off in mist, takes his shape and lets Achilles
+      chase him over the plain, always a little ahead, until the Trojans are
+      safe in the city.
+    quotes:
+      - text: "likened in all things to Agenor’s self the god that worketh afar took his stand before his feet"
+        page: 463
+      - text: "by craft did Apollo beguile him, that he ever hoped to overtake him in his running"
+        page: 463
+    names: [Apollo]
+    note: "That the Trojans reach the city meanwhile stands at 21.606–611 (same page)."
+  - id: b22-7
+    passage: "22.7–18"
+    volume: iliad-2
+    pages: [465]
+    topics: [myth]
+    story: apollo-as-agenor
+    says: >-
+      Phoebus Apollo makes himself known: Achilles, a mortal, will never kill
+      him. Achilles calls him the most cruel of all gods, who has robbed him
+      of glory.
+    quotes:
+      - text: "Thou shalt never slay me, for lo, I am not one that is appointed to die"
+        page: 465
+      - text: "thou god that workest afar, most cruel of all gods"
+        page: 465
+    names: [Phoebus Apollo]
+  - id: b22-202
+    passage: "22.202–213"
+    volume: iliad-2
+    pages: [479, 481]
+    topics: [myth]
+    story: death-of-hector
+    says: >-
+      Apollo comes to Hector for the last time and gives him strength to run
+      from Achilles. When Hector's fate sinks in the scales of Zeus, Apollo
+      leaves him.
+    quotes:
+      - text: "albeit for the last and latest time, drew nigh him to rouse his strength and make swift his knees"
+        page: 479
+      - text: "Phoebus Apollo left him"
+        page: 481
+    names: [Apollo, Phoebus Apollo]
+  - id: b22-358
+    passage: "22.358–360"
+    volume: iliad-2
+    pages: [491]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      The dying Hector foretells that Paris and Phoebus Apollo will kill
+      Achilles at the Scaean gate.
+    quotes:
+      - text: "Paris and Phoebus Apollo shall slay thee, valorous though thou art, at the Scaean gate"
+        page: 491
+    names: [Phoebus Apollo]
+  - id: b23-188
+    passage: "23.188–191"
+    volume: iliad-2
+    pages: [519]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      Phoebus Apollo draws a dark cloud over the body of Hector so that the
+      sun does not shrivel it.
+    quotes:
+      - text: "over him Phoebus Apollo drew a dark cloud from heaven to the plain"
+        page: 519
+    names: [Phoebus Apollo]
+  - id: b23-382
+    passage: "23.382–384"
+    volume: iliad-2
+    pages: [533]
+    topics: [myth]
+    story: funeral-games-of-patroclus
+    says: >-
+      In the chariot race Phoebus Apollo, angry with Diomedes, strikes the
+      whip from his hand.
+    quotes:
+      - text: "had not Phoebus Apollo waxed wroth with him and smitten from his hand the shining lash"
+        page: 533
+    names: [Phoebus Apollo]
+    note: "Diomedes is 'Tydeus' son' here. His rival Eumelus drives the mares that Apollo reared (2.763–767)."
+  - id: b23-660
+    passage: "23.660–661"
+    volume: iliad-2
+    pages: [553]
+    topics: [domains]
+    says: >-
+      In the boxing match the prize goes to the man to whom Apollo grants the
+      strength to endure.
+    quotes:
+      - text: "to whom Apollo shall grant strength to endure"
+        page: 553
+    names: [Apollo]
+  - id: b23-862
+    passage: "23.862–873"
+    volume: iliad-2
+    pages: [569]
+    topics: [domains, worship, myth]
+    story: funeral-games-of-patroclus
+    says: >-
+      In the archery contest Teucer forgets to vow lambs to the god, and
+      Apollo makes him miss the dove; Meriones vows Apollo a hecatomb of
+      firstling lambs and hits it.
+    quotes:
+      - text: "So he missed the bird, for Apollo grudged him that"
+        page: 569
+      - text: "he would sacrifice to Apollo that smiteth afar a glorious hecatomb of firstling lambs"
+        page: 569
+    names: [Apollo, Apollo that smiteth afar]
+    note: "That Meriones hits the dove stands at 23.874–879 (same page)."
+  - id: b24-18
+    passage: "24.18–21"
+    volume: iliad-2
+    pages: [573]
+    topics: [myth, symbols]
+    story: ransom-of-hector
+    says: >-
+      Apollo pities Hector even in death and covers his body with the golden
+      aegis, so that Achilles cannot tear it when he drags it.
+    quotes:
+      - text: "Apollo kept all defacement from his flesh, pitying the warrior even in death, and with the golden aegis he covered him wholly"
+        page: 573
+    names: [Apollo]
+  - id: b24-32
+    passage: "24.32–54"
+    volume: iliad-2
+    pages: [575, 577]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      On the twelfth day Phoebus Apollo accuses the gods of cruelty: Hector
+      always burned offerings to them, yet they help the pitiless Achilles,
+      who outrages senseless clay.
+    quotes:
+      - text: "Cruel are ye, O ye gods, and workers of bane"
+        page: 575
+      - text: "even so hath Achilles lost all pity"
+        page: 575
+      - text: "foul despite unto senseless clay"
+        page: 577
+    names: [Phoebus Apollo]
+  - id: b24-55
+    passage: "24.55–63"
+    volume: iliad-2
+    pages: [577]
+    topics: [myth, symbols]
+    story: ransom-of-hector
+    says: >-
+      Hera answers the 'Lord of the silver bow' angrily: at the wedding of
+      Peleus and Thetis he too sat at the feast with his lyre, he who is a
+      friend of evil-doers and always faithless.
+    quotes:
+      - text: "among them thyself too didst sit at the feast, thy lyre in thy hand"
+        page: 577
+      - text: "thou friend of evil-doers, faithless ever"
+        page: 577
+    names: [Lord of the silver bow]
+    note: "The bride is 'a goddess that I mine own self fostered'; Thetis is named at 24.74 (scan page 579), Peleus at 24.61."
+  - id: b24-602
+    passage: "24.602–609"
+    volume: iliad-2
+    pages: [617]
+    topics: [myth, siblings]
+    story: niobe
+    says: >-
+      Niobe boasted that Leto had borne only two children and she many. So the
+      two killed all twelve of hers: Apollo the six sons with his silver bow,
+      Artemis the six daughters.
+    quotes:
+      - text: "The sons Apollo slew with shafts from his silver bow, being wroth against Niobe"
+        page: 617
+      - text: "they, for all they were but twain, destroyed them all"
+        page: 617
+    names: [Apollo]
+    note: "Achilles speaks to Priam."
+  - id: b24-757
+    passage: "24.757–759"
+    volume: iliad-2
+    pages: [629]
+    topics: [domains]
+    says: >-
+      Hecabe says that the dead Hector lies fresh like a man whom Apollo of the
+      silver bow has killed with his gentle arrows.
+    quotes:
+      - text: "like as one whom Apollo of the silver bow assaileth with his gentle shafts and slayeth"
+        page: 629
+    names: [Apollo of the silver bow]
+
+silent:
+  - topic: consorts
+    how: "No hit names a wife. In 9.555–564 Idas faces him for the sake of Marpessa, who is not called his wife."
+  - topic: children
+    how: "No hit names a child of his."
+  - topic: birth
+    how: "Zeus and Leto are his parents (1.9, 1.36), but no hit tells of his birth or childhood; 24.607–608 says only that Leto bore two."
+  - topic: festivals
+    how: "No hit names a festival; the hecatombs of books 1, 4 and 23 have no name or date."

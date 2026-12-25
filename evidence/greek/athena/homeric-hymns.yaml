@@ -1,0 +1,210 @@
+god: greek/athena
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/athena --source homeric-hymns --content text: 19 hits on scan pages 375, 403, 427, 463, 469, 493, 503, 509 and 511 (hesiod-hymns), all read in context"
+  - how: "Hymns 11 and 28, To Athena, were read whole, and also hymns 3, 4, 5, 9–21 and 24–29"
+  - how: "Not the goddess: 'the lord Pallas, Megamedes' son' at 4.100 (scan page 427) is the father of Selene. Not kept: 5.94 (scan page 469), where Anchises only guesses that his visitor may be Athene"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: ha1
+    passage: "2.417–425"
+    volume: hesiod-hymns
+    pages: [375]
+    topics: [myth, names]
+    story: abduction-of-persephone
+    says: >-
+      Persephone tells her mother who was with her in the meadow, gathering
+      flowers, when she was carried off: among others Pallas who rouses
+      battles, and Artemis delighting in arrows.
+    quotes:
+      - text: "Pallas who rouses battles and Artemis delighting in arrows: we were playing and gathering sweet flowers in our hands"
+        page: 375
+    names: [Pallas, Artemis]
+    note: "Persephone speaks to Demeter (2.405). The passage prints 'Pallas' alone; that Pallas is Athene is said by hymns 11 and 28, which print 'Pallas Athene' (ha7, ha9)."
+
+  - id: ha2
+    passage: "3.305–309"
+    volume: hesiod-hymns
+    pages: [401, 403]
+    topics: [myth, birth, parents]
+    story: birth-of-athena
+    says: >-
+      Hera was angry with father Zeus when he, the Son of Cronos, bore
+      all-glorious Athena in his head.
+    quotes:
+      - text: "Hera bare him because she was angry with father"
+        page: 401
+      - text: "Zeus, when the Son of Cronos bare ail-glorious Athena in his head."
+        page: 403
+    names: [Athena, Zeus, Son of Cronos, Hera]
+    note: "'Him' is Typhaon (3.306). 'ail-glorious' is a recognition error for 'all-glorious'."
+
+  - id: ha3
+    passage: "3.309–315"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, birth, parents]
+    story: birth-of-athena
+    says: >-
+      Queenly Hera complains before the assembled gods: apart from her Zeus
+      has given birth to bright-eyed Athena, who is foremost among all the
+      blessed gods.
+    quotes:
+      - text: "apart from me he has given birth to bright-eyed Athena who is foremost among all the blessed gods"
+        page: 403
+    names: [bright-eyed Athena, Zeus, Hera]
+    note: "Hera speaks."
+
+  - id: ha4
+    passage: "3.322–325"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, birth, parents]
+    story: birth-of-athena
+    says: >-
+      Hera asks Zeus how he dared to give birth to bright-eyed Athena by
+      himself, when she, his wife, would have borne him a child.
+    quotes:
+      - text: "How dared you by yourself give birth to bright-eyed Athena?"
+        page: 403
+    names: [bright-eyed Athena]
+    note: "Hera speaks to Zeus (3.309–311)."
+
+  - id: ha5
+    passage: "5.7–11"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [parents, domains, consorts, names]
+    says: >-
+      There are three hearts that Aphrodite cannot bend or ensnare. The first
+      is bright-eyed Athene, the daughter of Zeus who holds the aegis: she has
+      no pleasure in the deeds of Aphrodite, but delights in wars and the work
+      of Ares, in strifes and battles, and in preparing famous crafts.
+    quotes:
+      - text: "First is the daughter of Zeus who holds the aegis, bright-eyed Athene; for she has no pleasure in the deeds of golden Aphrodite, but delights in wars and in the work of Ares, in strifes and battles and in preparing famous crafts."
+        page: 463
+    names: [bright-eyed Athene, "daughter of Zeus who holds the aegis", Aphrodite, Ares]
+    note: "The other two are Artemis and Hestia (5.16–23)."
+
+  - id: ha6
+    passage: "5.12–15"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [domains]
+    says: >-
+      Athene first taught earthly craftsmen to make chariots of war and cars
+      worked with bronze, and she teaches maidens in the house, putting the
+      knowledge of goodly arts in each one's mind.
+    quotes:
+      - text: "She first taught earthly craftsmen to make chariots of war and cars variously wrought"
+        page: 463
+      - text: "she, too, teaches tender maidens in the house"
+        page: 463
+      - text: "puts knowledge of goodly arts in each one’s mind"
+        page: 463
+    names: []
+    note: "'She' is Athene (5.8, same page)."
+
+  - id: ha7
+    passage: "11.1–5"
+    volume: hesiod-hymns
+    pages: [493]
+    topics: [domains, names]
+    says: >-
+      Pallas Athene is guardian of the city. She is dread, and with Ares she
+      loves deeds of war, the sack of cities, the shouting and the battle. She
+      saves the people as they go out to war and come back. The singer asks
+      her for good fortune with happiness.
+    quotes:
+      - text: "Pallas Athene, guardian of the city"
+        page: 493
+      - text: "Dread is she, and with Ares she loves deeds of war, the sack of cities and the shouting and the battle."
+        page: 493
+      - text: "she who saves the people as they go out to war and come back"
+        page: 493
+    names: [Pallas Athene, guardian of the city, Ares]
+    note: "These five lines are the whole hymn."
+
+  - id: ha8
+    passage: "20.1–7"
+    volume: hesiod-hymns
+    pages: [503]
+    topics: [domains]
+    says: >-
+      With bright-eyed Athene Hephaestus taught men glorious crafts throughout
+      the world. Before that men lived in caves in the mountains like wild
+      beasts; now they live easily and at peace in their own houses.
+    quotes:
+      - text: "With bright-eyed Athene he taught men glorious crafts throughout the world,—men who before used to dwell in caves in the mountains like wild beasts."
+        page: 503
+    names: [bright-eyed Athene, Hephaestus]
+    note: "'He' is Hephaestus, to whom the hymn is addressed."
+
+  - id: ha9
+    passage: "28.1–4"
+    volume: hesiod-hymns
+    pages: [509, 511]
+    topics: [names, domains, appearance]
+    says: >-
+      Pallas Athene is a glorious goddess, bright-eyed, inventive, unbending
+      of heart, a pure virgin, saviour of cities, courageous, Tritogeneia.
+    quotes:
+      - text: "Pallas Athene, the glorious goddess, bright-eyed, inventive, unbending of heart"
+        page: 509
+      - text: "pure virgin, saviour of cities, courageous, Tritogeneia"
+        page: 511
+    names: [Pallas Athene, Tritogeneia, saviour of cities]
+    note: "The hymn does not explain the name Tritogeneia. The words of the second quote are the first line of the English page; the stored text puts them at its end."
+
+  - id: ha10
+    passage: "28.4–6"
+    volume: hesiod-hymns
+    pages: [511]
+    topics: [myth, birth, parents, symbols, appearance]
+    story: birth-of-athena
+    says: >-
+      Wise Zeus himself bore her from his awful head, arrayed in warlike arms
+      of flashing gold, and awe seized all the gods as they gazed.
+    quotes:
+      - text: "From his awful head wise Zeus himself bare her arrayed in warlike arms of flashing gold, and awe seized all the gods as they gazed."
+        page: 511
+    names: [Zeus]
+    note: "'Her' is Pallas Athene (28.1, scan page 509); the next sentence prints 'Athena'."
+
+  - id: ha11
+    passage: "28.7–16"
+    volume: hesiod-hymns
+    pages: [511]
+    topics: [myth, birth, symbols]
+    story: birth-of-athena
+    says: >-
+      Athena sprang from the immortal head and stood before Zeus, shaking a
+      sharp spear. Olympus reeled at her might, the earth cried out, the sea
+      was tossed with dark waves, and the Son of Hyperion stopped his horses
+      a long while, until the maiden Pallas Athene had stripped the heavenly
+      armour from her shoulders. And wise Zeus was glad.
+    quotes:
+      - text: "But Athena sprang quickly from the immortal head and stood before Zeus who holds the aegis, shaking a sharp spear"
+        page: 511
+      - text: "the bright Son of Hyperion stopped his swift-footed horses a long while, until the maiden Pallas Athene had stripped the heavenly armour from her immortal shoulders"
+        page: 511
+      - text: "And wise Zeus was glad."
+        page: 511
+    names: [Athena, bright-eyed goddess, maiden Pallas Athene, Zeus, Son of Hyperion]
+
+silent:
+  - topic: siblings
+    how: "No hit calls any god her brother or sister."
+  - topic: children
+    how: "None is named; she is a pure virgin (28.3) and has no pleasure in the deeds of Aphrodite (5.7–11)."
+  - topic: worship
+    how: "No hit names a temple, a sacrifice or a rite of hers; she is only 'guardian of the city' (11.1) and 'saviour of cities' (28.3)."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: variant
+    how: "The passages do not disagree: Zeus bears her by himself, in or from his head (3.309, 3.323, 28.4–5). No mother is named."

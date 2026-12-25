@@ -1,0 +1,110 @@
+id: diomedes
+kind: person
+term:
+  en: Diomedes
+  pl: "Diomedes"
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Diomedes, the son of Tydeus, leads the men of Argos and Tiryns in the war against [[glossary:troy|Troy]].
+      pl: "Diomedes, syn Tydeusa, dowodzi ludźmi z Argos i Tirynsu w wojnie z [[glossary:troy|Troją]]."
+    cites:
+      - source: iliad
+        passage: 2.484–493
+        volume: iliad-1
+        pages:
+          - 113
+        quotes:
+          - text: who were the captains of the Danaans and their lords
+          - text: all them that came beneath Ilios
+      - source: iliad
+        passage: 2.559–568
+        volume: iliad-1
+        pages:
+          - 119
+        quotes:
+          - text: And they that held Argos and Tiryns
+          - text: but leader over them all was Diomedes, good at the war-cry
+      - source: iliad
+        passage: "5.243"
+        volume: iliad-1
+        pages:
+          - 239
+        quotes:
+          - text: Diomedes, son of Tydeus, dear to my heart
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d507acfd9c5b1eba
+  - id: g2
+    text:
+      en: In the *Iliad*, he wounds two gods, [[greek/aphrodite|Aphrodite]] and [[greek/ares|Ares]].
+      pl: "W *Iliadzie* rani dwoje bogów: [[greek/aphrodite|Afrodytę]] i [[greek/ares|Aresa]]."
+    cites:
+      - source: iliad
+        passage: 5.376–377
+        volume: iliad-1
+        pages:
+          - 249
+        quotes:
+          - text: To her then made answer laughter-loving Aphro-
+          - text: Diomedes high of heart
+          - text: wounded me
+      - source: iliad
+        passage: 5.855–861
+        volume: iliad-1
+        pages:
+          - 283
+        quotes:
+          - text: Next Diomedes, good at the war-cry, drave at Ares with his spear of bronze
+          - text: There did he thrust and smite him
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:21e81d1e3541808a
+  - id: g3
+    text:
+      en: "[[greek/athena|Athena]] tells him to strike them both."
+      pl: "Ugodzić ich oboje każe mu [[greek/athena|Atena]]."
+    cites:
+      - source: iliad
+        passage: 5.124–133
+        volume: iliad-1
+        pages:
+          - 231
+        quotes:
+          - text: save only if Aphrodite, daughter of Zeus, shall enter the battle, her do thou smite with a thrust of the sharp bronze
+          - text: the goddess, flashing- eyed Athene, departed
+      - source: iliad
+        passage: 5.825–834
+        volume: iliad-1
+        pages:
+          - 281
+        quotes:
+          - text: the goddess, flashing-eyed Athene, answered him
+          - text: at Ares first drive thou thy single-hooved horses, and smite him in close fight
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:28852942c436e9d1
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:f83c946a0a352adeebcd1cb59725ab1f53b297ba09ccad6027d3fae2eb79318a
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:8b8eb2b6dedfb0b91e1bcced7af4b658d1a2870f60f8ca6aa25c1ef1a320582d
+    of: sha256:ef0d7cd32d7f18a436e0db87447e63d35584583aa3024edf12367c0aa5c43e59
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:f83c946a0a352adeebcd1cb59725ab1f53b297ba09ccad6027d3fae2eb79318a
+    with: greek/aphrodite
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:8b8eb2b6dedfb0b91e1bcced7af4b658d1a2870f60f8ca6aa25c1ef1a320582d
+    with: greek/aphrodite

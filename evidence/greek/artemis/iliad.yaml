@@ -1,0 +1,260 @@
+god: greek/artemis
+source: iliad
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/artemis --source iliad --content text --count: 19 hits (19 sure, 0 to read), all read with their whole page"
+  - how: "The battle of the gods was read on every page that names Apollo, Artemis, Athene or Hermes (20.21–177, 21.381–540), and the tale of Meleager at 9.522–571"
+  - how: "A search of the English pages without a hit for 'archer', 'Leto', 'goddess', 'Niobe' and 'huntress' found no further statement about Artemis"
+  - how: "Pages without a hit and outside these scenes were only searched, not read"
+  - how: "The first and last line of each passage were looked up in the stored Greek of the facing page by counting its verses"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b5-49
+    passage: "5.49–54"
+    volume: iliad-1
+    pages: [225]
+    topics: [domains]
+    says: >-
+      Artemis herself taught Scamandrius to shoot all the wild animals of the
+      mountain forest, but neither she nor his skill in archery helps him
+      when Menelaus kills him.
+    quotes:
+      - text: "for Artemis herself had taught him to smite all wild things that the mountain forest nurtureth"
+        page: 225
+      - text: "in no wise did the archer Artemis avail him now"
+        page: 225
+    names: [Artemis, the archer Artemis]
+  - id: b5-445
+    passage: "5.445–448"
+    volume: iliad-1
+    pages: [253]
+    topics: [myth]
+    story: rescue-of-aeneas
+    says: >-
+      In Apollo's temple in Pergamus Leto and the archer Artemis heal the
+      wounded Aeneas and glorify him.
+    quotes:
+      - text: "There Leto and the archer Artemis healed him in the great sanctuary, and glorified him"
+        page: 253
+    names: [the archer Artemis]
+  - id: b6-198
+    passage: "6.198–205"
+    volume: iliad-1
+    pages: [303]
+    topics: [domains]
+    says: >-
+      Laodameia, daughter of Bellerophon and mother of Sarpedon by Zeus, was
+      killed in anger by Artemis 'of the golden reins'.
+    quotes:
+      - text: "his daughter was slain in wrath by Artemis of the golden reins"
+        page: 303
+    names: [Artemis of the golden reins]
+    note: "Glaucus speaks. The reason for the anger is not given."
+  - id: b6-425
+    passage: "6.425–428"
+    volume: iliad-1
+    pages: [319]
+    topics: [domains]
+    says: >-
+      Andromache's mother, ransomed from Achilles, was killed by the archer
+      Artemis in her father's halls.
+    quotes:
+      - text: "in her father’s halls Artemis the archer slew her"
+        page: 319
+    names: [Artemis the archer]
+    note: "Andromache speaks. Her mother is not named; the lines give no reason for the death."
+  - id: b9-529
+    passage: "9.529–549"
+    volume: iliad-1
+    pages: [447, 449]
+    topics: [myth, worship, parents, names]
+    story: calydonian-boar
+    says: >-
+      Oeneus of Calydon offered hecatombs to the other gods but forgot Artemis
+      and the first-fruits of his harvest. In anger the Archer-goddess, child
+      of Zeus, sent a fierce wild boar that ravaged his orchards. His son
+      Meleager killed it with huntsmen and hounds from many cities, and the
+      goddess stirred up a war between the Curetes and the Aetolians over its
+      head and hide.
+    quotes:
+      - text: "Artemis of the golden throne sent a plague in wrath that Oeneus offered not to her the first-fruits of the harvest"
+        page: 447
+      - text: "the child of Zeus, waxed wroth and sent against him a fierce wild boar, white of tusk"
+        page: 447
+      - text: "the goddess brought to pass much clamour and shouting concerning his head and shaggy"
+        page: 447
+      - text: "between the Curetes and the great-souled Aetolians"
+        page: 449
+    names: [Artemis of the golden throne, daughter of great Zeus, the Archer-goddess, child of Zeus]
+    note: "Phoenix speaks to Achilles. The poet leaves open whether Oeneus forgot or did not notice (9.537)."
+  - id: b16-179
+    passage: "16.179–186"
+    volume: iliad-2
+    pages: [187, 189]
+    topics: [worship, symbols, names]
+    says: >-
+      Hermes fell in love with Polymele when he saw her among the singing
+      maidens on the dancing-floor of Artemis, huntress of the golden arrows
+      and the echoing chase.
+    quotes:
+      - text: "amid the singing maidens, in the dancing-floor of Artemis, huntress of the golden arrows and the echoing chase"
+        page: 187
+    names: [Artemis, huntress of the golden arrows and the echoing chase]
+    note: "The stored text prints the girl's name as 'Poitymele'; the page image has Polymele (looked at)."
+  - id: b19-59
+    passage: "19.59–60"
+    volume: iliad-2
+    pages: [351]
+    topics: [domains]
+    says: >-
+      Achilles wishes that Artemis had killed Briseis with an arrow on the
+      ships on the day he took her as spoil.
+    quotes:
+      - text: "Would that amid the ships Artemis had slain her with an arrow"
+        page: 351
+    names: [Artemis]
+    note: "The woman is 'a girl' here; Briseis is named at 1.184 (iliad-1, scan page 43)."
+  - id: b20-38
+    passage: "20.38–40"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      The archer Artemis goes to the side of the Trojans with Ares, Phoebus,
+      Leto, Xanthus and Aphrodite.
+    quotes:
+      - text: "Artemis, the archer, and Leto and Xanthus and laughter-loving"
+        page: 383
+    names: [Artemis the archer]
+  - id: b20-70
+    passage: "20.70–71"
+    volume: iliad-2
+    pages: [385]
+    topics: [myth, siblings, symbols]
+    story: battle-of-the-gods
+    says: >-
+      In the line of battle Hera is faced by the archer Artemis, huntress of
+      the golden arrows and sister of the god that smites afar.
+    quotes:
+      - text: "against Hera stood forth the huntress of the golden arrows, and the echoing chase, even the archer Artemis, sister of the god that smiteth afar"
+        page: 385
+    names: [the archer Artemis, huntress of the golden arrows]
+    note: "The brother is Phoebus Apollo: 20.67–68 names him on the same page, and 21.468–471 calls Artemis the sister of Apollo."
+  - id: b21-468
+    passage: "21.468–478"
+    volume: iliad-2
+    pages: [453]
+    topics: [myth, siblings, names, domains, parents]
+    story: battle-of-the-gods
+    says: >-
+      When Apollo refuses to fight Poseidon, his sister Artemis of the wild
+      wood, queen of the wild beasts, mocks him: his bow is worthless, and he
+      must no longer boast in the halls of their father. He does not answer.
+    quotes:
+      - text: "But his sister railed at him hotly, even the queen of the wild beasts, Artemis of the wild wood"
+        page: 453
+      - text: "Let me no more hear thee in the halls of our father boasting"
+        page: 453
+    names: [queen of the wild beasts, Artemis of the wild wood]
+    note: "'Him' is Apollo, named at 21.461 and 21.478."
+  - id: b21-479
+    passage: "21.479–488"
+    volume: iliad-2
+    pages: [453]
+    topics: [myth, domains]
+    story: battle-of-the-gods
+    says: >-
+      Hera scolds the archer queen: Zeus made her a lion against women and lets
+      her kill any of them she will, but she would do better to kill wild deer
+      on the mountains than to fight stronger gods.
+    quotes:
+      - text: "it was against women that Zeus made thee a lion, and granted thee to slay whomsoever of them thou wilt"
+        page: 453
+      - text: "better on the mountains to be slaying beasts and wild deer than to fight amain"
+        page: 453
+    names: [the archer queen]
+  - id: b21-489
+    passage: "21.489–496"
+    volume: iliad-2
+    pages: [455]
+    topics: [myth, symbols]
+    story: battle-of-the-gods
+    says: >-
+      Hera holds both her wrists with one hand, takes the bow from her
+      shoulders and beats her about the ears with it, smiling. The arrows fall
+      out, and Artemis runs away weeping like a dove before a falcon and
+      leaves her bow and arrows behind.
+    quotes:
+      - text: "with these self-same weapons, smiling the while, she beat her about the ears"
+        page: 455
+      - text: "even so fled Artemis weeping, and left her bow and arrows where they lay"
+        page: 455
+    names: [Artemis]
+    note: "'She' is Hera, 'the revered wife of Zeus' (21.479), named at 21.512."
+  - id: b21-497
+    passage: "21.497–504"
+    volume: iliad-2
+    pages: [455]
+    topics: [myth, parents]
+    story: battle-of-the-gods
+    says: >-
+      Leto, whom Hermes will not fight, gathers up her daughter's bow and
+      arrows from the dust and goes back.
+    quotes:
+      - text: "Leto gathered up the curved bow and the arrows that had fallen hither and thither amid the whirl of dust"
+        page: 455
+      - text: "when she had taken her daughter's bow and arrows, went back"
+        page: 455
+    names: []
+    note: "The daughter is Artemis, named at 21.496 (same page)."
+  - id: b21-505
+    passage: "21.505–513"
+    volume: iliad-2
+    pages: [455]
+    topics: [myth, parents, names]
+    story: battle-of-the-gods
+    says: >-
+      The maiden goes to Olympus and sits weeping on her father's knees. Zeus
+      takes her in his arms, laughs gently and asks who has hurt her; the
+      fair-crowned huntress says that it was his wife Hera.
+    quotes:
+      - text: "sat down weeping upon her father’s knees, while about her the fragrant robe quivered"
+        page: 455
+      - text: "her father, the son of Cronos, clasped her to him, and asked of her, laughing gently"
+        page: 455
+      - text: "the fair-crowned huntress of the echoing chase"
+        page: 455
+    names: [the maiden, the fair-crowned huntress of the echoing chase]
+    note: "Artemis is named at 21.496 (same page)."
+  - id: b24-602
+    passage: "24.602–609"
+    volume: iliad-2
+    pages: [617]
+    topics: [myth, siblings, parents]
+    story: niobe
+    says: >-
+      Niobe boasted that Leto had borne only two children and she many. So the
+      two killed all twelve of hers: Apollo the six sons, the archer Artemis
+      the six daughters.
+    quotes:
+      - text: "the daughters the archer Artemis, for that Niobe had matched her with fair-cheeked Leto"
+        page: 617
+      - text: "the goddess had borne but twain, while herself was mother to many"
+        page: 617
+    names: [the archer Artemis]
+    note: "Achilles speaks to Priam."
+
+silent:
+  - topic: consorts
+    how: "No hit names a husband or a lover; she is 'the maiden' at 21.505–506."
+  - topic: children
+    how: "No hit names a child of hers."
+  - topic: birth
+    how: "Zeus and Leto are her parents (21.497–513), but no hit tells of her birth or childhood."
+  - topic: festivals
+    how: "No hit names a festival; the harvest offering of Oeneus (9.533–537) has no name or date."

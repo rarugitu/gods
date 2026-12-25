@@ -1,0 +1,618 @@
+god: greek/hephaestus
+source: smith
+harvested: 2026-12-24
+
+# Address = headword of the article. The articles used here are signed "L. S."
+# (Leonhard Schmitz) unless the note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text; numbers in them can
+# be misread. Greek words are noise in the stored text and are left out.
+search:
+  - how: "node tools/sources/find.ts greek/hephaestus --source smith --content text: 133 hits, all sure"
+  - how: "The article Hephaestus (smith-2, scan pages 397–399) was read whole. The index of passages lacks some headwords, so articles were also found by searching the stored text of the three volumes for 'surname' and 'epithet' near the name of the god"
+  - how: "Other articles were read whole or in the part that concerns him, and used only where they say something the article Hephaestus does not"
+coverage: partial
+unread: >-
+  Many of the hits in articles on heroes, places, artists and writers were
+  seen only as a line in the search; Vulcanus belongs to roman/vulcan and was
+  not harvested. The articles Aetnaeus, Amphigyeeis, Palicus and Cedalion speak
+  of the god but are not in the index of passages, so they cannot be cited and
+  were left out.
+
+passages:
+  - id: hephaestus-1
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [397]
+    topics: [domains, parents]
+    says: >-
+      Hephaestus is the god of fire. In Homer he is the son of Zeus and Hera.
+    quotes:
+      - text: "the god of fire, was, according to the Homeric account, the son of Zeus and Hera"
+        page: 397
+    names: [Hephaestus, Zeus, Hera]
+    note: "Refs: Il. i. 578, xiv. 338, xviii. 396, xxi. 332; Od. viii. 312."
+
+  - id: hephaestus-2
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [birth, parents, variant]
+    says: >-
+      Later traditions say that he had no father: Hera bore him without Zeus,
+      because she was jealous that Zeus had given birth to Athena without her.
+      But in the common story Hephaestus split the head of Zeus and helped at
+      the birth of Athena, so there he is older than Athena.
+    quotes:
+      - text: "he had no father, and that Hera gave birth to him independent of Zeus, as she was jealous"
+        page: 398
+      - text: "opposed to the common story, that Hephaestus split the head of Zeus"
+        page: 398
+    names: [Hera, Zeus, Athena, Hephaestus]
+    note: "Variant: against the son of Zeus and Hera (smith/hephaestus-1). Refs: Apollod. i. 3. § 5; Hygin. Fab. Praef."
+
+  - id: hephaestus-3
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [birth, myth, variant]
+    story: hephaestus-binds-hera
+    says: >-
+      In another later tale he sprang from the thigh of Hera and was long kept
+      from knowing who his parents were. He made a chair that held fast whoever
+      sat on it, trapped Hera in it and would not let her rise until she told
+      him.
+    quotes:
+      - text: "Hephaestus sprang from the thigh of Hera"
+        page: 398
+      - text: "having thus entrapped Hera, he refused allowing her to rise until she had told him who his parents were"
+        page: 398
+    names: [Hephaestus, Hera]
+    note: "Variant: elsewhere he makes the chair to punish her for casting him out (smith/hephaestus-6). Ref: Serv. ad Aen. viii. 454, Eclog. iv. 62."
+
+  - id: hephaestus-4
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [domains]
+    says: >-
+      He is the god of fire above all as it breaks out in volcanic lands and as
+      it is needed in arts and crafts. Fire is called the breath of Hephaestus,
+      and poets use his name to mean fire.
+    quotes:
+      - text: "a power of physical nature in volcanic districts"
+        page: 398
+      - text: "fire is called the breath of Hephaestus"
+        page: 398
+    names: [Hephaestus]
+    note: ""
+
+  - id: hephaestus-5
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [myth, birth]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      He was weak from birth, and his mother disliked him so much that she
+      dropped him from Olympus. The sea goddesses Thetis and Eurynome took him
+      in. For nine years he lived with them in a grotto surrounded by Oceanus and
+      made ornaments for them.
+    quotes:
+      - text: "But the marine divinities, Thetis and Eurynome, received him, and he dwelt with them for nine years in a grotto, surrounded by Oceanus"
+        page: 398
+    names: [Olympus, Thetis, Eurynome, Oceanus]
+    note: "That he was weak as a flame grows from a small spark is Smith's explanation. Ref: Il. xviii. 394, &c."
+
+  - id: hephaestus-6
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [myth]
+    story: hephaestus-binds-hera
+    says: >-
+      Some say that in those years he made the golden chair by which he punished
+      his mother for her lack of love. He would not free her until Dionysus
+      persuaded him.
+    quotes:
+      - text: "he made the golden chair by which he punished his mother for her want of affection, and from which he would not release her, till he was prevailed upon by Dionysus"
+        page: 398
+    names: [Dionysus]
+    note: "Refs: Paus. i. 20. § 2; Hygin. Fab. 166."
+
+  - id: hephaestus-7
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [myth, variant]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Later he was always kind and obedient to his mother. Once he took her side
+      in a quarrel with Zeus, and Zeus seized him by the leg and threw him down
+      from Olympus. He fell for a whole day and in the evening came down on
+      Lemnos, where the Sintians received him kindly. Later writers say that he
+      was lame from this second fall; in Homer he is lame and weak from birth.
+    quotes:
+      - text: "he seized him by the leg, and hurled him down from Olympus"
+        page: 398
+      - text: "kindly received by the Sintians"
+        page: 398
+      - text: "Homer makes him lame and weak from his birth"
+        page: 398
+    names: [Zeus, Olympus, Lemnos, Sintians, Homer]
+    note: "Variant: two falls, one by Hera (smith/hephaestus-5) and one by Zeus. Stored \"Leranos\" is Lemnos. Refs: Il. i. 590, &c.; Val. Flacc. ii. 85; Apollod. i. 3. § 5, who confuses the two falls."
+
+  - id: hephaestus-8
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [myth, appearance]
+    story: promise-to-thetis
+    says: >-
+      Back on Olympus he made peace between his parents. He offered a cup of
+      nectar to his mother and the other gods, and they burst out laughing when
+      they saw him hobbling busily from one to another.
+    quotes:
+      - text: "he offered a cup of nectar to his mother and the other gods, who burst out into immoderate laughter"
+        page: 398
+    names: [Olympus]
+    note: "Ref: Il. i. 585."
+
+  - id: hephaestus-9
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [appearance]
+    says: >-
+      He was ugly and slow. His legs were weak, and when he walked he was held up
+      by supports cleverly made of gold. But his neck and chest were strong and
+      muscular.
+    quotes:
+      - text: "he was ugly and slow, and, owing to the weakness of his legs, he was held up, when he walked, by artificial supports, skilfully made of gold"
+        page: 398
+      - text: "chest, however, were strong and muscular"
+        page: 398
+    names: []
+    note: "Refs: Il. xviii. 410, &c., 415, xx. 36; Od. viii. 311, 330."
+
+  - id: hephaestus-10
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [domains, symbols]
+    says: >-
+      On Olympus he had his own palace, imperishable and shining like the stars.
+      In it was his workshop with an anvil and twenty bellows that worked by
+      themselves when he told them. There he made his wonderful works, tools and
+      weapons for gods and men.
+    quotes:
+      - text: "In Olympus, Hephaestus had his own palace, imperishable and shining like stars"
+        page: 398
+      - text: "with the anvil, and twenty bellows, which worked spontaneously at his bidding"
+        page: 398
+    names: [Olympus, Hephaestus]
+    note: "Ref: Il. xviii. 370, &c."
+
+  - id: hephaestus-11
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [other, variant]
+    says: >-
+      In later accounts the Cyclopes, Brontes, Steropes, Pyracmon and others,
+      are his workmen, and his workshop is no longer on Olympus but inside a
+      volcanic island.
+    quotes:
+      - text: "his workshop is no longer represented as in Olympus, but in the interior of some volcanic isle"
+        page: 398
+    names: [Cyclopes, Brontes, Steropes, Pyracmon, Olympus]
+    note: "Variant: against the workshop on Olympus (smith/hephaestus-10). Ref: Virg. Aen. viii. 416, &c."
+
+  - id: hephaestus-12
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [consorts, variant]
+    says: >-
+      His wife is a Charis in the Iliad, Aphrodite in the Odyssey, and in Hesiod
+      Aglaia, the youngest of the Charites. The Odyssey tells of Aphrodite's
+      unfaithfulness.
+    quotes:
+      - text: "in the Iliad she is called a Charis, in the Odyssey Aphrodite"
+        page: 398
+      - text: "Aglaia, the youngest of the Charites"
+        page: 398
+    names: [Charis, Aphrodite, Aglaia, Charites]
+    note: "Variant inside the article: three wives in three poems. Refs: Il. xviii. 382; Od. viii. 266–358, 270; Hes. Theog. 945."
+
+  - id: hephaestus-13
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [children]
+    says: >-
+      Homer names no descendants of Hephaestus, but later writers give him many
+      children.
+    quotes:
+      - text: "but in later writers the number of his children is considerable"
+        page: 398
+    names: [Hephaestus]
+    note: "The article lists none; see the articles harvested below."
+
+  - id: hephaestus-14
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [myth, worship]
+    story: hephaestus-saves-idaeus
+    says: >-
+      In the Trojan war he was on the side of the Greeks, but the Trojans
+      worshipped him too, and once he saved a Trojan from being killed by
+      Diomedes.
+    quotes:
+      - text: "he was also worshipped by the Trojans, and on one occasion he saved a Trojan from being killed"
+        page: 398
+    names: [Trojans, Diomedes]
+    note: "Ref: Il. v. 9, &c. The article does not name the Trojan. Dares, a priest of Hephaestus at Troy, has an article of his own (Dares, smith-1, scan page 961)."
+
+  - id: hephaestus-15
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [worship]
+    says: >-
+      His favourite place on earth was the island of Lemnos, where he liked to
+      live among the Sintians. Other volcanic islands, such as Lipara, Hiera,
+      Imbros and Sicily, are also called his homes or workshops.
+    quotes:
+      - text: "His favourite place on earth was the island of Lemnos"
+        page: 398
+      - text: "are called his abodes or workshops"
+        page: 398
+    names: [Lemnos, Sintians, Lipara, Hiera, Imbros, Sicily]
+    note: "Stored \"Irabros\" is Imbros. Refs: Od. viii. 283, &c.; Il. i. 593; Apollon. Rhod. iii. 41; Callim. Hymn. in Dian. 47; Strab. p. 275."
+
+  - id: hephaestus-16
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [domains, worship, festivals]
+    says: >-
+      Like Athena he gave skill to craftsmen, and with her he was believed to
+      have taught men the arts that adorn life. At Athens the two had temples and
+      festivals in common.
+    quotes:
+      - text: "conjointly with her, he was believed to have taught men the arts which embellish and adorn life"
+        page: 398
+      - text: "At Athens they had temples and festivals in common."
+        page: 398
+    names: [Athena, Athens]
+    note: "The article points to the Dictionary of Antiquities for two festivals whose Greek names are noise in the stored text; read with that in mind they are Hephaesteia and Chalceia. Refs: Od. vi. 233, xxiii. 160; Hymn. in Vulc. 2, &c."
+
+  - id: hephaestus-17
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [domains, worship]
+    says: >-
+      Healing power was ascribed to him too. Lemnian earth, from the spot where
+      he had fallen, was believed to cure madness, snake bites and bleeding, and
+      his priests knew how to heal wounds made by snakes.
+    quotes:
+      - text: "from the spot on which Hephaestus had fallen was believed to cure madness, the bites of snakes, and haemorrhage"
+        page: 398
+      - text: "the priests of the god knew how to cure wounds inflicted by snakes"
+        page: 398
+    names: [Hephaestus]
+    note: "Refs: Philostr. Heroic. v. 2; Eustath. ad Hom. p. 330; Dict. Cret. ii. 14."
+
+  - id: hephaestus-18
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [names]
+    says: >-
+      The by-names that poets give him mostly speak of his skill in the arts or
+      of his figure and lameness.
+    quotes:
+      - text: "generally allude to his skill in the plastic arts or to his figure and his lameness"
+        page: 398
+    names: [Hephaestus]
+    note: "None is named in the article."
+
+  - id: hephaestus-19
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [appearance]
+    says: >-
+      In the temple of Athena Chalcioecus at Sparta he was shown freeing his
+      mother; on the chest of Cypselus, giving the armour for Achilles to Thetis.
+      At Athens there was the famous statue by Alcamenes, in which his lameness
+      was only slightly shown.
+    quotes:
+      - text: "famous statue of Hephaestus by Alcamenes, in which his lameness was slightly indicated"
+        page: 398
+    names: [Athena Chalcioecus, Sparta, Cypselus, Thetis, Achilles, Athens, Alcamenes]
+    note: "Refs: Paus. iii. 17. § 3, v. 19. § 2; Cic. de Nat. Deor. i. 30; Val. Max. viii. 11. § 3. In a statue by Euphranor he was not lame (article Euphranor, smith-2, scan page 114)."
+
+  - id: hephaestus-20
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [appearance, worship, symbols]
+    says: >-
+      The Greeks often placed small dwarf-like statues of the god near the
+      hearth. In the best period of Greek art he was shown as a vigorous bearded
+      man with a hammer or another tool, an oval cap, and a chiton that leaves
+      the right shoulder and arm bare.
+    quotes:
+      - text: "The Greeks frequently placed small dwarf-like statues of the god near the hearth"
+        page: 398
+      - text: "a vigorous man with a beard, and is characterised by his hammer or some other instrument, his oval cap, and the chiton"
+        page: 398
+    names: []
+    note: "Refs: Herod. iii. 37; Aristoph. Av. 436; Callim. Hymn. in Dian. 60."
+
+  - id: aetna
+    passage: "Aetna"
+    volume: smith-1
+    pages: [72]
+    topics: [myth, children]
+    story: hephaestus-and-demeter-over-sicily
+    says: >-
+      Simonides said that the nymph Aetna judged between Hephaestus and Demeter
+      in their dispute about who should have Sicily. By Zeus or Hephaestus she
+      became the mother of the Palici. Mount Aetna was believed to be the place
+      where Hephaestus and the Cyclopes made the thunderbolts of Zeus.
+    quotes:
+      - text: "acted as arbitrator between Hephaestus and Demeter respecting the possession of Sicily"
+        page: 72
+      - text: "Cyclops made the thunderbolts for Zeus"
+        page: 72
+    names: [Simonides, Aetna, Hephaestus, Demeter, Sicily, Zeus, Palici, Cyclops]
+    note: "The outcome is not told. Refs: Schol. Theocrit. i. 65; Serv. ad Aen. ix. 584; Eurip. Cycl. 296; Propert. iii. 15. 21."
+
+  - id: cyclopes
+    passage: "Cyclopes"
+    volume: smith-1
+    pages: [927]
+    topics: [other]
+    says: >-
+      A later tradition made the Cyclopes the helpers of Hephaestus. The volcanoes
+      were his workshops, and so Mount Aetna and the islands near it were their
+      home. They make metal armour and ornaments for gods and heroes, and their
+      hammering sounds over all Sicily.
+    quotes:
+      - text: "A still later tradition regarded the Cyclopes as the assistants of Hephaestus."
+        page: 927
+      - text: "make the metal armour and ornaments for gods and heroes"
+        page: 927
+    names: [Cyclopes, Hephaestus, Aetna, Sicily]
+    note: ""
+
+  - id: athena
+    passage: "Athena"
+    volume: smith-1
+    pages: [415]
+    topics: [myth, symbols]
+    story: birth-of-athena
+    says: >-
+      Pindar says that Hephaestus split the head of Zeus with his axe and that
+      Athena sprang out with a mighty war-shout. Others name Prometheus, Hermes or
+      Palamaon as the helper.
+    quotes:
+      - text: "Hephaestus split the head of Zeus with his axe, and that Athena sprang forth with a mighty war-shout"
+        page: 415
+    names: [Pindar, Hephaestus, Zeus, Athena, Prometheus, Hermes, Palamaon]
+    note: "Refs: Pind. Ol. vii. 35, &c.; Apollod. i. 4. § 6."
+
+  - id: athena-2
+    passage: "Athena"
+    volume: smith-1
+    pages: [417]
+    topics: [children, variant]
+    says: >-
+      Some late traditions make Athena a mother: Apollo is called a son of
+      Hephaestus and Athena, and so is Lychnus.
+    quotes:
+      - text: "Apollo is called a son of Hephaestus and Athena"
+        page: 417
+    names: [Apollo, Hephaestus, Athena, Lychnus]
+    note: "Variant: against Apollo as the son of Zeus and Leto and against Athena as a virgin goddess, the common opinion in the same article. Smith thinks that the story arose in Attica when the worship of Apollo came there."
+
+  - id: erichthonius
+    passage: "Erichthonius"
+    volume: smith-2
+    pages: [62]
+    topics: [myth, children, worship]
+    story: birth-of-erichthonius
+    says: >-
+      Hephaestus wished to embrace Athena, and she drove him off. He then became
+      by Ge, or by Atthis the daughter of Cranaus, the father of Erichthonius, who
+      had wholly or half the shape of a snake. Athena brought him up. In the
+      Erechtheum on the acropolis one of the three altars was that of Hephaestus.
+    quotes:
+      - text: "When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
+        page: 62
+      - text: "third of Hephaestus"
+        page: 62
+    names: [Hephaestus, Athena, Ge, Atthis, Cranaus, Erichthonius, Poseidon, Butes]
+    note: "Refs: Hygin. Poet. Astr. ii. 13; Apollod. iii. 14. § 6; Paus. i. 26. § 6 (the altars of Poseidon, Butes and Hephaestus)."
+
+  - id: cabeiri
+    passage: "Cabeiri"
+    volume: smith-1
+    pages: [539]
+    topics: [children, consorts]
+    says: >-
+      The Cabeiri are linked with him. Acusilaus made Camillus his son by Cabeiro
+      and the three Cabeiri the sons of Camillus. Pherecydes made the three
+      Cabeiri and the three Cabeirian nymphs the children of Hephaestus and
+      Cabeira, daughter of Proteus. Sacrifices were offered to the Cabeiri on
+      Lemnos and Imbros and in towns of Troas.
+    quotes:
+      - text: "the daughter of Proteus, by Hephaestus"
+        page: 539
+      - text: "in Lemnos and Imbros"
+        page: 539
+    names: [Cabeiri, Acusilaus, Camillus, Cabeiro, Pherecydes, Cabeira, Proteus, Hephaestus, Lemnos, Imbros, Troas]
+    note: "Stored \"Ca-milius\"/\"Camillas\" is Camillus. From Strabo x. p. 466."
+
+  - id: periphetes
+    passage: "Periphetes"
+    volume: smith-3
+    pages: [213, 214]
+    topics: [children]
+    says: >-
+      Periphetes, called the Club-bearer, was a son of Hephaestus and Anticleia
+      and a robber at Epidaurus. Theseus killed him.
+    quotes:
+      - text: "Club-bearer, and was a robber at Epidaurus"
+        page: 214
+    names: [Periphetes, Hephaestus, Anticleia, Epidaurus, Theseus]
+    note: "Stored \"HdJ)haestus\". Refs: Apollod. iii. 16. § 1; Plut. Thes. 8; Paus. ii. 1. § 4."
+
+  - id: ardalus
+    passage: "Ardalus"
+    volume: smith-1
+    pages: [292]
+    topics: [children]
+    says: >-
+      Ardalus, a son of Hephaestus, was said to have invented the flute and built
+      a sanctuary of the Muses at Troezen.
+    quotes:
+      - text: "a son of Hephaestus, who was said to have invented the flute"
+        page: 292
+    names: [Ardalus, Hephaestus, Muses, Troezen]
+    note: "Ref: Paus. ii. 31. § 3."
+
+  - id: talos
+    passage: "Talos"
+    volume: smith-3
+    pages: [985]
+    topics: [myth]
+    story: talos
+    says: >-
+      Talos was a man of brass, a work of Hephaestus. Zeus or Hephaestus gave him
+      to Minos, and he guarded Crete by walking round the island three times every
+      day. When strangers came near he made himself red-hot in fire and embraced
+      them.
+    quotes:
+      - text: "A man of brass, the work of Hephaestus."
+        page: 985
+      - text: "watched the island of Crete by walking round the island thrice every day"
+        page: 985
+    names: [Talos, Hephaestus, Minos, Zeus, Crete]
+    note: ""
+
+  - id: pandora
+    passage: "Pandora"
+    volume: smith-3
+    pages: [123]
+    topics: [myth]
+    story: pandora
+    says: >-
+      When Prometheus had stolen fire, Zeus in revenge had Hephaestus make a woman
+      out of earth, Pandora, whose beauty was to bring misery on mankind.
+    quotes:
+      - text: "Zeus in revenge caused Hephaestus to make a woman out of earth"
+        page: 123
+    names: [Prometheus, Zeus, Hephaestus, Pandora]
+    note: "Refs: Hes. Theog. 571, &c., Op. et Dies, 50, &c."
+
+  - id: scamander
+    passage: "Scamander"
+    volume: smith-3
+    pages: [746]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      The river god Scamander fought with Achilles. Hera sent Hephaestus to help
+      Achilles, and the god of fire dried up the river's waters until Hera told
+      him to spare Scamander.
+    quotes:
+      - text: "Hera sent out Hephaestus to assist Achilles, and the god of fire dried up the waters of Scamander"
+        page: 746
+    names: [Scamander, Achilles, Hera, Hephaestus]
+    note: "Refs: Il. xx. 74, xxi. 136, &c."
+
+  - id: poseidon
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      Hephaestus had caught Ares in the wonderful net, and set him free at the
+      request of Poseidon.
+    quotes:
+      - text: "caught in the wonderful net by Hephaestus, the latter set him free at the request of Poseidon"
+        page: 518
+    names: [Ares, Hephaestus, Poseidon]
+    note: "Ref: Od. viii. 344, &c."
+
+  - id: orion
+    passage: "Orion"
+    volume: smith-3
+    pages: [67]
+    topics: [myth]
+    story: orion
+    says: >-
+      Blinded Orion followed the sound of a Cyclops' hammer to Lemnos. There
+      Hephaestus gave him Cedalion as a guide, and Orion got his sight back from
+      the rays of the rising sun.
+    quotes:
+      - text: "Hephaestus gave to him Cedalion as his guide"
+        page: 67
+    names: [Orion, Lemnos, Hephaestus, Cedalion]
+    note: "Refs: Apollod. i. 4. § 3; Parthen. Erot. 20; Hygin. Poet. Astr. ii. 34."
+
+  - id: harmonia
+    passage: "Harmonia"
+    volume: smith-2
+    pages: [364]
+    topics: [myth]
+    story: cadmus-and-harmonia
+    says: >-
+      At the wedding Cadmus gave Harmonia a robe and a necklace which he had
+      received from Hephaestus or from Europa.
+    quotes:
+      - text: "a peplus and a necklace, which he had received either from Hephaestus or from Europa"
+        page: 364
+    names: [Cadmus, Harmonia, Hephaestus, Europa]
+    note: "Ref: Apollod. iii. 4. § 2. Others say that Aphrodite or Athena gave the necklace."
+
+  - id: helios
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [other]
+    says: >-
+      The golden boat in which Helios sails round half the earth back to the east
+      is a work of Hephaestus.
+    quotes:
+      - text: "This golden boat is the work of Hephaestus."
+        page: 389
+    names: [Helios, Hephaestus]
+    note: "Refs: Athen. xi. 469; Apollod. ii. 5. § 10."
+
+  - id: philoctetes
+    passage: "Philoctetes"
+    volume: smith-3
+    pages: [315]
+    topics: [worship, children]
+    says: >-
+      Some say that Philoctetes was left on Lemnos because the priests of
+      Hephaestus there knew how to heal his wound, and that Pylius, a son of
+      Hephaestus, did heal him.
+    quotes:
+      - text: "priests of Hephaestus in Lemnos knew how to heal the wound"
+        page: 315
+      - text: "Pylius, a son of Hephaestus, is said to have actually cured him"
+        page: 315
+    names: [Philoctetes, Lemnos, Hephaestus, Pylius]
+    note: "Refs: Eustath. ad Hom. p. 330; Ptolem. Heph. 6."
+
+silent:
+  - topic: siblings
+    how: "The article Hephaestus read whole and the other hits seen as lines: no brother or sister is named as such"

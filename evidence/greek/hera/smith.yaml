@@ -1,0 +1,891 @@
+god: greek/hera
+source: smith
+harvested: 2026-12-24
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles on gods and by-names are signed
+# "L. S." (Leonhard Schmitz); those on artists are by others. `note` gives the ancient authors the
+# article names, read from the stored text with its plain recognition errors
+# put right; they were not compared with the page image unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/hera --source smith --content text: 345 hits (277 sure, 68 to read)"
+  - how: "The article HERA was read whole (smith-2, scan pages 399–400). On the page image of scan page 399 the by-names printed in Greek were read (right column); the three names of the article Chera and the headwords Boopis and Hypercheiria were read on their page images too"
+  - how: "The stored text of all three volumes was searched for the words surname, epithet or by-name near the name Hera; the short articles found so were read whole: Aegophagus, Alexander, Ammonia, Antheia, Argeia, Boopis, Bunaea, Chera, Equester, Hippia, Hypercheiria, Parthenia, Pelasga, Pharygaea, Samia, Zygia"
+  - how: "The other hits were searched for words of worship, art, symbols, marriage and festivals and seen with about 130 letters on either side; of the articles found so Argus, Biton, Cithaeron, Inachus, Peirasus, Polycleitus (the part on the statue) and Pythodorus were read as far as they speak of Hera"
+coverage: partial
+unread: >-
+  The hits outside the articles named under `search` were not read in full
+  context: those near a word of worship, art, symbols, marriage or festivals
+  were seen in a line or two, the others only counted. Not read in particular:
+  the articles of the figures of her stories (Io, Semele, Leto, Heracles,
+  Hephaestus, Ares, Hebe, Eileithyia, Paris, Ixion, Echo, Iason) as far as
+  they speak of her, and the article Juno.
+
+passages:
+  # ------------------------------------------------------------------- HERA
+  - id: hera-1
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [names]
+    says: >-
+      The name Hera is probably identical with a word for mistress. Many
+      derivations have been attempted. Hera is a purely Greek divinity, and
+      according to Herodotus one of the few who were not introduced into
+      Greece from Egypt.
+    quotes:
+      - text: "mistress, just as her husband, Zeus, was"
+        page: 399
+      - text: "Hera is a purely Greek divinity, and one of the few who, according to Herodotus"
+        page: 399
+      - text: "were not introduced into Greece from Egypt."
+        page: 399
+    names: [Hera, Zeus]
+    note: "The etymology is the writer's opinion (\"probably\"). The word for mistress is damaged in the stored text (\"Tiera^\"). Ref: Herod. ii. 50."
+
+  - id: hera-2
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [parents, siblings, variant]
+    says: >-
+      Hera was, according to some accounts, the eldest daughter of Cronos and
+      Rhea and a sister of Zeus. Apollodorus calls Hestia the eldest daughter
+      of Cronos; Lactantius calls Hera a twin-sister of Zeus.
+    quotes:
+      - text: "Hera was, according to some accounts, the eldest daughter of Cronos and Rhea, and a sister of Zeus."
+        page: 399
+      - text: "calls Hestia the eldest daughter of Cronos"
+        page: 399
+      - text: "calls her a twin-sister of Zeus."
+        page: 399
+    names: [Hera, Cronos, Rhea, Zeus, Hestia]
+    note: "Variant on the order of birth: Hera the eldest (Hom. Il. xvi. 432; comp. iv. 58; Ov. Fast. vi. 29), Hestia the eldest (Apollod. i. 1. § 5), Hera the twin of Zeus (Lactantius i. 14)."
+
+  - id: hera-3
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [birth, consorts]
+    says: >-
+      According to the Homeric poems Hera was brought up by Oceanus and
+      Thetys, as Zeus had usurped the throne of Cronos; afterwards she became
+      the wife of Zeus without the knowledge of her parents.
+    quotes:
+      - text: "she was brought up by Oceanus and Thetys, as Zeus had usurped the throne of Cronos ; and afterwards she became the wife of Zeus, without the knowledge of her parents."
+        page: 399
+    names: [Oceanus, Thetys, Zeus, Cronos]
+    note: "\"She\" is Hera. Ref: Il. xiv. 201, &c. \"Thetys\" is as printed."
+
+  - id: hera-4
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [birth, myth]
+    story: birth-of-zeus
+    says: >-
+      As a daughter of Cronos, Hera like his other children was swallowed by
+      her father and afterwards released.
+    quotes:
+      - text: "Being a daughter of Cronos, she, like his other children, was swallowed by her father, but afterwards released"
+        page: 399
+    names: [Cronos]
+    note: "\"She\" is Hera (the sentences before print the name). Ref: Apollod. i. 1. § 5."
+
+  - id: hera-5
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [birth, variant]
+    says: >-
+      Local traditions about her childhood: in Arcadia she was brought up by
+      Temenus, son of Pelasgus; the Argives said she was brought up by
+      Euboea, Prosymna and Acraea, the three daughters of the river Asterion;
+      according to Olen the Horae were her nurses.
+    quotes:
+      - text: "she was brought up by Temenus, the son of Pelasgus."
+        page: 399
+      - text: "Prosymna, and Acraea, the three daughters of the river Asterion"
+        page: 399
+      - text: "the Horae were her nurses."
+        page: 399
+    names: [Temenus, Pelasgus, Euboea, Prosymna, Acraea, Asterion, Horae]
+    note: "Variant: against Homer, where Oceanus and Tethys bring her up (hera-3). \"Olen\" is stored as \"Glen\"; the reading is not compared with the image. Refs: Paus. viii. 22. § 2, ii. 7. § 1, ii. 13. § 3; August. de Civ. Dei vi. 10; Plut. Sympos. iii. 9."
+
+  - id: hera-6
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [birth, worship]
+    says: >-
+      Several parts of Greece claimed to be her birthplace, among them Argos
+      and Samos, the principal seats of her worship.
+    quotes:
+      - text: "Argos and Samos, which were the principal seats of her worship."
+        page: 399
+    names: [Argos, Samos]
+    note: "\"Her\" is Hera. Refs: Strab. p. 413; Paus. vii. 4. § 7; Apollon. Rhod. i. 187."
+
+  - id: hera-7
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [consorts, worship, myth]
+    story: marriage-of-zeus-and-hera
+    says: >-
+      Several places claimed the marriage of Hera and Zeus: Euboea, Samos,
+      Cnossus in Crete and Mount Thornax in the south of Argolis. The marriage
+      plays a prominent part in the worship of Hera. All the gods honoured the
+      bride with presents, and Ge gave her a tree with golden apples, which
+      the Hesperides watched in the garden of Hera at the foot of the
+      Hyperborean Atlas.
+    quotes:
+      - text: "several places in Greece claimed the honour of having been the scene of the marriage, such as Euboea"
+        page: 399
+      - text: "This marriage acts a prominent part in the worship of Hera under the name of"
+        page: 399
+      - text: "on that occasion all the gods honoured the bride with presents, and Ge presented to her a tree with golden apples, which was watched by the"
+        page: 399
+      - text: "in the garden of Hera, at the foot of the Hyperborean Atlas."
+        page: 399
+    names: [Hera, Zeus, Ge, Hesperides, Atlas]
+    note: "The name of the marriage in the worship is printed in Greek (noise in the stored text; the note at zeus/smith hera-4 gives it as hieros gamos). \"Hesperides\" is stored as \"llesperides\". The article adds that the Homeric poems know nothing of this. Refs: Theocrit. xvii. 131, &c.; Steph. Byz.; Lactant. de Fals. Relig. i. 17; Diod. v. 72; Schol. ad Theocrit. xv. 64; Paus. ii. 17. § 4, 36. § 2; Apollod. ii. 5. § 11; Serv. ad Aen. iv. 484."
+
+  - id: hera-8
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [domains, consorts]
+    says: >-
+      In Homer the Olympian gods treat Hera with the same reverence as her
+      husband. Zeus listens to her counsels and tells her his secrets, but she
+      is far inferior to him in power and must obey him. She is not the queen
+      of gods and men but simply the wife of the supreme god. The idea of her
+      as queen of heaven, with regal wealth and power, is much later.
+    quotes:
+      - text: "she was treated by the Olympian gods with the same reverence as her husband."
+        page: 399
+      - text: "far inferior to him in power ; she must obey him unconditionally,"
+        page: 399
+      - text: "but simply the wife of the supreme god."
+        page: 399
+      - text: "The idea of her being the queen of heaven, with regal"
+        page: 399
+      - text: "is of a much later date."
+        page: 399
+    names: [Hera, Zeus]
+    note: "The judgement on Homer is the writer's. Refs: Il. xv. 85, &c., i. 532, &c., iv. 60, &c., xvi. 458, i. 547, i. 540, &c., iv. 56, viii. 427, 463; for the later idea Hygin. Fab. 92, Ov. Fast. vi. 27, Heroid. xvi. 81, Eustath. ad Hom. p. 81."
+
+  - id: hera-9
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [domains]
+    says: >-
+      In one point the Homeric poems give Hera a power like that of Zeus: she
+      can confer the power of prophecy.
+    quotes:
+      - text: "she is able to confer the power of prophecy"
+        page: 399
+    names: [Hera, Zeus]
+    note: "Ref: Il. xix. 407."
+
+  - id: hera-10
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [other]
+    says: >-
+      Homer's Hera is not of a very amiable character: jealousy, obstinacy and
+      a quarrelling disposition are its main features, and sometimes make her
+      own husband tremble.
+    quotes:
+      - text: "Her character, as described by Homer, is not of a very amiable kind, and its main features are jealousy, obstinacy, and a quarrelling disposition, which sometimes makes her own husband tremble"
+        page: 399
+    names: []
+    note: "\"Her\" is Hera. The writer's judgement on Homer. Refs: Il. i. 522, 536, 561, v. 892."
+
+  - id: hera-11
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [myth]
+    story: plot-to-bind-zeus
+    says: >-
+      Hera, together with Poseidon and Athena, once contemplated putting Zeus
+      into chains.
+    quotes:
+      - text: "Hera, in conjunction with Poseidon and Athena, contemplated putting Zeus into chains"
+        page: 399
+    names: [Hera, Poseidon, Athena, Zeus]
+    note: "Refs: Il. viii. 408, i. 399."
+
+  - id: hera-12
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [myth]
+    story: hera-hung-from-olympus
+    says: >-
+      Zeus once hung Hera up in the clouds, her hands chained and two anvils
+      hanging from her feet.
+    quotes:
+      - text: "once he even hung her up in the clouds, her hands chained, and with two anvils suspended from her feet"
+        page: 399
+    names: [Zeus]
+    note: "\"He\" is Zeus, \"her\" is Hera. Refs: Il. viii. 400, &c., 477, xv. 17, &c.; Eustath. ad Hom. p. 1003."
+
+  - id: hera-13
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      When she cannot gain her ends otherwise she uses cunning and intrigue:
+      she borrowed Aphrodite's girdle, the giver of charm and fascination, to
+      excite the love of Zeus.
+    quotes:
+      - text: "she has recourse to cunning and intrigues"
+        page: 399
+      - text: "she borrowed from Aphrodite the girdle, the giver of charm and fascination, to excite the love of Zeus"
+        page: 399
+    names: [Aphrodite, Zeus]
+    note: "\"She\" is Hera. Refs: Il. xix. 97, xiv. 215, &c."
+
+  - id: hera-14
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [children]
+    says: >-
+      By Zeus she was the mother of Ares, Hebe and Hephaestus. The article
+      says there are different traditions about the descent of these three.
+    quotes:
+      - text: "By Zeus she was the mother of Ares, Hebe, and Hephaestus"
+        page: 399
+    names: [Zeus, Ares, Hebe, Hephaestus]
+    note: "Refs: Il. v. 896, Od. xi. 604, Il. i. 585; Hes. Theog. 921, &c.; Apollod. i. 3. § 1."
+
+  - id: hera-15
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [domains, names, children]
+    says: >-
+      Hera was the only really married goddess among the Olympians, and hence
+      the goddess of marriage and of the birth of children. Several of her
+      by-names allude to this, and the Eileithyiae are described as her
+      daughters.
+    quotes:
+      - text: "Hera was the only really married goddess among the Olympians"
+        page: 399
+      - text: "goddess ^of marriage and of the birth of children."
+        page: 399
+      - text: "contain allusions to this character of the goddess, and the Eileithyiae are described as her daughters."
+        page: 399
+    names: [Hera, Eileithyiae]
+    note: "The by-names are printed in Greek; on the page image they read Εἰλείθυια, Γαμηλία, Ζυγία, Τελεία, \"&c.\" (Eileithyia, Gamelia, Zygia, Teleia). \"Only really married\" is the writer's judgement: he sets aside the marriage of Aphrodite with Ares. Refs: Il. xi. 271, xix. 118."
+
+  - id: hera-16
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [symbols, appearance]
+    says: >-
+      She rode in a chariot drawn by two horses; Hebe and the Horae helped her
+      to harness and unharness them.
+    quotes:
+      - text: "she rode in a chariot drawn by two horses, in the harnessing and unharnessing of which she was assisted by Hebe and the Horae"
+        page: 399
+    names: [Hebe, Horae]
+    note: "\"She\" is Hera. The article adds that her attire is described in the Iliad (xiv. 170, &c.). Refs: Il. iv. 27, v. 720, &c., viii. 382, 433."
+
+  - id: hera-17
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [worship]
+    says: >-
+      Her favourite places on earth were Argos, Sparta and Mycenae.
+    quotes:
+      - text: "Her favourite places on earth were Argos, Sparta, and Mycenae"
+        page: 399
+    names: [Argos, Sparta, Mycenae]
+    note: "Ref: Il. iv. 51."
+
+  - id: hera-18
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [myth]
+    story: trojan-war
+    says: >-
+      Because of the judgment of Paris she was hostile to the Trojans and
+      sided with the Greeks in the Trojan war. She made Helios sink into
+      Oceanus on the day on which Patroclus fell.
+    quotes:
+      - text: "Owing to the judgment of Paris, she was hostile towards the Trojans"
+        page: 399
+      - text: "she accordingly sided with the Greeks"
+        page: 399
+      - text: "to sink down into the waves of Oceanus on the day on which Patroclus fell"
+        page: 399
+    names: [Paris, Helios, Oceanus, Patroclus]
+    note: "Helios is stored as \"lielius\". Refs: Il. ii. 15, iv. 21, &c., xxiv. 519, &c.; xviii. 239."
+
+  - id: hera-19
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [other]
+    says: >-
+      In the Iliad she is an enemy of Heracles and is wounded by his arrows;
+      in the Odyssey she is the supporter of Jason.
+    quotes:
+      - text: "In the Iliad she appears as an enemy of Heracles, but is wounded by his arrows"
+        page: 399
+      - text: "in the Odyssey she is described as the supporter of Jason."
+        page: 399
+    names: [Heracles, Jason]
+    note: "\"She\" is Hera. Refs: Il. v. 392, xviii. 118."
+
+  - id: hera-20
+    passage: "Hera"
+    volume: smith-2
+    pages: [399, 400]
+    topics: [worship]
+    says: >-
+      Hera had sanctuaries and was worshipped in many parts of Greece, often
+      together with Zeus. Her worship goes back to the very earliest times.
+      The principal place of her worship was Argos.
+    quotes:
+      - text: "Hera had sanctuaries, and was worshipped in many parts of Greece, often in common with Zeus."
+        page: 399
+      - text: "But the principal place of lier worship was Argos"
+        page: 400
+    names: [Hera, Zeus, Argos]
+    note: "Stored \"lier\" is printed \"her\". Ref: Pind. Nem. x. init.; comp. Aeschyl. Suppl. 297."
+
+  - id: hera-21
+    passage: "Hera"
+    volume: smith-2
+    pages: [400]
+    topics: [myth]
+    story: inachus-and-the-land-of-argos
+    says: >-
+      Hera disputed the possession of Argos with Poseidon; the river-gods of
+      the country gave it to her.
+    quotes:
+      - text: "Hera had disputed the possession of Argos with Poseidon, but the river-gods of the country adjudicated it to her."
+        page: 400
+    names: [Hera, Argos, Poseidon]
+    note: "Ref: Paus. ii. 15. § 5."
+
+  - id: hera-22
+    passage: "Hera"
+    volume: smith-2
+    pages: [400]
+    topics: [worship]
+    says: >-
+      Her most celebrated sanctuary stood between Argos and Mycenae, at the
+      foot of Mount Euboea. Its vestibule held ancient statues of the
+      Charites, the bed of Hera, and a shield Menelaus took from Euphorbus at
+      Troy.
+    quotes:
+      - text: "Her most celebrated sanctuary was situated between Argos and Mycenae, at the foot of Mount Euboea"
+        page: 400
+      - text: "bed of Hera, and a shield which Menelaus had taken at Troy from Euphorbus."
+        page: 400
+    names: [Argos, Mycenae, Charites, Hera, Menelaus, Euphorbus]
+    note: "Refs at the end of the description: Paus. ii. 17, 22; Strab. p. 373; Stat. Theb. i. 383."
+
+  - id: hera-23
+    passage: "Hera"
+    volume: smith-2
+    pages: [400]
+    topics: [symbols, appearance, worship]
+    says: >-
+      The colossal seated statue of Hera in that temple, of gold and ivory,
+      was the work of Polycletus. She wore a crown adorned with the Charites
+      and Horae and held a pomegranate in one hand and in the other a sceptre
+      topped with a cuckoo.
+    quotes:
+      - text: "The sitting colossal statue of Hera in this temple, made of gold and ivory, was the work of Polycletus."
+        page: 400
+      - text: "She wore a crown on her head, adorned with the Charites and Horae ; in the one hand she held a pomegranate, and in the other a sceptre headed with a cuckoo."
+        page: 400
+    names: [Hera, Polycletus, Charites, Horae]
+    note: "Refs: Paus. ii. 17, 22; Strab. p. 373; Stat. Theb. i. 383. On the cuckoo see polycleitus-1."
+
+  - id: hera-24
+    passage: "Hera"
+    volume: smith-2
+    pages: [400]
+    topics: [festivals]
+    says: >-
+      A great festival was celebrated to her at Argos every five years.
+    quotes:
+      - text: "quinquennial festival celebrated to her at Argos"
+        page: 400
+    names: [Argos]
+    note: "\"Her\" is Hera. The name of the festival is printed in Greek (Heraia; noise in the stored text) with a reference to the Dictionary of Antiquities. \"Quinquennial\" is the article's word."
+
+  - id: hera-25
+    passage: "Hera"
+    volume: smith-2
+    pages: [400]
+    topics: [worship]
+    says: >-
+      Her worship was also very ancient at Corinth, and she was worshipped at
+      Sparta, in Samos, at Sicyon, Olympia, Epidaurus, Heraea in Arcadia and
+      many other places.
+    quotes:
+      - text: "Her worship was very ancient also at Corinth"
+        page: 400
+      - text: "and many other places."
+        page: 400
+    names: [Corinth, Sparta, Samos, Sicyon, Olympia, Epidaurus, Heraea]
+    note: "Refs: Paus. ii. 24. § 1, &c., iii. 13. § 6, 15. § 7, vii. 4. § 4, ii. 11. § 2, v. 15. § 7, &c., ii. 29. § 1, viii. 26. § 2; Apollod. i. 9. § 28; Herod. iii. 60; Strab. p. 637; Thucyd. v. 75."
+
+  - id: hera-26
+    passage: "Hera"
+    volume: smith-2
+    pages: [400]
+    topics: [other]
+    says: >-
+      Ancient interpretations of Hera: the atmosphere personified, the queen
+      of heaven or goddess of the stars, the goddess of the moon; she was even
+      confounded with Ceres, Diana and Proserpina. According to modern views,
+      says the article, she is the great goddess of nature.
+    quotes:
+      - text: "some regarded her as the personification of the atmosphere"
+        page: 400
+      - text: "queen of heaven or the goddess of the stars"
+        page: 400
+      - text: "or as the goddess of the moon"
+        page: 400
+      - text: "According to modern views, Hera is the great goddess of nature"
+        page: 400
+    names: [Hera, Ceres, Diana, Proserpina]
+    note: "Opinions of ancient interpreters and of 19th-century scholars. Refs: Serv. ad Aen. i. 51; Eurip. Helen. 1097; Plut. Quaest. Rom. 74; Serv. ad Virg. Georg. i. 5."
+
+  - id: hera-27
+    passage: "Hera"
+    volume: smith-2
+    pages: [400]
+    topics: [names]
+    says: >-
+      The Romans identified their goddess Juno with the Greek Hera.
+    quotes:
+      - text: "identified their goddess Juno with the Greek Hera"
+        page: 400
+    names: [Hera, Juno]
+    note: "\"The Romans\" is stored as \"Tlie Romans\"."
+
+  - id: hera-28
+    passage: "Hera"
+    volume: smith-2
+    pages: [400]
+    topics: [appearance, symbols]
+    says: >-
+      In art she was usually a majestic woman of mature age, with a beautiful
+      forehead, large and widely opened eyes, a grave expression commanding
+      reverence, and a crown or diadem. A veil often hangs down the back of
+      her head to mark her as the bride of Zeus. The diadem, veil, sceptre and
+      peacock are her ordinary attributes. The statue by Polycletus was looked
+      on as the ideal of the goddess.
+    quotes:
+      - text: "as a majestic woman at a mature age, with a beautiful forehead, large and widely opened eyes, and with a grave expression commanding reverence."
+        page: 400
+      - text: "A veil frequently hangs down the back of her head, to characterise her as the bride of Zeus"
+        page: 400
+      - text: "the diadem, veil, sceptre, and peacock are her ordinary attributes."
+        page: 400
+      - text: "afterwards looked upon as the ideal of the goddess, was the statue by Polycletus."
+        page: 400
+    names: [Hera, Zeus, Polycletus]
+    note: "Refs: Hirt, Mythol. Bilderb. i. p. 22; comp. Müller, Dorians, ii. 10. § 1."
+
+  # --------------------------------------------------------------- by-names
+  - id: aegophagus-1
+    passage: "Aegophagus"
+    volume: smith-1
+    pages: [45]
+    topics: [names, worship]
+    says: >-
+      Aegophagus, "the goat-eater", was a surname of Hera, under which the
+      Lacedaemonians worshipped her.
+    quotes:
+      - text: "the goat-eater, a surname of Hera, under which she was worshipped by the Lacedaemonians."
+        page: 45
+    names: [Hera]
+    note: "Refs: Paus. iii. 15. § 7; Hesych. and Etym. M. s. v."
+
+  - id: alexander-1
+    passage: "Alexander"
+    volume: smith-1
+    pages: [128]
+    topics: [names, worship]
+    says: >-
+      "The defender of men" was a surname of Hera at Sicyon. Adrastus built
+      her a temple there under this name after his flight from Argos.
+    quotes:
+      - text: "the defender of men, a surname of Hera under which she was worshipped at Sicyon."
+        page: 128
+      - text: "Adrastus after his flight from Argos."
+        page: 128
+    names: [Hera, Adrastus]
+    note: "The headword is \"ALEXANDER\", the first of several articles so headed on the page or the next; the running text has \"Hera Alexandres\" as stored (not compared with the image). Refs: Schol. ad Pind. Nem. ix. 30; comp. Apollod. iii. 12. § 5."
+
+  - id: ammonia-1
+    passage: "Ammonia"
+    volume: smith-1
+    pages: [163]
+    topics: [names, worship]
+    says: >-
+      Hera was worshipped in Elis under the surname Ammonia. The people of
+      Elis had long consulted the oracle of Zeus Ammon in Libya.
+    quotes:
+      - text: "a surname of Hera, under which she was worshipped in Elis."
+        page: 163
+    names: [Hera]
+    note: "Ref: Paus. v. 15. § 7."
+
+  - id: antheia-1
+    passage: "Antheia"
+    volume: smith-1
+    pages: [202]
+    topics: [names, worship]
+    says: >-
+      Antheia, "the blooming" or "the friend of flowers", was a surname of
+      Hera, who had a temple under it at Argos.
+    quotes:
+      - text: "friend of flowers, a surname of Hera, under which she had a temple at Argos."
+        page: 202
+    names: [Hera]
+    note: "Ref: Paus. ii. 22. § 1. The article adds that Antheia was a surname of Aphrodite at Gnossus."
+
+  - id: argeia-1
+    passage: "Argeia"
+    volume: smith-1
+    pages: [297]
+    topics: [names, worship]
+    says: >-
+      Argeia is a surname of Hera, from Argos, the principal seat of her
+      worship.
+    quotes:
+      - text: "A surname of Hera derived from Argos, the principal seat of her worship."
+        page: 297
+    names: [Hera, Argos]
+    note: "Ref: Paus. iii. 13. § 6."
+
+  - id: boopis-1
+    passage: "Boopis"
+    volume: smith-1
+    pages: [519]
+    topics: [names, other]
+    says: >-
+      Boopis is an epithet commonly given to Hera in the Homeric poems. Some
+      said it alluded to her turning Io into a cow, but other divinities have
+      it too; the poets must have meant by it only the sublime and majestic
+      character of those divinities.
+    quotes:
+      - text: "an epithet commonly given to Hera"
+        page: 519
+      - text: "nothing but the sublime and majestic character of those divinities."
+        page: 519
+    names: [Hera, Io]
+    note: "The headword is damaged in the stored text (\"nOO'PIS\"); the page image has \"BOO'PIS\". The article does not translate the word. The inference is the writer's. Other bearers: Euryphaessa (Hom. Hymn. in Sol. 2), Pluto (Hesiod. Theog. 355)."
+
+  - id: bunaea-1
+    passage: "Bunaea"
+    volume: smith-1
+    pages: [535]
+    topics: [names, worship]
+    says: >-
+      Bunaea is a surname of Hera, from Bunus, son of Hermes and Alcidameia,
+      who is said to have built her a sanctuary on the road up to
+      Acrocorinthus.
+    quotes:
+      - text: "who is said to have built a sanctuary to Hera on the road which led up to Acrocorinthus."
+        page: 535
+    names: [Hera, Bunus, Hermes, Alcidameia]
+    note: "Refs: Paus. ii. 4. § 7, 3. § 8."
+
+  - id: chera-1
+    passage: "Chera"
+    volume: smith-1
+    pages: [711]
+    topics: [names, worship, birth]
+    says: >-
+      Temenus, son of Pelasgus, brought up Hera and built her three
+      sanctuaries at Old Stymphalus under three names: to Hera as a maiden
+      before her marriage, as the wife of Zeus, and as the widow, alluding to
+      her separation from Zeus.
+    quotes:
+      - text: "He had brought up Hera, and erected to her at Old Stymphalus three sanctuaries under three different names."
+        page: 711
+      - text: "to her as the wife of Zeus, a second in which she bore the name of"
+        page: 711
+      - text: "the widow, alluding to her separation from Zeus."
+        page: 711
+    names: [Hera, Temenus, Pelasgus, Zeus]
+    note: "The three names are printed in Greek; on the page image they read παῖς, τέλεια and χῆρα (pais, teleia, chera). Ref: Paus. viii. 22. § 2."
+
+  - id: equester-1
+    passage: "Equester"
+    volume: smith-2
+    pages: [56]
+    topics: [names]
+    says: >-
+      Hera is among the divinities who bore the surname Equester, in Greek
+      Hippios.
+    quotes:
+      - text: "occurs as a surname of several divinities, such as Poseidon"
+        page: 56
+      - text: "Hera (Paus."
+        page: 56
+    names: [Hera, Poseidon]
+    note: "The Greek form is noise in the stored text; the article Hippia and Hippius (smith-2, scan page 492) says the same of Hera with the same reference (Paus. v. 15. § 4)."
+
+  - id: hypercheiria-1
+    passage: "Hypercheiria"
+    volume: smith-2
+    pages: [552]
+    topics: [names, worship]
+    says: >-
+      Hypercheiria, the goddess who holds her protecting hand over a thing,
+      was a surname of Hera. She had a sanctuary under it at Sparta, built at
+      the command of an oracle when the Eurotas flooded the country.
+    quotes:
+      - text: "the goddess who holds her protecting hand over a thing"
+        page: 552
+      - text: "under which Hera had a sanctuary at Sparta"
+        page: 552
+      - text: "when the country was inundated by the river Eurotas."
+        page: 552
+    names: [Hera, Eurotas]
+    note: "The headword was read on the page image (\"HYPERCHEI'RIA\"); the stored text has \"HYPERCHEl'RIA\". Ref: Paus. iii. 13. § 6."
+
+  - id: parthenia-1
+    passage: "Parthenia"
+    volume: smith-3
+    pages: [141]
+    topics: [names]
+    says: >-
+      Parthenia, "the maiden", is a surname of Artemis and of Hera; Hera is
+      said to have it from the river Parthenius.
+    quotes:
+      - text: "a surname of Artemis and Hera, who, however, is said to have derived it from the river Parthenius."
+        page: 141
+    names: [Hera, Artemis]
+    note: "Refs: Callim. Hymn. in Dian. 110 (number unclear in the stored text); Schol. ad Apollon. Rhod. i. 187."
+
+  - id: pelasga-1
+    passage: "Pelasga"
+    volume: smith-3
+    pages: [189]
+    topics: [names]
+    says: >-
+      Pelasga or Pelasgis, the Pelasgian woman or goddess, is a surname of the
+      Thessalian Hera.
+    quotes:
+      - text: "occurs as a surname of the Thessalian Hera"
+        page: 189
+    names: [Hera]
+    note: "Refs: Apollon. Rhod. i. 14, with the Schol.; Propert. ii. 28. 11. The article gives the name to Demeter at Argos too."
+
+  - id: pharygaea-1
+    passage: "Pharygaea"
+    volume: smith-3
+    pages: [254]
+    topics: [names, worship]
+    says: >-
+      Pharygaea is a surname of Hera, from the town of Pharygae in Locris,
+      where she had a temple.
+    quotes:
+      - text: "derived from the town of Pharygae, in Locris, where she had a temple."
+        page: 254
+    names: [Hera]
+    note: "Refs: Steph. Byz.; comp. Strab. ix. p. 426."
+
+  - id: samia-1
+    passage: "Samia"
+    volume: smith-3
+    pages: [714]
+    topics: [names, worship, birth]
+    says: >-
+      Samia is a surname of Hera from her temple and worship in the island of
+      Samos. A tradition said that she was born, or at least brought up, in
+      Samos.
+    quotes:
+      - text: "Samia also occurs as a surname of Hera, which is derived from her temple and worship in the island of Samos."
+        page: 714
+      - text: "Hera was born or at least brought up in Samos."
+        page: 714
+    names: [Hera, Samos]
+    note: "Refs: Herod. iii. 60; Paus. vii. 4. § 4; Tacit. Ann. iv. 14; Schol. ad Apollon. Rhod. i. 187."
+
+  - id: zygia-1
+    passage: "Zygia"
+    volume: smith-3
+    pages: [1347]
+    topics: [names, domains]
+    says: >-
+      Zygia and Zygius are surnames of Hera and Zeus and describe them as
+      presiding over marriage.
+    quotes:
+      - text: "are surnames of Hera and Zeus, describing them as presiding over marriage."
+        page: 1347
+    names: [Hera, Zeus]
+    note: "Ref: Hesych. s. v."
+
+  # ----------------------------------------------------- stories and worship
+  - id: argus-1
+    passage: "Argus"
+    volume: smith-1
+    pages: [300]
+    topics: [myth, symbols]
+    story: io
+    says: >-
+      Hera set Argus Panoptes, who had a hundred eyes, to guard the cow into
+      which Io had been changed. After Hermes had killed him, Hera moved his
+      eyes to the tail of the peacock, her favourite bird.
+    quotes:
+      - text: "Hera appointed him guardian of the cow into which lo had been metamorphosed."
+        page: 300
+      - text: "Hera transplanted his eyes to the tail of the peacock, her favourite bird."
+        page: 300
+    names: [Hera, Argus, Io, Hermes]
+    note: "\"Him\" is Argus, No. 2 of the article (\"Surnamed Panoptes\"). \"Io\" is stored as \"lo\". Refs: Aeschyl. Prom.; Apollod.; Ovid."
+
+  - id: polycleitus-1
+    passage: "Polycleitus"
+    volume: smith-3
+    pages: [469]
+    topics: [symbols, appearance, worship]
+    says: >-
+      Polycleitus made the ivory and gold statue of Hera in her temple between
+      Argos and Mycenae. She sat on a throne, her head crowned with a garland
+      showing the Graces and the Hours, a pomegranate in one hand and a
+      sceptre topped by a cuckoo in the other. The bird was sacred to Hera
+      because she had once been changed into it by Zeus.
+    quotes:
+      - text: "the goddess was seated on a throne, her head crowned with a garland, on which were worked the Graces and the Hours"
+        page: 469
+      - text: "a sceptre, surmounted by a cuckoo, a bird sacred to Hera, on account of her having been once changed into that form by Zeus."
+        page: 469
+    names: [Hera, Graces, Hours, Zeus]
+    note: "Ref: Paus. ii. 17. § 4. Signed by another writer than HERA. That it was Hera who was changed is what this article prints; no other passage read here tells it."
+
+  - id: polycleitus-2
+    passage: "Polycleitus"
+    volume: smith-3
+    pages: [469]
+    topics: [appearance, names]
+    says: >-
+      Maximus Tyrius describes the statue as the white-armed goddess of Homer,
+      with ivory arms, beautiful eyes, a splendid robe and a queenlike figure,
+      seated on a golden throne. It remained the ideal model of Hera.
+    quotes:
+      - text: "having ivory arms, beautiful eyes, a splendid robe, a queenlike figure, seated on a golden throne."
+        page: 469
+      - text: "This statue remained always the ideal model of Hera, as Pheidias's of the Olympian Zeus."
+        page: 469
+    names: [Hera, Zeus]
+    note: "Ref: Maximus Tyrius, Dissert. xiv. 6."
+
+  - id: cithaeron-1
+    passage: "Cithaeron"
+    volume: smith-1
+    pages: [776]
+    topics: [myth, festivals]
+    story: zeus-and-the-wooden-bride
+    says: >-
+      When Hera was angry with Zeus, king Cithaeron of Boeotia advised him to
+      take a wooden statue in his chariot, dressed up as Plataea, daughter of
+      Asopus. Hera ran up in jealousy, tore the covering from the supposed
+      bride, found a statue and was reconciled to Zeus. The festival of the
+      Daedala was celebrated in memory of this.
+    quotes:
+      - text: "take into his chariot a wooden statue and dress it up so as to make it resemble Plataea, the daughter of Asopus."
+        page: 776
+      - text: "tore the covering from the suspected bride, and on discovering that it was a statue, became reconciled to Zeus."
+        page: 776
+      - text: "the festival of the Daedala, celebrated to commemorate this event"
+        page: 776
+    names: [Hera, Zeus, Cithaeron, Plataea, Asopus]
+    note: "Refs: Paus. ix. 1. § 2, 3. § 1."
+
+  - id: inachus-1
+    passage: "Inachus"
+    volume: smith-2
+    pages: [585, 586]
+    topics: [myth]
+    story: inachus-and-the-land-of-argos
+    says: >-
+      In the dispute between Poseidon and Hera over Argos, Inachus decided for
+      Hera. Poseidon therefore took the water from him and the two other
+      judges, Asterion and Cephissus, so that they ran dry except in rainy
+      seasons.
+    quotes:
+      - text: "Inachus decided in favour of Hera, and hence it was said that Poseidon deprived"
+        page: 585
+      - text: "of their water, so that they became dry except in rainy seasons."
+        page: 586
+    names: [Hera, Poseidon, Inachus, Asterion, Cephissus]
+    note: "The sentence runs over the page break. Refs: Paus. ii. 15. § 4, &c.; comp. Apollod. ii. 1. § 4. The article Poseidon (scan page 518) has the same story with a printed slip (\"adjudged to the former\"): see poseidon/smith."
+
+  - id: biton-1
+    passage: "Biton"
+    volume: smith-1
+    pages: [508]
+    topics: [worship, festivals, myth]
+    story: cleobis-and-biton
+    says: >-
+      At the festival of Hera at Argos the priestess had to ride to the temple
+      in a chariot drawn by oxen. When the oxen did not come in time, her sons
+      Cleobis and Biton drew the chariot 45 stadia. She prayed to the goddess
+      to give them what was best for mortals; they fell asleep in the temple
+      and never rose again.
+    quotes:
+      - text: "when the priestess had to ride to the temple of the goddess in a chariot"
+        page: 508
+      - text: "Cleobis and Biton dragged the chariot with their mother, a distance of 45 stadia, to the temple."
+        page: 508
+      - text: "The goddess thus shewed, says Herodotus, that she could bestow upon them no greater boon than death."
+        page: 508
+    names: [Hera, Biton, Cleobis, Cydippe]
+    note: "Ref: Herod. i. 31. A second article Biton (a writer) stands on the same page."
+
+  - id: peirasus-1
+    passage: "Peirasus"
+    volume: smith-3
+    pages: [178]
+    topics: [worship]
+    says: >-
+      The most ancient statue of Hera in the Heraeum near Mycenae was of the
+      wild pear-tree. Peirasus, son of Argus, was said to have dedicated it at
+      Tiryns; the Argives moved it to the Heraeum when they took that city.
+    quotes:
+      - text: "most ancient was one made of the wild pear-tree, which Peirasus, the son of Argus, was said to have dedicated at Tiryns"
+        page: 178
+    names: [Hera, Peirasus, Argus]
+    note: "Ref: Paus. ii. 17. § 5."
+
+  - id: pythodorus-1
+    passage: "Pythodorus"
+    volume: smith-3
+    pages: [641]
+    topics: [worship, symbols]
+    says: >-
+      Pythodorus of Thebes, a sculptor of the archaic period, made the statue
+      of Hera in her temple at Coroneia; she held the Sirens in her hand.
+    quotes:
+      - text: "The goddess was represented as holding the Sirens in her hand."
+        page: 641
+    names: [Hera, Sirens]
+    note: "Ref: Paus. ix. 34. § 2."
+
+silent: []

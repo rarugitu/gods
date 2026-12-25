@@ -1,0 +1,744 @@
+god: greek/hermes
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hermes --source homeric-hymns --content text: 129 hits between scan pages 369 and 513 (hesiod-hymns), all read in context"
+  - how: "Hymns 4 and 18, To Hermes, were read whole (scan pages 419–461, 497, 499), and also hymn 3, hymn 5.1–285, hymn 19, To Pan, up to line 47, and hymn 29"
+  - how: "Not kept: 'son of Zeus' where it is Apollo (hymn 3, and 4.215, 4.227, 4.321, 4.468, 4.490) or Heracles (15.1, 15.9); 2.407 and 5.147, bare mentions; 18.1–9, except its by-names, because it repeats 4.1–9"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  # ------------------------------------------------ Hymn 2, To Demeter
+  - id: hm1
+    passage: "2.334–346"
+    volume: hesiod-hymns
+    pages: [369]
+    topics: [myth, symbols, names, domains]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sends the Slayer of Argus, whose wand is of gold, to Erebus, to win
+      over Hades with soft words and lead Persephone to the light. Hermes
+      obeys, springs down from Olympus to the hidden places of the earth and
+      finds Hades in his house.
+    quotes:
+      - text: "he sent the Slayer of Argus whose wand is of gold to Erebus, so that having won over Hades with soft words, he might lead forth chaste Persephone to the light"
+        page: 369
+      - text: "Hermes obeyed, and leaving the house of Olympus, straightway sprang down with speed to the hidden places of the earth"
+        page: 369
+    names: [Hermes, Slayer of Argus, Zeus, Hades, Persephone]
+
+  - id: hm2
+    passage: "2.375–385"
+    volume: hesiod-hymns
+    pages: [371, 373]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      The strong Slayer of Argus takes reins and whip and drives the deathless
+      horses of Hades over sea, rivers, glens and peaks, and brings Persephone
+      to the place where Demeter is staying, before her temple.
+    quotes:
+      - text: "the strong Slayer of Argus took reins and"
+        page: 373
+      - text: "And Hermes brought them to the place where rich-crowned Demeter was staying and checked them before her fragrant temple."
+        page: 373
+    names: [Hermes, strong Slayer of Argus, Demeter]
+    note: "'Them' is the horses; that Persephone mounted on the chariot is said just before (2.375–377, scan page 371)."
+
+  # ------------------------------------------------ Hymn 3, To Apollo
+  - id: hm3
+    passage: "3.200–201"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [other, names]
+    says: >-
+      At the dance on Olympus, while Apollo plays the lyre, Ares and the
+      keen-eyed Slayer of Argus sport among the dancing goddesses.
+    quotes:
+      - text: "Among them sport Ares and the keen-eyed Slayer of Argus, while Apollo plays his lyre"
+        page: 395
+    names: [keen-eyed Slayer of Argus, Ares, Apollo]
+
+  # ------------------------------------------------ Hymn 4, To Hermes
+  - id: hm4
+    passage: "4.1–9"
+    volume: hesiod-hymns
+    pages: [419, 421]
+    topics: [myth, birth, parents, names, domains, worship]
+    story: birth-of-hermes
+    says: >-
+      Hermes is the son of Zeus and Maia, lord of Cyllene and Arcadia rich in
+      flocks, the luck-bringing messenger of the immortals. Maia, a
+      rich-tressed nymph and shy goddess, avoided the company of the gods and
+      lived in a deep, shady cave. There Zeus used to lie with her at dead of
+      night, unseen by gods and men, while Hera slept.
+    quotes:
+      - text: "sing of Hermes, the son of Zeus and Maia, lord of Cyllene and Arcadia rich in flocks"
+        page: 419
+      - text: "messenger of the immortals whom Maia bare, the rich-tressed nymph"
+        page: 419
+      - text: "There the son of Cronos used to lie with the rich-tressed nymph, unseen by deathless gods and mortal men, at dead of night"
+        page: 421
+    names: [Hermes, son of Zeus and Maia, lord of Cyllene and Arcadia, "luck-bringing messenger of the immortals", Maia, son of Cronos, Hera]
+
+  - id: hm5
+    passage: "4.10–16"
+    volume: hesiod-hymns
+    pages: [421]
+    topics: [myth, birth, names, domains]
+    story: birth-of-hermes
+    says: >-
+      In the tenth month Maia bore a son of many shifts, blandly cunning, a
+      robber, a cattle driver, a bringer of dreams, a watcher by night, a
+      thief at the gates, who was soon to show wonderful deeds among the gods.
+    quotes:
+      - text: "she bare a son, of many shifts, blandly cunning, a robber, a cattle driver, a bringer of dreams"
+        page: 421
+      - text: "a watcher by night, a thief at the gates, one who was soon to show forth wonderful deeds among the deathless gods"
+        page: 421
+    names: [bringer of dreams, watcher by night, thief at the gates]
+    note: "The hymn says 'the tenth moon with her was fixed in heaven' (4.11). The stored text breaks 'cunning' at the line end, without a gap in the sense."
+
+  - id: hm6
+    passage: "4.17–23"
+    volume: hesiod-hymns
+    pages: [421]
+    topics: [myth, birth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Born at dawn, he played on the lyre at mid-day and in the evening stole
+      the cattle of far-shooting Apollo, all on the fourth day of the month,
+      the day on which Maia bore him. He did not wait long in his cradle, but
+      sprang up and sought the oxen of Apollo.
+    quotes:
+      - text: "Born with the dawning, at mid-day he played on the lyre, and in the evening he stole the cattle of far-shooting Apollo on the fourth day of the month ; for on that day queenly Maia bare him."
+        page: 421
+      - text: "he lay not long waiting in his holy cradle, but he sprang up and sought the oxen of Apollo"
+        page: 421
+    names: [Apollo, Maia]
+
+  - id: hm7
+    passage: "4.24–38"
+    volume: hesiod-hymns
+    pages: [421, 423]
+    topics: [myth, symbols]
+    story: theft-of-apollos-cattle
+    says: >-
+      At the threshold of the cave he finds a tortoise feeding on the grass.
+      He laughs, greets it as an omen of great luck, and tells it that living
+      it is a spell against witchcraft, but if it dies it shall make sweetest
+      song. It was Hermes who first made the tortoise a singer.
+    quotes:
+      - text: "he found a tortoise there and gained endless delight. For it was Hermes who first made the tortoise a singer."
+        page: 421
+      - text: "An omen of great luck for me so soon!"
+        page: 421
+      - text: "if you die, then you shall make sweetest song"
+        page: 423
+    names: [Hermes, luck-bringing son of Zeus]
+
+  - id: hm8
+    passage: "4.39–61"
+    volume: hesiod-hymns
+    pages: [423]
+    topics: [myth, domains, symbols, parents]
+    story: theft-of-apollos-cattle
+    says: >-
+      He scoops out the tortoise, fixes stalks of reed through the shell,
+      stretches ox hide over it, adds horns and a cross-piece and stretches
+      seven strings of sheep-gut. With the finished lyre he sings of Zeus and
+      neat-shod Maia, the tale of his own begetting.
+    quotes:
+      - text: "he put in the horns and fitted a cross-piece upon the two of them, and stretched seven strings of sheep-gut"
+        page: 423
+      - text: "He sang of Zeus the son of Cronos and neat-shod Maia, the converse which they had before"
+        page: 423
+      - text: "telling all the glorious tale of his own begetting"
+        page: 423
+    names: [glorious Hermes, Zeus, neat-shod Maia]
+
+  - id: hm9
+    passage: "4.62–86"
+    volume: hesiod-hymns
+    pages: [423, 425]
+    topics: [myth, names]
+    story: theft-of-apollos-cattle
+    says: >-
+      Longing to taste flesh, he hurries at sunset to the mountains of Pieria,
+      where the cattle of the gods graze, and cuts off fifty cows from the
+      herd. He reverses the marks of their hoofs, the front behind and the
+      hind before, and hides his own tracks under sandals woven of tamarisk
+      and myrtle twigs.
+    quotes:
+      - text: "Of these the Son of Maia, the sharp-eyed slayer of"
+        page: 425
+      - text: "Argus then cut off from the herd fifty loud-lowing kine"
+        page: 425
+      - text: "he bethought him of a crafty ruse and reversed the marks of their hoofs, making the front behind and the hind before"
+        page: 425
+      - text: "Then he wove sandals with wicker-work by the sand of the sea, wonderful things"
+        page: 425
+    names: [Hermes, Son of Maia, sharp-eyed slayer of Argus, glorious Slayer of Argus, Pieria]
+    note: "The cattle are 'the divine cattle of the blessed gods' here (4.71) and Apollo's elsewhere in the hymn (4.18, 4.22, 4.102). An editor's footnote on the page explains how he drove them (edition-notes)."
+
+  - id: hm10
+    passage: "4.87–104"
+    volume: hesiod-hymns
+    pages: [425, 427]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      At Onchestus an old man digging his vineyard sees him. Hermes promises
+      him much wine if he remembers not to have seen what he has seen. Through
+      the night he drives the cattle over mountains and plains to the river
+      Alpheus and its byres.
+    quotes:
+      - text: "strictly remember not to have seen what you have seen, and not to have heard what you have heard"
+        page: 427
+      - text: "strong Son of Zeus drove the wide-browed cattle of Phoebus Apollo to the river Alpheus"
+        page: 427
+    names: [Son of Maia, glorious Hermes, strong Son of Zeus, Phoebus Apollo, Onchestus, Alpheus]
+    note: "'The lord Pallas, Megamedes' son' in these lines (4.100) is the father of Selene."
+
+  - id: hm11
+    passage: "4.105–114"
+    volume: hesiod-hymns
+    pages: [427]
+    topics: [myth, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      When the cattle are fed and in the byre, he gathers wood and seeks the
+      art of fire with a trimmed laurel branch, until the hot smoke rises. It
+      was Hermes who first invented fire-sticks and fire.
+    quotes:
+      - text: "For it was Hermes who first invented fire-sticks and fire."
+        page: 427
+    names: [Hermes]
+    note: "The Greek has a gap after line 109, shown by dots in the English; the editor's footnote says so."
+
+  - id: hm12
+    passage: "4.115–137"
+    volume: hesiod-hymns
+    pages: [429]
+    topics: [myth, worship]
+    story: theft-of-apollos-cattle
+    says: >-
+      He throws two cows on their backs, kills them, roasts the meat and
+      spreads the hides on a rock. He divides the meat into twelve portions
+      distributed by lot. The savour tempts him, god though he is, but he does
+      not eat; he stores the meat in the byre as a token of his youthful theft
+      and burns the hoofs and heads.
+    quotes:
+      - text: "divided them into twelve portions distributed by lot, making each portion wholly honourable"
+        page: 429
+      - text: "his proud heart was not prevailed upon to devour the flesh, although he greatly desired"
+        page: 429
+      - text: "placing them high up to be a token of his youthful theft"
+        page: 429
+    names: [glad-hearted Hermes, glorious Hermes]
+    note: "The hymn does not say for whom the twelve portions are; an editor's footnote takes them as a sacrifice to the Twelve Gods (edition-notes)."
+
+  - id: hm13
+    passage: "4.138–153"
+    volume: hesiod-hymns
+    pages: [431]
+    topics: [myth, names]
+    story: theft-of-apollos-cattle
+    says: >-
+      He throws his sandals into the Alpheus, quenches the embers and goes
+      back at dawn to Cyllene; no god or man meets him and no dog barks. He
+      passes through the key-hole of the hall like the autumn breeze, wraps
+      himself in his swaddling clothes and lies in his cradle like a feeble
+      babe, his lyre at his left hand.
+    quotes:
+      - text: "luck-bringing Hermes, the son of Zeus"
+        page: 431
+      - text: "passed edgeways through the key-hole of the hall like"
+        page: 431
+      - text: "wrapping his swaddling clothes about his shoulders as though he were a feeble babe"
+        page: 431
+    names: ["luck-bringing Hermes, the son of Zeus", glorious Hermes, Cyllene, Alpheus]
+
+  - id: hm14
+    passage: "4.154–181"
+    volume: hesiod-hymns
+    pages: [431, 433]
+    topics: [myth, domains, parents]
+    story: theft-of-apollos-cattle
+    says: >-
+      His mother sees him and calls him a rogue whom his father got to be a
+      great worry to men and gods. He answers that the two of them shall not
+      stay in a gloomy cave without offerings and prayers: he will have the
+      rite that Apollo has, and if his father will not give it, he will be a
+      prince of robbers and plunder Apollo's great house at Pytho.
+    quotes:
+      - text: "father got you to be a great worry to mortal men and deathless gods"
+        page: 431
+      - text: "I too will enter upon the rite that Apollo has. If my father will not give it me, I will seek—and I am able—to be a prince of robbers."
+        page: 433
+    names: [Hermes, Maia, son of Leto, Apollo, Pytho]
+    note: "Maia speaks to Hermes (4.155–161), then Hermes to Maia (4.163–181)."
+
+  - id: hm15
+    passage: "4.208–214"
+    volume: hesiod-hymns
+    pages: [435]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      The old man tells Apollo that he marked a child, an infant with a staff,
+      who walked from side to side and drove cattle backwards. By the omen of
+      a long-winged bird Apollo knows that the thief is the child of Zeus.
+    quotes:
+      - text: "an infant who had a staff and kept walking from side to side"
+        page: 435
+      - text: "he knew at once by that omen that the thief was the child of Zeus the son of Cronos"
+        page: 435
+    names: [child of Zeus, Apollo]
+    note: "The old man does not name the child."
+
+  - id: hm16
+    passage: "4.235–277"
+    volume: hesiod-hymns
+    pages: [437, 439]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      When Hermes sees Apollo come in a rage, he snuggles down in his
+      swaddling-clothes with the lyre under his armpit. Apollo threatens to
+      cast him into Tartarus. Hermes denies everything: he cares for sleep and
+      his mother's milk, was born yesterday, and will swear by his father's
+      head that he is not guilty and knows cows only by hearsay.
+    quotes:
+      - text: "Apollo in a rage about his cattle, he snuggled down in his fragrant swaddling-clothes"
+        page: 437
+      - text: "I was born yesterday, and my feet are soft and the ground beneath is rough"
+        page: 439
+      - text: "I will swear a great oath by my father’s head and vow that neither am I guilty myself, neither have I seen any other who stole your cows"
+        page: 439
+    names: [Son of Zeus and Maia, Hermes, glorious Hermes, Apollo, Far-Shooter]
+
+  - id: hm17
+    passage: "4.281–292"
+    volume: hesiod-hymns
+    pages: [441]
+    topics: [names, domains]
+    says: >-
+      Apollo laughs and calls him a rogue, a deceiver, a comrade of dark
+      night: he will plague many a lonely herdsman, and this shall be his
+      title among the gods, to be called the prince of robbers continually.
+    quotes:
+      - text: "you comrade of dark night"
+        page: 441
+      - text: "Surely hereafter this shall be your title amongst the deathless gods, to be called the prince of robbers continually."
+        page: 441
+    names: [rogue, comrade of dark night, prince of robbers, far-working Apollo]
+    note: "Apollo speaks to Hermes."
+
+  - id: hm18
+    passage: "4.293–321"
+    volume: hesiod-hymns
+    pages: [441, 443]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo picks the child up; Hermes sends forth an omen, "a hard-worked
+      belly-serf, a rude messenger", and sneezes, and Apollo drops him. Hermes
+      demands judgement before Zeus. He tries to deceive Apollo with tricks,
+      but finds that the other has as many shifts, and walks on in front
+      across the sand.
+    quotes:
+      - text: "sent forth an omen, a hard-worked belly-serf, a rude messenger, and sneezed directly after"
+        page: 441
+      - text: "Nay, give right and take it"
+        page: 443
+      - text: "before Zeus, the Son of Cronos"
+        page: 443
+    names: [strong Slayer of Argus, glorious Hermes, Hermes the shepherd, the Cyllenian, Apollo, Zeus]
+    note: "Sensitive on a page: the omen is wind from the belly. The text has a gap after 4.315, shown by asterisks on the Greek page (scan page 442)."
+
+  - id: hm19
+    passage: "4.322–332"
+    volume: hesiod-hymns
+    pages: [443]
+    topics: [myth, parents, siblings, appearance]
+    story: theft-of-apollos-cattle
+    says: >-
+      The two lovely children of Zeus come to the top of Olympus, where the
+      scales of judgement are set for them. Zeus asks Apollo whence he brings
+      this great spoil, a new-born child that has the look of a herald.
+    quotes:
+      - text: "there were the scales of judgement set for them both"
+        page: 443
+      - text: "a child new born that has the look of a herald"
+        page: 443
+    names: [Hermes, Apollo of the Silver Bow, Zeus, Son of Cronos]
+
+  - id: hm20
+    passage: "4.366–388"
+    volume: hesiod-hymns
+    pages: [447]
+    topics: [myth, parents, names]
+    story: theft-of-apollos-cattle
+    says: >-
+      Hermes tells Zeus, his father, that he is truthful and cannot tell a
+      lie: he did not drive the cows to his house nor cross the threshold. He
+      offers a great oath and says he will some day punish Apollo for his
+      inquisition, all the while shooting sidelong glances and keeping his
+      swaddling-clothes upon his arm.
+    quotes:
+      - text: "Zeus, my father, indeed I will speak truth to you; for I am truthful and I cannot tell a lie."
+        page: 447
+      - text: "So spake the Cyllenian, the Slayer of Argus, while he kept shooting sidelong glances"
+        page: 447
+    names: [Hermes, "the Cyllenian, the Slayer of Argus", Zeus]
+
+  - id: hm21
+    passage: "4.389–408"
+    volume: hesiod-hymns
+    pages: [447, 449]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Zeus laughs out loud at his child's cunning denial. He bids both be of
+      one mind and Hermes show where the cattle are hidden. Hermes obeys; they
+      come to the byre by the Alpheus, and he drives the cattle out. Apollo
+      sees the hides and wonders how a new-born could flay two cows.
+    quotes:
+      - text: "But Zeus laughed out loud to see his"
+        page: 447
+      - text: "goodly Hermes obeyed him; for the will of Zeus who holds the aegis easily prevailed with him"
+        page: 449
+      - text: "How were you able, you crafty rogue, to flay two cows, new-born and babyish as you are?"
+        page: 449
+    names: [Hermes, goodly Hermes, glorious Hermes, Zeus, son of Leto, "Cyllenian, son of Maia"]
+
+  - id: hm22
+    passage: "4.409–414"
+    volume: hesiod-hymns
+    pages: [449]
+    topics: [myth]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo twists withes to bind Hermes, but the bands do not hold him: they
+      fall off, take root at once, intertwine and cover the cattle by the will
+      of thievish Hermes, and Apollo is astonished.
+    quotes:
+      - text: "the bands would not hold him, and the withes of osier fell far from him and began to grow at once from the ground beneath their feet"
+        page: 449
+      - text: "by the will of thievish Hermes, so that Apollo was astonished"
+        page: 449
+    names: [thievish Hermes, Apollo]
+
+  - id: hm23
+    passage: "4.415–433"
+    volume: hesiod-hymns
+    pages: [449, 451]
+    topics: [myth, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      Hermes softens Apollo with the lyre: he plays and sings the story of the
+      gods and of the dark earth, how they came to be and how each received
+      his portion. First he honours Mnemosyne, mother of the Muses, for he was
+      of her following.
+    quotes:
+      - text: "He sang the story of the deathless gods and of the dark earth, how at the first they came to be, and how each one received his portion."
+        page: 451
+      - text: "First among the gods he honoured Mnemosyne, mother of the Muses, in his song; for the son of Maia was of her following."
+        page: 451
+    names: [strong slayer of Argus, son of Maia, goodly son of Zeus, Phoebus Apollo, Mnemosyne]
+    note: "The text has a gap after 4.415, shown by dots in the English and asterisks on the Greek page (scan page 448)."
+
+  - id: hm24
+    passage: "4.434–462"
+    volume: hesiod-hymns
+    pages: [451, 453]
+    topics: [myth, names]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo calls him slayer of oxen, trickster, comrade of the feast, and
+      says the song is worth fifty cows. He promises Hermes and his mother
+      renown among the gods, and swears by his shaft of cornel wood to make
+      him a leader, renowned and fortunate, and to give him glorious gifts.
+    quotes:
+      - text: "Slayer of oxen, trickster, busy one, comrade of the feast, this song of yours is worth fifty cows"
+        page: 451
+      - text: "by this shaft of cornel wood I will surely make you a leader renowned among the deathless gods, and fortunate"
+        page: 453
+    names: [Slayer of oxen, trickster, resourceful son of Maia, thievish son of Maia]
+    note: "Apollo speaks to Hermes."
+
+  - id: hm25
+    passage: "4.463–502"
+    volume: hesiod-hymns
+    pages: [453, 455]
+    topics: [myth, domains, symbols]
+    story: theft-of-apollos-cattle
+    says: >-
+      Hermes gives Apollo the lyre and will himself graze the cattle on hill
+      and plain. Apollo takes it, puts his shining whip in Hermes' hand and
+      ordains him keeper of herds; the son of Maia receives it joyfully.
+    quotes:
+      - text: "I will give you this lyre, glorious son of Zeus"
+        page: 455
+      - text: "put his shining whip in Hermes’ hand, and ordained him keeper of herds"
+        page: 455
+    names: [Hermes, son of Maia, keeper of herds, Phoebus Apollo]
+
+  - id: hm26
+    passage: "4.503–512"
+    volume: hesiod-hymns
+    pages: [455, 457]
+    topics: [myth, symbols, siblings, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      The two sons of Zeus turn the cows back to the sacred meadow and hasten
+      to Olympus. Zeus makes them both friends, and Hermes loves the son of
+      Leto continually, even now. For himself Hermes finds out another cunning
+      art and makes the pipes whose sound is heard afar.
+    quotes:
+      - text: "Then wise Zeus was glad and made them both friends."
+        page: 457
+      - text: "for himself Hermes found out another cunning art and made himself the pipes whose sound is heard afar"
+        page: 457
+    names: [Hermes, son of Leto, Zeus]
+
+  - id: hm27
+    passage: "4.513–526"
+    volume: hesiod-hymns
+    pages: [457]
+    topics: [myth, domains, names]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo calls him guide and cunning one, who has an office from Zeus to
+      establish deeds of barter among men, and fears for his lyre and bow.
+      Hermes promises never to steal anything of Apollo's nor go near his
+      house, and Apollo swears to love no other among the immortals better.
+    quotes:
+      - text: "you have an office from Zeus, to establish deeds of barter amongst men throughout the fruitful earth"
+        page: 457
+      - text: "he would never steal anything of all the Far-shooter possessed, and would never go near his strong house"
+        page: 457
+    names: ["Son of Maia, guide and cunning one", Hermes, Apollo, Zeus]
+
+  - id: hm28
+    passage: "4.526a–532"
+    volume: hesiod-hymns
+    pages: [457]
+    topics: [myth, symbols]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo promises to make him an omen for the immortals, trusted and
+      honoured, and to give him a splendid staff of riches and wealth: it is
+      of gold, with three branches, and will keep him scatheless,
+      accomplishing every task of good words and deeds.
+    quotes:
+      - text: "I will give you a splendid staff of riches and wealth: it is of gold, with three branches, and will keep you scatheless"
+        page: 457
+    names: []
+    note: "Apollo speaks to Hermes (4.513)."
+
+  - id: hm29
+    passage: "4.533–540"
+    volume: hesiod-hymns
+    pages: [459]
+    topics: [domains, siblings, symbols]
+    says: >-
+      Soothsaying Hermes may not learn, nor may any other of the gods: Apollo
+      has sworn that none but he shall know the counsel of Zeus. He calls
+      Hermes his brother, bearer of the golden wand.
+    quotes:
+      - text: "it is not lawful for you to learn it, nor for any other of the deathless gods: only the mind of Zeus knows that"
+        page: 459
+      - text: "my brother, bearer of the golden wand"
+        page: 459
+    names: ["my brother, bearer of the golden wand", Zeus]
+    note: "Apollo speaks to Hermes."
+
+  - id: hm30
+    passage: "4.550–568"
+    volume: hesiod-hymns
+    pages: [459, 461]
+    topics: [myth, domains]
+    story: theft-of-apollos-cattle
+    says: >-
+      Apollo gives Hermes instead three winged virgins, sisters who dwell
+      under a ridge of Parnassus and teach divination. Inspired by yellow
+      honey they speak truth, but without it they speak falsely. He bids
+      Hermes tend cattle, horses and mules.
+    quotes:
+      - text: "three virgins! gifted with wings"
+        page: 459
+      - text: "These, then, I give you ; enquire of them strictly and delight your heart"
+        page: 461
+      - text: "Take these, Son of Maia, and tend the wild roving, horned oxen and horses"
+        page: 461
+    names: [Son of all-glorious Maia and Zeus, luck-bringing genius of the gods, Son of Maia, Parnassus]
+    note: "Apollo speaks. The mark after 'virgins' in the stored text is the footnote sign 1 misread; the footnote calls the three the Thriae (edition-notes)."
+
+  - id: hm31
+    passage: "4.568a–573"
+    volume: hesiod-hymns
+    pages: [461]
+    topics: [domains]
+    says: >-
+      Father Zeus confirms the words and commands that glorious Hermes be lord
+      over all birds of omen, lions, boars, dogs and all flocks and sheep, and
+      that he only be the appointed messenger to Hades.
+    quotes:
+      - text: "commanded that glorious Hermes should be lord over all birds of omen and grim-eyed lions, and boars with gleaming tusks, and over dogs and all flocks"
+        page: 461
+      - text: "he only should be the appointed messenger to Hades, who, though he takes no gift, shall give him no mean prize"
+        page: 461
+    names: [glorious Hermes, father Zeus, Hades]
+    note: "The Greek page (scan page 460) marks 568a–568b as a supplement of Allen: the words 'from heaven father Zeus himself gave confirmation' rest on it. The stored text breaks 'commanded' at the line end."
+
+  - id: hm32
+    passage: "4.574–578"
+    volume: hesiod-hymns
+    pages: [461]
+    topics: [other, parents]
+    says: >-
+      Apollo showed his kindness for the Son of Maia, and the Son of Cronos
+      gave him grace besides. He consorts with all mortals and immortals: a
+      little he profits, but continually throughout the dark night he cozens
+      the tribes of mortal men.
+    quotes:
+      - text: "He consorts with all mortals and immortals: a little he profits, but continually throughout the dark night he cozens the tribes of mortal men."
+        page: 461
+    names: [Son of Maia, Apollo, Son of Cronos]
+
+  # ------------------------------------------------ Hymn 5, To Aphrodite
+  - id: hm33
+    passage: "5.117–129"
+    volume: hesiod-hymns
+    pages: [471]
+    topics: [myth, symbols]
+    story: aphrodite-and-anchises
+    says: >-
+      Aphrodite, passing for a mortal maiden, tells Anchises that the Slayer
+      of Argus with the golden wand caught her up from the dance of Artemis,
+      carried her over many lands and said that she should be his wedded wife.
+    quotes:
+      - text: "the Slayer of Argus with the golden wand rapt me away"
+        page: 471
+    names: [Slayer of Argus with the golden wand, Artemis, Anchises]
+    note: "The tale is a pretence (5.81–83, 5.107–110). Anchises answers with 'the will of Hermes the immortal Guide' (5.147, scan page 473)."
+
+  - id: hm34
+    passage: "5.210–217"
+    volume: hesiod-hymns
+    pages: [477]
+    topics: [myth, names, domains]
+    story: ganymede
+    says: >-
+      At the command of Zeus the Guide, the slayer of Argus, tells Tros all
+      about his son: that he will be deathless and unageing, even as the gods.
+      Tros stops mourning and rejoices.
+    quotes:
+      - text: "at the command of Zeus, the Guide, the slayer of Argus, told him all, and how his son would be deathless and unageing"
+        page: 477
+    names: ["the Guide, the slayer of Argus", Zeus, Tros]
+    note: "Aphrodite speaks to Anchises. The son is Ganymedes (5.202)."
+
+  - id: hm35
+    passage: "5.262–263"
+    volume: hesiod-hymns
+    pages: [481]
+    topics: [consorts]
+    says: >-
+      With the mountain Nymphs the Sileni and the sharp-eyed Slayer of Argus
+      mate in the depths of pleasant caves.
+    quotes:
+      - text: "with them the Sileni and the sharp-eyed Slayer of Argus mate in the depths of pleasant caves"
+        page: 481
+    names: [sharp-eyed Slayer of Argus, Sileni, Nymphs]
+    note: "'Them' is the deep-breasted mountain Nymphs of 5.257 (same page). Aphrodite speaks."
+
+  # ------------------------------------------------ Hymns 18, 19, 29
+  - id: hm36
+    passage: "18.1–12"
+    volume: hesiod-hymns
+    pages: [497, 499]
+    topics: [names, parents, domains]
+    says: >-
+      Cyllenian Hermes, the Slayer of Argus, lord of Cyllene and Arcadia rich
+      in flocks, luck-bringing messenger of the gods, was born of Maia, the
+      daughter of Atlas, when she had mated with Zeus. The singer greets him
+      as giver of grace, guide, and giver of good things.
+    quotes:
+      - text: "messenger of the deathless gods. He was born of Maia, the daughter of Atlas, when she had mated with Zeus"
+        page: 497
+      - text: "Hail, Hermes, giver of grace, guide, and giver of"
+        page: 499
+    names: ["Cyllenian Hermes, the Slayer of Argus", Son of Zeus and Maia, "giver of grace, guide, and giver of good things", Maia, Atlas]
+    note: "The hymn repeats 4.1–9 and adds that Maia is the daughter of Atlas."
+
+  - id: hm37
+    passage: "19.27–37"
+    volume: hesiod-hymns
+    pages: [501]
+    topics: [myth, consorts, children, worship, domains]
+    story: birth-of-pan
+    says: >-
+      Luck-bringing Hermes, the swift messenger of all the gods, came to
+      Arcadia, where his sacred place is as god of Cyllene. There, though a
+      god, he tended sheep in the service of a mortal man, because he longed
+      to wed the daughter of Dryops. He brought about the marriage, and she
+      bore him a son with goat's feet and two horns, a noisy, merry-laughing
+      child.
+    quotes:
+      - text: "how he is the swift messenger of all the gods, and how he came to Arcadia, the land of many springs and mother of flocks, there where his sacred place is as god of Cyllene"
+        page: 501
+      - text: "though a god, he used to tend curly-fleeced sheep in the service of a mortal man"
+        page: 501
+      - text: "bare Hermes a dear son who from his birth was marvellous to look upon, with goat's feet and two horns"
+        page: 501
+    names: [luck-bringing Hermes, god of Cyllene, daughter of Dryops, Arcadia]
+    note: "The hymn does not name the mother beyond 'the rich-tressed daughter of Dryops'. The son is Pan (19.1–2, scan page 499: 'Pan, the dear son of Hermes')."
+
+  - id: hm38
+    passage: "19.38–47"
+    volume: hesiod-hymns
+    pages: [501, 503]
+    topics: [myth, children]
+    story: birth-of-pan
+    says: >-
+      The nurse is afraid of the child's uncouth face and full beard and
+      flees. Hermes takes him in his arms, very glad, carries him to the gods
+      wrapped in skins of mountain hares and shows him to Zeus and the rest.
+      All are glad, Dionysus most of all, and they call the boy Pan because he
+      delighted all their hearts.
+    quotes:
+      - text: "Then luck-bringing Hermes received him and took him in his arms: very glad in his heart was the god."
+        page: 501
+      - text: "because he delighted all their hearts"
+        page: 503
+    names: [luck-bringing Hermes, Pan, Zeus, Dionysus]
+
+  - id: hm39
+    passage: "29.7–14"
+    volume: hesiod-hymns
+    pages: [511, 513]
+    topics: [names, symbols, domains, parents]
+    says: >-
+      The Slayer of Argus, Son of Zeus and Maia, messenger of the blessed
+      gods, bearer of the golden rod, giver of good, is asked to be favourable
+      together with Hestia and to dwell in this house in friendship; the two
+      know the noble actions of men and aid their wisdom and strength.
+    quotes:
+      - text: "you, Slayer of Argus, Son of Zeus and Maia, messenger of the blessed gods, bearer of the golden rod, giver of good, be favourable and help us, you and Hestia"
+        page: 511
+      - text: "Hermes, bearer of the golden rod!"
+        page: 513
+    names: [Slayer of Argus, Son of Zeus and Maia, messenger of the blessed gods, bearer of the golden rod, giver of good, Hermes, Hestia]
+    note: "The edition prints line 10 before line 9 (sources/passages/checks/homeric-hymns.md)."
+
+silent:
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: variant
+    how: "The passages do not disagree: he is the son of Zeus and Maia in hymns 4, 18 and 29. The name 'Slayer of Argus' is printed many times, but no hymn tells of the slaying."

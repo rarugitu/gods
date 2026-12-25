@@ -1,0 +1,144 @@
+id: troy
+kind: place
+term:
+  en: Troy
+  pl: Troja
+otherNames:
+  - text: Ilios
+    lang: en
+  - text: Ilium
+    lang: en
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Troy, also called Ilios, is the city of king Priam.
+      pl: "Troja, zwana też Ilionem, to miasto króla Priama."
+    cites:
+      - source: iliad
+        passage: "4.18–36"
+        volume: iliad-1
+        pages: [179, 181]
+        quotes:
+          - text: "then might the city of king Priam still be an habitation"
+            page: 179
+          - text: "Priam and the sons of Priam work thee ills so many"
+            page: 181
+          - text: "that thou ragest unceasingly to lay waste the well- built citadel of Ilios"
+            page: 181
+      - source: iliad
+        passage: "2.133–141"
+        volume: iliad-1
+        pages: [87]
+        quotes:
+          - text: "citadel of Ilios"
+          - text: "for no more is there hope that we shall take broad-wayed Troy"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:36de75e49a4cfa66
+  - id: g2
+    text:
+      en: When Alexander, a son of Priam, takes Helen there from Sparta, her husband Menelaus asks king Agamemnon to gather an army against the city.
+      pl: "Gdy Aleksander, syn Priama, zabiera tam Helenę ze Sparty, jej mąż Menelaos prosi króla Agamemnona o zebranie wojska przeciw temu miastu."
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "2.16"
+        volume: apollodorus-2
+        pages: [183]
+        quotes:
+          - text: "And Agamemnon reigned over the Mycenaeans"
+          - text: "And Menelaus married Helen and reigned over Sparta"
+      - source: apollodorus
+        work: epitome
+        passage: "3.3–6"
+        volume: apollodorus-2
+        pages: [185, 187, 189]
+        quotes:
+          - text: "Alexander persuaded Helen to go off"
+            page: 185
+          - text: "he came to Troy with Helen"
+            page: 187
+          - text: "When Menelaus was aware of the rape, he came to Agamemnon at Mycenae, and begged him to muster an army against Troy and to raise levies in Greece"
+            page: 189
+      - source: apollodorus
+        work: library
+        passage: "3.12.5"
+        volume: apollodorus-2
+        pages: [57, 59]
+        quotes:
+          - text: "Priam handed over Arisbe to Hyrtacus and married a second wife Hecuba"
+            page: 57
+          - text: "The first son born to her was Hector; and when a second"
+            page: 57
+          - text: "babe was about to be born Hecuba dreamed"
+            page: 59
+          - text: "named him Paris"
+            page: 59
+          - text: "was afterwards surnamed Alexander"
+            page: 59
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0cce7c51a218aff6
+    flags:
+      - note: "First mention not explained: the reader is not told who Alexander is, and the page of Hera calls him “Alexander or Paris”. Recommended: call him a son of Priam, with Apollodorus, Library 3.12.5 (apollodorus-2, scan pages 57 and 59), which tells of his birth and of both names."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Alexander is called a son of Priam, with Library 3.12.5. (standing rule of the owner, 2026-12-24)"
+  - id: g3
+    text:
+      en: In Apollodorus, the Greeks enter Troy by means of a wooden horse and set fire to the city.
+      pl: "U Apollodorosa Grecy dostają się do Troi dzięki drewnianemu koniowi i podpalają miasto."
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "5.14"
+        volume: apollodorus-2
+        pages: [241]
+        quotes:
+          - text: "he invented the construction of the Wooden Horse"
+      - source: apollodorus
+        work: epitome
+        passage: "5.19–23"
+        volume: apollodorus-2
+        pages: [247, 249, 251]
+        quotes:
+          - text: "the Greeks drew near by sea from Tenedos"
+            page: 247
+          - text: "they opened the horse and came forth with their arms"
+            page: 247
+          - text: "And having slain the Trojans, they set fire to the city"
+            page: 251
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b77c0e2139929e13
+    flags:
+      - note: "Wrong address of one quote. “the Greeks drew near by sea from Tenedos” is section 5.19, outside the cited 5.20–23 (seen on the page image of the Greek, scan page 246). The sentence is supported without it. Recommended: cite 5.19–23."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "The passage is now 5.19–23. (standing rule of the owner, 2026-12-24)"
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:0030f514c03bd7f970c9e79f776d65e481fd2035937898e8cc0d8e6a7f292ae2
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:08bfe79954d2b6c5e4d80c995d99014e2823e5733a1f5d6c6e84589ee2d3d9a4
+    of: sha256:bd0f8694a95dd2fb827059d436c3b6e2a3bb2ca737b8bedaf3ba6762a0546b1e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0030f514c03bd7f970c9e79f776d65e481fd2035937898e8cc0d8e6a7f292ae2
+    with: greek/hera
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:08bfe79954d2b6c5e4d80c995d99014e2823e5733a1f5d6c6e84589ee2d3d9a4
+    with: greek/hera

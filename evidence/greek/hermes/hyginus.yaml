@@ -1,0 +1,502 @@
+god: greek/hermes
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the names Hyginus has (Mercury, Jupiter, Juno, Liber). "Lay
+# with" renders "concubuit". `names` gives the printed forms with the
+# recognition errors undone; they were not compared with the page images.
+# Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/hermes --source hyginus --content text: 45 hits (44 sure, 1 to read), all under forms shared with roman/mercury (Mercurius, Mercurii, Mercurio, Mercurium); all read in context, each fable in which the god acts from its heading to its end"
+  - how: "The text pages (scan pages 71–215) were searched a second time for divided or misread forms of the name, for the Greek name and for Cyllenius"
+  - how: "Names that only call a hero a son of Mercury are gathered in f160 and f14; hits in the critical apparatus are the editor's words and are not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents]
+    says: >-
+      From Jupiter and Maia, Mercury.
+    quotes:
+      - text: "ex love et Maia Mercurius"
+        page: 74
+    names: [Mercurius, Iove, Maia]
+    note: "Stored \"love\" is Iove."
+
+  - id: f160
+    work: fabulae
+    passage: "160 p. 15"
+    volume: hyginus
+    pages: [77]
+    topics: [children]
+    says: >-
+      The sons of Mercury: Priapus; Echion and Eurytus by Antianira; Cephalus
+      by Creusa, daughter of Erechtheus; Eurestus; Libys by Libye, daughter of
+      Palamedes.
+    quotes:
+      - text: "Priapus. Echion ex Antianira et Eurytus. Cephalus ex Creusa Erechthei filia"
+        page: 77
+      - text: "Libys ex Libye f Palamedis filia."
+        page: 77
+    names: [Mercurii, Priapus, Echion, Eurytus, Cephalus, Creusa, Libys]
+    note: "The heading of the fable reads \"Mercurii filii\" (stored \"Mercurii fiUil\"). The editor marks the names around Eurestus and Palamedes as corrupt. In fabulae 241 Cephalus is a son of Deion or of Mercury, in fabulae 48 and 189 of Deion."
+
+  - id: f14
+    work: fabulae
+    passage: "14 p. 44–45"
+    volume: hyginus
+    pages: [106, 107]
+    topics: [children]
+    says: >-
+      Among the Argonauts, sons of Mercury: Erytus and Echion by Antianira,
+      daughter of Menetus, and Aethalides by Eupolemia, daughter of Myrmidon.
+    quotes:
+      - text: "et Antianirae, Meneti filiae, filli ex urbe Alope"
+        page: 106
+      - text: "et Eupolemiae Myrmidonis filiae filius."
+        page: 107
+    names: [Mercurii, Erytus, Echion, Antianirae, Aethalides, Eupolemiae]
+    note: "\"Mercurii\" stands just before each quote (stored \"erytvs et EcmoN Mercurii\" and \"|a|ethalides Mer-/curii\"). Echion and Eurytus are also sons of Mercury in the list of the boar hunters (fabulae 173, scan page 90)."
+
+  - id: f224
+    work: fabulae
+    passage: "224 p. 132"
+    volume: hyginus
+    pages: [194]
+    topics: [children]
+    says: >-
+      Among mortals who became immortal: Pan, son of Mercury and Penelope, and
+      Myrtilus, son of Mercury and Cleobule, who was set among the stars as
+      the charioteer.
+    quotes:
+      - text: "et Penelopes"
+        page: 194
+      - text: "Myrtilus Mercurii et Cleobules"
+        page: 194
+    names: [Pan, Mercurii, Penelopes, Myrtilus, Cleobules]
+    note: "The page is printed in two columns and the stored lines are mixed: \"Pan Mer curii et Penelopes / filius\" and \"Myrtilus Mercurii et Cleobules / ... filius in Heniochon\"."
+
+  - id: f271
+    work: fabulae
+    passage: "271 p. 146"
+    volume: hyginus
+    pages: [208]
+    topics: [children]
+    says: >-
+      Atlantius, a son of Mercury and Venus, is called Hermaphroditus.
+    quotes:
+      - text: "Mercurii et Venerìs filius qui hermaphroditus"
+        page: 208
+    names: [Atlantius, Mercurii, Veneris, Hermaphroditus]
+    note: "The editor brackets the words as a later addition and marks the name Atlantius as doubtful (stored \"fAtlantius\")."
+
+  - id: f164
+    work: fabulae
+    passage: "164 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [myth]
+    story: contest-for-attica
+    says: >-
+      When Neptune, angry at losing Attica to Minerva, began to flood the land
+      with the sea, Mercury forbade it at Jupiter's order.
+    quotes:
+      - text: "quod Mercurius lovis iussu id ne faceret prohibuit"
+        page: 80
+    names: [Mercurius, Iovis, Neptunus]
+    note: ""
+
+  - id: f144
+    work: fabulae
+    passage: "144 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth, variant]
+    story: prometheus
+    says: >-
+      Because Prometheus had brought fire to men, Mercury at Jupiter's order
+      bound him to a rock on Mount Caucasus with iron nails and set an eagle
+      there that ate his heart.
+    quotes:
+      - text: "ob hanc ren;i Mercurìus lovis iussu deligavit eum in monte"
+        page: 85
+      - text: "Caucaso ad saxum clavis ferreis et aquilam apposuit"
+        page: 85
+    names: [Mercurius, Iovis, Prometheus, Caucaso]
+    note: "Variant: the binder is Mercury here; in Aeschylus as Smith tells it (article Prometheus) Jupiter orders Hephaestus to chain him. Stored \"ren;i\" is rem."
+
+  - id: f143
+    work: fabulae
+    passage: "143 p. 23–24"
+    volume: hyginus
+    pages: [85, 86]
+    topics: [domains, names, myth]
+    story: phoroneus
+    says: >-
+      Men had lived for ages without towns or laws and with one language,
+      under the rule of Jupiter. When Mercury had interpreted the speech of
+      men and divided the nations, discord began among them. The interpreter
+      is called hermeneutes after him, for Mercury is called Hermes in Greek.
+      Jupiter was displeased and gave the kingship to Phoroneus.
+    quotes:
+      - text: "sed postquam Mercurìus sermones hominum interpretatus est"
+        page: 85
+      - text: "id est^nationes distrìbuit, tum discordia inter mortales esse coepit, quod lovi placitum non est."
+        page: 86
+    names: [Mercurius, Iovi, Phoroneo]
+    note: "The Greek words are noise in the stored text (\"eQ/Ativevr^g\", \"^Eq/atjq\"); they are read as hermeneutes and Hermes from the sense (\"dicitur esse interpres\"; \"curius enim graece ... vocatur\"), not from the page image. The editor marks the words on Jupiter's rule."
+
+  - id: f145
+    work: fabulae
+    passage: "145 p. 24"
+    volume: hyginus
+    pages: [86]
+    topics: [myth]
+    story: io
+    says: >-
+      Jupiter turned Io into a cow, and Juno set Argus, whose eyes shone all
+      round him, to guard her. At Jupiter's order Mercury killed Argus.
+    quotes:
+      - text: "Argum, cui undique oculi refulgebant, custodem ei misit: hunc Mercurius lovis iussu interfecit"
+        page: 86
+    names: [Mercurius, Argum, Iovis, Iuno, Io]
+    note: ""
+
+  - id: f179
+    work: fabulae
+    passage: "179 p. 35"
+    volume: hyginus
+    pages: [97]
+    topics: [myth]
+    story: birth-of-dionysus
+    says: >-
+      When Jupiter's lightning burned Semele, Liber was born from her womb.
+      Mercury snatched him from the fire and gave him to Nysus to bring up.
+    quotes:
+      - text: "ex utero eius Liber est natus"
+        page: 97
+      - text: "ab igne ereptum Nyso dedit educandum"
+        page: 97
+    names: [Mercurius, Liber, Nyso, Semelem]
+    note: "The name stands before the second quote, divided at the line end (\"Mer-/curius\"). The editor brackets the clause. In fabulae 167 (scan page 82) no Mercury is named."
+
+  - id: f8
+    work: fabulae
+    passage: "8 p. 42"
+    volume: hyginus
+    pages: [104]
+    topics: [myth]
+    story: antiope
+    says: >-
+      Zethus and Amphion killed Dirce and wanted to kill Lycus too. Mercury
+      forbade it and ordered Lycus to yield the kingdom to Amphion.
+    quotes:
+      - text: "Lycum cum occidere vellent vetuit eos Mercurìus"
+        page: 104
+      - text: "simul iussit Lycum concedere regnum Amphioni."
+        page: 104
+    names: [Mercurius, Lycum, Amphioni]
+    note: ""
+
+  - id: f62
+    work: fabulae
+    passage: "62 p. 61"
+    volume: hyginus
+    pages: [123]
+    topics: [myth]
+    story: ixion
+    says: >-
+      Ixion tried to violate Juno. At Jupiter's order Mercury bound him to a
+      wheel in the underworld, which is said to turn there still.
+    quotes:
+      - text: "at Mercurius lovis iussu Ixionem ad inferos in rota constrinxit quae ibi adhuc dicitur verti."
+        page: 123
+    names: [Mercurius, Iovis, Ixionem]
+    note: ""
+
+  - id: f64
+    work: fabulae
+    passage: "64 p. 62"
+    volume: hyginus
+    pages: [124]
+    topics: [symbols, myth]
+    story: perseus-and-andromeda
+    says: >-
+      Perseus came flying on Mercury's winged sandals and is said to have
+      freed Andromeda from the danger.
+    quotes:
+      - text: "Perseus Mercurii 'talari bus' volans eo dicitur venisse"
+        page: 124
+    names: [Mercurii, Perseus, Andromeda]
+    note: "\"Talaria\" are winged sandals fastened at the ankle; the text itself has only the word and \"volans\" (flying)."
+
+  - id: f32
+    work: fabulae
+    passage: "32 p. 66"
+    volume: hyginus
+    pages: [128]
+    topics: [myth]
+    story: heracles-and-the-tripod
+    says: >-
+      Because Hercules had carried off Apollo's tripod, he was given by
+      Mercury as a slave to queen Omphale.
+    quotes:
+      - text: "Hercules ob id a Mercurio Omphalae reginae in servitutem datus est."
+        page: 128
+    names: [Mercurio, Hercules, Omphalae]
+    note: "\"Ob id\" (for that) follows the quarrel over the tripod at Delphi (apollo/hyginus f32)."
+
+  - id: f92
+    work: fabulae
+    passage: "92 p. 88"
+    volume: hyginus
+    pages: [150]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      Jupiter ordered Mercury to lead Juno, Venus and Minerva to Alexander
+      Paris on Mount Ida and to bid him judge.
+    quotes:
+      - text: "lovis imperat Mercurio, ut deducat eas in Ida monte ad Alexandrum"
+        page: 150
+    names: [Mercurio, Iovis, Alexandrum]
+    note: "\"Eas\" (them) are Juno, Venus and Minerva, named on scan page 149."
+
+  - id: f103
+    work: fabulae
+    passage: "103 p. 95"
+    volume: hyginus
+    pages: [157]
+    topics: [domains, myth]
+    story: protesilaus
+    says: >-
+      Laodamia begged the gods to let her speak for three hours with her dead
+      husband Protesilaus. It was granted, and Mercury brought him back.
+    quotes:
+      - text: "quo impetrato a Mercurio reductus"
+        page: 157
+    names: [Mercurio, Laodamia, Protesilaus]
+    note: ""
+
+  - id: f106
+    work: fabulae
+    passage: "106 p. 97"
+    volume: hyginus
+    pages: [159]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      At Jupiter's order Priam came to the camp of the Danaans with Mercury as
+      his guide and received the body of his son.
+    quotes:
+      - text: "lovis iussu duce Mercurio in castra Danaorum venit et filli corpus auro repensum accepit"
+        page: 159
+    names: [Mercurio, Priamus, Iovis]
+    note: "\"Filli\" is stored for filii; the son is Hector."
+
+  - id: f125a
+    work: fabulae
+    passage: "125 p. 107"
+    volume: hyginus
+    pages: [169]
+    topics: [myth]
+    story: return-of-odysseus
+    says: >-
+      When Ulysses went alone to Circe, Mercury met him on the way, gave him a
+      remedy and showed him how to deceive her. He put the remedy in her cup,
+      as Mercury had advised, and drew his sword on her.
+    quotes:
+      - text: "sed in itinere Mercurius ei remedium dedit monstravitque quomodo"
+        page: 169
+      - text: "remedium Mercurii monitu coniecit ensemque strinxit"
+        page: 169
+    names: [Mercurius, Mercurii, Ulyssi, Circen]
+    note: ""
+
+  - id: f125b
+    work: fabulae
+    passage: "125 p. 109"
+    volume: hyginus
+    pages: [171]
+    topics: [myth]
+    story: return-of-odysseus
+    says: >-
+      Calypso kept Ulysses for a year, until Mercury at Jupiter's order told
+      her to let him go.
+    quotes:
+      - text: "donec Mercurius lovis iussu denuntiavit nymphae ut eum dimitteret."
+        page: 171
+    names: [Mercurius, Iovis, Calypso]
+    note: "A bracketed clause on the same page says that Ulysses was wrecked again by the anger of Mercury (\"ira Mercurii\"); the editor holds it to be an addition."
+
+  - id: f195
+    work: fabulae
+    passage: "195 p. 125"
+    volume: hyginus
+    pages: [187]
+    topics: [myth]
+    story: orion
+    says: >-
+      Jupiter, Neptune and Mercury were guests of king Hyrieus in Thrace and
+      granted him a wish; he asked for children. Mercury brought out the hide
+      of the bull that Hyrieus had sacrificed to them, the gods urinated on it
+      and buried it, and from it Orion was born.
+    quotes:
+      - text: "Neptunus Mercurius in Thraciam ad Hyrieum regem in hospitium venerunt."
+        page: 187
+      - text: "Mercurius de tauro, quem Hyrìeus ipse eis ìmmolarat, corìum protulit."
+        page: 187
+    names: [Mercurius, Iovis, Neptunus, Hyrieum, Orion]
+    note: ""
+
+  - id: f200
+    work: fabulae
+    passage: "200 p. 127"
+    volume: hyginus
+    pages: [189]
+    topics: [children, consorts, myth]
+    story: chione
+    says: >-
+      Apollo and Mercury are said to have lain in one night with Chione, or as
+      other poets say Philonis, daughter of Daedalion. She bore Philammon to
+      Apollo and Autolycus to Mercury.
+    quotes:
+      - text: "Apollo et Mercurius una nocte concubuisse dicitur."
+        page: 189
+      - text: "Philammonem ex Mercurio Autolycum."
+        page: 189
+    names: [Mercurius, Mercurio, Apollo, Chione, Philonide, Autolycum, Philammonem]
+    note: "Stored \"Philonide\" is the ablative of Philonis."
+
+  - id: f201
+    work: fabulae
+    passage: "201 p. 127"
+    volume: hyginus
+    pages: [189]
+    topics: [domains, children, myth]
+    story: autolycus
+    says: >-
+      Mercury gave his son Autolycus the gift of being the greatest of thieves
+      and never being caught: he could change whatever he stole into any shape
+      he liked, from white to black or from horned to hornless.
+    quotes:
+      - text: "Mercurius Autolyco, ex Chione quem procreaverat, muneri dedit"
+        page: 189
+      - text: "furacissimus esset nec deprehenderetur in furto"
+        page: 189
+    names: [Mercurius, Autolyco, Chione]
+    note: "Sisyphus caught him in the end by marking the hoofs of his cattle."
+
+  - id: f225
+    work: fabulae
+    passage: "225 p. 133"
+    volume: hyginus
+    pages: [195]
+    topics: [worship]
+    says: >-
+      Lycaon, son of Pelasgus, built the temple of Cyllenian Mercury in
+      Arcadia.
+    quotes:
+      - text: "Lycaon Pelasgi filius templum"
+        page: 195
+      - text: "Cyllenio in Arcadia fecit."
+        page: 195
+    names: [Mercurio, Cyllenio, Lycaon, Pelasgi, Arcadia]
+    note: "The god's name is divided at the line end (\"Mer-/curio\"). The fable lists those who first founded temples of the gods."
+
+  - id: f251
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [domains]
+    says: >-
+      In the list of those who returned from the dead by leave of the Fates:
+      Mercury, son of Maia, by his constant journeys.
+    quotes:
+      - text: "Mercurius Maiae filius assiduo itinere."
+        page: 201
+    names: [Mercurius, Maiae]
+    note: ""
+
+  - id: f273
+    work: fabulae
+    passage: "273 p. 147"
+    volume: hyginus
+    pages: [209]
+    topics: [children]
+    says: >-
+      At the funeral games of Pelias Eurytus, son of Mercury, won with the
+      arrow.
+    quotes:
+      - text: "Eurytus"
+        page: 209
+      - text: "filius sagitta."
+        page: 209
+    names: [Eurytus, Mercurii]
+    note: "The father's name is divided at the line end (\"Mer-/curii\")."
+
+  - id: f275
+    work: fabulae
+    passage: "275 p. 151"
+    volume: hyginus
+    pages: [213]
+    topics: [children]
+    says: >-
+      In the list of founders of towns: Eleusinus, son of Mercury, founded
+      Eleusis.
+    quotes:
+      - text: "Mercurii filius Eleusinem."
+        page: 213
+    names: [Eleusinus, Mercurii, Eleusinem]
+    note: "\"Eleusinus\" stands at the end of the line before the quote."
+
+  - id: f277a
+    work: fabulae
+    passage: "277 p. 152–153"
+    volume: hyginus
+    pages: [214, 215]
+    topics: [domains, variant]
+    says: >-
+      In the list of inventors: the Fates invented seven Greek letters. Others
+      say that Mercury did, from the flight of cranes, which form letters as
+      they fly.
+    quotes:
+      - text: "alii dicunt Mercurium ex gruum volatu, quae"
+        page: 214
+      - text: "cam volant literas exprìmunt."
+        page: 215
+    names: [Mercurium, Parcae]
+    note: "Variant within the passage. Stored \"cam\" is cum."
+
+  - id: f277b
+    work: fabulae
+    passage: "277 p. 153"
+    volume: hyginus
+    pages: [215]
+    topics: [domains, variant]
+    says: >-
+      Mercury is said to have been the first to bring the Greek letters to
+      Egypt, and Cadmus brought them from Egypt to Greece. Mercury was also
+      the first to teach mortals wrestling.
+    quotes:
+      - text: "Mercurius in Aegyptum primus detulisse dicitur"
+        page: 215
+      - text: "idem Mercurius et palaestram mortales primus docuìt."
+        page: 215
+    names: [Mercurius, Cadmus]
+    note: "The editor brackets the sentence on Egypt. Variant: against f277a, where he is said to have invented the letters. \"Palaestra\" is wrestling and its school."
+
+silent:
+  - topic: birth
+    how: "The genealogies give his parents; no hit tells of his birth or childhood, nor of the theft of Apollo's cattle."
+  - topic: festivals
+    how: "No hit names a festival of the god."
+  - topic: appearance
+    how: "No hit describes him; the winged sandals are in f64."

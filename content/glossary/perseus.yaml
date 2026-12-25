@@ -1,0 +1,99 @@
+id: perseus
+kind: person
+term:
+  en: Perseus
+  pl: Perseusz
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: "Perseus is a son of [[greek/zeus|Zeus]] and Danae, the daughter of Acrisius."
+      pl: "Perseusz jest synem [[greek/zeus|Zeusa]] i Danae, córki Akrizjosa."
+    cites:
+      - source: iliad
+        passage: "14.312–320"
+        volume: iliad-2
+        pages: [99, 101]
+        quotes:
+          - text: "Then in answer spake to her Zeus"
+            page: 99
+          - text: "nor of Danaé of the fair ankles, daughter of Acrisius, who bare Perseus, pre-eminent above all warriors"
+            page: 101
+      - source: apollodorus
+        work: library
+        passage: "2.4.1"
+        volume: apollodorus-1
+        pages: [221]
+        quotes:
+          - text: "but some say that Zeus had intercourse with her in the shape of a stream of gold"
+          - text: "she had got a child Perseus"
+      - source: smith
+        passage: Perseus
+        volume: smith-3
+        pages: [217]
+        quotes:
+          - text: "was a son of Zeus and Danae, and a grandson of Acrisius"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8e66e95169ce8276
+  - id: g2
+    text:
+      en: In Apollodorus, king Polydectes of Seriphus orders him to bring the head of a Gorgon.
+      pl: "U Apollodorosa Polidektes, król Serifos, każe mu przynieść głowę Gorgony."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.4.1–2"
+        volume: apollodorus-1
+        pages: [221]
+        quotes:
+          - text: "Polydectes, brother of Dictys, was then king of Seriphus"
+          - text: "not getting horses from Perseus ordered him to bring the Gorgon’s head"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:913169d0589e5898
+  - id: g3
+    text:
+      en: "He finds the Gorgons asleep, beheads [[glossary:medusa|Medusa]] and later gives the head to [[greek/athena|Athena]]."
+      pl: "Zastaje Gorgony śpiące, odcina [[glossary:medusa|Meduzie]] głowę, a później oddaje ją [[greek/athena|Atenie]]."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "2.4.2–3"
+        volume: apollodorus-1
+        pages: [223, 225, 227]
+        quotes:
+          - text: "he flew to the ocean and caught the Gorgons asleep"
+            page: 223
+          - text: "Medusa alone was mortal; for that reason Perseus was sent to fetch her head"
+            page: 223
+          - text: "he beheaded her"
+            page: 225
+          - text: "Gorgon’s head he gave to Athena"
+            page: 227
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a1f95bde317f921c
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:1c0143e7b46a82976f8967044d77cb491edf585e525a67ec25b4f607d0c5e307
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:0d97b036fe24a854dd17807581a351e6f43ba51d04a421172fd84316950c7ad5
+    of: sha256:d5bd383a34873656714b9457067da7a94ed8ad85f8c245d361b9dda4f417960e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1c0143e7b46a82976f8967044d77cb491edf585e525a67ec25b4f607d0c5e307
+    with: greek/athena
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0d97b036fe24a854dd17807581a351e6f43ba51d04a421172fd84316950c7ad5
+    with: greek/athena

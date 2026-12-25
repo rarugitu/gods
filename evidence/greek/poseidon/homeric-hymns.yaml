@@ -1,0 +1,113 @@
+god: greek/poseidon
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/poseidon --source homeric-hymns --content text: 9 hits on scan pages 397, 433, 465, 485 and 505 (hesiod-hymns), all read in context"
+  - how: "Hymn 22, To Poseidon, was read whole"
+  - how: "Not kept: 7.19–20 (scan page 485), where a helmsman guesses that the captured Dionysus may be Zeus, Apollo or Poseidon"
+  - how: "Also read whole: the English pages 343–407, 421, 435–439, 459–465, 473, 489–495, 499, 503, 507, 511–513, 519. The other pages of the hymns were only searched"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text"
+coverage: full
+unread: ""
+
+passages:
+  - id: po1
+    passage: "3.229–238"
+    volume: hesiod-hymns
+    pages: [397]
+    topics: [worship, symbols]
+    says: >-
+      At Onchestus is Poseidon's bright grove. There a new-broken colt is made
+      to draw a chariot while the driver springs down and walks. If the horses
+      break the chariot in the grove, men look after the horses but leave the
+      chariot there: this was the rite from the first. The drivers pray to the
+      lord of the shrine, and the chariot falls to the lot of the god.
+    quotes:
+      - text: "came to Onchestus, Poseidon’s bright grove"
+        page: 397
+      - text: "tilt the chariot and leave it there ; for this was the rite from the very first"
+        page: 397
+      - text: "the drivers pray to the lord of the shrine; but the chariot falls to the lot of the god"
+        page: 397
+    names: [Poseidon, Onchestus]
+    note: "Told on Apollo's journey to find a place for his oracle."
+
+  - id: po2
+    passage: "4.186–187"
+    volume: hesiod-hymns
+    pages: [433]
+    topics: [worship, names]
+    says: >-
+      Onchestus is the lovely grove and sacred place of the loud-roaring
+      Holder of the Earth.
+    quotes:
+      - text: "came to Onchestus, the lovely grove and sacred place of the loud-roaring Holder of the Earth"
+        page: 433
+    names: [loud-roaring Holder of the Earth, Onchestus]
+    note: "Poseidon is not named here; hymn 3.230 (scan page 397) calls Onchestus 'Poseidon’s bright grove', and hymn 22.6 (scan page 505) calls him 'Poseidon, Holder of the Earth'."
+
+  - id: po3
+    passage: "5.24–28"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [myth]
+    story: hestias-oath
+    says: >-
+      Poseidon and Apollo both sought to marry Hestia. She refused and swore
+      by the head of Zeus to remain a maiden.
+    quotes:
+      - text: "Poseidon and Apollo sought to wed. But she was"
+        page: 465
+      - text: "sware a great oath which has in truth been fulfilled, that she would be a maiden all her days"
+        page: 465
+    names: [Poseidon, Apollo, Zeus]
+    note: "'She' is 'the pure maiden Hestia' (5.21–22, scan page 463)."
+
+  - id: po4
+    passage: "22.1–5"
+    volume: hesiod-hymns
+    pages: [505]
+    topics: [domains, names, worship]
+    says: >-
+      Poseidon is the great god, mover of the earth and of the fruitless sea,
+      god of the deep, lord of Helicon and wide Aegae. The gods gave the
+      Shaker of the Earth a twofold office: to be a tamer of horses and a
+      saviour of ships.
+    quotes:
+      - text: "Poseidon, the great god, mover of the earth and fruitless sea, god of the deep"
+        page: 505
+      - text: "who is also lord of Helicon and wide Aegae"
+        page: 505
+      - text: "office the gods allotted you, O Shaker of the Earth, to be a tamer of horses and a saviour of ships"
+        page: 505
+    names: [Poseidon, Shaker of the Earth, mover of the earth and fruitless sea, god of the deep, Helicon, Aegae]
+
+  - id: po5
+    passage: "22.6–7"
+    volume: hesiod-hymns
+    pages: [505]
+    topics: [names, domains, appearance, worship]
+    says: >-
+      The hymn greets Poseidon as Holder of the Earth and dark-haired lord and
+      asks him to help those who voyage in ships.
+    quotes:
+      - text: "Hail, Poseidon, Holder of the Earth, dark-haired"
+        page: 505
+      - text: "O blessed one, be kindly in heart and help those who voyage in ships!"
+        page: 505
+    names: [Poseidon, Holder of the Earth, dark-haired lord]
+
+silent:
+  - topic: parents
+    how: "No hit names a parent."
+  - topic: siblings
+    how: "No hit names a brother or sister."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit speaks of his birth."
+  - topic: festivals
+    how: "The rite at Onchestus (3.230–238) has neither name nor date."
+  - topic: variant
+    how: "No two passages disagree."

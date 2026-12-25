@@ -1,0 +1,110 @@
+id: achilles
+kind: person
+term:
+  en: Achilles
+  pl: "Achilles"
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Achilles is the son of Peleus, a mortal, and the sea goddess Thetis.
+      pl: "Achilles jest synem Peleusa, śmiertelnika, i morskiej bogini Tetydy."
+    cites:
+      - source: iliad
+        passage: "1.1–2"
+        volume: iliad-1
+        pages: [29]
+        quotes:
+          - text: "of Peleus’ son, Achilles"
+      - source: iliad
+        passage: "18.428–437"
+        volume: iliad-2
+        pages: [331]
+        quotes:
+          - text: "And Thetis made answer to him"
+          - text: "Of all the daughters of the sea he subdued me alone to a mortal, even to Peleus"
+          - text: "A son he gave me to bear and to rear, pre-eminent among warriors"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:356290283bf4d9e0
+  - id: g2
+    text:
+      en: He fights for the Achaeans in the war against [[glossary:troy|Troy]], and the *Iliad* sings of his wrath.
+      pl: "Walczy po stronie Achajów w wojnie z [[glossary:troy|Troją]], a *Iliada* opiewa jego gniew."
+    cites:
+      - source: iliad
+        passage: "1.1–2"
+        volume: iliad-1
+        pages: [29]
+        quotes:
+          - text: "wrath do thou sing, O goddess, of Peleus’ son, Achilles, that baneful wrath which brought countless"
+      - source: iliad
+        passage: "18.438–440"
+        volume: iliad-2
+        pages: [331]
+        quotes:
+          - text: "I sent him forth in the beaked ships to Ilios to war with the Trojans"
+      - source: iliad
+        passage: "20.1–3"
+        volume: iliad-2
+        pages: [381]
+        quotes:
+          - text: "around thee, O son of Peleus, insatiate of fight, the Achaeans arrayed them for battle; and likewise the Trojans over against them"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:24fab879bf96b2d0
+  - id: g3
+    text:
+      en: In Apollodorus, Paris, a son of the Trojan king Priam, and [[greek/apollo|Apollo]] shoot him in the ankle with an arrow.
+      pl: "U Apollodorosa Parys, syn trojańskiego króla Priama, i [[greek/apollo|Apollo]] trafiają go strzałą w kostkę."
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.12.5"
+        volume: apollodorus-2
+        pages: [57, 59]
+        quotes:
+          - text: "But after that Ilium was captured by Hercules"
+            page: 57
+          - text: "called Priam, came to the throne"
+            page: 57
+          - text: "When the babe was born Priam gave it to a servant to take and expose on Ida"
+            page: 59
+          - text: "Paris excelled many in beauty and strength, and was afterwards surnamed Alexander"
+            page: 59
+      - source: apollodorus
+        work: epitome
+        passage: "5.3"
+        volume: apollodorus-2
+        pages: [225, 227]
+        quotes:
+          - text: "Having chased the Trojans also, Achilles"
+            page: 225
+          - text: "was shot with an arrow in the ankle by Alexander and Apollo at the Scaean gate"
+            page: 227
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d07de258ded12182
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:7b70e69db8c120c24bb577f7d7d44564b4542727f4ab2c7c97a77cc12ff3aae8
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:0c5b311a1b3c1e0112e67db0d3e71e4e2a29633e598cb66a8f301d99d873286f
+    of: sha256:f69e77712765f36d8060d5ca3776fbfa1d1cd45e6108f206e36877853f3b23e7
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:7b70e69db8c120c24bb577f7d7d44564b4542727f4ab2c7c97a77cc12ff3aae8
+    with: greek/hephaestus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:0c5b311a1b3c1e0112e67db0d3e71e4e2a29633e598cb66a8f301d99d873286f
+    with: greek/hephaestus

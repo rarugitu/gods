@@ -26,7 +26,7 @@ Page images are not stored. They are fetched when a page has to be compared with
 
 - A **source** is a row of the ranked list in `SOURCES.md`. Its ID is the `ID` column (`hesiod`, `poetic-edda`). Citations use these IDs.
 - A **volume** is one scan of the "Where to read" table. One scan can serve two sources (`hesiod-hymns` serves `hesiod` and `homeric-hymns`), and one source can have several volumes (`iliad-1`, `iliad-2`).
-- Sources 20 (`edition-notes`) and 23 (`originals`) have no scans of their own: they are the introductions and notes, and the Greek, Latin or Old Norse pages, of the same volumes.
+- Sources 19 (`edition-notes`) and 22 (`originals`) have no scans of their own: they are the introductions and notes, and the Greek, Latin or Old Norse pages, of the same volumes.
 
 `fetch-plan.json` lists every scan of "Where to read" in table order. For each it adds what the table does not say: the volume ID, the languages of the volume, the printing of that one volume where a cell covers several, and whether the scan has recognised text. The two scans of Lelewel's *Edda* have none, and the plan records why. A check proves that plan and table agree (`tools/sources/verify.ts`).
 
@@ -99,7 +99,7 @@ The tag is a statistical guess about the page, made from the languages the plan 
 3. If Greek is a language of the volume: Greek letters are at least half of all letters → `grc`; at least a quarter → `mixed`.
 4. Otherwise each other language of the volume counts as present when enough of the page's words are among its most frequent short words (English 12 %, German 10 %, Polish 8 %, Latin 6 %, Old Norse 10 %). One language present: that tag. Two: `mixed`. None: `und`.
 
-**The line rule** (`detectLanguageByLines`) tags the 26 Internet Archive volumes. It was written because the page rule mistook Latin pages with English notes for English pages (`FETCH-METHOD.md`).
+**The line rule** (`detectLanguageByLines`) tags the 25 Internet Archive volumes. It was written because the page rule mistook Latin pages with English notes for English pages (`FETCH-METHOD.md`).
 
 1. Fewer than 40 letters: `und`. A volume with one language: that language.
 2. Each line gets a language or none. Greek: at least half of the line's letters are Greek letters. Otherwise the words of the line are signs: a frequent short word of a language; where English stands against Latin, also a word with a "w" or an English ending, or a word with a Latin ending. The line has the language with the most signs, if there are at least two and more than for any other language.
@@ -115,7 +115,7 @@ What the tags mean in a two-language volume:
 - `mixed`: the original with a long English note below it (216 pages of the two Apollodorus volumes), or commentary in both languages.
 - `und`: too little text; pages of names and numbers (indexes, contents); and Greek pages of scans whose recognition did not read Greek and produced Latin-letter noise. That is every Greek page of `hesiod-hymns` and `odyssey-2`: their Greek cannot be quoted from the stored text.
 
-Inside the facing parts of the 14 two-language volumes no page of the original is tagged `en`, and every translation page with at least 40 letters is `en`, except seven pages where the recognition made noise of a blank page or a plate. The measurement is in `FETCH-METHOD.md`, "Language tags". Outside the facing parts (introductions, indexes) the tags were only sampled.
+Inside the facing parts of the 13 two-language volumes no page of the original is tagged `en`, and every translation page with at least 40 letters is `en`, except five pages where the recognition made noise of a blank page or a plate. The measurement is in `FETCH-METHOD.md`, "Language tags". Outside the facing parts (introductions, indexes) the tags were only sampled.
 
 ## Finding a quote
 
@@ -194,7 +194,7 @@ Found when the library was built; details and evidence in `FETCH-METHOD.md`.
 - `odyssey-1`: printed pages 309 and 310 are not in the scan (the English of *Odyssey* 9.76–104 and the Greek of 9.105–131).
 - `juengere-edda`: printed pages 246 and 247 are in the scan twice (scan pages 253–254 and 255–256). A quote from them can be found on two scan pages.
 - `iliad-1`: the leaf with printed pages 1 and 2 stands before the contents (scan page 12 is page 2).
-- `plutarch-1`: the scan is a later reprint than `SOURCES.md` states (1959). The manifest's `printing` repeats `SOURCES.md`, not the title page. (`metamorphoses-1` and `metamorphoses-2` were such scans, of 1951 and 1958, until 2026-12-23; they are now the 1929 printings that `SOURCES.md` names.)
+- `metamorphoses-1`, `metamorphoses-2`: until 2026-12-23 the scans were later reprints, of 1951 and 1958; they are now the 1929 printings that `SOURCES.md` names. For `plutarch-1`, a reprint of 1959, no such scan was found, and the owner removed the source on 2026-12-24.
 - `metamorphoses-1`, `metamorphoses-2`: the blank backs at the ends of the books (scan pages 78, 142, 196, 256, 306, 360, 424 of volume 1; 72, 128, 188, 236, 308, 372, 438 of volume 2) hold lines of noise, read from the print that shows through the paper. In volume 2 a reader's pencilled glosses stand between the Latin lines of scan pages 310 and 312.
 - `bulfinch`: the notice of the Internet Archive on scan page 4 was misread by the recognition and is not removed (four lines); scan page 501 holds noise from a pasted slip. Both pages are outside the work. (Until 2026-12-23 the scan was a third edition without a year on its title page; it is now the edition of 1855.)
 - `hesiod-hymns`, `odyssey-2`: the Greek pages have no usable text.

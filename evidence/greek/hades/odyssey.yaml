@@ -1,0 +1,216 @@
+god: greek/hades
+source: odyssey
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hades --source odyssey --content text: 36 hits, all flagged and all read in context. In most of them 'the house of Hades' is only the place to which the dead go; the kept passages say something about the god or his realm"
+  - how: "The English pages of the visit to the dead were read whole: odyssey-1, scan pages 401–407 (end of book 10) and 409–453 (book 11)"
+  - how: "The English pages were also searched for Erebus, Persephone, Aidoneus and Pluto; the last two do not occur. The other pages were only searched"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text (the numbers at every fifth line)"
+coverage: full
+unread: ""
+
+passages:
+  - id: o1
+    passage: "10.490–502"
+    volume: odyssey-1
+    pages: [403]
+    topics: [domains]
+    says: >-
+      Circe tells Odysseus that he must go to the house of Hades and dread
+      Persephone to question the spirit of the blind Theban seer Teiresias, to
+      whom alone Persephone has granted reason in death, while the others flit
+      about as shadows. Odysseus answers that no man ever yet went to Hades in
+      a black ship.
+    quotes:
+      - text: "come to the house of Hades and dread Persephone, to seek soothsaying of the spirit of Theban Teiresias"
+        page: 403
+      - text: "To Hades no man ever yet went in a black ship."
+        page: 403
+    names: [Hades, dread Persephone, Teiresias, Circe]
+    note: "Hades and Persephone share the house; the Odyssey does not call her his wife in any hit. At 11.217 (scan page 423) she is 'the daughter of Zeus'."
+
+  - id: o2
+    passage: "10.508–515"
+    volume: odyssey-1
+    pages: [403]
+    topics: [domains]
+    says: >-
+      The way to the dank house of Hades: across the stream of Oceanus lie a
+      level shore and the groves of Persephone, with tall poplars and willows.
+      There Periphlegethon and Cocytus, a branch of the Styx, flow into
+      Acheron, by a rock where the two roaring rivers meet.
+    quotes:
+      - text: "go thyself to the dank house of Hades. There into Acheron flow Periphlegethon and Cocytus, which is a branch of the water of the Styx"
+        page: 403
+    names: [Hades, Persephone, Oceanus, Acheron, Periphlegethon, Cocytus, Styx]
+    note: "Circe speaks to Odysseus."
+
+  - id: o3
+    passage: "10.516–534"
+    volume: odyssey-1
+    pages: [403, 405]
+    topics: [worship, names]
+    says: >-
+      Circe tells Odysseus how to call the dead: dig a pit, pour a libation to
+      all the dead with milk and honey, sweet wine and water, sprinkle barley
+      meal, vow a barren heifer and, for Teiresias, a black ram, sacrifice a
+      ram and a black ewe with their heads towards Erebus, and have the sheep
+      burned with a prayer to the gods, to mighty Hades and dread Persephone.
+    quotes:
+      - text: "then sacrifice a ram and a"
+        page: 405
+      - text: "make prayer to the gods, to mighty Hades and to dread"
+        page: 405
+    names: [mighty Hades, dread Persephone, Erebus, Teiresias]
+    note: "The libation and the vows are for the dead; to Hades himself only the prayer is addressed. 'Persephone' is broken over the line end in the stored text."
+
+  - id: o4
+    passage: "11.34–47"
+    volume: odyssey-1
+    pages: [411]
+    topics: [worship, names]
+    says: >-
+      Odysseus does so: he cuts the throats of the sheep over the pit, the
+      spirits of the dead gather out of Erebus, and he bids his comrades burn
+      the sheep and pray to the gods, to mighty Hades and dread Persephone.
+    quotes:
+      - text: "bade them flay and burn the sheep that lay there slain with the pitiless bronze, and to make prayer to the gods, to mighty Hades and dread"
+        page: 411
+    names: [mighty Hades, dread Persephone, Erebus]
+
+  - id: o5
+    passage: "11.155–159"
+    volume: odyssey-1
+    pages: [419]
+    topics: [domains]
+    says: >-
+      The spirit of Odysseus' mother says that it is hard for the living to
+      behold these realms beneath the murky darkness: great rivers and dread
+      streams lie between, Oceanus first, which cannot be crossed on foot but
+      only in a well-built ship.
+    quotes:
+      - text: "Hard is it for those that live to behold these realms, for between are great rivers and dread streams; Oceanus first"
+        page: 419
+    names: [Oceanus]
+    note: "Hades is not named in these lines; at 11.150 (same page) Teiresias goes back 'into the house of Hades', and at 11.164 (scan page 421) Odysseus says that he came down 'to the house of Hades'. A note on the Greek page (scan page 418) says that Aristarchus rejected lines 157–159."
+
+  - id: o6
+    passage: "11.277"
+    volume: odyssey-1
+    pages: [429]
+    topics: [names]
+    says: >-
+      Epicaste, the mother of Oedipus, went down to the house of Hades, the
+      strong warder.
+    quotes:
+      - text: "went down to the house of Hades, the strong warder"
+        page: 429
+    names: ["Hades, the strong warder"]
+    note: "'She' is 'fair Epicaste' of 11.271 (scan page 427; broken over the line end there)."
+
+  - id: o7
+    passage: "11.475–476"
+    volume: odyssey-1
+    pages: [441]
+    topics: [domains]
+    says: >-
+      Achilles asks Odysseus how he dared to come down to Hades, where the
+      unheeding dead dwell, the phantoms of men outworn.
+    quotes:
+      - text: "come down to Hades, where dwell the unheeding dead, the phantoms of men outworn"
+        page: 441
+    names: [Hades]
+    note: "The speaker is 'the spirit of the swift-footed son of Aeacus' (11.471, same page), that is Achilles, son of Peleus (11.467). Here Hades is the place."
+
+  - id: o8
+    passage: "11.568–571"
+    volume: odyssey-1
+    pages: [449]
+    topics: [domains]
+    says: >-
+      In the wide-gated house of Hades it is Minos, the glorious son of Zeus,
+      who sits with a golden sceptre and gives judgment to the dead.
+    quotes:
+      - text: "Minos, the glorious son of Zeus, golden sceptre in hand, giving judgment to the dead from his seat"
+        page: 449
+      - text: "through the wide-gated house of Hades, and asked of him judgment"
+        page: 449
+    names: [Hades, Minos, Zeus]
+
+  - id: o9
+    passage: "11.623–626"
+    volume: odyssey-1
+    pages: [453]
+    topics: [myth, symbols]
+    story: labours-of-heracles
+    says: >-
+      Heracles says that a far worse man, to whom he was made subject, once
+      sent him to fetch the hound of Hades, the mightiest task he could
+      devise. He carried the hound off from the house of Hades, guided by
+      Hermes and Athene.
+    quotes:
+      - text: "he once sent me hither to fetch the hound of Hades"
+        page: 453
+      - text: "The hound I carried off and led forth from the house of Hades; and Hermes was my guide, and flashing-eyed Athene."
+        page: 453
+    names: [Hades, Hermes, Athene]
+    note: "The speaker is the phantom of Heracles (11.601, scan page 451). The hound has no name here, and Hades himself does nothing in the story."
+
+  - id: o10
+    passage: "11.633–635"
+    volume: odyssey-1
+    pages: [453]
+    topics: [domains]
+    says: >-
+      Odysseus leaves for fear that august Persephone may send the head of the
+      Gorgon, that awful monster, out of the house of Hades against him.
+    quotes:
+      - text: "lest august Persephone might send forth upon me from out the house of Hades the head of the Gorgon, that awful monster"
+        page: 453
+    names: [august Persephone, Hades, Gorgon]
+
+  - id: o11
+    passage: "14.156–157"
+    volume: odyssey-2
+    pages: [57]
+    topics: [other]
+    says: >-
+      Odysseus calls a man who tells a deceitful tale because he is poor as
+      hateful as the gates of Hades.
+    quotes:
+      - text: "hateful in my eyes as the gates of Hades is that man"
+        page: 57
+    names: [Hades]
+
+  - id: o12
+    passage: "24.203–204"
+    volume: odyssey-2
+    pages: [429]
+    topics: [domains]
+    says: >-
+      The spirits of Agamemnon and Amphimedon talk together in the house of
+      Hades beneath the depths of the earth.
+    quotes:
+      - text: "stood in the house of Hades beneath the depths of the earth"
+        page: 429
+    names: [Hades]
+    note: "'The two' are the spirit of the son of Atreus (24.191, same page) and that of Amphimedon (24.120, scan page 423)."
+
+silent:
+  - topic: parents
+    how: "No hit names a parent."
+  - topic: siblings
+    how: "No hit names a brother or sister."
+  - topic: consorts
+    how: "Persephone is named with him three times (10.491, 10.534, 11.47) and in 10.564, but never called his wife."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit speaks of his birth."
+  - topic: appearance
+    how: "The god is never seen, not even by Odysseus in his house."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: variant
+    how: "No two passages disagree on the god. On where the house lies the poem says both: beyond Oceanus (10.508–512) and beneath the earth (24.204); no line sets one against the other."

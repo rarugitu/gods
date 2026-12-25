@@ -1,0 +1,67 @@
+id: ariadne
+kind: person
+term:
+  en: Ariadne
+  pl: "Ariadna"
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: Ariadne is a daughter of Minos and the wife of [[greek/dionysus|Dionysus]], and [[greek/zeus|Zeus]] makes her deathless.
+      pl: "Ariadna jest córką Minosa i żoną [[greek/dionysus|Dionizosa]], a [[greek/zeus|Zeus]] czyni ją nieśmiertelną."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "944–949"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And golden-haired Dionysus made brown-haired"
+          - text: "Ariadne, the daughter of Minos, his buxom wife: and the son of Cronos made her deathless and unageing for him"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e1bc066d7eb215f3
+  - id: g2
+    text:
+      en: In Apollodorus, she helps Theseus of Athens to find his way out of the labyrinth in Crete.
+      pl: "U Apollodorosa pomaga Tezeuszowi z Aten znaleźć wyjście z labiryntu na Krecie."
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "1.8–9"
+        volume: apollodorus-2
+        pages: [147, 149]
+        quotes:
+          - text: "when he came to Crete, Ariadne, daughter of Minos"
+            page: 147
+          - text: "carry her away to Athens and have her to wife"
+            page: 147
+          - text: "she gave Theseus a clue when he went in"
+            page: 147
+          - text: "drawing the clue after him made his way out again"
+            page: 149
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6fd8ce81b88bb809
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:ffb60a3e50aacf2be5f3d0e915712c2793f0f04feef5ff7ebd7e443f3550a720
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:2e264ce95932a914b4e7dbe8f5e3596ebf4fbcfce958305ba7bc2040dc0346ba
+    of: sha256:422808a518a1550b8a2131ac79395c6cb37438f70e72e68f9a8805f2c44c2ac6
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:ffb60a3e50aacf2be5f3d0e915712c2793f0f04feef5ff7ebd7e443f3550a720
+    with: greek/dionysus
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:2e264ce95932a914b4e7dbe8f5e3596ebf4fbcfce958305ba7bc2040dc0346ba
+    with: greek/dionysus

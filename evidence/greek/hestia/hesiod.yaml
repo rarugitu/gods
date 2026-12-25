@@ -1,0 +1,144 @@
+god: greek/hestia
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/hestia --source hesiod --content text: 2 hits, all read in context; one is the poem, Theogony 454, and one the editor's footnote on the same page"
+  - how: "Both poems were read whole in the English (Works and Days, hesiod-hymns scan pages 59–121; Theogony, 135–211, odd pages), once for the five gods Hera, Poseidon, Demeter, Hestia and Hades, so that lines which mean the god without the name were read too"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme (sources/passages/checks/hesiod.md) and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: the English page takes the lines of the Greek page it faces; within a page the lines were set by the order of the sentences. No page image was looked at"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "453–458"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [parents, siblings]
+    says: >-
+      Rhea bears splendid children to Cronos: Hestia, Demeter, gold-shod Hera,
+      strong Hades, pitiless in heart, who dwells under the earth, the
+      loud-crashing Earth-Shaker, and wise Zeus.
+    quotes:
+      - text: "But Rhea was subject in love to Cronos and bare"
+        page: 169
+      - text: "splendid children, Hestia"
+        page: 169
+      - text: "Demeter, and gold-shod"
+        page: 169
+      - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+        page: 169
+      - text: "and wise Zeus, father of gods and men"
+        page: 169
+    names: [Rhea, Cronos, Hestia, Demeter, Hera, Hades, Earth-Shaker, Zeus]
+    note: >-
+      One sentence, quoted in parts because stray signs of the recognition stand
+      at the line starts. Hestia is named first. This is the only place in the
+      two poems that names her; a footnote of the editor calls her the goddess
+      of the hearth (edition-notes, not harvested here).
+
+  - id: th2
+    work: theogony
+    passage: "459–467"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [myth, birth]
+    story: birth-of-zeus
+    says: >-
+      Great Cronos swallows each of these children as it comes from the womb, so
+      that no other of the sons of Heaven should hold the kingly office among
+      the gods: he had learned from Earth and Heaven that his own son was to
+      overcome him. Rhea is seized by unceasing grief.
+    quotes:
+      - text: "These great Cronos swallowed as each came forth from the womb to his"
+        page: 169
+      - text: "he learned from Earth and starry Heaven that he was destined to be overcome by his own son"
+        page: 169
+      - text: "watched and swallowed down his children: and unceasing grief seized Rhea"
+        page: 169
+    names: [Cronos, Earth, Heaven, Rhea]
+    note: >-
+      'These' are the children named in the sentence before (453–458, same
+      page): Hestia, Demeter, Hera, Hades, the Earth-Shaker and Zeus. Zeus alone
+      escapes: a stone is swallowed in his place (485–491).
+
+  - id: th3
+    work: theogony
+    passage: "493–497"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      As the years roll on, Cronos is beguiled by the deep suggestions of Earth
+      and brings up his offspring again, vanquished by the arts and might of his
+      own son. First he vomits up the stone, which he had swallowed last.
+    quotes:
+      - text: "was beguiled by the deep suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last"
+        page: 171
+    names: [Cronos, Earth]
+    note: >-
+      'His offspring' are the children he swallowed (453–467, scan page 169);
+      the lines name none of them. 'His own son' is Zeus (named 498, same page).
+      Apollodorus, Library 1.2.1, tells it differently: Metis gives Cronus a
+      drug.
+
+  - id: th4
+    work: theogony
+    passage: "629–638"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The gods whom Rhea bore to Cronos fight from Olympus against the Titans,
+      who fight from high Othrys, for ten full years; neither side can end the
+      war.
+    quotes:
+      - text: "but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus"
+        page: 181
+      - text: "were fighting continually with one another at that time for ten full years"
+        page: 181
+    names: [Rhea, Cronos, Titans, Olympus, Othrys]
+    note: >-
+      The lines name none of the children singly. Who the children of Rhea and
+      Cronos are stands in 453–458 (scan page 169).
+
+  - id: th5
+    work: theogony
+    passage: "664–670"
+    volume: hesiod-hymns
+    pages: [183]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      After the speech of Cottus all the gods, both male and female, stir up
+      battle that day: the Titan gods and all that were born of Cronos, with the
+      hundred-armed whom Zeus had brought up to the light.
+    quotes:
+      - text: "and they all, both male and female, stirred up hated battle that day, the Titan gods, and all that were born of Cronos"
+        page: 183
+    names: [Cronos, Titans, Zeus]
+    note: >-
+      The lines name none of the goddesses; the children of Cronos are listed in
+      453–458 (scan page 169).
+
+silent:
+  - topic: names
+    how: "Named once, without a by-name (Theogony 454)."
+  - topic: domains
+    how: "The poems do not say what she is goddess of; only the editor's footnote does."
+  - topic: symbols
+    how: "Nothing in the two poems."
+  - topic: consorts
+    how: "Nothing in the two poems."
+  - topic: children
+    how: "Nothing in the two poems."
+  - topic: worship
+    how: "Nothing in the two poems."
+  - topic: festivals
+    how: "Nothing in the two poems."
+  - topic: appearance
+    how: "Nothing in the two poems."

@@ -1,0 +1,83 @@
+id: phaeacians
+kind: person
+term:
+  en: Phaeacians
+  pl: Feakowie
+pantheons:
+  - greek
+claims:
+  - id: g1
+    text:
+      en: The Phaeacians are a people famed for their ships, who live in Scheria.
+      pl: "Feakowie to lud słynący ze swoich okrętów, który mieszka na Scherii."
+    cites:
+      - source: odyssey
+        passage: "13.159–166"
+        volume: odyssey-2
+        pages: [25, 27]
+        quotes:
+          - text: "he went his way to Scheria, where the Phaeacians dwell"
+            page: 25
+          - text: "Phaeacians of the long oars, men famed for their ships"
+            page: 27
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f4b9ee002d2689a3
+  - id: g2
+    text:
+      en: They give all men safe convoy over the sea.
+      pl: "Wszystkich ludzi bezpiecznie przewożą przez morze."
+    cites:
+      - source: odyssey
+        passage: "8.557–566"
+        volume: odyssey-1
+        pages: [323]
+        quotes:
+          - text: "For the Phaeacians have no pilots"
+          - text: "Poseidon was wroth with us because we give safe convoy to all men"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:26a46820d2a28989
+  - id: g3
+    text:
+      en: Nausithous, a son of [[greek/poseidon|Poseidon]], settled them in Scheria.
+      pl: "Na Scherii osiedlił ich Nausitoos, syn [[greek/poseidon|Posejdona]]."
+    cites:
+      - source: odyssey
+        passage: "6.2–8"
+        volume: odyssey-1
+        pages: [231]
+        quotes:
+          - text: "the land and city of the Phaeacians"
+          - text: "From thence Nausithous, the godlike, had removed them, and led and settled them in Scheria"
+      - source: odyssey
+        passage: "7.61–62"
+        volume: odyssey-1
+        pages: [261]
+        quotes:
+          - text: "with Periboea lay Poseidon and begat a son, great-hearted Nausithous"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:3ffbd8088dc59085
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:1f54562f899b00499e3d6207aa73ca02cf8c921b6f481faa3f2c9e4f32a78759
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:18bc1a33e0451b1fd5b8acb2e54a08c2178c90e926a029ad39d965be3cc1b8cb
+    of: sha256:fdb5151473d745c88d3781c294ffa3394f65e68a6c0a4324de062ab12ba42031
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:1f54562f899b00499e3d6207aa73ca02cf8c921b6f481faa3f2c9e4f32a78759
+    with: greek/poseidon
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:18bc1a33e0451b1fd5b8acb2e54a08c2178c90e926a029ad39d965be3cc1b8cb
+    with: greek/poseidon

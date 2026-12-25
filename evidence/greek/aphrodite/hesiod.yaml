@@ -1,0 +1,353 @@
+god: greek/aphrodite
+source: hesiod
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/aphrodite --source hesiod --content text: 17 hits, all read in context"
+  - how: "Both poems read whole in the English (Theogony, hesiod-hymns, odd scan pages 135–211; Works and Days, 59–121), once for Ares, Aphrodite, Hephaestus and Dionysus together"
+  - how: "The other pieces printed under Hesiod's name (Catalogues of Women, Shield of Heracles and the rest, scan pages 122–133 and 210–339) have no address scheme and were neither read nor harvested; the introduction and the index belong to edition-notes"
+  - how: "Line numbers: read off the Greek on the page images of scan pages 148, 150, 204, 206 and 208; elsewhere set by the order of the sentences within the page"
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "11–17"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [appearance]
+    says: >-
+      Among the gods whom the Muses praise in their song is "quick-glancing
+      Aphrodite", named between Themis and Hebe; fair Dione follows after Hebe.
+    quotes:
+      - text: "Aphrodite, and Hebe with the crown of gold, and fair Dione"
+        page: 135
+      - text: "and reverend Themis and quick-"
+        page: 135
+    names: [quick-glancing Aphrodite, Themis, Hebe, Dione]
+    note: >-
+      "quick-glancing" is broken at the line end and carries a note number. The
+      lines name Dione without making her the mother of Aphrodite.
+
+  - id: th2
+    work: theogony
+    passage: "116–122"
+    volume: hesiod-hymns
+    pages: [143]
+    topics: [other]
+    says: >-
+      Eros (Love) is one of the first beings, after Chaos, Earth and Tartarus:
+      the fairest among the deathless gods, who overcomes the mind of all gods
+      and all men.
+    quotes:
+      - text: "and Eros (Love), fairest among"
+        page: 143
+      - text: "deathless gods, who unnerves the limbs and overcomes the mind and wise counsels of all gods and all men within them"
+        page: 143
+    names: [Chaos, Earth, Tartarus, Eros]
+    note: >-
+      The lines do not name Aphrodite. Kept because Hesiod makes Eros older than
+      her, and never calls him her son; he goes with her at her birth (201, scan
+      page 151).
+
+  - id: th3
+    work: theogony
+    passage: "176–182"
+    volume: hesiod-hymns
+    pages: [147, 149]
+    topics: [myth, birth]
+    story: birth-of-aphrodite
+    says: >-
+      Before her birth: Heaven comes and lies about Earth. From his ambush their
+      son lops off his father's members with a jagged sickle and casts them away
+      behind him.
+    quotes:
+      - text: "and swiftly lopped off his own father’s members and cast them away to fall behind him"
+        page: 149
+    names: [Heaven, Earth]
+    note: >-
+      The son is Cronos, "great Cronos the wily", who took on the deed at
+      168–172 (scan page 147). Aphrodite is not yet named.
+
+  - id: th4
+    work: theogony
+    passage: "188–192"
+    volume: hesiod-hymns
+    pages: [149]
+    topics: [myth, birth, parents, variant]
+    story: birth-of-aphrodite
+    says: >-
+      Cronos casts the members of Heaven from the land into the surging sea.
+      They are swept over the main a long time; a white foam spreads around them
+      from the immortal flesh, and in it there grows a maiden.
+    quotes:
+      - text: "they were swept away over the main a long time: and a white foam spread around them from the immortal flesh, and in it there grew"
+        page: 149
+    names: []
+    note: >-
+      The maiden is Aphrodite, named at 195 (same page). The members are those
+      of Heaven, cut off by Cronos (178–182). The passage names no mother and
+      does not say "daughter of Heaven". Disagrees with Apollodorus, Library
+      1.3.1, where Zeus has Aphrodite by Dione. The stored text runs "a maiden"
+      together, so the quote stops before it.
+
+  - id: th5
+    work: theogony
+    passage: "192–195"
+    volume: hesiod-hymns
+    pages: [149]
+    topics: [myth, birth, appearance, symbols]
+    story: birth-of-aphrodite
+    says: >-
+      The maiden first draws near holy Cythera and afterwards comes to sea-girt
+      Cyprus. She comes forth "an awful and lovely goddess", and grass grows up
+      about her beneath her shapely feet.
+    quotes:
+      - text: "First she drew near holy Cythera, and from there, afterwards, she came to sea-girt Cyprus, and came forth an awful and lovely goddess, and grass grew up about her beneath her shapely feet"
+        page: 149
+    names: [Cythera, Cyprus]
+    note: >-
+      Her name follows in the next sentence.
+
+  - id: th6
+    work: theogony
+    passage: "195–200"
+    volume: hesiod-hymns
+    pages: [149]
+    topics: [names, myth, birth]
+    story: birth-of-aphrodite
+    says: >-
+      Gods and men call her Aphrodite, the foam-born goddess and rich-crowned
+      Cytherea: the first because she grew amid the foam, Cytherea because she
+      reached Cythera, Cyprogenes because she was born in Cyprus, and
+      Philommedes because she sprang from the members.
+    quotes:
+      - text: "Her gods and men call Aphrodite, and the foam-born goddess and rich-crowned Cytherea, because she grew amid the foam, and Cytherea because she reached Cythera, and Cyprogenes because she was born in billowy Cyprus, and Philommedes"
+        page: 149
+    names: [Aphrodite, the foam-born goddess, rich-crowned Cytherea, Cyprogenes, Philommedes]
+    note: >-
+      The last words, "because she sprang from the members", run over to the top
+      of scan page 151, where the index has 201–225; they translate line 200.
+      The passage says both that she grew in the foam at sea and that she was
+      "born in billowy Cyprus". The editor's footnotes explain Philommedes as
+      "Member-loving", perhaps a perversion of "laughter-loving", and report
+      that line 196 (foam-born goddess, rich-crowned Cytherea) was rejected by
+      Heyne (scan pages 148 and 149): edition-notes.
+
+  - id: th7
+    work: theogony
+    passage: "201–202"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [myth, birth]
+    story: birth-of-aphrodite
+    says: >-
+      Eros goes with her, and comely Desire follows her, at her birth and as she
+      goes into the assembly of the gods.
+    quotes:
+      - text: "Eros, and comely Desire followed her at her birth at the first and as she went into the assembly of the gods"
+        page: 151
+    names: [Eros, Desire]
+    note: >-
+      "Her" is Aphrodite, named at 195 (scan page 149). The passage does not
+      call Eros or Desire her children.
+
+  - id: th8
+    work: theogony
+    passage: "203–206"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [domains]
+    says: >-
+      Her portion from the beginning amongst men and undying gods: the
+      whisperings of maidens, smiles, deceits, sweet delight, love and
+      graciousness.
+    quotes:
+      - text: "This honour she has from the beginning, and this is the portion allotted to her amongst men and undying gods,—the whisperings of maidens and smiles and deceits with sweet delight and love and graciousness"
+        page: 151
+    names: []
+    note: >-
+      "She" is Aphrodite, named at 195 (scan page 149).
+
+  - id: th9
+    work: theogony
+    passage: "820–822"
+    volume: hesiod-hymns
+    pages: [195]
+    topics: [domains, names]
+    says: >-
+      Earth bears Typhoeus of the love of Tartarus "by the aid of golden
+      Aphrodite".
+    quotes:
+      - text: "huge Earth bare her youngest child Typhoeus of the love of Tartarus, by the aid of golden Aphrodite"
+        page: 195
+    names: [Earth, Typhoeus, Tartarus, golden Aphrodite]
+    note: >-
+      One of several places where a union comes about through her: also 961–962
+      (Idyia and Aeëtes, scan page 207), 1003–1005 (Psamathe and Aeacus, scan
+      page 209) and 1014 (Circe and Odysseus, scan page 211), each time "golden
+      Aphrodite".
+
+  - id: th10
+    work: theogony
+    passage: "933–937"
+    volume: hesiod-hymns
+    pages: [205]
+    topics: [consorts, children]
+    says: >-
+      Cytherea bears to Ares Panic and Fear, terrible gods who drive the close
+      ranks of men in disorder in war, and Harmonia, whom Cadmus made his wife.
+    quotes:
+      - text: "Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods"
+        page: 205
+      - text: "and Harmonia whom high-spirited Cadmus made his wife"
+        page: 205
+    names: [Cytherea, Ares the shield-piercer, Panic, Fear, Harmonia, Cadmus]
+    note: >-
+      Cytherea is Aphrodite (195–198, scan page 149). The passage does not call
+      Ares her husband; the two poems give her no husband. Hephaestus is married
+      to Aglaea here (945–946, same page).
+
+  - id: th11
+    work: theogony
+    passage: "958–962"
+    volume: hesiod-hymns
+    pages: [207]
+    topics: [domains]
+    says: >-
+      Idyia, wife of Aeëtes, is "subject to him in love through golden
+      Aphrodite" and bears him Medea.
+    quotes:
+      - text: "she was subject to him in love through golden Aphrodite and bare him neat-ankled Medea"
+        page: 207
+    names: [Aeétes, Idyia, golden Aphrodite, Medea]
+
+  - id: th12
+    work: theogony
+    passage: "975–978"
+    volume: hesiod-hymns
+    pages: [207]
+    topics: [children]
+    says: >-
+      Harmonia, "the daughter of golden Aphrodite", bears to Cadmus Ino, Semele,
+      Agave, Autonoë and Polydorus in Thebe.
+    quotes:
+      - text: "And Harmonia, the daughter of golden Aphrodite, bare to Cadmus Ino and Semele and fair-cheeked Agave and Autonoé"
+        page: 207
+    names: [Harmonia, golden Aphrodite, Cadmus, Ino, Semele, Agave, Autonoé, Polydorus, Thebe]
+    note: >-
+      Semele is the mother of Dionysus (940–942, scan page 205), so Aphrodite is
+      his great-grandmother by these lines.
+
+  - id: th13
+    work: theogony
+    passage: "979–983"
+    volume: hesiod-hymns
+    pages: [207]
+    topics: [names]
+    says: >-
+      Callirrhoë is joined "in the love of rich Aphrodite" with Chrysaor and
+      bears Geryones.
+    quotes:
+      - text: "Callirrhoé was joined in the love of rich Aphrodite with stout hearted Chrysaor"
+        page: 207
+    names: [Callirrhoé, rich Aphrodite, Chrysaor, Geryones]
+
+  - id: th14
+    work: theogony
+    passage: "986–991"
+    volume: hesiod-hymns
+    pages: [209]
+    topics: [myth, worship, names]
+    story: aphrodite-and-phaethon
+    says: >-
+      Eos bears to Cephalus a son, Phaëthon, a man like the gods. While he is a
+      young boy in the flower of youth, "laughter-loving Aphrodite" seizes him,
+      catches him up and makes him a keeper of her shrine by night, a divine
+      spirit.
+    quotes:
+      - text: "a young boy in the tender flower of glorious youth with childish thoughts, laughter-loving Aphrodite"
+        page: 209
+      - text: "and caught up and made a keeper of her shrine by night, a divine spirit"
+        page: 209
+    names: [Eos, Cephalus, Phaéthon, laughter-loving Aphrodite]
+    note: >-
+      This Phaëthon is the son of Eos and Cephalus; the label is a new one, to
+      keep him apart from the story phaethon. A stray full stop stands after
+      "seized" in the stored text, hence two quotes.
+
+  - id: th15
+    work: theogony
+    passage: "1003–1005"
+    volume: hesiod-hymns
+    pages: [209]
+    topics: [domains]
+    says: >-
+      Psamathe, a daughter of Nereus, is loved by Aeacus "through golden
+      Aphrodite" and bears Phocus.
+    quotes:
+      - text: "Psamathe the fair goddess, was loved by Aeacus through golden Aphrodite and bare Phocus"
+        page: 209
+    names: [Nereus, Psamathe, Aeacus, golden Aphrodite, Phocus]
+
+  - id: th16
+    work: theogony
+    passage: "1008–1010"
+    volume: hesiod-hymns
+    pages: [209]
+    topics: [consorts, children, myth, appearance]
+    story: aphrodite-and-anchises
+    says: >-
+      Cytherea "with the beautiful crown" is joined in love with the hero
+      Anchises and bears Aeneas on the peaks of wooded Ida.
+    quotes:
+      - text: "And Cytherea with the beautiful crown was joined in sweet love with the hero Anchises and bare Aeneas on the peaks of Ida with its many wooded glens"
+        page: 209
+    names: [Cytherea with the beautiful crown, Anchises, Aeneas, Ida]
+    note: >-
+      Cytherea is Aphrodite (195–198, scan page 149).
+
+  - id: wd1
+    work: works-and-days
+    passage: "65–66"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth, domains]
+    story: pandora
+    says: >-
+      When the first woman is made, Zeus bids "golden Aphrodite" shed grace upon
+      her head, and cruel longing and cares that weary the limbs.
+    quotes:
+      - text: "and golden Aphrodite to shed grace upon her head and cruel longing and cares that weary"
+        page: 63
+    names: [golden Aphrodite]
+    note: >-
+      "He" who bids is Zeus (59–60, same page). When the order is carried out (72–76, same page), it
+      is the Graces, Persuasion, the Hours and Athene who adorn her; Aphrodite
+      is not named there.
+
+  - id: wd2
+    work: works-and-days
+    passage: "519–521"
+    volume: hesiod-hymns
+    pages: [97]
+    topics: [domains]
+    says: >-
+      The tender maiden who stays indoors with her mother in winter is
+      "unlearned as yet in the works of golden Aphrodite".
+    quotes:
+      - text: "yet in the works of golden Aphrodite"
+        page: 97
+      - text: "the tender maiden who stays indoors with her dear mother"
+        page: 97
+    names: [golden Aphrodite]
+    note: >-
+      The works of Aphrodite are love. A stray full stop stands after "as" in
+      the stored text, hence two quotes.
+
+silent:
+  - topic: siblings
+    how: "The poems do not speak of brothers or sisters; the Erinyes, the Giants and the Meliae spring from the blood of Heaven (183–187), but are not called her kin."
+  - topic: festivals
+    how: "Nothing in the two poems."

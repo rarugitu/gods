@@ -1,0 +1,557 @@
+god: greek/demeter
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/demeter --source homeric-hymns --content text: 54 hits on 20 scan pages (hesiod-hymns), many of them running heads; all read in context"
+  - how: "Hymn 2, To Demeter (495 lines), was read whole (odd scan pages 345–381), and hymn 13 whole (scan page 493)"
+  - how: "Also read whole: the English pages 343, 383–407, 421, 433–439, 459–465, 473, 485–495, 499, 503–507, 511–513, 519; none of them names Demeter outside hymn 13. The other pages of the hymns were only searched"
+  - how: "Lines inside a page were counted on the facing Greek page of the stored text (the numbers at every fifth line)"
+coverage: full
+unread: ""
+
+passages:
+  - id: de1
+    passage: "2.1–4"
+    volume: hesiod-hymns
+    pages: [345]
+    topics: [names, children, symbols, domains]
+    says: >-
+      The hymn sings of rich-haired Demeter, an awful goddess, and of her
+      trim-ankled daughter, whom Aidoneus carried off and whom Zeus gave to
+      him. Demeter is called lady of the golden sword and glorious fruits.
+    quotes:
+      - text: "her trim-ankled daughter whom Aidoneus rapt away, given to him by all-seeing Zeus the loud-thunderer"
+        page: 345
+      - text: "Demeter, lady of the golden sword and glorious fruits"
+        page: 345
+    names: [rich-haired Demeter, "lady of the golden sword and glorious fruits", Aidoneus, Zeus]
+    note: "The daughter is named Persephone first at 2.56 (scan page 349)."
+
+  - id: de2
+    passage: "2.4–32"
+    volume: hesiod-hymns
+    pages: [345, 347]
+    topics: [myth, children]
+    story: abduction-of-persephone
+    says: >-
+      Apart from Demeter, the girl plays with the daughters of Oceanus and
+      gathers flowers in a meadow. When she reaches for a marvellous
+      narcissus, which Earth made to grow as a snare for her by the will of
+      Zeus and to please the Host of Many, the earth opens in the plain of
+      Nysa. The Host of Many springs out with his immortal horses, catches
+      her up against her will on his golden car and carries her away. Only
+      Hecate and Helios hear her cry.
+    quotes:
+      - text: "she was playing with the deep-bosomed daughters of Oceanus and gathering flowers over a soft meadow"
+        page: 345
+      - text: "He caught her up reluctant on his golden car and bare her away lamenting."
+        page: 347
+    names: [Demeter, Host of Many, Zeus, Earth, Hecate, Helios, Oceanus]
+    note: "The steps of the seizure itself are given one by one in the file of Hades (evidence/greek/hades/homeric-hymns.yaml)."
+
+  - id: de3
+    passage: "2.38–50"
+    volume: hesiod-hymns
+    pages: [347, 349]
+    topics: [myth, symbols, names]
+    story: abduction-of-persephone
+    says: >-
+      Her mother hears the girl's voice. In bitter pain she tears the covering
+      on her hair, casts off her dark cloak and speeds like a wild bird over
+      land and sea in search of her child. No god or mortal will tell her the
+      truth. For nine days queenly Deo wanders over the earth with flaming
+      torches in her hands, and neither eats ambrosia and nectar nor washes.
+    quotes:
+      - text: "her queenly mother heard her"
+        page: 347
+      - text: "Then for nine days queenly Deo wandered over the earth with flaming torches in her hands, so grieved that she never tasted ambrosia and the sweet draught of nectar, nor sprinkled her body with water."
+        page: 349
+    names: [queenly Deo]
+    note: "'Her queenly mother' is Demeter: 'Deo' in 2.47 and 'Demeter' in 2.54 (scan page 349)."
+
+  - id: de4
+    passage: "2.51–63"
+    volume: hesiod-hymns
+    pages: [349]
+    topics: [myth, names, domains, parents, symbols]
+    story: abduction-of-persephone
+    says: >-
+      On the tenth dawn Hecate, with a torch in her hands, meets Demeter,
+      calls her bringer of seasons and giver of good gifts, and says that she
+      heard Persephone's voice but did not see who took her. The daughter of
+      rich-haired Rhea says nothing and hurries with her, torches in her
+      hands, to Helios, the watchman of gods and men.
+    quotes:
+      - text: "Queenly Demeter, bringer of seasons and giver of good gifts, what god of heaven or what mortal man has rapt away Persephone"
+        page: 349
+      - text: "but sped swiftly with her, hoiding flaming torches in her hands"
+        page: 349
+    names: [Queenly Demeter, bringer of seasons, giver of good gifts, "daughter of rich-haired Rhea", Hecate, Persephone, Helios]
+    note: "Stored 'hoiding' is 'holding'."
+
+  - id: de5
+    passage: "2.64–81"
+    volume: hesiod-hymns
+    pages: [349, 351]
+    topics: [myth, parents, children]
+    story: abduction-of-persephone
+    says: >-
+      Demeter asks Helios who seized the daughter whom she bore. He answers
+      queen Demeter, daughter of rich-haired Rhea, that no other god is to
+      blame but Zeus, who gave the girl to Hades, her father's brother, as his
+      wife, and that Hades seized her and took her in his chariot down to his
+      realm of mist and gloom.
+    quotes:
+      - text: "I heard the thrilling cry of my daughter whom I bare"
+        page: 349
+      - text: "Queen Demeter, daughter of rich-haired Rhea, I will tell you the truth"
+        page: 351
+      - text: "And Hades seized her and took her loudly crying in his chariot down to his realm of mist and gloom."
+        page: 351
+    names: [Queen Demeter, "daughter of rich-haired Rhea", Helios, Son of Hyperion, Zeus, Hades]
+
+  - id: de6
+    passage: "2.82–87"
+    volume: hesiod-hymns
+    pages: [351]
+    topics: [siblings]
+    says: >-
+      Helios tells Demeter to give up her anger: Aidoneus, the Ruler of Many,
+      is no unfitting husband for her child, being her own brother and born of
+      the same stock.
+    quotes:
+      - text: "Aidoneus, the Ruler of Many, is no unfitting husband among the deathless gods for your child, being your own brother and born of the same stock"
+        page: 351
+    names: [Aidoneus, Ruler of Many]
+    note: "Helios speaks to Demeter ('Queen Demeter', 2.75)."
+
+  - id: de7
+    passage: "2.90–104"
+    volume: hesiod-hymns
+    pages: [351, 353]
+    topics: [myth, appearance]
+    story: abduction-of-persephone
+    says: >-
+      In still greater grief, and angry with the dark-clouded Son of Cronos,
+      Demeter avoids the gathering of the gods and Olympus and goes to the
+      towns and fields of men, disfiguring her form. No one knows her, until
+      she comes to the house of Celeus, lord of Eleusis. She sits by the
+      Maiden Well in the shade of an olive, like an old woman past
+      childbearing, like a nurse or housekeeper of kings.
+    quotes:
+      - text: "she avoided the gathering of the gods and high Olympus, and went to the towns and rich fields of men"
+        page: 351
+      - text: "Vexed in her dear heart, she sat near the wayside by the Maiden Well"
+        page: 351
+      - text: "she was like an ancient woman who is cut off from childbearing"
+        page: 353
+    names: [Demeter, dark-clouded Son of Cronos, Celeus, Eleusis, Maiden Well]
+
+  - id: de8
+    passage: "2.105–144"
+    volume: hesiod-hymns
+    pages: [353, 355]
+    topics: [myth, names]
+    story: demeter-at-eleusis
+    says: >-
+      The four daughters of Celeus, Callidice, Cleisidice, Demo and Callithoe,
+      come to draw water, do not know her and ask who she is. The goddess
+      says that her name is Doso, that pirates carried her off from Crete and
+      that she escaped from them at Thoricus. She asks for work in a house:
+      she could nurse a new-born child or keep house.
+    quotes:
+      - text: "They knew her not,"
+        page: 353
+      - text: "Doso is my name, for my stately mother gave it me. And now I am come from Crete over"
+        page: 353
+      - text: "Well could I nurse a new born child, holding him in my arms, or keep house"
+        page: 355
+    names: [Doso, Celeus, Callidice, Cleisidice, Demo, Callithoé]
+    note: "'She, that queen among goddesses' (2.118) is Demeter. The name and the story are her pretence; at 2.268 she says who she is. 'Demo' is a daughter of Celeus, not the goddess."
+
+  - id: de9
+    passage: "2.145–183"
+    volume: hesiod-hymns
+    pages: [355, 357]
+    topics: [myth, appearance]
+    story: demeter-at-eleusis
+    says: >-
+      Callidice names the leading men of the city: Triptolemus, Dioclus,
+      Polyxeinus, Eumolpus, Dolichus and her own father. She says that her
+      mother Metaneira has a late-born only son to be nursed. The mother sends
+      for the stranger, and the goddess follows the girls to the house of
+      Celeus, distressed, with her head veiled and in a dark cloak.
+    quotes:
+      - text: "She has an only son, late-born, who is being nursed in our well-built house"
+        page: 357
+      - text: "she walked behind, distressed in her dear heart, with her head veiled and wearing a dark cloak which waved about the slender feet of the goddess"
+        page: 357
+    names: [Callidice, Triptolemus, Dioclus, Polyxeinus, Dolichus, Celeus]
+    note: "Stored 'EKumolpus' and 'Metan- eira' (broken at the line end) are Eumolpus and Metaneira."
+
+  - id: de10
+    passage: "2.188–205"
+    volume: hesiod-hymns
+    pages: [359]
+    topics: [myth, appearance, names]
+    story: demeter-at-eleusis
+    says: >-
+      As the goddess steps on the threshold her head reaches the roof and she
+      fills the doorway with a heavenly radiance; Metaneira rises in awe and
+      fear. Demeter, bringer of seasons and giver of perfect gifts, will not
+      sit on the bright couch, but only on a jointed seat with a silvery
+      fleece that Iambe places for her. She sits long in silence, veiled,
+      without smiling, eating or drinking, pining for her daughter, until
+      Iambe with quips and jests makes her smile and laugh.
+    quotes:
+      - text: "her head reached the roof and she filled the doorway with a heavenly radiance"
+        page: 359
+      - text: "rested, never smiling, and tasting neither food nor drink, because she pined with longing for her"
+        page: 359
+      - text: "moved the holy lady with many a quip and jest to smile and laugh and cheer her heart"
+        page: 359
+    names: [Demeter, bringer of seasons, giver of perfect gifts, Metaneira]
+    note: "Iambe is printed 'lambe' in the stored text. The hymn says that she 'pleased her moods in aftertime also' (2.205). An editor's footnote explains the choice of the lower seat; not harvested."
+
+  - id: de11
+    passage: "2.206–211"
+    volume: hesiod-hymns
+    pages: [359]
+    topics: [myth, worship, names]
+    story: demeter-at-eleusis
+    says: >-
+      Demeter refuses the wine that Metaneira offers, saying that it is not
+      lawful for her to drink red wine, and asks for meal and water mixed with
+      soft mint. The great queen Deo receives the draught to observe the
+      sacrament.
+    quotes:
+      - text: "she said it was not lawful for her to drink red wine, but bade them mix meal and water with soft mint and give her to drink"
+        page: 359
+      - text: "So the great queen Deo received it to observe the sacrament"
+        page: 359
+    names: [great queen Deo, Metaneira]
+    note: "The text breaks off after 2.211 (a row of asterisks). An editor's footnote connects the drink with the Eleusinian mysteries; it belongs to edition-notes."
+
+  - id: de12
+    passage: "2.219–241"
+    volume: hesiod-hymns
+    pages: [361, 363]
+    topics: [myth]
+    story: demeter-at-eleusis
+    says: >-
+      Metaneira gives Demeter her late-born son Demophoon to nurse. The
+      goddess promises that no witchcraft shall hurt him. The child grows like
+      an immortal being, without food or breast: by day Demeter anoints him
+      with ambrosia and breathes on him, and by night she hides him like a
+      brand in the heart of the fire, unknown to his parents.
+    quotes:
+      - text: "nursed in the palace Demophoon, wise Celeus’"
+        page: 361
+      - text: "But at night she would hide him like a brand in the heart of the fire, unknown to his dear parents."
+        page: 363
+    names: [rich-haired Demeter, rich-crowned Demeter, Demophoon, Celeus, Metaneira]
+
+  - id: de13
+    passage: "2.242–267"
+    volume: hesiod-hymns
+    pages: [363, 365]
+    topics: [myth]
+    story: demeter-at-eleusis
+    says: >-
+      She would have made him deathless and unageing, but Metaneira watches by
+      night, sees the child in the fire and cries out. Demeter, terribly
+      angry, snatches the boy from the fire and casts him to the ground. She
+      swears by the Styx that she would have made him immortal; now he cannot
+      escape death, yet unfailing honour shall rest on him, because he lay on
+      her knees and slept in her arms.
+    quotes:
+      - text: "And she would have made him deathless and unageing, had not well-girded Metaneira in her heedlessness kept watch by night"
+        page: 363
+      - text: "but now he can in no way escape death and the fates"
+        page: 363
+      - text: "because he lay upon my knees and slept in my arms"
+        page: 365
+    names: [lovely-crowned Demeter, Demophoon, Metaneira, Styx]
+
+  - id: de14
+    passage: "2.268–283"
+    volume: hesiod-hymns
+    pages: [365]
+    topics: [myth, worship, appearance, names]
+    story: demeter-at-eleusis
+    says: >-
+      She reveals herself: she is Demeter, who has share of honour and is the
+      greatest help and cause of joy to gods and mortals. The people are to
+      build her a great temple with an altar below it, beneath the city on a
+      hillock above Callichorus, and she herself will teach her rites. Then
+      she thrusts old age away: beauty and fragrance spread round her, light
+      shines from her body, golden hair falls over her shoulders, and the
+      house is filled with brightness as with lightning. She leaves the
+      palace.
+    quotes:
+      - text: "Demeter who has share of honour and is the greatest help and cause of joy to the undying gods and mortal men"
+        page: 365
+      - text: "let all the people build me a great temple and an altar below it"
+        page: 365
+      - text: "from the divine body of the goddess a light shone afar, while golden tresses spread down over her shoulders"
+        page: 365
+    names: [Demeter, Callichorus]
+    note: "The stored text prints 'Iam that Demeter' for 'I am that Demeter'."
+
+  - id: de15
+    passage: "2.292–304"
+    volume: hesiod-hymns
+    pages: [367]
+    topics: [myth, worship]
+    story: demeter-at-eleusis
+    says: >-
+      The women try all night to appease the goddess. At dawn Celeus calls the
+      people together and has them build a temple for rich-haired Demeter and
+      an altar on the hillock. When it is finished, golden-haired Demeter sits
+      there apart from all the gods, wasting with longing for her daughter.
+    quotes:
+      - text: "temple for rich-haired Demeter and an altar upon the rising hillock"
+        page: 367
+      - text: "But golden-haired Demeter sat there apart from all the blessed gods and stayed, wasting with yearning"
+        page: 367
+    names: [rich-haired Demeter, golden-haired Demeter, lovely-crowned goddess Demeter, Celeus]
+
+  - id: de16
+    passage: "2.305–313"
+    volume: hesiod-hymns
+    pages: [367]
+    topics: [myth, domains]
+    story: abduction-of-persephone
+    says: >-
+      Demeter causes a dreadful and cruel year for mankind: the seed does not
+      sprout, because she keeps it hidden; ploughing and sowing are in vain.
+      She would have destroyed the whole human race with famine and robbed the
+      gods of their gifts and sacrifices, had not Zeus noticed it.
+    quotes:
+      - text: "Then she caused a most dreadful and cruel year for mankind over the all-nourishing earth: the ground would not make the seed sprout, for rich-crowned Demeter kept it hid."
+        page: 367
+      - text: "she would have destroyed the whole race of man with cruel famine"
+        page: 367
+    names: [rich-crowned Demeter, Zeus]
+
+  - id: de17
+    passage: "2.314–333"
+    volume: hesiod-hymns
+    pages: [367, 369]
+    topics: [myth, appearance]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sends Iris to call dark-cloaked Demeter from her temple at Eleusis
+      back to the gods; she is not moved. Then he sends all the gods, one after
+      the other, with gifts and with whatever rights she might choose. She
+      refuses them all and vows that she will not set foot on Olympus nor let
+      fruit spring from the ground until she sees her daughter with her own
+      eyes.
+    quotes:
+      - text: "finding dark-cloaked Demeter in her temple"
+        page: 367
+      - text: "she vowed that she would never set foot on fragrant Olympus nor let fruit spring out of the ground, until she beheld with her eyes her own fair-faced daughter"
+        page: 369
+    names: [dark-cloaked Demeter, Iris, Zeus, Eleusis]
+
+  - id: de18
+    passage: "2.334–356"
+    volume: hesiod-hymns
+    pages: [369, 371]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sends Hermes, the Slayer of Argus, to Hades to bring Persephone
+      back to the light, so that her mother may see her and give up her anger.
+      Hermes tells Hades that she plans to destroy the tribes of men by
+      keeping the seed hidden, and with them the honours of the gods.
+    quotes:
+      - text: "that her mother might see her with her eyes and cease from her anger"
+        page: 369
+      - text: "to destroy the weakly tribes of earth-born men by keeping seed hidden beneath the earth"
+        page: 371
+    names: [Hermes, Slayer of Argus, Hades, Persephone, Zeus]
+
+  - id: de19
+    passage: "2.371–374"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Before Persephone leaves, he secretly gives her sweet pomegranate seed
+      to eat, so that she may not remain for ever with grave, dark-robed
+      Demeter.
+    quotes:
+      - text: "secretly gave her sweet pomegranate seed to eat, taking care for himself that she might not remain continually with grave, dark-robed Demeter"
+        page: 371
+    names: [dark-robed Demeter]
+    note: "'He' is Aidoneus (2.357, same page: 'Aidoneus, ruler over the dead')."
+
+  - id: de20
+    passage: "2.384–400"
+    volume: hesiod-hymns
+    pages: [373]
+    topics: [myth, consorts, children]
+    story: abduction-of-persephone
+    says: >-
+      Hermes brings Persephone to the temple where Demeter is. Demeter rushes
+      out like a Maenad and they embrace. She asks at once whether her child
+      has eaten anything below. If not, she will live with her and with her
+      father, the dark-clouded Son of Cronos; if she has, she must go back
+      beneath the earth for a third part of the seasons every year and be with
+      her mother and the other gods for two parts.
+    quotes:
+      - text: "she rushed forth as does a Maenad down some thick-wooded mountain"
+        page: 373
+      - text: "live with me and your father, the dark-clouded Son of Cronos"
+        page: 373
+      - text: "there to dwell a third part of the seasons every year: yet for the two parts you shall be with me and the other deathless gods"
+        page: 373
+    names: [rich-crowned Demeter, Hermes, Persephone, "the dark-clouded Son of Cronos"]
+    note: "The father is Zeus: Persephone calls 'the Son of Cronos' her father (2.21, 2.408, 2.415). That Demeter bore her to Zeus is said only in this way."
+
+  - id: de21
+    passage: "2.401–403"
+    volume: hesiod-hymns
+    pages: [373]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter says that Persephone will come up again from the realm of
+      darkness when the earth blooms with the flowers of spring, to be a
+      wonder for gods and mortal men.
+    quotes:
+      - text: "But when the earth shall bloom with the fragrant flowers of spring in every kind, then from the realm of darkness and gloom thou shalt come up once more"
+        page: 373
+    names: []
+
+  - id: de22
+    passage: "2.405–413"
+    volume: hesiod-hymns
+    pages: [375]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      Persephone tells her mother that when Hermes came she sprang up for joy,
+      but "he" secretly put a pomegranate seed in her mouth and forced her to
+      taste it against her will.
+    quotes:
+      - text: "he secretly put in my mouth sweet food, a pomegranate seed, and forced me to taste against my will"
+        page: 375
+    names: [Persephone, Hermes]
+    note: "Variant within the hymn: at 2.371–374 (de19) the poet says only that he secretly gave her the seed to eat, not that he forced her. 'He' is Hades, 'the strong Host of Many' of Demeter's question at 2.404."
+
+  - id: de23
+    passage: "2.441–456"
+    volume: hesiod-hymns
+    pages: [377]
+    topics: [myth, domains]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sends Rhea to bring dark-cloaked Demeter back to the gods. He
+      promises her what rights she chooses, and agrees that her daughter shall
+      go down for a third of the year and spend two parts with her mother and
+      the other gods. Rhea comes to the plain of Rharus, once fertile, now
+      bare, because Demeter has hidden the grain.
+    quotes:
+      - text: "agreed that her daughter should go down for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother and the other deathless gods"
+        page: 377
+      - text: "the white grain was hidden by design of trim-ankled Demeter"
+        page: 377
+    names: [dark-cloaked Demeter, trim-ankled Demeter, Zeus, Rhea, Rharus]
+    note: "Hyginus gives half a year (evidence/greek/zeus/hyginus.yaml, f146b); Apollodorus a third (evidence/greek/zeus/apollodorus.yaml, a24)."
+
+  - id: de24
+    passage: "2.459–473"
+    volume: hesiod-hymns
+    pages: [377, 379]
+    topics: [myth, parents, domains]
+    story: abduction-of-persephone
+    says: >-
+      Rhea calls Demeter "my daughter", tells her what Zeus has promised and
+      asks her to give men again the fruit that gives them life. Demeter does
+      not refuse: she makes fruit spring up at once, so that the whole earth
+      is laden with leaves and flowers.
+    quotes:
+      - text: "Come, my daughter; for far-seeing Zeus the"
+        page: 377
+      - text: "increase forthwith for men the fruit that gives them life"
+        page: 379
+      - text: "rich-crowned Demeter did not refuse but straightway made fruit to spring up from the rich lands"
+        page: 379
+    names: [rich-crowned Demeter, Rhea, Zeus]
+
+  - id: de25
+    passage: "2.473–482"
+    volume: hesiod-hymns
+    pages: [379]
+    topics: [myth, worship]
+    story: demeter-at-eleusis
+    says: >-
+      Demeter goes to the kings Triptolemus, Diocles, Eumolpus and Celeus,
+      shows them the conduct of her rites and teaches them all her mysteries,
+      which no one may transgress, pry into or utter. Happy is he who has seen
+      them; the uninitiated has no such good lot once he is dead, down in the
+      darkness.
+    quotes:
+      - text: "she showed the conduct of her rites and taught them all her mysteries"
+        page: 379
+      - text: "Happy is he among men upon earth who has seen these mysteries; but he who is uninitiate and who has no part in them, never has lot of like good things once he is dead"
+        page: 379
+    names: [Triptolemus, Diocles, Eumolpus, Celeus, Polyxeinus]
+
+  - id: de26
+    passage: "2.483–489"
+    volume: hesiod-hymns
+    pages: [379]
+    topics: [myth, domains]
+    story: demeter-at-eleusis
+    says: >-
+      After teaching the kings, the goddesses go to Olympus and dwell there
+      beside Zeus. Blessed is the man whom they love: they send to his house
+      Plutus, who gives wealth to mortals.
+    quotes:
+      - text: "And there they dwell beside Zeus who delights in thunder, awful and reverend goddesses."
+        page: 379
+      - text: "soon they do send Plutus as guest to his great house, Plutus who gives wealth to mortal men"
+        page: 379
+    names: [Zeus, Plutus]
+    note: "'They' are Demeter ('the bright goddess', 2.483) and her daughter: 2.492–493 names both ('queen Deo', 'you and your daughter')."
+
+  - id: de27
+    passage: "2.490–495"
+    volume: hesiod-hymns
+    pages: [381]
+    topics: [worship, names]
+    says: >-
+      The hymn takes leave of queen Deo, giver of good gifts and bringer of
+      seasons, queen of the land of Eleusis, of Paros and of Antron, and of
+      her daughter Persephone, and asks for substance in return for the song.
+    quotes:
+      - text: "queen of the land of sweet Eleusis and sea-girt Paros and rocky Antron, lady, giver of good gifts, bringer of seasons, queen Deo"
+        page: 381
+    names: [queen Deo, giver of good gifts, bringer of seasons, Persephone, Eleusis, Paros, Antron]
+    note: "Stored 'gracions' in the same sentence is 'gracious'."
+
+  - id: de28
+    passage: "13.1–3"
+    volume: hesiod-hymns
+    pages: [493]
+    topics: [children, names, worship]
+    says: >-
+      A short hymn to rich-haired Demeter, awful goddess, and to her daughter,
+      lovely Persephone; it asks the goddess to keep the city safe.
+    quotes:
+      - text: "sing of rich-haired Demeter, awful goddess, of her and of her daughter lovely Persephone"
+        page: 493
+      - text: "Hail, goddess! Keep this city safe"
+        page: 493
+    names: [rich-haired Demeter, Persephone]
+
+silent:
+  - topic: birth
+    how: "Hymns 2 and 13 say that Rhea is her mother; nothing is told of her birth."
+  - topic: festivals
+    how: "No named festival and no date: hymn 2 speaks of rites and mysteries at Eleusis only."

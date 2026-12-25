@@ -1,0 +1,1873 @@
+# Poseidon. Approved by the checks in both languages, 2026-12-24.
+id: poseidon
+pantheon: greek
+type: god
+name:
+  en: Poseidon
+  pl: Posejdon
+original:
+  text: Ποσειδῶν
+  lang: grc
+otherNames:
+  - text: Neptune
+    lang: en
+  - text: Neptun
+    lang: pl
+  - text: Pozejdon
+    lang: pl
+domains:
+  - domain: sea
+    cites:
+      - source: iliad
+        passage: "15.184–193"
+        volume: iliad-2
+        pages: [131]
+        quotes:
+          - text: "three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades"
+          - text: "when the lots were shaken, won for my portion the grey sea to be my habitation for ever"
+      - source: homeric-hymns
+        passage: "22.1–3"
+        volume: hesiod-hymns
+        pages: [505]
+        quotes:
+          - text: "Poseidon, the great god, mover of the earth and fruitless sea, god of the deep"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1c63319de3cc5e57
+  - domain: earthquakes
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "15"
+        volume: hesiod-hymns
+        pages: [135]
+        quotes:
+          - text: "Poseidon the earth-holder who shakes the earth"
+      - source: iliad
+        passage: "20.57–58"
+        volume: iliad-2
+        pages: [385]
+        quotes:
+          - text: "from beneath did Poseidon cause the vast earth to quake, and the steep crests of the mountains"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2a899eb9f5f32380
+  - domain: horses
+    cites:
+      - source: iliad
+        passage: "23.306–308"
+        volume: iliad-2
+        pages: [527]
+        quotes:
+          - text: "yet have Zeus and Poseidon loved thee and taught thee all manner of horsemanship"
+      - source: homeric-hymns
+        passage: "22.1–5"
+        volume: hesiod-hymns
+        pages: [505]
+        quotes:
+          - text: "Poseidon, the great god"
+          - text: "office the gods allotted you, O Shaker of the Earth, to be a tamer of horses and a saviour of ships"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1ce083a3dc49147a
+symbols:
+  - id: trident
+    name: { en: trident, pl: trójząb }
+    ref: glossary:trident
+    cites:
+      - source: iliad
+        passage: "12.27–35"
+        volume: iliad-1
+        pages: [573]
+        quotes:
+          - text: "the Shaker of Earth, bearing his trident in his hands, was himself the leader"
+          - text: "Thus were Poseidon and Apollo to do in the after-time"
+      - source: smith
+        passage: "Poseidon"
+        volume: smith-3
+        pages: [518]
+        quotes:
+          - text: "The symbol of Poseidon's power was the trident"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d62b2708da3d401b
+  - id: horse
+    name: { en: horse, pl: koń }
+    cites:
+      - source: iliad
+        passage: "13.23–36"
+        volume: iliad-2
+        pages: [15]
+        quotes:
+          - text: "let harness beneath his car his two bronze-hooved horses, swift of flight, with flowing manes of gold"
+          - text: "There Poseidon, the Shaker of Earth"
+      - source: smith
+        passage: "Hippocampe"
+        volume: smith-2
+        pages: [494]
+        quotes:
+          - text: "The horse appears even in the Homeric poems as the symbol of Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c3faf50562bc2c49
+  - id: bull
+    name: { en: bull, pl: byk }
+    cites:
+      - source: iliad
+        passage: "20.403–405"
+        volume: iliad-2
+        pages: [411]
+        quotes:
+          - text: "even as a bull that is dragged belloweth, when young men drag him about the altar of the lord of"
+          - text: "for in such doth the Shaker of Earth delight"
+      - source: smith
+        passage: "Poseidon"
+        volume: smith-3
+        pages: [519]
+        quotes:
+          - text: "The sacrifices offered to him generally consisted of black and white bulls"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:5513680c3f084150
+  - id: dolphin
+    name: { en: dolphin, pl: delfin }
+    cites:
+      - source: smith
+        passage: "Poseidon"
+        volume: smith-3
+        pages: [519]
+        quotes:
+          - text: "In works of art, Poseidon may be easily recognised by his attributes, the dolphin, the horse, or the trident"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:b0ce396badf6177d
+relatives:
+  - id: parent-cronos
+    kind: parent
+    name: { en: Cronos, pl: Kronos }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0e8d3e8bfc9f1763
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea, pl: Rea }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:33ce3a0332dd276c
+  - id: sibling-hestia
+    kind: sibling
+    name: { en: Hestia, pl: Hestia }
+    ref: hestia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "splendid children, Hestia"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:905457927c492d35
+  - id: sibling-demeter
+    kind: sibling
+    name: { en: Demeter, pl: Demeter }
+    ref: demeter
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Demeter, and gold-shod"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:a2372bc0ac8173c5
+  - id: sibling-hera
+    kind: sibling
+    name: { en: Hera, pl: Hera }
+    ref: hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c276b887fdcaf102
+  - id: sibling-hades
+    kind: sibling
+    name: { en: Hades, pl: Hades }
+    ref: hades
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:7b9b00d1dfa1c08c
+  - id: sibling-zeus
+    kind: sibling
+    name: { en: Zeus, pl: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+          - text: "and wise Zeus, father of gods and men"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c1f154fa62dc51f7
+  - id: consort-amphitrite
+    kind: consort
+    name: { en: Amphitrite, pl: Amfitryta }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "930–933"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And of Amphitrite and the loud-roaring Earth-Shaker was born great, wide-ruling Triton"
+      - source: apollodorus
+        work: library
+        passage: "1.4.5"
+        volume: apollodorus-1
+        pages: [99]
+        quotes:
+          - text: "Poseidon wedded Amphitrite"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d29dd2eb82637b70
+  - id: consort-medusa
+    kind: consort
+    name: { en: Medusa, pl: Meduza }
+    ref: glossary:medusa
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "276–279"
+        volume: hesiod-hymns
+        pages: [155]
+        quotes:
+          - text: "and Medusa who suffered a woeful fate"
+          - text: "With her lay the Dark-haired One"
+      - source: apollodorus
+        work: library
+        passage: "2.3.2"
+        volume: apollodorus-1
+        pages: [219]
+        quotes:
+          - text: "his winged steed Pegasus, offspring of Medusa and Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ebcc07c6114f0147
+  - id: consort-demeter
+    kind: consort
+    name: { en: Demeter, pl: Demeter }
+    ref: demeter
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.6.8"
+        volume: apollodorus-1
+        pages: [439]
+        quotes:
+          - text: "Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:2d5ea815ec6c5a58
+  - id: consort-thoosa
+    kind: consort
+    name: { en: Thoosa, pl: Toosa }
+    cites:
+      - source: odyssey
+        passage: "1.71–73"
+        volume: odyssey-1
+        pages: [33]
+        quotes:
+          - text: "the nymph Thoosa bore him, daughter of Phorcys"
+          - text: "lay with Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cf1f8ae8ff1a15ff
+  - id: consort-periboea
+    kind: consort
+    name: { en: Periboea, pl: Periboja }
+    cites:
+      - source: odyssey
+        passage: "7.61–62"
+        volume: odyssey-1
+        pages: [261]
+        quotes:
+          - text: "with Periboea lay Poseidon and begat a son, great-hearted Nausithous"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6e17b3014a5703d9
+  - id: consort-tyro
+    kind: consort
+    name: { en: Tyro, pl: Tyro }
+    cites:
+      - source: odyssey
+        passage: "11.235–254"
+        volume: odyssey-1
+        pages: [425, 427]
+        quotes:
+          - text: "Tyro, who said that she was the daughter of noble Salmoneus"
+            page: 425
+          - text: "earth took his form, and lay with her at the mouths of the eddying river"
+            page: 425
+          - text: "I am Poseidon, the shaker of the earth"
+            page: 427
+          - text: "she conceived and bore Pelias and Neleus"
+            page: 427
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:1c516b85d96ab45a
+  - id: child-triton
+    kind: child
+    name: { en: Triton, pl: Tryton }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "930–933"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And of Amphitrite and the loud-roaring Earth-Shaker was born great, wide-ruling Triton"
+      - source: apollodorus
+        work: library
+        passage: "1.4.5"
+        volume: apollodorus-1
+        pages: [99]
+        quotes:
+          - text: "Poseidon wedded Amphitrite, daughter of Ocean, and there were born to him Triton"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c8cfc0784273a378
+  - id: child-pegasus
+    kind: child
+    name: { en: Pegasus, pl: Pegaz }
+    ref: glossary:pegasus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "276–281"
+        volume: hesiod-hymns
+        pages: [155, 157]
+        quotes:
+          - text: "and Medusa who suffered a woeful fate"
+            page: 155
+          - text: "With her lay the Dark-haired One"
+            page: 155
+          - text: "there sprang forth great Chrysaor and the horse"
+            page: 157
+          - text: "Pegasus who is so called because he was born near"
+            page: 157
+      - source: apollodorus
+        work: library
+        passage: "2.4.2"
+        volume: apollodorus-1
+        pages: [225]
+        quotes:
+          - text: "there sprang from the Gorgon the winged horse Pegasus and Chrysaor, the father of Geryon ; these she had by Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:257a3d6f8511dce4
+  - id: child-chrysaor
+    kind: child
+    name: { en: Chrysaor, pl: Chrysaor }
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "276–281"
+        volume: hesiod-hymns
+        pages: [155, 157]
+        quotes:
+          - text: "and Medusa who suffered a woeful fate"
+            page: 155
+          - text: "With her lay the Dark-haired One"
+            page: 155
+          - text: "there sprang forth great Chrysaor and the horse"
+            page: 157
+      - source: apollodorus
+        work: library
+        passage: "2.4.2"
+        volume: apollodorus-1
+        pages: [225]
+        quotes:
+          - text: "there sprang from the Gorgon the winged horse Pegasus and Chrysaor, the father of Geryon ; these she had by Poseidon"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f5f0407fa9d6a76b
+  - id: child-polyphemus
+    kind: child
+    name: { en: Polyphemus, pl: Polifem }
+    ref: glossary:polyphemus
+    cites:
+      - source: odyssey
+        passage: "1.70–73"
+        volume: odyssey-1
+        pages: [33]
+        quotes:
+          - text: "even the godlike Polyphemus"
+          - text: "the nymph Thoosa bore him, daughter of Phorcys"
+          - text: "lay with Poseidon"
+      - source: apollodorus
+        work: epitome
+        passage: "7.4"
+        volume: apollodorus-2
+        pages: [295]
+        quotes:
+          - text: "Now the cave belonged to Polyphemus, who was a son of Poseidon and the nymph"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:f1064d0d3a70c317
+  - id: child-nausithous
+    kind: child
+    name: { en: Nausithous, pl: Nausitoos }
+    cites:
+      - source: odyssey
+        passage: "7.61–62"
+        volume: odyssey-1
+        pages: [261]
+        quotes:
+          - text: "with Periboea lay Poseidon and begat a son, great-hearted Nausithous"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0d828c5857a4f7fb
+  - id: child-pelias
+    kind: child
+    name: { en: Pelias, pl: Pelias }
+    cites:
+      - source: odyssey
+        passage: "11.241–254"
+        volume: odyssey-1
+        pages: [425, 427]
+        quotes:
+          - text: "earth took his form, and lay with her at the mouths of the eddying river"
+            page: 425
+          - text: "I am Poseidon, the shaker of the earth"
+            page: 427
+          - text: "she conceived and bore Pelias and Neleus"
+            page: 427
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:38b03fef30f59dee
+  - id: child-neleus
+    kind: child
+    name: { en: Neleus, pl: Neleus }
+    cites:
+      - source: odyssey
+        passage: "11.241–254"
+        volume: odyssey-1
+        pages: [425, 427]
+        quotes:
+          - text: "earth took his form, and lay with her at the mouths of the eddying river"
+            page: 425
+          - text: "I am Poseidon, the shaker of the earth"
+            page: 427
+          - text: "she conceived and bore Pelias and Neleus"
+            page: 427
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:49faab186cbf6b33
+  - id: child-arion
+    kind: child
+    name: { en: Arion, pl: Arion }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.6.8"
+        volume: apollodorus-1
+        pages: [439]
+        quotes:
+          - text: "Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:38bcce29d1788836
+  - id: child-rhode
+    kind: child
+    name: { en: Rhode, pl: Rode }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.4.5"
+        volume: apollodorus-1
+        pages: [99]
+        quotes:
+          - text: "Poseidon wedded Amphitrite, daughter of Ocean, and there were born to him Triton"
+          - text: "and Rhode, who was married to the Sun"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:9e5a2d82503d4b38
+  - id: child-benthesicyme
+    kind: child
+    name: { en: Benthesicyme, pl: Bentesikyme }
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.15.4"
+        volume: apollodorus-2
+        pages: [121]
+        quotes:
+          - text: "But Poseidon picked him up and conveyed him to Ethiopia, and gave him to Benthesicyme (a daughter of his own by Amphitrite) to bring up"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:c53e12fb76cfdebe
+  - id: counterpart-neptune
+    kind: counterpart
+    name: { en: Neptune, pl: Neptun }
+    ref: roman/neptune
+    cites:
+      - source: smith
+        passage: "Poseidon"
+        volume: smith-3
+        pages: [519]
+        quotes:
+          - text: "the Romans identified Poseidon with their own Neptunus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0c4f0770ecc27975
+image: poseidon-tetradrachm-cleveland
+
+summary:
+  - id: s1
+    text:
+      en: Poseidon is the god of the sea, and it is he who shakes the earth.
+      pl: "Posejdon jest bogiem morza i to on trzęsie ziemią."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "15"
+        volume: hesiod-hymns
+        pages: [135]
+        quotes:
+          - text: "Poseidon the earth-holder who shakes the earth"
+      - source: homeric-hymns
+        passage: "22.1–3"
+        volume: hesiod-hymns
+        pages: [505]
+        quotes:
+          - text: "Poseidon, the great god, mover of the earth and fruitless sea, god of the deep"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:6afe0975d54847a6
+  - id: s2
+    text:
+      en: The gods gave him a twofold office, to tame horses and to save ships.
+      pl: "Bogowie powierzyli mu dwojaki urząd: poskramianie koni i ratowanie okrętów."
+    cites:
+      - source: homeric-hymns
+        passage: "22.1–5"
+        volume: hesiod-hymns
+        pages: [505]
+        quotes:
+          - text: "I BEGIN to sing about Poseidon, the great god"
+          - text: "A two-fold office the gods allotted you, O Shaker of the Earth, to be a tamer of horses and a saviour of ships !"
+            shown:
+              en:
+                text: A twofold office the gods allotted you, O Shaker of the Earth, to be a tamer of horses and a saviour of ships!
+              pl:
+                text: "Dwojaki urząd przydzielili ci bogowie, o Wstrząsający Ziemią: masz być poskromicielem koni i wybawcą okrętów!"
+                ours: true
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:378ad830f7ae0db7
+  - id: s3
+    text:
+      en: He is a son of Cronos and Rhea and an elder brother of [[zeus|Zeus]].
+      pl: "Jest synem Kronosa i Rei, starszym bratem [[zeus|Zeusa]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "453–458"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But Rhea was subject in love to Cronos and bare"
+          - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+          - text: "and wise Zeus, father of gods and men"
+      - source: hesiod
+        work: theogony
+        passage: "477–479"
+        volume: hesiod-hymns
+        pages: [171]
+        quotes:
+          - text: "ready to bear great Zeus, the youngest of her children"
+      - source: hesiod
+        work: works-and-days
+        passage: "667–669"
+        volume: hesiod-hymns
+        pages: [109]
+        quotes:
+          - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:cac1922e3ed9d124
+  - id: s4
+    text:
+      en: With his wife Amphitrite he has a son, Triton, who owns the depths of the sea.
+      pl: "Z żoną Amfitrytą ma syna Trytona, do którego należą głębiny morza."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "930–933"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text: "And of Amphitrite and the loud-roaring Earth-Shaker was born great, wide-ruling Triton, and he owns the depths of the sea"
+      - source: apollodorus
+        work: library
+        passage: "1.4.5"
+        volume: apollodorus-1
+        pages: [99]
+        quotes:
+          - text: "Poseidon wedded Amphitrite, daughter of Ocean, and there were born to him Triton"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:4bd7edfa7fa4f78d
+  - id: s5
+    text:
+      en:
+        In the war of the *Iliad* he helps the Achaeans against the Trojans, and he makes
+        [[glossary:odysseus|Odysseus]] a wanderer for blinding his son [[glossary:polyphemus|Polyphemus]].
+      pl: "W wojnie, o której opowiada *Iliada*, pomaga Achajom przeciw Trojanom, a [[glossary:odysseus|Odyseusza]] skazuje na tułaczkę za oślepienie swojego syna [[glossary:polyphemus|Polifema]]."
+    cites:
+      - source: iliad
+        passage: "13.345–353"
+        volume: iliad-2
+        pages: [39]
+        quotes:
+          - text: "fashioning grievous woes for mortal warriors. Zeus would have victory for the Trojans and Hector"
+          - text: "Achaean host should perish utterly before the face of Ilios"
+          - text: "But Poseidon went among the Argives and urged them on"
+          - text: "for it vexed him that they were being overcome by the Trojans"
+      - source: odyssey
+        passage: "1.68–75"
+        volume: odyssey-1
+        pages: [31, 33]
+        quotes:
+          - text: "who is ever filled with stubborn wrath because of the Cyclops, whom Odysseus blinded of"
+            page: 31
+          - text: "even the godlike Polyphemus"
+            page: 33
+          - text: "lay with Poseidon. From that time forth Poseidon, the earth-shaker, does not indeed slay Odysseus, but makes him a wanderer from his native land"
+            page: 33
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ba10035160c58432
+    flags:
+      - note: "The citation is too narrow for its quote, and the sentence names the Achaeans and the Trojans for the first time without a word on who they are (guide, section 3). Recommended: cite Iliad 13.345–353, and say that they are at war, for example: “In the war of the *Iliad* he helps the Achaeans against the Trojans”; the part about Odysseus then becomes a sentence of its own, or stays if the whole keeps within 25 words."
+        by: checker
+        date: 2026-12-24
+        status: resolved
+        answer: "Iliad 13.345–353 is cited and the sentence says that it is the war of the *Iliad*; it stays one sentence, of 24 words (standing rule of the owner, 2026-12-24)."
+myths:
+  - id: titans
+    title:
+      en: Poseidon and the Titans
+      pl: Posejdon i Tytani
+    claims:
+      - id: titans-1
+        text:
+          en: Cronos swallows each of his children at birth, and Poseidon is among them.
+          pl: "Kronos połyka każde ze swoich dzieci zaraz po narodzinach, a wśród nich także Posejdona."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "459–460"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "These great Cronos swallowed as each came forth from the womb to his"
+          - source: apollodorus
+            work: library
+            passage: "1.1.5"
+            volume: apollodorus-1
+            pages: [71]
+            quotes:
+              - text: "he used to swallow his offspring at birth"
+              - text: "His first-born Hestia he swallowed, then Demeter and Hera, and after them Pluto and Poseidon"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:699fa104257d4057
+      - id: titans-2
+        text:
+          en: Later Zeus vanquishes Cronos, who brings his children up again.
+          pl: "Później Zeus pokonuje Kronosa, a ten zwraca połknięte dzieci."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "493–500"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: "great Cronos the wily"
+              - text: "was beguiled by the deep suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son"
+              - text: "And Zeus set it fast in the wide-pathed earth"
+          - source: hesiod
+            work: theogony
+            passage: "71–76"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "when he had overcome by might his father Cronos"
+              - text: "nine daughters begotten by great Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:92ff379b7ab9925b
+      - id: titans-3
+        text:
+          en:
+            In the war with the [[glossary:titans|Titans]], the [[glossary:cyclopes|Cyclopes]], one-eyed sons of
+            Earth, give Poseidon a [[glossary:trident|trident]].
+          pl: "W wojnie z [[glossary:titans|Tytanami]] Posejdon dostaje od [[glossary:cyclopes|Cyklopów]], jednookich synów Ziemi, [[glossary:trident|trójząb]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.1.2"
+            volume: apollodorus-1
+            pages: [67, 69]
+            quotes:
+              - text: "After these, Earth bore him the Cyclopes"
+                page: 67
+              - text: "to wit, Arges, Steropes, Brontes"
+                page: 69
+              - text: "of whom each had one eye on his forehead"
+                page: 69
+          - source: apollodorus
+            work: library
+            passage: "1.2.1"
+            volume: apollodorus-1
+            pages: [73, 75]
+            quotes:
+              - text: "with their aid Zeus waged the war against Cronus and the Titans"
+                page: 73
+              - text: "And the Cyclopes then gave Zeus thunder and lightning and a thunderbolt"
+                page: 75
+              - text: "on Pluto they bestowed a helmet and on Poseidon a trident"
+                page: 75
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ef247dd8be07af9a
+      - id: titans-4
+        text:
+          en: The Titans are beaten and hidden in [[glossary:tartarus|Tartarus]], at the ends of the earth.
+          pl: "Tytani zostają pokonani i ukryci w [[glossary:tartarus|Tartarze]], na krańcach ziemi."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "717–726"
+            volume: hesiod-hymns
+            pages: [187]
+            quotes:
+              - text: "bound them in bitter chains when they had conquered them by their strength"
+              - text: "Tartarus upon the tenth. Round it runs a fence of bronze"
+          - source: hesiod
+            work: theogony
+            passage: "729–733"
+            volume: hesiod-hymns
+            pages: [189]
+            quotes:
+              - text: "the Titan gods are hidden under misty gloom, in a dank place where are the ends of the huge earth"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ea9817e3be4d7d96
+      - id: titans-5
+        text:
+          en: Poseidon fixes gates of bronze upon the place, so that they cannot go out.
+          pl: "Posejdon zakłada w tym miejscu spiżowe bramy, tak że Tytani nie mogą wyjść."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "729–733"
+            volume: hesiod-hymns
+            pages: [189]
+            quotes:
+              - text: "the Titan gods are hidden under misty gloom, in a dank place"
+              - text: "And they may not go out; for Poseidon fixed gates of bronze upon it"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0de7eaa492668bc8
+  - id: attica
+    title:
+      en: The contest for Attica
+      pl: Spór o Attykę
+    claims:
+      - id: attica-1
+        text:
+          en:
+            As Apollodorus reports, the gods resolve to take possession of cities, where each is
+            to receive a worship of his own.
+          pl: "Jak podaje Apollodoros, bogowie postanawiają objąć w posiadanie miasta, w których każdy z nich ma odbierać własną cześć."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [89, 91]
+            quotes:
+              - text: "In his time, they say, the gods resolved to take possession of"
+                page: 89
+              - text: "cities in which each of them should receive his own peculiar worship"
+                page: 91
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:f30f840adbbeb8ee
+      - id: attica-2
+        text:
+          en: In the time of Cecrops, the first king of Attica, Poseidon is the first god to come there.
+          pl: "W czasach Kekropsa, pierwszego króla Attyki, Posejdon przybywa tam jako pierwszy z bogów."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [89, 91]
+            quotes:
+              - text: "was the first king of Attica"
+                page: 89
+              - text: "In his time, they say, the gods resolved to take possession of"
+                page: 89
+              - text: "So Poseidon was the first that came to Attica"
+                page: 91
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:c0874ce71b01e54f
+      - id: attica-3
+        text:
+          en: With a blow of his trident on the middle of the acropolis he brings forth a sea.
+          pl: "Uderzeniem trójzębu w środek akropolu wydobywa morze."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [91]
+            quotes:
+              - text: "So Poseidon was the first that came to Attica, and with a blow of his trident on the middle of the acropolis, he produced a sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:26546e4c47f5eec6
+      - id: attica-4
+        text:
+          en: "[[athena|Athena]] comes after him and plants an olive tree, with Cecrops as her witness."
+          pl: "Po nim przybywa [[athena|Atena]] i sadzi drzewo oliwne, a jej świadkiem jest Kekrops."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [91]
+            quotes:
+              - text: "After him came Athena, and, having called on Cecrops to witness her act of taking possession, she planted an olive-tree"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7d9f960abd6d171f
+      - id: attica-5
+        text:
+          en: When the two strive for the country, Zeus parts them and appoints the twelve gods as judges.
+          pl: "Gdy oboje spierają się o kraj, Zeus ich rozdziela i wyznacza na sędziów dwunastu bogów."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [91, 93]
+            quotes:
+              - text: "But when the two strove for possession of the country, Zeus parted"
+                page: 91
+              - text: "them and appointed arbiters"
+                page: 93
+              - text: "but the twelve gods"
+                page: 93
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:95139496b65e3731
+      - id: attica-6
+        text:
+          en:
+            They give the country to Athena, because Cecrops testifies that she was the
+            first to plant the olive.
+          pl: "Przyznają oni kraj Atenie, ponieważ Kekrops zaświadcza, że to ona pierwsza zasadziła oliwkę."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [93]
+            quotes:
+              - text: "in accordance with their verdict the country was adjudged to Athena, because Cecrops bore witness that she had been the first to plant the olive"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:ada7deccb73ecbe1
+      - id: attica-7
+        text:
+          en: In hot anger Poseidon lays Attica under the sea.
+          pl: "W gwałtownym gniewie Posejdon zalewa Attykę morzem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.1"
+            volume: apollodorus-2
+            pages: [93]
+            quotes:
+              - text: "and Poseidon in hot anger flooded the Thriasian plain and laid Attica under the sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a1f8fe291df3058a
+  - id: horses
+    title:
+      en: The horses Pegasus and Arion
+      pl: Konie Pegaz i Arion
+    claims:
+      - id: horses-1
+        text:
+          en:
+            Poseidon lies with [[glossary:medusa|Medusa]], the mortal one among the
+            Gorgons, in a soft meadow amid spring flowers.
+          pl: "Posejdon łączy się z [[glossary:medusa|Meduzą]], jedyną śmiertelną wśród Gorgon, na miękkiej łące, pośród wiosennych kwiatów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "274–279"
+            volume: hesiod-hymns
+            pages: [155]
+            quotes:
+              - text: "the Gorgons who dwell beyond glorious Ocean"
+              - text: "and Medusa who suffered a woeful fate: she was mortal, but the two were undying and grew not old"
+              - text: "With her lay the Dark-haired One"
+              - text: "in a soft meadow amid spring flowers"
+          - source: apollodorus
+            work: library
+            passage: "2.4.2"
+            volume: apollodorus-1
+            pages: [225]
+            quotes:
+              - text: "there sprang from the Gorgon the winged horse Pegasus and Chrysaor, the father of Geryon ; these she had by Poseidon"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d6d5b69a4cfd43b8
+      - id: horses-2
+        text:
+          en:
+            When the warrior [[glossary:perseus|Perseus]] cuts off her head, their children Chrysaor and the horse
+            [[glossary:pegasus|Pegasus]] spring forth.
+          pl: "Gdy wojownik [[glossary:perseus|Perseusz]] odcina jej głowę, na świat wyskakują ich dzieci: Chrysaor i koń [[glossary:pegasus|Pegaz]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "280–281"
+            volume: hesiod-hymns
+            pages: [155, 157]
+            quotes:
+              - text: "And when Perseus cut off her"
+                page: 155
+              - text: "head, there sprang forth great Chrysaor and the horse"
+                page: 157
+              - text: "Pegasus who is so called because he was born near"
+                page: 157
+          - source: iliad
+            passage: "14.319–320"
+            volume: iliad-2
+            pages: [101]
+            quotes:
+              - text: "Perseus, pre-eminent above all warriors"
+          - source: apollodorus
+            work: library
+            passage: "2.4.2"
+            volume: apollodorus-1
+            pages: [225]
+            quotes:
+              - text: "there sprang from the Gorgon the winged horse Pegasus and Chrysaor, the father of Geryon ; these she had by Poseidon"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:96bd78f7a204598f
+      - id: horses-3
+        text:
+          en: Hesiod says that Pegasus is so called because he was born near the springs of Ocean.
+          pl: "Hezjod mówi, że Pegaz nosi to imię, ponieważ urodził się w pobliżu źródeł Okeanosa."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "281–283"
+            volume: hesiod-hymns
+            pages: [157]
+            quotes:
+              - text: "Pegasus who is so called because he was born near"
+              - text: "the springs (pegae) of Ocean"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:659b0a1c513722b3
+      - id: horses-4
+        text:
+          en: Another horse, Arion, is the child of Poseidon and his sister [[demeter|Demeter]].
+          pl: "Inny koń, Arion, jest dzieckiem Posejdona i jego siostry [[demeter|Demeter]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "453–458"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "Demeter, and gold-shod"
+              - text: "Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker"
+          - source: apollodorus
+            work: library
+            passage: "3.6.8"
+            volume: apollodorus-1
+            pages: [439]
+            quotes:
+              - text: "Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:008352bc4ae03716
+        flags:
+          - note: "Apollodorus says only that Demeter “consorted with” Poseidon in the likeness of a Fury; Smith's article Arion says that she fled from him as a mare and that he deceived her as a horse. Should this page tell the pursuit? Recommended: no; the neutral form of the higher-ranked source here, and the pursuit, if anywhere, on Demeter's page, whose story it is."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "The page keeps the neutral form and leaves the pursuit to Demeter's page (standing rule of the owner, 2026-12-24)."
+  - id: walls
+    title:
+      en: The walls of Troy
+      pl: Mury Troi
+    claims:
+      - id: walls-1
+        text:
+          en:
+            In the *Iliad*, Poseidon recalls how Zeus bade him and [[apollo|Apollo]] serve
+            Laomedon of [[glossary:troy|Troy]] for a year at a fixed wage.
+          pl: "W *Iliadzie* Posejdon wspomina, jak Zeus kazał jemu i [[apollo|Apollinowi]] przez rok służyć za umówioną zapłatę Laomedontowi z [[glossary:troy|Troi]]."
+        cites:
+          - source: iliad
+            passage: "21.435–445"
+            volume: iliad-2
+            pages: [451]
+            quotes:
+              - text: "unto Apollo spake the lord Poseidon, the Shaker of Earth"
+              - text: "we came at the bidding of Zeus and served the lordly Laomedon for a year’s space at a fixed wage"
+              - text: "endured at Ilios"
+          - source: apollodorus
+            work: library
+            passage: "2.5.9"
+            volume: apollodorus-1
+            pages: [271, 273]
+            quotes:
+              - text: "touched at Troy"
+                page: 271
+              - text: "desiring to put the wantonness of Laomedon to the proof"
+                page: 273
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:943da38d283b11fb
+      - id: walls-2
+        text:
+          en: Poseidon says that he built a wall round the city, while Apollo herded the cattle.
+          pl: "Posejdon mówi, że zbudował wokół miasta mur, a Apollo w tym czasie pasł bydło."
+        cites:
+          - source: iliad
+            passage: "21.435–449"
+            volume: iliad-2
+            pages: [451]
+            quotes:
+              - text: "I verily built for the Trojans round about their city a wall, wide and exceeding fair, that the city might never be broken"
+              - text: "didst herd the sleek kine of shambling gait"
+              - text: "unto Apollo spake the lord Poseidon, the Shaker of Earth"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:790010047d9326b2
+      - id: walls-3
+        text:
+          en: At the end of the term Laomedon kept back their whole wage and sent them away with threats.
+          pl: "Gdy termin służby upłynął, Laomedon zatrzymał całą ich zapłatę i odprawił ich z pogróżkami."
+        cites:
+          - source: iliad
+            passage: "21.450–452"
+            volume: iliad-2
+            pages: [451]
+            quotes:
+              - text: "the glad seasons were bringing to its end the term of our hire, then did dread Laomedon defraud us twain of all hire, and send us away with a threatening word"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d9fd08646ca0ba97
+      - id: walls-4
+        text:
+          en:
+            In Apollodorus, Apollo sends a pestilence for the unpaid wages, and Poseidon a sea
+            monster that snatches people away.
+          pl: "U Apollodorosa za niewypłacone wynagrodzenie Apollo zsyła zarazę, a Posejdon potwora morskiego, który porywa ludzi."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.9"
+            volume: apollodorus-1
+            pages: [273]
+            quotes:
+              - text: "But when they had fortified it, he would not pay them their wages"
+              - text: "Therefore Apollo sent a pestilence, and Poseidon a sea monster, which, carried up by a flood, snatched away the people of the plain"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:00143c9a89bf7f57
+      - id: walls-5
+        text:
+          en: Oracles promise relief if Laomedon gives his daughter Hesione to the monster.
+          pl: "Wyrocznie obiecują ratunek, jeśli Laomedon odda potworowi swoją córkę Hezjonę."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.9"
+            volume: apollodorus-1
+            pages: [273]
+            quotes:
+              - text: "But as oracles foretold deliverance from these calamities if Laomedon would expose his daughter Hesione to be devoured by the sea monster"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:6a2c06a94bbd42a6
+      - id: walls-6
+        text:
+          en: Laomedon fastens her to the rocks near the sea.
+          pl: "Laomedon przytwierdza ją do skał nad morzem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "2.5.9"
+            volume: apollodorus-1
+            pages: [273]
+            quotes:
+              - text: "if Laomedon would expose his daughter Hesione to be devoured by the sea monster, he exposed her by fastening her to the rocks near the sea"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2c01ebf1aea63585
+      - id: walls-7
+        text:
+          en: "[[glossary:heracles|Heracles]], a son of Zeus, kills the monster and saves her."
+          pl: "[[glossary:heracles|Herakles]], syn Zeusa, zabija potwora i ratuje Hezjonę."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "943–944"
+            volume: hesiod-hymns
+            pages: [205]
+            quotes:
+              - text: "was joined in love with Zeus who drives the clouds and bare mighty Heracles"
+          - source: iliad
+            passage: "14.323–324"
+            volume: iliad-2
+            pages: [101]
+            quotes:
+              - text: "she brought forth Heracles, her son stout of heart"
+          - source: apollodorus
+            work: library
+            passage: "2.5.9"
+            volume: apollodorus-1
+            pages: [275]
+            quotes:
+              - text: "Hercules killed the monster and saved Hesione"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:8c192dcd61fd8792
+  - id: quarrel
+    title:
+      en: The quarrel with Zeus
+      pl: Zatarg z Zeusem
+    claims:
+      - id: quarrel-1
+        text:
+          en:
+            In the *Iliad*, the Achaeans are at war with the Trojans, and Poseidon pities them
+            when they are overcome.
+          pl: "W *Iliadzie* Achajowie toczą wojnę z Trojanami, a gdy ulegają przeciwnikom, Posejdon lituje się nad nimi."
+        cites:
+          - source: iliad
+            passage: "13.10–19"
+            volume: iliad-2
+            pages: [13]
+            quotes:
+              - text: "he sat marvelling at the war and the battle"
+              - text: "he had pity on the Achaeans that they were overcome by the Trojans"
+              - text: "beneath the immortal feet of Poseidon as he went"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:0e95ea421ed6c337
+      - id: quarrel-2
+        text:
+          en: From his golden palace in the depths he drives his chariot over the waves to their ships.
+          pl: "Ze swojego złotego pałacu w głębinach jedzie rydwanem po falach do ich okrętów."
+        cites:
+          - source: iliad
+            passage: "13.17–31"
+            volume: iliad-2
+            pages: [13, 15]
+            quotes:
+              - text: "beneath the immortal feet of Poseidon as he went"
+                page: 13
+              - text: "his famous palace builded in the depths of the mere, golden and gleaming, imperishable for ever"
+                page: 15
+              - text: "stepped upon his car, and set out to drive over the waves"
+                page: 15
+              - text: "Then gambolled the sea-beasts beneath him on every side from out the deeps, for well they knew their lord, and in gladness the sea parted before him"
+                page: 15
+                shown:
+                  en: {}
+              - text: "unto the ships of the Achaeans did the prancing steeds bear their lord"
+                page: 15
+          - source: iliada
+            passage: "13.27–29"
+            volume: iliada-2
+            pages: [11]
+            quotes:
+              - text: |-
+                  Mieszkance wody króla swoiego poftrzegły,
+                  Płąsaiąc wieloryby, z otchłani wybiegły,
+                  Morze radosne , samo roztwiera swe tonie:
+                shown:
+                  pl:
+                    text: |-
+                      Mieszkańce wody króla swojego postrzegły,
+                      Pląsając wieloryby, z otchłani wybiegły,
+                      Morze radosne, samo roztwiera swe tonie:
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:58886082caa511b8
+      - id: quarrel-3
+        text:
+          en: In the likeness of the seer Calchas he urges them on and fills two warriors with strength.
+          pl: "Pod postacią wróżbity Kalchasa zagrzewa ich do walki i napełnia siłą dwóch wojowników."
+        cites:
+          - source: iliad
+            passage: "13.43–61"
+            volume: iliad-2
+            pages: [15, 17]
+            quotes:
+              - text: "Poseidon, the Enfolder and Shaker of Earth, set him to urge on the Argives, when he had come forth from the deep sea, in the likeness of Calchas"
+                page: 15
+              - text: "ye two shall save the host of the Achaeans"
+                page: 17
+              - text: "smote the twain with his staff, and filled them with valorous strength"
+                page: 17
+          - source: iliad
+            passage: "13.68–72"
+            volume: iliad-2
+            pages: [17]
+            quotes:
+              - text: "in the likeness of the seer biddeth the two of us fight beside the ships"
+              - text: "not Calchas is he, the prophet, and reader of omens"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2e3aaa7054079a89
+      - id: quarrel-4
+        text:
+          en: Zeus sends the goddess Iris to order him out of the war.
+          pl: "Zeus posyła boginię Iris, by kazała mu wycofać się z wojny."
+        cites:
+          - source: iliad
+            passage: "15.157–161"
+            volume: iliad-2
+            pages: [129]
+            quotes:
+              - text: "go, swift Iris; unto the lord Poseidon bear thou all these tidings"
+              - text: "Bid him cease from war and battle, and go to join the tribes of gods, or into the bright sea"
+          - source: iliad
+            passage: "15.174–177"
+            volume: iliad-2
+            pages: [129]
+            quotes:
+              - text: "have I come hither to bring from Zeus, that beareth the aegis"
+          - source: iliad
+            passage: "15.205–206"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text: "Goddess Iris, this word of thine is right"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:dc3a4d052b3c3ef4
+      - id: quarrel-5
+        text:
+          en: Poseidon answers in hot anger that he is of like honour with Zeus.
+          pl: "Posejdon odpowiada w gwałtownym gniewie, że przysługuje mu taka sama cześć jak Zeusowi."
+        cites:
+          - source: iliad
+            passage: "15.184–188"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text: "Then, stirred to hot anger, the glorious Shaker of Earth spake unto her"
+              - text: "restrain me that am of like honour with himself. For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself"
+          - source: iliad
+            passage: "15.205–206"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text: "Then answered her again Poseidon, the Shaker of Earth"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:81bd80ef56625b29
+      - id: quarrel-6
+        text:
+          en:
+            Three brothers cast lots, he says, and he won the sea, [[hades|Hades]] the darkness
+            and [[zeus|Zeus]] the heaven.
+          pl: "Mówi, że trzej bracia ciągnęli losy i że jemu przypadło morze, [[hades|Hadesowi]] mrok, a [[zeus|Zeusowi]] niebo."
+        cites:
+          - source: iliad
+            passage: "15.187–193"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text: "For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades"
+              - text: "when the lots were shaken, won for my portion the grey sea to be my habitation for ever, and Hades won the murky darkness, while Zeus won the broad heaven amid the air and the clouds"
+          - source: iliad
+            passage: "15.205–206"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text: "Then answered her again Poseidon, the Shaker of Earth"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7d24320cf268e483
+        flags:
+          - note: "In Hesiod (Theogony 881–885, rank 1) Zeus divides the honours of the gods himself, and no line tells of lots; the page of Zeus has the lots as a variant. Hesiod names no share of Poseidon. Should this page carry the disagreement too? Recommended: no; the sentence is given as Poseidon's own words in the *Iliad*, and the link leads to the page that sets the two versions side by side."
+            by: drafter
+            date: 2026-12-24
+            status: resolved
+            answer: "The lots stay here as Poseidon's own words, with the link to Zeus, and no variant is added (standing rule of the owner, 2026-12-24)."
+      - id: quarrel-7
+        text:
+          en: The earth and [[glossary:olympus|Olympus]], he adds, are common to them all.
+          pl: "Dodaje, że ziemia i [[glossary:olympus|Olimp]] są wspólne dla nich wszystkich."
+        cites:
+          - source: iliad
+            passage: "15.187–193"
+            volume: iliad-2
+            pages: [131]
+            quotes:
+              - text: "For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades"
+              - text: "but the earth and high Olympus remain yet common to us all"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:b016a44ec35172af
+      - id: quarrel-8
+        text:
+          en: Still indignant, he yields for the present, leaves the Achaeans and plunges into the sea.
+          pl: "Wciąż oburzony, na razie ustępuje, opuszcza Achajów i zanurza się w morzu."
+        cites:
+          - source: iliad
+            passage: "15.205–219"
+            volume: iliad-2
+            pages: [131, 133]
+            quotes:
+              - text: "Then answered her again Poseidon, the Shaker of Earth"
+                page: 131
+              - text: "Howbeit for this present will I yield, despite mine indignation"
+                page: 133
+              - text: "left the host of the Achaeans, and fared to the sea and plunged therein"
+                page: 133
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:1fc498df7a2b8e18
+  - id: odysseus
+    title:
+      en: The wrath against Odysseus
+      pl: Gniew na Odyseusza
+    claims:
+      - id: odysseus-1
+        text:
+          en:
+            Odysseus, who is on his way home to Ithaca, blinds the Cyclops Polyphemus, a son of
+            Poseidon.
+          pl: "Odyseusz, który wraca do domu na Itakę, oślepia Cyklopa Polifema, syna Posejdona."
+        cites:
+          - source: odyssey
+            passage: "1.68–73"
+            volume: odyssey-1
+            pages: [31, 33]
+            quotes:
+              - text: "because of the Cyclops, whom Odysseus blinded of"
+                page: 31
+              - text: "even the godlike Polyphemus"
+                page: 33
+              - text: "the nymph Thoosa bore him, daughter of Phorcys"
+                page: 33
+              - text: "lay with Poseidon"
+                page: 33
+          - source: odyssey
+            passage: "9.259–262"
+            volume: odyssey-1
+            pages: [343]
+            quotes:
+              - text: "Seeking our home, we have come by another way, by other paths"
+          - source: odyssey
+            passage: "9.530–535"
+            volume: odyssey-1
+            pages: [363]
+            quotes:
+              - text: "Odysseus, the sacker of cities, may never reach his home, even the son of Laertes, whose home is in Ithaca"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:e32fbe5036c87bee
+      - id: odysseus-2
+        text:
+          en:
+            Polyphemus prays to his father that Odysseus may never reach home, or may come late,
+            without his comrades, and find woes there.
+          pl: "Polifem modli się do ojca, by Odyseusz nigdy nie dotarł do domu albo by wrócił późno, bez towarzyszy, i zastał tam nieszczęścia."
+        cites:
+          - source: odyssey
+            passage: "9.526–535"
+            volume: odyssey-1
+            pages: [363]
+            quotes:
+              - text: "Hear me, Poseidon, earth-enfolder, thou dark-haired god, if indeed I am thy son and thou declarest thyself my father"
+              - text: "grant that Odysseus, the sacker of cities, may never reach his home"
+              - text: "late may he come and in evil case, after losing all his comrades, in a ship that is another's; and may he find woes in his house"
+          - source: odyssey
+            passage: "9.446–447"
+            volume: odyssey-1
+            pages: [357]
+            quotes:
+              - text: "mighty Polyphemus, as he felt along his back, spoke"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:721948ef68e8b54c
+        flags:
+          - note: "The sentence breaks in the middle: “prays … that Odysseus may never reach home, or only late, without his comrades, and to find woes there”. The passage carries the content; only the grammar is wrong. Recommended: “Polyphemus prays to his father that Odysseus may never reach home, or may come late, without his comrades, and find woes there.”"
+            by: checker
+            date: 2026-12-24
+            status: resolved
+            answer: "The recommended wording is taken (standing rule of the owner, 2026-12-24)."
+      - id: odysseus-3
+        text:
+          en: Poseidon later sees Odysseus sailing near the land of the
+            [[glossary:phaeacians|Phaeacians]] and rouses all the winds.
+          pl: "Później Posejdon widzi, jak Odyseusz żegluje w pobliżu kraju [[glossary:phaeacians|Feaków]], i rozpętuje wszystkie wiatry."
+        cites:
+          - source: odyssey
+            passage: "5.282–294"
+            volume: odyssey-1
+            pages: [215]
+            quotes:
+              - text: "But the glorious Earth-shaker, as he came back from the Ethiopians"
+              - text: "for Odysseus was seen of him sailing over the sea"
+              - text: "he is near to the land of the Phaeacians"
+              - text: "So saying, he gathered the clouds, and seizing his trident in his hands troubled the sea, and roused all blasts of all manner of winds, and hid with clouds land and sea alike; and night rushed down from heaven."
+                shown:
+                  en: {}
+          - source: odyssey
+            passage: "5.339–340"
+            volume: odyssey-1
+            pages: [219]
+            quotes:
+              - text: "has conceived such furious wrath against thee"
+              - text: "how is it that Poseidon, the earth-shaker"
+          - source: odyseja
+            passage: "5 p. 158"
+            volume: odyseja
+            pages: [169]
+            quotes:
+              - text: |-
+                  Rzekł, i bałwany wzruszył; chmur zgromadził nawał,
+                  Trójzębem rozkaz wiatrom, jakie są, wydawał,
+                  Aby dęły zaciekle; w tuman ląd i morze
+                  Gęsty obwinął — że się stała noc na dworze.
+                shown:
+                  pl:
+                    text: |-
+                      Rzekł, i bałwany wzruszył; chmur zgromadził nawał,
+                      Trójzębem rozkaz wiatrom, jakie są, wydawał,
+                      Aby dęły zaciekle; w tuman ląd i morze
+                      Gęsty obwinął — że się stała noc na dworze.
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:71647726eb6d4352
+      - id: odysseus-4
+        text:
+          en: He drives a great wave upon the raft of Odysseus and scatters its timbers.
+          pl: "Uderza wielką falą w tratwę Odyseusza i rozrzuca jej belki."
+        cites:
+          - source: odyssey
+            passage: "5.365–371"
+            volume: odyssey-1
+            pages: [221]
+            quotes:
+              - text: "Posei-don, the earth-shaker, made to rise up a great wave, dread and grievous, arching over from above, and drove it upon him"
+              - text: "even so the wave scattered the long timbers of the raft. But Odysseus bestrode one plank"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:43ff8adb8663c706
+      - id: odysseus-5
+        text:
+          en: The Phaeacians nevertheless carry Odysseus home to Ithaca in a swift ship, asleep.
+          pl: "Feakowie mimo to odwożą śpiącego Odyseusza szybkim okrętem do domu, na Itakę."
+        cites:
+          - source: odyssey
+            passage: "13.130–135"
+            volume: odyssey-2
+            pages: [23, 25]
+            quotes:
+              - text: "even the Phaeacians, who, thou knowest, are of my own lineage"
+                page: 23
+              - text: "Odysseus should suffer many woes ere he reached his home"
+                page: 23
+              - text: "his sleep these men have borne him"
+                page: 25
+              - text: "over the sea and set him down in Ithaca"
+                page: 25
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:d95fd68fa4ad1485
+      - id: odysseus-6
+        text:
+          en: On the advice of Zeus, Poseidon turns the ship to stone on its way back.
+          pl: "Gdy okręt wraca, Posejdon za radą Zeusa zamienia go w kamień."
+        cites:
+          - source: odyssey
+            passage: "13.146–164"
+            volume: odyssey-2
+            pages: [25, 27]
+            quotes:
+              - text: "Then Poseidon, the earth-shaker, answered him"
+                page: 25
+              - text: "fair ship of the Phaeacians, as she comes back from his convoy on the misty deep"
+                page: 25
+              - text: "Then Zeus, the cloud-gatherer, answered him and said"
+                page: 25
+              - text: "turn her to stone hard by the land"
+                page: 25
+              - text: "turned her to stone, and rooted her fast beneath by a blow of the flat of his hand"
+                page: 27
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:85f2de240c81921a
+      - id: odysseus-7
+        text:
+          en:
+            In fear of a mountain about their city, the Phaeacians make ready twelve bulls and
+            pray to him.
+          pl: "Z obawy, że wokół ich miasta stanie góra, Feakowie przygotowują 12 byków i modlą się do Posejdona."
+        cites:
+          - source: odyssey
+            passage: "13.180–187"
+            volume: odyssey-2
+            pages: [27]
+            quotes:
+              - text: "sacrifice to Poseidon twelve choice bulls, if haply he may take pity, and not fling a lofty mountain about our town"
+              - text: "they were seized with fear and made ready the bulls. Thus they were praying to the lord Poseidon, the leaders and counsellors of the land of the Phaeacians"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:7ff8cb400ff614de
+      - id: odysseus-8
+        text:
+          en: In Apollodorus, he does envelop the city with a mountain.
+          pl: "U Apollodorosa Posejdon rzeczywiście otacza miasto górą."
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "7.25"
+            volume: apollodorus-2
+            pages: [309]
+            quotes:
+              - text: "But Poseidon was wroth with the Phaeacians, and he turned the ship to stone and enveloped the city with a mountain"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:bfde0a3f049ff0ff
+
+variants:
+  - id: v-birth-order
+    of: s3
+    claims:
+      - id: v-birth-order-1
+        text:
+          en: In the *Iliad*, Zeus is the elder of the two brothers.
+          pl: "W *Iliadzie* to Zeus jest starszym z dwóch braci."
+        cites:
+          - source: iliad
+            passage: "13.345–355"
+            volume: iliad-2
+            pages: [39]
+            quotes:
+              - text: "Thus were the two mighty sons of Cronos, divided in purpose"
+              - text: "But Poseidon went among the Argives and urged them on"
+              - text: "Both the twain verily were of one stock and of one parentage, but Zeus was the elder born and the wiser"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:721e3521d5fe0bc5
+      - id: v-birth-order-2
+        text:
+          en: In the *Odyssey*, Zeus calls Poseidon "our eldest and best".
+          pl: "W *Odysei* Zeus nazywa Posejdona „najstarszym i najlepszym z nas”."
+        cites:
+          - source: odyssey
+            passage: "13.139–146"
+            volume: odyssey-2
+            pages: [25]
+            quotes:
+              - text: "Then Zeus, the cloud-gatherer, answered him, and said"
+              - text: "hard indeed would it be to assail with dishonour our eldest and best"
+              - text: "Then Poseidon, the earth-shaker, answered him"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:3d4cc9cbc26d42af
+  - id: v-foal
+    of: titans-1
+    claims:
+      - id: v-foal-1
+        text:
+          en:
+            Smith's *Dictionary* also reports that Rhea hides the new-born Poseidon among lambs
+            and gives Cronos a foal to devour.
+          pl: "*Słownik* Smitha podaje też, że Rea ukrywa nowo narodzonego Posejdona wśród jagniąt, a Kronosowi daje do pożarcia źrebię."
+        cites:
+          - source: smith
+            passage: "Poseidon"
+            volume: smith-3
+            pages: [517]
+            quotes:
+              - text: "Like his brothers and sisters, he was, after his birth, swallowed by his father Cronos, but thrown up again"
+              - text: "According to others, he was concealed by Rhea, after his birth, among a flock of lambs, and his mother pretended to have given birth to a young horse, which she gave to Cronos to devour"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:29c844d6c387aeca
+  - id: v-horse
+    of: attica-3
+    claims:
+      - id: v-horse-1
+        text:
+          en:
+            According to Smith's *Dictionary*, the common tradition is that in the contest with
+            Athena Poseidon creates the horse.
+          pl: "Według *Słownika* Smitha powszechna tradycja głosi, że w sporze z Ateną Posejdon stwarza konia."
+        cites:
+          - source: smith
+            passage: "Poseidon"
+            volume: smith-3
+            pages: [518]
+            quotes:
+              - text: "The common tradition about Poseidon creating the horse is as follows"
+              - text: "when Poseidon and Athena disputed as to which of them should give the name to the capital of Attica"
+              - text: "Poseidon then created the horse, and Athena called forth the olive tree"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:a1e9115685cb8fa2
+  - id: v-walls
+    of: walls-2
+    claims:
+      - id: v-walls-1
+        text:
+          en: Elsewhere in the *Iliad*, Poseidon says that he and Apollo built the wall together.
+          pl: "W innym miejscu *Iliady* Posejdon mówi, że zbudował mur razem z Apollinem."
+        cites:
+          - source: iliad
+            passage: "7.445–453"
+            volume: iliad-1
+            pages: [361]
+            quotes:
+              - text: "Poseidon, the Shaker of Earth, was first to speak"
+              - text: "the wall that I and Phoebus Apollo built with toil for the warrior Laomedon"
+          - source: iliad
+            passage: "21.446–449"
+            volume: iliad-2
+            pages: [451]
+            quotes:
+              - text: "I verily built for the Trojans round about their city a wall, wide and exceeding fair, that the city might never be broken"
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:2cb4a073c4231ccb
+flags:
+  - note: "Polish names that the guide does not list, on the pages of Poseidon, Demeter and Hades and in their glossary entries: Persajos, Pajeon (Peon in the old printings), Rode, Bentesikyme, Feakowie (also Feacy), Pejritoos (Pirytoos), Jazjon (Jazon in the *Odyseja*), and Ilion for Ilios. Which forms? Recommended: the first of each, close to the Greek; Jazjon is not to be taken for Jason; Ilion, declined, is the usual Polish form and stands in Dmochowski's *Iliada*."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Persajos, Pajeon, Rode, Bentesikyme, Feakowie, Pejritoos, Jazjon, Ilion. Later Greek pages follow this (standing rule of the owner, 2026-12-24)."
+  - note: "“12 byków” (odysseus-7) stands beside “dwunastu bogów” (attica-5). One way of writing? Recommended: keep both; the guide writes numbers from 11 in digits (section 5), and “the twelve gods” is the name of a group, not a count."
+    by: checker
+    lang: pl
+    date: 2026-12-24
+    status: resolved
+    answer: "Both stay (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-24
+    fingerprint: sha256:ba888a8620048f740f566045617470f1c597284aff3c19f231273adea76f69ff
+  pl:
+    date: 2026-12-24
+    fingerprint: sha256:b2ad1d13923583fe8e007c622aadff99676a87fcf1d7d61c981ce20cb207b80a
+    of: sha256:c9c84edb4a9ffc54bee99be4909895797a634d6c62c25cb093cdf150d0f38963
+approvals:
+  en:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:ba888a8620048f740f566045617470f1c597284aff3c19f231273adea76f69ff
+  pl:
+    by: checks
+    date: 2026-12-24
+    fingerprint: sha256:b2ad1d13923583fe8e007c622aadff99676a87fcf1d7d61c981ce20cb207b80a

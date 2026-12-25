@@ -1,0 +1,130 @@
+god: greek/ares
+source: homeric-hymns
+harvested: 2026-12-24
+
+search:
+  - how: "node tools/sources/find.ts greek/ares --source homeric-hymns --content text: 6 hits (hesiod-hymns), all read in context"
+  - how: "Hymn 8, To Ares, was read whole (scan pages 489, 491)"
+  - how: "Lines inside a page were counted on the facing Greek page (hymn 8 on the page image of scan page 488)"
+coverage: full
+unread: ""
+
+passages:
+  - id: hy1
+    passage: "3.200–201"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [other]
+    says: >-
+      While Apollo plays the lyre and the goddesses dance, Ares and the
+      keen-eyed Slayer of Argus sport among them.
+    quotes:
+      - text: "Among them sport Ares and the keen-eyed Slayer of Argus, while Apollo plays his lyre"
+        page: 395
+    names: [Ares, Slayer of Argus, Apollo]
+
+  - id: hy2
+    passage: "5.8–11"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [domains]
+    says: >-
+      Athene has no pleasure in the deeds of Aphrodite, but delights in wars
+      and in the work of Ares, in strifes and battles.
+    quotes:
+      - text: "but delights in wars and in the work of Ares, in strifes and battles"
+        page: 463
+    names: [Ares, Athene, Aphrodite]
+
+  - id: hy3
+    passage: "8.1–6"
+    volume: hesiod-hymns
+    pages: [489]
+    topics: [names, appearance, symbols, domains]
+    says: >-
+      The hymn calls on Ares: exceeding in strength, chariot-rider,
+      golden-helmed, shield-bearer, harnessed in bronze, strong of arm,
+      mighty with the spear; Saviour of cities, defence of Olympus, ally of
+      Themis, stern governor of the rebellious, leader of righteous men,
+      sceptred King of manliness.
+    quotes:
+      - text: "exceeding in strength, chariot-rider, golden-helmed, doughty in heart, shield-bearer, Saviour of cities, harnessed in bronze, strong of arm, unwearying, mighty with the spear, O defence of Olympus"
+        page: 489
+      - text: "ally of Themis, stern governor of the rebellious, leader of righteous men, sceptred King of manliness"
+        page: 489
+    names: [Args, Saviour of cities, defence of Olympus, ally of Themis, sceptred King of manliness]
+    note: "The stored text misreads the first word as 'Args'; the title above it is 'TO ARES'."
+
+  - id: hy4
+    passage: "8.4"
+    volume: hesiod-hymns
+    pages: [489]
+    topics: [children, variant]
+    says: >-
+      Ares is called the father of warlike Victory.
+    quotes:
+      - text: "father of warlike Victory"
+        page: 489
+    names: [Victory]
+    note: "Variant: in Theogony 383–384 (hesiod-hymns, scan page 163) Nike (Victory) is the child of Styx and Pallas."
+
+  - id: hy5
+    passage: "8.6–8"
+    volume: hesiod-hymns
+    pages: [489]
+    topics: [domains, symbols]
+    says: >-
+      Ares whirls his fiery sphere among the planets in their sevenfold
+      courses through the aether, where his blazing steeds bear him above the
+      third firmament of heaven.
+    quotes:
+      - text: "who whirl your fiery sphere among the planets in their sevenfold courses through the aether"
+        page: 489
+      - text: "your blazing steeds ever bear you above the third firmament of heaven"
+        page: 489
+    names: []
+    note: "The hymn addresses the god (8.1, title 'TO ARES'). It places him among the planets; the lines do not say more of a planet Ares."
+
+  - id: hy6
+    passage: "8.9–17"
+    volume: hesiod-hymns
+    pages: [489, 491]
+    topics: [domains, worship]
+    says: >-
+      The singer prays to the helper of men and giver of dauntless youth to
+      shed a kindly ray and strength of war on his life, so that he may drive
+      off cowardice; to restrain the fury that provokes him to strife; and to
+      give him boldness to abide within the laws of peace.
+    quotes:
+      - text: "hear me, helper of men, giver of dauntless youth! Shed down a kindly ray from above upon my life, and strength of war, that I may be able to drive away bitter cowardice from my head"
+        page: 489
+      - text: "O blessed one, give you me boldness to abide within the harmless laws of peace, avoiding strife and hatred and the violent fiends of death."
+        page: 491
+    names: [helper of men, giver of dauntless youth, blessed one]
+
+  - id: hy7
+    passage: "11.1–4"
+    volume: hesiod-hymns
+    pages: [493]
+    topics: [domains]
+    says: >-
+      With Ares, Pallas Athene loves deeds of war, the sack of cities, the
+      shouting and the battle.
+    quotes:
+      - text: "with Ares she loves deeds of war, the sack of cities and the shouting and the battle"
+        page: 493
+    names: [Ares, Pallas Athene]
+
+silent:
+  - topic: parents
+    how: "No hit names a father or mother of Ares."
+  - topic: siblings
+    how: "No hit names a brother or sister as such."
+  - topic: consorts
+    how: "No hit joins Ares to a goddess or a woman."
+  - topic: birth
+    how: "Neither hymn 8 nor another hit tells of it."
+  - topic: myth
+    how: "Hymn 8 is a prayer and tells no story."
+  - topic: festivals
+    how: "None named."

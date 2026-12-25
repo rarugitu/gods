@@ -1,0 +1,471 @@
+god: greek/dionysus
+source: hyginus
+harvested: 2026-12-24
+
+# Latin compendium in Schmidt's edition: `says` is our own English and keeps
+# the Latin names (Liber or father Liber is Dionysus, Jupiter Zeus, Juno Hera).
+# The stored text is badly recognised: quotes are cut around damaged words and
+# line-end hyphens and give the text exactly as stored; `names` have
+# recognition errors undone. The critical apparatus at the foot of the page is
+# the editor's and was not harvested.
+search:
+  - how: "node tools/sources/find.ts greek/dionysus --source hyginus --content text: 57 hits, all sure; each read in its context"
+  - how: "Second search of scan pages 71–215 for misread or divided forms of Liber, for Dionysus and for Bacch-: no further passage"
+coverage: full
+unread: ""
+
+passages:
+  - id: f155
+    work: fabulae
+    passage: "155 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [parents, variant]
+    says: >-
+      The list of the sons of Jupiter has two called Liber: one by Proserpina,
+      whom the Titans tore apart, and one by Semele, daughter of Cadmus and
+      Harmonia.
+    quotes:
+      - text: "Liber ex Proserpina quem Titanes carpserunt"
+        page: 75
+      - text: "Liber ex Semele Cadmi et Harmoniae"
+        page: 75
+    names: [Jupiter, Liber, Proserpina, Titans, Semele, Cadmus, Harmonia]
+    note: "Variant: fable 167 p. 20 (hyginus/f167) joins the two into one god born twice; fable 179 p. 35 knows only Semele."
+
+  - id: f167
+    work: fabulae
+    passage: "167 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [birth, parents, names, myth, variant]
+    story: birth-of-dionysus
+    says: >-
+      Liber, the son of Jupiter and Proserpina, was torn apart by the Titans.
+      Jupiter crushed his heart and gave it to Semele in a drink, and she became
+      pregnant from it. Juno took the shape of her nurse Beroe and persuaded her
+      to ask Jupiter to come to her as he came to Juno. Semele was struck by the
+      thunderbolt. Jupiter took Liber out of her womb and gave him to Nysus to
+      bring up. From this he is called Dionysus, and also Bimater, the one with
+      two mothers.
+    quotes:
+      - text: "Liber lovis et Proserpinae filius a Titanis est distractus, cuius"
+        page: 82
+      - text: "cor contrìtum lovis Semelae dedit in potionem. ex eo praegnans"
+        page: 82
+      - text: "utero Liberum exuit et Nyso dedit nutriendum unde Dionysus est"
+        page: 82
+      - text: "appellatus et Bimater est dictus."
+        page: 82
+    names: [Liber, Jupiter, Proserpina, Titans, Semele, Juno, Beroe, Nysus, Dionysus, Bimater]
+    note: "Variant: against the birth from Semele alone (hyginus/f179). The thigh of Zeus is not mentioned in either fable. Stored \"lovis\" is Iovis."
+
+  - id: f179
+    work: fabulae
+    passage: "179 p. 35"
+    volume: hyginus
+    pages: [97]
+    topics: [birth, parents, names, myth]
+    story: birth-of-dionysus
+    says: >-
+      Juno, in the shape of the nurse Beroe, persuaded Semele, daughter of
+      Cadmus and Harmonia, to ask Jupiter to come to her as he came to Juno. He
+      came with lightning and thunder, and Semele burned. From her womb Liber
+      was born. Mercury snatched him from the fire and gave him to Nysus to
+      bring up, and in Greek he was called Dionysus.
+    quotes:
+      - text: "ex utero eius Liber est natus"
+        page: 97
+      - text: "ab igne ereptum Nyso dedit educandum) et graece Dionysus est appellatus."
+        page: 97
+    names: [Semele, Cadmus, Harmonia, Jupiter, Juno, Beroe, Liber, Mercury, Nysus, Dionysus]
+    note: ""
+
+  - id: f182
+    work: fabulae
+    passage: "182 p. 35"
+    volume: hyginus
+    pages: [97]
+    topics: [myth, birth]
+    story: birth-of-dionysus
+    says: >-
+      The nymphs of Dodona, whom others call Naiads, had on Mount Nysa a gift
+      from their foster child: at his request Medea made them young again. Later
+      they were set among the stars as the Hyades. Their names are Cisseis,
+      Nysa, Erato, Eriphia, Bromie and Polyhymno.
+    quotes:
+      - text: "hae in monte Nysa munere alumni potitae sunt"
+        page: 97
+      - text: "consecrataeque postea Inter sidera Hyades appellantur."
+        page: 97
+    names: [Cisseis, Nysa, Erato, Eriphia, Bromie, Polyhymno, Medea, Hyades]
+    note: "The fable does not name the foster child; fable 192 p. 122–123 (hyginus/f192) calls the Hyades the nurses of father Liber."
+
+  - id: f192
+    work: fabulae
+    passage: "192 p. 122–123"
+    volume: hyginus
+    pages: [184, 185]
+    topics: [myth, birth]
+    story: lycurgus
+    says: >-
+      Some think that the Hyades stand among the stars because they were the
+      nurses of father Liber, whom Lycurgus had driven from the island of Naxos.
+    quotes:
+      - text: "sideribus esse, quod fuerint nutrices Liberi patris, quas Lycurgus"
+        page: 185
+      - text: "ex insula Naxo"
+        page: 185
+    names: [Hyades, Liber, Lycurgus, Naxos]
+    note: "Stored \"fediderat\" is ediderat, that is eiecerat; the sense \"driven out\" is likely, not certain."
+
+  - id: f2
+    work: fabulae
+    passage: "2 p. 38–39"
+    volume: hyginus
+    pages: [100, 101]
+    topics: [myth]
+    story: athamas-and-ino
+    says: >-
+      Athamas gave his wife Ino and her son Melicertes to Phrixus to be killed.
+      Father Liber threw a mist over Phrixus and snatched away Ino, his nurse.
+      Later Ino threw herself into the sea with Melicertes, and Liber wished
+      her to be called Leucothea.
+    quotes:
+      - text: "Liber pater ei caliginem iniecit et Ino suam nutricem eripuit."
+        page: 100
+      - text: "Leucotheam voluit appellali"
+        page: 101
+    names: [Athamas, Ino, Melicertes, Phrixus, Liber, Leucothea]
+    note: "The end of the fable, from the madness sent by Juno on, is bracketed by the editor. Stored \"appellali\" is appellari."
+
+  - id: f3
+    work: fabulae
+    passage: "3 p. 39"
+    volume: hyginus
+    pages: [101]
+    topics: [myth]
+    story: phrixus-and-helle
+    says: >-
+      Liber sent madness on Phrixus and Helle, and they wandered in the forest.
+      There their mother Nebula brought them the ram with the golden fleece.
+    quotes:
+      - text: "Helle insania a Libero obiecta cum in silva errarent,"
+        page: 101
+    names: [Phrixus, Helle, Liber, Nebula]
+    note: ""
+
+  - id: f7
+    work: fabulae
+    passage: "7 p. 41"
+    volume: hyginus
+    pages: [103]
+    topics: [myth]
+    story: antiope
+    says: >-
+      Dirce was tied to a bull and killed by the sons of Antiope. By the favour
+      of Liber, whose bacchant she had been, a spring rose on Mount Cithaeron
+      from her body and was called Dircaeus.
+    quotes:
+      - text: "beneficio Liberi, quod eius"
+        page: 103
+    names: [Dirce, Antiope, Liber, Cithaeron]
+    note: ""
+
+  - id: f43
+    work: fabulae
+    passage: "43 p. 70"
+    volume: hyginus
+    pages: [132]
+    topics: [myth, consorts]
+    story: theseus-and-ariadne
+    says: >-
+      Theseus, held by a storm on the island of Dia, thought that it would be a
+      reproach to him to bring Ariadne home, and left her there asleep. Liber
+      fell in love with her and took her from there as his wife.
+    quotes:
+      - text: "dormientem reliquit quam Liber amans inde sibi in coniugium"
+        page: 132
+      - text: "abduxit."
+        page: 132
+    names: [Theseus, Ariadne, Dia, Liber]
+    note: ""
+
+  - id: f224
+    work: fabulae
+    passage: "224 p. 131–132"
+    volume: hyginus
+    pages: [193, 194]
+    topics: [myth, consorts]
+    story: theseus-and-ariadne
+    says: >-
+      In the list of those who from mortals became immortal stand Liber, the son
+      of Jupiter and Semele, and Ariadne, daughter of Minos and Pasiphae, whom
+      father Liber called Libera.
+    quotes:
+      - text: "Liber lovis et Semelae filius"
+        page: 193
+      - text: "Liber pater Lìberam appellavit Minois et Pasiphaes"
+        page: 194
+    names: [Liber, Jupiter, Semele, Ariadne, Libera, Minos, Pasiphae]
+    note: "The entry on Ariadne is marked as corrupt and bracketed by the editor."
+
+  - id: f14
+    work: fabulae
+    passage: "14 p. 46"
+    volume: hyginus
+    pages: [108]
+    topics: [children]
+    says: >-
+      The Argonaut Phlias of Phlius is a son of father Liber and Ariadne,
+      daughter of Minos.
+    quotes:
+      - text: "Liberi patris et Ariadnes Minois filiae filius ex urbe Phliunte"
+        page: 108
+    names: [Phlias, Liber, Ariadne, Minos, Phlius]
+    note: ""
+
+  - id: f129
+    work: fabulae
+    passage: "129 p. 112"
+    volume: hyginus
+    pages: [174]
+    topics: [myth, children, symbols]
+    story: dionysus-and-oeneus
+    says: >-
+      Liber came as a guest to Oeneus and fell in love with his wife Althaea.
+      Oeneus saw it, left the city of his own will and pretended to be
+      sacrificing. Liber lay with Althaea, and Deianira was born of it. For the
+      generous hospitality he gave Oeneus the vine, showed him how to plant it
+      and ordained that its fruit should be called oinos after his host.
+    quotes:
+      - text: "at Liber cum Althaea concubuit; ex qua natus est Deianira;"
+        page: 174
+      - text: "autem ob hospitium liberale munerì vitem dedit monstravitque"
+        page: 174
+    names: [Liber, Oeneus, Althaea, Deianira]
+    note: "Deianira is usually the daughter of Oeneus; the fable makes her Liber's."
+
+  - id: f130
+    work: fabulae
+    passage: "130 p. 112–113"
+    volume: hyginus
+    pages: [174, 175]
+    topics: [myth, festivals]
+    story: icarius-and-erigone
+    says: >-
+      Father Liber went among men to show them how sweet his fruits are. He was
+      a guest of Icarius and Erigone, gave them a skin full of wine and told
+      them to spread it to the other lands. Icarius took it in a cart to Attica.
+      The shepherds drank too much, thought that he had given them poison and
+      beat him to death. The dog Maera led Erigone to the body, and she hanged
+      herself from a tree. Liber in anger punished the daughters of the
+      Athenians in the same way. On Apollo's answer the Athenians punished the
+      shepherds and founded for Erigone the festival of swinging, and at the
+      vintage they offer the first fruits to Icarius and Erigone.
+    quotes:
+      - text: "hospitium liberale devenit iis utrem plenum vini"
+        page: 174
+      - text: "Atheniensium filias simili poena afflixit."
+        page: 175
+      - text: "Erigonae diem festum oscillationis pestilentiae causa instituerunt"
+        page: 175
+    names: [Liber, Icarius, Erigone, Maera, Attica, Apollo]
+    note: "The end, with Erigone, Icarius and Maera as stars, is bracketed by the editor."
+
+  - id: f131
+    work: fabulae
+    passage: "131 p. 113"
+    volume: hyginus
+    pages: [175]
+    topics: [myth, worship, festivals]
+    story: wanderings-of-dionysus
+    says: >-
+      When Liber led an army to India he gave the kingdom of Thebes to his
+      foster father Nysus until he came back. Nysus would not give it up. In the
+      third year Liber made peace with him and pretended that he wished to hold
+      in the kingdom the rites called trieterica, because he held them after
+      every third year. He brought in soldiers in women's dress as bacchants,
+      seized Nysus and won back his kingdom.
+    quotes:
+      - text: "Liber cum in Indiam exercitum duceret, Nyso nutricio suo,"
+        page: 175
+      - text: "quae trieterica dicuntur, quoniam post tertium annum faciebat"
+        page: 175
+      - text: "et Nysum cepit regnumque suum recuperavit."
+        page: 175
+    names: [Liber, India, Nysus, Thebes]
+    note: ""
+
+  - id: f132
+    work: fabulae
+    passage: "132 p. 113–114"
+    volume: hyginus
+    pages: [175, 176]
+    topics: [myth]
+    story: lycurgus
+    says: >-
+      Lycurgus, son of Dryas, drove Liber out of his kingdom and denied that he
+      was a god. He drank wine and, drunk, tried to violate his own mother; then
+      he tried to cut down the vines, calling wine a bad drug that changes the
+      mind. Liber sent madness on him, and he killed his wife and son. Liber
+      threw Lycurgus himself to the panthers on Rhodope, a mountain of Thrace
+      where he had ruled. Some say that he cut off his own foot, taking it for
+      the vines.
+    quotes:
+      - text: "Lycurgus Dryantis filius Liberum de regno fugavit."
+        page: 175
+      - text: "obiecta uxorem suam et filium interfecit."
+        page: 175
+      - text: "pantheris obiecit in Rbodope"
+        page: 176
+    names: [Lycurgus, Dryas, Liber, Rhodope, Thrace]
+    note: "The foot is bracketed by the editor. In 242 p. 134–135 Lycurgus, driven mad by Liber, kills himself. Stored \"Rbodope\" is Rhodope."
+
+  - id: f184
+    work: fabulae
+    passage: "184 p. 37–38"
+    volume: hyginus
+    pages: [99, 100]
+    topics: [myth, worship]
+    story: pentheus
+    says: >-
+      Pentheus, son of Echion and Agave, denied that Liber was a god and would
+      not accept his mysteries. For this his mother Agave with her sisters Ino
+      and Autonoe, in a madness sent by Liber, tore him limb from limb. When
+      Agave came to herself and saw what she had done at Liber's urging, she
+      fled from Thebes.
+    quotes:
+      - text: "Pentheus Echionis et Agaues filius Liberum negavit deum esse"
+        page: 99
+      - text: "nec mysteria eius accipere voluit."
+        page: 99
+      - text: "tantum scelus admisisse, profugit ab Thebis"
+        page: 100
+    names: [Pentheus, Echion, Agave, Liber, Ino, Autonoe, Thebes]
+    note: "Named again in 239 p. 134 among the mothers who killed their sons."
+
+  - id: f133
+    work: fabulae
+    passage: "133 p. 114"
+    volume: hyginus
+    pages: [176]
+    topics: [myth, worship]
+    story: ammon
+    says: >-
+      Liber was looking for water in India and found none. A ram suddenly came
+      out of the sand and led him to water. He asked Jupiter to set the ram
+      among the stars, and where he had found the water he founded the temple
+      called that of Jupiter Hammon.
+    quotes:
+      - text: "quo duce Liber cum aquam invenisset"
+        page: 176
+      - text: "templum constituit, quod lovis Hammonis dicitur."
+        page: 176
+    names: [Liber, India, Jupiter, Hammon]
+    note: "\"India\" is marked as corrupt by the editor."
+
+  - id: f134
+    work: fabulae
+    passage: "134 p. 114"
+    volume: hyginus
+    pages: [176]
+    topics: [myth, symbols]
+    story: dionysus-and-the-pirates
+    says: >-
+      Liber, still a boy, went on board a ship of Tyrrhenian pirates and asked
+      to be taken to Naxos. For his beauty they wanted to violate him; the
+      helmsman Acoetes tried to stop them. Liber turned the oars into thyrsi,
+      the sails into vine leaves and the ropes into ivy, and lions and panthers
+      leapt out. The pirates threw themselves into the sea in fear and were
+      changed into dolphins. Acoetes he spared for his kindness.
+    quotes:
+      - text: "Liber pater impubis"
+        page: 176
+      - text: "thyrsos commutavit vela in pampinos rudentes in hederam"
+        page: 176
+      - text: "transfiguratus est, unde delphini Tyrrheni* sunt appellati et mare"
+        page: 176
+    names: [Liber, Naxos, Acoetes, Tyrrhenians]
+    note: "The list of twelve names of pirates was not harvested."
+
+  - id: f191
+    work: fabulae
+    passage: "191 p. 122"
+    volume: hyginus
+    pages: [184]
+    topics: [myth]
+    story: midas
+    says: >-
+      When Liber led an army to India, Silenus lost his way. Midas took him in
+      kindly and gave him a guide back to Liber's company. In return Liber let
+      him choose a gift, and Midas asked that whatever he touched should turn to
+      gold. When he was tortured by hunger, he begged Liber to take the gift
+      back. Liber told him to wash in the river Pactolus, and its water turned
+      golden.
+    quotes:
+      - text: "At Midae Liber pater ob beneficium"
+        page: 184
+      - text: "quo Midas petiit, ut quidquid tetigisset aurum fieret"
+        page: 184
+      - text: "quem Liber iussit in fiumine Pactolo se abluere"
+        page: 184
+    names: [Liber, India, Silenus, Midas, Pactolus]
+    note: "Stored \"fiumine\" is flumine."
+
+  - id: f166
+    work: fabulae
+    passage: "166 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [myth]
+    story: hephaestus-binds-hera
+    says: >-
+      Vulcan had bound his mother Juno in a chair and would not free her. Father
+      Liber made him drunk and brought him into the council of the gods, and then
+      he could not refuse.
+    quotes:
+      - text: "quem cum Liber pater ebrium in concilio deorum"
+        page: 81
+    names: [Vulcan, Juno, Liber]
+    note: ""
+
+  - id: f225
+    work: fabulae
+    passage: "225 p. 133"
+    volume: hyginus
+    pages: [195]
+    topics: [worship]
+    says: >-
+      Eleuther was the first to set up an image of father Liber, and he showed
+      how he should be worshipped.
+    quotes:
+      - text: "Eleuther primus simulacrum Liberi patris"
+        page: 195
+      - text: "quemadmodum coli deberet ostendit."
+        page: 195
+    names: [Eleuther, Liber]
+    note: "The editor marks a gap after \"patris\"."
+
+  - id: f251
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [myth]
+    story: semele-brought-from-hades
+    says: >-
+      Father Liber is in the list of those who by leave of the Fates came back
+      from the lower world: he went down to his mother Semele, daughter of
+      Cadmus.
+    quotes:
+      - text: "matrem suam Cadmi filiam descendit."
+        page: 201
+    names: [Liber, Semele, Cadmus]
+    note: "Stored \"Liber paler\" is Liber pater. That he brought her up is not said."
+
+silent:
+  - topic: appearance
+    how: "All 57 hits read: only that he was a boy of great beauty among the pirates (134 p. 114)"
+  - topic: siblings
+    how: "All 57 hits read: he stands among the sons of Jupiter, but no one is called his brother or sister"

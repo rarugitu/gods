@@ -1,0 +1,517 @@
+god: greek/athena
+source: hyginus
+harvested: 2026-12-24
+
+# Latin with no listed translation: `says` is the harvester's own English
+# summary and uses the names Hyginus has (Minerva, Jupiter, Neptune, Vulcan).
+# `names` gives the printed forms with the recognition errors undone; they
+# were not compared with the page images. Quotes are as stored.
+search:
+  - how: "node tools/sources/find.ts greek/athena --source hyginus --content text: 46 hits, all under forms shared with roman/minerva (Minerva, Minervae, Minervam); all read in context, each fable in which the goddess acts from its heading to its end"
+  - how: "The text pages (scan pages 71–215) were searched a second time for divided or misread forms of the name and for Pallas and Palladium"
+  - how: "Read and not kept, because the goddess does not act: her temple or island as a place (fabulae 23, 37, 63, 88), a priestess of hers (fabulae 80). Hits in the critical apparatus are the editor's words and are not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, birth]
+    says: >-
+      From the head of Jupiter, Minerva; from Juno without a father, Vulcan.
+    quotes:
+      - text: "Ex lovis capite Minerva ex lunone sine patre Vulcanus"
+        page: 74
+    names: [Minerva, Iovis, Iunone, Vulcanus]
+    note: "No mother of Minerva is named. Stored \"lovis\" and \"lunone\" are Iovis and Iunone."
+
+  - id: f164
+    work: fabulae
+    passage: "164 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [symbols, worship, names, myth, variant]
+    story: contest-for-attica
+    says: >-
+      Neptune and Minerva contended who should first found a town in Attica,
+      with Jupiter as judge. The judgement went to Minerva because she first
+      planted the olive in that land, a tree said to stand there still. She
+      founded Athens and named the town after herself; it is said to be the
+      first town founded on earth.
+    quotes:
+      - text: "quod primum in ea terra oleam seyit, quae adhuc dicitur stare, secundum eam iudicatum est."
+        page: 80
+      - text: "itaque Minerva ex suo nomine oppidum"
+        page: 80
+      - text: "quod oppidum in terris dicitur primum esse"
+        page: 80
+    names: [Minervam, Minerva, Neptunum, Iovem, Mercurius, Athenas]
+    note: "Variant: Jupiter alone is judge, and Neptune's gift is not named. The name stands before the first quote, divided at the line end (\"Mi-/nerva\"); stored \"seyit\" is sevit. The name of the town is broken over two lines (\"Athe-/nas\"). Neptune then began to flood the land, and Mercury forbade it at Jupiter's order."
+
+  - id: f165a
+    work: fabulae
+    passage: "165 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [myth, appearance]
+    story: marsyas
+    says: >-
+      Minerva is said to have been the first to make a flute, out of a stag's
+      bone, and she came to the banquet of the gods to play. Juno and Venus
+      mocked her because she was grey-eyed and puffed out her cheeks. She went
+      to a spring in the wood of Ida, saw herself in the water as she played,
+      and found that she had been rightly mocked.
+    quotes:
+      - text: "Minerva tibias dicitur prìma ex osse cervino fecisse"
+        page: 81
+      - text: "quod et caesia erat et buccas inflaret, foeda visa et in cantu irrisa"
+        page: 81
+      - text: "in aqua se aspexit et vidit se merito irrisam"
+        page: 81
+    names: [Minerva, Iuno, Venus, Idam]
+    note: "\"Tibias\" are pipes, commonly rendered flute. \"Caesia\" is said of eyes: blue-grey, grey-eyed. Stored \"lune\" is Iuno."
+
+  - id: f165b
+    work: fabulae
+    passage: "165 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [myth]
+    story: marsyas
+    says: >-
+      She threw the flute away there and laid a curse on whoever should pick
+      it up, that a heavy punishment should come on him. The satyr Marsyas, a
+      son of Oeagrus, found it.
+    quotes:
+      - text: "unde tibias ibi abiecit et imprecata est,"
+        page: 81
+      - text: "ut quisquis eas sustulisset gravi afficeretur supplicio."
+        page: 81
+    names: [Marsyas, Oeagri]
+    note: "\"She\" is Minerva, named in the first line of the fable (f165a). The contest of Marsyas with Apollo follows (apollo/hyginus f165)."
+
+  - id: f166a
+    work: fabulae
+    passage: "166 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: birth-of-erichthonius
+    says: >-
+      Vulcan, granted a wish by Jupiter, asked for Minerva in marriage at the
+      urging of Neptune, who was hostile to her. When he came to the bridal
+      chamber Minerva, on Jupiter's advice, defended her virginity with
+      weapons.
+    quotes:
+      - text: "tunc ergo Neptunus, quod Minervae erat infestus, instigavit Vulcanum"
+        page: 82
+      - text: "Minerva monitu lovis virginitatem suam armis defendit"
+        page: 82
+    names: [Minervae, Minerva, Neptunus, Vulcanum, Iovis]
+    note: "The fable begins on p. 19 with Juno bound on the golden seat. Stored \"Miuenam\" is Minervam."
+
+  - id: f166b
+    work: fabulae
+    passage: "166 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth, children, variant]
+    story: birth-of-erichthonius
+    says: >-
+      While they struggled Vulcan's seed fell on the earth, and from it a boy
+      was born whose lower part was a serpent's. He was called Erichthonius,
+      from the Greek words for strife and earth. Minerva brought him up in
+      secret.
+    quotes:
+      - text: "ex semine eius quod in terram decidit natus est puer"
+        page: 82
+      - text: "partem draconis habuit; quem Erìchthonium ideo"
+        page: 82
+      - text: "quem Minerva cum clam"
+        page: 82
+    names: [Erichthonium, Minerva]
+    note: "The boy is not Minerva's child: he comes from the earth. \"Inferiorem\" (lower) stands before the second quote, divided at the line end. The Greek words are noise in the stored text."
+
+  - id: f166c
+    work: fabulae
+    passage: "166 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth, symbols]
+    story: birth-of-erichthonius
+    says: >-
+      Minerva gave the child in a small chest to Aglaurus, Pandrosus and
+      Hersa, the daughters of Cecrops, to keep. When they opened the chest a
+      crow told of it. Minerva drove them mad and they threw themselves into
+      the sea.
+    quotes:
+      - text: "dedit in cistula servandum Aglauro Pandroso et Hersae Cecropis filiabus."
+        page: 82
+      - text: "cornix indicavit; illae a Minerva insania obiecta ipsae se in mare praecipitaverunt."
+        page: 82
+    names: [Minerva, Aglauro, Pandroso, Hersae, Cecropis]
+    note: "All three open the chest and all three die here."
+
+  - id: f146
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Proserpina was picking flowers on Mount Etna with Venus, Diana and
+      Minerva when Pluto came with his four-horse chariot and carried her off.
+    quotes:
+      - text: "Proserpina dum flores cum Venere et Diana et Minerva legit, Pluton quadrigis venit"
+        page: 82
+    names: [Proserpina, Venere, Diana, Minerva, Pluton]
+    note: ""
+
+  - id: f148
+    work: fabulae
+    passage: "148 p. 22"
+    volume: hyginus
+    pages: [84]
+    topics: [myth]
+    story: cadmus-and-harmonia
+    says: >-
+      Harmonia was born of Mars and Venus. Minerva and Vulcan gave her a robe
+      dipped in crimes, and for that her descendants were known as criminal.
+    quotes:
+      - text: "Harmonia, cui * Minerva et Vulcanus vestem sceleribus tinctam"
+        page: 84
+    names: [Harmonia, Minerva, Vulcanus, Martem, Venere]
+    note: "The editor marks the place with an asterisk. No reason for the gift is given."
+
+  - id: f142
+    work: fabulae
+    passage: "142 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth, variant]
+    story: pandora
+    says: >-
+      At Jupiter's order Vulcan made the figure of a woman out of mud. Minerva
+      gave her a soul, and each of the other gods a different gift, so they
+      named her Pandora.
+    quotes:
+      - text: "cui Minerva animam dedit"
+        page: 85
+      - text: "ob idque Pandoram nominarunt"
+        page: 85
+    names: [Minerva, Vulcanus, Iovis, Pandoram, Prometheus]
+    note: "Variant: here Minerva gives the soul or life; in the Smith article Prometheus Athena adorns Pandora."
+
+  - id: f150
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      When the Titans, urged on by Juno, tried to climb into heaven, Jupiter
+      with Minerva, Apollo and Diana threw them down into Tartarus.
+    quotes:
+      - text: "lovis cum Minerva et Apolline et Diana in tartarum deiecit"
+        page: 87
+    names: [Minerva, Apolline, Diana, Iovis, Titanosque]
+    note: "Variant in the time of the war: here it comes after Epaphus is born, and the younger gods fight in it. The words before the quote are \"eos\" (the Titans)."
+
+  - id: f168
+    work: fabulae
+    passage: "168 p. 31"
+    volume: hyginus
+    pages: [93]
+    topics: [myth, domains]
+    story: danaids
+    says: >-
+      When Danaus learned that his brother Aegyptus wanted to kill him, he
+      fled from Africa to Argos with Minerva's help. Then for the first time,
+      it is said, Minerva made a ship with two prows, for his flight.
+    quotes:
+      - text: "Danaus re cognita Minerva adìutrice ex Àfrica Argos profugit: tunc primum dicitur Minerva navem fecisse biproram"
+        page: 93
+    names: [Minerva, Danaus, Aegyptus]
+    note: "Told again in fabulae 277 (f277)."
+
+  - id: f178
+    work: fabulae
+    passage: "178 p. 34"
+    volume: hyginus
+    pages: [96]
+    topics: [myth]
+    story: founding-of-thebes
+    says: >-
+      Cadmus killed the serpent that guarded the spring. Minerva showed him
+      what to do, and he sowed its teeth and ploughed them in; from them the
+      Spartoi grew.
+    quotes:
+      - text: "dentesque eius Minerva"
+        page: 96
+      - text: "sparsit et aravit, unde Spartoe sunt enatì."
+        page: 96
+    names: [Minerva, Cadmo, Spartoe]
+    note: "\"Monstrante\" (\"showing him\") stands between the two quotes, after a printed line number. The serpent is called a son of Mars."
+
+  - id: f14
+    work: fabulae
+    passage: "14 p. 49"
+    volume: hyginus
+    pages: [111]
+    topics: [myth, domains]
+    story: voyage-of-the-argo
+    says: >-
+      Minerva set the ship Argo among the stars, because she had built it and
+      because it was the first launched on the sea.
+    quotes:
+      - text: "Haec est navis Argo quam Minerva in sideralem circulum"
+        page: 111
+      - text: "ob hoc quod ab se esset aedificata ac primum in pelagus deducta."
+        page: 111
+    names: [Argo, Minerva]
+    note: "Stored \"retuUt\" (rettulit) stands between the quotes. The same fable says that Argus, son of Danaus, was the builder (\"faber Argus Danai filius\")."
+
+  - id: f39
+    work: fabulae
+    passage: "39 p. 69"
+    volume: hyginus
+    pages: [131]
+    topics: [domains]
+    says: >-
+      Daedalus, son of Eupalamus, is said to have received the craftsman's art
+      from Minerva.
+    quotes:
+      - text: "Daedalus Eupalami filius , qui fabrìcam a Minerva dicitur accepisse"
+        page: 131
+    names: [Daedalus, Minerva]
+    note: ""
+
+  - id: f92a
+    work: fabulae
+    passage: "92 p. 87"
+    volume: hyginus
+    pages: [149]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      At the wedding of Thetis and Peleus Eris threw an apple among the gods
+      for the most beautiful. Juno, Venus and Minerva each claimed it.
+    quotes:
+      - text: "lune Venus Minerva formam sibi vindicare coeperunt."
+        page: 149
+    names: [Iuno, Venus, Minerva, Eride, Thetis, Peleo]
+    note: "Stored \"lune\" is Iuno."
+
+  - id: f92b
+    work: fabulae
+    passage: "92 p. 88"
+    volume: hyginus
+    pages: [150]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      Jupiter had Mercury lead the three to Alexander Paris on Mount Ida to be
+      judged. Minerva promised that, if she won, he would be the bravest of
+      mortals and skilled in every art. He chose Venus, who offered Helen, and
+      for that Juno and Minerva were hostile to the Trojans.
+    quotes:
+      - text: "Minerva, si inde victrix"
+        page: 150
+      - text: "fformissimum inter mortales futurum et omni artificio scium"
+        page: 150
+      - text: "Inno et Minerva Troianis fuerunt infestae."
+        page: 150
+    names: [Minerva, Iuno, Venus, Helenam, Paris, Troianis]
+    note: "Stored \"fformissimum\": the editor marks the word as corrupt; it is read as \"fortissimum\" (bravest), an uncertain reading, not \"most beautiful\". Stored \"Inno\" is Iuno. \"Discederet\" stands between the first two quotes, divided over a printed line number."
+
+  - id: f107
+    work: fabulae
+    passage: "107 p. 97"
+    volume: hyginus
+    pages: [159]
+    topics: [myth]
+    story: arms-of-achilles
+    says: >-
+      After Achilles' death Ajax son of Telamon claimed his arms. Through the
+      anger of Minerva Agamemnon and Menelaus refused them to him, and they
+      were given to Ulysses. Ajax went mad, killed his cattle and then
+      himself.
+    quotes:
+      - text: "Minervae abiurgata sunt ab Agamemnone et Menelao, et Ulyssi data."
+        page: 159
+    names: [Minervae, Aiax, Agamemnone, Menelao, Ulyssi]
+    note: "The word before \"Minervae\" is stored \"ka\" and is read as \"ira\" (by the anger); not compared with the page image. The reason for the anger is not given."
+
+  - id: f108a
+    work: fabulae
+    passage: "108 p. 97"
+    volume: hyginus
+    pages: [159]
+    topics: [myth]
+    story: fall-of-troy
+    says: >-
+      When the Achaeans could not take Troy in ten years, Epeus, on the advice
+      of Minerva, made a wooden horse of wonderful size.
+    quotes:
+      - text: "Epeus monitu Minervae equum mirae magnitudinis ligneum fecit"
+        page: 159
+    names: [Epeus, Minervae, Achivi, Troiam]
+    note: ""
+
+  - id: f108b
+    work: fabulae
+    passage: "108 p. 98"
+    volume: hyginus
+    pages: [160]
+    topics: [myth, worship]
+    story: fall-of-troy
+    says: >-
+      They wrote on the horse that the Danaans gave it as a gift to Minerva.
+      Priam ordered it to be drawn to the citadel of Minerva and proclaimed a
+      great feast.
+    quotes:
+      - text: "MiNERUAE DONO DANT"
+        page: 160
+      - text: "Priamus equum in arcem"
+        page: 160
+      - text: "duci imperavit, feriatique magno opere ut essent edixit."
+        page: 160
+    names: [Minervae, Danai, Priamus]
+    note: "The inscription is stored \"danai / MiNERUAE DONO DANT\". Cassandra warned that enemies were inside and was not believed."
+
+  - id: f116
+    work: fabulae
+    passage: "116 p. 101"
+    volume: hyginus
+    pages: [163]
+    topics: [myth, symbols]
+    story: returns-from-troy
+    says: >-
+      On the voyage home the Danaans were wrecked by the anger of the gods,
+      because they had robbed the shrines and because the Locrian Ajax had
+      torn Cassandra from the image of Pallas. Minerva struck Ajax with a
+      thunderbolt.
+    quotes:
+      - text: "a signo palladio abrìpuerat"
+        page: 163
+      - text: "Aiax Locrus fulmine est a Minerva ictus"
+        page: 163
+    names: [Cassandram, Aiax, Minerva]
+    note: "\"Signum palladium\": the image of Pallas, printed with a small letter in the stored text."
+
+  - id: f125
+    work: fabulae
+    passage: "125 p. 109"
+    volume: hyginus
+    pages: [171]
+    topics: [myth]
+    story: vengeance-on-the-suitors
+    says: >-
+      With Minerva's help Ulysses, his son Telemachus and two servants killed
+      the suitors with arrows.
+    quotes:
+      - text: "postea procos Minerva adiutrice eum Telemacho filio et duobus"
+        page: 171
+      - text: "interfecit sagittis."
+        page: 171
+    names: [Minerva, Telemacho, Ulyssem]
+    note: "Stored \"eum\" is \"cum\"."
+
+  - id: f126
+    work: fabulae
+    passage: "126 p. 110"
+    volume: hyginus
+    pages: [172]
+    topics: [myth]
+    story: return-of-odysseus
+    says: >-
+      Minerva had changed Ulysses and his dress, so that his swineherd Eumaeus
+      did not know him. She gave him back his own look, and Eumaeus knew him,
+      and then she turned him into a beggar again.
+    quotes:
+      - text: "quoniam Minerva eum et habitum eius commutaverat."
+        page: 172
+      - text: "Tunc Minerva effigiem suam ei"
+        page: 172
+      - text: "Minerva ei iterum faciem mondici transformavit."
+        page: 172
+    names: [Minerva, Ulyssem, Eumaeus]
+    note: "Stored \"mondici\" is mendici."
+
+  - id: f127
+    work: fabulae
+    passage: "127 p. 111"
+    volume: hyginus
+    pages: [173]
+    topics: [myth]
+    story: death-of-odysseus
+    says: >-
+      When Telegonus had killed his father Ulysses unknowingly, he, Telemachus
+      and Penelope took the body to Circe on the island Aeaea by Minerva's
+      order. On her advice Telegonus married Penelope and Telemachus Circe.
+    quotes:
+      - text: "iussu Minervae cum Telemacho et Penelope in patriam redierunt, in insulam Aeaeam"
+        page: 173
+      - text: "Eiusdem Minervae monitu Telegonus Penelopen Telemachus Gircen duxerunt uxores."
+        page: 173
+    names: [Minervae, Telemacho, Penelope, Telegonus, Circen]
+    note: ""
+
+  - id: f204
+    work: fabulae
+    passage: "204 p. 128"
+    volume: hyginus
+    pages: [190]
+    topics: [symbols, myth]
+    story: nyctimene
+    says: >-
+      Nyctimene, daughter of Epopeus king of the Lesbians, was violated by her
+      father and hid in the woods for shame. Minerva pitied her and turned her
+      into an owl, which for shame does not come into the light but appears at
+      night.
+    quotes:
+      - text: "quam Minerva miserata in noctuam transformavit"
+        page: 190
+    names: [Nyctimene, Epopeus, Minerva]
+    note: "The passage does not say that the owl is Minerva's bird."
+
+  - id: f275
+    work: fabulae
+    passage: "275 p. 151"
+    volume: hyginus
+    pages: [213]
+    topics: [worship, names]
+    says: >-
+      In the list of founders of towns: Minerva founded Athens and called it
+      after her own name.
+    quotes:
+      - text: "Athenas, quas ex suo nomine appellavit."
+        page: 213
+    names: [Minerva, Athenas]
+    note: "The name stands just before the quote, divided at the line end (\"Mi-/nerva\"), with the words \"in Chalcide\" that the editor brackets."
+
+  - id: f277
+    work: fabulae
+    passage: "277 p. 153"
+    volume: hyginus
+    pages: [215]
+    topics: [domains]
+    says: >-
+      In the list of inventors: Minerva was the first to build a ship with two
+      prows, for Danaus, in which he fled from his brother Aegyptus.
+    quotes:
+      - text: "prima navem biproram Danao aedificavit"
+        page: 215
+    names: [Minerva, Danao, Aegyptum]
+    note: "The name stands just before the quote, divided at the line end (\"Mi-/nerva\"). The same event as f168."
+
+silent:
+  - topic: festivals
+    how: "No hit names a festival of the goddess."
+  - topic: consorts
+    how: "No hit gives her a husband or a lover; in fabulae 166 she defends her virginity against Vulcan."
