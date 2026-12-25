@@ -74,6 +74,10 @@ domains:
           - 135
         quotes:
           - text: at whose utterance the gods come
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:f8a3863fa556dead
   - domain: sun
     cites:
       - source: breasted
@@ -92,6 +96,10 @@ domains:
         quotes:
           - text: Amon is an especially clear instance of solarization
           - text: sun-god he became the highest divinity
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d21770a693514ac3
   - domain: kingship
     cites:
       - source: book-of-the-dead
@@ -110,6 +118,10 @@ domains:
           - 136
         quotes:
           - text: Amen-Ra, the king of the gods, the great god
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9a6cc1de9865e476
   - domain: justice
     cites:
       - source: breasted
@@ -120,6 +132,10 @@ domains:
         quotes:
           - text: O Amon, lend thine ear to him who stands alone in the court (of justice)
           - text: thou vizier of the poor man, not taking the corrupt reward
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:8d863d028631e7cd
 symbols:
   - id: ram
     name:
@@ -140,6 +156,16 @@ symbols:
           - 159
         quotes:
           - text: after 1600 B. c. it became a ram
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:026a579366615e3e
+    flags:
+      - note: "Herodotus (row 25) says it too and ranks above Budge. Recommended: add as the first citation herodotus 2.42 (herodotus-1, scan page 149), quote “The Thebans then do not sacrifice rams but hold them sacred for”."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: feathers
     name:
       en: Two tall feathers
@@ -159,6 +185,10 @@ symbols:
           - 159
         quotes:
           - text: wears two very high feathers on his head
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:66b8f578ba873c67
   - id: goose
     name:
       en: Goose
@@ -179,6 +209,10 @@ symbols:
           - 159
         quotes:
           - text: sacred animal was a goose
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:34f205051c382118
 relatives:
   - id: mut
     kind: consort
@@ -201,6 +235,10 @@ relatives:
           - 170
         quotes:
           - text: the later wife of Amon
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:80d369101587ad6b
   - id: amonet
     kind: consort
     name:
@@ -221,6 +259,10 @@ relatives:
           - 160
         quotes:
           - text: the earlier consort of Amon
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:73347e4ab0ee62ea
   - id: khonsu
     kind: child
     name:
@@ -235,6 +277,10 @@ relatives:
         quotes:
           - text: The third member of the great triad of Thebes was Khensu
           - text: declared to be the son of Amen-Ra and Mut
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:eaf9d43b75169b73
   - id: zeus
     kind: counterpart
     name:
@@ -269,6 +315,10 @@ relatives:
           - 160
         quotes:
           - text: him Zeus
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:8d0468e59597103d
   - id: ptah
     kind: parent
     name:
@@ -292,6 +342,10 @@ relatives:
           - 29
         quotes:
           - text: made (i.e., begotten) by Ptah
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ec3feee4262c26cc
 image: amun-statuette-met
 summary:
   - id: summary-1
@@ -321,6 +375,10 @@ summary:
           - 159
         quotes:
           - text: was the chief god of Thebes
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2d7882ec40969cd3
   - id: summary-2
     text:
       en: Joined with the sun god [[egyptian/ra|Ra]], he is called Amun-Ra.
@@ -342,6 +400,16 @@ summary:
         quotes:
           - text: identified the old local gods with the Sun-god
           - text: he had long been called " Amon-Re."
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9eec38a1a95bdd3f
+    flags:
+      - note: "Rests only on Budge and Breasted and names neither (guide, sections 4.6 and 5), and the summary has six sentences (target 3 to 5). Recommended: join it with summary-3: “As Amun-Ra, joined with the sun god [[egyptian/ra|Ra]], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.” Citations in this order: book-of-the-dead pp. 645, 646 and 647, then gods-of-the-egyptians vol-2 p. 5."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-3
     text:
       en: Hymns praise him as the maker of heaven, earth and human beings.
@@ -387,6 +455,11 @@ summary:
           - 29
         quotes:
           - text: men and women
+    check:
+      verdict: partly
+      note: 'The page speaks of Amun, the cited texts of Amen-Ra, and a sentence of the summary stands alone. The cited lines that name heaven and earth (pp. 645-647) are the papyrus of Nesi-Khonsu, which is not called a hymn; the hymn (Budge, vol. 2, pp. 6-7) has "the creator of men and women", but not heaven.'
+      date: 2026-12-25
+      fingerprint: sha256:17076580e12283db
   - id: summary-4
     text:
       en: People pray to him for help against sickness and injustice.
@@ -413,6 +486,16 @@ summary:
           - 377
         quotes:
           - text: O Amon, lend thine ear to him who stands alone in the court (of justice)
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:866dfc58e03ceb93
+    flags:
+      - note: "Rests on Breasted alone and does not name him (guide, section 4.6). Recommended: “In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-5
     text:
       en: His wife is the goddess Mut, and their son is Khonsu, whom the Thebans took for the moon god.
@@ -442,6 +525,16 @@ summary:
           - 170
         quotes:
           - text: the later wife of Amon
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:16b346683a4839fd
+    flags:
+      - note: "Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-6
     text:
       en: The Greeks called him [[greek/zeus|Zeus]].
@@ -467,6 +560,10 @@ summary:
           - 160
         quotes:
           - text: him Zeus
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ec711ae1645a6e1f
 myths:
   - id: hidden
     title:
@@ -494,6 +591,10 @@ myths:
               - text: Homage to thee, 0 Amen-Ra
               - text: who passest over the heaven, every face
               - text: seeth thee
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2bb8fc7378f6d94e
       - id: hidden-2
         text:
           en: Yet he is unknown, and no tongue is worthy to tell what he is like.
@@ -508,6 +609,10 @@ myths:
               - text: Homage to thee, 0 Amen-Ra
               - text: art unknown and no tongue is worthy (?) to declare
               - text: thy likeness
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a3e4bf75abd8c993
       - id: hidden-3
         text:
           en: The papyrus of Nesi-Khonsu, a priestess of Amun, calls him more hidden than the other gods.
@@ -529,6 +634,10 @@ myths:
             quotes:
               - text: and who is more hidden than the [other] gods
               - text: Amen-Ra, the king of the gods, the great god
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0845dc57bac19762
       - id: hidden-4
         text:
           en: The divine disk stands for him, it says; he can be seen when he appears, but he cannot be understood.
@@ -544,6 +653,10 @@ myths:
               - text: seen in form and observation can be made of him
               - text: his appearance yet he cannot be understood
               - text: the king of the South and of the North, Amen-Ra
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:85084e58a2bda6a5
       - id: hidden-5
         text:
           en: Plutarch, a Greek writer, reports that Manetho, an Egyptian priest, explained the name Amun as “hidden”.
@@ -564,6 +677,10 @@ myths:
               - 365
             quotes:
               - text: Manetho, the priest of Sebennytus, who wrote a history of
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ced9f128e4e15faf
   - id: word
     title:
       en: Maker of the world
@@ -589,6 +706,11 @@ myths:
               - 134
             quotes:
               - text: PAPYRUS OF NESI-KHONSU
+        check:
+          verdict: partly
+          note: '"tells no story" is not in the cited lines; it is a judgement of ours on the whole papyrus. The praise of the maker of everything is carried.'
+          date: 2026-12-25
+          fingerprint: sha256:5d2df1614205ef8e
       - id: word-2
         text:
           en: He makes heaven and earth by his will, and at the beginning no one exists but him.
@@ -610,6 +732,10 @@ myths:
             quotes:
               - text: whom at the beginning none other existed
               - text: made the heavens and the earth by his will
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b045e3cdf8eb83e7
       - id: word-3
         text:
           en: Men and women come out of his eyes; when he speaks, the gods come into being and food is made.
@@ -632,6 +758,10 @@ myths:
               - text: from whose divine eyes come forth
               - text: men and women; at whose utterance the gods come
               - text: into being, and food is created
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0c2e160b65b296c8
       - id: word-4
         text:
           en: He is an old man who shines in the form of a young one.
@@ -653,6 +783,10 @@ myths:
             quotes:
               - text: who though an old man shineth in the
               - text: form of one that is young
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1ec00fce30b18d5e
       - id: word-5
         text:
           en: Then Amun-Ra himself speaks, and he makes Nesi-Khonsu divine in the underworld.
@@ -682,6 +816,10 @@ myths:
               - 153
             quotes:
               - text: khert (underworld or tomb)
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:91b104c15316a411
   - id: painter
     title:
       en: Help for the poor and sick
@@ -706,6 +844,10 @@ myths:
               - 375
             quotes:
               - text: Nebre, painter of Amon in the necropolis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:67e53ee24a293d92
       - id: painter-2
         text:
           en: The son lies sick to death because of a sin.
@@ -720,6 +862,10 @@ myths:
               - text: when he lay sick unto death
               - text: because of his sin
               - text: The son of Neb-Re, whose life Amon saves
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:58059f4d85545080
       - id: painter-3
         text:
           en: Nebre promises the god a stone with a hymn on it if he will save his son.
@@ -731,6 +877,10 @@ myths:
               - 376
             quotes:
               - text: I will make this stela in thy name, and I will record this hymn in writing upon it, if thou wilt save for me the painter Nakht-Amon
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:427690c74d56f42c
       - id: painter-4
         text:
           en: Amun comes as the north wind, with fragrant air before him.
@@ -743,6 +893,10 @@ myths:
             quotes:
               - text: I found that the lord of gods came as the north wind, while fragrant air was before him
               - text: lord of Thebes
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:502ca6114893628b
       - id: painter-5
         text:
           en: A servant may sin, the painter writes, but his lord is gracious.
@@ -757,6 +911,10 @@ myths:
                 shown:
                   en: {}
               - text: Made by the painter, Nebre
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ee6c2adde043b3ef
       - id: painter-6
         text:
           en: In another prayer a poor man stands alone in court against a rich opponent.
@@ -768,6 +926,10 @@ myths:
               - 377
             quotes:
               - text: O Amon, lend thine ear to him who stands alone in the court (of justice), who is poor while his [opponent] is rich
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:92ab3a6bce5533e0
       - id: painter-7
         text:
           en: Amun turns himself into the vizier, the king’s minister, so that the poor man may win.
@@ -787,6 +949,10 @@ myths:
               - 377
             quotes:
               - text: But Amon transforms himself into the vizier, that he may cause the poor man to triumph
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f5ef98cbf1afdad8
   - id: fleece
     title:
       en: The ram’s fleece
@@ -802,6 +968,10 @@ myths:
               - 149
             quotes:
               - text: Now the men of Thebes and those who after their example abstain from sheep, say that this custom was established among them for the cause which follows
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:486f79563ff803c9
       - id: fleece-2
         text:
           en: A god whom he calls Heracles, an old god of Egypt, longs to see Amun, but Amun does not wish to be seen.
@@ -821,6 +991,10 @@ myths:
               - 150
             quotes:
               - text: Heracles is a very ancient Egyptian god
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:66e1e51d41590ce5
       - id: fleece-3
         text:
           en: When Heracles keeps begging, Amun skins a ram and cuts off its head.
@@ -834,6 +1008,10 @@ myths:
               - text: when Heracles was urgent in entreaty Zeus contrived this device, that is to say, he flayed a ram
               - text: the head of the ram which he had cut off
               - text: for the Egyptians call Zeus Amun
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1d4fc7d7692d2db4
       - id: fleece-4
         text:
           en: He holds the head in front of him, puts on the fleece and shows himself like that.
@@ -846,6 +1024,10 @@ myths:
             quotes:
               - text: held in front of him the head of the ram which he had cut off, and he put on over him the fleece and then showed himself to him
               - text: for the Egyptians call Zeus Amun
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d19345830e7cd459
       - id: fleece-5
         text:
           en: That is why, Herodotus says, the Egyptians give the image of Amun the face of a ram.
@@ -858,6 +1040,10 @@ myths:
             quotes:
               - text: Hence the Egyptians make the image of Zeus with the face of a ram
               - text: for the Egyptians call Zeus Amun
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a170a2bb4b4663f0
 variants:
   - id: v-ptah
     of: word-2
@@ -885,6 +1071,10 @@ variants:
             quotes:
               - text: Thou art the beautiful Sekhem who wast
               - text: made (i.e., begotten) by Ptah
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9089cfc13179ee43
 sections:
   - kind: worship
     claims:
@@ -900,6 +1090,10 @@ sections:
             quotes:
               - text: Amon, the old obscure local god of Thebes
               - text: had by this time gained the chief place in the state theology, owing to the supreme position held by the ruling family of his native town in the Empire
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e6b1819c11aad7c6
       - id: worship-2
         text:
           en: Mut and Khonsu were worshipped with him, Müller writes, while an earlier wife, Amonet, was almost forgotten.
@@ -919,6 +1113,17 @@ sections:
             quotes:
               - text: the earlier consort of Amon, was, as we
               - text: almost forgotten in the days of her husband's greatness
+        check:
+          verdict: partly
+          note: '"were worshipped with him": the passage says only that he "was then associated with Mut and Khonsu". The rest is carried.'
+          date: 2026-12-25
+          fingerprint: sha256:24797122340cee6a
+        flags:
+          - note: "Müller is named here for the first time without a word on who he is. Recommended: “Mut and Khonsu were associated with him, the scholar Müller writes, while an earlier wife, Amonet, was almost forgotten.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: worship-3
         text:
           en: King Ikhnaton wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.
@@ -939,6 +1144,16 @@ sections:
               - text: to "Ikhnaton,"
               - text: The name of Amon, wherever it occurred on the great monuments of Thebes, was expunged
               - text: The name of the Sun-god is the only divine name
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0d44f7edabe5c308
+        flags:
+          - note: "Rests on Breasted alone and does not name him (guide, section 4.6). Recommended: “King Ikhnaton, Breasted writes, wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: worship-4
         text:
           en: Tutenkhamon, one of the kings after him, restored the worship of Amun.
@@ -950,6 +1165,10 @@ sections:
               - 368
             quotes:
               - text: the restoration of Amon by Tutenkhamon, one of Ikhnaton's feeble successors
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:aa6afb2c5a9d4273
       - id: worship-5
         text:
           en: Later, Breasted adds, even ordinary cases at law were decided by a nod of the god.
@@ -962,6 +1181,10 @@ sections:
             quotes:
               - text: Amon of Thebes became
               - text: Even routine legal verdicts were rendered by the nod of the god
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7b0aa1154d5bae98
   - kind: festivals
     claims:
       - id: festivals-1
@@ -981,6 +1204,10 @@ sections:
                 page: 149
               - text: flay one single ram and cover with its skin the image of Zeus
                 page: 150
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:69addb103ddb2dde
       - id: festivals-2
         text:
           en: Then they brought an image of Heracles to it, mourned the ram and buried it in a sacred tomb.
@@ -993,6 +1220,10 @@ sections:
             quotes:
               - text: then they bring up to it another image of Heracles
               - text: beat themselves in lamentation for the ram, and then they bury it in a sacred tomb
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a5ac8a968863543f
       - id: festivals-3
         text:
           en: An Egyptian legend shows a king at Thebes, praising Amun in the “beautiful Festival of the Southern Apt”; Apt was a name for Thebes.
@@ -1014,3 +1245,8 @@ sections:
               - 28
             quotes:
               - text: the governor of the Apts (i.e., Thebes, north and south)
+        check:
+          verdict: partly
+          note: '"Apt was a name for Thebes" is not what the passage says: Budge glosses the plural, "the Apts (i.e., Thebes, north and south)". The festival, the king and Thebes are carried.'
+          date: 2026-12-25
+          fingerprint: sha256:08c16599ff9f10eb

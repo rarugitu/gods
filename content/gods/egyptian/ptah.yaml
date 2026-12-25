@@ -24,6 +24,10 @@ domains:
           - 67
         quotes:
           - text: Ptah, the master craftsman of the gods
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:a920e1b9764f4502
   - domain: beginnings
     cites:
       - source: breasted
@@ -41,6 +45,10 @@ domains:
           - 175
         quotes:
           - text: the creator of the gods and of the world
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d1aba67f8c71c83b
   - domain: justice
     cites:
       - source: mueller
@@ -50,6 +58,10 @@ domains:
           - 268
         quotes:
           - text: Ptah, the Lord of Justice, is just to me
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:36b134fa22db9fd2
 symbols:
   - id: sceptre
     name:
@@ -71,6 +83,10 @@ symbols:
           - 174
         quotes:
           - text: a sceptre is generally held in both his hands
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:40a5d4bc833d895e
   - id: apis
     name:
       en: Apis bull
@@ -92,6 +108,10 @@ symbols:
           - 192
         quotes:
           - text: He was usually regarded as the embodiment of Ptah, the chief local god
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:384c542425a447cf
 relatives:
   - id: sekhmet
     kind: consort
@@ -116,6 +136,10 @@ relatives:
         quotes:
           - text: Sokhmet and Nefer-tem were
           - text: associated with him as wife and son
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b3e438a997e432aa
   - id: sekhmet-sibling
     kind: sibling
     name:
@@ -131,6 +155,10 @@ relatives:
         quotes:
           - text: The principal female counterpart of Ptah was the goddess
           - text: at once his sister and wife
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9906b1fcc67fd133
   - id: nefertem
     kind: child
     name:
@@ -152,6 +180,10 @@ relatives:
         quotes:
           - text: Sokhmet and Nefer-tem were
           - text: associated with him as wife and son
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5b7b1cadb6566dcc
   - id: imhotep
     kind: child
     name:
@@ -174,6 +206,10 @@ relatives:
         quotes:
           - text: besides Nefer-Tem another son
           - text: of Ptah called I-em-hetep
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2ea03a49d25cdc0c
   - id: hephaestus
     kind: counterpart
     name:
@@ -194,6 +230,16 @@ relatives:
           - 175
         quotes:
           - text: the Greeks compared him to Hephaistos
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:cdd4eb91800b295c
+    flags:
+      - note: "Budge (row 31) makes the equation too and ranks above Müller. Recommended: add as the first citation gods-of-the-egyptians vol-1 p. 501 (gods-of-the-egyptians-1, scan page 608), quotes “rightly identified one form of him with Hephaistos and” and “Vulcan”."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: horus
     kind: child
     name:
@@ -210,6 +256,17 @@ relatives:
           - text: a block of stone as a very wonderful specimen
           - text: Horus and Thout
           - text: came from Ptah
+    check:
+      verdict: partly
+      note: '"came from Ptah" in Müller is an emanation, "both directly and indirectly", not a birth; it does not make Horus a child.'
+      date: 2026-12-25
+      fingerprint: sha256:787e8c9ec3134f9f
+    flags:
+      - note: "A text of row 19 says it outright and stands on the page of Horus already. Recommended: cite only book-of-the-dead chapters 170 p. 579 (book-of-the-dead-3, scan page 67), quotes “art Horus, the son of Isis, begotten of” and “Ptah”."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: thoth
     kind: child
     name:
@@ -226,6 +283,17 @@ relatives:
           - text: a block of stone as a very wonderful specimen
           - text: Horus and Thout
           - text: came from Ptah
+    check:
+      verdict: partly
+      note: '"came from Ptah" in Müller is an emanation, "both directly and indirectly", not a birth; it does not make Thoth a child.'
+      date: 2026-12-25
+      fingerprint: sha256:2e2e89e226d789cb
+    flags:
+      - note: "The page of Thoth tells this as a variant and does not make Ptah his parent. Recommended: take this relative out."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: amun
     kind: child
     name:
@@ -249,6 +317,10 @@ relatives:
           - 29
         quotes:
           - text: made (i.e., begotten) by Ptah
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:eebaddf54d3e90ec
 image: ptah-statuette-met
 summary:
   - id: summary-1
@@ -269,6 +341,16 @@ summary:
           - 174
         quotes:
           - text: the god of Memphis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6e6bfed4bbd7aff6
+    flags:
+      - note: "Rests only on Breasted and Müller and names neither (guide, sections 4.6 and 5; compare summary-1 of Hathor). Recommended: “Ptah, the scholars Breasted and Müller write, is the god of Memphis; Breasted calls him the master craftsman of the gods.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-2
     text:
       en: He is shown as a bearded man in a close-fitting garment, with a sceptre in his hands.
@@ -290,6 +372,16 @@ summary:
         quotes:
           - text: was pictured as a bearded man of unusually light
           - text: a sceptre is generally held in both his hands
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6222518071cb4685
+    flags:
+      - note: "Rests only on Budge and Müller and names neither. Recommended: “Pictures, the scholar Budge writes, usually show him as a bearded man in a close-fitting garment, with a sceptre in his hands.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-3
     text:
       en: His priests taught that he made the world by thought and word.
@@ -310,6 +402,16 @@ summary:
         quotes:
           - text: came into existence by the thought of the heart and the commandment of the tongue
           - text: Then Ptah was satisfied, after he had made all things and every divine word.
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d4a5eca46fe101c2
+    flags:
+      - note: "Rests on Breasted alone and does not name him. Recommended: “A text of his priests, which Breasted translates, says that he made everything by thought and word.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-4
     text:
       en: His wife is the lioness goddess [[egyptian/sekhmet|Sekhmet]], and their son is Nefertem.
@@ -333,6 +435,16 @@ summary:
         quotes:
           - text: Sokhmet and Nefer-tem were
           - text: associated with him as wife and son
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5a4ee5dcb43c1054
+    flags:
+      - note: "Rests only on Budge and Müller and names neither (compare summary-2 of Sekhmet). Recommended: “Budge and Müller name the lioness goddess [[egyptian/sekhmet|Sekhmet]] as his wife and Nefertem as their son.”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-5
     text:
       en: The Greeks compared him to their smith god, [[greek/hephaestus|Hephaestus]].
@@ -344,6 +456,17 @@ summary:
           - 175
         quotes:
           - text: the Greeks compared him to Hephaistos
+    check:
+      verdict: partly
+      note: '"their smith god" is not in the cited lines: Müller says that Ptah was skilful "especially in metal", and nothing about what Hephaestus is.'
+      date: 2026-12-25
+      fingerprint: sha256:d3da8adeac68c3ca
+    flags:
+      - note: "Rests on Müller alone and does not name him. Recommended: “The Greeks, Müller writes, compared him to their god [[greek/hephaestus|Hephaestus]].”"
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 myths:
   - id: heart
     title:
@@ -368,6 +491,10 @@ myths:
               - 70
             quotes:
               - text: In this document we are far indeed from the simple folk-tales of the origin of the world
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2e8342365a6b79a1
       - id: heart-2
         text:
           en: In it Ptah is the heart and tongue of the [[glossary:ennead|ennead]]; by the heart, Breasted explains, the Egyptians meant the mind.
@@ -381,6 +508,10 @@ myths:
               - text: '"Ptah the Great,"'
               - text: he is the heart and tongue of the ennead
               - text: the Egyptian constantly used "heart" as the seat of the mind
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b7a4e55113d9144f
       - id: heart-3
         text:
           en: The heart thinks, the tongue commands, and so every divine word comes into being.
@@ -393,6 +524,10 @@ myths:
             quotes:
               - text: it is the tongue which repeats the thought of the heart
               - text: Every divine word came into existence by the thought of the heart and the commandment of the tongue
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:91911674e3d783df
       - id: heart-4
         text:
           en: Even the creator god Atum says that Ptah shaped the gods and that all things came from him.
@@ -412,6 +547,10 @@ myths:
             quotes:
               - text: special capacity of creator he bears the name Ptah-
               - text: Tatunen
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:97d4d77e687b2ac3
       - id: heart-5
         text:
           en: The god founds the cities and puts the gods into their holy places.
@@ -430,6 +569,10 @@ myths:
               - 70
             quotes:
               - text: He fashioned the gods, he made the cities, he settled the nomes. He installed the gods in their holy places
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:622764e742710104
       - id: heart-6
         text:
           en: When everything is made, Ptah is content.
@@ -443,6 +586,10 @@ myths:
               - text: Then Ptah was satisfied, after he had made all things and every divine word.
                 shown:
                   en: {}
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0665ad8b7e076eda
   - id: mice
     title:
       en: The king and the mice
@@ -474,6 +621,10 @@ myths:
               - 175
             quotes:
               - text: the Greeks compared him to Hephaistos
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:78ca4d4ec9bdda7d
       - id: mice-2
         text:
           en: When Sanacharib, king of the Arabians and Assyrians, marches against Egypt, the warriors refuse to help.
@@ -486,6 +637,10 @@ myths:
             quotes:
               - text: Sanacharib king of the Arabians and of the Assyrians marched a great host against Egypt
               - text: warriors of the Egyptians refused to come to the rescue
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1b4b7c7e0300b0af
       - id: mice-3
         text:
           en: The king laments before the image of Ptah and falls asleep, and the god promises in a dream to send him helpers.
@@ -512,6 +667,10 @@ myths:
               - 175
             quotes:
               - text: the Greeks compared him to Hephaistos
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:65c97f2dbd3db14e
       - id: mice-4
         text:
           en: At night field mice eat the enemies’ quivers, their bows and the handles of their shields, and the next day the enemies flee.
@@ -523,6 +682,10 @@ myths:
               - 196
             quotes:
               - text: there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows, and moreover the handles of their shields, so that on the next day they fled
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:96b1b21ce91fcdef
       - id: mice-5
         text:
           en: In the temple of Ptah, Herodotus says, stands a stone statue of the king with a mouse in his hand and an inscription.
@@ -551,6 +714,10 @@ myths:
               - 175
             quotes:
               - text: the Greeks compared him to Hephaistos
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8c7d685e77932e03
   - id: oath
     title:
       en: The false oath
@@ -566,6 +733,10 @@ myths:
               - 268
             quotes:
               - text: I am one who swore falsely by Ptah, the Lord of Justice
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b674329c5387d22f
       - id: oath-2
         text:
           en: Ptah makes him “see darkness in day-time”; the man has gone blind, Müller explains.
@@ -578,6 +749,10 @@ myths:
             quotes:
               - text: A man grew blind, attributed his affliction to perjury
               - text: He made me see darkness in day-time
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:dab6745840d9f064
       - id: oath-3
         text:
           en: He warns great and small to beware of Ptah, who overlooks no wrong deed.
@@ -591,6 +766,10 @@ myths:
               - text: To the small and to the great.
               - text: Beware of Ptah, the Lord of Justice!
               - text: he doth not overlook a (wrong) deed of any man
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3d5c231cb227226a
       - id: oath-4
         text:
           en: Then he begs for mercy, for he has seen that the god is merciful.
@@ -604,6 +783,10 @@ myths:
               - text: Ptah, the Lord of Justice, is just to me
               - text: Be merciful unto me!
               - text: I have seen that thou art merciful
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a5ac88e85fe76caf
 variants:
   - id: v-children
     of: nefertem
@@ -623,6 +806,16 @@ variants:
               - text: a block of stone as a very wonderful specimen
               - text: Horus and Thout
               - text: came from Ptah
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:5c6f4f6c51f996a1
+        flags:
+          - note: "Müller’s “came from Ptah” does not make children, and a text of row 19 does. Recommended: “In the *Book of the Dead* a dead man is called [[egyptian/horus|Horus]], the son of Isis, begotten of Ptah.” Only citation: book-of-the-dead chapters 170 p. 579 (book-of-the-dead-3, scan page 67)."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: v-children-2
         text:
           en: A hymn that the scholar Budge translates says that Ptah made [[egyptian/amun|Amun]].
@@ -644,6 +837,16 @@ variants:
             quotes:
               - text: Thou art the beautiful Sekhem who wast
               - text: made (i.e., begotten) by Ptah
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:02d99dc48809dedd
+        flags:
+          - note: "The hymn is addressed to Amen-Ra, and the page of Amun says so. Recommended: “A hymn that the scholar Budge translates says that Ptah made [[egyptian/amun|Amun-Ra]].”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 sections:
   - kind: worship
     claims:
@@ -671,6 +874,10 @@ sections:
               - 175
             quotes:
               - text: the Greeks compared him to Hephaistos
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:eff18f2ca470efde
       - id: worship-2
         text:
           en: The high priest there, Müller writes, had the title “chief artificer”, that is, chief craftsman.
@@ -682,6 +889,10 @@ sections:
               - 175
             quotes:
               - text: high-priest had the title of "chief artificer."
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:bda29ee0946d4549
       - id: worship-3
         text:
           en: The [[glossary:apis|Apis bull]] had a court of his own opposite a gateway of this temple, Herodotus writes.
@@ -701,6 +912,10 @@ sections:
               - 175
             quotes:
               - text: the Greeks compared him to Hephaistos
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:acc82383b01bc425
       - id: worship-4
         text:
           en: He was usually regarded as the embodiment of Ptah, Müller writes, and was called “son of Ptah”.
@@ -714,6 +929,10 @@ sections:
               - text: the Apis
               - text: He was usually regarded as the embodiment of Ptah
               - text: or "son of Ptah,"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:27b56c91b4d0fba3
       - id: worship-5
         text:
           en: Imhotep, a famous priest, was later worshipped as a god; an Egyptian legend calls him the son of Ptah.
@@ -734,6 +953,10 @@ sections:
               - 248
             quotes:
               - text: The famous priest and magician, who was subsequently deified
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0f6327716c5bcde3
   - kind: festivals
     claims:
       - id: festivals-1
@@ -750,6 +973,10 @@ sections:
               - text: Once a year the priests of Ptah-Seker-Asar formed a solemn
               - text: by the king, they marched all round the walls of
               - text: Memphis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:39c19650b8a3c517
       - id: festivals-2
         text:
           en: They served Ptah-Seker-Asar, a god in whom Ptah was joined with the gods Seker and Osiris.
@@ -771,5 +998,9 @@ sections:
               - 629
             quotes:
               - text: Once a year the priests of Ptah-Seker-Asar formed a solemn
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:60b1f072133ec3e9
 notKnown:
   - otherNames
