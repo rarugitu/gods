@@ -1,6 +1,6 @@
 # PRD: Numina, a mythology gods website
 
-Status: draft 0.6, 2026-12-24. Changed from draft 0.5 by the owner's decision of 2026-12-24, in one rule only: pages are approved by a separate checker and the automated checks, and no longer by the owner (sections 2, 5 and 7)
+Status: draft 0.7, 2026-12-25. Changed from draft 0.6 by the owner's decision of 2026-12-25: Egyptian gods are added as phase 1b, before phase 2 (sections 1, 4, 6, 7, 12 and 13)
 
 Items marked *(assumed)* were chosen by Claude without an answer from the owner. Everything else is the owner's decision.
 
@@ -10,7 +10,7 @@ Numina is a free website where curious adults learn about the gods of Greek, Rom
 
 The name is Latin for "divine powers" (the plural of *numen*).
 
-These three pantheons are the starting set. More may follow.
+These three pantheons are the starting set. Egyptian mythology is added next, before the features of phase 2 (section 6). *(owner, 2026-12-25)* More may follow.
 
 ## 2. Goals and success
 
@@ -33,10 +33,11 @@ The site is not adults-only (18+): all text and images must suit a general audie
 
 ## 4. Content scope
 
-- **Pantheons:** Greek, Roman and Norse. "Nordic" is read as Norse (Odin, Thor); Finnish and Sami gods are left for later. *(assumed)*
+- **Pantheons:** Greek, Roman and Norse; Egyptian from phase 1b. "Nordic" is read as Norse (Odin, Thor); Finnish and Sami gods are left for later. *(assumed)*
 - **Own pages:** individual gods, Titans included, and groups of gods with one page per group (Muses, Fates, Norns).
 - **Glossary entries:** giants, monsters, heroes, mortals, places and objects that the stories mention.
 - **Roman pages:** the Roman side only: Roman name, worship, festivals, and stories found only in Roman sources. A myth shared with a Greek god gets one line and a link to the Greek page.
+- **Egyptian pages:** the gods of ancient Egypt under their Egyptian identity. Where a listed source equates an Egyptian god with a Greek or Roman one (Greek writers do so often), the page says so as a cited fact and links to that god's page. *(assumed)*
 - **Thin material:** a god with too little in the sources for a page of their own is covered on a group page. *(assumed)*
 - **Gods without a page yet:** named in plain text. The link appears when the god gets a page.
 
@@ -59,7 +60,10 @@ The site is not adults-only (18+): all text and images must suit a general audie
 ## 6. Phases
 
 1. **Core:** the 42 gods listed below, with pages, images, search and filter, and the other phase 1 pages.
-2. **Connections:** family trees and compare.
+
+   **Phase 1b, Egyptian gods:** 14 Egyptian gods, with the same kinds of pages and the same rules as phase 1, and an introduction to Egyptian mythology. It comes after phase 1 and before phase 2. *(owner, 2026-12-25)*
+
+2. **Connections:** family trees and compare, for all four pantheons.
 3. **Depth:** quizzes, and growth to about 100 gods and groups, including minor gods, Titans and Vanir.
 
 **Phase 1 gods** (14 per pantheon):
@@ -68,9 +72,17 @@ The site is not adults-only (18+): all text and images must suit a general audie
 - **Roman:** Jupiter, Juno, Neptune, Ceres, Minerva, Apollo, Diana, Mars, Venus, Vulcan, Mercury, Vesta, Janus, Saturn.
 - **Norse:** Odin, Thor, Frigg, Freyja, Freyr, Loki, Baldr, Tyr, Heimdall, Njord, Idun, Bragi, Hel, Skadi.
 
+**Phase 1b gods** *(choice assumed)*:
+
+- **Egyptian:** Ra, Osiris, Isis, Horus, Set, Nephthys, Anubis, Thoth, Hathor, Ptah, Amun, Sekhmet, Bastet, Maat.
+
+A god whom the listed sources cover too thinly for a page is replaced by one they cover better, and the change is recorded here. *(assumed)*
+
 A phase is finished when every page in it meets the definition of done in section 7 and its features pass the checks in section 10. *(assumed)*
 
 Phase 1 goes public in one release. Until all 42 pages are approved, the public address shows a "coming soon" page.
+
+Phase 1b also goes public in one release: the 14 pages and the introduction appear together, after the owner's final yes. Until then the public site stays as it is, with three mythologies. *(assumed)*
 
 ## 7. Content rules
 
@@ -82,6 +94,7 @@ Phase 1 goes public in one release. Until all 42 pages are approved, the public 
 - **Sensitive content.** Violent and sexual myths are stated plainly and briefly, without graphic detail.
 - **Names.** Each god has one main name per language and a list of other spellings (e.g. Odin, Óðinn, Woden). Names are modern: Polish pages use the forms common in modern Polish. Doubtful cases are settled by the recommended option, and the choice is recorded. *(last sentence: owner, 2026-12-24)*
 - **Greek and Roman gods are kept apart.** Many older books call Greek gods by Roman names (Jupiter or Jowisz for Zeus). A page uses the god's own name whatever the book prints: a myth that belongs on a Greek page (section 4) names the Greek god. The citation still points to the passage. *(assumed)*
+- **Egyptian and Greek gods are kept apart.** Greek writers often call Egyptian gods by Greek names (Herodotus calls Osiris Dionysus). An Egyptian page uses the Egyptian god's own name, whatever the book prints. A quote shows the changed name in square brackets, and the citation still points to the passage. *(assumed)*
 
 ### Workflow
 
@@ -167,9 +180,13 @@ Sources may be in any language. Those not in English or Polish are translated by
 | Old translations give Greek gods Roman names (Jupiter or Jowisz for Zeus) | Pages use the god's own name; quotes show a changed name in brackets; each god has a list of spellings |
 | Polish quotes come from printings of 1800 to 1873 | Modernise spelling and names; the library scans have searchable text |
 | Roman-only material is thin for some gods | Accept shorter Roman pages |
+| Egyptian myths survive in fragments, and few public-domain books tell them as a whole | Say which source each part comes from; accept shorter pages; replace a god who is covered too thinly |
+| Older books on Egypt spell the names in many ways, and their translations are partly out of date | Modern main names, the older ones as other spellings; prefer what the ancient texts themselves say |
 | Few public-domain Polish translations | Polish pages are translated from English |
 | Later printings of listed editions add text by people who do not qualify | Use only the printing named in `SOURCES.md` |
 
 ## 13. Open questions
 
-None. The sources in `SOURCES.md` were checked on 2026-12-23: dates, and a scan of each edition. Nothing blocks the build.
+For phase 1, none. The sources in `SOURCES.md` were checked on 2026-12-23: dates, and a scan of each edition.
+
+For phase 1b, the sources: `SOURCES.md` lists no book on Egyptian mythology yet. Books that pass the rule in section 8 have to be found, checked and added to the list before any Egyptian page is drafted. If too few pass, the owner decides how to go on.
