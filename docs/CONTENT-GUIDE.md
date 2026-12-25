@@ -602,7 +602,7 @@ The hieroglyphs do not write the vowels, so every reading of them is a conventio
 | `nephthys` | Nephthys | Neftyda (Neftydy) | Nebt-ḥet | Neftys (`swiecicki`) |
 | `anubis` | Anubis | Anubis (Anubisa) | Ȧnpu | Anupu (`mueller`) |
 | `thoth` | Thoth | Thot (Thota) | Teḥuti | Thout (`mueller`); Thoth (as a Polish form: `swiecicki`) |
-| `hathor` | Hathor | Hathor (Hathor) | Ḥet-Ḥert | Athyri (`isis-and-osiris`); Hator (`swiecicki`) |
+| `hathor` | Hathor | Hathor (Hathor) | Ḥet-Ḥert | Hator (`swiecicki`) |
 | `ptah` | Ptah | Ptah (Ptaha) | Ptaḥ | – |
 | `amun` | Amun | Amon (Amona) | Ȧmen | Amen (`book-of-the-dead`, `legends-of-the-gods`); Amon (`breasted`, `mueller`); Ammon (`herodotus`, `diodorus`); Ammun (`herodot`) |
 | `sekhmet` | Sekhmet | Sachmet (Sachmet) | Sekhet | Sechit (`book-of-the-dead-renouf`); Sekhet (as a Polish form: `swiecicki`) |
