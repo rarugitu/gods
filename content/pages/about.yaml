@@ -19,8 +19,8 @@ body:
     claims:
       - id: a1
         text:
-          en: Numina is a free website about the gods of Greek, Roman and Norse mythology, in English and Polish.
-          pl: Numina to bezpłatny serwis o bogach mitologii greckiej, rzymskiej i nordyckiej, po polsku i po angielsku.
+          en: Numina is a free website about the gods of Greek, Roman, Norse and Egyptian mythology, in English and Polish.
+          pl: Numina to bezpłatny serwis o bogach mitologii greckiej, rzymskiej, nordyckiej i egipskiej, po polsku i po angielsku.
         check:
           verdict: supported
           note: "PRD, section 1."
@@ -336,11 +336,11 @@ body:
           fingerprint: sha256:d3f71f7d94ecff17
       - id: q3
         text:
-          en: Those translations were printed between 1800 and 1873, so the quotes are given in modern spelling.
-          pl: Przekłady te wydrukowano w latach 1800–1873, dlatego cytaty z nich mają współczesną pisownię.
+          en: Those translations were printed between 1800 and 1924, so the quotes are given in modern spelling.
+          pl: Przekłady te wydrukowano w latach 1800–1924, dlatego cytaty z nich mają współczesną pisownię.
         check:
           verdict: supported
-          note: "PRD, section 7; docs/SOURCES.md, rows 3, 5, 9, 12 and 16: 1800 to 1873."
+          note: "PRD, section 7; docs/SOURCES.md, rows 3, 5, 9, 12, 16, 22, 26 and 34: 1800 to 1924."
           date: 2026-12-24
           fingerprint: sha256:6052e02f5d984948
       - id: q4

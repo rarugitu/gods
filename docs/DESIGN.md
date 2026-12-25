@@ -27,7 +27,7 @@ Every page wears the design, the public "coming soon" page included. `npm run de
 | `src/styles/design.css` | The look: it places the parts of a page. Not in a layer, so it wins over the structure |
 | `src/styles/fonts.css` | Which font file draws which characters |
 | `src/fonts/` | The font files, their origin and licences |
-| `public/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The icon: the N of the name on white, over the three accent colours. The SVG is the drawing; the other two are made from it, for browsers that ask for them |
+| `public/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | The icon: the N of the name on white, over the four accent colours. The SVG is the drawing; the other two are made from it, for browsers that ask for them |
 | `src/lib/short-words.ts` | Binds short Polish words („w", „z", „i") to the next word in the finished page. The stored texts, their fingerprints and the search do not know of it. Which words they are is in `src/i18n/pl.yaml` |
 
 ## 3. Values

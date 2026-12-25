@@ -493,8 +493,11 @@ test("the head of a page describes it in the page's own words, without links and
   const description = page.locator('head meta[name="description"]');
   // The start page: the sentence that says what the site is.
   for (const [lang, words] of [
-    ["en", /^The gods of Greek, Roman and Norse mythology, with every /],
-    ["pl", /^Bogowie mitologii greckiej, rzymskiej i nordyckiej\. /],
+    [
+      "en",
+      /^The gods of Greek, Roman, Norse and Egyptian mythology, with every /,
+    ],
+    ["pl", /^Bogowie mitologii greckiej, rzymskiej, nordyckiej i egipskiej\. /],
   ] as const) {
     await page.goto(`${lang}/`);
     await expect(description).toHaveAttribute("content", words);
