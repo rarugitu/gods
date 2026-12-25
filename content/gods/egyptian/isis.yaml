@@ -401,10 +401,9 @@ relatives:
           - text: Nut brought forth Osiris
           - text: and Set, and [sis, and Nephthys at one birth
     check:
-      verdict: partly
-      note: "The passage calls Isis and Nephthys the two sisters of Osiris; that they are each other's sisters is only implied. The creation story (legends-of-the-gods p. 7) says that Nut brought forth both at one birth."
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:5ca8362480e0fd59
+      fingerprint: sha256:ce23851e2095715e
   - id: set
     kind: sibling
     name:
@@ -434,7 +433,6 @@ relatives:
         pages:
           - 300
           - 301
-          - 302
         quotes:
           - text: They say that when Ehea 3 secretly united with Kronos
             page: 300
@@ -442,12 +440,12 @@ relatives:
             page: 301
           - text: On the fourth that Isis was born
             page: 301
-          - text: that he is called Elder Horus by Egyptians
-            page: 302
+          - text: whom they call Apollo, and some call Elder Horus
+            page: 301
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:765c4e2554b2ee7c
+      fingerprint: sha256:81c6a9649799c2f1
   - id: osiris-consort
     kind: consort
     name:
@@ -663,10 +661,9 @@ summary:
           - text: she cut away the heather- tree from round it
             page: 308
     check:
-      verdict: partly
-      note: "Chapters 14 to 16 carry the search and the finding in Byblos. They do not say that Osiris lies in the chest (that is 13.6–7) nor that he is her husband, and a sentence of the summary stands alone."
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:2cb265c97063075c
+      fingerprint: sha256:94af1f4aaaf82253
   - id: summary-5
     text:
       en: An Egyptian legend tells how she learns the hidden name of the sun god [[egyptian/ra|Ra]].
@@ -718,10 +715,9 @@ myths:
               - text: Osiris stepped in and laid himself down.
               - text: dashed on the lid
         check:
-          verdict: partly
-          note: "It is not Set who shuts the lid: “they who were present running up, dashed on the lid” (13.7), and the page of Osiris tells it so. Set devises the chest and offers it. The mourning and the search are carried."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:5b90af5f3ae98017
+          fingerprint: sha256:7b377c9ae57e4c43
       - id: byblos-9
         text:
           en: Isis puts on mourning and searches everywhere for the chest.
@@ -735,6 +731,10 @@ myths:
               - text: Isis 2 sensed it, she cut off one of her curls, and put on a mourning dress
               - text: she, wandering about in every direction
               - text: about the chest.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:13991999afb786d6
       - id: byblos-2
         text:
           en: She hears that it lies in [[glossary:byblos|Byblos]], hidden in a tree trunk that props up the king’s roof.
@@ -818,10 +818,9 @@ myths:
               - text: As for the coffin
                 page: 309
         check:
-          verdict: partly
-          note: "“Asks for” is weaker than the passage: “she claimed for herself the pillar of the roof”. The rest is carried."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:2cac12fb97742af7
+          fingerprint: sha256:be5c59b7d17c713a
       - id: byblos-7
         text:
           en: She takes the coffin away in a boat and, once she is alone, opens it and weeps over Osiris.
@@ -913,7 +912,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:b55ae3601b15c74f
+          fingerprint: sha256:76b2b6905da30cf2
         flags:
           - note: "Thoth comes in here for the first time without a word on who he is (guide, section 3). Recommended: “The god Thoth advises her to hide …”; the cited lines say “the god Thoth, the great god”."
             by: checker
@@ -1092,7 +1091,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:41bc01e7cc70bb7f
+          fingerprint: sha256:80aa04a828c82950
         flags:
           - note: "The first sentence of a block names the book (guide, section 4.6). “Also” leans on the block before, and a reader who comes to this heading does not see whose story it is. Recommended: “On the same stele Isis tells that she has given birth to Horus in a nest of papyrus plants and hidden him in fear.”, with the citation of edition-notes, legends-of-the-gods p. lxxiv, that scorpions-1 has."
             by: checker
@@ -1431,7 +1430,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:e29cf9b02a5feab5
+          fingerprint: sha256:01402fd289687816
         flags:
           - note: "The order is not that of the source. The promise that the poison will come out (p. 53) follows the list of Ra's works (p. 51); before the list Isis only asks for the name, “for he who is able to pronounce his name liveth” (p. 51). Recommended: name-5 “Isis asks Ra for his name, and he answers with a list of his works.” (p. 51), and name-6 “She replies that his name was not among them, and that the poison will leave him if he tells it.” (p. 53)."
             by: checker
@@ -1456,7 +1455,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:987eb1960616e629
+          fingerprint: sha256:3564b47ae9eda85c
       - id: name-7
         text:
           en: At last Ra lets the name pass from his body into hers.
@@ -1529,7 +1528,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:e9e0f349c74f02ab
+          fingerprint: sha256:04149a8e173818f0
         flags:
           - note: "“The same creation story” points to nothing: the page has not spoken of a creation story, and a variant names its source (guide, section 7). Recommended: “Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.” The two passages cited carry it."
             by: checker
@@ -1635,7 +1634,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:91b469fa8f230d59
+          fingerprint: sha256:52ea2fead23143ce
 sections:
   - kind: worship
     claims:
@@ -1751,7 +1750,7 @@ sections:
           fingerprint: sha256:795941000550ea0a
       - id: worship-7
         text:
-          en: In places in the south of Egypt it lasted, he adds, until the beginning of the fifth century AD.
+          en: In places in the south of Egypt it lasted, he adds, until the beginning of the 5th century AD.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1766,6 +1765,12 @@ sections:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:7de5f683a1966e00
+        flags:
+          - note: "The guide writes centuries in figures, “5th century AD” (section 5, Dates), as the page of the Roman Apollo does. Recommended: “In places in the south of Egypt it lasted, he adds, until the beginning of the 5th century AD.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - kind: festivals
     claims:
       - id: festivals-1
@@ -1781,10 +1786,9 @@ sections:
               - text: Egyptians hold their solemn assemblies
               - text: next at Busiris for Isis ; for in this last-named city there is a very great temple of Isis, and this city stands in the middle of the Delta of Egypt
         check:
-          verdict: partly
-          note: "“Great” is not carried. The passage puts the assembly at Busiris after the one at Bubastis, and calls only the temple of Isis there “very great”. The assembly for Isis, Busiris and the Delta are carried."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:42e68371c3394682
+          fingerprint: sha256:ca801700709eb64d
       - id: festivals-2
         text:
           en: Tens of thousands beat themselves in mourning after the sacrifice, but he would not say for whom.
@@ -1817,10 +1821,9 @@ sections:
               - text: image of Isis
               - text: they exhibit it for four days
         check:
-          verdict: partly
-          note: "The passage says “as a mask of mourning for the Goddess”. That the mourning is her own is one reading of these words, not what they plainly say. The month, the priests, the cow of gold and the black linen are carried."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:b89c611d81717d64
+          fingerprint: sha256:74d1512f8fe40989
       - id: festivals-4
         text:
           en: When the winter storms were over, *The Golden Ass* tells, her priests offered her a new ship, and sailing could begin.

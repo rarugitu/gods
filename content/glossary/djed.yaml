@@ -41,7 +41,7 @@ claims:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:2c174590563738e3
+      fingerprint: sha256:7253a45d4725441b
   - id: g2
     text:
       en: He writes that it was set up every year at Mendes in memory of the god’s return to life.
@@ -58,10 +58,14 @@ claims:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:8eecc1f1d24e4264
+      fingerprint: sha256:514f787ded292ffe
     flags:
       - note: "The words cited are Budge's footnote 2 on p. 116, not the text of chapter 18, and a footnote must be cited as `edition-notes` (`book-of-the-dead-1`, p. 116, the same scan page 224). Recommended: change the citation so, and say “at Mendes”, as the note does."
         by: checker
         date: 2026-12-25
         status: resolved
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:2328c9e1bcae89e706ae5a7d935b70a5f33b3e1d1036071a48607875d530f856

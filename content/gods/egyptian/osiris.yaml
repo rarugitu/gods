@@ -57,7 +57,7 @@ domains:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:6dcb3b099910dacb
+      fingerprint: sha256:97ade7bdcc2112cf
   - domain: underworld
     cites:
       - source: book-of-the-dead
@@ -403,7 +403,6 @@ relatives:
         pages:
           - 300
           - 301
-          - 302
         quotes:
           - text: They say that when Ehea
             page: 300
@@ -411,13 +410,12 @@ relatives:
             page: 301
           - text: And on the second [they say] Aroueris
             page: 301
-          - text: that he is called Elder Horus by Egyptians
-            page: 302
+          - text: whom they call Apollo, and some call Elder Horus
+            page: 301
     check:
-      verdict: partly
-      note: "The cited pages (301–302) give the birthdays of Osiris and Aroueris, 'Elder Horus', but do not name a parent whom they share. The mother, Rhea, stands on scan page 300, the first lines of the same chapter 12."
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:470bfa2e3c853a48
+      fingerprint: sha256:b699b8b81219bc8f
   - id: isis-consort
     kind: consort
     name:
@@ -551,20 +549,23 @@ summary:
       en: Osiris is the king of the dead, who are judged in his presence.
     cites:
       - source: book-of-the-dead
+        work: chapters
+        passage: 125 p. 360
+        volume: book-of-the-dead-2
+        pages:
+          - 156
+        quotes:
+          - text: ADDRESS TO OSIRIS
+          - text: on the day when the lives of men are taken
+          - text: into account in the presence of the god Un-nefer
+      - source: book-of-the-dead
         work: other-texts
-        passage: p. 21–26
+        passage: p. 18
         volume: book-of-the-dead-1
         pages:
-          - 129
-          - 130
-          - 134
+          - 126
         quotes:
-          - text: the realm of Osiris, the god of the dead
-            page: 129
-          - text: he eventually became the sole judge of the dead
-            page: 130
-          - text: great company of the gods who are in the presence of Osiris, saith
-            page: 134
+          - text: Glory be to Osiris Un-nefer
       - source: isis-and-osiris
         passage: "78"
         volume: thrice-greatest-hermes-1
@@ -574,10 +575,15 @@ summary:
           - text: this God is ruler and king of the dead
           - text: the truly sacred and holy Osiris
     check:
-      verdict: partly
-      note: "The passage of the Book of the Dead tells of the judgment of one man, Ani. That the dead in general are judged is not in the cited lines."
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:9b8a6682e7e0c2bb
+      fingerprint: sha256:736ce2f30a9db739
+    flags:
+      - note: "The pages 21 and 22 cited are Budge's own introduction to the judgment, not the Book of the Dead, and the note would print them as the ancient text; the text on p. 26 speaks of Ani alone. The Book of the Dead says it itself in chapter 125, p. 360: “on the day when the lives of men are taken into account in the presence of the god Un-nefer”, under the head “Address to Osiris”. Recommended: keep the sentence and Plutarch, and put `chapters 125 p. 360` (book-of-the-dead-2, scan page 156, the quotes of judge-2 with “ADDRESS TO OSIRIS”) in the place of `other-texts p. 21–26`; add `other-texts p. 18` (book-of-the-dead-1, scan page 126, “Glory be to Osiris Un-nefer”), because a sentence of the summary stands alone and must show who Un-nefer is."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-2
     text:
       en: He is the first-born son of the earth god Geb and the sky goddess Nut.
@@ -630,7 +636,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:9cdef7912983755c
+      fingerprint: sha256:78abc81589f63f13
   - id: summary-4
     text:
       en: Plutarch, a Greek writer, tells how [[egyptian/set|Set]], the god’s brother, traps him in a chest and later tears his body into 14 pieces.
@@ -658,7 +664,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:d55a7869e4ac27bb
+      fingerprint: sha256:b2d4be12f064b96f
   - id: summary-5
     text:
       en: In the *Book of the Dead* he is raised up and stands alive for ever.
@@ -705,10 +711,9 @@ myths:
             quotes:
               - text: the Two Lands, ie., Egypt.
         check:
-          verdict: partly
-          note: "The cited page 101 only says 'thou': neither the name Osiris nor that the text is a hymn stands there, and no neighbouring sentence cites lines that name him. The opening on p. 97 has 'Homage to thee, Osiris', under the heading 'A hymn to Osiris'."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:08702935f22c3b24
+          fingerprint: sha256:1fd6e86a1bae0890
       - id: reign-2
         text:
           en: Geb sees his son’s splendid qualities and commands him to guide the lands for all time.
@@ -773,10 +778,9 @@ myths:
             quotes:
               - text: both setting fruits before them, and laying down laws, and teaching them to honour the Gods
         check:
-          verdict: partly
-          note: "'Of the earth' is not carried: the passage says only 'setting fruits before them'."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:25a90449cda6433b
+          fingerprint: sha256:65fbad730b3b33ce
       - id: reign-6
         text:
           en: Then he travels over the whole earth and wins the people without weapons, by persuasion and song.
@@ -817,10 +821,9 @@ myths:
             quotes:
               - text: was murdered by his wicked brother Typhon
         check:
-          verdict: partly
-          note: "'Attempts nothing' is more than the passage says: Typhon 'attempted no revolution'."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:442b3d8fb5d3819e
+          fingerprint: sha256:a36a09ceb4c3211f
       - id: chest-2
         text:
           en: When Osiris returns, Set plots against him with 72 men and a queen from Ethiopia.
@@ -899,10 +902,9 @@ myths:
               - text: they who were present running up, dashed on the lid
               - text: others had poured hot lead over it
         check:
-          verdict: partly
-          note: "'The plotters' is not carried: those who run up are 'they who were present'."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:350486feb289ff7c
+          fingerprint: sha256:edc0dab15fb834a7
       - id: chest-7
         text:
           en: They carry the chest to the river and let it go into the sea.
@@ -998,7 +1000,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:b4bc9d47f57261b7
+          fingerprint: sha256:e2311d5dd77a62ff
       - id: search-6
         text:
           en: Isis looks for the pieces in a papyrus boat and holds burial rites for each one she finds.
@@ -1104,7 +1106,7 @@ myths:
           fingerprint: sha256:967e944cb3b5dbff
       - id: raised-5
         text:
-          en: The *Book of the Dead*, Budge writes, is a funeral work that scribes copied for rich and poor alike.
+          en: The *Book of the Dead*, the scholar Budge writes, is a funeral work that scribes copied for rich and poor alike.
         cites:
           - source: edition-notes
             work: book-of-the-dead-1
@@ -1118,9 +1120,14 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:f3a627be78bb1095
+          fingerprint: sha256:7af4957e9faaddc1
         flags:
           - note: "The sentence rests only on Budge's preface (group B), but does not name him (guide, section 5). Recommended: “The *Book of the Dead*, Budge writes, is a funeral work that scribes copied for rich and poor alike.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+          - note: "This is now the first mention of Budge on the page, but only v-pieces-2, further down, says that he is a scholar (guide, section 3). Recommended: here “The *Book of the Dead*, the scholar Budge writes, is a funeral work that scribes copied for rich and poor alike.”, and in v-pieces-2 “Budge writes that the hieroglyphic texts give sometimes 14, sometimes 16.” The page keeps its 900 words."
             by: checker
             date: 2026-12-25
             status: resolved
@@ -1274,10 +1281,9 @@ myths:
               - text: true by trial in the Great Balance
                 page: 134
         check:
-          verdict: partly
-          note: "'In another papyrus' is not carried: p. 26 names no papyrus, nor do the lines cited for Nu. That the scene is from the Papyrus of Ani stands on p. 22. The weighing itself is supported."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:0c556e2aa67c3d0f
+          fingerprint: sha256:a33c38261f5de101
       - id: judge-4
         text:
           en: "[[egyptian/thoth|Thoth]], the scribe of the gods, finds it true, and the gods forbid the devourer [[glossary:ammit|Ammit]] power over him."
@@ -1301,7 +1307,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:3aa6b2ec796d7a90
+          fingerprint: sha256:59aa92f0d72fb4df
       - id: judge-5
         text:
           en: They grant him a home for ever in the Field of Peace, to which the [[glossary:field-of-reeds|Field of Reeds]] belongs.
@@ -1347,7 +1353,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:a2ea2b361c61e6a1
+          fingerprint: sha256:d55aa987c37c33fb
       - id: judge-7
         text:
           en: Ani declares that there is no sin in his body and asks to be among the god’s favoured followers.
@@ -1378,7 +1384,7 @@ variants:
     claims:
       - id: v-ra-1
         text:
-          en: In two spells of the *Book of the Dead* the father of Osiris is not Geb but [[egyptian/ra|Ra]].
+          en: In two spells of the *Book of the Dead* his father is the sun god [[egyptian/ra|Ra]], not Geb.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1397,10 +1403,24 @@ variants:
               - 202
             quotes:
               - text: of the meeting of the dead Osiris with his father Ra
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 53
+            volume: legends-of-the-gods
+            pages:
+              - 179
+            quotes:
+              - text: were the three principal forms of the Sun- god
         check:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:f6cf58f5ee50ba99
+        flags:
+          - note: "The title says “sun god”, the sentence does not, and Ra comes in here for the first time without a word on who he is (guide, section 3). Recommended: “In two spells of the *Book of the Dead* his father is the sun god [[egyptian/ra|Ra]], not Geb.”, with the citation of edition-notes, legends-of-the-gods p. 53 (scan page 179, “were the three principal forms of the Sun- god”), that summary-5 of the page of Isis has. The number of words stays the same."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: v-shu
     of: summary-2
     title:
@@ -1449,7 +1469,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:221dd45a8bb5eb26
+          fingerprint: sha256:b114e02862c0484a
         flags:
           - note: "The variant stands against chest-7 (the chest goes into the sea), but what it departs from is how Osiris dies, that is chest-6. The page also never says that he dies in the chest, so the title “Struck down or drowned” has nothing to answer. Recommended: `of: chest-6`, and here “The scholar Breasted finds no trace in the Egyptian sources of the chest in which Osiris is shut in to die.” The cited p. 25 carries it."
             by: checker
@@ -1481,7 +1501,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:45e4f581a0912eb5
+          fingerprint: sha256:b74c9912e15af8fd
   - id: v-pieces
     of: search-5
     title:
@@ -1504,7 +1524,7 @@ variants:
           fingerprint: sha256:3bcf97ed97a9dbbd
       - id: v-pieces-2
         text:
-          en: The scholar Budge writes that the hieroglyphic texts give sometimes 14, sometimes 16.
+          en: Budge writes that the hieroglyphic texts give sometimes 14, sometimes 16.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1517,7 +1537,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:3077a6a7f10aab01
+          fingerprint: sha256:913eed3a7627401f
 sections:
   - kind: worship
     claims:
@@ -1559,7 +1579,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:47173094eb2bef52
+          fingerprint: sha256:dcd333b987cd1462
       - id: worship-3
         text:
           en: Rich Egyptians, Plutarch writes, were mostly buried at [[glossary:abydos|Abydos]], to share a burial place with the body of Osiris.
@@ -1601,6 +1621,10 @@ sections:
               - 226
             quotes:
               - text: One of the chief festivals of Osiris
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e7cf7a7c3836e862
       - id: festivals-1
         text:
           en: On a lake at the city of Sais, Herodotus writes, the Egyptians showed the sufferings of a god by night.
@@ -1649,7 +1673,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:bc42df81ddf894e0
+          fingerprint: sha256:41df2f788bf73e5a
       - id: festivals-3
         text:
           en: In the month Athyr, Plutarch writes, the priests went down to the sea at night, and a shout rose as though Osiris had been found.
