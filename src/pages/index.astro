@@ -6,6 +6,7 @@
 import Base from "../layouts/Base.astro";
 import { textsFor } from "../lib/i18n-texts.ts";
 import {
+  absoluteUrl,
   build,
   defaultLanguage,
   href,
@@ -33,6 +34,21 @@ const addresses = Object.fromEntries(
   description={description}
   path="/"
 >
+  {/* The same set of links as on the start page of each language. */}
+  {languages.map((language) => (
+    <link
+      slot="head"
+      rel="alternate"
+      hreflang={language.code}
+      href={absoluteUrl(localizedPath(language, "/"))}
+    />
+  ))}
+  <link
+    slot="head"
+    rel="alternate"
+    hreflang="x-default"
+    href={absoluteUrl("/")}
+  />
   <script
     is:inline
     slot="head"
