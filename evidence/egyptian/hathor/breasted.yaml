@@ -1,0 +1,92 @@
+god: egyptian/hathor
+source: breasted
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/hathor --source breasted
+      --content text: 4 hits (all sure)
+  - how: >-
+      Read whole: printed pp. 8–48, 82, 97, 120–124, 142–164, 170–175,
+      250–267, 274–279, 285–290, 303–307, 316–323, 338–339, 342–364. The
+      hits on other pages were seen in one line of context
+  - how: >-
+      Breasted quotes ancient texts in his own translation; the note
+      says which. 'Pyr.' in his footnotes means the Pyramid Texts. Where
+      the note says 'Breasted's words', no text is quoted
+coverage: full
+unread: ""
+
+passages:
+  - id: b124
+    passage: "p. 124"
+    volume: breasted
+    pages: [148]
+    topics: [domains, names]
+    says: >-
+      Hathor is the eye of Re. Through her the years turn back from the
+      dead king, and he does not grow old.
+    quotes:
+      - text: "with Hathor, the eye of Re, is established"
+        page: 148
+      - text: "turns back the years from king Teti"
+        page: 148
+    names: [Hathor, Re]
+    note: >-
+      Breasted's words and Pyramid Texts §§ 704–5.
+
+  - id: b253
+    passage: "p. 253"
+    volume: breasted
+    pages: [277]
+    topics: [domains]
+    says: >-
+      The dead man goes up to the sky and sees Hathor.
+    quotes:
+      - text: "thou ascendest, thou seest Hathor"
+        page: 277
+    names: [Hathor]
+    note: >-
+      Quoted: the Coffin Texts, words to the dead man before the
+      weighing.
+
+  - id: b278
+    passage: "p. 278"
+    volume: breasted
+    pages: [302]
+    topics: [domains]
+    says: >-
+      In a spell the dead man turns into a servant at the table of
+      Hathor.
+    quotes:
+      - text: "into the servant at the table of Hathor"
+        page: 302
+    names: [Hathor]
+    note: >-
+      Quoted: the title of a chapter of the Coffin Texts.
+
+  - id: b279
+    passage: "p. 279"
+    volume: breasted
+    pages: [303]
+    topics: [names, worship]
+    says: >-
+      Hathor, mistress of Byblos, makes the rudders of the boat in which
+      the dead man crosses the sky.
+    quotes:
+      - text: "Hathor, mistress of Byblos, she makes the rudders of thy ship"
+        page: 303
+    names: [Hathor, Byblos]
+    note: >-
+      Quoted: the Coffin Texts.
+
+silent:
+  - topic: appearance
+    how: >-
+      None of the 4 hits describes her
+  - topic: parents
+    how: >-
+      None of the 4 hits; 'eye of Re' is a name here, not a birth
+  - topic: myth
+    how: >-
+      None of the 4 hits tells a story

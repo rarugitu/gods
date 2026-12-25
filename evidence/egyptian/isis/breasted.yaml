@@ -1,0 +1,321 @@
+god: egyptian/isis
+source: breasted
+harvested: 2026-12-25
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/isis --source breasted
+      --content text: 47 hits (all sure)
+  - how: >-
+      Read whole: printed pp. 8–48, 82, 97, 120–124, 142–164, 170–175,
+      250–267, 274–279, 285–290, 303–307, 316–323, 338–339, 342–364. The
+      hits on other pages were seen in one line of context
+  - how: >-
+      Breasted quotes ancient texts in his own translation; the note
+      says which. 'Pyr.' in his footnotes means the Pyramid Texts. Where
+      the note says 'Breasted's words', no text is quoted
+coverage: partial
+unread: >-
+  The hits on pp. 57, 59, 104, 113, 119, 125, 134, 137, 284 and 368
+  were seen in one line of context: Isis among the helpers of the
+  dead king, and the later spread of her worship.
+
+passages:
+  - id: b11
+    passage: "p. 11"
+    volume: breasted
+    pages: [35]
+    topics: [parents, siblings]
+    says: >-
+      Isis is the daughter of Geb, the Earth-god, and Nut, the sky, and
+      sister of Osiris, Set and Nephthys.
+    quotes:
+      - text: "Osiris and Set, and the sisters Isis and Nephthys"
+        page: 35
+    names: [Isis, Nephthys, Osiris, Set, Geb, Nut]
+    note: >-
+      Breasted's words.
+
+  - id: b25
+    passage: "p. 24–25"
+    volume: breasted
+    pages: [48, 49]
+    topics: [consorts, siblings, domains]
+    says: >-
+      Isis was the sister of Osiris and also his wife. She stood by him
+      and drove his enemies off with the power of her speech: she is
+      skilled with her tongue, and her word never fails.
+    quotes:
+      - text: "His sister Isis, who was at the same time his wife"
+        page: 48
+      - text: "she, the skilful-tongued, whose word failed not, excellent in command"
+        page: 49
+    names: [Isis, Osiris]
+    note: >-
+      The second quote is from the hymn to Osiris on Stela 20 of the
+      Bibliothèque Nationale (Eighteenth Dynasty).
+
+  - id: b26
+    passage: "p. 25–26"
+    volume: breasted
+    pages: [49, 50]
+    topics: [myth]
+    story: search-of-isis
+    says: >-
+      After Set killed Osiris, Isis went through the land in grief and
+      did not stop until she found him.
+    quotes:
+      - text: "sadly going through this land, nor stopping until she found him"
+        page: 50
+      - text: "Thou didst come seeking thy brother Osiris, when his brother Set had overthrown him"
+        page: 50
+    names: [Isis, Osiris, Set]
+    note: >-
+      Quoted: the hymn on Stela 20 and the Pyramid Texts § 972.
+
+  - id: b26b
+    passage: "p. 26"
+    volume: breasted
+    pages: [50]
+    topics: [myth, variant]
+    story: search-of-isis
+    says: >-
+      The Pyramid Texts say she found Osiris on the shore of Nedyt.
+      Plutarch takes her over the sea to Byblos.
+    quotes:
+      - text: "upon the shore of Nedyt"
+        page: 50
+      - text: "carries her across the Mediterranean to Byblos"
+        page: 50
+    names: [Osiris, Byblos]
+    note: >-
+      Breasted compares the Pyramid Texts (§ 1008) with Plutarch; the
+      two disagree.
+
+  - id: b26c
+    passage: "p. 26–27"
+    volume: breasted
+    pages: [50, 51]
+    topics: [myth, variant]
+    story: search-of-isis
+    says: >-
+      In another version Osiris was drowning. At the command of Horus
+      Isis and Nephthys took hold of him and brought him to the land.
+    quotes:
+      - text: "commanded Isis and Nephthys in Busiris, that they seize upon Osiris"
+        page: 50
+      - text: "that they prevent him from drowning"
+        page: 50
+    names: [Isis, Nephthys, Osiris, Horus, Busiris]
+    note: >-
+      Quoted: the Memphite text, British Museum Stela 797.
+
+  - id: b27
+    passage: "p. 27"
+    volume: breasted
+    pages: [51]
+    topics: [appearance, myth]
+    story: search-of-isis
+    says: >-
+      Isis and Nephthys come as birds, one from the right and one from
+      the left, one as a het-bird and one as a falcon, and find Osiris.
+    quotes:
+      - text: "one of them as a het-bird, one of them as a falcon"
+        page: 51
+      - text: "both of them being in the form of birds"
+        page: 51
+    names: [Isis, Nephthys, Osiris]
+    note: >-
+      Quoted: Pyramid Texts §§ 1255–6. The text does not say which
+      sister has which form.
+
+  - id: b27b
+    passage: "p. 27"
+    volume: breasted
+    pages: [51]
+    topics: [myth, worship]
+    story: search-of-isis
+    says: >-
+      Isis sits and weeps with her arms on her head. The laments of Isis
+      and Nephthys became the holiest expression of grief the Egyptians
+      knew.
+    quotes:
+      - text: "Isis sits, her arms upon her head"
+        page: 51
+      - text: "became the most sacred expression of sorrow known to the heart of the Egyptian"
+        page: 51
+    names: [Isis, Nephthys]
+    note: >-
+      Quoted: Pyramid Texts §§ 1280–2; the second quote is Breasted's
+      words.
+
+  - id: b28
+    passage: "p. 28"
+    volume: breasted
+    pages: [52]
+    topics: [children, myth]
+    story: birth-of-horus
+    says: >-
+      Isis went to the dead Osiris, made shade with her wings and wind
+      with her feathers, raised his tired limbs, conceived his heir and
+      brought the child up alone, in a place no one knew.
+    quotes:
+      - text: "making a shadow with her pinions and causing a wind with her wings"
+        page: 52
+      - text: "bringing forth an heir, nursing the child in solitude"
+        page: 52
+    names: [Isis]
+    note: >-
+      Quoted: the hymn on Stela 20. The Pyramid Texts § 632 tell it too
+      (Breasted's footnote).
+
+  - id: b29
+    passage: "p. 29"
+    volume: breasted
+    pages: [53]
+    topics: [children, myth, worship]
+    story: birth-of-horus
+    says: >-
+      She hid in the marshes of the Delta near the city of Khemmis and
+      brought up Horus there. The Pyramid Texts tell how 'Isis the
+      great' burned incense before her young son.
+    quotes:
+      - text: "the mother concealed in the marshes of the Delta, as they fancied, by the city of Khemmis"
+        page: 53
+      - text: "burned incense before her son Horus"
+        page: 53
+    names: [Khemmis, Horus, Isis the great]
+    note: >-
+      Breasted's words; quoted: Pyramid Texts § 1214.
+
+  - id: b32
+    passage: "p. 32–33"
+    volume: breasted
+    pages: [56, 57]
+    topics: [myth]
+    story: dismemberment-of-osiris
+    says: >-
+      Isis pours the libation for Osiris and Nephthys cleans him; the
+      two sisters put his flesh and limbs together and make his eyes
+      shine again.
+    quotes:
+      - text: "Thy libation is poured by Isis, Nephthys has purified"
+        page: 56
+      - text: "who have put together thy flesh, who have fastened together thy limbs"
+        page: 57
+    names: [Isis, Nephthys]
+    note: >-
+      Quoted: Pyramid Texts §§ 1976–82, spoken to Osiris.
+
+  - id: b34
+    passage: "p. 34"
+    volume: breasted
+    pages: [58]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      Before the court of the gods Isis holds the arm of Osiris and
+      Nephthys his hand, and he walks between them.
+    quotes:
+      - text: "Isis has thy arm, Osiris; Nephthys has thy hand and thou goest between them"
+        page: 58
+    names: [Isis, Nephthys, Osiris]
+    note: >-
+      Quoted: Pyramid Texts §§ 956–960.
+
+  - id: b37
+    passage: "p. 37"
+    volume: breasted
+    pages: [61]
+    topics: [domains]
+    says: >-
+      Isis was the noblest picture of the faithful wife and the caring
+      mother.
+    quotes:
+      - text: "Isis was the noblest embodiment of wifely fidelity and maternal solicitude"
+        page: 61
+    names: [Isis]
+    note: >-
+      Breasted's judgment.
+
+  - id: b135
+    passage: "p. 135"
+    volume: breasted
+    pages: [159]
+    topics: [myth]
+    story: ra-and-isis
+    says: >-
+      A serpent stung Re, and he had to tell his name to Isis.
+    quotes:
+      - text: "he was stung by a serpent and forced to reveal his name to Isis"
+        page: 159
+    names: [Re, Isis]
+    note: >-
+      Breasted's words, one line on the myth.
+
+  - id: b145
+    passage: "p. 145"
+    volume: breasted
+    pages: [169]
+    topics: [myth, children]
+    story: birth-of-horus
+    says: >-
+      Horus marches out from Buto with his mother Isis before him and
+      Nephthys behind him.
+    quotes:
+      - text: "with his mother, Isis, before him and Nephthys behind him"
+        page: 169
+    names: [Horus, Isis, Nephthys, Buto]
+    note: >-
+      Breasted on the Pyramid Texts §§ 1089–90 and 1373–5; the dead king
+      is Horus there.
+
+  - id: b286
+    passage: "p. 286"
+    volume: breasted
+    pages: [310]
+    topics: [worship]
+    says: >-
+      Roman women fetched holy water from the temple of Isis at Philae.
+    quotes:
+      - text: "sacred water from the sanctuary of Isis at"
+        page: 310
+    names: [Isis]
+    note: >-
+      Breasted's words, a comparison in passing.
+
+  - id: b290
+    passage: "p. 290"
+    volume: breasted
+    pages: [314]
+    topics: [domains, myth]
+    story: search-of-isis
+    says: >-
+      Isis raised her dead husband with magic.
+    quotes:
+      - text: "the same magical agencies employed by Isis to raise her dead consort"
+        page: 314
+    names: [Isis]
+    note: >-
+      Breasted's words.
+
+  - id: b304
+    passage: "p. 304"
+    volume: breasted
+    pages: [328]
+    topics: [myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the judgment picture of the papyrus of Ani Isis and Nephthys
+      stand behind the throne of Osiris.
+    quotes:
+      - text: "with Isis and Nephthys standing behind him"
+        page: 328
+    names: [Isis, Nephthys, Osiris]
+    note: >-
+      Breasted describes the picture.
+
+silent:
+  - topic: symbols
+    how: >-
+      No passage in the pages read describes her head-dress or signs
