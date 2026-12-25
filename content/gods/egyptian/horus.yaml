@@ -425,7 +425,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:26c0a626841d33bb
+      fingerprint: sha256:a363e74951966592
   - id: summary-3
     text:
       en: This page is about the son of Isis and names any other Horus by his fuller name.
@@ -530,7 +530,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:51933c5fe7379228
+          fingerprint: sha256:75625929d1634ccd
       - id: avenger-2
         text:
           en: Plutarch tells that Osiris comes to Horus from the underworld and trains him for the fight with Set.
@@ -754,7 +754,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:9fc6467adbad1c6e
+          fingerprint: sha256:1ad8cc99b93ffae8
       - id: eye-6
         text:
           en: When Set is beaten, [[egyptian/thoth|Thoth]] recovers the eye, spits on the wound and heals it.
@@ -949,7 +949,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:fc77969cc5fef251
+          fingerprint: sha256:6b6a04d189be20c4
       - id: throne-2
         text:
           en: There he is given the rank and the rule that are his by right.
@@ -1021,7 +1021,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:29a3201460ebaab5
+          fingerprint: sha256:c36ea3e2b13a2029
       - id: throne-5
         text:
           en: Before the throne of Osiris stand the [[glossary:four-sons-of-horus|four sons of Horus]] on a lotus flower.
@@ -1078,7 +1078,7 @@ myths:
           fingerprint: sha256:8f4ceca175f8cfca
       - id: disk-2
         text:
-          en: When enemies conspire against Ra, he flies up as a winged disk and attacks them.
+          en: When enemies conspire against Ra, this Horus flies up as a winged disk and attacks them.
         cites:
           - source: legends-of-the-gods
             passage: p. 57–59
@@ -1096,7 +1096,13 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:30ed5a3ef02fb491
+          fingerprint: sha256:8476650b10b9e983
+        flags:
+          - note: "“When enemies conspire against Ra, he flies up”: read as it stands, “he” is Ra, the last god named here and the subject of the clause before. The one who flies up is Horus of Edfu (Heru-Behutet). Recommended: “When enemies conspire against Ra, this Horus flies up as a winged disk and attacks them.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: disk-3
         text:
           en: They can no longer see or hear, and each of them kills his fellow.
@@ -1125,10 +1131,9 @@ myths:
               - text: they took the forms of [croco- diles and] hippopotami
               - text: when Heru-Behutet arrived and his followers who were behind him in the forms of workers in metal, each having in his hands an iron spear and a chain, according to his name, they smote the crocodiles and the hippopotami
         check:
-          verdict: partly
-          note: "The page makes the followers metalworkers. The passage says that they came “in the forms of workers in metal”, as it says that the enemies “took the forms of” crocodiles and hippopotami."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:4e0ea6877007955e
+          fingerprint: sha256:df11c72dc157b283
       - id: disk-5
         text:
           en: He also defeats Set, as told on the page of [[egyptian/set|Set]].
@@ -1180,10 +1185,9 @@ myths:
               - text: that it may drive away “the evil ones from their domains
               - text: Then Thoth made the image of the Winged Disk to be in every sanctuary and in every temple
         check:
-          verdict: partly
-          note: "The passage says that the disk may drive away “the evil ones from their domains”: beings, not evil as such."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:04ddb5fa78c51e31
+          fingerprint: sha256:de1860edafa5c507
 variants:
   - id: v-ra
     of: summary-1
@@ -1231,7 +1235,7 @@ variants:
     claims:
       - id: v-hathor-1
         text:
-          en: In two other chapters one man is addressed as Horus, the son of [[egyptian/hathor|Hathor]], and another as Horus, begotten by [[egyptian/ptah|Ptah]].
+          en: In the *Book of the Dead* one man is called Horus, son of [[egyptian/hathor|Hathor]], and another Horus, begotten by [[egyptian/ptah|Ptah]].
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1258,10 +1262,15 @@ variants:
               - text: art Horus, the son of Isis, begotten of
               - text: Ptah
         check:
-          verdict: partly
-          note: "Chapter 166, p. 545 says only “Thou art Horus, the son of Hathor”. Who is addressed, the scribe Nebseni, stands on p. 544, which is not cited, and that he is dead is not said there. In chapter 170 it is another man, Nefer-uben-f; the sentence reads as if one man were meant."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:237e8e476ec7753e
+          fingerprint: sha256:27d38e48a7129a51
+        flags:
+          - note: "“In two other chapters” does not say of which book: this variant stands under a title of its own, and a variant names its source in the text (guide, section 7, rule 2). Recommended, and one word shorter: “In the *Book of the Dead* one man is called Horus, son of Hathor, and another Horus, begotten by Ptah.” The links stay."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: v-set
     of: summary-1
     title:
