@@ -1,6 +1,6 @@
 # Build plan: Numina, built by AI agents
 
-Status: 2026-12-25. Phase 1 is built (M0 to M6) and has the owner's final yes (decision 10 in section 12); section 6 shows each task's status. Open: phase 1b, the Egyptian gods (tasks E2 to E5), and task D1 on 1 January 2027
+Status: 2026-12-25. Phase 1 is built (M0 to M6) and has the owner's final yes (decision 10 in section 12); section 6 shows each task's status. Phase 1b, the Egyptian gods, is done and public too. Open: task D1 on 1 January 2027
 
 This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phases 1 and 1b are planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 
@@ -13,7 +13,7 @@ Everything here is Claude's proposal, except the owner's decisions, which are re
 3. **One god from start to finish.** Zeus goes through the whole chain (draft, pre-check, approval, Polish, image) before anything is scaled up. Jupiter and Odin follow, to prove the Roman and Norse cases.
 4. **Then scale.** The remaining site features and the other 39 gods proceed side by side, in rounds of four or five pages.
 5. **One release.** The public address shows a "coming soon" page until all 42 pages are approved. Then phase 1 goes public at once.
-6. **Checks approve the pages, the owner decides the rest.** A page counts as approved once a separate checker finds every statement supported and all checks pass (section 12, decision 9). The owner decides on the design, merges the pull requests and gives the final yes to the release.
+6. **Checks approve the pages, the owner decides the rest.** A page counts as approved once a separate checker finds every statement supported and all checks pass (section 12, decision 9). The owner decides on the design, approves the pull requests and gives the final yes to the release.
 
 ## 2. How agents work
 
@@ -42,7 +42,7 @@ The work is cut into tasks (section 6). A task is sized for one agent session. T
 ### Branches and pull requests
 
 - Each milestone has its own branch, cut from `main`.
-- When a milestone is ready for its gate, the lead opens one pull request for it, set to squash merge with the branch deleted on merge. The owner merges it. There are no other pull requests.
+- When a milestone is ready for its gate, the lead opens one pull request for it, set to squash merge with the branch deleted on merge, with auto-merge on (decision 12). It merges by itself once `ci` is green and the owner has approved it on GitHub. There are no other pull requests.
 - A branch is brought up to date with `main` before its pull request.
 - M5 is long, so each pantheon gets its own branch and pull request. *(assumed)*
 - The site is deployed only from `main`.
@@ -50,7 +50,7 @@ The work is cut into tasks (section 6). A task is sized for one agent session. T
 ### Rules agents must not break
 
 - **Sources only.** Statements about mythology come from the source library, never from the model's memory.
-- **Who approves what.** Pages, glossary entries, plain pages and images are approved by the checks, through `tools/content/approve.ts` alone, and the record says `by: checks`. `by: owner` is written only for a text the owner has approved in plain words. The owner decides on the design, on `PRD.md` and on the list in `SOURCES.md`, merges, and alone switches the release.
+- **Who approves what.** Pages, glossary entries, plain pages and images are approved by the checks, through `tools/content/approve.ts` alone, and the record says `by: checks`. `by: owner` is written only for a text the owner has approved in plain words. The owner decides on the design, on `PRD.md` and on the list in `SOURCES.md`, approves the pull requests, and alone switches the release.
 - **Nothing is public before the release.** Until the owner has given the final yes to phase 1, the public site is a "coming soon" page. Unapproved text never appears on the public site, before the release or after it.
 - **Protected files.** No change to `PRD.md` or to the list in `SOURCES.md` without the owner. A changed approved text is checked and approved again.
 - **Honest checks.** A failing check is fixed at its cause. Checks are not weakened, skipped or deleted to get a pass.
@@ -106,7 +106,7 @@ tests/               tests for the site and for the tools
 | M5 | Content at scale | The other 39 gods, the glossary, the introductions | G4 again for each page (the checks) |
 | M6 | Phase 1 release | The full audit passes and the 42 pages go public together | G6: the owner's final yes |
 
-Every milestone ends with one pull request, which the owner merges. A gate names what must be approved before that. G1, G2, G3 and G6 are the owner's. **G4 and G5 are passed by the checks** (the owner, 2026-12-24): every file concerned carries a valid approval in each language, recorded by `tools/content/approve.ts`.
+Every milestone ends with one pull request, which the owner approves on GitHub. A gate names what must be approved before that. G1, G2, G3 and G6 are the owner's. **G4 and G5 are passed by the checks** (the owner, 2026-12-24): every file concerned carries a valid approval in each language, recorded by `tools/content/approve.ts`.
 
 M0 and M1 can run side by side. M4 and M5 run side by side once M3 is done.
 
@@ -220,9 +220,9 @@ Decision 11 in section 12. The work of E2 to E5 is done on one branch and merged
 |---|---|---|---|---|
 | E1 | **Books.** Find books on Egyptian mythology that pass the public-domain rule, with a scan of each | They are listed in `SOURCES.md`, each title page read, each year of death traced or its lack explained | M | done |
 | E2 | **Library.** Store the text of the books, move them into the ranked list, add passage addresses and the name map for the 14 gods. The texts of the Sources page follow | `verify.ts --complete`, `names.ts verify` and `passages.ts verify --complete` pass; ten sample citations per source lead to the right page | L | done |
-| E3 | **Site.** The pantheon as data, an accent colour, the letters that Egyptian names need, the texts that name three mythologies | The draft preview shows an Egyptian section in both languages; the owner has seen the colour | S | todo |
+| E3 | **Site.** The pantheon as data, an accent colour, the letters that Egyptian names need, the texts that name three mythologies | The draft preview shows an Egyptian section in both languages; the owner has seen the colour | S | done: the owner looked at the preview on 2026-12-25 ("Site looked ok") |
 | E4 | **Pages.** The chain of section 7 for the 14 gods, their images and glossary entries, and the introduction. Osiris first, then rounds of four or five | Every file is approved by the checks in both languages | L | done |
-| E5 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | todo |
+| E5 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | done: the owner merged pull request 11 on 2026-12-25, which is the final yes; the release gets the tag `v1.1.0` |
 
 ## 7. The content chain for one page
 
@@ -280,7 +280,7 @@ Added by this plan:
 
 **Approvals:** the content guide and the design, once each, both given; changes to the PRD and to the list of sources; the release. Each milestone also ends with one pull request to merge. Pages, glossary entries, plain pages and images need no approval by the owner (section 12, decision 9).
 
-**Effort.** The owner does not review single pages, so what remains is the merges, the network commands and the final yes. The pilot measures the agents' time per page before the rest is scheduled.
+**Effort.** The owner does not review single pages, so what remains is the approval of the pull requests, the network commands and the final yes. The pilot measures the agents' time per page before the rest is scheduled.
 
 ## 10. Risks of building with agents
 
@@ -320,8 +320,9 @@ Decided on 2026-12-23, unless the row gives another date.
 | 4 | Gods without a page yet | Plain name without a link; the link appears when the page exists |
 | 5 | Text of the listed books | Stored in the repository |
 | 6 | Pilot god | Zeus, then Jupiter and Odin |
-| 7 | Git during the build | One branch and one pull request per milestone; the owner merges at each gate |
+| 7 | Git during the build | One branch and one pull request per milestone; the owner merges at each gate (since decision 12: approves, and GitHub merges) |
 | 8 | Glossary approval | With the page that first needs the entry |
 | 9 | Approval of pages (2026-12-24) | No approvals by the owner: "No approvals from me from now on. I'm no expert on gods. You go recommended options yourself". Every page, image, glossary entry and plain page counts as approved once a separate checker finds every statement supported and all checks pass. The About page says that the owner did not review each page. Nothing goes public without the owner's final yes. Questions of content are settled by the recommended option |
 | 10 | Final yes to phase 1 (2026-12-25) | "yes, release it". The release switch is on; all 42 pages go public together |
 | 11 | Egyptian gods (2026-12-25) | "before phase 2, I'd like to have Egyptian gods". They are phase 1b in the PRD. The books that pass the public-domain rule are added to `SOURCES.md` |
+| 12 | Auto-merge (2026-12-25) | "Please do auto merge on from the next PR onward". Every pull request after number 11 has auto-merge on. The rules of `main` still ask for a green `ci` and the owner's approval |
