@@ -1,0 +1,533 @@
+{
+  "format": 1,
+  "source": "egipt-starozytny",
+  "languages": [
+    "pl"
+  ],
+  "note": "A booklet of translated Egyptian texts with the author's introductions (in small print) and notes. Words in round brackets in the translations are the author's additions. Many names of gods stand inside names of kings.",
+  "volumes": [
+    {
+      "id": "egipt-starozytny",
+      "content": "text",
+      "pages": [
+        6,
+        37
+      ],
+      "note": "The booklet, printed pages 1 to 32. The cover and the unsigned foreword of the publisher (scan pages 4, 5, 38 and 39) are not used and not searched."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Re",
+          "tolerant": false,
+          "note": "Printed \"Re'\". The tolerant search is off because the word has two letters: every tolerant hit was a rest of another word. About half of the places where the letters stand are inside the names of kings; those are listed below as phrases. On scan page 8 the name of king Mer-en-Re is broken in the stored text (\"f ['e,n;Re! kioP\") and counts as the plain name; it is the king. So does \"Neb-ma(t)-Re'\" (Amenofis III, scan page 32), which the brackets keep from being a phrase."
+        },
+        {
+          "form": "Amon Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amon as the sun god, \"główny ówczesny bóg egipski\" (scan page 28); listed under Amun as well."
+        },
+        {
+          "form": "Harachte",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The note on the same page: \"Horus horyzontowy\", one of the names of the sun god. Listed under Horus as well."
+        },
+        {
+          "form": "Atum",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A god of his own whom the author names as a form of the sun god: \"Atum i Re', dwie postacie boga słońca\" (scan page 21)."
+        },
+        {
+          "form": "Cheprer",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Named as a form of the sun god: \"jako Re', Atum, Cheprer, Horus\" (scan page 21)."
+        },
+        {
+          "form": "bóg słońca",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Sun god\": Re in most places, but the author also calls Horus and Atum forms of the sun god."
+        },
+        {
+          "form": "boga słońca",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Sun god\": Re in most places, but the author also calls Horus and Atum forms of the sun god."
+        },
+        {
+          "form": "bogiem słońca",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Sun god\": Re in most places, but the author also calls Horus and Atum forms of the sun god."
+        },
+        {
+          "form": "Meri Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, Pepi I: the king is meant, not the god."
+        },
+        {
+          "form": "Mer en Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, of the sixth dynasty: the king is meant, not the god."
+        },
+        {
+          "form": "Nefer ke Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, Pepi II: the king is meant, not the god."
+        },
+        {
+          "form": "Nefer ir ke Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, of the fifth dynasty: the king is meant, not the god."
+        },
+        {
+          "form": "kau Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, Sesostris III (\"Cha-kau-Re'\", stored \"Clia-kau-Re'1\"): the king is meant, not the god."
+        },
+        {
+          "form": "Cheper ke Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, Sesostris I: the king is meant, not the god."
+        },
+        {
+          "form": "Sekenen Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, of the seventeenth dynasty: the king is meant, not the god."
+        },
+        {
+          "form": "pahtej Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, Ahmose (\"Neb-pahtej-Re'\"): the king is meant, not the god."
+        },
+        {
+          "form": "MCnechper Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, Tutmosis III: the king is meant, not the god."
+        },
+        {
+          "form": "mi Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The vizier Rech-mi-Re', a man."
+        },
+        {
+          "form": "maat Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god's name inside a king's name, Ramses II (\"Usir-maat-Re'\"): the king is meant, not the god."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 28,
+        "confirmed": 26,
+        "note": "All 28 hits of the plain name were read. Two are kings: Mer-en-Re' in a broken line (scan page 8) and Neb-ma(t)-Re' (scan page 32). The hits to read were read as well: the phrases inside kings' names are always the king."
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "stem": "Osiris",
+          "endings": [
+            "",
+            "a",
+            "em"
+          ]
+        },
+        {
+          "stem": "Oziris",
+          "endings": [
+            "",
+            "a"
+          ],
+          "note": "The book has both spellings, with s and with z."
+        },
+        {
+          "form": "Osirisowy",
+          "note": "The adjective: \"Trybunał Osirisowy\"."
+        },
+        {
+          "form": "Wennofrem",
+          "kind": "epithet",
+          "note": "\"Przydomek Osirisa\", the note on the same page (scan page 37)."
+        },
+        {
+          "form": "pierwszy z zachodnich",
+          "kind": "epithet",
+          "note": "\"The first of the westerners\", that is of the dead (scan page 21)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 18,
+        "confirmed": 18,
+        "note": "All hits were read in the full reading of the booklet."
+      }
+    },
+    "egyptian/isis": {
+      "absent": true,
+      "searched": [
+        "Izy",
+        "Izi",
+        "Izys",
+        "Isis",
+        "Isyd",
+        "Issi"
+      ],
+      "otherWords": [
+        {
+          "word": "Issi",
+          "note": "King Issi of the fifth dynasty (scan page 22)."
+        },
+        {
+          "word": "Issiego",
+          "note": "King Issi of the fifth dynasty (scan page 22)."
+        }
+      ],
+      "note": "The whole text was read: Isis is not named. The booklet tells of the death and the rebirth of Osiris (scan page 21) without her."
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "stem": "Horus",
+          "endings": [
+            "",
+            "a",
+            "owi"
+          ],
+          "note": "In the five names of a king (scan page 29) and in some dates \"Horus\" is the title of the king, not the god."
+        },
+        {
+          "form": "Horusowy",
+          "note": "The adjective: \"na Horusowy tron żywych\", the throne of the king."
+        },
+        {
+          "form": "Chorusie",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The king (Sesostris III) is addressed as Horus: \"Chorusie nasz\"."
+        },
+        {
+          "form": "Horus złoty",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The third title of a king (scan page 29)."
+        },
+        {
+          "form": "Horus Weser chaw",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Horus name of king Nefer-ir-ke-Re'."
+        },
+        {
+          "form": "Horus Netrej chaw",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Horus name of Pepi II."
+        },
+        {
+          "form": "Harachte",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Horus horyzontowy\", which the author calls one of the names of the sun god. Listed under Ra as well."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 22,
+        "confirmed": 22,
+        "note": "All 22 sure hits were read; several of them are the title of a king (scan pages 15, 29 and 35), which the author explains as the god whose heir the king is. The seven hits to read are explained at their forms."
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "stem": "Set",
+          "endings": [
+            "",
+            "a",
+            "em"
+          ]
+        },
+        {
+          "form": "Sutecha",
+          "note": "\"Sutecha czyli Seta\" (scan page 34)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 8,
+        "confirmed": 8,
+        "note": "All hits were read in the full reading of the booklet."
+      }
+    },
+    "egyptian/nephthys": {
+      "absent": true,
+      "searched": [
+        "Neft",
+        "Nepht",
+        "Nebt",
+        "Nebth"
+      ],
+      "otherWords": [],
+      "note": "The whole text was read: she is not named."
+    },
+    "egyptian/anubis": {
+      "absent": true,
+      "searched": [
+        "Anub",
+        "Anup",
+        "Anpu",
+        "Inpu"
+      ],
+      "otherWords": [],
+      "note": "The whole text was read: he is not named."
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "stem": "Thot",
+          "endings": [
+            "a",
+            "em"
+          ]
+        }
+      ],
+      "ocr": {
+        "księżycaThota": "Thota"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 3,
+        "confirmed": 3,
+        "note": "All hits were read in the full reading of the booklet."
+      }
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "stem": "Hathor",
+          "endings": [
+            "",
+            "y"
+          ]
+        },
+        {
+          "form": "Hat Hor",
+          "note": "The explanation of the name, \"dom Horusa\" (scan page 14)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 4,
+        "note": "All hits were read in the full reading of the booklet."
+      }
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "stem": "Ptah",
+          "endings": [
+            "",
+            "a"
+          ]
+        },
+        {
+          "form": "Ptah hotep",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The sage Ptah-hotep, a man."
+        },
+        {
+          "form": "Ptah hotepa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The sage Ptah-hotep, a man."
+        },
+        {
+          "form": "Ptah hotepowi",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The sage Ptah-hotep, a man."
+        },
+        {
+          "form": "Ptah hotepów",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The sage Ptah-hotep, a man."
+        },
+        {
+          "form": "Ptah hotepowych",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The sage Ptah-hotep, a man."
+        },
+        {
+          "form": "Ptah liotepa",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "The sage Ptah-hotep, a man; \"hotepa\" misread."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both sure hits were read: the meaning of the name Ptah-hotep (scan page 22) and the god Ptah among the four gods of the army (scan page 34). All other places are the sage Ptah-hotep."
+      }
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "stem": "Amon",
+          "endings": [
+            "",
+            "a"
+          ]
+        },
+        {
+          "form": "Amonowy",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Of Amon\", the meaning of a man's name (scan page 16)."
+        },
+        {
+          "form": "Amon Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amon as the sun god; listed under Ra as well."
+        },
+        {
+          "form": "mai Amon",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the name of the city Per-Ramses-mai-Amon, \"ukochanego przez Amona\" (scan page 36)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 13,
+        "confirmed": 13,
+        "note": "All hits were read in the full reading of the booklet."
+      }
+    },
+    "egyptian/sekhmet": {
+      "forms": [
+        {
+          "form": "Sachmet"
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "All hits were read in the full reading of the booklet."
+      }
+    },
+    "egyptian/bastet": {
+      "absent": true,
+      "searched": [
+        "Bast",
+        "Bubast",
+        "Pacht"
+      ],
+      "otherWords": [],
+      "note": "The whole text was read: she is not named; only the arm of the Nile called after her city."
+    },
+    "egyptian/maat": {
+      "forms": [
+        {
+          "form": "boginię Prawdy",
+          "kind": "epithet",
+          "note": "\"The goddess of Truth\", in the titles of kings (\"ukochany przez boginię Prawdy\"). The Egyptian name stands only inside kings' names (Usir-maat-Re', Neb-ma(t)-Re')."
+        },
+        {
+          "form": "Usir maat Re",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of Ramses II; the goddess's name is part of it."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "All hits were read in the full reading of the booklet."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "egipt-starozytny",
+      "page": 14,
+      "result": "Read in full: Thot, Harachte, Re, Hathor (three times), Hat-Hor, Horus and \"boga słońca\" are marked; the crown of Re was read although a letter clings to the name (\"Re'T\"). Nut is not in the list of gods. Nothing was missed."
+    },
+    {
+      "volume": "egipt-starozytny",
+      "page": 21,
+      "result": "Read in full: Re, Atum, Cheprer, Horus, Osiris and Oziris, Set, Thot and \"pierwszy z zachodnich\" are marked. At first \"bóg słońca\" was missed; the form was added."
+    },
+    {
+      "volume": "egipt-starozytny",
+      "page": 34,
+      "result": "Read in full: Amon, Re, Ptah, Sutech and Set are marked; the hymn itself is to Aton, who is not in the list of gods."
+    }
+  ]
+}

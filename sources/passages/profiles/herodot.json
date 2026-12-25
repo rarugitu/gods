@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "volume": "herodot",
+  "people": {
+    "bronikowski": "A. Bronikowski"
+  },
+  "parts": [
+    {
+      "id": "title",
+      "kind": "other",
+      "title": "Karty tytułowe i przypisanie",
+      "pages": [4, 9]
+    },
+    {
+      "id": "preface",
+      "kind": "notes",
+      "role": "preface",
+      "title": "Przedmowa tłumacza",
+      "pages": [10, 39],
+      "head": "Kochanowski",
+      "by": "bronikowski"
+    },
+    {
+      "id": "corrections",
+      "kind": "notes",
+      "role": "notes",
+      "title": "Poprawki",
+      "pages": [40, 41],
+      "by": "bronikowski"
+    },
+    {
+      "id": "book-1",
+      "kind": "other",
+      "title": "Księga I. Klio",
+      "pages": [42, 137],
+      "head": "KLIO"
+    },
+    {
+      "id": "books-3-9",
+      "kind": "other",
+      "title": "Księgi III–IX",
+      "pages": [222, 701],
+      "head": "THALIA"
+    },
+    {
+      "id": "contents",
+      "kind": "other",
+      "title": "Spis ksiąg",
+      "pages": [702, 702]
+    }
+  ],
+  "text": {
+    "source": "herodot",
+    "layout": "norse-pieces",
+    "translator": "bronikowski",
+    "numbers": "margin-chapters",
+    "footnotes": {
+      "title": "{title}: przypisy tłumacza u dołu stron",
+      "by": "bronikowski"
+    },
+    "pieces": [
+      {
+        "id": "book-2",
+        "division": [2],
+        "title": "Księga II. Euterpe",
+        "pages": [138, 220],
+        "head": "EUTERPE",
+        "last": 182
+      }
+    ]
+  }
+}

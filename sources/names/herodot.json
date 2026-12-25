@@ -1,0 +1,325 @@
+{
+  "format": 1,
+  "source": "herodot",
+  "languages": [
+    "pl"
+  ],
+  "note": "Bronikowski keeps the Greek names that Herodotus gives to Egyptian gods. A Greek name is listed under an Egyptian god only where book 2 itself says that the two are one, always flagged ambiguous. For the others (Tyfon, Hermes, Hefaest, Afrodita, the Sun) see the note at the god. Greek gods are not mapped: the source is on the list for the Egyptian gods.",
+  "volumes": [
+    {
+      "id": "herodot",
+      "content": "text",
+      "pages": [
+        138,
+        220
+      ],
+      "note": "Book 2, Euterpe, with the translator's notes at the foot of the pages. The other books are not used."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "absent": true,
+      "searched": [
+        "Ra",
+        "Rha",
+        "Harmach"
+      ],
+      "otherWords": [
+        {
+          "word": "Rampsinit",
+          "note": "A king (2.121)."
+        },
+        {
+          "word": "Rampsinita",
+          "note": "A king (2.121, 2.122, 2.124)."
+        }
+      ],
+      "note": "Book 2 does not name Ra. It speaks of the temple, the festival and the priests of the Sun (\"Słońce\") in \"miasto Słońca\", Heliopolis (2.3, 2.59, 2.73, 2.111), and nowhere gives the Egyptian name of that god."
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "form": "Ozirisa"
+        },
+        {
+          "stem": "Dionyz",
+          "endings": [
+            "os",
+            "a",
+            "owi",
+            "em"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The book makes Dionyzos and Osiris one: \"Ozirisa, którego Dionyzem (Bachusem) być powiadają\" (2.42), \"Oziris zaś jest Dionyzos w mowie greckiej\" (2.144), \"dziećmi Dionyza i Izydy\" (2.156). The book uses the Greek name in Egyptian and in Greek matters alike: read each place. In 2.49 and 2.145–146 it is mostly the Greek god."
+        },
+        {
+          "form": "Dionyzowego",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The adjective, \"święta Dionyzowego\" (2.48); see Dionyzos."
+        },
+        {
+          "form": "Bachusem",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The translator's addition in brackets to \"Dionyzem\" (2.42)."
+        }
+      ],
+      "ocr": {
+        "Ozinia": "Ozirisa"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All sure hits were read in context. Every hit to read was read as well: Dionyzos is Osiris in 2.42, 2.144 and 2.156, the god of the Egyptian feasts in 2.47 and 2.48, the lord of the underworld with Demeter in 2.123, and the Greek god or both in 2.29, 2.49, 2.52, 2.145 and 2.146."
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "form": "Izydy"
+        },
+        {
+          "form": "Izidy"
+        },
+        {
+          "form": "Izidzie"
+        },
+        {
+          "form": "Isis"
+        },
+        {
+          "form": "lzydzie",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"Izydzie\" misread (2.176)."
+        },
+        {
+          "stem": "Demet",
+          "endings": [
+            "er",
+            "ry",
+            "rą"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The book makes Demeter and Isis one: \"Isis w języku Greków jest Demeter (Ceres)\" (2.59), and again in 2.156. The book uses the Greek name in Egyptian and in Greek matters alike: read each place. In 2.171 the mysteries of Demeter are the Greek ones."
+        },
+        {
+          "form": "Ceres",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The translator's addition in brackets to \"Demeter\" (2.59)."
+        }
+      ],
+      "ocr": {
+        "Jia": "Isis"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 11,
+        "confirmed": 11,
+        "note": "All sure hits were read in context. Every hit to read was read as well: Demeter is Isis in 2.59 and 2.156; in 2.122 and 2.123 she is the goddess of the underworld, in 2.171 of the mysteries."
+      }
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "form": "Oros"
+        },
+        {
+          "stem": "Apollon",
+          "endings": [
+            "",
+            "a",
+            "em",
+            "owi"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The book makes Apollo and Horus one: \"Oros syn Ozirisa, którego Apollonem Grecy nazywają\" (2.144), \"Po Aegypsku zwią się Apollon Oros\" (2.156). The book uses the Greek name in Egyptian and in Greek matters alike: read each place. In 2.159 and 2.178 it is the Greek god."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "All sure hits were read in context. Every hit to read was read as well: Apollo is Oros in 2.144 and 2.156, a god with an oracle or a temple in Egypt in 2.83 and 2.155, and the Greek god in 2.159 and 2.178."
+      }
+    },
+    "egyptian/set": {
+      "absent": true,
+      "searched": [
+        "Set",
+        "Seth",
+        "Sutech"
+      ],
+      "otherWords": [
+        {
+          "word": "Sethkon",
+          "note": "The priest-king Sethon (2.141); the page prints \"Sethon\"."
+        }
+      ],
+      "note": "Book 2 does not name Set. Tyfon, the enemy whom Oros overthrew (2.144) and who searches for the child of Osiris (2.156), stands in his place, but the book never says that Tyfon is Set, so the name is not listed here. To collect these places, search for \"Tyfon\" and \"Tyfona\" (scan pages 203 and 209)."
+    },
+    "egyptian/nephthys": {
+      "absent": true,
+      "searched": [
+        "Neft",
+        "Neph"
+      ],
+      "otherWords": [],
+      "note": "The text of book 2 was searched for names of gods from end to end: she is not named."
+    },
+    "egyptian/anubis": {
+      "absent": true,
+      "searched": [
+        "Anub",
+        "Anup"
+      ],
+      "otherWords": [],
+      "note": "The text of book 2 was searched for names of gods from end to end: he is not named."
+    },
+    "egyptian/thoth": {
+      "absent": true,
+      "searched": [
+        "Thot",
+        "Thoth",
+        "Theut",
+        "Tot"
+      ],
+      "otherWords": [],
+      "note": "Book 2 does not name Thoth. It has a temple of Hermes at Bubastis (2.138) and \"miasto Hermesowe\", to which dead ibises are taken (2.67), and does not say what the Egyptians call this god."
+    },
+    "egyptian/hathor": {
+      "absent": true,
+      "searched": [
+        "Hath",
+        "Hator",
+        "Ather",
+        "Athyr"
+      ],
+      "otherWords": [],
+      "note": "Book 2 does not name Hathor. It has a temple of Afrodita in the city of Atarbechis (2.41) and one of \"Gościnna Afrodita\" at Memfis (2.112), and does not say what the Egyptians call this goddess."
+    },
+    "egyptian/ptah": {
+      "absent": true,
+      "searched": [
+        "Pta",
+        "Fta",
+        "Phtha"
+      ],
+      "otherWords": [],
+      "note": "Book 2 does not name Ptah. Hefaest, whose temple at Memfis and whose priests the book speaks of all through (first 2.3, with the translator's \"Wulkana\"; 2.99, 2.101, 2.110, 2.121, 2.141, 2.153, 2.176), is nowhere said to be the Greek name of an Egyptian god with a name of his own. To collect these places, search for \"Hefaest\" (also stored \"Hielfaesta\", \"Ilefaesta\", \"Haefesta\")."
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "form": "Ammun",
+          "note": "\"Ammun bowiem Aegypcianie nazywają Zeusa\" (2.42)."
+        },
+        {
+          "form": "Ammona",
+          "note": "The oracle of Ammon in Libya (2.18, 2.32, 2.55)."
+        },
+        {
+          "stem": "Zeus",
+          "endings": [
+            "",
+            "a",
+            "owi"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The book makes Zeus of Thebes and Ammun one (2.42). The book uses the Greek name in Egyptian and in Greek matters alike: read each place. The Zeus of Olympia, of Dodona and of Homer is the Greek god."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All sure hits were read in context. Every hit to read was read as well: Zeus is the god of Thebes in 2.42, 2.54 to 2.57, 2.74 and 2.143, the god of Meroe in 2.29 and of an oracle in 2.83; in the other places the Greek god."
+      }
+    },
+    "egyptian/sekhmet": {
+      "absent": true,
+      "searched": [
+        "Sach",
+        "Sech",
+        "Sekh",
+        "Pacht"
+      ],
+      "otherWords": [],
+      "note": "The text of book 2 was searched for names of gods from end to end: she is not named."
+    },
+    "egyptian/bastet": {
+      "forms": [
+        {
+          "form": "Bubastidy",
+          "note": "\"Chram Bubastidy\", the temple of the goddess (2.137)."
+        },
+        {
+          "form": "Bubastis",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The city in most places; the goddess in \"Bubastis zaś w mowie Greków znaczy Artemis\" (2.137) and \"Artemis zaś Bubastis\" (2.156)."
+        },
+        {
+          "stem": "Artemi",
+          "endings": [
+            "s",
+            "dy",
+            "dę"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The book makes Artemis and Bubastis one (2.137, 2.156). The book uses the Greek name in Egyptian and in Greek matters alike: read each place."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "All sure hits were read in context. Every hit to read was read as well: Bubastis is the goddess once in 2.137 and once in 2.156 and otherwise the city; Artemis has the festival at Bubastis in 2.59, an oracle in 2.83 and a temple at Butus in 2.155, and is the daughter of Dionyzos and Izyda in 2.156."
+      }
+    },
+    "egyptian/maat": {
+      "absent": true,
+      "searched": [
+        "Maat",
+        "Mait"
+      ],
+      "otherWords": [],
+      "note": "The text of book 2 was searched for names of gods from end to end: she is not named."
+    }
+  },
+  "probes": [
+    {
+      "volume": "herodot",
+      "page": 157,
+      "result": "Read in full on the page image too (2.41 to 2.42): Izyda, Oziris, Dionyzos, Bachus, Zeus and Ammun are marked. Afrodita is not mapped (see Hathor). One \"Zeusowi\" is missed: a broken hyphen (\"Zeu= / sowi\") cuts it; six other hits of Zeus stand on the page."
+    },
+    {
+      "volume": "herodot",
+      "page": 203,
+      "result": "Read in full (2.144 to 2.147): Dionyzos and Oziris (stored \"Ozinia\", read on the page image) and Zeus are marked. Tyfon is not mapped (see Set)."
+    },
+    {
+      "volume": "herodot",
+      "page": 209,
+      "result": "Read in full, the end on the page image (2.156 to 2.158): Apollon, Izyda, Isis (stored \"Jia\"), Oziris, Dionyzos, Oros, Demeter, Artemis and Bubastis are marked. Tyfon and Latona are not mapped."
+    }
+  ]
+}

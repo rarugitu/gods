@@ -233,7 +233,7 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 
 **Polish pages:**
 
-1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 16, read from the page image), Śmieszek's Egyptian texts (row 22), the *Dzieje* of Herodotus (row 26). A translation in Święcicki (row 34) is quoted only where it is his own or follows a scholar named in `SOURCES.md`, "Notes on editions"; the note then says whom he follows.
+1. Where a listed Polish translation of the work exists, quote it, by the rules of section 10: the *Iliada* (row 3), the *Odyseja* (row 5), the *Eneida* (row 9), the *Przemiany* (row 12), Lelewel's *Edda* (row 16, read from the page image), Śmieszek's Egyptian texts (row 22), the *Dzieje* of Herodotus (row 26). A translation in Święcicki (row 34) is quoted only where it follows a scholar named in `SOURCES.md`, "Notes on editions"; the note then says whom he follows. An Egyptian text for which he names nobody is not quoted (`sources/passages/checks/swiecicki.md` lists whom he follows where).
 2. Otherwise translate the English quote ourselves and mark it as ours (`ours: true`). The site then closes its citation with „cytat w przekładzie własnym”, in one pair of brackets with the language of the translation (section 11).
 3. If the Polish translator left the passage out, or renders it so freely that it no longer shows what the sentence says, use rule 2 and say so in the report. *(assumed)*
 

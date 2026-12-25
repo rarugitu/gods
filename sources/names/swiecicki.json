@@ -1,0 +1,593 @@
+{
+  "format": 1,
+  "source": "swiecicki",
+  "languages": [
+    "pl"
+  ],
+  "note": "Only the Egyptian part of the volume is searched. Święcicki writes the names after his French, English and German sources, so the spelling changes from chapter to chapter (Ozyrys, Ozyris, Oziris; Amon, Ammon, Amen; Thoth, Thot).",
+  "volumes": [
+    {
+      "id": "swiecicki",
+      "content": "text",
+      "pages": [
+        202,
+        382
+      ],
+      "note": "The literature of Egypt, printed pages 197 to 377."
+    },
+    {
+      "id": "swiecicki",
+      "content": "notes",
+      "pages": [
+        383,
+        388
+      ],
+      "note": "List of sources and the contents."
+    }
+  ],
+  "gods": {
+    "egyptian/ra": {
+      "forms": [
+        {
+          "form": "Ra",
+          "tolerant": false,
+          "note": "The tolerant search is off because the word has two letters: its tolerant hits were rests of other words. The stored text often reads \"Ea\" for \"Ra\" (listed under ocr: in this half of the book \"Ea\" is always Ra; the Babylonian god Ea belongs to the other half, which is not searched). On scan page 247 one \"Ra\" is stored as \"Ka\"; \"Ka\" is otherwise the double of a man and is not listed."
+        },
+        {
+          "form": "Amon Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amon as the sun god; listed under Amun as well."
+        },
+        {
+          "form": "Ammon Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amon as the sun god; listed under Amun as well."
+        },
+        {
+          "form": "Ra Amonie",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amon as the sun god; listed under Amun as well."
+        },
+        {
+          "form": "Ammona Ka",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "\"Ammona-Ra Harmakhisa\" with R misread as K (scan page 324); listed under Amun as well."
+        },
+        {
+          "form": "Ra Harmachisa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the title of the ruling king (scan page 309); listed under Horus as well."
+        },
+        {
+          "form": "Harmakhisa",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Ammona-Ra Harmakhisa\" (scan page 324); listed under Horus as well."
+        },
+        {
+          "stem": "Heper",
+          "endings": [
+            "a",
+            "y",
+            "ze"
+          ],
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A form of the sun god: \"Hepera o świcie, Ra o południu, Temu wieczorem\" (scan page 284)."
+        },
+        {
+          "form": "Khepera",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The other spelling, in a note (scan page 244)."
+        },
+        {
+          "form": "Temu",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "A form of the sun god: \"Hepera o świcie, Ra o południu, Temu wieczorem\" (scan page 284). In some places \"temu\" at the head of a sentence is the common word."
+        },
+        {
+          "form": "Atmu",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Temu albo Atmu\", the setting sun (scan page 256)."
+        },
+        {
+          "form": "bóg słońca",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Sun god\": Ra in most places; also Temu and Amon (scan page 256)."
+        },
+        {
+          "form": "boga słońca",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Sun god\": Ra in most places; also Temu and Amon (scan page 256)."
+        },
+        {
+          "form": "bogiem słońca",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Sun god\": Ra in most places; also Temu and Amon (scan page 256)."
+        },
+        {
+          "form": "bogu słońca",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Sun god\": Ra in most places; also Temu and Amon (scan page 256)."
+        },
+        {
+          "form": "Sekenen Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of a king."
+        },
+        {
+          "form": "pehti Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of king Ahmes, \"Neb-pehti-Ra\"."
+        },
+        {
+          "form": "Ra Mamen",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The name of king Seti I."
+        },
+        {
+          "form": "Ra ma mcn",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "The name of king Seti I, \"Ra-ma-men\"."
+        }
+      ],
+      "ocr": {
+        "Ea": "Ra"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 62,
+        "confirmed": 62,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full. The hits to read were read as well: Hepera, Temu and \"bóg słońca\" are the sun god, except \"Temu odkryciu\" (scan page 220), the common word."
+      }
+    },
+    "egyptian/osiris": {
+      "forms": [
+        {
+          "stem": "Ozyrys",
+          "endings": [
+            "",
+            "a",
+            "em",
+            "ie",
+            "owi"
+          ],
+          "note": "The usual spelling. In funeral texts the dead man himself is called Ozyrys (the notes on scan pages 271 and 286)."
+        },
+        {
+          "form": "Ozyris"
+        },
+        {
+          "form": "Ozyrysową",
+          "note": "\"Figurą króla Ozyrysową\", a figure of the king as Osiris (scan page 373)."
+        },
+        {
+          "form": "Ozirisa",
+          "note": "The spelling of the chapter on the cities (scan pages 211, 212) and in \"Ozirisa-Apisa\", Serapis (240)."
+        }
+      ],
+      "ocr": {
+        "Ozyns": "Ozyris",
+        "Ozyryca": "Ozyrysa"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 72,
+        "confirmed": 72,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full. In the funeral texts (scan pages 271, 273, 286) the name stands for the dead man, who is made one with the god."
+      }
+    },
+    "egyptian/isis": {
+      "forms": [
+        {
+          "stem": "Izyd",
+          "endings": [
+            "a",
+            "y",
+            "ę",
+            "ą"
+          ]
+        },
+        {
+          "form": "Izys"
+        },
+        {
+          "form": "Jzydzie",
+          "flags": [
+            "ocr"
+          ],
+          "note": "In a caption, \"Izydzie\" misread (scan page 252)."
+        },
+        {
+          "form": "pani czarów",
+          "kind": "epithet",
+          "note": "\"Lady of spells\" (scan page 253)."
+        },
+        {
+          "form": "matką boską",
+          "kind": "epithet",
+          "note": "\"Mother of god\" (scan page 253)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 33,
+        "confirmed": 33,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full."
+      }
+    },
+    "egyptian/horus": {
+      "forms": [
+        {
+          "stem": "Horus",
+          "endings": [
+            "",
+            "a",
+            "ie",
+            "owi"
+          ]
+        },
+        {
+          "form": "Hor",
+          "note": "In a grammar example (scan page 230) and beside \"Horowi\"."
+        },
+        {
+          "form": "Horowi",
+          "note": "\"braciom twoim Horowi i Sitowi\" (scan page 305)."
+        },
+        {
+          "form": "Ra Harmachisa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In the title of the ruling king (scan page 309); listed under Ra as well."
+        },
+        {
+          "form": "Harmakhisa",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Ammona-Ra Harmakhisa\" (scan page 324); listed under Ra as well."
+        }
+      ],
+      "ocr": {
+        "forusa": "Horusa"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 28,
+        "confirmed": 28,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full."
+      }
+    },
+    "egyptian/set": {
+      "forms": [
+        {
+          "stem": "Set",
+          "endings": [
+            "",
+            "a",
+            "owi"
+          ]
+        },
+        {
+          "form": "Sitowi",
+          "note": "\"braciom twoim Horowi i Sitowi\" (scan page 305)."
+        }
+      ],
+      "ocr": {
+        "Hit": "Set"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 13,
+        "confirmed": 13,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full."
+      }
+    },
+    "egyptian/nephthys": {
+      "forms": [
+        {
+          "form": "Neftys"
+        },
+        {
+          "form": "Neftydy"
+        }
+      ],
+      "ocr": {
+        "Neftyg": "Neftys"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full."
+      }
+    },
+    "egyptian/anubis": {
+      "forms": [
+        {
+          "stem": "Anubis",
+          "endings": [
+            "",
+            "a"
+          ]
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 7,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full."
+      }
+    },
+    "egyptian/thoth": {
+      "forms": [
+        {
+          "stem": "Thoth",
+          "endings": [
+            "",
+            "a",
+            "owi"
+          ],
+          "note": "\"15-go Thotha\" (scan page 320) is the month."
+        },
+        {
+          "stem": "Thot",
+          "endings": [
+            "",
+            "owi"
+          ]
+        },
+        {
+          "form": "Thóth",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The first month of the year, named after the god (scan page 233)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 28,
+        "confirmed": 27,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full. One is the month Thoth (scan page 320)."
+      }
+    },
+    "egyptian/hathor": {
+      "forms": [
+        {
+          "stem": "Hator",
+          "endings": [
+            "",
+            "a"
+          ]
+        },
+        {
+          "form": "Hathor",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The third month of the year, named after the goddess (scan page 233)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 5,
+        "confirmed": 5,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full."
+      }
+    },
+    "egyptian/ptah": {
+      "forms": [
+        {
+          "form": "Ptah"
+        },
+        {
+          "form": "Ptah hotepa",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The sage Ptah-hotep, a man."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 7,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full."
+      }
+    },
+    "egyptian/amun": {
+      "forms": [
+        {
+          "stem": "Amon",
+          "endings": [
+            "",
+            "a",
+            "ie",
+            "em",
+            "owi"
+          ]
+        },
+        {
+          "stem": "Ammon",
+          "endings": [
+            "",
+            "a",
+            "owi"
+          ]
+        },
+        {
+          "form": "Amen",
+          "note": "\"Amen, zwykle zwany Amonem\" (scan page 256); also in a grammar example (236)."
+        },
+        {
+          "form": "Amon Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amon as the sun god; listed under Ra as well."
+        },
+        {
+          "form": "Ammon Ra",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amon as the sun god; listed under Ra as well."
+        },
+        {
+          "form": "Ra Amonie",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Amon as the sun god; listed under Ra as well."
+        },
+        {
+          "form": "Ammona Ka",
+          "flags": [
+            "ambiguous",
+            "ocr"
+          ],
+          "note": "\"Ammona-Ra Harmakhisa\" with R misread as K (scan page 324); listed under Ra as well."
+        },
+        {
+          "form": "Meri Amon",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Part of the name of a building, \"Ramessu Meri Amon\" (scan page 319)."
+        }
+      ],
+      "ocr": {
+        "Amnonowi": "Ammonowi",
+        "Amoniel": "Amonie"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 44,
+        "confirmed": 44,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full. \"Oazy Ammona\" (scan page 325) is the oasis of the god."
+      }
+    },
+    "egyptian/sekhmet": {
+      "forms": [
+        {
+          "form": "Sekhet",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Once the goddess, \"kot bogini słonecznej Sekhet\" (scan page 207): the older spelling of her name; the book tells nothing else of her. The other place is \"Sekhet-Aaru\", the fields of the blessed (scan page 275)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 1,
+        "note": "Both hits were read: the goddess (scan page 207) and the fields Sekhet-Aaru (scan page 275)."
+      }
+    },
+    "egyptian/bastet": {
+      "forms": [
+        {
+          "form": "Bastat",
+          "note": "\"Bogini uciech, Bastat, o głowie kota\" (scan page 212)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1
+      }
+    },
+    "egyptian/maat": {
+      "forms": [
+        {
+          "form": "Maat"
+        },
+        {
+          "form": "Maa",
+          "note": "\"Bóg Thoth i bogini Maa\" (scan page 246)."
+        }
+      ],
+      "ocr": {
+        "MaatL": "Maat",
+        "Maatł": "Maat"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 11,
+        "confirmed": 11,
+        "note": "All sure hits were read in context; scan pages 242 to 288 (the gods, the Book of the Dead, magic) were read in full. On scan page 270 the word is explained as truth, justice and order, and stands for the goddess and for the thing."
+      }
+    }
+  },
+  "probes": [
+    {
+      "volume": "swiecicki",
+      "page": 212,
+      "result": "Read in full: the sun god, Osiris, Bastat and Set are marked; Neit is not in the list of gods. \"Bubastis\" is the city and is not listed."
+    },
+    {
+      "volume": "swiecicki",
+      "page": 247,
+      "result": "Read in full: Ra (also stored as \"Ea\"), Temu, Anubis, Izys, Neftys, Horus, Ozyrys and Set are marked. Missed: one \"Ra\" stored as \"Ka\" and one \"Hepera\" stored as \"łiepera\"; both stand beside marked hits of the same god."
+    },
+    {
+      "volume": "swiecicki",
+      "page": 270,
+      "result": "Read in full: Maat, Anubis, Thoth and Ozyrys are marked. Nothing was missed."
+    },
+    {
+      "volume": "swiecicki",
+      "page": 288,
+      "result": "Read in full: Horus, Ozyrys and Set are marked. Nothing was missed."
+    }
+  ]
+}
