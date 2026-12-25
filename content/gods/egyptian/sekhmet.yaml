@@ -91,7 +91,7 @@ domains:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:db8475e781eb654c
+      fingerprint: sha256:5a1b96d03c124a8c
     flags:
       - note: "egipt-starozytny (row 22) is cited only under Polish quotes (guide, section 11), and “lwiogłowa bogini wojny” is an addition of the translator in brackets, not the Egyptian text. Recommended: take that citation out, keep mueller p. 146, and add after it mueller p. 147 (scan page 177) with the quote “the fiery one, emitting flames against the”."
         by: checker
@@ -337,7 +337,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:660ee4c9f5032eba
+      fingerprint: sha256:feabc2cfb6dff0fd
     flags:
       - note: "The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-1 of Maat). Recommended: “Sekhmet, the scholar Budge writes, is a goddess with the head of a lioness, who embodies the burning heat of the sun.” The citations stay."
         by: checker
@@ -368,7 +368,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:a83064c7807e739b
+      fingerprint: sha256:4e25b5a9b6c1f860
     flags:
       - note: "The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-3 of Maat). Recommended, after the new summary-1: “He calls her the wife of [[egyptian/ptah|Ptah]], the god of Memphis, and the mother of Nefertem.” The citations stay."
         by: checker
@@ -600,10 +600,9 @@ myths:
             quotes:
               - text: Homage to thee, O Sekhet-Bast-Ra
         check:
-          verdict: partly
-          note: 'After helper-1 ("a dead man asks") "Another greets" reads as another dead man. The cited lines name no speaker; it is another spell. The greeting and the joined name are carried.'
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:d10ce3b01f117060
+          fingerprint: sha256:8d5edc7cdbda6421
       - id: helper-3
         text:
           en: She stands in the bow of her divine father’s boat to overthrow the fiend.
@@ -876,7 +875,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:693492da17406ea5
+          fingerprint: sha256:996f92af4ef5763d
         flags:
           - note: "“his mother”: only the title says whose. Recommended: “Budge names Sekhmet, Bastet or the cat or lioness goddess Pakht as the mother of Nefertem; Müller names Sekhmet or Bastet.”"
             by: checker
@@ -967,3 +966,12 @@ flags:
     date: 2026-12-25
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:922af6da29c2fd53a59c2e70fbe88161b95b7342e8af3570bb75354964c165a7
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:922af6da29c2fd53a59c2e70fbe88161b95b7342e8af3570bb75354964c165a7

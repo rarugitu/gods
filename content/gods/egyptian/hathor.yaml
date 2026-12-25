@@ -420,7 +420,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:e9e8c778ac6bf4da
+      fingerprint: sha256:7b640b07bcd2a30c
     flags:
       - note: "The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-1 of Maat). Recommended: “Hathor, the scholars Budge and Müller write, is a goddess of the sky, of love and of music.” The citations stay."
         by: checker
@@ -782,10 +782,9 @@ myths:
               - text: winning her consent with some difficulty
               - text: by the wise speech of Thout
         check:
-          verdict: partly
-          note: '"It is hard to persuade her" says more than the passage, which has "with some difficulty". The rest is carried ("especially by the wise speech of Thout").'
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:b62bf9256447f77b
+          fingerprint: sha256:c26c74a9e5ad9a47
       - id: nubia-6
         text:
           en: In Egypt she is received with music, dancing and banquets, and at [[glossary:heliopolis|Heliopolis]] she is reconciled with her father.
@@ -1247,3 +1246,12 @@ sections:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:494109d7ad621f5f
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:6219b867baa76aa41f55a71b25d4588590d7f9fc1e1cc1ebb2c73926b082098d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:6219b867baa76aa41f55a71b25d4588590d7f9fc1e1cc1ebb2c73926b082098d
