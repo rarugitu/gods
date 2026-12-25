@@ -141,6 +141,13 @@ symbols:
     name:
       en: Ram
     cites:
+      - source: herodotus
+        passage: "2.42"
+        volume: herodotus-1
+        pages:
+          - 149
+        quotes:
+          - text: The Thebans then do not sacrifice rams but hold them sacred for
       - source: gods-of-the-egyptians
         work: vol-2
         passage: p. 18
@@ -381,38 +388,7 @@ summary:
       fingerprint: sha256:2d7882ec40969cd3
   - id: summary-2
     text:
-      en: Joined with the sun god [[egyptian/ra|Ra]], he is called Amun-Ra.
-    cites:
-      - source: gods-of-the-egyptians
-        work: vol-2
-        passage: p. 5
-        volume: gods-of-the-egyptians-2
-        pages:
-          - 27
-        quotes:
-          - text: every form of the Sun-god Ra by
-          - text: adding his name to that of Amen, and thus forming a great god
-      - source: breasted
-        passage: p. 318
-        volume: breasted
-        pages:
-          - 342
-        quotes:
-          - text: identified the old local gods with the Sun-god
-          - text: he had long been called " Amon-Re."
-    check:
-      verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:9eec38a1a95bdd3f
-    flags:
-      - note: "Rests only on Budge and Breasted and names neither (guide, sections 4.6 and 5), and the summary has six sentences (target 3 to 5). Recommended: join it with summary-3: “As Amun-Ra, joined with the sun god [[egyptian/ra|Ra]], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.” Citations in this order: book-of-the-dead pp. 645, 646 and 647, then gods-of-the-egyptians vol-2 p. 5."
-        by: checker
-        date: 2026-12-25
-        status: resolved
-        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
-  - id: summary-3
-    text:
-      en: Hymns praise him as the maker of heaven, earth and human beings.
+      en: As Amun-Ra, joined with the sun god [[egyptian/ra|Ra]], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -441,28 +417,26 @@ summary:
           - text: men and women
       - source: gods-of-the-egyptians
         work: vol-2
-        passage: p. 6
+        passage: p. 5
         volume: gods-of-the-egyptians-2
         pages:
-          - 28
+          - 27
         quotes:
-          - text: father of the gods, and the creator of
-      - source: gods-of-the-egyptians
-        work: vol-2
-        passage: p. 7
-        volume: gods-of-the-egyptians-2
-        pages:
-          - 29
-        quotes:
-          - text: men and women
+          - text: every form of the Sun-god Ra by
+          - text: adding his name to that of Amen, and thus forming a great god
     check:
-      verdict: partly
-      note: 'The page speaks of Amun, the cited texts of Amen-Ra, and a sentence of the summary stands alone. The cited lines that name heaven and earth (pp. 645-647) are the papyrus of Nesi-Khonsu, which is not called a hymn; the hymn (Budge, vol. 2, pp. 6-7) has "the creator of men and women", but not heaven.'
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:17076580e12283db
+      fingerprint: sha256:9eec38a1a95bdd3f
+    flags:
+      - note: "Rests only on Budge and Breasted and names neither (guide, sections 4.6 and 5), and the summary has six sentences (target 3 to 5). Recommended: join it with summary-3: “As Amun-Ra, joined with the sun god [[egyptian/ra|Ra]], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.” Citations in this order: book-of-the-dead pp. 645, 646 and 647, then gods-of-the-egyptians vol-2 p. 5."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-4
     text:
-      en: People pray to him for help against sickness and injustice.
+      en: In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice.
     cites:
       - source: breasted
         passage: p. 350
@@ -498,7 +472,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-5
     text:
-      en: His wife is the goddess Mut, and their son is Khonsu, whom the Thebans took for the moon god.
+      en: The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -687,7 +661,7 @@ myths:
     claims:
       - id: word-1
         text:
-          en: The same papyrus of Nesi-Khonsu tells no story, but praises Amun-Ra as the maker of everything.
+          en: The same papyrus of Nesi-Khonsu praises Amun-Ra as the maker of everything.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1096,7 +1070,7 @@ sections:
           fingerprint: sha256:e6b1819c11aad7c6
       - id: worship-2
         text:
-          en: Mut and Khonsu were worshipped with him, Müller writes, while an earlier wife, Amonet, was almost forgotten.
+          en: Mut and Khonsu were associated with him, the scholar Müller writes, while an earlier wife, Amonet, was almost forgotten.
         cites:
           - source: mueller
             passage: p. 129
@@ -1126,7 +1100,7 @@ sections:
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: worship-3
         text:
-          en: King Ikhnaton wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.
+          en: King Ikhnaton, Breasted writes, wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.
         cites:
           - source: breasted
             passage: p. 321
@@ -1226,7 +1200,7 @@ sections:
           fingerprint: sha256:a5ac8a968863543f
       - id: festivals-3
         text:
-          en: An Egyptian legend shows a king at Thebes, praising Amun in the “beautiful Festival of the Southern Apt”; Apt was a name for Thebes.
+          en: An Egyptian legend shows a king at Thebes, praising Amun in the “beautiful Festival of the Southern Apt”.
         cites:
           - source: legends-of-the-gods
             passage: p. 109
@@ -1237,6 +1211,15 @@ sections:
               - text: His Majesty was in Thebes
               - text: of Father Amen, the Lord of the thrones of the Two
               - text: Lands, in his beautiful Festival of the Southern Apt
+        check:
+          verdict: partly
+          note: '"Apt was a name for Thebes" is not what the passage says: Budge glosses the plural, "the Apts (i.e., Thebes, north and south)". The festival, the king and Thebes are carried.'
+          date: 2026-12-25
+          fingerprint: sha256:08c16599ff9f10eb
+      - id: festivals-4
+        text:
+          en: “The Apts”, Budge explains, means Thebes, north and south.
+        cites:
           - source: gods-of-the-egyptians
             work: vol-2
             passage: p. 6
@@ -1245,8 +1228,3 @@ sections:
               - 28
             quotes:
               - text: the governor of the Apts (i.e., Thebes, north and south)
-        check:
-          verdict: partly
-          note: '"Apt was a name for Thebes" is not what the passage says: Budge glosses the plural, "the Apts (i.e., Thebes, north and south)". The festival, the king and Thebes are carried.'
-          date: 2026-12-25
-          fingerprint: sha256:08c16599ff9f10eb

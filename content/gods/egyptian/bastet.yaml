@@ -328,7 +328,7 @@ image: bastet-statuette-met
 summary:
   - id: summary-1
     text:
-      en: Bastet is a goddess with the head of a cat, and at times with the head of a lioness.
+      en: Bastet, the scholar Budge writes, is a goddess with the head of a cat, and at times with the head of a lioness.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -359,6 +359,14 @@ summary:
     text:
       en: Her city was Bubastis in the Egyptian Delta.
     cites:
+      - source: herodotus
+        passage: "2.137"
+        volume: herodotus-1
+        pages:
+          - 194
+        quotes:
+          - text: there is a temple very well worthy of mention
+          - text: Bubastis in the Hellenic tongue is Artemis
       - source: gods-of-the-egyptians
         work: vol-1
         passage: p. 444
@@ -381,7 +389,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-3
     text:
-      en: An Egyptian spell calls her the daughter of the sun god [[egyptian/ra|Ra]].
+      en: One translation of a spell in the *Book of the Dead* calls her the daughter of the sun god [[egyptian/ra|Ra]].
     cites:
       - source: book-of-the-dead-renouf
         passage: 164 p. 336
@@ -409,7 +417,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-4
     text:
-      en: She is closely related to the lioness goddess [[egyptian/sekhmet|Sekhmet]], and both are goddesses of fire.
+      en: She and the lioness goddess [[egyptian/sekhmet|Sekhmet]], Budge writes, are closely connected, and both are goddesses of fire.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -443,6 +451,13 @@ summary:
       en: The Greeks called her [[greek/artemis|Artemis]], and the Greek writer Herodotus describes her temple and her great festival.
     cites:
       - source: herodotus
+        passage: "2.60"
+        volume: herodotus-1
+        pages:
+          - 157
+        quotes:
+          - text: Bubastis they hold festival celebrating great sacrifices
+      - source: herodotus
         passage: "2.137"
         volume: herodotus-1
         pages:
@@ -456,14 +471,6 @@ summary:
           - 194
         quotes:
           - text: her temple is ordered thus
-      - source: herodotus
-        passage: "2.59"
-        volume: herodotus-1
-        pages:
-          - 157
-        quotes:
-          - text: the greatest zeal and devotion
-          - text: Bubastis for Artemis
       - source: mueller
         passage: p. 150
         volume: mythology-of-all-races-12
@@ -506,7 +513,7 @@ myths:
           fingerprint: sha256:5c39059afc88cca6
       - id: spells-2
         text:
-          en: Whoever knows it on earth, the text says, shall not fall headlong in the royal flame of Bastet.
+          en: A dead person who knew it on earth, the text says, shall not fall headlong “at the moment of royal flame” of Bastet.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -515,6 +522,7 @@ myths:
             pages:
               - 203
             quotes:
+              - text: If this chapter be known by the deceased
               - text: If this chapter be known by him upon earth
               - text: he shall not fall headlong at the moment of royal
               - text: flame of the goddess Bast
@@ -765,7 +773,7 @@ sections:
     claims:
       - id: worship-1
         text:
-          en: Herodotus preferred the temple of Bastet at Bubastis to larger and costlier ones.
+          en: Herodotus found no temple more pleasing to look at than that of Bastet at Bubastis, though others were larger and costlier.
         cites:
           - source: herodotus
             passage: "2.137"

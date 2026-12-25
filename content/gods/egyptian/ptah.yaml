@@ -216,6 +216,15 @@ relatives:
       en: Hephaestus
     ref: greek/hephaestus
     cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 501
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 608
+        quotes:
+          - text: rightly identified one form of him with Hephaistos and
+          - text: Vulcan
       - source: mueller
         passage: p. 64
         volume: mythology-of-all-races-12
@@ -236,60 +245,6 @@ relatives:
       fingerprint: sha256:cdd4eb91800b295c
     flags:
       - note: "Budge (row 31) makes the equation too and ranks above Müller. Recommended: add as the first citation gods-of-the-egyptians vol-1 p. 501 (gods-of-the-egyptians-1, scan page 608), quotes “rightly identified one form of him with Hephaistos and” and “Vulcan”."
-        by: checker
-        date: 2026-12-25
-        status: resolved
-        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
-  - id: horus
-    kind: child
-    name:
-      en: Horus
-    ref: horus
-    variant: v-children
-    cites:
-      - source: mueller
-        passage: p. 220
-        volume: mythology-of-all-races-12
-        pages:
-          - 254
-        quotes:
-          - text: a block of stone as a very wonderful specimen
-          - text: Horus and Thout
-          - text: came from Ptah
-    check:
-      verdict: partly
-      note: '"came from Ptah" in Müller is an emanation, "both directly and indirectly", not a birth; it does not make Horus a child.'
-      date: 2026-12-25
-      fingerprint: sha256:787e8c9ec3134f9f
-    flags:
-      - note: "A text of row 19 says it outright and stands on the page of Horus already. Recommended: cite only book-of-the-dead chapters 170 p. 579 (book-of-the-dead-3, scan page 67), quotes “art Horus, the son of Isis, begotten of” and “Ptah”."
-        by: checker
-        date: 2026-12-25
-        status: resolved
-        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
-  - id: thoth
-    kind: child
-    name:
-      en: Thoth
-    ref: thoth
-    variant: v-children
-    cites:
-      - source: mueller
-        passage: p. 220
-        volume: mythology-of-all-races-12
-        pages:
-          - 254
-        quotes:
-          - text: a block of stone as a very wonderful specimen
-          - text: Horus and Thout
-          - text: came from Ptah
-    check:
-      verdict: partly
-      note: '"came from Ptah" in Müller is an emanation, "both directly and indirectly", not a birth; it does not make Thoth a child.'
-      date: 2026-12-25
-      fingerprint: sha256:2e2e89e226d789cb
-    flags:
-      - note: "The page of Thoth tells this as a variant and does not make Ptah his parent. Recommended: take this relative out."
         by: checker
         date: 2026-12-25
         status: resolved
@@ -325,7 +280,7 @@ image: ptah-statuette-met
 summary:
   - id: summary-1
     text:
-      en: Ptah is the god of Memphis and the master craftsman of the gods.
+      en: Ptah, the scholars Breasted and Müller write, is the god of Memphis; Breasted calls him the master craftsman of the gods.
     cites:
       - source: breasted
         passage: p. 43
@@ -353,7 +308,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-2
     text:
-      en: He is shown as a bearded man in a close-fitting garment, with a sceptre in his hands.
+      en: Pictures, the scholar Budge writes, usually show him as a bearded man in a close-fitting garment, with a sceptre in his hands.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -362,6 +317,7 @@ summary:
         pages:
           - 612
         quotes:
+          - text: The commonest form in which Ptah is represented
           - text: bearded man with a bald head who is shrouded in a close-fitting
           - text: in his hands he holds a sceptre
       - source: mueller
@@ -384,7 +340,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-3
     text:
-      en: His priests taught that he made the world by thought and word.
+      en: A text of his priests, which Breasted translates, says that he made everything by thought and word.
     cites:
       - source: breasted
         passage: p. 43
@@ -414,7 +370,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-4
     text:
-      en: His wife is the lioness goddess [[egyptian/sekhmet|Sekhmet]], and their son is Nefertem.
+      en: Budge and Müller name the lioness goddess [[egyptian/sekhmet|Sekhmet]] as his wife and Nefertem as their son.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -447,7 +403,7 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-5
     text:
-      en: The Greeks compared him to their smith god, [[greek/hephaestus|Hephaestus]].
+      en: The Greeks, Müller writes, compared him to their god [[greek/hephaestus|Hephaestus]].
     cites:
       - source: mueller
         passage: p. 145
@@ -791,34 +747,11 @@ variants:
   - id: v-children
     of: nefertem
     title:
-      en: Other children of Ptah
+      en: Maker of Amun-Ra
     claims:
-      - id: v-children-1
-        text:
-          en: In the stone text, as Müller reads it, the gods [[egyptian/horus|Horus]] and [[egyptian/thoth|Thoth]] came from Ptah.
-        cites:
-          - source: mueller
-            passage: p. 220
-            volume: mythology-of-all-races-12
-            pages:
-              - 254
-            quotes:
-              - text: a block of stone as a very wonderful specimen
-              - text: Horus and Thout
-              - text: came from Ptah
-        check:
-          verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:5c6f4f6c51f996a1
-        flags:
-          - note: "Müller’s “came from Ptah” does not make children, and a text of row 19 does. Recommended: “In the *Book of the Dead* a dead man is called [[egyptian/horus|Horus]], the son of Isis, begotten of Ptah.” Only citation: book-of-the-dead chapters 170 p. 579 (book-of-the-dead-3, scan page 67)."
-            by: checker
-            date: 2026-12-25
-            status: resolved
-            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: v-children-2
         text:
-          en: A hymn that the scholar Budge translates says that Ptah made [[egyptian/amun|Amun]].
+          en: A hymn that the scholar Budge translates says that Ptah made [[egyptian/amun|Amun-Ra]].
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -957,6 +890,58 @@ sections:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:0f6327716c5bcde3
+      - id: worship-6
+        text:
+          en: In the *Book of the Dead* the dead scribe Ani asks Ptah to open his mouth.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 23 p. 133
+            volume: book-of-the-dead-1
+            pages:
+              - 241
+            quotes:
+              - text: OPENING THE MOUTH OF THE DECEASED
+              - text: THE SCRIBE ANI
+              - text: May the god Ptah open my mouth
+      - id: worship-7
+        text:
+          en: The picture there shows a priest about to touch the lips of Ani’s statue, in the ceremony of “Opening the Mouth”.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 23 p. 133
+            volume: book-of-the-dead-1
+            pages:
+              - 241
+            quotes:
+              - text: The statue of Ani, the scribe
+              - text: Before it stands the Sem priest
+              - text: with which he is about to touch the lips
+              - text: of the statue and so perform the ceremony of
+      - id: worship-8
+        text:
+          en: In the *Book of the Dead* a dead man is called [[egyptian/horus|Horus]], the son of Isis, begotten of Ptah.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 170 p. 579
+            volume: book-of-the-dead-3
+            pages:
+              - 67
+            quotes:
+              - text: art Horus, the son of Isis, begotten of
+              - text: Ptah
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:5c6f4f6c51f996a1
+        flags:
+          - note: "Müller’s “came from Ptah” does not make children, and a text of row 19 does. Recommended: “In the *Book of the Dead* a dead man is called [[egyptian/horus|Horus]], the son of Isis, begotten of Ptah.” Only citation: book-of-the-dead chapters 170 p. 579 (book-of-the-dead-3, scan page 67)."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - kind: festivals
     claims:
       - id: festivals-1
