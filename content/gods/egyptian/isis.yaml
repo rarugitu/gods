@@ -445,7 +445,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:81c6a9649799c2f1
+      fingerprint: sha256:c90c7b4397319c3f
   - id: osiris-consort
     kind: consort
     name:
@@ -1764,7 +1764,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:7de5f683a1966e00
+          fingerprint: sha256:6c1de07f71c4d622
         flags:
           - note: "The guide writes centuries in figures, “5th century AD” (section 5, Dates), as the page of the Roman Apollo does. Recommended: “In places in the south of Egypt it lasted, he adds, until the beginning of the 5th century AD.”"
             by: checker
@@ -1861,3 +1861,7 @@ flags:
     date: 2026-12-25
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:b6a85d14abf7bdb6d325148bf719c50c3270bf84869d6d59c5ce6bcea55c0ab1

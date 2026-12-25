@@ -415,7 +415,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:b699b8b81219bc8f
+      fingerprint: sha256:b4ef41a24048245a
   - id: isis-consort
     kind: consort
     name:
@@ -577,7 +577,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:736ce2f30a9db739
+      fingerprint: sha256:24925273d0da1009
     flags:
       - note: "The pages 21 and 22 cited are Budge's own introduction to the judgment, not the Book of the Dead, and the note would print them as the ancient text; the text on p. 26 speaks of Ani alone. The Book of the Dead says it itself in chapter 125, p. 360: “on the day when the lives of men are taken into account in the presence of the god Un-nefer”, under the head “Address to Osiris”. Recommended: keep the sentence and Plutarch, and put `chapters 125 p. 360` (book-of-the-dead-2, scan page 156, the quotes of judge-2 with “ADDRESS TO OSIRIS”) in the place of `other-texts p. 21–26`; add `other-texts p. 18` (book-of-the-dead-1, scan page 126, “Glory be to Osiris Un-nefer”), because a sentence of the summary stands alone and must show who Un-nefer is."
         by: checker
@@ -1120,7 +1120,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:7af4957e9faaddc1
+          fingerprint: sha256:f9a79fa395faa232
         flags:
           - note: "The sentence rests only on Budge's preface (group B), but does not name him (guide, section 5). Recommended: “The *Book of the Dead*, Budge writes, is a funeral work that scribes copied for rich and poor alike.”"
             by: checker
@@ -1414,7 +1414,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:f6cf58f5ee50ba99
+          fingerprint: sha256:7d6fae80fbf4cae3
         flags:
           - note: "The title says “sun god”, the sentence does not, and Ra comes in here for the first time without a word on who he is (guide, section 3). Recommended: “In two spells of the *Book of the Dead* his father is the sun god [[egyptian/ra|Ra]], not Geb.”, with the citation of edition-notes, legends-of-the-gods p. 53 (scan page 179, “were the three principal forms of the Sun- god”), that summary-5 of the page of Isis has. The number of words stays the same."
             by: checker
@@ -1537,7 +1537,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:913eed3a7627401f
+          fingerprint: sha256:f4578b08f15eaf56
 sections:
   - kind: worship
     claims:
@@ -1711,3 +1711,7 @@ flags:
     date: 2026-12-25
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:e6646fa7d5deb1bfa3c19cc3b4366a1488df5100ce994fe03b4da2d35e15d752
