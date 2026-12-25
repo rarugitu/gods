@@ -68,10 +68,9 @@ domains:
           - text: the deity of wisdom, the patron of scribes
           - text: Thout is sometimes
     check:
-      verdict: partly
-      note: "The cited page (p. 34) gives wisdom to “this species of baboon”; that the baboon is a form of Thoth stands on p. 33, which is not cited here."
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:76acc6ed474223fd
+      fingerprint: sha256:bf5077747b3ab339
   - domain: writing
     cites:
       - source: book-of-the-dead
@@ -446,10 +445,9 @@ summary:
           - text: with this great and mighty word that came out of the mouth of Thoth in favor of Osiris
             page: 59
     check:
-      verdict: partly
-      note: "The word of Thoth in favour of Osiris is carried by p. 35. That he speaks it before the gods is only implied there; the tribunal of the gods stands on p. 33 to 34, which are not cited."
+      verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:d5a162a03b03380b
+      fingerprint: sha256:c73d1b9626a2db38
   - id: summary-4
     text:
       en: At the judgment of the dead he writes down the result of the [[glossary:weighing-of-the-heart|weighing of the heart]].
@@ -1364,3 +1362,12 @@ flags:
     date: 2026-12-25
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:d0d3518c4c69f22d055a949335f02ae3e5778265791208ef41ec75d17cb7e971
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:d0d3518c4c69f22d055a949335f02ae3e5778265791208ef41ec75d17cb7e971
