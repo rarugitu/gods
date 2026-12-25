@@ -24,6 +24,10 @@ claims:
           - 88
         quotes:
           - text: a god to Memphis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:82273bd775d77a49
   - id: g2
     text:
       en: Plutarch, a Greek writer, reports that most priests saw in him an image of the soul of [[egyptian/osiris|Osiris]].
@@ -36,6 +40,10 @@ claims:
         quotes:
           - text: the majority of the priests say
           - text: teaching that we should look on the Apis as an en-formed image of the soul of Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:03028ea1171c0aea
   - id: g3
     text:
       en: Diodorus, another Greek writer, says that this soul passed from one bull to the next.
@@ -48,3 +56,11 @@ claims:
         quotes:
           - text: that the soul of Osiris passed into an ox
           - text: Osiris is infused into one ox after another
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:af25983be6a0eff5
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:e238f1c682d33897b334acd7d2a6ac1706303a358ae115e7fc7098ba003f85d1

@@ -17,14 +17,15 @@ claims:
           - 181
         quotes:
           - text: tree-trunk which held the body of Osiris
-      - source: gods-of-the-egyptians
-        work: vol-2
-        passage: p. 122
-        volume: gods-of-the-egyptians-2
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. lxix
+        volume: book-of-the-dead-1
         pages:
-          - 194
+          - 81
         quotes:
-          - text: the solemn ceremony of setting up his backbone was performed each year
+          - text: here that the solemn ceremony of setting up the
+          - text: backbone of Osiris, was performed each year
       - source: gods-of-the-egyptians
         work: vol-2
         passage: p. 130–131
@@ -37,16 +38,30 @@ claims:
             page: 202
           - text: pillar, and is called “ Osiris Tet,”
             page: 205
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2c174590563738e3
   - id: g2
     text:
-      en: He writes that it was set up every year in memory of the god’s return to life.
+      en: He writes that it was set up every year at Mendes in memory of the god’s return to life.
     cites:
-      - source: book-of-the-dead
-        work: chapters
-        passage: 18 p. 116
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. 116
         volume: book-of-the-dead-1
         pages:
           - 224
         quotes:
-          - text: In the ceremony which took place annually
+          - text: In the ceremony which took place annually at Mendes, a Tet
           - text: in memory of the resurrection of the body of Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:8eecc1f1d24e4264
+    flags:
+      - note: "The words cited are Budge's footnote 2 on p. 116, not the text of chapter 18, and a footnote must be cited as `edition-notes` (`book-of-the-dead-1`, p. 116, the same scan page 224). Recommended: change the citation so, and say “at Mendes”, as the note does."
+        by: checker
+        date: 2026-12-25
+        status: resolved
+        answer: "Done as recommended (standing rule of the owner, 2026-12-24)."

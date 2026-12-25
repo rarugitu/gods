@@ -29,6 +29,10 @@ claims:
             page: 137
           - text: make his heart or conscience to just counterbalance, and not outweigh the feather of Maat
             page: 138
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c2e1381f822366e2
   - id: g2
     text:
       en: "[[egyptian/anubis|Anubis]] tests the balance, and [[egyptian/thoth|Thoth]] writes down the result."
@@ -42,16 +46,32 @@ claims:
         quotes:
           - text: the god Anubis, jackal-headed, tests the tongue of the balance
           - text: stands Thoth, the scribe of the gods, who holds in his hands his reed-pen and palette with which to record the result of the trial
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:867249e481a6eb7e
   - id: g3
     text:
-      en: Whoever is found true may come before [[egyptian/osiris|Osiris]].
+      en: In the Papyrus of Ani the scribe Ani is found true and may come before [[egyptian/osiris|Osiris]].
     cites:
       - source: book-of-the-dead
         work: other-texts
-        passage: p. 26
+        passage: p. 22–26
         volume: book-of-the-dead-1
         pages:
+          - 130
           - 134
         quotes:
+          - text: From the Papyrus of Ani
+            page: 130
+          - text: The scribe Ani and his wife Thuthu enter the
+            page: 130
           - text: true by trial in the Great Balance
+            page: 134
           - text: into the presence of the god Osiris shall be granted
+            page: 134
+    check:
+      verdict: partly
+      note: "The passage grants entrance into the presence of Osiris to one man, Ani. 'Whoever' makes a general rule of it, which the cited lines do not state."
+      date: 2026-12-25
+      fingerprint: sha256:6a06fabbf672f472

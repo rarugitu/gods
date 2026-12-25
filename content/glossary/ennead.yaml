@@ -7,8 +7,17 @@ pantheons:
 claims:
   - id: g1
     text:
-      en: The Ennead, or “company of the gods”, was, Budge writes, a group of nine or more gods in which the priests of the city of Heliopolis believed.
+      en: An ennead is a group of nine gods; the priests of the city of Heliopolis, Budge writes, believed in three such companies of gods.
     cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 114
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 141
+        quotes:
+          - text: the group of nine gods took the place of the triad
+          - text: three enneads of Heliopolis
       - source: gods-of-the-egyptians
         work: vol-2
         passage: p. 85
@@ -17,13 +26,11 @@ claims:
           - 135
         quotes:
           - text: priests of Heliopolis believed in the existence of three companies of gods, and that to each company they assigned at least nine gods
-      - source: breasted
-        passage: p. 306
-        volume: breasted
-        pages:
-          - 330
-        quotes:
-          - text: Gods of the Ennead
+    check:
+      verdict: partly
+      note: "Budge's p. 85 speaks of three companies of the gods, not of one, and does not use the word Ennead; Breasted's p. 306 has the word, but does not say that it is Budge's company of the gods."
+      date: 2026-12-25
+      fingerprint: sha256:2dba64e374322a36
   - id: g2
     text:
       en: One old list names Atum, Shu, Tefnut, Geb, Nut, [[egyptian/osiris|Osiris]], [[egyptian/isis|Isis]], [[egyptian/set|Set]] and [[egyptian/nephthys|Nephthys]].
@@ -44,3 +51,13 @@ claims:
             page: 135
           - text: Nephthys
             page: 136
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:3a19254491553c10
+flags:
+  - note: "The first sentence has 27 words, over the ceiling of 25. Recommended, which also mends its verdict: “An ennead is a group of nine gods; the priests of Heliopolis, Budge writes, believed in three such companies of gods.” (gods-of-the-egyptians vol-1 p. 114, “the group of nine gods”, “the three enneads of Heliopolis”, and vol-2 p. 85.)"
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."

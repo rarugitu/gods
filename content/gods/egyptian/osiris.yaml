@@ -27,6 +27,16 @@ otherNames:
 domains:
   - domain: dead
     cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 175 p. 598
+        volume: book-of-the-dead-3
+        pages:
+          - 86
+        quotes:
+          - text: beauty which I have made for Osiris, who is greater
+          - text: I have given unto him
+          - text: region of the dead
       - source: isis-and-osiris
         passage: "78"
         volume: thrice-greatest-hermes-1
@@ -44,6 +54,10 @@ domains:
         quotes:
           - text: the god of the dead
           - text: commonly known to us as “ Osiris.”
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:6dcb3b099910dacb
   - domain: underworld
     cites:
       - source: book-of-the-dead
@@ -55,6 +69,10 @@ domains:
         quotes:
           - text: Praise be unto thee, O Osiris, lord of
           - text: the guide of the underworld
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:7a25df3b11b1f56a
   - domain: justice
     cites:
       - source: gods-of-the-egyptians
@@ -72,6 +90,10 @@ domains:
           - 279
         quotes:
           - text: I am Osiris, the god who does righteousness, I live in it.
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b9c698f80f052ff1
   - domain: kingship
     cites:
       - source: legends-of-the-gods
@@ -88,6 +110,10 @@ domains:
           - 227
         quotes:
           - text: thou art the heir of Keb and of the sovereignty of the Two Lands
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:312f7f728880c12d
   - domain: plants
     cites:
       - source: book-of-the-dead
@@ -108,6 +134,10 @@ domains:
         quotes:
           - text: Osiris appears as a god of vegetation
           - text: from his body a row of plants is seen growing
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d8ae2690dd1b9f1c
 symbols:
   - id: atef-crown
     name:
@@ -129,6 +159,10 @@ symbols:
           - 205
         quotes:
           - text: White Crown with plumes, to which the name Atef is usually-
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b92515d77a1416af
   - id: crook-and-whip
     name:
       en: Crook and whip
@@ -149,6 +183,10 @@ symbols:
           - 134
         quotes:
           - text: Osiris has upon his head the Atef crown, and he holds in his hands the crook
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:e74a7fa8a79df7ec
   - id: djed
     name:
       en: Djed pillar
@@ -174,6 +212,10 @@ symbols:
             page: 202
           - text: pillar, and is called “ Osiris Tet,”
             page: 205
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d33616cad6e1c03b
   - id: apis
     name:
       en: Apis bull
@@ -186,6 +228,10 @@ symbols:
           - 326
         quotes:
           - text: on the Apis as an en-formed image of the soul of Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9cedd77e4462c520
 relatives:
   - id: geb
     kind: parent
@@ -201,6 +247,10 @@ relatives:
         quotes:
           - text: Homage to thee, O Osiris Un-nefer, triumphant
           - text: thou first-born son of Seb
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5e90d7b6b9831a4e
   - id: nut
     kind: parent
     name:
@@ -215,6 +265,10 @@ relatives:
         quotes:
           - text: Homage to thee, O Osiris Un-nefer, triumphant
           - text: thou son of Nut
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:0fef7c1fef1c819f
   - id: ra
     kind: parent
     name:
@@ -231,6 +285,10 @@ relatives:
         quotes:
           - text: Osiris, thou hast done for me that which thy father
           - text: Ra did for thee
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:de697fa505cf6f69
   - id: shu
     kind: parent
     name:
@@ -244,6 +302,10 @@ relatives:
           - 139
         quotes:
           - text: Then Shu and Tefnut brought forth Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:01ee8ddd718e9bd7
   - id: tefnut
     kind: parent
     name:
@@ -257,6 +319,10 @@ relatives:
           - 139
         quotes:
           - text: Then Shu and Tefnut brought forth Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:aaf8c198a2742f33
   - id: isis
     kind: sibling
     name:
@@ -275,6 +341,10 @@ relatives:
             page: 134
           - text: sister, on his right hand and Isis, his sister and wife, on his left
             page: 137
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c54ec2e3cfc9f29e
   - id: nephthys
     kind: sibling
     name:
@@ -293,6 +363,10 @@ relatives:
             page: 105
           - text: sisters Isis and Nephthys come unto thee
             page: 106
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:5ca8362480e0fd59
   - id: set
     kind: sibling
     name:
@@ -314,6 +388,10 @@ relatives:
           - 30
         quotes:
           - text: was murdered by his wicked brother Typhon
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ca5c083a5663b167
   - id: horus-the-elder
     kind: sibling
     name:
@@ -323,15 +401,23 @@ relatives:
         passage: "12"
         volume: thrice-greatest-hermes-1
         pages:
+          - 300
           - 301
           - 302
         quotes:
+          - text: They say that when Ehea
+            page: 300
           - text: that on the first Osiris was born
             page: 301
           - text: And on the second [they say] Aroueris
             page: 301
           - text: that he is called Elder Horus by Egyptians
             page: 302
+    check:
+      verdict: partly
+      note: "The cited pages (301–302) give the birthdays of Osiris and Aroueris, 'Elder Horus', but do not name a parent whom they share. The mother, Rhea, stands on scan page 300, the first lines of the same chapter 12."
+      date: 2026-12-25
+      fingerprint: sha256:470bfa2e3c853a48
   - id: isis-consort
     kind: consort
     name:
@@ -357,6 +443,10 @@ relatives:
           - 30
         quotes:
           - text: But Isis, the sister and wife likewise of Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:dfcef1b49e06541d
   - id: nephthys-consort
     kind: consort
     name:
@@ -371,6 +461,10 @@ relatives:
         quotes:
           - text: Osiris in ignorance had fallen in love and united him- self with her sister
           - text: wreath which he had left behind with Nephthys
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9570197c18267620
   - id: horus
     kind: child
     name:
@@ -384,6 +478,10 @@ relatives:
           - 231
         quotes:
           - text: the coming of Horus, the son of Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:297c0a919acf803d
   - id: anubis
     kind: child
     name:
@@ -406,6 +504,10 @@ relatives:
         quotes:
           - text: two of his sons accompanied their father Osiris
           - text: one called Anubis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:91b3bbaefc4ab406
   - id: dionysus
     kind: counterpart
     name:
@@ -419,6 +521,10 @@ relatives:
           - 198
         quotes:
           - text: Now Osiris in the tongue of Hellas is Dionysos.
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:38fb64651d009b45
   - id: hades
     kind: counterpart
     name:
@@ -433,6 +539,10 @@ relatives:
         quotes:
           - text: being no other than him who is called Hades and Pluto among Greeks
           - text: the truly sacred and holy Osiris
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:59e099deda4c3822
 summary:
   - id: summary-1
     text:
@@ -440,13 +550,19 @@ summary:
     cites:
       - source: book-of-the-dead
         work: other-texts
-        passage: p. 26
+        passage: p. 21–26
         volume: book-of-the-dead-1
         pages:
+          - 129
+          - 130
           - 134
         quotes:
+          - text: the realm of Osiris, the god of the dead
+            page: 129
+          - text: he eventually became the sole judge of the dead
+            page: 130
           - text: great company of the gods who are in the presence of Osiris, saith
-          - text: Hear ye this judgment.
+            page: 134
       - source: isis-and-osiris
         passage: "78"
         volume: thrice-greatest-hermes-1
@@ -455,6 +571,11 @@ summary:
         quotes:
           - text: this God is ruler and king of the dead
           - text: the truly sacred and holy Osiris
+    check:
+      verdict: partly
+      note: "The passage of the Book of the Dead tells of the judgment of one man, Ani. That the dead in general are judged is not in the cited lines."
+      date: 2026-12-25
+      fingerprint: sha256:9b8a6682e7e0c2bb
   - id: summary-2
     text:
       en: He is the first-born son of the earth god Geb and the sky goddess Nut.
@@ -476,10 +597,26 @@ summary:
           - 50
         quotes:
           - text: Nut, the Sky-goddess, and Keb, the Earth- god
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:7861492f772a72d4
   - id: summary-3
     text:
       en: "[[egyptian/isis|Isis]] is both his sister and his wife, and [[egyptian/horus|Horus]] is their son."
     cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26–29
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+          - 137
+        quotes:
+          - text: into the presence of Osiris who is enthroned within a shrine
+            page: 134
+          - text: Isis, his sister and wife
+            page: 137
       - source: legends-of-the-gods
         passage: p. 105
         volume: legends-of-the-gods
@@ -488,32 +625,38 @@ summary:
         quotes:
           - text: the coming of Horus, the son of Osiris
           - text: one, the son of Isis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9cdef7912983755c
+  - id: summary-4
+    text:
+      en: Plutarch, a Greek writer, tells how [[egyptian/set|Set]], the god’s brother, traps him in a chest and later tears his body into 14 pieces.
+    cites:
+      - source: isis-and-osiris
+        passage: 13–18
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 304
+          - 310
+        quotes:
+          - text: since no one fitted, Osiris stepped in and laid himself down.
+            page: 304
+          - text: dashed on the lid
+            page: 304
+          - text: recognising the body, tore it into fourteen pieces
+            page: 310
       - source: diodorus
         passage: 1 p. 27
         volume: diodorus-1
         pages:
           - 30
         quotes:
-          - text: But Isis, the sister and wife likewise of Osiris
-  - id: summary-4
-    text:
-      en: Plutarch, a Greek writer, tells how [[egyptian/set|Set]] traps him in a chest and later tears his body into fourteen pieces.
-    cites:
-      - source: isis-and-osiris
-        passage: "13"
-        volume: thrice-greatest-hermes-1
-        pages:
-          - 304
-        quotes:
-          - text: since no one fitted, Osiris stepped in and laid himself down.
-          - text: dashed on the lid
-      - source: isis-and-osiris
-        passage: "18"
-        volume: thrice-greatest-hermes-1
-        pages:
-          - 310
-        quotes:
-          - text: recognising the body, tore it into fourteen pieces
+          - text: was murdered by his wicked brother Typhon
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d55a7869e4ac27bb
   - id: summary-5
     text:
       en: In the *Book of the Dead* he is raised up and stands alive for ever.
@@ -527,6 +670,10 @@ summary:
         quotes:
           - text: thou art raised up, then, O “Osiris, | have given unto thee thy hand, and I make
           - text: thee to stand up alive for ever and ever
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:693c1bc51169cffa
 myths:
   - id: reign
     title:
@@ -537,12 +684,16 @@ myths:
           en: An Egyptian hymn praises Osiris as the heir of Geb and of the rule over the Two Lands, that is, Egypt.
         cites:
           - source: legends-of-the-gods
-            passage: p. 101
+            passage: p. 97–101
             volume: legends-of-the-gods
             pages:
+              - 223
               - 227
             quotes:
+              - text: Homage to thee, Osiris, Lord of eternity
+                page: 223
               - text: thou art the heir of Keb and of the sovereignty of the Two Lands
+                page: 227
           - source: edition-notes
             work: legends-of-the-gods
             passage: p. lxxviii
@@ -551,6 +702,11 @@ myths:
               - 118
             quotes:
               - text: the Two Lands, ie., Egypt.
+        check:
+          verdict: partly
+          note: "The cited page 101 only says 'thou': neither the name Osiris nor that the text is a hymn stands there, and no neighbouring sentence cites lines that name him. The opening on p. 97 has 'Homage to thee, Osiris', under the heading 'A hymn to Osiris'."
+          date: 2026-12-25
+          fingerprint: sha256:08702935f22c3b24
       - id: reign-2
         text:
           en: Geb sees his son’s splendid qualities and commands him to guide the lands for all time.
@@ -568,6 +724,10 @@ myths:
                 page: 229
               - text: times [and seasons] endure
                 page: 229
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4b7d24a339902e20
       - id: reign-3
         text:
           en: The hymn calls him prince of the [[glossary:ennead|company of the gods]] and says that he establishes truth in Egypt.
@@ -579,6 +739,10 @@ myths:
               - 227
             quotes:
               - text: the Prince of the Company of the Gods, and the stablisher of Truth throughout the Two Lands
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:71cfb6c3ad0a5137
       - id: reign-4
         text:
           en: Plutarch, a Greek writer, tells that King Osiris frees the Egyptians from a life like that of wild beasts.
@@ -591,9 +755,13 @@ myths:
             quotes:
               - text: when Osiris was king, he straightway set free the Egyptians from a life from
               - text: no way out and like unto that of wild beasts
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:bf0fa35a7de4b45b
       - id: reign-5
         text:
-          en: He shows them the fruits of the earth, gives them laws and teaches them to honour the gods.
+          en: He gives them fruits and laws and teaches them to honour the gods.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -602,6 +770,11 @@ myths:
               - 302
             quotes:
               - text: both setting fruits before them, and laying down laws, and teaching them to honour the Gods
+        check:
+          verdict: partly
+          note: "'Of the earth' is not carried: the passage says only 'setting fruits before them'."
+          date: 2026-12-25
+          fingerprint: sha256:25a90449cda6433b
       - id: reign-6
         text:
           en: Then he travels over the whole earth and wins the people without weapons, by persuasion and song.
@@ -615,13 +788,17 @@ myths:
               - text: subsequently he went over the whole earth
               - text: not in the least requiring arms, but drawing the multitude to himself by charming them with persuasion and reason
               - text: with song and every art the Muses give
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:03d0b5da641a030e
   - id: chest
     title:
       en: The chest
     claims:
       - id: chest-1
         text:
-          en: Plutarch tells that [[egyptian/set|Set]], the brother of Osiris, attempts nothing while the king is away, because Isis keeps careful guard.
+          en: Plutarch tells that [[egyptian/set|Set]], the brother of Osiris, attempts no revolt while the king is away, because Isis keeps careful guard.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -637,6 +814,11 @@ myths:
               - 30
             quotes:
               - text: was murdered by his wicked brother Typhon
+        check:
+          verdict: partly
+          note: "'Attempts nothing' is more than the passage says: Typhon 'attempted no revolution'."
+          date: 2026-12-25
+          fingerprint: sha256:442b3d8fb5d3819e
       - id: chest-2
         text:
           en: When Osiris returns, Set plots against him with 72 men and a queen from Ethiopia.
@@ -648,6 +830,10 @@ myths:
               - 303
             quotes:
               - text: when he [Osiris] came back, he made with art a wile for him, con-juring seventy-two men, and having as co-worker a queen coming out of Ethiopia
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cc993ba641f6ba1e
       - id: chest-3
         text:
           en: He secretly measures the king’s body and has a beautiful chest made to its size.
@@ -660,6 +846,10 @@ myths:
             quotes:
               - text: after measuring out for himself in secret the body of Osiris
               - text: a beautiful and extraordinarily ornamented chest
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cf31ffbfab2417a9
       - id: chest-4
         text:
           en: At a banquet Set promises, as if in play, to give the chest to whoever fits it exactly.
@@ -675,6 +865,10 @@ myths:
                 page: 303
               - text: Typhon, in sport, promised to give the chest to him who could make himself exactly equal to it by laying himself down in it.
                 page: 304
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:edcacacbab192f57
       - id: chest-5
         text:
           en: All the guests try in turn and none fits, until Osiris steps in and lies down.
@@ -686,9 +880,13 @@ myths:
               - 304
             quotes:
               - text: when all were trying, one after another, since no one fitted, Osiris stepped in and laid himself down.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a24a791642d5e451
       - id: chest-6
         text:
-          en: The plotters rush up, shut the lid and pour hot lead over it.
+          en: Those present rush up, shut the lid and pour hot lead over it.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -698,6 +896,11 @@ myths:
             quotes:
               - text: they who were present running up, dashed on the lid
               - text: others had poured hot lead over it
+        check:
+          verdict: partly
+          note: "'The plotters' is not carried: those who run up are 'they who were present'."
+          date: 2026-12-25
+          fingerprint: sha256:350486feb289ff7c
       - id: chest-7
         text:
           en: They carry the chest to the river and let it go into the sea.
@@ -710,17 +913,10 @@ myths:
             quotes:
               - text: they carried it out to the
               - text: let it go into the Sea by way of the Tanitic
-      - id: chest-8
-        text:
-          en: Plutarch dates the deed to the 28th year of the king’s reign.
-        cites:
-          - source: isis-and-osiris
-            passage: "13"
-            volume: thrice-greatest-hermes-1
-            pages:
-              - 304
-            quotes:
-              - text: it being the eight- and-twentieth year of Osiris' reign
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:abbec4e001ca6139
   - id: search
     title:
       en: The torn body
@@ -738,23 +934,10 @@ myths:
               - text: wave-tossed out by the Sea to the
               - text: grew round it
               - text: hid it entirely within itself
-      - id: search-2
-        text:
-          en: The king of that land makes the trunk a pillar of his house, not seeing what it holds.
-        cites:
-          - source: isis-and-osiris
-            passage: "15"
-            volume: thrice-greatest-hermes-1
-            pages:
-              - 306
-              - 307
-            quotes:
-              - text: And the King
-                page: 306
-              - text: the trunk that surrounded the coffin without its being seen
-                page: 307
-              - text: set it up as the prop of his roof
-                page: 307
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2c94a0ed4db5347d
       - id: search-3
         text:
           en: Isis, who has been searching for the chest, finds it there and takes it away in a boat.
@@ -778,6 +961,10 @@ myths:
                 page: 308
               - text: placing the coffin on a boat, she sailed away
                 page: 309
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:caa60b7e7bc89a53
       - id: search-4
         text:
           en: While she visits her son Horus, Set is out at night with his dogs and comes upon the chest.
@@ -791,9 +978,13 @@ myths:
               - text: when Isis had gone a journey to her son Horus
               - text: taking his dogs
               - text: out by night towards the moon, came upon it
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7da7990dec5fac3a
       - id: search-5
         text:
-          en: He recognises the body, tears it into fourteen pieces and scatters them.
+          en: He recognises the body, tears it into 14 pieces and scatters them.
         cites:
           - source: isis-and-osiris
             passage: "18"
@@ -802,6 +993,10 @@ myths:
               - 310
             quotes:
               - text: recognising the body, tore it into fourteen pieces, and scattered them abroad
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b4bc9d47f57261b7
       - id: search-6
         text:
           en: Isis looks for the pieces in a papyrus boat and holds burial rites for each one she finds.
@@ -817,6 +1012,10 @@ myths:
                 page: 310
               - text: performing burial rites on meeting with each piece
                 page: 311
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a7a24c2884bfc3cd
       - id: search-7
         text:
           en: For this reason, Plutarch says, people speak of many tombs of Osiris in Egypt.
@@ -828,6 +1027,10 @@ myths:
               - 311
             quotes:
               - text: it is because of this [they say] that many tombs of Osiris are spoken of in Egypt
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a0f4b8bd03028057
   - id: raised
     title:
       en: Raised to life
@@ -844,6 +1047,10 @@ myths:
             quotes:
               - text: Isis the magician avenged her
               - text: seeking for him untiringly
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:769bfe9601171007
       - id: raised-2
         text:
           en: She flies round the earth with cries of grief and does not alight until she has found him.
@@ -856,6 +1063,10 @@ myths:
             quotes:
               - text: She flew round and round over this earth uttering wailing
               - text: she did not alight on the ground until she had found him
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2b5ac82dde08bff9
       - id: raised-3
         text:
           en: She makes air with her wings and raises up his helpless limbs.
@@ -868,6 +1079,10 @@ myths:
             quotes:
               - text: she made air to come into being by means of her two wings
               - text: She made to rise up the helpless members of him whose heart was at rest
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:76fb85f54a821cee
       - id: raised-4
         text:
           en: From him she conceives an heir, Horus, and brings the child up in secret.
@@ -881,9 +1096,13 @@ myths:
               - text: she drew from him his essence, and she made therefrom an heir
               - text: none knew where his place was
               - text: the coming of Horus, the son of Osiris
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:967e944cb3b5dbff
       - id: raised-5
         text:
-          en: The *Book of the Dead* is a funeral work that scribes copied for rich and poor alike.
+          en: The *Book of the Dead*, Budge writes, is a funeral work that scribes copied for rich and poor alike.
         cites:
           - source: edition-notes
             work: book-of-the-dead-1
@@ -894,6 +1113,16 @@ myths:
             quotes:
               - text: great national funeral work which was copied by the scribes for themselves
               - text: gentle and simple, rich and poor
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f3a627be78bb1095
+        flags:
+          - note: "The sentence rests only on Budge's preface (group B), but does not name him (guide, section 5). Recommended: “The *Book of the Dead*, Budge writes, is a funeral work that scribes copied for rich and poor alike.”"
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: raised-6
         text:
           en: In one of its spells the speaker tells Osiris that Horus avenges him and gathers his limbs and bones.
@@ -909,6 +1138,10 @@ myths:
               - text: together for thee thy members, he col-
               - text: for thee thy bones
               - text: Osiris, | have given unto thee thy hand, and I make
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6020a33e8bf556cf
       - id: raised-7
         text:
           en: Osiris is raised up, and the speaker lets him stand alive for ever.
@@ -922,6 +1155,10 @@ myths:
             quotes:
               - text: thou art raised up, then, O “Osiris, | have given unto thee thy hand, and I make
               - text: thee to stand up alive for ever and ever
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:aed8ac299764d4ac
       - id: raised-8
         text:
           en: Another spell, meant to save the body from decay, greets him as the god who did not decay.
@@ -950,9 +1187,13 @@ myths:
               - 251
             quotes:
               - text: Cześć tobie, o boski ojcze Ozyrysie, który bytujesz w całości członków swoich.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e85e982a79b03edf
   - id: judge
     title:
-      en: The judge of the dead
+      en: The judgment of the dead
     claims:
       - id: judge-1
         text:
@@ -988,6 +1229,10 @@ myths:
               - 36
             quotes:
               - text: Cześć ci, o boże wielki, panie podwójnej sprawiedliwości! przybyłem do ciebie, o panie mój!
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b37c0b3c2015b4f6
       - id: judge-2
         text:
           en: Forty-two gods are with Osiris there on the day when human lives are taken into account.
@@ -1002,34 +1247,59 @@ myths:
               - text: of the two and forty gods who
               - text: on the day when the lives of men are taken
               - text: into account in the presence of the god Un-nefer
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:deb3f01df6f6128b
       - id: judge-3
         text:
-          en: In another papyrus the heart of the scribe Ani is [[glossary:weighing-of-the-heart|weighed]] in a great balance.
+          en: In the Papyrus of Ani the heart of the scribe Ani is [[glossary:weighing-of-the-heart|weighed]] in a great balance.
         cites:
           - source: book-of-the-dead
             work: other-texts
-            passage: p. 26
+            passage: p. 22–26
             volume: book-of-the-dead-1
             pages:
+              - 130
               - 134
             quotes:
+              - text: From the Papyrus of Ani
+                page: 130
+              - text: The scribe Ani and his wife Thuthu enter the
+                page: 130
               - text: hath in very truth been weighed
+                page: 134
               - text: true by trial in the Great Balance
-              - text: Osiris, the scribe Ani victorious, is holy and righteous
+                page: 134
+        check:
+          verdict: partly
+          note: "'In another papyrus' is not carried: p. 26 names no papyrus, nor do the lines cited for Nu. That the scene is from the Papyrus of Ani stands on p. 22. The weighing itself is supported."
+          date: 2026-12-25
+          fingerprint: sha256:0c556e2aa67c3d0f
       - id: judge-4
         text:
-          en: "[[egyptian/thoth|Thoth]] finds it true, and the gods forbid the devourer [[glossary:ammit|Ammit]] to have power over him."
+          en: "[[egyptian/thoth|Thoth]], the scribe of the gods, finds it true, and the gods forbid the devourer [[glossary:ammit|Ammit]] power over him."
         cites:
           - source: book-of-the-dead
             work: other-texts
-            passage: p. 26
+            passage: p. 25–26
             volume: book-of-the-dead-1
             pages:
+              - 133
               - 134
             quotes:
+              - text: stands Thoth, the scribe of the gods
+                page: 133
               - text: great company of the gods reply to Thoth
+                page: 134
               - text: It shall not be allowed to the devourer Amemet
+                page: 134
               - text: to prevail over him
+                page: 134
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3aa6b2ec796d7a90
       - id: judge-5
         text:
           en: They grant him a home for ever in the Field of Peace, to which the [[glossary:field-of-reeds|Field of Reeds]] belongs.
@@ -1052,9 +1322,13 @@ myths:
             quotes:
               - text: Field of Reeds, however, was but a portion of the
               - text: “Fields of Peace,”
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6dbf940a166a8aa9
       - id: judge-6
         text:
-          en: Horus leads Ani to Osiris, who sits on his throne with Isis and Nephthys behind him.
+          en: Horus leads Ani to Osiris, who sits on his throne with his sisters Isis and Nephthys behind him.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1066,8 +1340,12 @@ myths:
             quotes:
               - text: The scribe Ani is led by Horus, the son of Isis, into the presence of Osiris who is enthroned
                 page: 134
-              - text: Behind him stand Nephthys, his sister, on his right hand and Isis
+              - text: Behind him stand Nephthys, his sister, on his right hand and Isis, his sister and wife
                 page: 137
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a2ea2b361c61e6a1
       - id: judge-7
         text:
           en: Ani declares that there is no sin in his body and asks to be among the god’s favoured followers.
@@ -1086,6 +1364,10 @@ myths:
                 page: 138
               - text: those favoured ones who are in thy following
                 page: 138
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f1d1ab1f1b2017e2
 variants:
   - id: v-ra
     of: summary-2
@@ -1113,6 +1395,10 @@ variants:
               - 202
             quotes:
               - text: of the meeting of the dead Osiris with his father Ra
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f6cf58f5ee50ba99
   - id: v-shu
     of: summary-2
     title:
@@ -1138,14 +1424,18 @@ variants:
               - 139
             quotes:
               - text: Then Shu and Tefnut brought forth Osiris
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:444b0f01aa3903fc
   - id: v-death
-    of: chest-7
+    of: chest-6
     title:
       en: Struck down or drowned
     claims:
       - id: v-death-1
         text:
-          en: The scholar Breasted finds no trace of the chest in the Egyptian sources.
+          en: The scholar Breasted finds no trace in the Egyptian sources of the chest in which Osiris is shut in to die.
         cites:
           - source: breasted
             passage: p. 25
@@ -1153,20 +1443,43 @@ variants:
             pages:
               - 49
             quotes:
-              - text: there is no trace in the Egyptian sources of Plutarch's story of the chest
+              - text: there is no trace in the Egyptian sources of Plutarch's story of the chest into which the doomed Osiris was lured by the conspirators and then shut in to die
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:221dd45a8bb5eb26
+        flags:
+          - note: "The variant stands against chest-7 (the chest goes into the sea), but what it departs from is how Osiris dies, that is chest-6. The page also never says that he dies in the chest, so the title “Struck down or drowned” has nothing to answer. Recommended: `of: chest-6`, and here “The scholar Breasted finds no trace in the Egyptian sources of the chest in which Osiris is shut in to die.” The cited p. 25 carries it."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: v-death-2
         text:
-          en: The old texts he quotes say that Set felled Osiris at a place called Nedyt, or that Osiris drowned.
+          en: In the Pyramid Texts Set throws Osiris to the ground at a place called Nedyt; in another text Osiris drowns.
         cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xlix
+            volume: legends-of-the-gods
+            pages:
+              - 81
+            quotes:
+              - text: the Pyramid Texts state that the body of Osiris was hurled to the ground by
+              - text: at a place called Netat
           - source: breasted
             passage: p. 25
             volume: breasted
             pages:
               - 49
             quotes:
+              - text: another document of the Pyramid Age
               - text: his brother Set felled him to the earth in
-              - text: Nedyt
               - text: Osiris was drowned in his new water
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:45e4f581a0912eb5
   - id: v-pieces
     of: search-5
     title:
@@ -1183,9 +1496,13 @@ variants:
               - 30
             quotes:
               - text: he mangled his dead body into six-and-twenty pieces, and gave to each of his confederates in the treason a piece
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3bcf97ed97a9dbbd
       - id: v-pieces-2
         text:
-          en: The scholar Budge writes that the hieroglyphic texts give sometimes fourteen, sometimes sixteen.
+          en: The scholar Budge writes that the hieroglyphic texts give sometimes 14, sometimes 16.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1195,6 +1512,10 @@ variants:
               - 198
             quotes:
               - text: the number of portions into which Set tore the body of Osiris was fourteen, but the hieroglyphic texts give at times fourteen and at others sixteen
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3077a6a7f10aab01
 sections:
   - kind: worship
     claims:
@@ -1210,9 +1531,13 @@ sections:
             quotes:
               - text: not all the Egyptians equally reverence the
               - text: same gods, except only Isis and Osiris
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7436d248af1d9bdc
       - id: worship-2
         text:
-          en: He gives [[greek/dionysus|Dionysus]] as the Greek name of Osiris, while Plutarch says that the Greeks call him [[greek/hades|Hades]].
+          en: He gives [[greek/dionysus|Dionysus]] as the Greek name of Osiris; Plutarch says that the Greeks call him [[greek/hades|Hades]].
         cites:
           - source: isis-and-osiris
             passage: "78"
@@ -1229,6 +1554,10 @@ sections:
               - 198
             quotes:
               - text: Now Osiris in the tongue of Hellas is Dionysos.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:47173094eb2bef52
       - id: worship-3
         text:
           en: Rich Egyptians, Plutarch writes, were mostly buried at [[glossary:abydos|Abydos]], to share a burial place with the body of Osiris.
@@ -1241,8 +1570,35 @@ sections:
             quotes:
               - text: is at Abydos that the wealthy and powerful of the Egyptians are mostly buried
               - text: to have a common place of burial with the body of Osiris
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:95980c3177d8d2bd
   - kind: festivals
     claims:
+      - id: festivals-4
+        text:
+          en: The Egyptian hymn tells of cries of joy at the Uak festival, a chief feast of Osiris.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 97–101
+            volume: legends-of-the-gods
+            pages:
+              - 223
+              - 227
+            quotes:
+              - text: Homage to thee, Osiris, Lord of eternity
+                page: 223
+              - text: the cries of acclamation to thee in the Uak
+                page: 227
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 100
+            volume: legends-of-the-gods
+            pages:
+              - 226
+            quotes:
+              - text: One of the chief festivals of Osiris
       - id: festivals-1
         text:
           en: On a lake at the city of Sais, Herodotus writes, the Egyptians showed the sufferings of a god by night.
@@ -1255,6 +1611,10 @@ sections:
             quotes:
               - text: Also at Sais there is the burial-place of
               - text: show of his sufferings, and this the Egyptians call Mysteries
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b020fa303abf64f2
       - id: festivals-2
         text:
           en: He would not name the god, whom his translator Macaulay takes to be Osiris, and kept silent about the rites.
@@ -1275,9 +1635,7 @@ sections:
             pages:
               - 215
             quotes:
-              - text: O tych ja, jakkolwiek
-              - text: wiedzący jeszcze jakie są szczególowo w nich
-              - text: niechaj przecież świątobliwe zachowam milczenie.
+              - text: O tych ja, jakkolwiek dokładnićj wiedzący jeszcze jakie są szczególowo w nich ob- rządki, niechaj przecież świątobliwe zachowam milczenie.
           - source: edition-notes
             work: herodotus-1
             passage: p. 205
@@ -1286,6 +1644,10 @@ sections:
               - 219
             quotes:
               - text: In connexion with death apparently, cp. ch. 132, 170. Osiris is meant
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:bc42df81ddf894e0
       - id: festivals-3
         text:
           en: In the month Athyr, Plutarch writes, the priests went down to the sea at night, and a shout rose as though Osiris had been found.
@@ -1303,3 +1665,23 @@ sections:
                 page: 338
               - text: shouts are raised by the assistants as though Osiris were found
                 page: 339
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:70d74bd47df3dce6
+flags:
+  - note: "Three gods come in without a word on who they are (guide, section 3): Set in summary-4, Thoth in judge-4, Nephthys in judge-6. Recommended: “his brother Set” in summary-4 (Diodorus 1 p. 27, as in chest-1); “Thoth, the scribe of the gods,” in judge-4 (Book of the Dead, other-texts p. 25); “his sisters Isis and Nephthys” in judge-6 (its own passage says so)."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "The title of the myth “judge” says more than its sentences: in them Thoth and the company of the gods decide, and Osiris only receives the dead. Recommended: “The judgment of the dead”."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Numbers from 11 are written now in digits (72, 28th, 26), now in words (fourteen, sixteen). Recommended: digits, as the guide says (section 5), in summary-4, search-5 and v-pieces-2; “Forty-two” opens its sentence and stays."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
