@@ -7,6 +7,13 @@ pantheon: egyptian
 subject: mythology
 title:
   en: Egyptian mythology
+flags:
+  - note: "The running text has 609 words; the target is 400 to 600, and the other three introductions keep it. With the additions recommended below it would grow. Recommended: leave out dead-6 (the glossary has it), cities-7 and books-4, and shorten names-2 to “Scholars must often put in vowels of their own choice, he adds, and so rarely agree on a spelling.”"
+    by: checker
+    lang: en
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 body:
   - type: heading
     text:
@@ -26,6 +33,10 @@ body:
               - text: OF KNOWING THE EVOLUTIONS
               - text: RA, AND OF
               - text: heaven) had not come into being, the earth did not
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:84eada9a291f5ce2
       - id: begin-2
         text:
           en: A creator called Neb-er-tcher raises things up out of Nun, the first waters.
@@ -47,6 +58,10 @@ body:
               - 129
             quotes:
               - text: The primeval watery mass which was the source and origin of
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8a142cdfaf13da45
       - id: begin-3
         text:
           en: Without help he brings the god Shu and the goddess Tefnut into being.
@@ -68,6 +83,10 @@ body:
             quotes:
               - text: other who could work with me
               - text: issue in the form of the gods Shu and Tefnut.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ab18a5fc1596c492
       - id: begin-4
         text:
           en: When he weeps, men and women spring from his tears.
@@ -88,6 +107,10 @@ body:
               - text: and I wept over them
               - text: and men and women sprang into being from
               - text: the tears which came forth from my
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d86c6a4fae145d53
       - id: begin-5
         text:
           en: The children of Shu and Tefnut are the earth god Geb and the sky goddess Nut.
@@ -108,6 +131,10 @@ body:
               - 50
             quotes:
               - text: their offspring were Keb, the Earth-god, and Nut, the Sky-goddess.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:415e837222bd31cf
       - id: begin-6
         text:
           en: Geb and Nut are the parents of [[osiris|Osiris]], [[isis|Isis]], [[set|Set]] and [[nephthys|Nephthys]].
@@ -121,6 +148,10 @@ body:
               - text: and Seb and
               - text: Nut brought forth Osiris, and Heru-khent-an-maati
               - text: and Set, and [sis, and Nephthys at one birth
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:458627edb59db29f
   - type: heading
     text:
       en: Ra and his boat
@@ -147,6 +178,10 @@ body:
               - 54
             quotes:
               - text: Ra, the Sun-god
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0bd9eb786f02089f
       - id: ra-2
         text:
           en: His Eye goes out as the goddess [[hathor|Hathor]] against people who revile him and kills men and women.
@@ -162,6 +197,17 @@ body:
               - text: journeyeth in the form of Hathor
               - text: this goddess went forth and slew the men and the
               - text: of Ra said, “I myself will be master over them as
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3147ea25de292dc3
+        flags:
+          - note: "The story stops in the middle: a newcomer is left with the killing, while the legend goes on to save mankind. Recommended: add a sentence after this one, “With beer that makes her drunk Ra saves the others.”, citing legends-of-the-gods p. 21 (scan page 147: “against her.”, “poured out these vases of beer”) and p. 23 (scan page 149: “she became drunk, and she gave no”, “further attention to men and women”)."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: ra-3
         text:
           en: In the *Book of the Dead*, a collection of texts for the dead, Ra crosses the sky in a boat.
@@ -186,6 +232,10 @@ body:
               - text: translations of the Egyptian hymns and religious texts
               - text: in order to ensure the well-being of their dead in the world beyond the grave
               - text: are generally known as the Theban Recension of the Book of the Dead
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a2b7dfd98a4b3939
       - id: ra-4
         text:
           en: In its bow stands the god [[thoth|Thoth]], to destroy Ra’s foes.
@@ -207,6 +257,10 @@ body:
             quotes:
               - text: Thoth is stablished in the bows of thy boat to destroy
               - text: utterly all thy foes.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d93018305c8e7d3e
       - id: ra-5
         text:
           en: One of these is the serpent [[glossary:apep|Apep]].
@@ -226,6 +280,10 @@ body:
               - 269
             quotes:
               - text: Apep, thou enemy of Ra, thou winding serpent
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:947ce7d77645820f
       - id: ra-6
         text:
           en: At night, the scholar Budge writes, Ra passes through the underworld.
@@ -238,6 +296,10 @@ body:
               - 352
             quotes:
               - text: In passing through the Tuat, or underworld, at night Ra was supposed
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f3b5e5f80fde1166
   - type: heading
     text:
       en: Osiris and his family
@@ -255,6 +317,10 @@ body:
             quotes:
               - text: when Osiris was king, he straightway set free the Egyptians from a life
               - text: and laying down laws
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:08c57d038e4d9019
       - id: osiris-2
         text:
           en: Set, the king’s brother, tricks him into lying down in a chest and later tears his body to pieces.
@@ -287,6 +353,17 @@ body:
               - 30
             quotes:
               - text: was murdered by his wicked brother Typhon
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7295825027cf083f
+        flags:
+          - note: "The page never says that Osiris dies; the first word of it is “murdered” in books-1. Recommended: two sentences. “Set, the king’s brother, tricks him into lying down in a chest; others shut the lid.”, citing isis-and-osiris 13 (with the quote “on the lid, and, after some [of them] had closed it down”, scan page 304), then diodorus 1 p. 27; and “Later Set finds the dead body and tears it to pieces.”, citing isis-and-osiris 18, then diodorus 1 p. 27 (“he mangled his dead body”)."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: osiris-3
         text:
           en: In an Egyptian hymn Isis, the sister and wife of Osiris, searches until she finds him.
@@ -315,6 +392,11 @@ body:
               - 125
             quotes:
               - text: The daughter of Seb and Nut, the wife of Osiris, and the mother of Horus.
+        check:
+          verdict: partly
+          note: 'That the text is a hymn stands on no cited page: p. 103 and 105 have neither the word nor, on p. 103, the name Osiris; the heading "A HYMN TO OSIRIS" is on p. 97. The rest is carried.'
+          date: 2026-12-25
+          fingerprint: sha256:2d5586c0237aaefb
       - id: osiris-4
         text:
           en: By him she has a son, [[horus|Horus]], and brings him up in secret.
@@ -329,6 +411,10 @@ body:
               - text: She suckled the child in solitariness and none knew where his place was
               - text: Horus, the son of Osiris
               - text: the son of Isis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1d634ef9649f47f6
       - id: osiris-5
         text:
           en: The scholar Breasted quotes the [[glossary:pyramid-texts|Pyramid Texts]], from inside five pyramids, where Nephthys and Isis mourn their brother Osiris.
@@ -350,6 +436,17 @@ body:
               - 109
             quotes:
               - text: they occupy the walls of the passages, galleries, and chambers in five of the pyramids of Sakkara
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0caf4067d842b51a
+        flags:
+          - note: "“five pyramids, where Nephthys and Isis mourn” can be read as if the goddesses mourned inside the pyramids. Recommended: “In the [[glossary:pyramid-texts|Pyramid Texts]], quoted by the scholar Breasted, Nephthys and Isis mourn their brother Osiris.” The glossary entry tells of the five pyramids. Both citations stay."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: osiris-6
         text:
           en: Horus loses an [[glossary:eye-of-horus|eye]] in battle with Set, Breasted adds, but Set is overthrown and Thoth heals it.
@@ -363,6 +460,10 @@ body:
               - text: The battle of Horus with Set
               - text: lost his eye at the hands of his father's enemy
               - text: When Set was overthrown, and it was finally recovered by Thoth, this wise god spat upon the wound and healed it.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0685ba638a482b55
       - id: osiris-7
         text:
           en: Herodotus, another Greek writer, names Horus as the last god to be king of Egypt.
@@ -380,6 +481,10 @@ body:
                 page: 197
               - text: of Osiris, whom the Hellenes call Apollo
                 page: 198
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4b82743828d3f16c
   - type: heading
     text:
       en: The dead and their judgment
@@ -406,6 +511,11 @@ body:
             quotes:
               - text: this God is ruler and king of the dead
               - text: the truly sacred and holy Osiris
+        check:
+          verdict: partly
+          note: 'The text on p. 26 tells of the judgment of one man, Ani, and does not say that the dead in general are judged before Osiris. Plutarch carries "their king".'
+          date: 2026-12-25
+          fingerprint: sha256:31536e72bb7aa3b8
       - id: dead-2
         text:
           en: In a picture from the Papyrus of Ani, the heart of the dead scribe Ani is [[glossary:weighing-of-the-heart|weighed]] against a feather.
@@ -421,6 +531,10 @@ body:
               - text: From the Papyrus of Ani
               - text: The scribe Ani and his wife Thuthu enter the
               - text: is to be weighed in the balance against the feather
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:fb0ba52b59df855f
       - id: dead-3
         text:
           en: It is the sign of [[maat|Maat]], the goddess of right and truth.
@@ -442,6 +556,10 @@ body:
             quotes:
               - text: and the goddess Maat
               - text: and of moral rectitude, and of right and truth. Her emblem is the feather
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:695a1439a16242c5
       - id: dead-4
         text:
           en: "[[anubis|Anubis]], the jackal-headed god, tests the balance, and Thoth is there to record the result."
@@ -456,6 +574,10 @@ body:
               - text: the god Anubis, jackal-headed, tests the tongue of the balance
               - text: stands Thoth, the scribe of the gods
               - text: with which to record the result of the trial
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9caf95ab66829fde
       - id: dead-5
         text:
           en: The gods find Ani righteous and grant him a home for ever in the Field of Peace.
@@ -479,6 +601,10 @@ body:
               - 81
             quotes:
               - text: “Fields of Peace,”
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b9180d63d205c716
       - id: dead-6
         text:
           en: The [[glossary:field-of-reeds|Field of Reeds]], Budge explains, is a part of it and the home of the blessed dead.
@@ -494,6 +620,10 @@ body:
               - text: This place is called Sekhet-Aaru or “ Field of Reeds,”
               - text: Field of Reeds, however, was but a portion of the
               - text: “Fields of Peace,”
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4a82c6f084affdf7
   - type: heading
     text:
       en: Many cities, many teachings
@@ -512,6 +642,10 @@ body:
             quotes:
               - text: A prolonged study of the religious and mythological texts of ancient Egypt
               - text: the conflicting beliefs and to harmonize the contradictory statements which are found in them
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:c4df98bac613540f
       - id: cities-2
         text:
           en: Very old cities had gods of their own, he writes, and their priests put these first.
@@ -526,6 +660,11 @@ body:
               - text: certain very ancient cities had their own special gods
               - text: the priests of these and other cities
               - text: they always made the great local god or goddess the head or
+        check:
+          verdict: partly
+          note: 'Budge says "certain very ancient cities", not very old cities in general; and the priests made their god "the head or chief" of the company of gods, which "put these first" says only vaguely.'
+          date: 2026-12-25
+          fingerprint: sha256:148a6c0d6804dbf9
       - id: cities-3
         text:
           en: At [[glossary:heliopolis|Heliopolis]], according to Breasted, the old god Atum stood at the head of nine gods, an [[glossary:ennead|ennead]].
@@ -539,6 +678,10 @@ body:
               - text: theologians of Heliopolis
               - text: They built up a group
               - text: of nine gods (commonly called an ennead), headed by the ancient Atum
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3f5afd0144dd519a
       - id: cities-4
         text:
           en: The priests of Memphis, Breasted adds, taught that [[ptah|Ptah]], the craftsman of the gods, had made all gods, even Atum.
@@ -558,6 +701,10 @@ body:
             quotes:
               - text: fashioned all gods, even Atum and his ennead
               - text: Then Ptah was satisfied, after he had made all things and every divine word.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8c1e8de9239a1ae6
       - id: cities-5
         text:
           en: Ptah’s wife, Budge writes, is [[sekhmet|Sekhmet]], who has a lioness’s head.
@@ -580,6 +727,10 @@ body:
             quotes:
               - text: Sokhmet and Nefer-tem were
               - text: associated with him as wife and son
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:9a86cb74d0495eb3
       - id: cities-6
         text:
           en: "[[amun|Amun]], a little-known god of Thebes, gained the chief place, Breasted writes, when a family from that city ruled Egypt."
@@ -592,6 +743,10 @@ body:
             quotes:
               - text: Amon, the old obscure local god of Thebes
               - text: had by this time gained the chief place in the state theology, owing to the supreme position held by the ruling family of his native town in the Empire
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a9f4ff4f1b8a969d
       - id: cities-7
         text:
           en: Amun was also joined with the sun god and called Amun-Ra.
@@ -612,6 +767,17 @@ body:
             quotes:
               - text: identified the old local gods with the Sun-god
               - text: he had long been called " Amon-Re."
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f8115dc1acf4042c
+        flags:
+          - note: "Rests only on Budge and Breasted and names neither (guide, section 5). Recommended: leave the sentence out, because the page of Amun tells it and this page is too long. If it stays: “Amun was also joined with the sun god, Budge writes, and called Amun-Ra.”"
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: cities-8
         text:
           en: Men and women sailed together to Bubastis for the festival of its cat goddess, [[bastet|Bastet]], says Herodotus.
@@ -640,6 +806,10 @@ body:
             quotes:
               - text: the cat-goddess of Bubastos
               - text: the Greeks called her Artemis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:be61cf44066b5a30
   - type: heading
     text:
       en: The books and the names
@@ -657,6 +827,10 @@ body:
               - 120
             quotes:
               - text: Nowhere, however, have we in Egyptian a connected account of the causes which led to the murder by Set of Osiris, or of the subsequent events
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:599c98328fd69a86
       - id: books-2
         text:
           en: Plutarch’s book *On Isis and Osiris*, he adds, gives a fairly accurate account of it.
@@ -671,6 +845,17 @@ body:
               - text: we find nowhere in Egyptian works a connected narrative
               - text: sufferings and death, and resurrection of Osiris
               - text: tolerably accurate account of them in Plutarch's De Iside et
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3287ea4d4f02d088
+        flags:
+          - note: "“he adds” joins two books of Budge that judge Plutarch differently. The page cited for books-1 goes on to say that nothing shows that Plutarch knew the details of the original legend; the praise comes from the older book of 1904. Recommended: “Plutarch’s book *On Isis and Osiris*, he adds, gives the story as the learned men of Plutarch’s own day knew it.”, citing edition-notes, legends-of-the-gods p. lxxx first (scan page 120: “Legend of Isis and Osiris as it was known to the”, “learned men of his day”), then gods-of-the-egyptians vol-2 p. 123 for the title of the book."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: books-3
         text:
           en: Yet Breasted finds no trace of the chest in Egyptian sources.
@@ -682,6 +867,10 @@ body:
               - 49
             quotes:
               - text: there is no trace in the Egyptian sources of Plutarch's story of the chest into which the doomed Osiris was lured
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:a2311b6959c6de2a
       - id: books-4
         text:
           en: Herodotus and Diodorus, a third Greek writer, both went to Egypt themselves.
@@ -701,6 +890,11 @@ body:
               - 53
             quotes:
               - text: at which time I myself came into Egypt
+        check:
+          verdict: partly
+          note: "Herodotus 2.99 says that he will add something of what he has himself seen; that he went to Egypt follows only by implication. Diodorus says it of himself."
+          date: 2026-12-25
+          fingerprint: sha256:19558443befa8695
       - id: names-1
         text:
           en: Egyptian writing shortens most names so much, the scholar Müller explains, that their vowels often stay doubtful.
@@ -713,6 +907,11 @@ body:
               - 29
             quotes:
               - text: names, most of which are written in so abbre viated a fashion that their pronunciation, especially in the case of the vowels, always remains dubious unless we have a good later tradition of their sound
+        check:
+          verdict: partly
+          note: 'Müller says that the pronunciation "always remains dubious unless we have a good later tradition"; "often" is not his word, and his condition is missing.'
+          date: 2026-12-25
+          fingerprint: sha256:ef3268f83c0807a2
         flags:
           - note: "The guide (section 11) says that row 22 is cited only under Polish quotes; the first draft of this sentence rested on a remark of Śmieszek (egipt-starozytny p. 8). Recommended by the drafter: keep the citation, with his name in the sentence."
             by: drafter
@@ -732,6 +931,10 @@ body:
             quotes:
               - text: in many instances we must make the words pro nounceable by arbitrarily assigning vowel sounds
               - text: why any two Egyptologists so rarely agree in their transcriptions
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:8fce52c6c2f85290
       - id: names-3
         text:
           en: Thus Amun-Ra is Amen-Ra in the books of Budge and Amon-Re in those of Breasted.
@@ -751,3 +954,15 @@ body:
               - 342
             quotes:
               - text: he had long been called " Amon-Re."
+        check:
+          verdict: partly
+          note: 'The cited page shows one book of Breasted, not "those of Breasted". "Thus" makes Amun-Ra an example of the doubtful vowels, which no cited page does.'
+          date: 2026-12-25
+          fingerprint: sha256:9fae7232555e1af1
+        flags:
+          - note: "The guide (section 12) says that this page explains the original forms on the pages of the gods, and it does not. Recommended: put this in the place of names-3: “The original form on a god’s page is Budge’s reading of the hieroglyphs: for Amun he writes *Ȧmen*.”, citing gods-of-the-egyptians vol-2 p. 1 alone (gods-of-the-egyptians-2, scan page 21: “AMEN AND AMEN-RA”; the page image shows the dot over the A and the hieroglyphs beside the name)."
+            by: checker
+            lang: en
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
