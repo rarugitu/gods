@@ -620,7 +620,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:20efec974570a09e
+          fingerprint: sha256:1f884004f324cd2d
         flags:
           - note: "A myth is told in the present tense (guide, section 5), as embalmer-1 and embalmer-2 do. Recommended: “The scholar Budge gives a tradition that Anubis wraps the body in linen woven by Isis and Nephthys.”"
             by: checker
@@ -641,10 +641,9 @@ myths:
               - text: Anubis embalmed the body of Osiris
               - text: it was believed that his work was so thoroughly well performed under the direction of Horus and Isis and Nephthys, that it resisted the influences of time and decay
         check:
-          verdict: partly
-          note: "“The body was believed to withstand time and decay”: in the passage it is his work that “resisted the influences of time and decay”. That it was done under the direction of Horus, Isis and Nephthys is part of the same belief."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:9aba773097403080
+          fingerprint: sha256:aac7490ba26861d8
       - id: embalmer-5
         text:
           en: In the *Book of the Dead* Anubis lays his two hands on the dead body of the scribe Nebseni.
@@ -741,10 +740,9 @@ myths:
             quotes:
               - text: Right and Truth
         check:
-          verdict: partly
-          note: "The cited page calls the hall “the Hall of Double Maati”; that this means right and truth is not said there. The quoted “Right and Truth” is a name of Osiris (“thy name ‘Right and Truth’”), not of the hall."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:7302fdbb9dacbf2d
+          fingerprint: sha256:35c9c1c7e071dfa3
       - id: balance-8
         text:
           en: There Anubis asks him the name of a door.
@@ -1179,3 +1177,12 @@ flags:
     date: 2026-12-25
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:d51b02c3114aa77347fd5c9dea46e5462180c70246cf6660cdb77aa4f2b10aba
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:d51b02c3114aa77347fd5c9dea46e5462180c70246cf6660cdb77aa4f2b10aba

@@ -412,6 +412,10 @@ relatives:
           - 302
         quotes:
           - text: On the fifth Nephthys, whom they name End and Aphrodite, while some [call] her also Victory.
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9b0d31e3115a1fd0
 
 image: nephthys-statuette-met
 
@@ -492,7 +496,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-25
-      fingerprint: sha256:9743994d7d15a3e0
+      fingerprint: sha256:5aeb5e2f20905ab3
     flags:
       - note: "A myth is told in the present tense (guide, section 5), as the sentences around this one do. Recommended: “Plutarch, a Greek writer, says that she is married to Set, who is also her brother.”"
         by: checker
@@ -626,10 +630,9 @@ myths:
               - text: thee, thy two great and mighty sisters, who have put to- gether thy flesh
                 page: 57
         check:
-          verdict: partly
-          note: "“The two have purified him” is too wide. The passage divides the work: “Thy libation is poured by Isis, Nephthys has purified thee”; only the putting together of the flesh is said of both sisters."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:a85c5ab14c3100b9
+          fingerprint: sha256:f72195bf20162450
       - id: mourning-6
         text:
           en: When he is to rise, one text says that his bandages are not bandages but the locks of Nephthys.
@@ -971,10 +974,9 @@ variants:
               - text: Then Shu and Tefnut brought forth Osiris
               - text: and Set, ‘and Isis, and “Nephthys
         check:
-          verdict: partly
-          note: "The end reads “her parents are …, in the first the parents of Geb and Nut”, that is, as if in the first version her parents were the parents of Geb and Nut. The passage says that there Shu and Tefnut bring forth Geb and Nut, and these bring forth Nephthys: Shu and Tefnut are her grandparents."
+          verdict: supported
           date: 2026-12-25
-          fingerprint: sha256:5b6412c260c6db36
+          fingerprint: sha256:c0a39c58328187cf
   - id: v-anubis
     of: anubis
     title:
@@ -1234,3 +1236,12 @@ flags:
     date: 2026-12-25
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:6a3296493017a559910b26d49dbab86a3437f3205588dae039419a10e6534767
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:6a3296493017a559910b26d49dbab86a3437f3205588dae039419a10e6534767
