@@ -1,0 +1,1467 @@
+id: isis
+pantheon: egyptian
+type: god
+name:
+  en: Isis
+original:
+  text: Ȧst
+  lang: egy-Latn
+otherNames:
+  - text: Eset
+    lang: en
+    cites:
+      - source: mueller
+        passage: p. 98
+        volume: mythology-of-all-races-12
+        pages:
+          - 124
+        quotes:
+          - text: her name (Eset in Egyptian)
+  - text: Aset
+    lang: en
+  - text: Izys
+    lang: pl
+domains:
+  - domain: magic
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 161
+        volume: legends-of-the-gods
+        pages:
+          - 287
+        quotes:
+          - text: I am Isis, the goddess, the lady
+          - text: maker of
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 214
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 308
+        quotes:
+          - text: Isis possessed great skill in the working of magic
+  - domain: motherhood
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 15 p. 71
+        volume: book-of-the-dead-1
+        pages:
+          - 179
+        quotes:
+          - text: behind him is the goddess Isis in the character of the Divine Mother
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 204
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 290
+        quotes:
+          - text: highest type of a faithful and loving wife and mother
+          - text: it was in this capacity that the Egyptians honoured and worshipped her most
+  - domain: protection
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 156 p. 522–523
+        volume: book-of-the-dead-2
+        pages:
+          - 318
+          - 319
+        quotes:
+          - text: the enchantments of Isis be powers to protect
+            page: 318
+          - text: the powers of Isis
+            page: 319
+          - text: protect his limbs
+            page: 319
+  - domain: healing
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 49
+        volume: legends-of-the-gods
+        pages:
+          - 175
+        quotes:
+          - text: came with her words of magic
+          - text: words which she putteth together destroy diseases
+      - source: diodorus
+        passage: 1 p. 31
+        volume: diodorus-1
+        pages:
+          - 34
+        quotes:
+          - text: The Egyptians report that Isi3 found out many medicines
+          - text: recovery of men's health
+  - domain: harvest
+    cites:
+      - source: diodorus
+        passage: 1 p. 22
+        volume: diodorus-1
+        pages:
+          - 25
+        quotes:
+          - text: in the time of harvest
+          - text: the first fruits of the ears of corn
+          - text: and invoking this goddess Isis
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 216
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 312
+        quotes:
+          - text: as the goddess of the harvest she was Renenet
+symbols:
+  - id: cow-horns
+    name:
+      en: Cow’s horns with the sun disk
+    cites:
+      - source: herodotus
+        passage: "2.41"
+        volume: herodotus-1
+        pages:
+          - 148
+        quotes:
+          - text: but these are sacred to Isis; for the figure of
+          - text: a woman with cow's horns,
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 202
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 286
+        quotes:
+          - text: Isis is usually depicted in the form of a woman
+          - text: crown on her head consists of a pair of horns, between which is a solar disk
+  - id: throne
+    name:
+      en: Throne
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 202
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 286
+        quotes:
+          - text: The symbol of the name of Isis in Egyptian is a seat, or throne
+  - id: sistrum
+    name:
+      en: Sistrum
+    ref: glossary:sistrum
+    cites:
+      - source: isis-and-osiris
+        passage: "63"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 366
+        quotes:
+          - text: they turn aside and beat off Typhon with sistra
+          - text: below the shaken things, the face some- times of Isis
+      - source: golden-ass
+        passage: 11.4–5
+        volume: golden-ass
+        pages:
+          - 573
+          - 575
+        quotes:
+          - text: in her right hand she had a timbrel of brass
+            page: 573
+          - text: by my true name, Queen Isis.
+            page: 575
+  - id: buckle
+    name:
+      en: Carnelian buckle
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 156 p. 522–523
+        volume: book-of-the-dead-2
+        pages:
+          - 318
+          - 319
+        quotes:
+          - text: May the blood of Isis, and the powers of Isis
+            page: 318
+          - text: shall be said over a buckle of
+            page: 319
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 215
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 311
+        quotes:
+          - text: an amulet called thet
+          - text: made of carnelian
+          - text: the protection of the words of power of Isis
+  - id: sothis
+    name:
+      en: Star Sothis
+    cites:
+      - source: isis-and-osiris
+        passage: "21"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 317
+        quotes:
+          - text: of Isis is called Dog by the Greeks, but Sdthis by the Egyptians
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 215
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 311
+        quotes:
+          - text: The symbol of Isis in the heavens was the star Sept
+relatives:
+  - id: geb
+    kind: parent
+    name:
+      en: Geb
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut; and Seb and
+          - text: Nut brought forth Osiris
+          - text: and Set, and [sis, and Nephthys at one birth
+  - id: nut
+    kind: parent
+    name:
+      en: Nut
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut; and Seb and
+          - text: Nut brought forth Osiris
+          - text: and Set, and [sis, and Nephthys at one birth
+  - id: shu
+    kind: parent
+    name:
+      en: Shu
+    variant: v-shu
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 13
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: Then Shu and Tefnut brought forth Osiris
+          - text: and Isis
+  - id: tefnut
+    kind: parent
+    name:
+      en: Tefnut
+    variant: v-shu
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 13
+        volume: legends-of-the-gods
+        pages:
+          - 139
+        quotes:
+          - text: Then Shu and Tefnut brought forth Osiris
+          - text: and Isis
+  - id: thoth
+    kind: parent
+    name:
+      en: Thoth
+    ref: thoth
+    variant: v-thoth
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 302
+        quotes:
+          - text: Isis from Hermes
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 201
+        volume: legends-of-the-gods
+        pages:
+          - 327
+        quotes:
+          - text: or Thoth
+          - text: the daughter’ of Hermes
+          - text: who invented letters
+  - id: osiris
+    kind: sibling
+    name:
+      en: Osiris
+    ref: osiris
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 69 p. 234
+        volume: book-of-the-dead-2
+        pages:
+          - 30
+        quotes:
+          - text: Osiris the brother of Isis
+  - id: nephthys
+    kind: sibling
+    name:
+      en: Nephthys
+    ref: nephthys
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 181 p. 617–618
+        volume: book-of-the-dead-3
+        pages:
+          - 105
+          - 106
+        quotes:
+          - text: Osiris, | have given unto thee thy hand, and I make
+            page: 105
+          - text: sisters Isis and Nephthys come unto thee
+            page: 106
+  - id: set
+    kind: sibling
+    name:
+      en: Set
+    ref: set
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 157
+        volume: legends-of-the-gods
+        pages:
+          - 283
+        quotes:
+          - text: am Isis, [and] I have come forth from the
+          - text: wherein my brother Set placed
+  - id: horus-the-elder
+    kind: sibling
+    name:
+      en: Horus the Elder
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 301
+          - 302
+        quotes:
+          - text: And on the second [they say] Aroueris
+            page: 301
+          - text: On the fourth that Isis was born
+            page: 301
+          - text: that he is called Elder Horus by Egyptians
+            page: 302
+  - id: osiris-consort
+    kind: consort
+    name:
+      en: Osiris
+    ref: osiris
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26–29
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+          - 137
+        quotes:
+          - text: into the presence of Osiris who is enthroned within a shrine
+            page: 134
+          - text: sister, on his right hand and Isis, his sister and wife, on his left
+            page: 137
+  - id: horus
+    kind: child
+    name:
+      en: Horus
+    ref: horus
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 29
+        volume: book-of-the-dead-1
+        pages:
+          - 137
+        quotes:
+          - text: Saith Horus the son of Isis
+      - source: legends-of-the-gods
+        passage: p. 105
+        volume: legends-of-the-gods
+        pages:
+          - 231
+        quotes:
+          - text: the coming of Horus, the son of Osiris
+          - text: the son of Isis
+  - id: bastet
+    kind: child
+    name:
+      en: Bastet
+    ref: bastet
+    cites:
+      - source: herodotus
+        passage: "2.156"
+        volume: herodotus-1
+        pages:
+          - 204
+        quotes:
+          - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
+          - text: is Isis, and Artemis is Bubastis
+  - id: demeter
+    kind: counterpart
+    name:
+      en: Demeter
+    ref: greek/demeter
+    cites:
+      - source: herodotus
+        passage: "2.59"
+        volume: herodotus-1
+        pages:
+          - 157
+        quotes:
+          - text: Isis is in the tongue of the Hellenes Demeter
+  - id: ceres
+    kind: counterpart
+    name:
+      en: Ceres
+    ref: roman/ceres
+    cites:
+      - source: golden-ass
+        passage: "11.5"
+        volume: golden-ass
+        pages:
+          - 575
+        quotes:
+          - text: Eleusians their ancient goddess Ceres
+          - text: me, do call me by my true name, Queen Isis.
+summary:
+  - id: summary-1
+    text:
+      en: Isis is a goddess and a great mistress of spells, whose words destroy diseases.
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 163
+        volume: legends-of-the-gods
+        pages:
+          - 289
+        quotes:
+          - text: And Isis, the goddess, the great mistress of spells
+      - source: legends-of-the-gods
+        passage: p. 49
+        volume: legends-of-the-gods
+        pages:
+          - 175
+        quotes:
+          - text: came with her words of magic
+          - text: words which she putteth together destroy diseases
+  - id: summary-2
+    text:
+      en: She is the daughter of the earth god Geb and the sky goddess Nut.
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut; and Seb and
+          - text: Nut brought forth Osiris
+          - text: and Set, and [sis, and Nephthys at one birth
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 201
+        volume: legends-of-the-gods
+        pages:
+          - 327
+        quotes:
+          - text: daughter of Keb, the Karth-god, and Nut, the Sky-goddess
+  - id: summary-3
+    text:
+      en: "[[egyptian/osiris|Osiris]] is both her brother and her husband, and [[egyptian/horus|Horus]] is their son."
+    cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 26–29
+        volume: book-of-the-dead-1
+        pages:
+          - 134
+          - 137
+        quotes:
+          - text: into the presence of Osiris who is enthroned within a shrine
+            page: 134
+          - text: sister, on his right hand and Isis, his sister and wife, on his left
+            page: 137
+      - source: legends-of-the-gods
+        passage: p. 105
+        volume: legends-of-the-gods
+        pages:
+          - 231
+        quotes:
+          - text: the coming of Horus, the son of Osiris
+          - text: the son of Isis
+  - id: summary-4
+    text:
+      en: Plutarch, a Greek writer, tells how she searches for the chest that holds her husband’s body and finds it in [[glossary:byblos|Byblos]].
+    cites:
+      - source: isis-and-osiris
+        passage: "14"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 305
+        quotes:
+          - text: Isis 2 sensed it, she cut off one of her curls
+          - text: she, wandering about in every direction
+          - text: about the chest.
+      - source: isis-and-osiris
+        passage: 15–16
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 307
+          - 308
+        quotes:
+          - text: Isis came to Byblos
+            page: 307
+          - text: she cut away the heather- tree from round it
+            page: 308
+  - id: summary-5
+    text:
+      en: An Egyptian legend tells how she learns the hidden name of the sun god [[egyptian/ra|Ra]].
+    cites:
+      - source: legends-of-the-gods
+        passage: p. 53
+        volume: legends-of-the-gods
+        pages:
+          - 179
+        quotes:
+          - text: Then Isis said unto Ra
+          - text: Thus was the great god made to yield up his name
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 53
+        volume: legends-of-the-gods
+        pages:
+          - 179
+        quotes:
+          - text: were the three principal forms of the Sun- god
+myths:
+  - id: byblos
+    title:
+      en: The search in Byblos
+    claims:
+      - id: byblos-1
+        text:
+          en: Plutarch tells how Isis, in mourning, searches everywhere for the chest in which [[egyptian/set|Set]] has shut Osiris.
+        cites:
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 304
+            quotes:
+              - text: Typhon, in sport, promised to give the chest
+              - text: Osiris stepped in and laid himself down.
+              - text: dashed on the lid
+          - source: isis-and-osiris
+            passage: "14"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 305
+            quotes:
+              - text: Isis 2 sensed it, she cut off one of her curls, and put on a mourning dress
+              - text: she, wandering about in every direction
+              - text: about the chest.
+      - id: byblos-2
+        text:
+          en: She hears that it lies in [[glossary:byblos|Byblos]], hidden in a tree trunk that props up the king’s roof.
+        cites:
+          - source: isis-and-osiris
+            passage: "15"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 306
+              - 307
+            quotes:
+              - text: she got intelligence about the chest
+                page: 306
+              - text: the Sea to the Byblos6 country
+                page: 306
+              - text: And the King
+                page: 306
+              - text: the trunk that surrounded the coffin without its being seen
+                page: 307
+              - text: set it up as the prop of his roof
+                page: 307
+              - text: on her hearing of these things
+                page: 307
+              - text: Isis came to Byblos
+                page: 307
+      - id: byblos-3
+        text:
+          en: There the queen takes in the weeping stranger as the nurse of her little child.
+        cites:
+          - source: isis-and-osiris
+            passage: "15"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 307
+            quotes:
+              - text: Isis came to Byblos
+              - text: downcast and weeping
+              - text: longing for
+              - text: of the stranger
+              - text: made her nurse of her little one.
+      - id: byblos-4
+        text:
+          en: At night Isis flies round the pillar as a swallow and sings a lament.
+        cites:
+          - source: isis-and-osiris
+            passage: "16"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 308
+            quotes:
+              - text: Isis reared the little one
+              - text: at night
+              - text: turning herself into a swallow, flew round the pillar and twittered a dirge
+      - id: byblos-5
+        text:
+          en: She also burns the child’s mortal part, but the queen’s cry robs it of immortality.
+        cites:
+          - source: isis-and-osiris
+            passage: "16"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 308
+            quotes:
+              - text: at night she burnt round
+              - text: mortal [elements] of its body
+              - text: until the Queen, through spying [on her]
+              - text: when she saw the babe being burnt round, deprived it of its immortality.
+      - id: byblos-6
+        text:
+          en: The goddess then reveals herself, asks for the pillar and cuts the wood away from the coffin.
+        cites:
+          - source: isis-and-osiris
+            passage: "16"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 308
+              - 309
+            quotes:
+              - text: when the Goddess revealed herself, she claimed for herself the pillar of the roof
+                page: 308
+              - text: she cut away the heather- tree from round it
+                page: 308
+              - text: As for the coffin
+                page: 309
+      - id: byblos-7
+        text:
+          en: She takes the coffin away in a boat and, once she is alone, opens it and weeps over Osiris.
+        cites:
+          - source: isis-and-osiris
+            passage: 16–17
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 309
+            quotes:
+              - text: placing the coffin on a boat, she sailed away.
+              - text: was by herself, she opened the chest, and laying her face on his face, she kissed [him] and shed tears.
+          - source: isis-and-osiris
+            passage: "13"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 304
+            quotes:
+              - text: Osiris stepped in and laid himself down.
+      - id: byblos-8
+        text:
+          en: Later she searches for the pieces into which Set tears the body, as told on the page of [[egyptian/osiris|Osiris]].
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 310
+            quotes:
+              - text: Typhon, taking his dogs
+              - text: recognising the body, tore it into fourteen pieces
+              - text: on learning this, searched for them in a papyrus skiff
+  - id: scorpions
+    title:
+      en: The seven scorpions
+    claims:
+      - id: scorpions-1
+        text:
+          en: On the Metternich Stele, an Egyptian stone covered with spells, Isis tells that her brother Set has shut her up.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 157
+            volume: legends-of-the-gods
+            pages:
+              - 283
+            quotes:
+              - text: am Isis, [and] I have come forth from the
+              - text: dwelling (or, prison) wherein my brother Set placed
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxi–lxxiv
+            volume: legends-of-the-gods
+            pages:
+              - 111
+              - 112
+              - 114
+            quotes:
+              - text: two sides of the Metternich Stele
+                page: 111
+              - text: spells, which are cut in hieroglyphics on all the parts of the stele
+                page: 112
+              - text: by a long narrative put into the mouth of Isis
+                page: 114
+      - id: scorpions-2
+        text:
+          en: "[[egyptian/thoth|Thoth]] advises her to hide with her son, who will grow up to sit on his father’s throne."
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 157
+            volume: legends-of-the-gods
+            pages:
+              - 283
+            quotes:
+              - text: Behold the god Thoth
+              - text: thou thyself with [thy] son the child
+              - text: his seat upon the throne of his father
+      - id: scorpions-3
+        text:
+          en: She leaves in the evening, and seven scorpions go with her.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 157
+            volume: legends-of-the-gods
+            pages:
+              - 283
+            quotes:
+              - text: at the time of evening
+              - text: there came forth the Seven Scorpions
+              - text: which were to accompany me
+      - id: scorpions-4
+        text:
+          en: Near the papyrus swamps a noble lady, Usert, sees her coming and shuts her doors.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 159
+            volume: legends-of-the-gods
+            pages:
+              - 285
+            quotes:
+              - text: in front of the Papyrus Swamps
+              - text: a certain woman of quality spied me as I was journeying along the road, and she shut
+              - text: her doors on me
+          - source: legends-of-the-gods
+            passage: p. 163–165
+            volume: legends-of-the-gods
+            pages:
+              - 289
+              - 291
+            quotes:
+              - text: Now the lady Usert suffered
+                page: 289
+              - text: penalty for not having opened the door to me
+                page: 291
+      - id: scorpions-5
+        text:
+          en: The scorpions give all their poison to one of them, which creeps in under the door and stings Usert’s son.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 159
+            volume: legends-of-the-gods
+            pages:
+              - 285
+            quotes:
+              - text: they all at one time shot out their venom on the tail of the scorpion Tefen
+              - text: Tefen entered in under the leaves of the door and smote (i.e., stung) the son of Usert
+      - id: scorpions-6
+        text:
+          en: Isis is sorry for the blameless child, lays her hands on him and orders the poison to come out.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 159–161
+            volume: legends-of-the-gods
+            pages:
+              - 285
+              - 287
+            quotes:
+              - text: grievously sad for the sake of the child
+                page: 285
+              - text: him that was free from fault
+                page: 287
+              - text: Then Isis placed her two hands on the child
+                page: 287
+              - text: O poison of the scorpion Tefent, come forth
+                page: 287
+              - text: I am Isis, the goddess, the lady (or, “ mistress) of words of power, and I am the maker of “words of power (i.e., spells)
+                page: 287
+                shown:
+                  en:
+                    text: I am Isis, the goddess, the lady (or, mistress) of words of power, and I am the maker of words of power (i.e., spells)
+      - id: scorpions-7
+        text:
+          en: The child comes back to life.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 163
+            volume: legends-of-the-gods
+            pages:
+              - 289
+            quotes:
+              - text: the child shall live and the poison die
+              - text: utterance of Isis, the goddess
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxv
+            volume: legends-of-the-gods
+            pages:
+              - 115
+            quotes:
+              - text: the child came to life again
+      - id: scorpions-8
+        text:
+          en: As a penalty Usert gives up her possessions, which fill the house of a poor woman who let Isis in.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 163–165
+            volume: legends-of-the-gods
+            pages:
+              - 289
+              - 291
+            quotes:
+              - text: Then the lady Usert came, and she brought unto me her possessions, and she filled the house of the woman
+                page: 289
+              - text: opened to me her door
+                page: 289
+              - text: penalty for not having opened the door to me
+                page: 291
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxv
+            volume: legends-of-the-gods
+            pages:
+              - 115
+            quotes:
+              - text: they filled the house of the kind, but poor, woman who had given Isis shelter
+  - id: stung
+    title:
+      en: Horus is stung
+    claims:
+      - id: stung-1
+        text:
+          en: Isis also tells that she has given birth to Horus in a nest of papyrus plants and hidden him in fear.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 179
+            volume: legends-of-the-gods
+            pages:
+              - 305
+            quotes:
+              - text: gave birth to Horus, the son of Osiris, in a nest of
+              - text: papyrus plants
+              - text: I hid him, and I concealed
+              - text: him through fear of that
+      - id: stung-2
+        text:
+          en: She goes away to find food for the child, and when she returns he lies lifeless.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 179–181
+            volume: legends-of-the-gods
+            pages:
+              - 305
+              - 307
+            quotes:
+              - text: I passed the day in seeking to provide food
+                page: 305
+              - text: on returning to take Horus into
+                page: 307
+              - text: His body was motionless
+                page: 307
+      - id: stung-3
+        text:
+          en: The people of the swamps lament with her, but none knows how to make him live.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 181–183
+            volume: legends-of-the-gods
+            pages:
+              - 307
+              - 309
+            quotes:
+              - text: to those who dwelt in the papyrus
+                page: 307
+              - text: the people came forth to me from
+                page: 307
+              - text: every person among them lamented
+                page: 309
+              - text: There was none there who knew how
+                page: 309
+              - text: to make [my child] to live.
+                page: 309
+      - id: stung-4
+        text:
+          en: Isis finds poison in his wound, for a scorpion has stung him.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 183
+            volume: legends-of-the-gods
+            pages:
+              - 309
+            quotes:
+              - text: A scorpion hath smitten (ie. stung) him
+              - text: Then Isis placed her nose in his mouth
+              - text: she examined the wound of the heir of
+              - text: she found that there was poison
+      - id: stung-5
+        text:
+          en: Her sister [[egyptian/nephthys|Nephthys]] comes weeping and advises her to pray to heaven.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 185
+            volume: legends-of-the-gods
+            pages:
+              - 311
+            quotes:
+              - text: Then came Nephthys
+              - text: shedding tears and uttering cries of lamentation
+              - text: Pray then to heaven
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxvi
+            volume: legends-of-the-gods
+            pages:
+              - 116
+            quotes:
+              - text: her sister Nephthys, who had been weeping
+              - text: advised Isis to pray to heaven for help
+      - id: stung-6
+        text:
+          en: Isis calls out, and the boat of the sun god Ra stops in its course.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 187
+            volume: legends-of-the-gods
+            pages:
+              - 313
+            quotes:
+              - text: And Isis sent forth her voice into heaven, and made supplication to the Boat of Millions of Years
+              - text: in its journeying, and moved not
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 53
+            volume: legends-of-the-gods
+            pages:
+              - 179
+            quotes:
+              - text: forms of the Sun- god
+              - text: The name by which the Boat of Ra is generally known
+      - id: stung-7
+        text:
+          en: Thoth comes from the boat with his spells to heal the child.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 187
+            volume: legends-of-the-gods
+            pages:
+              - 313
+            quotes:
+              - text: Then came forth Thoth, who is equipped
+              - text: I have come this day in the Divine Boat of the
+              - text: order to heal Horus for his mother
+      - id: stung-8
+        text:
+          en: The poison loses its power, the boat travels on, and Horus lives.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 195–197
+            volume: legends-of-the-gods
+            pages:
+              - 321
+              - 323
+            quotes:
+              - text: make it to journey on. Horus liveth for his
+                page: 321
+              - text: As for the poison, the strength
+                page: 323
+              - text: thereof has been made powerless
+                page: 323
+  - id: crown
+    title:
+      en: Isis spares Set
+    claims:
+      - id: crown-1
+        text:
+          en: In Plutarch’s story Horus defeats Set after many days, and Isis receives the enemy in bonds.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: The fight lasted for many days, and Horus won.
+              - text: when I sis received Typhon in bonds
+      - id: crown-2
+        text:
+          en: She does not kill Set, but unties him and lets him go.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 312
+            quotes:
+              - text: received Typhon in bonds, she did not make away with him. Far from it; she unbound him and let him go.
+      - id: crown-3
+        text:
+          en: Horus does not take this calmly and pulls the crown from his mother’s head.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 313
+            quotes:
+              - text: Horus, however, did not bear this temperately; but, laying hands on his mother, he drew off the crown from her head.
+      - id: crown-4
+        text:
+          en: Thoth gives her a head-dress of cow’s horns instead.
+        cites:
+          - source: isis-and-osiris
+            passage: "19"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 313
+            quotes:
+              - text: Whereupon Hermes1 crowned her with a head-dress of cow-horns.
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 201
+            volume: legends-of-the-gods
+            pages:
+              - 327
+            quotes:
+              - text: or Thoth
+              - text: the daughter’ of Hermes
+              - text: who invented letters
+  - id: name
+    title:
+      en: The hidden name of Ra
+    claims:
+      - id: name-1
+        text:
+          en: In an Egyptian legend Isis lives as a woman who knows words of power.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 43
+            volume: legends-of-the-gods
+            pages:
+              - 169
+            quotes:
+              - text: goddess Isis lived in the form of a woman, who had the knowledge of words [of power]
+      - id: name-2
+        text:
+          en: She wants to become a mighty goddess by learning the name that lies hidden in Ra’s body.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 43–47
+            volume: legends-of-the-gods
+            pages:
+              - 169
+              - 173
+            quotes:
+              - text: and to make [herself] mistress of the earth, and a [mighty] goddess
+                page: 169
+              - text: Name of the holy god? Behold, Ra entered
+                page: 169
+              - text: hid it in my body at my birth
+                page: 173
+      - id: name-3
+        text:
+          en: She kneads the old god’s spittle with dust into a serpent and leaves it on his road.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 43–45
+            volume: legends-of-the-gods
+            pages:
+              - 169
+              - 171
+            quotes:
+              - text: Now the divine one had become old
+                page: 169
+              - text: his spittle fell upon the ground.
+                page: 171
+              - text: Isis kneaded in her hand
+                page: 171
+              - text: in the form of a sacred serpent
+                page: 171
+              - text: upon the road whereon the great god travelled
+                page: 171
+      - id: name-4
+        text:
+          en: The serpent bites Ra, and the poison spreads through all his flesh.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 45
+            volume: legends-of-the-gods
+            pages:
+              - 171
+            quotes:
+              - text: the holy serpent shot its fang into him
+              - text: the poison took possession of all his flesh
+          - source: legends-of-the-gods
+            passage: p. 51
+            volume: legends-of-the-gods
+            pages:
+              - 177
+            quotes:
+              - text: bitten by a serpent which I did not see
+              - text: And Isis said unto Ra
+      - id: name-5
+        text:
+          en: Isis promises that the poison will leave him if he tells her his name.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 53
+            volume: legends-of-the-gods
+            pages:
+              - 179
+            quotes:
+              - text: Then Isis said unto Ra
+              - text: O declare thou it unto me, and
+              - text: the poison shall come forth
+      - id: name-6
+        text:
+          en: He lists his works, but she answers that his name was not among them.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 51–53
+            volume: legends-of-the-gods
+            pages:
+              - 177
+              - 179
+            quotes:
+              - text: "[And Ra said], “I am the maker of the heavens and the earth"
+                page: 177
+              - text: Then Isis said unto Ra
+                page: 179
+              - text: which thou hast said unto me thy name hath not
+                page: 179
+              - text: been mentioned
+                page: 179
+      - id: name-7
+        text:
+          en: At last Ra lets the name pass from his body into hers.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 53
+            volume: legends-of-the-gods
+            pages:
+              - 179
+            quotes:
+              - text: the Majesty of Ra said, “I will allow myself to be
+              - text: searched through by Isis, and my name shall come
+              - text: forth from my body and go into hers
+      - id: name-8
+        text:
+          en: Then she commands the poison to leave, and Ra lives.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 55
+            volume: legends-of-the-gods
+            pages:
+              - 181
+            quotes:
+              - text: poison, and come forth from Ra
+              - text: Let Ra live, and let the poison
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 214
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 308
+            quotes:
+              - text: driving the poison out of his limbs, and Ra recovered
+variants:
+  - id: v-shu
+    of: summary-2
+    title:
+      en: Daughter of Shu and Tefnut
+    claims:
+      - id: v-shu-1
+        text:
+          en: A second version of the same creation story makes Shu and Tefnut, her grandparents in the first, her parents.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 7
+            volume: legends-of-the-gods
+            pages:
+              - 133
+            quotes:
+              - text: Tefnut brought forth
+              - text: Nut; and Seb and
+              - text: Nut brought forth Osiris
+              - text: and Set, and [sis
+          - source: legends-of-the-gods
+            passage: p. 13
+            volume: legends-of-the-gods
+            pages:
+              - 139
+            quotes:
+              - text: Then Shu and Tefnut brought forth Osiris
+              - text: and Isis
+  - id: v-thoth
+    of: summary-2
+    title:
+      en: Daughter of Thoth
+    claims:
+      - id: v-thoth-1
+        text:
+          en: Plutarch reports that she is the daughter of Thoth, whom he calls [[greek/hermes|Hermes]].
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: Isis from Hermes
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 201
+            volume: legends-of-the-gods
+            pages:
+              - 327
+            quotes:
+              - text: or Thoth
+              - text: the daughter’ of Hermes
+              - text: who invented letters
+  - id: v-nedyt
+    of: byblos-2
+    title:
+      en: Found at Nedyt
+    claims:
+      - id: v-nedyt-1
+        text:
+          en: The scholar Breasted writes that the old Pyramid Texts let her find Osiris on the shore of a place called Nedyt.
+        cites:
+          - source: breasted
+            passage: p. 26
+            volume: breasted
+            pages:
+              - 50
+            quotes:
+              - text: The Plutarch narrative even carries her across the Mediterranean to Byblos
+              - text: The Pyramid Texts refer to the fact that she at last found him "upon the shore of Nedyt,"
+  - id: v-titans
+    of: stung-8
+    title:
+      en: A medicine for Horus
+    claims:
+      - id: v-titans-1
+        text:
+          en: Diodorus, a Greek writer, says that the [[glossary:titans|Titans]] kill Horus and that Isis raises him with a medicine she has found.
+        cites:
+          - source: diodorus
+            passage: 1 p. 31
+            volume: diodorus-1
+            pages:
+              - 34
+            quotes:
+              - text: she found out a medicine that would raise the dead to life, with which she not only raised her son Orus, that was killed by the Titans
+  - id: v-head
+    of: crown-3
+    title:
+      en: A cow’s head
+    claims:
+      - id: v-head-1
+        text:
+          en: Budge retells an Egyptian papyrus in which Horus cuts off her head and Thoth gives her the head of a cow.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 212
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 304
+            quotes:
+              - text: avenged his father is told in the Sallier Papyrus
+              - text: Horus cut off his mother's head
+              - text: transformed her head into that of a cow which he attached to her body straightway
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: The Egyptians, writes the Greek Herodotus, did not sacrifice cows, which were sacred to Isis.
+        cites:
+          - source: herodotus
+            passage: "2.41"
+            volume: herodotus-1
+            pages:
+              - 148
+            quotes:
+              - text: but these are sacred to Isis; for the figure of
+              - text: reverence cows far more than any other kind of cattle
+      - id: worship-2
+        text:
+          en: He gives [[greek/demeter|Demeter]] as her Greek name.
+        cites:
+          - source: herodotus
+            passage: "2.59"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: Isis is in the tongue of the Hellenes Demeter
+      - id: worship-3
+        text:
+          en: At the city of Sais, Plutarch reports, the seated statue of a goddess taken for Isis bore an inscription.
+        cites:
+          - source: isis-and-osiris
+            passage: "9"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 295
+            quotes:
+              - text: "(that is Isis, as they think) at Sai's used to have the following inscription on it:"
+              - text: I am all that has been and is and shall be, and no mortal has ever re-vealed 3 my robe.
+                shown:
+                  en:
+                    text: I am all that has been and is and shall be, and no mortal has ever re-vealed my robe.
+          - source: edition-notes
+            work: thrice-greatest-hermes-1
+            passage: p. 273
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 295
+            quotes:
+              - text: The technical term for the sitting statue of a god or goddess.
+      - id: worship-4
+        text:
+          en: The Egyptians, Diodorus writes, said that she appeared to the sick in their sleep and cured them.
+        cites:
+          - source: diodorus
+            passage: 1 p. 31
+            volume: diodorus-1
+            pages:
+              - 34
+            quotes:
+              - text: The Egyptians report that Isi3 found out many medicines
+              - text: in sleep she is present with persons, and applies remedies to the sick, and wonderfully cures
+      - id: worship-5
+        text:
+          en: In *The Golden Ass* by the Latin writer Apuleius she says that some call her [[roman/ceres|Ceres]], but the Egyptians use her true name.
+        cites:
+          - source: golden-ass
+            passage: "11.5"
+            volume: golden-ass
+            pages:
+              - 575
+            quotes:
+              - text: Eleusians their ancient goddess Ceres
+              - text: Egyptians, which are excellent in all kind of ancient doctrine, and by their proper ceremonies accustom to worship me, do call me by my true name, Queen Isis.
+                shown:
+                  en: {}
+      - id: worship-6
+        text:
+          en: Budge writes that her worship spread from Egypt to Greece, Italy, Spain and North Africa.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxxiii
+            volume: legends-of-the-gods
+            pages:
+              - 123
+            quotes:
+              - text: The message of -the cult of Isis
+              - text: From Egypt it was carried to the Islands of Greece and to the mainland, to Italy, Germany, France, Spain and Portugal
+              - text: entered. North Africa
+      - id: worship-7
+        text:
+          en: In places in the south of Egypt it lasted, he adds, until the beginning of the fifth century AD.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 221
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 319
+            quotes:
+              - text: In certain places in the south of Egypt
+              - text: the worship of Osiris and Isis maintained its own until the beginning of the fifth century of our era
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: A great festival of Isis, Herodotus writes, was held at Busiris in the Nile Delta.
+        cites:
+          - source: herodotus
+            passage: "2.59"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: next at Busiris for Isis ; for in this last-named city there is a very great temple of Isis, and this city stands in the middle of the Delta of Egypt
+      - id: festivals-2
+        text:
+          en: Tens of thousands beat themselves in mourning after the sacrifice, but he would not say for whom.
+        cites:
+          - source: herodotus
+            passage: "2.61"
+            volume: herodotus-1
+            pages:
+              - 157
+            quotes:
+              - text: they beat themselves in mourning after the sacrifice, all of them both men and women, very many myriads of people
+              - text: for whom they beat themselves it is not permitted to me by religion to say
+      - id: festivals-3
+        text:
+          en: In the month Athyr, Plutarch writes, priests showed a golden cow draped in black as a sign of her mourning.
+        cites:
+          - source: isis-and-osiris
+            passage: "39"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 338
+            quotes:
+              - text: in the mofeth of Athyr
+              - text: covering a cow made entirely of gold
+              - text: with a black coat of fine linen as a mask of mourning for the Goddess
+              - text: image of Isis
+              - text: they exhibit it for four days
+      - id: festivals-4
+        text:
+          en: When the winter storms were over, *The Golden Ass* tells, her priests offered her a new ship, and sailing could begin.
+        cites:
+          - source: golden-ass
+            passage: "11.5"
+            volume: golden-ass
+            pages:
+              - 575
+              - 577
+            quotes:
+              - text: my priests and ministers do accustom, after the wintry and stormy tempests of the sea be ceased
+                page: 575
+              - text: to offer in my name a new ship, as a first-fruit of their navigation
+                page: 577
+          - source: golden-ass
+            passage: "11.17"
+            volume: golden-ass
+            pages:
+              - 597
+            quotes:
+              - text: which signified that it was now lawful for the ships to depart
