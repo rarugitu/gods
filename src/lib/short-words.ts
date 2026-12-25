@@ -3,7 +3,11 @@
 // stored texts, their fingerprints and the search do not know of it, and
 // every check that compares texts takes a no-break space for a space.
 //
-// Which words these are is data: `shortWords` in src/i18n/<code>.yaml. The
+// The space between a number and an abbreviation that belongs to it, such as
+// the Polish "495 r.", is made one as well.
+//
+// Which words these are is data: `shortWords` and `afterNumber` in
+// src/i18n/<code>.yaml. The
 // text of a page is in the language of the nearest element with a `lang`, so
 // an English quote on a Polish page stays as it is.
 
@@ -24,23 +28,35 @@ const VOID = new Set(
 /** Elements whose content is no running text, with all that is in them. */
 const CLOSED = new Set("script style title textarea pre code".split(" "));
 
-/** The page with the space after every short word made a no-break space. */
-export function bindShortWords(html: string, words: ShortWords): string {
-  const patterns = new Map(
-    [...words].map(([lang, list]) => [
-      lang,
-      new RegExp(`(?<![\\p{L}\\p{N}])(${list.join("|")})\\s+`, "giu"),
-    ]),
-  );
+/**
+ * The page with the space after every short word, and between a number and its
+ * abbreviation, made a no-break space.
+ */
+export function bindShortWords(
+  html: string,
+  words: ShortWords,
+  afterNumber: ShortWords = new Map(),
+): string {
+  const patterns = new Map<string, RegExp[]>();
+  const add = (lang: string, pattern: RegExp) =>
+    patterns.set(lang, [...(patterns.get(lang) ?? []), pattern]);
+  for (const [lang, list] of words) {
+    add(lang, new RegExp(`(?<![\\p{L}\\p{N}])(${list.join("|")})\\s+`, "giu"));
+  }
+  for (const [lang, list] of afterNumber) {
+    const ends = list.map((text) => text.replaceAll(".", "\\."));
+    add(lang, new RegExp(`(\\p{N})\\s+(?=(?:${ends.join("|")}))`, "gu"));
+  }
   /** The open elements, each with the language of its text. */
   const open: { name: string; lang: string; closed: boolean }[] = [];
   return html.replace(PARTS, (part) => {
     const inside = open.at(-1);
     if (!part.startsWith("<")) {
-      const pattern = patterns.get(inside?.lang ?? "");
-      return pattern === undefined || inside?.closed === true
-        ? part
-        : part.replace(pattern, `$1${NO_BREAK_SPACE}`);
+      if (inside === undefined || inside.closed) return part;
+      return (patterns.get(inside.lang) ?? []).reduce(
+        (text, pattern) => text.replace(pattern, `$1${NO_BREAK_SPACE}`),
+        part,
+      );
     }
     const [, end, tag] = TAG.exec(part) ?? [];
     if (tag === undefined) return part;

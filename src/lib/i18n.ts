@@ -28,6 +28,11 @@ const InterfaceTextsSchema = z.strictObject({
     .array(z.string().regex(/^\p{L}+$/u))
     .min(1)
     .optional(),
+  /** Abbreviations that stay on the line of the number before them. */
+  afterNumber: z
+    .array(z.string().regex(/^\p{L}+\.$/u))
+    .min(1)
+    .optional(),
   skipToContent: text,
   languageNav: text,
   comingSoon: z.strictObject({

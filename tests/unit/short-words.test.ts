@@ -8,9 +8,12 @@ import { loadInterfaceTexts } from "../../src/lib/i18n.ts";
 import { bindShortWords } from "../../src/lib/short-words.ts";
 
 const words = new Map([["pl", loadInterfaceTexts("pl").shortWords ?? []]]);
+const afterNumber = new Map([
+  ["pl", loadInterfaceTexts("pl").afterNumber ?? []],
+]);
 /** The page with "~" for every no-break space. */
 const bound = (html: string) =>
-  bindShortWords(html, words).replaceAll("\u00a0", "~");
+  bindShortWords(html, words, afterNumber).replaceAll("\u00a0", "~");
 const page = (body: string) => `<html lang="pl"><body>${body}</body></html>`;
 
 test("binds a single letter to the next word", () => {
@@ -36,6 +39,16 @@ test("leaves longer words, abbreviations and letters inside words", () => {
   ]) {
     assert.equal(bound(page(`<p>${text}</p>`)), page(`<p>${text}</p>`));
   }
+});
+
+test("keeps a year with its abbreviation", () => {
+  assert.equal(
+    bound(page("<p>w 495 r. p.n.e. i w 1955 r.; ale 3 razy, 12 rzek</p>")),
+    page("<p>w~495~r. p.n.e. i~w~1955~r.; ale 3 razy, 12 rzek</p>"),
+  );
+  assert.equal(loadInterfaceTexts("en").afterNumber, undefined);
+  const quote = '<q lang="en">495 r. of old</q>';
+  assert.equal(bound(page(quote)), page(quote));
 });
 
 test("leaves the words of another language", () => {

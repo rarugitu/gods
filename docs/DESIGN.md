@@ -53,7 +53,7 @@ Every colour, size and space is a custom property on `:root`. Styles use the nam
 | Name | Phone / desktop | Used for |
 |---|---|---|
 | `--text-title` | 75 / 144 px | The god's name. One with a word of more than six letters gets a size that follows the room it has, so that it stays on one line |
-| `--text-part` | 36 / 48 px | Myths, Relatives, Sources |
+| `--text-part` | 36 / 48 px | Myths, Relations, Sources |
 | `--text-story` | 24 / 28 px | The title of a myth |
 | `--text-lead` | 19 / 21 px | The summary |
 | `--text-body` | 17 / 18 px | Text |
@@ -88,7 +88,7 @@ Styles: `src/styles/lists.css`. Scripts: `public/scripts/`.
 | Menu | `Base.astro` | The list of all gods and the search, beside the site's name. Only when the build has these pages |
 | Card of a god | `GodCards.astro` | The artwork whole on the wall of its pantheon, then name, original form and domains. The name is the link, and the whole card can be clicked. The artwork is silent for a screen reader, because the name follows. An AI image says so here too |
 | List of all gods | `BrowsePage.astro` | One part per pantheon, in its colour. Two filters, pantheon and domain; each choice says how many gods it would show, and one that would show none cannot be chosen |
-| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other spellings, then the mythology, facts and headings, then the text. A mythology is found by all its words, in every ending ("grecki", "greccy bogowie"); when a word names one, the plain pages come last |
+| Search | `SearchPage.astro` | Results while typing: name, mythology, and the words where the text matched. Names come first, then other names and spellings, then the mythology, facts and headings, then the text. A mythology is found by all its words, in every ending ("grecki", "greccy bogowie"); when a word names one, the plain pages come last |
 | Mythologies on the start page | `HomePage.astro` | One panel per pantheon with the names of its gods |
 
 - **Without scripts**, or when a script does not load, the list is whole. In the place of the filters and of the search field stands a sentence that says why they are not there, and the search page has the links to the lists.
