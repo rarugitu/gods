@@ -1,0 +1,583 @@
+god: egyptian/horus
+source: isis-and-osiris
+harvested: 2026-12-25
+
+search:
+  - how: "node tools/sources/find.ts egyptian/horus --source isis-and-osiris --content text: 80 hits (66 sure, 14 to read), all read in context"
+  - how: "The whole treatise was read, chapters 1–80 with Mead's footnotes (thrice-greatest-hermes-1, scan pages 283–388)"
+  - how: "The book knows three figures, and each entry says which one it is about: Aroueris, \"Elder Horus\" or Apollo, born on the second added day (12.6, 12.9, 54.5–6); Horus, the son of Isis and Osiris, who fights Typhon; and Harpocrates, born after the death of Osiris (19.9, 65.2, 68.3)"
+  - how: "The name Apollo was read everywhere: chapters 12, 54 and 61 use it for Horus; chapters 10, 25, 35, 71 and 75 for the Greek god"
+  - how: "The id of a passage gives the chapter and the paragraph as Mead numbers them (c19-6 is chapter 19, paragraph 6); the paragraph is no part of the address"
+  - how: "Words in square brackets are Mead's additions. His footnotes (among them the hits Heru) are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  - id: c12-6
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [301]
+    topics: [birth, names, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Aroueris was born on the second of the five days added to the
+      year. They call him Apollo, and some call him Elder Horus.
+    quotes:
+      - text: "on the second [they say] Aroueris [was born] — whom they call Apollo, and some call Elder Horus."
+        page: 301
+    names: [Aroueris, Apollo, Horus]
+    note: >-
+      The elder Horus. How the five days came to be: 12.2–3 (scan
+      pages 300–301).
+
+  - id: c12-7
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [302]
+    topics: [parents, siblings]
+    says: >-
+      Osiris and Aroueris were from Helios, Isis from Hermes, and
+      Typhon and Nephthys from Kronos.
+    quotes:
+      - text: "Osiris and Aroueris were from Helios, Isis from Hermes, and Typhon and Nephthys from Kronos"
+        page: 302
+    names: [Osiris, Aroueris, Helios, Isis, Hermes, Typhon, Nephthys, Kronos]
+    note: >-
+      The elder Horus. The mother of all five is Rhea, printed "Ehea"
+      (12.2, scan page 300).
+
+  - id: c12-9
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [302]
+    topics: [parents, birth, names, variant]
+    says: >-
+      Isis and Osiris loved each other and united before they were
+      born, in the womb. Some say that Aroueris came to birth in this
+      way, and that the Egyptians call him Elder Horus and the Greeks
+      Apollo.
+    quotes:
+      - text: "Isis and Osiris being in love with each other, united even before they were born"
+        page: 302
+      - text: "Aroueris thus came to birth, and that he is called Elder Horus by Egyptians, but Apollo by Greeks."
+        page: 302
+    names: [Isis, Osiris, Aroueris, Horus, Apollo, Egyptians, Greeks]
+    note: >-
+      The elder Horus. Differs from 12.7 (c12-7), where he is a son of
+      Helios and brother of Osiris. The same again in 54.5 (c54-5).
+
+  - id: c18-1
+    passage: "18"
+    volume: thrice-greatest-hermes-1
+    pages: [310]
+    topics: [parents, birth]
+    says: >-
+      Isis went on a journey to her son Horus, who was being reared at
+      Boutos.
+    quotes:
+      - text: "when Isis had gone a journey to her son Horus, who was being reared at Boutos"
+        page: 310
+    names: [Isis, Horus, Boutos]
+    note: >-
+      Horus is thus alive while Isis still has the chest with the body
+      of Osiris; Harpocrates is begotten after the death of Osiris
+      (c19-9). Mead takes Boutos for the city Buto.
+
+  - id: c18-4
+    passage: "18"
+    volume: thrice-greatest-hermes-1
+    pages: [311]
+    topics: [other]
+    says: >-
+      Some say that Isis gave images of the body of Osiris to the
+      cities, so that Typhon, if he should defeat Horus, would give up
+      looking for the true tomb.
+    quotes:
+      - text: "even if Typhon should get the better of Horus, he might renounce his search for the true tomb"
+        page: 311
+    names: [Typhon, Horus, Osiris]
+
+  - id: c19-1
+    passage: "19"
+    volume: thrice-greatest-hermes-1
+    pages: [311, 312]
+    topics: [myth, parents, symbols]
+    story: horus-and-set
+    says: >-
+      Osiris came to Horus out of the Invisible and trained him for
+      the fight. He asked him what he thinks fairest, and Horus said:
+      to help father and mother in ill plight. He asked which animal
+      is most useful to those who go to fight, and Horus named the
+      horse, not the lion, since the lion helps one in need, but the
+      horse scatters the fleeing foe and destroys him. Osiris rejoiced
+      that Horus was fitly prepared.
+    quotes:
+      - text: "Thereafter Osiris, coming to Horus out of"
+        page: 311
+      - text: "worked through him and trained him for the fight."
+        page: 312
+      - text: "\"Helping father and mother in ill plight,\""
+        page: 312
+      - text: "'Lion' is a needful thing to one requiring help, but 'Horse' [can] scatter in pieces the foe in flight and consume him utterly."
+        page: 312
+    names: [Osiris, Horus]
+    note: >-
+      The Invisible: Mead's note reads "Hades". The sentence runs over
+      the page break.
+
+  - id: c19-5
+    passage: "19"
+    volume: thrice-greatest-hermes-1
+    pages: [312]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Many went over to the side of Horus, among them Thueris, the
+      concubine of Typhon. A serpent that pursued her was cut in
+      pieces by the men of Horus; in memory of this they throw down a
+      rope and cut it in pieces before all.
+    quotes:
+      - text: "as many were changing over to the side of Horus"
+        page: 312
+      - text: "a certain serpent pursuing after her was cut in pieces by those round Horus."
+        page: 312
+      - text: "they cast down a small rope and cut it in pieces for all to see."
+        page: 312
+    names: [Horus, Thueris, Typhon]
+
+  - id: c19-6
+    passage: "19"
+    volume: thrice-greatest-hermes-1
+    pages: [312, 313]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      The fight lasted many days and Horus won. Isis received Typhon
+      in bonds, but untied him and let him go. Horus did not bear this
+      calmly; he laid hands on his mother and tore the crown from her
+      head.
+    quotes:
+      - text: "The fight lasted for many days, and Horus won."
+        page: 312
+      - text: "she unbound him and let him go."
+        page: 312
+      - text: "Horus, however, did not bear this temperately; but, laying hands on his mother, he drew off the crown from her head."
+        page: 313
+    names: [Horus, Typhon, Hermes]
+    note: >-
+      "She" is Isis (stored as "I sis"). Hermes then gives her a
+      head-dress of cow's horns.
+
+  - id: c19-8
+    passage: "19"
+    volume: thrice-greatest-hermes-1
+    pages: [313]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      Typhon brought a suit against Horus, saying that he was a
+      bastard. Hermes spoke for him, and the gods judged Horus to be
+      legitimate. Typhon was then beaten in two more fights.
+    quotes:
+      - text: "when Typhon got the chance of bringing a bastardy suit against Horus, and Hermes was counsel for the defence, Horus was judged legitimate by the Gods."
+        page: 313
+      - text: "[afterwards] Typhon was fought under in two other fights."
+        page: 313
+    names: [Typhon, Horus, Hermes, Gods]
+    note: >-
+      Again in chapter 54 (c54-3), with a philosophical meaning.
+
+  - id: c19-9
+    passage: "19"
+    volume: thrice-greatest-hermes-1
+    pages: [313]
+    topics: [parents, birth, appearance, names, myth]
+    story: birth-of-horus
+    says: >-
+      Isis bore Harpocrates from her union with Osiris after his
+      death. He missed the month and was weak in his lower limbs.
+    quotes:
+      - text: "Isis brought forth from her union with Osiris after his death"
+        page: 313
+      - text: "Harpocrates"
+        page: 313
+      - text: "who missed the month and was weak in his limbs from below upwards."
+        page: 313
+    names: [Isis, Osiris, Harpocrates]
+    note: >-
+      Harpocrates. The text does not call him Horus; Mead's note does
+      ("Heru-p-khart, i.e., Horus the Younger"), and again on scan
+      page 368. The story stands after the fight with Typhon, so he is
+      another than the Horus who fought.
+
+  - id: c20-1
+    passage: "20"
+    volume: thrice-greatest-hermes-1
+    pages: [313]
+    topics: [myth]
+    story: horus-and-set
+    says: >-
+      Plutarch says that he has left out the most ill-omened parts of
+      the myth, such as the cutting of Horus into pieces and the
+      beheading of Isis.
+    quotes:
+      - text: "the one about the cutting up into pieces of Horus, and the beheading of Isis."
+        page: 313
+    names: [Horus, Isis]
+    note: >-
+      Named only, not told; who did it and which Horus is meant is not
+      said.
+
+  - id: c21-2
+    passage: "21"
+    volume: thrice-greatest-hermes-1
+    pages: [316, 317]
+    topics: [symbols]
+    says: >-
+      The priests say that the souls of the gods shine as stars in
+      heaven. The soul of Horus is called Orion.
+    quotes:
+      - text: "their souls shine in heaven as"
+        page: 316
+      - text: "of Horus [is called] Orion"
+        page: 317
+    names: [Isis, Horus, Orion, Typhon, Bear]
+
+  - id: c22-2
+    passage: "22"
+    volume: thrice-greatest-hermes-1
+    pages: [317, 318]
+    topics: [appearance, symbols]
+    says: >-
+      The Egyptians tell that Typhon was red-skinned, Horus white and
+      Osiris black. They hold Orion to be the sacred boat of Horus,
+      and the Dog that of Isis.
+    quotes:
+      - text: "Horus white, and Osiris black"
+        page: 318
+      - text: "Orion and Dog, the former of which Egyptians consider the sacred [boat] of Horus"
+        page: 318
+    names: [Typhon, Horus, Osiris, Orion, Dog, Isis]
+
+  - id: c38-2
+    passage: "38"
+    volume: thrice-greatest-hermes-1
+    pages: [337]
+    topics: [parents, birth, domains, other]
+    says: >-
+      The Nile waters the earth, which is the body of Isis, and from
+      this union they give birth to Horus. Horus is the season and the
+      mild blend of the air that keeps and feeds everything. They say
+      that he was nursed by Leto in the marshes round Buto. Isis
+      conceived him in lawful wedlock.
+    quotes:
+      - text: "from this intercourse they give birth to Horus."
+        page: 337
+      - text: "Horus is the season"
+        page: 337
+      - text: "that keeps and nourishes all in the atmosphere — who, they say, was nursed by Leto in the marshes round Buto"
+        page: 337
+      - text: "Isis conceived Horus in lawful wedlock"
+        page: 337
+    names: [Nile, Isis, Horus, Leto, Buto, Osiris, Nephthys, Anubis]
+    note: >-
+      The myth explained by nature. That Leto nursed him is reported
+      as told ("they say"). The book does not say which Egyptian
+      goddess is meant by Leto.
+
+  - id: c40-1
+    passage: "40"
+    volume: thrice-greatest-hermes-1
+    pages: [339]
+    topics: [myth, other]
+    story: horus-and-set
+    says: >-
+      When Isis recovers Osiris and makes Horus grow, strengthened by
+      vapours and clouds, Typhon is overcome but not destroyed. In
+      time Horus got the better of Typhon: rains came, and the Nile
+      drove back the sea.
+    quotes:
+      - text: "when again Isis recovers Osiris and makes Horus grow, strengthened with exhalations and moist clouds"
+        page: 339
+      - text: "Horus in time got the better of Typhon"
+        page: 339
+    names: [Isis, Osiris, Horus, Typhon]
+
+  - id: c43-8
+    passage: "43"
+    volume: thrice-greatest-hermes-1
+    pages: [343]
+    topics: [domains, other]
+    says: >-
+      The moon, often overpowered by Typhon and bound hand and foot,
+      frees herself and fights her way through to Horus. Horus is the
+      world that surrounds the earth, not wholly free from destruction
+      or from birth.
+    quotes:
+      - text: "fights the way through to Horus."
+        page: 343
+      - text: "Horus is the cosmos surrounding the earth"
+        page: 343
+    names: [Typhon, Horus]
+    note: >-
+      The moon is here Isis (43.6, same page). An explanation, not a
+      story.
+
+  - id: c50-4
+    passage: "50"
+    volume: thrice-greatest-hermes-1
+    pages: [352]
+    topics: [myth, worship]
+    story: horus-and-set
+    says: >-
+      In Apollo-city everyone must eat a piece of crocodile, and on
+      one day they kill as many as they can and throw them down before
+      the temple, saying that Typhon escaped Horus by turning himself
+      into a crocodile.
+    quotes:
+      - text: "Typhon escaped Horus by turning himself into a crocodile"
+        page: 352
+      - text: "at Apollo-city it is the custom for absolutely everyone to eat a piece of crocodile."
+        page: 352
+    names: ["Apollo-city", Typhon, Horus]
+    note: >-
+      The text does not say to whom the temple belongs.
+
+  - id: c52-1
+    passage: "52"
+    volume: thrice-greatest-hermes-1
+    pages: [353]
+    topics: [festivals, symbols]
+    says: >-
+      On the thirteenth of the month Epiphi, when moon and sun stand
+      in one line, they keep the Birthday of the Eye of Horus, since
+      they think that both the moon and the sun are eye and light of
+      Horus.
+    quotes:
+      - text: "on the thirteenth of the month of Epiphi"
+        page: 353
+      - text: "they keep with feast the Birthday of the Eye of Horus, when moon and sun are in the same straight line"
+        page: 353
+      - text: "not only the moon but also the sun is eye and light of Horus."
+        page: 353
+    names: [Epiphi, Birthday of the Eye of Horus, Horus]
+    note: >-
+      Mead equates Epiphi roughly with July.
+
+  - id: c52-5
+    passage: "52"
+    volume: thrice-greatest-hermes-1
+    pages: [354]
+    topics: [parents, worship, names]
+    says: >-
+      Horus, the son of Osiris, is said to have been the first of all
+      to make offerings to the Sun, on the fourth day of the waxing
+      moon, as is written in the books entitled "Birthdays of Horus".
+    quotes:
+      - text: "Horus, son of Osiris, is said to have been the first of all to make offerings to the Sun on the fourth of the waxing moon"
+        page: 354
+      - text: "Birthdays of Horus."
+        page: 354
+    names: [Horus, Osiris, Sun, Birthdays of Horus]
+
+  - id: c54-3
+    passage: "54"
+    volume: thrice-greatest-hermes-1
+    pages: [356]
+    topics: [myth, other]
+    story: judgment-of-horus
+    says: >-
+      Typhon accuses Horus of being a bastard, not pure and unmixed
+      like his father, but mixed with matter. Yet Horus gets the
+      better of it and wins, because Hermes, that is Reason, bears
+      witness for him.
+    quotes:
+      - text: "[Horus] is said to have a charge of bastardy brought against him by Typhon"
+        page: 356
+      - text: "Horus gets the best of it and wins, through Hermes"
+        page: 356
+    names: [Horus, Typhon, Hermes, Nature]
+    note: >-
+      Plutarch's philosophical reading of 19.8 (c19-8).
+
+  - id: c54-5
+    passage: "54"
+    volume: thrice-greatest-hermes-1
+    pages: [356]
+    topics: [parents, birth, names, appearance]
+    says: >-
+      Apollo was born from Isis and Osiris while the gods were still
+      in the womb of Rhea. They say that this god was lame in the
+      dark, and call him Elder Horus.
+    quotes:
+      - text: "from Isis and Osiris"
+        page: 356
+      - text: "that took place while the Gods were still in the womb of Ehea"
+        page: 356
+      - text: "that that God was lame"
+        page: 356
+      - text: "call him Elder Horus"
+        page: 356
+    names: [Apollo, Isis, Osiris, Elder Horus]
+    note: >-
+      The elder Horus. Differs from 12.7 (c12-7), where his father is
+      Helios. The stored text prints "Ehea" for Rhea. Mead thinks "and
+      Osiris" was added to the text later.
+
+  - id: c55-1
+    passage: "55"
+    volume: thrice-greatest-hermes-1
+    pages: [357]
+    topics: [worship, appearance, myth]
+    story: horus-and-set
+    says: >-
+      This Horus, defined and complete, did not destroy Typhon utterly
+      but took over his force. So, they say, the statue of Horus at
+      Coptos holds the genitals of Typhon in one hand.
+    quotes:
+      - text: "who has not destroyed Typhon utterly, but has brought over to his side his efficacy and strength"
+        page: 357
+      - text: "the statue of Horus at Coptos grasps in one hand Typhon's virilia."
+        page: 357
+    names: [Coptos, Typhon, Horus]
+    note: >-
+      The son of Osiris and Isis, set against the elder Horus of
+      54.5–6. The stored text prints "Horns" for the first "Horus".
+
+  - id: c55-5
+    passage: "55"
+    volume: thrice-greatest-hermes-1
+    pages: [358]
+    topics: [myth, symbols]
+    story: horus-and-set
+    says: >-
+      They say that Typhon at one time strikes the eye of Horus and at
+      another tears it out and swallows it. The blow stands for the
+      monthly waning of the moon, the blinding for its eclipse, which
+      the sun puts right.
+    quotes:
+      - text: "Typhon at one time strikes the Eye of Horus, and at another takes it out and swallows it."
+        page: 358
+      - text: "By \"striking\" they refer enigmatically to the monthly diminution of the moon"
+        page: 358
+    names: [Typhon, Eye of Horus]
+
+  - id: c56-5
+    passage: "56"
+    volume: thrice-greatest-hermes-1
+    pages: [358]
+    topics: [parents, other]
+    says: >-
+      Plutarch compares the three with a triangle: Osiris as source,
+      Isis as receptacle and Horus as result.
+    quotes:
+      - text: "Osiris as source, Isis as receptacle, and Horus as result."
+        page: 358
+    names: [Osiris, Isis, Horus]
+
+  - id: c56-9
+    passage: "56"
+    volume: thrice-greatest-hermes-1
+    pages: [359]
+    topics: [names]
+    says: >-
+      They usually call Horus also Min, which means "being seen",
+      because the world can be perceived and seen.
+    quotes:
+      - text: "they usually call Horus also Min"
+        page: 359
+    names: [Horus, Min]
+
+  - id: c57-4
+    passage: "57"
+    volume: thrice-greatest-hermes-1
+    pages: [360]
+    topics: [domains, other]
+    says: >-
+      Horus is the world, born of Osiris and Isis. He is neither
+      eternal nor indestructible, but always being born, and through
+      the changes of his life he stays ever young and never perishes.
+    quotes:
+      - text: "the Cosmos, that is Horus, is born from these"
+        page: 360
+      - text: "to remain ever young and ever to escape destruction."
+        page: 360
+    names: [Cosmos, Horus]
+    note: >-
+      "These" are, in Plutarch's use of Plato's myth, the First
+      Beloved and Matter, for which he puts Osiris and Isis (57.1,
+      same page). A philosophical reading.
+
+  - id: c61-5
+    passage: "61"
+    volume: thrice-greatest-hermes-1
+    pages: [364]
+    topics: [names, domains]
+    says: >-
+      In the so-called Books of Hermes it is written that the power
+      that rules the ordered course of the sun is called Horus, and
+      Apollo by the Greeks.
+    quotes:
+      - text: "they call the Power that rules the ordained revolution of the Sun, Horus, while the Greeks [call it] Apollo"
+        page: 364
+    names: [Books of Hermes, Sun, Horus, Greeks, Apollo]
+
+  - id: c62-3
+    passage: "62"
+    volume: thrice-greatest-hermes-1
+    pages: [365]
+    topics: [symbols]
+    says: >-
+      They call the loadstone the bone of Horus and iron the bone of
+      Typhon, as Manethos relates.
+    quotes:
+      - text: "they call the loadstone \"Bone of Horus,\""
+        page: 365
+    names: [Horus, Typhon, Manethos]
+
+  - id: c65-2
+    passage: "65"
+    volume: thrice-greatest-hermes-1
+    pages: [368]
+    topics: [birth, worship, festivals]
+    says: >-
+      Harpocrates is said to be born about the winter solstice,
+      imperfect and infant, among the things that sprout too early.
+      For this they offer him the first growth of lentils and keep the
+      days of thanks for the safe delivery after the spring equinox.
+    quotes:
+      - text: "Harpocrates is brought forth about the winter solstice imperfect and infant in the things that sprout too early."
+        page: 368
+      - text: "they offer him first-fruits of growing lentils"
+        page: 368
+    names: [Harpocrates, Isis]
+    note: >-
+      Harpocrates. Told by those who explain the gods by the corn and
+      the seasons, whom Plutarch calls "the dull crowd" (65.1).
+
+  - id: c68-3
+    passage: "68"
+    volume: thrice-greatest-hermes-1
+    pages: [371]
+    topics: [appearance, symbols, domains]
+    says: >-
+      Harpocrates should not be taken for an imperfect or infant god
+      or a god of pulse, but for the one who guards and corrects the
+      childish, imperfect and unclear reasoning of men about the gods.
+      This is why he holds his finger to his lips, as a sign of
+      restraint and silence.
+    quotes:
+      - text: "we should not consider Harpocrates either as an imperfect or infant god"
+        page: 371
+      - text: "he has his finger laid upon his lips as a symbol of reticence and silence."
+        page: 371
+    names: [Harpocrates, Gods]
+    note: >-
+      Harpocrates. The meaning of the finger is Plutarch's; that he
+      holds it to his lips is stated as a fact.
+
+silent:
+  - topic: consorts
+    how: "No hit and no page of the treatise names a wife or a love of Horus, Aroueris or Harpocrates."
+  - topic: children
+    how: "No hit and no page of the treatise names a child of Horus, Aroueris or Harpocrates."

@@ -1,0 +1,143 @@
+god: egyptian/amun
+source: isis-and-osiris
+harvested: 2026-12-25
+
+search:
+  - how: "node tools/sources/find.ts egyptian/amun --source isis-and-osiris --content text: 29 hits (7 sure, 22 to read), all read in context; Amen stands only in Mead's footnotes, and fifteen of the hits Zeus are the Greek god"
+  - how: "The whole treatise was read, chapters 1–80 with Mead's footnotes (thrice-greatest-hermes-1, scan pages 283–388)"
+  - how: "The book itself says who is meant by Zeus in Egypt: most think that the proper name of Zeus with the Egyptians is Amoun (chapter 9, scan page 295). The chapters 12, 36 and 62 let the Egyptians tell of Zeus without the name Amoun; their notes say so"
+  - how: "The id of a passage gives the chapter and the paragraph as Mead numbers them (c12-7 is chapter 12, paragraph 7); the paragraph is no part of the address. Words in square brackets are Mead's additions"
+coverage: full
+unread: ""
+
+passages:
+  - id: c9-4
+    passage: "9"
+    volume: thrice-greatest-hermes-1
+    pages: [295]
+    topics: [names]
+    says: >-
+      Most people think that Amoun, which the Greeks change slightly
+      to Ammon, is the proper name of Zeus among the Egyptians.
+      Manetho of Sebennytos thinks that the word means what is hidden,
+      and the act of hiding.
+    quotes:
+      - text: "while the majority think that the proper name of Zeus with the Egyptians is Amoun (which we by a slight change call Ammon), Manetho"
+        page: 295
+      - text: "considers it His hidden [one], and that His [power of] hiding is made plain by the very articulation of the sound."
+        page: 295
+    names: [Zeus, Egyptians, Amoun, Ammon, Manetho]
+    note: >-
+      The stored text has "Manetho, the Sebennyte".
+
+  - id: c9-5
+    passage: "9"
+    volume: thrice-greatest-hermes-1
+    pages: [296]
+    topics: [names, domains, worship, variant]
+    says: >-
+      Hecataeus of Abdera says that the Egyptians use this word to one
+      another when they call someone, since it is a word for calling.
+      So when they call on the first god, who they think is the same
+      for every man, as one who is unseen and hidden, and ask him to
+      show himself to them, they say "Amoun".
+    quotes:
+      - text: "the Egyptians use this word to one another also when they call one to them"
+        page: 296
+      - text: "when they call to the First God — who they think is the same for every man — as unto the Unmanifest and Hidden, invoking Him to make Him manifest and plain to them, they say \"Amoun!\""
+        page: 296
+    names: [Egyptians, First God, Unmanifest and Hidden, Amoun]
+    note: >-
+      A second explanation of the name beside that of Manetho (c9-4).
+
+  - id: c12-5
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [301]
+    topics: [worship, other]
+    says: >-
+      Some say that a certain Pamyle heard a voice from the holy place
+      of Zeus, which told her to cry out that the great king Osiris
+      was born.
+    quotes:
+      - text: "from the holy [place] of Zeus, heard a voice directing her to proclaim with outcry that \"Great King Good-doing Osiris is born\""
+        page: 301
+    names: [Pamyle, Zeus, Osiris]
+    note: >-
+      Only Zeus is printed. The link to Amoun is that of chapter 9
+      (c9-4).
+
+  - id: c36-6
+    passage: "36"
+    volume: thrice-greatest-hermes-1
+    pages: [335]
+    topics: [myth, children, domains]
+    story: war-of-apophis
+    says: >-
+      Apophis, the brother of the Sun, made war on Zeus. Osiris fought
+      on his side and helped him to defeat the enemy, and Zeus adopted
+      him as his son and called him Dionysus. The tale has to do with
+      nature, for the Egyptians call the breath of the world Zeus.
+    quotes:
+      - text: "Apophis, as brother of the Sun, made war on Zeus, and that when Osiris fought on his [Zeus'] side and helped him to conquer his foe, Zeus adopted him as his son and called him Dionysus."
+        page: 335
+      - text: "Zeus — to which Dry and Fiery is hostile"
+        page: 335
+    names: [Apophis, Sun, Zeus, Osiris, Dionysus, Egyptians]
+    note: >-
+      "Another logos of the Egyptians". Before the last quote stands
+      "For Egyptians call [Cosmic] Breath", with the number of a note.
+      Only Zeus is printed. The link to Amoun is that of chapter 9
+      (c9-4).
+
+  - id: c40-7
+    passage: "40"
+    volume: thrice-greatest-hermes-1
+    pages: [340]
+    topics: [names, other]
+    says: >-
+      The Stoics say that the breath that gives birth and feeds is
+      Dionysus, the one that strikes and divides Heracles, and the one
+      that receives Ammon.
+    quotes:
+      - text: "the receptive, Ammon [Zeus]"
+        page: 340
+    names: [Stoics, Ammon, Zeus, Dionysus, Heracles]
+    note: >-
+      A teaching of Greek philosophers, not of the Egyptians. "[Zeus]"
+      is Mead's addition.
+
+  - id: c62-4
+    passage: "62"
+    volume: thrice-greatest-hermes-1
+    pages: [365]
+    topics: [myth, appearance]
+    story: isis-and-the-legs-of-zeus
+    says: >-
+      Eudoxus says that the Egyptians tell this of Zeus: his legs had
+      grown together, so that he could not walk, and for shame he
+      lived alone. Isis cut and separated these limbs and gave him an
+      even gait.
+    quotes:
+      - text: "the Egyptians tell a myth about Zeus"
+        page: 365
+      - text: "he could not walk, for shame he lived in solitude; and so Isis, by cutting in two and separating these limbs of his body, made his going even-footed."
+        page: 365
+    names: [Eudoxus, Egyptians, Zeus, Isis]
+    note: >-
+      Only Zeus is printed. The link to Amoun is that of chapter 9
+      (c9-4).
+
+silent:
+  - topic: symbols
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Amoun or the Zeus of the Egyptians."
+  - topic: parents
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Amoun or the Zeus of the Egyptians."
+  - topic: siblings
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Amoun or the Zeus of the Egyptians."
+  - topic: consorts
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Amoun or the Zeus of the Egyptians."
+  - topic: birth
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Amoun or the Zeus of the Egyptians."
+  - topic: festivals
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Amoun or the Zeus of the Egyptians."

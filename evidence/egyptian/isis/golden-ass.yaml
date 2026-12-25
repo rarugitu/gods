@@ -1,0 +1,668 @@
+god: egyptian/isis
+source: golden-ass
+harvested: 2026-12-25
+
+search:
+  - how: "node tools/sources/find.ts egyptian/isis --source golden-ass --content text: 20 hits (7 sure, 13 to read), all read in context; \"the gates of Proserpine\" (11.23) is the world of the dead, not the goddess"
+  - how: "Book 11 was read whole in English (golden-ass, the odd scan pages 567–623), because the text mostly says \"the goddess\", \"the sovereign goddess\", \"the high goddess\". The Latin pages were not read, except that the chapter numbers were taken from the index"
+  - how: "The book is a story told by Lucius, a man turned into an ass; it shows the worship of Isis at a temple by the sea and at Rome, not in Egypt. The chapter numbers stand in the Latin margin only; a passage that opens inside an English page was placed by the sense"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1
+    passage: "11.1"
+    volume: golden-ass
+    pages: [567]
+    topics: [domains]
+    says: >-
+      Lucius, still an ass, wakes at night and sees the full moon rise
+      from the sea. He thinks that the goddess is strongest at this
+      hour, that all human things are ruled by her providence, and
+      that beasts, lifeless things and all bodies in heaven, earth and
+      sea grow and shrink as she waxes and wanes.
+    quotes:
+      - text: "that goddess had most puissance and force, considering that all human things be governed by her providence"
+        page: 567
+      - text: "be by her increasing motions increased, and by her diminishing motions diminished"
+        page: 567
+    names: [goddess]
+    note: >-
+      Lucius tells the story. The goddess is here the moon; she names
+      herself as Isis in 11.5 (g5n, scan page 575).
+
+  - id: g2
+    passage: "11.2"
+    volume: golden-ass
+    pages: [569, 571]
+    topics: [names, domains]
+    says: >-
+      Lucius prays to the "blessed queen of heaven", whether she is
+      Ceres, the mother of the fruits of the earth, or the heavenly
+      Venus, or the sister of Phoebus who eases the pains of birth, or
+      Proserpine with three faces, who keeps ghosts under the earth.
+      He asks her to lift his misfortune from him and give him back
+      his human shape.
+    quotes:
+      - text: "blessed queen of heaven, whether Thou be the Dame Ceres"
+        page: 569
+      - text: "or whether Thou be the celestial Venus"
+        page: 569
+      - text: "or whether Thou be the sister of the god Phoebus"
+        page: 569
+      - text: "by whatsoever name or fashion or shape it is lawful to call upon Thee"
+        page: 569
+      - text: "Remove from me the hateful shape of mine ass"
+        page: 571
+    names: [queen of heaven, Ceres, Proserpine, Venus, Phoebus]
+    note: >-
+      Lucius speaks. He does not yet know who the goddess is; she
+      answers in 11.5.
+
+  - id: g3
+    passage: "11.3"
+    volume: golden-ass
+    pages: [571]
+    topics: [appearance, symbols, myth]
+    story: lucius-and-isis
+    says: >-
+      He falls asleep again, and a divine face rises from the middle
+      of the sea, then the whole shining figure. She has long, thick,
+      curling hair spread over her neck. On her head is a garland of
+      many flowers; on her forehead is a round disc like a mirror, or
+      rather like the moon, held on both sides by serpents, with ears
+      of corn above. Her dress of fine linen shines in white, yellow,
+      rose and flame; her cloak is deep black.
+    quotes:
+      - text: "appeared to me from the midst of the sea a divine and venerable face, worshipped even of the gods themselves."
+        page: 571
+      - text: "a plain circlet in fashion of a mirror, or rather resembling the moon by the light that it gave forth"
+        page: 571
+      - text: "borne up on either side by serpents"
+        page: 571
+      - text: "Her vestment was of finest linen yielding divers colours"
+        page: 571
+      - text: "her cloak was utterly dark and obscure"
+        page: 571
+    names: [goddess]
+    note: >-
+      Lucius describes his vision. "Ears of corn" is printed "blades
+      of corn".
+
+  - id: g4
+    passage: "11.4"
+    volume: golden-ass
+    pages: [573]
+    topics: [appearance, symbols]
+    says: >-
+      The hem and the surface of the cloak are set with stars, with
+      the moon of mid-month among them shining like a flame, and a
+      garland of all flowers and fruits runs along its border. In her
+      right hand she has a brass rattle whose rods give a clear sound
+      when she shakes it, in her left a golden cup shaped like a boat,
+      with an asp raising its head on the handle. Her shoes are worked
+      with palm, the sign of victory, and she breathes the scent of
+      Arabian spices.
+    quotes:
+      - text: "the stars glimpsed, and in the middle of them was placed the moon in mid-month"
+        page: 573
+      - text: "in her right hand she had a timbrel of brass"
+        page: 573
+      - text: "In her left hand she bare a cup of gold like unto a boat"
+        page: 573
+      - text: "an asp lifted up his head"
+        page: 573
+      - text: "Her odoriferous feet were covered with shoes interlaced and wrought with victorious palm."
+        page: 573
+    names: [asp]
+    note: >-
+      The rattle is printed "timbrel"; the word sistrum does not stand
+      in the English.
+
+  - id: g5
+    passage: "11.5"
+    volume: golden-ass
+    pages: [573, 575]
+    topics: [domains, myth]
+    story: lucius-and-isis
+    says: >-
+      The goddess says that his tears and prayers have moved her to
+      help him. She is the mother of all nature, mistress of all the
+      elements, the first offspring of the worlds, the highest of the
+      divine powers, queen of the dead and first among those in
+      heaven, the one form of all gods and goddesses. The stars of the
+      sky, the winds of the sea and the silence of the underworld obey
+      her will.
+    quotes:
+      - text: "I am she that is the natural mother of all things, mistress and governess of 'all the elements, the initial progeny of worlds, chief of the powers divine, queen of all that are in hell"
+        page: 573
+      - text: "manifested alone and under one form of all 'the gods and goddesses."
+        page: 573
+      - text: "the wholesome winds of the seas, and the lamentable silences of hell be disposed"
+        page: 575
+    names: [Lucius]
+    note: >-
+      Isis speaks to Lucius. "Hell" is the world of the dead. The
+      stored text has stray marks before "all the elements" and "the
+      gods".
+
+  - id: g5n
+    passage: "11.5"
+    volume: golden-ass
+    pages: [575]
+    topics: [names, worship]
+    says: >-
+      The whole world worships her, in different ways and under many
+      names. The Phrygians call her Mother of the gods, the Athenians
+      Minerva, the Cyprians Venus, the Cretans Diana, the Sicilians
+      Proserpine, the Eleusinians Ceres; others call her Juno,
+      Bellona, Hecate or Rhamnusia. The Ethiopians and the Egyptians,
+      who are strong in ancient learning and worship her with the
+      proper rites, call her by her true name, Queen Isis.
+    quotes:
+      - text: "my divinity is adored throughout all the world, in divers manners, in variable customs, and by many names."
+        page: 575
+      - text: "the Phrygians that are the first of ail men call me the Mother of the gods at Pessinus"
+        page: 575
+      - text: "the Egyptians, which are excellent in all kind of ancient doctrine, and by their proper ceremonies accustom to worship me, do call me by my true name, Queen Isis."
+        page: 575
+    names: [Phrygians, Mother of the gods, Minerva, Venus, Diana, Proserpine, Ceres, Juno, Bellona, Hecate, Rhamnusia, Queen Isis, Egyptians]
+    note: >-
+      Isis speaks to Lucius. A footnote of the edition explains
+      Rhamnusia as a name of Nemesis. The names are Roman.
+
+  - id: g5f
+    passage: "11.5"
+    volume: golden-ass
+    pages: [575, 577]
+    topics: [festivals, worship]
+    says: >-
+      The day after this night is holy to her. When the winter storms
+      at sea are over, her priests offer her a new ship as the
+      first-fruits of the season's sailing.
+    quotes:
+      - text: "the day which shall come after this night is dedicate to my service by an eternal religion"
+        page: 575
+      - text: "after the wintry and stormy tempests of the sea be ceased"
+        page: 575
+      - text: "to offer in my name a new ship, as a first-fruit of their navigation"
+        page: 577
+    names: [priests]
+    note: >-
+      Isis speaks to Lucius. The feast is described in 11.8–17 and
+      called "Ploiaphesia" in 11.17 (g17). No date is given.
+
+  - id: g6
+    passage: "11.6"
+    volume: golden-ass
+    pages: [577]
+    topics: [myth, symbols]
+    story: lucius-and-isis
+    says: >-
+      She tells him to follow the procession, to go up to the priest,
+      who will carry a garland of roses beside the rattle in his right
+      hand, and to snatch at the roses while he makes as though to
+      kiss the hand. So he will lose the hide of the ass, a beast she
+      has long hated.
+    quotes:
+      - text: "snatch at the roses and thereby put away the skin and shape of an ass, which kind of beast I have long time abhorred and despised."
+        page: 577
+    names: [priest]
+    note: >-
+      Isis speaks to Lucius. The English does not say why she hates
+      the ass.
+
+  - id: g6b
+    passage: "11.6"
+    volume: golden-ass
+    pages: [577, 579]
+    topics: [domains, worship]
+    says: >-
+      In return the rest of his life until death belongs to her. He
+      will live happy and famous under her protection, and in the
+      world below he will see her shining in the darkness of Acheron
+      and reigning in the depths of Styx, and will worship her. If he
+      serves her with obedience and chastity, she alone can prolong
+      his life beyond the time that fate has set.
+    quotes:
+      - text: "the residue of thy life until the hour of death shall be bound and subject to me"
+        page: 577
+      - text: "reigning in the deep profundity of Styx"
+        page: 579
+      - text: "I alone may prolong thy days above the time that the fates have appointed"
+        page: 579
+    names: [Acheron, Styx]
+    note: >-
+      Isis speaks to Lucius.
+
+  - id: g7
+    passage: "11.7"
+    volume: golden-ass
+    pages: [579]
+    topics: [names]
+    says: >-
+      Morning comes, and the birds sing a sweet welcome to the mother
+      of the stars, the parent of times and mistress of all the world.
+    quotes:
+      - text: "to the mother of the stars, the parent of times, and mistress of all the world."
+        page: 579
+    names: [mother of the stars, mistress of all the world]
+    note: >-
+      Lucius tells the story; the goddess is not named here.
+
+  - id: g9
+    passage: "11.9"
+    volume: golden-ass
+    pages: [581, 583]
+    topics: [festivals, worship]
+    says: >-
+      The procession of the saving goddess goes forth. Women in white
+      with garlands strew the way with herbs; others carry mirrors
+      behind them, turned to the goddess to show her those who come
+      after, or ivory combs, and show by their gestures that they are
+      there to dress her hair; others drop balm and ointments. A crowd
+      with lamps, torches and candles honours her who was born of the
+      stars of heaven. Pipes and flutes play, a choir of youths sings,
+      and trumpeters of Sarapis play the tune of his temple.
+    quotes:
+      - text: "the peculiar pomp of the saving goddess triumphantly march forward."
+        page: 581
+      - text: "The women"
+        page: 583
+      - text: "Others carried shining mirrors behind them which were turned towards the goddess as she came"
+        page: 583
+      - text: "doing honour thereby to her that was born of the celestial stars."
+        page: 583
+    names: [Sarapis, goddess]
+    note: >-
+      Before it (11.8, scan page 581) people walk in disguise, as
+      soldier, hunter, gladiator, philosopher and others.
+
+  - id: g10
+    passage: "11.10"
+    volume: golden-ass
+    pages: [583, 585]
+    topics: [worship, festivals, symbols, appearance]
+    says: >-
+      Then come men and women of every rank and age who have been
+      initiated, in pure white linen. The women have anointed hair
+      under a thin cloth, the men shaven, shining heads. They shake
+      rattles of brass, silver and gold. The chief priests carry the
+      holy things of the gods: a golden lamp, vessels named after the
+      providence of the goddess, a palm tree with golden leaves, the
+      staff of Mercury, a left hand as a sign of justice, a golden
+      vessel in the shape of a breast from which milk flows, a
+      winnowing fan and a wine jar.
+    quotes:
+      - text: "whose garments, being of the whitest linen, glistened all the streets over."
+        page: 583
+      - text: "the men had their crowns shaven and shining bright"
+        page: 583
+      - text: "held in their hands timbrels of brass, silver, aye and gold"
+        page: 585
+      - text: "carried a round vessel of gold, in form of a breast, whence milk"
+        page: 585
+    names: [initiate, goddess]
+    note: >-
+      What the second priest carries is unclear in the English: "those
+      pots to which the succouring providence of the high goddess
+      herself had given their name".
+
+  - id: g11
+    passage: "11.11"
+    volume: golden-ass
+    pages: [585, 587]
+    topics: [symbols, festivals, worship]
+    says: >-
+      After Anubis comes a cow walking upright, the image of the great
+      goddess, the fruitful mother of all. A man carries a chest with
+      the secrets of the religion. Another carries the venerable
+      figure of the godhead, unlike any beast, bird or man: a small
+      golden vessel, round at the bottom, covered with Egyptian
+      pictures, with a long spout and a handle on which an asp raises
+      its neck.
+    quotes:
+      - text: "a cow with an upright gait, the cow representing the great"
+        page: 585
+      - text: "that is the fruitful mother of all"
+        page: 585
+      - text: "the venerable figure of the godhead, not formed like any beast, bird, savage thing, or human shape"
+        page: 587
+      - text: "whereupon stood an asp"
+        page: 587
+    names: [Anubis, cow, great goddess]
+
+  - id: g13
+    passage: "11.12–13"
+    volume: golden-ass
+    pages: [587, 589]
+    topics: [myth, worship]
+    story: lucius-and-isis
+    says: >-
+      The priest comes with the rattle and the garland of roses, as
+      she had foretold; he had been warned in the night. He holds out
+      the roses, Lucius eats them, and his ass's hair, hide, hoofs,
+      ears and tail disappear. The people marvel and praise the
+      goddess for so clear a miracle.
+    quotes:
+      - text: "carrying in his right hand both the timbrel and the garland of roses to give me"
+        page: 587
+      - text: "my deform and assy face abated"
+        page: 589
+      - text: "the religious honoured the goddess for so evident a miracle"
+        page: 589
+    names: [goddess, priest]
+
+  - id: g15
+    passage: "11.15"
+    volume: golden-ass
+    pages: [591, 593]
+    topics: [domains, worship]
+    says: >-
+      The priest tells Lucius that blind fortune has no power over
+      those who have given their lives to the service of the goddess.
+      He is now under the protection of a fortune that sees and lights
+      up the other gods with her light. He is to join her holy order;
+      when he begins to serve the goddess, he will feel his freedom
+      more.
+    quotes:
+      - text: "fortune hath no puissance against them which have devoted their lives to serve and honour the majesty of our goddess."
+        page: 591
+      - text: "delivered from his former so great miseries by the providence of the goddess Isis"
+        page: 593
+      - text: "when thou beginnest to serve and honour the goddess, then shalt thou feel the more the fruit of thy liberty."
+        page: 593
+    names: [Isis, Lucius, fortune]
+    note: >-
+      The priest speaks to Lucius.
+
+  - id: g16
+    passage: "11.16"
+    volume: golden-ass
+    pages: [593, 595]
+    topics: [festivals, worship, symbols]
+    says: >-
+      They come to the shore. The great priest purifies a ship painted
+      with Egyptian pictures and dedicates it to the goddess. On its
+      white linen sail stands a wish for a lucky new season of
+      sailing; the mast is of pine, the stern is plated with gold and
+      shaped like a goose's neck. The people load the ship with spices
+      and gifts, pour milk into the sea and let it go, and it sails
+      off with a fair wind.
+    quotes:
+      - text: "a boat cunningly wrought and compassed about with divers pictures according to the fashion of the Egyptians"
+        page: 593
+      - text: "unto the name of the goddess."
+        page: 595
+      - text: "which should testify the navigation of the new season to be prosperous"
+        page: 595
+      - text: "poured libation of milk into the sea"
+        page: 595
+    names: [Egyptians, goddess]
+    note: >-
+      The last line of scan page 593 is damaged in the stored text.
+
+  - id: g17
+    passage: "11.17"
+    volume: golden-ass
+    pages: [595, 597]
+    topics: [festivals, worship, names]
+    says: >-
+      They return to the temple, and the priests put the holy images
+      back in the inner room of the goddess. A scribe calls together
+      the college of the Pastophores, prays for the emperor, the
+      senate, the knights, the Roman people and the sailors and ships
+      of the empire, and calls out in Greek "Ploiaphesia": the ships
+      may now sail. The people kiss the feet of a silver image of the
+      goddess on the temple steps.
+    quotes:
+      - text: "went into the secret chamber of the goddess"
+        page: 595
+      - text: "\"Ploiaphesia,\""
+        page: 597
+      - text: "which signified that it was now lawful for the ships to depart"
+        page: 597
+      - text: "embracing the feet of a silver image of the goddess upon the steps of the temple."
+        page: 597
+    names: [Pastophores, Ploiaphesia, Rome, Grecian]
+    note: >-
+      "The great Prince" is the emperor, "the noble order of Chivalry"
+      the knights. The word "Ploiaphesia" is Greek; a damaged footnote
+      on scan page 597 discusses the reading.
+
+  - id: g19
+    passage: "11.19"
+    volume: golden-ass
+    pages: [599]
+    topics: [worship, myth]
+    story: lucius-and-isis
+    says: >-
+      Lucius rents a house within the temple grounds and lives with
+      the priests. Every night the goddess appears to him and bids him
+      to be initiated, but he hesitates, because he has heard that her
+      service is hard and the chastity of the priests difficult to
+      keep.
+    quotes:
+      - text: "nor was there any night nor sleep but that the goddess appeared to me, persuading and commanding me to take the order of her religion"
+        page: 599
+      - text: "her obeisance was hard, the chastity of the priests difficult to keep"
+        page: 599
+    names: [goddess]
+
+  - id: g20
+    passage: "11.20"
+    volume: golden-ass
+    pages: [601]
+    topics: [worship]
+    says: >-
+      In the morning the doors of the temple are opened and the white
+      curtains drawn aside, and Lucius prays before the face of the
+      goddess. The priest prepares the altars with prayers and brings
+      holy water from the sanctuary for the offering, and the faithful
+      sing the morning hymn.
+    quotes:
+      - text: "when the white curtains were drawn aside, I began to pray before the face of the goddess"
+        page: 601
+      - text: "fetched out of the sanctuary the holy water for the libation"
+        page: 601
+    names: [goddess, priest]
+
+  - id: g21
+    passage: "11.21"
+    volume: golden-ass
+    pages: [603]
+    topics: [domains, worship]
+    says: >-
+      The chief priest says that the goddess herself appoints the day
+      of each initiation, the priest and the cost. No one may take the
+      mysteries without her command. It is in her power to damn and to
+      save all people. The initiation is like a willing death and a
+      hard-won return to life, and she can make people who stand at
+      the end of their lives as if newly born.
+    quotes:
+      - text: "the day when any one should be admitted into their order is appointed by the goddess"
+        page: 603
+      - text: "it was in her power both to damn and to save all persons"
+        page: 603
+      - text: "the taking of such orders was like to a voluntary death and a difficult recovery to health"
+        page: 603
+      - text: "to make them as it were new-born"
+        page: 603
+    names: [goddess]
+    note: >-
+      The chief priest speaks, in the words of Lucius. "Damn" and
+      "save" are Adlington's words.
+
+  - id: g22
+    passage: "11.22"
+    volume: golden-ass
+    pages: [605, 607]
+    topics: [myth, names, worship]
+    story: lucius-and-isis
+    says: >-
+      One dark night the goddess appears and tells Lucius that the day
+      has come, what he must prepare, and that her chief priest
+      Mithras will initiate him. The priest calls her the "goddess of
+      many names". He shows Lucius holy books in unknown letters and
+      pictures of beasts.
+    quotes:
+      - text: "in a dark night she appeared to me in a vision, declaring in words not dark that the day was"
+        page: 605
+      - text: "she had appointed her principal priest Mithras"
+        page: 605
+      - text: "this goddess of many"
+        page: 605
+      - text: "certain books written with unknown characters, partly painted with figures of beasts"
+        page: 607
+    names: [goddess, Mithras]
+    note: >-
+      Mithras is the name of the priest, not the god. "Names" stands
+      on the next line after "goddess of many -".
+
+  - id: g23
+    passage: "11.23"
+    volume: golden-ass
+    pages: [607, 609]
+    topics: [worship]
+    says: >-
+      Lucius is washed and purified, eats no meat and drinks no wine
+      for ten days, and is led in a new linen robe to the innermost
+      part of the temple. What was done there he may not tell. He says
+      only that he came near the gates of Proserpine, was carried
+      through all the elements and returned, saw the sun shine at
+      midnight, and came before the gods of heaven and of the
+      underworld and worshipped them.
+    quotes:
+      - text: "commanding me generally before all the rest to fast by the space of ten continual days"
+        page: 607
+      - text: "I approached near unto hell, even to the gates of Proserpine, and after that I was ravished throughout all the elements"
+        page: 609
+    names: [goddess, Proserpine, gods celestial]
+    note: >-
+      Lucius speaks to the reader. The gates of Proserpine are the
+      world of the dead.
+
+  - id: g24
+    passage: "11.24"
+    volume: golden-ass
+    pages: [609, 611]
+    topics: [worship, appearance]
+    says: >-
+      In the morning he stands on a wooden platform before the image
+      of the goddess, in twelve robes, with a precious cloak
+      embroidered with dragons and griffins, a torch in his hand and a
+      garland of flowers on his head from which white palm leaves
+      stand out like rays, dressed like the sun. The day is kept as
+      the birthday of his initiation.
+    quotes:
+      - text: "before the figure and remembrance of the goddess"
+        page: 609
+      - text: "I was adorned like unto the sun"
+        page: 611
+      - text: "the feast, the nativity of my holy order"
+        page: 611
+    names: [goddess, Olympian stole, sun]
+    note: >-
+      What is described is the dress of the initiate, not of the
+      goddess.
+
+  - id: g25
+    passage: "11.25"
+    volume: golden-ass
+    pages: [611, 613]
+    topics: [domains, names]
+    says: >-
+      Lucius thanks the goddess in a prayer. She is the lasting
+      comfort of mankind, a loving mother to those in trouble; she
+      helps men on land and sea, drives storms and dangers from their
+      lives, unwinds the tangled web of fate, calms the storms of
+      fortune and holds back the harmful courses of the stars. The
+      gods above and below honour her. She turns the earth, gives
+      light to the sun, rules the world and treads down the power of
+      the underworld; at her word the winds blow, the seeds grow and
+      the seasons return.
+    quotes:
+      - text: "the perpetual! comfort of human kind"
+        page: 611
+      - text: "bearest a great affection to the adversities of the miserable as a loving mother"
+        page: 611
+      - text: "Thou art she that puttest away all storms and dangers from men's life"
+        page: 611
+      - text: "Thou dost make all the earth to turn, Thou givest light to the sun, Thou governest the world, Thou treadest down the power of hell"
+        page: 613
+      - text: "at Thy commandment the winds do blow"
+        page: 613
+    names: [dame, fate, hell]
+    note: >-
+      Lucius speaks to the goddess before her image. The stored text
+      prints "perpetual!" with a stray mark.
+
+  - id: g26
+    passage: "11.26"
+    volume: golden-ass
+    pages: [615]
+    topics: [worship, names]
+    says: >-
+      Lucius goes to Rome and prays daily to the sovereign goddess
+      Isis, who is called Campensis after the place of her temple and
+      is worshipped with great devotion by the people of Rome.
+    quotes:
+      - text: "the sovereign goddess Isis, who, by reason of the place where her temple was builded, was called Campensis"
+        page: 615
+      - text: "continually is adored of the, people of Rome"
+        page: 615
+    names: [Isis, Campensis, Rome]
+    note: >-
+      The footnote places the temple in the Campus Martius.
+
+  - id: g27
+    passage: "11.27"
+    volume: golden-ass
+    pages: [615]
+    topics: [worship, variant]
+    says: >-
+      Called by the goddess to a new consecration, Lucius comes to the
+      thought that he has been initiated only into the religion of
+      Isis, not into that of great Osiris, the highest father of all
+      the gods. The two religions are joined, even one, yet their
+      rites differ greatly.
+    quotes:
+      - text: "was only religious to the goddess Isis, but not yet sacred to the religion of great Osiris"
+        page: 615
+      - text: "although there was a religious concord or even unity, yet there was a great difference of order and ceremony"
+        page: 615
+    names: [Isis, Osiris]
+    note: >-
+      The passage does not call them husband and wife; it joins their
+      cults only. Differs in standing from 11.5, where Isis is the
+      first of all gods; here Osiris is "the sovereign father of all
+      the gods".
+
+  - id: g29
+    passage: "11.29"
+    volume: golden-ass
+    pages: [621]
+    topics: [worship]
+    says: >-
+      Called to a third initiation, Lucius learns in a dream that the
+      robe of the goddess, which he put on in the province, still lies
+      in the temple there, so that he cannot wear it on her feast days
+      at Rome.
+    quotes:
+      - text: "the garment of the goddess which thou tookest in the province doth still remain in the temple there"
+        page: 621
+    names: [goddess, Rome]
+    note: >-
+      A gentle divine image speaks in a dream; it is not named.
+
+silent:
+  - topic: parents
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Isis."
+  - topic: siblings
+    how: "No sister or brother of the goddess is named. The \"sister of the god Phoebus\" (11.2) is one of the goddesses whose names Lucius tries in his prayer."
+  - topic: consorts
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Isis."
+  - topic: children
+    how: "No child of hers is named. That she is the mother of all things or of the gods is recorded under names and domains; the daughter Proserpine (11.2) is that of Ceres."
+  - topic: birth
+    how: "Searched for in the whole of book 11; nothing of the kind is said of Isis."

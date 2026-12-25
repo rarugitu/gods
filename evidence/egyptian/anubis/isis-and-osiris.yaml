@@ -1,0 +1,178 @@
+god: egyptian/anubis
+source: isis-and-osiris
+harvested: 2026-12-25
+
+search:
+  - how: "node tools/sources/find.ts egyptian/anubis --source isis-and-osiris --content text: 15 hits (all sure), all read in context; the hit Anpu and some others stand in Mead's footnotes and are not harvested here"
+  - how: "The whole treatise was read, chapters 1–80 with Mead's footnotes (thrice-greatest-hermes-1, scan pages 283–388)"
+  - how: "The id of a passage gives the chapter and the paragraph as Mead numbers them (c12-6 is chapter 12, paragraph 6); the paragraph is no part of the address. Words in square brackets are Mead's additions"
+coverage: full
+unread: ""
+
+passages:
+  - id: c14-6
+    passage: "14"
+    volume: thrice-greatest-hermes-1
+    pages: [305, 306]
+    topics: [myth, parents, birth, names, domains, symbols]
+    story: birth-of-anubis
+    says: >-
+      Isis learned that Osiris had without knowing it united himself
+      with her sister Nephthys, and looked for the child that Nephthys
+      had borne and at once exposed for fear of Typhon. With toil and
+      trouble, led by dogs, she found it. She reared it, and it became
+      her guard and follower and was called Anubis. He is said to
+      guard the gods as dogs guard men.
+    quotes:
+      - text: "she sought for the babe"
+        page: 306
+      - text: "after it was found with toil and trouble — dogs"
+        page: 306
+      - text: "guiding Isis to it — it was reared and became her guard and follower, being called Anubis, and is said to guard the Gods, as their dogs men."
+        page: 306
+    names: [Isis, Osiris, Nephthys, Typhon, Anubis]
+    note: >-
+      The mother is Nephthys ("(for she [N.] exposed it immediately
+      she bore it", scan page 306). That Osiris is the father follows
+      from the story; the sentence does not say it in so many words.
+
+  - id: c15-1
+    passage: "15"
+    volume: thrice-greatest-hermes-1
+    pages: [306]
+    topics: [myth]
+    story: search-of-isis
+    says: >-
+      From him Isis learned about the chest: the sea had carried it to
+      the country of Byblos.
+    quotes:
+      - text: "It was from him she got intelligence about the chest"
+        page: 306
+    names: [Byblos]
+    note: >-
+      "Him" is Anubis and "she" Isis, both named in the sentence
+      before (14.7).
+
+  - id: c38-5
+    passage: "38"
+    volume: thrice-greatest-hermes-1
+    pages: [337]
+    topics: [parents, birth]
+    says: >-
+      Isis conceived Horus in lawful wedlock, but Nephthys conceived
+      Anubis in secret.
+    quotes:
+      - text: "Isis conceived Horus in lawful wedlock, but Nephthys Anubis clandestinely."
+        page: 337
+    names: [Osiris, Nephthys, Isis, Horus, Anubis]
+    note: >-
+      The sentences before speak of the union of Osiris with Nephthys.
+
+  - id: c44-3
+    passage: "44"
+    volume: thrice-greatest-hermes-1
+    pages: [344]
+    topics: [parents, names, symbols, other]
+    says: >-
+      When Nephthys conceives Anubis, Isis adopts him. Nephthys is
+      what lies unseen below the earth, Isis what is seen above it.
+      The circle that touches both, the horizon, is called Anubis and
+      is likened to a dog, since the dog sees equally by day and by
+      night.
+    quotes:
+      - text: "when Nephthys conceives Anubis, Isis adopts him."
+        page: 344
+      - text: "has been called Anubis, and is likened to a dog for its characteristic; for the dog has the use of its sight both by day and"
+        page: 344
+    names: [Nephthys, Anubis, Isis, Horizon]
+    note: >-
+      The myth explained by nature. After "by day and" the stored text
+      prints "nightalike".
+
+  - id: c44-5
+    passage: "44"
+    volume: thrice-greatest-hermes-1
+    pages: [344]
+    topics: [domains, names]
+    says: >-
+      Among the Egyptians Anubis seems to have the same power as
+      Hecate among the Greeks: he belongs both to the earth below and
+      to heaven.
+    quotes:
+      - text: "Anubis seems to possess this power among Egyptians — just as Hecate with Greeks — being at one and the same time chthonian and olympian."
+        page: 344
+    names: [Anubis, Egyptians, Hecate, Greeks]
+
+  - id: c44-6
+    passage: "44"
+    volume: thrice-greatest-hermes-1
+    pages: [344]
+    topics: [names, worship, variant]
+    says: >-
+      Some think that Anubis is Kronos, and that he is called Dog
+      because he bears everything out of himself. The worshippers of
+      Anubis have a mystery that may not be spoken of.
+    quotes:
+      - text: "Some, however, think that Anubis is Kronos;"
+        page: 344
+      - text: "he got the name of Dog"
+        page: 344
+      - text: "for the worshippers of Anubis some [mystery] or other that may not be spoken of."
+        page: 344
+    names: [Anubis, Kronos, Dog]
+    note: >-
+      Against chapter 14 (c14-6) and 38 (c38-5), where he is the child
+      of Nephthys. The name is explained by a likeness of two Greek
+      words.
+
+  - id: c44-8
+    passage: "44"
+    volume: thrice-greatest-hermes-1
+    pages: [344]
+    topics: [symbols, worship]
+    says: >-
+      In olden times the dog had the highest honours in Egypt. But
+      when Cambyses killed the Apis and threw it out, no animal but
+      the dog came near or touched the carcase, and so it lost its
+      place as the first and most honoured of animals.
+    quotes:
+      - text: "In olden times, indeed, the dog enjoyed the highest honours in Egypt"
+        page: 344
+      - text: "no [animal] approached or touched its carcase but only the dog"
+        page: 344
+    names: [Egypt, Cambyses, Apis]
+    note: >-
+      Told of the dog as an animal, right after the worship of Anubis;
+      the sentence does not name the god.
+
+  - id: c61-2
+    passage: "61"
+    volume: thrice-greatest-hermes-1
+    pages: [363, 364]
+    topics: [names, domains, worship, symbols]
+    says: >-
+      The Reason that brings to light the things of heaven and also
+      belongs to those that are carried upward is called Anubis and
+      sometimes Hermanubis, the first name for the things above, the
+      second for those below. So they offer him a white cock in the
+      first character and a saffron-coloured one in the second.
+    quotes:
+      - text: "is called Anubis, and sometimes also Hermanubis"
+        page: 364
+      - text: "they offer him in his former capacity a white cock,"
+        page: 364
+      - text: "and in his latter a saffron-coloured one"
+        page: 364
+    names: [Reason, Anubis, Hermanubis]
+
+silent:
+  - topic: siblings
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Anubis."
+  - topic: consorts
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Anubis."
+  - topic: children
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Anubis."
+  - topic: festivals
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Anubis."
+  - topic: appearance
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Anubis."

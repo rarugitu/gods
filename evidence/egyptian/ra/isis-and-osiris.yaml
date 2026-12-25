@@ -1,0 +1,260 @@
+god: egyptian/ra
+source: isis-and-osiris
+harvested: 2026-12-25
+
+search:
+  - how: "node tools/sources/find.ts egyptian/ra --source isis-and-osiris --content text: 36 hits (3 sure, 33 to read), all read in context; the name Ra stands only in Mead's footnotes, and most hits of Sun are the sun in the sky"
+  - how: "The whole treatise was read, chapters 1–80 with Mead's footnotes (thrice-greatest-hermes-1, scan pages 283–388)"
+  - how: "The book prints Helios (twice, in chapter 12) and the Sun, and nowhere says that either is Ra. The passages below are those in which the sun is a god of the Egyptian myth or is worshipped. That Ra is meant has to be cited from another source"
+  - how: "Left out: chapters 34.2–38 and 40–41, 43–44, 51 and 55, where the sun is the star in explanations of the myth, and 80.8–10 (the sun and the incense)"
+  - how: "The id of a passage gives the chapter and the paragraph as Mead numbers them (c12-7 is chapter 12, paragraph 7); the paragraph is no part of the address. Words in square brackets are Mead's additions"
+coverage: full
+unread: ""
+
+passages:
+  - id: c6-1
+    passage: "6"
+    volume: thrice-greatest-hermes-1
+    pages: [290]
+    topics: [worship]
+    says: >-
+      The servants of the god in Sun-city never bring wine into the
+      holy place, since it is not right to drink by day while their
+      lord and king looks on. The other priests use wine, but little.
+    quotes:
+      - text: "the servants of the God in Sun-city"
+        page: 290
+      - text: "do not at all bring it into the sacred place, as 'tis not right [for them] to drink by day while He, their Lord and King, looks on."
+        page: 290
+    names: ["Sun-city", God, Lord and King]
+    note: >-
+      The god is not named. That he is the Sun follows from the name
+      of the city and from "looks on"; Mead's note says it:
+      "Heliopolis — the God being the 'Sun'".
+
+  - id: c11-3
+    passage: "11"
+    volume: thrice-greatest-hermes-1
+    pages: [299]
+    topics: [symbols, birth]
+    says: >-
+      The Egyptians do not believe that the sun rises as a new-born
+      child from a lotus; they write "sunrise" in this way, as a
+      riddle for the sun's being kindled again out of moisture.
+    quotes:
+      - text: "Nor do they think that the sun rises as a new-born babe from a lotus, but so they write \"sun-rise,\""
+        page: 299
+    names: [sun]
+    note: >-
+      Plutarch says so to warn Klea against taking the pictures
+      literally.
+
+  - id: c12-2
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [300]
+    topics: [myth]
+    story: birth-of-the-five-gods
+    says: >-
+      When Rhea secretly united with Kronos, Helios noticed and called
+      down on her that she should not give birth in any month or year.
+      Hermes got round it with five days that he had won at draughts.
+    quotes:
+      - text: "secretly united with Kronos, Helios on"
+        page: 300
+      - text: "it imprecated her not to bring forth in month or year."
+        page: 300
+    names: [Kronos, Helios, Hermes, Selene]
+    note: >-
+      The stored text prints "Ehea" for Rhea. The five days are on
+      scan page 301 (12.3).
+
+  - id: c12-7
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [302]
+    topics: [children]
+    says: >-
+      Of the five gods born on the added days Osiris and Aroueris were
+      from Helios.
+    quotes:
+      - text: "Osiris and Aroueris were from Helios, Isis from Hermes, and Typhon and Nephthys from Kronos"
+        page: 302
+    names: [Osiris, Aroueris, Helios, Isis, Hermes, Typhon, Nephthys, Kronos]
+    note: >-
+      Some say instead that Aroueris is a child of Isis and Osiris
+      (12.9, same page).
+
+  - id: c30-4
+    passage: "30"
+    volume: thrice-greatest-hermes-1
+    pages: [327]
+    topics: [festivals, worship]
+    says: >-
+      At the feast of offerings of the Sun the worshippers are told
+      not to wear anything of gold and not to give food to an ass.
+    quotes:
+      - text: "on the Feast of Offerings of the Sun, they pass the word to the worshippers not to wear on the body things made of gold nor to give food to an ass."
+        page: 327
+    names: [Feast of Offerings of the Sun]
+    note: >-
+      The ass is the animal of Typhon (30.2–3, same page).
+
+  - id: c33-5
+    passage: "33"
+    volume: thrice-greatest-hermes-1
+    pages: [331]
+    topics: [symbols, worship]
+    says: >-
+      The black ox Mnevis is kept at Sun-city; it is sacred to Osiris,
+      and some think it the father of the Apis.
+    quotes:
+      - text: "the ox that is kept at Sun-city which they call Mnevis — sacred to Osiris"
+        page: 331
+    names: ["Sun-city", Mnevis, Osiris, Apis]
+    note: >-
+      The passage gives the ox to Osiris, not to the Sun. Mead's note
+      on scan page 294 calls Mnevis a symbol of Ra: that is his
+      statement.
+
+  - id: c34-1
+    passage: "34"
+    volume: thrice-greatest-hermes-1
+    pages: [331]
+    topics: [symbols]
+    says: >-
+      They say that the sun and the moon do not ride in chariots but
+      sail round in boats, a riddle for their being born in moisture
+      and fed by it.
+    quotes:
+      - text: "sun and moon do not use chariots for vehicles, but sail round in boats"
+        page: 331
+    names: [sun, moon]
+
+  - id: c36-6
+    passage: "36"
+    volume: thrice-greatest-hermes-1
+    pages: [335]
+    topics: [siblings, myth, other]
+    story: war-of-apophis
+    says: >-
+      Apophis, the brother of the Sun, made war on Zeus. Osiris fought
+      on the side of Zeus, who adopted him as his son. The dry and
+      fiery thing that is hostile to Zeus is not the Sun, but it has a
+      certain kinship with him.
+    quotes:
+      - text: "Apophis, as brother of the Sun, made war on Zeus"
+        page: 335
+      - text: "is not the Sun, but it has a certain kinship with him."
+        page: 335
+    names: [Apophis, Sun, Zeus, Osiris, Dionysus]
+    note: >-
+      The Sun himself does not act in the tale.
+
+  - id: c41-4
+    passage: "41"
+    volume: thrice-greatest-hermes-1
+    pages: [341]
+    topics: [other]
+    says: >-
+      They have a myth that Heracles is settled in the sun and goes
+      round with it, while Hermes does the same with the moon.
+    quotes:
+      - text: "Heracles is settled in the Sun and accompanies him in his revolutions"
+        page: 341
+    names: [Heracles, Sun, Hermes, Moon]
+
+  - id: c52-1
+    passage: "52"
+    volume: thrice-greatest-hermes-1
+    pages: [353]
+    topics: [names, other]
+    says: >-
+      In the sacred hymns to Osiris they call on him who is hidden in
+      the arms of the sun. They think that the sun as well as the moon
+      is eye and light of Horus.
+    quotes:
+      - text: "they invoke him who is hidden in the Arms of the Sun"
+        page: 353
+      - text: "not only the moon but also the sun is eye and light of Horus."
+        page: 353
+    names: [Osiris, Arms of the Sun, Horus]
+
+  - id: c52-2
+    passage: "52"
+    volume: thrice-greatest-hermes-1
+    pages: [353, 354]
+    topics: [festivals]
+    says: >-
+      On the eighth day of the waning half of the month Paophi, after
+      the autumn equinox, they keep the Birthday of the Sun's Staff, a
+      sign that the sun then needs a support, because he grows weak in
+      heat and light.
+    quotes:
+      - text: "on the eighth of the waning [half] of Paophi"
+        page: 353
+      - text: "they keep the Birthday of the Sun's Staff, after the autumnal equinox"
+        page: 353
+    names: [Paophi, "Birthday of the Sun's Staff"]
+    note: >-
+      Mead equates Paophi roughly with October.
+
+  - id: c52-5
+    passage: "52"
+    volume: thrice-greatest-hermes-1
+    pages: [354]
+    topics: [worship]
+    says: >-
+      Horus, the son of Osiris, is said to have been the first of all
+      to make offerings to the Sun, on the fourth day of the waxing
+      moon. Every day they burn incense to the Sun three times: resin
+      when he rises, myrrh at noon and the mixture called kuphi when
+      he sets, so as to win his favour.
+    quotes:
+      - text: "Horus, son of Osiris, is said to have been the first of all to make offerings to the Sun on the fourth of the waxing moon"
+        page: 354
+      - text: "every day they offer incense to the Sun in three kinds — resin at his rising, myrrh at mid-heaven, and what is called \"kuphi\" at his setting"
+        page: 354
+      - text: "they think to make the Sun propitious to them and to do him service."
+        page: 354
+    names: [Horus, Osiris, Sun, Birthdays of Horus]
+    note: >-
+      Chapters 79–80 (scan pages 385–388) explain the three kinds of
+      incense and name the sixteen ingredients of kuphi.
+
+  - id: c52-7
+    passage: "52"
+    volume: thrice-greatest-hermes-1
+    pages: [354]
+    topics: [names, other]
+    says: >-
+      There are those who say outright that Osiris is the Sun and Isis
+      the Moon.
+    quotes:
+      - text: "there are those who say point-blank that Osiris is Sun"
+        page: 354
+    names: [Osiris, Sun, Sirius, Isis, Moon]
+
+  - id: c61-5
+    passage: "61"
+    volume: thrice-greatest-hermes-1
+    pages: [364]
+    topics: [names, other]
+    says: >-
+      In the so-called Books of Hermes the power that rules the
+      ordered course of the sun is called Horus, and Apollo by the
+      Greeks.
+    quotes:
+      - text: "they call the Power that rules the ordained revolution of the Sun, Horus, while the Greeks [call it] Apollo"
+        page: 364
+    names: [Books of Hermes, Sun, Horus, Apollo]
+
+silent:
+  - topic: domains
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Helios or the Sun as a god."
+  - topic: parents
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Helios or the Sun as a god."
+  - topic: consorts
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Helios or the Sun as a god."
+  - topic: appearance
+    how: "Searched for in all hits and in the whole treatise, read through; nothing of the kind is said of Helios or the Sun as a god."
