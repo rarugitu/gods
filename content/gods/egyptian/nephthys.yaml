@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Nephthys
+  pl: Neftyda
 original:
   text: Nebt-ḥet
   lang: egy-Latn
@@ -83,6 +84,7 @@ symbols:
   - id: bird
     name:
       en: Bird
+      pl: ptak
     cites:
       - source: breasted
         passage: p. 27
@@ -106,6 +108,7 @@ symbols:
   - id: horns
     name:
       en: Horns and disk
+      pl: rogi i tarcza
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -131,6 +134,7 @@ symbols:
   - id: name-sign
     name:
       en: Sign of her name on her head
+      pl: znak jej imienia na głowie
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -148,6 +152,7 @@ symbols:
   - id: sistrum
     name:
       en: Sistrum
+      pl: sistrum
     ref: glossary:sistrum
     cites:
       - source: isis-and-osiris
@@ -167,6 +172,7 @@ relatives:
     kind: parent
     name:
       en: Geb
+      pl: Geb
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -185,6 +191,7 @@ relatives:
     kind: parent
     name:
       en: Nut
+      pl: Nut
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -202,6 +209,7 @@ relatives:
     kind: parent
     name:
       en: Shu
+      pl: Szu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -220,6 +228,7 @@ relatives:
     kind: parent
     name:
       en: Tefnut
+      pl: Tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -238,6 +247,7 @@ relatives:
     kind: sibling
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     cites:
       - source: book-of-the-dead
@@ -265,6 +275,7 @@ relatives:
     kind: sibling
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     cites:
       - source: book-of-the-dead
@@ -291,6 +302,7 @@ relatives:
     kind: sibling
     name:
       en: Set
+      pl: Set
     ref: set
     cites:
       - source: legends-of-the-gods
@@ -309,6 +321,7 @@ relatives:
     kind: sibling
     name:
       en: Horus the Elder
+      pl: Horus Starszy
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -334,6 +347,7 @@ relatives:
     kind: consort
     name:
       en: Set
+      pl: Set
     ref: set
     cites:
       - source: isis-and-osiris
@@ -359,6 +373,7 @@ relatives:
     kind: consort
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     cites:
       - source: isis-and-osiris
@@ -377,6 +392,7 @@ relatives:
     kind: child
     name:
       en: Anubis
+      pl: Anubis
     ref: anubis
     cites:
       - source: isis-and-osiris
@@ -403,6 +419,7 @@ relatives:
     kind: counterpart
     name:
       en: Aphrodite
+      pl: Afrodyta
     ref: greek/aphrodite
     cites:
       - source: isis-and-osiris
@@ -423,6 +440,7 @@ summary:
   - id: summary-1
     text:
       en: Nephthys is a goddess who protects the dead and weeps for her dead brother [[egyptian/osiris|Osiris]].
+      pl: Neftyda jest boginią, która chroni zmarłych i opłakuje swojego zmarłego brata [[egyptian/osiris|Ozyrysa]].
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -454,6 +472,7 @@ summary:
   - id: summary-2
     text:
       en: She is a daughter of the earth god Geb and the sky goddess Nut, and a sister of [[egyptian/isis|Isis]].
+      pl: Jest córką boga ziemi Geba i bogini nieba Nut oraz siostrą [[egyptian/isis|Izydy]].
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -478,6 +497,7 @@ summary:
   - id: summary-3
     text:
       en: Plutarch, a Greek writer, says that she is married to [[egyptian/set|Set]], who is also her brother.
+      pl: Grecki pisarz Plutarch mówi, że Neftyda jest żoną [[egyptian/set|Seta]], który jest też jej bratem.
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -506,6 +526,7 @@ summary:
   - id: summary-4
     text:
       en: In his story, however, she has a son, [[egyptian/anubis|Anubis]], by Osiris.
+      pl: W jego opowieści bogini ma jednak z Ozyrysem syna, [[egyptian/anubis|Anubisa]].
     cites:
       - source: isis-and-osiris
         passage: "14"
@@ -524,6 +545,7 @@ summary:
   - id: summary-5
     text:
       en: In the *Book of the Dead* it is she who nursed [[egyptian/horus|Horus]], the son of Isis.
+      pl: W *Księdze Umarłych* to Neftyda piastowała [[egyptian/horus|Horusa]], syna Izydy.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -544,10 +566,12 @@ myths:
   - id: mourning
     title:
       en: The two mourning sisters
+      pl: Dwie siostry w żałobie
     claims:
       - id: mourning-1
         text:
           en: The scholar Breasted quotes the Pyramid Texts, which stand on the walls inside five old pyramids.
+          pl: Uczony Breasted przytacza Teksty Piramid, które znajdują się na ścianach wewnątrz pięciu starych piramid.
         cites:
           - source: breasted
             passage: p. 84–85
@@ -567,6 +591,7 @@ myths:
       - id: mourning-2
         text:
           en: There Nephthys and [[egyptian/isis|Isis]] come as birds and find [[egyptian/osiris|Osiris]], felled to the earth by his brother Set.
+          pl: W tych tekstach Neftyda i [[egyptian/isis|Izyda]] przybywają pod postacią ptaków i znajdują [[egyptian/osiris|Ozyrysa]], którego powalił na ziemię jego brat Set.
         cites:
           - source: breasted
             passage: p. 27
@@ -584,6 +609,7 @@ myths:
       - id: mourning-3
         text:
           en: Nephthys says that she has found him.
+          pl: Neftyda mówi, że go znalazła.
         cites:
           - source: breasted
             passage: p. 27
@@ -599,6 +625,7 @@ myths:
       - id: mourning-4
         text:
           en: Another passage calls on both sisters to weep for their brother.
+          pl: Inny fragment wzywa obie siostry, by płakały nad bratem.
         cites:
           - source: breasted
             passage: p. 27
@@ -615,6 +642,7 @@ myths:
       - id: mourning-5
         text:
           en: Osiris is also told that Nephthys has purified him and that the two sisters have put his flesh together.
+          pl: Ozyrysowi mówi się też, że Neftyda go oczyściła i że obie siostry złożyły jego ciało w całość.
         cites:
           - source: breasted
             passage: p. 32–33
@@ -636,6 +664,7 @@ myths:
       - id: mourning-6
         text:
           en: When he is to rise, one text says that his bandages are not bandages but the locks of Nephthys.
+          pl: Gdy Ozyrys ma powstać, jeden z tekstów mówi, że jego bandaże nie są bandażami, lecz lokami Neftydy.
         cites:
           - source: breasted
             passage: p. 97
@@ -652,6 +681,7 @@ myths:
       - id: mourning-7
         text:
           en: The scholar Müller translates a hymn in which Nephthys calls the dead king Osiris home.
+          pl: Uczony Müller przekłada hymn, w którym Neftyda wzywa zmarłego króla Ozyrysa do domu.
         cites:
           - source: mueller
             passage: p. 122–123
@@ -677,6 +707,7 @@ myths:
       - id: mourning-8
         text:
           en: His two sisters, she says, guard his funeral bed and call him in tears.
+          pl: Dwie siostry Ozyrysa, mówi bogini, strzegą jego łoża pogrzebowego i wzywają go we łzach.
         cites:
           - source: mueller
             passage: p. 123
@@ -693,6 +724,12 @@ myths:
                       I am Nephthys, thy sister who loveth thee.
                       Thine enemy is overthrown,
                       He is no more.
+                  pl:
+                    text: |-
+                      Jestem Neftydą, twoją siostrą, która cię kocha.
+                      Twój wróg jest obalony,
+                      już go nie ma.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -700,10 +737,12 @@ myths:
   - id: child
     title:
       en: The child she exposes
+      pl: Porzucone dziecko
     claims:
       - id: child-1
         text:
           en: Plutarch tells that Osiris unites with Nephthys without knowing it, taking her for Isis.
+          pl: Plutarch opowiada, że Ozyrys nieświadomie łączy się z Neftydą, bo bierze ją za Izydę.
         cites:
           - source: isis-and-osiris
             passage: "14"
@@ -727,6 +766,7 @@ myths:
       - id: child-2
         text:
           en: Isis learns of it and sees the proof, a wreath of honey-clover that he has left with Nephthys.
+          pl: "Izyda dowiaduje się o tym i widzi dowód: wieniec z nostrzyka, który Ozyrys zostawił u Neftydy."
         cites:
           - source: isis-and-osiris
             passage: "14"
@@ -748,6 +788,7 @@ myths:
       - id: child-3
         text:
           en: Nephthys has borne a child and exposed it at once, for fear of her husband [[egyptian/set|Set]].
+          pl: Neftyda urodziła dziecko i zaraz je porzuciła ze strachu przed swoim mężem, [[egyptian/set|Setem]].
         cites:
           - source: isis-and-osiris
             passage: 12–14
@@ -769,6 +810,7 @@ myths:
       - id: child-4
         text:
           en: Isis looks for the child, which grows up to be her guard; how it is found is told on the page of [[egyptian/anubis|Anubis]].
+          pl: Izyda szuka dziecka, które wyrasta na jej strażnika; o tym, jak zostaje znalezione, można przeczytać na stronie [[egyptian/anubis|Anubisa]].
         cites:
           - source: isis-and-osiris
             passage: "14"
@@ -790,6 +832,7 @@ myths:
       - id: child-5
         text:
           en: When the Nile floods more than usual and reaches the outermost land, Plutarch writes, people call it the union of Osiris with Nephthys.
+          pl: Gdy Nil wylewa bardziej niż zwykle i dociera do najdalszych ziem, pisze Plutarch, ludzie nazywają to połączeniem Ozyrysa z Neftydą.
         cites:
           - source: isis-and-osiris
             passage: "38"
@@ -805,10 +848,12 @@ myths:
   - id: nurse
     title:
       en: Nurse and protector
+      pl: Piastunka i opiekunka
     claims:
       - id: nurse-1
         text:
           en: In the *Book of the Dead* a dead man named Nu is called [[egyptian/horus|Horus]], whom Isis bore and Nephthys nursed.
+          pl: W *Księdze Umarłych* zmarły imieniem Nu nazwany jest [[egyptian/horus|Horusem]], którego urodziła Izyda, a piastowała Neftyda.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -827,6 +872,7 @@ myths:
       - id: nurse-2
         text:
           en: On the Metternich Stele, an Egyptian stone covered with spells, she comes weeping when a scorpion has stung Horus, as the page of [[egyptian/isis|Isis]] tells.
+          pl: Na Steli Metternicha, egipskim kamieniu pokrytym zaklęciami, Neftyda przychodzi z płaczem, gdy skorpion użądlił Horusa, o czym można przeczytać na stronie [[egyptian/isis|Izydy]].
         cites:
           - source: legends-of-the-gods
             passage: p. 183–185
@@ -862,6 +908,7 @@ myths:
       - id: nurse-3
         text:
           en: In a hymn of the *Book of the Dead* she and Isis sing songs of joy to the rising sun god [[egyptian/ra|Ra]].
+          pl: W jednym z hymnów *Księgi Umarłych* Neftyda i Izyda śpiewają pieśni radości wschodzącemu bogu słońca [[egyptian/ra|Ra]].
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -884,6 +931,7 @@ myths:
       - id: nurse-4
         text:
           en: They protect him in his boat with their hands.
+          pl: W jego barce chronią go swoimi rękami.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -906,6 +954,7 @@ myths:
       - id: nurse-5
         text:
           en: A picture in the same book shows a mummy on a bier, with Nephthys kneeling at the head and Isis at the foot.
+          pl: Ilustracja w tej samej księdze przedstawia mumię na marach, z Neftydą klęczącą u głowy i Izydą u stóp.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -923,6 +972,7 @@ myths:
       - id: nurse-6
         text:
           en: Nephthys tells the dead woman, Mut-hetep, that she has come to protect her and that her strength will be behind her for ever.
+          pl: Neftyda mówi zmarłej kobiecie imieniem Mut-hetep, że przyszła ją chronić i że siła bogini będzie za nią na wieki.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -950,10 +1000,12 @@ variants:
     of: geb
     title:
       en: Daughter of Shu and Tefnut
+      pl: Córka Szu i Tefnut
     claims:
       - id: v-shu-1
         text:
           en: "A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Nephthys, in the other her parents."
+          pl: "Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej Szu i Tefnut są dziadkami Neftydy, w drugiej jej rodzicami."
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -981,10 +1033,12 @@ variants:
     of: anubis
     title:
       en: The father of Anubis
+      pl: Ojciec Anubisa
     claims:
       - id: v-anubis-1
         text:
           en: The scholar Budge calls Anubis the child of Set and Nephthys, but elsewhere leaves open whether his father was Osiris or Set.
+          pl: Uczony Budge nazywa Anubisa dzieckiem Seta i Neftydy, ale gdzie indziej nie rozstrzyga, czy jego ojcem był Ozyrys, czy Set.
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -1012,10 +1066,12 @@ variants:
     of: mourning-2
     title:
       en: Osiris brought to land
+      pl: Ozyrys sprowadzony na ląd
     claims:
       - id: v-water-1
         text:
           en: In another version quoted by Breasted, Horus commands Isis and Nephthys to seize Osiris and prevent him from drowning.
+          pl: W innej wersji, przytoczonej przez Breasteda, Horus nakazuje Izydzie i Neftydzie, by chwyciły Ozyrysa i nie pozwoliły mu utonąć.
         cites:
           - source: breasted
             passage: p. 26
@@ -1032,6 +1088,7 @@ variants:
       - id: v-water-2
         text:
           en: They bring him to land.
+          pl: Siostry sprowadzają go na ląd.
         cites:
           - source: breasted
             passage: p. 26–27
@@ -1057,6 +1114,7 @@ sections:
       - id: worship-1
         text:
           en: Budge counts two places called Senu and Hebet among the chief centres of her worship.
+          pl: Budge zalicza do głównych ośrodków jej kultu dwa miejsca o nazwach Senu i Hebet.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1076,6 +1134,7 @@ sections:
       - id: worship-2
         text:
           en: In several places in Egypt, he writes, Set, Nephthys and Anubis were worshipped as a triad, a group of three gods.
+          pl: W kilku miejscach w Egipcie, pisze Budge, czczono Seta, Neftydę i Anubisa jako triadę, czyli grupę trojga bogów.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1100,6 +1159,7 @@ sections:
       - id: worship-3
         text:
           en: At Antaeopolis in Middle Egypt, according to Müller, she was linked with a god known only by the classical name Antaeus.
+          pl: W Antajopolis w Środkowym Egipcie, według Müllera, łączono ją z bogiem znanym tylko pod klasycznym imieniem Antajos.
         cites:
           - source: mueller
             passage: p. 130
@@ -1116,6 +1176,7 @@ sections:
       - id: worship-4
         text:
           en: Plutarch reports that people named her End and [[greek/aphrodite|Aphrodite]], and some also Victory.
+          pl: Plutarch podaje, że ludzie nazywali ją Końcem i [[greek/aphrodite|Afrodytą]], a niektórzy także Zwycięstwem.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1133,6 +1194,7 @@ sections:
       - id: festivals-1
         text:
           en: Plutarch writes that Nephthys was born on the last of five days added to the year, which were kept as the birthdays of the gods.
+          pl: Plutarch pisze, że Neftyda urodziła się w ostatnim z pięciu dni dodanych do roku, które obchodzono jako urodziny bogów.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1154,6 +1216,7 @@ sections:
       - id: festivals-2
         text:
           en: Budge adds that this day was unlucky.
+          pl: Budge dodaje, że był to dzień niepomyślny.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1171,6 +1234,7 @@ sections:
       - id: festivals-3
         text:
           en: On five days in December, he writes, two priestesses sang to Osiris in the temple of [[glossary:abydos|Abydos]].
+          pl: Przez pięć dni w grudniu, pisze Budge, dwie kapłanki śpiewały Ozyrysowi w świątyni w [[glossary:abydos|Abydos]].
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1189,6 +1253,7 @@ sections:
       - id: festivals-4
         text:
           en: They stood for Isis and Nephthys, and each was to wear the name of one goddess on her arm.
+          pl: Przedstawiały Izydę i Neftydę, a każda miała nosić na ramieniu imię jednej z bogiń.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1206,6 +1271,7 @@ sections:
       - id: festivals-5
         text:
           en: The hymn that Müller translates was sung on the 25th day of the month Choiak.
+          pl: Hymn, który przekłada Müller, śpiewano 25. dnia miesiąca Choiak.
         cites:
           - source: mueller
             passage: p. 122

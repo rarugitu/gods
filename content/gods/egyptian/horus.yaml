@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Horus
+  pl: Horus
 original:
   text: Ḥeru
   lang: egy-Latn
@@ -86,6 +87,7 @@ symbols:
   - id: winged-disk
     name:
       en: Winged disk
+      pl: uskrzydlona tarcza
     cites:
       - source: legends-of-the-gods
         passage: p. 75
@@ -101,6 +103,7 @@ symbols:
   - id: hawk
     name:
       en: Hawk
+      pl: jastrząb
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -124,6 +127,7 @@ symbols:
   - id: eye-of-horus
     name:
       en: Eye of Horus
+      pl: Oko Horusa
     ref: glossary:eye-of-horus
     cites:
       - source: breasted
@@ -140,6 +144,7 @@ symbols:
   - id: crowns
     name:
       en: Crowns of the South and North
+      pl: korony Południa i Północy
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -157,6 +162,7 @@ symbols:
   - id: spear
     name:
       en: Spear
+      pl: włócznia
     cites:
       - source: mueller
         passage: p. 103
@@ -174,6 +180,7 @@ relatives:
     kind: parent
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     cites:
       - source: book-of-the-dead
@@ -192,6 +199,7 @@ relatives:
     kind: parent
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     cites:
       - source: book-of-the-dead
@@ -210,6 +218,7 @@ relatives:
     kind: parent
     name:
       en: Ra
+      pl: Ra
     ref: ra
     variant: v-ra
     cites:
@@ -230,6 +239,7 @@ relatives:
     kind: parent
     name:
       en: Hathor
+      pl: Hathor
     ref: hathor
     variant: v-hathor
     cites:
@@ -250,6 +260,7 @@ relatives:
     kind: parent
     name:
       en: Ptah
+      pl: Ptah
     ref: ptah
     variant: v-hathor
     cites:
@@ -270,6 +281,7 @@ relatives:
     kind: sibling
     name:
       en: Bastet
+      pl: Bastet
     ref: bastet
     cites:
       - source: herodotus
@@ -288,6 +300,7 @@ relatives:
     kind: sibling
     name:
       en: Set
+      pl: Set
     ref: set
     variant: v-set
     cites:
@@ -307,6 +320,7 @@ relatives:
     kind: consort
     name:
       en: Hathor
+      pl: Hathor
     ref: hathor
     cites:
       - source: mueller
@@ -324,6 +338,7 @@ relatives:
     kind: child
     name:
       en: Four sons of Horus
+      pl: Czterej synowie Horusa
     ref: glossary:four-sons-of-horus
     cites:
       - source: book-of-the-dead
@@ -343,6 +358,7 @@ relatives:
     kind: counterpart
     name:
       en: Apollo
+      pl: Apollo
     ref: greek/apollo
     cites:
       - source: herodotus
@@ -366,6 +382,7 @@ summary:
   - id: summary-1
     text:
       en: Horus is the son of [[egyptian/isis|Isis]] and [[egyptian/osiris|Osiris]] and heir to his father’s throne.
+      pl: Horus jest synem [[egyptian/isis|Izydy]] i [[egyptian/osiris|Ozyrysa]] oraz dziedzicem tronu swojego ojca.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -391,6 +408,7 @@ summary:
   - id: summary-2
     text:
       en: The Egyptian texts, the scholar Budge writes, know many forms of Horus, such as Horus the Elder, Horus the Child and Horus of Edfu.
+      pl: Teksty egipskie, pisze uczony Budge, znają wiele postaci Horusa, takich jak Horus Starszy, Horus Dziecko i Horus z Edfu.
     cites:
       - source: edition-notes
         work: legends-of-the-gods
@@ -429,6 +447,7 @@ summary:
   - id: summary-3
     text:
       en: This page is about the son of Isis and names any other Horus by his fuller name.
+      pl: Ta strona mówi o synu Izydy, a każdego innego Horusa nazywa pełniejszym imieniem.
     exempt: Says what the page holds and how it uses the names; states nothing about mythology.
     check:
       verdict: supported
@@ -437,6 +456,7 @@ summary:
   - id: summary-4
     text:
       en: Plutarch, a Greek writer, tells how he defeats [[egyptian/set|Set]], his father’s brother and murderer, and how the gods judge him to be a lawful son.
+      pl: Grecki pisarz Plutarch opowiada, jak Horus pokonuje [[egyptian/set|Seta]], brata i mordercę swojego ojca, i jak bogowie uznają Horusa za prawowitego syna.
     cites:
       - source: isis-and-osiris
         passage: "19"
@@ -465,6 +485,7 @@ summary:
   - id: summary-5
     text:
       en: A hymn in the *Book of the Dead* says that the rule over the world has been given to him.
+      pl: Hymn w *Księdze Umarłych* mówi, że Horusowi dano władzę nad światem.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -488,10 +509,12 @@ myths:
   - id: avenger
     title:
       en: Trained by his father
+      pl: Wyszkolony przez ojca
     claims:
       - id: avenger-1
         text:
           en: On the Metternich Stele, an Egyptian stone with spells, a scorpion stings the child Horus and he is healed, as the page of [[egyptian/isis|Isis]] tells.
+          pl: Na Steli Metternicha, egipskim kamieniu z zaklęciami, skorpion żądli małego Horusa, a dziecko zostaje uzdrowione, o czym można przeczytać na stronie [[egyptian/isis|Izydy]].
         cites:
           - source: legends-of-the-gods
             passage: p. 183
@@ -534,6 +557,7 @@ myths:
       - id: avenger-2
         text:
           en: Plutarch tells that Osiris comes to Horus from the underworld and trains him for the fight with Set.
+          pl: Plutarch opowiada, że Ozyrys przychodzi do Horusa ze świata podziemnego i szkoli go do walki z Setem.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -563,6 +587,7 @@ myths:
       - id: avenger-3
         text:
           en: "Asked what he finds finest, Horus answers: helping a father and mother in trouble."
+          pl: "Zapytany, co uważa za najpiękniejsze, Horus odpowiada: pomóc ojcu i matce w nieszczęściu."
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -579,6 +604,7 @@ myths:
       - id: avenger-4
         text:
           en: As the most useful animal in a fight he names the horse, and Osiris wonders why not the lion.
+          pl: Jako zwierzę najbardziej przydatne w walce wymienia konia, a Ozyrys dziwi się, dlaczego nie lwa.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -596,6 +622,7 @@ myths:
       - id: avenger-5
         text:
           en: A lion is needed by someone who wants help, Horus explains, but a horse can scatter a fleeing enemy and destroy him.
+          pl: Lew jest potrzebny temu, kto chce pomocy, wyjaśnia Horus, ale koń może rozproszyć uciekającego wroga i go zniszczyć.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -608,6 +635,9 @@ myths:
                 shown:
                   en:
                     text: ‘Lion’ is a needful thing to one requiring help, but ‘Horse’ [can] scatter in pieces the foe in flight and consume him utterly.
+                  pl:
+                    text: "»Lew« to rzecz potrzebna temu, kto wymaga pomocy, ale »koń« [może] rozproszyć uciekającego wroga na wszystkie strony i doszczętnie go zniszczyć."
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -615,6 +645,7 @@ myths:
       - id: avenger-6
         text:
           en: Osiris is glad that Horus is ready.
+          pl: Ozyrys cieszy się, że Horus jest gotowy.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -630,6 +661,7 @@ myths:
       - id: avenger-7
         text:
           en: Diodorus, another Greek writer, tells that Osiris comes up from the underworld as a wolf to help Isis and Horus against Set.
+          pl: Inny grecki pisarz, Diodor, opowiada, że Ozyrys wychodzi ze świata podziemnego pod postacią wilka, by pomóc Izydzie i Horusowi przeciw Setowi.
         cites:
           - source: diodorus
             passage: 1 p. 88
@@ -646,10 +678,12 @@ myths:
   - id: eye
     title:
       en: The injured eye
+      pl: Zranione oko
     claims:
       - id: eye-1
         text:
           en: In the *Book of the Dead* a dead man named Nu says he knows why Horus was given the city of Pe.
+          pl: W *Księdze Umarłych* zmarły imieniem Nu mówi, że wie, dlaczego Horusowi dano miasto Pe.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -669,6 +703,7 @@ myths:
       - id: eye-2
         text:
           en: The sun god [[egyptian/ra|Ra]] tells Horus to look at a black pig, and at once his eye is hurt.
+          pl: Bóg słońca [[egyptian/ra|Ra]] każe Horusowi spojrzeć na czarną świnię i natychmiast oko Horusa zostaje zranione.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -699,6 +734,7 @@ myths:
       - id: eye-3
         text:
           en: The pig is Set in disguise, who has sent the fiery blow.
+          pl: Pod postacią świni kryje się Set, który wymierzył ognisty cios.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -717,6 +753,7 @@ myths:
       - id: eye-4
         text:
           en: Ra promises that Horus will recover, and gives him Pe in return for the injury.
+          pl: Ra obiecuje, że Horus wyzdrowieje, i daje mu Pe w zamian za tę ranę.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -741,6 +778,7 @@ myths:
       - id: eye-5
         text:
           en: The scholar Breasted, who follows the Pyramid Texts, tells of a battle in which Horus loses an eye to Set.
+          pl: Uczony Breasted, który opiera się na Tekstach Piramid, opowiada o walce, w której Set pozbawia Horusa oka.
         cites:
           - source: breasted
             passage: p. 31
@@ -758,6 +796,7 @@ myths:
       - id: eye-6
         text:
           en: When Set is beaten, [[egyptian/thoth|Thoth]] recovers the eye, spits on the wound and heals it.
+          pl: Gdy Set zostaje pokonany, [[egyptian/thoth|Thot]] odzyskuje oko, pluje na ranę i ją goi.
         cites:
           - source: breasted
             passage: p. 31
@@ -773,6 +812,7 @@ myths:
       - id: eye-7
         text:
           en: Horus then seeks his dead father, to raise him and to offer him the [[glossary:eye-of-horus|eye]].
+          pl: Potem Horus szuka zmarłego ojca, by go wskrzesić i ofiarować mu to [[glossary:eye-of-horus|oko]].
         cites:
           - source: breasted
             passage: p. 31
@@ -789,10 +829,12 @@ myths:
   - id: suit
     title:
       en: Two judgments
+      pl: Dwa wyroki
     claims:
       - id: suit-1
         text:
           en: Plutarch tells that Horus overcomes Set after many days, but Isis sets the prisoner free.
+          pl: Plutarch opowiada, że Horus po wielu dniach pokonuje Seta, ale Izyda puszcza jeńca wolno.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -810,6 +852,7 @@ myths:
       - id: suit-2
         text:
           en: Horus pulls the crown from his mother’s head, as told on the page of [[egyptian/isis|Isis]].
+          pl: Horus ściąga matce koronę z głowy, o czym można przeczytać na stronie [[egyptian/isis|Izydy]].
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -825,6 +868,7 @@ myths:
       - id: suit-3
         text:
           en: Set then goes to law against Horus and accuses him of being born out of wedlock.
+          pl: Potem Set wytacza Horusowi sprawę i zarzuca mu, że urodził się poza małżeństwem.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -840,6 +884,7 @@ myths:
       - id: suit-4
         text:
           en: "[[egyptian/thoth|Thoth]] speaks for the defence, and the gods judge Horus to be a lawful son."
+          pl: "[[egyptian/thoth|Thot]] występuje jako obrońca, a bogowie uznają Horusa za prawowitego syna."
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -865,6 +910,7 @@ myths:
       - id: suit-5
         text:
           en: In an Egyptian text quoted by Breasted, the earth god Geb makes Set king of Upper Egypt and Horus king of Lower Egypt.
+          pl: W egipskim tekście przytoczonym przez Breasteda bóg ziemi Geb czyni Seta królem Górnego Egiptu, a Horusa królem Dolnego Egiptu.
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -894,6 +940,7 @@ myths:
       - id: suit-6
         text:
           en: Then it seems wrong to Geb that the two shares are equal.
+          pl: Potem Gebowi wydaje się niesłuszne, że oba udziały są równe.
         cites:
           - source: breasted
             passage: p. 42
@@ -909,6 +956,7 @@ myths:
       - id: suit-7
         text:
           en: He gives his heritage to Horus, the son of his first-born son, and Horus unites the land.
+          pl: Oddaje swoje dziedzictwo Horusowi, synowi swojego pierworodnego syna, a Horus jednoczy kraj.
         cites:
           - source: breasted
             passage: p. 42
@@ -924,10 +972,12 @@ myths:
   - id: throne
     title:
       en: On his father’s throne
+      pl: Na tronie ojca
     claims:
       - id: throne-1
         text:
           en: In an Egyptian hymn to Osiris the gods rejoice when Horus comes to the house of Geb.
+          pl: W egipskim hymnie do Ozyrysa bogowie radują się, gdy Horus przychodzi do domu Geba.
         cites:
           - source: legends-of-the-gods
             passage: p. 97
@@ -946,6 +996,9 @@ myths:
               - text: the Company of the Gods rejoice greatly at the coming of Horus, the son of Osiris, whose heart is firmly stablished, the triumphant one, the son of Isis, the flesh and bone of Osiris.
                 shown:
                   en: {}
+                  pl:
+                    text: Zgromadzenie Bogów raduje się wielce z przyjścia Horusa, syna Ozyrysa, o sercu mocno utwierdzonym, zwycięskiego, syna Izydy, ciała i kości Ozyrysa.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -953,6 +1006,7 @@ myths:
       - id: throne-2
         text:
           en: There he is given the rank and the rule that are his by right.
+          pl: Otrzymuje tam godność i władzę, które prawnie mu się należą.
         cites:
           - source: legends-of-the-gods
             passage: p. 105
@@ -969,6 +1023,7 @@ myths:
       - id: throne-3
         text:
           en: In the *Book of the Dead* the scribe Nebseni speaks as Horus and tells Osiris that he has avenged him and killed his attacker.
+          pl: W *Księdze Umarłych* skryba Nebseni przemawia jako Horus i mówi Ozyrysowi, że go pomścił i zabił tego, kto go zaatakował.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -997,6 +1052,7 @@ myths:
       - id: throne-4
         text:
           en: In the Papyrus of Ani Horus brings the dead scribe Ani to Osiris after the [[glossary:weighing-of-the-heart|weighing of the heart]].
+          pl: W Papirusie Aniego Horus przyprowadza zmarłego skrybę Aniego do Ozyrysa po [[glossary:weighing-of-the-heart|ważeniu serca]].
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1025,6 +1081,7 @@ myths:
       - id: throne-5
         text:
           en: Before the throne of Osiris stand the [[glossary:four-sons-of-horus|four sons of Horus]] on a lotus flower.
+          pl: Przed tronem Ozyrysa stoją na kwiecie lotosu [[glossary:four-sons-of-horus|czterej synowie Horusa]].
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1047,10 +1104,12 @@ myths:
   - id: disk
     title:
       en: Horus of Edfu
+      pl: Horus z Edfu
     claims:
       - id: disk-1
         text:
           en: A legend cut in the walls of the temple of Edfu tells of Horus of Edfu, whom Ra calls his son.
+          pl: Legenda wyryta na ścianach świątyni w Edfu opowiada o Horusie z Edfu, którego Ra nazywa swoim synem.
         cites:
           - source: legends-of-the-gods
             passage: p. 57
@@ -1079,6 +1138,7 @@ myths:
       - id: disk-2
         text:
           en: When enemies conspire against Ra, this Horus flies up as a winged disk and attacks them.
+          pl: Gdy wrogowie spiskują przeciw Ra, ten Horus wzlatuje jako uskrzydlona tarcza i ich atakuje.
         cites:
           - source: legends-of-the-gods
             passage: p. 57–59
@@ -1106,6 +1166,7 @@ myths:
       - id: disk-3
         text:
           en: They can no longer see or hear, and each of them kills his fellow.
+          pl: Wrogowie przestają widzieć i słyszeć, a każdy z nich zabija swojego towarzysza.
         cites:
           - source: legends-of-the-gods
             passage: p. 59
@@ -1121,6 +1182,7 @@ myths:
       - id: disk-4
         text:
           en: Enemies in the shape of crocodiles and hippopotamuses are struck down by him and his followers in the form of metalworkers with iron spears.
+          pl: Horus z Edfu i jego towarzysze, którzy mają postać kowali z żelaznymi włóczniami, powalają wrogów w postaci krokodyli i hipopotamów.
         cites:
           - source: legends-of-the-gods
             passage: p. 61
@@ -1137,6 +1199,7 @@ myths:
       - id: disk-5
         text:
           en: He also defeats Set, as told on the page of [[egyptian/set|Set]].
+          pl: Horus z Edfu pokonuje też Seta, o czym można przeczytać na stronie [[egyptian/set|Seta]].
         cites:
           - source: legends-of-the-gods
             passage: p. 71–73
@@ -1158,6 +1221,7 @@ myths:
       - id: disk-6
         text:
           en: Isis asks Ra to make the winged disk the amulet of her own son Horus.
+          pl: Izyda prosi Ra, by uczynił uskrzydloną tarczę amuletem jej własnego syna Horusa.
         cites:
           - source: legends-of-the-gods
             passage: p. 75
@@ -1174,6 +1238,7 @@ myths:
       - id: disk-7
         text:
           en: At Ra’s command Thoth puts its image in every temple to drive the evil ones away.
+          pl: Thot na rozkaz Ra umieszcza wizerunek tarczy w każdej świątyni, aby odpędzał złe istoty.
         cites:
           - source: legends-of-the-gods
             passage: p. 93
@@ -1193,10 +1258,12 @@ variants:
     of: summary-1
     title:
       en: Son of Ra
+      pl: Syn Ra
     claims:
       - id: v-ra-1
         text:
           en: One sentence of the *Book of the Dead* calls Horus son of Osiris, yet names Ra as his father.
+          pl: Jedno zdanie *Księgi Umarłych* nazywa Horusa synem Ozyrysa, a mimo to jako jego ojca wymienia Ra.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1214,6 +1281,7 @@ variants:
       - id: v-ra-2
         text:
           en: The texts, Budge writes, sometimes give Osiris as his father and sometimes Ra.
+          pl: Teksty, pisze Budge, podają jako ojca Horusa czasem Ozyrysa, a czasem Ra.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1232,10 +1300,12 @@ variants:
     of: summary-1
     title:
       en: Son of Hathor or of Ptah
+      pl: Syn Hathor albo Ptaha
     claims:
       - id: v-hathor-1
         text:
           en: In the *Book of the Dead* one man is called Horus, son of [[egyptian/hathor|Hathor]], and another Horus, begotten by [[egyptian/ptah|Ptah]].
+          pl: W *Księdze Umarłych* jeden człowiek nazwany jest Horusem, synem [[egyptian/hathor|Hathor]], a inny Horusem, spłodzonym przez [[egyptian/ptah|Ptaha]].
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1275,10 +1345,12 @@ variants:
     of: summary-1
     title:
       en: Brother of Set
+      pl: Brat Seta
     claims:
       - id: v-set-1
         text:
           en: In a spell of the *Book of the Dead* Horus and Set are “the two brother-gods”.
+          pl: W jednym z zaklęć *Księgi Umarłych* Horus i Set to „dwaj bogowie bracia”.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1298,6 +1370,7 @@ sections:
       - id: worship-1
         text:
           en: The scholar Müller writes that Horus has the form of a hawk or of a man with a hawk’s head.
+          pl: Uczony Müller pisze, że Horus ma postać jastrzębia albo człowieka z głową jastrzębia.
         cites:
           - source: mueller
             passage: p. 24
@@ -1313,6 +1386,7 @@ sections:
       - id: worship-2
         text:
           en: The centre of the hawk god’s worship, according to Budge, was Hierakonpolis, the “Hawk City”.
+          pl: Ośrodkiem kultu boga jastrzębia było według Budge’a Hierakonpolis, „Miasto Jastrzębia”.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1330,6 +1404,7 @@ sections:
       - id: worship-3
         text:
           en: Egyptians, he writes, kept small stones with a figure of Horus on two crocodiles as protection against harmful animals.
+          pl: Dla ochrony przed szkodliwymi zwierzętami, pisze Budge, Egipcjanie trzymali małe kamienie z postacią Horusa na dwóch krokodylach.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1348,6 +1423,7 @@ sections:
       - id: worship-4
         text:
           en: Horus the Child, or Harpocrates, was shown with a finger to his lips, a sign of childhood, Müller explains.
+          pl: Horusa Dziecko, czyli Harpokratesa, przedstawiano z palcem przy ustach, co było znakiem dzieciństwa, wyjaśnia Müller.
         cites:
           - source: mueller
             passage: p. 243
@@ -1363,6 +1439,7 @@ sections:
       - id: worship-5
         text:
           en: The Greek writer Herodotus says that [[greek/apollo|Apollo]] is the Greek name of Horus.
+          pl: Grecki pisarz Herodot mówi, że Horus nazywa się po grecku [[greek/apollo|Apollo]].
         cites:
           - source: herodotus
             passage: "2.144"
@@ -1391,6 +1468,9 @@ sections:
               - 209
             quotes:
               - text: Po Aegypsku zwią się Apol- lon Oros
+                shown:
+                  pl:
+                    text: Po egipsku zwią się Apollo Oros [...]
         check:
           verdict: supported
           date: 2026-12-25
@@ -1398,6 +1478,7 @@ sections:
       - id: worship-6
         text:
           en: He describes a great temple of the god on Chemmis, an island in a lake near the city of Buto.
+          pl: Herodot opisuje wielką świątynię tego boga na Chemmis, wyspie na jeziorze niedaleko miasta Buto.
         cites:
           - source: herodotus
             passage: "2.156"
@@ -1418,6 +1499,7 @@ sections:
       - id: festivals-1
         text:
           en: On the 13th day of the month Epiphi, Plutarch writes, the Egyptians celebrated the Birthday of the Eye of Horus.
+          pl: W 13. dniu miesiąca Epifi, pisze Plutarch, Egipcjanie obchodzili Urodziny Oka Horusa.
         cites:
           - source: isis-and-osiris
             passage: "52"
@@ -1433,6 +1515,7 @@ sections:
       - id: festivals-2
         text:
           en: At the great festival of Horus of Edfu, Budge writes, people stamped on birds and fish that were thought to belong to Set.
+          pl: Podczas wielkiego święta Horusa z Edfu, pisze Budge, deptano ptaki i ryby, które uważano za należące do Seta.
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -1458,6 +1541,7 @@ sections:
       - id: festivals-3
         text:
           en: In the play performed at [[glossary:abydos|Abydos]], Breasted writes, Horus overthrew Set and his companions in a great battle.
+          pl: W widowisku wystawianym w [[glossary:abydos|Abydos]], pisze Breasted, Horus pokonywał Seta i jego towarzyszy w wielkiej bitwie.
         cites:
           - source: breasted
             passage: p. 288
