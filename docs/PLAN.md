@@ -201,8 +201,8 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | Roman 4 | Introduction to Roman mythology; pass over links and glossary | done |
 | Norse 1 | Thor, Loki, Baldr, Frigg | done |
 | Norse 2 | Freyja, Freyr, Njord, Skadi | done |
-| Norse 3 | Tyr, Heimdall, Idun, Bragi, Hel | doing: Tyr, Heimdall, Idun and Hel approved in both languages; Bragi checked in English, his picture (KKS6796 of the Danish museum) waits for a word from the owner |
-| Norse 4 | Introduction to Norse mythology; pass over links and glossary | doing: introduction and link pass done; full checks again after Bragi |
+| Norse 3 | Tyr, Heimdall, Idun, Bragi, Hel | done |
+| Norse 4 | Introduction to Norse mythology; pass over links and glossary | done |
 
 ### M6 Release, and one dated task
 

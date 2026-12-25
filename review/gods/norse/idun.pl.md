@@ -6,12 +6,12 @@ This sheet is the record of the language check of the **Polish** text. That chec
 
 - **File:** `norse/idun`, [`content/gods/norse/idun.yaml`](../../../content/gods/norse/idun.yaml)
 - **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-25
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
 - **Sentences:** 37 · **texts without a Polish form:** 0
-- **Notes of the language check:** 0 open · 1 answered
+- **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:046d1d851263ece3372ed1832623f2ac59141ddae26b07e90e47d68cbe9b0f6c`
+- **Fingerprint of the Polish text:** `sha256:e56b357962336145576ca4bfac64e56e1ce143bfe55c1f04b0c846e0f8e765f9`
 
 ## <a id="contents"></a>Contents
 
@@ -53,6 +53,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 Notes of the language check on names, labels and the file:
 
 - The file as a whole: **Flag, answered** (checker, 2026-12-25): The quote of quarrel-6: Lelewel prints „Braga”, from his form „Brag”. Shown as „Bragiego”, or as printed? Recommended: „Bragiego”; the modern form of a god’s own name takes no mark (guide, 10.3), as with „Baldura” for „Baldera”. The check warns of the changed name; the page image was compared. **Answer:** „Bragiego”, as recommended (standing rule of the owner, 2026-12-24).
+- The file as a whole: **Flag, answered** (checker, 2026-12-25): The quote of quarrel-6 again: this replaces the answer of the flag before it. „Brag” and „Bragi” differ in form and not only in spelling. Recommended: „\[Bragiego\]” in brackets, as on the page of Bragi. **Answer:** „\[Bragiego\]”, as recommended (standing rule of the owner, 2026-12-24).
 
 ## <a id="sec-sentences"></a>Sentences
 
@@ -60,7 +61,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-s1"></a>`s1` | The goddess Idun is the wife of <ins>Bragi</ins><sup>→ norse/bragi</sup>, the god of poetry. | Bogini Idun jest żoną Bragiego<sup>→ norse/bragi, not in Polish yet</sup>, boga poezji. |
+| <a id="st-s1"></a>`s1` | The goddess Idun is the wife of <ins>Bragi</ins><sup>→ norse/bragi</sup>, the god of poetry. | Bogini Idun jest żoną <ins>Bragiego</ins><sup>→ norse/bragi</sup>, boga poezji. |
 | <a id="st-s2"></a>`s2` | In a box she keeps the apples that the gods eat when they grow old, and then they become young again. | W szkatułce przechowuje jabłka, które bogowie jedzą, gdy się starzeją, po czym znów stają się młodzi. |
 | <a id="st-s3"></a>`s3` | With the help of <ins>Loki</ins><sup>→ norse/loki</sup>, the giant Thjazi carries her off in the shape of an eagle, and the gods grow grey and old. | Olbrzym Thjazi pod postacią orła porywa Idun z pomocą <ins>Lokiego</ins><sup>→ norse/loki</sup>, a bogowie siwieją i starzeją się. |
 | <a id="st-s4"></a>`s4` | Loki flies to Thjazi's home in the shape of a falcon, turns Idun into a nut and brings her back. | Loki pod postacią sokoła leci do domu Thjaziego, zamienia Idun w orzech i sprowadza ją z powrotem. |
@@ -173,7 +174,7 @@ Shown **in other words than the library's text has**: modern spelling, a changed
 | Form | Text |
 |---|---|
 | Stored, as the scan's text has it | <strong>uspakajam</strong> <strong>Braga</strong>, podpiłego, nie chcąc <strong>waszéj</strong> zatargi. |
-| Shown on the Polish page | <strong>\[U\]spakajam</strong> <strong>Bragiego</strong>, podpiłego, nie chcąc <strong>waszej</strong> zatargi. |
+| Shown on the Polish page | <strong>\[U\]spakajam</strong> <strong>\[Bragiego\]</strong>, podpiłego, nie chcąc <strong>waszej</strong> zatargi. |
 
 ❔ The stored passage: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
@@ -209,7 +210,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/idun` | `pl` | `sha256:046d1d851263ece3372ed1832623f2ac59141ddae26b07e90e47d68cbe9b0f6c` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/idun` | `pl` | `sha256:e56b357962336145576ca4bfac64e56e1ce143bfe55c1f04b0c846e0f8e765f9` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:idun-illustration-california` | `pl` | `sha256:a430c760f95c83ebf430fcb4b42c0e80ba5b45ded98faf0a67105a0d8143ff89` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/idun pl` prints it from the content file.

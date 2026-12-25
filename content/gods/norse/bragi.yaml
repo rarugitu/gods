@@ -1,9 +1,10 @@
-# Bragi. English draft, 2026-12-24.
+# Bragi. Approved by the checks in both languages, 2026-12-25.
 id: bragi
 pantheon: norse
 type: god
 name:
   en: Bragi
+  pl: Bragi
 original:
   text: Bragi
   lang: non
@@ -56,6 +57,7 @@ symbols:
   - id: long-beard
     name:
       en: a long beard
+      pl: długa broda
     cites:
       - source: juengere-edda
         work: skaldskaparmal
@@ -75,6 +77,7 @@ relatives:
     kind: parent
     name:
       en: Odin
+      pl: Odyn
     ref: odin
     cites:
       - source: edition-notes
@@ -102,6 +105,7 @@ relatives:
     kind: consort
     name:
       en: Idun
+      pl: Idun
     ref: idun
     cites:
       - source: poetic-edda
@@ -125,10 +129,13 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:ad960bffca4e7b07
+image: bragi-watercolour-smk
+
 summary:
   - id: s1
     text:
       en: Bragi is the god of poetry, famous for his wisdom and his eloquence.
+      pl: Bragi jest bogiem poezji, sławnym z mądrości i wymowy.
     cites:
       - source: prose-edda
         work: gylfe
@@ -155,6 +162,7 @@ summary:
   - id: s2
     text:
       en: "The *Prose Edda* calls him a son of [[odin|Odin]], and his wife is the goddess [[idun|Idun]]."
+      pl: "*Edda prozaiczna* nazywa go synem [[odin|Odyna]], a jego żoną jest bogini [[idun|Idun]]."
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -193,6 +201,7 @@ summary:
   - id: s3
     text:
       en: At a feast he quarrels with [[loki|Loki]], who calls him the least brave in battle of all the gods and elves there.
+      pl: Na uczcie kłóci się z [[loki|Lokim]], który mówi, że ze wszystkich obecnych tam bogów i elfów Bragi jest najmniej odważny w walce.
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -216,6 +225,7 @@ summary:
   - id: s4
     text:
       en: In the *Prose Edda* he tells Aegir, a visitor in [[glossary:asgard|Asgard]], many stories of what has happened to the gods.
+      pl: W *Eddzie prozaicznej* Bragi opowiada Aegirowi, gościowi w [[glossary:asgard|Asgardzie]], wiele historii o tym, co przydarzyło się bogom.
     cites:
       - source: prose-edda
         work: brage
@@ -244,6 +254,7 @@ summary:
   - id: s5
     text:
       en: He also tells him where poetry comes from.
+      pl: Mówi mu też, skąd pochodzi poezja.
     cites:
       - source: prose-edda
         work: brage
@@ -261,10 +272,12 @@ myths:
   - id: poetry
     title:
       en: The god of poetry
+      pl: Bóg poezji
     claims:
       - id: poetry-1
         text:
           en: The *Prose Edda* says that Bragi is famous for his wisdom, his eloquence and his flowing speech.
+          pl: "Według *Eddy prozaicznej* Bragi słynie z mądrości, z wymowy i z tego, jak płynnie mówi."
         cites:
           - source: prose-edda
             work: gylfe
@@ -282,6 +295,7 @@ myths:
       - id: poetry-2
         text:
           en: "The same book says that very eloquent men and women are called by a word that comes from his name."
+          pl: Ta sama księga podaje, że ludzi bardzo wymownych, mężczyzn i kobiety, nazywa się słowem, które pochodzi od jego imienia.
         cites:
           - source: prose-edda
             work: gylfe
@@ -314,6 +328,7 @@ myths:
       - id: poetry-3
         text:
           en: "The book also gives other names for him, such as the originator of poetry and the long-bearded god."
+          pl: Księga nazywa go też inaczej, na przykład twórcą poezji i długobrodym bogiem.
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -331,6 +346,7 @@ myths:
       - id: poetry-4
         text:
           en: A poem of the *Poetic Edda* names the best of trees, ships, gods and horses, and Bragi as the best of poets.
+          pl: Jedna z pieśni *Eddy poetyckiej* wymienia najlepsze drzewo, statek, boga i konia, a najlepszym z poetów nazywa Bragiego.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -355,6 +371,7 @@ myths:
       - id: poetry-5
         text:
           en: Bellows, the translator of the *Poetic Edda*, takes this Bragi for the god.
+          pl: Bellows, tłumacz *Eddy poetyckiej*, uważa, że chodzi tu o boga Bragiego.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -371,6 +388,7 @@ myths:
       - id: poetry-6
         text:
           en: He adds that the god was perhaps once a man, the Norwegian poet Bragi Boddason.
+          pl: Dodaje, że bóg ten był może kiedyś człowiekiem, norweskim poetą Bragim Boddasonem.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -387,10 +405,12 @@ myths:
   - id: quarrel
     title:
       en: Bragi and Loki
+      pl: Bragi i Loki
     claims:
       - id: quarrel-1
         text:
           en: Bragi and his wife Idun are among the guests at the feast of the sea god Aegir, where Loki insults the gods.
+          pl: Bragi i jego żona Idun są wśród gości na uczcie Aegira, boga morza, na której Loki obraża bogów.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -420,6 +440,7 @@ myths:
       - id: quarrel-2
         text:
           en: When Loki asks for a seat, Bragi says that the gods will never again make a place for him.
+          pl: Gdy Loki prosi, by pozwolono mu usiąść, Bragi mówi, że bogowie nigdy więcej nie zrobią mu miejsca.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -442,6 +463,7 @@ myths:
       - id: quarrel-3
         text:
           en: But Odin has a seat found for Loki, who greets all the gods except Bragi.
+          pl: Odyn każe jednak ustąpić Lokiemu miejsca, a ten pozdrawia wszystkich bogów oprócz Bragiego.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -464,6 +486,7 @@ myths:
       - id: quarrel-4
         text:
           en: Bragi offers him a horse, a sword and a ring, so that he will not stir up hatred among the gods.
+          pl: Bragi chce dać Lokiemu konia, miecz i pierścień, byle ten nie siał nienawiści wśród bogów.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -489,6 +512,9 @@ myths:
             quotes:
               - text: Konia i pałasz, dam tobie, i zaspokoję pierścieniem Braga, byleś Asom zniewag nie czynił, nie oburzał na siebie bogów.
                 fromImage: true
+                shown:
+                  pl:
+                    text: "Konia i pałasz, dam tobie, i zaspokoję pierścieniem [Bragiego], byleś [Azom] zniewag nie czynił, nie oburzał na siebie bogów."
         check:
           verdict: supported
           date: 2026-12-24
@@ -496,6 +522,7 @@ myths:
       - id: quarrel-5
         text:
           en: Loki answers that Bragi is the least brave in battle of all the gods and elves there.
+          pl: Loki odpowiada, że ze wszystkich obecnych tam bogów i elfów Bragi jest najmniej odważny w walce.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -512,6 +539,7 @@ myths:
       - id: quarrel-6
         text:
           en: Bragi says that outside Aegir's hall he would carry off Loki's head in his hands.
+          pl: Bragi mówi, że gdyby był poza dworem Aegira, odszedłby z głową Lokiego w rękach.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -532,6 +560,7 @@ myths:
       - id: quarrel-7
         text:
           en: Loki calls him an "adorner of benches", bold only in his seat, and tells him to go out and fight.
+          pl: Loki nazywa Bragiego „ozdobą ław”, mówi, że jest on śmiały tylko na swoim miejscu, i każe mu wyjść i walczyć.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -547,6 +576,11 @@ myths:
                     text: |-
                       In thy seat art thou bold, not so are thy deeds,
                       Bragi, adorner of benches!
+                  pl:
+                    text: |-
+                      Na swoim miejscu jesteś śmiały, lecz twoje czyny takie nie są,
+                      Bragi, ozdobo ław!
+                    ours: true
               - text: Go out and fight if angered thou feelest,
         check:
           verdict: supported
@@ -555,6 +589,7 @@ myths:
       - id: quarrel-8
         text:
           en: "Idun says that she is calming Bragi, who is hot with beer, because she does not want the two to fight."
+          pl: Idun mówi, że uspokaja Bragiego, rozgrzanego piwem, bo nie chce, by ci dwaj ze sobą walczyli.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -572,10 +607,12 @@ myths:
   - id: teller
     title:
       en: The teller of stories
+      pl: Bragi opowiada historie
     claims:
       - id: teller-1
         text:
           en: In the *Prose Edda*, Aegir is a man skilled in magic who visits the gods in Asgard, and Bragi sits next to him.
+          pl: W *Eddzie prozaicznej* Aegir jest człowiekiem biegłym w czarach, który odwiedza bogów w Asgardzie, a Bragi siedzi obok niego.
         cites:
           - source: prose-edda
             work: brage
@@ -596,6 +633,7 @@ myths:
       - id: teller-2
         text:
           en: They drink and talk together, and Bragi tells him of many things that have happened to the gods.
+          pl: Piją i rozmawiają, a Bragi opowiada Aegirowi o wielu rzeczach, które przydarzyły się bogom.
         cites:
           - source: prose-edda
             work: brage
@@ -613,6 +651,7 @@ myths:
       - id: teller-3
         text:
           en: His first story is the one of Idun, whom a giant carries off.
+          pl: Jego pierwsza opowieść to historia Idun, którą porywa olbrzym.
         cites:
           - source: prose-edda
             work: brage
@@ -633,6 +672,7 @@ myths:
       - id: teller-4
         text:
           en: When Aegir asks where poetry comes from, Bragi tells him of a mead that turns those who drink it into poets and sages.
+          pl: Gdy Aegir pyta, skąd pochodzi poezja, Bragi opowiada mu o miodzie pitnym, który czyni poetą i mędrcem każdego, kto się go napije.
         cites:
           - source: prose-edda
             work: brage
@@ -650,6 +690,7 @@ myths:
       - id: teller-5
         text:
           en: "Two dwarfs have killed Kvasir, a man of great wisdom, and mixed the mead from his blood and honey."
+          pl: Dwa karły zabiły Kwasira, człowieka wielkiej mądrości, a z jego krwi i z miodu pszczelego zrobiły ten napój.
         cites:
           - source: prose-edda
             work: brage
@@ -675,6 +716,7 @@ myths:
       - id: teller-6
         text:
           en: Bragi also tells how Odin won this mead and gave it to the gods and to people who can make verses.
+          pl: Bragi opowiada też, jak Odyn zdobył ten miód pitny i dał go bogom oraz tym ludziom, którzy potrafią układać wiersze.
         cites:
           - source: prose-edda
             work: brage
@@ -697,6 +739,7 @@ myths:
       - id: teller-7
         text:
           en: "Aegir then asks how poetry is divided, and Bragi names two things: language and metre."
+          pl: "Następnie Aegir pyta, jak dzieli się poezja, a Bragi wymienia dwie rzeczy: język i metrum."
         cites:
           - source: prose-edda
             work: brage
@@ -722,6 +765,7 @@ myths:
       - id: teller-8
         text:
           en: Later he tells him of the fight between [[thor|Thor]] and the giant Hrungnir.
+          pl: Później opowiada Aegirowi o walce [[thor|Thora]] z olbrzymem Hrungnirem.
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -754,3 +798,32 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "The quote of quarrel-4: Lelewel prints „Braga” and „Asom”. Recommended: „[Bragiego]” and „[Azom]”, both in brackets, because the names change in form and not only in spelling. The page image was compared."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "Both in brackets, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "The mead of poetry. Recommended: „miód pitny” for the drink and „miód pszczeli” for the honey in teller-5, so that the two are not confused."
+    by: checker
+    lang: pl
+    date: 2026-12-25
+    status: resolved
+    answer: "As recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-25
+    fingerprint: sha256:cb0768d8dbf03554326fc231a36ea655ccf5812dc6dbb431fba6f3135b40073a
+  pl:
+    date: 2026-12-25
+    fingerprint: sha256:3b7612332e970ff32e8f9375981d651831ce6d79eeddf9d97128af8082872e93
+    of: sha256:c07fb848298d0212a7922599033799ef278072e68860fa2a7dae82efb5fdf567
+approvals:
+  en:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:cb0768d8dbf03554326fc231a36ea655ccf5812dc6dbb431fba6f3135b40073a
+  pl:
+    by: checks
+    date: 2026-12-25
+    fingerprint: sha256:3b7612332e970ff32e8f9375981d651831ce6d79eeddf9d97128af8082872e93

@@ -536,6 +536,7 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | Vanaheim, Thrymheim | Wanaheim (Wanaheimu), Thrymheim (Thrymheimu) | „w Wanaheimie”, „w Thrymheimie” |
 | lord of Noatun | pan na Noatun | Not „Pan Noatun” |
 | ski-goddess | bogini nart | |
+| Bragi Boddason | Bragi Boddason (Bragiego Boddasona) | The Norwegian poet |
 | amends | zadośćuczynienie | |
 | shoes for air and sea | buty, w których można biec w powietrzu i po morzu | |
 | feast of Aegir | uczta Aegira, boga morza | |
