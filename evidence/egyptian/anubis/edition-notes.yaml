@@ -16,12 +16,20 @@ search:
       (thrice-greatest-hermes-1): the footnotes of pp. 259–366. Macaulay
       (herodotus-1) and Booth (diodorus-1): the notes to the Egyptian
       chapters
+  - how: >-
+      Budge's introduction to legends-of-the-gods, printed pp.
+      xxxviii–xl, xliii, xlvii–lii, lxxi–lxxv and lxxx–lxxxiv, read
+      later, when the index had got its printed pages. Budge's notes in
+      book-of-the-dead-1: pp. 4, 5, 17–19, 42, 43, 51, 57, 69, 93, 116,
+      133, 134, 166 and his introduction to the judgment, pp. 21–24 and
+      30–34
 coverage: partial
 unread: >-
-  Budge's introduction after p. xxxvi: the library knows no printed
-  number for these scan pages, so they have no address and are not
-  entered. The editors' notes in book-of-the-dead and
-  book-of-the-dead-renouf were not read.
+  Budge's introduction to legends-of-the-gods, pp. xxix–xxxvii,
+  xli–xlii, xliv–xlvi, liii–lxx and lxxvi–lxxix, was not read for
+  these notes, nor were his notes in book-of-the-dead beyond the
+  pages named in search, nor the editors' notes in
+  book-of-the-dead-renouf.
 
 passages:
   - id: bu-xx
@@ -149,5 +157,60 @@ passages:
     names: [Emi-uet, Anubis]
     note: >-
       Müller's endnote 62 to chapter V.
+
+  - id: bd-17
+    work: book-of-the-dead-1
+    passage: "p. 17"
+    volume: book-of-the-dead-1
+    pages: [125]
+    topics: [parents]
+    says: >-
+      Nephthys, the wife of Set, is the mother of Anubis.
+    quotes:
+      - text: "the wife of Set, the sister of Isis and Osiris, and the mother of Anubis"
+        page: 125
+    names: [Set, Nephthys, Anubis, Isis, Osiris]
+    note: >-
+      Budge's footnote 4 to a hymn to Ra. The father is not named.
+
+  - id: bd-30
+    work: book-of-the-dead-1
+    passage: "p. 30"
+    volume: book-of-the-dead-1
+    pages: [138]
+    topics: [domains, myth]
+    story: weighing-of-the-heart
+    says: >-
+      Anubis, or sometimes Maat, weighs the heart. Sometimes he leads
+      the dead person into the hall, and his head may stand on top of
+      the scales.
+    quotes:
+      - text: "performed sometimes by Anubis"
+        page: 138
+      - text: "sometimes he is led in by Anubis"
+        page: 138
+    names: [Anubis, Maat]
+    note: >-
+      Budge on the pictures of the judgment.
+
+  - id: bu-lxxxiv
+    work: legends-of-the-gods
+    passage: "p. lxxxiv"
+    volume: legends-of-the-gods
+    pages: [124]
+    topics: [worship, domains]
+    says: >-
+      When all the other old gods were forgotten, Anubis 'the physician'
+      was still honoured abroad, with Osiris (Sarapis), Isis and
+      Harpokrates.
+    quotes:
+      - text: "passed into absolute oblivion, with the exception of Osiris"
+        page: 124
+      - text: "Harpokrates, the"
+        page: 124
+    names: [Osiris, Isis, Harpokrates]
+    note: >-
+      Budge's introduction; the name is misprinted 'Annbis' in the
+      stored text.
 
 silent: []

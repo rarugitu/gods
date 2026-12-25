@@ -16,12 +16,20 @@ search:
       (thrice-greatest-hermes-1): the footnotes of pp. 259–366. Macaulay
       (herodotus-1) and Booth (diodorus-1): the notes to the Egyptian
       chapters
+  - how: >-
+      Budge's introduction to legends-of-the-gods, printed pp.
+      xxxviii–xl, xliii, xlvii–lii, lxxi–lxxv and lxxx–lxxxiv, read
+      later, when the index had got its printed pages. Budge's notes in
+      book-of-the-dead-1: pp. 4, 5, 17–19, 42, 43, 51, 57, 69, 93, 116,
+      133, 134, 166 and his introduction to the judgment, pp. 21–24 and
+      30–34
 coverage: partial
 unread: >-
-  Budge's introduction after p. xxxvi: the library knows no printed
-  number for these scan pages, so they have no address and are not
-  entered. The editors' notes in book-of-the-dead and
-  book-of-the-dead-renouf were not read.
+  Budge's introduction to legends-of-the-gods, pp. xxix–xxxvii,
+  xli–xlii, xliv–xlvi, liii–lxx and lxxvi–lxxix, was not read for
+  these notes, nor were his notes in book-of-the-dead beyond the
+  pages named in search, nor the editors' notes in
+  book-of-the-dead-renouf.
 
 passages:
   - id: bu-201
@@ -82,9 +90,9 @@ passages:
         page: 53
     names: []
     note: >-
-      Booth's footnote (read: 'Mercury') on scan page 53; the print has
-      51 at the top of the page, the library counts it as 50. It gives
-      only the Roman name of Hermes, not Thoth.
+      Booth's footnote (read: 'Mercury') on printed p. 50 (scan page
+      53); the page label 51 in the stored text is wrong. It gives only
+      the Roman name of Hermes, not Thoth.
 
   - id: bu-xix
     work: legends-of-the-gods
@@ -236,5 +244,140 @@ passages:
     names: [Thout, Horus]
     note: >-
       Müller's endnote 108 to chapter V.
+
+  - id: bu-xl
+    work: legends-of-the-gods
+    passage: "p. xl"
+    volume: legends-of-the-gods
+    pages: [70]
+    topics: [names, myth]
+    story: winged-disk
+    says: >-
+      Thoth gives names in the Edfu legend: he says that Horus must be
+      called Heru-Behutet, because he had appeared as a great winged
+      disk.
+    quotes:
+      - text: "appeared as a great winged disk he must be called"
+        page: 70
+    names: [Thoth, Horus, Heru-Behutet, Ra]
+    note: >-
+      Budge's introduction. He also calls Set 'Stinking Face' (p.
+      xliii).
+
+  - id: bu-li
+    work: legends-of-the-gods
+    passage: "p. li"
+    volume: legends-of-the-gods
+    pages: [85]
+    topics: [myth, variant]
+    story: horus-and-set
+    says: >-
+      A Pyramid Text says that Thoth seized the enemy of Osiris and
+      killed him and those who were with him.
+    quotes:
+      - text: "Thoth hath seized thy enemy and hath slain"
+        page: 85
+    names: [Thoth, Osiris]
+    note: >-
+      Budge quotes the Pyramid Texts. Elsewhere it is Horus who beats
+      Set.
+
+  - id: bu-lxxiv
+    work: legends-of-the-gods
+    passage: "p. lxxiv"
+    volume: legends-of-the-gods
+    pages: [114]
+    topics: [myth, domains]
+    story: isis-and-the-scorpions
+    says: >-
+      Thoth told Isis to hide and to bear her child in secret; he
+      promised that her son would have his father's throne. He helped
+      her to escape from Set.
+    quotes:
+      - text: "help of Thoth she escaped from her captivity"
+        page: 114
+    names: [Thoth, Isis, Set]
+    note: >-
+      Budge retells the Metternich Stele. In the text itself the child
+      is already born ('thy son the child', legends-of-the-gods p. 157).
+
+  - id: bd-4
+    work: book-of-the-dead-1
+    passage: "p. 4"
+    volume: book-of-the-dead-1
+    pages: [112]
+    topics: [consorts]
+    says: >-
+      The goddess Maat is his wife.
+    quotes:
+      - text: "The wife of Thoth, and daughter of Ra"
+        page: 112
+    names: [Thoth, Ra]
+    note: >-
+      Budge's footnote 5 to the hymn to Ra; it belongs to the name Maat.
+      In legends-of-the-gods (p. xix) he says 'female counterpart', and
+      only 'in late times'.
+
+  - id: bd-5
+    work: book-of-the-dead-1
+    passage: "p. 5"
+    volume: book-of-the-dead-1
+    pages: [113]
+    topics: [domains, birth, myth]
+    story: creation
+    says: >-
+      He is the divine mind that spoke the words by which the world was
+      made. He came into being by himself, was lord of earth, air, sea
+      and sky, the scribe of the gods, and the inventor of all arts and
+      sciences.
+    quotes:
+      - text: "The divine intelligence which at the creation uttered the words which resulted in the formation of the world"
+        page: 113
+      - text: "He was self-produced"
+        page: 113
+      - text: "the inventor of all arts and sciences"
+        page: 113
+    names: [Thoth]
+    note: >-
+      Budge's footnote 6 to the hymn to Ra.
+
+  - id: bd-133
+    work: book-of-the-dead-1
+    passage: "p. 133"
+    volume: book-of-the-dead-1
+    pages: [241]
+    topics: [domains, myth]
+    story: death-of-horus
+    says: >-
+      He is the great master of magic names and words. He gave Isis the
+      words that raised Osiris, and also her son Horus when a scorpion
+      had stung him to death.
+    quotes:
+      - text: "master of the use of magical names and formulae"
+        page: 241
+      - text: "resurrection of Osiris, and also of her son Horus"
+        page: 241
+    names: [Thoth, Isis, Osiris, Horus]
+    note: >-
+      Budge's footnote 1 to chapter 23.
+
+  - id: bd-34
+    work: book-of-the-dead-1
+    passage: "p. 34"
+    volume: book-of-the-dead-1
+    pages: [142]
+    topics: [domains, symbols, myth]
+    story: weighing-of-the-heart
+    says: >-
+      Thoth always writes down the result of the weighing on his
+      palette. His ape, or his own head, often stands on top of the
+      scales.
+    quotes:
+      - text: "weighing of the heart is always noted by Thoth, who records it upon his palette"
+        page: 142
+    names: [Thoth]
+    note: >-
+      Budge on the pictures of the judgment; the ape and the head on p.
+      30.
 
 silent: []

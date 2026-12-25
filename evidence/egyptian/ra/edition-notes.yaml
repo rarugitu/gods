@@ -16,12 +16,20 @@ search:
       (thrice-greatest-hermes-1): the footnotes of pp. 259–366. Macaulay
       (herodotus-1) and Booth (diodorus-1): the notes to the Egyptian
       chapters
+  - how: >-
+      Budge's introduction to legends-of-the-gods, printed pp.
+      xxxviii–xl, xliii, xlvii–lii, lxxi–lxxv and lxxx–lxxxiv, read
+      later, when the index had got its printed pages. Budge's notes in
+      book-of-the-dead-1: pp. 4, 5, 17–19, 42, 43, 51, 57, 69, 93, 116,
+      133, 134, 166 and his introduction to the judgment, pp. 21–24 and
+      30–34
 coverage: partial
 unread: >-
-  Budge's introduction after p. xxxvi: the library knows no printed
-  number for these scan pages, so they have no address and are not
-  entered. The editors' notes in book-of-the-dead and
-  book-of-the-dead-renouf were not read.
+  Budge's introduction to legends-of-the-gods, pp. xxix–xxxvii,
+  xli–xlii, xliv–xlvi, liii–lxx and lxxvi–lxxix, was not read for
+  these notes, nor were his notes in book-of-the-dead beyond the
+  pages named in search, nor the editors' notes in
+  book-of-the-dead-renouf.
 
 passages:
   - id: bu-xvi
@@ -234,5 +242,73 @@ passages:
     names: []
     note: >-
       Mead's footnote 2 to Plutarch 6.
+
+  - id: bu-xxxix
+    work: legends-of-the-gods
+    passage: "p. xxxix"
+    volume: legends-of-the-gods
+    pages: [69]
+    topics: [names]
+    says: >-
+      Ra-Harmakhis means 'Ra on the horizon'.
+    quotes:
+      - text: "Ra on the horizon"
+        page: 69
+    names: [Ra]
+    note: >-
+      Budge's footnote to the legend of the winged disk.
+
+  - id: bd-4
+    work: book-of-the-dead-1
+    passage: "p. 4"
+    volume: book-of-the-dead-1
+    pages: [112]
+    topics: [names, domains, children]
+    says: >-
+      Khepera is a form of the rising sun; his sign is a beetle.
+      Heru-khuti is a form of the Sun-god too, 'Horus of the two
+      horizons'. Maat is a daughter of Ra.
+    quotes:
+      - text: "He is a form of the rising sun"
+        page: 112
+      - text: "The wife of Thoth, and daughter of Ra"
+        page: 112
+    names: [Khepera, Heru-khuti, Thoth, Ra]
+    note: >-
+      Budge's footnotes 2, 5 and 6 to the hymn to Ra; note 5 belongs to
+      the name Maat.
+
+  - id: bd-93
+    work: book-of-the-dead-1
+    passage: "p. 93"
+    volume: book-of-the-dead-1
+    pages: [201]
+    topics: [children, consorts, variant]
+    says: >-
+      Shu is the first son of Ra by the goddess Hathor, the sky.
+    quotes:
+      - text: "Shu was the first-born son of Ra, by the goddess Hathor"
+        page: 201
+    names: [Shu, Ra, Hathor]
+    note: >-
+      Budge's footnote 3 to chapter 17. In the creation legend Shu and
+      Tefnut come from the creator alone (Budge, legends-of-the-gods p.
+      xix).
+
+  - id: bd-5
+    work: book-of-the-dead-1
+    passage: "p. 5"
+    volume: book-of-the-dead-1
+    pages: [113]
+    topics: [worship]
+    says: >-
+      The 'Temple of the Aged One' is the temple of Ra at Annu, that is
+      On or Heliopolis.
+    quotes:
+      - text: "the Temple of Ra at Annu"
+        page: 113
+    names: [Ra, Annu, Heliopolis]
+    note: >-
+      Budge's footnote 7 to the hymn to Ra; also p. 51, note 1.
 
 silent: []
