@@ -445,22 +445,22 @@ summary:
       en: Plutarch, a Greek writer, tells how he traps his brother [[egyptian/osiris|Osiris]] in a chest and later tears his body to pieces.
     cites:
       - source: isis-and-osiris
-        passage: 13–18
+        passage: "13"
         volume: thrice-greatest-hermes-1
         pages:
           - 304
-          - 310
         quotes:
           - text: Typhon, in sport, promised to give the chest
-            page: 304
           - text: Osiris stepped in and laid himself down
-            page: 304
           - text: dashed on the lid
-            page: 304
+      - source: isis-and-osiris
+        passage: "18"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 310
+        quotes:
           - text: Typhon, taking
-            page: 310
           - text: recognising the body, tore it into fourteen pieces
-            page: 310
       - source: diodorus
         passage: 1 p. 27
         volume: diodorus-1
@@ -530,7 +530,7 @@ myths:
     claims:
       - id: plot-1
         text:
-          en: Plutarch tells that Set tricks Osiris into lying down in a chest, and that Set’s friends let it go into the sea.
+          en: Plutarch tells that Set tricks Osiris into lying down in a chest; others shut the lid, and Set’s friends let it go into the sea.
         cites:
           - source: isis-and-osiris
             passage: "13"
@@ -546,6 +546,8 @@ myths:
               - text: Typhon, in sport, promised to give the chest to him who could make himself exactly equal to it by laying himself down in it.
                 page: 304
               - text: Osiris stepped in and laid himself down
+                page: 304
+              - text: dashed on the lid
                 page: 304
           - source: isis-and-osiris
             passage: "14"
@@ -574,21 +576,16 @@ myths:
             volume: thrice-greatest-hermes-1
             pages:
               - 310
-              - 311
             quotes:
               - text: Typhon, taking
-                page: 310
               - text: recognising the body, tore it into fourteen pieces
-                page: 310
-              - text: many tombs of Osiris are spoken of in Egypt
-                page: 311
         check:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:b20fad315ebe9309
       - id: plot-3
         text:
-          en: On the Metternich Stele, an Egyptian stone covered with spells, [[egyptian/isis|Isis]] says that she has left the house where her brother Set put her.
+          en: On the Metternich Stele, an Egyptian stone covered with spells, [[egyptian/isis|Isis]] says she has left the dwelling, or prison, where her brother Set put her.
         cites:
           - source: legends-of-the-gods
             passage: p. 157
@@ -682,7 +679,7 @@ myths:
           fingerprint: sha256:e0e161b0cbed4376
       - id: war-3
         text:
-          en: A hymn to Osiris in the same book says that [[egyptian/thoth|Thoth]] has reconciled the two fighters.
+          en: A hymn to Osiris in the same book says that the god [[egyptian/thoth|Thoth]] has reconciled the two fighters.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -704,6 +701,8 @@ myths:
               - text: HYMN TO OSIRIS
                 page: 113
               - text: of the god Thoth, and I have rejoiced
+                page: 113
+              - text: he hath made the two Combatants to be
                 page: 113
               - text: he hath put away the wrath which ‘was in their hearts
                 page: 113
@@ -805,16 +804,20 @@ myths:
               - text: in order to join themselves with the enemies [who serve] Set
           - source: edition-notes
             work: legends-of-the-gods
-            passage: p. xl–xliii
+            passage: p. xl
             volume: legends-of-the-gods
             pages:
               - 70
-              - 73
             quotes:
               - text: the old Sun- god
-                page: 70
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xliii
+            volume: legends-of-the-gods
+            pages:
+              - 73
+            quotes:
               - text: the enemies of Ra were defeated with great slaughter
-                page: 73
         check:
           verdict: supported
           date: 2026-12-25
@@ -953,12 +956,21 @@ myths:
               - 275
               - 276
             quotes:
-              - text: CHAPTER OF DRIVING BACK THE
+              - text: CHAPTER OF DRIVING BACK THE SERPENT REREK
                 page: 275
               - text: fall down and
                 page: 276
               - text: depart, O Apep, thou Enemy of Ra
                 page: 276
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: p. 245
+            volume: gods-of-the-egyptians-2
+            pages:
+              - 345
+            quotes:
+              - text: The name of the serpent was Apep
+              - text: he was also called Rerek
         check:
           verdict: partly
           note: "The chapter is headed “of driving back the serpent Rerek”, and its text speaks to Apep. That Apep is a serpent, and the one meant by Rerek, is not said on p. 167–168."
@@ -1097,7 +1109,7 @@ variants:
     claims:
       - id: v-shu-1
         text:
-          en: A second version of the same creation story makes Shu and Tefnut, his grandparents in the first, his parents.
+          en: "A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents."
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -1181,6 +1193,7 @@ variants:
             quotes:
               - text: The oldest source, the Pyramid Texts, indicates assas-
               - text: his brother Set felled him to the earth in
+              - text: Nedyt
         check:
           verdict: supported
           date: 2026-12-25
@@ -1264,7 +1277,7 @@ sections:
           fingerprint: sha256:a4999c517e6276e6
       - id: worship-3
         text:
-          en: According to Budge his worship was widespread in early times, but about 1700 BC the Egyptians began to detest him.
+          en: According to Budge his worship was widespread in early times, but later the Egyptians began to detest him.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1274,7 +1287,6 @@ sections:
               - 352
             quotes:
               - text: it is tolerably certain that the worship of Set was wide-
-              - text: but about B.C. 1700
               - text: the Egyptians began to show the greatest detestation for him
         check:
           verdict: supported
@@ -1288,7 +1300,7 @@ sections:
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: worship-4
         text:
-          en: Budge links this with the Hyksos, who occupied northern Egypt and whose king Apepa made Set his greatest god.
+          en: The Hyksos occupied northern Egypt, Budge writes, and their king Apepa made Set the greatest god of his lands.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1330,7 +1342,7 @@ sections:
           fingerprint: sha256:1b1137e198478120
       - id: worship-6
         text:
-          en: As they believed that he was born red-skinned, he writes, they sacrificed red oxen, but none with a single black or white hair.
+          en: As the Egyptians believed that Set was born red-skinned, Plutarch writes, they sacrificed red oxen, but none with a single black or white hair.
         cites:
           - source: isis-and-osiris
             passage: "31"
