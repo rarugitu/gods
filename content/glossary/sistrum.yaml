@@ -16,6 +16,10 @@ claims:
           - 275
         quotes:
           - text: sacred musical instrument of Egypt, the sistrum, or rattle
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d54aac4e30444114
   - id: g2
     text:
       en: Plutarch writes that it had a cat with a human face on top and, below, the face of [[egyptian/isis|Isis]] or [[egyptian/nephthys|Nephthys]].
@@ -28,9 +32,13 @@ claims:
         quotes:
           - text: on the arch of the sistrum, at the top, they put the metal figure of a cat with a human face
           - text: below the shaken things, the face some- times of Isis and sometimes of Nephthys
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:a7fb138550a4c091
   - id: g3
     text:
-      en: With its sound, he was told, the Egyptians drove off [[egyptian/set|Set]].
+      en: With sistra, he was told, the Egyptians drove off [[egyptian/set|Set]].
     cites:
       - source: isis-and-osiris
         passage: "63"
@@ -39,3 +47,8 @@ claims:
           - 366
         quotes:
           - text: they say they turn aside and beat off Typhon with sistra
+    check:
+      verdict: partly
+      note: "“With its sound” is not carried: the passage says that they beat off Typhon “with sistra”, and explains it by motion, not by sound."
+      date: 2026-12-25
+      fingerprint: sha256:72f546b539d42f1d

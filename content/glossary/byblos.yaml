@@ -10,11 +10,12 @@ claims:
       en: Byblos is the land where, in Plutarch’s story, the chest with the body of [[egyptian/osiris|Osiris]] comes ashore and [[egyptian/isis|Isis]] finds it.
     cites:
       - source: isis-and-osiris
-        passage: "15"
+        passage: "15–16"
         volume: thrice-greatest-hermes-1
         pages:
           - 306
           - 307
+          - 308
         quotes:
           - text: the Sea to the Byblos6 country
             page: 306
@@ -22,6 +23,8 @@ claims:
             page: 307
           - text: Isis came to Byblos
             page: 307
+          - text: she cut away the heather- tree from round it
+            page: 308
       - source: breasted
         passage: p. 26
         volume: breasted
@@ -29,6 +32,11 @@ claims:
           - 50
         quotes:
           - text: to Byblos, where the body of Osiris had drifted in the waters
+    check:
+      verdict: partly
+      note: "That Isis finds the chest there is not in the lines cited: chapter 15 ends with her coming to Byblos and becoming the nurse, and Breasted says only that she is carried there. The finding is in chapter 16."
+      date: 2026-12-25
+      fingerprint: sha256:eb6842289b310d2c
   - id: g2
     text:
       en: Müller takes it for the city of that name in Phoenicia, but Budge for the papyrus swamps of Egypt.
@@ -49,3 +57,7 @@ claims:
           - 196
         quotes:
           - text: The Byblos here referred to is not Byblos in Phoenicia, but the papyrus swamps of Egypt
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c0e6b449508717a8

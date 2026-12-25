@@ -40,6 +40,10 @@ domains:
           - 308
         quotes:
           - text: Isis possessed great skill in the working of magic
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:d80e4e6bc175a51b
   - domain: motherhood
     cites:
       - source: book-of-the-dead
@@ -59,6 +63,10 @@ domains:
         quotes:
           - text: highest type of a faithful and loving wife and mother
           - text: it was in this capacity that the Egyptians honoured and worshipped her most
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:821cfee3dab0399a
   - domain: protection
     cites:
       - source: book-of-the-dead
@@ -75,6 +83,10 @@ domains:
             page: 319
           - text: protect his limbs
             page: 319
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:f5520b894205c348
   - domain: healing
     cites:
       - source: legends-of-the-gods
@@ -93,6 +105,10 @@ domains:
         quotes:
           - text: The Egyptians report that Isi3 found out many medicines
           - text: recovery of men's health
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:413fbf8b42d282b1
   - domain: harvest
     cites:
       - source: diodorus
@@ -112,6 +128,10 @@ domains:
           - 312
         quotes:
           - text: as the goddess of the harvest she was Renenet
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:da004a3ce77d824d
 symbols:
   - id: cow-horns
     name:
@@ -134,6 +154,10 @@ symbols:
         quotes:
           - text: Isis is usually depicted in the form of a woman
           - text: crown on her head consists of a pair of horns, between which is a solar disk
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:cf640cd6651286d8
   - id: throne
     name:
       en: Throne
@@ -146,6 +170,10 @@ symbols:
           - 286
         quotes:
           - text: The symbol of the name of Isis in Egyptian is a seat, or throne
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:03450773effc2fe4
   - id: sistrum
     name:
       en: Sistrum
@@ -170,6 +198,10 @@ symbols:
             page: 573
           - text: by my true name, Queen Isis.
             page: 575
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:ffb3cab7f138c725
   - id: buckle
     name:
       en: Carnelian buckle
@@ -196,6 +228,10 @@ symbols:
           - text: an amulet called thet
           - text: made of carnelian
           - text: the protection of the words of power of Isis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:cd2f2cfdb23ea716
   - id: sothis
     name:
       en: Star Sothis
@@ -215,6 +251,10 @@ symbols:
           - 311
         quotes:
           - text: The symbol of Isis in the heavens was the star Sept
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:b63b1edce5b17a20
 relatives:
   - id: geb
     kind: parent
@@ -230,6 +270,10 @@ relatives:
           - text: Nut; and Seb and
           - text: Nut brought forth Osiris
           - text: and Set, and [sis, and Nephthys at one birth
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:35858b3b4a4084c0
   - id: nut
     kind: parent
     name:
@@ -244,6 +288,10 @@ relatives:
           - text: Nut; and Seb and
           - text: Nut brought forth Osiris
           - text: and Set, and [sis, and Nephthys at one birth
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:7c83468052220633
   - id: shu
     kind: parent
     name:
@@ -258,6 +306,10 @@ relatives:
         quotes:
           - text: Then Shu and Tefnut brought forth Osiris
           - text: and Isis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:8f9e3f090acd36f0
   - id: tefnut
     kind: parent
     name:
@@ -272,6 +324,10 @@ relatives:
         quotes:
           - text: Then Shu and Tefnut brought forth Osiris
           - text: and Isis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:152ab289c1854bd6
   - id: thoth
     kind: parent
     name:
@@ -296,6 +352,10 @@ relatives:
           - text: or Thoth
           - text: the daughter’ of Hermes
           - text: who invented letters
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:49850f79b4c3788d
   - id: osiris
     kind: sibling
     name:
@@ -310,6 +370,10 @@ relatives:
           - 30
         quotes:
           - text: Osiris the brother of Isis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:afbb7af7ab1577b9
   - id: nephthys
     kind: sibling
     name:
@@ -328,6 +392,19 @@ relatives:
             page: 105
           - text: sisters Isis and Nephthys come unto thee
             page: 106
+      - source: legends-of-the-gods
+        passage: p. 7
+        volume: legends-of-the-gods
+        pages:
+          - 133
+        quotes:
+          - text: Nut brought forth Osiris
+          - text: and Set, and [sis, and Nephthys at one birth
+    check:
+      verdict: partly
+      note: "The passage calls Isis and Nephthys the two sisters of Osiris; that they are each other's sisters is only implied. The creation story (legends-of-the-gods p. 7) says that Nut brought forth both at one birth."
+      date: 2026-12-25
+      fingerprint: sha256:5ca8362480e0fd59
   - id: set
     kind: sibling
     name:
@@ -342,6 +419,10 @@ relatives:
         quotes:
           - text: am Isis, [and] I have come forth from the
           - text: wherein my brother Set placed
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:1ff9be7286ca40ea
   - id: horus-the-elder
     kind: sibling
     name:
@@ -351,15 +432,22 @@ relatives:
         passage: "12"
         volume: thrice-greatest-hermes-1
         pages:
+          - 300
           - 301
           - 302
         quotes:
+          - text: They say that when Ehea 3 secretly united with Kronos
+            page: 300
           - text: And on the second [they say] Aroueris
             page: 301
           - text: On the fourth that Isis was born
             page: 301
           - text: that he is called Elder Horus by Egyptians
             page: 302
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:765c4e2554b2ee7c
   - id: osiris-consort
     kind: consort
     name:
@@ -378,6 +466,10 @@ relatives:
             page: 134
           - text: sister, on his right hand and Isis, his sister and wife, on his left
             page: 137
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:927a17d4258dc0ba
   - id: horus
     kind: child
     name:
@@ -400,6 +492,10 @@ relatives:
         quotes:
           - text: the coming of Horus, the son of Osiris
           - text: the son of Isis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c29b17b1aacc4a0f
   - id: bastet
     kind: child
     name:
@@ -414,6 +510,10 @@ relatives:
         quotes:
           - text: Now they say that Apollo and Artemis are children of Dionysos and of Isis
           - text: is Isis, and Artemis is Bubastis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:7dc7106ae4f87e8e
   - id: demeter
     kind: counterpart
     name:
@@ -427,6 +527,10 @@ relatives:
           - 157
         quotes:
           - text: Isis is in the tongue of the Hellenes Demeter
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:f9b0a16361443b81
   - id: ceres
     kind: counterpart
     name:
@@ -441,6 +545,10 @@ relatives:
         quotes:
           - text: Eleusians their ancient goddess Ceres
           - text: me, do call me by my true name, Queen Isis.
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:2d7393fea0cb0708
 summary:
   - id: summary-1
     text:
@@ -461,6 +569,10 @@ summary:
         quotes:
           - text: came with her words of magic
           - text: words which she putteth together destroy diseases
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:7fdac0380b238e76
   - id: summary-2
     text:
       en: She is the daughter of the earth god Geb and the sky goddess Nut.
@@ -482,6 +594,10 @@ summary:
           - 327
         quotes:
           - text: daughter of Keb, the Karth-god, and Nut, the Sky-goddess
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:c0b5c266890faefe
   - id: summary-3
     text:
       en: "[[egyptian/osiris|Osiris]] is both her brother and her husband, and [[egyptian/horus|Horus]] is their son."
@@ -506,19 +622,31 @@ summary:
         quotes:
           - text: the coming of Horus, the son of Osiris
           - text: the son of Isis
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:f38aa606643e6e15
   - id: summary-4
     text:
-      en: Plutarch, a Greek writer, tells how she searches for the chest that holds her husband’s body and finds it in [[glossary:byblos|Byblos]].
+      en: Plutarch, a Greek writer, tells how she searches for the chest that holds the body of Osiris and finds it in [[glossary:byblos|Byblos]].
     cites:
       - source: isis-and-osiris
-        passage: "14"
+        passage: 13–14
         volume: thrice-greatest-hermes-1
         pages:
+          - 304
           - 305
         quotes:
+          - text: Osiris stepped in and laid himself down.
+            page: 304
+          - text: dashed on the lid
+            page: 304
           - text: Isis 2 sensed it, she cut off one of her curls
+            page: 305
           - text: she, wandering about in every direction
+            page: 305
           - text: about the chest.
+            page: 305
       - source: isis-and-osiris
         passage: 15–16
         volume: thrice-greatest-hermes-1
@@ -526,10 +654,17 @@ summary:
           - 307
           - 308
         quotes:
+          - text: the trunk that surrounded the coffin
+            page: 307
           - text: Isis came to Byblos
             page: 307
           - text: she cut away the heather- tree from round it
             page: 308
+    check:
+      verdict: partly
+      note: "Chapters 14 to 16 carry the search and the finding in Byblos. They do not say that Osiris lies in the chest (that is 13.6–7) nor that he is her husband, and a sentence of the summary stands alone."
+      date: 2026-12-25
+      fingerprint: sha256:2cb265c97063075c
   - id: summary-5
     text:
       en: An Egyptian legend tells how she learns the hidden name of the sun god [[egyptian/ra|Ra]].
@@ -550,6 +685,10 @@ summary:
           - 179
         quotes:
           - text: were the three principal forms of the Sun- god
+    check:
+      verdict: supported
+      date: 2026-12-25
+      fingerprint: sha256:9a963f65887e5349
 myths:
   - id: byblos
     title:
@@ -557,8 +696,16 @@ myths:
     claims:
       - id: byblos-1
         text:
-          en: Plutarch tells how Isis, in mourning, searches everywhere for the chest in which [[egyptian/set|Set]] has shut Osiris.
+          en: Plutarch tells how [[egyptian/set|Set]], the brother of Isis, traps Osiris in a chest.
         cites:
+          - source: legends-of-the-gods
+            passage: p. 157
+            volume: legends-of-the-gods
+            pages:
+              - 283
+            quotes:
+              - text: am Isis, [and] I have come forth from the
+              - text: wherein my brother Set placed
           - source: isis-and-osiris
             passage: "13"
             volume: thrice-greatest-hermes-1
@@ -568,6 +715,15 @@ myths:
               - text: Typhon, in sport, promised to give the chest
               - text: Osiris stepped in and laid himself down.
               - text: dashed on the lid
+        check:
+          verdict: partly
+          note: "It is not Set who shuts the lid: “they who were present running up, dashed on the lid” (13.7), and the page of Osiris tells it so. Set devises the chest and offers it. The mourning and the search are carried."
+          date: 2026-12-25
+          fingerprint: sha256:5b90af5f3ae98017
+      - id: byblos-9
+        text:
+          en: Isis puts on mourning and searches everywhere for the chest.
+        cites:
           - source: isis-and-osiris
             passage: "14"
             volume: thrice-greatest-hermes-1
@@ -602,6 +758,10 @@ myths:
                 page: 307
               - text: Isis came to Byblos
                 page: 307
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:99bba82906d3c168
       - id: byblos-3
         text:
           en: There the queen takes in the weeping stranger as the nurse of her little child.
@@ -617,6 +777,10 @@ myths:
               - text: longing for
               - text: of the stranger
               - text: made her nurse of her little one.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:680e8d558723aece
       - id: byblos-4
         text:
           en: At night Isis flies round the pillar as a swallow and sings a lament.
@@ -630,23 +794,13 @@ myths:
               - text: Isis reared the little one
               - text: at night
               - text: turning herself into a swallow, flew round the pillar and twittered a dirge
-      - id: byblos-5
-        text:
-          en: She also burns the child’s mortal part, but the queen’s cry robs it of immortality.
-        cites:
-          - source: isis-and-osiris
-            passage: "16"
-            volume: thrice-greatest-hermes-1
-            pages:
-              - 308
-            quotes:
-              - text: at night she burnt round
-              - text: mortal [elements] of its body
-              - text: until the Queen, through spying [on her]
-              - text: when she saw the babe being burnt round, deprived it of its immortality.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e5aae8c8d5aaca17
       - id: byblos-6
         text:
-          en: The goddess then reveals herself, asks for the pillar and cuts the wood away from the coffin.
+          en: The goddess then reveals herself, claims the pillar and cuts the wood away from the coffin.
         cites:
           - source: isis-and-osiris
             passage: "16"
@@ -661,6 +815,11 @@ myths:
                 page: 308
               - text: As for the coffin
                 page: 309
+        check:
+          verdict: partly
+          note: "“Asks for” is weaker than the passage: “she claimed for herself the pillar of the roof”. The rest is carried."
+          date: 2026-12-25
+          fingerprint: sha256:2cac12fb97742af7
       - id: byblos-7
         text:
           en: She takes the coffin away in a boat and, once she is alone, opens it and weeps over Osiris.
@@ -680,6 +839,10 @@ myths:
               - 304
             quotes:
               - text: Osiris stepped in and laid himself down.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e9f6db3c3a11c7ad
       - id: byblos-8
         text:
           en: Later she searches for the pieces into which Set tears the body, as told on the page of [[egyptian/osiris|Osiris]].
@@ -693,6 +856,10 @@ myths:
               - text: Typhon, taking his dogs
               - text: recognising the body, tore it into fourteen pieces
               - text: on learning this, searched for them in a papyrus skiff
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:5a49bd7d80dfbe95
   - id: scorpions
     title:
       en: The seven scorpions
@@ -724,9 +891,13 @@ myths:
                 page: 112
               - text: by a long narrative put into the mouth of Isis
                 page: 114
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:57fd4f64ead2f4f3
       - id: scorpions-2
         text:
-          en: "[[egyptian/thoth|Thoth]] advises her to hide with her son, who will grow up to sit on his father’s throne."
+          en: "The god [[egyptian/thoth|Thoth]] advises her to hide with her son, who is to sit on his father’s throne."
         cites:
           - source: legends-of-the-gods
             passage: p. 157
@@ -737,6 +908,16 @@ myths:
               - text: Behold the god Thoth
               - text: thou thyself with [thy] son the child
               - text: his seat upon the throne of his father
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:b55ae3601b15c74f
+        flags:
+          - note: "Thoth comes in here for the first time without a word on who he is (guide, section 3). Recommended: “The god Thoth advises her to hide …”; the cited lines say “the god Thoth, the great god”."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: scorpions-3
         text:
           en: She leaves in the evening, and seven scorpions go with her.
@@ -750,6 +931,10 @@ myths:
               - text: at the time of evening
               - text: there came forth the Seven Scorpions
               - text: which were to accompany me
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:39136e08669039a3
       - id: scorpions-4
         text:
           en: Near the papyrus swamps a noble lady, Usert, sees her coming and shuts her doors.
@@ -774,6 +959,10 @@ myths:
                 page: 289
               - text: penalty for not having opened the door to me
                 page: 291
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d39e64ff47bfc4ef
       - id: scorpions-5
         text:
           en: The scorpions give all their poison to one of them, which creeps in under the door and stings Usert’s son.
@@ -786,6 +975,10 @@ myths:
             quotes:
               - text: they all at one time shot out their venom on the tail of the scorpion Tefen
               - text: Tefen entered in under the leaves of the door and smote (i.e., stung) the son of Usert
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ca5222c736818db5
       - id: scorpions-6
         text:
           en: Isis is sorry for the blameless child, lays her hands on him and orders the poison to come out.
@@ -810,6 +1003,10 @@ myths:
                 shown:
                   en:
                     text: I am Isis, the goddess, the lady (or, mistress) of words of power, and I am the maker of words of power (i.e., spells)
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:19edfb18b364df03
       - id: scorpions-7
         text:
           en: The child comes back to life.
@@ -830,6 +1027,10 @@ myths:
               - 115
             quotes:
               - text: the child came to life again
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cc7b68e4f66a28b2
       - id: scorpions-8
         text:
           en: As a penalty Usert gives up her possessions, which fill the house of a poor woman who let Isis in.
@@ -855,13 +1056,17 @@ myths:
               - 115
             quotes:
               - text: they filled the house of the kind, but poor, woman who had given Isis shelter
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:832c281c24c4c051
   - id: stung
     title:
       en: Horus is stung
     claims:
       - id: stung-1
         text:
-          en: Isis also tells that she has given birth to Horus in a nest of papyrus plants and hidden him in fear.
+          en: On the same stele Isis tells that she gave birth to Horus in a nest of papyrus plants and hid him in fear.
         cites:
           - source: legends-of-the-gods
             passage: p. 179
@@ -873,6 +1078,25 @@ myths:
               - text: papyrus plants
               - text: I hid him, and I concealed
               - text: him through fear of that
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. lxxiv
+            volume: legends-of-the-gods
+            pages:
+              - 114
+            quotes:
+              - text: by a long narrative put into the mouth of Isis
+              - text: describes the death of Horus through the sting of a scorpion
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:41bc01e7cc70bb7f
+        flags:
+          - note: "The first sentence of a block names the book (guide, section 4.6). “Also” leans on the block before, and a reader who comes to this heading does not see whose story it is. Recommended: “On the same stele Isis tells that she has given birth to Horus in a nest of papyrus plants and hidden him in fear.”, with the citation of edition-notes, legends-of-the-gods p. lxxiv, that scorpions-1 has."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: stung-2
         text:
           en: She goes away to find food for the child, and when she returns he lies lifeless.
@@ -890,6 +1114,10 @@ myths:
                 page: 307
               - text: His body was motionless
                 page: 307
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:5f775463fabfa230
       - id: stung-3
         text:
           en: The people of the swamps lament with her, but none knows how to make him live.
@@ -911,6 +1139,10 @@ myths:
                 page: 309
               - text: to make [my child] to live.
                 page: 309
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:64cfd909cb2d1843
       - id: stung-4
         text:
           en: Isis finds poison in his wound, for a scorpion has stung him.
@@ -925,6 +1157,10 @@ myths:
               - text: Then Isis placed her nose in his mouth
               - text: she examined the wound of the heir of
               - text: she found that there was poison
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:1cd8f3c57c5e128b
       - id: stung-5
         text:
           en: Her sister [[egyptian/nephthys|Nephthys]] comes weeping and advises her to pray to heaven.
@@ -947,6 +1183,10 @@ myths:
             quotes:
               - text: her sister Nephthys, who had been weeping
               - text: advised Isis to pray to heaven for help
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:fc347030ec0fd0aa
       - id: stung-6
         text:
           en: Isis calls out, and the boat of the sun god Ra stops in its course.
@@ -968,6 +1208,10 @@ myths:
             quotes:
               - text: forms of the Sun- god
               - text: The name by which the Boat of Ra is generally known
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:6016854c51ea30bc
       - id: stung-7
         text:
           en: Thoth comes from the boat with his spells to heal the child.
@@ -981,6 +1225,10 @@ myths:
               - text: Then came forth Thoth, who is equipped
               - text: I have come this day in the Divine Boat of the
               - text: order to heal Horus for his mother
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0dfc6f276e74b975
       - id: stung-8
         text:
           en: The poison loses its power, the boat travels on, and Horus lives.
@@ -998,6 +1246,10 @@ myths:
                 page: 323
               - text: thereof has been made powerless
                 page: 323
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:172547b050749051
   - id: crown
     title:
       en: Isis spares Set
@@ -1014,6 +1266,10 @@ myths:
             quotes:
               - text: The fight lasted for many days, and Horus won.
               - text: when I sis received Typhon in bonds
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:4412de74058085ed
       - id: crown-2
         text:
           en: She does not kill Set, but unties him and lets him go.
@@ -1025,6 +1281,10 @@ myths:
               - 312
             quotes:
               - text: received Typhon in bonds, she did not make away with him. Far from it; she unbound him and let him go.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:0bd0541734c5534b
       - id: crown-3
         text:
           en: Horus does not take this calmly and pulls the crown from his mother’s head.
@@ -1036,6 +1296,10 @@ myths:
               - 313
             quotes:
               - text: Horus, however, did not bear this temperately; but, laying hands on his mother, he drew off the crown from her head.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:858fd2a9aef014cd
       - id: crown-4
         text:
           en: Thoth gives her a head-dress of cow’s horns instead.
@@ -1057,6 +1321,10 @@ myths:
               - text: or Thoth
               - text: the daughter’ of Hermes
               - text: who invented letters
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2b9dc3425de9aad3
   - id: name
     title:
       en: The hidden name of Ra
@@ -1072,6 +1340,10 @@ myths:
               - 169
             quotes:
               - text: goddess Isis lived in the form of a woman, who had the knowledge of words [of power]
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:3c80e79f6ddcbc36
       - id: name-2
         text:
           en: She wants to become a mighty goddess by learning the name that lies hidden in Ra’s body.
@@ -1089,6 +1361,10 @@ myths:
                 page: 169
               - text: hid it in my body at my birth
                 page: 173
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:d5fc9c8b10808039
       - id: name-3
         text:
           en: She kneads the old god’s spittle with dust into a serpent and leaves it on his road.
@@ -1110,6 +1386,10 @@ myths:
                 page: 171
               - text: upon the road whereon the great god travelled
                 page: 171
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f440137f2dd9102c
       - id: name-4
         text:
           en: The serpent bites Ra, and the poison spreads through all his flesh.
@@ -1130,9 +1410,35 @@ myths:
             quotes:
               - text: bitten by a serpent which I did not see
               - text: And Isis said unto Ra
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:fd32422f6241ac8a
       - id: name-5
         text:
-          en: Isis promises that the poison will leave him if he tells her his name.
+          en: Isis asks Ra for his name, and he lists his works.
+        cites:
+          - source: legends-of-the-gods
+            passage: p. 51
+            volume: legends-of-the-gods
+            pages:
+              - 177
+            quotes:
+              - text: And Isis said unto Ra, “O my divine father, tell me thy name
+              - text: "[And Ra said], “I am the maker of the heavens and the earth"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e29cf9b02a5feab5
+        flags:
+          - note: "The order is not that of the source. The promise that the poison will come out (p. 53) follows the list of Ra's works (p. 51); before the list Isis only asks for the name, “for he who is able to pronounce his name liveth” (p. 51). Recommended: name-5 “Isis asks Ra for his name, and he answers with a list of his works.” (p. 51), and name-6 “She replies that his name was not among them, and that the poison will leave him if he tells it.” (p. 53)."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: name-6
+        text:
+          en: She replies that his name was not among them, and the poison will leave him if he tells it.
         cites:
           - source: legends-of-the-gods
             passage: p. 53
@@ -1141,27 +1447,14 @@ myths:
               - 179
             quotes:
               - text: Then Isis said unto Ra
+              - text: which thou hast said unto me thy name hath not
+              - text: been mentioned
               - text: O declare thou it unto me, and
               - text: the poison shall come forth
-      - id: name-6
-        text:
-          en: He lists his works, but she answers that his name was not among them.
-        cites:
-          - source: legends-of-the-gods
-            passage: p. 51–53
-            volume: legends-of-the-gods
-            pages:
-              - 177
-              - 179
-            quotes:
-              - text: "[And Ra said], “I am the maker of the heavens and the earth"
-                page: 177
-              - text: Then Isis said unto Ra
-                page: 179
-              - text: which thou hast said unto me thy name hath not
-                page: 179
-              - text: been mentioned
-                page: 179
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:987eb1960616e629
       - id: name-7
         text:
           en: At last Ra lets the name pass from his body into hers.
@@ -1175,6 +1468,10 @@ myths:
               - text: the Majesty of Ra said, “I will allow myself to be
               - text: searched through by Isis, and my name shall come
               - text: forth from my body and go into hers
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:f5e1b77608e3f5bb
       - id: name-8
         text:
           en: Then she commands the poison to leave, and Ra lives.
@@ -1195,6 +1492,10 @@ myths:
               - 308
             quotes:
               - text: driving the poison out of his limbs, and Ra recovered
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:cb7215bdf5592037
 variants:
   - id: v-shu
     of: summary-2
@@ -1203,7 +1504,7 @@ variants:
     claims:
       - id: v-shu-1
         text:
-          en: A second version of the same creation story makes Shu and Tefnut, her grandparents in the first, her parents.
+          en: Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -1223,6 +1524,16 @@ variants:
             quotes:
               - text: Then Shu and Tefnut brought forth Osiris
               - text: and Isis
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:e9e0f349c74f02ab
+        flags:
+          - note: "“The same creation story” points to nothing: the page has not spoken of a creation story, and a variant names its source (guide, section 7). Recommended: “Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut.” The two passages cited carry it."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: v-thoth
     of: summary-2
     title:
@@ -1249,6 +1560,10 @@ variants:
               - text: or Thoth
               - text: the daughter’ of Hermes
               - text: who invented letters
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:90c7a6dac830da78
   - id: v-nedyt
     of: byblos-2
     title:
@@ -1266,8 +1581,12 @@ variants:
             quotes:
               - text: The Plutarch narrative even carries her across the Mediterranean to Byblos
               - text: The Pyramid Texts refer to the fact that she at last found him "upon the shore of Nedyt,"
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:708f17e0ef22449d
   - id: v-titans
-    of: stung-8
+    of: stung-7
     title:
       en: A medicine for Horus
     claims:
@@ -1282,6 +1601,16 @@ variants:
               - 34
             quotes:
               - text: she found out a medicine that would raise the dead to life, with which she not only raised her son Orus, that was killed by the Titans
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:2f81fe3abf593fb2
+        flags:
+          - note: "The variant stands against stung-8 (Horus lives), and in that Diodorus agrees. What he tells differently is the cure: a medicine of Isis, not the spells of Thoth. Recommended: `of: stung-7`."
+            by: checker
+            date: 2026-12-25
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: v-head
     of: crown-3
     title:
@@ -1289,7 +1618,7 @@ variants:
     claims:
       - id: v-head-1
         text:
-          en: Budge retells an Egyptian papyrus in which Horus cuts off her head and Thoth gives her the head of a cow.
+          en: The scholar Budge retells an Egyptian papyrus in which Horus cuts off her head and Thoth gives her a cow’s head.
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1301,6 +1630,10 @@ variants:
               - text: avenged his father is told in the Sallier Papyrus
               - text: Horus cut off his mother's head
               - text: transformed her head into that of a cow which he attached to her body straightway
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:91b469fa8f230d59
 sections:
   - kind: worship
     claims:
@@ -1316,6 +1649,10 @@ sections:
             quotes:
               - text: but these are sacred to Isis; for the figure of
               - text: reverence cows far more than any other kind of cattle
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:825a6e8abd6d1519
       - id: worship-2
         text:
           en: He gives [[greek/demeter|Demeter]] as her Greek name.
@@ -1327,6 +1664,10 @@ sections:
               - 157
             quotes:
               - text: Isis is in the tongue of the Hellenes Demeter
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:11ca467fc272517c
       - id: worship-3
         text:
           en: At the city of Sais, Plutarch reports, the seated statue of a goddess taken for Isis bore an inscription.
@@ -1350,6 +1691,10 @@ sections:
               - 295
             quotes:
               - text: The technical term for the sitting statue of a god or goddess.
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:aa51589f6755ec0e
       - id: worship-4
         text:
           en: The Egyptians, Diodorus writes, said that she appeared to the sick in their sleep and cured them.
@@ -1362,6 +1707,10 @@ sections:
             quotes:
               - text: The Egyptians report that Isi3 found out many medicines
               - text: in sleep she is present with persons, and applies remedies to the sick, and wonderfully cures
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ddfe4a9d817b837e
       - id: worship-5
         text:
           en: In *The Golden Ass* by the Latin writer Apuleius she says that some call her [[roman/ceres|Ceres]], but the Egyptians use her true name.
@@ -1376,6 +1725,10 @@ sections:
               - text: Egyptians, which are excellent in all kind of ancient doctrine, and by their proper ceremonies accustom to worship me, do call me by my true name, Queen Isis.
                 shown:
                   en: {}
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:82e5ef48a710a700
       - id: worship-6
         text:
           en: Budge writes that her worship spread from Egypt to Greece, Italy, Spain and North Africa.
@@ -1390,6 +1743,10 @@ sections:
               - text: The message of -the cult of Isis
               - text: From Egypt it was carried to the Islands of Greece and to the mainland, to Italy, Germany, France, Spain and Portugal
               - text: entered. North Africa
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:795941000550ea0a
       - id: worship-7
         text:
           en: In places in the south of Egypt it lasted, he adds, until the beginning of the fifth century AD.
@@ -1403,11 +1760,15 @@ sections:
             quotes:
               - text: In certain places in the south of Egypt
               - text: the worship of Osiris and Isis maintained its own until the beginning of the fifth century of our era
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:7de5f683a1966e00
   - kind: festivals
     claims:
       - id: festivals-1
         text:
-          en: A great festival of Isis, Herodotus writes, was held at Busiris in the Nile Delta.
+          en: The Egyptians, Herodotus writes, held a solemn assembly for Isis at Busiris in the Nile Delta.
         cites:
           - source: herodotus
             passage: "2.59"
@@ -1415,7 +1776,13 @@ sections:
             pages:
               - 157
             quotes:
+              - text: Egyptians hold their solemn assemblies
               - text: next at Busiris for Isis ; for in this last-named city there is a very great temple of Isis, and this city stands in the middle of the Delta of Egypt
+        check:
+          verdict: partly
+          note: "“Great” is not carried. The passage puts the assembly at Busiris after the one at Bubastis, and calls only the temple of Isis there “very great”. The assembly for Isis, Busiris and the Delta are carried."
+          date: 2026-12-25
+          fingerprint: sha256:42e68371c3394682
       - id: festivals-2
         text:
           en: Tens of thousands beat themselves in mourning after the sacrifice, but he would not say for whom.
@@ -1428,9 +1795,13 @@ sections:
             quotes:
               - text: they beat themselves in mourning after the sacrifice, all of them both men and women, very many myriads of people
               - text: for whom they beat themselves it is not permitted to me by religion to say
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:763e593577872b56
       - id: festivals-3
         text:
-          en: In the month Athyr, Plutarch writes, priests showed a golden cow draped in black as a sign of her mourning.
+          en: In the month Athyr, Plutarch writes, priests showed a golden cow draped in black as a mask of mourning for the goddess.
         cites:
           - source: isis-and-osiris
             passage: "39"
@@ -1443,6 +1814,11 @@ sections:
               - text: with a black coat of fine linen as a mask of mourning for the Goddess
               - text: image of Isis
               - text: they exhibit it for four days
+        check:
+          verdict: partly
+          note: "The passage says “as a mask of mourning for the Goddess”. That the mourning is her own is one reading of these words, not what they plainly say. The month, the priests, the cow of gold and the black linen are carried."
+          date: 2026-12-25
+          fingerprint: sha256:b89c611d81717d64
       - id: festivals-4
         text:
           en: When the winter storms were over, *The Golden Ass* tells, her priests offered her a new ship, and sailing could begin.
@@ -1465,3 +1841,18 @@ sections:
               - 597
             quotes:
               - text: which signified that it was now lawful for the ships to depart
+        check:
+          verdict: supported
+          date: 2026-12-25
+          fingerprint: sha256:ec1596141b83e1a0
+flags:
+  - note: "Set enters the running text in byblos-1 without a word on who he is; only the next block calls him the brother of Isis (guide, section 3). Recommended, which also mends the verdict on byblos-1: two sentences, “Plutarch tells how Set, the brother of Isis, traps Osiris in a chest.” (isis-and-osiris 13, legends-of-the-gods p. 157) and “Isis puts on mourning and searches everywhere for the chest.” (isis-and-osiris 14)."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Breasted is introduced as a scholar in v-nedyt-1, Budge in v-head-1 is not, though this is his first mention on the page (guide, section 3). Recommended: “The scholar Budge retells …”."
+    by: checker
+    date: 2026-12-25
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
