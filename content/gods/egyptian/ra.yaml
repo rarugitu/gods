@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Ra
+  pl: Ra
 original:
   text: Rā
   lang: egy-Latn
@@ -112,6 +113,7 @@ symbols:
   - id: sun-disk
     name:
       en: Sun disk with a serpent
+      pl: tarcza słoneczna z wężem
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -142,6 +144,7 @@ symbols:
   - id: hawk
     name:
       en: Hawk
+      pl: jastrząb
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -166,6 +169,7 @@ symbols:
   - id: sun-boat
     name:
       en: Boat of the sun
+      pl: barka słońca
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -190,6 +194,7 @@ symbols:
   - id: beetle
     name:
       en: Beetle
+      pl: chrząszcz
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -207,6 +212,7 @@ symbols:
   - id: cat
     name:
       en: Cat
+      pl: kot
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -226,6 +232,7 @@ relatives:
     kind: parent
     name:
       en: Nun
+      pl: Nun
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -244,6 +251,7 @@ relatives:
     kind: parent
     name:
       en: Nut
+      pl: Nut
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -262,6 +270,7 @@ relatives:
     kind: parent
     name:
       en: Hathor
+      pl: Hathor
     ref: hathor
     variant: v-mothers
     cites:
@@ -282,6 +291,7 @@ relatives:
     kind: parent
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     variant: v-mothers
     cites:
@@ -302,6 +312,7 @@ relatives:
     kind: consort
     name:
       en: Hathor
+      pl: Hathor
     ref: hathor
     cites:
       - source: edition-notes
@@ -328,6 +339,7 @@ relatives:
     kind: child
     name:
       en: Shu
+      pl: Szu
     cites:
       - source: legends-of-the-gods
         passage: p. 27
@@ -353,6 +365,7 @@ relatives:
     kind: child
     name:
       en: Tefnut
+      pl: Tefnut
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -379,6 +392,7 @@ relatives:
     kind: child
     name:
       en: Thoth
+      pl: Thot
     ref: thoth
     cites:
       - source: legends-of-the-gods
@@ -397,6 +411,7 @@ relatives:
     kind: child
     name:
       en: Hathor
+      pl: Hathor
     ref: hathor
     cites:
       - source: gods-of-the-egyptians
@@ -416,6 +431,7 @@ relatives:
     kind: child
     name:
       en: Maat
+      pl: Maat
     ref: maat
     cites:
       - source: edition-notes
@@ -448,6 +464,7 @@ relatives:
     kind: child
     name:
       en: Nut
+      pl: Nut
     variant: v-nut
     cites:
       - source: legends-of-the-gods
@@ -466,6 +483,7 @@ relatives:
     kind: child
     name:
       en: Osiris
+      pl: Ozyrys
     ref: osiris
     variant: v-children
     cites:
@@ -485,6 +503,7 @@ relatives:
     kind: child
     name:
       en: Horus
+      pl: Horus
     ref: horus
     variant: v-children
     cites:
@@ -506,6 +525,7 @@ relatives:
     kind: child
     name:
       en: Anubis
+      pl: Anubis
     ref: anubis
     variant: v-children
     cites:
@@ -525,6 +545,7 @@ relatives:
     kind: counterpart
     name:
       en: Helios
+      pl: Helios
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -551,6 +572,7 @@ summary:
   - id: summary-1
     text:
       en: Ra is the sun god and, in one legend, the maker of heaven and earth, gods and human beings.
+      pl: Ra jest bogiem słońca, a według jednej z legend także stwórcą nieba i ziemi, bogów i ludzi.
     cites:
       - source: legends-of-the-gods
         passage: p. 43
@@ -576,6 +598,7 @@ summary:
   - id: summary-2
     text:
       en: A hymn in the *Book of the Dead* calls Nun, the first waters, his father and the sky goddess Nut his mother.
+      pl: Hymn w *Księdze Umarłych* nazywa Nuna, czyli pierwotne wody, jego ojcem, a boginię nieba Nut jego matką.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -603,6 +626,7 @@ summary:
   - id: summary-3
     text:
       en: Another says that he gave birth to himself.
+      pl: Inny hymn mówi, że Ra sam siebie zrodził.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -625,6 +649,7 @@ summary:
   - id: summary-4
     text:
       en: He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night.
+      pl: W dzień Ra przemierza niebo w barce, a nocą, jak pisze Budge, przechodzi przez świat podziemny.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -657,6 +682,7 @@ summary:
   - id: summary-5
     text:
       en: In another legend he sends his Eye against people who speak ill of him, and later leaves them for the sky.
+      pl: W innej legendzie Ra posyła swoje Oko przeciw ludziom, którzy źle o nim mówią, a później odchodzi od nich na niebo.
     cites:
       - source: legends-of-the-gods
         passage: p. 19
@@ -691,10 +717,12 @@ myths:
   - id: creation
     title:
       en: The making of the world
+      pl: Stworzenie świata
     claims:
       - id: creation-1
         text:
           en: "*The Book of Knowing the Evolutions of Ra*, an Egyptian text, tells of the creation in the words of the god Neb-er-tcher."
+          pl: "*Księga poznania przemian Ra*, egipski tekst, opowiada o stworzeniu słowami boga imieniem Neb-er-dżer."
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -712,6 +740,7 @@ myths:
       - id: creation-2
         text:
           en: The title names Ra, but the speaker says that he came into being in the form of Khepri.
+          pl: Tytuł wymienia Ra, ale ten, kto przemawia, mówi, że powstał w postaci Chepriego.
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -729,6 +758,7 @@ myths:
       - id: creation-3
         text:
           en: In another legend Ra says that he is Khepri in the morning, Ra at noon and Atum in the evening.
+          pl: W innej legendzie Ra mówi, że rano jest Cheprim, w południe Ra, a wieczorem Atumem.
         cites:
           - source: legends-of-the-gods
             passage: p. 53
@@ -754,6 +784,7 @@ myths:
       - id: creation-4
         text:
           en: Before sky and earth exist, Neb-er-tcher raises things up out of Nun and finds no place to stand.
+          pl: Gdy nieba i ziemi jeszcze nie ma, Neb-er-dżer wydobywa rzeczy z Nuna i nie znajduje miejsca, na którym mógłby stanąć.
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -786,6 +817,7 @@ myths:
       - id: creation-5
         text:
           en: Alone he brings forth the god Shu and the goddess Tefnut.
+          pl: Sam jeden wydaje na świat boga Szu i boginię Tefnut.
         cites:
           - source: legends-of-the-gods
             passage: p. 3
@@ -810,6 +842,7 @@ myths:
       - id: creation-6
         text:
           en: They bring him his Eye, the sun; he weeps, and men and women spring from the tears.
+          pl: Szu i Tefnut przynoszą mu jego Oko, czyli słońce; bóg płacze, a z łez powstają mężczyźni i kobiety.
         cites:
           - source: legends-of-the-gods
             passage: p. 5
@@ -825,6 +858,9 @@ myths:
                 shown:
                   en:
                     text: men and women sprang into being from the tears which came forth from my Eye.
+                  pl:
+                    text: mężczyźni i kobiety powstali z łez, które popłynęły z mojego Oka.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -832,6 +868,7 @@ myths:
       - id: creation-7
         text:
           en: Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include [[osiris|Osiris]], [[set|Set]], [[isis|Isis]] and [[nephthys|Nephthys]].
+          pl: Dziećmi Szu i Tefnut są bóg ziemi Geb i bogini nieba Nut, a do dzieci tej pary należą [[osiris|Ozyrys]], [[set|Set]], [[isis|Izyda]] i [[nephthys|Neftyda]].
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -866,10 +903,12 @@ myths:
   - id: mankind
     title:
       en: The destruction of mankind
+      pl: Zagłada ludzkości
     claims:
       - id: mankind-1
         text:
           en: In the Egyptian legend *The Destruction of Mankind* Ra rules over gods and human beings.
+          pl: W egipskiej legendzie *Zagłada ludzkości* Ra panuje nad bogami i ludźmi.
         cites:
           - source: legends-of-the-gods
             passage: p. 15
@@ -887,6 +926,7 @@ myths:
       - id: mankind-2
         text:
           en: People complain that he has grown old, with bones like silver, limbs turned to gold and hair like lapis lazuli.
+          pl: Ludzie skarżą się, że Ra się zestarzał i ma kości jak srebro, kończyny zamienione w złoto i włosy jak lapis-lazuli.
         cites:
           - source: legends-of-the-gods
             passage: p. 15
@@ -907,6 +947,7 @@ myths:
       - id: mankind-3
         text:
           en: The gods, whom Ra has called together in secret, advise him to send out his Eye against those who revile him.
+          pl: Bogowie, których Ra potajemnie zwołał, radzą mu, by wysłał swoje Oko przeciw tym, którzy mu złorzeczą.
         cites:
           - source: legends-of-the-gods
             passage: p. 15
@@ -939,6 +980,7 @@ myths:
       - id: mankind-4
         text:
           en: The Eye goes out in the form of the goddess [[hathor|Hathor]] and kills the men and women who have fled to the mountains.
+          pl: Oko wyrusza pod postacią bogini [[hathor|Hathor]] i zabija mężczyzn i kobiety, którzy uciekli w góry.
         cites:
           - source: legends-of-the-gods
             passage: p. 17
@@ -966,6 +1008,7 @@ myths:
       - id: mankind-5
         text:
           en: The text then speaks of the goddess [[sekhmet|Sekhmet]] among the slain by night, without saying whether she and Hathor are one.
+          pl: Potem tekst mówi o bogini [[sekhmet|Sachmet]], która nocą jest wśród zabitych, ale nie podaje, czy ona i Hathor to jedna i ta sama bogini.
         cites:
           - source: legends-of-the-gods
             passage: p. 19
@@ -993,6 +1036,7 @@ myths:
       - id: mankind-6
         text:
           en: Ra has mandrakes fetched and crushed, and they are put into 7,000 vessels of beer.
+          pl: Ra każe sprowadzić i rozgnieść mandragory, które trafiają do 7000 naczyń z piwem.
         cites:
           - source: legends-of-the-gods
             passage: p. 19
@@ -1018,6 +1062,7 @@ myths:
       - id: mankind-7
         text:
           en: He says that he must protect human beings from the goddess, and has the beer poured out by night.
+          pl: Bóg mówi, że musi ochronić ludzi przed boginią, i każe nocą wylać piwo.
         cites:
           - source: legends-of-the-gods
             passage: p. 21
@@ -1037,6 +1082,7 @@ myths:
       - id: mankind-8
         text:
           en: At dawn she finds the beer, drinks until she is drunk, and pays no more attention to mankind.
+          pl: O świcie bogini znajduje piwo, pije, aż się upija, i nie zwraca już uwagi na ludzi.
         cites:
           - source: legends-of-the-gods
             passage: p. 21
@@ -1062,10 +1108,12 @@ myths:
   - id: sky
     title:
       en: Ra leaves the earth
+      pl: Ra opuszcza ziemię
     claims:
       - id: sky-1
         text:
           en: In the same legend Ra says that his heart is weary of living with human beings.
+          pl: W tej samej legendzie Ra mówi, że jego serce jest zmęczone życiem z ludźmi.
         cites:
           - source: legends-of-the-gods
             passage: p. 23
@@ -1084,6 +1132,7 @@ myths:
       - id: sky-2
         text:
           en: Nut becomes a cow and sets him on her back.
+          pl: Nut zamienia się w krowę i sadza go na swoim grzbiecie.
         cites:
           - source: legends-of-the-gods
             passage: p. 25
@@ -1101,6 +1150,7 @@ myths:
       - id: sky-3
         text:
           en: People beg him to stay and promise to overthrow his enemies, yet he says that he is departing.
+          pl: Ludzie błagają Ra, by został, i obiecują pokonać jego wrogów, a jednak bóg mówi, że odchodzi.
         cites:
           - source: legends-of-the-gods
             passage: p. 25
@@ -1128,6 +1178,7 @@ myths:
       - id: sky-4
         text:
           en: At his word the Field of Peace, the [[glossary:field-of-reeds|Field of Reeds]] and the stars come into being.
+          pl: Na jego słowo powstają Pole Pokoju, [[glossary:field-of-reeds|Pole Trzcin]] i gwiazdy.
         cites:
           - source: legends-of-the-gods
             passage: p. 27
@@ -1155,6 +1206,7 @@ myths:
       - id: sky-5
         text:
           en: When Nut trembles at the height, he has supports made for her and asks his son Shu to place himself beneath her.
+          pl: Gdy Nut drży z powodu wysokości, Ra każe zrobić dla niej podpory i prosi swojego syna Szu, by stanął pod nią.
         cites:
           - source: legends-of-the-gods
             passage: p. 27
@@ -1174,6 +1226,7 @@ myths:
       - id: sky-6
         text:
           en: He wishes to make light in the underworld, and tells the god [[thoth|Thoth]] to be in his place.
+          pl: Ra chce stworzyć światło w świecie podziemnym i mówi bogu [[thoth|Thotowi]], by był na jego miejscu.
         cites:
           - source: legends-of-the-gods
             passage: p. 33
@@ -1200,10 +1253,12 @@ myths:
   - id: voyage
     title:
       en: The voyage of the sun
+      pl: Podróż słońca
     claims:
       - id: voyage-1
         text:
           en: In the hymns of the *Book of the Dead* Ra crosses the sky every day, and his boat sails with fair winds.
+          pl: W hymnach *Księgi Umarłych* Ra codziennie przemierza niebo, a jego barka płynie z pomyślnym wiatrem.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1239,6 +1294,7 @@ myths:
       - id: voyage-2
         text:
           en: When he rises, the gods rejoice and his rays flood the world with light.
+          pl: Gdy Ra wschodzi, bogowie się radują, a jego promienie zalewają świat światłem.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1258,6 +1314,9 @@ myths:
               - 246
             quotes:
               - text: Bogowie tryumfują z radości widząc, jak ty, o Ra, przy wschodzeniu swojem zalewasz świat cały promieniami jasności.
+                shown:
+                  pl:
+                    text: Bogowie tryumfują z radości widząc, jak ty, o Ra, przy wschodzeniu swojem zalewasz świat cały promieniami jasności.
         check:
           verdict: supported
           date: 2026-12-25
@@ -1265,6 +1324,7 @@ myths:
       - id: voyage-3
         text:
           en: Thoth stands in the bow of the boat to destroy Ra’s enemies.
+          pl: Na dziobie barki stoi Thot, by niszczyć wrogów Ra.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1297,6 +1357,7 @@ myths:
       - id: voyage-4
         text:
           en: A spell against the serpent [[glossary:apep|Apep]], the enemy of Ra, ends with the triumph of Ra over him.
+          pl: Zaklęcie przeciw wężowi [[glossary:apep|Apopowi]], wrogowi Ra, kończy się triumfem Ra nad wężem.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1326,6 +1387,7 @@ myths:
       - id: voyage-5
         text:
           en: In a book of the underworld, the scholar Budge writes, blessed souls pull the boat through a serpent at the end of the night.
+          pl: W jednej z ksiąg o świecie podziemnym, pisze uczony Budge, błogosławione dusze przeciągają barkę pod koniec nocy przez wnętrze węża.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1361,6 +1423,7 @@ myths:
       - id: voyage-6
         text:
           en: The god goes in old and dead, he explains, and comes out alive and young as Khepri.
+          pl: Bóg wchodzi tam stary i martwy, wyjaśnia Budge, a wychodzi żywy i młody jako Chepri.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1378,10 +1441,12 @@ myths:
   - id: name
     title:
       en: The hidden name and the enemies
+      pl: Ukryte imię i wrogowie
     claims:
       - id: name-1
         text:
           en: In *The Legend of Ra and Isis* Ra says that his name was hidden in his body at birth, as a protection against magic.
+          pl: W *Legendzie o Ra i Izydzie* Ra mówi, że jego imię ukryto przy narodzinach w jego ciele dla ochrony przed magią.
         cites:
           - source: legends-of-the-gods
             passage: p. 43
@@ -1408,6 +1473,7 @@ myths:
       - id: name-2
         text:
           en: Light comes when he opens his eyes, he says, and darkness when he shuts them.
+          pl: Ra mówi, że gdy otwiera oczy, nastaje światło, a gdy je zamyka, zapada ciemność.
         cites:
           - source: legends-of-the-gods
             passage: p. 51
@@ -1420,6 +1486,9 @@ myths:
                 shown:
                   en:
                     text: I am the Being who openeth his eyes and the light cometh; I am the Being who shutteth his eyes and there is darkness.
+                  pl:
+                    text: Jestem Istotą, która otwiera oczy, a wtedy nastaje światło; jestem Istotą, która zamyka oczy, a wtedy zapada ciemność.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-25
@@ -1427,6 +1496,7 @@ myths:
       - id: name-3
         text:
           en: When a serpent has bitten him, he gives up the hidden name to [[isis|Isis]], as told on her page.
+          pl: Ukąszony przez węża, Ra oddaje ukryte imię [[isis|Izydzie]], o czym można przeczytać na jej stronie.
         cites:
           - source: legends-of-the-gods
             passage: p. 51
@@ -1451,6 +1521,7 @@ myths:
       - id: name-4
         text:
           en: In the legend of the Winged Disk his son Horus of Edfu defeats enemies who conspire against Ra, as the page of [[horus|Horus]] tells.
+          pl: W legendzie o uskrzydlonej tarczy jego syn Horus z Edfu pokonuje wrogów, którzy spiskują przeciw Ra, o czym można przeczytać na stronie [[horus|Horusa]].
         cites:
           - source: legends-of-the-gods
             passage: p. 57
@@ -1487,10 +1558,12 @@ variants:
     of: nut
     title:
       en: Son of Hathor or of Isis
+      pl: Syn Hathor albo Izydy
     claims:
       - id: v-mothers-1
         text:
           en: Of two other hymns in the *Book of the Dead*, one calls Hathor his mother and the other Isis.
+          pl: Z dwóch innych hymnów w *Księdze Umarłych* jeden nazywa jego matką Hathor, a drugi Izydę.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -1518,10 +1591,12 @@ variants:
     of: nut
     title:
       en: Father of Nut
+      pl: Ojciec Nut
     claims:
       - id: v-nut-1
         text:
           en: In *The Destruction of Mankind*, however, Ra speaks of Nut as his daughter.
+          pl: W *Zagładzie ludzkości* Ra mówi jednak o Nut jako o swojej córce.
         cites:
           - source: legends-of-the-gods
             passage: p. 15
@@ -1548,10 +1623,12 @@ variants:
     of: creation-7
     title:
       en: Father of Osiris, Horus and Anubis
+      pl: Ojciec Ozyrysa, Horusa i Anubisa
     claims:
       - id: v-children-1
         text:
           en: A chapter of the *Book of the Dead* calls Ra the father of Osiris and also gives him a son Horus.
+          pl: Jeden z rozdziałów *Księgi Umarłych* nazywa Ra ojcem Ozyrysa i wymienia też jego syna Horusa.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1571,6 +1648,7 @@ variants:
       - id: v-children-2
         text:
           en: An Egyptian coffin quoted by the scholar Breasted calls [[anubis|Anubis]] the fourth of the sons of Ra.
+          pl: Napis z egipskiej trumny, przytoczony przez uczonego Breasteda, nazywa [[anubis|Anubisa]] czwartym z synów Ra.
         cites:
           - source: breasted
             passage: p. 27
@@ -1589,10 +1667,12 @@ variants:
     of: creation-2
     title:
       en: From an egg or a lotus
+      pl: Z jaja albo z lotosu
     claims:
       - id: v-egg-1
         text:
           en: At one temple, Breasted writes, the sun god came from an egg shaped by [[ptah|Ptah]], at another from a lotus flower.
+          pl: Według jednej świątyni, pisze Breasted, bóg słońca wyszedł z jaja ukształtowanego przez [[ptah|Ptaha]], według innej z kwiatu lotosu.
         cites:
           - source: breasted
             passage: p. 11
@@ -1609,6 +1689,7 @@ variants:
       - id: v-egg-2
         text:
           en: At [[glossary:heliopolis|Heliopolis]], he adds, people believed that the god had appeared as a phoenix.
+          pl: W [[glossary:heliopolis|Heliopolis]], dodaje, wierzono, że bóg ukazał się jako feniks.
         cites:
           - source: breasted
             passage: p. 11
@@ -1628,6 +1709,7 @@ sections:
       - id: worship-1
         text:
           en: The centre of Ra’s worship in Egypt, Budge writes, was the city of [[glossary:heliopolis|Heliopolis]].
+          pl: Ośrodkiem kultu Ra w Egipcie, pisze Budge, było miasto [[glossary:heliopolis|Heliopolis]].
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1645,6 +1727,7 @@ sections:
       - id: worship-2
         text:
           en: The earliest known hymn to the sun, according to Breasted, stands in the [[glossary:pyramid-texts|Pyramid Texts]] and hails the god as Atum and Khepri.
+          pl: Najdawniejszy znany hymn do słońca znajduje się, według Breasteda, w [[glossary:pyramid-texts|Tekstach Piramid]] i pozdrawia boga jako Atuma i Chepriego.
         cites:
           - source: breasted
             passage: p. 13
@@ -1669,6 +1752,7 @@ sections:
       - id: worship-3
         text:
           en: Each king of the Fifth Dynasty, he writes, built the sun god a vast sanctuary with a towering obelisk.
+          pl: Każdy król z V dynastii, pisze Breasted, zbudował bogu słońca ogromne sanktuarium ze strzelistym obeliskiem.
         cites:
           - source: breasted
             passage: p. 15
@@ -1685,6 +1769,7 @@ sections:
       - id: worship-4
         text:
           en: At Heliopolis, says the Greek writer Plutarch, Ra’s servants took no wine into the holy place, as drinking by day in his sight was wrong.
+          pl: W Heliopolis, mówi grecki pisarz Plutarch, słudzy Ra nie wnosili wina do świętego miejsca, bo nie godziło się pić w dzień na oczach boga.
         cites:
           - source: isis-and-osiris
             passage: "6"
@@ -1717,6 +1802,7 @@ sections:
       - id: worship-5
         text:
           en: Plutarch calls him by the Greek name Helios, as Budge notes.
+          pl: Plutarch, jak zauważa Budge, nazywa Ra greckim imieniem Helios.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1743,6 +1829,7 @@ sections:
       - id: festivals-1
         text:
           en: The Greek writer Herodotus counts the assembly for the sun at Heliopolis among the solemn gatherings that the Egyptians held each year.
+          pl: Grecki pisarz Herodot zalicza zgromadzenie ku czci słońca w Heliopolis do uroczystych zjazdów, które Egipcjanie urządzali co roku.
         cites:
           - source: herodotus
             passage: "2.59"
@@ -1766,6 +1853,7 @@ sections:
       - id: festivals-2
         text:
           en: After the autumn equinox, Plutarch writes, they kept the Birthday of the Sun’s Staff, a sign that the sun then needed a support.
+          pl: Po równonocy jesiennej, pisze Plutarch, Egipcjanie obchodzili Urodziny Laski Słońca na znak, że słońce potrzebuje wtedy podpory.
         cites:
           - source: isis-and-osiris
             passage: "52"

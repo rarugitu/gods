@@ -3,6 +3,7 @@ pantheon: egyptian
 type: god
 name:
   en: Thoth
+  pl: Thot
 original:
   text: Teḥuti
   lang: egy-Latn
@@ -134,6 +135,7 @@ symbols:
   - id: ibis
     name:
       en: Ibis
+      pl: ibis
     cites:
       - source: legends-of-the-gods
         passage: p. 35
@@ -157,6 +159,7 @@ symbols:
   - id: dog-headed-ape
     name:
       en: Dog-headed ape
+      pl: małpa z głową psa
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -181,6 +184,7 @@ symbols:
   - id: pen-and-palette
     name:
       en: Reed pen and palette
+      pl: trzcinowe pióro i paleta
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -197,6 +201,7 @@ symbols:
   - id: moon
     name:
       en: Crescent moon and disk
+      pl: sierp księżyca i tarcza
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -217,6 +222,7 @@ relatives:
     kind: parent
     name:
       en: Ra
+      pl: Ra
     ref: ra
     cites:
       - source: legends-of-the-gods
@@ -235,6 +241,7 @@ relatives:
     kind: consort
     name:
       en: Maat
+      pl: Maat
     ref: maat
     cites:
       - source: edition-notes
@@ -253,6 +260,7 @@ relatives:
     kind: child
     name:
       en: Isis
+      pl: Izyda
     ref: isis
     variant: v-isis
     cites:
@@ -279,6 +287,7 @@ relatives:
     kind: counterpart
     name:
       en: Hermes
+      pl: Hermes
     ref: greek/hermes
     cites:
       - source: edition-notes
@@ -308,6 +317,7 @@ summary:
   - id: summary-1
     text:
       en: Thoth is the Egyptian god of the moon, of wisdom and of writing, and the scribe of the gods.
+      pl: Thot jest egipskim bogiem księżyca, mądrości i pisma oraz skrybą bogów.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -363,6 +373,7 @@ summary:
   - id: summary-2
     text:
       en: In pictures he has a human body and the head of an ibis, and his companion is a dog-headed ape.
+      pl: Na wizerunkach ma ludzkie ciało i głowę ibisa, a towarzyszy mu małpa z głową psa.
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -395,6 +406,7 @@ summary:
   - id: summary-3
     text:
       en: He speaks before the gods for [[egyptian/osiris|Osiris]], the judge of the dead, and for his son [[egyptian/horus|Horus]].
+      pl: Thot przemawia przed bogami na rzecz [[egyptian/osiris|Ozyrysa]], sędziego zmarłych, i jego syna [[egyptian/horus|Horusa]].
     cites:
       - source: isis-and-osiris
         passage: "19"
@@ -451,6 +463,7 @@ summary:
   - id: summary-4
     text:
       en: At the judgment of the dead he writes down the result of the [[glossary:weighing-of-the-heart|weighing of the heart]].
+      pl: Podczas sądu nad zmarłymi zapisuje wynik [[glossary:weighing-of-the-heart|ważenia serca]].
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -475,6 +488,7 @@ summary:
   - id: summary-5
     text:
       en: Greek writers call him by the name of their own god [[greek/hermes|Hermes]].
+      pl: Greccy pisarze nazywają go imieniem własnego boga, [[greek/hermes|Hermesa]].
     cites:
       - source: isis-and-osiris
         passage: "19"
@@ -515,10 +529,12 @@ myths:
   - id: deputy
     title:
       en: In the place of Ra
+      pl: Na miejscu Ra
     claims:
       - id: deputy-1
         text:
           en: In the legend *The Destruction of Mankind*, the sun god [[egyptian/ra|Ra]] leaves the earth for the sky and later sends for Thoth.
+          pl: W legendzie *Zagłada ludzkości* bóg słońca [[egyptian/ra|Ra]] opuszcza ziemię i przenosi się na niebo, a później posyła po Thota.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -551,6 +567,7 @@ myths:
       - id: deputy-2
         text:
           en: Thoth is to write down what is in the underworld and to punish the evildoers there.
+          pl: Thot ma spisać to, co jest w świecie podziemnym, i ukarać tamtejszych złoczyńców.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -584,6 +601,7 @@ myths:
       - id: deputy-3
         text:
           en: Ra gives him several powers, and out of these gifts come the ibis, the moon god and the dog-headed ape of Thoth.
+          pl: Ra daje mu kilka mocy i z tych darów powstają ibis Thota, bóg księżyca i małpa z głową psa.
         cites:
           - source: legends-of-the-gods
             passage: p. 35
@@ -602,6 +620,7 @@ myths:
       - id: deputy-4
         text:
           en: He is now in Ra’s place in the sight of all who see him and bring him offerings.
+          pl: Thot jest teraz na miejscu Ra w oczach wszystkich, którzy go widzą i składają mu ofiary.
         cites:
           - source: legends-of-the-gods
             passage: p. 35
@@ -619,6 +638,7 @@ myths:
       - id: deputy-5
         text:
           en: Every being shall praise him, says Ra, and he calls him God.
+          pl: Ra mówi, że każda istota będzie wysławiać Thota, i nazywa go Bogiem.
         cites:
           - source: legends-of-the-gods
             passage: p. 35
@@ -636,10 +656,12 @@ myths:
   - id: healer
     title:
       en: The Eye and the two fighters
+      pl: Oko i dwaj walczący
     claims:
       - id: healer-1
         text:
           en: In the *Book of the Dead* the right Eye of Ra rages against [[egyptian/set|Set]], the god who fights with Horus.
+          pl: W *Księdze Umarłych* prawe Oko Ra sroży się przeciw [[egyptian/set|Setowi]], bogu, który walczy z Horusem.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -657,6 +679,7 @@ myths:
       - id: healer-2
         text:
           en: Thoth brings the Eye back to its lord, alive, whole and sound.
+          pl: Thot przynosi Oko z powrotem jego panu, żywe, całe i zdrowe.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -674,6 +697,7 @@ myths:
       - id: healer-3
         text:
           en: Others say, the text adds, that the Eye of Ra is sick and weeps, and that Thoth cleanses it.
+          pl: Inni mówią, dodaje tekst, że Oko Ra jest chore i płacze, a Thot je oczyszcza.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -692,6 +716,7 @@ myths:
       - id: healer-4
         text:
           en: In another story, told by the scholar Breasted, he heals the [[glossary:eye-of-horus|eye]] that Horus lost in the fight with Set.
+          pl: W innej opowieści, którą przekazuje uczony Breasted, Thot uzdrawia [[glossary:eye-of-horus|oko]], które Horus stracił w walce z Setem.
         cites:
           - source: breasted
             passage: p. 31
@@ -709,6 +734,7 @@ myths:
       - id: healer-5
         text:
           en: A hymn in the *Book of the Dead* says that Thoth has put away the anger in the hearts of the two fighters.
+          pl: Hymn w *Księdze Umarłych* mówi, że Thot oddalił gniew z serc obu walczących.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -737,6 +763,7 @@ myths:
       - id: healer-6
         text:
           en: With the magic power of his words he has also destroyed what was evil in the limbs of Osiris.
+          pl: Magiczną mocą swoich słów Thot zniszczył też to, co było złe w kończynach Ozyrysa.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -756,6 +783,7 @@ myths:
       - id: healer-7
         text:
           en: On the Metternich Stele, an Egyptian stone with spells, Thoth comes in Ra’s boat to heal the child Horus, as the page of [[egyptian/isis|Isis]] tells.
+          pl: Na Steli Metternicha, egipskim kamieniu z zaklęciami, Thot przybywa w barce Ra, by uzdrowić małego Horusa, o czym można przeczytać na stronie [[egyptian/isis|Izydy]].
         cites:
           - source: legends-of-the-gods
             passage: p. 183
@@ -792,10 +820,12 @@ myths:
   - id: scribe
     title:
       en: Advocate and scribe
+      pl: Obrońca i skryba
     claims:
       - id: scribe-1
         text:
           en: In the *Book of the Dead* Thoth says that he made Osiris triumph over his enemies.
+          pl: W *Księdze Umarłych* Thot mówi, że dał Ozyrysowi triumf nad wrogami.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -813,6 +843,7 @@ myths:
       - id: scribe-2
         text:
           en: It was Ra, says the scribe Ani in another chapter, who commanded him to do so.
+          pl: To Ra, mówi skryba Ani w innym rozdziale, nakazał Thotowi tak uczynić.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -837,6 +868,7 @@ myths:
       - id: scribe-3
         text:
           en: In the [[glossary:pyramid-texts|Pyramid Texts]], as Breasted translates them, all the gods are satisfied with the mighty word that Thoth speaks for Osiris.
+          pl: W [[glossary:pyramid-texts|Tekstach Piramid]], w przekładzie Breasteda, wszyscy bogowie są zadowoleni z potężnego słowa, które Thot wypowiada na rzecz Ozyrysa.
         cites:
           - source: breasted
             passage: p. 35
@@ -855,6 +887,7 @@ myths:
       - id: scribe-4
         text:
           en: The Greek writer Plutarch tells how Thoth defends Horus before the gods, when Set disputes that Horus is a lawful son.
+          pl: Grecki pisarz Plutarch opowiada, jak Thot występuje przed bogami jako obrońca Horusa, gdy Set zaprzecza, że Horus jest prawowitym synem.
         cites:
           - source: isis-and-osiris
             passage: "19"
@@ -886,6 +919,7 @@ myths:
       - id: scribe-5
         text:
           en: A picture in the Papyrus of Ani, a roll of the *Book of the Dead*, shows Thoth beside the scales with reed pen and palette.
+          pl: Ilustracja w Papirusie Aniego, zwoju *Księgi Umarłych*, przedstawia Thota przy wadze, z trzcinowym piórem i paletą.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -910,6 +944,7 @@ myths:
       - id: scribe-6
         text:
           en: His companion, the dog-headed ape, sits on the stand of the scales.
+          pl: Towarzyszka Thota, małpa z głową psa, siedzi na stojaku wagi.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -926,6 +961,7 @@ myths:
       - id: scribe-7
         text:
           en: Thoth declares that no wickedness has been found in the dead man, and the gods accept his words as true.
+          pl: Thot oświadcza, że w zmarłym nie znaleziono żadnej niegodziwości, a bogowie uznają słowa Thota za prawdziwe.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -945,6 +981,7 @@ myths:
       - id: scribe-8
         text:
           en: In the *Book of Breathings*, another text for the dead, Thoth writes the book for a man named Kerasher with his own fingers.
+          pl: W *Księdze Oddychania*, innym tekście dla zmarłych, Thot własnymi palcami pisze tę księgę dla człowieka imieniem Keraszer.
         cites:
           - source: book-of-the-dead
             work: other-texts
@@ -964,6 +1001,7 @@ myths:
       - id: scribe-9
         text:
           en: Thoth invents letters, writes the Greek author Diodorus, and is the scribe to whom Osiris tells all his secrets.
+          pl: Thot wynajduje litery, pisze grecki autor Diodor, i jest skrybą, któremu Ozyrys wyjawia wszystkie swoje tajemnice.
         cites:
           - source: diodorus
             passage: 1 p. 23
@@ -989,10 +1027,12 @@ myths:
   - id: five-days
     title:
       en: Five days won from the moon
+      pl: Pięć dni wygranych od księżyca
     claims:
       - id: five-days-1
         text:
           en: Plutarch tells how Ra learns that the sky goddess Nut has lain with the earth god Geb in secret.
+          pl: Plutarch opowiada, jak Ra dowiaduje się, że bogini nieba Nut potajemnie połączyła się z bogiem ziemi Gebem.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1018,6 +1058,7 @@ myths:
       - id: five-days-2
         text:
           en: "He lays a curse on her: she shall not give birth in any month or in any year."
+          pl: "Ra rzuca na nią klątwę: Nut nie urodzi w żadnym miesiącu ani w żadnym roku."
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1043,6 +1084,7 @@ myths:
       - id: five-days-3
         text:
           en: Thoth, who loves Nut, plays draughts with the moon and wins the seventieth part of each of its lights.
+          pl: Thot, który kocha Nut, gra z księżycem w warcaby i wygrywa siedemdziesiątą część każdego z jego świateł.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1084,6 +1126,7 @@ myths:
       - id: five-days-4
         text:
           en: From his winnings he makes five days and adds them to the 360 days of the year.
+          pl: Z wygranej tworzy pięć dni i dodaje je do 360 dni roku.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1111,6 +1154,7 @@ myths:
       - id: five-days-5
         text:
           en: On these days Osiris, Horus the Elder, Set, Isis and [[egyptian/nephthys|Nephthys]] are born, one on each day.
+          pl: W te dni rodzą się Ozyrys, Horus Starszy, Set, Izyda i [[egyptian/nephthys|Neftyda]], każdego dnia jedno z nich.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1146,6 +1190,7 @@ myths:
       - id: five-days-6
         text:
           en: The Egyptians, he writes, keep the five days as birthdays of the gods.
+          pl: Egipcjanie, pisze Plutarch, obchodzą te pięć dni jako urodziny bogów.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1166,10 +1211,12 @@ variants:
     of: five-days-5
     title:
       en: Father of Isis
+      pl: Ojciec Izydy
     claims:
       - id: v-isis-1
         text:
           en: Plutarch reports that Isis is a daughter of Thoth; in the teaching of [[glossary:heliopolis|Heliopolis]], the scholar Budge writes, her father is Geb.
+          pl: Plutarch podaje, że Izyda jest córką Thota; według nauki z [[glossary:heliopolis|Heliopolis]], pisze uczony Budge, jej ojcem jest Geb.
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1202,10 +1249,12 @@ variants:
     of: ra
     title:
       en: Self-created, or come from Ptah
+      pl: Stworzony przez samego siebie albo pochodzący od Ptaha
     claims:
       - id: v-self-1
         text:
           en: Later Egyptian inscriptions, Budge writes, call Thoth self-created and say that nobody gave birth to him.
+          pl: Późniejsze egipskie inskrypcje, pisze Budge, nazywają Thota stworzonym przez samego siebie i mówią, że nikt go nie urodził.
         cites:
           - source: gods-of-the-egyptians
             work: vol-1
@@ -1223,6 +1272,7 @@ variants:
       - id: v-self-2
         text:
           en: A text on a block of stone, the scholar Müller writes, says that Thoth came from [[egyptian/ptah|Ptah]], the god of Memphis.
+          pl: Tekst na kamiennym bloku, pisze uczony Müller, mówi, że Thot pochodzi od [[egyptian/ptah|Ptaha]], boga Memfis.
         cites:
           - source: mueller
             passage: p. 220
@@ -1245,6 +1295,7 @@ sections:
       - id: worship-1
         text:
           en: The chief shrine of Thoth, Budge writes, was in the city of Khemennu, which the Greeks called Hermopolis.
+          pl: Główne sanktuarium Thota, pisze Budge, znajdowało się w mieście Chemennu, które Grecy nazywali Hermopolis.
         cites:
           - source: edition-notes
             work: legends-of-the-gods
@@ -1270,6 +1321,7 @@ sections:
       - id: worship-2
         text:
           en: A prayer quoted by Müller calls him a sweet well for the thirsty in the desert, open to those who are silent.
+          pl: Modlitwa przytoczona przez Müllera nazywa Thota słodką studnią dla spragnionego na pustyni, otwartą dla tych, którzy milczą.
         cites:
           - source: mueller
             passage: p. 233
@@ -1283,6 +1335,11 @@ sections:
                     text: |-
                       Thou savest the silent, O Tḥout,
                       Thou sweet well of water for him who is athirst in the desert!
+                  pl:
+                    text: |-
+                      Ocalasz milczącego, o Thocie,
+                      ty słodka studnio wody dla tego, kto na pustyni cierpi pragnienie!
+                    ours: true
               - text: It is open for the silent
         check:
           verdict: supported
@@ -1299,6 +1356,7 @@ sections:
       - id: festivals-1
         text:
           en: One chapter of the *Book of the Dead* was to be recited on several holy days, among them the festival of Thoth.
+          pl: Jeden z rozdziałów *Księgi Umarłych* należało recytować w kilka świętych dni, między innymi w święto Thota.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1315,7 +1373,8 @@ sections:
           fingerprint: sha256:73c336a769a8a72c
       - id: festivals-2
         text:
-          en: On the nineteenth day of the first month, Plutarch writes, people kept a feast for Thoth and ate honey and figs.
+          en: On the 19th day of the first month, Plutarch writes, people kept a feast for Thoth and ate honey and figs.
+          pl: W 19. dniu pierwszego miesiąca, pisze Plutarch, obchodzono święto Thota i jedzono miód i figi.
         cites:
           - source: isis-and-osiris
             passage: "68"
@@ -1343,6 +1402,7 @@ sections:
       - id: festivals-3
         text:
           en: "As they ate they said: “Truth is sweet.”"
+          pl: "Jedząc, mówiono: „Prawda jest słodka”."
         cites:
           - source: isis-and-osiris
             passage: "68"
