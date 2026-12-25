@@ -354,13 +354,13 @@ body:
           fingerprint: sha256:8a9d6c293c4fcd7e
       - id: q5
         text:
-          en: A translation marked “our translation” was made by AI.
-          pl: Przekład z dopiskiem „przekład własny” wykonała AI.
+          en: A translation marked “our translation” or “quote in our translation” was made by AI.
+          pl: Przekład z dopiskiem „przekład własny” lub „cytat w przekładzie własnym” wykonała AI.
         check:
           verdict: supported
-          note: "PRD, section 7, Quotes, and section 8; the words are those of src/i18n."
-          date: 2026-12-24
-          fingerprint: sha256:918c1fff6feebc0c
+          note: "PRD, section 7, Quotes, and section 8; the words are ourTranslation and ourQuote in src/i18n, printed by src/components/Notes.astro and src/lib/views.ts (markOfOurs). Looked at in a public build: the second mark stands on the Polish pages only, as the Sources page says."
+          date: 2026-12-25
+          fingerprint: sha256:4fcc7dda49ff4bf5
   - type: heading
     text:
       en: Images
@@ -471,18 +471,18 @@ body:
           fingerprint: sha256:a4055fc8d9375d44
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:479007da84eeadf926d2edad97d3bdf60ebfeaf634a6208525e94c83a9d0c236
+    date: 2026-12-25
+    fingerprint: sha256:8c77ee9d5b0024c5bfa9192edc01ef488240be0228ba9ae65acb0e475455b653
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:1f826fbe742d48d82d6ababf174007171b4a4958c6c8208844c5020130b19ab1
-    of: sha256:479007da84eeadf926d2edad97d3bdf60ebfeaf634a6208525e94c83a9d0c236
+    date: 2026-12-25
+    fingerprint: sha256:15902b4b351a08a56ea9b3d2a1108a7c03c517e5971fe3f0711a3a7b9f17816f
+    of: sha256:8c77ee9d5b0024c5bfa9192edc01ef488240be0228ba9ae65acb0e475455b653
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:479007da84eeadf926d2edad97d3bdf60ebfeaf634a6208525e94c83a9d0c236
+    date: 2026-12-25
+    fingerprint: sha256:8c77ee9d5b0024c5bfa9192edc01ef488240be0228ba9ae65acb0e475455b653
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:1f826fbe742d48d82d6ababf174007171b4a4958c6c8208844c5020130b19ab1
+    date: 2026-12-25
+    fingerprint: sha256:15902b4b351a08a56ea9b3d2a1108a7c03c517e5971fe3f0711a3a7b9f17816f
