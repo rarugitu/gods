@@ -26,8 +26,9 @@ function resolve(
   });
 }
 
-test("the repository is not released: only the owner switches that", () => {
-  assert.equal(loadSiteConfig().released, false);
+// The owner gave the final yes on 2026-12-25; only the owner takes it back.
+test("the repository is released: only the owner switches that", () => {
+  assert.equal(loadSiteConfig().released, true);
 });
 
 test("a build is the public build unless it is asked to be a draft", () => {

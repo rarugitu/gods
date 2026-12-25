@@ -1,6 +1,6 @@
 # Build plan: Numina, built by AI agents
 
-Status: draft 0.5, 2026-12-24 (new rule for approvals, decision 9 in section 12). M0 to M2 are built on the branch `milestone/m0-m2`; section 6 shows each task's status
+Status: 2026-12-25. Phase 1 is built (M0 to M6) and has the owner's final yes (decision 10 in section 12); section 6 shows each task's status. Open: task D1 on 1 January 2027
 
 This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phase 1 is planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 
@@ -209,7 +209,7 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
 | 6.1 | **Full audit.** All checks; every page meets the PRD's definition of done; manual accessibility checklist; every image record; every link. `node tools/content/check.ts --release` passes. A fresh agent reads the labels in `content/data/*.yaml` and the interface texts in `src/i18n/*.yaml` in both languages: no stamp and no approval covers them | No open finding | M | done |
-| 6.2 | **Final yes and release.** The owner accepts phase 1 in plain words; nothing goes public before that. The release setting is switched, the 42 pages go public together, and the release is tagged | Gate G6; the public site shows every approved page | S | todo |
+| 6.2 | **Final yes and release.** The owner accepts phase 1 in plain words; nothing goes public before that. The release setting is switched, the 42 pages go public together, and the release is tagged | Gate G6; the public site shows every approved page | S | done: the owner's final yes in the session of 2026-12-25; public with the merge of the release pull request, which then gets the tag `v1.0.0` |
 | D1 | **1 January 2027.** The public-domain limits move to 1956 and 1931. Re-check `SOURCES.md` on that day. The owner decided on 2026-12-23 that the moved limits are not used to admit anything new: the list keeps the limits of 1955 and 1930, for safety | The list is re-checked and its status line updated | S | todo |
 
 ## 7. The content chain for one page
@@ -310,3 +310,4 @@ Decided on 2026-12-23, unless the row gives another date.
 | 7 | Git during the build | One branch and one pull request per milestone; the owner merges at each gate |
 | 8 | Glossary approval | With the page that first needs the entry |
 | 9 | Approval of pages (2026-12-24) | No approvals by the owner: "No approvals from me from now on. I'm no expert on gods. You go recommended options yourself". Every page, image, glossary entry and plain page counts as approved once a separate checker finds every statement supported and all checks pass. The About page says that the owner did not review each page. Nothing goes public without the owner's final yes. Questions of content are settled by the recommended option |
+| 10 | Final yes to phase 1 (2026-12-25) | "yes, release it". The release switch is on; all 42 pages go public together |
