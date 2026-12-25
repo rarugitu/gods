@@ -25,7 +25,7 @@ Printed page: `p. 43`. Set to `confirmed` in `schemes.json` on 2026-12-25. No wo
 
 ## How the volume is indexed
 
-Built from the stored text: layout `norse-pieces` (each legend is named in the profile), numbering `norse-printed-page`, both existing modes. The scan page is the printed page plus 126. No overrides: the two pages that open the legends (scan pages 128 and 129) print no number, and the build gives them 2 and 3 from the page after them, as the page images show. Scan pages 126 and 127 are second photographs of 124 and 125.
+Built from the stored text: layout `norse-pieces` (each legend is named in the profile), numbering `norse-printed-page`, both existing modes. The scan page is the printed page plus 126. The labels of the introduction after p. xxxvi are missing in the scan library; overrides give them (xxxvii–lxxxiv), read on the page images. The legends need no overrides: the two pages that open the legends (scan pages 128 and 129) print no number, and the build gives them 2 and 3 from the page after them, as the page images show. Scan pages 126 and 127 are second photographs of 124 and 125.
 
 ## Samples
 
