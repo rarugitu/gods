@@ -1,8 +1,8 @@
 # Build plan: Numina, built by AI agents
 
-Status: 2026-12-25. Phase 1 is built (M0 to M6) and has the owner's final yes (decision 10 in section 12); section 6 shows each task's status. Open: task D1 on 1 January 2027
+Status: 2026-12-25. Phase 1 is built (M0 to M6) and has the owner's final yes (decision 10 in section 12); section 6 shows each task's status. Open: phase 1b, the Egyptian gods (tasks E2 to E5), and task D1 on 1 January 2027
 
-This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phase 1 is planned in detail; phases 2 and 3 are outlined. The plan contains no code.
+This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phases 1 and 1b are planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 
 Everything here is Claude's proposal, except the owner's decisions, which are recorded in section 12.
 
@@ -212,6 +212,18 @@ Each batch runs the chain of section 7 for its pages. Glossary entries are draft
 | 6.2 | **Final yes and release.** The owner accepts phase 1 in plain words; nothing goes public before that. The release setting is switched, the 42 pages go public together, and the release is tagged | Gate G6; the public site shows every approved page | S | done: the owner's final yes in the session of 2026-12-25; public with the merge of the release pull request, which then gets the tag `v1.0.0` |
 | D1 | **1 January 2027.** The public-domain limits move to 1956 and 1931. Re-check `SOURCES.md` on that day. The owner decided on 2026-12-23 that the moved limits are not used to admit anything new: the list keeps the limits of 1955 and 1930, for safety | The list is re-checked and its status line updated | S | todo |
 
+### Phase 1b: Egyptian gods
+
+Decision 11 in section 12. The work of E2 to E5 is done on one branch and merged with one pull request, because an approved page, a new row of the ranked list and a new pantheon are public as soon as they are on `main`.
+
+| ID | Task | Done when | Size | Status |
+|---|---|---|---|---|
+| E1 | **Books.** Find books on Egyptian mythology that pass the public-domain rule, with a scan of each | They are listed in `SOURCES.md`, each title page read, each year of death traced or its lack explained | M | done |
+| E2 | **Library.** Store the text of the books, move them into the ranked list, add passage addresses and the name map for the 14 gods. The texts of the Sources page follow | `verify.ts --complete`, `names.ts verify` and `passages.ts verify --complete` pass; ten sample citations per source lead to the right page | L | todo |
+| E3 | **Site.** The pantheon as data, an accent colour, the letters that Egyptian names need, the texts that name three mythologies | The draft preview shows an Egyptian section in both languages; the owner has seen the colour | S | todo |
+| E4 | **Pages.** The chain of section 7 for the 14 gods, their images and glossary entries, and the introduction. Osiris first, then rounds of four or five | Every file is approved by the checks in both languages | L | todo |
+| E5 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | todo |
+
 ## 7. The content chain for one page
 
 | Step | Who | Works from | Produces | Must pass |
@@ -290,6 +302,7 @@ Added by this plan:
 
 ## 11. After phase 1
 
+- **Phase 1b.** The Egyptian gods come before phase 2 (section 6, tasks E1 to E5).
 - **Phase 2.** Family trees come from the relations already recorded on the pages; the highest-ranked source gives the main line. Compare uses the cited facts of the pages.
 - **Phase 3.** Quiz questions come from approved claims. The site grows to about 100 gods and groups with the same chain.
 
@@ -311,3 +324,4 @@ Decided on 2026-12-23, unless the row gives another date.
 | 8 | Glossary approval | With the page that first needs the entry |
 | 9 | Approval of pages (2026-12-24) | No approvals by the owner: "No approvals from me from now on. I'm no expert on gods. You go recommended options yourself". Every page, image, glossary entry and plain page counts as approved once a separate checker finds every statement supported and all checks pass. The About page says that the owner did not review each page. Nothing goes public without the owner's final yes. Questions of content are settled by the recommended option |
 | 10 | Final yes to phase 1 (2026-12-25) | "yes, release it". The release switch is on; all 42 pages go public together |
+| 11 | Egyptian gods (2026-12-25) | "before phase 2, I'd like to have Egyptian gods". They are phase 1b in the PRD. The books that pass the public-domain rule are added to `SOURCES.md` |
