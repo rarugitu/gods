@@ -240,6 +240,14 @@
   display: inline-block;
 }
 
+/* A name or a remark may break over two lines: the room above and below closes
+   the gap between them, so that a pointer reaches all of the link. With more
+   room it would lie on the line above. */
+[data-relative] > a,
+[data-relative] .muted a {
+  padding-block: 0.14em;
+}
+
 .fact-list li {
   break-inside: avoid;
   min-height: 1.625rem;
