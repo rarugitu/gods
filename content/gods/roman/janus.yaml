@@ -1,4 +1,4 @@
-# Janus. Approved by the checks in both languages, 2026-12-24.
+# Janus. Approved by the checks in both languages, 2026-12-26.
 id: janus
 pantheon: roman
 type: god
@@ -122,6 +122,7 @@ relatives:
     name:
       en: Venilia
       pl: Wenilia
+    ref: venilia
     cites:
       - source: metamorphoses
         passage: 14.332–334
@@ -138,14 +139,22 @@ relatives:
           - text: "VENILIA, wife of Janus, mother of Canens"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:fc158e6ec186e5f0
+      date: 2026-12-26
+      fingerprint: sha256:810d17e52167aad5
   - id: child-canens
     kind: child
     name:
       en: Canens
       pl: Kanens
+    ref: canens
+    otherParent: consort-venilia
     cites:
+      - source: metamorphoses
+        passage: 14.332–338
+        volume: metamorphoses-2
+        pages: [333]
+        quotes:
+          - text: "whom once on the Palatine Venilia is said to have borne to two-headed Janus"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 444
@@ -155,8 +164,8 @@ relatives:
           - text: "Canens, daughter of Janus and Venilia, and wife of Picus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:05c499026f736eba
+      date: 2026-12-26
+      fingerprint: sha256:f0d141920763c7b2
 image: janus-denarius-chicago
 summary:
   - id: s1
@@ -768,18 +777,18 @@ flags:
     answer: "„Małe sanktuarium”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:115767cfd66af4550e2cd46314c82bfa528fbe4675f828a93d8486f108ffa1cc
+    date: 2026-12-26
+    fingerprint: sha256:2c327a6f6b43cff96e331783877180e22697bc1ad9b5268dd0c1f46b70765e6d
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:6680ef8d820352ec001715d9ca78200cda543780264ddb006ab343ea135833f6
-    of: sha256:de4390ec8d666e24451457183859c3400cecc9506c1e1a3af9aef629c4e91edc
+    date: 2026-12-26
+    fingerprint: sha256:f3f5d1d8b51fdf2e123f8193b603cab31c3e1a6ece3e9e29ec65b66af79d81f8
+    of: sha256:c4a0a7dbdc8ea11d591c85ae6de7eb0b0537b648d2fe2481df3ce9c04cb89fff
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:115767cfd66af4550e2cd46314c82bfa528fbe4675f828a93d8486f108ffa1cc
+    date: 2026-12-26
+    fingerprint: sha256:2c327a6f6b43cff96e331783877180e22697bc1ad9b5268dd0c1f46b70765e6d
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:6680ef8d820352ec001715d9ca78200cda543780264ddb006ab343ea135833f6
+    date: 2026-12-26
+    fingerprint: sha256:f3f5d1d8b51fdf2e123f8193b603cab31c3e1a6ece3e9e29ec65b66af79d81f8

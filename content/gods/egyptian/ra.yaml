@@ -63,7 +63,7 @@ domains:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:614e557c40cde9b4
-  - domain: beginnings
+  - domain: creation
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -86,8 +86,8 @@ domains:
           - text: THE LEGEND OF RA AND ISIS
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:6464a4d6a1e9cb0c
+      date: 2026-12-26
+      fingerprint: sha256:9f7f8823aba90abe
   - domain: kingship
     cites:
       - source: legends-of-the-gods
@@ -233,6 +233,7 @@ relatives:
     name:
       en: Nun
       pl: Nun
+    ref: nun
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -243,15 +244,25 @@ relatives:
         quotes:
           - text: Ra-Heru-khuti
           - text: Thy father is Nu
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 16
+        volume: book-of-the-dead-1
+        pages:
+          - 124
+        quotes:
+          - text: O Ra, thou
+          - text: thou hast sprung from the god Nu
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:1b16c617e565a75d
+      date: 2026-12-26
+      fingerprint: sha256:bef0c1b535386f15
   - id: nut
     kind: parent
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -264,50 +275,8 @@ relatives:
           - text: “mother is Nut
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:24a9f08803dc475b
-  - id: hathor-mother
-    kind: parent
-    name:
-      en: Hathor
-      pl: Hathor
-    ref: hathor
-    variant: v-mothers
-    cites:
-      - source: book-of-the-dead
-        work: other-texts
-        passage: p. 15
-        volume: book-of-the-dead-1
-        pages:
-          - 123
-        quotes:
-          - text: A Hymn or Praise To Ra by Nekht
-          - text: “Disk within thy mother Hathor
-    check:
-      verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:c3af7daaa2976b69
-  - id: isis-mother
-    kind: parent
-    name:
-      en: Isis
-      pl: Izyda
-    ref: isis
-    variant: v-mothers
-    cites:
-      - source: book-of-the-dead
-        work: chapters
-        passage: 15 p. 85
-        volume: book-of-the-dead-1
-        pages:
-          - 193
-        quotes:
-          - text: “OQ Ra, praise be unto thee
-          - text: Thy mother Isis embraceth thee, and in
-    check:
-      verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:3df032bb31dc97cc
+      date: 2026-12-26
+      fingerprint: sha256:6791f52fa3a09252
   - id: hathor-consort
     kind: consort
     name:
@@ -335,12 +304,90 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:5390df2afd939b94
+  - id: nut-consort
+    kind: consort
+    name:
+      en: Nut
+      pl: Nut
+    ref: nut
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 124
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 196
+        quotes:
+          - text: Egyptian Nut, the wife of Helios, the Egyptian Ra
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:0df05c93b2b771e6
+  - id: bastet-consort
+    kind: consort
+    name:
+      en: Bastet
+      pl: Bastet
+    ref: bastet
+    cites:
+      - source: mueller
+        passage: p. 137
+        volume: mythology-of-all-races-12
+        pages:
+          - 167
+        quotes:
+          - text: Mi-hos (inferior reading
+          - text: as the son of the solar deity Re
+          - text: the cat or lioness Ubastet
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:e48daf56c9245d01
+  - id: isis-consort
+    kind: consort
+    name:
+      en: Isis
+      pl: Izyda
+    ref: isis
+    variant: v-horus
+    oneSided: The page of Isis holds five variants already, the most a page may have.
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 487
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 582
+        quotes:
+          - text: Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 214
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 308
+        quotes:
+          - text: the child of Nut, wife of Ra
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:c392d38e363d52f0
   - id: shu
     kind: child
     name:
       en: Shu
       pl: Szu
+    ref: shu
+    otherParent: none
     cites:
+      - source: legends-of-the-gods
+        passage: p. 5
+        volume: legends-of-the-gods
+        pages:
+          - 131
+        quotes:
+          - text: other who could work with me
+          - text: issue in the form of the gods Shu and Tefnut
       - source: legends-of-the-gods
         passage: p. 27
         volume: legends-of-the-gods
@@ -359,13 +406,15 @@ relatives:
           - text: “who are the children 151 of Ra.
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:9e24df0f0500dd41
+      date: 2026-12-26
+      fingerprint: sha256:91fe3ef4ac1d2861
   - id: tefnut
     kind: child
     name:
       en: Tefnut
       pl: Tefnut
+    ref: tefnut
+    otherParent: none
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -377,6 +426,14 @@ relatives:
           - text: Tefnet, the
           - text: “daughter of Ra, hath made offerings
       - source: legends-of-the-gods
+        passage: p. 5
+        volume: legends-of-the-gods
+        pages:
+          - 131
+        quotes:
+          - text: other who could work with me
+          - text: issue in the form of the gods Shu and Tefnut
+      - source: legends-of-the-gods
         passage: p. 177
         volume: legends-of-the-gods
         pages:
@@ -386,14 +443,15 @@ relatives:
           - text: “who are the children 151 of Ra.
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:ed189f6fde260158
+      date: 2026-12-26
+      fingerprint: sha256:eafc4d558cd8853e
   - id: thoth
     kind: child
     name:
       en: Thoth
       pl: Thot
     ref: thoth
+    otherParent: unknown
     cites:
       - source: legends-of-the-gods
         passage: p. 193
@@ -405,14 +463,15 @@ relatives:
           - text: “T am Thoth
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:e8d5ba0a8b95a2e1
+      date: 2026-12-26
+      fingerprint: sha256:5b28d4e61d7d58e4
   - id: hathor
     kind: child
     name:
       en: Hathor
       pl: Hathor
     ref: hathor
+    otherParent: nut-consort
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -423,16 +482,18 @@ relatives:
         quotes:
           - text: both the wife of Ra, and the daughter of Ra
           - text: Hathor, the goddess of the star Sothis
+          - text: she herself was brought forth by the goddess Nut
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:924519a217bf0eb4
+      date: 2026-12-26
+      fingerprint: sha256:6a046b652b3c5278
   - id: sekhmet
     kind: child
     name:
       en: Sekhmet
       pl: Sachmet
     ref: sekhmet
+    otherParent: unknown
     cites:
       - source: book-of-the-dead-renouf
         passage: 164 p. 336
@@ -443,14 +504,15 @@ relatives:
           - text: Hail, Sekhet, Bast, daughter of Ra
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:81ed3e17cad1fa0a
+      date: 2026-12-26
+      fingerprint: sha256:ef1170f15cf26203
   - id: bastet
     kind: child
     name:
       en: Bastet
       pl: Bastet
     ref: bastet
+    otherParent: unknown
     cites:
       - source: book-of-the-dead-renouf
         passage: 164 p. 336
@@ -461,14 +523,15 @@ relatives:
           - text: Hail, Sekhet, Bast, daughter of Ra
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:1bd76b42023d4014
+      date: 2026-12-26
+      fingerprint: sha256:2d7c9db03ff6e613
   - id: maat
     kind: child
     name:
       en: Maat
       pl: Maat
     ref: maat
+    otherParent: unknown
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -488,20 +551,43 @@ relatives:
           - text: Maat is said to be the " daughter of Ra."
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:f8bb40ac04184862
+      date: 2026-12-26
+      fingerprint: sha256:c41fc85d042cc66c
     flags:
       - note: "The two citations are not in rank order (guide, sections 3 and 11; the content check warns `cite-order`): edition-notes is row 28, gods-of-the-egyptians row 31. Recommended: put the citation of edition-notes (book-of-the-dead-1 p. 4) first; nothing else changes."
         by: checker
         date: 2026-12-25
         status: resolved
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: mihos
+    kind: child
+    name:
+      en: Mi-hos
+      pl: Mihos
+    ref: mi-hos
+    otherParent: bastet-consort
+    cites:
+      - source: mueller
+        passage: p. 137
+        volume: mythology-of-all-races-12
+        pages:
+          - 167
+        quotes:
+          - text: Mi-hos (inferior reading
+          - text: as the son of the solar deity Re
+          - text: the cat or lioness Ubastet
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:4a8ab521f0aef10e
   - id: nut-daughter
     kind: child
     name:
       en: Nut
       pl: Nut
+    ref: nut
     variant: v-nut
+    otherParent: unknown
     cites:
       - source: legends-of-the-gods
         passage: p. 27
@@ -513,15 +599,16 @@ relatives:
           - text: “daughter Nut
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:14ca41f898377244
+      date: 2026-12-26
+      fingerprint: sha256:d3377e1c619058c7
   - id: osiris
     kind: child
     name:
       en: Osiris
       pl: Ozyrys
     ref: osiris
-    variant: v-children
+    variant: v-osiris
+    otherParent: nut-consort
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -531,39 +618,56 @@ relatives:
           - 202
         quotes:
           - text: dead Osiris with his father Ra
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 302
+        quotes:
+          - text: Osiris and Aroueris were from Helios
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 124
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 196
+        quotes:
+          - text: Osiris was the son of Rhea, the
+          - text: Egyptian Nut, the wife of Helios, the Egyptian Ra
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:803450d5be840e18
+      date: 2026-12-26
+      fingerprint: sha256:5fe262899014c77f
   - id: horus
     kind: child
     name:
       en: Horus
       pl: Horus
     ref: horus
-    variant: v-children
+    variant: v-horus
+    otherParent: isis-consort
     cites:
-      - source: book-of-the-dead
-        work: chapters
-        passage: 17 p. 94
-        volume: book-of-the-dead-1
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 487
+        volume: gods-of-the-egyptians-1
         pages:
-          - 202
+          - 582
         quotes:
-          - text: To-day is Ra on the
-          - text: (17) and when he shall establish as prince and ruler his
-          - text: son (18) Horus
+          - text: the matter of the paternity of Horus
+          - text: Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:e1e2a2391ef80f50
+      date: 2026-12-26
+      fingerprint: sha256:3caa145408638070
   - id: anubis
     kind: child
     name:
       en: Anubis
       pl: Anubis
     ref: anubis
-    variant: v-children
+    variant: v-anubis
+    otherParent: unknown
     cites:
       - source: breasted
         passage: p. 27
@@ -575,13 +679,14 @@ relatives:
           - text: fourth of the sons of Re
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:b3c88c38cdc8e1e0
+      date: 2026-12-26
+      fingerprint: sha256:afe7c23c385f3dbf
   - id: helios
     kind: counterpart
     name:
       en: Helios
       pl: Helios
+    ref: greek/helios
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -601,8 +706,8 @@ relatives:
           - text: Le, Ra, o7 Rie
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:12099d49af89cadd
+      date: 2026-12-26
+      fingerprint: sha256:fa22d3453eb3bc20
 image: ra-stela-met
 summary:
   - id: summary-1
@@ -1357,6 +1462,33 @@ myths:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:f8c37c38464e3496
+      - id: voyage-7
+        text:
+          en: One of these hymns calls Hathor his mother, and another Isis.
+          pl: Jeden z tych hymnów nazywa jego matką Hathor, a inny Izydę.
+        cites:
+          - source: book-of-the-dead
+            work: other-texts
+            passage: p. 15
+            volume: book-of-the-dead-1
+            pages:
+              - 123
+            quotes:
+              - text: A Hymn or Praise To Ra by Nekht
+              - text: Disk within thy mother Hathor
+          - source: book-of-the-dead
+            work: chapters
+            passage: 15 p. 85
+            volume: book-of-the-dead-1
+            pages:
+              - 193
+            quotes:
+              - text: Ra, praise be unto thee
+              - text: Thy mother Isis embraceth thee, and in
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:dc94c6d921101ca2
       - id: voyage-3
         text:
           en: Thoth stands in the bow of the boat to destroy Ra’s enemies.
@@ -1590,39 +1722,6 @@ myths:
           date: 2026-12-25
           fingerprint: sha256:882a2e18b85b61cb
 variants:
-  - id: v-mothers
-    of: nut
-    title:
-      en: Son of Hathor or of Isis
-      pl: Syn Hathor albo Izydy
-    claims:
-      - id: v-mothers-1
-        text:
-          en: Of two other hymns in the *Book of the Dead*, one calls Hathor his mother and the other Isis.
-          pl: Z dwóch innych hymnów w *Księdze Umarłych* jeden nazywa jego matką Hathor, a drugi Izydę.
-        cites:
-          - source: book-of-the-dead
-            work: other-texts
-            passage: p. 15
-            volume: book-of-the-dead-1
-            pages:
-              - 123
-            quotes:
-              - text: A Hymn or Praise To Ra by Nekht
-              - text: “Disk within thy mother Hathor
-          - source: book-of-the-dead
-            work: chapters
-            passage: 15 p. 85
-            volume: book-of-the-dead-1
-            pages:
-              - 193
-            quotes:
-              - text: “OQ Ra, praise be unto thee
-              - text: Thy mother Isis embraceth thee, and in
-        check:
-          verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:550d555d29bf53bd
   - id: v-nut
     of: nut
     title:
@@ -1655,16 +1754,16 @@ variants:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:5b43294b2a821627
-  - id: v-children
+  - id: v-osiris
     of: creation-7
     title:
-      en: Father of Osiris, Horus and Anubis
-      pl: Ojciec Ozyrysa, Horusa i Anubisa
+      en: Father of Osiris
+      pl: Ojciec Ozyrysa
     claims:
-      - id: v-children-1
+      - id: v-osiris-1
         text:
-          en: A chapter of the *Book of the Dead* calls Ra the father of Osiris and also gives him a son Horus.
-          pl: Jeden z rozdziałów *Księgi Umarłych* nazywa Ra ojcem Ozyrysa i wymienia też Horusa jako syna Ra.
+          en: A chapter of the *Book of the Dead* calls Ra the father of Osiris, and so does Plutarch, a Greek writer.
+          pl: Jeden z rozdziałów *Księgi Umarłych* nazywa Ra ojcem Ozyrysa; tak samo pisze Plutarch, pisarz grecki.
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1673,14 +1772,48 @@ variants:
             pages:
               - 202
             quotes:
-              - text: To-day is Ra on the
-              - text: (17) and when he shall establish as prince and ruler his
-              - text: son (18) Horus
-              - text: dead Osiris with his father Ra
+              - text: of the meeting of the dead Osiris with his father Ra
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: Osiris and Aroueris were from Helios
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:4b144785fe0cd02e
+          date: 2026-12-26
+          fingerprint: sha256:84a4527acc469269
+  - id: v-horus
+    of: creation-7
+    title:
+      en: Father of Horus
+      pl: Ojciec Horusa
+    claims:
+      - id: v-horus-1
+        text:
+          en: The texts, Budge writes, sometimes name Ra instead of Osiris as the father of Horus, the son of Isis.
+          pl: Teksty, pisze Budge, wymieniają czasem Ra zamiast Ozyrysa jako ojca Horusa, syna Izydy.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 487
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 582
+            quotes:
+              - text: the matter of the paternity of Horus
+              - text: Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:a1ec813f1d12a1e2
+  - id: v-anubis
+    of: creation-7
+    title:
+      en: Father of Anubis
+      pl: Ojciec Anubisa
+    claims:
       - id: v-children-2
         text:
           en: An Egyptian coffin quoted by the scholar Breasted calls [[anubis|Anubis]] the fourth of the sons of Ra.
@@ -1918,20 +2051,25 @@ flags:
     date: 2026-12-25
     status: resolved
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Hathor and Isis stood among the relatives as mothers of Ra in one variant, “v-mothers”. Each hymn calls two gods his parents in one breath (Nekht: Hathor and Nut, pp. 15 and 17; the setting sun: Isis and Tatunen, pp. 85–86) and tells of no birth. Recommended by the guide, section 7, “What makes a relation”: no relation; the sentence stands in the myth of the voyage as voyage-7."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:90120d08be592f1b900ad3519285fb6c2b7fc6168074d5e97d809a81f525ac3d
+    date: 2026-12-26
+    fingerprint: sha256:25b6efdda3742ac082477febd0cc84959ce1a3fb664866484593cb5f9f1c2243
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:63e5b4ac0de7c80c825079f09e4fe1cdeda5e3cbe669ecb240231d659465123a
-    of: sha256:e8f83c79dbcc249232ba33d6d34669fd732ef72dbc6ae75354326cb34655476c
+    date: 2026-12-26
+    fingerprint: sha256:16c54b3a0c27d54159f1e0a11399e4c8a334baac7db9764aae0cb820e40502b3
+    of: sha256:f515cecbd77b3f5795ae908b3f1f6009c2a8aa50bcd2050cc68e5b4af9ec1b78
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:90120d08be592f1b900ad3519285fb6c2b7fc6168074d5e97d809a81f525ac3d
+    date: 2026-12-26
+    fingerprint: sha256:25b6efdda3742ac082477febd0cc84959ce1a3fb664866484593cb5f9f1c2243
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:63e5b4ac0de7c80c825079f09e4fe1cdeda5e3cbe669ecb240231d659465123a
+    date: 2026-12-26
+    fingerprint: sha256:16c54b3a0c27d54159f1e0a11399e4c8a334baac7db9764aae0cb820e40502b3

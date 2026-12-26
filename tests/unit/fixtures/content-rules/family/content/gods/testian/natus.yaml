@@ -1,0 +1,71 @@
+id: natus
+pantheon: testian
+type: god
+name: { en: Natus, pl: Natus }
+relatives:
+  - id: father
+    kind: parent
+    name: { en: Genitor, pl: Genitor }
+    ref: genitor
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+  - id: mother
+    kind: parent
+    name: { en: Genitrix, pl: Genitrix }
+    ref: genitrix
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+  - id: other-mother
+    kind: parent
+    name: { en: Altera, pl: Altera }
+    ref: altera
+    variant: v-birth
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+summary:
+  - id: s1
+    text:
+      en: Natus is one of the sample family.
+      pl: Natus należy do rodziny na próbę.
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+variants:
+  - id: v-birth
+    of: mother
+    claims:
+      - id: v1
+        text:
+          en: Elsewhere Altera is the mother of Natus.
+          pl: Gdzie indziej matką Natusa jest Altera.
+        cites:
+          - source: testament
+            work: trials
+            passage: "1"
+            volume: testament-1
+            pages: [1]
+            quotes:
+              - text: Protos begat them both before the first trial was run.

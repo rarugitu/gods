@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/thor`, [`content/gods/norse/thor.yaml`](../../../content/gods/norse/thor.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 66 (49 sentences, 3 domains, 5 symbols, 9 relatives)
 - **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 2 answered
+- **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 197; 195 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:dfae5dffbefe8ee27fc62d7c2807a286c46f72575d6cb40de95f0bb569945b63`
+- **Quoted passages:** 199; 197 found word for word on the cited scan page, ⚠️ **2 not**
+- **Fingerprint of the English text and its evidence:** `sha256:9fd0b553f55d96e90797b248115012a5f9f99094dcaf17f3c26f65d278821351`
 
 ## <a id="contents"></a>Contents
 
@@ -28,6 +28,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
+- [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -66,7 +67,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 486.
 
-- *The Poetic Edda (Bellows)*, p. 12<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 52](https://archive.org/details/poeticedda00edda/page/n51/mode/1up) (printed 12)
+- *The Poetic Edda (Bellows)*, p. 12<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 52](https://archive.org/details/poeticedda00edda/page/n51/mode/1up) (printed 12)
 
   > Thor : the thunder-god, son of Othin and Jorth (Earth)
 
@@ -220,7 +221,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-jord"></a>`parent-jord`
 
-<strong>Parents: Jord</strong>
+<strong>Parents: Jord<sup>→ norse/jord, no page yet</sup></strong>
 
 - *Poetic Edda*, Thrymskvitha 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 214](https://archive.org/details/poeticedda00edda/page/n213/mode/1up) (printed 174), [scan page 215](https://archive.org/details/poeticedda00edda/page/n214/mode/1up) (printed 175)
 
@@ -238,7 +239,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 108.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-baldr"></a>`sibling-baldr`
 
@@ -260,7 +261,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-meili"></a>`sibling-meili`
 
-<strong>Siblings: Meili</strong>
+<strong>Siblings: Meili<sup>→ norse/meili, no page yet</sup></strong>
 
 - *Poetic Edda*, Harbarthsljoth 9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 165](https://archive.org/details/poeticedda00edda/page/n164/mode/1up) (printed 125)
 
@@ -268,11 +269,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 165.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-sif"></a>`consort-sif`
 
-<strong>Unions: Sif</strong>
+<strong>Unions: Sif<sup>→ norse/sif, no page yet</sup></strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
@@ -284,11 +285,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-jarnsaxa"></a>`consort-jarnsaxa`
 
-<strong>Unions: Jarnsaxa</strong>
+<strong>Unions: Jarnsaxa<sup>→ norse/jarnsaxa, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 173, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 181](https://archive.org/details/youngereddaalsoc00snoruoft/page/n180/mode/1up) (printed 173)
 
@@ -296,11 +297,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 181.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-magni"></a>`child-magni`
 
-<strong>Children: Magni</strong>
+<strong>Children: Magni<sup>→ norse/magni, no page yet</sup> · otherParent: `consort-jarnsaxa`</strong>
 
 - *Poetic Edda*, Harbarthsljoth 9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 165](https://archive.org/details/poeticedda00edda/page/n164/mode/1up) (printed 125)
 
@@ -308,11 +309,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 165.
 
-✅ **Checker: supported** (2026-12-24).
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 173, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 181](https://archive.org/details/youngereddaalsoc00snoruoft/page/n180/mode/1up) (printed 173)
+
+  > Then came Magne, the son of Thor and Jarnsaxa.
+
+  ✅ Found word for word on scan page 181.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-modi"></a>`child-modi`
 
-<strong>Children: Modi</strong>
+<strong>Children: Modi<sup>→ norse/modi, no page yet</sup> · otherParent: `unknown`</strong>
 
 - *Poetic Edda*, Hymiskvitha 35, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 188](https://archive.org/details/poeticedda00edda/page/n187/mode/1up) (printed 148)
 
@@ -326,11 +333,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 156.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-thrud"></a>`child-thrud`
 
-<strong>Children: Thrud</strong>
+<strong>Children: Thrud<sup>→ norse/thrud, no page yet</sup> · otherParent: `consort-sif`</strong>
 
 - Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 183, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 191](https://archive.org/details/youngereddaalsoc00snoruoft/page/n190/mode/1up) (printed 183)
 
@@ -342,7 +349,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 191.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 4 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 143](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n143/mode/1up) (printed 136)
+- *Prose Edda (Anderson)*, p. 183<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 191](https://archive.org/details/youngereddaalsoc00snoruoft/page/n190/mode/1up) (printed 183)
+
+  > Thruda was a daughter of Thor and Sif.
+
+  ✅ Found word for word on scan page 191.
+
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 4 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 143](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n143/mode/1up) (printed 136)
 
   > umſchreibt man Thor
 
@@ -352,7 +365,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 143.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -478,7 +491,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 151.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -506,7 +519,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 215.
 
-- *The Poetic Edda (Bellows)*, p. 174<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 214](https://archive.org/details/poeticedda00edda/page/n213/mode/1up) (printed 174)
+- *The Poetic Edda (Bellows)*, p. 174<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 214](https://archive.org/details/poeticedda00edda/page/n213/mode/1up) (printed 174)
 
   > Vingthor (“Thor the Hurler”) : another name for Thor
 
@@ -677,7 +690,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 222.
 
-- *The Poetic Edda (Bellows)*, p. 176<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 216](https://archive.org/details/poeticedda00edda/page/n215/mode/1up) (printed 176)
+- *The Poetic Edda (Bellows)*, p. 176<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 216](https://archive.org/details/poeticedda00edda/page/n215/mode/1up) (printed 176)
 
   > Hlorrithi: Thor.
 
@@ -705,7 +718,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 180.
 
-- *The Poetic Edda (Bellows)*, p. 140<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 180](https://archive.org/details/poeticedda00edda/page/n179/mode/1up) (printed 140)
+- *The Poetic Edda (Bellows)*, p. 140<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 180](https://archive.org/details/poeticedda00edda/page/n179/mode/1up) (printed 140)
 
   > Word-wielder: Thor. The giant: Ægir. Sif: Thor’s wife
 
@@ -779,7 +792,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 186.
 
-- *The Poetic Edda (Bellows)*, p. 145<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 185](https://archive.org/details/poeticedda00edda/page/n184/mode/1up) (printed 145)
+- *The Poetic Edda (Bellows)*, p. 145<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 185](https://archive.org/details/poeticedda00edda/page/n184/mode/1up) (printed 145)
 
   > who in the last battle slays, and is slain by, Mith- garthsorm
 
@@ -846,7 +859,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 188.
 
-- *The Poetic Edda (Bellows)*, p. 148<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 188](https://archive.org/details/poeticedda00edda/page/n187/mode/1up) (printed 148)
+- *The Poetic Edda (Bellows)*, p. 148<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 188](https://archive.org/details/poeticedda00edda/page/n187/mode/1up) (printed 148)
 
   > The father of Mothi and Sif’s husband: Thor.
 
@@ -868,7 +881,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 189.
 
-- *The Poetic Edda (Bellows)*, p. 149<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 189](https://archive.org/details/poeticedda00edda/page/n188/mode/1up) (printed 149)
+- *The Poetic Edda (Bellows)*, p. 149<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 189](https://archive.org/details/poeticedda00edda/page/n188/mode/1up) (printed 149)
 
   > The many-headed: The giants
 
@@ -928,7 +941,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 123.
 
-- *The Poetic Edda (Bellows)*, p. 179<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 219](https://archive.org/details/poeticedda00edda/page/n218/mode/1up) (printed 179)
+- *The Poetic Edda (Bellows)*, p. 179<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 219](https://archive.org/details/poeticedda00edda/page/n218/mode/1up) (printed 179)
 
   > Jotunheim: the world of the giants.
 
@@ -1400,7 +1413,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 14 (`poetic-edda`). Bo
 
   ✅ Found word for word on scan page 210.
 
-- *The Poetic Edda (Bellows)*, p. 170<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 210](https://archive.org/details/poeticedda00edda/page/n209/mode/1up) (printed 170)
+- *The Poetic Edda (Bellows)*, p. 170<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 210](https://archive.org/details/poeticedda00edda/page/n209/mode/1up) (printed 170)
 
   > The wolf: Fenrir, Loki’s son, who slays Othin
 
@@ -1556,6 +1569,12 @@ Entries this page links to that are reviewed on another sheet:
 
 <sub>[↑ contents](#contents)</sub>
 
+## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): The Foreword of the Prose Edda makes Thor a prince of Troy and an ancestor of Odin (prose-edda, scan pages 52 and 53). The German Edda omits the Foreword as „vermutlich unecht” (juengere-edda, scan page 18), so the comparison of the guide (section 2, rule 7) cannot be made. Recommended: leave it out. **Answer:** Left out as recommended (standing rule of the owner, 2026-12-24).
+
+<sub>[↑ contents](#contents)</sub>
+
 ## <a id="approval"></a>Approval
 
 **The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
@@ -1568,7 +1587,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/thor` | `en` | `sha256:dfae5dffbefe8ee27fc62d7c2807a286c46f72575d6cb40de95f0bb569945b63` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/thor` | `en` | `sha256:9fd0b553f55d96e90797b248115012a5f9f99094dcaf17f3c26f65d278821351` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:thor-engraving-smk` | `en` | `sha256:54c4b9da9f4e1140dda57a26206c29e0762f0b24ad55e2aff5e4779d28e0535f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/thor en` prints it from the content file.

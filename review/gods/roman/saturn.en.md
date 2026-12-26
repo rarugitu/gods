@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/saturn`, [`content/gods/roman/saturn.yaml`](../../../content/gods/roman/saturn.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 45 (27 sentences, 2 domains, 2 symbols, 13 relatives, 1 cited name form)
-- **Checker's verdicts:** 44 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 7 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 47 (27 sentences, 2 domains, 2 symbols, 15 relatives, 1 cited name form)
+- **Checker's verdicts:** 46 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 4 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 105; 105 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e7a730b62ae32392db6432df7d68bed6874ec9abab58ca4c582d6464b55e2919`
+- **Quoted passages:** 122; 122 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:4778d444331d7a690f8064382695e35e548d92b4e6cb77a1baa10bdd0644dfe9`
 
 ## <a id="contents"></a>Contents
 
@@ -61,7 +61,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Sterculius (`la`, Latin)</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Sterculius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 919](https://archive.org/details/dictionaryofgree03smituoft/page/n918/mode/1up) (printed 907)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Sterculius<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 919](https://archive.org/details/dictionaryofgree03smituoft/page/n918/mode/1up) (printed 907)
 
   > a surname of Saturnus, derived from
 
@@ -75,7 +75,7 @@ Name forms that carry a citation:
 
 <strong>Domain: Farming</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
 
   > to whom was ascribed the introduction of agriculture
 
@@ -87,17 +87,17 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st--domain-fertility"></a>`domain:fertility`
+#### <a id="st--domain-plants"></a>`domain:plants`
 
-<strong>Domain: Fertility</strong>
+<strong>Domain: Plant life</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
 
   > Saturn and Ops were not only the protectors of agriculture, but all vegetation was under their care, as well as every thing which promoted their growth
 
   ✅ Found word for word on scan page 739.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -123,7 +123,7 @@ Name forms that carry a citation:
 
 <strong>Symbol: crooked pruning knife</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > in his hand he held a crooked pruning knife
 
@@ -137,31 +137,31 @@ Name forms that carry a citation:
 
 #### <a id="st-parent-heaven"></a>`parent-heaven`
 
-<strong>Parents: Heaven</strong>
+<strong>Parents: Heaven<sup>→ roman/heaven, no page yet</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > Saturnus, son of Heaven and Earth
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-earth"></a>`parent-earth`
 
-<strong>Parents: Earth</strong>
+<strong>Parents: Earth<sup>→ roman/earth, no page yet</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > Saturnus, son of Heaven and Earth
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-ops"></a>`sibling-ops`
 
-<strong>Siblings: Ops</strong>
+<strong>Siblings: Ops<sup>→ roman/ops, no page yet</sup></strong>
 
 - Ovid, *Metamorphoses* 9\.497–499, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 49](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n48/mode/1up) (printed 39)
 
@@ -169,7 +169,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 49.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > Saturnus, son of Heaven and Earth
 
@@ -179,11 +179,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-ops"></a>`consort-ops`
 
-<strong>Unions: Ops</strong>
+<strong>Unions: Ops<sup>→ roman/ops, no page yet</sup></strong>
 
 - Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
 
@@ -197,17 +197,57 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 49.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > his wife was Ops, the representative of plenty
 
   ✅ Found word for word on scan page 738.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-rhea"></a>`consort-rhea`
+
+<strong>Unions: Rhea<sup>→ roman/rhea, no page yet</sup></strong>
+
+Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
+
+- Ovid, *Fasti* 4\.197–202, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 229](https://archive.org/details/fastiofovid0001jame/page/n228/mode/1up) (printed 191)
+
+  > Saturn was given this oracle
+
+  ✅ Found word for word on scan page 229.
+
+  > the god devoured his offspring as fast as they were born
+
+  ✅ Found word for word on scan page 229.
+
+  > Many a time did Rhea grumble, to be so often big with child, yet never be a mother
+
+  ✅ Found word for word on scan page 229.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-philyra"></a>`consort-philyra`
+
+<strong>Unions: Philyra<sup>→ roman/philyra, no page yet</sup></strong>
+
+- Ovid, *Metamorphoses* 2\.676, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 127](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n126/mode/1up) (printed 107)
+
+  > The half-divine son of Philyra
+
+  ✅ Found word for word on scan page 127.
+
+- *Metamorphoses (Miller), vol. 2*, p. 447<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 457](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n456/mode/1up) (printed 447)
+
+  > Chiron, a celebrated centaur, son of Saturn and Philyra
+
+  ✅ Found word for word on scan page 457.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-jupiter"></a>`child-jupiter`
 
-<strong>Children: Jupiter<sup>→ roman/jupiter</sup></strong>
+<strong>Children: Jupiter<sup>→ roman/jupiter</sup> · otherParent: `consort-ops`</strong>
 
 - Virgil, *Aeneid* 12\.829–830, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 369](https://archive.org/details/virgil0002hrus/page/n368/mode/1up) (printed 357)
 
@@ -215,65 +255,25 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 369.
 
-✅ **Checker: supported** (2026-12-24).
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
-#### <a id="st-child-juno"></a>`child-juno`
-
-<strong>Children: Juno<sup>→ roman/juno</sup></strong>
-
-- Virgil, *Aeneid* 12\.829–841, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 369](https://archive.org/details/virgil0002hrus/page/n368/mode/1up) (printed 357)
-
-  > True sister of Jove art thou, and Saturn’s other child
-
-  ✅ Found word for word on scan page 369.
-
-  > Juno
-
-  ✅ Found word for word on scan page 369.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-child-vesta"></a>`child-vesta`
-
-<strong>Children: Vesta<sup>→ roman/vesta</sup></strong>
-
-- Ovid, *Fasti* 6\.375–384, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 363](https://archive.org/details/fastiofovid0001jame/page/n362/mode/1up) (printed 325)
-
-  > Only do thou, Vesta, look to it
-
-  ✅ Found word for word on scan page 363.
-
-  > the virgin daughter of Saturn assented to her brother’s command
-
-  ✅ Found word for word on scan page 363.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-child-ceres"></a>`child-ceres`
-
-<strong>Children: Ceres<sup>→ roman/ceres</sup></strong>
-
-- Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
-
-  > Juno and Ceres were born of Ops by Saturn’s seed
-
-  ✅ Found word for word on scan page 357.
-
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
-
-  > Saturnus, son of Heaven and Earth
+  > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
 
   ✅ Found word for word on scan page 500.
 
-  > also Juno, Ceres, and Vesta
+  > his wife was Ops, his sister
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-24).
+  > his children by her were the three sons
+
+  ✅ Found word for word on scan page 500.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-neptune"></a>`child-neptune`
 
-<strong>Children: Neptune<sup>→ roman/neptune</sup></strong>
+<strong>Children: Neptune<sup>→ roman/neptune</sup> · otherParent: `consort-ops`</strong>
 
 - Virgil, *Aeneid* 5\.779–799, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 525](https://archive.org/details/virgilwithenglis01virg/page/n520/mode/1up) (printed 499)
 
@@ -285,27 +285,115 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 525.
 
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-child-pluto"></a>`child-pluto`
-
-<strong>Children: Pluto</strong>
-
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
-
-  > Saturnus, son of Heaven and Earth
-
-  ✅ Found word for word on scan page 500.
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-24).
+  > his wife was Ops, his sister
+
+  ✅ Found word for word on scan page 500.
+
+  > his children by her were the three sons
+
+  ✅ Found word for word on scan page 500.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-pluto"></a>`child-pluto`
+
+<strong>Children: Pluto<sup>→ roman/pluto, no page yet</sup> · otherParent: `consort-ops`</strong>
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+
+  > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+
+  ✅ Found word for word on scan page 500.
+
+  > his wife was Ops, his sister
+
+  ✅ Found word for word on scan page 500.
+
+  > his children by her were the three sons
+
+  ✅ Found word for word on scan page 500.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-juno"></a>`child-juno`
+
+<strong>Children: Juno<sup>→ roman/juno</sup> · otherParent: `consort-ops`</strong>
+
+- Virgil, *Aeneid* 12\.829–841, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 369](https://archive.org/details/virgil0002hrus/page/n368/mode/1up) (printed 357)
+
+  > True sister of Jove art thou, and Saturn’s other child
+
+  ✅ Found word for word on scan page 369.
+
+  > Juno
+
+  ✅ Found word for word on scan page 369.
+
+- Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
+
+  > Juno and Ceres were born of Ops by Saturn’s seed
+
+  ✅ Found word for word on scan page 357.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-ceres"></a>`child-ceres`
+
+<strong>Children: Ceres<sup>→ roman/ceres</sup> · otherParent: `consort-ops`</strong>
+
+- Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
+
+  > Juno and Ceres were born of Ops by Saturn’s seed
+
+  ✅ Found word for word on scan page 357.
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+
+  > Saturnus, son of Heaven and Earth
+
+  ✅ Found word for word on scan page 500.
+
+  > also Juno, Ceres, and Vesta
+
+  ✅ Found word for word on scan page 500.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-vesta"></a>`child-vesta`
+
+<strong>Children: Vesta<sup>→ roman/vesta</sup> · otherParent: `consort-ops`</strong>
+
+- Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
+
+  > Juno and Ceres were born of Ops by Saturn’s seed
+
+  ✅ Found word for word on scan page 357.
+
+  > third daughter was Vesta
+
+  ✅ Found word for word on scan page 357.
+
+- Ovid, *Fasti* 6\.375–384, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 363](https://archive.org/details/fastiofovid0001jame/page/n362/mode/1up) (printed 325)
+
+  > Only do thou, Vesta, look to it
+
+  ✅ Found word for word on scan page 363.
+
+  > the virgin daughter of Saturn assented to her brother’s command
+
+  ✅ Found word for word on scan page 363.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-chiron"></a>`child-chiron`
 
-<strong>Children: Chiron</strong>
+<strong>Children: Chiron<sup>→ roman/chiron, no page yet</sup> · otherParent: `consort-philyra`</strong>
 
 - Ovid, *Metamorphoses* 6\.126, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 317](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n316/mode/1up) (printed 297)
 
@@ -313,11 +401,17 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 317.
 
-✅ **Checker: supported** (2026-12-24).
+- *Metamorphoses (Miller), vol. 2*, p. 447<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 457](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n456/mode/1up) (printed 447)
+
+  > Chiron, a celebrated centaur, son of Saturn and Philyra
+
+  ✅ Found word for word on scan page 457.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-picus"></a>`child-picus`
 
-<strong>Children: Picus</strong>
+<strong>Children: Picus<sup>→ roman/picus, no page yet</sup> · otherParent: `unknown`</strong>
 
 - Virgil, *Aeneid* 7\.48–49, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 19](https://archive.org/details/virgil0002hrus/page/n18/mode/1up) (printed 7)
 
@@ -331,19 +425,19 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 333.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-cronos"></a>`counterpart-cronos`
 
-<strong>Counterparts: Cronos</strong>
+<strong>Counterparts: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > the ancients themselves invariably identify Saturnus with the Greek Cronos
 
   ✅ Found word for word on scan page 738.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -353,7 +447,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, the Roman god Saturn protected farming and had all plants in his care.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
 
   > all that the Greeks ascribe to their Demeter is ascribed by the Italians to Saturn
 
@@ -417,7 +511,7 @@ Name forms that carry a citation:
 
 <strong>Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > the ancients themselves invariably identify Saturnus with the Greek Cronos
 
@@ -657,7 +751,7 @@ Name forms that carry a citation:
 
 <strong>Hyginus tells how <em>Cura</em><sup>la</sup>, whose name means "care", shapes a figure out of mud and Jupiter gives it breath.</strong>
 
-- Hyginus, *Fabulae*, fab. 220, p. 130 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
+- Hyginus, *Fabulae*, fab. 220, p. 130 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
 
   > Cura cum quendam fluvium transiret, vidit cretosum lutum
 
@@ -675,7 +769,7 @@ Name forms that carry a citation:
 
 <strong>Then Care, Jupiter and the Earth quarrel over whose name it should bear, and they make Saturn their judge.</strong>
 
-- Hyginus, *Fabulae*, fab. 220, p. 130 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
+- Hyginus, *Fabulae*, fab. 220, p. 130 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
 
   > dum de nomine Cura et lovis disceptarent, surrexit et Tellus suumque nomen ei imponi debere dicebat
 
@@ -691,7 +785,7 @@ Name forms that carry a citation:
 
 <strong>Saturn decides that Care shall own it as long as it lives.</strong>
 
-- Hyginus, *Fabulae*, fab. 220, p. 130 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
+- Hyginus, *Fabulae*, fab. 220, p. 130 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
 
   > sumpserunt Satumum iudicem
 
@@ -707,7 +801,7 @@ Name forms that carry a citation:
 
 <strong>Its name shall be <em>homo</em><sup>la</sup>, "man", because it seems to be made of <em>humus</em><sup>la</sup>, "earth".</strong>
 
-- Hyginus, *Fabulae*, fab. 220, p. 130 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
+- Hyginus, *Fabulae*, fab. 220, p. 130 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 192](https://archive.org/details/hyginifabulaeed01hygigoog/page/n191/mode/1up) (printed 130)
 
   > sumpserunt Satumum iudicem
 
@@ -755,9 +849,11 @@ Name forms that carry a citation:
 
 ### <a id="var-v-rhea"></a>Variant `v-rhea`: Rhea as the mother of his children
 
-Differs from [`consort-ops`](#st-consort-ops) (Relatives): Unions: Ops
+Differs from [`consort-ops`](#st-consort-ops) (Relatives): Unions: Ops<sup>→ roman/ops, no page yet</sup>
 
 Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on the same source.
+
+Relatives that belong to this variant: [`consort-rhea`](#st-consort-rhea).
 
 #### <a id="st-v-rhea-1"></a>`v-rhea-1`
 
@@ -797,27 +893,31 @@ Main version: rank 8 (`aeneid`). This variant: rank 11 (`metamorphoses`). ✅ Th
 
 #### <a id="st-v-land-of-death-1"></a>`v-land-of-death-1`
 
-<strong>In Ovid's <em>Metamorphoses</em>, Saturn is banished to the dark land of death, and Jupiter rules the world.</strong>
+<strong>In Ovid's <em>Metamorphoses</em>, the golden age comes first; then Saturn is banished to the dark land of death, and Jupiter rules the world.</strong>
 
-- Ovid, *Metamorphoses* 1\.113–114, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 31](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n30/mode/1up) (printed 11)
+- Ovid, *Metamorphoses* 1\.89–115, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 29](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n28/mode/1up) (printed 9), [scan page 31](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n30/mode/1up) (printed 11)
 
-  > After Saturn had been banished to the dark land of death, and the world was under the sway of Jove
+  > Golden was that first age
+
+  ✅ Found word for word on scan page 29.
+
+  > After Saturn had been banished to the dark land of death, and the world was under the sway of Jove, the silver race came in
 
   ✅ Found word for word on scan page 31.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 ### <a id="var-v-saturnalia"></a>Variant `v-saturnalia`: The Saturnalia founded in 497 BC
 
 Differs from [`festivals-1`](#st-festivals-1) (Festivals): Smith reports a legend that the Saturnalia go back to King Tullus Hostilius, who vowed a yearly festival to Saturn and Ops in a war.
 
-Main version: rank 20 (`smith`). This variant: rank 20 (`smith`). Both rest on the same source.
+Main version: rank 29 (`smith`). This variant: rank 29 (`smith`). Both rest on the same source.
 
 #### <a id="st-v-saturnalia-1"></a>`v-saturnalia-1`
 
 <strong>The article on Augurinus in Smith's <em>Dictionary</em> says that the Saturnalia were founded in 497 BC, when Saturn's temple was dedicated.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augurinus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 437](https://archive.org/details/dictionaryofgre01smituoft/page/n436/mode/1up) (printed 419)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augurinus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 437](https://archive.org/details/dictionaryofgre01smituoft/page/n436/mode/1up) (printed 419)
 
   > 497, in which year the temple of Saturn was dedicated and the Saturnalia instituted
 
@@ -835,7 +935,7 @@ Main version: rank 20 (`smith`). This variant: rank 20 (`smith`). Both rest on t
 
 <strong>Smith writes that Saturn's temple in Rome stood at the foot of the Capitoline hill and held the public treasury.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726), [scan page 739](https://archive.org/details/dictionaryofgree03smituoft/page/n738/mode/1up) (printed 727)
 
   > formed a settlement on the Capitoline hill
 
@@ -855,7 +955,7 @@ Main version: rank 20 (`smith`). This variant: rank 20 (`smith`). Both rest on t
 
 <strong>According to Smith, his statue was hollow and filled with oil, and it held a crooked pruning knife.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > The statue of Saturnus was hollow and filled with oil
 
@@ -873,7 +973,7 @@ Main version: rank 20 (`smith`). This variant: rank 20 (`smith`). Both rest on t
 
 <strong>Smith adds that he shared temples and festivals with his wife Ops, the goddess of plenty.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ops<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 51](https://archive.org/details/dictionaryofgree03smituoft/page/n50/mode/1up) (printed 39)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ops<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 51](https://archive.org/details/dictionaryofgree03smituoft/page/n50/mode/1up) (printed 39)
 
   > OPS, a female Roman divinity of plenty and fertility
 
@@ -893,13 +993,13 @@ Main version: rank 20 (`smith`). This variant: rank 20 (`smith`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, the Saturnalia were the Roman festival of Saturn, when friends usually sent one another small presents.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > the festival solemnized by the Romans in honour of Saturn, see Diet, of Antiq. s. v. Salurnalia
 
   ✅ Found word for word on scan page 738.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Martialis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 979](https://archive.org/details/dictionaryofgree02smituoft/page/n978/mode/1up) (printed 965)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Martialis<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 979](https://archive.org/details/dictionaryofgree02smituoft/page/n978/mode/1up) (printed 965)
 
   > a vast variety of small objects, chiefly articles of food or clothing, such as were usually sent as presents among friends during the Saturnalia
 
@@ -911,7 +1011,7 @@ Main version: rank 20 (`smith`). This variant: rank 20 (`smith`). Both rest on t
 
 <strong>Smith reports a legend that the Saturnalia go back to King Tullus Hostilius, who vowed a yearly festival to Saturn and Ops in a war.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hostilius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 544](https://archive.org/details/dictionaryofgree02smituoft/page/n543/mode/1up) (printed 530)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hostilius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 544](https://archive.org/details/dictionaryofgree02smituoft/page/n543/mode/1up) (printed 530)
 
   > third king of Rome
 
@@ -984,12 +1084,14 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-24
-- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
+- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
+- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (checker, 2026-12-26): Length. Guide, section 4.2: a Roman page has 200 to 500 words. With the longer sentence v-land-of-death-1 there are 503. Is that acceptable? Recommended: let it stand; the words that were added tell when the golden age was. **Answer:** It stands as it is (standing rule of the owner, 2026-12-24)
 
 - **Flag, answered** (checker, 2026-12-24): The Saturnalia are named but never explained, and a reader will look for them here. Recommended: open the festivals with a sentence that says what they were, from Smith, Martialis (smith-2, scan page 979): According to Smith's \*Dictionary\*, friends sent one another small presents during the Saturnalia, the festival of Saturn. (Smith, Saturnus, has the festival in his honour.) **Answer:** Added as festivals-2, which opens the festivals (standing rule of the owner, 2026-12-24).
 
@@ -1007,7 +1109,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/saturn` | `en` | `sha256:e7a730b62ae32392db6432df7d68bed6874ec9abab58ca4c582d6464b55e2919` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/saturn` | `en` | `sha256:4778d444331d7a690f8064382695e35e548d92b4e6cb77a1baa10bdd0644dfe9` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:saturn-engraving-chicago` | `en` | `sha256:ec34f9505296fc53bb56c2355ace390fd60265ac056f4b30ae53fae457d55f50` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/saturn en` prints it from the content file.

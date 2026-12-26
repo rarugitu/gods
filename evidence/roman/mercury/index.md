@@ -9,17 +9,19 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 8 | 17 | `siblings`, `consorts`, `worship`, `festivals` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 11 | 25 | `siblings` |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 15 | 31 | `siblings` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 15 | 31 | `siblings`, `birth`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 1 | 1 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 9 | 16 | `siblings`, `birth`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 5 | `names`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
+- `edition-notes`: The rest of that index, and every note to the other volumes.
 - `smith`: The hits in articles about persons and works of art were seen only as single lines. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: The Greek fables with a hit were not read again here; evidence/greek/hermes/hyginus.yaml has them. They were left out on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -30,6 +32,7 @@ No topic is one that every source above is silent on.
 - `aeneid#b4-252` `4.252–258`: The Cyllenian first stops on Mount Atlas, then dives to the waves like a bird that flies low round the shores and the cliffs full of fish. He comes…
 - `aeneid#b4-356` `4.356–359`: Aeneas tells Dido that the messenger of the gods, sent by Jove himself, brought him the command. He saw the god in clear daylight come within the…
 - `fasti#b4-605` `4.605–608`: At the command of Jupiter the Herald God puts on his wings, flies to Tartarus and quickly comes back with sure news: Persephone has eaten three grains…
+- `fasti#b5-1` `5.1–8`: Ovid asks where the name of the month of May comes from.
 - `fasti#b5-99` `5.99–106`: Evander from Arcadia taught the people where Rome now stands the rites of Faunus and of the wing-footed god. The god gave the name of his mother Maia…
 - `fasti#b5-447` `5.447–450`: The poet asks the son of the Pleiad with the powerful wand where the name of the Lemuria comes from, since he has often seen the palace of the…
 - `metamorphoses#b13-146` `13.146–147`: Ulysses boasts that on his mother's side he descends from Cyllenius.
@@ -111,6 +114,7 @@ Silent:
 - `fasti#b2-607` `2.607–616`: Jupiter has torn out the tongue of the nymph Lara, who had betrayed his love for Juturna. He orders Mercury to take her to the dead. On the way, in a…
 - `metamorphoses#b4-288` `4.288–291`: The naiads bring up a son of the god and of the goddess of Cythera in the caves of Ida. His face shows both parents, and his name comes from both.
 - `metamorphoses#b11-303` `11.303–315`: Phoebus and the son of Maia see Chione at the same time and both desire her. Mercury does not wait: he touches her face with the wand that brings…
+- `edition-notes#me-p441` `metamorphoses-2 p. 441`: Autolycus is a son of Mercury and Chione.
 - `smith#larunda-1` `Larunda`: The nymph Larunda, or Lara, told Juno of Jupiter's love for Juturna. Jupiter took her tongue from her and had Mercury lead her to the lower world. On…
 
 Silent:
@@ -124,6 +128,7 @@ Silent:
 - `metamorphoses#b4-288` `4.288–291`: The naiads bring up a son of the god and of the goddess of Cythera in the caves of Ida. His face shows both parents, and his name comes from both.
 - `metamorphoses#b11-303` `11.303–315`: Phoebus and the son of Maia see Chione at the same time and both desire her. Mercury does not wait: he touches her face with the wand that brings…
 - `metamorphoses#b13-146` `13.146–147`: Ulysses boasts that on his mother's side he descends from Cyllenius.
+- `edition-notes#me-p441` `metamorphoses-2 p. 441`: Autolycus is a son of Mercury and Chione.
 - `smith#larunda-1` `Larunda`: The nymph Larunda, or Lara, told Juno of Jupiter's love for Juturna. Jupiter took her tongue from her and had Mercury lead her to the lower world. On…
 
 ### `birth`
@@ -159,7 +164,10 @@ Silent:
 
 ### `festivals`
 
+- `fasti#b1-41` `1.41`: The third month took its name from the old, the fourth from the young.
+- `fasti#b5-9` `5.9–53`: The Muses disagree about the name of May. Polyhymnia speaks first, of the goddess Majesty, daughter of Honour and Reverence; Clio and Thalia approve.
 - `fasti#b5-99` `5.99–106`: Evander from Arcadia taught the people where Rome now stands the rites of Faunus and of the wing-footed god. The god gave the name of his mother Maia…
+- `fasti#b5-427` `5.427–428`: May is named after the forefathers.
 - `fasti#b5-669` `5.669–672`: On the Ides of May the Senate founded a temple for him that looks towards the Circus. Since then the day is his feast. All who live by selling offer…
 - `fasti#b5-673` `5.673–680`: Near the Capene Gate there is a water of Mercury, and those who have tried it say that it has divine power. The merchant comes with his tunic girt up…
 - `smith#mercurius-3` `Mercurius`: His festival was on the 25th of May and was kept above all by merchants. They went to the well near the Porta Capena, which was said to have magic…

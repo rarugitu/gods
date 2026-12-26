@@ -1,4 +1,4 @@
-# Thor. Approved by the checks in both languages, 2026-12-24.
+# Thor. Approved by the checks in both languages, 2026-12-26.
 id: thor
 pantheon: norse
 type: god
@@ -209,6 +209,7 @@ relatives:
     name:
       en: Jord
       pl: Jord
+    ref: jord
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -232,8 +233,8 @@ relatives:
           - text: Jord, the mother of Thor
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:22cf2df107a25397
+      date: 2026-12-26
+      fingerprint: sha256:ae2f86428b0a8a2f
   - id: sibling-baldr
     kind: sibling
     name:
@@ -266,6 +267,7 @@ relatives:
     name:
       en: Meili
       pl: Meili
+    ref: meili
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -277,13 +279,14 @@ relatives:
           - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:fd7b696e43ee0f6e
+      date: 2026-12-26
+      fingerprint: sha256:d36649163a0d3f15
   - id: consort-sif
     kind: consort
     name:
       en: Sif
       pl: Sif
+    ref: sif
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -299,13 +302,14 @@ relatives:
             page: 192
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:21709fe779c53a68
+      date: 2026-12-26
+      fingerprint: sha256:47e7197b3e746e2c
   - id: consort-jarnsaxa
     kind: consort
     name:
       en: Jarnsaxa
       pl: Jarnsaxa
+    ref: jarnsaxa
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -317,13 +321,15 @@ relatives:
           - text: Then came Magne, the son of Thor and Jarnsaxa.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ab20673e4fb06677
+      date: 2026-12-26
+      fingerprint: sha256:6e8ec0e7d2e465ba
   - id: child-magni
     kind: child
     name:
       en: Magni
       pl: Magni
+    ref: magni
+    otherParent: consort-jarnsaxa
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -333,15 +339,24 @@ relatives:
           - 165
         quotes:
           - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 173
+        volume: prose-edda
+        pages: [181]
+        quotes:
+          - text: "Then came Magne, the son of Thor and Jarnsaxa."
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9604317fc0dbeb5e
+      date: 2026-12-26
+      fingerprint: sha256:d3a7ae4d709c9e81
   - id: child-modi
     kind: child
     name:
       en: Modi
       pl: Modi
+    ref: modi
+    otherParent: unknown
     cites:
       - source: poetic-edda
         work: hymiskvitha
@@ -361,13 +376,15 @@ relatives:
           - text: the sons of Thor, Mode and Magne
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:df288260657bc885
+      date: 2026-12-26
+      fingerprint: sha256:043a0163c54e20a7
   - id: child-thrud
     kind: child
     name:
       en: Thrud
       pl: Thrud
+    ref: thrud
+    otherParent: consort-sif
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -378,6 +395,13 @@ relatives:
         quotes:
           - text: Against Thruda's* father.
           - text: With gory hammer fared Thor.
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 183
+        volume: prose-edda
+        pages: [191]
+        quotes:
+          - text: "Thruda was a daughter of Thor and Sif."
       - source: juengere-edda
         work: skaldskaparmal
         passage: "4"
@@ -389,8 +413,8 @@ relatives:
           - text: Vater Magnis, Modis und der Thrud
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f777e34ec1f24e00
+      date: 2026-12-26
+      fingerprint: sha256:811aeea2524b962f
 image: thor-engraving-smk
 
 summary:
@@ -1667,6 +1691,11 @@ sections:
           date: 2026-12-24
           fingerprint: sha256:aedc637e1263eef8
 flags:
+  - note: "The Foreword of the Prose Edda makes Thor a prince of Troy and an ancestor of Odin (prose-edda, scan pages 52 and 53). The German Edda omits the Foreword as „vermutlich unecht” (juengere-edda, scan page 18), so the comparison of the guide (section 2, rule 7) cannot be made. Recommended: leave it out."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Left out as recommended (standing rule of the owner, 2026-12-24)."
   - note: "The hall that turns out to be a glove (utgard-2): „dwór” or „sala”? Recommended: „dwór”, the word for a hall on every Norse page; the travellers take it for a building."
     by: checker
     lang: pl
@@ -1687,18 +1716,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:dfae5dffbefe8ee27fc62d7c2807a286c46f72575d6cb40de95f0bb569945b63
+    date: 2026-12-26
+    fingerprint: sha256:9fd0b553f55d96e90797b248115012a5f9f99094dcaf17f3c26f65d278821351
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a
-    of: sha256:b4e06c99df5ab45a918dc4f2eec91b85e5ba38459e8cbb24871e774ee547e433
+    date: 2026-12-26
+    fingerprint: sha256:cea53adfd80dfc6fe1a76b8f9ed18872b266288fce9a0335e9f0fa4d1bf2e8e1
+    of: sha256:4afbb4f9e949eb92a4e8fe08510df75e8a88b2f9ea2eafabab54b3d97e9cbac9
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:dfae5dffbefe8ee27fc62d7c2807a286c46f72575d6cb40de95f0bb569945b63
+    date: 2026-12-26
+    fingerprint: sha256:9fd0b553f55d96e90797b248115012a5f9f99094dcaf17f3c26f65d278821351
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a
+    date: 2026-12-26
+    fingerprint: sha256:cea53adfd80dfc6fe1a76b8f9ed18872b266288fce9a0335e9f0fa4d1bf2e8e1

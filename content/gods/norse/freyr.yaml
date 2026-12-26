@@ -1,4 +1,4 @@
-# Freyr. Approved by the checks in both languages, 2026-12-24.
+# Freyr. Approved by the checks in both languages, 2026-12-26.
 id: freyr
 pantheon: norse
 type: god
@@ -11,6 +11,16 @@ original:
 otherNames:
   - text: Frey
     lang: en
+  - text: Yngve
+    lang: en
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "12"
+        volume: heimskringla-1
+        pages: [249]
+        quotes:
+          - text: "Freyr was called by another name, Yngve ; and this name Yngve was considered long after in his race as a name of honour"
 domains:
   - domain: harvest
     cites:
@@ -196,6 +206,7 @@ relatives:
     name:
       en: Njord's sister
       pl: siostra Njorda
+    ref: njord-sister
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -224,8 +235,8 @@ relatives:
           - text: "The son: Freyr."
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:070f2e834c457275
+      date: 2026-12-26
+      fingerprint: sha256:a456d2836d35f1df
   - id: sibling-freyja
     kind: sibling
     name:
@@ -259,6 +270,7 @@ relatives:
     name:
       en: Gerd
       pl: Gerd
+    ref: gerd
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -270,13 +282,15 @@ relatives:
           - text: Freyr’s wife was Gerth, the daughter of Gymir, Of the giants’ brood, and Aurbotha bore her
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:2e65628d99f4d544
+      date: 2026-12-26
+      fingerprint: sha256:6730823b8471ac04
   - id: child-fiolner
     kind: child
     name:
       en: Fiolner
       pl: Fiolner
+    ref: fiolner
+    otherParent: consort-gerd
     cites:
       - source: heimskringla
         work: ynglinga-saga
@@ -289,8 +303,8 @@ relatives:
           - text: His wife was called Gerder, daughter of Gymis, and their son was called Fiolner.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:bb436a64c49625ec
+      date: 2026-12-26
+      fingerprint: sha256:34529470652047b8
 image: freyr-engraving-smk
 
 summary:
@@ -1577,18 +1591,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:2298d3f771411575a00800ebb6e38cc9219878a5ab05164ff65e0c4b0b9d744e
+    date: 2026-12-26
+    fingerprint: sha256:e71e118edb510c11a69fe32ac078dc75093ab76c432616b11e8771a03a6a9f5c
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:94840b68efb22bbef8e2d36877ef9cbb44f1b1e5e0d3e5c8af63e9dbc0aa6f0d
-    of: sha256:9f64255e3be2e852ef6941039764c0e25ddc20983a35f8a7d3a2e6dd9fca47f9
+    date: 2026-12-26
+    fingerprint: sha256:d9cac60a7898353b25e59b085f54536b235957e51cfc320fb0f103289d1807a6
+    of: sha256:25228fe5b964c55e7317763207f2d6b72f7707299fe1e18ebeab4ffdae43dd3e
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:2298d3f771411575a00800ebb6e38cc9219878a5ab05164ff65e0c4b0b9d744e
+    date: 2026-12-26
+    fingerprint: sha256:e71e118edb510c11a69fe32ac078dc75093ab76c432616b11e8771a03a6a9f5c
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:94840b68efb22bbef8e2d36877ef9cbb44f1b1e5e0d3e5c8af63e9dbc0aa6f0d
+    date: 2026-12-26
+    fingerprint: sha256:d9cac60a7898353b25e59b085f54536b235957e51cfc320fb0f103289d1807a6

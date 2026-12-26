@@ -68,22 +68,51 @@ claims:
         date: 2026-12-25
         status: resolved
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: g3
+    text:
+      en: In two other places he names the city of Busiris instead.
+      pl: W dwóch innych miejscach podaje zamiast Mendes miasto Busiris.
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: p. lxix
+        volume: book-of-the-dead-1
+        pages:
+          - 81
+        quotes:
+          - text: near Tattu, or Busiris
+          - text: here that the solemn ceremony of setting up the
+          - text: backbone of Osiris, was performed each year
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: p. 122
+        volume: gods-of-the-egyptians-2
+        pages:
+          - 194
+        quotes:
+          - text: in Tettu the reconstruction of
+          - text: the solemn ceremony of setting up his backbone was performed
+          - text: Busiris by the Greeks
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:26394521c39bbd1c
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:2328c9e1bcae89e706ae5a7d935b70a5f33b3e1d1036071a48607875d530f856
+    date: 2026-12-26
+    fingerprint: sha256:744fb97981d5f7036b95141bd86593ac086cc948b90c88df249084a8f6950110
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:4cac07540f7c91bf2a7f548a040365edc609436c8ec2004c7d5305d8ab01965b
-    of: sha256:71f56e8109985ec88c3bc4287145650ab1c62e744390de46061d12865f184983
+    date: 2026-12-26
+    fingerprint: sha256:f62dd99b2212ba171fca50b7ec867034784ae91d604f5dc53745d06f8e4b248c
+    of: sha256:600773efcc980e95d88f207132f4b9f05a33b53fc21ada839ab0b03fe6284775
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:2328c9e1bcae89e706ae5a7d935b70a5f33b3e1d1036071a48607875d530f856
+    date: 2026-12-26
+    fingerprint: sha256:744fb97981d5f7036b95141bd86593ac086cc948b90c88df249084a8f6950110
     with: egyptian/osiris
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:4cac07540f7c91bf2a7f548a040365edc609436c8ec2004c7d5305d8ab01965b
+    date: 2026-12-26
+    fingerprint: sha256:f62dd99b2212ba171fca50b7ec867034784ae91d604f5dc53745d06f8e4b248c
     with: egyptian/osiris

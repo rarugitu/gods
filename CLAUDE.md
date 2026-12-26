@@ -69,7 +69,7 @@ CLAUDE.md            this file
 docs/                PRD, sources list, plan, content guide, content format, design, dependencies
 sources/             the listed printings as text, page by page, with origin records
 evidence/            per god: the passages found in the sources
-content/             one file per page; images with their records
+content/             one file per page; images with their records; `data/people.yaml` for relatives without a page
 review/              review sheets: the record of what was checked (generated, not part of the site)
 src/                 the site: page templates, styles, interface texts per language
 tools/               scripts: fetch sources, run checks, record approvals, make review sheets

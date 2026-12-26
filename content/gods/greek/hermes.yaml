@@ -1,4 +1,4 @@
-# Hermes. Approved by the checks in both languages, 2026-12-24.
+# Hermes. Approved by the checks in both languages, 2026-12-26.
 id: hermes
 pantheon: greek
 type: god
@@ -193,6 +193,7 @@ relatives:
   - id: parent-maia
     kind: parent
     name: { en: Maia, pl: Maja }
+    ref: maia
     cites:
       - source: hesiod
         work: theogony
@@ -203,11 +204,12 @@ relatives:
           - text: "And Maia, the daughter of Atlas, bare to Zeus glorious Hermes, the herald of the deathless gods"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9c746fa0652f03ef
+      date: 2026-12-26
+      fingerprint: sha256:41b3ff222fb8344f
   - id: consort-polymele
     kind: consort
     name: { en: Polymele, pl: Polimela }
+    ref: polymele
     cites:
       - source: iliad
         passage: "16.179–186"
@@ -220,11 +222,12 @@ relatives:
             page: 189
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:160f54d4e21f593f
+      date: 2026-12-26
+      fingerprint: sha256:7efd271389dd9c4a
   - id: consort-daughter-of-dryops
     kind: consort
     name: { en: The daughter of Dryops, pl: Córka Dryopsa }
+    ref: the-daughter-of-dryops
     cites:
       - source: homeric-hymns
         passage: "19.28–36"
@@ -234,11 +237,56 @@ relatives:
           - text: "melting desire to wed the rich-tressed daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ef1993d2784067cd
+      date: 2026-12-26
+      fingerprint: sha256:092a27c1755ab47b
+  - id: consort-chione
+    kind: consort
+    name: { en: Chione, pl: Chione }
+    ref: chione
+    cites:
+      - source: smith
+        passage: "Autolycus"
+        volume: smith-1
+        pages: [464]
+        quotes:
+          - text: "A son of Hermes or Daedalion by Chione, Philonis, or Telauge."
+      - source: hyginus
+        work: fabulae
+        passage: "201 p. 127"
+        volume: hyginus
+        pages: [189]
+        quotes:
+          - text: "Mercurius Autolyco, ex Chione quem procreaverat, muneri dedit"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:d4bd35a5243893c5
+  - id: consort-cleobule
+    kind: consort
+    name: { en: Cleobule, pl: Kleobule }
+    ref: cleobule
+    cites:
+      - source: smith
+        passage: "Myrtilus"
+        volume: smith-2
+        pages: [1146]
+        quotes:
+          - text: "a son of Hermes by Cleobule, or by Clytia"
+      - source: hyginus
+        work: fabulae
+        passage: "224 p. 132"
+        volume: hyginus
+        pages: [194]
+        quotes:
+          - text: "Myrtilus Mercurii et Cleobules"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:a00f2488f18bdf80
   - id: consort-penelope
     kind: consort
     name: { en: Penelope, pl: Penelopa }
+    ref: penelope
     variant: v-pan
     cites:
       - source: apollodorus
@@ -250,26 +298,32 @@ relatives:
           - text: "But some say that Penelope was seduced by Antinous and sent away by Ulysses to her father Icarius, and that when she came to Mantinea in Arcadia she bore Pan to Hermes."
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6ac5b6bd6a96f618
+      date: 2026-12-26
+      fingerprint: sha256:d307c4154031d6e3
   - id: child-eudorus
     kind: child
     name: { en: Eudorus, pl: Eudoros }
+    ref: eudorus
+    otherParent: consort-polymele
     cites:
       - source: iliad
         passage: "16.179–186"
         volume: iliad-2
         pages: [187, 189]
         quotes:
+          - text: "him did Poitymele, fair in the dance, daughter of Phylas, bear"
+            page: 187
           - text: "Hermes the helper, and she gave him a goodly son, Eudorus, pre-eminent in speed of foot and as a warrior"
             page: 189
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:eb4b74500ff86f3d
+      date: 2026-12-26
+      fingerprint: sha256:09c98373eda05c57
   - id: child-pan
     kind: child
     name: { en: Pan, pl: Pan }
+    ref: pan
+    otherParent: consort-daughter-of-dryops
     cites:
       - source: homeric-hymns
         passage: "19.1–2"
@@ -277,13 +331,21 @@ relatives:
         pages: [499]
         quotes:
           - text: "tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns"
+      - source: homeric-hymns
+        passage: "19.28–36"
+        volume: hesiod-hymns
+        pages: [501]
+        quotes:
+          - text: "wed the rich-tressed daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:e87f019a8a60ac3e
+      date: 2026-12-26
+      fingerprint: sha256:eb030d203d656c37
   - id: child-autolycus
     kind: child
     name: { en: Autolycus, pl: Autolykos }
+    ref: autolycus
+    otherParent: consort-chione
     cites:
       - source: apollodorus
         work: library
@@ -292,13 +354,28 @@ relatives:
         pages: [163]
         quotes:
           - text: "Autolycus, son of Hermes"
+      - source: smith
+        passage: "Autolycus"
+        volume: smith-1
+        pages: [464]
+        quotes:
+          - text: "A son of Hermes or Daedalion by Chione, Philonis, or Telauge."
+      - source: hyginus
+        work: fabulae
+        passage: "201 p. 127"
+        volume: hyginus
+        pages: [189]
+        quotes:
+          - text: "Mercurius Autolyco, ex Chione quem procreaverat, muneri dedit"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:78166838d3b9c599
+      date: 2026-12-26
+      fingerprint: sha256:11f54c0e666a2805
   - id: child-abderus
     kind: child
     name: { en: Abderus, pl: Abderos }
+    ref: abderus
+    otherParent: unknown
     cites:
       - source: apollodorus
         work: library
@@ -309,11 +386,13 @@ relatives:
           - text: "Abderus, who was a son of Hermes, a native of Opus in Locris"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:063e139af9fbc46c
+      date: 2026-12-26
+      fingerprint: sha256:770b50766c9dcf51
   - id: child-myrtilus
     kind: child
     name: { en: Myrtilus, pl: Myrtilos }
+    ref: myrtilus
+    otherParent: consort-cleobule
     cites:
       - source: apollodorus
         work: epitome
@@ -322,10 +401,23 @@ relatives:
         pages: [173]
         quotes:
           - text: "and persuaded Myrtilus, son of Hermes, to help him"
+      - source: smith
+        passage: "Myrtilus"
+        volume: smith-2
+        pages: [1146]
+        quotes:
+          - text: "a son of Hermes by Cleobule, or by Clytia"
+      - source: hyginus
+        work: fabulae
+        passage: "224 p. 132"
+        volume: hyginus
+        pages: [194]
+        quotes:
+          - text: "Myrtilus Mercurii et Cleobules"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:5c33e8c705a6b82b
+      date: 2026-12-26
+      fingerprint: sha256:decdd2baf5d4f2e7
   - id: counterpart-mercury
     kind: counterpart
     name: { en: Mercury, pl: Merkury }
@@ -1425,8 +1517,8 @@ variants:
   - id: v-pan
     of: child-pan
     title:
-      en: Other parents of Pan
-      pl: Inni rodzice boga Pana
+      en: Penelope as the mother of Pan
+      pl: Penelopa jako matka boga Pana
     claims:
       - id: v-pan-1
         text:
@@ -1459,6 +1551,13 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:cd93d98b6f5cd043
+  - id: v-hybris
+    of: child-pan
+    title:
+      en: Pan as a son of Zeus
+      pl: Bóg Pan jako syn Zeusa
+    noRelative: "The version takes Pan away from Hermes: his parents in it are Zeus and Hybris, and Hermes gets no other relative."
+    claims:
       - id: v-pan-2
         text:
           en: In the *Library*, Apollodorus calls Pan the son of Zeus and Hybris.
@@ -1477,6 +1576,17 @@ variants:
           fingerprint: sha256:7e8b7ed342050e08
 
 flags:
+  - note: "Who are the mothers of Autolycus and Myrtilus? Apollodorus names none. Smith names several for each (Chione, Philonis or Telauge; Cleobule, Clytia, Phaetusa or Myrto), and Hyginus names Chione and Cleobule. Recommended: the two that Smith names first and Hyginus confirms."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Chione and Cleobule stand under the unions. (standing rule of the owner, 2026-12-24)"
+  - note: "Which Polish forms have Chione and Cleobule? Recommended: Chione and Kleobule, close to the Greek like the other names of these pages."
+    by: drafter
+    lang: pl
+    date: 2026-12-26
+    status: resolved
+    answer: "Chione and Kleobule are taken. (standing rule of the owner, 2026-12-24)"
   - note: "Is Apollo listed as a brother of Hermes? The hymn has him say “my brother” (4.539), and both are sons of Zeus, but the finished pages list only full brothers and sisters. Recommended: no entry; the text says that Apollo is another son of Zeus."
     by: drafter
     date: 2026-12-24
@@ -1511,18 +1621,18 @@ flags:
     answer: "„Różdżka” for the wand, „laska” for the staff. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb
+    date: 2026-12-26
+    fingerprint: sha256:edcd62df198c74059ff42d2a8c5d7f1f48d9695018f19444e3140fcec4cfda76
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb
-    of: sha256:d7956261e27d4632a7f2e40d89bc1ea08b7bee6cfe6a90f66da29398b84edae2
+    date: 2026-12-26
+    fingerprint: sha256:40e945078f11957f31d4e0f438d492f07de104dd9ec5f88022b386a670b6ca94
+    of: sha256:1b58026677b6178ced7a3bd3a9c4d7f2ba5f0843b0d2f559c7f1ce06f950816f
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb
+    date: 2026-12-26
+    fingerprint: sha256:edcd62df198c74059ff42d2a8c5d7f1f48d9695018f19444e3140fcec4cfda76
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb
+    date: 2026-12-26
+    fingerprint: sha256:40e945078f11957f31d4e0f438d492f07de104dd9ec5f88022b386a670b6ca94

@@ -37,6 +37,7 @@
 // is not found: that is left to the language check by a person.
 
 import { parseInline, parseTarget } from "./content-inline.ts";
+import { personOf } from "./content-model.ts";
 import type { ContentModel } from "./content-model.ts";
 import type { ContentDoc, PathSegment } from "./content-schema.ts";
 import {
@@ -118,6 +119,7 @@ export function tiedGods(model: ContentModel): Map<string, ForeignGod[]> {
       if (typeof target === "string" || target.kind !== "page") continue;
       const other = target.pantheon ?? page.pantheon;
       if (other === page.pantheon) continue;
+      if (personOf(model, `${other}/${target.id}`) !== undefined) continue;
       tie(page.pantheon, `${other}/${target.id}`, relative.name);
       tie(other, page.key, null);
     }
@@ -161,7 +163,9 @@ class NameBook {
       }
       for (const relative of page.relatives ?? []) {
         const key = pageKey(relative.ref, page.pantheon);
-        if (key === null) continue;
+        // The people without a page stand under one name in several
+        // mythologies (Earth, Harmonia): it is no mark of any of them.
+        if (key === null || personOf(model, key) !== undefined) continue;
         add(key);
         printed.push({ key, name: relative.name });
       }
@@ -312,6 +316,7 @@ function pantheonOf(doc: ContentDoc): string | null {
       return doc.pantheons?.length === 1 ? (doc.pantheons[0] ?? null) : null;
     case "image":
     case "sources-page":
+    case "people":
       return null;
   }
 }

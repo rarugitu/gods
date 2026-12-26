@@ -9,7 +9,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 5 | 6 | `parents`, `siblings`, `consorts`, `birth`, `festivals` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 26 | 59 | `consorts`, `children`, `birth` |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 27 | 61 | `consorts`, `children`, `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 3 | 4 | `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `festivals`, `appearance` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 2 | 4 | `domains`, `symbols`, `festivals` |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 17 | 32 | `consorts`, `children`, `birth`, `myth` |
@@ -70,6 +70,7 @@ Silent:
 
 ### `parents`
 
+- `fasti#b4-197` `4.197–202`: Saturn has an oracle that a son will take his sceptre and swallows his children as they are born. Rhea is often with child and never a mother.
 - `fasti#b6-283` `6.283–294`: Juno, Ceres and Vesta were the daughters of Ops by Saturn. The first two married and had children; Vesta refused a husband. She is nothing but the…
 - `fasti#b6-375` `6.375–384`: When the Gauls besiege the Capitol, Venus, Quirinus and Vesta plead for Latium. Jupiter tells Vesta to make the missing corn seem plentiful: all the…
 - `smith#saturnia-1` `Saturnia`: Saturnia means a daughter of Saturn, and is used as a surname of Juno and of Vesta.

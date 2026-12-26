@@ -114,21 +114,6 @@ symbols:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:ab0cae9e61e6e53f
-  - id: chariot
-    name: { en: golden chariot, pl: złoty rydwan }
-    cites:
-      - source: homeric-hymns
-        passage: "2.347–376"
-        volume: hesiod-hymns
-        pages: [371]
-        quotes:
-          - text: Dark-haired Hades, ruler over the departed
-          - text: Aidoneus, ruler over the dead, smiled grimly and obeyed
-          - text: Then Aidoneus the Ruler of Many openly got ready his deathless horses beneath the golden chariot.
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:4c0d17b2f253741b
   - id: key
     name: { en: key, pl: klucz }
     cites:
@@ -146,6 +131,7 @@ relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -157,11 +143,12 @@ relatives:
           - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:3b184644a9c9df73
+      date: 2026-12-26
+      fingerprint: sha256:ee8fceb7aa638811
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony
@@ -173,8 +160,8 @@ relatives:
           - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:55cc491474dc6fcb
+      date: 2026-12-26
+      fingerprint: sha256:c986a37c43a17e46
   - id: sibling-hestia
     kind: sibling
     name: { en: Hestia, pl: Hestia }
@@ -273,6 +260,7 @@ relatives:
   - id: consort-persephone
     kind: consort
     name: { en: Persephone, pl: Persefona }
+    ref: persephone
     cites:
       - source: hesiod
         work: theogony
@@ -290,8 +278,8 @@ relatives:
           - text: Aidoneus, the Ruler of Many, is no unfitting husband
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f45e1884b16623d5
+      date: 2026-12-26
+      fingerprint: sha256:d9b716879ff7f708
 image: hades-woodcut-chicago
 
 summary:
@@ -616,7 +604,7 @@ myths:
           fingerprint: sha256:38b0824c30350990
       - id: house-4
         text:
-          en: "In the *Odyssey*, the goddess Circe says that the house of Hades lies beyond the stream of Oceanus."
+          en: "In the *Odyssey*, the goddess Circe says that the house of Hades lies beyond the stream of Ocean."
           pl: "W *Odysei* bogini Kirke mówi, że dom Hadesa leży za nurtem Okeanosa."
         cites:
           - source: odyssey
@@ -630,8 +618,8 @@ myths:
               - text: go thyself to the dank house of Hades
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:f4b91de6ada0db7e
+          date: 2026-12-26
+          fingerprint: sha256:5c32e4f606b95f6f
       - id: house-5
         text:
           en: "There Minos, a son of Zeus, sits with a golden sceptre and gives judgement to the dead."
@@ -743,8 +731,8 @@ myths:
             answer: "Theogony 912–914 is cited first and the hymn 2.77–79 second; the hymn 2.54–57 is dropped (standing rule of the owner, 2026-12-24)."
       - id: taking-2
         text:
-          en: "To please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus."
-          pl: "Chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz."
+          en: "By the will of Zeus and to please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus."
+          pl: "Z woli Zeusa i chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz."
         cites:
           - source: homeric-hymns
             passage: "2.2–11"
@@ -763,8 +751,8 @@ myths:
               - text: Aidoneus, the Ruler of Many, is no unfitting husband
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:6d6620ef10c00876
+          date: 2026-12-26
+          fingerprint: sha256:d270287765ec6534
       - id: taking-3
         text:
           en: "When she reaches for it, the ground opens and the god springs out with his immortal horses."
@@ -1360,18 +1348,18 @@ flags:
     answer: "The recommended wordings stay. Later Greek pages follow this (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:7b34dd8c364cc9aca9bc2ac36269fcbda20ee67944870592c67c3f375c9c4776
+    date: 2026-12-26
+    fingerprint: sha256:10652ccbdb175e2c0837d4ae07b1996e01d5d7285315824c3650e6ad5040d8cc
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:90a2ecbb3a9709727f413f6d6380f562fdf4352593149fc5585c234904583de4
-    of: sha256:2c5d320b45b33e437adbd51ecdef85722a8a98effd6df27d212349f68d1db904
+    date: 2026-12-26
+    fingerprint: sha256:75d98ca30ae1894dac4640bb58e6421b2eaee77a65f8b484a9a238f5cd459749
+    of: sha256:4e3a140bccbc14e3179725352468b1c706425584fa4a75c8ca8ebb1d064d21ec
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:7b34dd8c364cc9aca9bc2ac36269fcbda20ee67944870592c67c3f375c9c4776
+    date: 2026-12-26
+    fingerprint: sha256:10652ccbdb175e2c0837d4ae07b1996e01d5d7285315824c3650e6ad5040d8cc
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:90a2ecbb3a9709727f413f6d6380f562fdf4352593149fc5585c234904583de4
+    date: 2026-12-26
+    fingerprint: sha256:75d98ca30ae1894dac4640bb58e6421b2eaee77a65f8b484a9a238f5cd459749

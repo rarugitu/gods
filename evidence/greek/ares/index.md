@@ -13,14 +13,16 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-24 | full | 12 | 18 | `symbols`, `parents`, `siblings`, `children`, `birth`, `worship`, `festivals` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-24 | full | 7 | 10 | `parents`, `siblings`, `consorts`, `birth`, `myth`, `festivals` |
 | 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-24 | full | 24 | 30 | `names`, `domains`, `birth`, `festivals`, `appearance`, `other` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 1 | 3 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 37 | 58 | `symbols` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 14 | 24 | `names`, `symbols`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `edition-notes`: Every other note to Hesiod, the Homeric Hymns, Homer, Apollodorus and the rest.
 - `smith`: Most of the hits in articles on heroes, places, artists and writers were seen only as a line in the search; Mars belongs to roman/mars and was not read. The articles Aphneius (giver of plenty), Gynaecothoenas (feasted by women, at Tegea), Halirrhothius and Aloeidae speak of the god but are not in the index of passages, so they cannot be cited and were left out.
 
-No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `metamorphoses`, `przemiany`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `metamorphoses`, `przemiany`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -308,6 +310,7 @@ Silent:
 - `iliad#b13-295` `13.295–303`: Meriones, "the peer of swift Ares", and Idomeneus go to battle like Ares and Rout, his son, who puts even the staunchest warrior to flight. The two…
 - `odyssey#od9` `8.359–361`: Hephaestus loosens the bonds; the two spring up, and Ares departs to Thrace.
 - `homeric-hymns#hy1` `3.200–201`: While Apollo plays the lyre and the goddesses dance, Ares and the keen-eyed Slayer of Argus sport among them.
+- `edition-notes#ap2-p81` `apollodorus-2 p. 81–82`: The name Areopagus was commonly supposed to mean "the hill of Ares" and was explained by the tradition that Ares was the first to be tried for murder…
 - `smith#ares-3` `Ares`: Athena stands for thoughtfulness and wisdom in war and protects men and their homes. Ares is bold force and strength: not so much the god of war as of…
 - `smith#ares-5` `Ares`: For his savage character he is hated by the other gods and by his own parents. In the Iliad the personified terrors of war surround him; in the…
 - `smith#ares-21` `Ares`: No picture or statue of Ares is heard of before Alcamenes, who seems to have created the ideal of him. Few Greek works with the god survive; he…

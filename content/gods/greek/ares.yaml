@@ -189,6 +189,7 @@ relatives:
     name:
       en: Hebe
       pl: "Hebe"
+    ref: hebe
     cites:
       - source: hesiod
         work: theogony
@@ -208,13 +209,14 @@ relatives:
           - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:26709436567d6d8e
+      date: 2026-12-26
+      fingerprint: sha256:0c13c3a71121bd26
   - id: sibling-eileithyia
     kind: sibling
     name:
       en: Eileithyia
       pl: "Ejlejtyja"
+    ref: eileithyia
     cites:
       - source: hesiod
         work: theogony
@@ -234,8 +236,8 @@ relatives:
           - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6b1db2a78874c2ba
+      date: 2026-12-26
+      fingerprint: sha256:39dc10a20a6ed5c3
   - id: consort-aphrodite
     kind: consort
     name:
@@ -268,6 +270,7 @@ relatives:
     name:
       en: Astyoche
       pl: "Astyoche"
+    ref: astyoche
     cites:
       - source: iliad
         passage: 2.511–516
@@ -278,13 +281,14 @@ relatives:
           - text: were led by Ascalaphus and Ial- menus, sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:3b02f5ff59773abb
+      date: 2026-12-26
+      fingerprint: sha256:aac4edb4e45fcada
   - id: consort-agraulus
     kind: consort
     name:
       en: Agraulus
       pl: "Agraulos"
+    ref: agraulus
     cites:
       - source: apollodorus
         work: library
@@ -298,13 +302,15 @@ relatives:
           - text: by Ares. In attempting to violate Alcippe
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:26e1652669f6a884
+      date: 2026-12-26
+      fingerprint: sha256:cb89de2dbc91db0d
   - id: child-panic
     kind: child
     name:
       en: Panic
       pl: "Panika"
+    ref: panic
+    otherParent: consort-aphrodite
     cites:
       - source: hesiod
         work: theogony
@@ -316,13 +322,15 @@ relatives:
           - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:30b22ce863e2570e
+      date: 2026-12-26
+      fingerprint: sha256:b7785c0ebd28ff41
   - id: child-fear
     kind: child
     name:
       en: Fear
       pl: "Strach"
+    ref: fear
+    otherParent: consort-aphrodite
     cites:
       - source: hesiod
         work: theogony
@@ -334,13 +342,15 @@ relatives:
           - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:1cb59d0ed3a5c672
+      date: 2026-12-26
+      fingerprint: sha256:f1e8a61db00f7966
   - id: child-harmonia
     kind: child
     name:
       en: Harmonia
       pl: "Harmonia"
+    ref: harmonia
+    otherParent: consort-aphrodite
     cites:
       - source: hesiod
         work: theogony
@@ -360,13 +370,15 @@ relatives:
           - text: Zeus gave him to wife Harmonia, daughter of Aphrodite and Ares
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:66e1748784d1222b
+      date: 2026-12-26
+      fingerprint: sha256:f91a354339c4de67
   - id: child-ascalaphus
     kind: child
     name:
       en: Ascalaphus
       pl: "Askalafos"
+    ref: ascalaphus
+    otherParent: consort-astyoche
     cites:
       - source: iliad
         passage: 2.511–516
@@ -377,13 +389,15 @@ relatives:
           - text: were led by Ascalaphus and Ial- menus, sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9b44de9453f00400
+      date: 2026-12-26
+      fingerprint: sha256:4ce37cf16ffcfab7
   - id: child-ialmenus
     kind: child
     name:
       en: Ialmenus
       pl: "Jalmenos"
+    ref: ialmenus
+    otherParent: consort-astyoche
     cites:
       - source: iliad
         passage: 2.511–516
@@ -394,13 +408,15 @@ relatives:
           - text: were led by Ascalaphus and Ial- menus, sons of Ares, whom, in the palace of Actor, son of Azeus, Astyoche, the honoured maiden, conceived of mighty Ares
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:76ffe238b19e3f21
+      date: 2026-12-26
+      fingerprint: sha256:11282c9d350db10d
   - id: child-alcippe
     kind: child
     name:
       en: Alcippe
       pl: "Alkippe"
+    ref: alcippe
+    otherParent: consort-agraulus
     cites:
       - source: apollodorus
         work: library
@@ -421,8 +437,8 @@ relatives:
           - text: Alcippe, the daughter of Ares
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:45f7edceef4a6e5d
+      date: 2026-12-26
+      fingerprint: sha256:7ac26dc13fe2be9b
   - id: counterpart-mars
     kind: counterpart
     name:
@@ -1302,6 +1318,22 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:4db54c3d666d521c
+      - id: trial-6
+        text:
+          en: "Perhaps, Frazer adds, the name more probably meant “the hill of curses”."
+          pl: "Być może, dodaje Frazer, nazwa ta raczej znaczyła „wzgórze klątw”."
+        cites:
+          - source: edition-notes
+            work: apollodorus-2
+            passage: "p. 82"
+            volume: apollodorus-2
+            pages: [94]
+            quotes:
+              - text: "But more probably, perhaps, the name meant ‘‘ the hill of curses.”"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:0f3cb2b935bf289b
       - id: trial-5
         text:
           en: According to Smith's *Dictionary*, the name was believed to come from this trial.
@@ -1321,6 +1353,7 @@ myths:
 variants:
   - id: v-harmonia
     of: child-harmonia
+    noRelative: "The version takes Harmonia away from Ares: her parents in it are Zeus and Electra, and Ares gets no other relative."
     title:
       en: The parents of Harmonia
       pl: "Rodzice Harmonii"
@@ -1388,18 +1421,18 @@ flags:
     answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:98a0b35371cadcb46118e9e812a060b887b39cccaaad4883ee47a164ac4b9011
+    date: 2026-12-26
+    fingerprint: sha256:533859bb2e65ff6fb4bad2c35e61a9f3cd01d836e1e1563208cfc64b5a04cfe6
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:52c32a69a71aadb81dd4de5f622fca28ee865fdef978276bb752a4c4aa4f8cf6
-    of: sha256:3b1c4f7b5810cf30a70c33eccf3871f765a151494b4798cd90f5a7d9de3f7dd0
+    date: 2026-12-26
+    fingerprint: sha256:73c70a7bfe62c78faee59166bc18371901c315a8c6b50942c6c36379bd56bb05
+    of: sha256:064aa666ab3f79e28f5196cb12e0d38b1453fabb395cfa619a59b6e1b7411fe4
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:98a0b35371cadcb46118e9e812a060b887b39cccaaad4883ee47a164ac4b9011
+    date: 2026-12-26
+    fingerprint: sha256:533859bb2e65ff6fb4bad2c35e61a9f3cd01d836e1e1563208cfc64b5a04cfe6
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:52c32a69a71aadb81dd4de5f622fca28ee865fdef978276bb752a4c4aa4f8cf6
+    date: 2026-12-26
+    fingerprint: sha256:73c70a7bfe62c78faee59166bc18371901c315a8c6b50942c6c36379bd56bb05

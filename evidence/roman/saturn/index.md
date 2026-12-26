@@ -10,16 +10,18 @@ An overview in three parts: the sources that were harvested; what they have on e
 |---|---|---|---|---|---|---|---|
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 12 | 19 | `symbols`, `parents`, `consorts`, `birth`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 10 | 21 | `parents`, `siblings`, `birth`, `festivals` |
-| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 7 | 7 | `domains`, `symbols`, `parents`, `birth`, `worship`, `festivals` |
+| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 9 | 10 | `domains`, `symbols`, `parents`, `birth`, `worship`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 2 | 4 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 22 | 38 | `parents`, `siblings`, `birth` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 7 | 12 | `names`, `symbols`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `edition-notes`: The rest of that index, and every note to the other volumes.
 - `smith`: The hits in articles about persons and Greek figures (coins, a boast before an emperor) were seen only as single lines. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: Fable 150 (the Titans urged by Juno to give the kingship back to Saturn) stands in evidence/roman/jupiter/hyginus.yaml and was not harvested again. The hits in the editor's notes were not read as passages.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -73,6 +75,7 @@ Silent:
 
 ### `parents`
 
+- `edition-notes#me-p490` `metamorphoses-2 p. 490`: Saturn is a son of Heaven and Earth. By his wife Ops, who is his sister, he has Jupiter, Neptune and Pluto, and Juno, Ceres and Vesta; by Philyra he…
 - `hyginus#g9-1` `genealogies p. 9–10`: Of Aether and Earth were born Tartarus, Pontus and the Titans; in the list that follows stand Saturn and Ops.
 
 Silent:
@@ -85,6 +88,7 @@ Silent:
 ### `siblings`
 
 - `metamorphoses#b9-497` `9.497–499`: The gods have loved their sisters: Saturn married Ops, his own blood, as Oceanus married Tethys and the ruler of Olympus Juno.
+- `edition-notes#me-p490` `metamorphoses-2 p. 490`: Saturn is a son of Heaven and Earth. By his wife Ops, who is his sister, he has Jupiter, Neptune and Pluto, and Juno, Ceres and Vesta; by Philyra he…
 - `hyginus#g9-1` `genealogies p. 9–10`: Of Aether and Earth were born Tartarus, Pontus and the Titans; in the list that follows stand Saturn and Ops.
 
 Silent:
@@ -96,7 +100,10 @@ Silent:
 
 - `fasti#b4-197` `4.197–202`: Saturn was told by an oracle that his son would take his sceptre. In fear he swallowed his children as soon as they were born, and Rhea complained…
 - `fasti#b6-285` `6.285–288`: Juno, Ceres and Vesta were the daughters of Ops by Saturn.
+- `metamorphoses#b2-676` `2.676`: Philyra’s half-divine son weeps and calls on Apollo in vain.
 - `metamorphoses#b9-497` `9.497–499`: The gods have loved their sisters: Saturn married Ops, his own blood, as Oceanus married Tethys and the ruler of Olympus Juno.
+- `edition-notes#me-p447` `metamorphoses-2 p. 447`: The centaur Chiron is a son of Saturn and Philyra.
+- `edition-notes#me-p490` `metamorphoses-2 p. 490`: Saturn is a son of Heaven and Earth. By his wife Ops, who is his sister, he has Jupiter, Neptune and Pluto, and Juno, Ceres and Vesta; by Philyra he…
 - `smith#saturnus-7` `Saturnus`: His wife was Ops, the representative of plenty.
 - `smith#ops-1` `Ops`: Ops, the goddess of plenty and fertility, was regarded as the wife of Saturn and so as protectress of everything connected with agriculture. She had…
 - `smith#lua-1` `Lua`: Lua, also called Lua mater or Lua Saturni, was an early Italian goddess whose worship was later forgotten. Arms taken from a defeated enemy were…
@@ -120,11 +127,14 @@ Silent:
 - `fasti#b4-203` `4.203–214`: When Jupiter was born, Saturn was given a stone hidden in a garment and swallowed it. The Curetes and Corybantes beat their shields and helmets on…
 - `fasti#b6-29` `6.29–32`: Juno says that she was the first child of Saturn. Rome was once called Saturnia after him, for this was the land he came to next after heaven.
 - `fasti#b6-285` `6.285–288`: Juno, Ceres and Vesta were the daughters of Ops by Saturn.
+- `metamorphoses#b2-676` `2.676`: Philyra’s half-divine son weeps and calls on Apollo in vain.
 - `metamorphoses#b3-265` `3.265–272`: Juno, sister and wife of Jove, calls herself the daughter of Saturn.
 - `metamorphoses#b5-420` `5.420–421`: Dis, who is carrying off Proserpina, is the son of Saturn.
 - `metamorphoses#b6-126` `6.126`: In the shape of a horse Saturn begot the centaur Chiron.
 - `metamorphoses#b14-320` `14.320–321`: Picus, once king of the Ausonian country and fond of war horses, was the son of Saturn.
 - `metamorphoses#b15-857` `15.857–858`: As great fathers yield to greater sons, Atreus to Agamemnon, Aegeus to Theseus and Peleus to Achilles, so Saturn is less than Jove.
+- `edition-notes#me-p447` `metamorphoses-2 p. 447`: The centaur Chiron is a son of Saturn and Philyra.
+- `edition-notes#me-p490` `metamorphoses-2 p. 490`: Saturn is a son of Heaven and Earth. By his wife Ops, who is his sister, he has Jupiter, Neptune and Pluto, and Juno, Ceres and Vesta; by Philyra he…
 - `smith#picus-1` `Picus`: Picus, a Latin prophetic divinity, is described as a son of Saturn or of Sterculus. He is the father of Faunus.
 - `smith#saturnius-1` `Saturnius`: Saturnius means a son of Saturn, and is used as a surname of Jupiter and of Neptune.
 - `smith#saturnia-1` `Saturnia`: Saturnia means a daughter of Saturn, and is used as a surname of Juno and of Vesta.
@@ -147,7 +157,7 @@ Silent:
 
 ### `myth`
 
-18 passages in 7 stories: under "By story" below.
+19 passages in 7 stories: under "By story" below.
 
 ### `worship`
 
@@ -203,6 +213,7 @@ Silent:
 
 ### `ages-of-man`
 
+- `metamorphoses#b1-89` `1.89–115`: The golden age is the first. When Saturn has been banished to the dark land of death and Jove rules the world, the silver age comes.
 - `metamorphoses#b1-113` `1.113–115`: After Saturn had been sent to the dark land of death and the world was under Jove, the silver race came, worse than gold and better than brass.
 
 ### `birth-of-zeus`

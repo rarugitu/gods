@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/baldr`, [`content/gods/norse/baldr.yaml`](../../../content/gods/norse/baldr.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 57 (47 sentences, 2 symbols, 8 relatives)
-- **Checker's verdicts:** 57 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 59 (49 sentences, 2 symbols, 8 relatives)
+- **Checker's verdicts:** 59 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 133; 131 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:d2ee435b257c30ac63b756eb72f12e02f7decbff8b9cf2db64c5bbe557416fe5`
+- **Quoted passages:** 140; 138 found word for word on the cited scan page, ⚠️ **2 not**
+- **Fingerprint of the English text and its evidence:** `sha256:b9653b8a6766365064a6237660d52c8f52bcc1c06ce9d27f4ef5bbe7580ae186`
 
 ## <a id="contents"></a>Contents
 
@@ -105,13 +105,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > The death of Baldr, the son of Othin and Frigg
 
   ✅ Found word for word on scan page 54.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 168](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n168/mode/1up) (printed 161)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 168](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n168/mode/1up) (printed 161)
 
   > Ddins Weib, Balders Mutter
 
@@ -139,25 +139,25 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-hod"></a>`sibling-hod`
 
-<strong>Siblings: Hod</strong>
+<strong>Siblings: Hod<sup>→ norse/hod, no page yet</sup></strong>
 
-- *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
+- *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
 
   > Baldr and his brother, Hoth, who unwittingly slew him at Loki’s instigation
 
   ✅ Found word for word on scan page 65.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143)
 
   > Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
 
   ✅ Found word for word on scan page 150.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-hermod"></a>`sibling-hermod`
 
-<strong>Siblings: Hermod</strong>
+<strong>Siblings: Hermod<sup>→ norse/hermod, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 52, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 143](https://archive.org/details/youngereddaalsoc00snoruoft/page/n142/mode/1up) (printed 135)
 
@@ -169,11 +169,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 143.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-vali"></a>`sibling-vali`
 
-<strong>Siblings: Vali</strong>
+<strong>Siblings: Vali<sup>→ norse/vali, no page yet</sup></strong>
 
 - *Poetic Edda*, Hyndluljoth 30, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 267](https://archive.org/details/poeticedda00edda/page/n266/mode/1up) (printed 227)
 
@@ -181,11 +181,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 267.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-nanna"></a>`consort-nanna`
 
-<strong>Unions: Nanna</strong>
+<strong>Unions: Nanna<sup>→ norse/nanna, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 51, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 142](https://archive.org/details/youngereddaalsoc00snoruoft/page/n141/mode/1up) (printed 134)
 
@@ -193,11 +193,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 142.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-forseti"></a>`child-forseti`
 
-<strong>Children: Forseti</strong>
+<strong>Children: Forseti<sup>→ norse/forseti, no page yet</sup> · otherParent: `consort-nanna`</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 32, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 97](https://archive.org/details/youngereddaalsoc00snoruoft/page/n96/mode/1up) (printed 89)
 
@@ -205,7 +205,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 97.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -227,7 +227,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 91.
 
-- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > The death of Baldr, the son of Othin and Frigg
 
@@ -327,13 +327,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 156.
 
-- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > dwelling of Hel, goddess of the dead.
 
   ✅ Found word for word on scan page 236.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -681,7 +681,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
-- *The Poetic Edda (Bellows)*, p. 83<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
+- *The Poetic Edda (Bellows)*, p. 83<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
   > His son: Baldr.
 
@@ -873,7 +873,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 64.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -901,7 +901,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 156.
 
-- *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
+- *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
 
   > Hropt: another name for Othin. His “battle-hall” is Valhall.
 
@@ -1071,6 +1071,64 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ## <a id="sec-variants"></a>Variants
 
+### <a id="var-v-nanna"></a>Variant `v-nanna`: The wife of Hother
+
+Differs from [`consort-nanna`](#st-consort-nanna) (Relatives): Unions: Nanna<sup>→ norse/nanna, no page yet</sup>
+
+Main version: rank 15 (`prose-edda`). This variant: rank 17 (`saxo`). ✅ The main version has the higher-ranked source.
+
+No relative carries this variant. Reason given: The version takes the union away and adds nobody: Nanna marries Hother, and no wife of Baldr is named.
+
+#### <a id="st-v-nanna-1"></a>`v-nanna-1`
+
+<strong>In Saxo's <em>Danish History</em>, Nanna refuses Baldr and marries his rival, Hother.</strong>
+
+- Saxo Grammaticus, *Danish History*, book 3, pp. 88–89, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 224](https://archive.org/details/firstninebooksof00saxouoft/page/n223/mode/1up) (printed 88), [scan page 225](https://archive.org/details/firstninebooksof00saxouoft/page/n224/mode/1up) (printed 89)
+
+  > With this shuffling answer she eluded the suit of Balder, and shrewdly wove excuses to refuse his hand.
+
+  ✅ Found word for word on scan page 224.
+
+  > When Hother heard this from Gewar, he complained long to Helgi of Balder 's insolence.
+
+  ✅ Found word for word on scan page 224.
+
+  > to prevent any more troublesome business delaying his hopes of marriage, he went back to Gewar and enjoyed the coveted embraces of Nanna.
+
+  ✅ Found word for word on scan page 225.
+
+  > he brought his new queen back to Sweden
+
+  ✅ Found word for word on scan page 225.
+
+✅ **Checker: supported** (2026-12-26).
+
+### <a id="var-v-death"></a>Variant `v-death`: Death by the sword
+
+Differs from [`mistletoe-7`](#st-mistletoe-7) (Myth: The oaths and the mistletoe): Guided by Loki, Hod shoots, and Baldr falls dead.
+
+Main version: rank 15 (`prose-edda`). This variant: rank 17 (`saxo`). ✅ The main version has the higher-ranked source.
+
+#### <a id="st-v-death-1"></a>`v-death-1`
+
+<strong>In Saxo's <em>Danish History</em>, Hother wounds Baldr with a sword, and three days later Baldr dies.</strong>
+
+- Saxo Grammaticus, *Danish History*, book 3, pp. 92–93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 228](https://archive.org/details/firstninebooksof00saxouoft/page/n227/mode/1up) (printed 92), [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
+
+  > But Hother, when he had wandered through remotest by- ways
+
+  ✅ Found word for word on scan page 228.
+
+  > meeting Balder plunged his sword into his side, and laid him low half-dead.
+
+  ✅ Found word for word on scan page 229.
+
+  > when three days had passed, Balder perished from the excessive torture of his wound
+
+  ✅ Found word for word on scan page 229.
+
+✅ **Checker: supported** (2026-12-26).
+
 ### <a id="var-v-domain"></a>Variant `v-domain`: Breidablik on earth
 
 Differs from [`s2`](#st-s2) (Summary): His home, Breidablik, is in heaven, and nothing unclean can enter it.
@@ -1216,7 +1274,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 151.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -1298,7 +1356,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/baldr` | `en` | `sha256:d2ee435b257c30ac63b756eb72f12e02f7decbff8b9cf2db64c5bbe557416fe5` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/baldr` | `en` | `sha256:b9653b8a6766365064a6237660d52c8f52bcc1c06ce9d27f4ef5bbe7580ae186` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:ragnarok` | `en` | `sha256:130b683418dbed34b84a4e6ff743c42b335847c7918f594d5cee74432d812f34`<br>recorded with `with: norse/baldr` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:baldr-etching-rijksmuseum` | `en` | `sha256:3dfca262a34b793875b35a2dc503c9676a6e28d5ff562c702c09f963608b72cd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

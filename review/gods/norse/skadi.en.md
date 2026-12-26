@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/skadi`, [`content/gods/norse/skadi.yaml`](../../../content/gods/norse/skadi.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 36 (28 sentences, 2 domains, 2 symbols, 4 relatives)
 - **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 74; 74 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:1304ac0462abec1b0684eafff5c1f3990dc3f9796cd4222366ccc00ec9157958`
+- **Fingerprint of the English text and its evidence:** `sha256:bbe03a00c9e8d7196a4274b6297688c11c8f3d4fe99c2fb45b64ead4d64217cb`
 
 ## <a id="contents"></a>Contents
 
@@ -107,7 +107,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-thjazi"></a>`parent-thjazi`
 
-<strong>Parents: Thjazi</strong>
+<strong>Parents: Thjazi<sup>→ norse/thjazi, no page yet</sup></strong>
 
 - *Poetic Edda*, Hyndluljoth 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 268](https://archive.org/details/poeticedda00edda/page/n267/mode/1up) (printed 228)
 
@@ -121,7 +121,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 92.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-njord"></a>`consort-njord`
 
@@ -165,7 +165,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
 #### <a id="st-child-saeming"></a>`child-saeming`
 
-<strong>Children: Saeming</strong>
+<strong>Children: Saeming<sup>→ norse/saeming, no page yet</sup> · otherParent: `consort-odin`</strong>
 
 Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
@@ -183,7 +183,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 247.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -305,7 +305,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 166.
 
-- *The Poetic Edda (Bellows)*, p. 128<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 168](https://archive.org/details/poeticedda00edda/page/n167/mode/1up) (printed 128)
+- *The Poetic Edda (Bellows)*, p. 128<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 168](https://archive.org/details/poeticedda00edda/page/n167/mode/1up) (printed 128)
 
   > the goddess Ithun and her apples
 
@@ -413,7 +413,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 168.
 
-- *The Poetic Edda (Bellows)*, p. 128<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 168](https://archive.org/details/poeticedda00edda/page/n167/mode/1up) (printed 128)
+- *The Poetic Edda (Bellows)*, p. 128<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 168](https://archive.org/details/poeticedda00edda/page/n167/mode/1up) (printed 128)
 
   > Alvaldi: of him we know only that he was the father of Thjazi
 
@@ -561,7 +561,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Loki’s taunts to the assembled gods and goddesses
 
@@ -595,7 +595,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 208.
 
-- *The Poetic Edda (Bellows)*, p. 167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+- *The Poetic Edda (Bellows)*, p. 167<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
   > Skathi: the wife of Njorth, and daughter of the giant Thjazi
 
@@ -780,7 +780,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/skadi` | `en` | `sha256:1304ac0462abec1b0684eafff5c1f3990dc3f9796cd4222366ccc00ec9157958` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/skadi` | `en` | `sha256:bbe03a00c9e8d7196a4274b6297688c11c8f3d4fe99c2fb45b64ead4d64217cb` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:skadi-illustration-california` | `en` | `sha256:23481e8cf5b3b040b29180d9fef51c7d9e92baff5fe4151cd88cf0bfb68703d1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/skadi en` prints it from the content file.

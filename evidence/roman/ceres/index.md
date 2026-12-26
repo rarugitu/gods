@@ -9,7 +9,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 6 | 8 | `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 23 | 52 | `birth` |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 24 | 53 | `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 25 | 53 | `parents`, `birth` |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 13 | 22 | `parents`, `siblings`, `consorts`, `birth`, `myth` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 5 | `names`, `festivals` |
@@ -174,6 +174,7 @@ Silent:
 ### `festivals`
 
 - `fasti#b1-657` `1.657–674`: The Day of Sowing has no fixed date; the priests appoint it when the seed is in the ground. The farmers purify the parish and offer cakes. Earth and…
+- `fasti#b4-19` `4.19–20`: The book is about the month of April.
 - `fasti#b4-393` `4.393–404`: The games of Ceres come in April; her gifts explain them. People once lived on green herbs, leaves and acorns. Ceres was the first to call men to…
 - `fasti#b4-619` `4.619–620`: White is the colour of Ceres. At her festival people wear white robes and no dark wool.
 - `fasti#b4-679` `4.679–682`: Some days after the Ides of April there are horse races in the Circus, and foxes are let loose with burning torches tied to their backs.

@@ -8,7 +8,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-24 | full | 5 | 9 | `symbols`, `siblings`, `consorts`, `children`, `worship`, `festivals`, `appearance` |
+| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-24 | full | 6 | 10 | `symbols`, `siblings`, `consorts`, `children`, `worship`, `festivals`, `appearance` |
 | 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-24 | full | 19 | 32 | `siblings`, `birth`, `worship`, `festivals` |
 | 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-24 | full | 17 | 32 | `siblings`, `consorts`, `children`, `birth`, `festivals`, `variant` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-24 | full | 39 | 83 | `festivals`, `variant` |
@@ -363,6 +363,7 @@ Silent:
 
 ### `other`
 
+- `hesiod#th1a` `theogony 507–509`: Iapetus takes to wife Clymene, a daughter of Ocean, and she bears him Atlas.
 - `iliad#b15-213` `15.213–217`: Poseidon threatens lasting wrath if Zeus spares Ilios against the will of himself and of Athene, Hera, Hermes and Hephaestus.
 - `homeric-hymns#hm3` `3.200–201`: At the dance on Olympus, while Apollo plays the lyre, Ares and the keen-eyed Slayer of Argus sport among the dancing goddesses.
 - `homeric-hymns#hm32` `4.574–578`: Apollo showed his kindness for the Son of Maia, and the Son of Cronos gave him grace besides. He consorts with all mortals and immortals: a little he…

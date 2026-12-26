@@ -133,10 +133,18 @@ symbols:
           - 133
         quotes:
           - text: Now the black pig was Suti who had transformed
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 209
+        volume: legends-of-the-gods
+        pages:
+          - 335
+        quotes:
+          - text: The pig was associated with Set, or Typhon
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:ec67f4015db1bb7c
+      date: 2026-12-26
+      fingerprint: sha256:c934719448f7b52c
   - id: ass
     name:
       en: Ass
@@ -194,6 +202,7 @@ relatives:
     name:
       en: Geb
       pl: Geb
+    ref: geb
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -206,13 +215,14 @@ relatives:
           - text: and Set
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:81d100a199574cdd
+      date: 2026-12-26
+      fingerprint: sha256:2477c821faf6551e
   - id: nut
     kind: parent
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -224,13 +234,14 @@ relatives:
           - text: Set, that son of Nut
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:bf52de0bb861136f
+      date: 2026-12-26
+      fingerprint: sha256:ea8b48e464cfe184
   - id: shu
     kind: parent
     name:
       en: Shu
       pl: Szu
+    ref: shu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -243,13 +254,14 @@ relatives:
           - text: and Heru-khenti-an-maa, and Set
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:42743a0486ea4e1a
+      date: 2026-12-26
+      fingerprint: sha256:cc1c0bf624d3dad4
   - id: tefnut
     kind: parent
     name:
       en: Tefnut
       pl: Tefnut
+    ref: tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -262,8 +274,8 @@ relatives:
           - text: and Heru-khenti-an-maa, and Set
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:2935ac412fcb64f5
+      date: 2026-12-26
+      fingerprint: sha256:d088802ec80eb4db
   - id: osiris
     kind: sibling
     name:
@@ -333,6 +345,7 @@ relatives:
     name:
       en: Horus the Elder
       pl: Horus Starszy
+    ref: horus-the-elder
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -340,20 +353,39 @@ relatives:
         pages:
           - 300
           - 301
-          - 302
         quotes:
           - text: They say that when Ehea
             page: 300
           - text: And on the second [they say] Aroueris
             page: 301
+          - text: whom they call Apollo, and some call Elder Horus
+            page: 301
           - text: On the third that Typhon
             page: 301
-          - text: that he is called Elder Horus by Egyptians
-            page: 302
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:37ea9c793e0ffd62
+      date: 2026-12-26
+      fingerprint: sha256:fc3ce254431f7e85
+  - id: horus
+    kind: sibling
+    name:
+      en: Horus
+      pl: Horus
+    ref: horus
+    variant: v-horus
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 38 p. 165
+        volume: book-of-the-dead-1
+        pages:
+          - 273
+        quotes:
+          - text: the two brother-gods Horus and Set
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:c074a39e3a6414d8
   - id: nephthys-consort
     kind: consort
     name:
@@ -379,6 +411,7 @@ relatives:
       pl: Anubis
     ref: anubis
     variant: v-anubis
+    otherParent: nephthys-consort
     cites:
       - source: edition-notes
         work: legends-of-the-gods
@@ -399,8 +432,8 @@ relatives:
           - text: the husband of Nephthys, and the father of Anubis
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:0b608b53cc3cb431
+      date: 2026-12-26
+      fingerprint: sha256:2f689135be58d705
 image: set-amulet-chicago
 
 summary:
@@ -1199,6 +1232,29 @@ variants:
             date: 2026-12-25
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-horus
+    of: nut
+    title:
+      en: Brother of Horus
+      pl: Brat Horusa
+    claims:
+      - id: v-horus-1
+        text:
+          en: In a spell of the *Book of the Dead* Horus and Set are “the two brother-gods”.
+          pl: W jednym z zaklęć *Księgi Umarłych* Horus i Set to „dwaj bogowie bracia”.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 38 p. 165
+            volume: book-of-the-dead-1
+            pages:
+              - 273
+            quotes:
+              - text: the two brother-gods Horus and Set
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:6ba62b4ae201ea48
   - id: v-anubis
     of: nephthys-consort
     title:
@@ -1536,20 +1592,26 @@ sections:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:f5230939888f65fa
+flags:
+  - note: "A magic papyrus that Müller quotes (p. 108) tells Set to throw down the enemies of “thy father Re”. Is Ra a parent of Set in a variant? Recommended by the guide, section 7, “What makes a relation”: no; the line addresses him and tells of no descent."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:e1bd5da5295448e459c15d022c0fc4b22e35996b2aa5b466c42ba555f2405333
+    date: 2026-12-26
+    fingerprint: sha256:28823f8b81aa23311da66b51cd7a8001717eb7228b68500ecdf8c657b81240fa
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:b6c7a74b7b9b41e4079541e67dba4d1de6e6c2958752e406284437935abe3a97
-    of: sha256:258aa599709693ee4e6252129e61baa790529a97ba999a709aa9eaf708228151
+    date: 2026-12-26
+    fingerprint: sha256:9c9ca0cbb761e8016cfc419983d1e17db21d5394a6fe2aacf9eee357c394035c
+    of: sha256:cc3272f67dfab798e21c21444ccecdca21d744a5a0a5e43f6ea1eaeb58567446
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:e1bd5da5295448e459c15d022c0fc4b22e35996b2aa5b466c42ba555f2405333
+    date: 2026-12-26
+    fingerprint: sha256:28823f8b81aa23311da66b51cd7a8001717eb7228b68500ecdf8c657b81240fa
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:b6c7a74b7b9b41e4079541e67dba4d1de6e6c2958752e406284437935abe3a97
+    date: 2026-12-26
+    fingerprint: sha256:9c9ca0cbb761e8016cfc419983d1e17db21d5394a6fe2aacf9eee357c394035c

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/sekhmet`, [`content/gods/egyptian/sekhmet.yaml`](../../../content/gods/egyptian/sekhmet.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 39 (26 sentences, 4 domains, 3 symbols, 4 relatives, 2 cited name forms)
-- **Checker's verdicts:** 37 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 40 (27 sentences, 4 domains, 3 symbols, 4 relatives, 2 cited name forms)
+- **Checker's verdicts:** 38 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 124; 124 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:922af6da29c2fd53a59c2e70fbe88161b95b7342e8af3570bb75354964c165a7`
+- **Quoted passages:** 125; 125 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:45c8be6977b4a84c1206b9133454ed841b8a311f1c39868b37da36ff06943b44`
 
 ## <a id="contents"></a>Contents
 
@@ -291,7 +291,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nefertem"></a>`nefertem`
 
-<strong>Children: Nefertem</strong>
+<strong>Children: Nefertem<sup>→ egyptian/nefertem, no page yet</sup> · otherParent: `ptah`</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 514<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 629](https://archive.org/details/cu31924092320500/page/n629/mode/1up)
 
@@ -305,7 +305,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 170.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -566,6 +566,18 @@ Name forms that carry a citation:
   ✅ Found word for word on scan page 149.
 
 ✅ **Checker: supported** (2026-12-25).
+
+#### <a id="st-night-6"></a>`night-6`
+
+<strong>In his introduction to the legend Budge calls the goddess who crushes the mandrakes Sekti.</strong>
+
+- *Legends of the Gods (Budge)*, p. xxvi<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 56](https://archive.org/details/india.history.resource.91924/page/n56/mode/1up) (printed XXVI)
+
+  > The mandrakes were given to Sekti, a goddess of Heliopolis, to crush and grind up
+
+  ✅ Found word for word on scan page 56.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-night-5"></a>`night-5`
 
@@ -867,9 +879,11 @@ Main version: rank 21 (`legends-of-the-gods`). This variant: rank 21 (`legends-o
 
 ### <a id="var-v-nefertem"></a>Variant `v-nefertem`: The mother of Nefertem
 
-Differs from [`nefertem`](#st-nefertem) (Relatives): Children: Nefertem
+Differs from [`nefertem`](#st-nefertem) (Relatives): Children: Nefertem<sup>→ egyptian/nefertem, no page yet</sup> · otherParent: `ptah`
 
 Main version: rank 31 (`gods-of-the-egyptians`). This variant: rank 31 (`gods-of-the-egyptians`). Both rest on the same source.
+
+No relative carries this variant. Reason given: It gives Nefertem another mother, Bastet or Pakht, and adds nobody to the family of Sekhmet; the page of Bastet carries it.
 
 #### <a id="st-v-nefertem-1"></a>`v-nefertem-1`
 
@@ -1051,7 +1065,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/sekhmet` | `en` | `sha256:922af6da29c2fd53a59c2e70fbe88161b95b7342e8af3570bb75354964c165a7` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/sekhmet` | `en` | `sha256:45c8be6977b4a84c1206b9133454ed841b8a311f1c39868b37da36ff06943b44` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:sekhmet-statue-met` | `en` | `sha256:065a0007c4e206592205e2a58492074ce7f7d2c1248ba9342f358258a8247569` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/sekhmet en` prints it from the content file.

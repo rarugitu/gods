@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/mercury`, [`content/gods/roman/mercury.yaml`](../../../content/gods/roman/mercury.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 41 (29 sentences, 4 domains, 3 symbols, 4 relatives, 1 cited name form)
-- **Checker's verdicts:** 40 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 42 (29 sentences, 4 domains, 3 symbols, 5 relatives, 1 cited name form)
+- **Checker's verdicts:** 41 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 135; 135 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:b5ba5e4f2ccb688113ad60f98d85434c3c35fa7801b1b91814d1f3240e552355`
+- **Quoted passages:** 145; 145 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:8e417dba11eb0d6cd9bfe15af2bd79bd92008df8df787ba25a69d4436f0d1047`
 
 ## <a id="contents"></a>Contents
 
@@ -43,7 +43,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`errand-1`](#st-errand-1)<br>Myth: The errand to Aeneas | In Virgil's <em>Aeneid</em>, the hero <ins>Aeneas</ins><sup>→ glossary:aeneas</sup> lingers in Carthage as the lover of its queen, Dido. | **Flag, answered** (checker, 2026-12-24): The quote "welcomed Aeneas into her realm as lord" is line 4.214, outside the cited 4.215–225. Recommended: 4.211–225. **Answer:** The address is 4.211–225 (standing rule of the owner, 2026-12-24). |
 | [`lara-4`](#st-lara-4)<br>Myth: Lara and the Lares | On the way, it is said, Mercury falls in love with her, and he wants to use force. | **Flag, answered** (drafter, 2026-12-24): Ovid (2.613) says that Mercury “would have used force” (vim parat) and that Lara pleads in vain with a look; the next line says that she is with child. No passage says outright that he raped her. Recommended: give the lines as they are, add nothing and soften nothing. **Answer:** The story follows the lines and draws no conclusion, as recommended (standing rule of the owner, 2026-12-24). |
 | [`lara-6`](#st-lara-6)<br>Myth: Lara and the Lares | She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome. | **Flag, answered** (checker, 2026-12-24): Ovid's line begins "She went with child"; without it, the link between the force and the birth is lost, which softens the story. Recommended: She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24). |
-| [`v-may-2`](#st-v-may-2)<br>Variant: The name of May | The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them. | **Flag, answered** (checker, 2026-12-24): Read by itself, the variant does not say who Maia is, though that is its point for this page. Recommended: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24). |
+| [`v-may-2`](#st-v-may-2)<br>Variant: The name of May | The Muse Calliope derives it from Maia, the mother of Mercury; there Ovid does not decide, but elsewhere he himself names the elders. | **Flag, answered** (checker, 2026-12-24): Read by itself, the variant does not say who Maia is, though that is its point for this page. Recommended: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24). |
 | [`festivals-1`](#st-festivals-1)<br>Festivals | Ovid puts his festival on the Ides of May, a set day in the month, when the senate had founded his temple. | **Flag, answered** (drafter, 2026-12-24): Smith (Mercurius) puts the festival on 25 May and cites this very passage of the Fasti, which says the Ides. Recommended: follow the Fasti; Smith's date is a slip and no variant. **Answer:** The Ides of May, after Ovid; Smith's date is left out (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
@@ -58,7 +58,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Cyllenius (`la`, Latin)</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
 
   > Mercurius, the son of Jupiter and Maia
 
@@ -90,7 +90,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 331.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > a Roman divinity of commerce and gain
 
@@ -112,7 +112,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 437.
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
 
   > Mercurius, the son of Jupiter and Maia
 
@@ -138,7 +138,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 129.
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
 
   > as god of cunning and theft, he steals the cattle of Apollo
 
@@ -208,7 +208,7 @@ Name forms that carry a citation:
 
 <strong>Symbol: purse</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > This statue had a purse in its hand, to indicate his functions
 
@@ -238,7 +238,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 437.
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
 
   > Mercurius, the son of Jupiter and Maia, one of the Pleiades
 
@@ -248,7 +248,7 @@ Name forms that carry a citation:
 
 #### <a id="st-parent-maia"></a>`parent-maia`
 
-<strong>Parents: Maia</strong>
+<strong>Parents: Maia<sup>→ roman/maia, no page yet</sup></strong>
 
 - Virgil, *Aeneid* 8\.138–139, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 83](https://archive.org/details/virgil0002hrus/page/n82/mode/1up) (printed 71)
 
@@ -256,11 +256,37 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 83.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-chione"></a>`consort-chione`
+
+<strong>Unions: Chione<sup>→ roman/chione, no page yet</sup></strong>
+
+- Ovid, *Metamorphoses* 11\.301–313, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 151](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n150/mode/1up) (printed 141), [scan page 153](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n152/mode/1up) (printed 143)
+
+  > He had a daughter, Chione
+
+  ✅ Found word for word on scan page 151.
+
+  > son of Maia
+
+  ✅ Found word for word on scan page 153.
+
+  > a son was born to the wing-footed god, Autolycus
+
+  ✅ Found word for word on scan page 153.
+
+- *Metamorphoses (Miller), vol. 2*, p. 441<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 451](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n450/mode/1up) (printed 441)
+
+  > Autolycus, son of Mercury and Chione
+
+  ✅ Found word for word on scan page 451.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-autolycus"></a>`child-autolycus`
 
-<strong>Children: Autolycus</strong>
+<strong>Children: Autolycus<sup>→ roman/autolycus, no page yet</sup> · otherParent: `consort-chione`</strong>
 
 - Ovid, *Metamorphoses* 11\.303–313, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 153](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n152/mode/1up) (printed 143)
 
@@ -272,19 +298,19 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 153.
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- *Metamorphoses (Miller), vol. 2*, p. 441<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 451](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n450/mode/1up) (printed 441)
 
-  > Mercurius, the son of Jupiter and Maia
+  > Autolycus, son of Mercury and Chione
 
-  ✅ Found word for word on scan page 480.
+  ✅ Found word for word on scan page 451.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-hermes"></a>`counterpart-hermes`
 
 <strong>Counterparts: Hermes<sup>→ greek/hermes</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > The Romans of later times identified Mercurius, the patron of merchants and tradespeople, with the Greek Hermes
 
@@ -314,7 +340,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 331.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > a Roman divinity of commerce and gain
 
@@ -342,7 +368,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 445.
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
 
   > Mercurius, the son of Jupiter and Maia
 
@@ -360,7 +386,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, the Romans of later times identified him with the Greek <ins>Hermes</ins><sup>→ greek/hermes</sup>, though the two are hardly alike.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > The Romans of later times identified Mercurius, the patron of merchants and tradespeople, with the Greek Hermes
 
@@ -632,7 +658,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 131.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Larunda<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 737](https://archive.org/details/dictionaryofgree02smituoft/page/n736/mode/1up) (printed 723)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Larunda<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 737](https://archive.org/details/dictionaryofgree02smituoft/page/n736/mode/1up) (printed 723)
 
   > Mer-cury fell in love with her
 
@@ -692,7 +718,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 129.
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
 
   > he steals the cattle of Apollo
 
@@ -834,7 +860,25 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 #### <a id="st-v-may-1"></a>`v-may-1`
 
-<strong>In Ovid's <em>Fasti</em>, the Muse Urania derives the name of May from the elders, in Latin <em>maiores</em><sup>la</sup>.</strong>
+<strong>In Ovid's <em>Fasti</em>, the Muse Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin <em>maiores</em><sup>la</sup>.</strong>
+
+- Ovid, *Fasti* 5\.1–53, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 287](https://archive.org/details/fastiofovid0001jame/page/n286/mode/1up) (printed 249), [scan page 289](https://archive.org/details/fastiofovid0001jame/page/n288/mode/1up) (printed 251)
+
+  > You ask whence I suppose the name of the month of May to be derived
+
+  ✅ Found word for word on scan page 287.
+
+  > of them Polyhymnia began the first
+
+  ✅ Found word for word on scan page 287.
+
+  > From that union sprang Majesty
+
+  ✅ Found word for word on scan page 289.
+
+  > Polyhymnia ended. Clio and Thalia, mistress of the curved lyre, approved her words
+
+  ✅ Found word for word on scan page 289.
 
 - Ovid, *Fasti* 5\.55, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 289](https://archive.org/details/fastiofovid0001jame/page/n288/mode/1up) (printed 251)
 
@@ -848,11 +892,17 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 291.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-v-may-2"></a>`v-may-2`
 
-<strong>The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them.</strong>
+<strong>The Muse Calliope derives it from Maia, the mother of Mercury; there Ovid does not decide, but elsewhere he himself names the elders.</strong>
+
+- Ovid, *Fasti* 1\.41, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 43](https://archive.org/details/fastiofovid0001jame/page/n42/mode/1up) (printed 5)
+
+  > The third month took its name from the old
+
+  ✅ Found word for word on scan page 43.
 
 - Ovid, *Fasti* 5\.79–88, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 291](https://archive.org/details/fastiofovid0001jame/page/n290/mode/1up) (printed 253)
 
@@ -874,13 +924,19 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 293.
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- Ovid, *Fasti* 5\.427, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 315](https://archive.org/details/fastiofovid0001jame/page/n314/mode/1up) (printed 277)
+
+  > It was the month of May, so named after our forefathers
+
+  ✅ Found word for word on scan page 315.
+
+- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
 
   > Mercurius, the son of Jupiter and Maia
 
   ✅ Found word for word on scan page 480.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 **Flag, answered** (checker, 2026-12-24): Read by itself, the variant does not say who Maia is, though that is its point for this page. Recommended: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24).
 
@@ -892,7 +948,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, a temple was built to Mercury in Rome as early as 495 BC.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mercurius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1060](https://archive.org/details/dictionaryofgree02smituoft/page/n1059/mode/1up) (printed 1046)
 
   > temple was built to him as early as b. c. 495
 
@@ -1024,7 +1080,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 293.
 
-- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
+- *Metamorphoses (Miller), vol. 2*, p. 470<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 480](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n479/mode/1up) (printed 470)
 
   > Mercurius, the son of Jupiter and Maia
 
@@ -1081,9 +1137,9 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-24
-- [`glossary:tartarus`](../greek/zeus.en.md#g-tartarus) Tartarus: approved by the owner on 2026-12-24
-- [`glossary:argus`](../greek/hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-24
+- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](../greek/zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
+- [`glossary:argus`](../greek/hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1105,7 +1161,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mercury` | `en` | `sha256:b5ba5e4f2ccb688113ad60f98d85434c3c35fa7801b1b91814d1f3240e552355` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/mercury` | `en` | `sha256:8e417dba11eb0d6cd9bfe15af2bd79bd92008df8df787ba25a69d4436f0d1047` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:mercury-statuette-met` | `en` | `sha256:ff9c01699c633d9882e3a2aafbbe36e0e9f1792beaf826f878998b565d65bb2b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/mercury en` prints it from the content file.

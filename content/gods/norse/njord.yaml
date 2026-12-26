@@ -1,4 +1,4 @@
-# Njord. Approved by the checks in both languages, 2026-12-25.
+# Njord. Approved by the checks in both languages, 2026-12-26.
 id: njord
 pantheon: norse
 type: god
@@ -73,6 +73,7 @@ relatives:
     name:
       en: Njord's sister
       pl: siostra Njorda
+    ref: njord-sister
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -93,8 +94,8 @@ relatives:
           - text: While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:81371fd204c1b8eb
+      date: 2026-12-26
+      fingerprint: sha256:a9aebe9c8877a39e
   - id: consort-skadi
     kind: consort
     name:
@@ -128,6 +129,7 @@ relatives:
       en: Freyr
       pl: Frejr
     ref: freyr
+    otherParent: consort-sister
     cites:
       - source: poetic-edda
         work: grimnismol
@@ -146,16 +148,24 @@ relatives:
         quotes:
           - text: Njord, in Noatun, afterward begat two
           - text: a son, by name Fray, and a daughter, by name Freyja.
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "4"
+        volume: heimskringla-1
+        pages: [243]
+        quotes:
+          - text: "While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya."
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:1befb43c43840829
+      date: 2026-12-26
+      fingerprint: sha256:0127417d4105ab4c
   - id: child-freyja
     kind: child
     name:
       en: Freyja
       pl: Freja
     ref: freyja
+    otherParent: consort-sister
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -174,10 +184,17 @@ relatives:
         quotes:
           - text: Njord, in Noatun, afterward begat two
           - text: a son, by name Fray, and a daughter, by name Freyja.
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "4"
+        volume: heimskringla-1
+        pages: [243]
+        quotes:
+          - text: "While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya."
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:bbb41bf2e8da5da3
+      date: 2026-12-26
+      fingerprint: sha256:6b966257a2dcf27e
 image: njord-illustration-california
 summary:
   - id: s1
@@ -941,18 +958,18 @@ flags:
     answer: "„Pan na Noatun”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:276e7565d6d6fd9dae0de391b56813f1fdb6a82b4b4d55b6a483c652850e31bc
+    date: 2026-12-26
+    fingerprint: sha256:8c7158b92aa85824e3d137f834f8620a0ffa0218f73f63125d401070ca906605
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:e68273b1718de94134129c333c5d73ec5f9d1346793ed32c17a40c33fe845222
-    of: sha256:8b0dd6198b64a0d71eab74474bae6b62852553dce7a48c9c046e9e1635d25443
+    date: 2026-12-26
+    fingerprint: sha256:3e372545f62906acdf1ca4eb7550832c2a5f7ab8f76f15a7b109239ebecbbcef
+    of: sha256:6d273411a58b7c1131dc321a5ce28651852a74daed2ce337cceba15b1d5c4aa4
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:276e7565d6d6fd9dae0de391b56813f1fdb6a82b4b4d55b6a483c652850e31bc
+    date: 2026-12-26
+    fingerprint: sha256:8c7158b92aa85824e3d137f834f8620a0ffa0218f73f63125d401070ca906605
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:e68273b1718de94134129c333c5d73ec5f9d1346793ed32c17a40c33fe845222
+    date: 2026-12-26
+    fingerprint: sha256:3e372545f62906acdf1ca4eb7550832c2a5f7ab8f76f15a7b109239ebecbbcef

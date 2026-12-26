@@ -1,4 +1,4 @@
-# Poseidon. Approved by the checks in both languages, 2026-12-24.
+# Poseidon. Approved by the checks in both languages, 2026-12-26.
 id: poseidon
 pantheon: greek
 type: god
@@ -152,6 +152,7 @@ relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -170,11 +171,12 @@ relatives:
           - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:0e8d3e8bfc9f1763
+      date: 2026-12-26
+      fingerprint: sha256:279cf5edfde0f6ed
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony
@@ -193,8 +195,8 @@ relatives:
           - text: "Poseidon the Earth-Shaker be set upon it, or Zeus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:33ce3a0332dd276c
+      date: 2026-12-26
+      fingerprint: sha256:914b35938ac0d91b
   - id: sibling-hestia
     kind: sibling
     name: { en: Hestia, pl: Hestia }
@@ -321,6 +323,7 @@ relatives:
   - id: consort-amphitrite
     kind: consort
     name: { en: Amphitrite, pl: Amfitryta }
+    ref: amphitrite
     cites:
       - source: hesiod
         work: theogony
@@ -338,8 +341,8 @@ relatives:
           - text: "Poseidon wedded Amphitrite"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d29dd2eb82637b70
+      date: 2026-12-26
+      fingerprint: sha256:ec1a99e564c3dc45
   - id: consort-medusa
     kind: consort
     name: { en: Medusa, pl: Meduza }
@@ -383,6 +386,7 @@ relatives:
   - id: consort-thoosa
     kind: consort
     name: { en: Thoosa, pl: Toosa }
+    ref: thoosa
     cites:
       - source: odyssey
         passage: "1.71–73"
@@ -393,11 +397,12 @@ relatives:
           - text: "lay with Poseidon"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:cf1f8ae8ff1a15ff
+      date: 2026-12-26
+      fingerprint: sha256:ea48b6370b68b5e2
   - id: consort-periboea
     kind: consort
     name: { en: Periboea, pl: Periboja }
+    ref: periboea
     cites:
       - source: odyssey
         passage: "7.61–62"
@@ -407,11 +412,12 @@ relatives:
           - text: "with Periboea lay Poseidon and begat a son, great-hearted Nausithous"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6e17b3014a5703d9
+      date: 2026-12-26
+      fingerprint: sha256:a71ba7c6d0d5af29
   - id: consort-tyro
     kind: consort
     name: { en: Tyro, pl: Tyro }
+    ref: tyro
     cites:
       - source: odyssey
         passage: "11.235–254"
@@ -428,11 +434,52 @@ relatives:
             page: 427
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:1c516b85d96ab45a
+      date: 2026-12-26
+      fingerprint: sha256:575843565dfaa630
+  - id: consort-iphimedeia
+    kind: consort
+    name: { en: Iphimedeia, pl: Ifimedeja }
+    ref: iphimedeia
+    cites:
+      - source: odyssey
+        passage: "11.305–308"
+        volume: odyssey-1
+        pages: [431]
+        quotes:
+          - text: "Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon"
+          - text: "two sons, but short of life were they"
+      - source: apollodorus
+        work: library
+        passage: "1.7.4"
+        volume: apollodorus-1
+        pages: [123]
+        quotes:
+          - text: "Poseidon met her and begat two sons, Otus and Ephialtes"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:ded78a8492a7e258
+  - id: consort-euryte
+    kind: consort
+    name: { en: Euryte, pl: Euryte }
+    ref: euryte
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.14.2"
+        volume: apollodorus-2
+        pages: [93]
+        quotes:
+          - text: "Halirrhothius, son of Poseidon and a nymph Euryte"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:73c212a87108adac
   - id: child-triton
     kind: child
     name: { en: Triton, pl: Tryton }
+    ref: triton
+    otherParent: consort-amphitrite
     cites:
       - source: hesiod
         work: theogony
@@ -450,12 +497,13 @@ relatives:
           - text: "Poseidon wedded Amphitrite, daughter of Ocean, and there were born to him Triton"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:c8cfc0784273a378
+      date: 2026-12-26
+      fingerprint: sha256:198baaa74865d18b
   - id: child-pegasus
     kind: child
     name: { en: Pegasus, pl: Pegaz }
     ref: glossary:pegasus
+    otherParent: consort-medusa
     cites:
       - source: hesiod
         work: theogony
@@ -480,11 +528,13 @@ relatives:
           - text: "there sprang from the Gorgon the winged horse Pegasus and Chrysaor, the father of Geryon ; these she had by Poseidon"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:257a3d6f8511dce4
+      date: 2026-12-26
+      fingerprint: sha256:9e0cdd741fa4f39d
   - id: child-chrysaor
     kind: child
     name: { en: Chrysaor, pl: Chrysaor }
+    ref: chrysaor
+    otherParent: consort-medusa
     cites:
       - source: hesiod
         work: theogony
@@ -507,12 +557,13 @@ relatives:
           - text: "there sprang from the Gorgon the winged horse Pegasus and Chrysaor, the father of Geryon ; these she had by Poseidon"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f5f0407fa9d6a76b
+      date: 2026-12-26
+      fingerprint: sha256:2cd187e104e7c1d0
   - id: child-polyphemus
     kind: child
     name: { en: Polyphemus, pl: Polifem }
     ref: glossary:polyphemus
+    otherParent: consort-thoosa
     cites:
       - source: odyssey
         passage: "1.70–73"
@@ -531,11 +582,13 @@ relatives:
           - text: "Now the cave belonged to Polyphemus, who was a son of Poseidon and the nymph"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f1064d0d3a70c317
+      date: 2026-12-26
+      fingerprint: sha256:4a64a0bbeca26729
   - id: child-nausithous
     kind: child
     name: { en: Nausithous, pl: Nausitoos }
+    ref: nausithous
+    otherParent: consort-periboea
     cites:
       - source: odyssey
         passage: "7.61–62"
@@ -545,17 +598,21 @@ relatives:
           - text: "with Periboea lay Poseidon and begat a son, great-hearted Nausithous"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:0d828c5857a4f7fb
+      date: 2026-12-26
+      fingerprint: sha256:1419ded0d46fb7a1
   - id: child-pelias
     kind: child
     name: { en: Pelias, pl: Pelias }
+    ref: pelias
+    otherParent: consort-tyro
     cites:
       - source: odyssey
-        passage: "11.241–254"
+        passage: "11.235–254"
         volume: odyssey-1
         pages: [425, 427]
         quotes:
+          - text: "Tyro, who said that she was the daughter of noble Salmoneus"
+            page: 425
           - text: "earth took his form, and lay with her at the mouths of the eddying river"
             page: 425
           - text: "I am Poseidon, the shaker of the earth"
@@ -564,17 +621,21 @@ relatives:
             page: 427
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:38b03fef30f59dee
+      date: 2026-12-26
+      fingerprint: sha256:85aab5a92c4eb0e7
   - id: child-neleus
     kind: child
     name: { en: Neleus, pl: Neleus }
+    ref: neleus
+    otherParent: consort-tyro
     cites:
       - source: odyssey
-        passage: "11.241–254"
+        passage: "11.235–254"
         volume: odyssey-1
         pages: [425, 427]
         quotes:
+          - text: "Tyro, who said that she was the daughter of noble Salmoneus"
+            page: 425
           - text: "earth took his form, and lay with her at the mouths of the eddying river"
             page: 425
           - text: "I am Poseidon, the shaker of the earth"
@@ -583,11 +644,61 @@ relatives:
             page: 427
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:49faab186cbf6b33
+      date: 2026-12-26
+      fingerprint: sha256:6c27831e775a8620
+  - id: child-otus
+    kind: child
+    name: { en: Otus, pl: Otos }
+    ref: otus
+    otherParent: consort-iphimedeia
+    cites:
+      - source: odyssey
+        passage: "11.305–308"
+        volume: odyssey-1
+        pages: [431]
+        quotes:
+          - text: "Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon"
+          - text: "two sons, but short of life were they, godlike Otus, and far-famed Ephialtes"
+      - source: apollodorus
+        work: library
+        passage: "1.7.4"
+        volume: apollodorus-1
+        pages: [123]
+        quotes:
+          - text: "Poseidon met her and begat two sons, Otus and Ephialtes"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:98dc19110d21ae95
+  - id: child-ephialtes
+    kind: child
+    name: { en: Ephialtes, pl: Efialtes }
+    ref: ephialtes
+    otherParent: consort-iphimedeia
+    cites:
+      - source: odyssey
+        passage: "11.305–308"
+        volume: odyssey-1
+        pages: [431]
+        quotes:
+          - text: "Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon"
+          - text: "two sons, but short of life were they, godlike Otus, and far-famed Ephialtes"
+      - source: apollodorus
+        work: library
+        passage: "1.7.4"
+        volume: apollodorus-1
+        pages: [123]
+        quotes:
+          - text: "Poseidon met her and begat two sons, Otus and Ephialtes"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:e258a2275c7392b4
   - id: child-arion
     kind: child
     name: { en: Arion, pl: Arion }
+    ref: arion
+    otherParent: consort-demeter
     cites:
       - source: apollodorus
         work: library
@@ -598,11 +709,30 @@ relatives:
           - text: "Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:38bcce29d1788836
+      date: 2026-12-26
+      fingerprint: sha256:1031b8518de94416
+  - id: child-halirrhothius
+    kind: child
+    name: { en: Halirrhothius, pl: Halirrotios }
+    ref: halirrhothius
+    otherParent: consort-euryte
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.14.2"
+        volume: apollodorus-2
+        pages: [93]
+        quotes:
+          - text: "Halirrhothius, son of Poseidon and a nymph Euryte"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:f4d70d95d533db0b
   - id: child-rhode
     kind: child
     name: { en: Rhode, pl: Rode }
+    ref: rhode
+    otherParent: consort-amphitrite
     cites:
       - source: apollodorus
         work: library
@@ -614,23 +744,8 @@ relatives:
           - text: "and Rhode, who was married to the Sun"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9e5a2d82503d4b38
-  - id: child-benthesicyme
-    kind: child
-    name: { en: Benthesicyme, pl: Bentesikyme }
-    cites:
-      - source: apollodorus
-        work: library
-        passage: "3.15.4"
-        volume: apollodorus-2
-        pages: [121]
-        quotes:
-          - text: "But Poseidon picked him up and conveyed him to Ethiopia, and gave him to Benthesicyme (a daughter of his own by Amphitrite) to bring up"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:c53e12fb76cfdebe
+      date: 2026-12-26
+      fingerprint: sha256:aec1d496e8be3baf
   - id: counterpart-neptune
     kind: counterpart
     name: { en: Neptune, pl: Neptun }
@@ -1842,6 +1957,22 @@ variants:
           date: 2026-12-24
           fingerprint: sha256:2cb4a073c4231ccb
 flags:
+  - note: "Are Otus and Ephialtes sons of Poseidon in the main line? The Iliad (5.385) calls them the sons of Aloeus. The Odyssey calls Aloeus the husband of their mother, who says that she lay with Poseidon, and Apollodorus says plainly that Poseidon is their father. Recommended: yes; “sons of Aloeus” names the husband of their mother and does not deny the god."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "They stand under the children of Poseidon. (standing rule of the owner, 2026-12-24)"
+  - note: "With Otus, Ephialtes and Halirrhothius the page would have 13 children, and the guide allows 12. Who is left out? Recommended: Benthesicyme, whom no sentence of this page or of another names, and whom Apollodorus mentions only in passing."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Benthesicyme is taken out. (standing rule of the owner, 2026-12-24)"
+  - note: "Which Polish forms have Iphimedeia and Euryte? Recommended: Ifimedeja and Euryte, not declined; Otos, Efialtes and Halirrotios stand on the page of Ares already."
+    by: drafter
+    lang: pl
+    date: 2026-12-26
+    status: resolved
+    answer: "These forms are taken. (standing rule of the owner, 2026-12-24)"
   - note: "Polish names that the guide does not list, on the pages of Poseidon, Demeter and Hades and in their glossary entries: Persajos, Pajeon (Peon in the old printings), Rode, Bentesikyme, Feakowie (also Feacy), Pejritoos (Pirytoos), Jazjon (Jazon in the *Odyseja*), and Ilion for Ilios. Which forms? Recommended: the first of each, close to the Greek; Jazjon is not to be taken for Jason; Ilion, declined, is the usual Polish form and stands in Dmochowski's *Iliada*."
     by: checker
     lang: pl
@@ -1856,18 +1987,18 @@ flags:
     answer: "Both stay (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:ba888a8620048f740f566045617470f1c597284aff3c19f231273adea76f69ff
+    date: 2026-12-26
+    fingerprint: sha256:5b7c43225121f85ac53291faf0c7f7ae06bd7ef6a9b6d2bbbf1338d35c131a4e
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:b2ad1d13923583fe8e007c622aadff99676a87fcf1d7d61c981ce20cb207b80a
-    of: sha256:c9c84edb4a9ffc54bee99be4909895797a634d6c62c25cb093cdf150d0f38963
+    date: 2026-12-26
+    fingerprint: sha256:644fa58f961987b252866381ed68f1d84b6477cf513ec5a49b0b6476d709cdf6
+    of: sha256:a192ba63128960e9da8994150158d760336628cd97c9dc054a21cba8d57e01d0
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:ba888a8620048f740f566045617470f1c597284aff3c19f231273adea76f69ff
+    date: 2026-12-26
+    fingerprint: sha256:5b7c43225121f85ac53291faf0c7f7ae06bd7ef6a9b6d2bbbf1338d35c131a4e
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:b2ad1d13923583fe8e007c622aadff99676a87fcf1d7d61c981ce20cb207b80a
+    date: 2026-12-26
+    fingerprint: sha256:644fa58f961987b252866381ed68f1d84b6477cf513ec5a49b0b6476d709cdf6

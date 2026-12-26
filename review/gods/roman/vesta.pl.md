@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](vesta.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/vesta`, [`content/gods/roman/vesta.yaml`](../../../content/gods/roman/vesta.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 31 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 32 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947`
+- **Fingerprint of the Polish text:** `sha256:978ea3238367fa772438107428a0dec1ad4c5d70c9b52446b2b4cc671fe430a5`
 
 ## <a id="contents"></a>Contents
 
@@ -34,19 +34,20 @@ Nothing on this sheet is marked for attention.
 |   | English | Polish |
 |---|---|---|
 | Main name | Vesta | Westa |
-| Symbol `fire-symbol` | fire | ogień |
+| Symbol `fire` | fire | ogień |
 | Symbol `ass` | ass | osioł |
 | Relative `parent-saturn` | Saturn | Saturn |
 | Relative `parent-ops` | Ops | Ops |
 | Relative `sibling-jupiter` | Jupiter | Jowisz |
-| Relative `sibling-juno` | Juno | Junona |
-| Relative `sibling-ceres` | Ceres | Ceres |
 | Relative `sibling-neptune` | Neptune | Neptun |
 | Relative `sibling-pluto` | Pluto | Pluton |
+| Relative `sibling-juno` | Juno | Junona |
+| Relative `sibling-ceres` | Ceres | Ceres |
 | Relative `counterpart-hestia` | Hestia | Hestia |
 | Title of the myth `ass-story` | The ass that woke Vesta | Osioł, który obudził Westę |
 | Title of the myth `siege` | The siege of the Capitol | Oblężenie Kapitolu |
 | Title of the variant `v-lotis` | Priapus and the nymph Lotis | Priap i nimfa Lotis |
+| Title of the variant `v-rhea` | Ops or Rhea | Ops czy Rea |
 
 The same in every language: Vesta (`la`, Latin); Saturnia (`la`, Latin).
 
@@ -105,6 +106,12 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-v-lotis-1"></a>`v-lotis-1` | Earlier in the <em>Fasti</em>, Ovid tells the same story of the nymph Lotis, and there the ass is killed for its bray. | Wcześniej w <em>Fasti</em> Owidiusz opowiada tę samą historię o nimfie Lotis, a tam osioł za swój ryk zostaje zabity. |
 
+### Variant: Ops or Rhea
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-rhea-1"></a>`v-rhea-1` | In one passage of the <em>Fasti</em>, Ovid makes Ops the mother of Vesta; in another, Rhea bears the children of Saturn. | W jednym miejscu <em>Fasti</em> Owidiusz czyni Ops matką Westy; w innym dzieci Saturna rodzi Rea. |
+
 ### Worship
 
 |   | English | Polish |
@@ -154,6 +161,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Fasti* 6\.389–392, trans. Frazer | Owidiusz, *Fasti* 6\.389–392, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 6\.393–394, trans. Frazer | Owidiusz, *Fasti* 6\.393–394, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 1\.415–440, trans. Frazer | Owidiusz, *Fasti* 1\.415–440, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 4\.197–202, trans. Frazer | Owidiusz, *Fasti* 4\.197–202, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 6\.257–264, trans. Frazer | Owidiusz, *Fasti* 6\.257–264, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 6\.267–268, trans. Frazer | Owidiusz, *Fasti* 6\.267–268, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 6\.291–292, trans. Frazer | Owidiusz, *Fasti* 6\.291–292, przeł. Frazer (ang.) |
@@ -247,7 +255,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/vesta` | `pl` | `sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/vesta` | `pl` | `sha256:978ea3238367fa772438107428a0dec1ad4c5d70c9b52446b2b4cc671fe430a5` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:palladium` | `pl` | `sha256:63e14255dd196e84e981e09905d021c9ea10433ce0e0fa685df4cda13e974a5c`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:vestal-virgins` | `pl` | `sha256:aaeeaf60112e372491c9a0944b634f5f24ea60af285dd1ad9615ba8e3d30e463`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:vesta-engraving-rijksmuseum` | `pl` | `sha256:ecb7d127bf71a94723c1800a25dd845e28c7def2742a477fe6f8cf154c080540` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

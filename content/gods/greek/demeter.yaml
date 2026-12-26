@@ -36,6 +36,25 @@ domains:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:10373ba5dc1a510e
+  - domain: farming
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "465–469"
+        volume: hesiod-hymns
+        pages: [93]
+        quotes:
+          - text: "Pray to Zeus of the Earth and to pure Demeter to make Demeter’s holy grain sound and heavy, when first you begin: ploughing"
+      - source: smith
+        passage: "Demeter"
+        volume: smith-1
+        pages: [978]
+        quotes:
+          - text: "more especially of the earth as producing fruit, and consequently of agriculture"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:5e8b95ae643d4028
   - domain: fertility
     cites:
       - source: homeric-hymns
@@ -68,6 +87,18 @@ domains:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:9549eee642b06ac2
+  - domain: laws
+    cites:
+      - source: smith
+        passage: "Demeter"
+        volume: smith-1
+        pages: [978]
+        quotes:
+          - text: "as a law-giving goddess"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:5f67d67460a098d9
 symbols:
   - id: grain
     name: { en: ears of grain, pl: kłosy zboża }
@@ -139,6 +170,7 @@ relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -151,11 +183,12 @@ relatives:
           - text: Demeter, and gold-shod
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:157b68ee15a2f8d7
+      date: 2026-12-26
+      fingerprint: sha256:e2dfcd368b80753c
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony
@@ -174,8 +207,8 @@ relatives:
           - text: Queen Demeter, daughter of rich-haired Rhea
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:3af67ed2328fed0a
+      date: 2026-12-26
+      fingerprint: sha256:34218162f22a3030
   - id: sibling-hestia
     kind: sibling
     name: { en: Hestia, pl: Hestia }
@@ -298,6 +331,7 @@ relatives:
   - id: consort-iasion
     kind: consort
     name: { en: Iasion, pl: Jazjon }
+    ref: iasion
     cites:
       - source: hesiod
         work: theogony
@@ -308,8 +342,8 @@ relatives:
           - text: Demeter, bright goddess, was joined in sweet love with the hero Iasion in a thrice-ploughed fallow in the rich land of Crete, and bare Plutus, a kindly god
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:15b95a32eacc3662
+      date: 2026-12-26
+      fingerprint: sha256:93b3bc344cf96c40
   - id: consort-poseidon
     kind: consort
     name: { en: Poseidon, pl: Posejdon }
@@ -329,6 +363,8 @@ relatives:
   - id: child-persephone
     kind: child
     name: { en: Persephone, pl: Persefona }
+    ref: persephone
+    otherParent: consort-zeus
     cites:
       - source: hesiod
         work: theogony
@@ -336,14 +372,16 @@ relatives:
         volume: hesiod-hymns
         pages: [201]
         quotes:
-          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:367c2dc0c6671067
+      date: 2026-12-26
+      fingerprint: sha256:5ef6ce17258f9c45
   - id: child-plutus
     kind: child
     name: { en: Plutus, pl: Plutos }
+    ref: plutus
+    otherParent: consort-iasion
     cites:
       - source: hesiod
         work: theogony
@@ -354,11 +392,13 @@ relatives:
           - text: Demeter, bright goddess, was joined in sweet love with the hero Iasion in a thrice-ploughed fallow in the rich land of Crete, and bare Plutus, a kindly god
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:58bd3ed489e71e9f
+      date: 2026-12-26
+      fingerprint: sha256:eececba4cddd7a50
   - id: child-arion
     kind: child
     name: { en: Arion, pl: Arion }
+    ref: arion
+    otherParent: consort-poseidon
     cites:
       - source: apollodorus
         work: library
@@ -369,8 +409,8 @@ relatives:
           - text: Adrastus alone was saved by his horse Arion. That horse Poseidon begot on Demeter, when in the likeness of a Fury she consorted with him
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:86724f913afde68f
+      date: 2026-12-26
+      fingerprint: sha256:84f835fa99414918
   - id: counterpart-ceres
     kind: counterpart
     name: { en: Ceres, pl: Ceres }
@@ -1267,6 +1307,7 @@ myths:
 variants:
   - id: v-styx
     of: child-persephone
+    noRelative: "The version takes Persephone away from Demeter: her parents in it are Zeus and Styx, and Demeter gets no other relative."
     title:
       en: Another mother of Persephone
       pl: Inna matka Persefony
@@ -1378,18 +1419,18 @@ variants:
           fingerprint: sha256:280ff31e3f29bb5d
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:dad57ac9c709f0b16846872c12e7ed965b6289ea278e3a49c0f22130353f29f5
+    date: 2026-12-26
+    fingerprint: sha256:ea3c9f1b7f45628b029e4f4cdbb1832712fb036fdfe5fc1a2a09ed0188f5c519
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:8fac67c4f6127dea5be104d681c93021e4473152c17d124039d249bba0d8cd99
-    of: sha256:ac579616ebb95d110380c17651e8fa5c1be1b45aa5c8f8b8c274d6c9f228ace6
+    date: 2026-12-26
+    fingerprint: sha256:c8d23a11c1f6ceeede617cd1e5dfd8a4488932a34ab64d7db6bcbd6aeefe55da
+    of: sha256:6c3b89ac34757f50eca60970d9e740220b0f3d9c7e0d3e135b9b6072d1fdf99b
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:dad57ac9c709f0b16846872c12e7ed965b6289ea278e3a49c0f22130353f29f5
+    date: 2026-12-26
+    fingerprint: sha256:ea3c9f1b7f45628b029e4f4cdbb1832712fb036fdfe5fc1a2a09ed0188f5c519
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:8fac67c4f6127dea5be104d681c93021e4473152c17d124039d249bba0d8cd99
+    date: 2026-12-26
+    fingerprint: sha256:c8d23a11c1f6ceeede617cd1e5dfd8a4488932a34ab64d7db6bcbd6aeefe55da

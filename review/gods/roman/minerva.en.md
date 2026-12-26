@@ -68,7 +68,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 209.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > wor-shipped as the patroness of all the arts and trades
 
@@ -102,7 +102,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 209.
 
-- *Metamorphoses (Miller), vol. 2*, p. 471<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 481](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n480/mode/1up) (printed 471)
+- *Metamorphoses (Miller), vol. 2*, p. 471<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 481](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n480/mode/1up) (printed 471)
 
   > Minerva, daughter of Jupiter
 
@@ -138,7 +138,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 385.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Minerva was further believed to be the inventor of musical instruments, especially wind instruments
 
@@ -190,7 +190,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 315.
 
-- *Metamorphoses (Miller), vol. 2*, p. 471<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 481](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n480/mode/1up) (printed 471)
+- *Metamorphoses (Miller), vol. 2*, p. 471<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 481](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n480/mode/1up) (printed 471)
 
   > Minerva, daughter of Jupiter
 
@@ -232,7 +232,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 209.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Hence she was represented with a helmet, shield, and a coat of mail
 
@@ -254,7 +254,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 315.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Hence she was represented with a helmet, shield, and a coat of mail
 
@@ -266,7 +266,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: owl</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 471<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 481](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n480/mode/1up) (printed 471)
+- *Metamorphoses (Miller), vol. 2*, p. 471<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 481](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n480/mode/1up) (printed 471)
 
   > Minerva, daughter of Jupiter
 
@@ -292,7 +292,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 301.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > is said to have wielded the thunderbolts of Jupiter, her father
 
@@ -304,7 +304,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Athena<sup>→ greek/athena</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > the Romans easily identified her with the Greek Athena
 
@@ -380,7 +380,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she gave women skill in spinning and weaving, and guided men in the dangers of war.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Minerva, however, was the patroness, not only of females, on whom she conferred skill in sewing, spinning, weaving, &amp;c., but she also guided men in the dangers of war
 
@@ -768,7 +768,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 315.
 
-- *Metamorphoses (Miller), vol. 2*, p. 471<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 481](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n480/mode/1up) (printed 471)
+- *Metamorphoses (Miller), vol. 2*, p. 471<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 481](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n480/mode/1up) (printed 471)
 
   > Minerva, daughter of Jupiter
 
@@ -814,13 +814,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Differs from [`festivals-1`](#st-festivals-1) (Festivals): Ovid writes that the Quinquatrus, her festival in March, is named after a group of five days.
 
-Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 10 (`fasti`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-quinquatrus-1"></a>`v-quinquatrus-1`
 
 <strong>Smith's <em>Dictionary</em> says that the festival was so called because it began on 19 March, the fifth day after the Ides of the month.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > from the 19th to the 23d of March, and was called Quinquatrus, because it began on the fifth day after the ides of the month
 
@@ -838,7 +838,7 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
 <strong>According to Smith's <em>Dictionary</em>, she shared the temple on the Capitol, a hill in Rome, with Jupiter and <ins>Juno</ins><sup>→ roman/juno</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > Minerva was the third. in the number of the Capitoline divinities
 
@@ -848,13 +848,13 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 1104.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > a temple on the Capitoline hill
 
   ✅ Found word for word on scan page 672.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Penates<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 195](https://archive.org/details/dictionaryofgree03smituoft/page/n194/mode/1up) (printed 183)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Penates<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 195](https://archive.org/details/dictionaryofgree03smituoft/page/n194/mode/1up) (printed 183)
 
   > Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol
 
@@ -876,7 +876,7 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 209.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > she had a chapel at the foot of the Caelian hill, where she bore the surname of Capta
 
@@ -1013,7 +1013,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aegis`](../greek/zeus.en.md#g-aegis) aegis: approved by the owner on 2026-12-24
+- [`glossary:aegis`](../greek/zeus.en.md#g-aegis) aegis: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 

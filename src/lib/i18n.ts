@@ -185,6 +185,7 @@ const InterfaceTextsSchema = z.strictObject({
       image: text,
       "plain-page": text,
       "sources-page": text,
+      people: text,
     }),
   }),
 });

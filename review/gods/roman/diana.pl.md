@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](diana.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/diana`, [`content/gods/roman/diana.yaml`](../../../content/gods/roman/diana.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:f8f9ad46c15dc3fd708642f2852b51f3a2138756171bcf92d167d22b2e51101b`
+- **Fingerprint of the Polish text:** `sha256:866c18207864b385cdb30aa5781b5fba0ba861d8b351857eaf6f0b3313b83e23`
 
 ## <a id="contents"></a>Contents
 
@@ -238,7 +238,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/diana` | `pl` | `sha256:f8f9ad46c15dc3fd708642f2852b51f3a2138756171bcf92d167d22b2e51101b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/diana` | `pl` | `sha256:866c18207864b385cdb30aa5781b5fba0ba861d8b351857eaf6f0b3313b83e23` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:diana-cameo-cleveland` | `pl` | `sha256:e1671147c80629292fc603e6f2c5c72260ab595c28eb2e850eb1d1ed400d887d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/diana pl` prints it from the content file.

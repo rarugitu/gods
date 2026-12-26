@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/janus`, [`content/gods/roman/janus.yaml`](../../../content/gods/roman/janus.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 36 (28 sentences, 2 domains, 2 symbols, 2 relatives, 2 cited name forms)
 - **Checker's verdicts:** 34 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 105; 105 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:115767cfd66af4550e2cd46314c82bfa528fbe4675f828a93d8486f108ffa1cc`
+- **Quoted passages:** 106; 106 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:2c327a6f6b43cff96e331783877180e22697bc1ad9b5268dd0c1f46b70765e6d`
 
 ## <a id="contents"></a>Contents
 
@@ -91,7 +91,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 45.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > Janus was the god of the beginning of everything
 
@@ -113,7 +113,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 51.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > Janus was regarded as the god of all entrances and gates
 
@@ -139,7 +139,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 47.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > In some representations he held in his right hand a staff or sceptre, and in his left a key
 
@@ -161,7 +161,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 47.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > In some representations he held in his right hand a staff or sceptre, and in his left a key
 
@@ -175,7 +175,7 @@ Name forms that carry a citation:
 
 #### <a id="st-consort-venilia"></a>`consort-venilia`
 
-<strong>Unions: Venilia</strong>
+<strong>Unions: Venilia<sup>→ roman/venilia, no page yet</sup></strong>
 
 - Ovid, *Metamorphoses* 14\.332–334, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 333](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n332/mode/1up) (printed 323)
 
@@ -183,25 +183,31 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 333.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > VENILIA, wife of Janus, mother of Canens
 
   ✅ Found word for word on scan page 509.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-canens"></a>`child-canens`
 
-<strong>Children: Canens</strong>
+<strong>Children: Canens<sup>→ roman/canens, no page yet</sup> · otherParent: `consort-venilia`</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 444<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 454](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n453/mode/1up) (printed 444)
+- Ovid, *Metamorphoses* 14\.332–338, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 333](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n332/mode/1up) (printed 323)
+
+  > whom once on the Palatine Venilia is said to have borne to two-headed Janus
+
+  ✅ Found word for word on scan page 333.
+
+- *Metamorphoses (Miller), vol. 2*, p. 444<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 454](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n453/mode/1up) (printed 444)
 
   > Canens, daughter of Janus and Venilia, and wife of Picus
 
   ✅ Found word for word on scan page 454.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -223,7 +229,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 47.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > Janus was regarded as the god of all entrances and gates
 
@@ -255,7 +261,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, his name was spoken in prayers even before that of <ins>Jupiter</ins><sup>→ roman/jupiter</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > in all prayers their names were mentioned first
 
@@ -749,7 +755,7 @@ Main version: rank 10 (`fasti`). This variant: rank 11 (`metamorphoses`). ✅ Th
 
 <strong>According to Smith's <em>Dictionary</em>, New Year's Day was his principal festival.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 565](https://archive.org/details/dictionaryofgree02smituoft/page/n564/mode/1up) (printed 551)
 
   > which was the principal festival of the god
 
@@ -894,7 +900,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/janus` | `en` | `sha256:115767cfd66af4550e2cd46314c82bfa528fbe4675f828a93d8486f108ffa1cc` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/janus` | `en` | `sha256:2c327a6f6b43cff96e331783877180e22697bc1ad9b5268dd0c1f46b70765e6d` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:janus-denarius-chicago` | `en` | `sha256:92f6c70cfc479813cddb5d91673527c27a2adc6e064608453a1c9c2a4864ce61` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/janus en` prints it from the content file.

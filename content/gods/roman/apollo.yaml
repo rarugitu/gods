@@ -1,4 +1,4 @@
-# Apollo. Approved by the checks in both languages, 2026-12-24.
+# Apollo. Approved by the checks in both languages, 2026-12-26.
 id: apollo
 pantheon: roman
 type: god
@@ -199,6 +199,7 @@ relatives:
   - id: parent-latona
     kind: parent
     name: { en: Latona, pl: Latona }
+    ref: latona
     cites:
       - source: metamorphoses
         passage: 6.204–215
@@ -209,8 +210,8 @@ relatives:
           - text: "To this story of her wrongs Latona would have added prayers"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:65d4ed06e75021a9
+      date: 2026-12-26
+      fingerprint: sha256:4039357d68dd8596
   - id: sibling-diana
     kind: sibling
     name: { en: Diana, pl: Diana }
@@ -236,6 +237,7 @@ relatives:
   - id: consort-coronis
     kind: consort
     name: { en: Coronis, pl: Koronis }
+    ref: coronis
     cites:
       - source: fasti
         passage: "1.291"
@@ -245,11 +247,13 @@ relatives:
           - text: "received him whom the nymph Coronis bore to Phoebus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:e27c1e9058f23257
+      date: 2026-12-26
+      fingerprint: sha256:e4fec4b432a60f1b
   - id: child-aesculapius
     kind: child
     name: { en: Aesculapius, pl: Eskulap }
+    ref: aesculapius
+    otherParent: consort-coronis
     cites:
       - source: metamorphoses
         passage: 15.638–639
@@ -266,8 +270,8 @@ relatives:
           - text: "Aesculapius, son of Apollo and Coronis"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:8c52cab797a6b73a
+      date: 2026-12-26
+      fingerprint: sha256:b8b0b520af4f3df5
   - id: counterpart-apollo
     kind: counterpart
     name: { en: Apollo, pl: Apollo }
@@ -937,18 +941,18 @@ flags:
     answer: "„Święta noszące jego imię”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:6ffdcb43fe23f052b3c30d7ff2dc8e36d960ba5cdecfffb139392e114855b678
+    date: 2026-12-26
+    fingerprint: sha256:316ffeb3f01870cb6f6bcafc0f14edc36fb9285a1d6c0691b75a658af535525c
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:80b0adcf8ad1b6667cca2dc02677e5fed4c37d47527591dfe3bb6aa35aad0df1
-    of: sha256:a5b1cb0ca4758b3575595c42b241a2b8dea70f01dc564521f5c3c1e7cbd23d38
+    date: 2026-12-26
+    fingerprint: sha256:853f4dc91104d5d6908c62c65bdd192cd7e6ec4f23acc31be4f4b71db7cb6d85
+    of: sha256:66c57a7cae4aa6b4691498a6ebdecd1510bf2eaa5f47eaa603dddbaacb5de731
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:6ffdcb43fe23f052b3c30d7ff2dc8e36d960ba5cdecfffb139392e114855b678
+    date: 2026-12-26
+    fingerprint: sha256:316ffeb3f01870cb6f6bcafc0f14edc36fb9285a1d6c0691b75a658af535525c
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:80b0adcf8ad1b6667cca2dc02677e5fed4c37d47527591dfe3bb6aa35aad0df1
+    date: 2026-12-26
+    fingerprint: sha256:853f4dc91104d5d6908c62c65bdd192cd7e6ec4f23acc31be4f4b71db7cb6d85

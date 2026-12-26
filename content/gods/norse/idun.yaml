@@ -1,4 +1,4 @@
-# Idun. Approved by the checks in both languages, 2026-12-25.
+# Idun. Approved by the checks in both languages, 2026-12-26.
 id: idun
 pantheon: norse
 type: god
@@ -911,8 +911,44 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:3625e03e93767d74
-notKnown:
-  - variants
+variants:
+  - id: v-loki
+    of: theft-3
+    title:
+      en: Loki brings her to the giant
+      pl: Loki przyprowadza ją do olbrzyma
+    claims:
+      - id: v-loki-1
+        text:
+          en: "In the song Haustlong, which the *Prose Edda* quotes, Loki himself brings Idun to the home of the giant."
+          pl: "W pieśni Haustlong, którą przytacza *Edda prozaiczna*, sam Loki przyprowadza Idun do siedziby olbrzyma."
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 184
+            volume: prose-edda
+            pages: [192]
+            quotes:
+              - text: "From this saga Thjodolf, of Hvin, composed the following song in his Haustlong"
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 186
+            volume: prose-edda
+            pages: [194]
+            quotes:
+              - text: "Brisingamen's thief Afterward brought Idun To the gard of the giant."
+          - source: edition-notes
+            work: juengere-edda
+            passage: p. 165
+            volume: juengere-edda
+            pages: [172]
+            quotes:
+              - text: "Der Dieb des Brifingemen: Eoli."
+              - text: "Loki hatte fie ihm um den Preis feiner Sreiheit ausgeliefert."
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:87694c8f372b3356
 flags:
   - note: "The quote of quarrel-6: Lelewel prints „Braga”, from his form „Brag”. Shown as „Bragiego”, or as printed? Recommended: „Bragiego”; the modern form of a god’s own name takes no mark (guide, 10.3), as with „Baldura” for „Baldera”. The check warns of the changed name; the page image was compared."
     by: checker
@@ -928,18 +964,18 @@ flags:
     answer: "„[Bragiego]”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:3a9c6228cb53b3bf2f86884f40899fce922b03ed8379e638f76ac5fcc4443290
+    date: 2026-12-26
+    fingerprint: sha256:a784b6f01f63c83553a78d2599ab5aa9880778016cc5ef792d8b6427898ab444
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:e56b357962336145576ca4bfac64e56e1ce143bfe55c1f04b0c846e0f8e765f9
-    of: sha256:e57049bbf24f1101b82182312f4eaf1bbb5edd39c9576ee6cc8317938675d456
+    date: 2026-12-26
+    fingerprint: sha256:02ef0721f08b81efa67c47847b366906df6d57074bf80cda306e20c2c636f807
+    of: sha256:6ed9c650bdfe23a26d500969b8f1ca97197d80558b589f089e888c5d9163b86b
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:3a9c6228cb53b3bf2f86884f40899fce922b03ed8379e638f76ac5fcc4443290
+    date: 2026-12-26
+    fingerprint: sha256:a784b6f01f63c83553a78d2599ab5aa9880778016cc5ef792d8b6427898ab444
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:e56b357962336145576ca4bfac64e56e1ce143bfe55c1f04b0c846e0f8e765f9
+    date: 2026-12-26
+    fingerprint: sha256:02ef0721f08b81efa67c47847b366906df6d57074bf80cda306e20c2c636f807

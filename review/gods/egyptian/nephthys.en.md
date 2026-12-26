@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/nephthys`, [`content/gods/egyptian/nephthys.yaml`](../../../content/gods/egyptian/nephthys.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 57 (37 sentences, 3 domains, 4 symbols, 12 relatives, 1 cited name form)
 - **Checker's verdicts:** 56 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 167; 167 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:6a3296493017a559910b26d49dbab86a3437f3205588dae039419a10e6534767`
+- **Fingerprint of the English text and its evidence:** `sha256:1c84484f6cf34478cfcc3ad6e9fcaa72e440cf6088e06251d83a97097055c134`
 
 ## <a id="contents"></a>Contents
 
@@ -155,9 +155,9 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-25).
 
-#### <a id="st-horns"></a>`horns`
+#### <a id="st-horns-and-disk"></a>`horns-and-disk`
 
-<strong>Symbol: Horns and disk</strong>
+<strong>Symbol: Horns with the sun disk</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 2*, p. 255<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 359](https://archive.org/details/godsofegyptianso02budg/page/n358/mode/1up) (printed 255)
 
@@ -175,11 +175,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 136.
 
-  > Horns and the disk sometimes symbolized her
+  > Horns and the disk sometimes symbolized her as mistress of the sunny sky
 
   ✅ Found word for word on scan page 136.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-name-sign"></a>`name-sign`
 
@@ -219,7 +219,7 @@ Name forms that carry a citation:
 
 #### <a id="st-geb"></a>`geb`
 
-<strong>Parents: Geb</strong>
+<strong>Parents: Geb<sup>→ egyptian/geb, no page yet</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -235,11 +235,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 133.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut</strong>
+<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -251,11 +251,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 133.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Parents: Shu</strong>
+<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -269,11 +269,11 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-tefnut"></a>`tefnut`
 
-<strong>Parents: Tefnut</strong>
+<strong>Parents: Tefnut<sup>→ egyptian/tefnut, no page yet</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -287,7 +287,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-osiris"></a>`osiris`
 
@@ -355,7 +355,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 #### <a id="st-horus-the-elder"></a>`horus-the-elder`
 
-<strong>Siblings: Horus the Elder</strong>
+<strong>Siblings: Horus the Elder<sup>→ egyptian/horus-the-elder, no page yet</sup></strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278), [scan page 301](https://archive.org/details/thricegreatesthe01hermuoft/page/n300/mode/1up) (printed 279), [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
 
@@ -367,15 +367,15 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
+  > whom they call Apollo, and some call Elder Horus
+
+  ✅ Found word for word on scan page 301.
+
   > On the fifth Nephthys
 
   ✅ Found word for word on scan page 302.
 
-  > that he is called Elder Horus by Egyptians
-
-  ✅ Found word for word on scan page 302.
-
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-set-consort"></a>`set-consort`
 
@@ -413,7 +413,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 #### <a id="st-anubis"></a>`anubis`
 
-<strong>Children: Anubis<sup>→ egyptian/anubis</sup></strong>
+<strong>Children: Anubis<sup>→ egyptian/anubis</sup> · otherParent: `osiris-consort`</strong>
 
 - Plutarch, *On Isis and Osiris* 14, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 306](https://archive.org/details/thricegreatesthe01hermuoft/page/n305/mode/1up) (printed 284)
 
@@ -435,11 +435,13 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 337.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-aphrodite"></a>`aphrodite`
 
 <strong>Counterparts: Aphrodite<sup>→ greek/aphrodite</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
 
@@ -447,7 +449,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 302.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -977,7 +979,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 ### <a id="var-v-shu"></a>Variant `v-shu`: Daughter of Shu and Tefnut
 
-Differs from [`geb`](#st-geb) (Relatives): Parents: Geb
+Differs from [`geb`](#st-geb) (Relatives): Parents: Geb<sup>→ egyptian/geb, no page yet</sup>
 
 Main version: rank 21 (`legends-of-the-gods`). This variant: rank 21 (`legends-of-the-gods`). Both rest on the same source.
 
@@ -1019,9 +1021,11 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
 ### <a id="var-v-anubis"></a>Variant `v-anubis`: The father of Anubis
 
-Differs from [`anubis`](#st-anubis) (Relatives): Children: Anubis<sup>→ egyptian/anubis</sup>
+Differs from [`anubis`](#st-anubis) (Relatives): Children: Anubis<sup>→ egyptian/anubis</sup> · otherParent: `osiris-consort`
 
 Main version: rank 23 (`isis-and-osiris`). This variant: rank 28 (`edition-notes`). ✅ The main version has the higher-ranked source.
+
+No relative carries this variant. Reason given: It changes the father of Anubis alone; Osiris and Set both stand above as unions, and the page of Anubis carries Set as the other father.
 
 #### <a id="st-v-anubis-1"></a>`v-anubis-1`
 
@@ -1343,7 +1347,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/nephthys` | `en` | `sha256:6a3296493017a559910b26d49dbab86a3437f3205588dae039419a10e6534767` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/nephthys` | `en` | `sha256:1c84484f6cf34478cfcc3ad6e9fcaa72e440cf6088e06251d83a97097055c134` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:nephthys-statuette-met` | `en` | `sha256:19e81f50ed386bc2039f1b81d25efa54c7ba8e71eec5fdf76233fce2a48bec33` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/nephthys en` prints it from the content file.

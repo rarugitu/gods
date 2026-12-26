@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/tyr`, [`content/gods/norse/tyr.yaml`](../../../content/gods/norse/tyr.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 47 (41 sentences, 2 domains, 1 symbol, 3 relatives)
 - **Checker's verdicts:** 47 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 2 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 125; 123 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:30aa7b2802b343963217ea9f58e09388790aaa732e88a34dcd2f001a26817aa2`
+- **Fingerprint of the English text and its evidence:** `sha256:93b43bce936133a546c6a8b8a7410e4938160a19f619ffa3cdea63cc24b73ed6`
 
 ## <a id="contents"></a>Contents
 
@@ -75,7 +75,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 95.
 
-- *The Poetic Edda (Bellows)*, p. 140<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 180](https://archive.org/details/poeticedda00edda/page/n179/mode/1up) (printed 140)
+- *The Poetic Edda (Bellows)*, p. 140<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 180](https://archive.org/details/poeticedda00edda/page/n179/mode/1up) (printed 140)
 
   > Tyr: the god of battle
 
@@ -127,7 +127,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-hymir"></a>`parent-hymir`
 
-<strong>Parents: Hymir</strong>
+<strong>Parents: Hymir<sup>→ norse/hymir, no page yet</sup></strong>
 
 - *Poetic Edda*, Hymiskvitha 4–11, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 180](https://archive.org/details/poeticedda00edda/page/n179/mode/1up) (printed 140), [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
 
@@ -151,11 +151,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 182.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-mother"></a>`parent-mother`
 
-<strong>Parents: Hymir's wife</strong>
+<strong>Parents: Hymir's wife<sup>→ norse/hymir-wife, no page yet</sup></strong>
 
 - *Poetic Edda*, Hymiskvitha 8–9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
 
@@ -171,7 +171,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 182.
 
-- *The Poetic Edda (Bellows)*, pp. 141–142<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
+- *The Poetic Edda (Bellows)*, pp. 141–142<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
 
   > The youth: Tyr
 
@@ -181,7 +181,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 182.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-odin"></a>`parent-odin`
 
@@ -189,7 +189,9 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 9 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+The page of the relative does not record this. Reason given: An answer of 2026-12-24 on the page of Odin leaves the relation to this page, and that page has five variants already.
+
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 9 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > umfchreibt man Tyr? — Man nennt ihn den
 
@@ -199,7 +201,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 149.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -273,7 +275,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 182.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 9 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 9 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > umfchreibt man Tyr? — Man nennt ihn den
 
@@ -299,7 +301,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 151.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -375,7 +377,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 433.
 
-- *The Poetic Edda (Bellows)*, p. 391<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 433](https://archive.org/details/poeticedda00edda/page/n432/mode/1up) (printed 391)
+- *The Poetic Edda (Bellows)*, p. 391<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 433](https://archive.org/details/poeticedda00edda/page/n432/mode/1up) (printed 391)
 
   > Tree of battle: warrior.
 
@@ -387,7 +389,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, calls Tyr the sword-god and notes that "tyr" is also the name of a rune.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 391<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 433](https://archive.org/details/poeticedda00edda/page/n432/mode/1up) (printed 391)
+- *The Poetic Edda (Bellows)*, p. 391<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 433](https://archive.org/details/poeticedda00edda/page/n432/mode/1up) (printed 391)
 
   > Tyr: the sword-god
 
@@ -731,7 +733,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 180.
 
-- *The Poetic Edda (Bellows)*, p. 140<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 180](https://archive.org/details/poeticedda00edda/page/n179/mode/1up) (printed 140)
+- *The Poetic Edda (Bellows)*, p. 140<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 180](https://archive.org/details/poeticedda00edda/page/n179/mode/1up) (printed 140)
 
   > Hlorrithi: Thor.
 
@@ -761,7 +763,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 182.
 
-- *The Poetic Edda (Bellows)*, pp. 141–142<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
+- *The Poetic Edda (Bellows)*, pp. 141–142<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141), [scan page 182](https://archive.org/details/poeticedda00edda/page/n181/mode/1up) (printed 142)
 
   > The youth: Tyr, whose extraordinary grandmother is
 
@@ -787,7 +789,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 182.
 
-- *The Poetic Edda (Bellows)*, p. 143<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 183](https://archive.org/details/poeticedda00edda/page/n182/mode/1up) (printed 143)
+- *The Poetic Edda (Bellows)*, p. 143<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 183](https://archive.org/details/poeticedda00edda/page/n182/mode/1up) (printed 143)
 
   > the one under which Thor and Tyr are hiding
 
@@ -813,7 +815,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 188.
 
-- *The Poetic Edda (Bellows)*, p. 148<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 188](https://archive.org/details/poeticedda00edda/page/n187/mode/1up) (printed 148)
+- *The Poetic Edda (Bellows)*, p. 148<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 188](https://archive.org/details/poeticedda00edda/page/n187/mode/1up) (printed 148)
 
   > The father of Mothi and Sif’s husband: Thor.
 
@@ -837,7 +839,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Loki’s taunts to the assembled gods and goddesses
 
@@ -883,7 +885,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 204.
 
-- *The Poetic Edda (Bellows)*, p. 164<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 204](https://archive.org/details/poeticedda00edda/page/n203/mode/1up) (printed 164)
+- *The Poetic Edda (Bellows)*, p. 164<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 204](https://archive.org/details/poeticedda00edda/page/n203/mode/1up) (printed 164)
 
   > Fenrir: the wolf, Loki’s son
 
@@ -996,9 +998,9 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
 ### <a id="var-v-odin"></a>Variant `v-odin`: A son of Odin
 
-Differs from [`parent-hymir`](#st-parent-hymir) (Relatives): Parents: Hymir
+Differs from [`parent-hymir`](#st-parent-hymir) (Relatives): Parents: Hymir<sup>→ norse/hymir, no page yet</sup>
 
-Main version: rank 14 (`poetic-edda`). This variant: rank 19 (`edition-notes`). ✅ The main version has the higher-ranked source.
+Main version: rank 14 (`poetic-edda`). This variant: rank 28 (`edition-notes`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`parent-odin`](#st-parent-odin).
 
@@ -1006,7 +1008,7 @@ Relatives that belong to this variant: [`parent-odin`](#st-parent-odin).
 
 <strong>The <em>Prose Edda</em> calls Tyr a son of <ins>Odin</ins><sup>→ norse/odin</sup>.</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 9 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 9 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > umfchreibt man Tyr? — Man nennt ihn den
 
@@ -1022,7 +1024,7 @@ Relatives that belong to this variant: [`parent-odin`](#st-parent-odin).
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, finds it unclear why Tyr calls the giant Hymir his father in one of its poems.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 141<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141)
+- *The Poetic Edda (Bellows)*, p. 141<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 181](https://archive.org/details/poeticedda00edda/page/n180/mode/1up) (printed 141)
 
   > It is not clear why Tyr, who is elsewhere spoken of as a son of Othin, should here call Hymir his father.
 
@@ -1104,7 +1106,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/tyr` | `en` | `sha256:30aa7b2802b343963217ea9f58e09388790aaa732e88a34dcd2f001a26817aa2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/tyr` | `en` | `sha256:93b43bce936133a546c6a8b8a7410e4938160a19f619ffa3cdea63cc24b73ed6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:tyr-illustration-california` | `en` | `sha256:cf0d8ba11b04d2686401b5d2f23553aeb9d8fb1ce7ed229c3604ec9c30d832f1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/tyr en` prints it from the content file.

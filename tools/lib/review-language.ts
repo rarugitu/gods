@@ -155,6 +155,14 @@ function nameRows(
         rows.push(row(code(pathText(site.path)), site.value));
       }
       break;
+    case "people":
+      for (const [key, person] of Object.entries(doc.people)) {
+        rows.push(row(`Person ${code(key)}`, person.name));
+        for (const relative of person.relatives ?? []) {
+          rows.push(row(`Relative ${code(relative.id)}`, relative.name));
+        }
+      }
+      break;
     case "image":
       break;
   }

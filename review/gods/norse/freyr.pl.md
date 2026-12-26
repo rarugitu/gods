@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](freyr.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/freyr`, [`content/gods/norse/freyr.yaml`](../../../content/gods/norse/freyr.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 54 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:94840b68efb22bbef8e2d36877ef9cbb44f1b1e5e0d3e5c8af63e9dbc0aa6f0d`
+- **Fingerprint of the Polish text:** `sha256:d9cac60a7898353b25e59b085f54536b235957e51cfc320fb0f103289d1807a6`
 
 ## <a id="contents"></a>Contents
 
@@ -52,7 +52,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Title of the variant `v-skirnir` | Skadi and Skirnir | Skadi i Skirnir |
 | Title of the variant `v-ship` | The ship of Odin | Statek Odyna |
 
-The same in every language: Freyr (`non`, Old Norse); Frey (`en`, English).
+The same in every language: Freyr (`non`, Old Norse); Frey (`en`, English); Yngve (`en`, English).
 
 Labels the page takes from the data files. They are shared by all pages and are not part of this page's approval:
 
@@ -188,6 +188,7 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 12, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 12, przeł. Laing (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 24, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 13, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 13, przeł. Laing (ang.) |
 | *Poetic Edda*, Grimnismol 43, trans. Bellows | *Edda poetycka*, Grimnismol 43, przeł. Bellows (ang.) |
@@ -201,7 +202,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Poetic Edda (Bellows)*, p. 163 | *Edda poetycka (Bellows)*, s. 163 |
 | *The Poetic Edda (Bellows)*, p. 22 | *Edda poetycka (Bellows)*, s. 22 |
 | *Poetic Edda*, Hyndluljoth 32, trans. Bellows | *Edda poetycka*, Hyndluljoth 32, przeł. Bellows (ang.) |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 12, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 12, przeł. Laing (ang.) |
 | *Poetic Edda*, Lokasenna 42, trans. Bellows | *Edda poetycka*, Lokasenna 42, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson (ang.) |
 | *Poetic Edda*, Skirnismol 38–40, trans. Bellows | *Edda poetycka*, Skirnismol 38–40, przeł. Bellows (ang.) |
@@ -313,7 +313,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/freyr` | `pl` | `sha256:94840b68efb22bbef8e2d36877ef9cbb44f1b1e5e0d3e5c8af63e9dbc0aa6f0d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/freyr` | `pl` | `sha256:d9cac60a7898353b25e59b085f54536b235957e51cfc320fb0f103289d1807a6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:skidbladnir` | `pl` | `sha256:936c8cdb6b280b203fa6a950b75feea73c4462088fc06e1b1837f9b9536efcbe`<br>recorded with `with: norse/freyr` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyr-engraving-smk` | `pl` | `sha256:335276417328f8e9b798054984cbecc83bd648de3788f71b70d0c6e692641d43` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/juno`, [`content/gods/roman/juno.yaml`](../../../content/gods/roman/juno.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 49 (31 sentences, 3 domains, 3 symbols, 12 relatives)
-- **Checker's verdicts:** 49 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 52 (32 sentences, 3 domains, 3 symbols, 13 relatives, 1 cited name form)
+- **Checker's verdicts:** 51 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 149; 149 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:5a2584b2d5bc9b006b26b2216d27e3476fd54b567dbd61ca0d9c3a371f00aa03`
+- **Quoted passages:** 162; 162 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:6db068970b1d6c388dadc380a2f53f28c3b3f8e414874d8a71ce707632416635`
 
 ## <a id="contents"></a>Contents
 
@@ -50,7 +50,25 @@ This sheet is the record of the check of the **English** text: every statement w
 
 - **Main name:** Juno
 - **Original form:** Iuno (`la`, Latin)
-- **Other spellings:** Juno (`pl`, Polski)
+- **Other spellings:** Saturnia (`la`, Latin); Juno (`pl`, Polski)
+
+Name forms that carry a citation:
+
+#### <a id="st--other-name-0"></a>`other-name:0`
+
+<strong>Other spelling: Saturnia (`la`, Latin)</strong>
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+
+  > Saturnia, an epithet of Juno as the daughter of Saturn
+
+  ✅ Found word for word on scan page 500.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnia<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 735](https://archive.org/details/dictionaryofgree03smituoft/page/n734/mode/1up) (printed 723)
+
+  > that is, a daughter of Saturnus, and accordingly used as a surname of Juno and Vesta
+
+  ✅ Found word for word on scan page 735.
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -88,7 +106,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > Women in childbed invoked Juno Lucina to help them
 
@@ -198,7 +216,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-ops"></a>`parent-ops`
 
-<strong>Parents: Ops</strong>
+<strong>Parents: Ops<sup>→ roman/ops, no page yet</sup></strong>
 
 - Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
 
@@ -206,7 +224,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > his wife was Ops, his sister
 
@@ -216,7 +234,35 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-parent-rhea"></a>`parent-rhea`
+
+<strong>Parents: Rhea<sup>→ roman/rhea, no page yet</sup></strong>
+
+Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
+
+- Ovid, *Fasti* 4\.197–202, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 229](https://archive.org/details/fastiofovid0001jame/page/n228/mode/1up) (printed 191)
+
+  > Saturn was given this oracle
+
+  ✅ Found word for word on scan page 229.
+
+  > the god devoured his offspring as fast as they were born
+
+  ✅ Found word for word on scan page 229.
+
+  > Many a time did Rhea grumble, to be so often big with child, yet never be a mother
+
+  ✅ Found word for word on scan page 229.
+
+- *Metamorphoses (Miller), vol. 2*, p. 463<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 473](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n472/mode/1up) (printed 463)
+
+  > Iuno, daughter of Saturn (see Saturnia) and Rhea
+
+  ✅ Found word for word on scan page 473.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-jupiter"></a>`sibling-jupiter`
 
@@ -252,9 +298,9 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-pluto"></a>`sibling-pluto`
 
-<strong>Siblings: Pluto</strong>
+<strong>Siblings: Pluto<sup>→ roman/pluto, no page yet</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
 
@@ -268,7 +314,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-ceres"></a>`sibling-ceres`
 
@@ -284,7 +330,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > also Juno, Ceres, and Vesta
 
@@ -306,7 +352,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > also Juno, Ceres, and Vesta
 
@@ -332,23 +378,27 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-mars"></a>`child-mars`
 
-<strong>Children: Mars<sup>→ roman/mars</sup></strong>
+<strong>Children: Mars<sup>→ roman/mars</sup> · otherParent: `none`</strong>
 
-- Ovid, *Fasti* 5\.255–258, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 303](https://archive.org/details/fastiofovid0001jame/page/n302/mode/1up) (printed 265)
+- Ovid, *Fasti* 5\.239–258, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 303](https://archive.org/details/fastiofovid0001jame/page/n302/mode/1up) (printed 265)
+
+  > becoming a mother without a husband, and of bringing forth without contact with a man
+
+  ✅ Found word for word on scan page 303.
 
   > touched Juno, and she conceived when it touched her bosom
 
   ✅ Found word for word on scan page 303.
 
-  > her wish was granted, and Mars was born
+  > Mars was born
 
   ✅ Found word for word on scan page 303.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-vulcan"></a>`child-vulcan`
 
-<strong>Children: Vulcan<sup>→ roman/vulcan</sup></strong>
+<strong>Children: Vulcan<sup>→ roman/vulcan</sup> · otherParent: `consort-jupiter`</strong>
 
 - Ovid, *Metamorphoses* 4\.173–174, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 211](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n210/mode/1up) (printed 191)
 
@@ -356,11 +406,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 211.
 
-✅ **Checker: supported** (2026-12-24).
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+
+  > wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars
+
+  ✅ Found word for word on scan page 474.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-hebe"></a>`child-hebe`
 
-<strong>Children: Hebe</strong>
+<strong>Children: Hebe<sup>→ roman/hebe, no page yet</sup> · otherParent: `none`</strong>
 
 - Ovid, *Metamorphoses* 9\.400–401, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 41](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n40/mode/1up) (printed 31)
 
@@ -368,13 +424,19 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 41.
 
-✅ **Checker: supported** (2026-12-24).
+- *Metamorphoses (Miller), vol. 2*, p. 457<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 467](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n466/mode/1up) (printed 457)
+
+  > Hebe, daughter of Juno, born without father
+
+  ✅ Found word for word on scan page 467.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-hera"></a>`counterpart-hera`
 
 <strong>Counterparts: Hera<sup>→ greek/hera</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > The Romans identified at an early time their Juno with Hera
 
@@ -428,7 +490,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she accompanied every woman from birth to the end of her life.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > main feature of her character is
 
@@ -500,7 +562,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 269.
 
-- *Metamorphoses (Miller), vol. 2*, p. 465<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 475](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n474/mode/1up) (printed 465)
+- *Metamorphoses (Miller), vol. 2*, p. 465<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 475](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n474/mode/1up) (printed 465)
 
   > Latium, a country in Central Italy
 
@@ -938,17 +1000,51 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ## <a id="sec-variants"></a>Variants
 
+### <a id="var-v-rhea"></a>Variant `v-rhea`: Rhea as her mother
+
+Differs from [`parent-ops`](#st-parent-ops) (Relatives): Parents: Ops<sup>→ roman/ops, no page yet</sup>
+
+Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on the same source.
+
+Relatives that belong to this variant: [`parent-rhea`](#st-parent-rhea).
+
+#### <a id="st-v-rhea-1"></a>`v-rhea-1`
+
+<strong>In one passage of the <em>Fasti</em>, Ovid makes Ops the mother of Juno; in another, Rhea bears the children of Saturn.</strong>
+
+- Ovid, *Fasti* 4\.197–202, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 229](https://archive.org/details/fastiofovid0001jame/page/n228/mode/1up) (printed 191)
+
+  > Saturn was given this oracle
+
+  ✅ Found word for word on scan page 229.
+
+  > the god devoured his offspring as fast as they were born
+
+  ✅ Found word for word on scan page 229.
+
+  > Many a time did Rhea grumble, to be so often big with child, yet never be a mother
+
+  ✅ Found word for word on scan page 229.
+
+- Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
+
+  > Juno and Ceres were born of Ops by Saturn’s seed
+
+  ✅ Found word for word on scan page 357.
+
+✅ **Checker: supported** (2026-12-26).
+
 ### <a id="var-v-mars"></a>Variant `v-mars`: The father of Mars
 
 Differs from [`flower-5`](#st-flower-5) (Myth: The flower that gave her Mars): Juno conceives, goes to Thrace, and <ins>Mars</ins><sup>→ roman/mars</sup> is born.
 
-Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ The main version has the higher-ranked source.
+Main version: rank 10 (`fasti`). This variant: rank 28 (`edition-notes`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-mars-1"></a>`v-mars-1`
 
 <strong>The index of Miller's edition of the <em>Metamorphoses</em> names Mars as a son of Jupiter and Juno.</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > luppiter, the son of Saturn and Rhea (see Saturnius)
 
@@ -1018,7 +1114,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, women in childbirth called on her as Juno Lucina.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > Women in childbed invoked Juno Lucina to help them
 
@@ -1036,7 +1132,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 349.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > Moneta she had a temple on the Capitoline hill, which contained the mint
 
@@ -1110,7 +1206,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > took place on the 1 st of March
 
@@ -1122,7 +1218,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>Smith calls the women's festival of that day the Matronalia.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Juno<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 672](https://archive.org/details/dictionaryofgree02smituoft/page/n671/mode/1up) (printed 658)
 
   > celebrated by all the women
 
@@ -1209,10 +1305,10 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
-- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-24
-- [`glossary:argus`](../greek/hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-24
-- [`glossary:semele`](../greek/dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-24
+- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
+- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
+- [`glossary:argus`](../greek/hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-26
+- [`glossary:semele`](../greek/dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1228,7 +1324,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/juno` | `en` | `sha256:5a2584b2d5bc9b006b26b2216d27e3476fd54b567dbd61ca0d9c3a371f00aa03` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/juno` | `en` | `sha256:6db068970b1d6c388dadc380a2f53f28c3b3f8e414874d8a71ce707632416635` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:juno-statuette-met` | `en` | `sha256:45c318e12ec0c6ccaf8d0148e65376d16206ff502176860655132ae6ae92c80a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/juno en` prints it from the content file.

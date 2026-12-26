@@ -105,10 +105,10 @@ symbols:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:ac763480700e2fe5
-  - id: horns
+  - id: horns-and-disk
     name:
-      en: Horns and disk
-      pl: rogi i tarcza
+      en: Horns with the sun disk
+      pl: rogi z tarczą słoneczną
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -126,11 +126,11 @@ symbols:
           - 136
         quotes:
           - text: the obscure goddess Nephthys
-          - text: Horns and the disk sometimes symbolized her
+          - text: Horns and the disk sometimes symbolized her as mistress of the sunny sky
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:6e46618dbdf04a5e
+      date: 2026-12-26
+      fingerprint: sha256:f84421dfc1e2a007
   - id: name-sign
     name:
       en: Sign of her name on her head
@@ -173,6 +173,7 @@ relatives:
     name:
       en: Geb
       pl: Geb
+    ref: geb
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -185,13 +186,14 @@ relatives:
           - text: and Set, and [sis, and Nephthys at one birth
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:35858b3b4a4084c0
+      date: 2026-12-26
+      fingerprint: sha256:bff01aeabf65c430
   - id: nut
     kind: parent
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -203,13 +205,14 @@ relatives:
           - text: and Set, and [sis, and Nephthys at one birth
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:c8dffcf09a8b719d
+      date: 2026-12-26
+      fingerprint: sha256:dc014d73f31f5bd4
   - id: shu
     kind: parent
     name:
       en: Shu
       pl: Szu
+    ref: shu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -222,13 +225,14 @@ relatives:
           - text: and Set, ‘and Isis, and “Nephthys
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:2fb753b7da60d7ef
+      date: 2026-12-26
+      fingerprint: sha256:df8cffab451cface
   - id: tefnut
     kind: parent
     name:
       en: Tefnut
       pl: Tefnut
+    ref: tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -241,8 +245,8 @@ relatives:
           - text: and Set, ‘and Isis, and “Nephthys
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:5f95d127d0f03bc2
+      date: 2026-12-26
+      fingerprint: sha256:52f714aa7172d5b1
   - id: osiris
     kind: sibling
     name:
@@ -322,6 +326,7 @@ relatives:
     name:
       en: Horus the Elder
       pl: Horus Starszy
+    ref: horus-the-elder
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -335,14 +340,14 @@ relatives:
             page: 300
           - text: And on the second [they say] Aroueris
             page: 301
+          - text: whom they call Apollo, and some call Elder Horus
+            page: 301
           - text: On the fifth Nephthys
-            page: 302
-          - text: that he is called Elder Horus by Egyptians
             page: 302
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:c8247ade85820075
+      date: 2026-12-26
+      fingerprint: sha256:ae40555f562694d6
   - id: set-consort
     kind: consort
     name:
@@ -394,6 +399,7 @@ relatives:
       en: Anubis
       pl: Anubis
     ref: anubis
+    otherParent: osiris-consort
     cites:
       - source: isis-and-osiris
         passage: "14"
@@ -413,14 +419,15 @@ relatives:
           - text: but Nephthys Anubis clandestinely
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:914a4c1153536d8f
+      date: 2026-12-26
+      fingerprint: sha256:5c5eac9d65b4ca88
   - id: aphrodite
     kind: counterpart
     name:
       en: Aphrodite
       pl: Afrodyta
     ref: greek/aphrodite
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -431,8 +438,8 @@ relatives:
           - text: On the fifth Nephthys, whom they name End and Aphrodite, while some [call] her also Victory.
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:9b0d31e3115a1fd0
+      date: 2026-12-26
+      fingerprint: sha256:2eb49974283f8cdb
 
 image: nephthys-statuette-met
 
@@ -1034,6 +1041,7 @@ variants:
     title:
       en: The father of Anubis
       pl: Ojciec Anubisa
+    noRelative: It changes the father of Anubis alone; Osiris and Set both stand above as unions, and the page of Anubis carries Set as the other father.
     claims:
       - id: v-anubis-1
         text:
@@ -1304,18 +1312,18 @@ flags:
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:6a3296493017a559910b26d49dbab86a3437f3205588dae039419a10e6534767
+    date: 2026-12-26
+    fingerprint: sha256:1c84484f6cf34478cfcc3ad6e9fcaa72e440cf6088e06251d83a97097055c134
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:1e329c3946dbb87b16056078dea2790d4666f529521a7e7278dbb11eb00c3a95
-    of: sha256:79fde0a182103be5cfe85cf2a7da18af5efdbe432f813c3799056fa3a84dfdce
+    date: 2026-12-26
+    fingerprint: sha256:c3152c3a86ff010ae6fb3a71736f06fb5f1491db039781978845e5b082bc2ec7
+    of: sha256:0d641c2b96b9ab30972ad3e9c13830d9b75509bc7112cc2067164888575dfb5a
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:6a3296493017a559910b26d49dbab86a3437f3205588dae039419a10e6534767
+    date: 2026-12-26
+    fingerprint: sha256:1c84484f6cf34478cfcc3ad6e9fcaa72e440cf6088e06251d83a97097055c134
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:1e329c3946dbb87b16056078dea2790d4666f529521a7e7278dbb11eb00c3a95
+    date: 2026-12-26
+    fingerprint: sha256:c3152c3a86ff010ae6fb3a71736f06fb5f1491db039781978845e5b082bc2ec7

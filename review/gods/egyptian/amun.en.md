@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/amun`, [`content/gods/egyptian/amun.yaml`](../../../content/gods/egyptian/amun.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 53 (37 sentences, 4 domains, 3 symbols, 5 relatives, 4 cited name forms)
 - **Checker's verdicts:** 49 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 144; 144 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e55c88cef6ec31d78396728c9e7265343ddc076849c7c04f55bcc124ac9d8e2f`
+- **Quoted passages:** 145; 145 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:8c406f4b6239fdc64dfebaec017333f985891cd7ca15a9ccbe1c3b5228803e30`
 
 ## <a id="contents"></a>Contents
 
@@ -96,9 +96,9 @@ Name forms that carry a citation:
 
 ## <a id="sec-domains"></a>Domains
 
-#### <a id="st--domain-beginnings"></a>`domain:beginnings`
+#### <a id="st--domain-creation"></a>`domain:creation`
 
-<strong>Domain: Beginnings</strong>
+<strong>Domain: Creation</strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 645, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 133](https://archive.org/details/bookofdeadenglis0003unse/page/n132/mode/1up) (printed 645)
 
@@ -118,7 +118,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 135.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st--domain-sun"></a>`domain:sun`
 
@@ -256,7 +256,7 @@ Name forms that carry a citation:
 
 #### <a id="st-mut"></a>`mut`
 
-<strong>Unions: Mut</strong>
+<strong>Unions: Mut<sup>→ egyptian/mut, no page yet</sup></strong>
 
 - Budge, *The Gods of the Egyptians, vol. 2*, p. 28<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 54](https://archive.org/details/godsofegyptianso02budg/page/n53/mode/1up) (printed 28)
 
@@ -274,11 +274,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 170.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-amonet"></a>`amonet`
 
-<strong>Unions: Amonet</strong>
+<strong>Unions: Amonet<sup>→ egyptian/amonet, no page yet</sup></strong>
 
 - Budge, *The Gods of the Egyptians, vol. 2*, p. 1<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 21](https://archive.org/details/godsofegyptianso02budg/page/n20/mode/1up)
 
@@ -292,11 +292,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 160.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-khonsu"></a>`khonsu`
 
-<strong>Children: Khonsu</strong>
+<strong>Children: Khonsu<sup>→ egyptian/khonsu, no page yet</sup> · otherParent: `mut`</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 2*, p. 33<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 63](https://archive.org/details/godsofegyptianso02budg/page/n62/mode/1up) (printed 33)
 
@@ -308,11 +308,13 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 63.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-zeus"></a>`zeus`
 
 <strong>Counterparts: Zeus<sup>→ greek/zeus</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Plutarch, *On Isis and Osiris* 9, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 295](https://archive.org/details/thricegreatesthe01hermuoft/page/n294/mode/1up) (printed 273)
 
@@ -338,7 +340,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 160.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-ptah"></a>`ptah`
 
@@ -466,6 +468,12 @@ Belongs to the variant [`v-ptah`](#var-v-ptah), not to the main version.
 
 <strong>The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.</strong>
 
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 88<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 115](https://archive.org/details/cu31924092320500/page/n115/mode/1up) (printed 88)
+
+  > Mut, the consort of Amen
+
+  ✅ Found word for word on scan page 115.
+
 - Budge, *The Gods of the Egyptians, vol. 2*, p. 28<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 54](https://archive.org/details/godsofegyptianso02budg/page/n53/mode/1up) (printed 28)
 
   > The principal female counterpart of Amen-Ra, the king of the
@@ -492,7 +500,7 @@ Belongs to the variant [`v-ptah`](#var-v-ptah), not to the main version.
 
   ✅ Found word for word on scan page 170.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 **Flag, answered** (checker, 2026-12-25): Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
@@ -1245,7 +1253,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/amun` | `en` | `sha256:e55c88cef6ec31d78396728c9e7265343ddc076849c7c04f55bcc124ac9d8e2f` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/amun` | `en` | `sha256:8c406f4b6239fdc64dfebaec017333f985891cd7ca15a9ccbe1c3b5228803e30` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:amun-statuette-met` | `en` | `sha256:86aaa1b86821f3479f95369cab3358616dd85c8009b1c27cda7af2d0faa000d8` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/amun en` prints it from the content file.

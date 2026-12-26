@@ -50,6 +50,7 @@ The first draft of the pilot claimed slightly more than its lines in many places
 - [ ] Every person, people and place is explained at first mention, or linked, or left out.
 - [ ] A story that is set up is resolved: a prophecy comes true, a captive is freed or stays bound.
 - [ ] The order of blocks does not suggest another order of events than the source has.
+- [ ] Every relative has a `ref` (a page, an entry, or a person of `content/data/people.yaml`), every child its `otherParent`, and the relation stands on the other god's page too, or `oneSided` says why not (format, section 6).
 - [ ] The summary says nothing the page does not support; the relatives agree with the text.
 - [ ] The word targets are met: `node .claude/skills/draft/measure.ts <pantheon>/<god>`
 

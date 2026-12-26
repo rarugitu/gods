@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/poseidon`, [`content/gods/greek/poseidon.yaml`](../../../content/gods/greek/poseidon.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 80 (49 sentences, 3 domains, 4 symbols, 24 relatives)
-- **Checker's verdicts:** 80 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 4 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 84 (49 sentences, 3 domains, 4 symbols, 28 relatives)
+- **Checker's verdicts:** 84 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 236; 236 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:ba888a8620048f740f566045617470f1c597284aff3c19f231273adea76f69ff`
+- **Quoted passages:** 248; 248 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:5b7c43225121f85ac53291faf0c7f7ae06bd7ef6a9b6d2bbbf1338d35c131a4e`
 
 ## <a id="contents"></a>Contents
 
@@ -27,6 +27,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
+- [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -135,7 +136,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 573.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
 
   > The symbol of Poseidon's power was the trident
 
@@ -157,7 +158,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 15.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hippocampe<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 494](https://archive.org/details/dictionaryofgree02smituoft/page/n493/mode/1up) (printed 480)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hippocampe<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 494](https://archive.org/details/dictionaryofgree02smituoft/page/n493/mode/1up) (printed 480)
 
   > The horse appears even in the Homeric poems as the symbol of Poseidon
 
@@ -179,7 +180,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 411.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
 
   > The sacrifices offered to him generally consisted of black and white bulls
 
@@ -191,7 +192,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: dolphin</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
 
   > In works of art, Poseidon may be easily recognised by his attributes, the dolphin, the horse, or the trident
 
@@ -205,7 +206,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos</strong>
+<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -223,11 +224,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 109.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-rhea"></a>`parent-rhea`
 
-<strong>Parents: Rhea</strong>
+<strong>Parents: Rhea<sup>→ greek/rhea, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -245,7 +246,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 109.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-hestia"></a>`sibling-hestia`
 
@@ -371,7 +372,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-amphitrite"></a>`consort-amphitrite`
 
-<strong>Unions: Amphitrite</strong>
+<strong>Unions: Amphitrite<sup>→ greek/amphitrite, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 930–933, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -385,7 +386,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-medusa"></a>`consort-medusa`
 
@@ -423,7 +424,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-thoosa"></a>`consort-thoosa`
 
-<strong>Unions: Thoosa</strong>
+<strong>Unions: Thoosa<sup>→ greek/thoosa, no page yet</sup></strong>
 
 - Homer, *Odyssey* 1\.71–73, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 33](https://archive.org/details/odyssey01home/page/n30/mode/1up) (printed 9)
 
@@ -435,11 +436,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 33.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-periboea"></a>`consort-periboea`
 
-<strong>Unions: Periboea</strong>
+<strong>Unions: Periboea<sup>→ greek/periboea, no page yet</sup></strong>
 
 - Homer, *Odyssey* 7\.61–62, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 261](https://archive.org/details/odyssey01home/page/n258/mode/1up) (printed 237)
 
@@ -447,11 +448,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 261.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-tyro"></a>`consort-tyro`
 
-<strong>Unions: Tyro</strong>
+<strong>Unions: Tyro<sup>→ greek/tyro, no page yet</sup></strong>
 
 - Homer, *Odyssey* 11\.235–254, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 425](https://archive.org/details/odyssey01home/page/n422/mode/1up) (printed 403), [scan page 427](https://archive.org/details/odyssey01home/page/n424/mode/1up) (printed 405)
 
@@ -471,11 +472,45 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 427.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-iphimedeia"></a>`consort-iphimedeia`
+
+<strong>Unions: Iphimedeia<sup>→ greek/iphimedeia, no page yet</sup></strong>
+
+- Homer, *Odyssey* 11\.305–308, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 431](https://archive.org/details/odyssey01home/page/n428/mode/1up) (printed 409)
+
+  > Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon
+
+  ✅ Found word for word on scan page 431.
+
+  > two sons, but short of life were they
+
+  ✅ Found word for word on scan page 431.
+
+- Apollodorus, *The Library* 1\.7.4, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 123](https://archive.org/details/apollodoruslibra01apol/page/n122/mode/1up) (printed 59)
+
+  > Poseidon met her and begat two sons, Otus and Ephialtes
+
+  ✅ Found word for word on scan page 123.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-euryte"></a>`consort-euryte`
+
+<strong>Unions: Euryte<sup>→ greek/euryte, no page yet</sup></strong>
+
+- Apollodorus, *The Library* 3\.14.2, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 93](https://archive.org/details/apollodoruslibra02apol/page/n92/mode/1up) (printed 81)
+
+  > Halirrhothius, son of Poseidon and a nymph Euryte
+
+  ✅ Found word for word on scan page 93.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-triton"></a>`child-triton`
 
-<strong>Children: Triton</strong>
+<strong>Children: Triton<sup>→ greek/triton, no page yet</sup> · otherParent: `consort-amphitrite`</strong>
 
 - Hesiod, *Theogony* 930–933, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -489,11 +524,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-pegasus"></a>`child-pegasus`
 
-<strong>Children: Pegasus<sup>→ glossary:pegasus</sup></strong>
+<strong>Children: Pegasus<sup>→ glossary:pegasus</sup> · otherParent: `consort-medusa`</strong>
 
 - Hesiod, *Theogony* 276–281, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 155](https://archive.org/details/hesiodhomerichym00hesi_0/page/n154/mode/1up) (printed 99), [scan page 157](https://archive.org/details/hesiodhomerichym00hesi_0/page/n156/mode/1up) (printed 101)
 
@@ -519,11 +554,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 225.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-chrysaor"></a>`child-chrysaor`
 
-<strong>Children: Chrysaor</strong>
+<strong>Children: Chrysaor<sup>→ greek/chrysaor, no page yet</sup> · otherParent: `consort-medusa`</strong>
 
 - Hesiod, *Theogony* 276–281, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 155](https://archive.org/details/hesiodhomerichym00hesi_0/page/n154/mode/1up) (printed 99), [scan page 157](https://archive.org/details/hesiodhomerichym00hesi_0/page/n156/mode/1up) (printed 101)
 
@@ -545,11 +580,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 225.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-polyphemus"></a>`child-polyphemus`
 
-<strong>Children: Polyphemus<sup>→ glossary:polyphemus</sup></strong>
+<strong>Children: Polyphemus<sup>→ glossary:polyphemus</sup> · otherParent: `consort-thoosa`</strong>
 
 - Homer, *Odyssey* 1\.70–73, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 33](https://archive.org/details/odyssey01home/page/n30/mode/1up) (printed 9)
 
@@ -571,11 +606,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 295.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-nausithous"></a>`child-nausithous`
 
-<strong>Children: Nausithous</strong>
+<strong>Children: Nausithous<sup>→ greek/nausithous, no page yet</sup> · otherParent: `consort-periboea`</strong>
 
 - Homer, *Odyssey* 7\.61–62, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 261](https://archive.org/details/odyssey01home/page/n258/mode/1up) (printed 237)
 
@@ -583,13 +618,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 261.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-pelias"></a>`child-pelias`
 
-<strong>Children: Pelias</strong>
+<strong>Children: Pelias<sup>→ greek/pelias, no page yet</sup> · otherParent: `consort-tyro`</strong>
 
-- Homer, *Odyssey* 11\.241–254, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 425](https://archive.org/details/odyssey01home/page/n422/mode/1up) (printed 403), [scan page 427](https://archive.org/details/odyssey01home/page/n424/mode/1up) (printed 405)
+- Homer, *Odyssey* 11\.235–254, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 425](https://archive.org/details/odyssey01home/page/n422/mode/1up) (printed 403), [scan page 427](https://archive.org/details/odyssey01home/page/n424/mode/1up) (printed 405)
+
+  > Tyro, who said that she was the daughter of noble Salmoneus
+
+  ✅ Found word for word on scan page 425.
 
   > earth took his form, and lay with her at the mouths of the eddying river
 
@@ -603,13 +642,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 427.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-neleus"></a>`child-neleus`
 
-<strong>Children: Neleus</strong>
+<strong>Children: Neleus<sup>→ greek/neleus, no page yet</sup> · otherParent: `consort-tyro`</strong>
 
-- Homer, *Odyssey* 11\.241–254, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 425](https://archive.org/details/odyssey01home/page/n422/mode/1up) (printed 403), [scan page 427](https://archive.org/details/odyssey01home/page/n424/mode/1up) (printed 405)
+- Homer, *Odyssey* 11\.235–254, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 425](https://archive.org/details/odyssey01home/page/n422/mode/1up) (printed 403), [scan page 427](https://archive.org/details/odyssey01home/page/n424/mode/1up) (printed 405)
+
+  > Tyro, who said that she was the daughter of noble Salmoneus
+
+  ✅ Found word for word on scan page 425.
 
   > earth took his form, and lay with her at the mouths of the eddying river
 
@@ -623,11 +666,55 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 427.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-otus"></a>`child-otus`
+
+<strong>Children: Otus<sup>→ greek/otus, no page yet</sup> · otherParent: `consort-iphimedeia`</strong>
+
+- Homer, *Odyssey* 11\.305–308, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 431](https://archive.org/details/odyssey01home/page/n428/mode/1up) (printed 409)
+
+  > Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon
+
+  ✅ Found word for word on scan page 431.
+
+  > two sons, but short of life were they, godlike Otus, and far-famed Ephialtes
+
+  ✅ Found word for word on scan page 431.
+
+- Apollodorus, *The Library* 1\.7.4, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 123](https://archive.org/details/apollodoruslibra01apol/page/n122/mode/1up) (printed 59)
+
+  > Poseidon met her and begat two sons, Otus and Ephialtes
+
+  ✅ Found word for word on scan page 123.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-ephialtes"></a>`child-ephialtes`
+
+<strong>Children: Ephialtes<sup>→ greek/ephialtes, no page yet</sup> · otherParent: `consort-iphimedeia`</strong>
+
+- Homer, *Odyssey* 11\.305–308, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 431](https://archive.org/details/odyssey01home/page/n428/mode/1up) (printed 409)
+
+  > Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon
+
+  ✅ Found word for word on scan page 431.
+
+  > two sons, but short of life were they, godlike Otus, and far-famed Ephialtes
+
+  ✅ Found word for word on scan page 431.
+
+- Apollodorus, *The Library* 1\.7.4, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 123](https://archive.org/details/apollodoruslibra01apol/page/n122/mode/1up) (printed 59)
+
+  > Poseidon met her and begat two sons, Otus and Ephialtes
+
+  ✅ Found word for word on scan page 123.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-arion"></a>`child-arion`
 
-<strong>Children: Arion</strong>
+<strong>Children: Arion<sup>→ greek/arion, no page yet</sup> · otherParent: `consort-demeter`</strong>
 
 - Apollodorus, *The Library* 3\.6.8, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 439](https://archive.org/details/apollodoruslibra01apol/page/n436/mode/1up) (printed 373)
 
@@ -635,11 +722,23 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 439.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-halirrhothius"></a>`child-halirrhothius`
+
+<strong>Children: Halirrhothius<sup>→ greek/halirrhothius, no page yet</sup> · otherParent: `consort-euryte`</strong>
+
+- Apollodorus, *The Library* 3\.14.2, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 93](https://archive.org/details/apollodoruslibra02apol/page/n92/mode/1up) (printed 81)
+
+  > Halirrhothius, son of Poseidon and a nymph Euryte
+
+  ✅ Found word for word on scan page 93.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-rhode"></a>`child-rhode`
 
-<strong>Children: Rhode</strong>
+<strong>Children: Rhode<sup>→ greek/rhode, no page yet</sup> · otherParent: `consort-amphitrite`</strong>
 
 - Apollodorus, *The Library* 1\.4.5, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 99](https://archive.org/details/apollodoruslibra01apol/page/n98/mode/1up) (printed 35)
 
@@ -651,25 +750,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-child-benthesicyme"></a>`child-benthesicyme`
-
-<strong>Children: Benthesicyme</strong>
-
-- Apollodorus, *The Library* 3\.15.4, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 121](https://archive.org/details/apollodoruslibra02apol/page/n120/mode/1up) (printed 109)
-
-  > But Poseidon picked him up and conveyed him to Ethiopia, and gave him to Benthesicyme (a daughter of his own by Amphitrite) to bring up
-
-  ✅ Found word for word on scan page 121.
-
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-neptune"></a>`counterpart-neptune`
 
 <strong>Counterparts: Neptune<sup>→ roman/neptune</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 519](https://archive.org/details/dictionaryofgree03smituoft/page/n518/mode/1up) (printed 507)
 
   > the Romans identified Poseidon with their own Neptunus
 
@@ -1742,13 +1829,13 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 Differs from [`titans-1`](#st-titans-1) (Myth: Poseidon and the Titans): Cronos swallows each of his children at birth, and Poseidon is among them.
 
-Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-foal-1"></a>`v-foal-1`
 
 <strong>Smith's <em>Dictionary</em> also reports that Rhea hides the new-born Poseidon among lambs and gives Cronos a foal to devour.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 517](https://archive.org/details/dictionaryofgree03smituoft/page/n516/mode/1up) (printed 505)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 517](https://archive.org/details/dictionaryofgree03smituoft/page/n516/mode/1up) (printed 505)
 
   > Like his brothers and sisters, he was, after his birth, swallowed by his father Cronos, but thrown up again
 
@@ -1764,13 +1851,13 @@ Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main v
 
 Differs from [`attica-3`](#st-attica-3) (Myth: The contest for Attica): With a blow of his trident on the middle of the acropolis he brings forth a sea.
 
-Main version: rank 7 (`apollodorus`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 7 (`apollodorus`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-horse-1"></a>`v-horse-1`
 
 <strong>According to Smith's <em>Dictionary</em>, the common tradition is that in the contest with Athena Poseidon creates the horse.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
 
   > The common tradition about Poseidon creating the horse is as follows
 
@@ -2173,15 +2260,15 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-trident"></a>trident (`glossary:trident`)
 
-- **File:** [`content/glossary/trident.yaml`](../../../content/glossary/trident.yaml) · Object · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/trident.yaml`](../../../content/glossary/trident.yaml) · Object · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** trident
 
 #### <a id="g-trident--g1"></a>`g1`
 
 <strong>Smith's <em>Dictionary</em> explains the trident as a spear with three points and the symbol of the power of <ins>Poseidon</ins><sup>→ greek/poseidon</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Poseidon<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 518](https://archive.org/details/dictionaryofgree03smituoft/page/n517/mode/1up) (printed 506)
 
   > The symbol of Poseidon's power was the trident
 
@@ -2229,13 +2316,21 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
-- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-24
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the owner on 2026-12-24
+- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
+- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
 - [`glossary:perseus`](athena.en.md#g-perseus) Perseus: approved by the checks on 2026-12-24
-- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
+
+<sub>[↑ contents](#contents)</sub>
+
+## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): Are Otus and Ephialtes sons of Poseidon in the main line? The Iliad (5.385) calls them the sons of Aloeus. The Odyssey calls Aloeus the husband of their mother, who says that she lay with Poseidon, and Apollodorus says plainly that Poseidon is their father. Recommended: yes; “sons of Aloeus” names the husband of their mother and does not deny the god. **Answer:** They stand under the children of Poseidon. (standing rule of the owner, 2026-12-24)
+
+- **Flag, answered** (drafter, 2026-12-26): With Otus, Ephialtes and Halirrhothius the page would have 13 children, and the guide allows 12. Who is left out? Recommended: Benthesicyme, whom no sentence of this page or of another names, and whom Apollodorus mentions only in passing. **Answer:** Benthesicyme is taken out. (standing rule of the owner, 2026-12-24)
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2251,13 +2346,13 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/poseidon` | `en` | `sha256:ba888a8620048f740f566045617470f1c597284aff3c19f231273adea76f69ff` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/poseidon` | `en` | `sha256:5b7c43225121f85ac53291faf0c7f7ae06bd7ef6a9b6d2bbbf1338d35c131a4e` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:medusa` | `en` | `sha256:501aae193331b43cf474bbce31170f94227d8cc4c270f3141553a0a4d9c35b4a`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:odysseus` | `en` | `sha256:e5eb6845326d019b2649f58f14f088643f47a5c1def818716a3ff561d82a0299`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:pegasus` | `en` | `sha256:915bd4153b3a7fbafacf41f38ecbcb23d63c96c0d8de3490742cd70acaf852d7`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:phaeacians` | `en` | `sha256:1f54562f899b00499e3d6207aa73ca02cf8c921b6f481faa3f2c9e4f32a78759`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:polyphemus` | `en` | `sha256:75685d4bb61dcab7497c1294d65ae785318863cec7d691ff4bd7297765b229e7`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:trident` | `en` | `sha256:36eb977df51e3335dd78ec39367148782f8cfacc7d99e6a3b4efd674a34fa1b9`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:trident` | `en` | `sha256:468428be6bc3bb5941131791e8cc70a70b6fc42d343c28873c14f577d6f93f39`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:poseidon-tetradrachm-cleveland` | `en` | `sha256:0611a7c183412e4a175e958ff632908f7771fede2eb543c50c6c338428e75ad5` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/poseidon en` prints it from the content file.

@@ -8,7 +8,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-23 | full | 119 | 256 | `festivals`, `appearance` |
+| 1 | `hesiod` | [hesiod.yaml](hesiod.yaml) | 2026-12-23 | full | 121 | 260 | `festivals`, `appearance` |
 | 2 | `iliad` | [iliad.yaml](iliad.yaml) | 2026-12-23 | partial | 201 | 345 | `birth`, `festivals`, `variant` |
 | 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-23 | full | 86 | 129 | `siblings`, `birth`, `festivals`, `appearance`, `variant` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-23 | full | 67 | 118 | `birth`, `festivals` |
@@ -1022,12 +1022,14 @@ Silent:
 
 ### `other`
 
+- `hesiod#th8b` `theogony 126–127`: Earth first bore starry Heaven, equal to herself, to cover her on every side.
 - `hesiod#th8a` `theogony 133–138`: Earth lay with Heaven and bore Oceanus, Coeus, Crius, Hyperion, Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe and Tethys. After them Cronos was…
 - `hesiod#th9a` `theogony 147–152`: Three other sons were born of Earth and Heaven, great and doughty beyond telling: Cottus, Briareos and Gyes. A hundred arms sprang from their…
 - `hesiod#th9b` `theogony 154–159`: Of all the children born of Earth and Heaven these were the most terrible, and their own father hated them from the first. He used to hide them all…
 - `hesiod#th9c` `theogony 178–182`: The son, from his ambush, stretched out his left hand, took the great sickle in his right, cut off his own father's members and cast them away behind…
 - `hesiod#th9e` `theogony 207–210`: Heaven used to call these sons, whom he had begotten himself, Titans (Strainers) in reproach: he said that they had strained and done presumptuously a…
 - `hesiod#th11` `theogony 284–286`: The horse Pegasus flew away from the earth to the gods; he dwells in the house of Zeus and brings the thunder and lightning to wise Zeus.
+- `hesiod#th14a` `theogony 337–362`: Tethys bore to Ocean the rivers and a company of daughters. Metis, Eurynome, Clymene and Dione are among the eldest daughters that sprang from Ocean…
 - `hesiod#th14` `theogony 346–348`: The daughters whom Tethys bore to Ocean have youths in their keeping, with Apollo and the Rivers; Zeus appointed them to this charge.
 - `hesiod#th15` `theogony 383–388`: Styx, daughter of Ocean, bore to Pallas Zelus (Emulation), Nike (Victory), Cratos (Strength) and Bia (Force). These have no house apart from Zeus, and…
 - `hesiod#th18` `theogony 411–415`: Asteria bore Hecate, whom Zeus the son of Cronos honoured above all. He gave her splendid gifts: a share of the earth and of the sea.

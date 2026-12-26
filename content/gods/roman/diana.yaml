@@ -1,4 +1,4 @@
-# Diana. Approved by the checks in both languages, 2026-12-24.
+# Diana. Approved by the checks in both languages, 2026-12-26.
 id: diana
 pantheon: roman
 type: god
@@ -168,6 +168,7 @@ relatives:
   - id: parent-latona
     kind: parent
     name: { en: Latona, pl: Latona }
+    ref: latona
     cites:
       - source: metamorphoses
         passage: 6.204–215
@@ -178,8 +179,8 @@ relatives:
           - text: "To this story of her wrongs Latona would have added prayers"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:65d4ed06e75021a9
+      date: 2026-12-26
+      fingerprint: sha256:4039357d68dd8596
   - id: sibling-apollo
     kind: sibling
     name: { en: Apollo, pl: Apollo }
@@ -932,18 +933,18 @@ flags:
     answer: "„Należy do jej orszaku”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:05180de1dac85fdb89122235bbe225d8210bd81b748b251ca098c8a12710b8ed
+    date: 2026-12-26
+    fingerprint: sha256:23f7c3881aa82bceb5a6115ef527296c4e0fe1d6b08fc5470444a100ad6ed1c0
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:f8f9ad46c15dc3fd708642f2852b51f3a2138756171bcf92d167d22b2e51101b
-    of: sha256:45f3711eaa1f76b283eac2a4f949fa29c8e1c73374d4a140c1157cae4a7b55b4
+    date: 2026-12-26
+    fingerprint: sha256:866c18207864b385cdb30aa5781b5fba0ba861d8b351857eaf6f0b3313b83e23
+    of: sha256:51cff81a765af8404d3cd6414d961b1ba29860db1a182f32d1fc00114ea8116c
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:05180de1dac85fdb89122235bbe225d8210bd81b748b251ca098c8a12710b8ed
+    date: 2026-12-26
+    fingerprint: sha256:23f7c3881aa82bceb5a6115ef527296c4e0fe1d6b08fc5470444a100ad6ed1c0
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:f8f9ad46c15dc3fd708642f2852b51f3a2138756171bcf92d167d22b2e51101b
+    date: 2026-12-26
+    fingerprint: sha256:866c18207864b385cdb30aa5781b5fba0ba861d8b351857eaf6f0b3313b83e23

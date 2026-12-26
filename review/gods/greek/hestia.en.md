@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hestia`, [`content/gods/greek/hestia.yaml`](../../../content/gods/greek/hestia.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 35 (26 sentences, 1 domain, 8 relatives)
-- **Checker's verdicts:** 35 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 36 (26 sentences, 2 domains, 8 relatives)
+- **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 77; 77 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:55fb63ae25b1449825c4594ec896f63de313b8050755e928b849b4f5c03c4781`
+- **Quoted passages:** 79; 79 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:f22d85359ed16c3e5f33f17d98b32e1cf4a606ab45f128d01d23f5caa4a8dbc7`
 
 ## <a id="contents"></a>Contents
 
@@ -52,7 +52,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Hearth</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444)
 
   > the goddess of the hearth, or rather the fire burning on the hearth, was regarded as one of the twelve great gods
 
@@ -64,13 +64,29 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
+#### <a id="st--domain-fire"></a>`domain:fire`
+
+<strong>Domain: Fire</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444), [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+
+  > the goddess of the hearth, or rather the fire burning on the hearth
+
+  ✅ Found word for word on scan page 458.
+
+  > the goddess of the sacred fire of the altar
+
+  ✅ Found word for word on scan page 459.
+
+✅ **Checker: supported** (2026-12-26).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-relatives"></a>Relatives
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos</strong>
+<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -82,11 +98,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-rhea"></a>`parent-rhea`
 
-<strong>Parents: Rhea</strong>
+<strong>Parents: Rhea<sup>→ greek/rhea, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -98,7 +114,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-demeter"></a>`sibling-demeter`
 
@@ -210,13 +226,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Vesta<sup>→ roman/vesta</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > worshipped the same goddess, or rather the same ideas embodied in her, under the name of Vesta, .which is in reality identical with Hestia
 
   ✅ Found word for word on scan page 459.
 
-- Bulfinch, *The Age of Fable*, ch. 1, p. 22<br>source `bulfinch` · rank 21 · group B · volume `bulfinch` · [scan page 34](https://archive.org/details/ageoffableorstor00bulfiala/page/n31/mode/1up) (printed 22)
+- Bulfinch, *The Age of Fable*, ch. 1, p. 22<br>source `bulfinch` · rank 30 · group B · volume `bulfinch` · [scan page 34](https://archive.org/details/ageoffableorstor00bulfiala/page/n31/mode/1up) (printed 22)
 
   > Vesta (the Hestia of the Greeks)
 
@@ -252,7 +268,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she is the goddess of the hearth, or rather of the fire that burns on it.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 458](https://archive.org/details/dictionaryofgree02smituoft/page/n457/mode/1up) (printed 444)
 
   > the goddess of the hearth, or rather the fire burning on the hearth, was regarded as one of the twelve great gods
 
@@ -608,7 +624,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>According to Smith's <em>Dictionary</em>, Hestia was invoked first at sacrifices and received the first part of them.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > Hence when sacrifices were offered, she was invoked first, and the first part of the sacrifice was offered to her
 
@@ -628,7 +644,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>Smith writes that a town had a sacred hearth of its own, usually in the building where the goddess had her sanctuary.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > A town or city is only an extended family, and therefore had likewise its sacred hearth
 
@@ -648,7 +664,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>By his account, the state usually received its guests and foreign ambassadors at this public hearth.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > As this public hearth was the sacred asylum in every town, the state usually received its guests and foreign ambassadors there
 
@@ -660,7 +676,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>He adds that people who left to found a colony took the fire for their new hearth from the mother town.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > When a colony was sent out, the emigrants took the fire which was to burn on the hearth of their new home from that of the mother town
 
@@ -672,7 +688,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 <strong>Smith knows few separate temples of Hestia; the one at Hermione held an altar but no image of her.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hestia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 459](https://archive.org/details/dictionaryofgree02smituoft/page/n458/mode/1up) (printed 445)
 
   > but few special temples of Hestia in Greece
 
@@ -747,7 +763,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hestia` | `en` | `sha256:55fb63ae25b1449825c4594ec896f63de313b8050755e928b849b4f5c03c4781` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hestia` | `en` | `sha256:f22d85359ed16c3e5f33f17d98b32e1cf4a606ab45f128d01d23f5caa4a8dbc7` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hestia-engraving-rijksmuseum` | `en` | `sha256:bd4ced5f035af148166b9899a079a8f7bca088fdee4818fb382f99d7023cb16d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hestia en` prints it from the content file.

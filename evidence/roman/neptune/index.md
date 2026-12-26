@@ -12,8 +12,8 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 6 | 8 | `symbols`, `children`, `worship` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 19 | 29 | `parents`, `birth`, `worship`, `festivals` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 2 | 4 | `domains`, `parents` |
-| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 13 | 21 | `siblings`, `children`, `birth`, `appearance` |
-| 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 2 | 3 | `names`, `worship`, `festivals` |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 15 | 23 | `siblings`, `birth`, `appearance` |
+| 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 4 | `names`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
@@ -107,7 +107,10 @@ Silent:
 - `metamorphoses#b6-115` `6.115–120`: Arachne weaves the shapes in which Neptune deceived women: a bull with a daughter of Aeolus, Enipeus when he begot the Aloidae, a ram, a horse with…
 - `metamorphoses#b8-847` `8.847–874`: The daughter of Erysichthon, sold by her father, calls on the god who took her maidenhood to save her from slavery. It was Neptune. He hears her and…
 - `smith#salacia-1` `Salacia`: Salacia, the goddess of the sea among the Romans, was the wife of Neptune. Her name is connected with the word for salt and means the wide, open sea.
+- `smith#cycnus` `Cycnus`: Cycnus is a son of Poseidon by Calyce, Harpale or Scamandrodice.
+- `smith#triton` `Triton`: Triton is a son of Poseidon and Amphitrite, or Celaeno.
 - `hyginus#g12-1` `genealogies p. 12`: Of Neptune and Amphitrite was born Triton. Of Neptune and Medusa were born Chrysaor and the horse Pegasus.
+- `hyginus#f157` `fabulae 157 p. 14`: Among the sons of Neptune: Cycnus by Calyce, daughter of Hecaton.
 
 Silent:
 
@@ -123,12 +126,14 @@ Silent:
 - `metamorphoses#b12-139` `12.139–145`: Achilles throws Cygnus down and strangles him with the thongs of his own helmet. When he wants to strip the body, the armour is empty: the sea-god has…
 - `metamorphoses#b12-556` `12.556–559`: Neptune, the father of Neleus, gave Periclymenus the power to take any shape and to lay it off again.
 - `metamorphoses#b13-854` `13.854–855`: The Cyclops tells Galatea that his father is king over her own waters, and offers him to her as a father-in-law.
+- `smith#cycnus` `Cycnus`: Cycnus is a son of Poseidon by Calyce, Harpale or Scamandrodice.
+- `smith#triton` `Triton`: Triton is a son of Poseidon and Amphitrite, or Celaeno.
 - `hyginus#g12-1` `genealogies p. 12`: Of Neptune and Amphitrite was born Triton. Of Neptune and Medusa were born Chrysaor and the horse Pegasus.
+- `hyginus#f157` `fabulae 157 p. 14`: Among the sons of Neptune: Cycnus by Calyce, daughter of Hecaton.
 
 Silent:
 
 - `fasti`: No line names a child of his alone; Orion is made by three gods.
-- `smith`: Nothing on the Roman side in the articles read.
 
 ### `birth`
 

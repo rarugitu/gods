@@ -49,7 +49,7 @@ otherNames:
         quotes:
           - text: Ammun bowiem Aegypcianie
 domains:
-  - domain: beginnings
+  - domain: creation
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -77,8 +77,8 @@ domains:
           - text: at whose utterance the gods come
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:f8a3863fa556dead
+      date: 2026-12-26
+      fingerprint: sha256:b8a1127e40ad9dc9
   - domain: sun
     cites:
       - source: breasted
@@ -230,6 +230,7 @@ relatives:
     name:
       en: Mut
       pl: Mut
+    ref: mut
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -249,13 +250,14 @@ relatives:
           - text: the later wife of Amon
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:80d369101587ad6b
+      date: 2026-12-26
+      fingerprint: sha256:2a4d6aab026d6fc1
   - id: amonet
     kind: consort
     name:
       en: Amonet
       pl: Amonet
+    ref: amonet
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -274,13 +276,15 @@ relatives:
           - text: the earlier consort of Amon
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:73347e4ab0ee62ea
+      date: 2026-12-26
+      fingerprint: sha256:f01c193abc7765b7
   - id: khonsu
     kind: child
     name:
       en: Khonsu
       pl: Chonsu
+    ref: khonsu
+    otherParent: mut
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -293,14 +297,15 @@ relatives:
           - text: declared to be the son of Amen-Ra and Mut
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:eaf9d43b75169b73
+      date: 2026-12-26
+      fingerprint: sha256:136ab8c7abd151ca
   - id: zeus
     kind: counterpart
     name:
       en: Zeus
       pl: Zeus
     ref: greek/zeus
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: isis-and-osiris
         passage: "9"
@@ -332,8 +337,8 @@ relatives:
           - text: him Zeus
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:8d0468e59597103d
+      date: 2026-12-26
+      fingerprint: sha256:66ee120362eddd37
   - id: ptah
     kind: parent
     name:
@@ -488,6 +493,13 @@ summary:
       pl: Jego żoną, pisze uczony Budge, jest bogini Mut, a ich synem Chonsu, którego Tebańczycy uważali za boga księżyca.
     cites:
       - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 88
+        volume: gods-of-the-egyptians-1
+        pages: [115]
+        quotes:
+          - text: "Mut, the consort of Amen"
+      - source: gods-of-the-egyptians
         work: vol-2
         passage: p. 28
         volume: gods-of-the-egyptians-2
@@ -514,8 +526,8 @@ summary:
           - text: the later wife of Amon
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:6779c834a891e927
+      date: 2026-12-26
+      fingerprint: sha256:f5509208a170de2d
     flags:
       - note: "Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.”"
         by: checker
@@ -1285,18 +1297,18 @@ sections:
           fingerprint: sha256:ca9ad494c6b92ddb
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:e55c88cef6ec31d78396728c9e7265343ddc076849c7c04f55bcc124ac9d8e2f
+    date: 2026-12-26
+    fingerprint: sha256:8c406f4b6239fdc64dfebaec017333f985891cd7ca15a9ccbe1c3b5228803e30
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:54085ac28a7019df39e60902404b39e2c45aa0a7e9675ac2792d46c3bfb6cb07
-    of: sha256:b39f6df855bc1ee8ab178d6fc6547ba91d617e2d24042003418484b258f536d5
+    date: 2026-12-26
+    fingerprint: sha256:a25a1fa19fa1e0e74f87b2767cf82e306bfaf3ade704566db63b86e9b4e0ec94
+    of: sha256:5d5c82f8dfdca1851ad92febd5beea3662feed2f8ed7a63ba10ad4d50a13d538
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:e55c88cef6ec31d78396728c9e7265343ddc076849c7c04f55bcc124ac9d8e2f
+    date: 2026-12-26
+    fingerprint: sha256:8c406f4b6239fdc64dfebaec017333f985891cd7ca15a9ccbe1c3b5228803e30
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:54085ac28a7019df39e60902404b39e2c45aa0a7e9675ac2792d46c3bfb6cb07
+    date: 2026-12-26
+    fingerprint: sha256:a25a1fa19fa1e0e74f87b2767cf82e306bfaf3ade704566db63b86e9b4e0ec94

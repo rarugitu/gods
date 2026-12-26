@@ -1,4 +1,4 @@
-# Skadi. Approved by the checks in both languages, 2026-12-25.
+# Skadi. Approved by the checks in both languages, 2026-12-26.
 id: skadi
 pantheon: norse
 type: god
@@ -85,6 +85,7 @@ relatives:
     name:
       en: Thjazi
       pl: Thjazi
+    ref: thjazi
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -104,8 +105,8 @@ relatives:
           - text: Skade, a daughter of the giant Thjasse.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9350945f3e909afa
+      date: 2026-12-26
+      fingerprint: sha256:182966a8eddf739f
   - id: consort-njord
     kind: consort
     name:
@@ -160,7 +161,9 @@ relatives:
     name:
       en: Saeming
       pl: Saeming
+    ref: saeming
     variant: v-odin
+    otherParent: consort-odin
     cites:
       - source: heimskringla
         work: ynglinga-saga
@@ -174,8 +177,8 @@ relatives:
           - text: many sons by him, of whom one was called Saeming
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:20964b25e5404a88
+      date: 2026-12-26
+      fingerprint: sha256:e49dc68a16a2c817
 image: skadi-illustration-california
 summary:
   - id: s1
@@ -853,18 +856,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:1304ac0462abec1b0684eafff5c1f3990dc3f9796cd4222366ccc00ec9157958
+    date: 2026-12-26
+    fingerprint: sha256:bbe03a00c9e8d7196a4274b6297688c11c8f3d4fe99c2fb45b64ead4d64217cb
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:ce21142280d9239d31f58ec918ded336bec9b2c7f7d6ad954ad878dc70285618
-    of: sha256:078519927426fc4ae711c781cbb57af8de627d9030da233c6b6d300cc24ff1e6
+    date: 2026-12-26
+    fingerprint: sha256:82b870d9b497f677d18eb88c36349b7f9a63016173f89712d6debea53f8b734f
+    of: sha256:147488033a428c02718dc6da4718add8c0c491fe14306dd1330a300c75f19f02
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:1304ac0462abec1b0684eafff5c1f3990dc3f9796cd4222366ccc00ec9157958
+    date: 2026-12-26
+    fingerprint: sha256:bbe03a00c9e8d7196a4274b6297688c11c8f3d4fe99c2fb45b64ead4d64217cb
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:ce21142280d9239d31f58ec918ded336bec9b2c7f7d6ad954ad878dc70285618
+    date: 2026-12-26
+    fingerprint: sha256:82b870d9b497f677d18eb88c36349b7f9a63016173f89712d6debea53f8b734f

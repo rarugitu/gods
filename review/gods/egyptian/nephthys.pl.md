@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](nephthys.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/nephthys`, [`content/gods/egyptian/nephthys.yaml`](../../../content/gods/egyptian/nephthys.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 37 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:1e329c3946dbb87b16056078dea2790d4666f529521a7e7278dbb11eb00c3a95`
+- **Fingerprint of the Polish text:** `sha256:c3152c3a86ff010ae6fb3a71736f06fb5f1491db039781978845e5b082bc2ec7`
 
 ## <a id="contents"></a>Contents
 
@@ -34,7 +34,7 @@ Nothing on this sheet is marked for attention.
 |---|---|---|
 | Main name | Nephthys | Neftyda |
 | Symbol `bird` | Bird | ptak |
-| Symbol `horns` | Horns and disk | rogi i tarcza |
+| Symbol `horns-and-disk` | Horns with the sun disk | rogi z tarczą słoneczną |
 | Symbol `name-sign` | Sign of her name on her head | znak jej imienia na głowie |
 | Symbol `sistrum` | Sistrum | sistrum |
 | Relative `geb` | Geb | Geb |
@@ -245,7 +245,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/nephthys` | `pl` | `sha256:1e329c3946dbb87b16056078dea2790d4666f529521a7e7278dbb11eb00c3a95` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/nephthys` | `pl` | `sha256:c3152c3a86ff010ae6fb3a71736f06fb5f1491db039781978845e5b082bc2ec7` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:nephthys-statuette-met` | `pl` | `sha256:852bfe69d55f770dcb51bf84475c1317ae59649afd3887d3637de494274c7720` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/nephthys pl` prints it from the content file.

@@ -5,6 +5,7 @@ term:
   pl: egida
 pantheons:
   - greek
+  - roman
 claims:
   - id: g1
     text:
@@ -70,22 +71,54 @@ claims:
       verdict: supported
       date: 2026-12-23
       fingerprint: sha256:fb0afda2f3d9806c
+  - id: g4
+    text:
+      en: "[[greek/athena|Athena]] flings the aegis about her shoulders for battle."
+      pl: "[[greek/athena|Atena]] zarzuca egidę na ramiona, idąc do walki."
+    cites:
+      - source: iliad
+        passage: "5.733–742"
+        volume: iliad-1
+        pages: [275]
+        quotes:
+          - text: "But Athene, daughter of Zeus that beareth the aegis"
+          - text: "arrayed her in armour for tearful war. About her shoulders she flung the"
+          - text: "tasselled aegis, fraught with terror"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:e1f70544075fc175
+  - id: g5
+    text:
+      en: "Ovid asks [[roman/minerva|Minerva]] to hold hers before Rome's leaders."
+      pl: "Owidiusz prosi [[roman/minerva|Minerwę]], aby trzymała swoją egidę przed wodzami Rzymu."
+    cites:
+      - source: fasti
+        passage: "3.847–848"
+        volume: fasti-1
+        pages: [211]
+        quotes:
+          - text: "O Pallas, do thou hold thine aegis ever before our leaders"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:fd1bc35cdec2572a
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927
+    date: 2026-12-26
+    fingerprint: sha256:d51effc638573d384ac752c74f794946211f8d75163f9b29d441115eebcd2837
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2
-    of: sha256:5a13642c6841fed40ef442cb667883ff8f857cde07056dc347cc9127adcd0db3
+    date: 2026-12-26
+    fingerprint: sha256:134bcaf207e0c8fc7b79319a0723204b37492bcbc0abf213d62995abe4feda4c
+    of: sha256:f0ce8a717bd1e01efaabaeb4cb68d7343e1b03793f3973fa50ce8e7e1104343b
 approvals:
   en:
-    by: owner
-    date: 2026-12-24
-    fingerprint: sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927
+    by: checks
+    date: 2026-12-26
+    fingerprint: sha256:d51effc638573d384ac752c74f794946211f8d75163f9b29d441115eebcd2837
     with: greek/zeus
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2
+    date: 2026-12-26
+    fingerprint: sha256:134bcaf207e0c8fc7b79319a0723204b37492bcbc0abf213d62995abe4feda4c
     with: greek/zeus

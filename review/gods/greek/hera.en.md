@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hera`, [`content/gods/greek/hera.yaml`](../../../content/gods/greek/hera.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 73 (52 sentences, 2 domains, 5 symbols, 14 relatives)
 - **Checker's verdicts:** 73 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 191; 191 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:d7dae10786ca3a42be08c26318f3b3628dc675a581283ece541dd6db32371e4f`
+- **Quoted passages:** 194; 194 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:e968ddc643700639808e194e0c54a869db4b49e41d387d203bfb4de178652ff2`
 
 ## <a id="contents"></a>Contents
 
@@ -59,7 +59,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Marriage</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 
   > Hera was the only really married goddess among the Olympians
 
@@ -69,7 +69,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 399.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zygia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1347](https://archive.org/details/dictionaryofgree03smituoft/page/n1346/mode/1up) (printed 1335)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zygia<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1347](https://archive.org/details/dictionaryofgree03smituoft/page/n1346/mode/1up) (printed 1335)
 
   > surnames of Hera and Zeus, describing them as presiding over marriage
 
@@ -81,7 +81,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Childbirth</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 
   > Hera was the only really married goddess among the Olympians
 
@@ -101,7 +101,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: peacock</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > We still possess several representations of Hera.
 
@@ -111,7 +111,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 400.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Argus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 300](https://archive.org/details/dictionaryofgre01smituoft/page/n299/mode/1up) (printed 282)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Argus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 300](https://archive.org/details/dictionaryofgre01smituoft/page/n299/mode/1up) (printed 282)
 
   > Hera transplanted his eyes to the tail of the peacock, her favourite bird.
 
@@ -123,7 +123,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: diadem</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > We still possess several representations of Hera.
 
@@ -139,7 +139,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: veil</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > We still possess several representations of Hera.
 
@@ -155,7 +155,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: sceptre</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > We still possess several representations of Hera.
 
@@ -171,7 +171,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: cuckoo</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Polycleitus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 469](https://archive.org/details/dictionaryofgree03smituoft/page/n468/mode/1up) (printed 457)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Polycleitus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 469](https://archive.org/details/dictionaryofgree03smituoft/page/n468/mode/1up) (printed 457)
 
   > a sceptre, surmounted by a cuckoo, a bird sacred to Hera
 
@@ -185,7 +185,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos</strong>
+<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -197,11 +197,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-rhea"></a>`parent-rhea`
 
-<strong>Parents: Rhea</strong>
+<strong>Parents: Rhea<sup>→ greek/rhea, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -213,7 +213,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-hestia"></a>`sibling-hestia`
 
@@ -337,33 +337,9 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st-child-ares"></a>`child-ares`
-
-<strong>Children: Ares<sup>→ greek/ares</sup></strong>
-
-- Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
-
-  > Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia
-
-  ✅ Found word for word on scan page 203.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-child-hephaestus"></a>`child-hephaestus`
-
-<strong>Children: Hephaestus<sup>→ greek/hephaestus</sup></strong>
-
-- Hesiod, *Theogony* 927–929, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
-
-  > But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus
-
-  ✅ Found word for word on scan page 203.
-
-✅ **Checker: supported** (2026-12-24).
-
 #### <a id="st-child-hebe"></a>`child-hebe`
 
-<strong>Children: Hebe</strong>
+<strong>Children: Hebe<sup>→ greek/hebe, no page yet</sup> · otherParent: `consort-zeus`</strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -371,11 +347,23 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 203.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-ares"></a>`child-ares`
+
+<strong>Children: Ares<sup>→ greek/ares</sup> · otherParent: `consort-zeus`</strong>
+
+- Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
+
+  > Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia
+
+  ✅ Found word for word on scan page 203.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-eileithyia"></a>`child-eileithyia`
 
-<strong>Children: Eileithyia</strong>
+<strong>Children: Eileithyia<sup>→ greek/eileithyia, no page yet</sup> · otherParent: `consort-zeus`</strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -389,11 +377,23 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 79.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-hephaestus"></a>`child-hephaestus`
+
+<strong>Children: Hephaestus<sup>→ greek/hephaestus</sup> · otherParent: `none`</strong>
+
+- Hesiod, *Theogony* 927–929, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
+
+  > But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus
+
+  ✅ Found word for word on scan page 203.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-typhaon"></a>`child-typhaon`
 
-<strong>Children: Typhaon</strong>
+<strong>Children: Typhaon<sup>→ greek/typhaon, no page yet</sup> · otherParent: `none`</strong>
 
 - *Homeric Hymns* 3\.305–309, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 401](https://archive.org/details/hesiodhomerichym00hesi_0/page/n400/mode/1up) (printed 345), [scan page 403](https://archive.org/details/hesiodhomerichym00hesi_0/page/n402/mode/1up) (printed 347)
 
@@ -405,13 +405,27 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 403.
 
-✅ **Checker: supported** (2026-12-24).
+- *Homeric Hymns* 3\.331–352, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 403](https://archive.org/details/hesiodhomerichym00hesi_0/page/n402/mode/1up) (printed 347), [scan page 405](https://archive.org/details/hesiodhomerichym00hesi_0/page/n404/mode/1up) (printed 349)
+
+  > large- eyed queenly Hera prayed, striking the ground flatwise with her hand
+
+  ✅ Found word for word on scan page 403.
+
+  > grant that I may bear a child apart from Zeus
+
+  ✅ Found word for word on scan page 405.
+
+  > she bare one neither like the gods nor mortal men, fell, cruel Typhaon, to be a plague to men
+
+  ✅ Found word for word on scan page 405.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-juno"></a>`counterpart-juno`
 
 <strong>Counterparts: Juno<sup>→ roman/juno</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 400](https://archive.org/details/dictionaryofgree02smituoft/page/n399/mode/1up) (printed 386)
 
   > identified their goddess Juno with the Greek Hera
 
@@ -469,7 +483,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, she is the goddess of marriage and of the birth of children.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hera<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 
   > Hera was the only really married goddess among the Olympians
 
@@ -579,7 +593,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-marriage-4"></a>`marriage-4`
 
-<strong>She also says that Oceanus, from whom the gods are sprung, and Tethys took her from Rhea and lovingly nursed her.</strong>
+<strong>She also says that Ocean, from whom the gods are sprung, and Tethys took her from Rhea and lovingly nursed her.</strong>
 
 - Homer, *Iliad* 14\.197–204, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 91](https://archive.org/details/in.ernet.dli.2015.57762/page/n91/mode/1up) (printed 81)
 
@@ -591,7 +605,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 91.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-marriage-5"></a>`marriage-5`
 
@@ -665,7 +679,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-anger-3"></a>`anger-3`
 
-<strong>He adds that Thetis, a daughter of the old man of the sea, and Eurynome, a daughter of Oceanus, took him in.</strong>
+<strong>He adds that Thetis, a daughter of the old man of the sea, and Eurynome, a daughter of Ocean, took him in.</strong>
 
 - Homer, *Iliad* 18\.394–399, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 327](https://archive.org/details/in.ernet.dli.2015.57762/page/n327/mode/1up) (printed 317)
 
@@ -687,7 +701,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 69.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-anger-4"></a>`anger-4`
 
@@ -835,7 +849,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, Hera moves the eyes of Argus to the tail of the peacock, her favourite bird.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Argus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 300](https://archive.org/details/dictionaryofgre01smituoft/page/n299/mode/1up) (printed 282)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Argus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 300](https://archive.org/details/dictionaryofgre01smituoft/page/n299/mode/1up) (printed 282)
 
   > Hermes accomplished the task, according to some accounts, by stoning Argus to death
 
@@ -1635,8 +1649,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-troy"></a>Troy (`glossary:troy`)
 
-- **File:** [`content/glossary/troy.yaml`](../../../content/glossary/troy.yaml) · Place · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/troy.yaml`](../../../content/glossary/troy.yaml) · Place · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Troy
 - **Other spellings:** Ilios (`en`, English); Ilium (`en`, English)
 
@@ -1754,8 +1768,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
-- [`glossary:argus`](hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-24
+- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
+- [`glossary:argus`](hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1782,9 +1796,9 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hera` | `en` | `sha256:d7dae10786ca3a42be08c26318f3b3628dc675a581283ece541dd6db32371e4f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hera` | `en` | `sha256:e968ddc643700639808e194e0c54a869db4b49e41d387d203bfb4de178652ff2` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:heracles` | `en` | `sha256:bd7e05b5d55a9ae937866d466a737f3831845437a168ba6e3c5c864e70e14bdc`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:troy` | `en` | `sha256:0030f514c03bd7f970c9e79f776d65e481fd2035937898e8cc0d8e6a7f292ae2`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:troy` | `en` | `sha256:4470d5fd86bb1cc0930cd1f26ae356c1ad435a36905966a7142a3ce864bec577`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hera-drachm-chicago` | `en` | `sha256:ce1b83de7bb773d97acc28afda0579af1ba5b38c327c4c144521840ace083b19` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hera en` prints it from the content file.

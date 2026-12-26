@@ -5,7 +5,7 @@ description: Step 3 of the content chain. A fresh Checker judges every statement
 
 # Pre-check
 
-**Arguments:** file keys: `<pantheon>/<god>` and the glossary entries that go with it (`glossary:<id>`), `image:<id>`, `page:<id>`, `data:sources-page`; for a re-check, the ids to judge.
+**Arguments:** file keys: `<pantheon>/<god>` and the glossary entries that go with it (`glossary:<id>`), `image:<id>`, `page:<id>`, `data:sources-page`, `data:people`; for a re-check, the ids to judge.
 
 **Goal:** a verdict on every statement, so strict that the page can be approved on it. **No person reads the page after you:** a page counts as approved once you find every statement supported and the checks pass (`docs/CONTENT-GUIDE.md`, section 17). In doubt, it is `partly`.
 
@@ -92,6 +92,12 @@ What is wrong there becomes a flag on the statement or on the file, with one rec
 ## The Sources page
 
 `data:sources-page` (`content/data/sources-page.yaml`) has no statements and takes no `check:`; your stamp is the only verdict. Read the page whole, as it is printed: `node tools/content/review-sheet.ts data:sources-page --lang en --out <folder>`. Compare every text before and after the list, and every basis, with `docs/SOURCES.md`, `docs/PRD.md` (section 8) and the site as it is. The rows are the cells of `docs/SOURCES.md`; a script compares them, but look whether each basis fits its row. A fault becomes a flag on the file with one recommendation.
+
+## Relatives, and the people without a page
+
+A relative is judged with everything it says: its kind, `ref`, `variant`, `otherParent` (`none` and `unknown` are statements too: look in the cited passage, and at the page of the other parent, before you pass them) and the reason in `oneSided`. `noRelative` of a variant is read with the variant.
+
+`data:people` (`content/data/people.yaml`) holds the relatives who have no page. Each `relatives` entry is a statement about the person it stands under and takes a `check:`. Without a verdict, but read by you: each name against the pages that use it, `is`, and whether `distinct` tells the two of one name apart truly.
 
 ## A re-check
 

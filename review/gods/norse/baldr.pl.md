@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](baldr.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/baldr`, [`content/gods/norse/baldr.yaml`](../../../content/gods/norse/baldr.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 50 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 52 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:1ff74476abfd8d1b1519ff5631374dc7fe7dfa828a927670ff14170ad69fb3f9`
+- **Fingerprint of the Polish text:** `sha256:2a886db570b12f27747bf51fe9d70860a4283cfd64e66d9c0460f4f8ecbe29d6`
 
 ## <a id="contents"></a>Contents
 
@@ -50,6 +50,8 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Title of the myth `ride` | Hermod's ride to Hel | Wyprawa Hermoda do Hel |
 | Title of the myth `return` | Revenge and return | Zemsta i powrót |
 | Title of the myth `saxo-story` | Baldr and Hother in Saxo | Baldur i Hother u Saxo Gramatyka |
+| Title of the variant `v-nanna` | The wife of Hother | Żona Hothera |
+| Title of the variant `v-death` | Death by the sword | Śmierć od miecza |
 | Title of the variant `v-domain` | Breidablik on earth | Breidablik na ziemi |
 | Title of the variant `v-boe` | Another avenger | Inny mściciel |
 
@@ -150,6 +152,18 @@ Notes of the language check on names, labels and the file:
 | <a id="st-saxo-story-5"></a>`saxo-story-5` | The gods flee, and Hother takes Nanna to Sweden as his queen. | Bogowie uciekają, a Hother zabiera Nannę do Szwecji jako swoją królową. |
 | <a id="st-saxo-story-6"></a>`saxo-story-6` | Baldr defeats Hother in later battles, but at last Hother meets him and stabs him in the side. | W późniejszych bitwach Baldur pokonuje Hothera, ale w końcu Hother spotyka Baldura i przebija mu bok. |
 | <a id="st-saxo-story-7"></a>`saxo-story-7` | Three days later Baldr dies of the wound, and his army buries him in a mound. | Trzy dni później Baldur umiera od rany, a jego wojsko chowa go w kurhanie. |
+
+### Variant: The wife of Hother
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-nanna-1"></a>`v-nanna-1` | In Saxo's <em>Danish History</em>, Nanna refuses Baldr and marries his rival, Hother. | W <em>Gesta Danorum</em> Saxo Gramatyka Nanna odmawia Baldurowi i wychodzi za jego rywala, Hothera. |
+
+### Variant: Death by the sword
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-death-1"></a>`v-death-1` | In Saxo's <em>Danish History</em>, Hother wounds Baldr with a sword, and three days later Baldr dies. | W <em>Gesta Danorum</em> Saxo Gramatyka Hother rani Baldura mieczem, a trzy dni później Baldur umiera. |
 
 ### Variant: Breidablik on earth
 
@@ -295,7 +309,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/baldr` | `pl` | `sha256:1ff74476abfd8d1b1519ff5631374dc7fe7dfa828a927670ff14170ad69fb3f9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/baldr` | `pl` | `sha256:2a886db570b12f27747bf51fe9d70860a4283cfd64e66d9c0460f4f8ecbe29d6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:ragnarok` | `pl` | `sha256:ab387f40ee34630bccd2e0949611053b497452c59ab92214a0abb3f43b83baaf`<br>recorded with `with: norse/baldr` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:baldr-etching-rijksmuseum` | `pl` | `sha256:547e94ac7b1b12d4ba314be22e29db4b98ce572f6ef4db4cab53cfecfa40bacc` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

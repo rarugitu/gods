@@ -23,6 +23,7 @@ import {
   checkGlossaryEntry,
   checkGodPage,
   checkImage,
+  checkPeople,
   checkPlainPage,
   checkSourcesPage,
   checkTexts,
@@ -40,6 +41,7 @@ import {
   YAML_EXTENSION,
 } from "./content-model.ts";
 import type { ContentModel, LoadOptions, SourceInfo } from "./content-model.ts";
+import { PEOPLE_ID, PEOPLE_KEY, PeopleFileSchema } from "./content-people.ts";
 import {
   GlossaryEntrySchema,
   GodPageSchema,
@@ -71,6 +73,7 @@ export * from "./content-approvals.ts";
 export * from "./content-fingerprint.ts";
 export * from "./content-inline.ts";
 export * from "./content-model.ts";
+export * from "./content-people.ts";
 export * from "./content-schema.ts";
 export * from "./content-walk.ts";
 export { formatProblem } from "./content-yaml.ts";
@@ -192,6 +195,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     contentDir,
     ...data,
     sourcesPage: null,
+    people: null,
     defaultLanguage:
       data.languages.find((language) => language.default)?.code ?? "",
     sources,
@@ -416,6 +420,29 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     model.plainPages.set(nameId, doc);
   }
 
+  const peopleFile = `${contentDir}/${DATA_DIR}/${DATA_FILES.people}`;
+  const peopleSource = existsSync(join(root, peopleFile))
+    ? readYaml(root, peopleFile, problems, given.texts?.get(peopleFile))
+    : null;
+  if (peopleSource !== null) {
+    const parsed = checkShape(
+      PeopleFileSchema,
+      peopleSource,
+      adder(peopleSource, problems),
+    );
+    if (parsed === undefined) model.unreadable.push(PEOPLE_KEY);
+    else {
+      model.people = {
+        ...parsed,
+        fileType: "people",
+        id: PEOPLE_ID,
+        defaultLanguage: model.defaultLanguage,
+        key: PEOPLE_KEY,
+        sourceFile: peopleFile,
+      };
+    }
+  }
+
   // 2. Check every file against the data files and the other files.
   const run = <T extends ContentDoc>(
     pending: Pending<T>,
@@ -462,6 +489,18 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
       page.subject === "mythology",
       (context) => {
         checkPlainPage(context, page);
+      },
+    );
+  }
+
+  if (peopleSource !== null && model.people !== null) {
+    const people = model.people;
+    run(
+      { doc: people, source: peopleSource, nameId: PEOPLE_ID, folder: "" },
+      null,
+      true,
+      (context) => {
+        checkPeople(context, people);
       },
     );
   }

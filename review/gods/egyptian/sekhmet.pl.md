@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](sekhmet.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/sekhmet`, [`content/gods/egyptian/sekhmet.yaml`](../../../content/gods/egyptian/sekhmet.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Sentences:** 26 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 27 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:87c4dba28ee31f52bb62e7cc2db7d6aaebade4e0dfa399f5ecc38d4436d613d6`
+- **Fingerprint of the Polish text:** `sha256:92f7082efca6d312e58d1dda7fb7ff0d5435effbd42f405bec6d59dce31fcf91`
 
 ## <a id="contents"></a>Contents
 
@@ -81,6 +81,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-night-2"></a>`night-2` | Then Sekhmet wades about in their blood by night, beginning at the city of Herakleopolis. | Potem Sachmet brodzi nocą w ich krwi, poczynając od miasta Herakleopolis. |
 | <a id="st-night-3"></a>`night-3` | Ra has mandrakes brought and gives them to Sekhmet, who lives in <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, to crush. | Ra każe przynieść mandragory i daje je Sachmet, która mieszka w <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, by je rozgniotła. |
 | <a id="st-night-4"></a>`night-4` | They go into the beer with which he saves mankind from “this goddess”; here the text gives no name. | Mandragory trafiają do piwa, którym Ra ratuje ludzi przed „tą boginią”; w tym miejscu tekst nie podaje imienia. |
+| <a id="st-night-6"></a>`night-6` | In his introduction to the legend Budge calls the goddess who crushes the mandrakes Sekti. | We wstępie do tej legendy boginię, która rozgniata mandragory, Budge nazywa Sekti. |
 | <a id="st-night-5"></a>`night-5` | In the scholar Müller’s translation Ra promises Hathor power over human beings, and the text adds that this was the origin of Sekhmet. | W przekładzie uczonego Müllera Ra obiecuje Hathor władzę nad ludźmi, a tekst dodaje, że taki był początek Sachmet. |
 
 ### Myth: A helper in the spells
@@ -151,6 +152,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 17, p. 93, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 93, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 21, trans. Budge | *Legends of the Gods*, s. 21, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 23, trans. Budge | *Legends of the Gods*, s. 23, przeł. Budge (ang.) |
+| *Legends of the Gods (Budge)*, p. xxvi | *Legends of the Gods (Budge)*, s. xxvi |
 | Müller, *Egyptian Mythology*, p. 75 | Müller, *Egyptian Mythology*, s. 75 |
 | *The Book of the Dead*, ch. 164, p. 539, trans. Budge | *Księga Umarłych*, rozdz. 164, s. 539, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 164, p. 540, trans. Budge | *Księga Umarłych*, rozdz. 164, s. 540, przeł. Budge (ang.) |
@@ -208,7 +210,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/sekhmet` | `pl` | `sha256:87c4dba28ee31f52bb62e7cc2db7d6aaebade4e0dfa399f5ecc38d4436d613d6` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/sekhmet` | `pl` | `sha256:92f7082efca6d312e58d1dda7fb7ff0d5435effbd42f405bec6d59dce31fcf91` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:sekhmet-statue-met` | `pl` | `sha256:3f6b14d038ec0e8cec4954ea34a48143c104672b5aa02b28d27f214414045b33` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/sekhmet pl` prints it from the content file.

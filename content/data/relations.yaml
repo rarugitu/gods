@@ -4,12 +4,15 @@
 # label    the heading over the relatives of this kind
 # inverse  the same relation seen from the other side; the two entries name
 #          each other, and a kind may be its own inverse
+# otherParent  only on the kind that leads to a child: the kind of the
+#          relatives that `otherParent` of such an entry may name
 parent:
   label: { en: Parents, pl: Rodzice }
   inverse: child
 child:
   label: { en: Children, pl: Dzieci }
   inverse: parent
+  otherParent: consort
 sibling:
   label: { en: Siblings, pl: Rodzeństwo }
   inverse: sibling

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hades`, [`content/gods/greek/hades.yaml`](../../../content/gods/greek/hades.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 65 (50 sentences, 3 domains, 4 symbols, 8 relatives)
-- **Checker's verdicts:** 65 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 64 (50 sentences, 3 domains, 3 symbols, 8 relatives)
+- **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 164; 164 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:7b34dd8c364cc9aca9bc2ac36269fcbda20ee67944870592c67c3f375c9c4776`
+- **Quoted passages:** 161; 161 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:10652ccbdb175e2c0837d4ae07b1996e01d5d7285315824c3650e6ad5040d8cc`
 
 ## <a id="contents"></a>Contents
 
@@ -63,7 +63,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 191.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > Being the king of the lower world
 
@@ -93,7 +93,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Wealth</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318), [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318), [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > observes that people preferred calling him Pluton (the giver of wealth) to pronouncing the dreaded name of Hades
 
@@ -123,7 +123,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 159.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > His ordinary attributes are the key of Hades and Cerberus.
 
@@ -153,31 +153,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st-chariot"></a>`chariot`
-
-<strong>Symbol: golden chariot</strong>
-
-- *Homeric Hymns* 2\.347–376, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 371](https://archive.org/details/hesiodhomerichym00hesi_0/page/n370/mode/1up) (printed 315)
-
-  > Dark-haired Hades, ruler over the departed
-
-  ✅ Found word for word on scan page 371.
-
-  > Aidoneus, ruler over the dead, smiled grimly and obeyed
-
-  ✅ Found word for word on scan page 371.
-
-  > Then Aidoneus the Ruler of Many openly got ready his deathless horses beneath the golden chariot.
-
-  ✅ Found word for word on scan page 371.
-
-✅ **Checker: supported** (2026-12-24).
-
 #### <a id="st-key"></a>`key`
 
 <strong>Symbol: key</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > His ordinary attributes are the key of Hades and Cerberus.
 
@@ -191,7 +171,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos</strong>
+<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -203,11 +183,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-rhea"></a>`parent-rhea`
 
-<strong>Parents: Rhea</strong>
+<strong>Parents: Rhea<sup>→ greek/rhea, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -219,7 +199,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-hestia"></a>`sibling-hestia`
 
@@ -325,7 +305,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-persephone"></a>`consort-persephone`
 
-<strong>Unions: Persephone</strong>
+<strong>Unions: Persephone<sup>→ greek/persephone, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -343,7 +323,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 351.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -649,7 +629,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-house-4"></a>`house-4`
 
-<strong>In the <em>Odyssey</em>, the goddess Circe says that the house of Hades lies beyond the stream of Oceanus.</strong>
+<strong>In the <em>Odyssey</em>, the goddess Circe says that the house of Hades lies beyond the stream of Ocean.</strong>
 
 - Homer, *Odyssey* 10\.501–512, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 403](https://archive.org/details/odyssey01home/page/n400/mode/1up) (printed 381)
 
@@ -669,7 +649,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 403.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-house-5"></a>`house-5`
 
@@ -772,7 +752,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-taking-2"></a>`taking-2`
 
-<strong>To please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus.</strong>
+<strong>By the will of Zeus and to please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus.</strong>
 
 - *Homeric Hymns* 2\.2–11, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 345](https://archive.org/details/hesiodhomerichym00hesi_0/page/n344/mode/1up) (printed 289)
 
@@ -798,7 +778,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 351.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-taking-3"></a>`taking-3`
 
@@ -1150,7 +1130,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith’s <em>Dictionary</em>, people preferred to call him Pluton, the giver of wealth, to saying his dreaded name.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318)
 
   > observes that people preferred calling him Pluton (the giver of wealth) to pronouncing the dreaded name of Hades or Aides.
 
@@ -1162,7 +1142,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>He had a temple in Elis, the <em>Dictionary</em> adds, that was opened only once a year.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > In Elis he had a sacred enclosure and a temple, which was opened only once in every year
 
@@ -1212,7 +1192,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 251.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
   > he might ascend Olympus, as he did at the time when he was wounded by Heracles
 
@@ -1328,13 +1308,13 @@ Main version: rank 6 (`homeric-hymns`). This variant: rank 6 (`homeric-hymns`). 
 
 Differs from [`seed-6`](#st-seed-6) (Myth: The pomegranate seed): Because she has tasted food below, she must go back to him for a third of every year.
 
-Main version: rank 6 (`homeric-hymns`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 6 (`homeric-hymns`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-half-1"></a>`v-half-1`
 
 <strong>According to Smith’s <em>Dictionary</em>, later writers have Persephone spend half of every year below.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Persephone<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 216](https://archive.org/details/dictionaryofgree03smituoft/page/n215/mode/1up) (printed 204)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Persephone<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 216](https://archive.org/details/dictionaryofgree03smituoft/page/n215/mode/1up) (printed 204)
 
   > third (later writers say owe ha/f) of every year in Hades with Pluto
 
@@ -1445,8 +1425,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-cyclopes"></a>Cyclopes (`glossary:cyclopes`)
 
-- **File:** [`content/glossary/cyclopes.yaml`](../../../content/glossary/cyclopes.yaml) · Being · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/cyclopes.yaml`](../../../content/glossary/cyclopes.yaml) · Being · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Cyclopes
 
 #### <a id="g-cyclopes--g1"></a>`g1`
@@ -1511,8 +1491,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
-- [`glossary:trident`](poseidon.en.md#g-trident) trident: approved by the checks on 2026-12-24
+- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
+- [`glossary:trident`](poseidon.en.md#g-trident) trident: approved by the checks on 2026-12-26
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 
@@ -1530,9 +1510,9 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hades` | `en` | `sha256:7b34dd8c364cc9aca9bc2ac36269fcbda20ee67944870592c67c3f375c9c4776` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hades` | `en` | `sha256:10652ccbdb175e2c0837d4ae07b1996e01d5d7285315824c3650e6ad5040d8cc` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:cerberus` | `en` | `sha256:dc8e3277bc3a3ac81888da57c7f5bd42306822812af10098c4387817591bf44f`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:cyclopes` | `en` | `sha256:b690e0119a9c16f3e60b54f4ad8a31a3fdef46e37101587acc269fdcf9c3ed70`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:cyclopes` | `en` | `sha256:f28846def4751690c1197a450fb4c57b38b3f668e94d232097095306c8db2b34`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hades-woodcut-chicago` | `en` | `sha256:66cfde8f7f9ebd93348ecdecd2922932e44431fedb063f935bd0402d84dba884` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hades en` prints it from the content file.

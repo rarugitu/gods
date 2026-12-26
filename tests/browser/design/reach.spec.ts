@@ -21,6 +21,8 @@ const PATHS = languages.flatMap(({ code }) =>
     // Have the narrowest names, Hel and Ra, in their lists of relatives.
     "norse/loki/",
     "egyptian/thoth/",
+    // Has a name that breaks over two lines there, the four sons of Horus.
+    "egyptian/horus/",
     "glossary/",
     "sources/",
     "search/",

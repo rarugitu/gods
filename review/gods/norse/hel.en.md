@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/hel`, [`content/gods/norse/hel.yaml`](../../../content/gods/norse/hel.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 44 (38 sentences, 2 domains, 4 relatives)
 - **Checker's verdicts:** 44 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 101; 100 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:c9a07bb0e39d1199923fbbe4045c63786e4722f6eaccca2f8fbda26fdffea0f7`
+- **Fingerprint of the English text and its evidence:** `sha256:2ede1883fccbc4e74e1d7b3456e74f65ef7d220cf26d47821144e177dbc7bf81`
 
 ## <a id="contents"></a>Contents
 
@@ -67,7 +67,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 100.
 
-- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > dwelling of Hel, goddess of the dead.
 
@@ -79,7 +79,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Underworld</strong>
 
-- *Die jüngere Edda (Neckel and Niedner)*, p. 105<br>source `edition-notes` · rank 19 · group B · volume `juengere-edda` · [scan page 112](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n112/mode/1up) (printed 105)
+- *Die jüngere Edda (Neckel and Niedner)*, p. 105<br>source `edition-notes` · rank 28 · group B · volume `juengere-edda` · [scan page 112](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n112/mode/1up) (printed 105)
 
   > Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
 
@@ -109,7 +109,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-angrboda"></a>`parent-angrboda`
 
-<strong>Parents: Angrboda</strong>
+<strong>Parents: Angrboda<sup>→ norse/angrboda, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
 
@@ -117,7 +117,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-fenrir"></a>`sibling-fenrir`
 
@@ -161,7 +161,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 100.
 
-- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > dwelling of Hel, goddess of the dead.
 
@@ -183,7 +183,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-- *Prose Edda (Anderson)*, p. 281<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 289](https://archive.org/details/youngereddaalsoc00snoruoft/page/n288/mode/1up) (printed 281)
+- *Prose Edda (Anderson)*, p. 281<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 289](https://archive.org/details/youngereddaalsoc00snoruoft/page/n288/mode/1up) (printed 281)
 
   > The goddess of death; daughter of Loke.
 
@@ -221,7 +221,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>The underworld is called Hel too, as Neckel, the translator of the German edition of the <em>Prose Edda</em>, explains.</strong>
 
-- *Die jüngere Edda (Neckel and Niedner)*, p. 105<br>source `edition-notes` · rank 19 · group B · volume `juengere-edda` · [scan page 112](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n112/mode/1up) (printed 105)
+- *Die jüngere Edda (Neckel and Niedner)*, p. 105<br>source `edition-notes` · rank 28 · group B · volume `juengere-edda` · [scan page 112](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n112/mode/1up) (printed 105)
 
   > Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
 
@@ -427,7 +427,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Anderson, the translator of the <em>Prose Edda</em>, explains that both names mean sloth.</strong>
 
-- *Prose Edda (Anderson)*, p. 92<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 100](https://archive.org/details/youngereddaalsoc00snoruoft/page/n99/mode/1up) (printed 92)
+- *Prose Edda (Anderson)*, p. 92<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 100](https://archive.org/details/youngereddaalsoc00snoruoft/page/n99/mode/1up) (printed 92)
 
   > these words mean sloth.
 
@@ -491,7 +491,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Neckel, the translator of the German edition of the <em>Prose Edda</em>, explains that the name Hel means both the goddess and the underworld.</strong>
 
-- *Die jüngere Edda (Neckel and Niedner)*, p. 105<br>source `edition-notes` · rank 19 · group B · volume `juengere-edda` · [scan page 112](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n112/mode/1up) (printed 105)
+- *Die jüngere Edda (Neckel and Niedner)*, p. 105<br>source `edition-notes` · rank 28 · group B · volume `juengere-edda` · [scan page 112](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n112/mode/1up) (printed 105)
 
   > Der Name Hel bezeichnet einerfeits die Unterweltsgättin, anderfeits die Unterwelt
 
@@ -513,7 +513,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 143.
 
-- *Prose Edda (Anderson)*, p. 279<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 287](https://archive.org/details/youngereddaalsoc00snoruoft/page/n286/mode/1up) (printed 279)
+- *Prose Edda (Anderson)*, p. 279<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 287](https://archive.org/details/youngereddaalsoc00snoruoft/page/n286/mode/1up) (printed 279)
 
   > Gjallar-bridge. The bridge across the river Gjol, near Helheim.
 
@@ -675,7 +675,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 59.
 
-- *The Poetic Edda (Bellows)*, p. 19<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 59](https://archive.org/details/poeticedda00edda/page/n58/mode/1up) (printed 19)
+- *The Poetic Edda (Bellows)*, p. 19<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 59](https://archive.org/details/poeticedda00edda/page/n58/mode/1up) (printed 19)
 
   > Gollinkambi (“Gold-Comb”) : the cock who wakes the gods and heroes
 
@@ -707,7 +707,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 150.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -775,7 +775,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 255.
 
-- *Heimskringla (Laing), vol. 1*, p. 231<br>source `edition-notes` · rank 19 · group B · volume `heimskringla-1` · [scan page 255](https://archive.org/details/heimskringlaorch00snor/page/n246/mode/1up) (printed 231)
+- *Heimskringla (Laing), vol. 1*, p. 231<br>source `edition-notes` · rank 28 · group B · volume `heimskringla-1` · [scan page 255](https://archive.org/details/heimskringlaorch00snor/page/n246/mode/1up) (printed 231)
 
   > Noke's or Loke's (the evil principle) daughter was Hael
 
@@ -823,7 +823,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Elton, the translator of Saxo, explains that Proserpine is Hel.</strong>
 
-- *Saxo Grammaticus (Elton)*, p. 93<br>source `edition-notes` · rank 19 · group B · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
+- *Saxo Grammaticus (Elton)*, p. 93<br>source `edition-notes` · rank 28 · group B · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
   > Proserpine\] i.e., Hela. We have, as often, kept the Latin name.
 
@@ -875,7 +875,7 @@ Main version: rank 15 (`prose-edda`). This variant: rank 15 (`prose-edda`). Both
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, names two traditions: her dead have led evil lives, or they have not died in battle.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > Hel: offspring of Loki and the giantess Angrbotha
 
@@ -957,7 +957,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/hel` | `en` | `sha256:c9a07bb0e39d1199923fbbe4045c63786e4722f6eaccca2f8fbda26fdffea0f7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/hel` | `en` | `sha256:2ede1883fccbc4e74e1d7b3456e74f65ef7d220cf26d47821144e177dbc7bf81` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hel-illustration-toronto` | `en` | `sha256:64a20b90da5e7a67fb4dca2d78cbf6445ab0c8847ee6f08c776c522179f04228` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/hel en` prints it from the content file.

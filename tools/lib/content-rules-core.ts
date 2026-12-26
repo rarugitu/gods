@@ -386,6 +386,58 @@ export const RULES = {
     about:
       "a name of a god of another pantheon, tied to this one by a relation, stands in running text",
   },
+  "relation-one-sided": {
+    draft: "error",
+    release: "error",
+    about:
+      "a relation to a god with a page is not on that page, and no reason is recorded",
+  },
+  "relation-status": {
+    draft: "error",
+    release: "error",
+    about:
+      "a relation is of the main version on one page and of a variant on the other",
+  },
+  "relation-other-parent": {
+    draft: "error",
+    release: "error",
+    about:
+      "nothing says who the second of the two parents is, or two pages disagree on it",
+  },
+  "relation-couple": {
+    draft: "error",
+    release: "error",
+    about:
+      "one variant gives parents that are no couple: one variant is one version of the family",
+  },
+  "variant-relative": {
+    draft: "error",
+    release: "error",
+    about:
+      "a variant is about a relative, but no relative carries it and no reason is recorded",
+  },
+  "relative-person": {
+    draft: "error",
+    release: "error",
+    about:
+      "a relative has no page, no glossary entry and no entry in the list of people",
+  },
+  "person-name": {
+    draft: "error",
+    release: "error",
+    about:
+      "two people, or a person and a page or entry, share a name, and nothing says that they are two",
+  },
+  "person-unused": {
+    draft: "warning",
+    release: "warning",
+    about: "no page names a person of the list",
+  },
+  "glossary-pantheon": {
+    draft: "error",
+    release: "error",
+    about: "a page refers to a glossary entry that does not list its pantheon",
+  },
   "names-unreadable": {
     draft: "error",
     release: "error",

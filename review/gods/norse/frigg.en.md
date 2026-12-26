@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/frigg`, [`content/gods/norse/frigg.yaml`](../../../content/gods/norse/frigg.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 43 (38 sentences, 1 domain, 1 symbol, 3 relatives)
-- **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 2 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 45 (38 sentences, 1 domain, 1 symbol, 5 relatives)
+- **Checker's verdicts:** 45 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 98; 97 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:50282a15a70235d3c4f21d5edb507becb9f7bc0f48c3a8cda2da984b58fb6d47`
+- **Quoted passages:** 112; 111 found word for word on the cited scan page, ⚠️ **1 not**
+- **Fingerprint of the English text and its evidence:** `sha256:efde86f900ddd4fd23c776bc57b00f6b216951b3d40137a191a2c93eff4ac805`
 
 ## <a id="contents"></a>Contents
 
@@ -68,7 +68,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-falcon-guise"></a>`falcon-guise`
 
-<strong>Symbol: a falcon guise</strong>
+<strong>Symbol: falcon guise</strong>
 
 - Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 176, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 184](https://archive.org/details/youngereddaalsoc00snoruoft/page/n183/mode/1up) (printed 176)
 
@@ -76,7 +76,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 184.
 
-✅ **Checker: supported** (2026-12-24).
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 168](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n168/mode/1up) (printed 161)
+
+  > Man nennt fie Sjörgyns Tochter, Ddins Weib, Balders Mutter
+
+  ✅ Found word for word on scan page 168.
+
+  > Herrin der Sulla, des Salfengewandes und von Senfalir
+
+  ✅ Found word for word on scan page 168.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -84,7 +94,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-fjorgvin"></a>`parent-fjorgvin`
 
-<strong>Parents: Fjorgvin</strong>
+<strong>Parents: Fjorgvin<sup>→ norse/fjorgvin, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
 
@@ -92,7 +102,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 73.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-odin"></a>`consort-odin`
 
@@ -106,9 +116,77 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
+#### <a id="st-consort-vili"></a>`consort-vili`
+
+<strong>Unions: Vili<sup>→ norse/vili, no page yet</sup></strong>
+
+Belongs to the variant [`v-brothers`](#var-v-brothers), not to the main version.
+
+- *Poetic Edda*, Lokasenna 26, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 200](https://archive.org/details/poeticedda00edda/page/n199/mode/1up) (printed 160)
+
+  > Be silent, Frigg! thou art Fjorgyn’s wife
+
+  ✅ Found word for word on scan page 200.
+
+  > For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain.
+
+  ✅ Found word for word on scan page 200.
+
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 3, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 242](https://archive.org/details/heimskringlaorch00snor/page/n233/mode/1up) (printed 218)
+
+  > that his two brothers took it upon themselves to divide his estate ; but both of them took his wife Frigg to themselves.
+
+  ✅ Found word for word on scan page 242.
+
+- *The Poetic Edda (Bellows)*, p. 160<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 200](https://archive.org/details/poeticedda00edda/page/n199/mode/1up) (printed 160)
+
+  > Vili and Ve: Othin’s brothers
+
+  ✅ Found word for word on scan page 200.
+
+  > during one of Othin’s protracted absences, his two brothers took Frigg as their mistress
+
+  ✅ Found word for word on scan page 200.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-ve"></a>`consort-ve`
+
+<strong>Unions: Ve<sup>→ norse/ve, no page yet</sup></strong>
+
+Belongs to the variant [`v-brothers`](#var-v-brothers), not to the main version.
+
+- *Poetic Edda*, Lokasenna 26, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 200](https://archive.org/details/poeticedda00edda/page/n199/mode/1up) (printed 160)
+
+  > Be silent, Frigg! thou art Fjorgyn’s wife
+
+  ✅ Found word for word on scan page 200.
+
+  > For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain.
+
+  ✅ Found word for word on scan page 200.
+
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 3, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 242](https://archive.org/details/heimskringlaorch00snor/page/n233/mode/1up) (printed 218)
+
+  > that his two brothers took it upon themselves to divide his estate ; but both of them took his wife Frigg to themselves.
+
+  ✅ Found word for word on scan page 242.
+
+- *The Poetic Edda (Bellows)*, p. 160<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 200](https://archive.org/details/poeticedda00edda/page/n199/mode/1up) (printed 160)
+
+  > Vili and Ve: Othin’s brothers
+
+  ✅ Found word for word on scan page 200.
+
+  > during one of Othin’s protracted absences, his two brothers took Frigg as their mistress
+
+  ✅ Found word for word on scan page 200.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-child-baldr"></a>`child-baldr`
 
-<strong>Children: Baldr<sup>→ norse/baldr</sup></strong>
+<strong>Children: Baldr<sup>→ norse/baldr</sup> · otherParent: `consort-odin`</strong>
 
 - *Poetic Edda*, Lokasenna 27, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 201](https://archive.org/details/poeticedda00edda/page/n200/mode/1up) (printed 161)
 
@@ -116,19 +194,19 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > The death of Baldr, the son of Othin and Frigg
 
   ✅ Found word for word on scan page 54.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 168](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n168/mode/1up) (printed 161)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 168](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n168/mode/1up) (printed 161)
 
   > Ddins Weib, Balders Mutter
 
   ✅ Found word for word on scan page 168.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -150,7 +228,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
   > The death of Baldr, the son of Othin and Frigg
 
@@ -467,7 +545,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 144.
 
-- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
+- *The Poetic Edda (Bellows)*, p. 196<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 236](https://archive.org/details/poeticedda00edda/page/n235/mode/1up) (printed 196)
 
   > dwelling of Hel, goddess of the dead.
 
@@ -517,7 +595,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 151.
 
-- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
+- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
 
   > she is fated now to see Othin slain by the wolf Fenrir.
 
@@ -823,11 +901,35 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Differs from [`consort-odin`](#st-consort-odin) (Relatives): Unions: Odin<sup>→ norse/odin</sup>
 
-Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). ✅ The main version has the higher-ranked source.
+Main version: rank 14 (`poetic-edda`). This variant: rank 14 (`poetic-edda`). Both rest on the same source.
+
+Relatives that belong to this variant: [`consort-vili`](#st-consort-vili), [`consort-ve`](#st-consort-ve).
+
+#### <a id="st-v-brothers-3"></a>`v-brothers-3`
+
+<strong>In the <em>Poetic Edda</em>, Loki insults Frigg by saying that Odin's brothers, Vili and Ve, have shared her bed.</strong>
+
+- *Poetic Edda*, Lokasenna 26, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 200](https://archive.org/details/poeticedda00edda/page/n199/mode/1up) (printed 160)
+
+  > Be silent, Frigg! thou art Fjorgyn’s wife
+
+  ✅ Found word for word on scan page 200.
+
+  > For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain.
+
+  ✅ Found word for word on scan page 200.
+
+- *The Poetic Edda (Bellows)*, p. 160<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 200](https://archive.org/details/poeticedda00edda/page/n199/mode/1up) (printed 160)
+
+  > Vili and Ve: Othin’s brothers
+
+  ✅ Found word for word on scan page 200.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-v-brothers-1"></a>`v-brothers-1`
 
-<strong>In the <em>Heimskringla</em>, Odin, a chief in Asia, is away so long that his two brothers share his wife, Frigg.</strong>
+<strong>In the <em>Heimskringla</em>, Odin, a chief in Asia, is away so long that his brothers share Frigg, until he returns and takes her back.</strong>
 
 - Snorri Sturluson, *Heimskringla*, Ynglinga Saga 2–3, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 241](https://archive.org/details/heimskringlaorch00snor/page/n232/mode/1up) (printed 217), [scan page 242](https://archive.org/details/heimskringlaorch00snor/page/n233/mode/1up) (printed 218)
 
@@ -847,23 +949,11 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). �
 
   ✅ Found word for word on scan page 242.
 
-  > both of them took his wife Frigg to themselves.
-
-  ✅ Found word for word on scan page 242.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-v-brothers-2"></a>`v-brothers-2`
-
-<strong>Then he comes home and takes her back.</strong>
-
-- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 3, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 242](https://archive.org/details/heimskringlaorch00snor/page/n233/mode/1up) (printed 218)
-
   > both of them took his wife Frigg to themselves. Odin soon after returned home, and took his mfe back.
 
   ✅ Found word for word on scan page 242.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -921,6 +1011,8 @@ Entries this page links to that are reviewed on another sheet:
 
 - **Flag, answered** (checker, 2026-12-24): Name in running text. The guide (section 12) allows only the main name there, whatever the book prints. Recommended: write Frigg for Frigga in golden-image-1, golden-image-2 and golden-image-4; the form Frigga stays among the other spellings. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
+- **Flag, answered** (drafter, 2026-12-26): The symbol again: this replaces the answer of the flag before it for the list of symbols. Bellows (p. 175) takes the feather dress and the falcon guise of Freyja for one thing, and one thing has one name on every page (guide, section 7). Recommended: “falcon guise”, „sokola szata”, for both goddesses; the sentences that retell the poem keep the feather dress. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -935,7 +1027,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/frigg` | `en` | `sha256:50282a15a70235d3c4f21d5edb507becb9f7bc0f48c3a8cda2da984b58fb6d47` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/frigg` | `en` | `sha256:efde86f900ddd4fd23c776bc57b00f6b216951b3d40137a191a2c93eff4ac805` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:frigg-engraving-smk` | `en` | `sha256:0d6a7f19040e8317b412f7b11f34e78e5ae5d7b6793f4248f7daed03f656d1f7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/frigg en` prints it from the content file.

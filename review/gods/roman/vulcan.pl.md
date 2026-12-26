@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](vulcan.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/vulcan`, [`content/gods/roman/vulcan.yaml`](../../../content/gods/roman/vulcan.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 26 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:be0289e57fb4e4116ee1a4c0c1f38cd75ec318d9f648f6d2baeb253eafbb5fff`
+- **Fingerprint of the Polish text:** `sha256:6454c9da7b032c1c72b9302ede6454c45f1a5a8df61dc856dc779bf4adb28b27`
 
 ## <a id="contents"></a>Contents
 
@@ -33,11 +33,12 @@ Nothing on this sheet is marked for attention.
 |   | English | Polish |
 |---|---|---|
 | Main name | Vulcan | Wulkan |
-| Symbol `flame` | fire | ogień |
+| Symbol `fire` | fire | ogień |
 | Relative `parent-juno` | Juno | Junona |
 | Relative `parent-jupiter` | Jupiter | Jowisz |
 | Relative `sibling-mars` | Mars | Mars |
 | Relative `consort-venus` | Venus | Wenus |
+| Relative `consort-ocresia` | Ocresia | Okrezja |
 | Relative `child-cacus` | Cacus | Kakus |
 | Relative `child-caeculus` | Caeculus | Cekulus |
 | Relative `child-servius` | Servius Tullius | Serwiusz Tuliusz |
@@ -159,10 +160,12 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Fasti* 6\.627–636, trans. Frazer | Owidiusz, *Fasti* 6\.627–636, przeł. Frazer (ang.) |
 | Ovid, *Metamorphoses* 4\.173–174, trans. Miller | Owidiusz, *Metamorfozy* 4\.173–174, przeł. Miller (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 464 | *Metamorfozy (Miller), t. 2*, s. 464 |
+| Ovid, *Fasti* 5\.255–258, trans. Frazer | Owidiusz, *Fasti* 5\.255–258, przeł. Frazer (ang.) |
 | Virgil, *Aeneid* 8\.370–377, trans. Fairclough | Wergiliusz, *Eneida* 8\.370–377, przeł. Fairclough (ang.) |
+| Ovid, *Fasti* 6\.627–634, trans. Frazer | Owidiusz, *Fasti* 6\.627–634, przeł. Frazer (ang.) |
 | Virgil, *Aeneid* 8\.193–199, trans. Fairclough | Wergiliusz, *Eneida* 8\.193–199, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 7\.678–681, trans. Fairclough | Wergiliusz, *Eneida* 7\.678–681, przeł. Fairclough (ang.) |
-| Ovid, *Fasti* 6\.627–634, trans. Frazer | Owidiusz, *Fasti* 6\.627–634, przeł. Frazer (ang.) |
+| Ovid, *Metamorphoses* 2\.553, trans. Miller | Owidiusz, *Metamorfozy* 2\.553, przeł. Miller (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 454 | *Metamorfozy (Miller), t. 2*, s. 454 |
 | Virgil, *Aeneid* 8\.370–386, trans. Fairclough | Wergiliusz, *Eneida* 8\.370–386, przeł. Fairclough (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 497 | *Metamorfozy (Miller), t. 2*, s. 497 |
@@ -182,6 +185,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Fasti* 6\.625–627, trans. Frazer | Owidiusz, *Fasti* 6\.625–627, przeł. Frazer (ang.) |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Caeculus |
 | Ovid, *Metamorphoses* 4\.171–187, trans. Miller | Owidiusz, *Metamorfozy* 4\.171–187, przeł. Miller (ang.) |
+| Virgil, *Aeneid* 8\.383–384, trans. Fairclough | Wergiliusz, *Eneida* 8\.383–384, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 11\.438–440, trans. Fairclough | Wergiliusz, *Eneida* 11\.438–440, przeł. Fairclough (ang.) |
 | Livy, *History of Rome* 1\.39.5, trans. Foster | Liwiusz, *Dzieje Rzymu* 1\.39.5, przeł. Foster (ang.) |
 | Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation) | Hyginus, *Fabulae, genealogie wstępne*, s. 12 (przekład własny) |
@@ -235,7 +239,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/vulcan` | `pl` | `sha256:be0289e57fb4e4116ee1a4c0c1f38cd75ec318d9f648f6d2baeb253eafbb5fff` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/vulcan` | `pl` | `sha256:6454c9da7b032c1c72b9302ede6454c45f1a5a8df61dc856dc779bf4adb28b27` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:vulcan-engraving-rijksmuseum` | `pl` | `sha256:fba558d6816d365046dcc770114847f6f0522054254ccba5d9756ab7aabd9695` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/vulcan pl` prints it from the content file.

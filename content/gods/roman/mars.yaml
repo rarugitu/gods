@@ -1,4 +1,4 @@
-# Mars. Approved by the checks in both languages, 2026-12-24.
+# Mars. Approved by the checks in both languages, 2026-12-26.
 id: mars
 pantheon: roman
 type: god
@@ -185,7 +185,19 @@ relatives:
     name: { en: Jupiter, pl: Jowisz }
     ref: jupiter
     variant: v-father
+    oneSided: "The page of Jupiter leaves the disagreement about the father of Mars to this page (an answer of the owner there, 2026-12-24)."
     cites:
+      - source: metamorphoses
+        passage: 14.806–811
+        volume: metamorphoses-2
+        pages: [367, 369]
+        quotes:
+          - text: "thus addressed the father of gods and men"
+            page: 367
+          - text: "The time is come, O father"
+            page: 367
+          - text: "the reward which was promised to me and to thy worthy grandson"
+            page: 369
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 468
@@ -202,8 +214,37 @@ relatives:
           - text: "ex love et lunone Mars"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:744f72d20595407f
+      date: 2026-12-26
+      fingerprint: sha256:cdba6f20e33099eb
+  - id: sibling-vulcan
+    kind: sibling
+    name: { en: Vulcan, pl: Wulkan }
+    ref: vulcan
+    cites:
+      - source: fasti
+        passage: 5.255–258
+        volume: fasti-1
+        pages: [303]
+        quotes:
+          - text: "touched Juno, and she conceived when it touched her bosom"
+          - text: "Mars was born"
+      - source: metamorphoses
+        passage: 4.173–174
+        volume: metamorphoses-1
+        pages: [211]
+        quotes:
+          - text: "Vulcan, Juno's son"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 464
+        volume: metamorphoses-2
+        pages: [474]
+        quotes:
+          - text: "wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:ca3c7d2a05153579
   - id: consort-venus
     kind: consort
     name: { en: Venus, pl: Wenus }
@@ -228,6 +269,7 @@ relatives:
   - id: consort-silvia
     kind: consort
     name: { en: Silvia, pl: Sylwia }
+    ref: silvia
     cites:
       - source: fasti
         passage: 3.11–24
@@ -239,13 +281,25 @@ relatives:
           - text: "within her womb there was Rome’s founder"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:976d28dec711cd6b
+      date: 2026-12-26
+      fingerprint: sha256:6b77b588332bb3cf
   - id: child-romulus
     kind: child
     name: { en: Romulus, pl: Romulus }
     ref: glossary:romulus
+    otherParent: consort-silvia
     cites:
+      - source: fasti
+        passage: 3.11–42
+        volume: fasti-1
+        pages: [153, 155]
+        quotes:
+          - text: "Silvia the Vestal"
+            page: 153
+          - text: "Mars saw her"
+            page: 153
+          - text: "Remus was growing, and growing, too, was Quirinus"
+            page: 155
       - source: fasti
         passage: 4.55–56
         volume: fasti-1
@@ -261,12 +315,25 @@ relatives:
           - text: "father by Ilia of Romulus and Remus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9bd729a555a17fa3
+      date: 2026-12-26
+      fingerprint: sha256:de8af0902727af01
   - id: child-remus
     kind: child
     name: { en: Remus, pl: Remus }
+    ref: remus
+    otherParent: consort-silvia
     cites:
+      - source: fasti
+        passage: 3.11–42
+        volume: fasti-1
+        pages: [153, 155]
+        quotes:
+          - text: "Silvia the Vestal"
+            page: 153
+          - text: "Mars saw her"
+            page: 153
+          - text: "Remus was growing, and growing, too, was Quirinus"
+            page: 155
       - source: fasti
         passage: 4.55–56
         volume: fasti-1
@@ -282,12 +349,21 @@ relatives:
           - text: "father by Ilia of Romulus and Remus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:3854b0763168aee0
+      date: 2026-12-26
+      fingerprint: sha256:1ed5c0a0489e7227
   - id: child-harmonia
     kind: child
     name: { en: Harmonia, pl: Harmonia }
+    ref: harmonia
+    otherParent: consort-venus
     cites:
+      - source: metamorphoses
+        passage: 3.131–133
+        volume: metamorphoses-1
+        pages: [153]
+        quotes:
+          - text: "O Cadmus, even in exile, a happy man"
+          - text: "hast obtained Mars and Venus, too, as parents of thy bride"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 468
@@ -295,17 +371,28 @@ relatives:
         pages: [478]
         quotes:
           - text: "father by Venus of Har-monia, wife of Cadmus"
-      - source: hyginus
-        work: genealogies
-        passage: p. 12
-        volume: hyginus
-        pages: [74]
-        quotes:
-          - text: "ex Venere et Marte Harmonia et"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:02ffefdb3aa33010
+      date: 2026-12-26
+      fingerprint: sha256:4149a673d9df5715
+  - id: child-cupid
+    kind: child
+    name: { en: Cupid, pl: Kupidyn }
+    ref: cupid
+    otherParent: consort-venus
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "is the mother of Cupid (according to one account, by Mars)"
+    check:
+      verdict: supported
+      note: 'The index adds "according to one account". No other listed Roman passage names a father, and the choice is settled in the flag on the page of Venus.'
+      date: 2026-12-26
+      fingerprint: sha256:a78ed850b88fd474
   - id: counterpart-ares
     kind: counterpart
     name: { en: Ares, pl: Ares }
@@ -733,10 +820,30 @@ variants:
       en: Jupiter as the father
       pl: "Jowisz jako ojciec"
     claims:
+      - id: v-father-3
+        text:
+          en: "In Ovid's *Metamorphoses*, Mars himself calls Jupiter his father and Romulus Jupiter's grandson."
+          pl: "W *Metamorfozach* Owidiusza Mars sam nazywa Jowisza swoim ojcem, a Romulusa jego wnukiem."
+        cites:
+          - source: metamorphoses
+            passage: 14.806–811
+            volume: metamorphoses-2
+            pages: [367, 369]
+            quotes:
+              - text: "thus addressed the father of gods and men"
+                page: 367
+              - text: "The time is come, O father"
+                page: 367
+              - text: "the reward which was promised to me and to thy worthy grandson"
+                page: 369
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:768f630265271dd4
       - id: v-father-1
         text:
-          en: The index of Miller's edition of Ovid's *Metamorphoses* calls Mars a son of Jupiter and Juno.
-          pl: "Indeks do wydania *Metamorfoz* Owidiusza w opracowaniu Millera nazywa Marsa synem Jowisza i Junony."
+          en: "Miller's index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno."
+          pl: "Indeks do wydania tego poematu w opracowaniu Millera i spisy boskich rodów u Hyginusa nazywają Marsa synem Jowisza i Junony."
         cites:
           - source: edition-notes
             work: metamorphoses-2
@@ -745,15 +852,6 @@ variants:
             pages: [478]
             quotes:
               - text: "Mars (and see Mavors), son of Jupiter and Juno, the god of war"
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:f10021be142a15ef
-      - id: v-father-2
-        text:
-          en: So do the lists of families of the gods in Hyginus.
-          pl: "Tak samo podają spisy boskich rodów u Hyginusa."
-        cites:
           - source: hyginus
             work: genealogies
             passage: p. 12
@@ -763,8 +861,14 @@ variants:
               - text: "ex love et lunone Mars"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:03fd9f2d6c96c7eb
+          date: 2026-12-26
+          fingerprint: sha256:a1ee53d755667f6f
+        flags:
+          - note: 'Length. The sentence has 26 words; the ceiling is 25 (guide, section 3). Recommended: "Miller''s index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno."'
+            by: checker
+            date: 2026-12-26
+            status: resolved
+            answer: "Shortened as recommended (standing rule of the owner, 2026-12-24)"
   - id: v-doubt
     of: twins-2
     title:
@@ -885,8 +989,8 @@ sections:
     claims:
       - id: festivals-1
         text:
-          en: The Equirria, horse races on his own field, were held near the end of February.
-          pl: "Ekwiria, wyścigi konne na jego własnym polu, odbywały się pod koniec lutego."
+          en: "The Equirria, horse races on his own field, were held near the end of February, and a second time on 14 March."
+          pl: "Ekwiria, wyścigi konne na jego własnym polu, odbywały się pod koniec lutego i po raz drugi 14 marca."
         cites:
           - source: fasti
             passage: 2.857–861
@@ -906,10 +1010,27 @@ sections:
             quotes:
               - text: "JANUARY is over"
               - text: "even as this second month, so may my second book proceed"
+          - source: fasti
+            passage: 3.1–4
+            volume: fasti-1
+            pages: [153]
+            quotes:
+              - text: "COME, warlike Mars"
+              - text: "From thee the month which now I sing doth take its name"
+          - source: fasti
+            passage: 3.517–523
+            volume: fasti-1
+            pages: [187, 189]
+            quotes:
+              - text: "six times have lifted up his disc and as often sunk it low,"
+                page: 187
+              - text: "thou shalt a second time behold horse races"
+                page: 189
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:f4aca2e02653fe9d
+          note: "The month rests on Fasti 3.1–4 (the month named after Mars), the day on the date that Frazer prints above line 517 (the day before the Ides, 14th)."
+          date: 2026-12-26
+          fingerprint: sha256:025971c885ed8d7b
       - id: festivals-2
         text:
           en: On 1 June he had a festival; his temple stood outside the city's Capene Gate.
@@ -947,18 +1068,18 @@ flags:
     answer: "„Wąż” and „heros”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7
+    date: 2026-12-26
+    fingerprint: sha256:0b3e4cc0591fc3f83aaeb46189e390e41faa2243ecb6bba812e3653ea332db32
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e
-    of: sha256:ff14f15f16281831dafa0e145622db21e77b007a2f10af95bf3e46a7048c6c31
+    date: 2026-12-26
+    fingerprint: sha256:a61f05fd8d84b9ed75d27c1af4aa6cceda709e4ac1b23016d7f865805e83d533
+    of: sha256:114299509acf65578d259cb359f49af6dd9afb1a816a8867cf72819ca8acf3d0
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7
+    date: 2026-12-26
+    fingerprint: sha256:0b3e4cc0591fc3f83aaeb46189e390e41faa2243ecb6bba812e3653ea332db32
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e
+    date: 2026-12-26
+    fingerprint: sha256:a61f05fd8d84b9ed75d27c1af4aa6cceda709e4ac1b23016d7f865805e83d533

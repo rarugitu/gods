@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](loki.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/loki`, [`content/gods/norse/loki.yaml`](../../../content/gods/norse/loki.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 50 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:64be24d0e468a87e534955e898c5717974d3ffe1feb0084bfd75582e90e73d24`
+- **Fingerprint of the Polish text:** `sha256:21076942dbb22e9aa7404a93af097ae630e9e16d0ef5efe13955d8dce422cba5`
 
 ## <a id="contents"></a>Contents
 
@@ -34,8 +34,6 @@ This sheet is the record of the language check of the **Polish** text. That chec
 |   | English | Polish |
 |---|---|---|
 | Main name | Loki | Loki |
-| Symbol `salmon` | salmon | łosoś |
-| Symbol `net` | fishing net | sieć rybacka |
 | Symbol `shoes` | shoes for air and sea | buty, w których można biec w powietrzu i po morzu |
 | Relative `parent-farbauti` | Farbauti | Farbauti |
 | Relative `parent-laufey` | Laufey | Laufey |
@@ -43,6 +41,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `sibling-helblindi` | Helblindi | Helblindi |
 | Relative `consort-sigyn` | Sigyn | Sigyn |
 | Relative `consort-angrboda` | Angrboda | Angrboda |
+| Relative `consort-svadilfari` | Svadilfari | Swadilfari |
 | Relative `child-fenrir` | Fenrir | Fenrir |
 | Relative `child-midgard-serpent` | Midgard serpent | wąż Midgardu |
 | Relative `child-hel` | Hel | Hel |
@@ -172,11 +171,12 @@ Each citation of the page once, as the English and the Polish page print it.
 | English | Polish |
 |---|---|
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 33, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 33, przeł. Anderson (ang.) |
-| *Poetic Edda*, Lokasenna 65, trans. Bellows | *Edda poetycka*, Lokasenna 65, przeł. Bellows (ang.) |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 54, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 54, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 192, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 192, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 195, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 195, przeł. Anderson (ang.) |
 | *Poetic Edda*, Thrymskvitha 17, trans. Bellows | *Edda poetycka*, Thrymskvitha 17, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 65, trans. Bellows | *Edda poetycka*, Lokasenna 65, przeł. Bellows (ang.) |
 | *Poetic Edda*, Hyndluljoth 42, trans. Bellows | *Edda poetycka*, Hyndluljoth 42, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 230 | *Edda poetycka (Bellows)*, s. 230 |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 34, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson (ang.) |
 | *Poetic Edda*, Lokasenna 28, trans. Bellows | *Edda poetycka*, Lokasenna 28, przeł. Bellows (ang.) |
@@ -197,6 +197,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 50, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 28, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 28, przeł. Anderson (ang.) |
 | *Poetic Edda*, Lokasenna 57–64, trans. Bellows | *Edda poetycka*, Lokasenna 57–64, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 54, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 54, przeł. Anderson (ang.) |
 | *Edda (1828)*, p. 64, trans. Lelewel (Polish) | *Edda (1828)*, s. 64, przeł. Lelewel |
 | *Poetic Edda*, Baldrs Draumar 14, trans. Bellows | *Edda poetycka*, Baldrs Draumar 14, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55, przeł. Anderson (ang.) |
@@ -285,7 +286,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/loki` | `pl` | `sha256:64be24d0e468a87e534955e898c5717974d3ffe1feb0084bfd75582e90e73d24` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/loki` | `pl` | `sha256:21076942dbb22e9aa7404a93af097ae630e9e16d0ef5efe13955d8dce422cba5` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:midgard-serpent` | `pl` | `sha256:bfe7bd771cc84312a49117b6328224977a9d80312bb3a18f8cdc8b61b4c56dbb`<br>recorded with `with: norse/loki` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:mjolnir` | `pl` | `sha256:00d7cc485bfc5ad4ff1d44354b608e06402c7975cb5fa366e28fbebc6128480e`<br>recorded with `with: norse/loki` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:loki-illustration-toronto` | `pl` | `sha256:ee37ebc6ad4590b54216fc852ec7e00ce89eaed8df200aeb5af83bb5e2bb20a4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

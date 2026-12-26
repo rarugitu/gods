@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](ceres.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/ceres`, [`content/gods/roman/ceres.yaml`](../../../content/gods/roman/ceres.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 26 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 27 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:dea321ebc5fb26306c57c35c1d659c74f1736a842a88637211c0c9c45100de3f`
+- **Fingerprint of the Polish text:** `sha256:0b7b89a257eee6d5f570768fcac82ee93f39d922b673dd0038c881adfb5f4cdf`
 
 ## <a id="contents"></a>Contents
 
@@ -33,16 +33,17 @@ Nothing on this sheet is marked for attention.
 |   | English | Polish |
 |---|---|---|
 | Main name | Ceres | Ceres |
-| Symbol `ears-of-corn` | ears of grain | kłosy zboża |
+| Symbol `grain` | ears of grain | kłosy zboża |
 | Symbol `torch` | torch | pochodnia |
 | Symbol `winged-dragons` | winged dragons | skrzydlate smoki |
 | Relative `parent-saturn` | Saturn | Saturn |
 | Relative `parent-ops` | Ops | Ops |
+| Relative `parent-rhea` | Rhea | Rea |
 | Relative `sibling-jupiter` | Jupiter | Jowisz |
-| Relative `sibling-juno` | Juno | Junona |
-| Relative `sibling-vesta` | Vesta | Westa |
 | Relative `sibling-neptune` | Neptune | Neptun |
 | Relative `sibling-pluto` | Pluto | Pluton |
+| Relative `sibling-juno` | Juno | Junona |
+| Relative `sibling-vesta` | Vesta | Westa |
 | Relative `consort-jupiter` | Jupiter | Jowisz |
 | Relative `child-proserpina` | Proserpina | Prozerpina |
 | Relative `counterpart-demeter` | Demeter | Demeter |
@@ -50,6 +51,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `hunger` | The hunger of Erysichthon | Głód Erysichtona |
 | Title of the myth `shared` | Shared myths | Wspólne mity |
 | Title of the variant `v-rhea` | Rhea as her mother | Rea jako jej matka |
+| Title of the variant `v-cerealia` | The date of the Cerealia | Data Cerealiów |
 
 The same in every language: Ceres (`la`, Latin); Cerera (`pl`, Polski).
 
@@ -122,6 +124,12 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-v-rhea-1"></a>`v-rhea-1` | The index of Miller's edition of the <em>Metamorphoses</em> names Rhea as the mother of Ceres. | Indeks do wydania <em>Metamorfoz</em> w opracowaniu Millera podaje Reę jako matkę Cerery. |
 
+### Variant: The date of the Cerealia
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-cerealia-1"></a>`v-cerealia-1` | Smith's <em>Dictionary</em> places the festival of Ceres directly before that of the earth goddess on 15 April. | <em>Słownik</em> Smitha umieszcza święto Cerery bezpośrednio przed świętem bogini ziemi, które przypadało 15 kwietnia. |
+
 ### Worship
 
 |   | English | Polish |
@@ -134,7 +142,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-festivals-1"></a>`festivals-1` | Smith reports that her festival, the Cerealia, came directly before 15 April. | Smith podaje, że jej święto, Cerealia, przypadało bezpośrednio przed 15 kwietnia. |
+| <a id="st-festivals-1"></a>`festivals-1` | In the <em>Fasti</em>, the games of Ceres came in April; at her festival, the Cerealia, horses raced in the Circus on 19 April. | Według <em>Fasti</em> igrzyska Cerery przypadały w kwietniu; 19 kwietnia, w jej święto, Cerealia, konie ścigały się w Cyrku. |
 | <a id="st-festivals-2"></a>`festivals-2` | Ovid asks people to wear white at her festival, because white is her colour. | Owidiusz prosi, by na jej święto ubierać się na biało, ponieważ biel jest jej barwą. |
 | <a id="st-festivals-3"></a>`festivals-3` | Ovid's host in the land of Carseoli told him that a fox was burned at the festival, because a burning fox once destroyed the crops. | Gospodarz Owidiusza w krainie Carseoli opowiedział mu, że podczas święta palono lisa, ponieważ płonący lis zniszczył kiedyś plony. |
 
@@ -157,6 +165,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Fasti* 6\.285–286, trans. Frazer | Owidiusz, *Fasti* 6\.285–286, przeł. Frazer (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 446 | *Metamorfozy (Miller), t. 2*, s. 446 |
 | *Metamorphoses (Miller), vol. 2*, p. 490 | *Metamorfozy (Miller), t. 2*, s. 490 |
+| Ovid, *Metamorphoses* 5\.564–565, trans. Miller | Owidiusz, *Metamorfozy* 5\.564–565, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 5\.514–524, trans. Miller | Owidiusz, *Metamorfozy* 5\.514–524, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 5\.376–395, trans. Miller | Owidiusz, *Metamorfozy* 5\.376–395, przeł. Miller (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 487 | *Metamorfozy (Miller), t. 2*, s. 487 |
@@ -180,8 +189,12 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Metamorphoses* 8\.814–834, trans. Miller | Owidiusz, *Metamorfozy* 8\.814–834, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 8\.843–878, trans. Miller | Owidiusz, *Metamorfozy* 8\.843–878, przeł. Miller (ang.) |
 | Ovid, *Fasti* 4\.573–584, trans. Frazer | Owidiusz, *Fasti* 4\.573–584, przeł. Frazer (ang.) |
-| Ovid, *Fasti* 4\.412–416, trans. Frazer | Owidiusz, *Fasti* 4\.412–416, przeł. Frazer (ang.) |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Gaea | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Gaea |
+| Ovid, *Fasti* 4\.412–416, trans. Frazer | Owidiusz, *Fasti* 4\.412–416, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 4\.393–394, trans. Frazer | Owidiusz, *Fasti* 4\.393–394, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 4\.19–20, trans. Frazer | Owidiusz, *Fasti* 4\.19–20, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 4\.677–682, trans. Frazer | Owidiusz, *Fasti* 4\.677–682, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 4\.711–712, trans. Frazer | Owidiusz, *Fasti* 4\.711–712, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 4\.619–620, trans. Frazer | Owidiusz, *Fasti* 4\.619–620, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 4\.683–712, trans. Frazer | Owidiusz, *Fasti* 4\.683–712, przeł. Frazer (ang.) |
 
@@ -227,7 +240,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/ceres` | `pl` | `sha256:dea321ebc5fb26306c57c35c1d659c74f1736a842a88637211c0c9c45100de3f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/ceres` | `pl` | `sha256:0b7b89a257eee6d5f570768fcac82ee93f39d922b673dd0038c881adfb5f4cdf` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:ceres-fresco-met` | `pl` | `sha256:768b84f9eb352684bef99dc3f1b3acad3464ef06d0825d2444badaba6a6de2fe` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/ceres pl` prints it from the content file.

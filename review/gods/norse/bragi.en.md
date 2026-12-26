@@ -68,7 +68,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 95.
 
-- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > Bragi: the god of poetry.
 
@@ -104,7 +104,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: a long beard</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
 
@@ -124,13 +124,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Parents: Odin<sup>→ norse/odin</sup></strong>
 
-- *Prose Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
+- *Prose Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
 
   > a son of Odin; the best of skalds.
 
   ✅ Found word for word on scan page 284.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
 
@@ -186,7 +186,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 95.
 
-- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > Bragi: the god of poetry.
 
@@ -204,13 +204,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > His wife is Ithun, goddess of youth.
 
   ✅ Found word for word on scan page 142.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
 
@@ -314,7 +314,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 95.
 
-- Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 81](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n81/mode/1up) (printed 74)
+- Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 26 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 81](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n81/mode/1up) (printed 74)
 
   > nach feinem Namen nennt man
 
@@ -332,7 +332,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>The book also gives other names for him, such as the originator of poetry and the long-bearded god.</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 10 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > umfchreibt man Bragi? — Man nennt ihn Jduns Mann, der DichtPunft Urheber, den Langbärtigen Afen
 
@@ -354,7 +354,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 142.
 
-- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > the oldest recorded skaldic poet
 
@@ -366,7 +366,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, takes this Bragi for the god.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > Bragi: the god of poetry. He is one of the later figures among the gods
 
@@ -378,7 +378,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>He adds that the god was perhaps once a man, the Norwegian poet Bragi Boddason.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > Perhaps the Norwegian skald Bragi Boddason, the oldest recorded skaldic poet, had been traditionally apotheosized as early as the tenth century.
 
@@ -402,7 +402,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Loki’s taunts to the assembled gods and goddesses
 
@@ -681,7 +681,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 172.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 1 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 130](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n130/mode/1up) (printed 123)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 1 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 130](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n130/mode/1up) (printed 123)
 
   > Zweierlei gibt es bei aller Dichtkunſt
 

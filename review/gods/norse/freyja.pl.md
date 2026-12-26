@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](freyja.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/freyja`, [`content/gods/norse/freyja.yaml`](../../../content/gods/norse/freyja.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 49 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:d39832c7d44254f97d68097da6b289be5d8e196ee6c6eb3a4afd110b4568f8da`
+- **Fingerprint of the Polish text:** `sha256:1b11ac7893615b1c7fc3dde5b87f44540fe452409804e7a25b69da382cf329c0`
 
 ## <a id="contents"></a>Contents
 
@@ -35,7 +35,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 |---|---|---|
 | Main name | Freyja | Freja |
 | Symbol `symbol-brisingamen` | Brisingamen | Brisingamen |
-| Symbol `feather-dress` | feather dress | szata z piór |
+| Symbol `falcon-guise` | falcon guise | sokola szata |
 | Symbol `cats` | two cats | dwa koty |
 | Relative `parent-njord` | Njord | Njord |
 | Relative `parent-sister` | Njord's sister | siostra Njorda |
@@ -178,6 +178,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 35 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 35 (przekład własny) |
 | *Poetic Edda*, Thrymskvitha 3–4, trans. Bellows | *Edda poetycka*, Thrymskvitha 3–4, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, p. 175 | *Edda poetycka (Bellows)*, s. 175 |
 | *Poetic Edda*, Thrymskvitha 22, trans. Bellows | *Edda poetycka*, Thrymskvitha 22, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 4, przeł. Laing (ang.) |
 | *The Poetic Edda (Bellows)*, pp. 162–163 | *Edda poetycka (Bellows)*, s. 162–163 |
@@ -204,7 +205,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Poetic Edda*, Hyndluljoth 51, trans. Bellows | *Edda poetycka*, Hyndluljoth 51, przeł. Bellows (ang.) |
 | *The Poetic Edda (Bellows)*, p. 159 | *Edda poetycka (Bellows)*, s. 159 |
 | *Poetic Edda*, Thrymskvitha 2–4, trans. Bellows | *Edda poetycka*, Thrymskvitha 2–4, przeł. Bellows (ang.) |
-| *The Poetic Edda (Bellows)*, p. 175 | *Edda poetycka (Bellows)*, s. 175 |
 | *Poetic Edda*, Thrymskvitha 10, trans. Bellows | *Edda poetycka*, Thrymskvitha 10, przeł. Bellows (ang.) |
 | *Poetic Edda*, Thrymskvitha 11–12, trans. Bellows | *Edda poetycka*, Thrymskvitha 11–12, przeł. Bellows (ang.) |
 | *Poetic Edda*, Thrymskvitha 18–21, trans. Bellows | *Edda poetycka*, Thrymskvitha 18–21, przeł. Bellows (ang.) |
@@ -321,7 +321,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/freyja` | `pl` | `sha256:d39832c7d44254f97d68097da6b289be5d8e196ee6c6eb3a4afd110b4568f8da` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/freyja` | `pl` | `sha256:1b11ac7893615b1c7fc3dde5b87f44540fe452409804e7a25b69da382cf329c0` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:aesir-and-vanir` | `pl` | `sha256:a40d0d8372dcb748508d797e8e1bba9e8a46dc806c361c8201608c88307b7d02`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:brisingamen` | `pl` | `sha256:39bb0157863843d8c77d7be271f241acb3317fa831f0de3e4580c3aed9f16e7e`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyja-engraving-smk` | `pl` | `sha256:4ac4956fe4d94e7bb6fc3f2c12cdbddcf78fe715f362d2c92184112fc2364117` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

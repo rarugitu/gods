@@ -256,6 +256,42 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:bad15bbd4e3e5e7a
+  - id: nut
+    kind: consort
+    name:
+      en: Nut
+      pl: Nut
+    ref: nut
+    variant: v-isis
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 300
+        quotes:
+          - text: Hermes being in love with the Goddess, came to conjunction [with her]
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 214
+        volume: legends-of-the-gods
+        pages:
+          - 340
+        quotes:
+          - text: The Egyptian Tebuti, or Thoth
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 215
+        volume: legends-of-the-gods
+        pages:
+          - 341
+        quotes:
+          - text: The goddess Rhea
+          - text: the Sky-goddess
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:6776e58e48b82ff3
   - id: isis
     kind: child
     name:
@@ -263,14 +299,19 @@ relatives:
       pl: Izyda
     ref: isis
     variant: v-isis
+    otherParent: nut
     cites:
       - source: isis-and-osiris
         passage: "12"
         volume: thrice-greatest-hermes-1
         pages:
+          - 300
           - 302
         quotes:
+          - text: Hermes being in love with the Goddess, came to conjunction [with her]
+            page: 300
           - text: Isis from Hermes
+            page: 302
       - source: edition-notes
         work: legends-of-the-gods
         passage: p. 214
@@ -281,14 +322,15 @@ relatives:
           - text: The Egyptian Tebuti, or Thoth
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:e24dc293e4050588
+      date: 2026-12-26
+      fingerprint: sha256:34dc88055cbae070
   - id: hermes
     kind: counterpart
     name:
       en: Hermes
       pl: Hermes
     ref: greek/hermes
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: edition-notes
         work: legends-of-the-gods
@@ -308,8 +350,8 @@ relatives:
           - text: wisdom and learning of Thoth, whom they identified with their own Hermes
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:3b298bf35e78e764
+      date: 2026-12-26
+      fingerprint: sha256:77956197752ee0d0
 
 image: thoth-statuette-met
 
@@ -1248,8 +1290,9 @@ variants:
   - id: v-self
     of: ra
     title:
-      en: Self-created, or come from Ptah
-      pl: Stworzony przez samego siebie albo pochodzący od Ptaha
+      en: Self-created
+      pl: Stworzony przez samego siebie
+    noRelative: This version gives him no parents.
     claims:
       - id: v-self-1
         text:
@@ -1269,6 +1312,13 @@ variants:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:1b094741562bbc87
+  - id: v-ptah
+    of: ra
+    title:
+      en: Come from Ptah
+      pl: Pochodzący od Ptaha
+    noRelative: The text lets the whole world come from Ptah and tells of no birth, so it makes no parent.
+    claims:
       - id: v-self-2
         text:
           en: A text on a block of stone, the scholar Müller writes, says that Thoth came from [[egyptian/ptah|Ptah]], the god of Memphis.
@@ -1424,18 +1474,18 @@ flags:
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:e956bf2bb782f5df4998d17548e4ef702c88f8bcd833a277bba3dfd57497ff08
+    date: 2026-12-26
+    fingerprint: sha256:2bf81d79b1727c5fbce96f8504c464ecb0cd4630ba8ec180751626a62877b771
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:78a85c45fe6b3ac7e5272d7f9ec5ea6f0d8c7b4493b737250b88783fe66d2215
-    of: sha256:1367cbb6260aff2cb07b4fd37cf3fc91964b683ea1c627f722d73e2920c90ad0
+    date: 2026-12-26
+    fingerprint: sha256:5493c00e81ee7f969a3086f7262a805c111e89d67b530ad7b1f4bfa66ff7eed7
+    of: sha256:362f7efe9d8625748076a9272662cc84648c2dc0c8f5ea5eafb6fe595e019aad
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:e956bf2bb782f5df4998d17548e4ef702c88f8bcd833a277bba3dfd57497ff08
+    date: 2026-12-26
+    fingerprint: sha256:2bf81d79b1727c5fbce96f8504c464ecb0cd4630ba8ec180751626a62877b771
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:78a85c45fe6b3ac7e5272d7f9ec5ea6f0d8c7b4493b737250b88783fe66d2215
+    date: 2026-12-26
+    fingerprint: sha256:5493c00e81ee7f969a3086f7262a805c111e89d67b530ad7b1f4bfa66ff7eed7

@@ -134,10 +134,10 @@ domains:
       date: 2026-12-25
       fingerprint: sha256:da004a3ce77d824d
 symbols:
-  - id: cow-horns
+  - id: horns-and-disk
     name:
-      en: Cow’s horns with the sun disk
-      pl: krowie rogi z tarczą słoneczną
+      en: Horns with the sun disk
+      pl: rogi z tarczą słoneczną
     cites:
       - source: herodotus
         passage: "2.41"
@@ -158,8 +158,8 @@ symbols:
           - text: crown on her head consists of a pair of horns, between which is a solar disk
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:cf640cd6651286d8
+      date: 2026-12-26
+      fingerprint: sha256:71333781218b2f79
   - id: throne
     name:
       en: Throne
@@ -267,6 +267,7 @@ relatives:
     name:
       en: Geb
       pl: Geb
+    ref: geb
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -279,13 +280,14 @@ relatives:
           - text: and Set, and [sis, and Nephthys at one birth
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:35858b3b4a4084c0
+      date: 2026-12-26
+      fingerprint: sha256:bff01aeabf65c430
   - id: nut
     kind: parent
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -298,13 +300,14 @@ relatives:
           - text: and Set, and [sis, and Nephthys at one birth
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:7c83468052220633
+      date: 2026-12-26
+      fingerprint: sha256:a316e949dc5e499a
   - id: shu
     kind: parent
     name:
       en: Shu
       pl: Szu
+    ref: shu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -317,13 +320,14 @@ relatives:
           - text: and Isis
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:8f9e3f090acd36f0
+      date: 2026-12-26
+      fingerprint: sha256:c5333f894db949e6
   - id: tefnut
     kind: parent
     name:
       en: Tefnut
       pl: Tefnut
+    ref: tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -336,8 +340,8 @@ relatives:
           - text: and Isis
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:152ab289c1854bd6
+      date: 2026-12-26
+      fingerprint: sha256:5637c599602fd686
   - id: thoth
     kind: parent
     name:
@@ -441,6 +445,7 @@ relatives:
     name:
       en: Horus the Elder
       pl: Horus Starszy
+    ref: horus-the-elder
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -459,8 +464,8 @@ relatives:
             page: 301
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:c90c7b4397319c3f
+      date: 2026-12-26
+      fingerprint: sha256:307b207ca72af03d
   - id: osiris-consort
     kind: consort
     name:
@@ -484,12 +489,33 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:927a17d4258dc0ba
+  - id: horus-consort
+    kind: consort
+    name:
+      en: Horus
+      pl: Horus
+    ref: horus
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 112 p. 337
+        volume: book-of-the-dead-2
+        pages:
+          - 133
+        quotes:
+          - text: Now the father of Mesthi, Hapi, Tuamautef
+          - text: Qebhsennuf is Horus, and their mother is Isis
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:036317b41594df01
   - id: horus
     kind: child
     name:
       en: Horus
       pl: Horus
     ref: horus
+    otherParent: osiris-consort
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -509,14 +535,36 @@ relatives:
           - text: the son of Isis
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:c29b17b1aacc4a0f
+      date: 2026-12-26
+      fingerprint: sha256:85cd06ece3a20441
+  - id: four-sons
+    kind: child
+    name:
+      en: Four sons of Horus
+      pl: Czterej synowie Horusa
+    ref: glossary:four-sons-of-horus
+    otherParent: horus-consort
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 112 p. 337
+        volume: book-of-the-dead-2
+        pages:
+          - 133
+        quotes:
+          - text: Now the father of Mesthi, Hapi, Tuamautef
+          - text: Qebhsennuf is Horus, and their mother is Isis
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:5135d50fded999cf
   - id: demeter
     kind: counterpart
     name:
       en: Demeter
       pl: Demeter
     ref: greek/demeter
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: herodotus
         passage: "2.59"
@@ -527,14 +575,15 @@ relatives:
           - text: Isis is in the tongue of the Hellenes Demeter
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:f9b0a16361443b81
+      date: 2026-12-26
+      fingerprint: sha256:b8260a50619dc50b
   - id: ceres
     kind: counterpart
     name:
       en: Ceres
       pl: Ceres
     ref: roman/ceres
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: golden-ass
         passage: "11.5"
@@ -546,8 +595,8 @@ relatives:
           - text: me, do call me by my true name, Queen Isis.
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:2d7393fea0cb0708
+      date: 2026-12-26
+      fingerprint: sha256:65a32750d0aeeab9
 image: isis-statue-met
 
 summary:
@@ -1940,18 +1989,18 @@ flags:
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:5f53af1069313923e9d3e96ff3c956f38dc6667211ce32443b4ae124a7bbabbc
+    date: 2026-12-26
+    fingerprint: sha256:a81a37a3b9796bee7c5425eb2593e875f76fb16fad72ca6a3e1b9a99b62a0eb2
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:c6f982759ad2c1e4404d0b8f745df0f5695525f0c7587cad5f4384fd8f67e290
-    of: sha256:407319ad6cd55018694ee4f174218c04870e7cb7354871b19ff059635a4a26b7
+    date: 2026-12-26
+    fingerprint: sha256:11108f90e5911a39898de7000f167a4ee58f8e9a204bbb15ef47659425986608
+    of: sha256:794f593db323aa1c6c9efbc04c4455c2ad8a4ec68bfa2c12572c084bf2b5be43
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:5f53af1069313923e9d3e96ff3c956f38dc6667211ce32443b4ae124a7bbabbc
+    date: 2026-12-26
+    fingerprint: sha256:a81a37a3b9796bee7c5425eb2593e875f76fb16fad72ca6a3e1b9a99b62a0eb2
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:c6f982759ad2c1e4404d0b8f745df0f5695525f0c7587cad5f4384fd8f67e290
+    date: 2026-12-26
+    fingerprint: sha256:11108f90e5911a39898de7000f167a4ee58f8e9a204bbb15ef47659425986608

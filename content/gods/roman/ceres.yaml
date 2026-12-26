@@ -1,4 +1,4 @@
-# Ceres. Approved by the checks in both languages, 2026-12-24.
+# Ceres. Approved by the checks in both languages, 2026-12-26.
 id: ceres
 pantheon: roman
 type: god
@@ -83,7 +83,7 @@ domains:
       date: 2026-12-24
       fingerprint: sha256:50bad278194a5aa7
 symbols:
-  - id: ears-of-corn
+  - id: grain
     name:
       en: ears of grain
       pl: kłosy zboża
@@ -166,6 +166,7 @@ relatives:
     name:
       en: Ops
       pl: Ops
+    ref: ops
     cites:
       - source: fasti
         passage: 6.285–286
@@ -183,8 +184,25 @@ relatives:
           - text: "also Juno, Ceres, and Vesta"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6a388097cf267750
+      date: 2026-12-26
+      fingerprint: sha256:ce08a47101bf4ba4
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea, pl: Rea }
+    ref: rhea
+    variant: v-rhea
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 446
+        volume: metamorphoses-2
+        pages: [456]
+        quotes:
+          - text: "Ceres, the daughter of Saturn and Rhea"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:19cb77050eac9efa
   - id: sibling-jupiter
     kind: sibling
     name:
@@ -192,6 +210,12 @@ relatives:
       pl: Jowisz
     ref: jupiter
     cites:
+      - source: metamorphoses
+        passage: 5.564–565
+        volume: metamorphoses-1
+        pages: [297]
+        quotes:
+          - text: "Jove, holding the balance between his brother and his grieving sister"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 446
@@ -201,8 +225,46 @@ relatives:
           - text: "Ceres, the daughter of Saturn and Rhea, sister of Jupiter"
     check:
       verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:3eb016e21325e949
+  - id: sibling-neptune
+    kind: sibling
+    name:
+      en: Neptune
+      pl: Neptun
+    ref: neptune
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:55a3005f67fa7fe1
+      fingerprint: sha256:dad06da2b99abfa5
+  - id: sibling-pluto
+    kind: sibling
+    name:
+      en: Pluto
+      pl: Pluton
+    ref: pluto
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:ed7a07f21316007e
   - id: sibling-juno
     kind: sibling
     name:
@@ -238,43 +300,6 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:4400a648cb59e704
-  - id: sibling-neptune
-    kind: sibling
-    name:
-      en: Neptune
-      pl: Neptun
-    ref: neptune
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages: [500]
-        quotes:
-          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
-          - text: "also Juno, Ceres, and Vesta"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:dad06da2b99abfa5
-  - id: sibling-pluto
-    kind: sibling
-    name:
-      en: Pluto
-      pl: Pluton
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages: [500]
-        quotes:
-          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
-          - text: "also Juno, Ceres, and Vesta"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d220d821284d8b2e
   - id: consort-jupiter
     kind: consort
     name:
@@ -310,6 +335,8 @@ relatives:
     name:
       en: Proserpina
       pl: Prozerpina
+    ref: proserpina
+    otherParent: consort-jupiter
     cites:
       - source: metamorphoses
         passage: 5.376–395
@@ -327,8 +354,8 @@ relatives:
           - text: "Proserpina, daughter of Ceres and Jupiter"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:1b55caf472667f41
+      date: 2026-12-26
+      fingerprint: sha256:0296f0e3417d9c77
   - id: counterpart-demeter
     kind: counterpart
     name:
@@ -775,6 +802,27 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:2e77171c71c4775d
+  - id: v-cerealia
+    of: festivals-1
+    title:
+      en: "The date of the Cerealia"
+      pl: "Data Cerealiów"
+    claims:
+      - id: v-cerealia-1
+        text:
+          en: "Smith's *Dictionary* places the festival of Ceres directly before that of the earth goddess on 15 April."
+          pl: "*Słownik* Smitha umieszcza święto Cerery bezpośrednio przed świętem bogini ziemi, które przypadało 15 kwietnia."
+        cites:
+          - source: smith
+            passage: Gaea
+            volume: smith-2
+            pages: [210]
+            quotes:
+              - text: "Her festival was celebrated on the 15th of April, immediately after that of Ceres"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:ee266f7f9007604c
 sections:
   - kind: worship
     claims:
@@ -830,15 +878,38 @@ sections:
     claims:
       - id: festivals-1
         text:
-          en: Smith reports that her festival, the Cerealia, came directly before 15 April.
-          pl: "Smith podaje, że jej święto, Cerealia, przypadało bezpośrednio przed 15 kwietnia."
+          en: "In the *Fasti*, the games of Ceres came in April; at her festival, the Cerealia, horses raced in the Circus on 19 April."
+          pl: "Według *Fasti* igrzyska Cerery przypadały w kwietniu; 19 kwietnia, w jej święto, Cerealia, konie ścigały się w Cyrku."
         cites:
-          - source: smith
-            passage: Gaea
-            volume: smith-2
-            pages: [210]
+          - source: fasti
+            passage: 4.393–394
+            volume: fasti-1
+            pages: [243]
             quotes:
-              - text: "Her festival was celebrated on the 15th of April, immediately after that of Ceres"
+              - text: "Next come the games of Ceres"
+          - source: fasti
+            passage: 4.19–20
+            volume: fasti-1
+            pages: [217]
+            quotes:
+              - text: "thou hast in April matter of concern"
+          - source: fasti
+            passage: 4.677–682
+            volume: fasti-1
+            pages: [263, 265]
+            quotes:
+              - text: "when you shall have counted the fourth day after the Ides, the Hyades will set"
+                page: 263
+              - text: "When the third morn shall have risen after the disappearance of the Hyades, the horses will be in the Circus, each"
+                page: 263
+              - text: "team in its separate stall"
+                page: 265
+          - source: fasti
+            passage: 4.711–712
+            volume: fasti-1
+            pages: [267]
+            quotes:
+              - text: "a fox is burned at the festival of Ceres"
           - source: smith
             passage: Memmius
             volume: smith-2
@@ -848,8 +919,8 @@ sections:
               - text: "represents Ceres sitting"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:dfdf9ef4f23f5637
+          date: 2026-12-26
+          fingerprint: sha256:dc90608c13a26183
       - id: festivals-2
         text:
           en: Ovid asks people to wear white at her festival, because white is her colour.
@@ -888,6 +959,11 @@ sections:
           date: 2026-12-24
           fingerprint: sha256:a25da894c21b7f79
 flags:
+  - note: "The date of the Cerealia. By Ovid's count of days (Fasti 4.677–682) the races are on 19 April, and he goes on to the fox burned at the festival of Ceres. Smith (Gaea) puts the festival directly before 15 April. Recommended: Ovid, the higher rank, in the main version, and Smith as a variant."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Ovid's date in the main version, Smith's as a variant (standing rule of the owner, 2026-12-24)."
   - note: "The page says corn, the page of Demeter says grain, and many readers take corn for maize. Recommended: grain in the running text and in the symbol (ears of grain); quotes stay as printed."
     by: checker
     date: 2026-12-24
@@ -918,18 +994,18 @@ flags:
     answer: "„Staw”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:38953bc37ad1e96e740d87db54ab12f8de488f808399400fb68325b872f716c1
+    date: 2026-12-26
+    fingerprint: sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:dea321ebc5fb26306c57c35c1d659c74f1736a842a88637211c0c9c45100de3f
-    of: sha256:ffa0ebe7d3872336b915aee862b4e704bc0824c511a7ec82084f3c09d0076ac6
+    date: 2026-12-26
+    fingerprint: sha256:0b7b89a257eee6d5f570768fcac82ee93f39d922b673dd0038c881adfb5f4cdf
+    of: sha256:2f183a17a704ba05b434e0a4d5f91991155c859c3260fb9f447008229dcf519c
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:38953bc37ad1e96e740d87db54ab12f8de488f808399400fb68325b872f716c1
+    date: 2026-12-26
+    fingerprint: sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:dea321ebc5fb26306c57c35c1d659c74f1736a842a88637211c0c9c45100de3f
+    date: 2026-12-26
+    fingerprint: sha256:0b7b89a257eee6d5f570768fcac82ee93f39d922b673dd0038c881adfb5f4cdf

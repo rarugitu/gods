@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hermes`, [`content/gods/greek/hermes.yaml`](../../../content/gods/greek/hermes.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 73 (53 sentences, 5 domains, 4 symbols, 11 relatives)
-- **Checker's verdicts:** 73 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 6 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 75 (53 sentences, 5 domains, 4 symbols, 13 relatives)
+- **Checker's verdicts:** 75 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 195; 195 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb`
+- **Quoted passages:** 205; 205 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:edcd62df198c74059ff42d2a8c5d7f1f48d9695018f19444e3140fcec4cfda76`
 
 ## <a id="contents"></a>Contents
 
@@ -82,7 +82,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 597.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
 
   > as the god of roads, who protected travellers, and punished those who refused to assist travellers who had mistaken their way.
 
@@ -108,7 +108,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 457.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
 
   > he was the promoter of social intercourse and of commerce among men
 
@@ -148,7 +148,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 269.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 426](https://archive.org/details/dictionaryofgree02smituoft/page/n425/mode/1up) (printed 412)
 
   > both in words and actions, and even fraud, perjury, and the inclination to steal ; but acts of this kind were committed by Hermes always with a certain skill, dexterity, and even gracefulness.
 
@@ -198,7 +198,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 421.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > Among the things sacred to him we may mention the palm tree, the tortoise, the number four, and several kinds of fish
 
@@ -214,7 +214,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: travelling hat</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > The principal attributes of Hermes are : 1. A travelling hat, with a broad brim
 
@@ -240,7 +240,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-maia"></a>`parent-maia`
 
-<strong>Parents: Maia</strong>
+<strong>Parents: Maia<sup>→ greek/maia, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 938–939, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -248,11 +248,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-polymele"></a>`consort-polymele`
 
-<strong>Unions: Polymele</strong>
+<strong>Unions: Polymele<sup>→ greek/polymele, no page yet</sup></strong>
 
 - Homer, *Iliad* 16\.179–186, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 187](https://archive.org/details/in.ernet.dli.2015.57762/page/n187/mode/1up) (printed 177), [scan page 189](https://archive.org/details/in.ernet.dli.2015.57762/page/n189/mode/1up) (printed 179)
 
@@ -264,11 +264,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 189.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-daughter-of-dryops"></a>`consort-daughter-of-dryops`
 
-<strong>Unions: The daughter of Dryops</strong>
+<strong>Unions: The daughter of Dryops<sup>→ greek/the-daughter-of-dryops, no page yet</sup></strong>
 
 - *Homeric Hymns* 19\.28–36, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 501](https://archive.org/details/hesiodhomerichym00hesi_0/page/n500/mode/1up) (printed 445)
 
@@ -276,11 +276,47 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 501.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-chione"></a>`consort-chione`
+
+<strong>Unions: Chione<sup>→ greek/chione, no page yet</sup></strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Autolycus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 464](https://archive.org/details/dictionaryofgre01smituoft/page/n463/mode/1up) (printed 446)
+
+  > A son of Hermes or Daedalion by Chione, Philonis, or Telauge.
+
+  ✅ Found word for word on scan page 464.
+
+- Hyginus, *Fabulae*, fab. 201, p. 127 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 189](https://archive.org/details/hyginifabulaeed01hygigoog/page/n188/mode/1up) (printed 127)
+
+  > Mercurius Autolyco, ex Chione quem procreaverat, muneri dedit
+
+  ✅ Found word for word on scan page 189.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-cleobule"></a>`consort-cleobule`
+
+<strong>Unions: Cleobule<sup>→ greek/cleobule, no page yet</sup></strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Myrtilus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1146](https://archive.org/details/dictionaryofgree02smituoft/page/n1145/mode/1up) (printed 1132)
+
+  > a son of Hermes by Cleobule, or by Clytia
+
+  ✅ Found word for word on scan page 1146.
+
+- Hyginus, *Fabulae*, fab. 224, p. 132 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 194](https://archive.org/details/hyginifabulaeed01hygigoog/page/n193/mode/1up) (printed 132)
+
+  > Myrtilus Mercurii et Cleobules
+
+  ✅ Found word for word on scan page 194.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-penelope"></a>`consort-penelope`
 
-<strong>Unions: Penelope</strong>
+<strong>Unions: Penelope<sup>→ greek/penelope, no page yet</sup></strong>
 
 Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
@@ -290,23 +326,27 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 317.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-eudorus"></a>`child-eudorus`
 
-<strong>Children: Eudorus</strong>
+<strong>Children: Eudorus<sup>→ greek/eudorus, no page yet</sup> · otherParent: `consort-polymele`</strong>
 
 - Homer, *Iliad* 16\.179–186, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 187](https://archive.org/details/in.ernet.dli.2015.57762/page/n187/mode/1up) (printed 177), [scan page 189](https://archive.org/details/in.ernet.dli.2015.57762/page/n189/mode/1up) (printed 179)
+
+  > him did Poitymele, fair in the dance, daughter of Phylas, bear
+
+  ✅ Found word for word on scan page 187.
 
   > Hermes the helper, and she gave him a goodly son, Eudorus, pre-eminent in speed of foot and as a warrior
 
   ✅ Found word for word on scan page 189.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-pan"></a>`child-pan`
 
-<strong>Children: Pan</strong>
+<strong>Children: Pan<sup>→ greek/pan, no page yet</sup> · otherParent: `consort-daughter-of-dryops`</strong>
 
 - *Homeric Hymns* 19\.1–2, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 499](https://archive.org/details/hesiodhomerichym00hesi_0/page/n498/mode/1up) (printed 443)
 
@@ -314,11 +354,17 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 499.
 
-✅ **Checker: supported** (2026-12-24).
+- *Homeric Hymns* 19\.28–36, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 501](https://archive.org/details/hesiodhomerichym00hesi_0/page/n500/mode/1up) (printed 445)
+
+  > wed the rich-tressed daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son
+
+  ✅ Found word for word on scan page 501.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-autolycus"></a>`child-autolycus`
 
-<strong>Children: Autolycus</strong>
+<strong>Children: Autolycus<sup>→ greek/autolycus, no page yet</sup> · otherParent: `consort-chione`</strong>
 
 - Apollodorus, *The Library* 1\.9.16, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 163](https://archive.org/details/apollodoruslibra01apol/page/n160/mode/1up) (printed 97)
 
@@ -326,11 +372,23 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 163.
 
-✅ **Checker: supported** (2026-12-24).
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Autolycus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 464](https://archive.org/details/dictionaryofgre01smituoft/page/n463/mode/1up) (printed 446)
+
+  > A son of Hermes or Daedalion by Chione, Philonis, or Telauge.
+
+  ✅ Found word for word on scan page 464.
+
+- Hyginus, *Fabulae*, fab. 201, p. 127 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 189](https://archive.org/details/hyginifabulaeed01hygigoog/page/n188/mode/1up) (printed 127)
+
+  > Mercurius Autolyco, ex Chione quem procreaverat, muneri dedit
+
+  ✅ Found word for word on scan page 189.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-abderus"></a>`child-abderus`
 
-<strong>Children: Abderus</strong>
+<strong>Children: Abderus<sup>→ greek/abderus, no page yet</sup> · otherParent: `unknown`</strong>
 
 - Apollodorus, *The Library* 2\.5.8, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 267](https://archive.org/details/apollodoruslibra01apol/page/n264/mode/1up) (printed 201)
 
@@ -338,11 +396,11 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 267.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-myrtilus"></a>`child-myrtilus`
 
-<strong>Children: Myrtilus</strong>
+<strong>Children: Myrtilus<sup>→ greek/myrtilus, no page yet</sup> · otherParent: `consort-cleobule`</strong>
 
 - Apollodorus, *Epitome* 2\.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 173](https://archive.org/details/apollodoruslibra02apol/page/n172/mode/1up) (printed 161)
 
@@ -350,13 +408,25 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 173.
 
-✅ **Checker: supported** (2026-12-24).
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Myrtilus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1146](https://archive.org/details/dictionaryofgree02smituoft/page/n1145/mode/1up) (printed 1132)
+
+  > a son of Hermes by Cleobule, or by Clytia
+
+  ✅ Found word for word on scan page 1146.
+
+- Hyginus, *Fabulae*, fab. 224, p. 132 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 194](https://archive.org/details/hyginifabulaeed01hygigoog/page/n193/mode/1up) (printed 132)
+
+  > Myrtilus Mercurii et Cleobules
+
+  ✅ Found word for word on scan page 194.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-mercury"></a>`counterpart-mercury`
 
 <strong>Counterparts: Mercury<sup>→ roman/mercury</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > The Romans identified him with Mercury.
 
@@ -1080,7 +1150,7 @@ Belongs to the variant [`v-pan`](#var-v-pan), not to the main version.
 
   ✅ Found word for word on scan page 199.
 
-- *Apollodorus, The Library (Frazer), vol. 1*, p. 133<br>source `edition-notes` · rank 19 · group B · volume `apollodorus-1` · [scan page 199](https://archive.org/details/apollodoruslibra01apol/page/n196/mode/1up) (printed 133)
+- *Apollodorus, The Library (Frazer), vol. 1*, p. 133<br>source `edition-notes` · rank 28 · group B · volume `apollodorus-1` · [scan page 199](https://archive.org/details/apollodoruslibra01apol/page/n196/mode/1up) (printed 133)
 
   > That is, slayer of Argus.
 
@@ -1478,9 +1548,9 @@ Main version: rank 6 (`homeric-hymns`). This variant: rank 7 (`apollodorus`). �
 
 **Flag, answered** (checker, 2026-12-24): The title of this variant, “Apollo teaches Hermes divination”, says more than its sentences and the passage: Hermes gives the pipe and “learned the art of divining by pebbles”, and nobody is said to teach him. Recommended: “Hermes learns divination”. **Answer:** The title is “Hermes learns divination”. (standing rule of the owner, 2026-12-24)
 
-### <a id="var-v-pan"></a>Variant `v-pan`: Other parents of Pan
+### <a id="var-v-pan"></a>Variant `v-pan`: Penelope as the mother of Pan
 
-Differs from [`child-pan`](#st-child-pan) (Relatives): Children: Pan
+Differs from [`child-pan`](#st-child-pan) (Relatives): Children: Pan<sup>→ greek/pan, no page yet</sup> · otherParent: `consort-daughter-of-dryops`
 
 Main version: rank 6 (`homeric-hymns`). This variant: rank 6 (`homeric-hymns`). Both rest on the same source.
 
@@ -1517,6 +1587,14 @@ Relatives that belong to this variant: [`consort-penelope`](#st-consort-penelope
   ✅ Found word for word on scan page 317.
 
 ✅ **Checker: supported** (2026-12-24).
+
+### <a id="var-v-hybris"></a>Variant `v-hybris`: Pan as a son of Zeus
+
+Differs from [`child-pan`](#st-child-pan) (Relatives): Children: Pan<sup>→ greek/pan, no page yet</sup> · otherParent: `consort-daughter-of-dryops`
+
+Main version: rank 6 (`homeric-hymns`). This variant: rank 7 (`apollodorus`). ✅ The main version has the higher-ranked source.
+
+No relative carries this variant. Reason given: The version takes Pan away from Hermes: his parents in it are Zeus and Hybris, and Hermes gets no other relative.
 
 #### <a id="st-v-pan-2"></a>`v-pan-2`
 
@@ -1579,8 +1657,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-argus"></a>Argus (`glossary:argus`)
 
-- **File:** [`content/glossary/argus.yaml`](../../../content/glossary/argus.yaml) · Being · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/argus.yaml`](../../../content/glossary/argus.yaml) · Being · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Argus
 
 #### <a id="g-argus--g1"></a>`g1`
@@ -1645,7 +1723,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>Smith's <em>Dictionary</em> holds that this magic staff and a herald's staff were later united into one.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > it is frequently mentioned in the Homeric poems as the magic staff by means of which he closes and opens the eyes of mortals
 
@@ -1665,7 +1743,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>It says that later artists changed the white ribbons around the herald's staff into two serpents.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hermes<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 427](https://archive.org/details/dictionaryofgree02smituoft/page/n426/mode/1up) (printed 413)
 
   > The white ribbons with which the herald's staff was originally surrounded were changed by later artists into two serpents
 
@@ -1675,15 +1753,17 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the owner on 2026-12-24
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
-- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
+- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): Who are the mothers of Autolycus and Myrtilus? Apollodorus names none. Smith names several for each (Chione, Philonis or Telauge; Cleobule, Clytia, Phaetusa or Myrto), and Hyginus names Chione and Cleobule. Recommended: the two that Smith names first and Hyginus confirms. **Answer:** Chione and Cleobule stand under the unions. (standing rule of the owner, 2026-12-24)
 
 - **Flag, answered** (drafter, 2026-12-24): Is Apollo listed as a brother of Hermes? The hymn has him say “my brother” (4.539), and both are sons of Zeus, but the finished pages list only full brothers and sisters. Recommended: no entry; the text says that Apollo is another son of Zeus. **Answer:** No entry among the relatives. (standing rule of the owner, 2026-12-24)
 
@@ -1707,8 +1787,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hermes` | `en` | `sha256:21245cdb601458862b5e285c1178c72cb79e6e607df10a37777fea22538824fb` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:argus` | `en` | `sha256:62c0ad1691704bcc0cf48d81c659ed60382397f568cb2046fbe219314ef9ed3f`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hermes` | `en` | `sha256:edcd62df198c74059ff42d2a8c5d7f1f48d9695018f19444e3140fcec4cfda76` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:argus` | `en` | `sha256:e75fced90dd662f9cd17a1d0301b7b0a9639012b3dc595a087324a65b5fb8196`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:golden-wand` | `en` | `sha256:2c5274e2d13afea1ea7bb06fe199f3bdb04c5af8531b07f4dd4da55bf82cab6d`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:hermes-ring-met` | `en` | `sha256:154ae1987e0c3a1a8ff366bdc5c996ac42d6dcaebadd4a2ca82f56ddc94acb55` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

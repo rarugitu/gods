@@ -13,7 +13,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-25 | full | 1 | 3 | `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
 | 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-25 | full | 2 | 3 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `festivals`, `appearance` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-25 | full | 2 | 3 | `domains`, `symbols`, `consorts`, `children`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 10 | 14 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 11 | 15 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 25 | 50 | `siblings` |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | full | 4 | 5 | `parents`, `myth`, `appearance` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 19 | 29 | – |
@@ -181,6 +181,7 @@ Silent:
 - `book-of-the-dead#t15` `other-texts p. 15`: In a hymn to the rising sun Hathor is the mother of the sun-god: he renews himself in the form of the Disk within his mother Hathor.
 - `book-of-the-dead#c166-545` `chapters 166 p. 545`: The dead man is addressed as Horus, the son of Hathor.
 - `edition-notes#bd-93` `book-of-the-dead-1 p. 93`: Hathor is the sky; Shu is her first son by Ra.
+- `edition-notes#bu-xix` `legends-of-the-gods p. xix`: In the creation legend the god Khepera has a union with his own shadow and so brings forth Shu and Tefnut.
 - `gods-of-the-egyptians#p2` `vol-1 p. 431`: Hathor was the great mother of the world, the power of nature that conceives, brings forth and rears all things. She was called mother of her father…
 - `gods-of-the-egyptians#p3` `vol-1 p. 467`: The Egyptian texts call Heru-ur, Horus the Elder, the son of Ra and Hathor.
 - `gods-of-the-egyptians#p4` `vol-1 p. 472–473`: Heru-sma-taui, Horus the uniter of the South and North, was said to be the son of Hathor and was worshipped at Denderah.

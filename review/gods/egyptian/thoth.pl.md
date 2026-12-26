@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](thoth.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/thoth`, [`content/gods/egyptian/thoth.yaml`](../../../content/gods/egyptian/thoth.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 40 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:78a85c45fe6b3ac7e5272d7f9ec5ea6f0d8c7b4493b737250b88783fe66d2215`
+- **Fingerprint of the Polish text:** `sha256:5493c00e81ee7f969a3086f7262a805c111e89d67b530ad7b1f4bfa66ff7eed7`
 
 ## <a id="contents"></a>Contents
 
@@ -39,6 +39,7 @@ Nothing on this sheet is marked for attention.
 | Symbol `moon` | Crescent moon and disk | sierp księżyca i tarcza |
 | Relative `ra` | Ra | Ra |
 | Relative `maat` | Maat | Maat |
+| Relative `nut` | Nut | Nut |
 | Relative `isis` | Isis | Izyda |
 | Relative `hermes` | Hermes | Hermes |
 | Title of the myth `deputy` | In the place of Ra | Na miejscu Ra |
@@ -46,7 +47,8 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `scribe` | Advocate and scribe | Obrońca i skryba |
 | Title of the myth `five-days` | Five days won from the moon | Pięć dni wygranych od księżyca |
 | Title of the variant `v-isis` | Father of Isis | Ojciec Izydy |
-| Title of the variant `v-self` | Self-created, or come from Ptah | Stworzony przez samego siebie albo pochodzący od Ptaha |
+| Title of the variant `v-self` | Self-created | Stworzony przez samego siebie |
+| Title of the variant `v-ptah` | Come from Ptah | Pochodzący od Ptaha |
 
 The same in every language: Teḥuti (`egy-Latn`, Ancient Egyptian); Thout (`en`, English); Thoth (`pl`, Polski).
 
@@ -131,11 +133,16 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-v-isis-1"></a>`v-isis-1` | Plutarch reports that Isis is a daughter of Thoth; in the teaching of <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, the scholar Budge writes, her father is Geb. | Plutarch podaje, że Izyda jest córką Thota; według nauki z <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, pisze uczony Budge, jej ojcem jest Geb. |
 
-### Variant: Self-created, or come from Ptah
+### Variant: Self-created
 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-self-1"></a>`v-self-1` | Later Egyptian inscriptions, Budge writes, call Thoth self-created and say that nobody gave birth to him. | Późniejsze egipskie inskrypcje, pisze Budge, nazywają Thota stworzonym przez samego siebie i mówią, że nikt go nie urodził. |
+
+### Variant: Come from Ptah
+
+|   | English | Polish |
+|---|---|---|
 | <a id="st-v-self-2"></a>`v-self-2` | A text on a block of stone, the scholar Müller writes, says that Thoth came from <ins>Ptah</ins><sup>→ egyptian/ptah</sup>, the god of Memphis. | Tekst na kamiennym bloku, pisze uczony Müller, mówi, że Thot pochodzi od <ins>Ptaha</ins><sup>→ egyptian/ptah</sup>, boga Memfis. |
 
 ### Worship
@@ -175,6 +182,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead (Budge), vol. 1*, p. 4 | *Księga Umarłych (Budge), t. 1*, s. 4 |
 | Plutarch, *On Isis and Osiris* 12, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.) |
 | *Legends of the Gods (Budge)*, p. 214 | *Legends of the Gods (Budge)*, s. 214 |
+| *Legends of the Gods (Budge)*, p. 215 | *Legends of the Gods (Budge)*, s. 215 |
 | *The Book of the Dead*, ch. 182, p. 621, trans. Budge | *Księga Umarłych*, rozdz. 182, s. 621, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 183, p. 624, trans. Budge | *Księga Umarłych*, rozdz. 183, s. 624, przeł. Budge (ang.) |
 | Plutarch, *On Isis and Osiris* 19, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 19, przeł. Mead (ang.) |
@@ -197,7 +205,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 35 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 35 |
 | Plutarch, *On Isis and Osiris* 41, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 41, przeł. Mead (ang.) |
 | *The Book of the Dead, texts outside the chapters*, p. 659, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 659, przeł. Budge (ang.) |
-| *Legends of the Gods (Budge)*, p. 215 | *Legends of the Gods (Budge)*, s. 215 |
 | *Legends of the Gods (Budge)*, p. 201 | *Legends of the Gods (Budge)*, s. 201 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 400 | Budge, *The Gods of the Egyptians, t. 1*, s. 400 |
 | Müller, *Egyptian Mythology*, p. 220 | Müller, *Egyptian Mythology*, s. 220 |
@@ -250,7 +257,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/thoth` | `pl` | `sha256:78a85c45fe6b3ac7e5272d7f9ec5ea6f0d8c7b4493b737250b88783fe66d2215` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/thoth` | `pl` | `sha256:5493c00e81ee7f969a3086f7262a805c111e89d67b530ad7b1f4bfa66ff7eed7` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:thoth-statuette-met` | `pl` | `sha256:3fdb748f23c333d4d5853192f66b8e80a8d0789d85a975210bd338552a7b30a2` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/thoth pl` prints it from the content file.

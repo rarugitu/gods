@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/isis`, [`content/gods/egyptian/isis.yaml`](../../../content/gods/egyptian/isis.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 81 (57 sentences, 5 domains, 5 symbols, 13 relatives, 1 cited name form)
-- **Checker's verdicts:** 80 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 83 (57 sentences, 5 domains, 5 symbols, 15 relatives, 1 cited name form)
+- **Checker's verdicts:** 82 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 261; 261 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:5f53af1069313923e9d3e96ff3c956f38dc6667211ce32443b4ae124a7bbabbc`
+- **Quoted passages:** 265; 265 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:a81a37a3b9796bee7c5425eb2593e875f76fb16fad72ca6a3e1b9a99b62a0eb2`
 
 ## <a id="contents"></a>Contents
 
@@ -188,9 +188,9 @@ Name forms that carry a citation:
 
 ## <a id="sec-symbols"></a>Symbols
 
-#### <a id="st-cow-horns"></a>`cow-horns`
+#### <a id="st-horns-and-disk"></a>`horns-and-disk`
 
-<strong>Symbol: Cow’s horns with the sun disk</strong>
+<strong>Symbol: Horns with the sun disk</strong>
 
 - Herodotus, *History* 2\.41, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 148](https://archive.org/details/historyofherodo01hero/page/n147/mode/1up) (printed 134)
 
@@ -212,7 +212,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 286.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-throne"></a>`throne`
 
@@ -306,7 +306,7 @@ Name forms that carry a citation:
 
 #### <a id="st-geb"></a>`geb`
 
-<strong>Parents: Geb</strong>
+<strong>Parents: Geb<sup>→ egyptian/geb, no page yet</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -322,11 +322,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 133.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut</strong>
+<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -342,11 +342,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 133.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Parents: Shu</strong>
+<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -360,11 +360,11 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-tefnut"></a>`tefnut`
 
-<strong>Parents: Tefnut</strong>
+<strong>Parents: Tefnut<sup>→ egyptian/tefnut, no page yet</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -378,7 +378,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-thoth"></a>`thoth`
 
@@ -464,7 +464,7 @@ Belongs to the variant [`v-thoth`](#var-v-thoth), not to the main version.
 
 #### <a id="st-horus-the-elder"></a>`horus-the-elder`
 
-<strong>Siblings: Horus the Elder</strong>
+<strong>Siblings: Horus the Elder<sup>→ egyptian/horus-the-elder, no page yet</sup></strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278), [scan page 301](https://archive.org/details/thricegreatesthe01hermuoft/page/n300/mode/1up) (printed 279)
 
@@ -484,7 +484,7 @@ Belongs to the variant [`v-thoth`](#var-v-thoth), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-osiris-consort"></a>`osiris-consort`
 
@@ -502,9 +502,25 @@ Belongs to the variant [`v-thoth`](#var-v-thoth), not to the main version.
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st-horus-consort"></a>`horus-consort`
+
+<strong>Unions: Horus<sup>→ egyptian/horus</sup></strong>
+
+- *The Book of the Dead*, ch. 112, p. 337, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 133](https://archive.org/details/bookofdeadenglis0002unse/page/n132/mode/1up) (printed 337)
+
+  > Now the father of Mesthi, Hapi, Tuamautef
+
+  ✅ Found word for word on scan page 133.
+
+  > Qebhsennuf is Horus, and their mother is Isis
+
+  ✅ Found word for word on scan page 133.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-horus"></a>`horus`
 
-<strong>Children: Horus<sup>→ egyptian/horus</sup></strong>
+<strong>Children: Horus<sup>→ egyptian/horus</sup> · otherParent: `osiris-consort`</strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 29, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 137](https://archive.org/details/bookofdeadenglis0001unse/page/n136/mode/1up) (printed 29)
 
@@ -522,11 +538,29 @@ Belongs to the variant [`v-thoth`](#var-v-thoth), not to the main version.
 
   ✅ Found word for word on scan page 231.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-four-sons"></a>`four-sons`
+
+<strong>Children: Four sons of Horus<sup>→ glossary:four-sons-of-horus</sup> · otherParent: `horus-consort`</strong>
+
+- *The Book of the Dead*, ch. 112, p. 337, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 133](https://archive.org/details/bookofdeadenglis0002unse/page/n132/mode/1up) (printed 337)
+
+  > Now the father of Mesthi, Hapi, Tuamautef
+
+  ✅ Found word for word on scan page 133.
+
+  > Qebhsennuf is Horus, and their mother is Isis
+
+  ✅ Found word for word on scan page 133.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-demeter"></a>`demeter`
 
 <strong>Counterparts: Demeter<sup>→ greek/demeter</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Herodotus, *History* 2\.59, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 157](https://archive.org/details/historyofherodo01hero/page/n156/mode/1up) (printed 143)
 
@@ -534,11 +568,13 @@ Belongs to the variant [`v-thoth`](#var-v-thoth), not to the main version.
 
   ✅ Found word for word on scan page 157.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-ceres"></a>`ceres`
 
 <strong>Counterparts: Ceres<sup>→ roman/ceres</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Apuleius, *The Golden Ass* 11\.5, trans. Adlington<br>source `golden-ass` · rank 24 · group A · volume `golden-ass` · [scan page 575](https://archive.org/details/dli.ministry.00317/page/n575/mode/1up) (printed 547)
 
@@ -550,7 +586,7 @@ Belongs to the variant [`v-thoth`](#var-v-thoth), not to the main version.
 
   ✅ Found word for word on scan page 575.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2009,9 +2045,10 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
+- [`glossary:four-sons-of-horus`](horus.en.md#g-four-sons-of-horus) Four sons of Horus: approved by the checks on 2026-12-25
 - [`glossary:byblos`](anubis.en.md#g-byblos) Byblos: approved by the checks on 2026-12-25
 - [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
-- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
+- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2035,7 +2072,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/isis` | `en` | `sha256:5f53af1069313923e9d3e96ff3c956f38dc6667211ce32443b4ae124a7bbabbc` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/isis` | `en` | `sha256:a81a37a3b9796bee7c5425eb2593e875f76fb16fad72ca6a3e1b9a99b62a0eb2` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:sistrum` | `en` | `sha256:feaa2e4da7528649e4426b96e93c02fe2ffcd1d976c208c9825b9178cfcbe9de`<br>recorded with `with: egyptian/isis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:isis-statue-met` | `en` | `sha256:8e3119f72013db01364a64bea43849ad5f1a8c2e7657802db2fa7b7312efe579` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

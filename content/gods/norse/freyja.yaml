@@ -1,4 +1,4 @@
-# Freyja. Approved by the checks in both languages, 2026-12-24.
+# Freyja. Approved by the checks in both languages, 2026-12-26.
 id: freyja
 pantheon: norse
 type: god
@@ -82,10 +82,10 @@ symbols:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:4e3e628c5eb55d5f
-  - id: feather-dress
+  - id: falcon-guise
     name:
-      en: feather dress
-      pl: szata z piór
+      en: falcon guise
+      pl: sokola szata
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -104,10 +104,17 @@ symbols:
           - 165
         quotes:
           - text: if Freyja would lend him the falcon-guise that she had
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 175
+        volume: poetic-edda
+        pages: [215]
+        quotes:
+          - text: "this flying equipment of Freyja’s is also used in the story of Thjazi, wherein Loki again borrows the “hawk’s dress” of Freyja, this time to rescue Ithun"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:e20fb17b4c52cb07
+      date: 2026-12-26
+      fingerprint: sha256:2da17963ade0ab02
   - id: cats
     name:
       en: two cats
@@ -160,6 +167,7 @@ relatives:
     name:
       en: Njord's sister
       pl: siostra Njorda
+    ref: njord-sister
     cites:
       - source: heimskringla
         work: ynglinga-saga
@@ -183,8 +191,8 @@ relatives:
             page: 203
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:b4b2ab365a2723aa
+      date: 2026-12-26
+      fingerprint: sha256:0c53fedde9a92ac5
   - id: sibling-freyr
     kind: sibling
     name:
@@ -218,6 +226,7 @@ relatives:
     name:
       en: Od
       pl: Od
+    ref: od
     cites:
       - source: poetic-edda
         work: voluspo
@@ -245,13 +254,15 @@ relatives:
           - text: "Oth’s bride : Freyja"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:bc3dd17e66f8a3dc
+      date: 2026-12-26
+      fingerprint: sha256:08ae93c0d053ab41
   - id: child-hnoss
     kind: child
     name:
       en: Hnoss
       pl: Hnoss
+    ref: hnoss
+    otherParent: consort-od
     cites:
       - source: prose-edda
         work: gylfe
@@ -264,14 +275,16 @@ relatives:
           - text: their daughter's name is Hnos
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:4a0f371053ed3ab3
+      date: 2026-12-26
+      fingerprint: sha256:12da8a0722f650a7
   - id: child-gerseme
     kind: child
     name:
       en: Gerseme
       pl: Gerseme
+    ref: gerseme
     variant: v-daughters
+    otherParent: consort-od
     cites:
       - source: heimskringla
         work: ynglinga-saga
@@ -284,8 +297,8 @@ relatives:
           - text: Her husband was called Oder, and her daughters Hnoss and Gerseme.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:bef2c8bbf0f039ed
+      date: 2026-12-26
+      fingerprint: sha256:ef3616ee8b2cf835
 image: freyja-engraving-smk
 
 summary:
@@ -1346,18 +1359,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:6d5f1c991acd6bede2b4d692ce62fa9779bf50983942b28cdb93e3334684e0b3
+    date: 2026-12-26
+    fingerprint: sha256:dad0a31acf77765dc9fee54e78ba0a6aa73b7fcc01e5b94efec5014e9188a4a3
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:d39832c7d44254f97d68097da6b289be5d8e196ee6c6eb3a4afd110b4568f8da
-    of: sha256:46529a94bc4f3663946355eb75b44808990b7c195942b70f89ba47a464a778bd
+    date: 2026-12-26
+    fingerprint: sha256:1b11ac7893615b1c7fc3dde5b87f44540fe452409804e7a25b69da382cf329c0
+    of: sha256:3921beac12fb1e8bd3b904dc6d98538e992600e3021cfb4151dcb2af01f452b3
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:6d5f1c991acd6bede2b4d692ce62fa9779bf50983942b28cdb93e3334684e0b3
+    date: 2026-12-26
+    fingerprint: sha256:dad0a31acf77765dc9fee54e78ba0a6aa73b7fcc01e5b94efec5014e9188a4a3
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:d39832c7d44254f97d68097da6b289be5d8e196ee6c6eb3a4afd110b4568f8da
+    date: 2026-12-26
+    fingerprint: sha256:1b11ac7893615b1c7fc3dde5b87f44540fe452409804e7a25b69da382cf329c0

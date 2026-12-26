@@ -12,15 +12,17 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 18 | 37 | `parents`, `siblings` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 24 | 50 | `siblings` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 1 | 1 | `worship`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 2 | 3 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 19 | 32 | `parents`, `siblings`, `birth`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 5 | 10 | `names`, `festivals` |
 
 Not read, where the coverage is partial:
 
+- `edition-notes`: The rest of that index, and every note to the other volumes.
 - `smith`: The hits in articles about persons, artists and Greek figures were seen only as single lines. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: The Greek fables with a hit were not read again here; evidence/greek/aphrodite/hyginus.yaml has them. They were left out on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -95,6 +97,7 @@ Silent:
 - `aeneid#b3-19` `3.19–21`: In Thrace Aeneas offers sacrifice to his mother, Dione's daughter, and the other gods, to bless the work he has begun.
 - `aeneid#b10-16` `10.16–50`: In the council of the gods golden Venus complains to her father of the danger of the Trojans and of what Juno has done. She no longer asks for empire…
 - `metamorphoses#b14-585` `14.584–595`: Aeneas is ripe for heaven. Venus has gone round among the gods. She puts her arms around her father's neck and asks a godhead, however small, for her…
+- `edition-notes#me-p499` `metamorphoses-2 p. 499`: Venus is a daughter of Jupiter and Dione. She is the mother of Cupid, by one account by Mars.
 - `hyginus#g12-1` `genealogies p. 12`: Of Dione and Jupiter was born Venus.
 
 Silent:
@@ -122,6 +125,8 @@ Silent:
 - `fasti#b4-125` `4.125–132`: Spring is the right season for Venus: earth, corn and vines are then at their best. In the calendar she stands next to her dear Mars, as usual. In…
 - `metamorphoses#b4-171` `4.171–189`: The Sun sees the adultery of Venus with Mars and tells her husband Vulcan. Vulcan catches the two in a net of fine bronze links and calls the gods…
 - `livy#l1-1-8` `history 1.1.8`: Latinus is told that the strangers are Trojans and that their leader is Aeneas, the son of Anchises and Venus.
+- `edition-notes#me-p468` `metamorphoses-2 p. 468`: Mars is the father by Venus of Harmonia, the wife of Cadmus.
+- `edition-notes#me-p499` `metamorphoses-2 p. 499`: Venus is a daughter of Jupiter and Dione. She is the mother of Cupid, by one account by Mars.
 - `smith#venus-3` `Venus`: In later times several solemnities for Venus were held in April. One reason was that this month, the beginning of spring, was thought sacred to the…
 - `hyginus#g12-2` `genealogies p. 12`: Of Venus and Mars were born Harmonia and Formido (Fear).
 - `hyginus#f94-1` `fabulae 94 p. 88`: Venus is said to have loved Anchises, the son of Assaracus, and to have lain with him. She bore him Aeneas and told him not to speak of it among men.…
@@ -143,6 +148,8 @@ Silent:
 - `metamorphoses#b14-585` `14.584–595`: Aeneas is ripe for heaven. Venus has gone round among the gods. She puts her arms around her father's neck and asks a godhead, however small, for her…
 - `metamorphoses#b15-760` `15.760–778`: So that his son should not be born of mortal seed, Caesar had to become a god. The golden mother of Aeneas sees the plot against her high priest…
 - `livy#l1-1-8` `history 1.1.8`: Latinus is told that the strangers are Trojans and that their leader is Aeneas, the son of Anchises and Venus.
+- `edition-notes#me-p468` `metamorphoses-2 p. 468`: Mars is the father by Venus of Harmonia, the wife of Cadmus.
+- `edition-notes#me-p499` `metamorphoses-2 p. 499`: Venus is a daughter of Jupiter and Dione. She is the mother of Cupid, by one account by Mars.
 - `smith#venus-3` `Venus`: In later times several solemnities for Venus were held in April. One reason was that this month, the beginning of spring, was thought sacred to the…
 - `smith#erycina-1` `Erycina`: Her temple on mount Eryx in Sicily was said to have been built by Eryx, her son by the Sicilian king Butes. Virgil makes Aeneas build it.
 - `smith#julia-gens-1` `Julia Gens`: In the later republic it was claimed that Iulus, the mythical ancestor of the Julii, was the same as Ascanius, the son of Venus and Anchises. Caesar…

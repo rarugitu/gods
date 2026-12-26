@@ -29,7 +29,7 @@ domains:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:a920e1b9764f4502
-  - domain: beginnings
+  - domain: creation
     cites:
       - source: breasted
         passage: p. 45
@@ -48,8 +48,8 @@ domains:
           - text: the creator of the gods and of the world
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:d1aba67f8c71c83b
+      date: 2026-12-26
+      fingerprint: sha256:92c7e37aee197dee
   - domain: justice
     cites:
       - source: mueller
@@ -164,11 +164,35 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:9906b1fcc67fd133
+  - id: bastet
+    kind: consort
+    name:
+      en: Bastet
+      pl: Bastet
+    ref: bastet
+    variant: v-nefertem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 520
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 641
+        quotes:
+          - text: Nefer-Tem
+          - text: who is the son of Ptah and
+          - text: or of Ptah and Bast
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:ac89dbb02316106f
   - id: nefertem
     kind: child
     name:
       en: Nefertem
       pl: Nefertem
+    ref: nefertem
+    otherParent: sekhmet
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -188,13 +212,15 @@ relatives:
           - text: associated with him as wife and son
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:5b7b1cadb6566dcc
+      date: 2026-12-26
+      fingerprint: sha256:d1786236317dfe1e
   - id: imhotep
     kind: child
     name:
       en: Imhotep
       pl: Imhotep
+    ref: imhotep
+    otherParent: unknown
     cites:
       - source: legends-of-the-gods
         passage: p. 123
@@ -215,14 +241,15 @@ relatives:
           - text: of Ptah called I-em-hetep
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:2ea03a49d25cdc0c
+      date: 2026-12-26
+      fingerprint: sha256:b61c47e6155f8deb
   - id: hephaestus
     kind: counterpart
     name:
       en: Hephaestus
       pl: Hefajstos
     ref: greek/hephaestus
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -249,8 +276,8 @@ relatives:
           - text: the Greeks compared him to Hephaistos
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:4152e1c260fc52e6
+      date: 2026-12-26
+      fingerprint: sha256:b3962b2159d785d3
     flags:
       - note: "Budge (row 31) makes the equation too and ranks above Müller. Recommended: add as the first citation gods-of-the-egyptians vol-1 p. 501 (gods-of-the-egyptians-1, scan page 608), quotes “rightly identified one form of him with Hephaistos and” and “Vulcan”."
         by: checker
@@ -264,6 +291,7 @@ relatives:
       pl: Amon
     ref: amun
     variant: v-children
+    otherParent: unknown
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -283,8 +311,31 @@ relatives:
           - text: made (i.e., begotten) by Ptah
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:eebaddf54d3e90ec
+      date: 2026-12-26
+      fingerprint: sha256:d8bf68cd2524d156
+  - id: nefertem-bastet
+    kind: child
+    name:
+      en: Nefertem
+      pl: Nefertem
+    ref: nefertem
+    variant: v-nefertem
+    otherParent: bastet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 520
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 641
+        quotes:
+          - text: Nefer-Tem
+          - text: who is the son of Ptah and
+          - text: or of Ptah and Bast
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:85f36a490f41e51a
 image: ptah-statuette-met
 summary:
   - id: summary-1
@@ -819,6 +870,39 @@ variants:
             date: 2026-12-25
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-nefertem
+    of: nefertem
+    title:
+      en: Another mother of Nefertem
+      pl: Inna matka Nefertema
+    claims:
+      - id: v-nefertem-1
+        text:
+          en: Budge and Müller also name [[egyptian/bastet|Bastet]] as the mother of Nefertem.
+          pl: Budge i Müller wymieniają jako matkę Nefertema także [[egyptian/bastet|Bastet]].
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 520
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 641
+            quotes:
+              - text: Nefer-Tem
+              - text: who is the son of Ptah and
+              - text: or of Ptah and Bast
+          - source: mueller
+            passage: p. 140
+            volume: mythology-of-all-races-12
+            pages:
+              - 170
+            quotes:
+              - text: Nefer-tem, adored at Memphis
+              - text: as the offspring of Ubastet
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:d991dfcce3a459f6
 sections:
   - kind: worship
     claims:
@@ -1048,18 +1132,18 @@ notKnown:
   - otherNames
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:a92faa7c37f2fc16e404892d8e8ef30511aa2ae0d3acee5dc2212b30775c04d6
+    date: 2026-12-26
+    fingerprint: sha256:506962c173ba3230edc89af3de3e76c4c8e1dea8c33ea5859f9dafcc1dc495ac
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:a5ae8f495ef583ed6670add38936739e6139856308d4fcdf308a0e199cb9ae11
-    of: sha256:1f5ba7f90e7d62813e1a18a0facb8897d11a8198c9834fe74c299ee22d2c8364
+    date: 2026-12-26
+    fingerprint: sha256:6ebe364dfbc4bede5eee3bc925fd524253546db0c92f3238f419fd41ede89721
+    of: sha256:a454c2c76853fe670e33f5c32a765d07a0115285412025655eb920a67f71dc04
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:a92faa7c37f2fc16e404892d8e8ef30511aa2ae0d3acee5dc2212b30775c04d6
+    date: 2026-12-26
+    fingerprint: sha256:506962c173ba3230edc89af3de3e76c4c8e1dea8c33ea5859f9dafcc1dc495ac
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:a5ae8f495ef583ed6670add38936739e6139856308d4fcdf308a0e199cb9ae11
+    date: 2026-12-26
+    fingerprint: sha256:6ebe364dfbc4bede5eee3bc925fd524253546db0c92f3238f419fd41ede89721

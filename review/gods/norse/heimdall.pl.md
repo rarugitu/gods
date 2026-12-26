@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](heimdall.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/heimdall`, [`content/gods/norse/heimdall.yaml`](../../../content/gods/norse/heimdall.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 49 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:2d6f64727bf54a5a6ba480bba0af6604a288478fdd4193a56514d6d7b1162e65`
+- **Fingerprint of the Polish text:** `sha256:f08c306b3e360ea0b6fdc898b653b7a1e7c8370b4d9139d0b89e0258337e8f19`
 
 ## <a id="contents"></a>Contents
 
@@ -38,7 +38,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Symbol `symbol-gjallarhorn` | Gjallarhorn | Gjallarhorn |
 | Symbol `gulltopp` | the horse Gulltopp | koń Gulltopp |
 | Symbol `golden-teeth` | golden teeth | złote zęby |
-| Relative `parent-nine-mothers` | nine mothers, all sisters | dziewięć matek, które są siostrami |
+| Relative `parent-nine-mothers` | nine sisters | dziewięć sióstr |
 | Relative `parent-odin` | Odin | Odyn |
 | Title of the myth `watchman` | The watchman of the gods | Strażnik bogów |
 | Title of the myth `birth` | The nine mothers | Dziewięć matek |
@@ -309,7 +309,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/heimdall` | `pl` | `sha256:2d6f64727bf54a5a6ba480bba0af6604a288478fdd4193a56514d6d7b1162e65` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/heimdall` | `pl` | `sha256:f08c306b3e360ea0b6fdc898b653b7a1e7c8370b4d9139d0b89e0258337e8f19` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:bifrost` | `pl` | `sha256:e0ef354ab3492bc406adf54517db7eccbf31d763e296d7edf7c4160d4c013151`<br>recorded with `with: norse/heimdall` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:gjallarhorn` | `pl` | `sha256:ca793017e2382128eb18566b1bf76e3dc14bcf63a6c3a45f45565fe4cbaaf595`<br>recorded with `with: norse/heimdall` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:heimdall-illustration-toronto` | `pl` | `sha256:109b132581478fff911e73960cfb3134bbe703f0637746cdf36a5111df744bb1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

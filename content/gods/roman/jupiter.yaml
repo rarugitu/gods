@@ -1,4 +1,4 @@
-# Jupiter. Approved by the checks in both languages, 2026-12-24.
+# Jupiter. Approved by the checks in both languages, 2026-12-26.
 id: jupiter
 pantheon: roman
 type: god
@@ -13,6 +13,22 @@ otherNames:
     lang: en
   - text: Juppiter
     lang: en
+  - text: Saturnius
+    lang: la
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "Saturnius, belonging to Saturn; applied (1) to Jupiter"
+      - source: smith
+        passage: Saturnius
+        volume: smith-3
+        pages: [738]
+        quotes:
+          - text: "that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune"
   - text: Jupiter
     lang: pl
 domains:
@@ -261,7 +277,14 @@ relatives:
     name:
       en: Ops
       pl: Ops
+    ref: ops
     cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 490
@@ -281,8 +304,8 @@ relatives:
           - text: they had from the earliest times worshipped Jupiter and his mother Ops, the wife of Saturn
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:7920becb9a83a954
+      date: 2026-12-26
+      fingerprint: sha256:2cf15e16c7e14b72
     flags:
       - note: "The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it? (Checker, second check: closed because the next flag asks the same question about the passages cited now.)"
         by: checker
@@ -293,74 +316,29 @@ relatives:
         date: 2026-12-24
         status: resolved
         answer: "Ops is the name to show (owner, 2026-12-24)."
-  - id: sibling-vesta
-    kind: sibling
-    name:
-      en: Vesta
-      pl: Westa
-    ref: vesta
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea, pl: Rea }
+    ref: rhea
+    variant: v-rhea
     cites:
       - source: fasti
-        passage: 6.379–384
+        passage: 4.197–206
         volume: fasti-1
-        pages:
-          - 363
+        pages: [229, 231]
         quotes:
-          - text: Only do thou, Vesta, look to it
-          - text: So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command
+          - text: "Saturn was given this oracle"
+            page: 229
+          - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+            page: 229
+          - text: "Then Jove"
+            page: 229
+          - text: "was born."
+            page: 231
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ec51eb9470e290a2
-  - id: sibling-ceres
-    kind: sibling
-    name:
-      en: Ceres
-      pl: Ceres
-    ref: ceres
-    cites:
-      - source: metamorphoses
-        passage: 5.564–565
-        volume: metamorphoses-1
-        pages:
-          - 297
-        quotes:
-          - text:
-              Jove, holding the balance between his brother and his grieving sister, divides the revolving
-              year into two equal parts
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages:
-          - 500
-        quotes:
-          - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
-          - text: his children by her were the three sons
-          - text: also Juno, Ceres, and Vesta
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:e0dea896170a6dec
-  - id: sibling-juno
-    kind: sibling
-    name:
-      en: Juno
-      pl: Junona
-    ref: juno
-    cites:
-      - source: aeneid
-        passage: 1.46–48
-        volume: aeneid-1
-        pages:
-          - 271
-        quotes:
-          - text: Yet I, who move as queen of gods, sister at once and wife of Jove
-          - text: will any still worship Juno's godhead
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:8ccfd26740b3983a
+      date: 2026-12-26
+      fingerprint: sha256:6473b4a91f6d4329
   - id: sibling-neptune
     kind: sibling
     name:
@@ -394,6 +372,7 @@ relatives:
     name:
       en: Pluto
       pl: Pluton
+    ref: pluto
     cites:
       - source: metamorphoses
         passage: "5.395"
@@ -419,8 +398,76 @@ relatives:
           - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
     check:
       verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:9e056b5ad14332b1
+  - id: sibling-juno
+    kind: sibling
+    name:
+      en: Juno
+      pl: Junona
+    ref: juno
+    cites:
+      - source: aeneid
+        passage: 1.46–48
+        volume: aeneid-1
+        pages:
+          - 271
+        quotes:
+          - text: Yet I, who move as queen of gods, sister at once and wife of Jove
+          - text: will any still worship Juno's godhead
+    check:
+      verdict: supported
       date: 2026-12-24
-      fingerprint: sha256:d90180f341b9899b
+      fingerprint: sha256:8ccfd26740b3983a
+  - id: sibling-ceres
+    kind: sibling
+    name:
+      en: Ceres
+      pl: Ceres
+    ref: ceres
+    cites:
+      - source: metamorphoses
+        passage: 5.564–565
+        volume: metamorphoses-1
+        pages:
+          - 297
+        quotes:
+          - text:
+              Jove, holding the balance between his brother and his grieving sister, divides the revolving
+              year into two equal parts
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages:
+          - 500
+        quotes:
+          - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+          - text: his children by her were the three sons
+          - text: also Juno, Ceres, and Vesta
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e0dea896170a6dec
+  - id: sibling-vesta
+    kind: sibling
+    name:
+      en: Vesta
+      pl: Westa
+    ref: vesta
+    cites:
+      - source: fasti
+        passage: 6.379–384
+        volume: fasti-1
+        pages:
+          - 363
+        quotes:
+          - text: Only do thou, Vesta, look to it
+          - text: So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ec51eb9470e290a2
   - id: consort-juno
     kind: consort
     name:
@@ -472,6 +519,7 @@ relatives:
     name:
       en: Maia
       pl: Maja
+    ref: maia
     cites:
       - source: fasti
         passage: 5.85–88
@@ -486,13 +534,14 @@ relatives:
             page: 293
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:7c4786d0c736bbc7
+      date: 2026-12-26
+      fingerprint: sha256:52abd8cf617303e0
   - id: consort-latona
     kind: consort
     name:
       en: Latona
       pl: Latona
+    ref: latona
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -506,14 +555,74 @@ relatives:
           - text: Latona, Apollo and Diana
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:35d5399218b8ad22
+      date: 2026-12-26
+      fingerprint: sha256:d06e0a6849b84b11
+  - id: consort-dione
+    kind: consort
+    name: { en: Dione, pl: Dione }
+    ref: dione
+    cites:
+      - source: aeneid
+        passage: 3.18–20
+        volume: aeneid-1
+        pages: [375]
+        quotes:
+          - text: "I was offering sacrifice to my mother, Dione's daughter"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "Venus, daughter of Jupiter and Dione"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:95828879f2676ab7
+  - id: consort-semele
+    kind: consort
+    name: { en: Semele, pl: Semele }
+    ref: glossary:semele
+    cites:
+      - source: metamorphoses
+        passage: 3.260–261
+        volume: metamorphoses-1
+        pages: [163]
+        quotes:
+          - text: "Semele was pregnant with the seed of mighty Jove"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:940d7a8541376ff2
+  - id: consort-alcmena
+    kind: consort
+    name: { en: Alcmena, pl: Alkmena }
+    ref: alcmena
+    cites:
+      - source: metamorphoses
+        passage: 9.23–24
+        volume: metamorphoses-2
+        pages: [15]
+        quotes:
+          - text: "Jove, from whom you boast that you have sprung, O son of Alcmena"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 435
+        volume: metamorphoses-2
+        pages: [445]
+        quotes:
+          - text: "mother of Hercules by Jupiter"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:842ff762b0bec6d8
   - id: child-venus
     kind: child
     name:
       en: Venus
       pl: Wenus
     ref: venus
+    otherParent: consort-dione
     cites:
       - source: aeneid
         passage: 1.223–256
@@ -528,16 +637,24 @@ relatives:
             page: 283
           - text: the Father of men and gods gently kissed his daughter's lips
             page: 285
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "Venus, daughter of Jupiter and Dione"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:4a4da03af10fa6eb
+      date: 2026-12-26
+      fingerprint: sha256:0e7ff8937b2b5b11
   - id: child-mercury
     kind: child
     name:
       en: Mercury
       pl: Merkury
     ref: mercury
+    otherParent: consort-maia
     cites:
       - source: aeneid
         passage: 4.222–223
@@ -547,6 +664,15 @@ relatives:
         quotes:
           - text: Then thus to Mercury he speaks and gives this charge
           - text: Go forth, my son, call the Zephyrs, glide on thy wings
+      - source: fasti
+        passage: 5.85–88
+        volume: fasti-1
+        pages: [291, 293]
+        quotes:
+          - text: "Maia is said to have surpassed her sisters in beauty and to have lain with sovran"
+            page: 291
+          - text: "Jove. She on the ridge of Mount Cyllene"
+            page: 293
       - source: metamorphoses
         passage: 2.741–744
         volume: metamorphoses-1
@@ -556,14 +682,15 @@ relatives:
           - text: I am he who carry my father's messages through the air. My father is Jove himself
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6e7cd3cecf05318a
+      date: 2026-12-26
+      fingerprint: sha256:6511ccdf8dca7f0e
   - id: child-minerva
     kind: child
     name:
       en: Minerva
       pl: Minerwa
     ref: minerva
+    otherParent: none
     cites:
       - source: fasti
         passage: 5.231–232
@@ -583,14 +710,15 @@ relatives:
           - text: is said to have wielded the thunderbolts of Jupiter, her father
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:8e52feaa25b031c0
+      date: 2026-12-26
+      fingerprint: sha256:184c49fd95803247
   - id: child-apollo
     kind: child
     name:
       en: Apollo
       pl: Apollo
     ref: apollo
+    otherParent: consort-latona
     cites:
       - source: metamorphoses
         passage: "1.517"
@@ -611,14 +739,15 @@ relatives:
           - text: Latona, Apollo and Diana
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:086af0926a2e0f7a
+      date: 2026-12-26
+      fingerprint: sha256:e85582d9b0d63019
   - id: child-diana
     kind: child
     name:
       en: Diana
       pl: Diana
     ref: diana
+    otherParent: consort-latona
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -632,14 +761,15 @@ relatives:
           - text: Latona, Apollo and Diana
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:0ce22e1bff6451f7
+      date: 2026-12-26
+      fingerprint: sha256:a065a26161f94474
   - id: child-vulcan
     kind: child
     name:
       en: Vulcan
       pl: Wulkan
     ref: vulcan
+    otherParent: consort-juno
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -652,13 +782,15 @@ relatives:
           - text: wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:32862024975b9a4a
+      date: 2026-12-26
+      fingerprint: sha256:89f72a4d1b49c74a
   - id: child-bacchus
     kind: child
     name:
       en: Bacchus
       pl: Bachus
+    ref: bacchus
+    otherParent: consort-semele
     cites:
       - source: metamorphoses
         passage: 3.260–261
@@ -678,13 +810,15 @@ relatives:
           - text: when the cradle of Bacchus, twice born, was safe
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6a21b44e18eb1740
+      date: 2026-12-26
+      fingerprint: sha256:bb17c9d70588a11c
   - id: child-proserpina
     kind: child
     name:
       en: Proserpina
       pl: Prozerpina
+    ref: proserpina
+    otherParent: consort-ceres
     cites:
       - source: fasti
         passage: 4.585–588
@@ -705,13 +839,15 @@ relatives:
           - text: Proserpina shall return to heaven
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:98da60edb3ae74cc
+      date: 2026-12-26
+      fingerprint: sha256:b84d2ab0e8be385b
   - id: child-hercules
     kind: child
     name:
       en: Hercules
       pl: Herkules
+    ref: hercules
+    otherParent: consort-alcmena
     cites:
       - source: aeneid
         passage: "8.301"
@@ -728,10 +864,17 @@ relatives:
           - 69
         quotes:
           - text: Hail, Hercules, son of Jupiter !
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 435
+        volume: metamorphoses-2
+        pages: [445]
+        quotes:
+          - text: "mother of Hercules by Jupiter"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:4c82a0c867128f7f
+      date: 2026-12-26
+      fingerprint: sha256:3d4ae74ec9d33ed4
   - id: counterpart-zeus
     kind: counterpart
     name:
@@ -1444,6 +1587,41 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:fb63b5bd19768390
+  - id: v-rhea
+    of: parent-ops
+    title:
+      en: "Rhea as his mother"
+      pl: "Rea jako jego matka"
+    claims:
+      - id: v-rhea-1
+        text:
+          en: "In one passage of the *Fasti*, Ovid names Ops as the mother of Jupiter's sisters; in another, Rhea bears Jupiter himself."
+          pl: "W jednym miejscu *Fasti* Owidiusz podaje Ops jako matkę sióstr Jowisza; w innym samego Jowisza rodzi Rea."
+        cites:
+          - source: fasti
+            passage: 4.197–206
+            volume: fasti-1
+            pages: [229, 231]
+            quotes:
+              - text: "Saturn was given this oracle"
+                page: 229
+              - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+                page: 229
+              - text: "Then Jove"
+                page: 229
+              - text: "was born."
+                page: 231
+          - source: fasti
+            passage: 6.285–286
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+              - text: "third daughter was Vesta"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:a0963fb4020dc65d
 sections:
   - kind: worship
     claims:
@@ -1619,6 +1797,11 @@ sections:
             date: 2026-12-24
             status: resolved
 flags:
+  - note: "Length. Guide, section 4.2: a Roman page has 200 to 500 words. With the variant v-rhea there are 521. Is that acceptable? Recommended: let it stand; the variant is needed, and every sentence says something of its own."
+    by: checker
+    date: 2026-12-26
+    status: resolved
+    answer: "It stands as it is (standing rule of the owner, 2026-12-24)"
   - note: "Rank of the sources. Guide, section 2, rule 6: Hyginus (group C) is used only where groups A and B are silent. Latona as a union of Jupiter and Diana as his child rest on Hyginus alone, and Hyginus is the only passage that names all of the brothers and sisters. The index of the listed Metamorphoses (edition-notes, group B) says the same: “Latona, Apollo and Diana” under Iuppiter (metamorphoses-2, p. 464), and under Saturn that by his wife Ops he had Jupiter, Neptune and Pluto, “also Juno, Ceres, and Vesta” (p. 490)."
     by: checker
     date: 2026-12-24
@@ -1637,20 +1820,25 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Seven sentences are accepted here (owner, 2026-12-24)."
+  - note: "The mother of Jupiter. Ops is the name to show (owner, 2026-12-24), but no line of Ovid names Ops as the mother of Jupiter himself: Fasti 6.285–286 names Ops as the mother of Juno and Ceres, his sisters, and the index of the Metamorphoses (p. 490) adds the three sons. In Fasti 4.197–206 Rhea bears Jupiter. Recommended: Ops stays in the main version and cites Fasti 6.285–286 beside the index; Rhea stands as a variant."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Ops stays, and Rhea is a variant, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:6b722c2d2c308ce90bc31e41a6dfd2803fd29aabf9c2d5dded7f878b70fce40f
+    date: 2026-12-26
+    fingerprint: sha256:6f4ed77c9ec5f9413dcf7f5fc46ecfc60fd61b21d7c15ec2b8834d734e1a8ab0
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:991115e3bd064ec9d6aa1fa5bdab293c75b7efe5e280bf3931c7794d6d87705c
-    of: sha256:97095055681a7fef6fd4dea3af5734c0dbd80a42667c8960c7b2f1a48cece3f9
+    date: 2026-12-26
+    fingerprint: sha256:8dc17b1c61407047f0c48bcee7b041a2928cb49bcf2eca5144ff7b6284a73ea7
+    of: sha256:e20a3d1207a85feeedfdb558f63451ca4ccc17784415780a4cd235d15fc852e6
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:6b722c2d2c308ce90bc31e41a6dfd2803fd29aabf9c2d5dded7f878b70fce40f
+    date: 2026-12-26
+    fingerprint: sha256:6f4ed77c9ec5f9413dcf7f5fc46ecfc60fd61b21d7c15ec2b8834d734e1a8ab0
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:991115e3bd064ec9d6aa1fa5bdab293c75b7efe5e280bf3931c7794d6d87705c
+    date: 2026-12-26
+    fingerprint: sha256:8dc17b1c61407047f0c48bcee7b041a2928cb49bcf2eca5144ff7b6284a73ea7

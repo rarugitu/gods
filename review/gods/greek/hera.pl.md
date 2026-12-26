@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hera.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hera`, [`content/gods/greek/hera.yaml`](../../../content/gods/greek/hera.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 58 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:ccc782baf6af6f49250ccc46aa46059a9c50995731b7812a1af14176a26e2e98`
+- **Fingerprint of the Polish text:** `sha256:a7fcc9d7cb9a92f81fce00128b18ad539dfa84f06f33e4c69e0a19b46bb67d35`
 
 ## <a id="contents"></a>Contents
 
@@ -47,10 +47,10 @@ Nothing on this sheet is marked for attention.
 | Relative `sibling-poseidon` | Poseidon | Posejdon |
 | Relative `sibling-zeus` | Zeus | Zeus |
 | Relative `consort-zeus` | Zeus | Zeus |
-| Relative `child-ares` | Ares | Ares |
-| Relative `child-hephaestus` | Hephaestus | Hefajstos |
 | Relative `child-hebe` | Hebe | Hebe |
+| Relative `child-ares` | Ares | Ares |
 | Relative `child-eileithyia` | Eileithyia | Ejlejtyja |
+| Relative `child-hephaestus` | Hephaestus | Hefajstos |
 | Relative `child-typhaon` | Typhaon | Tyfaon |
 | Relative `counterpart-juno` | Juno | Junona |
 | Title of the myth `marriage` | Childhood and marriage | Dzieciństwo i małżeństwo |
@@ -101,7 +101,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-marriage-1"></a>`marriage-1` | Cronos swallows each of his children by Rhea as it is born, Hera among them. | Kronos połyka dzieci, które rodzi mu Rea, każde zaraz po przyjściu na świat, a wśród nich Herę. |
 | <a id="st-marriage-2"></a>`marriage-2` | Later he is vanquished by Zeus and brings them up again. | Później, pokonany przez Zeusa, zwraca połknięte dzieci. |
 | <a id="st-marriage-3"></a>`marriage-3` | In the <em>Iliad</em>, Hera says that she is the eldest daughter of Cronos. | W <em>Iliadzie</em> Hera mówi, że jest najstarszą córką Kronosa. |
-| <a id="st-marriage-4"></a>`marriage-4` | She also says that Oceanus, from whom the gods are sprung, and Tethys took her from Rhea and lovingly nursed her. | Mówi też, że Okeanos, od którego pochodzą bogowie, i Tetys wzięli ją od Rei i z miłością pielęgnowali. |
+| <a id="st-marriage-4"></a>`marriage-4` | She also says that Ocean, from whom the gods are sprung, and Tethys took her from Rhea and lovingly nursed her. | Mówi też, że Okeanos, od którego pochodzą bogowie, i Tetys wzięli ją od Rei i z miłością pielęgnowali. |
 | <a id="st-marriage-5"></a>`marriage-5` | In the <em>Theogony</em>, Hera is the last goddess whom Zeus makes his wife. | W <em>Teogonii</em> Hera jest ostatnią boginią, którą Zeus bierze za żonę. |
 | <a id="st-marriage-6"></a>`marriage-6` | She bears him Hebe, <ins>Ares</ins><sup>→ greek/ares</sup> and Eileithyia, the goddess of childbirth. | Rodzi mu Hebe, <ins>Aresa</ins><sup>→ greek/ares</sup> i Ejlejtyję, boginię porodów. |
 
@@ -111,7 +111,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-anger-1"></a>`anger-1` | Angry and at odds with Zeus, Hera bears <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> without union with him. | Rozgniewana na Zeusa i skłócona z nim Hera, nie łącząc się z mężem, rodzi <ins>Hefajstosa</ins><sup>→ greek/hephaestus</sup>. |
 | <a id="st-anger-2"></a>`anger-2` | In the <em>Iliad</em>, Hephaestus says that he fell far by the will of his mother, who wished to hide him because he was lame. | W <em>Iliadzie</em> Hefajstos mówi, że spadł daleko – z woli swojej matki, która chciała go ukryć, ponieważ był kulawy. |
-| <a id="st-anger-3"></a>`anger-3` | He adds that Thetis, a daughter of the old man of the sea, and Eurynome, a daughter of Oceanus, took him in. | Dodaje, że przygarnęły go Tetyda, córka morskiego starca, i Eurynome, córka Okeanosa. |
+| <a id="st-anger-3"></a>`anger-3` | He adds that Thetis, a daughter of the old man of the sea, and Eurynome, a daughter of Ocean, took him in. | Dodaje, że przygarnęły go Tetyda, córka morskiego starca, i Eurynome, córka Okeanosa. |
 | <a id="st-anger-4"></a>`anger-4` | In the <em>Homeric Hymns</em>, Hera complains to the gods that Zeus has given birth to <ins>Athena</ins><sup>→ greek/athena</sup> apart from her. | W <em>Hymnach homeryckich</em> Hera skarży się bogom, że Zeus wydał na świat <ins>Atenę</ins><sup>→ greek/athena</sup> bez niej. |
 | <a id="st-anger-5"></a>`anger-5` | She strikes the ground and prays to Earth, Heaven and the <ins>Titans</ins><sup>→ glossary:titans</sup> for a child stronger than Zeus. | Uderza w ziemię i modli się do Ziemi, Nieba i <ins>Tytanów</ins><sup>→ glossary:titans</sup> o dziecko silniejsze od Zeusa. |
 | <a id="st-anger-6"></a>`anger-6` | For a full year she keeps away from the bed of Zeus, and then she bears Typhaon, a plague to men. | Przez cały rok nie zbliża się do łoża Zeusa, a potem rodzi Tyfaona, plagę dla ludzi. |
@@ -205,9 +205,10 @@ Each citation of the page once, as the English and the Polish page print it.
 | Hesiod, *Works and Days* 667–669, trans. Evelyn-White | Hezjod, *Prace i dni* 667–669, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 18\.356, trans. Murray | Homer, *Iliada* 18\.356, przeł. Murray (ang.) |
 | Hesiod, *Theogony* 921–923, trans. Evelyn-White | Hezjod, *Teogonia* 921–923, przeł. Evelyn-White (ang.) |
-| Hesiod, *Theogony* 927–929, trans. Evelyn-White | Hezjod, *Teogonia* 927–929, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 1\.3.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.3.1, przeł. Frazer (ang.) |
+| Hesiod, *Theogony* 927–929, trans. Evelyn-White | Hezjod, *Teogonia* 927–929, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 3\.305–309, trans. Evelyn-White | *Hymny homeryckie* 3\.305–309, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 3\.331–352, trans. Evelyn-White | *Hymny homeryckie* 3\.331–352, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 12\.1–5, trans. Evelyn-White | *Hymny homeryckie* 12\.1–5, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 313–318, trans. Evelyn-White | Hezjod, *Teogonia* 313–318, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 20\.23–34, trans. Murray | Homer, *Iliada* 20\.23–34, przeł. Murray (ang.) |
@@ -341,7 +342,7 @@ The same in every language: Hercules (`en`, English).
 
 ### <a id="g-troy"></a>Troy (`glossary:troy`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -367,9 +368,9 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hera` | `pl` | `sha256:ccc782baf6af6f49250ccc46aa46059a9c50995731b7812a1af14176a26e2e98` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hera` | `pl` | `sha256:a7fcc9d7cb9a92f81fce00128b18ad539dfa84f06f33e4c69e0a19b46bb67d35` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:heracles` | `pl` | `sha256:202012b72632eef78dfbb5380ab4d852f4bbe9951cdc14096c74f319d0a387aa`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:troy` | `pl` | `sha256:08bfe79954d2b6c5e4d80c995d99014e2823e5733a1f5d6c6e84589ee2d3d9a4`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:troy` | `pl` | `sha256:a34a59335c6d4fa163166dbbb38a1757a04fe338a00638e4a432c8e92a0aacb9`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hera-drachm-chicago` | `pl` | `sha256:dab8a46124b298e45958cb2e8bdeaa687f520f29dcccd55c4a6494e183c71985` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hera pl` prints it from the content file.

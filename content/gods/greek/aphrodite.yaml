@@ -95,7 +95,7 @@ symbols:
   - id: dove
     name:
       en: dove
-      pl: "gołębica"
+      pl: "gołąb"
     cites:
       - source: smith
         passage: Aphrodite
@@ -168,6 +168,7 @@ relatives:
       pl: "Zeus"
     ref: greek/zeus
     variant: v-birth
+    oneSided: "The page of Zeus has five variants already, the most that the guide allows, and no sentence on it says whose daughter Aphrodite is, so this version would differ from nothing there. For the same reason his union with Dione stands only here, in the two parents of this variant."
     cites:
       - source: iliad
         passage: 5.311–313
@@ -192,13 +193,14 @@ relatives:
             page: 81
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:1610b2e63ed17b1e
+      date: 2026-12-26
+      fingerprint: sha256:06cfd043ad4826ef
   - id: parent-dione
     kind: parent
     name:
       en: Dione
       pl: "Dione"
+    ref: dione
     variant: v-birth
     cites:
       - source: iliad
@@ -224,8 +226,8 @@ relatives:
             page: 81
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f2d9826a678451a9
+      date: 2026-12-26
+      fingerprint: sha256:abc828b8955cf470
   - id: consort-ares
     kind: consort
     name:
@@ -258,6 +260,7 @@ relatives:
     name:
       en: Anchises
       pl: "Anchizes"
+    ref: anchises
     cites:
       - source: hesiod
         work: theogony
@@ -276,8 +279,8 @@ relatives:
           - text: Aeneas, whom fair Aphrodite conceived to Anchises amid the spurs of Ida, a goddess couched with a mortal man
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d9d53df403025c73
+      date: 2026-12-26
+      fingerprint: sha256:dab6367490f35cad
   - id: consort-hephaestus
     kind: consort
     name:
@@ -310,6 +313,8 @@ relatives:
     name:
       en: Panic
       pl: "Panika"
+    ref: panic
+    otherParent: consort-ares
     cites:
       - source: hesiod
         work: theogony
@@ -329,13 +334,15 @@ relatives:
           - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:af18ff5a05647b45
+      date: 2026-12-26
+      fingerprint: sha256:edd9aaeb62ff90a8
   - id: child-fear
     kind: child
     name:
       en: Fear
       pl: "Strach"
+    ref: fear
+    otherParent: consort-ares
     cites:
       - source: hesiod
         work: theogony
@@ -355,13 +362,15 @@ relatives:
           - text: Also Cytherea bare to Ares the shield-piercer Panic and Fear, terrible gods who drive in disorder the close ranks of men in numbing war, with the help of Ares, sacker of towns; and Harmonia whom high-spirited Cadmus made his wife.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f97a7c243fbcb8ee
+      date: 2026-12-26
+      fingerprint: sha256:ed733a59fe7e7e5d
   - id: child-harmonia
     kind: child
     name:
       en: Harmonia
       pl: "Harmonia"
+    ref: harmonia
+    otherParent: consort-ares
     cites:
       - source: hesiod
         work: theogony
@@ -381,14 +390,15 @@ relatives:
           - text: And Harmonia, the daughter of golden Aphrodite, bare to Cadmus Ino
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:fc9397be73c51aee
+      date: 2026-12-26
+      fingerprint: sha256:e5866ace6c81373e
   - id: child-aeneas
     kind: child
     name:
       en: Aeneas
       pl: "Eneasz"
     ref: glossary:aeneas
+    otherParent: consort-anchises
     cites:
       - source: hesiod
         work: theogony
@@ -407,14 +417,16 @@ relatives:
           - text: Aeneas, whom fair Aphrodite conceived to Anchises amid the spurs of Ida, a goddess couched with a mortal man
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:cb41224b5c265542
+      date: 2026-12-26
+      fingerprint: sha256:6a68b79c7eb224c2
   - id: child-eros
     kind: child
     name:
       en: Eros
       pl: "Eros"
+    ref: eros
     variant: v-eros
+    otherParent: none
     cites:
       - source: smith
         passage: Eros
@@ -423,10 +435,17 @@ relatives:
           - 64
         quotes:
           - text: generally described as a son of Aphrodite
+          - text: "or they say that he had indeed a mother, but not a father"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:023549117bb2b00c
+      date: 2026-12-26
+      fingerprint: sha256:f95542b9d2302f96
+    flags:
+      - note: "Who is the father of Eros in this version? Smith's article gives several (Hermes, Ares, Zeus) and says that the poets sometimes name none; it prefers none of them. Recommended: “unknown”, because no single father can be taken from it."
+        by: drafter
+        date: 2026-12-26
+        status: resolved
+        answer: "Changed after the check: “unknown” would say that the books name nobody. The other parent is “none”, as in the poets who, by Smith, give Eros a mother but not a father. (standing rule of the owner, 2026-12-24)"
   - id: counterpart-venus
     kind: counterpart
     name:
@@ -1726,18 +1745,18 @@ flags:
     answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:46ce87364d1a26f1660b5c6c006bcfe8f9e882738af40248d6302597a1e5dd38
+    date: 2026-12-26
+    fingerprint: sha256:11344251f302a2c89c4b08c170c5474c2f4f88ecf8c976ba6bb08e82423c40bf
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:8f0990ae557752731b512a36f3d06249670afe5e19e437d2296e802cfa1749e5
-    of: sha256:d4b35279626887dc61c95666c335c5924b2df34de0c3f59fb532274c9926f0a5
+    date: 2026-12-26
+    fingerprint: sha256:aed56bba4482637b2518e5f3672c34fa525ceb7d4c26ad75c0a3b5b6d7c2a3dd
+    of: sha256:dafa49f598044ebfe1e1e048cbfd2226d73b8e6d5062d5eeacc3e661efb79c6c
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:46ce87364d1a26f1660b5c6c006bcfe8f9e882738af40248d6302597a1e5dd38
+    date: 2026-12-26
+    fingerprint: sha256:11344251f302a2c89c4b08c170c5474c2f4f88ecf8c976ba6bb08e82423c40bf
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:8f0990ae557752731b512a36f3d06249670afe5e19e437d2296e802cfa1749e5
+    date: 2026-12-26
+    fingerprint: sha256:aed56bba4482637b2518e5f3672c34fa525ceb7d4c26ad75c0a3b5b6d7c2a3dd

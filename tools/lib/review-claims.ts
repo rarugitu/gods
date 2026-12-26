@@ -20,6 +20,7 @@ import type {
   LoadedGlossaryEntry,
   LoadedGodPage,
   LoadedImage,
+  LoadedPeople,
   LoadedPlainPage,
   Variant,
 } from "./content.ts";
@@ -305,6 +306,12 @@ function statementLines(
       "",
     );
   }
+  if (citable.kind === "relative" && citable.item.oneSided !== undefined) {
+    lines.push(
+      `The page of the relative does not record this. Reason given: ${escapeMarkdown(citable.item.oneSided)}`,
+      "",
+    );
+  }
   if (citable.kind === "claim" && citable.item.exempt !== undefined) {
     lines.push(
       `No citation: the sentence is **exempt**. Reason given: ${escapeMarkdown(citable.item.exempt)}`,
@@ -449,6 +456,12 @@ function variantLines(
       view.citable.kind === "relative" &&
       view.citable.item.variant === variant.id,
   );
+  if (variant.noRelative !== undefined) {
+    lines.push(
+      `No relative carries this variant. Reason given: ${escapeMarkdown(variant.noRelative)}`,
+      "",
+    );
+  }
   if (relatives.length > 0) {
     lines.push(
       `Relatives that belong to this variant: ${relatives.map((view) => link(code(view.citable.ref), `#${view.anchor}`)).join(", ")}.`,
@@ -949,7 +962,37 @@ function kindWords(
       return `plain page · ${doc.subject === "site" ? "about the site itself" : "about mythology"}`;
     case "sources-page":
       return "the page of the sources";
+    case "people":
+      return "the people without a page";
   }
+}
+
+/** The people of each pantheon, each with the relations cited for them. */
+function peopleSections(
+  context: ReviewContext,
+  doc: LoadedPeople,
+  views: readonly StatementView[],
+  lang: string,
+): Section[] {
+  return context.model.pantheons.flatMap((pantheon): Section[] => {
+    const lines = Object.entries(doc.people)
+      .filter(([key]) => key.startsWith(`${pantheon.id}/`))
+      .flatMap(([key, person]) => [
+        `- ${code(key)} ${localWords(context.model, person.name, lang)}${person.is === undefined ? "" : ` (${person.is})`}${person.distinct === undefined ? "" : `: ${escapeMarkdown(person.distinct)}`}`,
+        ...views
+          .filter((view) => view.citable.where === `person:${key}`)
+          .flatMap((view) => ["", ...statementLines(context, view, lang)]),
+      ]);
+    return lines.length === 0
+      ? []
+      : [
+          {
+            id: `sec-people-${pantheon.id}`,
+            title: `People: ${pantheon.name[lang] ?? pantheon.id}`,
+            lines,
+          },
+        ];
+  });
 }
 
 function countsLines(
@@ -1054,6 +1097,9 @@ export function renderClaimSheet(
       break;
     case "sources-page":
       sections.push(...sourcesSections(doc, lang));
+      break;
+    case "people":
+      sections.push(...peopleSections(context, doc, own, lang));
       break;
     case "glossary":
       sections.push({

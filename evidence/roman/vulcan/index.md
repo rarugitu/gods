@@ -9,18 +9,20 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 15 | 24 | `parents`, `birth`, `worship`, `festivals`, `appearance` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 6 | 10 | `parents`, `consorts`, `birth`, `appearance` |
-| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 11 | 16 | `siblings`, `birth`, `worship`, `festivals`, `appearance` |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 7 | 12 | `parents`, `consorts`, `birth`, `appearance` |
+| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 12 | 17 | `siblings`, `birth`, `worship`, `festivals`, `appearance` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 2 | 3 | `domains`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 2 | 2 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 14 | 22 | `symbols`, `parents`, `birth` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 1 | 1 | `names`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
+- `edition-notes`: The rest of that index, and every note to the other volumes.
 - `smith`: The hits in articles about persons and coins were seen only as single lines. The refs in the notes were copied from the articles and were not looked up. No page image was looked at.
 - `hyginus`: The Greek fables with a hit were not read again here; evidence/greek/hephaestus/hyginus.yaml has them. They were left out on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -83,6 +85,7 @@ Silent:
 ### `parents`
 
 - `metamorphoses#b4-171` `4.171–181`: The Sun tells Vulcan, Juno's son, of the adultery of his wife Venus with Mars. The work falls from his hands. At once he makes a net of bronze links…
+- `edition-notes#me-p464` `metamorphoses-2 p. 464`: Vulcan and Mars are the sons of Jupiter and Juno.
 - `hyginus#g12-1` `genealogies p. 12`: Of Juno without a father was born Vulcan.
 
 Silent:
@@ -93,7 +96,8 @@ Silent:
 
 ### `siblings`
 
-No passage.
+- `fasti#b5-255` `5.255–258`: Flora touches Juno with the flower; Juno conceives, and Mars is born.
+- `edition-notes#me-p464` `metamorphoses-2 p. 464`: Vulcan and Mars are the sons of Jupiter and Juno.
 
 Silent:
 
@@ -116,9 +120,11 @@ Silent:
 - `fasti#b1-549` `1.549–556`: The robber Cacus, the terror of the Aventine wood, was a huge and grim monster who lived in a deep cave. His father was Mulciber. He dragged two of…
 - `fasti#b6-625` `6.625–628`: When the temple of Fortune burned, the fire spared the statue of King Servius Tullius: Mulciber himself saved his son. For the father of Tullius was…
 - `fasti#b6-629` `6.629–636`: Queen Tanaquil had the captive Ocresia pour wine on the hearth. A male shape was seen in the ashes, and Ocresia, ordered to sit by the hearth…
+- `metamorphoses#b2-553` `2.553`: Erichthonius was born a child without a mother.
 - `metamorphoses#b2-755` `2.755–759`: The child in the secret box of Minerva, born without a mother, is the son of the Lemnian.
 - `metamorphoses#b7-436` `7.436–437`: In the land of Epidaurus Theseus killed the son of Vulcan who carried a club.
 - `metamorphoses#b9-423` `9.423–424`: When the gods ask for new youth for those they love, Mulciber asks it for Erichthonius.
+- `edition-notes#me-p454` `metamorphoses-2 p. 454`: Erichthonius is a son of Vulcan, born without a mother.
 - `smith#cacus-1` `Cacus`: Cacus, a robber who lived in a cave, stole some of the cattle of Hercules and dragged them in by their tails, so that the tracks would not show. The…
 - `smith#caeculus-1` `Caeculus`: At Praeneste a spark from the hearth fell into a woman's lap, and she bore a son and left him near the temple of Jupiter. Girls who came for water…
 - `smith#ocrisia-1` `Ocrisia`: Ocrisia, a captive who served queen Tanaquil, was offering cakes to the household genius when she saw a man's member in the fire. Tanaquil told her to…

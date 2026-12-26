@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](apollo.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/apollo`, [`content/gods/greek/apollo.yaml`](../../../content/gods/greek/apollo.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 59 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 60 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:7437fa9ad2d8e738b649bfd0161f76017ac6e2555cb73e77a062190e772f646f`
+- **Fingerprint of the Polish text:** `sha256:e60a495fa5fd18536259ed174a8e707740078b46fdacd5122892049d987f75ba`
 
 ## <a id="contents"></a>Contents
 
@@ -139,8 +139,9 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-loves-1"></a>`loves-1` | In Apollodorus, Apollo loves Hyacinth, a son of the Muse Clio, and kills him by accident with a quoit. | U Apollodorosa Apollo kocha Hiacynta, syna Muzy Klio, i przypadkiem zabija go dyskiem. |
-| <a id="st-loves-2"></a>`loves-2` | He also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot. | Stara się też o rękę kobiety imieniem Marpessa, ale mężczyzna imieniem Idas porywa ją skrzydlatym rydwanem. |
+| <a id="st-loves-1"></a>`loves-1` | In Apollodorus, Apollo loves Hyacinth and kills him by accident with a quoit. | U Apollodorosa Apollo kocha Hiacynta i przypadkiem zabija go dyskiem. |
+| <a id="st-loves-7"></a>`loves-7` | In one place the book makes Hyacinth a son of the Muse Clio, in another of Amyclas and Diomede. | W jednym miejscu księga podaje, że Hiacynt jest synem Muzy Klio, a w innym, że synem Amyklasa i Diomede. |
+| <a id="st-loves-2"></a>`loves-2` | Apollo also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot. | Apollo stara się też o rękę kobiety imieniem Marpessa, ale mężczyzna imieniem Idas porywa ją skrzydlatym rydwanem. |
 | <a id="st-loves-3"></a>`loves-3` | When the two fight over her, Zeus parts them and lets her choose. | Gdy obaj walczą o nią, Zeus ich rozdziela i pozwala jej wybrać. |
 | <a id="st-loves-4"></a>`loves-4` | She takes Idas, for fear that Apollo may leave her when she is old. | Ona wybiera Idasa z obawy, że Apollo mógłby ją opuścić, gdy się zestarzeje. |
 | <a id="st-loves-5"></a>`loves-5` | To win the favour of Cassandra, a daughter of Priam, the king of Troy, Apollo promises to teach her prophecy. | Aby zyskać względy Kasandry, córki Priama, króla Troi, Apollo obiecuje nauczyć ją wieszczenia. |
@@ -328,7 +329,7 @@ The same in every language: Aesculapius (`en`, English); Eskulap (`pl`, Polski).
 
 ### <a id="g-delphi"></a>Delphi (`glossary:delphi`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -354,10 +355,10 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/apollo` | `pl` | `sha256:7437fa9ad2d8e738b649bfd0161f76017ac6e2555cb73e77a062190e772f646f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/apollo` | `pl` | `sha256:e60a495fa5fd18536259ed174a8e707740078b46fdacd5122892049d987f75ba` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:asclepius` | `pl` | `sha256:cb85175d90f1b3adec1839d352519f9191521b67c582b4e5532013f8062f8a82`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delos` | `pl` | `sha256:c6c0efe33adbd1e7f5f69fe5f1f15e1f96bcc4de192e46018d1e8979b561734c`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:delphi` | `pl` | `sha256:2a135310c1b5ed723f4dd2903cb43f359553d89f35418c2d5595a0082cc61476`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:delphi` | `pl` | `sha256:f5e44499cb8ef9cda542b985461f8ccc15e951f7635d8d1d721338aa2ae9ac4d`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:apollo-fragment-cleveland` | `pl` | `sha256:e662b69a24b33361d8de0ef7f0245012ed2825aab532e5abac43c2d48171ed43` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/apollo pl` prints it from the content file.

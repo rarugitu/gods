@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](horus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/horus`, [`content/gods/egyptian/horus.yaml`](../../../content/gods/egyptian/horus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Sentences:** 63 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 64 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:7bd5595180916dc169b2050596086a4d2733619c05b8cbe156ae5d82ad40f0da`
+- **Fingerprint of the Polish text:** `sha256:57e60718418897c406b8bd9a0ab259c1438e48eb497dc83c2220eb5006e1b654`
 
 ## <a id="contents"></a>Contents
 
@@ -46,6 +46,7 @@ Nothing on this sheet is marked for attention.
 | Relative `ptah` | Ptah | Ptah |
 | Relative `set` | Set | Set |
 | Relative `hathor-consort` | Hathor | Hathor |
+| Relative `isis-consort` | Isis | Izyda |
 | Relative `four-sons` | Four sons of Horus | Czterej synowie Horusa |
 | Relative `apollo` | Apollo | Apollo |
 | Title of the myth `avenger` | Trained by his father | Wyszkolony przez ojca |
@@ -54,7 +55,8 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `throne` | On his father’s throne | Na tronie ojca |
 | Title of the myth `disk` | Horus of Edfu | Horus z Edfu |
 | Title of the variant `v-ra` | Son of Ra | Syn Ra |
-| Title of the variant `v-hathor` | Son of Hathor or of Ptah | Syn Hathor albo Ptaha |
+| Title of the variant `v-hathor` | Son of Hathor | Syn Hathor |
+| Title of the variant `v-ptah` | Son of Ptah | Syn Ptaha |
 | Title of the variant `v-set` | Brother of Set | Brat Seta |
 
 The same in every language: Ḥeru (`egy-Latn`, Ancient Egyptian); Hor (`en`, English); Orus (`en`, English); Oros (`en`, English).
@@ -151,11 +153,17 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-v-ra-1"></a>`v-ra-1` | One sentence of the <em>Book of the Dead</em> calls Horus son of Osiris, yet names Ra as his father. | Jedno zdanie <em>Księgi Umarłych</em> nazywa Horusa synem Ozyrysa, a mimo to jako jego ojca wymienia Ra. |
 | <a id="st-v-ra-2"></a>`v-ra-2` | The texts, Budge writes, sometimes give Osiris as his father and sometimes Ra. | Teksty, pisze Budge, podają jako ojca Horusa czasem Ozyrysa, a czasem Ra. |
 
-### Variant: Son of Hathor or of Ptah
+### Variant: Son of Hathor
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-hathor-1"></a>`v-hathor-1` | In the <em>Book of the Dead</em> one man is called Horus, son of <ins>Hathor</ins><sup>→ egyptian/hathor</sup>, and another Horus, begotten by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>. | W <em>Księdze Umarłych</em> jeden człowiek nazwany jest Horusem, synem <ins>Hathor</ins><sup>→ egyptian/hathor</sup>, a inny Horusem, spłodzonym przez <ins>Ptaha</ins><sup>→ egyptian/ptah</sup>. |
+| <a id="st-v-hathor-1"></a>`v-hathor-1` | In a spell of the <em>Book of the Dead</em> a man is called Horus, son of <ins>Hathor</ins><sup>→ egyptian/hathor</sup>. | W jednym z zaklęć <em>Księgi Umarłych</em> pewien człowiek nazwany jest Horusem, synem <ins>Hathor</ins><sup>→ egyptian/hathor</sup>. |
+
+### Variant: Son of Ptah
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-ptah-1"></a>`v-ptah-1` | In a spell of the <em>Book of the Dead</em> a dead man is called Horus, son of Isis, begotten by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>. | W jednym z zaklęć <em>Księgi Umarłych</em> zmarły nazwany jest Horusem, synem Izydy, spłodzonym przez <ins>Ptaha</ins><sup>→ egyptian/ptah</sup>. |
 
 ### Variant: Brother of Set
 
@@ -200,7 +208,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 493 | Budge, *The Gods of the Egyptians, t. 1*, s. 493 |
 | Müller, *Egyptian Mythology*, p. 103 | Müller, *Egyptian Mythology*, s. 103 |
 | *The Book of the Dead*, ch. 19, p. 127, trans. Budge | *Księga Umarłych*, rozdz. 19, s. 127, przeł. Budge (ang.) |
-| *The Book of the Dead*, ch. 19, p. 125, trans. Budge | *Księga Umarłych*, rozdz. 19, s. 125, przeł. Budge (ang.) |
+| Budge, *The Gods of the Egyptians, vol. 1*, p. 487 | Budge, *The Gods of the Egyptians, t. 1*, s. 487 |
 | *The Book of the Dead*, ch. 166, p. 545, trans. Budge | *Księga Umarłych*, rozdz. 166, s. 545, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 170, p. 579, trans. Budge | *Księga Umarłych*, rozdz. 170, s. 579, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 38, p. 165, trans. Budge | *Księga Umarłych*, rozdz. 38, s. 165, przeł. Budge (ang.) |
@@ -238,7 +246,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Legends of the Gods*, p. 61, trans. Budge | *Legends of the Gods*, s. 61, przeł. Budge (ang.) |
 | *Legends of the Gods*, pp. 71–73, trans. Budge | *Legends of the Gods*, s. 71–73, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 93, trans. Budge | *Legends of the Gods*, s. 93, przeł. Budge (ang.) |
-| Budge, *The Gods of the Egyptians, vol. 1*, p. 487 | Budge, *The Gods of the Egyptians, t. 1*, s. 487 |
+| *The Book of the Dead*, ch. 19, p. 125, trans. Budge | *Księga Umarłych*, rozdz. 19, s. 125, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 166, pp. 544–545, trans. Budge | *Księga Umarłych*, rozdz. 166, s. 544–545, przeł. Budge (ang.) |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 267 | Budge, *The Gods of the Egyptians, t. 2*, s. 267 |
 | Müller, *Egyptian Mythology*, p. 243 | Müller, *Egyptian Mythology*, s. 243 |
@@ -390,7 +398,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/horus` | `pl` | `sha256:7bd5595180916dc169b2050596086a4d2733619c05b8cbe156ae5d82ad40f0da` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/horus` | `pl` | `sha256:57e60718418897c406b8bd9a0ab259c1438e48eb497dc83c2220eb5006e1b654` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:abydos` | `pl` | `sha256:4d7ac3a9f916335a6e2a66f5995f9370196a7065e5c6004d356beb0215df2d5e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:eye-of-horus` | `pl` | `sha256:1c74301faad4ad1e28bb9c132dd4b70c2520c881c00740b5d07e3b3182da07e1`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:four-sons-of-horus` | `pl` | `sha256:8d031c82a3079aeebb3cd01e7d3e40ee78e811c582706e5885a3f6dee9c8a9aa`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

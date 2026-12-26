@@ -1,4 +1,4 @@
-# Saturn. Approved by the checks in both languages, 2026-12-24.
+# Saturn. Approved by the checks in both languages, 2026-12-26.
 id: saturn
 pantheon: roman
 type: god
@@ -34,7 +34,7 @@ domains:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:e3a11797a31bcb18
-  - domain: fertility
+  - domain: plants
     cites:
       - source: smith
         passage: Saturnus
@@ -44,8 +44,8 @@ domains:
           - text: "Saturn and Ops were not only the protectors of agriculture, but all vegetation was under their care, as well as every thing which promoted their growth"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9c43a01faad85082
+      date: 2026-12-26
+      fingerprint: sha256:a887f90d6822e3f8
 symbols:
   - id: sickle
     name:
@@ -84,6 +84,7 @@ relatives:
     name:
       en: Heaven
       pl: Niebo
+    ref: heaven
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -94,13 +95,14 @@ relatives:
           - text: "Saturnus, son of Heaven and Earth"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:16797e02cdb59b70
+      date: 2026-12-26
+      fingerprint: sha256:0ec98d5a4c4923d4
   - id: parent-earth
     kind: parent
     name:
       en: Earth
       pl: Ziemia
+    ref: earth
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -111,13 +113,14 @@ relatives:
           - text: "Saturnus, son of Heaven and Earth"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:852be7e284f8537f
+      date: 2026-12-26
+      fingerprint: sha256:88d587d1b900e764
   - id: sibling-ops
     kind: sibling
     name:
       en: Ops
       pl: Ops
+    ref: ops
     cites:
       - source: metamorphoses
         passage: 9.497–499
@@ -135,13 +138,14 @@ relatives:
           - text: "his wife was Ops, his sister"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:50ad4572e5cbeb3f
+      date: 2026-12-26
+      fingerprint: sha256:d8a2cdf052d8c22e
   - id: consort-ops
     kind: consort
     name:
       en: Ops
       pl: Ops
+    ref: ops
     cites:
       - source: fasti
         passage: 6.285–286
@@ -163,14 +167,55 @@ relatives:
           - text: "his wife was Ops, the representative of plenty"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:4a65398e3919967d
+      date: 2026-12-26
+      fingerprint: sha256:7a67718838966178
+  - id: consort-rhea
+    kind: consort
+    name: { en: Rhea, pl: Rea }
+    ref: rhea
+    variant: v-rhea
+    cites:
+      - source: fasti
+        passage: 4.197–202
+        volume: fasti-1
+        pages: [229]
+        quotes:
+          - text: "Saturn was given this oracle"
+          - text: "the god devoured his offspring as fast as they were born"
+          - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:61f6f27efdbae603
+  - id: consort-philyra
+    kind: consort
+    name: { en: Philyra, pl: Filyra }
+    ref: philyra
+    cites:
+      - source: metamorphoses
+        passage: "2.676"
+        volume: metamorphoses-1
+        pages: [127]
+        quotes:
+          - text: "The half-divine son of Philyra"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 447
+        volume: metamorphoses-2
+        pages: [457]
+        quotes:
+          - text: "Chiron, a celebrated centaur, son of Saturn and Philyra"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:f27d17f9562b4f43
   - id: child-jupiter
     kind: child
     name:
       en: Jupiter
       pl: Jowisz
     ref: jupiter
+    otherParent: consort-ops
     cites:
       - source: aeneid
         passage: 12.829–830
@@ -178,16 +223,75 @@ relatives:
         pages: [369]
         quotes:
           - text: "True sister of Jove art thou, and Saturn’s other child"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "his wife was Ops, his sister"
+          - text: "his children by her were the three sons"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:bec77e607aca4a81
+      date: 2026-12-26
+      fingerprint: sha256:39d4d5844194e7fb
+  - id: child-neptune
+    kind: child
+    name:
+      en: Neptune
+      pl: Neptun
+    ref: neptune
+    otherParent: consort-ops
+    cites:
+      - source: aeneid
+        passage: 5.779–799
+        volume: aeneid-1
+        pages: [525]
+        quotes:
+          - text: "distressed with cares, speaks thus to Neptune"
+          - text: "Then Saturn's son, lord of the deep sea, spake thus"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "his wife was Ops, his sister"
+          - text: "his children by her were the three sons"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:56dcff3a8a1a855e
+  - id: child-pluto
+    kind: child
+    name:
+      en: Pluto
+      pl: Pluton
+    ref: pluto
+    otherParent: consort-ops
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "his wife was Ops, his sister"
+          - text: "his children by her were the three sons"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:f77c05605a09ac9c
   - id: child-juno
     kind: child
     name:
       en: Juno
       pl: Junona
     ref: juno
+    otherParent: consort-ops
     cites:
       - source: aeneid
         passage: 12.829–841
@@ -196,34 +300,23 @@ relatives:
         quotes:
           - text: "True sister of Jove art thou, and Saturn’s other child"
           - text: "Juno"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:8fd30c0eded9198c
-  - id: child-vesta
-    kind: child
-    name:
-      en: Vesta
-      pl: Westa
-    ref: vesta
-    cites:
       - source: fasti
-        passage: 6.375–384
+        passage: 6.285–286
         volume: fasti-1
-        pages: [363]
+        pages: [357]
         quotes:
-          - text: "Only do thou, Vesta, look to it"
-          - text: "the virgin daughter of Saturn assented to her brother’s command"
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:8e04b39086661e62
+      date: 2026-12-26
+      fingerprint: sha256:b9acd88b1f54caec
   - id: child-ceres
     kind: child
     name:
       en: Ceres
       pl: Ceres
     ref: ceres
+    otherParent: consort-ops
     cites:
       - source: fasti
         passage: 6.285–286
@@ -241,49 +334,41 @@ relatives:
           - text: "also Juno, Ceres, and Vesta"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:7f7ddca718c6c46e
-  - id: child-neptune
+      date: 2026-12-26
+      fingerprint: sha256:1d235c373f2d885b
+  - id: child-vesta
     kind: child
     name:
-      en: Neptune
-      pl: Neptun
-    ref: neptune
+      en: Vesta
+      pl: Westa
+    ref: vesta
+    otherParent: consort-ops
     cites:
-      - source: aeneid
-        passage: 5.779–799
-        volume: aeneid-1
-        pages: [525]
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
         quotes:
-          - text: "distressed with cares, speaks thus to Neptune"
-          - text: "Then Saturn's son, lord of the deep sea, spake thus"
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+          - text: "third daughter was Vesta"
+      - source: fasti
+        passage: 6.375–384
+        volume: fasti-1
+        pages: [363]
+        quotes:
+          - text: "Only do thou, Vesta, look to it"
+          - text: "the virgin daughter of Saturn assented to her brother’s command"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:c25fd61b53a6c1b1
-  - id: child-pluto
-    kind: child
-    name:
-      en: Pluto
-      pl: Pluton
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages: [500]
-        quotes:
-          - text: "Saturnus, son of Heaven and Earth"
-          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6195cc6ba86bb765
+      date: 2026-12-26
+      fingerprint: sha256:3946caae2fb5109f
   - id: child-chiron
     kind: child
     name:
       en: Chiron
       pl: Chiron
+    ref: chiron
+    otherParent: consort-philyra
     cites:
       - source: metamorphoses
         passage: "6.126"
@@ -291,15 +376,24 @@ relatives:
         pages: [317]
         quotes:
           - text: "how Saturn in a horse's shape begot the centaur, Chiron"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 447
+        volume: metamorphoses-2
+        pages: [457]
+        quotes:
+          - text: "Chiron, a celebrated centaur, son of Saturn and Philyra"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ac193b597305916e
+      date: 2026-12-26
+      fingerprint: sha256:59d0b244a9c1ab23
   - id: child-picus
     kind: child
     name:
       en: Picus
       pl: Pikus
+    ref: picus
+    otherParent: unknown
     cites:
       - source: aeneid
         passage: 7.48–49
@@ -315,13 +409,14 @@ relatives:
           - text: "Picus, the son of Saturn, was once the king of the Ausonian country"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:669ce236a0f673dd
+      date: 2026-12-26
+      fingerprint: sha256:ae4aaaf24f45d165
   - id: counterpart-cronos
     kind: counterpart
     name:
       en: Cronos
       pl: Kronos
+    ref: greek/cronos
     cites:
       - source: smith
         passage: Saturnus
@@ -331,8 +426,8 @@ relatives:
           - text: "the ancients themselves invariably identify Saturnus with the Greek Cronos"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:24f7e5cf81f2699e
+      date: 2026-12-26
+      fingerprint: sha256:c2eb9fd1b6d2a7c2
 image: saturn-engraving-chicago
 summary:
   - id: s1
@@ -786,19 +881,22 @@ variants:
     claims:
       - id: v-land-of-death-1
         text:
-          en: In Ovid's *Metamorphoses*, Saturn is banished to the dark land of death, and Jupiter rules the world.
-          pl: "W *Metamorfozach* Owidiusza Saturn zostaje wygnany do mrocznej krainy śmierci, a światem rządzi Jowisz."
+          en: "In Ovid's *Metamorphoses*, the golden age comes first; then Saturn is banished to the dark land of death, and Jupiter rules the world."
+          pl: "W *Metamorfozach* Owidiusza najpierw nastaje złoty wiek; potem Saturn zostaje wygnany do mrocznej krainy śmierci, a światem rządzi Jowisz."
         cites:
           - source: metamorphoses
-            passage: 1.113–114
+            passage: 1.89–115
             volume: metamorphoses-1
-            pages: [31]
+            pages: [29, 31]
             quotes:
-              - text: "After Saturn had been banished to the dark land of death, and the world was under the sway of Jove"
+              - text: "Golden was that first age"
+                page: 29
+              - text: "After Saturn had been banished to the dark land of death, and the world was under the sway of Jove, the silver race came in"
+                page: 31
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:dd7f65c60c43999e
+          date: 2026-12-26
+          fingerprint: sha256:ba6d9ce2cf79dd6a
   - id: v-saturnalia
     of: festivals-1
     title:
@@ -930,6 +1028,11 @@ sections:
           date: 2026-12-24
           fingerprint: sha256:b452edc30adbb63b
 flags:
+  - note: "Length. Guide, section 4.2: a Roman page has 200 to 500 words. With the longer sentence v-land-of-death-1 there are 503. Is that acceptable? Recommended: let it stand; the words that were added tell when the golden age was."
+    by: checker
+    date: 2026-12-26
+    status: resolved
+    answer: "It stands as it is (standing rule of the owner, 2026-12-24)"
   - note: "The Saturnalia are named but never explained, and a reader will look for them here. Recommended: open the festivals with a sentence that says what they were, from Smith, Martialis (smith-2, scan page 979): According to Smith's *Dictionary*, friends sent one another small presents during the Saturnalia, the festival of Saturn. (Smith, Saturnus, has the festival in his honour.)"
     by: checker
     date: 2026-12-24
@@ -949,18 +1052,18 @@ flags:
     answer: "Only line 8.335 is shown, as on the page of Jupiter one line of the *Eneida* (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:e7a730b62ae32392db6432df7d68bed6874ec9abab58ca4c582d6464b55e2919
+    date: 2026-12-26
+    fingerprint: sha256:4778d444331d7a690f8064382695e35e548d92b4e6cb77a1baa10bdd0644dfe9
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:d3af39fdb741bd638899a43042616943eaccd5af9bedb0a1ed55ad5612e17fe6
-    of: sha256:bf38bfae27b33cfefab495fb2daba42f849543efeed244197ccda28b4dde5728
+    date: 2026-12-26
+    fingerprint: sha256:105632a4fa54c8cebec00f7b69b5cce7ac782a9c6d8e4cfc0699cf9c7a89ca63
+    of: sha256:4bebb22f2af0bf0af069be3a173f3297b346950dc2ccc05e5306a3b40c6015c9
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:e7a730b62ae32392db6432df7d68bed6874ec9abab58ca4c582d6464b55e2919
+    date: 2026-12-26
+    fingerprint: sha256:4778d444331d7a690f8064382695e35e548d92b4e6cb77a1baa10bdd0644dfe9
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:d3af39fdb741bd638899a43042616943eaccd5af9bedb0a1ed55ad5612e17fe6
+    date: 2026-12-26
+    fingerprint: sha256:105632a4fa54c8cebec00f7b69b5cce7ac782a9c6d8e4cfc0699cf9c7a89ca63

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](saturn.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/saturn`, [`content/gods/roman/saturn.yaml`](../../../content/gods/roman/saturn.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 27 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:d3af39fdb741bd638899a43042616943eaccd5af9bedb0a1ed55ad5612e17fe6`
+- **Fingerprint of the Polish text:** `sha256:105632a4fa54c8cebec00f7b69b5cce7ac782a9c6d8e4cfc0699cf9c7a89ca63`
 
 ## <a id="contents"></a>Contents
 
@@ -39,12 +39,14 @@ Nothing on this sheet is marked for attention.
 | Relative `parent-earth` | Earth | Ziemia |
 | Relative `sibling-ops` | Ops | Ops |
 | Relative `consort-ops` | Ops | Ops |
+| Relative `consort-rhea` | Rhea | Rea |
+| Relative `consort-philyra` | Philyra | Filyra |
 | Relative `child-jupiter` | Jupiter | Jowisz |
-| Relative `child-juno` | Juno | Junona |
-| Relative `child-vesta` | Vesta | Westa |
-| Relative `child-ceres` | Ceres | Ceres |
 | Relative `child-neptune` | Neptune | Neptun |
 | Relative `child-pluto` | Pluto | Pluton |
+| Relative `child-juno` | Juno | Junona |
+| Relative `child-ceres` | Ceres | Ceres |
+| Relative `child-vesta` | Vesta | Westa |
 | Relative `child-chiron` | Chiron | Chiron |
 | Relative `child-picus` | Picus | Pikus |
 | Relative `counterpart-cronos` | Cronos | Kronos |
@@ -63,7 +65,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | Domain `farming` | Farming | Rolnictwo |
-| Domain `fertility` | Fertility | Płodność |
+| Domain `plants` | Plant life | Roślinność |
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
 | Heading over relatives of kind `consort` | Unions | Związki |
@@ -133,7 +135,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-land-of-death-1"></a>`v-land-of-death-1` | In Ovid's <em>Metamorphoses</em>, Saturn is banished to the dark land of death, and Jupiter rules the world. | W <em>Metamorfozach</em> Owidiusza Saturn zostaje wygnany do mrocznej krainy śmierci, a światem rządzi Jowisz. |
+| <a id="st-v-land-of-death-1"></a>`v-land-of-death-1` | In Ovid's <em>Metamorphoses</em>, the golden age comes first; then Saturn is banished to the dark land of death, and Jupiter rules the world. | W <em>Metamorfozach</em> Owidiusza najpierw nastaje złoty wiek; potem Saturn zostaje wygnany do mrocznej krainy śmierci, a światem rządzi Jowisz. |
 
 ### Variant: The Saturnalia founded in 497 BC
 
@@ -168,10 +170,13 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Metamorphoses (Miller), vol. 2*, p. 490 | *Metamorfozy (Miller), t. 2*, s. 490 |
 | Ovid, *Metamorphoses* 9\.497–499, trans. Miller | Owidiusz, *Metamorfozy* 9\.497–499, przeł. Miller (ang.) |
 | Ovid, *Fasti* 6\.285–286, trans. Frazer | Owidiusz, *Fasti* 6\.285–286, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 4\.197–202, trans. Frazer | Owidiusz, *Fasti* 4\.197–202, przeł. Frazer (ang.) |
+| Ovid, *Metamorphoses* 2\.676, trans. Miller | Owidiusz, *Metamorfozy* 2\.676, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 447 | *Metamorfozy (Miller), t. 2*, s. 447 |
 | Virgil, *Aeneid* 12\.829–830, trans. Fairclough | Wergiliusz, *Eneida* 12\.829–830, przeł. Fairclough (ang.) |
+| Virgil, *Aeneid* 5\.779–799, trans. Fairclough | Wergiliusz, *Eneida* 5\.779–799, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 12\.829–841, trans. Fairclough | Wergiliusz, *Eneida* 12\.829–841, przeł. Fairclough (ang.) |
 | Ovid, *Fasti* 6\.375–384, trans. Frazer | Owidiusz, *Fasti* 6\.375–384, przeł. Frazer (ang.) |
-| Virgil, *Aeneid* 5\.779–799, trans. Fairclough | Wergiliusz, *Eneida* 5\.779–799, przeł. Fairclough (ang.) |
 | Ovid, *Metamorphoses* 6\.126, trans. Miller | Owidiusz, *Metamorfozy* 6\.126, przeł. Miller (ang.) |
 | Virgil, *Aeneid* 7\.48–49, trans. Fairclough | Wergiliusz, *Eneida* 7\.48–49, przeł. Fairclough (ang.) |
 | Ovid, *Metamorphoses* 14\.320–321, trans. Miller | Owidiusz, *Metamorfozy* 14\.320–321, przeł. Miller (ang.) |
@@ -192,8 +197,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Fasti* 3\.807–808, trans. Frazer | Owidiusz, *Fasti* 3\.807–808, przeł. Frazer (ang.) |
 | Hyginus, *Fabulae*, fab. 220, p. 130 (our translation) | Hyginus, *Fabulae*, fab. 220, s. 130 (przekład własny) |
 | Ovid, *Fasti* 4\.197–206, trans. Frazer | Owidiusz, *Fasti* 4\.197–206, przeł. Frazer (ang.) |
-| Ovid, *Fasti* 4\.197–202, trans. Frazer | Owidiusz, *Fasti* 4\.197–202, przeł. Frazer (ang.) |
-| Ovid, *Metamorphoses* 1\.113–114, trans. Miller | Owidiusz, *Metamorfozy* 1\.113–114, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 1\.89–115, trans. Miller | Owidiusz, *Metamorfozy* 1\.89–115, przeł. Miller (ang.) |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augurinus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Augurinus |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ops | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Ops |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Martialis | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Martialis |
@@ -244,7 +248,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/saturn` | `pl` | `sha256:d3af39fdb741bd638899a43042616943eaccd5af9bedb0a1ed55ad5612e17fe6` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/saturn` | `pl` | `sha256:105632a4fa54c8cebec00f7b69b5cce7ac782a9c6d8e4cfc0699cf9c7a89ca63` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:saturn-engraving-chicago` | `pl` | `sha256:81b1f4ca262060666cb82a13fded8ae8fbfd7b79bb5b0b1b59bfa0ac99efd3ab` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/saturn pl` prints it from the content file.

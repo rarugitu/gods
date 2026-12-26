@@ -1,4 +1,4 @@
-# Mercury. Approved by the checks in both languages, 2026-12-24.
+# Mercury. Approved by the checks in both languages, 2026-12-26.
 id: mercury
 pantheon: roman
 type: god
@@ -175,6 +175,7 @@ relatives:
   - id: parent-maia
     kind: parent
     name: { en: Maia, pl: Maja }
+    ref: maia
     cites:
       - source: aeneid
         passage: 8.138–139
@@ -184,11 +185,40 @@ relatives:
           - text: "Your sire is Mercury, whom fair Maia conceived and bore"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:5e06f73accb2ccb9
+      date: 2026-12-26
+      fingerprint: sha256:672ba76fd5ec50ef
+  - id: consort-chione
+    kind: consort
+    name: { en: Chione, pl: Chione }
+    ref: chione
+    cites:
+      - source: metamorphoses
+        passage: 11.301–313
+        volume: metamorphoses-2
+        pages: [151, 153]
+        quotes:
+          - text: "He had a daughter, Chione"
+            page: 151
+          - text: "son of Maia"
+            page: 153
+          - text: "a son was born to the wing-footed god, Autolycus"
+            page: 153
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 441
+        volume: metamorphoses-2
+        pages: [451]
+        quotes:
+          - text: "Autolycus, son of Mercury and Chione"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:fd4a07ddf5ee3375
   - id: child-autolycus
     kind: child
     name: { en: Autolycus, pl: Autolykos }
+    ref: autolycus
+    otherParent: consort-chione
     cites:
       - source: metamorphoses
         passage: 11.303–313
@@ -199,15 +229,15 @@ relatives:
           - text: "a son was born to the wing-footed god, Autolycus"
       - source: edition-notes
         work: metamorphoses-2
-        passage: p. 470
+        passage: p. 441
         volume: metamorphoses-2
-        pages: [480]
+        pages: [451]
         quotes:
-          - text: "Mercurius, the son of Jupiter and Maia"
+          - text: "Autolycus, son of Mercury and Chione"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:4f9d1a84a01adaf1
+      date: 2026-12-26
+      fingerprint: sha256:8e54546ea44083b2
   - id: counterpart-hermes
     kind: counterpart
     name: { en: Hermes, pl: Hermes }
@@ -745,9 +775,22 @@ variants:
     claims:
       - id: v-may-1
         text:
-          en: In Ovid's *Fasti*, the Muse Urania derives the name of May from the elders, in Latin {{la|maiores}}.
-          pl: "W *Fasti* Owidiusza Muza Urania wywodzi nazwę maja od starszych, po łacinie {{la|maiores}}."
+          en: "In Ovid's *Fasti*, the Muse Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin {{la|maiores}}."
+          pl: "W *Fasti* Owidiusza Muza Polihymnia wywodzi nazwę maja od bogini Majestatu, a Urania od starszych, po łacinie {{la|maiores}}."
         cites:
+          - source: fasti
+            passage: 5.1–53
+            volume: fasti-1
+            pages: [287, 289]
+            quotes:
+              - text: "You ask whence I suppose the name of the month of May to be derived"
+                page: 287
+              - text: "of them Polyhymnia began the first"
+                page: 287
+              - text: "From that union sprang Majesty"
+                page: 289
+              - text: "Polyhymnia ended. Clio and Thalia, mistress of the curved lyre, approved her words"
+                page: 289
           - source: fasti
             passage: "5.55"
             volume: fasti-1
@@ -762,13 +805,19 @@ variants:
               - text: "the elders (mazores) gave their own name to the month of May"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:40fbfe2c0cbb4589
+          date: 2026-12-26
+          fingerprint: sha256:7e75a5bf15ba903d
       - id: v-may-2
         text:
-          en: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them.
-          pl: "Muza Kalliope wywodzi ją od Mai, matki Merkurego, a Owidiusz nie rozstrzyga, która z Muz ma rację."
+          en: "The Muse Calliope derives it from Maia, the mother of Mercury; there Ovid does not decide, but elsewhere he himself names the elders."
+          pl: "Muza Kalliope wywodzi ją od Mai, matki Merkurego; Owidiusz tam sprawy nie rozstrzyga, ale w innych miejscach sam wskazuje starszych."
         cites:
+          - source: fasti
+            passage: "1.41"
+            volume: fasti-1
+            pages: [43]
+            quotes:
+              - text: "The third month took its name from the old"
           - source: fasti
             passage: 5.79–88
             volume: fasti-1
@@ -783,6 +832,12 @@ variants:
             quotes:
               - text: "thou didst bestow thy mother’s name upon the month"
               - text: "Each side has the same number of votes"
+          - source: fasti
+            passage: "5.427"
+            volume: fasti-1
+            pages: [315]
+            quotes:
+              - text: "It was the month of May, so named after our forefathers"
           - source: edition-notes
             work: metamorphoses-2
             passage: p. 470
@@ -792,8 +847,8 @@ variants:
               - text: "Mercurius, the son of Jupiter and Maia"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:11a8dc67169ff5c0
+          date: 2026-12-26
+          fingerprint: sha256:c0baa85e5aa6e590
         flags:
           - note: "Read by itself, the variant does not say who Maia is, though that is its point for this page. Recommended: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them."
             by: checker
@@ -959,18 +1014,18 @@ flags:
     answer: "„Muza” with a capital letter, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:b5ba5e4f2ccb688113ad60f98d85434c3c35fa7801b1b91814d1f3240e552355
+    date: 2026-12-26
+    fingerprint: sha256:8e417dba11eb0d6cd9bfe15af2bd79bd92008df8df787ba25a69d4436f0d1047
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:c064db9cc5acd13b956bceb1b7d333e0caf59a5c082d77f8708ab0206bc8eaf1
-    of: sha256:ca7e2d9da4c1f29389ff163617d9fc8cb79c56bb732ba6fbc728c8b157c1c68b
+    date: 2026-12-26
+    fingerprint: sha256:57db0d57d376d6fb89d8d14305414d8a3524227ae12f0aaadf26187ec10113b7
+    of: sha256:f8e224f95a8c1fbc646ce1975ecfed3798ec0fb4302c2d75c93fe91bceb736e4
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:b5ba5e4f2ccb688113ad60f98d85434c3c35fa7801b1b91814d1f3240e552355
+    date: 2026-12-26
+    fingerprint: sha256:8e417dba11eb0d6cd9bfe15af2bd79bd92008df8df787ba25a69d4436f0d1047
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:c064db9cc5acd13b956bceb1b7d333e0caf59a5c082d77f8708ab0206bc8eaf1
+    date: 2026-12-26
+    fingerprint: sha256:57db0d57d376d6fb89d8d14305414d8a3524227ae12f0aaadf26187ec10113b7

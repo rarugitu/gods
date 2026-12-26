@@ -13,7 +13,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-25 | full | 12 | 21 | `symbols`, `parents`, `siblings`, `birth` |
 | 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-25 | full | 1 | 1 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `festivals`, `appearance` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-25 | full | 11 | 15 | `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 19 | 26 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 20 | 28 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 26 | 53 | `parents`, `children`, `festivals` |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | partial | 13 | 17 | `parents`, `consorts`, `worship` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 21 | 35 | – |
@@ -53,6 +53,7 @@ No topic is one that every source above is silent on.
 - `edition-notes#me-334` `thrice-greatest-hermes-1 p. 334`: In one tradition Hermes and Osiris were one.
 - `edition-notes#mu-366` `mythology-of-all-races-12 p. 366`: The Phoenicians took over his name as Taaut, the inventor of writing. Later his baboon form was called Esden; that seems to be a mistake for Esdes, a…
 - `edition-notes#bu-xl` `legends-of-the-gods p. xl`: Thoth gives names in the Edfu legend: he says that Horus must be called Heru-Behutet, because he had appeared as a great winged disk.
+- `edition-notes#bu-215` `legends-of-the-gods p. 215`: The goddess Rhea, whom Hermes loves in Plutarch's story, is Nut.
 - `gods-of-the-egyptians#n1` `vol-1 p. 400–401`: Thoth is called lord of Khemennu, self-created, to whom none has given birth, god One; he who reckons in heaven, the counter of the stars and the…
 - `gods-of-the-egyptians#n2` `vol-1 p. 401`: Other titles are lord of divine words, judge of the two combatant gods Horus and Set, twice great and thrice great. From the last came the…
 - `gods-of-the-egyptians#n3` `vol-1 p. 402`: The name Tehuti seems to come from tehu, supposed to be the oldest name of the ibis in Egypt. The Egyptians themselves seem to have linked it with the…
@@ -214,6 +215,7 @@ Silent:
 - `isis-and-osiris#c12-2` `12`: Helios had forbidden the goddess to give birth in any month or year. Hermes, who was in love with her and lay with her, played draughts against Selene…
 - `edition-notes#bu-xix` `legends-of-the-gods p. xix`: In late times Maat was held to be the female counterpart of Thoth, 'the heart of the god Ra'.
 - `edition-notes#bd-4` `book-of-the-dead-1 p. 4`: The goddess Maat is his wife.
+- `edition-notes#bu-215` `legends-of-the-gods p. 215`: The goddess Rhea, whom Hermes loves in Plutarch's story, is Nut.
 - `gods-of-the-egyptians#c1` `vol-1 p. 400`: Thoth and Maat stand one on each side of Ra in his boat and share in steering its course. They were with him when he first rose from the abyss of Nu.…
 - `gods-of-the-egyptians#c2` `vol-1 p. 421`: The goddess Nehemauait was linked with Thoth. She was the holy and mighty lady in Khemennu, the goddess of the great temple in his city.
 - `gods-of-the-egyptians#c3` `vol-1 p. 423–424`: In his work as god of letters and learning Thoth has beside him a goddess whose name is read Sefkhet-aabut or Sesheta. She wears a panther skin, holds…

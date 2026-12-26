@@ -1,4 +1,4 @@
-# Hestia. Approved by the checks in both languages, 2026-12-24.
+# Hestia. Approved by the checks in both languages, 2026-12-26.
 id: hestia
 pantheon: greek
 type: god
@@ -25,10 +25,26 @@ domains:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:84e80486ab681091
+  - domain: fire
+    cites:
+      - source: smith
+        passage: "Hestia"
+        volume: smith-2
+        pages: [458, 459]
+        quotes:
+          - text: "the goddess of the hearth, or rather the fire burning on the hearth"
+            page: 458
+          - text: "the goddess of the sacred fire of the altar"
+            page: 459
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:00faac34c83cfad7
 relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -40,11 +56,12 @@ relatives:
           - text: "splendid children, Hestia"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:bb2c12f0bc8ff4fa
+      date: 2026-12-26
+      fingerprint: sha256:8da0bd38121f8128
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony
@@ -56,8 +73,8 @@ relatives:
           - text: "splendid children, Hestia"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:fdfac74dded63fbb
+      date: 2026-12-26
+      fingerprint: sha256:51ff24b50f7b5a42
   - id: sibling-demeter
     kind: sibling
     name: { en: Demeter, pl: Demeter }
@@ -684,18 +701,18 @@ flags:
     answer: "The section stays. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:55fb63ae25b1449825c4594ec896f63de313b8050755e928b849b4f5c03c4781
+    date: 2026-12-26
+    fingerprint: sha256:f22d85359ed16c3e5f33f17d98b32e1cf4a606ab45f128d01d23f5caa4a8dbc7
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:daad8decb896f818bc2cd37a55870d9e067c2208a3ae16dcc85ed5aff7164b6e
-    of: sha256:7fb129de70021e684ce90a4cb40bc74ce2c6a54d466089addb5da062adc0360f
+    date: 2026-12-26
+    fingerprint: sha256:bfc9b75d6c5b36cad5a750b291fe8f64c3827081e35a0321e03a6143301bf614
+    of: sha256:e68dfe4da75ada11cb4e7c4b05f46f2bba6d4e8925f10783838b7c2569056c97
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:55fb63ae25b1449825c4594ec896f63de313b8050755e928b849b4f5c03c4781
+    date: 2026-12-26
+    fingerprint: sha256:f22d85359ed16c3e5f33f17d98b32e1cf4a606ab45f128d01d23f5caa4a8dbc7
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:daad8decb896f818bc2cd37a55870d9e067c2208a3ae16dcc85ed5aff7164b6e
+    date: 2026-12-26
+    fingerprint: sha256:bfc9b75d6c5b36cad5a750b291fe8f64c3827081e35a0321e03a6143301bf614

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](ptah.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/ptah`, [`content/gods/egyptian/ptah.yaml`](../../../content/gods/egyptian/ptah.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Sentences:** 31 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 32 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:a5ae8f495ef583ed6670add38936739e6139856308d4fcdf308a0e199cb9ae11`
+- **Fingerprint of the Polish text:** `sha256:6ebe364dfbc4bede5eee3bc925fd524253546db0c92f3238f419fd41ede89721`
 
 ## <a id="contents"></a>Contents
 
@@ -37,14 +37,17 @@ Nothing on this sheet is marked for attention.
 | Symbol `apis` | Apis bull | byk Apis |
 | Relative `sekhmet` | Sekhmet | Sachmet |
 | Relative `sekhmet-sibling` | Sekhmet | Sachmet |
+| Relative `bastet` | Bastet | Bastet |
 | Relative `nefertem` | Nefertem | Nefertem |
 | Relative `imhotep` | Imhotep | Imhotep |
 | Relative `hephaestus` | Hephaestus | Hefajstos |
 | Relative `amun` | Amun | Amon |
+| Relative `nefertem-bastet` | Nefertem | Nefertem |
 | Title of the myth `heart` | Heart and tongue | Serce i język |
 | Title of the myth `mice` | The king and the mice | Król i myszy |
 | Title of the myth `oath` | The false oath | Fałszywa przysięga |
 | Title of the variant `v-children` | Maker of Amun-Ra | Stwórca Amona-Ra |
+| Title of the variant `v-nefertem` | Another mother of Nefertem | Inna matka Nefertema |
 
 The same in every language: Ptaḥ (`egy-Latn`, Ancient Egyptian).
 
@@ -53,7 +56,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | Domain `craft` | Craft | Rzemiosło |
-| Domain `beginnings` | Beginnings | Początki |
+| Domain `creation` | Creation | Stworzenie |
 | Domain `justice` | Justice | Sprawiedliwość |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
@@ -110,6 +113,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-v-children-2"></a>`v-children-2` | A hymn that the scholar Budge translates says that Ptah made <ins>Amun-Ra</ins><sup>→ egyptian/amun</sup>. | Hymn, który przełożył uczony Budge, mówi, że Ptah stworzył <ins>Amona-Ra</ins><sup>→ egyptian/amun</sup>. |
 
+### Variant: Another mother of Nefertem
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-nefertem-1"></a>`v-nefertem-1` | Budge and Müller also name <ins>Bastet</ins><sup>→ egyptian/bastet</sup> as the mother of Nefertem. | Budge i Müller wymieniają jako matkę Nefertema także <ins>Bastet</ins><sup>→ egyptian/bastet</sup>. |
+
 ### Worship
 
 |   | English | Polish |
@@ -146,6 +155,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 196 | Budge, *The Gods of the Egyptians, t. 2*, s. 196 |
 | Müller, *Egyptian Mythology*, p. 162 | Müller, *Egyptian Mythology*, s. 162 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 514 | Budge, *The Gods of the Egyptians, t. 1*, s. 514 |
+| Budge, *The Gods of the Egyptians, vol. 1*, p. 520 | Budge, *The Gods of the Egyptians, t. 1*, s. 520 |
 | *Legends of the Gods*, p. 123, trans. Budge | *Legends of the Gods*, s. 123, przeł. Budge (ang.) |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 522 | Budge, *The Gods of the Egyptians, t. 1*, s. 522 |
 | Müller, *Egyptian Mythology*, p. 64 | Müller, *Egyptian Mythology*, s. 64 |
@@ -156,6 +166,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Herodotus, *History* 2\.141, trans. Macaulay | Herodot, *Dzieje* 2\.141, przeł. Macaulay (ang.) |
 | Herodotus, *History* 2\.142, trans. Macaulay | Herodot, *Dzieje* 2\.142, przeł. Macaulay (ang.) |
 | Herodotus, *Dzieje* 2\.141, trans. Bronikowski (Polish) | Herodot, *Dzieje* 2\.141, przeł. Bronikowski |
+| Müller, *Egyptian Mythology*, p. 140 | Müller, *Egyptian Mythology*, s. 140 |
 | Herodotus, *History* 2\.99, trans. Macaulay | Herodot, *Dzieje* 2\.99, przeł. Macaulay (ang.) |
 | Herodotus, *History* 2\.153, trans. Macaulay | Herodot, *Dzieje* 2\.153, przeł. Macaulay (ang.) |
 | *Legends of the Gods (Budge)*, p. 122 | *Legends of the Gods (Budge)*, s. 122 |
@@ -222,7 +233,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ptah` | `pl` | `sha256:a5ae8f495ef583ed6670add38936739e6139856308d4fcdf308a0e199cb9ae11` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/ptah` | `pl` | `sha256:6ebe364dfbc4bede5eee3bc925fd524253546db0c92f3238f419fd41ede89721` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:ptah-statuette-met` | `pl` | `sha256:6250f2a4bccf0d3aaf2e96a909870288f126e81bf8869047130c681b046ead38` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/ptah pl` prints it from the content file.

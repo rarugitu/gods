@@ -86,6 +86,21 @@ domains:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:5aa505b3912e2460
+  - domain: moon
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 448
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 521
+        quotes:
+          - text: Bast was, at all events in dynastic times, a personification of the moon
+          - text: when she is given the head of a cat her connexion with the moon is undoubted
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:cd98cb20d3fc6d49
   - domain: childbirth
     cites:
       - source: gods-of-the-egyptians
@@ -196,11 +211,56 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:13736825696a6bb8
+  - id: ra-consort
+    kind: consort
+    name:
+      en: Ra
+      pl: Ra
+    ref: ra
+    cites:
+      - source: mueller
+        passage: p. 137
+        volume: mythology-of-all-races-12
+        pages:
+          - 167
+        quotes:
+          - text: Mi-hos (inferior reading
+          - text: as the son of the solar deity Re
+          - text: the cat or lioness Ubastet
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:fe39cfe1fc4c8bf1
+  - id: ptah
+    kind: consort
+    name:
+      en: Ptah
+      pl: Ptah
+    ref: ptah
+    variant: v-nefertem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 520
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 641
+        quotes:
+          - text: Nefer-Tem
+          - text: who is the son of Ptah and
+          - text: or of Ptah and Bast
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:3512a7caa97aa005
   - id: nefertem
     kind: child
     name:
       en: Nefertem
       pl: Nefertem
+    ref: nefertem
+    variant: v-nefertem
+    otherParent: ptah
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -221,13 +281,15 @@ relatives:
           - text: of Ubastet
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:f2e530da7fad871f
+      date: 2026-12-26
+      fingerprint: sha256:7941637d94ff1ee9
   - id: mihos
     kind: child
     name:
       en: Mi-hos
       pl: Mihos
+    ref: mi-hos
+    otherParent: ra-consort
     cites:
       - source: mueller
         passage: p. 137
@@ -240,14 +302,15 @@ relatives:
           - text: the cat or lioness Ubastet
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:64b79857553c4f2c
+      date: 2026-12-26
+      fingerprint: sha256:d46ee3c9702c969e
   - id: artemis
     kind: counterpart
     name:
       en: Artemis
       pl: Artemida
     ref: greek/artemis
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: herodotus
         passage: "2.137"
@@ -265,8 +328,8 @@ relatives:
           - text: the Greeks called her Artemis
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:62ceb90de2f45194
+      date: 2026-12-26
+      fingerprint: sha256:9682ab1db92a39a4
   - id: osiris
     kind: parent
     name:
@@ -274,6 +337,7 @@ relatives:
       pl: Ozyrys
     ref: osiris
     variant: v-parents
+    oneSided: The page of Osiris holds five variants already, the most a page may have.
     cites:
       - source: herodotus
         passage: "2.42"
@@ -293,8 +357,8 @@ relatives:
           - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:b02b74c9354b50a1
+      date: 2026-12-26
+      fingerprint: sha256:3cf2eefdc11b27e0
   - id: isis
     kind: parent
     name:
@@ -302,6 +366,7 @@ relatives:
       pl: Izyda
     ref: isis
     variant: v-parents
+    oneSided: The page of Isis holds five variants already, the most a page may have.
     cites:
       - source: herodotus
         passage: "2.156"
@@ -313,8 +378,8 @@ relatives:
           - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:9790792c8ff4e80e
+      date: 2026-12-26
+      fingerprint: sha256:6e4b0fd6405e9c7e
   - id: horus
     kind: sibling
     name:
@@ -322,6 +387,7 @@ relatives:
       pl: Horus
     ref: horus
     variant: v-parents
+    oneSided: The relation follows from the other parents that Herodotus gives Bastet; the parents of Horus stay the same, so his page has no variant to carry it.
     cites:
       - source: herodotus
         passage: "2.156"
@@ -333,8 +399,8 @@ relatives:
           - text: in the Egyptian tongue Apollo is Oros, Demeter is Isis, and Artemis is Bubastis
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:c890ae357a26ec1e
+      date: 2026-12-26
+      fingerprint: sha256:f3afb906b37e9620
 image: bastet-statuette-met
 summary:
   - id: summary-1
@@ -741,31 +807,6 @@ myths:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:aac08421a4c10c73
-      - id: nature-6
-        text:
-          en: Both scholars name Nefertem as her son, but also as the son of Sekhmet.
-          pl: Obaj uczeni wymieniają Nefertema jako syna Bastet, ale także jako syna Sachmet.
-        cites:
-          - source: gods-of-the-egyptians
-            work: vol-1
-            passage: p. 520
-            volume: gods-of-the-egyptians-1
-            pages:
-              - 641
-            quotes:
-              - text: who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
-          - source: mueller
-            passage: p. 140
-            volume: mythology-of-all-races-12
-            pages:
-              - 170
-            quotes:
-              - text: Ptah and Sekhmet as their son, while as the offspring
-              - text: of Ubastet
-        check:
-          verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:b267566720d823f4
 variants:
   - id: v-parents
     of: ra
@@ -798,6 +839,37 @@ variants:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:632b9e42b2e082ac
+  - id: v-nefertem
+    of: summary-4
+    title:
+      en: Mother of Nefertem
+      pl: Matka Nefertema
+    claims:
+      - id: v-nefertem-1
+        text:
+          en: Budge and Müller name Nefertem as her son, but also as the son of Sekhmet.
+          pl: Budge i Müller wymieniają Nefertema jako jej syna, ale także jako syna Sachmet.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 520
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 641
+            quotes:
+              - text: who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
+          - source: mueller
+            passage: p. 140
+            volume: mythology-of-all-races-12
+            pages:
+              - 170
+            quotes:
+              - text: Ptah and Sekhmet as their son, while as the offspring
+              - text: of Ubastet
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:7d9f1f22f6551bfd
 sections:
   - kind: worship
     claims:
@@ -1015,18 +1087,18 @@ sections:
           fingerprint: sha256:4bc769efe0d0cbbd
 checked:
   en:
-    date: 2026-12-25
-    fingerprint: sha256:877a871f532f322228957f95514bfb372638987dcaa1f329e36102acb3f4e0b7
+    date: 2026-12-26
+    fingerprint: sha256:070f370aa63be6b6555fe5a4d4daf37cfc4f5dd745c05836cdd5a93c41116aaa
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:1426fde5aaee0009ffcfca7e5a8b5d24d0bd56e94b04a7f0ed1b97eda2909c25
-    of: sha256:7e768d3492a41e6d32dd634dd6a6713d1e194b2d9a1711ad0ede3fb5d2dcb810
+    date: 2026-12-26
+    fingerprint: sha256:6984f8f900cfb414bde085c8145eba81dbbee5d05ff14577af8cc9dc23469e96
+    of: sha256:65c3b5d7894975ac86a5e02791c84d0c2b7d59ddf069af21ab7cad07128c1072
 approvals:
   en:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:877a871f532f322228957f95514bfb372638987dcaa1f329e36102acb3f4e0b7
+    date: 2026-12-26
+    fingerprint: sha256:070f370aa63be6b6555fe5a4d4daf37cfc4f5dd745c05836cdd5a93c41116aaa
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:1426fde5aaee0009ffcfca7e5a8b5d24d0bd56e94b04a7f0ed1b97eda2909c25
+    date: 2026-12-26
+    fingerprint: sha256:6984f8f900cfb414bde085c8145eba81dbbee5d05ff14577af8cc9dc23469e96

@@ -9,17 +9,19 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 30 | 62 | `children`, `birth`, `festivals` |
-| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 20 | 43 | `birth` |
+| 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 21 | 45 | `birth` |
 | 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 25 | 52 | `birth`, `festivals`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 4 | 5 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 25 | 51 | `children`, `birth`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 6 | `names`, `symbols`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
+- `edition-notes`: The rest of that index, and every note to the other volumes.
 - `smith`: The hits in articles about persons, artists and Greek figures were seen only as single lines. The three hits marked to read are the name Julius, not the goddess. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: The Greek fables with a hit were not read again here; evidence/greek/hera/hyginus.yaml has them. They were left out on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `livy`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -46,6 +48,7 @@ No topic is one that every source above is silent on.
 - `fasti#b6-183` `6.183–186`: On the first day of June a temple of Juno Moneta was founded on the top of the citadel, as Camillus had vowed, where the house of Manlius had stood.
 - `metamorphoses#b2-508` `2.508–533`: Juno is angrier still when her rival shines in the sky as a star. She goes down to Tethys and Ocean, complains that another queen has taken her…
 - `metamorphoses#b3-261` `3.261–272`: Juno learns that Semele is with child by Jove. She calls herself most mighty Juno, queen of heaven, sister and wife of Jove and daughter of Saturn…
+- `edition-notes#me-p490` `metamorphoses-2 p. 490`: Saturnia is a name of Juno as the daughter of Saturn. Saturn’s children by Ops are his three sons, and Juno, Ceres and Vesta.
 - `smith#juno-1` `Juno`: The name Juno is probably of the same root as Jupiter. As Jupiter is the king of heaven and of the gods, so Juno is the queen of heaven, or the female…
 - `smith#juno-3` `Juno`: As queen of heaven Juno had the surname Regina. Under it she was worshipped at Rome from early times. Later her worship was solemnly transferred from…
 - `smith#juno-5` `Juno`: Because she guards women through life she had the special surnames Virginalis and Matrona and the general ones Opigena and Sospita. Under these she…
@@ -113,10 +116,13 @@ Silent:
 
 - `aeneid#b1-23` `1.19–33`: The daughter of Saturn has heard that a race of Trojan blood will one day overthrow Carthage. She remembers the war she fought at Troy for Argos, the…
 - `aeneid#b12-829` `12.829–842`: Jupiter smiles, calls her true sister of Jove and Saturn's other child, and grants her wish. The race that will arise will surpass men and gods in…
+- `fasti#b4-197` `4.197–202`: Saturn has an oracle that a son will take his sceptre and swallows his children as they are born. Rhea is often with child and never a mother.
 - `fasti#b5-229` `5.229–244`: Juno is grieved that Jupiter has brought forth Minerva without her, and goes to complain to Ocean. Tired, she stops at Flora's door and says that she…
 - `fasti#b6-17` `6.17–34`: Juno appears to the poet and tells him that June has its name from her. She is the wife and the sister of Jupiter and the first child of Saturn, after…
 - `fasti#b6-285` `6.285–288`: Juno, Ceres and Vesta were the daughters of Ops by Saturn. Juno and Ceres married and had children.
 - `metamorphoses#b3-261` `3.261–272`: Juno learns that Semele is with child by Jove. She calls herself most mighty Juno, queen of heaven, sister and wife of Jove and daughter of Saturn…
+- `edition-notes#me-p463` `metamorphoses-2 p. 463`: Juno is a daughter of Saturn and Rhea.
+- `edition-notes#me-p490` `metamorphoses-2 p. 490`: Saturnia is a name of Juno as the daughter of Saturn. Saturn’s children by Ops are his three sons, and Juno, Ceres and Vesta.
 - `smith#saturnia-1` `Saturnia`: Saturnia means a daughter of Saturn, and is used as a surname of Juno and of Vesta.
 - `hyginus#g11-1` `genealogies p. 11`: Of Saturn and Ops were born Vesta, Ceres, Juno, Pluto, Neptune and Jupiter.
 
@@ -142,6 +148,7 @@ Silent:
 - `fasti#b6-17` `6.17–34`: Juno appears to the poet and tells him that June has its name from her. She is the wife and the sister of Jupiter and the first child of Saturn, after…
 - `metamorphoses#b1-617` `1.617–624`: Jove dares not refuse so small a gift to her who is both his sister and his wife. The goddess still fears a trick and gives the heifer to Argus, son…
 - `metamorphoses#b3-261` `3.261–272`: Juno learns that Semele is with child by Jove. She calls herself most mighty Juno, queen of heaven, sister and wife of Jove and daughter of Saturn…
+- `edition-notes#me-p464` `metamorphoses-2 p. 464`: Jupiter’s wife is his sister Juno, and his sons by her are Vulcan and Mars.
 - `smith#juno-11` `Juno`: Juno has all the characteristics of her husband as far as they refer to the female sex. She presides over all human affairs based on justice and…
 - `hyginus#g12-1` `genealogies p. 12`: Of Jupiter and Juno were born Mars, and also Iuventus and Libertas. Of Juno without a father was born Vulcan.
 
@@ -154,6 +161,8 @@ Silent:
 - `fasti#b6-65` `6.65–76`: The wife of Hercules calls Juno her mother and claims the name of June for herself, as a petitioner. Her mother, she says, owns the golden Capitol and…
 - `metamorphoses#b4-173` `4.173–174`: Vulcan, the husband of Venus, is Juno's son.
 - `metamorphoses#b9-400` `9.400–401`: Hebe is Juno's daughter.
+- `edition-notes#me-p457` `metamorphoses-2 p. 457`: Hebe is a daughter of Juno, born without a father.
+- `edition-notes#me-p464` `metamorphoses-2 p. 464`: Jupiter’s wife is his sister Juno, and his sons by her are Vulcan and Mars.
 - `hyginus#g12-1` `genealogies p. 12`: Of Jupiter and Juno were born Mars, and also Iuventus and Libertas. Of Juno without a father was born Vulcan.
 
 Silent:

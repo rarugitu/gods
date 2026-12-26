@@ -33,7 +33,7 @@ node tools/content/approve.ts <file key> <lang> --dry-run
 node tools/content/approve.ts <file key> <lang>
 ```
 
-The file keys are `<pantheon>/<god>`, `glossary:<id>`, `image:<id>`, `page:<id>` and `data:sources-page` (the Sources page); the approval table of the sheet lists them. The tool writes `by: checks`, the date, the fingerprint and, for an entry, `with`. An approval that counts already is left alone, whoever gave it.
+The file keys are `<pantheon>/<god>`, `glossary:<id>`, `image:<id>`, `page:<id>`, `data:sources-page` (the Sources page) and `data:people` (the people without a page); the approval table of the sheet lists them. The tool writes `by: checks`, the date, the fingerprint and, for an entry, `with`. An approval that counts already is left alone, whoever gave it.
 
 **Warnings** it prints do not stop it: read each, and mend what is not in order as it stands.
 

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](anubis.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/anubis`, [`content/gods/egyptian/anubis.yaml`](../../../content/gods/egyptian/anubis.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 41 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:6e92755445a180245740c57518fdde3a5a553ded090947288a98aef560a7e148`
+- **Fingerprint of the Polish text:** `sha256:95a4e69c52c93284286cd171402dc7bdeb9f2acaf121fc39d2cd3a677237bb8a`
 
 ## <a id="contents"></a>Contents
 
@@ -43,6 +43,7 @@ Nothing on this sheet is marked for attention.
 | Relative `set` | Set | Set |
 | Relative `ra` | Ra | Ra |
 | Relative `macedo` | Macedo | Makedon |
+| Relative `anupet` | Anupet | Anupet |
 | Relative `kebehet` | Kebehet | Kebehet |
 | Title of the myth `found` | The child found by dogs | Dziecko znalezione przez psy |
 | Title of the myth `embalmer` | The embalmer | Balsamista |
@@ -63,6 +64,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Domain `protection` | Protection | Opieka |
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
+| Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
 | Heading of the section `worship` | Worship | Kult |
 | Heading of the section `festivals` | Festivals | Święta |
@@ -175,6 +177,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Plutarch, *On Isis and Osiris* 38, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 38, przeł. Mead (ang.) |
 | Diodorus, *Historical Library*, book 1, p. 24, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 24, przeł. Booth (ang.) |
 | *Legends of the Gods (Budge)*, p. 217 | *Legends of the Gods (Budge)*, s. 217 |
+| Müller, *Egyptian Mythology*, p. 131 | Müller, *Egyptian Mythology*, s. 131 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 112 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 112 |
 | Müller, *Egyptian Mythology*, p. 145 | Müller, *Egyptian Mythology*, s. 145 |
 | *The Book of the Dead*, ch. 125, p. 366, trans. Budge | *Księga Umarłych*, rozdz. 125, s. 366, przeł. Budge (ang.) |
@@ -192,7 +195,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 305 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 305 |
 | *The Book of the Dead (Budge), vol. 1*, p. 30 | *Księga Umarłych (Budge), t. 1*, s. 30 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, pp. 259–260 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 259–260 |
-| Müller, *Egyptian Mythology*, p. 131 | Müller, *Egyptian Mythology*, s. 131 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 131 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 131 |
 | Plutarch, *On Isis and Osiris* 61, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 61, przeł. Mead (ang.) |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 261 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 261 |
@@ -278,7 +280,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/anubis` | `pl` | `sha256:6e92755445a180245740c57518fdde3a5a553ded090947288a98aef560a7e148` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/anubis` | `pl` | `sha256:95a4e69c52c93284286cd171402dc7bdeb9f2acaf121fc39d2cd3a677237bb8a` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:byblos` | `pl` | `sha256:7166c1b0c1c4d1e76d09947334d819ebbec92d3c97c5d5dc6c9263db4ab0fc97`<br>recorded with `with: egyptian/anubis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:anubis-facsimile-met` | `pl` | `sha256:c1cb092a25bda32740d977bcea0be8df2f01b60b4a568b335cc4d04c511313d2` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

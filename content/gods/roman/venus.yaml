@@ -1,4 +1,4 @@
-# Venus. Approved by the checks in both languages, 2026-12-24.
+# Venus. Approved by the checks in both languages, 2026-12-26.
 id: venus
 pantheon: roman
 type: god
@@ -173,6 +173,7 @@ relatives:
   - id: parent-dione
     kind: parent
     name: { en: Dione, pl: Dione }
+    ref: dione
     cites:
       - source: aeneid
         passage: 3.18–20
@@ -190,8 +191,8 @@ relatives:
           - text: "Venus, daughter of Jupiter and Dione"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:90e7f132df88bc86
+      date: 2026-12-26
+      fingerprint: sha256:d584ad46eca832e8
   - id: consort-vulcan
     kind: consort
     name: { en: Vulcan, pl: Wulkan }
@@ -241,6 +242,7 @@ relatives:
   - id: consort-anchises
     kind: consort
     name: { en: Anchises, pl: Anchizes }
+    ref: anchises
     cites:
       - source: aeneid
         passage: 1.617–618
@@ -256,11 +258,12 @@ relatives:
           - text: "Next came Anchises, with whom Venus did not disdain to share the name of parent. Of them was born Aeneas"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:08ceb5815607947d
+      date: 2026-12-26
+      fingerprint: sha256:8ad31a3fad6de47c
   - id: consort-adonis
     kind: consort
     name: { en: Adonis, pl: Adonis }
+    ref: adonis
     cites:
       - source: metamorphoses
         passage: 10.524–533
@@ -273,12 +276,13 @@ relatives:
             page: 113
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:c30840de56fd863e
+      date: 2026-12-26
+      fingerprint: sha256:81c03bae3cf17061
   - id: child-aeneas
     kind: child
     name: { en: Aeneas, pl: Eneasz }
     ref: glossary:aeneas
+    otherParent: consort-anchises
     cites:
       - source: aeneid
         passage: 1.617–618
@@ -294,11 +298,13 @@ relatives:
           - text: "Next came Anchises, with whom Venus did not disdain to share the name of parent. Of them was born Aeneas"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:eac1f678590465af
+      date: 2026-12-26
+      fingerprint: sha256:ebf44741dfe16e3c
   - id: child-cupid
     kind: child
     name: { en: Cupid, pl: Kupidyn }
+    ref: cupid
+    otherParent: consort-mars
     cites:
       - source: aeneid
         passage: 1.657–664
@@ -313,15 +319,25 @@ relatives:
         volume: metamorphoses-2
         pages: [509]
         quotes:
-          - text: "is the mother of Cupid"
+          - text: "is the mother of Cupid (according to one account, by Mars)"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:4e01c7b0c499b222
+      note: 'The index adds "according to one account"; the choice is settled in the flag on the file.'
+      date: 2026-12-26
+      fingerprint: sha256:42e051f97cb3ba62
   - id: child-harmonia
     kind: child
     name: { en: Harmonia, pl: Harmonia }
+    ref: harmonia
+    otherParent: consort-mars
     cites:
+      - source: metamorphoses
+        passage: 3.131–133
+        volume: metamorphoses-1
+        pages: [153]
+        quotes:
+          - text: "O Cadmus, even in exile, a happy man"
+          - text: "hast obtained Mars and Venus, too, as parents of thy bride"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 468
@@ -332,8 +348,8 @@ relatives:
           - text: "father by Venus of Har-monia, wife of Cadmus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:947385d85f31bf54
+      date: 2026-12-26
+      fingerprint: sha256:32d61344e813c674
   - id: counterpart-aphrodite
     kind: counterpart
     name: { en: Aphrodite, pl: Afrodyta }
@@ -843,6 +859,7 @@ myths:
 variants:
   - id: v-sea
     of: parent-dione
+    noRelative: "The version takes the mother away and adds nobody: the sea and its foam are no person."
     title:
       en: Born from the sea
       pl: "Zrodzona z morza"
@@ -1022,6 +1039,11 @@ sections:
           date: 2026-12-24
           fingerprint: sha256:b4b8abccdd79db9a
 flags:
+  - note: "The father of Cupid. The one listed Roman passage that names a father is the index of the Metamorphoses (p. 499): “the mother of Cupid (according to one account, by Mars)”. Is that enough for the main version? Recommended: yes, as the union that the child comes from; no sentence of the page says so."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Mars is given as the other parent, on this page and on the page of Mars (standing rule of the owner, 2026-12-24)."
   - note: "Polish names that the guide does not list: Pigmalion, Pafos, Kupidyn, Orfeusz, Brama Kollińska, Eryks, Odmieniająca Serca (for Verticordia, “the Changer of the Heart”; the plural is the usual Polish turn). Recommended: these forms."
     by: translator
     lang: pl
@@ -1030,18 +1052,18 @@ flags:
     answer: "These forms are taken (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:f3d28d4a8abd074b0f2c174a509eead18f2c462cc3461347dffc99660d26b6c2
+    date: 2026-12-26
+    fingerprint: sha256:7b12dd0768eee3c0a2fc64f2bc2f4f630700813639dfba3e7f2ca87d76189d13
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:e4d13e16ab0a027a3028c1bbd0fa14c7dcd24624d1eefbf528038e0ed4e908bf
-    of: sha256:4b549e149885c09dc20862385701dd4e687ee02d69f47ff652aede086e25cfff
+    date: 2026-12-26
+    fingerprint: sha256:0c0699655314fbc1dc40488ce692b496388d42292992b7aad2a314c79ae957d5
+    of: sha256:579c7672a1f208372215f65819b51d08ff29cf96eb2d5f9f4f49540c0eac04dc
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:f3d28d4a8abd074b0f2c174a509eead18f2c462cc3461347dffc99660d26b6c2
+    date: 2026-12-26
+    fingerprint: sha256:7b12dd0768eee3c0a2fc64f2bc2f4f630700813639dfba3e7f2ca87d76189d13
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:e4d13e16ab0a027a3028c1bbd0fa14c7dcd24624d1eefbf528038e0ed4e908bf
+    date: 2026-12-26
+    fingerprint: sha256:0c0699655314fbc1dc40488ce692b496388d42292992b7aad2a314c79ae957d5

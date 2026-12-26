@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hades.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hades`, [`content/gods/greek/hades.yaml`](../../../content/gods/greek/hades.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 56 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:90a2ecbb3a9709727f413f6d6380f562fdf4352593149fc5585c234904583de4`
+- **Fingerprint of the Polish text:** `sha256:75d98ca30ae1894dac4640bb58e6421b2eaee77a65f8b484a9a238f5cd459749`
 
 ## <a id="contents"></a>Contents
 
@@ -36,7 +36,6 @@ Nothing on this sheet is marked for attention.
 | Main name | Hades | Hades |
 | Symbol `cerberus` | Cerberus | Cerber |
 | Symbol `cap` | cap of invisibility | czapka niewidka |
-| Symbol `chariot` | golden chariot | złoty rydwan |
 | Symbol `key` | key | klucz |
 | Relative `parent-cronos` | Cronos | Kronos |
 | Relative `parent-rhea` | Rhea | Rea |
@@ -104,7 +103,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-house-1"></a>`house-1` | Hades dwells under the earth in echoing halls that are also the halls of Persephone. | Hades mieszka pod ziemią, w rozbrzmiewających echem salach, które są także salami Persefony. |
 | <a id="st-house-2"></a>`house-2` | The hound at the gates fawns on those who go in but devours anyone he catches going out. | Pies u bram łasi się do tych, którzy wchodzą, ale pożera każdego, kogo przyłapie na wychodzeniu. |
 | <a id="st-house-3"></a>`house-3` | Elsewhere in the <em>Theogony</em>, the hound of Hades is called <ins>Cerberus</ins><sup>→ glossary:cerberus</sup>. | W innym miejscu <em>Teogonii</em> pies Hadesa nosi imię <ins>Cerber</ins><sup>→ glossary:cerberus</sup>. |
-| <a id="st-house-4"></a>`house-4` | In the <em>Odyssey</em>, the goddess Circe says that the house of Hades lies beyond the stream of Oceanus. | W <em>Odysei</em> bogini Kirke mówi, że dom Hadesa leży za nurtem Okeanosa. |
+| <a id="st-house-4"></a>`house-4` | In the <em>Odyssey</em>, the goddess Circe says that the house of Hades lies beyond the stream of Ocean. | W <em>Odysei</em> bogini Kirke mówi, że dom Hadesa leży za nurtem Okeanosa. |
 | <a id="st-house-5"></a>`house-5` | There Minos, a son of Zeus, sits with a golden sceptre and gives judgement to the dead. | Zasiada tam ze złotym berłem Minos, syn Zeusa, i sądzi zmarłych. |
 | <a id="st-house-6"></a>`house-6` | In the <em>Iliad</em>, Poseidon shakes the earth, and Hades cries out in fear that it will split open above him. | W <em>Iliadzie</em> Posejdon wstrząsa ziemią, a Hades krzyczy ze strachu, że rozstąpi się ona nad nim. |
 | <a id="st-house-7"></a>`house-7` | Then mortals and gods would see his dread, dank home, which even the gods loathe. | Wtedy śmiertelni i bogowie ujrzeliby jego straszny, wilgotny dom, do którego nawet bogowie czują odrazę. |
@@ -114,7 +113,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-taking-1"></a>`taking-1` | Zeus gives his daughter Persephone to Hades as a wife. | Zeus daje Hadesowi za żonę swoją córkę Persefonę. |
-| <a id="st-taking-2"></a>`taking-2` | To please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus. | Chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz. |
+| <a id="st-taking-2"></a>`taking-2` | By the will of Zeus and to please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus. | Z woli Zeusa i chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz. |
 | <a id="st-taking-3"></a>`taking-3` | When she reaches for it, the ground opens and the god springs out with his immortal horses. | Gdy Persefona po niego sięga, ziemia się rozstępuje i wyskakuje z niej bóg ze swoimi nieśmiertelnymi końmi. |
 | <a id="st-taking-4"></a>`taking-4` | He takes her on his golden chariot against her will, while she cries out to her father. | Zabiera ją na swój złoty rydwan wbrew jej woli, a ona krzykiem wzywa ojca. |
 | <a id="st-taking-5"></a>`taking-5` | Demeter, in her anger, keeps the seed hidden from men, and Zeus sends <ins>Hermes</ins><sup>→ greek/hermes</sup> to bring Persephone back. | Rozgniewana Demeter ukrywa przed ludźmi ziarno, a Zeus posyła <ins>Hermesa</ins><sup>→ greek/hermes</sup>, by sprowadził Persefonę z powrotem. |
@@ -188,7 +187,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Hesiod, *Theogony* 310–312, trans. Evelyn-White | Hezjod, *Teogonia* 310–312, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 5\.844–845, trans. Murray | Homer, *Iliada* 5\.844–845, przeł. Murray (ang.) |
 | Apollodorus, *The Library* 2\.4.2, trans. Frazer | Apollodoros, *Biblioteka* 2\.4.2, przeł. Frazer (ang.) |
-| *Homeric Hymns* 2\.347–376, trans. Evelyn-White | *Hymny homeryckie* 2\.347–376, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 453–458, trans. Evelyn-White | Hezjod, *Teogonia* 453–458, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 15\.184–205, trans. Murray | Homer, *Iliada* 15\.184–205, przeł. Murray (ang.) |
 | Hesiod, *Theogony* 912–914, trans. Evelyn-White | Hezjod, *Teogonia* 912–914, przeł. Evelyn-White (ang.) |
@@ -308,7 +306,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-cyclopes"></a>Cyclopes (`glossary:cyclopes`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -332,9 +330,9 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hades` | `pl` | `sha256:90a2ecbb3a9709727f413f6d6380f562fdf4352593149fc5585c234904583de4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hades` | `pl` | `sha256:75d98ca30ae1894dac4640bb58e6421b2eaee77a65f8b484a9a238f5cd459749` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:cerberus` | `pl` | `sha256:10fc708b7b440e471a8af4de7c3725ff4ab36107885979e4a794545627c0430b`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:cyclopes` | `pl` | `sha256:de027ae17d036a250d8be2f78ffa464eaae967f3dd15fc94c9a41d36ce93dc2e`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:cyclopes` | `pl` | `sha256:271ff916d664024f4f5f96ed54939f5335a8d9acdbf9dea4c4b6f327c339f9eb`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hades-woodcut-chicago` | `pl` | `sha256:0e9c79b54ce24a8a4a38369638338205c7088e5bec32a6c3c329e789fd3cbad7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hades pl` prints it from the content file.

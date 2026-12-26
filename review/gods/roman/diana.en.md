@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/diana`, [`content/gods/roman/diana.yaml`](../../../content/gods/roman/diana.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 41 (28 sentences, 3 domains, 4 symbols, 4 relatives, 2 cited name forms)
 - **Checker's verdicts:** 39 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 128; 128 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:05180de1dac85fdb89122235bbe225d8210bd81b748b251ca098c8a12710b8ed`
+- **Fingerprint of the English text and its evidence:** `sha256:23f7c3881aa82bceb5a6115ef527296c4e0fe1d6b08fc5470444a100ad6ed1c0`
 
 ## <a id="contents"></a>Contents
 
@@ -63,7 +63,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 69.
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > Diana, daughter of Jupiter and Latona
 
@@ -77,7 +77,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Phoebe (`en`, English)</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 484<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 494](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n493/mode/1up) (printed 484)
+- *Metamorphoses (Miller), vol. 2*, p. 484<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 494](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n493/mode/1up) (printed 484)
 
   > Phoebe, a name for Diana, twin sister of Phoebus Apollo
 
@@ -97,7 +97,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 285.
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > Diana, daughter of Jupiter and Latona
 
@@ -119,7 +119,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 389.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > Diana was the god- dess of the moon
 
@@ -131,7 +131,7 @@ Name forms that carry a citation:
 
 <strong>Domain: Childbirth</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Lucina<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 839](https://archive.org/details/dictionaryofgree02smituoft/page/n838/mode/1up) (printed 825)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Lucina<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 839](https://archive.org/details/dictionaryofgree02smituoft/page/n838/mode/1up) (printed 825)
 
   > the goddess that presides over the birth of children ; it was therefore used as a surname of Juno and Diana
 
@@ -191,7 +191,7 @@ Name forms that carry a citation:
 
 <strong>Symbol: torch</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Fascelis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 151](https://archive.org/details/dictionaryofgree02smituoft/page/n150/mode/1up) (printed 137)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Fascelis<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 151](https://archive.org/details/dictionaryofgree02smituoft/page/n150/mode/1up) (printed 137)
 
   > a surname of Diana in Italy
 
@@ -211,7 +211,7 @@ Name forms that carry a citation:
 
 <strong>Parents: Jupiter<sup>→ roman/jupiter</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > Diana, daughter of Jupiter and Latona, twin sister of Apollo
 
@@ -221,7 +221,7 @@ Name forms that carry a citation:
 
 #### <a id="st-parent-latona"></a>`parent-latona`
 
-<strong>Parents: Latona</strong>
+<strong>Parents: Latona<sup>→ roman/latona, no page yet</sup></strong>
 
 - Ovid, *Metamorphoses* 6\.204–215, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 323](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n322/mode/1up) (printed 303)
 
@@ -233,7 +233,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 323.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-apollo"></a>`sibling-apollo`
 
@@ -245,7 +245,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 323.
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > Diana, daughter of Jupiter and Latona, twin sister of Apollo
 
@@ -257,7 +257,7 @@ Name forms that carry a citation:
 
 <strong>Counterparts: Artemis<sup>→ greek/artemis</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > an original Italian divinity, whom the Romans completely identified with the Greek Artemis
 
@@ -279,7 +279,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 285.
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > Diana, daughter of Jupiter and Latona
 
@@ -309,7 +309,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 323.
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > Diana, daughter of Jupiter and Latona, twin sister of Apollo
 
@@ -321,7 +321,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, she was originally an Italian goddess, whom the Romans identified with the Greek <ins>Artemis</ins><sup>→ greek/artemis</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > an original Italian divinity, whom the Romans completely identified with the Greek Artemis
 
@@ -343,13 +343,13 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 171.
 
-- *Metamorphoses (Miller), vol. 2*, p. 439<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 449](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n448/mode/1up) (printed 439)
+- *Metamorphoses (Miller), vol. 2*, p. 439<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 449](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n448/mode/1up) (printed 439)
 
   > Aricia, a town in Latium
 
   ✅ Found word for word on scan page 449.
 
-- *Metamorphoses (Miller), vol. 2*, p. 465<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 475](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n474/mode/1up) (printed 465)
+- *Metamorphoses (Miller), vol. 2*, p. 465<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 475](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n474/mode/1up) (printed 465)
 
   > Latium, a country in Central Italy in which Rome was eituated
 
@@ -381,13 +381,13 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 409.
 
-- *Metamorphoses (Miller), vol. 2*, p. 453<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 463](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n462/mode/1up) (printed 453)
+- *Metamorphoses (Miller), vol. 2*, p. 453<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 463](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n462/mode/1up) (printed 453)
 
   > Egeria, an Italian nymph, instruc- tress and wife of Numa
 
   ✅ Found word for word on scan page 463.
 
-- *Metamorphoses (Miller), vol. 2*, p. 475<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 485](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n484/mode/1up) (printed 475)
+- *Metamorphoses (Miller), vol. 2*, p. 475<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 485](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n484/mode/1up) (printed 475)
 
   > Numa Pompllius, the second king
 
@@ -457,7 +457,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 413.
 
-- *Metamorphoses (Miller), vol. 2*, p. 460<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 470](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n469/mode/1up) (printed 460)
+- *Metamorphoses (Miller), vol. 2*, p. 460<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 470](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n469/mode/1up) (printed 460)
 
   > Hippolytus, son of Theseus
 
@@ -491,7 +491,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 413.
 
-- *Metamorphoses (Miller), vol. 2*, p. 460<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 470](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n469/mode/1up) (printed 460)
+- *Metamorphoses (Miller), vol. 2*, p. 460<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 470](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n469/mode/1up) (printed 460)
 
   > wholly changed in appearance, and placed in Italy by Diana
 
@@ -525,7 +525,7 @@ Name forms that carry a citation:
 
   Not shown on the English page; shown on the Polish page (see that sheet).
 
-- *Metamorphoses (Miller), vol. 2*, p. 460<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 470](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n469/mode/1up) (printed 460)
+- *Metamorphoses (Miller), vol. 2*, p. 460<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 470](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n469/mode/1up) (printed 460)
 
   > placed in Italy by Diana
 
@@ -551,7 +551,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 413.
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > Diana, daughter of Jupiter and Latona, twin sister of Apollo
 
@@ -571,7 +571,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 199.
 
-- *Metamorphoses (Miller), vol. 2*, p. 489<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 499](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n498/mode/1up) (printed 489)
+- *Metamorphoses (Miller), vol. 2*, p. 489<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 499](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n498/mode/1up) (printed 489)
 
   > Sabini, the Sabines, a people of Central Italy
 
@@ -793,7 +793,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 159.
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > changes Actaeon into a stag
 
@@ -827,13 +827,13 @@ Name forms that carry a citation:
 
 Differs from [`grove-3`](#st-grove-3) (Myth: Egeria and Virbius): The healer <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>, Apollo's son, gave him back his life.
 
-Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 8 (`aeneid`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-virbius-1"></a>`v-virbius-1`
 
 <strong>Smith's <em>Dictionary</em> calls Virbius a mythical king of Aricia and says that Diana called him to life when he had died.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Virbius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1275](https://archive.org/details/dictionaryofgree03smituoft/page/n1274/mode/1up) (printed 1263)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Virbius<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1275](https://archive.org/details/dictionaryofgree03smituoft/page/n1274/mode/1up) (printed 1263)
 
   > an ancient mythical king of Aricia and a favcfurite of Diana
 
@@ -887,7 +887,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 69.
 
-- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
+- *Metamorphoses (Miller), vol. 2*, p. 451<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 461](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n460/mode/1up) (printed 451)
 
   > Diana, daughter of Jupiter and Latona
 
@@ -917,7 +917,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 171.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aricina<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 303](https://archive.org/details/dictionaryofgre01smituoft/page/n302/mode/1up) (printed 285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aricina<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 303](https://archive.org/details/dictionaryofgre01smituoft/page/n302/mode/1up) (printed 285)
 
   > the priest of the Arician Artemis was always a run-away slave
 
@@ -927,7 +927,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 303.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Virbius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1275](https://archive.org/details/dictionaryofgree03smituoft/page/n1274/mode/1up) (printed 1263)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Virbius<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1275](https://archive.org/details/dictionaryofgree03smituoft/page/n1274/mode/1up) (printed 1263)
 
   > king of Aricia and a favcfurite of Diana
 
@@ -971,7 +971,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 61.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > Servius Tullius, who is said to have dedicated to her a temple on the Aventine, on the ides of Sextilis. (Augustus.)
 
@@ -983,7 +983,7 @@ Main version: rank 8 (`aeneid`). This variant: rank 20 (`smith`). ✅ The main v
 
 <strong>The book adds that slaves, whom she protected, celebrated its dedication every year, as the day of the slaves.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Diana<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1018](https://archive.org/details/dictionaryofgre01smituoft/page/n1017/mode/1up) (printed 1000)
 
   > Diana was the protectress of the slaves, the day on which that temple had been dedicated was afterwards celebrated every year by slaves of both sexes, find was called the day of the slaves
 
@@ -1056,7 +1056,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/diana` | `en` | `sha256:05180de1dac85fdb89122235bbe225d8210bd81b748b251ca098c8a12710b8ed` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/diana` | `en` | `sha256:23f7c3881aa82bceb5a6115ef527296c4e0fe1d6b08fc5470444a100ad6ed1c0` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:diana-cameo-cleveland` | `en` | `sha256:12dc7e6eabc2c5d4c87a5d1256bcf4667dd66a01ac17ed91782c6d2380aea8c4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/diana en` prints it from the content file.

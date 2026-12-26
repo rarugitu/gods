@@ -17,6 +17,7 @@ import {
   RESERVED_IDS,
   SOURCES_SEGMENT,
   YAML_EXTENSION,
+  personOf,
   templateFieldFilled,
   templateFieldNames,
 } from "./content-model.ts";
@@ -27,6 +28,7 @@ import type {
   SourceInfo,
   SourceLabels,
 } from "./content-model.ts";
+import { otherParentValues } from "./content-schema.ts";
 import type {
   Approval,
   Check,
@@ -37,8 +39,10 @@ import type {
   LoadedGlossaryEntry,
   LoadedGodPage,
   LoadedImage,
+  LoadedPeople,
   LoadedPlainPage,
   PathSegment,
+  RelativeEntry,
 } from "./content-schema.ts";
 import type { SourcesPage } from "./sources-page.ts";
 import { translatorsOf } from "./content-translators.ts";
@@ -112,7 +116,8 @@ function checkTarget(
         return;
       }
       key = `${pantheon}/${target.id}`;
-      exists = model.gods.has(key);
+      // A person of the list has no page either, but is no mistyped id.
+      exists = model.gods.has(key) || personOf(model, key) !== undefined;
       break;
     }
     case "glossary":
@@ -148,7 +153,7 @@ function checkTarget(
  */
 function checkNamedRef(
   context: FileContext,
-  page: LoadedGodPage,
+  pantheon: string,
   path: readonly PathSegment[],
   name: Readonly<Record<string, string>>,
   ref: string,
@@ -178,9 +183,10 @@ function checkNamedRef(
     target,
     Object.values(name).join(" / "),
   );
+  const key = `${target.kind === "page" ? (target.pantheon ?? pantheon) : pantheon}/${target.kind === "external" ? "" : target.id}`;
   const named =
     target.kind === "page"
-      ? model.gods.get(`${target.pantheon ?? page.pantheon}/${target.id}`)?.name
+      ? (model.gods.get(key)?.name ?? personOf(model, key)?.name)
       : target.kind === "glossary"
         ? model.glossary.get(target.id)?.term
         : undefined;
@@ -658,8 +664,9 @@ export function checkGodPage(
         `no variant "${relative.variant}" in this file (variants: ${listOf(variantIds)})`,
       );
     }
+    checkOtherParent(context, page, relative, path);
     if (relative.ref === undefined) return;
-    checkNamedRef(context, page, path, relative.name, relative.ref, {
+    checkNamedRef(context, page.pantheon, path, relative.name, relative.ref, {
       what: "relative",
       kinds: ["page", "glossary"],
       expected: `a god or group page ("<pantheon>/<id>" or "<id>") or a glossary entry ("glossary:<id>")`,
@@ -667,11 +674,18 @@ export function checkGodPage(
   });
   (page.symbols ?? []).forEach((symbol, i) => {
     if (symbol.ref === undefined) return;
-    checkNamedRef(context, page, ["symbols", i], symbol.name, symbol.ref, {
-      what: "symbol",
-      kinds: ["glossary"],
-      expected: `a glossary entry ("glossary:<id>")`,
-    });
+    checkNamedRef(
+      context,
+      page.pantheon,
+      ["symbols", i],
+      symbol.name,
+      symbol.ref,
+      {
+        what: "symbol",
+        kinds: ["glossary"],
+        expected: `a glossary entry ("glossary:<id>")`,
+      },
+    );
   });
   const targets = new Set<string>();
   // A relative that belongs to a variant is part of that other version.
@@ -751,6 +765,97 @@ export function checkGodPage(
     );
   }
   checkFlags(context, ["flags"], page.flags);
+}
+
+/** `otherParent` stands where the data allows it, and names a relative of the kind the data asks for. */
+function checkOtherParent(
+  context: FileContext,
+  page: LoadedGodPage,
+  relative: RelativeEntry,
+  path: readonly PathSegment[],
+): void {
+  const { add, model } = context;
+  const other = relative.otherParent;
+  if ((otherParentValues as readonly string[]).includes(relative.id)) {
+    add(
+      "id",
+      [...path, "id"],
+      `"${relative.id}" is a value of "otherParent" and cannot be the id of a relative`,
+    );
+  }
+  if (other === undefined) return;
+  const wanted = model.relations.find(
+    (kind) => kind.id === relative.kind,
+  )?.otherParent;
+  const at = [...path, "otherParent"];
+  if (wanted === undefined) {
+    add(
+      "rule",
+      at,
+      `a relative of the kind "${relative.kind}" takes no "otherParent": it belongs to ${listOf(model.relations.filter((kind) => kind.otherParent !== undefined).map((kind) => kind.id))}`,
+    );
+    return;
+  }
+  if ((otherParentValues as readonly string[]).includes(other)) return;
+  const named = (page.relatives ?? []).find((item) => item.id === other);
+  if (named?.kind !== wanted) {
+    add(
+      "reference",
+      at,
+      `"${other}" is not a relative of the kind "${wanted}" in this file; expected its id, or ${otherParentValues.join(" or ")}`,
+    );
+  } else if (
+    named.variant !== undefined &&
+    named.variant !== relative.variant
+  ) {
+    add(
+      "reference",
+      at,
+      `"${other}" belongs to the variant "${named.variant}", and "${relative.id}" does not`,
+    );
+  }
+}
+
+/** The people without a page: each key is free, and each relation leads to someone. */
+export function checkPeople(context: FileContext, file: LoadedPeople): void {
+  const { add, lookup, model } = context;
+  for (const [key, person] of Object.entries(file.people)) {
+    const pantheon = key.split("/")[0] ?? "";
+    if (!lookup.pantheonIds.includes(pantheon)) {
+      add(
+        "reference",
+        ["people", key],
+        `unknown pantheon "${pantheon}" (known: ${listOf(lookup.pantheonIds)})`,
+      );
+    }
+    if (model.gods.has(key)) {
+      add(
+        "rule",
+        ["people", key],
+        `"${key}" has a page: take the entry out of this list`,
+      );
+    }
+    (person.relatives ?? []).forEach((relative, i) => {
+      const path = ["people", key, "relatives", i];
+      if (!lookup.relationIds.includes(relative.kind)) {
+        add(
+          "reference",
+          [...path, "kind"],
+          `unknown kind of relation "${relative.kind}" (${DATA_FILES.relations} has: ${listOf(lookup.relationIds)})`,
+        );
+      }
+      if (relative.ref === undefined) {
+        add("reference", path, 'a relation of this list needs a "ref"');
+        return;
+      }
+      checkNamedRef(context, pantheon, path, relative.name, relative.ref, {
+        what: "relative",
+        kinds: ["page", "glossary"],
+        expected: `a page or a person of this list ("<pantheon>/<id>") or a glossary entry ("glossary:<id>")`,
+      });
+    });
+  }
+  checkFlags(context, ["flags"], file.flags);
 }
 
 export function checkGlossaryEntry(

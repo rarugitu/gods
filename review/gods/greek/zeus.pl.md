@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](zeus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 69 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 71 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:6c9e36b7d363bfcdcf1a44b4b63b03e157a62719f9c82c7b99ed849b0ff00e43`
+- **Fingerprint of the Polish text:** `sha256:c22cd4f28400e678421cf13e9f72a9bf1d4ccc9647a04795ba74e0ed6a98bb8f`
 
 ## <a id="contents"></a>Contents
 
@@ -58,14 +58,14 @@ Nothing on this sheet is marked for attention.
 | Relative `child-athena` | Athena | Atena |
 | Relative `child-apollo` | Apollo | Apollo |
 | Relative `child-artemis` | Artemis | Artemida |
+| Relative `child-hebe` | Hebe | Hebe |
 | Relative `child-ares` | Ares | Ares |
+| Relative `child-eileithyia` | Eileithyia | Ejlejtyja |
 | Relative `child-hermes` | Hermes | Hermes |
 | Relative `child-dionysus` | Dionysus | Dionizos |
 | Relative `child-hephaestus` | Hephaestus | Hefajstos |
 | Relative `child-persephone` | Persephone | Persefona |
 | Relative `child-heracles` | Heracles | Herakles |
-| Relative `child-hebe` | Hebe | Hebe |
-| Relative `child-eileithyia` | Eileithyia | Ejlejtyja |
 | Relative `counterpart-jupiter` | Jupiter | Jowisz |
 | Title of the myth `birth` | The birth of Zeus | Narodziny Zeusa |
 | Title of the myth `titans` | The war with the Titans | Wojna z Tytanami |
@@ -253,11 +253,11 @@ Each citation of the page once, as the English and the Polish page print it.
 | Hesiod, *Theogony* 940–942, trans. Evelyn-White | Hezjod, *Teogonia* 940–942, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 7\.55–57, trans. Evelyn-White | *Hymny homeryckie* 7\.55–57, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 943–944, trans. Evelyn-White | Hezjod, *Teogonia* 943–944, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 950–953, trans. Evelyn-White | Hezjod, *Teogonia* 950–953, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 1\.3.1, trans. Frazer | Apollodoros, *Biblioteka* 1\.3.1, przeł. Frazer (ang.) |
 | Hesiod, *Theogony* 578–580, trans. Evelyn-White | Hezjod, *Teogonia* 578–580, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 945–946, trans. Evelyn-White | Hezjod, *Teogonia* 945–946, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 1\.571–578, trans. Murray | Homer, *Iliada* 1\.571–578, przeł. Murray (ang.) |
-| Hesiod, *Theogony* 950–953, trans. Evelyn-White | Hezjod, *Teogonia* 950–953, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 23\.1–4, trans. Evelyn-White | *Hymny homeryckie* 23\.1–4, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 474–480, trans. Evelyn-White | Hezjod, *Teogonia* 474–480, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 820–822, trans. Evelyn-White | Hezjod, *Teogonia* 820–822, przeł. Evelyn-White (ang.) |
@@ -316,6 +316,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Apollodorus, The Library (Frazer), vol. 1*, p. 47 | *Apollodoros, Biblioteka (Frazer), t. 1*, s. 47 |
 | Homer, *Iliad* 17\.593–596, trans. Murray | Homer, *Iliada* 17\.593–596, przeł. Murray (ang.) |
 | Homer, *Iliad* 17\.626–627, trans. Murray | Homer, *Iliada* 17\.626–627, przeł. Murray (ang.) |
+| Homer, *Iliad* 5\.733–742, trans. Murray | Homer, *Iliada* 5\.733–742, przeł. Murray (ang.) |
+| Ovid, *Fasti* 3\.847–848, trans. Frazer | Owidiusz, *Fasti* 3\.847–848, przeł. Frazer (ang.) |
 | Homer, *Iliad* 11\.75–83, trans. Murray | Homer, *Iliada* 11\.75–83, przeł. Murray (ang.) |
 | Homer, *Iliad* 5\.753–756, trans. Murray | Homer, *Iliada* 5\.753–756, przeł. Murray (ang.) |
 | Hesiod, *Theogony* 720–721, trans. Evelyn-White | Hezjod, *Teogonia* 720–721, przeł. Evelyn-White (ang.) |
@@ -387,7 +389,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-aegis"></a>aegis (`glossary:aegis`)
 
-- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -398,6 +400,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 | <a id="g-aegis--g1"></a>`g1` | The aegis is a thing that <ins>Zeus</ins><sup>→ greek/zeus</sup> bears: it is fearful, gleams brightly and has a shaggy fringe. | Egida to rzecz, którą nosi <ins>Zeus</ins><sup>→ greek/zeus</sup>: budzi grozę, jasno lśni i ma kosmate frędzle. |
 | <a id="g-aegis--g2"></a>`g2` | The smith <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> gave it to Zeus for putting warriors to rout. | Kowal <ins>Hefajstos</ins><sup>→ greek/hephaestus</sup> dał ją Zeusowi, aby zmuszał nią wojowników do ucieczki. |
 | <a id="g-aegis--g3"></a>`g3` | In the <em>Iliad</em>, Zeus takes the aegis, thunders and shakes it. | W <em>Iliadzie</em> Zeus bierze egidę, grzmi i potrząsa nią. |
+| <a id="g-aegis--g4"></a>`g4` | <ins>Athena</ins><sup>→ greek/athena</sup> flings the aegis about her shoulders for battle. | <ins>Atena</ins><sup>→ greek/athena</sup> zarzuca egidę na ramiona, idąc do walki. |
+| <a id="g-aegis--g5"></a>`g5` | Ovid asks <ins>Minerva</ins><sup>→ roman/minerva</sup> to hold hers before Rome's leaders. | Owidiusz prosi <ins>Minerwę</ins><sup>→ roman/minerva</sup>, aby trzymała swoją egidę przed wodzami Rzymu. |
 
 ### <a id="g-olympus"></a>Olympus (`glossary:olympus`)
 
@@ -415,7 +419,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
-- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -430,7 +434,7 @@ The same in every language: Τάρταρος (`grc`, Ancient Greek).
 
 ### <a id="g-titans"></a>Titans (`glossary:titans`)
 
-- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -453,11 +457,11 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/zeus` | `pl` | `sha256:6c9e36b7d363bfcdcf1a44b4b63b03e157a62719f9c82c7b99ed849b0ff00e43` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:aegis` | `pl` | `sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/zeus` | `pl` | `sha256:c22cd4f28400e678421cf13e9f72a9bf1d4ccc9647a04795ba74e0ed6a98bb8f` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:aegis` | `pl` | `sha256:134bcaf207e0c8fc7b79319a0723204b37492bcbc0abf213d62995abe4feda4c`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:olympus` | `pl` | `sha256:8261eff46c3a8005f3223fd55b9ba10f4214b1f827a983680a7e498234369b2e`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:tartarus` | `pl` | `sha256:8baa76683f77e9d4a22f6362f64a29ece42ce06e264a084b6357ab9b2bbab8d2`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:titans` | `pl` | `sha256:279037b56084c687b1a0ed37780a08a8409f819c450dc197f6ff0106b9ed0cf2`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:tartarus` | `pl` | `sha256:3e0ecd5f325c50b1182a5b3e0b438d8c3444baefc05da0c25daa1aaaa3903458`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:titans` | `pl` | `sha256:ef8c944c19fb0c2e42e0c9b408d3fc92d04d751f5b417e12a725dd9ca518dd46`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:zeus-tetradrachm-cleveland` | `pl` | `sha256:2e5ff5c20dfe0713e6891814e122618588aab8c0e644c7af9afff32538309abd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus pl` prints it from the content file.

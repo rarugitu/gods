@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/idun`, [`content/gods/norse/idun.yaml`](../../../content/gods/norse/idun.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 40 (37 sentences, 1 domain, 1 symbol, 1 relative)
-- **Checker's verdicts:** 40 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 41 (38 sentences, 1 domain, 1 symbol, 1 relative)
+- **Checker's verdicts:** 41 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 1 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 89; 88 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:3a9c6228cb53b3bf2f86884f40899fce922b03ed8379e638f76ac5fcc4443290`
+- **Quoted passages:** 93; 92 found word for word on the cited scan page, ⚠️ **1 not**
+- **Fingerprint of the English text and its evidence:** `sha256:a784b6f01f63c83553a78d2599ab5aa9880778016cc5ef792d8b6427898ab444`
 
 ## <a id="contents"></a>Contents
 
@@ -23,6 +23,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Relatives](#sec-relatives)
 - [Summary](#sec-summary)
 - [Main myths](#sec-myths)
+- [Variants](#sec-variants)
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
@@ -62,7 +63,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 96.
 
-- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > His wife is Ithun, goddess of youth.
 
@@ -136,7 +137,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
+- *The Poetic Edda (Bellows)*, p. 102<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 142](https://archive.org/details/poeticedda00edda/page/n141/mode/1up) (printed 102)
 
   > Bragi: the god of poetry.
 
@@ -270,7 +271,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 96.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -536,7 +537,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 94.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 1 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 126](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n126/mode/1up) (printed 119)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 1 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 126](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n126/mode/1up) (printed 119)
 
   > Da wurde Lofi ergriffen
 
@@ -560,7 +561,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 165.
 
-- *The Poetic Edda (Bellows)*, p. 179<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 219](https://archive.org/details/poeticedda00edda/page/n218/mode/1up) (printed 179)
+- *The Poetic Edda (Bellows)*, p. 179<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 219](https://archive.org/details/poeticedda00edda/page/n218/mode/1up) (printed 179)
 
   > Jotunheim: the world of the giants.
 
@@ -678,7 +679,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, pp. 151–152<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Loki’s taunts to the assembled gods and goddesses
 
@@ -734,7 +735,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, notes that nobody knows who this brother was, or who killed him.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 158<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 198](https://archive.org/details/poeticedda00edda/page/n197/mode/1up) (printed 158)
+- *The Poetic Edda (Bellows)*, p. 158<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 198](https://archive.org/details/poeticedda00edda/page/n197/mode/1up) (printed 158)
 
   > We do not even know who Ithun’s brother was, much less who slew him.
 
@@ -791,6 +792,44 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <sub>[↑ contents](#contents)</sub>
 
+## <a id="sec-variants"></a>Variants
+
+### <a id="var-v-loki"></a>Variant `v-loki`: Loki brings her to the giant
+
+Differs from [`theft-3`](#st-theft-3) (Myth: The theft of Idun): Then the giant Thjazi comes in the shape of an eagle, seizes Idun and flies with her to his home, Thrymheim.
+
+Main version: rank 15 (`prose-edda`). This variant: rank 15 (`prose-edda`). Both rest on the same source.
+
+#### <a id="st-v-loki-1"></a>`v-loki-1`
+
+<strong>In the song Haustlong, which the <em>Prose Edda</em> quotes, Loki himself brings Idun to the home of the giant.</strong>
+
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 184, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 192](https://archive.org/details/youngereddaalsoc00snoruoft/page/n191/mode/1up) (printed 184)
+
+  > From this saga Thjodolf, of Hvin, composed the following song in his Haustlong
+
+  ✅ Found word for word on scan page 192.
+
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 186, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 194](https://archive.org/details/youngereddaalsoc00snoruoft/page/n193/mode/1up) (printed 186)
+
+  > Brisingamen's thief Afterward brought Idun To the gard of the giant.
+
+  ✅ Found word for word on scan page 194.
+
+- *Die jüngere Edda (Neckel and Niedner)*, p. 165<br>source `edition-notes` · rank 28 · group B · volume `juengere-edda` · [scan page 172](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n172/mode/1up) (printed 165)
+
+  > Der Dieb des Brifingemen: Eoli.
+
+  ✅ Found word for word on scan page 172.
+
+  > Loki hatte fie ihm um den Preis feiner Sreiheit ausgeliefert.
+
+  ✅ Found word for word on scan page 172.
+
+✅ **Checker: supported** (2026-12-26).
+
+<sub>[↑ contents](#contents)</sub>
+
 ## <a id="sec-template"></a>Page template
 
 Every part of the page template is filled, or marked as not known from the sources after every source that covers the pantheon was searched.
@@ -803,7 +842,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 | Symbols | filled |
 | Relatives | filled |
 | Main myths | filled |
-| Variants | **not known from the sources**: the page prints this marker |
+| Variants | filled |
 | Image | filled |
 
 <sub>[↑ contents](#contents)</sub>
@@ -855,7 +894,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/idun` | `en` | `sha256:3a9c6228cb53b3bf2f86884f40899fce922b03ed8379e638f76ac5fcc4443290` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/idun` | `en` | `sha256:a784b6f01f63c83553a78d2599ab5aa9880778016cc5ef792d8b6427898ab444` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:idun-illustration-california` | `en` | `sha256:db959d4a6e594373091f9af0d399a26366f060fbce4d3d90c84392c1ad3abd71` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/idun en` prints it from the content file.

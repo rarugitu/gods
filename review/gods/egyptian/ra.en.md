@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/ra`, [`content/gods/egyptian/ra.yaml`](../../../content/gods/egyptian/ra.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 77 (49 sentences, 3 domains, 5 symbols, 17 relatives, 3 cited name forms)
-- **Checker's verdicts:** 74 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 7 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 80 (50 sentences, 3 domains, 5 symbols, 19 relatives, 3 cited name forms)
+- **Checker's verdicts:** 77 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 276; 276 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:90120d08be592f1b900ad3519285fb6c2b7fc6168074d5e97d809a81f525ac3d`
+- **Quoted passages:** 290; 290 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:25b6efdda3742ac082477febd0cc84959ce1a3fb664866484593cb5f9f1c2243`
 
 ## <a id="contents"></a>Contents
 
@@ -39,7 +39,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`maat`](#st-maat)<br>Relatives | Children: Maat<sup>→ egyptian/maat</sup> | **Flag, answered** (checker, 2026-12-25): The two citations are not in rank order (guide, sections 3 and 11; the content check warns \`cite-order\`): edition-notes is row 28, gods-of-the-egyptians row 31. Recommended: put the citation of edition-notes (book-of-the-dead-1 p. 4) first; nothing else changes. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`maat`](#st-maat)<br>Relatives | Children: Maat<sup>→ egyptian/maat</sup> · otherParent: `unknown` | **Flag, answered** (checker, 2026-12-25): The two citations are not in rank order (guide, sections 3 and 11; the content check warns \`cite-order\`): edition-notes is row 28, gods-of-the-egyptians row 31. Recommended: put the citation of edition-notes (book-of-the-dead-1 p. 4) first; nothing else changes. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`summary-4`](#st-summary-4)<br>Summary | He crosses the sky in a boat by day and, as the scholar Budge writes, passes through the underworld at night. | **Flag, answered** (checker, 2026-12-25): The way through the underworld at night rests on Budge alone (gods-of-the-egyptians vol-1 p. 323; the hymn on p. 8 has only the way over the sky), and the sentence does not name him (guide, sections 4.6 and 5). Recommended: “He crosses the sky in a boat by day and, as Budge writes, passes through the underworld at night.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`creation-4`](#st-creation-4)<br>Myth: The making of the world | Before sky and earth exist, Neb-er-tcher raises things up out of Nun and finds no place to stand. | **Flag, answered** (checker, 2026-12-25): After creation-3, which quotes another legend, “the speaker” seems to be the Ra of that legend, so two texts run together (guide, section 7, rule 6). Recommended: “Before sky and earth exist, Neb-er-tcher raises things up out of Nun, the first waters, and finds no place to stand.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`voyage-3`](#st-voyage-3)<br>Myth: The voyage of the sun | Thoth stands in the bow of the boat to destroy Ra’s enemies. | **Flag, answered** (checker, 2026-12-25): “His enemies” reads as the enemies of Thoth; the hymn says “thy foes” to the sun god. Recommended: “Thoth stands in the bow of the boat to destroy Ra’s enemies.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
@@ -105,9 +105,9 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-25).
 
-#### <a id="st--domain-beginnings"></a>`domain:beginnings`
+#### <a id="st--domain-creation"></a>`domain:creation`
 
-<strong>Domain: Beginnings</strong>
+<strong>Domain: Creation</strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 13, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 121](https://archive.org/details/bookofdeadenglis0001unse/page/n120/mode/1up) (printed 13)
 
@@ -137,7 +137,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st--domain-kingship"></a>`domain:kingship`
 
@@ -269,7 +269,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nun"></a>`nun`
 
-<strong>Parents: Nun</strong>
+<strong>Parents: Nun<sup>→ egyptian/nun, no page yet</sup></strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 8, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 116](https://archive.org/details/bookofdeadenglis0001unse/page/n115/mode/1up) (printed 8)
 
@@ -281,11 +281,21 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 116.
 
-✅ **Checker: supported** (2026-12-25).
+- *The Book of the Dead, texts outside the chapters*, p. 16, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 124](https://archive.org/details/bookofdeadenglis0001unse/page/n123/mode/1up) (printed 16)
+
+  > O Ra, thou
+
+  ✅ Found word for word on scan page 124.
+
+  > thou hast sprung from the god Nu
+
+  ✅ Found word for word on scan page 124.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut</strong>
+<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
 
 - *The Book of the Dead, texts outside the chapters*, p. 8, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 116](https://archive.org/details/bookofdeadenglis0001unse/page/n115/mode/1up) (printed 8)
 
@@ -297,43 +307,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 116.
 
-✅ **Checker: supported** (2026-12-25).
-
-#### <a id="st-hathor-mother"></a>`hathor-mother`
-
-<strong>Parents: Hathor<sup>→ egyptian/hathor</sup></strong>
-
-Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
-
-- *The Book of the Dead, texts outside the chapters*, p. 15, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 123](https://archive.org/details/bookofdeadenglis0001unse/page/n122/mode/1up) (printed 15)
-
-  > A Hymn or Praise To Ra by Nekht
-
-  ✅ Found word for word on scan page 123.
-
-  > “Disk within thy mother Hathor
-
-  ✅ Found word for word on scan page 123.
-
-✅ **Checker: supported** (2026-12-25).
-
-#### <a id="st-isis-mother"></a>`isis-mother`
-
-<strong>Parents: Isis<sup>→ egyptian/isis</sup></strong>
-
-Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
-
-- *The Book of the Dead*, ch. 15, p. 85, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 193](https://archive.org/details/bookofdeadenglis0001unse/page/n192/mode/1up) (printed 85)
-
-  > “OQ Ra, praise be unto thee
-
-  ✅ Found word for word on scan page 193.
-
-  > Thy mother Isis embraceth thee, and in
-
-  ✅ Found word for word on scan page 193.
-
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-hathor-consort"></a>`hathor-consort`
 
@@ -353,9 +327,73 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st-nut-consort"></a>`nut-consort`
+
+<strong>Unions: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+
+- Budge, *The Gods of the Egyptians, vol. 2*, p. 124<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 196](https://archive.org/details/godsofegyptianso02budg/page/n195/mode/1up) (printed 124)
+
+  > Egyptian Nut, the wife of Helios, the Egyptian Ra
+
+  ✅ Found word for word on scan page 196.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-bastet-consort"></a>`bastet-consort`
+
+<strong>Unions: Bastet<sup>→ egyptian/bastet</sup></strong>
+
+- Müller, *Egyptian Mythology*, p. 137<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 167](https://archive.org/details/themythologyofal12alexuoft/page/n166/mode/1up) (printed 137)
+
+  > Mi-hos (inferior reading
+
+  ✅ Found word for word on scan page 167.
+
+  > as the son of the solar deity Re
+
+  ✅ Found word for word on scan page 167.
+
+  > the cat or lioness Ubastet
+
+  ✅ Found word for word on scan page 167.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-isis-consort"></a>`isis-consort`
+
+<strong>Unions: Isis<sup>→ egyptian/isis</sup></strong>
+
+Belongs to the variant [`v-horus`](#var-v-horus), not to the main version.
+
+The page of the relative does not record this. Reason given: The page of Isis holds five variants already, the most a page may have.
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 487<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 582](https://archive.org/details/cu31924092320500/page/n582/mode/1up) (printed 487)
+
+  > Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra
+
+  ✅ Found word for word on scan page 582.
+
+- Budge, *The Gods of the Egyptians, vol. 2*, p. 214<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 308](https://archive.org/details/godsofegyptianso02budg/page/n307/mode/1up) (printed 214)
+
+  > the child of Nut, wife of Ra
+
+  ✅ Found word for word on scan page 308.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-shu"></a>`shu`
 
-<strong>Children: Shu</strong>
+<strong>Children: Shu<sup>→ egyptian/shu, no page yet</sup> · otherParent: `none`</strong>
+
+- *Legends of the Gods*, p. 5, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 131](https://archive.org/details/india.history.resource.91924/page/n131/mode/1up) (printed 5)
+
+  > other who could work with me
+
+  ✅ Found word for word on scan page 131.
+
+  > issue in the form of the gods Shu and Tefnut
+
+  ✅ Found word for word on scan page 131.
 
 - *Legends of the Gods*, p. 27, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 153](https://archive.org/details/india.history.resource.91924/page/n153/mode/1up) (printed 27)
 
@@ -377,11 +415,11 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
   ✅ Found word for word on scan page 303.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-tefnut"></a>`tefnut`
 
-<strong>Children: Tefnut</strong>
+<strong>Children: Tefnut<sup>→ egyptian/tefnut, no page yet</sup> · otherParent: `none`</strong>
 
 - *The Book of the Dead*, ch. 169, p. 574, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 62](https://archive.org/details/bookofdeadenglis0003unse/page/n61/mode/1up) (printed 574)
 
@@ -393,6 +431,16 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
   ✅ Found word for word on scan page 62.
 
+- *Legends of the Gods*, p. 5, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 131](https://archive.org/details/india.history.resource.91924/page/n131/mode/1up) (printed 5)
+
+  > other who could work with me
+
+  ✅ Found word for word on scan page 131.
+
+  > issue in the form of the gods Shu and Tefnut
+
+  ✅ Found word for word on scan page 131.
+
 - *Legends of the Gods*, p. 177, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 303](https://archive.org/details/india.history.resource.91924/page/n303/mode/1up) (printed 177)
 
   > “right eye 150 is like Shu, and thy left eye like Tefnut,
@@ -403,11 +451,11 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
   ✅ Found word for word on scan page 303.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-thoth"></a>`thoth`
 
-<strong>Children: Thoth<sup>→ egyptian/thoth</sup></strong>
+<strong>Children: Thoth<sup>→ egyptian/thoth</sup> · otherParent: `unknown`</strong>
 
 - *Legends of the Gods*, p. 193, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 319](https://archive.org/details/india.history.resource.91924/page/n319/mode/1up) (printed 193)
 
@@ -419,11 +467,11 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
   ✅ Found word for word on scan page 319.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-hathor"></a>`hathor`
 
-<strong>Children: Hathor<sup>→ egyptian/hathor</sup></strong>
+<strong>Children: Hathor<sup>→ egyptian/hathor</sup> · otherParent: `nut-consort`</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 435<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 500](https://archive.org/details/cu31924092320500/page/n500/mode/1up)
 
@@ -435,11 +483,15 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-25).
+  > she herself was brought forth by the goddess Nut
+
+  ✅ Found word for word on scan page 500.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sekhmet"></a>`sekhmet`
 
-<strong>Children: Sekhmet<sup>→ egyptian/sekhmet</sup></strong>
+<strong>Children: Sekhmet<sup>→ egyptian/sekhmet</sup> · otherParent: `unknown`</strong>
 
 - *The Egyptian Book of the Dead*, ch. 164, p. 336, trans. Naville<br>source `book-of-the-dead-renouf` · rank 20 · group A · volume `book-of-the-dead-renouf` · [scan page 502](https://archive.org/details/egyptianbookofde00reno/page/n487/mode/1up) (printed 336)
 
@@ -447,11 +499,11 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
   ✅ Found word for word on scan page 502.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-bastet"></a>`bastet`
 
-<strong>Children: Bastet<sup>→ egyptian/bastet</sup></strong>
+<strong>Children: Bastet<sup>→ egyptian/bastet</sup> · otherParent: `unknown`</strong>
 
 - *The Egyptian Book of the Dead*, ch. 164, p. 336, trans. Naville<br>source `book-of-the-dead-renouf` · rank 20 · group A · volume `book-of-the-dead-renouf` · [scan page 502](https://archive.org/details/egyptianbookofde00reno/page/n487/mode/1up) (printed 336)
 
@@ -459,11 +511,11 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
   ✅ Found word for word on scan page 502.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-maat"></a>`maat`
 
-<strong>Children: Maat<sup>→ egyptian/maat</sup></strong>
+<strong>Children: Maat<sup>→ egyptian/maat</sup> · otherParent: `unknown`</strong>
 
 - *The Book of the Dead (Budge), vol. 1*, p. 4<br>source `edition-notes` · rank 28 · group B · volume `book-of-the-dead-1` · [scan page 112](https://archive.org/details/bookofdeadenglis0001unse/page/n111/mode/1up) (printed 4)
 
@@ -477,13 +529,33 @@ Belongs to the variant [`v-mothers`](#var-v-mothers), not to the main version.
 
   ✅ Found word for word on scan page 469.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 **Flag, answered** (checker, 2026-12-25): The two citations are not in rank order (guide, sections 3 and 11; the content check warns \`cite-order\`): edition-notes is row 28, gods-of-the-egyptians row 31. Recommended: put the citation of edition-notes (book-of-the-dead-1 p. 4) first; nothing else changes. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
+#### <a id="st-mihos"></a>`mihos`
+
+<strong>Children: Mi-hos<sup>→ egyptian/mi-hos, no page yet</sup> · otherParent: `bastet-consort`</strong>
+
+- Müller, *Egyptian Mythology*, p. 137<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 167](https://archive.org/details/themythologyofal12alexuoft/page/n166/mode/1up) (printed 137)
+
+  > Mi-hos (inferior reading
+
+  ✅ Found word for word on scan page 167.
+
+  > as the son of the solar deity Re
+
+  ✅ Found word for word on scan page 167.
+
+  > the cat or lioness Ubastet
+
+  ✅ Found word for word on scan page 167.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-nut-daughter"></a>`nut-daughter`
 
-<strong>Children: Nut</strong>
+<strong>Children: Nut<sup>→ egyptian/nut, no page yet</sup> · otherParent: `unknown`</strong>
 
 Belongs to the variant [`v-nut`](#var-v-nut), not to the main version.
 
@@ -497,13 +569,13 @@ Belongs to the variant [`v-nut`](#var-v-nut), not to the main version.
 
   ✅ Found word for word on scan page 153.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-osiris"></a>`osiris`
 
-<strong>Children: Osiris<sup>→ egyptian/osiris</sup></strong>
+<strong>Children: Osiris<sup>→ egyptian/osiris</sup> · otherParent: `nut-consort`</strong>
 
-Belongs to the variant [`v-children`](#var-v-children), not to the main version.
+Belongs to the variant [`v-osiris`](#var-v-osiris), not to the main version.
 
 - *The Book of the Dead*, ch. 17, p. 94, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 202](https://archive.org/details/bookofdeadenglis0001unse/page/n201/mode/1up) (printed 94)
 
@@ -511,35 +583,47 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
   ✅ Found word for word on scan page 202.
 
-✅ **Checker: supported** (2026-12-25).
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
+
+  > Osiris and Aroueris were from Helios
+
+  ✅ Found word for word on scan page 302.
+
+- Budge, *The Gods of the Egyptians, vol. 2*, p. 124<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 196](https://archive.org/details/godsofegyptianso02budg/page/n195/mode/1up) (printed 124)
+
+  > Osiris was the son of Rhea, the
+
+  ✅ Found word for word on scan page 196.
+
+  > Egyptian Nut, the wife of Helios, the Egyptian Ra
+
+  ✅ Found word for word on scan page 196.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-horus"></a>`horus`
 
-<strong>Children: Horus<sup>→ egyptian/horus</sup></strong>
+<strong>Children: Horus<sup>→ egyptian/horus</sup> · otherParent: `isis-consort`</strong>
 
-Belongs to the variant [`v-children`](#var-v-children), not to the main version.
+Belongs to the variant [`v-horus`](#var-v-horus), not to the main version.
 
-- *The Book of the Dead*, ch. 17, p. 94, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 202](https://archive.org/details/bookofdeadenglis0001unse/page/n201/mode/1up) (printed 94)
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 487<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 582](https://archive.org/details/cu31924092320500/page/n582/mode/1up) (printed 487)
 
-  > To-day is Ra on the
+  > the matter of the paternity of Horus
 
-  ✅ Found word for word on scan page 202.
+  ✅ Found word for word on scan page 582.
 
-  > (17) and when he shall establish as prince and ruler his
+  > Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra
 
-  ✅ Found word for word on scan page 202.
+  ✅ Found word for word on scan page 582.
 
-  > son (18) Horus
-
-  ✅ Found word for word on scan page 202.
-
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-anubis"></a>`anubis`
 
-<strong>Children: Anubis<sup>→ egyptian/anubis</sup></strong>
+<strong>Children: Anubis<sup>→ egyptian/anubis</sup> · otherParent: `unknown`</strong>
 
-Belongs to the variant [`v-children`](#var-v-children), not to the main version.
+Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 27<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 51](https://archive.org/details/developmentofrel00brea/page/n50/mode/1up) (printed 27)
 
@@ -551,11 +635,11 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
   ✅ Found word for word on scan page 51.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-helios"></a>`helios`
 
-<strong>Counterparts: Helios</strong>
+<strong>Counterparts: Helios<sup>→ greek/helios, no page yet</sup></strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278)
 
@@ -573,7 +657,7 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
   ✅ Found word for word on scan page 341.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1423,6 +1507,32 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st-voyage-7"></a>`voyage-7`
+
+<strong>One of these hymns calls Hathor his mother, and another Isis.</strong>
+
+- *The Book of the Dead, texts outside the chapters*, p. 15, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 123](https://archive.org/details/bookofdeadenglis0001unse/page/n122/mode/1up) (printed 15)
+
+  > A Hymn or Praise To Ra by Nekht
+
+  ✅ Found word for word on scan page 123.
+
+  > Disk within thy mother Hathor
+
+  ✅ Found word for word on scan page 123.
+
+- *The Book of the Dead*, ch. 15, p. 85, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 193](https://archive.org/details/bookofdeadenglis0001unse/page/n192/mode/1up) (printed 85)
+
+  > Ra, praise be unto thee
+
+  ✅ Found word for word on scan page 193.
+
+  > Thy mother Isis embraceth thee, and in
+
+  ✅ Found word for word on scan page 193.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-voyage-3"></a>`voyage-3`
 
 <strong>Thoth stands in the bow of the boat to destroy Ra’s enemies.</strong>
@@ -1655,43 +1765,9 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
 ## <a id="sec-variants"></a>Variants
 
-### <a id="var-v-mothers"></a>Variant `v-mothers`: Son of Hathor or of Isis
-
-Differs from [`nut`](#st-nut) (Relatives): Parents: Nut
-
-Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
-
-Relatives that belong to this variant: [`hathor-mother`](#st-hathor-mother), [`isis-mother`](#st-isis-mother).
-
-#### <a id="st-v-mothers-1"></a>`v-mothers-1`
-
-<strong>Of two other hymns in the <em>Book of the Dead</em>, one calls Hathor his mother and the other Isis.</strong>
-
-- *The Book of the Dead, texts outside the chapters*, p. 15, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 123](https://archive.org/details/bookofdeadenglis0001unse/page/n122/mode/1up) (printed 15)
-
-  > A Hymn or Praise To Ra by Nekht
-
-  ✅ Found word for word on scan page 123.
-
-  > “Disk within thy mother Hathor
-
-  ✅ Found word for word on scan page 123.
-
-- *The Book of the Dead*, ch. 15, p. 85, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 193](https://archive.org/details/bookofdeadenglis0001unse/page/n192/mode/1up) (printed 85)
-
-  > “OQ Ra, praise be unto thee
-
-  ✅ Found word for word on scan page 193.
-
-  > Thy mother Isis embraceth thee, and in
-
-  ✅ Found word for word on scan page 193.
-
-✅ **Checker: supported** (2026-12-25).
-
 ### <a id="var-v-nut"></a>Variant `v-nut`: Father of Nut
 
-Differs from [`nut`](#st-nut) (Relatives): Parents: Nut
+Differs from [`nut`](#st-nut) (Relatives): Parents: Nut<sup>→ egyptian/nut, no page yet</sup>
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 21 (`legends-of-the-gods`). ✅ The main version has the higher-ranked source.
 
@@ -1727,37 +1803,63 @@ Relatives that belong to this variant: [`nut-daughter`](#st-nut-daughter).
 
 ✅ **Checker: supported** (2026-12-25).
 
-### <a id="var-v-children"></a>Variant `v-children`: Father of Osiris, Horus and Anubis
+### <a id="var-v-osiris"></a>Variant `v-osiris`: Father of Osiris
 
 Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
 
-Relatives that belong to this variant: [`osiris`](#st-osiris), [`horus`](#st-horus), [`anubis`](#st-anubis).
+Relatives that belong to this variant: [`osiris`](#st-osiris).
 
-#### <a id="st-v-children-1"></a>`v-children-1`
+#### <a id="st-v-osiris-1"></a>`v-osiris-1`
 
-<strong>A chapter of the <em>Book of the Dead</em> calls Ra the father of Osiris and also gives him a son Horus.</strong>
+<strong>A chapter of the <em>Book of the Dead</em> calls Ra the father of Osiris, and so does Plutarch, a Greek writer.</strong>
 
 - *The Book of the Dead*, ch. 17, p. 94, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 202](https://archive.org/details/bookofdeadenglis0001unse/page/n201/mode/1up) (printed 94)
 
-  > To-day is Ra on the
+  > of the meeting of the dead Osiris with his father Ra
 
   ✅ Found word for word on scan page 202.
 
-  > (17) and when he shall establish as prince and ruler his
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
 
-  ✅ Found word for word on scan page 202.
+  > Osiris and Aroueris were from Helios
 
-  > son (18) Horus
+  ✅ Found word for word on scan page 302.
 
-  ✅ Found word for word on scan page 202.
+✅ **Checker: supported** (2026-12-26).
 
-  > dead Osiris with his father Ra
+### <a id="var-v-horus"></a>Variant `v-horus`: Father of Horus
 
-  ✅ Found word for word on scan page 202.
+Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
 
-✅ **Checker: supported** (2026-12-25).
+Main version: rank 19 (`book-of-the-dead`). This variant: rank 31 (`gods-of-the-egyptians`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`isis-consort`](#st-isis-consort), [`horus`](#st-horus).
+
+#### <a id="st-v-horus-1"></a>`v-horus-1`
+
+<strong>The texts, Budge writes, sometimes name Ra instead of Osiris as the father of Horus, the son of Isis.</strong>
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 487<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 582](https://archive.org/details/cu31924092320500/page/n582/mode/1up) (printed 487)
+
+  > the matter of the paternity of Horus
+
+  ✅ Found word for word on scan page 582.
+
+  > Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra
+
+  ✅ Found word for word on scan page 582.
+
+✅ **Checker: supported** (2026-12-26).
+
+### <a id="var-v-anubis"></a>Variant `v-anubis`: Father of Anubis
+
+Differs from [`creation-7`](#st-creation-7) (Myth: The making of the world): Shu and Tefnut have the earth god Geb and the sky goddess Nut, whose children include <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Set</ins><sup>→ egyptian/set</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>.
+
+Main version: rank 19 (`book-of-the-dead`). This variant: rank 32 (`breasted`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`anubis`](#st-anubis).
 
 #### <a id="st-v-children-2"></a>`v-children-2`
 
@@ -2129,6 +2231,8 @@ Entries this page links to that are reviewed on another sheet:
 
 - **Flag, answered** (checker, 2026-12-25): In three sentences the cited lines carry the statement, but the stored quotes leave out the words that do. Recommended: sky-1, add “weary? with existence with them (ie, with” (in place of the quote that begins “with existence”); sky-6, lengthen the last quote of p. 33 to “light and the god of light (Kuu) in the Tuat”; mankind-5, lengthen “about in the night season” to “about in the night season in their blood”. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
+- **Flag, answered** (drafter, 2026-12-26): Hathor and Isis stood among the relatives as mothers of Ra in one variant, “v-mothers”. Each hymn calls two gods his parents in one breath (Nekht: Hathor and Nut, pp. 15 and 17; the setting sun: Isis and Tatunen, pp. 85–86) and tells of no birth. Recommended by the guide, section 7, “What makes a relation”: no relation; the sentence stands in the myth of the voyage as voyage-7. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -2143,7 +2247,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ra` | `en` | `sha256:90120d08be592f1b900ad3519285fb6c2b7fc6168074d5e97d809a81f525ac3d` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/ra` | `en` | `sha256:25b6efdda3742ac082477febd0cc84959ce1a3fb664866484593cb5f9f1c2243` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:heliopolis` | `en` | `sha256:062286e05fac2416d8105b34db466bef9d127307d89a9b70961810d760593d9b`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:pyramid-texts` | `en` | `sha256:a4c00f80f4cbd44719953c3f0f98d8d5a385c543b4faca6b2c525b0ae4f4ee4d`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:ra-stela-met` | `en` | `sha256:f51b4893d0c7cea55f29be45c59e3c00d2fc15e397eecdb48edc1f02c810161f` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

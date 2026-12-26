@@ -1,4 +1,4 @@
-# Vesta. Approved by the checks in both languages, 2026-12-24.
+# Vesta. Approved by the checks in both languages, 2026-12-26.
 id: vesta
 pantheon: roman
 type: god
@@ -52,7 +52,7 @@ domains:
       date: 2026-12-24
       fingerprint: sha256:62598c2b9130d5ee
 symbols:
-  - id: fire-symbol
+  - id: fire
     name:
       en: fire
       pl: ogień
@@ -120,6 +120,7 @@ relatives:
     name:
       en: Ops
       pl: Ops
+    ref: ops
     cites:
       - source: fasti
         passage: 6.285–286
@@ -138,8 +139,8 @@ relatives:
           - text: "also Juno, Ceres, and Vesta"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:004a32a2ef0c2631
+      date: 2026-12-26
+      fingerprint: sha256:05aa04212d9ed811
   - id: sibling-jupiter
     kind: sibling
     name:
@@ -158,6 +159,44 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:be1c966ff98b517e
+  - id: sibling-neptune
+    kind: sibling
+    name:
+      en: Neptune
+      pl: Neptun
+    ref: neptune
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:dad06da2b99abfa5
+  - id: sibling-pluto
+    kind: sibling
+    name:
+      en: Pluto
+      pl: Pluton
+    ref: pluto
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:ed7a07f21316007e
   - id: sibling-juno
     kind: sibling
     name:
@@ -194,43 +233,6 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:b2494a922c491ce7
-  - id: sibling-neptune
-    kind: sibling
-    name:
-      en: Neptune
-      pl: Neptun
-    ref: neptune
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages: [500]
-        quotes:
-          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
-          - text: "also Juno, Ceres, and Vesta"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:dad06da2b99abfa5
-  - id: sibling-pluto
-    kind: sibling
-    name:
-      en: Pluto
-      pl: Pluton
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages: [500]
-        quotes:
-          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
-          - text: "also Juno, Ceres, and Vesta"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d220d821284d8b2e
   - id: counterpart-hestia
     kind: counterpart
     name:
@@ -589,6 +591,37 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:84e9ee2b89b33e9c
+  - id: v-rhea
+    of: parent-ops
+    title:
+      en: "Ops or Rhea"
+      pl: "Ops czy Rea"
+    noRelative: "No passage names Rhea as the mother of Vesta herself; the second one speaks only of the children of Saturn."
+    claims:
+      - id: v-rhea-1
+        text:
+          en: "In one passage of the *Fasti*, Ovid makes Ops the mother of Vesta; in another, Rhea bears the children of Saturn."
+          pl: "W jednym miejscu *Fasti* Owidiusz czyni Ops matką Westy; w innym dzieci Saturna rodzi Rea."
+        cites:
+          - source: fasti
+            passage: 4.197–202
+            volume: fasti-1
+            pages: [229]
+            quotes:
+              - text: "Saturn was given this oracle"
+              - text: "the god devoured his offspring as fast as they were born"
+              - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+          - source: fasti
+            passage: 6.285–286
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+              - text: "third daughter was Vesta"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:48a30bf709e41970
 sections:
   - kind: worship
     claims:
@@ -807,18 +840,18 @@ flags:
     answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:5b5701f3874b623b49a958e9a4e30b3d1560726765b412bc547985dbfa22a5c6
+    date: 2026-12-26
+    fingerprint: sha256:ad65b5fcb0348dc333fbd311420393cbca94ce90ed44dfc1903238165008c572
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947
-    of: sha256:ed17e1ef74673f0c9a10c19e4c5798d5664ace02a4f91bb86d96a7436b35252d
+    date: 2026-12-26
+    fingerprint: sha256:978ea3238367fa772438107428a0dec1ad4c5d70c9b52446b2b4cc671fe430a5
+    of: sha256:8d161d39677949e9066a61c267f6a60e64b4c7aa78f51181116eaa5a79007851
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:5b5701f3874b623b49a958e9a4e30b3d1560726765b412bc547985dbfa22a5c6
+    date: 2026-12-26
+    fingerprint: sha256:ad65b5fcb0348dc333fbd311420393cbca94ce90ed44dfc1903238165008c572
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947
+    date: 2026-12-26
+    fingerprint: sha256:978ea3238367fa772438107428a0dec1ad4c5d70c9b52446b2b4cc671fe430a5

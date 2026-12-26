@@ -14,9 +14,9 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-25 | full | 4 | 5 | `names`, `domains`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `appearance` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-25 | full | 5 | 7 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `festivals`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 16 | 21 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 27 | 56 | `festivals` |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 30 | 59 | `festivals` |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | partial | 26 | 46 | `siblings` |
-| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 31 | 50 | `consorts` |
+| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 32 | 51 | `consorts` |
 
 Not read, where the coverage is partial:
 
@@ -233,6 +233,8 @@ Silent:
 - `edition-notes#bd-93` `book-of-the-dead-1 p. 93`: Shu is the first son of Ra by the goddess Hathor, the sky.
 - `gods-of-the-egyptians#c1` `vol-1 p. 328`: From the Fifth Dynasty Ra has a female counterpart, Rat, later called Rat of the two lands, lady of heaven, mistress of the gods. She is a woman with…
 - `gods-of-the-egyptians#h1` `vol-1 p. 435`: Hathor was both the wife and the daughter of Ra. As the star Sothis she went with him into his boat on the first day of the year and took her place…
+- `gods-of-the-egyptians#r1` `vol-2 p. 124`: In Plutarch's story, as Budge tells it, Nut is the wife of Ra and bears Osiris to Seb.
+- `gods-of-the-egyptians#r2` `vol-2 p. 214`: In a list of the titles of Isis she is called 'wife of Ra'.
 - `breasted#b11b` `p. 11`: The Sun-god begot Shu, the Air-god, and Tefnut, by himself alone or with a consort. They had Geb and Nut, whose children were Osiris, Set, Isis and…
 
 Silent:
@@ -265,6 +267,8 @@ Silent:
 - `gods-of-the-egyptians#w3` `vol-1 p. 329–330`: Ra was believed once to have ruled over Egypt, and every king was held to have his blood. Reliefs at Der al-Bahari and Luxor show how Ra or Amen-Ra…
 - `gods-of-the-egyptians#h1` `vol-1 p. 435`: Hathor was both the wife and the daughter of Ra. As the star Sothis she went with him into his boat on the first day of the year and took her place…
 - `gods-of-the-egyptians#h2` `vol-1 p. 418`: Maat, who kept the path of the Sun-god regular, is called the daughter of Ra and the eye of Ra.
+- `gods-of-the-egyptians#r1` `vol-2 p. 124`: In Plutarch's story, as Budge tells it, Nut is the wife of Ra and bears Osiris to Seb.
+- `gods-of-the-egyptians#r3` `vol-1 p. 487`: Isis is always the mother of Horus; the texts give sometimes Osiris and sometimes Ra as his father.
 - `breasted#b10b` `p. 10`: Horus early became the son of Re, but in time they became one. 'Re-Atum' shows that Re and Atum are the same god.
 - `breasted#b11b` `p. 11`: The Sun-god begot Shu, the Air-god, and Tefnut, by himself alone or with a consort. They had Geb and Nut, whose children were Osiris, Set, Isis and…
 - `breasted#b15` `p. 15`: The kings of the Fifth Dynasty, about 2750 B. C., began to call themselves 'Son of Re'. Each built a large temple of the sun with a stone obelisk in…
@@ -272,6 +276,7 @@ Silent:
 - `breasted#b338` `p. 338`: Under Ikhnaton Re was still the one from whom truth and right come.
 - `mueller#m29` `p. 29`: The eye of the sun and the fire-spitting asp on his brow mean the same; they are called his daughters. Tefenet, Sekhmet and Ubastet are the chief…
 - `mueller#m86` `p. 86–88`: His eye, his daughter Tefenet or Hat-hor, left Egypt in anger and lived in Nubia as a wild lioness. He sent Shu and Thout, who found her and talked…
+- `mueller#m137` `p. 137`: Mi-hos is the son of the sun god Re' and the cat or lioness Ubastet.
 
 Silent:
 

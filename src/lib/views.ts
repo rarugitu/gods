@@ -1077,6 +1077,8 @@ export interface StatusRow {
 }
 
 function titleOf(model: ContentModel, doc: ContentDoc, lang: string): string {
+  // The list of the people has no title: the table says what it is.
+  if (doc.fileType === "people") return doc.id;
   const value =
     doc.fileType === "god-page"
       ? doc.name

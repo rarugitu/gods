@@ -1,4 +1,4 @@
-# Neptune. Approved by the checks in both languages, 2026-12-24.
+# Neptune. Approved by the checks in both languages, 2026-12-26.
 id: neptune
 pantheon: roman
 type: god
@@ -100,6 +100,7 @@ relatives:
   - id: parent-ops
     kind: parent
     name: { en: Ops, pl: Ops }
+    ref: ops
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -119,12 +120,34 @@ relatives:
           - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ec29d2492bc75c60
+      date: 2026-12-26
+      fingerprint: sha256:b9c32fb83ff7bb8d
   - id: sibling-jupiter
     kind: sibling
     name: { en: Jupiter, pl: Jowisz }
     ref: jupiter
+    cites:
+      - source: metamorphoses
+        passage: 1.274–275
+        volume: metamorphoses-1
+        pages: [41]
+        quotes:
+          - text: "The wrath of Jove is not content with the waters from his own sky ; his sea-god brother aids him"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 474
+        volume: metamorphoses-2
+        pages: [484]
+        quotes:
+          - text: "Neptunus, the son of Saturn, brother of Jupiter and Pluto"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:e89d81d20d8b7895
+  - id: sibling-pluto
+    kind: sibling
+    name: { en: Pluto, pl: Pluton }
+    ref: pluto
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -135,8 +158,8 @@ relatives:
           - text: "Neptunus, the son of Saturn, brother of Jupiter and Pluto"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ebe3d4ff7f6d424b
+      date: 2026-12-26
+      fingerprint: sha256:ce092c098a7370cc
   - id: sibling-juno
     kind: sibling
     name: { en: Juno, pl: Junona }
@@ -153,21 +176,6 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:a10db78698f34d4f
-  - id: sibling-pluto
-    kind: sibling
-    name: { en: Pluto, pl: Pluton }
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 474
-        volume: metamorphoses-2
-        pages: [484]
-        quotes:
-          - text: "Neptunus, the son of Saturn, brother of Jupiter and Pluto"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:55721bade8e11546
   - id: sibling-ceres
     kind: sibling
     name: { en: Ceres, pl: Ceres }
@@ -207,6 +215,7 @@ relatives:
   - id: consort-amphitrite
     kind: consort
     name: { en: Amphitrite, pl: Amfitryta }
+    ref: amphitrite
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -217,11 +226,12 @@ relatives:
           - text: "Amphitrite, daughter of Nereus, wife of Neptune, a sea-goddess"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:70d0710d6b2e6ea8
+      date: 2026-12-26
+      fingerprint: sha256:7358c433fc4d82f2
   - id: consort-salacia
     kind: consort
     name: { en: Salacia, pl: Salacja }
+    ref: salacia
     variant: v-salacia
     cites:
       - source: smith
@@ -232,11 +242,35 @@ relatives:
           - text: "the female divinity of the sea among the Romans, and the wife of Neptune"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:fa1fa807d8776fca
+      date: 2026-12-26
+      fingerprint: sha256:1636ca95e70769b6
+  - id: consort-calyce
+    kind: consort
+    name: { en: Calyce, pl: Kalyke }
+    ref: calyce
+    cites:
+      - source: smith
+        passage: Cycnus
+        volume: smith-1
+        pages: [927]
+        quotes:
+          - text: "A son of Poseidon by Calyce"
+      - source: hyginus
+        work: fabulae
+        passage: 157 p. 14
+        volume: hyginus
+        pages: [76]
+        quotes:
+          - text: "Cyenus ex Calyce Hecatonis filia"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:7d004ba9420d0d64
   - id: child-messapus
     kind: child
     name: { en: Messapus, pl: Messapus }
+    ref: messapus
+    otherParent: unknown
     cites:
       - source: aeneid
         passage: 7.691–692
@@ -246,11 +280,13 @@ relatives:
           - text: "Messapus, tamer of horses, the seed of Neptune"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:52c1c8da2e53f8ac
+      date: 2026-12-26
+      fingerprint: sha256:b1c4a97f575eff93
   - id: child-cygnus
     kind: child
     name: { en: Cygnus, pl: Cyknus }
+    ref: cygnus
+    otherParent: consort-calyce
     cites:
       - source: metamorphoses
         passage: 12.72–73
@@ -258,13 +294,28 @@ relatives:
         pages: [195]
         quotes:
           - text: "Neptune's son, Cygnus"
+      - source: smith
+        passage: Cycnus
+        volume: smith-1
+        pages: [927]
+        quotes:
+          - text: "A son of Poseidon by Calyce"
+      - source: hyginus
+        work: fabulae
+        passage: 157 p. 14
+        volume: hyginus
+        pages: [76]
+        quotes:
+          - text: "Cyenus ex Calyce Hecatonis filia"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:c202d46048820d69
+      date: 2026-12-26
+      fingerprint: sha256:53726339764532b9
   - id: child-triton
     kind: child
     name: { en: Triton, pl: Tryton }
+    ref: triton
+    otherParent: consort-amphitrite
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -273,10 +324,23 @@ relatives:
         pages: [507]
         quotes:
           - text: "Triton, a sea-god, half man, half fish, son of Neptune"
+      - source: smith
+        passage: Triton
+        volume: smith-3
+        pages: [1188]
+        quotes:
+          - text: "A son of Poseidon and Amphitrite (or Celaeno)"
+      - source: hyginus
+        work: genealogies
+        passage: p. 12
+        volume: hyginus
+        pages: [74]
+        quotes:
+          - text: "ex Neptuno et Àmphitrite Triton"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:304b5c41869281dc
+      date: 2026-12-26
+      fingerprint: sha256:888153dc1b7f8c0b
   - id: counterpart-poseidon
     kind: counterpart
     name: { en: Poseidon, pl: Posejdon }
@@ -920,6 +984,11 @@ sections:
             status: resolved
             answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
 flags:
+  - note: "The mother of Cygnus. Ovid names none. Smith (Cycnus, No. 2) names Calyce first, “Harpale, or Scamandrodice” beside her; Hyginus (Fabulae 157) names Calyce alone. Recommended: Calyce."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Calyce is given as the mother (standing rule of the owner, 2026-12-24)."
   - note: "Polish names that the guide does not list: Eol, Palinur, Salacja, Amfitryta, Messapus, Cyknus, Tryton, Konsus, Konsualia, Neptun Konny (the equestrian Neptune), Campus Martius with Pole Marsowe. Which forms? Recommended: these. Eol and Palinur also stand in Dmochowski’s *Eneida*, Cyknus in the *Przemiany*; Messapus keeps its ending like Pikus and Kwirynus, though the *Eneida* prints „Messap”."
     by: translator
     lang: pl
@@ -934,18 +1003,18 @@ flags:
     answer: "Only line 1.145 is shown; the listed printing goes before our own translation (guide, section 9) (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:260a64a1d9661cf0eef3e90fe487a4e004c0dc2000c32dfbf9771901838eda25
+    date: 2026-12-26
+    fingerprint: sha256:59f2fd647d55ab5ff1bc9d511a08a165c55552aeb2013f207dad7f2375164a16
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:f419a677d0500bd4539edcec46b9ff14070c948623aed2dfe8c4fd63ea403a43
-    of: sha256:1de1c3959d0a552ea145506dd6f5d0196f86b79edddb92635a868e09b4001c7c
+    date: 2026-12-26
+    fingerprint: sha256:7ef2f68d7734b1d722e36c034088fa221b4c7452d11b87f62fafe8ce5266a7e2
+    of: sha256:6b814766d6ec5faa0a4ec569261e60e14626770ac573c60aafd34ceb0878154e
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:260a64a1d9661cf0eef3e90fe487a4e004c0dc2000c32dfbf9771901838eda25
+    date: 2026-12-26
+    fingerprint: sha256:59f2fd647d55ab5ff1bc9d511a08a165c55552aeb2013f207dad7f2375164a16
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:f419a677d0500bd4539edcec46b9ff14070c948623aed2dfe8c4fd63ea403a43
+    date: 2026-12-26
+    fingerprint: sha256:7ef2f68d7734b1d722e36c034088fa221b4c7452d11b87f62fafe8ce5266a7e2

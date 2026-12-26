@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](ra.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/ra`, [`content/gods/egyptian/ra.yaml`](../../../content/gods/egyptian/ra.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Sentences:** 55 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 56 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:63e5b4ac0de7c80c825079f09e4fe1cdeda5e3cbe669ecb240231d659465123a`
+- **Fingerprint of the Polish text:** `sha256:16c54b3a0c27d54159f1e0a11399e4c8a334baac7db9764aae0cb820e40502b3`
 
 ## <a id="contents"></a>Contents
 
@@ -41,9 +41,10 @@ Nothing on this sheet is marked for attention.
 | Symbol `cat` | Cat | kot |
 | Relative `nun` | Nun | Nun |
 | Relative `nut` | Nut | Nut |
-| Relative `hathor-mother` | Hathor | Hathor |
-| Relative `isis-mother` | Isis | Izyda |
 | Relative `hathor-consort` | Hathor | Hathor |
+| Relative `nut-consort` | Nut | Nut |
+| Relative `bastet-consort` | Bastet | Bastet |
+| Relative `isis-consort` | Isis | Izyda |
 | Relative `shu` | Shu | Szu |
 | Relative `tefnut` | Tefnut | Tefnut |
 | Relative `thoth` | Thoth | Thot |
@@ -51,6 +52,7 @@ Nothing on this sheet is marked for attention.
 | Relative `sekhmet` | Sekhmet | Sachmet |
 | Relative `bastet` | Bastet | Bastet |
 | Relative `maat` | Maat | Maat |
+| Relative `mihos` | Mi-hos | Mihos |
 | Relative `nut-daughter` | Nut | Nut |
 | Relative `osiris` | Osiris | Ozyrys |
 | Relative `horus` | Horus | Horus |
@@ -61,9 +63,10 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `sky` | Ra leaves the earth | Ra opuszcza ziemię |
 | Title of the myth `voyage` | The voyage of the sun | Podróż słońca |
 | Title of the myth `name` | The hidden name and the enemies | Ukryte imię i wrogowie |
-| Title of the variant `v-mothers` | Son of Hathor or of Isis | Syn Hathor albo Izydy |
 | Title of the variant `v-nut` | Father of Nut | Ojciec Nut |
-| Title of the variant `v-children` | Father of Osiris, Horus and Anubis | Ojciec Ozyrysa, Horusa i Anubisa |
+| Title of the variant `v-osiris` | Father of Osiris | Ojciec Ozyrysa |
+| Title of the variant `v-horus` | Father of Horus | Ojciec Horusa |
+| Title of the variant `v-anubis` | Father of Anubis | Ojciec Anubisa |
 | Title of the variant `v-egg` | From an egg or a lotus | Z jaja albo z lotosu |
 
 The same in every language: Rā (`egy-Latn`, Ancient Egyptian); Re (`en`, English); Re-Harakhte (`en`, English); Rā-Harmachis (`en`, English); Re (`pl`, Polski).
@@ -73,7 +76,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | Domain `sun` | Sun | Słońce |
-| Domain `beginnings` | Beginnings | Początki |
+| Domain `creation` | Creation | Stworzenie |
 | Domain `kingship` | Kingship | Władza królewska |
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `consort` | Unions | Związki |
@@ -136,6 +139,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-voyage-1"></a>`voyage-1` | In the hymns of the <em>Book of the Dead</em> Ra crosses the sky every day, and his boat sails with fair winds. | W hymnach <em>Księgi Umarłych</em> Ra codziennie przemierza niebo, a jego barka płynie z pomyślnym wiatrem. |
 | <a id="st-voyage-2"></a>`voyage-2` | When he rises, the gods rejoice and his rays flood the world with light. | Gdy Ra wschodzi, bogowie się radują, a jego promienie zalewają świat światłem. |
+| <a id="st-voyage-7"></a>`voyage-7` | One of these hymns calls Hathor his mother, and another Isis. | Jeden z tych hymnów nazywa jego matką Hathor, a inny Izydę. |
 | <a id="st-voyage-3"></a>`voyage-3` | Thoth stands in the bow of the boat to destroy Ra’s enemies. | Na dziobie barki stoi Thot, by niszczyć wrogów Ra. |
 | <a id="st-voyage-4"></a>`voyage-4` | A spell against the serpent <ins>Apep</ins><sup>→ glossary:apep</sup>, the enemy of Ra, ends with the triumph of Ra over him. | Zaklęcie przeciw wężowi <ins>Apopowi</ins><sup>→ glossary:apep</sup>, wrogowi Ra, kończy się triumfem Ra nad wężem. |
 | <a id="st-voyage-5"></a>`voyage-5` | In a book of the underworld, Budge writes, blessed souls pull the boat through a serpent at the end of the night. | W jednej z ksiąg o świecie podziemnym, pisze Budge, błogosławione dusze przeciągają barkę pod koniec nocy przez wnętrze węża. |
@@ -150,23 +154,28 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-name-3"></a>`name-3` | When a serpent has bitten him, he gives up the hidden name to <ins>Isis</ins><sup>→ egyptian/isis</sup>, as told on her page. | Ukąszony przez węża, Ra oddaje ukryte imię <ins>Izydzie</ins><sup>→ egyptian/isis</sup>, o czym można przeczytać na jej stronie. |
 | <a id="st-name-4"></a>`name-4` | In the legend of the Winged Disk his son Horus of Edfu defeats enemies who conspire against Ra, as the page of <ins>Horus</ins><sup>→ egyptian/horus</sup> tells. | W legendzie o uskrzydlonej tarczy jego syn Horus z Edfu pokonuje wrogów, którzy spiskują przeciw Ra, o czym można przeczytać na stronie <ins>Horusa</ins><sup>→ egyptian/horus</sup>. |
 
-### Variant: Son of Hathor or of Isis
-
-|   | English | Polish |
-|---|---|---|
-| <a id="st-v-mothers-1"></a>`v-mothers-1` | Of two other hymns in the <em>Book of the Dead</em>, one calls Hathor his mother and the other Isis. | Z dwóch innych hymnów w <em>Księdze Umarłych</em> jeden nazywa jego matką Hathor, a drugi Izydę. |
-
 ### Variant: Father of Nut
 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-nut-1"></a>`v-nut-1` | In <em>The Destruction of Mankind</em>, however, Ra speaks of Nut as his daughter. | W <em>Zagładzie ludzkości</em> Ra mówi jednak o Nut jako o swojej córce. |
 
-### Variant: Father of Osiris, Horus and Anubis
+### Variant: Father of Osiris
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-children-1"></a>`v-children-1` | A chapter of the <em>Book of the Dead</em> calls Ra the father of Osiris and also gives him a son Horus. | Jeden z rozdziałów <em>Księgi Umarłych</em> nazywa Ra ojcem Ozyrysa i wymienia też Horusa jako syna Ra. |
+| <a id="st-v-osiris-1"></a>`v-osiris-1` | A chapter of the <em>Book of the Dead</em> calls Ra the father of Osiris, and so does Plutarch, a Greek writer. | Jeden z rozdziałów <em>Księgi Umarłych</em> nazywa Ra ojcem Ozyrysa; tak samo pisze Plutarch, pisarz grecki. |
+
+### Variant: Father of Horus
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-horus-1"></a>`v-horus-1` | The texts, Budge writes, sometimes name Ra instead of Osiris as the father of Horus, the son of Isis. | Teksty, pisze Budge, wymieniają czasem Ra zamiast Ozyrysa jako ojca Horusa, syna Izydy. |
+
+### Variant: Father of Anubis
+
+|   | English | Polish |
+|---|---|---|
 | <a id="st-v-children-2"></a>`v-children-2` | An Egyptian coffin quoted by the scholar Breasted calls <ins>Anubis</ins><sup>→ egyptian/anubis</sup> the fourth of the sons of Ra. | Napis z egipskiej trumny, przytoczony przez uczonego Breasteda, nazywa <ins>Anubisa</ins><sup>→ egyptian/anubis</sup> czwartym z synów Ra. |
 
 ### Variant: From an egg or a lotus
@@ -213,10 +222,14 @@ Each citation of the page once, as the English and the Polish page print it.
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 355 | Budge, *The Gods of the Egyptians, t. 1*, s. 355 |
 | *The Book of the Dead*, ch. 17, p. 103, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 103, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, p. 8, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 8, przeł. Budge (ang.) |
-| *The Book of the Dead, texts outside the chapters*, p. 15, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 15, przeł. Budge (ang.) |
-| *The Book of the Dead*, ch. 15, p. 85, trans. Budge | *Księga Umarłych*, rozdz. 15, s. 85, przeł. Budge (ang.) |
+| *The Book of the Dead, texts outside the chapters*, p. 16, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 16, przeł. Budge (ang.) |
 | *The Book of the Dead (Budge), vol. 1*, p. 93 | *Księga Umarłych (Budge), t. 1*, s. 93 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 435 | Budge, *The Gods of the Egyptians, t. 1*, s. 435 |
+| Budge, *The Gods of the Egyptians, vol. 2*, p. 124 | Budge, *The Gods of the Egyptians, t. 2*, s. 124 |
+| Müller, *Egyptian Mythology*, p. 137 | Müller, *Egyptian Mythology*, s. 137 |
+| Budge, *The Gods of the Egyptians, vol. 1*, p. 487 | Budge, *The Gods of the Egyptians, t. 1*, s. 487 |
+| Budge, *The Gods of the Egyptians, vol. 2*, p. 214 | Budge, *The Gods of the Egyptians, t. 2*, s. 214 |
+| *Legends of the Gods*, p. 5, trans. Budge | *Legends of the Gods*, s. 5, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 27, trans. Budge | *Legends of the Gods*, s. 27, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 177, trans. Budge | *Legends of the Gods*, s. 177, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 169, p. 574, trans. Budge | *Księga Umarłych*, rozdz. 169, s. 574, przeł. Budge (ang.) |
@@ -225,8 +238,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead (Budge), vol. 1*, p. 4 | *Księga Umarłych (Budge), t. 1*, s. 4 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 418 | Budge, *The Gods of the Egyptians, t. 1*, s. 418 |
 | *The Book of the Dead*, ch. 17, p. 94, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 94, przeł. Budge (ang.) |
-| Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 27 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 27 |
 | Plutarch, *On Isis and Osiris* 12, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.) |
+| Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 27 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 27 |
 | *Legends of the Gods (Budge)*, p. 215 | *Legends of the Gods (Budge)*, s. 215 |
 | *The Book of the Dead, texts outside the chapters*, pp. 13–14, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 13–14, przeł. Budge (ang.) |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 323 | Budge, *The Gods of the Egyptians, t. 1*, s. 323 |
@@ -236,7 +249,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Legends of the Gods*, p. 53, trans. Budge | *Legends of the Gods*, s. 53, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 51, trans. Budge | *Legends of the Gods*, s. 51, przeł. Budge (ang.) |
 | *Legends of the Gods (Budge)*, p. 3 | *Legends of the Gods (Budge)*, s. 3 |
-| *Legends of the Gods*, p. 5, trans. Budge | *Legends of the Gods*, s. 5, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, p. 18, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 18, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 7, trans. Budge | *Legends of the Gods*, s. 7, przeł. Budge (ang.) |
 | *Legends of the Gods (Budge)*, p. xx | *Legends of the Gods (Budge)*, s. xx |
@@ -250,6 +262,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead, texts outside the chapters*, pp. 16–17, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 16–17, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, p. 6, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 6, przeł. Budge (ang.) |
 | Święcicki, *Historya literatury babilońsko-assyryjskiej i egipskiej*, p. 241 | Święcicki, *Historia literatury babilońsko-asyryjskiej i egipskiej*, s. 241 |
+| *The Book of the Dead, texts outside the chapters*, p. 15, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 15, przeł. Budge (ang.) |
+| *The Book of the Dead*, ch. 15, p. 85, trans. Budge | *Księga Umarłych*, rozdz. 15, s. 85, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 15, p. 71, trans. Budge | *Księga Umarłych*, rozdz. 15, s. 71, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 15, p. 72, trans. Budge | *Księga Umarłych*, rozdz. 15, s. 72, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 39, pp. 167–168, trans. Budge | *Księga Umarłych*, rozdz. 39, s. 167–168, przeł. Budge (ang.) |
@@ -377,7 +391,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ra` | `pl` | `sha256:63e5b4ac0de7c80c825079f09e4fe1cdeda5e3cbe669ecb240231d659465123a` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/ra` | `pl` | `sha256:16c54b3a0c27d54159f1e0a11399e4c8a334baac7db9764aae0cb820e40502b3` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:heliopolis` | `pl` | `sha256:2e280afe958a1acada7d9838e38be52ed9add0cd46a81300afd270ce8dc661c0`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:pyramid-texts` | `pl` | `sha256:6bae3a6c12f4ed6733b5809e4d6ededfb2bf3bede09584512f81e78d9f7de0f5`<br>recorded with `with: egyptian/ra` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:ra-stela-met` | `pl` | `sha256:f5e0c76d0c83851f0cee03d002a0cde459e499bd604184b418550ce987ed6bd1` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

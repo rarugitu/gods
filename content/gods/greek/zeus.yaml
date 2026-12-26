@@ -1,4 +1,4 @@
-# Zeus. Approved by the checks in both languages, 2026-12-24.
+# Zeus. Approved by the checks in both languages, 2026-12-26.
 id: zeus
 pantheon: greek
 type: god
@@ -231,6 +231,7 @@ relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -244,11 +245,12 @@ relatives:
               shaken
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:d8b12be02bdd2a9d
+      date: 2026-12-26
+      fingerprint: sha256:26724c61a1cf8e42
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony
@@ -262,8 +264,8 @@ relatives:
               shaken
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:106a9e279622101a
+      date: 2026-12-26
+      fingerprint: sha256:3e98be8b056bbf6c
   - id: sibling-hestia
     kind: sibling
     name: { en: Hestia, pl: Hestia }
@@ -405,6 +407,7 @@ relatives:
   - id: consort-metis
     kind: consort
     name: { en: Metis, pl: Metyda }
+    ref: metis
     cites:
       - source: hesiod
         work: theogony
@@ -418,11 +421,12 @@ relatives:
             page: 199
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:243918efe2bc97a8
+      date: 2026-12-26
+      fingerprint: sha256:a7ba97f03064f661
   - id: consort-themis
     kind: consort
     name: { en: Themis, pl: Temida }
+    ref: themis
     cites:
       - source: hesiod
         work: theogony
@@ -446,11 +450,12 @@ relatives:
             page: 199
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:91f253902f5d715f
+      date: 2026-12-26
+      fingerprint: sha256:d8cfe8b0f9b67b05
   - id: consort-eurynome
     kind: consort
     name: { en: Eurynome, pl: Eurynome }
+    ref: eurynome
     cites:
       - source: hesiod
         work: theogony
@@ -473,8 +478,8 @@ relatives:
             page: 199
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:12f1b4394d9c2b94
+      date: 2026-12-26
+      fingerprint: sha256:91b9e0fa1b519ca2
   - id: consort-demeter
     kind: consort
     name: { en: Demeter, pl: Demeter }
@@ -503,6 +508,7 @@ relatives:
   - id: consort-mnemosyne
     kind: consort
     name: { en: Mnemosyne, pl: Mnemosyne }
+    ref: mnemosyne
     cites:
       - source: hesiod
         work: theogony
@@ -518,11 +524,12 @@ relatives:
               from the immortals
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:786ff54b4c3ae2ea
+      date: 2026-12-26
+      fingerprint: sha256:3b914be44be80c7c
   - id: consort-leto
     kind: consort
     name: { en: Leto, pl: Leto }
+    ref: leto
     cites:
       - source: hesiod
         work: theogony
@@ -536,11 +543,12 @@ relatives:
               sons of Heaven
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:f4dc0648bbbe629f
+      date: 2026-12-26
+      fingerprint: sha256:a33f75f5f646cc17
   - id: consort-maia
     kind: consort
     name: { en: Maia, pl: Maja }
+    ref: maia
     cites:
       - source: hesiod
         work: theogony
@@ -553,11 +561,12 @@ relatives:
               of the deathless gods, for she went up into his holy bed
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:1a4cd6a55c65b6f4
+      date: 2026-12-26
+      fingerprint: sha256:4d2bcea1a9db6f43
   - id: consort-semele
     kind: consort
     name: { en: Semele, pl: Semele }
+    ref: glossary:semele
     cites:
       - source: hesiod
         work: theogony
@@ -579,11 +588,12 @@ relatives:
               Zeus.
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:3757f1cfcaf357e5
+      date: 2026-12-26
+      fingerprint: sha256:7a01095b37a13bd5
   - id: consort-alcmene
     kind: consort
     name: { en: Alcmene, pl: Alkmena }
+    ref: alcmene
     cites:
       - source: hesiod
         work: theogony
@@ -596,12 +606,13 @@ relatives:
               mighty Heracles
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:ec3a2b6740532f1d
+      date: 2026-12-26
+      fingerprint: sha256:dafce402e9463934
   - id: child-athena
     kind: child
     name: { en: Athena, pl: Atena }
     ref: athena
+    otherParent: consort-metis
     cites:
       - source: hesiod
         work: theogony
@@ -612,14 +623,23 @@ relatives:
           - text:
               queenly Hera of Argos who walks on golden sandals and the daughter of Zeus
               the aegis-holder bright-eyed Athene
+      - source: hesiod
+        work: theogony
+        passage: "886–893"
+        volume: hesiod-hymns
+        pages: [199]
+        quotes:
+          - text: "made; Metis his wife first"
+          - text: "about to bring forth the goddess bright-eyed Athene"
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:40fcc155fb739f8a
+      date: 2026-12-26
+      fingerprint: sha256:b9b77559ed693324
   - id: child-apollo
     kind: child
     name: { en: Apollo, pl: Apollo }
     ref: apollo
+    otherParent: consort-leto
     cites:
       - source: hesiod
         work: theogony
@@ -633,12 +653,13 @@ relatives:
               sons of Heaven
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:c1154852faf44593
+      date: 2026-12-26
+      fingerprint: sha256:13a382cc951dba24
   - id: child-artemis
     kind: child
     name: { en: Artemis, pl: Artemida }
     ref: artemis
+    otherParent: consort-leto
     cites:
       - source: hesiod
         work: theogony
@@ -652,12 +673,42 @@ relatives:
               sons of Heaven
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:7371c86172d76bf7
+      date: 2026-12-26
+      fingerprint: sha256:bd5d797b61218821
+  - id: child-hebe
+    kind: child
+    name: { en: Hebe, pl: Hebe }
+    ref: hebe
+    otherParent: consort-hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text:
+              "Lastly, he made Hera his blooming wife: and she was joined in love with
+              the king of gods and men, and brought forth Hebe and Ares and
+              Hileithyia"
+      - source: hesiod
+        work: theogony
+        passage: "950–953"
+        volume: hesiod-hymns
+        pages: [205]
+        quotes:
+          - text:
+              made Hebe the child of great Zeus and gold-shod Hera his shy wife in snowy
+              Olympus
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:c0099fc495e86590
   - id: child-ares
     kind: child
     name: { en: Ares, pl: Ares }
     ref: ares
+    otherParent: consort-hera
     cites:
       - source: hesiod
         work: theogony
@@ -678,12 +729,40 @@ relatives:
           - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:68069ad917510ddb
+      date: 2026-12-26
+      fingerprint: sha256:2f64179f39dc6899
+  - id: child-eileithyia
+    kind: child
+    name: { en: Eileithyia, pl: Ejlejtyja }
+    ref: eileithyia
+    otherParent: consort-hera
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text:
+              "Lastly, he made Hera his blooming wife: and she was joined in love with
+              the king of gods and men, and brought forth Hebe and Ares and
+              Hileithyia"
+      - source: apollodorus
+        work: library
+        passage: "1.3.1"
+        volume: apollodorus-1
+        pages: [79]
+        quotes:
+          - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:dc8bd38e769fa130
   - id: child-hermes
     kind: child
     name: { en: Hermes, pl: Hermes }
     ref: hermes
+    otherParent: consort-maia
     cites:
       - source: hesiod
         work: theogony
@@ -696,12 +775,13 @@ relatives:
               of the deathless gods, for she went up into his holy bed
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:54307f63f88127f7
+      date: 2026-12-26
+      fingerprint: sha256:2f817fcf5e3668b8
   - id: child-dionysus
     kind: child
     name: { en: Dionysus, pl: Dionizos }
     ref: dionysus
+    otherParent: consort-semele
     cites:
       - source: hesiod
         work: theogony
@@ -723,13 +803,14 @@ relatives:
               Zeus.
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:ccc766f9004d8d03
+      date: 2026-12-26
+      fingerprint: sha256:146bab6af3013f47
   - id: child-hephaestus
     kind: child
     name: { en: Hephaestus, pl: Hefajstos }
     ref: hephaestus
     variant: v-hephaestus
+    otherParent: consort-hera
     cites:
       - source: hesiod
         work: theogony
@@ -756,11 +837,13 @@ relatives:
           - text: to do pleasure to our dear father Zeus
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:e1fb2e60736690fe
+      date: 2026-12-26
+      fingerprint: sha256:93425a953c3f6bc3
   - id: child-persephone
     kind: child
     name: { en: Persephone, pl: Persefona }
+    ref: persephone
+    otherParent: consort-demeter
     cites:
       - source: hesiod
         work: theogony
@@ -780,11 +863,13 @@ relatives:
           - text: in no wise does Persephone, the daughter of Zeus, deceive thee
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:e0616992fc983f75
+      date: 2026-12-26
+      fingerprint: sha256:4b715fff3dcfe64a
   - id: child-heracles
     kind: child
     name: { en: Heracles, pl: Herakles }
+    ref: glossary:heracles
+    otherParent: consort-alcmene
     cites:
       - source: hesiod
         work: theogony
@@ -797,60 +882,8 @@ relatives:
               mighty Heracles
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:4404a09a7da4b869
-  - id: child-hebe
-    kind: child
-    name: { en: Hebe, pl: Hebe }
-    cites:
-      - source: hesiod
-        work: theogony
-        passage: "921–923"
-        volume: hesiod-hymns
-        pages: [203]
-        quotes:
-          - text:
-              "Lastly, he made Hera his blooming wife: and she was joined in love with
-              the king of gods and men, and brought forth Hebe and Ares and
-              Hileithyia"
-      - source: hesiod
-        work: theogony
-        passage: "950–953"
-        volume: hesiod-hymns
-        pages: [205]
-        quotes:
-          - text:
-              made Hebe the child of great Zeus and gold-shod Hera his shy wife in snowy
-              Olympus
-    check:
-      verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:1d9ac7d9c22bb948
-  - id: child-eileithyia
-    kind: child
-    name: { en: Eileithyia, pl: Ejlejtyja }
-    cites:
-      - source: hesiod
-        work: theogony
-        passage: "921–923"
-        volume: hesiod-hymns
-        pages: [203]
-        quotes:
-          - text:
-              "Lastly, he made Hera his blooming wife: and she was joined in love with
-              the king of gods and men, and brought forth Hebe and Ares and
-              Hileithyia"
-      - source: apollodorus
-        work: library
-        passage: "1.3.1"
-        volume: apollodorus-1
-        pages: [79]
-        quotes:
-          - text: Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
-    check:
-      verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:810ceca0e8b7a998
+      date: 2026-12-26
+      fingerprint: sha256:09a33197d358fa36
   - id: counterpart-jupiter
     kind: counterpart
     name: { en: Jupiter, pl: Jowisz }
@@ -2482,18 +2515,18 @@ flags:
     answer: "Keep „Ziemia” and „Niebo” (owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:6d79c12534108175df256adfbd8315a5838fd4cf61b296223f6e59a0abe8330d
+    date: 2026-12-26
+    fingerprint: sha256:354478a07542edc68663baaf96fdb1788924429ba2efa28263a97eb7b5137872
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:6c9e36b7d363bfcdcf1a44b4b63b03e157a62719f9c82c7b99ed849b0ff00e43
-    of: sha256:628dd3945e5c0fa8f39197abf85317b1eee6e41af21a2c7ce412929d76823b6e
+    date: 2026-12-26
+    fingerprint: sha256:c22cd4f28400e678421cf13e9f72a9bf1d4ccc9647a04795ba74e0ed6a98bb8f
+    of: sha256:6ef73e849a6ef7cb4a25820fa36acf18db5c8ba7ae38f5e7759345839d699650
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:6d79c12534108175df256adfbd8315a5838fd4cf61b296223f6e59a0abe8330d
+    date: 2026-12-26
+    fingerprint: sha256:354478a07542edc68663baaf96fdb1788924429ba2efa28263a97eb7b5137872
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:6c9e36b7d363bfcdcf1a44b4b63b03e157a62719f9c82c7b99ed849b0ff00e43
+    date: 2026-12-26
+    fingerprint: sha256:c22cd4f28400e678421cf13e9f72a9bf1d4ccc9647a04795ba74e0ed6a98bb8f

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](amun.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/amun`, [`content/gods/egyptian/amun.yaml`](../../../content/gods/egyptian/amun.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 37 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:54085ac28a7019df39e60902404b39e2c45aa0a7e9675ac2792d46c3bfb6cb07`
+- **Fingerprint of the Polish text:** `sha256:a25a1fa19fa1e0e74f87b2767cf82e306bfaf3ade704566db63b86e9b4e0ec94`
 
 ## <a id="contents"></a>Contents
 
@@ -53,7 +53,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| Domain `beginnings` | Beginnings | Początki |
+| Domain `creation` | Creation | Stworzenie |
 | Domain `sun` | Sun | Słońce |
 | Domain `kingship` | Kingship | Władza królewska |
 | Domain `justice` | Justice | Sprawiedliwość |
@@ -174,6 +174,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 5 | Budge, *The Gods of the Egyptians, t. 2*, s. 5 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 350 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 350 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 351 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 351 |
+| Budge, *The Gods of the Egyptians, vol. 1*, p. 88 | Budge, *The Gods of the Egyptians, t. 1*, s. 88 |
 | *The Book of the Dead, texts outside the chapters*, p. 12, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 12, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, p. 14, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 14, przeł. Budge (ang.) |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 332 | Budge, *The Gods of the Egyptians, t. 1*, s. 332 |
@@ -232,7 +233,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/amun` | `pl` | `sha256:54085ac28a7019df39e60902404b39e2c45aa0a7e9675ac2792d46c3bfb6cb07` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/amun` | `pl` | `sha256:a25a1fa19fa1e0e74f87b2767cf82e306bfaf3ade704566db63b86e9b4e0ec94` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:amun-statuette-met` | `pl` | `sha256:4fc77f6900435d9bdbc05ac2e3d33b3da437b8a18ef9b17b204aa8900db90966` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/amun pl` prints it from the content file.

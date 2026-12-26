@@ -1,4 +1,4 @@
-# Vulcan. Approved by the checks in both languages, 2026-12-24.
+# Vulcan. Approved by the checks in both languages, 2026-12-26.
 id: vulcan
 pantheon: roman
 type: god
@@ -72,7 +72,7 @@ domains:
       date: 2026-12-24
       fingerprint: sha256:107e96d9a218b760
 symbols:
-  - id: flame
+  - id: fire
     name: { en: fire, pl: ogień }
     cites:
       - source: aeneid
@@ -130,6 +130,19 @@ relatives:
     name: { en: Mars, pl: Mars }
     ref: mars
     cites:
+      - source: fasti
+        passage: 5.255–258
+        volume: fasti-1
+        pages: [303]
+        quotes:
+          - text: "touched Juno, and she conceived when it touched her bosom"
+          - text: "Mars was born"
+      - source: metamorphoses
+        passage: 4.173–174
+        volume: metamorphoses-1
+        pages: [211]
+        quotes:
+          - text: "Vulcan, Juno's son"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 464
@@ -140,8 +153,8 @@ relatives:
           - text: "wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ffa6afa328f801f5
+      date: 2026-12-26
+      fingerprint: sha256:e03e53875c17a2ad
   - id: consort-venus
     kind: consort
     name: { en: Venus, pl: Wenus }
@@ -162,9 +175,28 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:a8155aabd477ccb9
+  - id: consort-ocresia
+    kind: consort
+    name: { en: Ocresia, pl: Okrezja }
+    ref: ocresia
+    cites:
+      - source: fasti
+        passage: 6.627–634
+        volume: fasti-1
+        pages: [381]
+        quotes:
+          - text: "the father of Tullius was Vulcan"
+          - text: "Ocresia of Corniculum"
+          - text: "conceived Servius"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:54a8fd8824ceeadd
   - id: child-cacus
     kind: child
     name: { en: Cacus, pl: Kakus }
+    ref: cacus
+    otherParent: unknown
     cites:
       - source: aeneid
         passage: 8.193–199
@@ -177,11 +209,13 @@ relatives:
             page: 87
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:aad97fffac6dba29
+      date: 2026-12-26
+      fingerprint: sha256:4e2b081e30108473
   - id: child-caeculus
     kind: child
     name: { en: Caeculus, pl: Cekulus }
+    ref: caeculus
+    otherParent: unknown
     cites:
       - source: aeneid
         passage: 7.678–681
@@ -194,11 +228,13 @@ relatives:
             page: 63
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:381e572fdd5adc84
+      date: 2026-12-26
+      fingerprint: sha256:0a3942dfdd46c42a
   - id: child-servius
     kind: child
     name: { en: Servius Tullius, pl: Serwiusz Tuliusz }
+    ref: servius-tullius
+    otherParent: consort-ocresia
     cites:
       - source: fasti
         passage: 6.627–634
@@ -209,23 +245,31 @@ relatives:
           - text: "conceived Servius"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:82fe9e232f2271f2
+      date: 2026-12-26
+      fingerprint: sha256:1bdca61e99c859fa
   - id: child-erichthonius
     kind: child
     name: { en: Erichthonius, pl: Erichtonios }
+    ref: erichthonius
+    otherParent: none
     cites:
+      - source: metamorphoses
+        passage: "2.553"
+        volume: metamorphoses-1
+        pages: [119]
+        quotes:
+          - text: "named Erichthonius, a child without a mother"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 454
         volume: metamorphoses-2
         pages: [464]
         quotes:
-          - text: "Erichthonius, a son of Vulcan"
+          - text: "Erichthonius, a son of Vulcan, born without mother"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f6d7306cd9722e4e
+      date: 2026-12-26
+      fingerprint: sha256:71a3d5fd83899e5a
   - id: counterpart-hephaestus
     kind: counterpart
     name: { en: Hephaestus, pl: Hefajstos }
@@ -675,6 +719,12 @@ myths:
           pl: "Wergiliusz wspomina zbroję, którą Wulkan wykuwa dla herosa [[glossary:achilles|Achillesa]]; można o tym przeczytać na stronie [[greek/hephaestus|Hefajstosa]]."
         cites:
           - source: aeneid
+            passage: 8.383–384
+            volume: aeneid-2
+            pages: [99]
+            quotes:
+              - text: "Thee the daughter of Nereus, thee the spouse of Tithonus, could sway with tears"
+          - source: aeneid
             passage: 11.438–440
             volume: aeneid-2
             pages: [277]
@@ -682,8 +732,8 @@ myths:
               - text: "even though he match the great Achilles and don like armour, wrought by Vulean’s hands"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:d609522a0ca73e39
+          date: 2026-12-26
+          fingerprint: sha256:254bb297cac275ed
         flags:
           - note: 'The sentence names no author, and "that page" is no link. Recommended: Virgil mentions the armour that Vulcan makes for the hero [[glossary:achilles|Achilles]]; the story is told on the page of [[greek/hephaestus|Hephaestus]].'
             by: checker
@@ -722,6 +772,7 @@ variants:
             answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
   - id: v-birth
     of: parent-jupiter
+    noRelative: "The version takes the father away and adds nobody: Juno, who bears him alone, stands as his mother already."
     title:
       en: Born without a father
       pl: Zrodzony bez ojca
@@ -838,18 +889,18 @@ flags:
     answer: "„Serwiusz Tuliusz”, which replaces the form in the flag above (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:0906c0d6c4f6fb463046f6c73cc3237bc2c56f536dfc66189d8e35b9d11d3e87
+    date: 2026-12-26
+    fingerprint: sha256:f1bcc913e944ecaec956bea6e9608b768c9954151043170cd1722b86628d6b66
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:be0289e57fb4e4116ee1a4c0c1f38cd75ec318d9f648f6d2baeb253eafbb5fff
-    of: sha256:35d24255b6f2afea7994e007282b4921af4b3ce576132310f8da335daffd3867
+    date: 2026-12-26
+    fingerprint: sha256:6454c9da7b032c1c72b9302ede6454c45f1a5a8df61dc856dc779bf4adb28b27
+    of: sha256:f42afe8421d5fefebd44688e963f37e350f039cdc1e3a09221dae1058474fca6
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:0906c0d6c4f6fb463046f6c73cc3237bc2c56f536dfc66189d8e35b9d11d3e87
+    date: 2026-12-26
+    fingerprint: sha256:f1bcc913e944ecaec956bea6e9608b768c9954151043170cd1722b86628d6b66
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:be0289e57fb4e4116ee1a4c0c1f38cd75ec318d9f648f6d2baeb253eafbb5fff
+    date: 2026-12-26
+    fingerprint: sha256:6454c9da7b032c1c72b9302ede6454c45f1a5a8df61dc856dc779bf4adb28b27

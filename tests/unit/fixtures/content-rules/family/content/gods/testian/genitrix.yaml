@@ -1,0 +1,43 @@
+id: genitrix
+pantheon: testian
+type: god
+name: { en: Genitrix, pl: Genitrix }
+relatives:
+  - id: union
+    kind: consort
+    name: { en: Genitor, pl: Genitor }
+    ref: genitor
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+  - id: kid
+    kind: child
+    name: { en: Natus, pl: Natus }
+    ref: natus
+    otherParent: union
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+summary:
+  - id: s1
+    text:
+      en: Genitrix is one of the sample family.
+      pl: Genitrix należy do rodziny na próbę.
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.

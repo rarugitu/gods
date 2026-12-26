@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/freyr`, [`content/gods/norse/freyr.yaml`](../../../content/gods/norse/freyr.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 63 (51 sentences, 4 domains, 3 symbols, 5 relatives)
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 64 (51 sentences, 4 domains, 3 symbols, 5 relatives, 1 cited name form)
 - **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 154; 153 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:2298d3f771411575a00800ebb6e38cc9219878a5ab05164ff65e0c4b0b9d744e`
+- **Quoted passages:** 155; 154 found word for word on the cited scan page, ⚠️ **1 not**
+- **Fingerprint of the English text and its evidence:** `sha256:e71e118edb510c11a69fe32ac078dc75093ab76c432616b11e8771a03a6a9f5c`
 
 ## <a id="contents"></a>Contents
 
@@ -51,7 +51,19 @@ This sheet is the record of the check of the **English** text: every statement w
 
 - **Main name:** Freyr
 - **Original form:** Freyr (`non`, Old Norse)
-- **Other spellings:** Frey (`en`, English)
+- **Other spellings:** Frey (`en`, English); Yngve (`en`, English)
+
+Name forms that carry a citation:
+
+#### <a id="st--other-name-1"></a>`other-name:1`
+
+<strong>Other spelling: Yngve (`en`, English)</strong>
+
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 12, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 249](https://archive.org/details/heimskringlaorch00snor/page/n240/mode/1up) (printed 225)
+
+  > Freyr was called by another name, Yngve ; and this name Yngve was considered long after in his race as a name of honour
+
+  ✅ Found word for word on scan page 249.
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -221,7 +233,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-sister"></a>`parent-sister`
 
-<strong>Parents: Njord's sister</strong>
+<strong>Parents: Njord's sister<sup>→ norse/njord-sister, no page yet</sup></strong>
 
 - *Poetic Edda*, Lokasenna 36, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
 
@@ -239,13 +251,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 243.
 
-- *The Poetic Edda (Bellows)*, p. 163<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
+- *The Poetic Edda (Bellows)*, p. 163<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
 
   > The son: Freyr.
 
   ✅ Found word for word on scan page 203.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-freyja"></a>`sibling-freyja`
 
@@ -261,7 +273,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
+- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
 
   > On Freyr, who belonged to the race of the Wanes, and was the brother of Freyja
 
@@ -271,7 +283,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-gerd"></a>`consort-gerd`
 
-<strong>Unions: Gerd</strong>
+<strong>Unions: Gerd<sup>→ norse/gerd, no page yet</sup></strong>
 
 - *Poetic Edda*, Hyndluljoth 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 268](https://archive.org/details/poeticedda00edda/page/n267/mode/1up) (printed 228)
 
@@ -279,11 +291,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 268.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-fiolner"></a>`child-fiolner`
 
-<strong>Children: Fiolner</strong>
+<strong>Children: Fiolner<sup>→ norse/fiolner, no page yet</sup> · otherParent: `consort-gerd`</strong>
 
 - Snorri Sturluson, *Heimskringla*, Ynglinga Saga 12, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 249](https://archive.org/details/heimskringlaorch00snor/page/n240/mode/1up) (printed 225)
 
@@ -295,7 +307,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 249.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -421,7 +433,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 159.
 
-- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
+- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
 
   > On Freyr, who belonged to the race of the Wanes
 
@@ -443,7 +455,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 203.
 
-- *The Poetic Edda (Bellows)*, p. 163<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
+- *The Poetic Edda (Bellows)*, p. 163<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
 
   > The son: Freyr.
 
@@ -483,7 +495,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 128.
 
-- *The Poetic Edda (Bellows)*, p. 88<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 128](https://archive.org/details/poeticedda00edda/page/n127/mode/1up) (printed 88)
+- *The Poetic Edda (Bellows)*, p. 88<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 128](https://archive.org/details/poeticedda00edda/page/n127/mode/1up) (printed 88)
 
   > Alfheim: the home of the elves.
 
@@ -495,7 +507,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, explains a tooth-gift as a present to a child that cuts its first tooth.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 88<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 128](https://archive.org/details/poeticedda00edda/page/n127/mode/1up) (printed 88)
+- *The Poetic Edda (Bellows)*, p. 88<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 128](https://archive.org/details/poeticedda00edda/page/n127/mode/1up) (printed 88)
 
   > custom of making a present to a child when it cuts its first tooth
 
@@ -548,7 +560,7 @@ This sheet is the record of the check of the **English** text: every statement w
   > Her arms glittered, and from their gleam\
   > Shone all the sea and sky.
 
-- *The Poetic Edda (Bellows)*, p. 179<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 219](https://archive.org/details/poeticedda00edda/page/n218/mode/1up) (printed 179)
+- *The Poetic Edda (Bellows)*, p. 179<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 219](https://archive.org/details/poeticedda00edda/page/n218/mode/1up) (printed 179)
 
   > Jotunheim: the world of the giants.
 
@@ -674,7 +686,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 154.
 
-- *The Poetic Edda (Bellows)*, p. 114<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 154](https://archive.org/details/poeticedda00edda/page/n153/mode/1up) (printed 114)
+- *The Poetic Edda (Bellows)*, p. 114<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 154](https://archive.org/details/poeticedda00edda/page/n153/mode/1up) (printed 114)
 
   > Ring: the ring Draupnir
 
@@ -732,7 +744,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 155.
 
-- *The Poetic Edda (Bellows)*, p. 115<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 155](https://archive.org/details/poeticedda00edda/page/n154/mode/1up) (printed 115)
+- *The Poetic Edda (Bellows)*, p. 115<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 155](https://archive.org/details/poeticedda00edda/page/n154/mode/1up) (printed 115)
 
   > Skirnir begins a curse which, by the power of his magic staff, is to fall on Gerth if she refuses Freyr.
 
@@ -829,7 +841,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 110.
 
-- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
+- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
 
   > the giant Beli
 
@@ -851,7 +863,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 205.
 
-- *The Poetic Edda (Bellows)*, p. 165<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 205](https://archive.org/details/poeticedda00edda/page/n204/mode/1up) (printed 165)
+- *The Poetic Edda (Bellows)*, p. 165<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 205](https://archive.org/details/poeticedda00edda/page/n204/mode/1up) (printed 165)
 
   > The daughter of Gymir: Gerth
 
@@ -873,7 +885,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 62.
 
-- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
+- *The Poetic Edda (Bellows)*, p. 22<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 62](https://archive.org/details/poeticedda00edda/page/n61/mode/1up) (printed 22)
 
   > Surt: the ruler of the fire-world.
 
@@ -1153,7 +1165,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 14 (`poetic-edda`). Bo
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, notes that in both manuscripts of the poem Njord's wife <ins>Skadi</ins><sup>→ norse/skadi</sup> speaks to Skirnir.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 108<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 148](https://archive.org/details/poeticedda00edda/page/n147/mode/1up) (printed 108)
+- *The Poetic Edda (Bellows)*, p. 108<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 148](https://archive.org/details/poeticedda00edda/page/n147/mode/1up) (printed 108)
 
   > both manuscripts have “Then Skathi said:” (Skathi was Njorth’s wife)
 
@@ -1181,7 +1193,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 14 (`poetic-edda`). Bo
 
   ✅ Found word for word on scan page 148.
 
-- *The Poetic Edda (Bellows)*, p. 108<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 148](https://archive.org/details/poeticedda00edda/page/n147/mode/1up) (printed 108)
+- *The Poetic Edda (Bellows)*, p. 108<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 148](https://archive.org/details/poeticedda00edda/page/n147/mode/1up) (printed 108)
 
   > My son: both manuscripts, and many editors, have “our son,” which, of course, goes with the introduction of Skathi in the prose.
 
@@ -1305,7 +1317,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). �
 
 <strong>Henry Adams Bellows, translator of the <em>Poetic Edda</em>, names a boar sacred to Freyr as part of the rites of Yule, the new year feast.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 284<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 326](https://archive.org/details/poeticedda00edda/page/n325/mode/1up) (printed 284)
+- *The Poetic Edda (Bellows)*, p. 284<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 326](https://archive.org/details/poeticedda00edda/page/n325/mode/1up) (printed 284)
 
   > a boar consecrated to Freyr, an integral part of the Yule rites
 
@@ -1440,7 +1452,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/freyr` | `en` | `sha256:2298d3f771411575a00800ebb6e38cc9219878a5ab05164ff65e0c4b0b9d744e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/freyr` | `en` | `sha256:e71e118edb510c11a69fe32ac078dc75093ab76c432616b11e8771a03a6a9f5c` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:skidbladnir` | `en` | `sha256:83cd61fad524ba356e31ca8efdfde3e5285d8878e036469002e3b3a51df5adad`<br>recorded with `with: norse/freyr` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyr-engraving-smk` | `en` | `sha256:e20db6ae556d5329c7d19566b05663964e6f7d28aae9c3055da75e4e8810ddba` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -1,4 +1,4 @@
-# Frigg. Approved by the checks in both languages, 2026-12-24.
+# Frigg. Approved by the checks in both languages, 2026-12-26.
 id: frigg
 pantheon: norse
 type: god
@@ -28,7 +28,7 @@ domains:
 symbols:
   - id: falcon-guise
     name:
-      en: a falcon guise
+      en: falcon guise
       pl: sokola szata
     cites:
       - source: prose-edda
@@ -38,16 +38,25 @@ symbols:
         pages: [184]
         quotes:
           - text: when he once flew out to amuse himself in Frigg's falcon-guise
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "19"
+        volume: juengere-edda
+        pages: [168]
+        quotes:
+          - text: "Man nennt fie Sjörgyns Tochter, Ddins Weib, Balders Mutter"
+          - text: "Herrin der Sulla, des Salfengewandes und von Senfalir"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:82d709b7c6d86636
+      date: 2026-12-26
+      fingerprint: sha256:dc8b76b3e8cb48cb
 relatives:
   - id: parent-fjorgvin
     kind: parent
     name:
       en: Fjorgvin
       pl: Fjorgwin
+    ref: fjorgvin
     cites:
       - source: prose-edda
         work: gylfe
@@ -58,8 +67,8 @@ relatives:
           - text: His wife hight Frigg, and she was the daughter of Fjorgvin
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9af05d23f18d54d1
+      date: 2026-12-26
+      fingerprint: sha256:4cff3977ac7757b0
   - id: consort-odin
     kind: consort
     name:
@@ -78,12 +87,83 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:213a2738074ad0d0
+  - id: consort-vili
+    kind: consort
+    name:
+      en: Vili
+      pl: Wili
+    ref: vili
+    variant: v-brothers
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "26"
+        volume: poetic-edda
+        pages: [200]
+        quotes:
+          - text: "Be silent, Frigg! thou art Fjorgyn’s wife"
+          - text: "For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain."
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "3"
+        volume: heimskringla-1
+        pages: [242]
+        quotes:
+          - text: "that his two brothers took it upon themselves to divide his estate ; but both of them took his wife Frigg to themselves."
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 160
+        volume: poetic-edda
+        pages: [200]
+        quotes:
+          - text: "Vili and Ve: Othin’s brothers"
+          - text: "during one of Othin’s protracted absences, his two brothers took Frigg as their mistress"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:92801141d3e7357b
+  - id: consort-ve
+    kind: consort
+    name:
+      en: Ve
+      pl: We
+    ref: ve
+    variant: v-brothers
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "26"
+        volume: poetic-edda
+        pages: [200]
+        quotes:
+          - text: "Be silent, Frigg! thou art Fjorgyn’s wife"
+          - text: "For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain."
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "3"
+        volume: heimskringla-1
+        pages: [242]
+        quotes:
+          - text: "that his two brothers took it upon themselves to divide his estate ; but both of them took his wife Frigg to themselves."
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 160
+        volume: poetic-edda
+        pages: [200]
+        quotes:
+          - text: "Vili and Ve: Othin’s brothers"
+          - text: "during one of Othin’s protracted absences, his two brothers took Frigg as their mistress"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:489670dc4270a205
   - id: child-baldr
     kind: child
     name:
       en: Baldr
       pl: Baldur
     ref: baldr
+    otherParent: consort-odin
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -108,8 +188,8 @@ relatives:
           - text: Ddins Weib, Balders Mutter
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f67293367d35de95
+      date: 2026-12-26
+      fingerprint: sha256:1460582be063b517
 
 image: frigg-engraving-smk
 
@@ -902,10 +982,34 @@ variants:
       en: Odin's two brothers
       pl: Dwaj bracia Odyna
     claims:
+      - id: v-brothers-3
+        text:
+          en: "In the *Poetic Edda*, Loki insults Frigg by saying that Odin's brothers, Vili and Ve, have shared her bed."
+          pl: "W *Eddzie poetyckiej* Loki znieważa Frigg, mówiąc, że bracia Odyna, Wili i We, dzielili z nią łoże."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "26"
+            volume: poetic-edda
+            pages: [200]
+            quotes:
+              - text: "Be silent, Frigg! thou art Fjorgyn’s wife"
+              - text: "For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain."
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 160
+            volume: poetic-edda
+            pages: [200]
+            quotes:
+              - text: "Vili and Ve: Othin’s brothers"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:2c88e6f1e5c1b7e4
       - id: v-brothers-1
         text:
-          en: In the *Heimskringla*, Odin, a chief in Asia, is away so long that his two brothers share his wife, Frigg.
-          pl: W *Heimskringli* Odyn, wódz w Azji, jest nieobecny tak długo, że jego dwaj bracia dzielą się jego żoną, Frigg.
+          en: In the *Heimskringla*, Odin, a chief in Asia, is away so long that his brothers share Frigg, until he returns and takes her back.
+          pl: W *Heimskringli* Odyn, wódz w Azji, jest nieobecny tak długo, że bracia dzielą się jego żoną, Frigg, dopóki on nie wróci i nie weźmie jej z powrotem do siebie.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -921,28 +1025,12 @@ variants:
                 page: 241
               - text: had been so long away that the people of Asa doubted if he would ever return home,
                 page: 242
-              - text: both of them took his wife Frigg to themselves.
+              - text: both of them took his wife Frigg to themselves. Odin soon after returned home, and took his mfe back.
                 page: 242
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:4faaf05d3546534e
-      - id: v-brothers-2
-        text:
-          en: Then he comes home and takes her back.
-          pl: Potem Odyn wraca do domu i bierze Frigg z powrotem do siebie.
-        cites:
-          - source: heimskringla
-            work: ynglinga-saga
-            passage: "3"
-            volume: heimskringla-1
-            pages: [242]
-            quotes:
-              - text: both of them took his wife Frigg to themselves. Odin soon after returned home, and took his mfe back.
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:d06818491a2c6b14
+          date: 2026-12-26
+          fingerprint: sha256:31c0595be36ba9eb
 
 flags:
   - note: "Name in running text. The guide (section 12) allows only the main name there, whatever the book prints. Recommended: write Frigg for Frigga in golden-image-1, golden-image-2 and golden-image-4; the form Frigga stays among the other spellings."
@@ -962,6 +1050,11 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "The symbol again: this replaces the answer of the flag before it for the list of symbols. Bellows (p. 175) takes the feather dress and the falcon guise of Freyja for one thing, and one thing has one name on every page (guide, section 7). Recommended: “falcon guise”, „sokola szata”, for both goddesses; the sentences that retell the poem keep the feather dress."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - note: "Names new with this page. Recommended: Geirrod (Geirroda), Agnar (Agnara), Fjorgwin (Fjorgwina), Fulla (Fulli), Grimnir (Grimnira, but „pod imieniem Grimnir”), Longobardowie (Longobardów), Gotlandia (Gotlandii); Hlin, Gna and Fensalir not declined; Saxo’s Paulus stays Paulus, as in the English."
     by: checker
     lang: pl
@@ -970,18 +1063,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:50282a15a70235d3c4f21d5edb507becb9f7bc0f48c3a8cda2da984b58fb6d47
+    date: 2026-12-26
+    fingerprint: sha256:efde86f900ddd4fd23c776bc57b00f6b216951b3d40137a191a2c93eff4ac805
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:bd65f6b61e6a3fdc6d03ca1e746d0f16a2be833d1d9e4db7189eece6f3dac21f
-    of: sha256:a2625474337aa79bfb3f46ed7a244ee5dc23522b91a4fa8ae264db8d402cf3ad
+    date: 2026-12-26
+    fingerprint: sha256:b7b5e959e503c242f3216735415a772e32bead0fedd18e9078c3cf66a6414303
+    of: sha256:9330e1919a7917b37a4365c6defaac0769a39dd2f1104d61d431bfe7130dd218
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:50282a15a70235d3c4f21d5edb507becb9f7bc0f48c3a8cda2da984b58fb6d47
+    date: 2026-12-26
+    fingerprint: sha256:efde86f900ddd4fd23c776bc57b00f6b216951b3d40137a191a2c93eff4ac805
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:bd65f6b61e6a3fdc6d03ca1e746d0f16a2be833d1d9e4db7189eece6f3dac21f
+    date: 2026-12-26
+    fingerprint: sha256:b7b5e959e503c242f3216735415a772e32bead0fedd18e9078c3cf66a6414303

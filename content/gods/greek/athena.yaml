@@ -1,4 +1,4 @@
-# Athena. Approved by the checks in both languages, 2026-12-24.
+# Athena. Approved by the checks in both languages, 2026-12-26.
 id: athena
 pantheon: greek
 type: god
@@ -206,6 +206,7 @@ relatives:
   - id: parent-metis
     kind: parent
     name: { en: Metis, pl: Metyda }
+    ref: metis
     cites:
       - source: hesiod
         work: theogony
@@ -224,11 +225,12 @@ relatives:
           - text: "even Metis, Athena’s mother"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:8d0d1a642bafa9f5
+      date: 2026-12-26
+      fingerprint: sha256:18bb340d9995c94b
   - id: parent-pallas
     kind: parent
     name: { en: Pallas, pl: Pallas }
+    ref: pallas
     variant: v-father
     cites:
       - source: smith
@@ -239,13 +241,14 @@ relatives:
           - text: "as the daughter of Pallas, the winged giant"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:07e55f64ccf7a18c
+      date: 2026-12-26
+      fingerprint: sha256:9120e547c7f972eb
   - id: parent-poseidon
     kind: parent
     name: { en: Poseidon, pl: Posejdon }
     ref: poseidon
-    variant: v-father
+    variant: v-poseidon
+    oneSided: "The page of Poseidon has twelve children already, the most that the guide allows, and no sentence on it says whose daughter Athena is, so this version, one line of Smith's Dictionary, would differ from nothing there."
     cites:
       - source: smith
         passage: Athena
@@ -255,8 +258,24 @@ relatives:
           - text: "calls Athena a daughter of Poseidon and Tritonis"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:180ae93eee87329e
+      date: 2026-12-26
+      fingerprint: sha256:70f5d4942f261b49
+  - id: parent-tritonis
+    kind: parent
+    name: { en: Tritonis, pl: Trytonis }
+    ref: tritonis
+    variant: v-poseidon
+    cites:
+      - source: smith
+        passage: "Athena"
+        volume: smith-1
+        pages: [416]
+        quotes:
+          - text: "calls Athena a daughter of Poseidon and Tritonis"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:9eb8bb6793d7b934
   - id: counterpart-minerva
     kind: counterpart
     name: { en: Minerva, pl: Minerwa }
@@ -1479,23 +1498,53 @@ variants:
       - id: v-father-1
         text:
           en:
-            Smith's *Dictionary* also reports traditions in which the father of Athena is the
-            winged giant Pallas, or Poseidon.
-          pl: "*Słownik* Smitha podaje też tradycje, według których ojcem Ateny jest skrzydlaty olbrzym Pallas albo Posejdon."
+            Smith's *Dictionary* also reports a tradition in which the father of Athena is the
+            winged giant Pallas.
+          pl: "*Słownik* Smitha podaje też tradycję, według której ojcem Ateny jest skrzydlaty olbrzym Pallas."
         cites:
           - source: smith
             passage: Athena
             volume: smith-1
-            pages: [415, 416]
+            pages: [415]
             quotes:
               - text: "as the daughter of Pallas, the winged giant"
-                page: 415
-              - text: "calls Athena a daughter of Poseidon and Tritonis"
-                page: 416
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:f2dde89b349a2545
+          date: 2026-12-26
+          fingerprint: sha256:6bd17d9b758541d6
+  - id: v-poseidon
+    of: parent-zeus
+    claims:
+      - id: v-poseidon-1
+        text:
+          en: "In a third tradition, which Smith's *Dictionary* places in Libya, Athena is a daughter of [[poseidon|Poseidon]] and Tritonis."
+          pl: "Według trzeciej tradycji, którą *Słownik* Smitha umieszcza w Libii, Atena jest córką [[poseidon|Posejdona]] i Trytonis."
+        cites:
+          - source: smith
+            passage: "Athena"
+            volume: smith-1
+            pages: [416]
+            quotes:
+              - text: "A third tradition carries us to Libya, and calls Athena a daughter of Poseidon and Tritonis"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:d5e3bfc18b50b443
+      - id: v-poseidon-2
+        text:
+          en: "She once becomes angry with her father and goes to Zeus, who makes her his own daughter."
+          pl: "Pewnego razu gniewa się ona na ojca i idzie do Zeusa, a ten czyni ją własną córką."
+        cites:
+          - source: smith
+            passage: "Athena"
+            volume: smith-1
+            pages: [416]
+            quotes:
+              - text: "Athena, says Herodotus (iv. 180), on one occasion became angry with her father and went to Zeus, who made her his own daughter"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:13bc54424611a19c
   - id: v-atthis
     of: erichthonius-2
     claims:
@@ -1520,6 +1569,12 @@ variants:
           fingerprint: sha256:932de62923e9930f
 
 flags:
+  - note: "Which Polish form has Tritonis, the mother of Athena in the Libyan version? Recommended: Trytonis, not declined, like Tryton for the river."
+    by: drafter
+    lang: pl
+    date: 2026-12-26
+    status: resolved
+    answer: "Trytonis is taken. (standing rule of the owner, 2026-12-24)"
   - note: "Which version of the birth is the main one? The owner wants both accounts of the Theogony on this page. Recommended: both stand in one block, the first as the main line, the second named as the second account; Apollodorus is the variant."
     by: drafter
     date: 2026-12-24
@@ -1553,18 +1608,18 @@ flags:
     answer: "These forms are taken; later Greek pages follow them (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:2ba439ac02b99927dd35d56f65ff4932633ea331bfed0a5bb296480259ebccc9
+    date: 2026-12-26
+    fingerprint: sha256:e1d03576cdc86a0d02a0b1d6ad641b2ac451747c6a66ce91c10f3bd50a43e133
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:631c0086a43d6ea5303d296bf83ed7a222ff50cc25cee4a224b73dc66f1754b7
-    of: sha256:8012164fbc4869eebf6a334db4064733cff017981703a71d047dcc31005c0bab
+    date: 2026-12-26
+    fingerprint: sha256:f541a7117bddb0a27a42a0675ce7f40e36d8155134ab9e512f4218932a8729fd
+    of: sha256:700e358168d3ee2fed61718cf623edb9c9ff9c540168352757e27b6c3c6b744a
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:2ba439ac02b99927dd35d56f65ff4932633ea331bfed0a5bb296480259ebccc9
+    date: 2026-12-26
+    fingerprint: sha256:e1d03576cdc86a0d02a0b1d6ad641b2ac451747c6a66ce91c10f3bd50a43e133
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:631c0086a43d6ea5303d296bf83ed7a222ff50cc25cee4a224b73dc66f1754b7
+    date: 2026-12-26
+    fingerprint: sha256:f541a7117bddb0a27a42a0675ce7f40e36d8155134ab9e512f4218932a8729fd
