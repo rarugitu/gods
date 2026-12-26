@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](bastet.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/bastet`, [`content/gods/egyptian/bastet.yaml`](../../../content/gods/egyptian/bastet.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:1426fde5aaee0009ffcfca7e5a8b5d24d0bd56e94b04a7f0ed1b97eda2909c25`
+- **Fingerprint of the Polish text:** `sha256:6984f8f900cfb414bde085c8145eba81dbbee5d05ff14577af8cc9dc23469e96`
 
 ## <a id="contents"></a>Contents
 
@@ -37,6 +37,8 @@ Nothing on this sheet is marked for attention.
 | Symbol `lioness-head` | Head of a lioness | głowa lwicy |
 | Symbol `sistrum` | Sistrum | sistrum |
 | Relative `ra` | Ra | Ra |
+| Relative `ra-consort` | Ra | Ra |
+| Relative `ptah` | Ptah | Ptah |
 | Relative `nefertem` | Nefertem | Nefertem |
 | Relative `mihos` | Mi-hos | Mihos |
 | Relative `artemis` | Artemis | Artemida |
@@ -46,6 +48,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `spells` | In the spells | W zaklęciach |
 | Title of the myth `nature` | Cat and lioness | Kotka i lwica |
 | Title of the variant `v-parents` | Child of Isis and Osiris | Dziecko Izydy i Ozyrysa |
+| Title of the variant `v-nefertem` | Mother of Nefertem | Matka Nefertema |
 
 The same in every language: Bast (`egy-Latn`, Ancient Egyptian); Bubastis (`en`, English); Ubastet (`en`, English); Bastat (`pl`, Polski); Bubastis (`pl`, Polski).
 
@@ -55,8 +58,10 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | Domain `fire` | Fire | Ogień |
 | Domain `sun` | Sun | Słońce |
+| Domain `moon` | Moon | Księżyc |
 | Domain `childbirth` | Childbirth | Porody |
 | Heading over relatives of kind `parent` | Parents | Rodzice |
+| Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
 | Heading over relatives of kind `counterpart` | Counterparts | Odpowiedniki |
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
@@ -95,13 +100,18 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-nature-3"></a>`nature-3` | The scholar Müller explains that she is often identified with Sekhmet, and so she often has the head of a lioness. | Uczony Müller wyjaśnia, że Bastet jest często utożsamiana z Sachmet i dlatego często ma głowę lwicy. |
 | <a id="st-nature-4"></a>`nature-4` | Of the two fire goddesses, Budge writes, Bastet has the milder heat, which makes plants grow and seeds sprout. | Z dwóch bogiń ognia, pisze Budge, to Bastet ma łagodniejsze ciepło, dzięki któremu rosną rośliny i kiełkują nasiona. |
 | <a id="st-nature-5"></a>`nature-5` | He also counts her among the goddesses of the birth chamber, with a special influence over pregnant women. | Budge zalicza ją także do bogiń komnaty porodowej, ze szczególnym wpływem na kobiety w ciąży. |
-| <a id="st-nature-6"></a>`nature-6` | Both scholars name Nefertem as her son, but also as the son of Sekhmet. | Obaj uczeni wymieniają Nefertema jako syna Bastet, ale także jako syna Sachmet. |
 
 ### Variant: Child of Isis and Osiris
 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-parents-1"></a>`v-parents-1` | Herodotus reports that Egyptians made her a child of <ins>Osiris</ins><sup>→ egyptian/osiris</sup> and <ins>Isis</ins><sup>→ egyptian/isis</sup> and a sister of <ins>Horus</ins><sup>→ egyptian/horus</sup>. | Herodot podaje, że Egipcjanie uważali Bastet za dziecko <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup> i <ins>Izydy</ins><sup>→ egyptian/isis</sup> oraz siostrę <ins>Horusa</ins><sup>→ egyptian/horus</sup>. |
+
+### Variant: Mother of Nefertem
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-nefertem-1"></a>`v-nefertem-1` | Budge and Müller name Nefertem as her son, but also as the son of Sekhmet. | Budge i Müller wymieniają Nefertema jako jej syna, ale także jako syna Sachmet. |
 
 ### Worship
 
@@ -140,9 +150,9 @@ Each citation of the page once, as the English and the Polish page print it.
 | Müller, *Egyptian Mythology*, p. 150 | Müller, *Egyptian Mythology*, s. 150 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 446 | Budge, *The Gods of the Egyptians, t. 1*, s. 446 |
 | *The Egyptian Book of the Dead*, ch. 164, p. 336, trans. Naville | *Egipska Księga Umarłych*, rozdz. 164, s. 336, przeł. Naville (ang.) |
+| Müller, *Egyptian Mythology*, p. 137 | Müller, *Egyptian Mythology*, s. 137 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 520 | Budge, *The Gods of the Egyptians, t. 1*, s. 520 |
 | Müller, *Egyptian Mythology*, p. 140 | Müller, *Egyptian Mythology*, s. 140 |
-| Müller, *Egyptian Mythology*, p. 137 | Müller, *Egyptian Mythology*, s. 137 |
 | Herodotus, *History* 2\.42, trans. Macaulay | Herodot, *Dzieje* 2\.42, przeł. Macaulay (ang.) |
 | Herodotus, *History* 2\.156, trans. Macaulay | Herodot, *Dzieje* 2\.156, przeł. Macaulay (ang.) |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 444 | Budge, *The Gods of the Egyptians, t. 1*, s. 444 |
@@ -204,7 +214,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/bastet` | `pl` | `sha256:1426fde5aaee0009ffcfca7e5a8b5d24d0bd56e94b04a7f0ed1b97eda2909c25` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/bastet` | `pl` | `sha256:6984f8f900cfb414bde085c8145eba81dbbee5d05ff14577af8cc9dc23469e96` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:bastet-statuette-met` | `pl` | `sha256:700f8424dad117e2bb73229c3edc090e61b782eac2fe744d7359f55faa9b2fd7` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/bastet pl` prints it from the content file.

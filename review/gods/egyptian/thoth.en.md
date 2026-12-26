@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/thoth`, [`content/gods/egyptian/thoth.yaml`](../../../content/gods/egyptian/thoth.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 55 (40 sentences, 5 domains, 4 symbols, 4 relatives, 2 cited name forms)
-- **Checker's verdicts:** 53 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 56 (40 sentences, 5 domains, 4 symbols, 5 relatives, 2 cited name forms)
+- **Checker's verdicts:** 54 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 178; 178 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e956bf2bb782f5df4998d17548e4ef702c88f8bcd833a277bba3dfd57497ff08`
+- **Quoted passages:** 183; 183 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:2bf81d79b1727c5fbce96f8504c464ecb0cd4630ba8ec180751626a62877b771`
 
 ## <a id="contents"></a>Contents
 
@@ -273,13 +273,47 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-25).
 
-#### <a id="st-isis"></a>`isis`
+#### <a id="st-nut"></a>`nut`
 
-<strong>Children: Isis<sup>→ egyptian/isis</sup></strong>
+<strong>Unions: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
 
 Belongs to the variant [`v-isis`](#var-v-isis), not to the main version.
 
-- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278)
+
+  > Hermes being in love with the Goddess, came to conjunction \[with her\]
+
+  ✅ Found word for word on scan page 300.
+
+- *Legends of the Gods (Budge)*, p. 214<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 340](https://archive.org/details/india.history.resource.91924/page/n340/mode/1up) (printed 214)
+
+  > The Egyptian Tebuti, or Thoth
+
+  ✅ Found word for word on scan page 340.
+
+- *Legends of the Gods (Budge)*, p. 215<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 341](https://archive.org/details/india.history.resource.91924/page/n341/mode/1up) (printed 215)
+
+  > The goddess Rhea
+
+  ✅ Found word for word on scan page 341.
+
+  > the Sky-goddess
+
+  ✅ Found word for word on scan page 341.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-isis"></a>`isis`
+
+<strong>Children: Isis<sup>→ egyptian/isis</sup> · otherParent: `nut`</strong>
+
+Belongs to the variant [`v-isis`](#var-v-isis), not to the main version.
+
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278), [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
+
+  > Hermes being in love with the Goddess, came to conjunction \[with her\]
+
+  ✅ Found word for word on scan page 300.
 
   > Isis from Hermes
 
@@ -291,11 +325,13 @@ Belongs to the variant [`v-isis`](#var-v-isis), not to the main version.
 
   ✅ Found word for word on scan page 340.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-hermes"></a>`hermes`
 
 <strong>Counterparts: Hermes<sup>→ greek/hermes</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - *Legends of the Gods (Budge)*, p. 214<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 340](https://archive.org/details/india.history.resource.91924/page/n340/mode/1up) (printed 214)
 
@@ -309,7 +345,7 @@ Belongs to the variant [`v-isis`](#var-v-isis), not to the main version.
 
   ✅ Found word for word on scan page 465.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1175,7 +1211,7 @@ Differs from [`five-days-5`](#st-five-days-5) (Myth: Five days won from the moon
 
 Main version: rank 23 (`isis-and-osiris`). This variant: rank 23 (`isis-and-osiris`). Both rest on the same source.
 
-Relatives that belong to this variant: [`isis`](#st-isis).
+Relatives that belong to this variant: [`nut`](#st-nut), [`isis`](#st-isis).
 
 #### <a id="st-v-isis-1"></a>`v-isis-1`
 
@@ -1201,11 +1237,13 @@ Relatives that belong to this variant: [`isis`](#st-isis).
 
 ✅ **Checker: supported** (2026-12-25).
 
-### <a id="var-v-self"></a>Variant `v-self`: Self-created, or come from Ptah
+### <a id="var-v-self"></a>Variant `v-self`: Self-created
 
 Differs from [`ra`](#st-ra) (Relatives): Parents: Ra<sup>→ egyptian/ra</sup>
 
 Main version: rank 21 (`legends-of-the-gods`). This variant: rank 31 (`gods-of-the-egyptians`). ✅ The main version has the higher-ranked source.
+
+No relative carries this variant. Reason given: This version gives him no parents.
 
 #### <a id="st-v-self-1"></a>`v-self-1`
 
@@ -1222,6 +1260,14 @@ Main version: rank 21 (`legends-of-the-gods`). This variant: rank 31 (`gods-of-t
   ✅ Found word for word on scan page 443.
 
 ✅ **Checker: supported** (2026-12-25).
+
+### <a id="var-v-ptah"></a>Variant `v-ptah`: Come from Ptah
+
+Differs from [`ra`](#st-ra) (Relatives): Parents: Ra<sup>→ egyptian/ra</sup>
+
+Main version: rank 21 (`legends-of-the-gods`). This variant: rank 33 (`mueller`). ✅ The main version has the higher-ranked source.
+
+No relative carries this variant. Reason given: The text lets the whole world come from Ptah and tells of no birth, so it makes no parent.
 
 #### <a id="st-v-self-2"></a>`v-self-2`
 
@@ -1424,7 +1470,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/thoth` | `en` | `sha256:e956bf2bb782f5df4998d17548e4ef702c88f8bcd833a277bba3dfd57497ff08` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/thoth` | `en` | `sha256:2bf81d79b1727c5fbce96f8504c464ecb0cd4630ba8ec180751626a62877b771` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:thoth-statuette-met` | `en` | `sha256:a6428ffa8f29e099db2d91f2655e28dba3804501f9ccf28fadb25836bc06e92d` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/thoth en` prints it from the content file.

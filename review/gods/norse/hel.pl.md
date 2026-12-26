@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hel.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/hel`, [`content/gods/norse/hel.yaml`](../../../content/gods/norse/hel.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 38 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:7748f6fa73b5eb5f226bcd5ad0d3cbf491ba036aa4ccecbed5294e73609e444c`
+- **Fingerprint of the Polish text:** `sha256:0f75e94fe5136546166631a520f8a24a9b7bd379568bdb83ce7ca05716847b95`
 
 ## <a id="contents"></a>Contents
 
@@ -233,7 +233,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/hel` | `pl` | `sha256:7748f6fa73b5eb5f226bcd5ad0d3cbf491ba036aa4ccecbed5294e73609e444c` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/hel` | `pl` | `sha256:0f75e94fe5136546166631a520f8a24a9b7bd379568bdb83ce7ca05716847b95` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hel-illustration-toronto` | `pl` | `sha256:c7ec6fecfa0a5fa18e2c90b545936bdacba1174498f526ac6e39a3901dd56582` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/hel pl` prints it from the content file.

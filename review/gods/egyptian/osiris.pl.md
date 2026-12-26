@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](osiris.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/osiris`, [`content/gods/egyptian/osiris.yaml`](../../../content/gods/egyptian/osiris.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Sentences:** 64 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 68 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:5d3df3ed1341b53ce63f8a621e98400b7b5efd2136f74986a507aa9c730f59bb`
+- **Fingerprint of the Polish text:** `sha256:8935c9c861e41ff5df7db2725b10e874d1b8c6acea10a31e4b06e31471e90482`
 
 ## <a id="contents"></a>Contents
 
@@ -51,6 +51,7 @@ Nothing on this sheet is marked for attention.
 | Relative `nephthys-consort` | Nephthys | Neftyda |
 | Relative `horus` | Horus | Horus |
 | Relative `anubis` | Anubis | Anubis |
+| Relative `horus-the-elder-child` | Horus the Elder | Horus Starszy |
 | Relative `dionysus` | Dionysus | Dionizos |
 | Relative `hades` | Hades | Hades |
 | Title of the myth `reign` | King of the Two Lands | Król Obu Krajów |
@@ -60,6 +61,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `judge` | The judgment of the dead | Sąd nad zmarłymi |
 | Title of the variant `v-ra` | Son of the sun god | Syn boga słońca |
 | Title of the variant `v-shu` | Son of Shu and Tefnut | Syn Szu i Tefnut |
+| Title of the variant `v-elder` | Father of Horus the Elder | Ojciec Horusa Starszego |
 | Title of the variant `v-death` | Struck down or drowned | Powalony albo utopiony |
 | Title of the variant `v-pieces` | How many pieces | Ile części |
 
@@ -136,6 +138,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-raised-2"></a>`raised-2` | She flies round the earth with cries of grief and does not alight until she has found him. | Lata wokół ziemi, krzycząc z żalu, i nie siada, dopóki go nie znajdzie. |
 | <a id="st-raised-3"></a>`raised-3` | She makes air with her wings and raises up his helpless limbs. | Swoimi skrzydłami tworzy powietrze i podnosi jego bezwładne kończyny. |
 | <a id="st-raised-4"></a>`raised-4` | From him she conceives an heir, Horus, and brings the child up in secret. | Poczyna z nim dziedzica, Horusa, i wychowuje dziecko w ukryciu. |
+| <a id="st-raised-9"></a>`raised-9` | In Plutarch’s story, however, Horus is already being brought up when Set tears the body. | W opowieści Plutarcha Horus jest jednak już na wychowaniu, gdy Set rozrywa ciało Ozyrysa. |
 | <a id="st-raised-5"></a>`raised-5` | The <em>Book of the Dead</em>, the scholar Budge writes, is a funeral work that scribes copied for rich and poor alike. | <em>Księga Umarłych</em>, pisze uczony Budge, to dzieło pogrzebowe, które skrybowie przepisywali zarówno dla bogatych, jak i dla biednych. |
 | <a id="st-raised-6"></a>`raised-6` | In one of its spells the speaker tells Osiris that Horus avenges him and gathers his limbs and bones. | W jednym z jej zaklęć ten, kto je wypowiada, mówi Ozyrysowi, że Horus mści się za niego i zbiera jego kończyny i kości. |
 | <a id="st-raised-7"></a>`raised-7` | Osiris is raised up, and the speaker lets him stand alive for ever. | Ozyrys zostaje podniesiony, a wypowiadający zaklęcie sprawia, że bóg stoi żywy na wieki. |
@@ -158,12 +161,19 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-ra-1"></a>`v-ra-1` | In two spells of the <em>Book of the Dead</em> his father is the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>, not Geb. | W dwóch zaklęciach <em>Księgi Umarłych</em> jego ojcem jest bóg słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>, a nie Geb. |
+| <a id="st-v-ra-2"></a>`v-ra-2` | Plutarch too makes him a son of the sun god, whom he calls Helios. | Także Plutarch czyni Ozyrysa synem boga słońca, którego nazywa Heliosem. |
 
 ### Variant: Son of Shu and Tefnut
 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-shu-1"></a>`v-shu-1` | A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Osiris, in the other his parents. | Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej Szu i Tefnut są dziadkami Ozyrysa, w drugiej jego rodzicami. |
+
+### Variant: Father of Horus the Elder
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-elder-1"></a>`v-elder-1` | Some, Plutarch writes, make Horus the Elder a son of Osiris and Isis, who united before they were born. | Niektórzy, pisze Plutarch, uważają Horusa Starszego za syna Ozyrysa i Izydy, którzy połączyli się jeszcze przed swoimi narodzinami. |
 
 ### Variant: Struck down or drowned
 
@@ -219,12 +229,13 @@ Each citation of the page once, as the English and the Polish page print it.
 | Budge, *The Gods of the Egyptians, vol. 2*, pp. 130–131 | Budge, *The Gods of the Egyptians, t. 2*, s. 130–131 |
 | Plutarch, *On Isis and Osiris* 29, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 29, przeł. Mead (ang.) |
 | *The Book of the Dead*, ch. 128, p. 387, trans. Budge | *Księga Umarłych*, rozdz. 128, s. 387, przeł. Budge (ang.) |
+| *The Book of the Dead*, ch. 17, p. 94, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 94, przeł. Budge (ang.) |
+| Plutarch, *On Isis and Osiris* 12, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.) |
 | *Legends of the Gods*, p. 13, trans. Budge | *Legends of the Gods*, s. 13, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, pp. 26–29, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 26–29, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 181, pp. 617–618, trans. Budge | *Księga Umarłych*, rozdz. 181, s. 617–618, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 7, trans. Budge | *Legends of the Gods*, s. 7, przeł. Budge (ang.) |
 | Diodorus, *Historical Library*, book 1, p. 27, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 27, przeł. Booth (ang.) |
-| Plutarch, *On Isis and Osiris* 12, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.) |
 | Plutarch, *On Isis and Osiris* 14, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 14, przeł. Mead (ang.) |
 | *Legends of the Gods*, p. 105, trans. Budge | *Legends of the Gods*, s. 105, przeł. Budge (ang.) |
 | Diodorus, *Historical Library*, book 1, p. 24, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 24, przeł. Booth (ang.) |
@@ -250,8 +261,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead, texts outside the chapters*, pp. 25–26, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 25–26, przeł. Budge (ang.) |
 | *The Book of the Dead (Budge), vol. 1*, p. lxix | *Księga Umarłych (Budge), t. 1*, s. lxix |
 | *The Book of the Dead, texts outside the chapters*, pp. 29–30, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 29–30, przeł. Budge (ang.) |
-| *The Book of the Dead*, ch. 17, p. 94, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 94, przeł. Budge (ang.) |
 | *Legends of the Gods (Budge)*, p. 53 | *Legends of the Gods (Budge)*, s. 53 |
+| *Legends of the Gods (Budge)*, p. 215 | *Legends of the Gods (Budge)*, s. 215 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 25 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 25 |
 | *Legends of the Gods (Budge)*, p. xlix | *Legends of the Gods (Budge)*, s. xlix |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 126 | Budge, *The Gods of the Egyptians, t. 2*, s. 126 |
@@ -267,6 +278,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Diodorus, *Historical Library*, book 1, p. 28, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 28, przeł. Booth (ang.) |
 | Diodorus, *Historical Library*, book 1, p. 86, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 86, przeł. Booth (ang.) |
 | *The Book of the Dead (Budge), vol. 1*, p. 116 | *Księga Umarłych (Budge), t. 1*, s. 116 |
+| Budge, *The Gods of the Egyptians, vol. 2*, p. 122 | Budge, *The Gods of the Egyptians, t. 2*, s. 122 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 114 | Budge, *The Gods of the Egyptians, t. 1*, s. 114 |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 85 | Budge, *The Gods of the Egyptians, t. 2*, s. 85 |
 | Budge, *The Gods of the Egyptians, vol. 2*, pp. 85–86 | Budge, *The Gods of the Egyptians, t. 2*, s. 85–86 |
@@ -359,7 +371,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-djed"></a>Djed pillar (`glossary:djed`)
 
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -369,6 +381,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |---|---|---|
 | <a id="g-djed--g1"></a>`g1` | The djed is a pillar that stands for <ins>Osiris</ins><sup>→ egyptian/osiris</sup>; Budge explains it as his backbone or as the tree trunk that held his body. | Dżed to filar, który symbolizuje <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup>; Budge objaśnia go jako kręgosłup boga albo jako pień drzewa, w którym było jego ciało. |
 | <a id="g-djed--g2"></a>`g2` | He writes that it was set up every year at Mendes in memory of the god’s return to life. | Pisze, że filar ten ustawiano co roku w Mendes na pamiątkę powrotu boga do życia. |
+| <a id="g-djed--g3"></a>`g3` | In two other places he names the city of Busiris instead. | W dwóch innych miejscach podaje zamiast Mendes miasto Busiris. |
 
 ### <a id="g-ennead"></a>Ennead (`glossary:ennead`)
 
@@ -409,10 +422,10 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/osiris` | `pl` | `sha256:5d3df3ed1341b53ce63f8a621e98400b7b5efd2136f74986a507aa9c730f59bb` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/osiris` | `pl` | `sha256:8935c9c861e41ff5df7db2725b10e874d1b8c6acea10a31e4b06e31471e90482` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:ammit` | `pl` | `sha256:d6b5e45c32dfd572283d709cce8ca6d160c16d48764573bb426502fe97f00d7e`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:apis` | `pl` | `sha256:d8ce39ecc28fb3f771d3a5a3a780045a7dc30034174d4d168360383aed599951`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
-| `glossary:djed` | `pl` | `sha256:4cac07540f7c91bf2a7f548a040365edc609436c8ec2004c7d5305d8ab01965b`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `glossary:djed` | `pl` | `sha256:f62dd99b2212ba171fca50b7ec867034784ae91d604f5dc53745d06f8e4b248c`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:ennead` | `pl` | `sha256:047ccaf22056e12381ac6cd87a9b066ea274b62cc7cb2c16569e4c35b918b1f9`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:field-of-reeds` | `pl` | `sha256:9c73c53311ee538db1ab94c827a4691b33b3a849f8fca09c496d8fc0ad1a047e`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:osiris-statuette-cleveland` | `pl` | `sha256:6af36338b40b0ef91933cabdb2a24e5e66ad46bfe8ed4bf280eb0c166d842a87` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

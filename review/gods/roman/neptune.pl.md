@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](neptune.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/neptune`, [`content/gods/roman/neptune.yaml`](../../../content/gods/roman/neptune.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:f419a677d0500bd4539edcec46b9ff14070c948623aed2dfe8c4fd63ea403a43`
+- **Fingerprint of the Polish text:** `sha256:7ef2f68d7734b1d722e36c034088fa221b4c7452d11b87f62fafe8ce5266a7e2`
 
 ## <a id="contents"></a>Contents
 
@@ -37,12 +37,13 @@ Nothing on this sheet is marked for attention.
 | Relative `parent-saturn` | Saturn | Saturn |
 | Relative `parent-ops` | Ops | Ops |
 | Relative `sibling-jupiter` | Jupiter | Jowisz |
-| Relative `sibling-juno` | Juno | Junona |
 | Relative `sibling-pluto` | Pluto | Pluton |
+| Relative `sibling-juno` | Juno | Junona |
 | Relative `sibling-ceres` | Ceres | Ceres |
 | Relative `sibling-vesta` | Vesta | Westa |
 | Relative `consort-amphitrite` | Amphitrite | Amfitryta |
 | Relative `consort-salacia` | Salacia | Salacja |
+| Relative `consort-calyce` | Calyce | Kalyke |
 | Relative `child-messapus` | Messapus | Messapus |
 | Relative `child-cygnus` | Cygnus | Cyknus |
 | Relative `child-triton` | Triton | Tryton |
@@ -160,12 +161,17 @@ Each citation of the page once, as the English and the Polish page print it.
 | Virgil, *Aeneid* 5\.779–799, trans. Fairclough | Wergiliusz, *Eneida* 5\.779–799, przeł. Fairclough (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 490 | *Metamorfozy (Miller), t. 2*, s. 490 |
 | Hyginus, *Fabulae, the opening genealogies*, p. 11 (our translation) | Hyginus, *Fabulae, genealogie wstępne*, s. 11 (przekład własny) |
+| Ovid, *Metamorphoses* 1\.274–275, trans. Miller | Owidiusz, *Metamorfozy* 1\.274–275, przeł. Miller (ang.) |
 | Virgil, *Aeneid* 1\.124–130, trans. Fairclough | Wergiliusz, *Eneida* 1\.124–130, przeł. Fairclough (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 436 | *Metamorfozy (Miller), t. 2*, s. 436 |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Salacia | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Salacia |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cycnus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Cycnus |
+| Hyginus, *Fabulae*, fab. 157, p. 14 (our translation) | Hyginus, *Fabulae*, fab. 157, s. 14 (przekład własny) |
 | Virgil, *Aeneid* 7\.691–692, trans. Fairclough | Wergiliusz, *Eneida* 7\.691–692, przeł. Fairclough (ang.) |
 | Ovid, *Metamorphoses* 12\.72–73, trans. Miller | Owidiusz, *Metamorfozy* 12\.72–73, przeł. Miller (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 497 | *Metamorfozy (Miller), t. 2*, s. 497 |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Triton | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Triton |
+| Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation) | Hyginus, *Fabulae, genealogie wstępne*, s. 12 (przekład własny) |
 | Virgil, *Aeneid* 1\.138–145, trans. Fairclough | Wergiliusz, *Eneida* 1\.138–145, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 1\.52–86, trans. Fairclough | Wergiliusz, *Eneida* 1\.52–86, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 1\.128–129, trans. Fairclough | Wergiliusz, *Eneida* 1\.128–129, przeł. Fairclough (ang.) |
@@ -240,7 +246,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/neptune` | `pl` | `sha256:f419a677d0500bd4539edcec46b9ff14070c948623aed2dfe8c4fd63ea403a43` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/neptune` | `pl` | `sha256:7ef2f68d7734b1d722e36c034088fa221b4c7452d11b87f62fafe8ce5266a7e2` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:neptune-bust-met` | `pl` | `sha256:aa621396607b6f8f9d5a25343510b79be9ed2ebb1b5d07c10b772966927618f9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/neptune pl` prints it from the content file.

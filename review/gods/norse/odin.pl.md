@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](odin.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 88 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 89 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 4 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:baa5369a0645d9894680ee0913c758ff7032907183293d5c6d539fc4ded27ab0`
+- **Fingerprint of the Polish text:** `sha256:1be6dfafdd5748e1fb43a733b5e5af1a56e73b6a485e176b7229b47f00a19b16`
 
 ## <a id="contents"></a>Contents
 
@@ -48,6 +48,8 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `consort-jord` | Jord | Jord |
 | Relative `consort-rind` | Rind | Rind |
 | Relative `consort-gunnlod` | Gunnlod | Gunnlod |
+| Relative `consort-grid` | Grid | Grid |
+| Relative `consort-nine-sisters` | nine sisters | dziewięć sióstr |
 | Relative `consort-skadi` | Skadi | Skadi |
 | Relative `child-thor` | Thor | Thor |
 | Relative `child-baldr` | Baldr | Baldur |
@@ -57,6 +59,8 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `child-heimdall` | Heimdall | Heimdall |
 | Relative `child-bragi` | Bragi | Bragi |
 | Relative `child-hermod` | Hermod | Hermod |
+| Relative `child-jord` | Jord | Jord |
+| Relative `child-saeming` | Saeming | Saeming |
 | Title of the myth `world` | The making of the world | Stworzenie świata |
 | Title of the myth `wisdom` | The search for wisdom | W poszukiwaniu mądrości |
 | Title of the myth `mead` | The mead of poetry | Miód poezji |
@@ -79,6 +83,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Domain `wisdom` | Wisdom | Mądrość |
 | Domain `poetry` | Poetry | Poezja |
 | Domain `magic` | Magic | Magia |
+| Domain `dead` | The dead | Zmarli |
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
 | Heading over relatives of kind `consort` | Unions | Związki |
@@ -110,6 +115,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-world-3"></a>`world-3` | They set glowing sparks in the sky to light heaven and earth. | Umieszczają na niebie żarzące się iskry, by oświetlały niebo i ziemię. |
 | <a id="st-world-4"></a>`world-4` | From his eyebrows they build Midgard, a stronghold around the earth against the giants. | Z brwi Ymira budują Midgard, warownię wokół ziemi przeciw olbrzymom. |
 | <a id="st-world-5"></a>`world-5` | In the middle of the world they build <ins>Asgard</ins><sup>→ glossary:asgard</sup>, where the gods live. | Pośrodku świata budują <ins>Asgard</ins><sup>→ glossary:asgard</sup>, w którym mieszkają bogowie. |
+| <a id="st-world-9"></a>`world-9` | The <em>Prose Edda</em> calls Jord, the Earth, both Odin's daughter and his wife, but soon after it names Night and Annar as her parents. | <em>Edda prozaiczna</em> nazywa Jord, Ziemię, zarazem córką i żoną Odyna, ale zaraz potem podaje, że jej rodzicami są Noc i Annar. |
 | <a id="st-world-6"></a>`world-6` | In the <em>Poetic Edda</em>, three gods find the man Ask and the woman Embla, who have neither soul nor sense. | W <em>Eddzie poetyckiej</em> trzej bogowie znajdują mężczyznę Aska i kobietę Emblę, którzy nie mają ani duszy, ani rozumu. |
 | <a id="st-world-7"></a>`world-7` | Odin gives them soul; the other two give them sense, heat and colour. | Odyn daje im duszę, a dwaj pozostali – rozum, ciepło i barwę. |
 
@@ -223,6 +229,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Poetic Edda*, Hyndluljoth 2–3, trans. Bellows | *Edda poetycka*, Hyndluljoth 2–3, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 5, przeł. Anderson (ang.) |
 | *Poetic Edda*, Baldrs Draumar 2–4, trans. Bellows | *Edda poetycka*, Baldrs Draumar 2–4, przeł. Bellows (ang.) |
+| *Poetic Edda*, Grimnismol 14, trans. Bellows | *Edda poetycka*, Grimnismol 14, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 24, przeł. Anderson (ang.) |
 | *Poetic Edda*, Grimnismol 20, trans. Bellows | *Edda poetycka*, Grimnismol 20, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 39, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 39, przeł. Anderson (ang.) |
 | *Poetic Edda*, Grimnismol 19, trans. Bellows | *Edda poetycka*, Grimnismol 19, przeł. Bellows (ang.) |
@@ -237,12 +245,17 @@ Each citation of the page once, as the English and the Polish page print it.
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson (ang.) |
 | *Poetic Edda*, Baldrs Draumar 11, trans. Bellows | *Edda poetycka*, Baldrs Draumar 11, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 30, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 30, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 177, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 177, przeł. Anderson (ang.) |
+| *Prose Edda (Anderson)*, p. 289 | *Edda prozaiczna (Anderson)*, s. 289 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 27, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 27, przeł. Anderson (ang.) |
+| *The Poetic Edda (Bellows)*, pp. 166–167 | *Edda poetycka (Bellows)*, s. 166–167 |
 | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 9, przeł. Laing (ang.) |
 | *Poetic Edda*, Harbarthsljoth 9, trans. Bellows | *Edda poetycka*, Harbarthsljoth 9, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 14 | *Edda poetycka (Bellows)*, s. 14 |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (przekład własny) |
-| *The Poetic Edda (Bellows)*, pp. 166–167 | *Edda poetycka (Bellows)*, s. 166–167 |
 | *Prose Edda (Anderson)*, p. 276 | *Edda prozaiczna (Anderson)*, s. 276 |
 | *The Poetic Edda (Bellows)*, p. 218 | *Edda poetycka (Bellows)*, s. 218 |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 10, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 10, przeł. Anderson (ang.) |
 | *Poetic Edda*, Grimnismol 44, trans. Bellows | *Edda poetycka*, Grimnismol 44, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20, przeł. Anderson (ang.) |
 | *Poetic Edda*, Hovamol 139, trans. Bellows | *Edda poetycka*, Hovamol 139, przeł. Bellows (ang.) |
@@ -265,7 +278,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Edda (1828)*, p. 25, trans. Lelewel (Polish) | *Edda (1828)*, s. 25, przeł. Lelewel |
 | Snorri Sturluson, *Prose Edda*, Brage's Talk 4, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 4, przeł. Anderson (ang.) |
 | *Poetic Edda*, Hovamol 110, trans. Bellows | *Edda poetycka*, Hovamol 110, przeł. Bellows (ang.) |
-| *Poetic Edda*, Grimnismol 14, trans. Bellows | *Edda poetycka*, Grimnismol 14, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 37, przeł. Anderson (ang.) |
 | *Poetic Edda*, Vafthruthnismol 41, trans. Bellows | *Edda poetycka*, Vafthruthnismol 41, przeł. Bellows (ang.) |
 | *Poetic Edda*, Grimnismol 53, trans. Bellows | *Edda poetycka*, Grimnismol 53, przeł. Bellows (ang.) |
@@ -521,7 +533,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/odin` | `pl` | `sha256:baa5369a0645d9894680ee0913c758ff7032907183293d5c6d539fc4ded27ab0` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/odin` | `pl` | `sha256:1be6dfafdd5748e1fb43a733b5e5af1a56e73b6a485e176b7229b47f00a19b16` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:asgard` | `pl` | `sha256:f87eb3ad64c38b05ebcb64201720e54105fbeff8181f6259aa067434b99d18ea`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:draupnir` | `pl` | `sha256:43ce5e826102e6a24c4f56fbdc27e8d37ffbedf990a77d812d80ef00fe02a920`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:fenrir` | `pl` | `sha256:e124614d813a46641862943bbc895323ce0aad01129eaeb13f9a3378b137b283`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

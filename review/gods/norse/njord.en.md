@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/njord`, [`content/gods/norse/njord.yaml`](../../../content/gods/norse/njord.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 38 (31 sentences, 3 domains, 4 relatives)
 - **Checker's verdicts:** 38 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 95; 92 found word for word on the cited scan page, ⚠️ **3 not**
-- **Fingerprint of the English text and its evidence:** `sha256:276e7565d6d6fd9dae0de391b56813f1fdb6a82b4b4d55b6a483c652850e31bc`
+- **Quoted passages:** 97; 94 found word for word on the cited scan page, ⚠️ **3 not**
+- **Fingerprint of the English text and its evidence:** `sha256:8c7158b92aa85824e3d137f834f8620a0ffa0218f73f63125d401070ca906605`
 
 ## <a id="contents"></a>Contents
 
@@ -65,7 +65,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 92.
 
-- *The Poetic Edda (Bellows)*, p. 91<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
+- *The Poetic Edda (Bellows)*, p. 91<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
 
   > the home of Njorth, who calms the waves
 
@@ -111,7 +111,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-sister"></a>`consort-sister`
 
-<strong>Unions: Njord's sister</strong>
+<strong>Unions: Njord's sister<sup>→ norse/njord-sister, no page yet</sup></strong>
 
 - *Poetic Edda*, Lokasenna 36, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
 
@@ -129,7 +129,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 243.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-skadi"></a>`consort-skadi`
 
@@ -151,7 +151,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-freyr"></a>`child-freyr`
 
-<strong>Children: Freyr<sup>→ norse/freyr</sup></strong>
+<strong>Children: Freyr<sup>→ norse/freyr</sup> · otherParent: `consort-sister`</strong>
 
 - *Poetic Edda*, Grimnismol 43, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 141](https://archive.org/details/poeticedda00edda/page/n140/mode/1up) (printed 101)
 
@@ -169,11 +169,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-✅ **Checker: supported** (2026-12-24).
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 243](https://archive.org/details/heimskringlaorch00snor/page/n234/mode/1up) (printed 219)
+
+  > While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
+
+  ✅ Found word for word on scan page 243.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-freyja"></a>`child-freyja`
 
-<strong>Children: Freyja<sup>→ norse/freyja</sup></strong>
+<strong>Children: Freyja<sup>→ norse/freyja</sup> · otherParent: `consort-sister`</strong>
 
 - *Poetic Edda*, Thrymskvitha 22, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 220](https://archive.org/details/poeticedda00edda/page/n219/mode/1up) (printed 180)
 
@@ -191,7 +197,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-✅ **Checker: supported** (2026-12-24).
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 243](https://archive.org/details/heimskringlaorch00snor/page/n234/mode/1up) (printed 219)
+
+  > While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya.
+
+  ✅ Found word for word on scan page 243.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -502,7 +514,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, explains the name Noatun as "Ships'-Haven".</strong>
 
-- *The Poetic Edda (Bellows)*, p. 91<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
+- *The Poetic Edda (Bellows)*, p. 91<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
 
   > Noatun (“Ships’-Haven”) : the home of Njorth, who calms the waves
 
@@ -596,7 +608,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 202.
 
-- *The Poetic Edda (Bellows)*, p. 152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, p. 152<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Ægir: the sea-god
 
@@ -643,7 +655,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 203.
 
-- *The Poetic Edda (Bellows)*, p. 163<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
+- *The Poetic Edda (Bellows)*, p. 163<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
 
   > The son: Freyr.
 
@@ -882,7 +894,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/njord` | `en` | `sha256:276e7565d6d6fd9dae0de391b56813f1fdb6a82b4b4d55b6a483c652850e31bc` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/njord` | `en` | `sha256:8c7158b92aa85824e3d137f834f8620a0ffa0218f73f63125d401070ca906605` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:njord-illustration-california` | `en` | `sha256:30b1708abd8e239c2b4c1a0a62f0abf94ce340a35439616bc282af5c33c066ae` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/njord en` prints it from the content file.

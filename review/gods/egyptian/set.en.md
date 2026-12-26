@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/set`, [`content/gods/egyptian/set.yaml`](../../../content/gods/egyptian/set.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 65 (45 sentences, 3 domains, 5 symbols, 10 relatives, 2 cited name forms)
-- **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 8 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 67 (46 sentences, 3 domains, 5 symbols, 11 relatives, 2 cited name forms)
+- **Checker's verdicts:** 65 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 9 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 201; 201 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e1bd5da5295448e459c15d022c0fc4b22e35996b2aa5b466c42ba555f2405333`
+- **Quoted passages:** 204; 204 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:28823f8b81aa23311da66b51cd7a8001717eb7228b68500ecdf8c657b81240fa`
 
 ## <a id="contents"></a>Contents
 
@@ -29,6 +29,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
+- [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -181,7 +182,13 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 133.
 
-✅ **Checker: supported** (2026-12-25).
+- *Legends of the Gods (Budge)*, p. 209<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 335](https://archive.org/details/india.history.resource.91924/page/n335/mode/1up) (printed 209)
+
+  > The pig was associated with Set, or Typhon
+
+  ✅ Found word for word on scan page 335.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-ass"></a>`ass`
 
@@ -237,7 +244,7 @@ Name forms that carry a citation:
 
 #### <a id="st-geb"></a>`geb`
 
-<strong>Parents: Geb</strong>
+<strong>Parents: Geb<sup>→ egyptian/geb, no page yet</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -253,11 +260,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 133.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut</strong>
+<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
 
 - *The Book of the Dead*, ch. 86, p. 276, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 72](https://archive.org/details/bookofdeadenglis0002unse/page/n71/mode/1up) (printed 276)
 
@@ -265,11 +272,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 72.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Parents: Shu</strong>
+<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -283,11 +290,11 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-tefnut"></a>`tefnut`
 
-<strong>Parents: Tefnut</strong>
+<strong>Parents: Tefnut<sup>→ egyptian/tefnut, no page yet</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -301,7 +308,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-osiris"></a>`osiris`
 
@@ -359,9 +366,9 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 #### <a id="st-horus-the-elder"></a>`horus-the-elder`
 
-<strong>Siblings: Horus the Elder</strong>
+<strong>Siblings: Horus the Elder<sup>→ egyptian/horus-the-elder, no page yet</sup></strong>
 
-- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278), [scan page 301](https://archive.org/details/thricegreatesthe01hermuoft/page/n300/mode/1up) (printed 279), [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278), [scan page 301](https://archive.org/details/thricegreatesthe01hermuoft/page/n300/mode/1up) (printed 279)
 
   > They say that when Ehea
 
@@ -371,15 +378,29 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
+  > whom they call Apollo, and some call Elder Horus
+
+  ✅ Found word for word on scan page 301.
+
   > On the third that Typhon
 
   ✅ Found word for word on scan page 301.
 
-  > that he is called Elder Horus by Egyptians
+✅ **Checker: supported** (2026-12-26).
 
-  ✅ Found word for word on scan page 302.
+#### <a id="st-horus"></a>`horus`
 
-✅ **Checker: supported** (2026-12-25).
+<strong>Siblings: Horus<sup>→ egyptian/horus</sup></strong>
+
+Belongs to the variant [`v-horus`](#var-v-horus), not to the main version.
+
+- *The Book of the Dead*, ch. 38, p. 165, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 273](https://archive.org/details/bookofdeadenglis0001unse/page/n272/mode/1up) (printed 165)
+
+  > the two brother-gods Horus and Set
+
+  ✅ Found word for word on scan page 273.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-nephthys-consort"></a>`nephthys-consort`
 
@@ -395,7 +416,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 #### <a id="st-anubis"></a>`anubis`
 
-<strong>Children: Anubis<sup>→ egyptian/anubis</sup></strong>
+<strong>Children: Anubis<sup>→ egyptian/anubis</sup> · otherParent: `nephthys-consort`</strong>
 
 Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
@@ -415,7 +436,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
   ✅ Found word for word on scan page 339.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1201,6 +1222,26 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
 **Flag, answered** (checker, 2026-12-25): “The same creation story” and “in the first” point to a story that the page has not mentioned. Recommended, as on the page of Osiris: “A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
+### <a id="var-v-horus"></a>Variant `v-horus`: Brother of Horus
+
+Differs from [`nut`](#st-nut) (Relatives): Parents: Nut<sup>→ egyptian/nut, no page yet</sup>
+
+Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
+
+Relatives that belong to this variant: [`horus`](#st-horus).
+
+#### <a id="st-v-horus-1"></a>`v-horus-1`
+
+<strong>In a spell of the <em>Book of the Dead</em> Horus and Set are “the two brother-gods”.</strong>
+
+- *The Book of the Dead*, ch. 38, p. 165, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 273](https://archive.org/details/bookofdeadenglis0001unse/page/n272/mode/1up) (printed 165)
+
+  > the two brother-gods Horus and Set
+
+  ✅ Found word for word on scan page 273.
+
+✅ **Checker: supported** (2026-12-26).
+
 ### <a id="var-v-anubis"></a>Variant `v-anubis`: Father of Anubis
 
 Differs from [`nephthys-consort`](#st-nephthys-consort) (Relatives): Unions: Nephthys<sup>→ egyptian/nephthys</sup>
@@ -1641,6 +1682,12 @@ Entries this page links to that are reviewed on another sheet:
 
 <sub>[↑ contents](#contents)</sub>
 
+## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): A magic papyrus that Müller quotes (p. 108) tells Set to throw down the enemies of “thy father Re”. Is Ra a parent of Set in a variant? Recommended by the guide, section 7, “What makes a relation”: no; the line addresses him and tells of no descent. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
+<sub>[↑ contents](#contents)</sub>
+
 ## <a id="approval"></a>Approval
 
 **The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
@@ -1653,7 +1700,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/set` | `en` | `sha256:e1bd5da5295448e459c15d022c0fc4b22e35996b2aa5b466c42ba555f2405333` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/set` | `en` | `sha256:28823f8b81aa23311da66b51cd7a8001717eb7228b68500ecdf8c657b81240fa` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:apep` | `en` | `sha256:024958634a8e37c5d8246272820acf996d197c75e0b27d45a8a283b61bf9b9eb`<br>recorded with `with: egyptian/set` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:set-amulet-chicago` | `en` | `sha256:6fd6425c1c9bdbf49e724b20c87ba309c8bdcd97f9d3b75e87e1cec366bb27dd` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

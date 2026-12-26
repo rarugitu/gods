@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](poseidon.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/poseidon`, [`content/gods/greek/poseidon.yaml`](../../../content/gods/greek/poseidon.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 67 · **texts without a Polish form:** 0
-- **Notes of the language check:** 0 open · 2 answered
+- **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:b2ad1d13923583fe8e007c622aadff99676a87fcf1d7d61c981ce20cb207b80a`
+- **Fingerprint of the Polish text:** `sha256:644fa58f961987b252866381ed68f1d84b6477cf513ec5a49b0b6476d709cdf6`
 
 ## <a id="contents"></a>Contents
 
@@ -51,6 +51,8 @@ Nothing on this sheet is marked for attention.
 | Relative `consort-thoosa` | Thoosa | Toosa |
 | Relative `consort-periboea` | Periboea | Periboja |
 | Relative `consort-tyro` | Tyro | Tyro |
+| Relative `consort-iphimedeia` | Iphimedeia | Ifimedeja |
+| Relative `consort-euryte` | Euryte | Euryte |
 | Relative `child-triton` | Triton | Tryton |
 | Relative `child-pegasus` | Pegasus | Pegaz |
 | Relative `child-chrysaor` | Chrysaor | Chrysaor |
@@ -58,9 +60,11 @@ Nothing on this sheet is marked for attention.
 | Relative `child-nausithous` | Nausithous | Nausitoos |
 | Relative `child-pelias` | Pelias | Pelias |
 | Relative `child-neleus` | Neleus | Neleus |
+| Relative `child-otus` | Otus | Otos |
+| Relative `child-ephialtes` | Ephialtes | Efialtes |
 | Relative `child-arion` | Arion | Arion |
+| Relative `child-halirrhothius` | Halirrhothius | Halirrotios |
 | Relative `child-rhode` | Rhode | Rode |
-| Relative `child-benthesicyme` | Benthesicyme | Bentesikyme |
 | Relative `counterpart-neptune` | Neptune | Neptun |
 | Title of the myth `titans` | Poseidon and the Titans | Posejdon i Tytani |
 | Title of the myth `attica` | The contest for Attica | Spór o Attykę |
@@ -86,6 +90,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 Notes of the language check on names, labels and the file:
 
+- The file as a whole: **Flag, answered** (drafter, 2026-12-26): Which Polish forms have Iphimedeia and Euryte? Recommended: Ifimedeja and Euryte, not declined; Otos, Efialtes and Halirrotios stand on the page of Ares already. **Answer:** These forms are taken. (standing rule of the owner, 2026-12-24)
 - The file as a whole: **Flag, answered** (checker, 2026-12-24): Polish names that the guide does not list, on the pages of Poseidon, Demeter and Hades and in their glossary entries: Persajos, Pajeon (Peon in the old printings), Rode, Bentesikyme, Feakowie (also Feacy), Pejritoos (Pirytoos), Jazjon (Jazon in the \*Odyseja\*), and Ilion for Ilios. Which forms? Recommended: the first of each, close to the Greek; Jazjon is not to be taken for Jason; Ilion, declined, is the usual Polish form and stands in Dmochowski's \*Iliada\*. **Answer:** Persajos, Pajeon, Rode, Bentesikyme, Feakowie, Pejritoos, Jazjon, Ilion. Later Greek pages follow this (standing rule of the owner, 2026-12-24).
 - The file as a whole: **Flag, answered** (checker, 2026-12-24): “12 byków” (odysseus-7) stands beside “dwunastu bogów” (attica-5). One way of writing? Recommended: keep both; the guide writes numbers from 11 in digits (section 5), and “the twelve gods” is the name of a group, not a count. **Answer:** Both stay (standing rule of the owner, 2026-12-24).
 
@@ -222,12 +227,13 @@ Each citation of the page once, as the English and the Polish page print it.
 | Homer, *Odyssey* 1\.71–73, trans. Murray | Homer, *Odyseja* 1\.71–73, przeł. Murray (ang.) |
 | Homer, *Odyssey* 7\.61–62, trans. Murray | Homer, *Odyseja* 7\.61–62, przeł. Murray (ang.) |
 | Homer, *Odyssey* 11\.235–254, trans. Murray | Homer, *Odyseja* 11\.235–254, przeł. Murray (ang.) |
+| Homer, *Odyssey* 11\.305–308, trans. Murray | Homer, *Odyseja* 11\.305–308, przeł. Murray (ang.) |
+| Apollodorus, *The Library* 1\.7.4, trans. Frazer | Apollodoros, *Biblioteka* 1\.7.4, przeł. Frazer (ang.) |
+| Apollodorus, *The Library* 3\.14.2, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.2, przeł. Frazer (ang.) |
 | Hesiod, *Theogony* 276–281, trans. Evelyn-White | Hezjod, *Teogonia* 276–281, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 2\.4.2, trans. Frazer | Apollodoros, *Biblioteka* 2\.4.2, przeł. Frazer (ang.) |
 | Homer, *Odyssey* 1\.70–73, trans. Murray | Homer, *Odyseja* 1\.70–73, przeł. Murray (ang.) |
 | Apollodorus, *Epitome* 7\.4, trans. Frazer | Apollodoros, *Epitome* 7\.4, przeł. Frazer (ang.) |
-| Homer, *Odyssey* 11\.241–254, trans. Murray | Homer, *Odyseja* 11\.241–254, przeł. Murray (ang.) |
-| Apollodorus, *The Library* 3\.15.4, trans. Frazer | Apollodoros, *Biblioteka* 3\.15.4, przeł. Frazer (ang.) |
 | Hesiod, *Theogony* 477–479, trans. Evelyn-White | Hezjod, *Teogonia* 477–479, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 13\.345–353, trans. Murray | Homer, *Iliada* 13\.345–353, przeł. Murray (ang.) |
 | Homer, *Odyssey* 1\.68–75, trans. Murray | Homer, *Odyseja* 1\.68–75, przeł. Murray (ang.) |
@@ -426,7 +432,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-trident"></a>trident (`glossary:trident`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -450,13 +456,13 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/poseidon` | `pl` | `sha256:b2ad1d13923583fe8e007c622aadff99676a87fcf1d7d61c981ce20cb207b80a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/poseidon` | `pl` | `sha256:644fa58f961987b252866381ed68f1d84b6477cf513ec5a49b0b6476d709cdf6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:medusa` | `pl` | `sha256:150e919dad0381491063d0b1c24ed23fc74c19a26079add64f5e6bc7f60ed2e8`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:odysseus` | `pl` | `sha256:1322bdeef3b13a2c24bf7a35278d2b98f7ec00ebe0be9ca939deaddf44b80b56`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:pegasus` | `pl` | `sha256:1c28a48428cc12fd0c6cfd35e6fbec50776b455f8abc76402b7288b10a25ee78`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:phaeacians` | `pl` | `sha256:18bc1a33e0451b1fd5b8acb2e54a08c2178c90e926a029ad39d965be3cc1b8cb`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:polyphemus` | `pl` | `sha256:64d2874bfafaa3c54390c6483efd8ed83d1fafe91bb232f5f6c69a846a32ba61`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:trident` | `pl` | `sha256:479567e8e87706dee3a4a40d760b6b1dffe7ee513a19efd585d37628c7700c15`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:trident` | `pl` | `sha256:33d7a8e4b052a05efe61a9118d8ba3a1e144d08a4ad224f3b4dc92ee6d518341`<br>recorded with `with: greek/poseidon` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:poseidon-tetradrachm-cleveland` | `pl` | `sha256:bb62a1d83e1db3c22d2e41a50beedf9682934f23d4e96d7092b7671859bf2411` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/poseidon pl` prints it from the content file.

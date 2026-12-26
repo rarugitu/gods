@@ -5,18 +5,18 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/apollo`, [`content/gods/greek/apollo.yaml`](../../../content/gods/greek/apollo.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 66 (51 sentences, 4 domains, 4 symbols, 7 relatives)
-- **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 6 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 67 (52 sentences, 4 domains, 4 symbols, 7 relatives)
+- **Checker's verdicts:** 67 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 166; 166 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7`
+- **Quoted passages:** 168; 168 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:d5dc53cc86b942eccc8df8b88b70b29ba9d17dccea189ee916a3b649f17c05c8`
 
 ## <a id="contents"></a>Contents
 
-- [Needs attention](#attention) (2)
+- [Needs attention](#attention) (3)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -33,11 +33,12 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ## <a id="attention"></a>Needs attention
 
-2 statements to look at, the most serious first. Each links to its entry below.
+3 statements to look at, the most serious first. Each links to its entry below.
 
 | Statement | It says | Why it is listed |
 |---|---|---|
 | [`asclepius-7`](#st-asclepius-7)<br>Myth: Asclepius and the year of service | Zeus would hurl him into <ins>Tartarus</ins><sup>→ glossary:tartarus</sup>, but Leto pleads for him, and so he must serve a man as a slave for a year. | **Flag, answered** (checker, 2026-12-24): Softened wording (guide, section 6, Slavery): the passage says that Zeus “ordered him to serve as a thrall to a man for a year”; the sentence says only that he must serve a man. Recommended: “Zeus would hurl him into Tartarus, but Leto pleads for him, and so he must serve a man as a slave for a year.” **Answer:** Changed as recommended (standing rule of the owner, 2026-12-24). |
+| [`loves-2`](#st-loves-2)<br>Myth: Hyacinth, Marpessa and Cassandra | Apollo also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot. | **Flag, answered** (checker, 2026-12-26): Since loves-7 was put before this sentence, “He” seems to mean Hyacinth, the last person spoken of, and not the god. Recommended: “Apollo also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot.” **Answer:** Done, in both languages (standing rule of the owner, 2026-12-24) |
 | [`g1`](#g-delphi--g1)<br>Glossary entry: Delphi | Delphi, whose ancient name is Pytho according to Smith's <em>Dictionary</em>, is the place where <ins>Apollo</ins><sup>→ greek/apollo</sup> has his temple and his oracle. | **Flag, answered** (checker, 2026-12-24): Missing attribution (guide, section 5): that Pytho is the ancient name of Delphi rests on Smith alone, and the sentence does not name him; the page of Apollo does (delphi-4). Recommended: “Delphi, whose ancient name is Pytho according to Smith's \*Dictionary\*, is the place where Apollo has his temple and his oracle.”, with Homeric Hymns 3.516–523 for the temple in place of 27.11–15. **Answer:** Changed as recommended (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
@@ -158,7 +159,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 409.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Daphnaea<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 956](https://archive.org/details/dictionaryofgre01smituoft/page/n955/mode/1up) (printed 938)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Daphnaea<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 956](https://archive.org/details/dictionaryofgre01smituoft/page/n955/mode/1up) (printed 938)
 
   > a laurel, which was sacred to Apollo.
 
@@ -196,7 +197,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-leto"></a>`parent-leto`
 
-<strong>Parents: Leto</strong>
+<strong>Parents: Leto<sup>→ greek/leto, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -204,7 +205,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-artemis"></a>`sibling-artemis`
 
@@ -220,7 +221,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-coronis"></a>`consort-coronis`
 
-<strong>Unions: Coronis</strong>
+<strong>Unions: Coronis<sup>→ greek/coronis, no page yet</sup></strong>
 
 - *Homeric Hymns* 16\.1–4, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 497](https://archive.org/details/hesiodhomerichym00hesi_0/page/n496/mode/1up) (printed 441)
 
@@ -228,11 +229,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 497.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-arsinoe"></a>`consort-arsinoe`
 
-<strong>Unions: Arsinoe</strong>
+<strong>Unions: Arsinoe<sup>→ greek/arsinoe, no page yet</sup></strong>
 
 Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
@@ -242,25 +243,25 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   ✅ Found word for word on scan page 25.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-asclepius"></a>`child-asclepius`
 
-<strong>Children: Asclepius<sup>→ glossary:asclepius</sup></strong>
+<strong>Children: Asclepius<sup>→ glossary:asclepius</sup> · otherParent: `consort-coronis`</strong>
 
 - *Homeric Hymns* 16\.1–4, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 497](https://archive.org/details/hesiodhomerichym00hesi_0/page/n496/mode/1up) (printed 441)
 
-  > Asclepius, son of Apollo and healer of sicknesses.
+  > Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him
 
   ✅ Found word for word on scan page 497.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-apollo"></a>`counterpart-apollo`
 
 <strong>Counterparts: Apollo<sup>→ roman/apollo</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > adopted all their notions and ideas about him from the latter people.
 
@@ -616,7 +617,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, Pytho is the ancient name of <ins>Delphi</ins><sup>→ glossary:delphi</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Pythius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 640](https://archive.org/details/dictionaryofgree03smituoft/page/n639/mode/1up) (printed 628)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Pythius<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 640](https://archive.org/details/dictionaryofgree03smituoft/page/n639/mode/1up) (printed 628)
 
   > the Pythian, from Pytho, the ancient name of Delphi
 
@@ -924,7 +925,19 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
 #### <a id="st-loves-1"></a>`loves-1`
 
-<strong>In Apollodorus, Apollo loves Hyacinth, a son of the Muse Clio, and kills him by accident with a quoit.</strong>
+<strong>In Apollodorus, Apollo loves Hyacinth and kills him by accident with a quoit.</strong>
+
+- Apollodorus, *The Library* 1\.3.3, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 83](https://archive.org/details/apollodoruslibra01apol/page/n82/mode/1up) (printed 19)
+
+  > But afterwards Apollo loved Hyacinth and killed him involuntarily by the cast of a quoit.
+
+  ✅ Found word for word on scan page 83.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-loves-7"></a>`loves-7`
+
+<strong>In one place the book makes Hyacinth a son of the Muse Clio, in another of Amyclas and Diomede.</strong>
 
 - Hesiod, *Theogony* 75–79, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 139](https://archive.org/details/hesiodhomerichym00hesi_0/page/n138/mode/1up) (printed 83)
 
@@ -942,15 +955,21 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   ✅ Found word for word on scan page 83.
 
-  > But afterwards Apollo loved Hyacinth and killed him involuntarily by the cast of a quoit.
+- Apollodorus, *The Library* 3\.10.3, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 23](https://archive.org/details/apollodoruslibra02apol/page/n22/mode/1up) (printed 11)
 
-  ✅ Found word for word on scan page 83.
+  > Amyclas and Diomede, daughter of Lapithus, had sons, Cynortes and Hyacinth
 
-✅ **Checker: supported** (2026-12-24).
+  ✅ Found word for word on scan page 23.
+
+  > They say that this Hyacinth was beloved of Apollo
+
+  ✅ Found word for word on scan page 23.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-loves-2"></a>`loves-2`
 
-<strong>He also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot.</strong>
+<strong>Apollo also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot.</strong>
 
 - Apollodorus, *The Library* 1\.7.8, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 127](https://archive.org/details/apollodoruslibra01apol/page/n126/mode/1up) (printed 63)
 
@@ -958,7 +977,9 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   ✅ Found word for word on scan page 127.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+**Flag, answered** (checker, 2026-12-26): Since loves-7 was put before this sentence, “He” seems to mean Hyacinth, the last person spoken of, and not the god. Recommended: “Apollo also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot.” **Answer:** Done, in both languages (standing rule of the owner, 2026-12-24)
 
 #### <a id="st-loves-3"></a>`loves-3`
 
@@ -1508,8 +1529,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-delphi"></a>Delphi (`glossary:delphi`)
 
-- **File:** [`content/glossary/delphi.yaml`](../../../content/glossary/delphi.yaml) · Place · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/delphi.yaml`](../../../content/glossary/delphi.yaml) · Place · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Delphi
 - **Other spellings:** Pytho (`en`, English)
 
@@ -1527,7 +1548,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 417.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Pythius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 640](https://archive.org/details/dictionaryofgree03smituoft/page/n639/mode/1up) (printed 628)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Pythius<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 640](https://archive.org/details/dictionaryofgree03smituoft/page/n639/mode/1up) (printed 628)
 
   > the Pythian, from Pytho, the ancient name of Delphi, often occurs as a surname of Apollo, whose oracle was at Delphi.
 
@@ -1585,12 +1606,12 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
-- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-24
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the owner on 2026-12-24
+- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1620,10 +1641,10 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/apollo` | `en` | `sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/apollo` | `en` | `sha256:d5dc53cc86b942eccc8df8b88b70b29ba9d17dccea189ee916a3b649f17c05c8` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:asclepius` | `en` | `sha256:1cfa584bcdba457eab884c8c108433dbd85f5c636be501461e6ddaa47ae13260`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:delos` | `en` | `sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:delphi` | `en` | `sha256:1226f3003c63bb4e97cdf10177461a0ea4de9957cb5c7c6fdfa4adb3165222d0`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:delphi` | `en` | `sha256:fb5bb449d511b8ece997eea9866b5aab7278b2c7c99b8fd89fa887517487b631`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:apollo-fragment-cleveland` | `en` | `sha256:df91268995175d37bea8085ca19f6268ac10ab6ba4e60c2927eae97bd431d691` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/apollo en` prints it from the content file.

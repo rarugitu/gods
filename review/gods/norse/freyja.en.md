@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/freyja`, [`content/gods/norse/freyja.yaml`](../../../content/gods/norse/freyja.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 54 (43 sentences, 2 domains, 3 symbols, 6 relatives)
 - **Checker's verdicts:** 54 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 136; 134 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:6d5f1c991acd6bede2b4d692ce62fa9779bf50983942b28cdb93e3334684e0b3`
+- **Quoted passages:** 137; 135 found word for word on the cited scan page, ⚠️ **2 not**
+- **Fingerprint of the English text and its evidence:** `sha256:dad0a31acf77765dc9fee54e78ba0a6aa73b7fcc01e5b94efec5014e9188a4a3`
 
 ## <a id="contents"></a>Contents
 
@@ -118,7 +118,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 105.
 
-- Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 35 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 87](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n87/mode/1up) (printed 80)
+- Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 35 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 87](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n87/mode/1up) (printed 80)
 
   > Sie war die Befigerin des Brifingamen und heißt auch Wanen⸗Dis.
 
@@ -126,9 +126,9 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st-feather-dress"></a>`feather-dress`
+#### <a id="st-falcon-guise"></a>`falcon-guise`
 
-<strong>Symbol: feather dress</strong>
+<strong>Symbol: falcon guise</strong>
 
 - *Poetic Edda*, Thrymskvitha 3–4, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 215](https://archive.org/details/poeticedda00edda/page/n214/mode/1up) (printed 175)
 
@@ -146,7 +146,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 165.
 
-✅ **Checker: supported** (2026-12-24).
+- *The Poetic Edda (Bellows)*, p. 175<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 215](https://archive.org/details/poeticedda00edda/page/n214/mode/1up) (printed 175)
+
+  > this flying equipment of Freyja’s is also used in the story of Thjazi, wherein Loki again borrows the “hawk’s dress” of Freyja, this time to rescue Ithun
+
+  ✅ Found word for word on scan page 215.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-cats"></a>`cats`
 
@@ -192,7 +198,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-sister"></a>`parent-sister`
 
-<strong>Parents: Njord's sister</strong>
+<strong>Parents: Njord's sister<sup>→ norse/njord-sister, no page yet</sup></strong>
 
 - Snorri Sturluson, *Heimskringla*, Ynglinga Saga 4, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 243](https://archive.org/details/heimskringlaorch00snor/page/n234/mode/1up) (printed 219)
 
@@ -200,7 +206,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 243.
 
-- *The Poetic Edda (Bellows)*, pp. 162–163<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 202](https://archive.org/details/poeticedda00edda/page/n201/mode/1up) (printed 162), [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
+- *The Poetic Edda (Bellows)*, pp. 162–163<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 202](https://archive.org/details/poeticedda00edda/page/n201/mode/1up) (printed 162), [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
 
   > Thy brother: Freyr; there is no other indication that such a relation existed between these two, but they themselves were the product of such a union
 
@@ -210,7 +216,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 203.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-freyr"></a>`sibling-freyr`
 
@@ -226,7 +232,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-- *The Poetic Edda (Bellows)*, p. 91<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
+- *The Poetic Edda (Bellows)*, p. 91<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
 
   > Freyja, the sister of Freyr, is the fairest of the goddesses
 
@@ -236,7 +242,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-od"></a>`consort-od`
 
-<strong>Unions: Od</strong>
+<strong>Unions: Od<sup>→ norse/od, no page yet</sup></strong>
 
 - *Poetic Edda*, Voluspo 25, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 51](https://archive.org/details/poeticedda00edda/page/n50/mode/1up) (printed 11)
 
@@ -250,17 +256,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 105.
 
-- *The Poetic Edda (Bellows)*, p. 12<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 52](https://archive.org/details/poeticedda00edda/page/n51/mode/1up) (printed 12)
+- *The Poetic Edda (Bellows)*, p. 12<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 52](https://archive.org/details/poeticedda00edda/page/n51/mode/1up) (printed 12)
 
   > Oth’s bride : Freyja
 
   ✅ Found word for word on scan page 52.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-hnoss"></a>`child-hnoss`
 
-<strong>Children: Hnoss</strong>
+<strong>Children: Hnoss<sup>→ norse/hnoss, no page yet</sup> · otherParent: `consort-od`</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 105](https://archive.org/details/youngereddaalsoc00snoruoft/page/n104/mode/1up) (printed 97)
 
@@ -272,11 +278,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 105.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-gerseme"></a>`child-gerseme`
 
-<strong>Children: Gerseme</strong>
+<strong>Children: Gerseme<sup>→ norse/gerseme, no page yet</sup> · otherParent: `consort-od`</strong>
 
 Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main version.
 
@@ -290,7 +296,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 250.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -398,7 +404,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, names Njord and his children Freyr and Freyja as chief among the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 10<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 50](https://archive.org/details/poeticedda00edda/page/n49/mode/1up) (printed 10)
+- *The Poetic Edda (Bellows)*, p. 10<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 50](https://archive.org/details/poeticedda00edda/page/n49/mode/1up) (printed 10)
 
   > Chief among the Wanes were Njorth and his children, Freyr and Freyja
 
@@ -422,7 +428,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 203.
 
-- *The Poetic Edda (Bellows)*, p. 163<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
+- *The Poetic Edda (Bellows)*, p. 163<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 203](https://archive.org/details/poeticedda00edda/page/n202/mode/1up) (printed 163)
 
   > The son: Freyr.
 
@@ -588,7 +594,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 260.
 
-- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
+- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
 
   > Ottar has made a wager of his entire inheritance with Angantyr regarding the relative loftiness of their ancestry
 
@@ -624,7 +630,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 261.
 
-- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
+- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
 
   > by rich offerings
 
@@ -646,7 +652,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 258.
 
-- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
+- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
 
   > Freyja, having turned Ottar for purposes of disguise into a boar, calls on the giantess Hyndla
 
@@ -664,7 +670,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 259.
 
-- *The Poetic Edda (Bellows)*, pp. 218–219<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218), [scan page 259](https://archive.org/details/poeticedda00edda/page/n258/mode/1up) (printed 219)
+- *The Poetic Edda (Bellows)*, pp. 218–219<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218), [scan page 259](https://archive.org/details/poeticedda00edda/page/n258/mode/1up) (printed 219)
 
   > Freyja, having turned Ottar for purposes of disguise into a boar
 
@@ -768,7 +774,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 105.
 
-- *The Poetic Edda (Bellows)*, p. 159<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 199](https://archive.org/details/poeticedda00edda/page/n198/mode/1up) (printed 159)
+- *The Poetic Edda (Bellows)*, p. 159<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 199](https://archive.org/details/poeticedda00edda/page/n198/mode/1up) (printed 159)
 
   > the Brisings’ necklace, which appears in the Thrymskvitha as Freyja’s
 
@@ -807,7 +813,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 215.
 
-- *The Poetic Edda (Bellows)*, p. 175<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 215](https://archive.org/details/poeticedda00edda/page/n214/mode/1up) (printed 175)
+- *The Poetic Edda (Bellows)*, p. 175<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 215](https://archive.org/details/poeticedda00edda/page/n214/mode/1up) (printed 175)
 
   > this flying equipment of Freyja’s
 
@@ -883,7 +889,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
 <strong>In the German edition of that book, <ins>Heimdall</ins><sup>→ norse/heimdall</sup> and Loki contend for the necklace in the shape of seals.</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > als er den Aandel mit Loßi hatte um das Brifingenhalsband
 
@@ -1150,7 +1156,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 14 (`poetic-edda`). Bo
 
   ✅ Found word for word on scan page 169.
 
-- *The Poetic Edda (Bellows)*, p. 121<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 161](https://archive.org/details/poeticedda00edda/page/n160/mode/1up) (printed 121)
+- *The Poetic Edda (Bellows)*, p. 121<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 161](https://archive.org/details/poeticedda00edda/page/n160/mode/1up) (printed 121)
 
   > being Thor and Othin, the latter appearing in the disguise of the ferryman Harbarth
 
@@ -1311,7 +1317,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 105.
 
-- *The Poetic Edda (Bellows)*, p. 159<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 199](https://archive.org/details/poeticedda00edda/page/n198/mode/1up) (printed 159)
+- *The Poetic Edda (Bellows)*, p. 159<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 199](https://archive.org/details/poeticedda00edda/page/n198/mode/1up) (printed 159)
 
   > the Brisings’ necklace, which appears in the Thrymskvitha as Freyja’s
 
@@ -1323,7 +1329,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>According to Bellows, the translator of the <em>Poetic Edda</em>, the Brisings are the dwarfs who made it.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 177<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 217](https://archive.org/details/poeticedda00edda/page/n216/mode/1up) (printed 177)
+- *The Poetic Edda (Bellows)*, p. 177<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 217](https://archive.org/details/poeticedda00edda/page/n216/mode/1up) (printed 177)
 
   > a marvelous necklace fashioned by the dwarfs, here called Brisings
 
@@ -1371,7 +1377,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/freyja` | `en` | `sha256:6d5f1c991acd6bede2b4d692ce62fa9779bf50983942b28cdb93e3334684e0b3` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/freyja` | `en` | `sha256:dad0a31acf77765dc9fee54e78ba0a6aa73b7fcc01e5b94efec5014e9188a4a3` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:aesir-and-vanir` | `en` | `sha256:dee5256ace384878491fdc8b4919f3c0557fcf4341ee7c79aab0f20401755f49`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:brisingamen` | `en` | `sha256:9577bc27956786de302fa7f6b435d5a1b939ef9a16ae8d55e652d82eb4cc14bf`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyja-engraving-smk` | `en` | `sha256:2aee415af0fde4ed1b3a929af4dde42ac39cf3ba33a1176a4f1339a6c86b2d6f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

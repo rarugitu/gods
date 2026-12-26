@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/ptah`, [`content/gods/egyptian/ptah.yaml`](../../../content/gods/egyptian/ptah.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 42 (31 sentences, 3 domains, 2 symbols, 6 relatives)
-- **Checker's verdicts:** 42 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 45 (32 sentences, 3 domains, 2 symbols, 8 relatives)
+- **Checker's verdicts:** 45 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 121; 121 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:a92faa7c37f2fc16e404892d8e8ef30511aa2ae0d3acee5dc2212b30775c04d6`
+- **Quoted passages:** 132; 132 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:506962c173ba3230edc89af3de3e76c4c8e1dea8c33ea5859f9dafcc1dc495ac`
 
 ## <a id="contents"></a>Contents
 
@@ -74,9 +74,9 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-25).
 
-#### <a id="st--domain-beginnings"></a>`domain:beginnings`
+#### <a id="st--domain-creation"></a>`domain:creation`
 
-<strong>Domain: Beginnings</strong>
+<strong>Domain: Creation</strong>
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 45<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 69](https://archive.org/details/developmentofrel00brea/page/n68/mode/1up) (printed 45)
 
@@ -94,7 +94,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 175.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st--domain-justice"></a>`domain:justice`
 
@@ -202,9 +202,31 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st-bastet"></a>`bastet`
+
+<strong>Unions: Bastet<sup>→ egyptian/bastet</sup></strong>
+
+Belongs to the variant [`v-nefertem`](#var-v-nefertem), not to the main version.
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 520<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 641](https://archive.org/details/cu31924092320500/page/n641/mode/1up)
+
+  > Nefer-Tem
+
+  ✅ Found word for word on scan page 641.
+
+  > who is the son of Ptah and
+
+  ✅ Found word for word on scan page 641.
+
+  > or of Ptah and Bast
+
+  ✅ Found word for word on scan page 641.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-nefertem"></a>`nefertem`
 
-<strong>Children: Nefertem</strong>
+<strong>Children: Nefertem<sup>→ egyptian/nefertem, no page yet</sup> · otherParent: `sekhmet`</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 514<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 629](https://archive.org/details/cu31924092320500/page/n629/mode/1up)
 
@@ -222,11 +244,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 175.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-imhotep"></a>`imhotep`
 
-<strong>Children: Imhotep</strong>
+<strong>Children: Imhotep<sup>→ egyptian/imhotep, no page yet</sup> · otherParent: `unknown`</strong>
 
 - *Legends of the Gods*, p. 123, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 249](https://archive.org/details/india.history.resource.91924/page/n249/mode/1up) (printed 123)
 
@@ -248,11 +270,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 645.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-hephaestus"></a>`hephaestus`
 
 <strong>Counterparts: Hephaestus<sup>→ greek/hephaestus</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 501<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 608](https://archive.org/details/cu31924092320500/page/n608/mode/1up)
 
@@ -276,13 +300,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 175.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 **Flag, answered** (checker, 2026-12-25): Budge (row 31) makes the equation too and ranks above Müller. Recommended: add as the first citation gods-of-the-egyptians vol-1 p. 501 (gods-of-the-egyptians-1, scan page 608), quotes “rightly identified one form of him with Hephaistos and” and “Vulcan”. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
 #### <a id="st-amun"></a>`amun`
 
-<strong>Children: Amun<sup>→ egyptian/amun</sup></strong>
+<strong>Children: Amun<sup>→ egyptian/amun</sup> · otherParent: `unknown`</strong>
 
 Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
@@ -298,7 +322,29 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
   ✅ Found word for word on scan page 29.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-nefertem-bastet"></a>`nefertem-bastet`
+
+<strong>Children: Nefertem<sup>→ egyptian/nefertem, no page yet</sup> · otherParent: `bastet`</strong>
+
+Belongs to the variant [`v-nefertem`](#var-v-nefertem), not to the main version.
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 520<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 641](https://archive.org/details/cu31924092320500/page/n641/mode/1up)
+
+  > Nefer-Tem
+
+  ✅ Found word for word on scan page 641.
+
+  > who is the son of Ptah and
+
+  ✅ Found word for word on scan page 641.
+
+  > or of Ptah and Bast
+
+  ✅ Found word for word on scan page 641.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -752,7 +798,7 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
 ### <a id="var-v-children"></a>Variant `v-children`: Maker of Amun-Ra
 
-Differs from [`nefertem`](#st-nefertem) (Relatives): Children: Nefertem
+Differs from [`nefertem`](#st-nefertem) (Relatives): Children: Nefertem<sup>→ egyptian/nefertem, no page yet</sup> · otherParent: `sekhmet`
 
 Main version: rank 31 (`gods-of-the-egyptians`). This variant: rank 31 (`gods-of-the-egyptians`). Both rest on the same source.
 
@@ -781,6 +827,44 @@ Relatives that belong to this variant: [`amun`](#st-amun).
 ✅ **Checker: supported** (2026-12-25).
 
 **Flag, answered** (checker, 2026-12-25): The hymn is addressed to Amen-Ra, and the page of Amun says so. Recommended: “A hymn that the scholar Budge translates says that Ptah made \[\[egyptian/amun\|Amun-Ra\]\].” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
+### <a id="var-v-nefertem"></a>Variant `v-nefertem`: Another mother of Nefertem
+
+Differs from [`nefertem`](#st-nefertem) (Relatives): Children: Nefertem<sup>→ egyptian/nefertem, no page yet</sup> · otherParent: `sekhmet`
+
+Main version: rank 31 (`gods-of-the-egyptians`). This variant: rank 31 (`gods-of-the-egyptians`). Both rest on the same source.
+
+Relatives that belong to this variant: [`bastet`](#st-bastet), [`nefertem-bastet`](#st-nefertem-bastet).
+
+#### <a id="st-v-nefertem-1"></a>`v-nefertem-1`
+
+<strong>Budge and Müller also name <ins>Bastet</ins><sup>→ egyptian/bastet</sup> as the mother of Nefertem.</strong>
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 520<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 641](https://archive.org/details/cu31924092320500/page/n641/mode/1up)
+
+  > Nefer-Tem
+
+  ✅ Found word for word on scan page 641.
+
+  > who is the son of Ptah and
+
+  ✅ Found word for word on scan page 641.
+
+  > or of Ptah and Bast
+
+  ✅ Found word for word on scan page 641.
+
+- Müller, *Egyptian Mythology*, p. 140<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 170](https://archive.org/details/themythologyofal12alexuoft/page/n169/mode/1up) (printed 140)
+
+  > Nefer-tem, adored at Memphis
+
+  ✅ Found word for word on scan page 170.
+
+  > as the offspring of Ubastet
+
+  ✅ Found word for word on scan page 170.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1062,7 +1146,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ptah` | `en` | `sha256:a92faa7c37f2fc16e404892d8e8ef30511aa2ae0d3acee5dc2212b30775c04d6` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/ptah` | `en` | `sha256:506962c173ba3230edc89af3de3e76c4c8e1dea8c33ea5859f9dafcc1dc495ac` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:ptah-statuette-met` | `en` | `sha256:c2acf55f92d107c1ecac18d03d47e3639027730719f436fbd312843de7590c8b` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/ptah en` prints it from the content file.

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](isis.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/isis`, [`content/gods/egyptian/isis.yaml`](../../../content/gods/egyptian/isis.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 60 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:c6f982759ad2c1e4404d0b8f745df0f5695525f0c7587cad5f4384fd8f67e290`
+- **Fingerprint of the Polish text:** `sha256:11108f90e5911a39898de7000f167a4ee58f8e9a204bbb15ef47659425986608`
 
 ## <a id="contents"></a>Contents
 
@@ -34,7 +34,7 @@ Nothing on this sheet is marked for attention.
 |   | English | Polish |
 |---|---|---|
 | Main name | Isis | Izyda |
-| Symbol `cow-horns` | Cow’s horns with the sun disk | krowie rogi z tarczą słoneczną |
+| Symbol `horns-and-disk` | Horns with the sun disk | rogi z tarczą słoneczną |
 | Symbol `throne` | Throne | tron |
 | Symbol `sistrum` | Sistrum | sistrum |
 | Symbol `buckle` | Carnelian buckle | klamra z karneolu |
@@ -49,7 +49,9 @@ Nothing on this sheet is marked for attention.
 | Relative `set` | Set | Set |
 | Relative `horus-the-elder` | Horus the Elder | Horus Starszy |
 | Relative `osiris-consort` | Osiris | Ozyrys |
+| Relative `horus-consort` | Horus | Horus |
 | Relative `horus` | Horus | Horus |
+| Relative `four-sons` | Four sons of Horus | Czterej synowie Horusa |
 | Relative `demeter` | Demeter | Demeter |
 | Relative `ceres` | Ceres | Ceres |
 | Title of the myth `byblos` | The search in Byblos | Poszukiwania w Byblos |
@@ -236,6 +238,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 181, pp. 617–618, trans. Budge | *Księga Umarłych*, rozdz. 181, s. 617–618, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 157, trans. Budge | *Legends of the Gods*, s. 157, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, pp. 26–29, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 26–29, przeł. Budge (ang.) |
+| *The Book of the Dead*, ch. 112, p. 337, trans. Budge | *Księga Umarłych*, rozdz. 112, s. 337, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, p. 29, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 29, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 105, trans. Budge | *Legends of the Gods*, s. 105, przeł. Budge (ang.) |
 | Herodotus, *History* 2\.59, trans. Macaulay | Herodot, *Dzieje* 2\.59, przeł. Macaulay (ang.) |
@@ -373,7 +376,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/isis` | `pl` | `sha256:c6f982759ad2c1e4404d0b8f745df0f5695525f0c7587cad5f4384fd8f67e290` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/isis` | `pl` | `sha256:11108f90e5911a39898de7000f167a4ee58f8e9a204bbb15ef47659425986608` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:sistrum` | `pl` | `sha256:49dd5b0ded60e5a1aaa12a15d45d214494ab78349fa513e779812640c5802955`<br>recorded with `with: egyptian/isis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:isis-statue-met` | `pl` | `sha256:590bd4ba4d06f967025a475f24039a01329d11595ff72c07b30dee047a5767d9` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

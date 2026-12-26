@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/venus`, [`content/gods/roman/venus.yaml`](../../../content/gods/roman/venus.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 43 (26 sentences, 3 domains, 4 symbols, 10 relatives)
 - **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 7 answered
+- **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 150; 150 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:f3d28d4a8abd074b0f2c174a509eead18f2c462cc3461347dffc99660d26b6c2`
+- **Quoted passages:** 152; 152 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:7b12dd0768eee3c0a2fc64f2bc2f4f630700813639dfba3e7f2ca87d76189d13`
 
 ## <a id="contents"></a>Contents
 
@@ -29,6 +29,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
+- [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -80,7 +81,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 223.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > VENUS, the goddess of love among the Ro-mans
 
@@ -242,7 +243,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-dione"></a>`parent-dione`
 
-<strong>Parents: Dione</strong>
+<strong>Parents: Dione<sup>→ roman/dione, no page yet</sup></strong>
 
 - Virgil, *Aeneid* 3\.18–20, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 375](https://archive.org/details/virgilwithenglis01virg/page/n370/mode/1up) (printed 349)
 
@@ -254,13 +255,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 375.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > Venus, daughter of Jupiter and Dione
 
   ✅ Found word for word on scan page 509.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-vulcan"></a>`consort-vulcan`
 
@@ -276,7 +277,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > husband is Vulcan
 
@@ -304,7 +305,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-anchises"></a>`consort-anchises`
 
-<strong>Unions: Anchises</strong>
+<strong>Unions: Anchises<sup>→ roman/anchises, no page yet</sup></strong>
 
 - Virgil, *Aeneid* 1\.617–618, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 311](https://archive.org/details/virgilwithenglis01virg/page/n306/mode/1up) (printed 285)
 
@@ -318,11 +319,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 219.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-adonis"></a>`consort-adonis`
 
-<strong>Unions: Adonis</strong>
+<strong>Unions: Adonis<sup>→ roman/adonis, no page yet</sup></strong>
 
 - Ovid, *Metamorphoses* 10\.524–533, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 111](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n110/mode/1up) (printed 101), [scan page 113](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n112/mode/1up) (printed 103)
 
@@ -334,11 +335,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 113.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-aeneas"></a>`child-aeneas`
 
-<strong>Children: Aeneas<sup>→ glossary:aeneas</sup></strong>
+<strong>Children: Aeneas<sup>→ glossary:aeneas</sup> · otherParent: `consort-anchises`</strong>
 
 - Virgil, *Aeneid* 1\.617–618, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 311](https://archive.org/details/virgilwithenglis01virg/page/n306/mode/1up) (printed 285)
 
@@ -352,11 +353,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 219.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-cupid"></a>`child-cupid`
 
-<strong>Children: Cupid</strong>
+<strong>Children: Cupid<sup>→ roman/cupid, no page yet</sup> · otherParent: `consort-mars`</strong>
 
 - Virgil, *Aeneid* 1\.657–664, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 313](https://archive.org/details/virgilwithenglis01virg/page/n308/mode/1up) (printed 287)
 
@@ -368,19 +369,29 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 313.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
-  > is the mother of Cupid
+  > is the mother of Cupid (according to one account, by Mars)
 
   ✅ Found word for word on scan page 509.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26). The index adds "according to one account"; the choice is settled in the flag on the file.
 
 #### <a id="st-child-harmonia"></a>`child-harmonia`
 
-<strong>Children: Harmonia</strong>
+<strong>Children: Harmonia<sup>→ roman/harmonia, no page yet</sup> · otherParent: `consort-mars`</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- Ovid, *Metamorphoses* 3\.131–133, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 153](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n152/mode/1up) (printed 133)
+
+  > O Cadmus, even in exile, a happy man
+
+  ✅ Found word for word on scan page 153.
+
+  > hast obtained Mars and Venus, too, as parents of thy bride
+
+  ✅ Found word for word on scan page 153.
+
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > Mars (and see Mavors), son of Jupiter and Juno, the god of war
 
@@ -390,13 +401,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 478.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-aphrodite"></a>`counterpart-aphrodite`
 
 <strong>Counterparts: Aphrodite<sup>→ greek/aphrodite</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > her identification with the Greek Aphrodite
 
@@ -436,7 +447,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 223.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > VENUS, the goddess of love among the Ro-mans
 
@@ -528,7 +539,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 131.
 
-- *Metamorphoses (Miller), vol. 2*, p. 488<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 498](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n497/mode/1up) (printed 488)
+- *Metamorphoses (Miller), vol. 2*, p. 488<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 498](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n497/mode/1up) (printed 488)
 
   > Pygmalion, a Cyprian, who made a beautiful ivory maiden
 
@@ -680,7 +691,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 131.
 
-- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
 
   > is the mother of Cupid
 
@@ -914,9 +925,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ### <a id="var-v-sea"></a>Variant `v-sea`: Born from the sea
 
-Differs from [`parent-dione`](#st-parent-dione) (Relatives): Parents: Dione
+Differs from [`parent-dione`](#st-parent-dione) (Relatives): Parents: Dione<sup>→ roman/dione, no page yet</sup>
 
 Main version: rank 8 (`aeneid`). This variant: rank 8 (`aeneid`). Both rest on the same source.
+
+No relative carries this variant. Reason given: The version takes the mother away and adds nobody: the sea and its foam are no person.
 
 #### <a id="st-v-sea-1"></a>`v-sea-1`
 
@@ -974,13 +987,13 @@ Main version: rank 8 (`aeneid`). This variant: rank 8 (`aeneid`). Both rest on t
 
 Differs from [`festivals-2`](#st-festivals-2) (Festivals): At the Vinalia, courtesans brought her incense, myrtle, mint and roses and prayed for beauty.
 
-Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 10 (`fasti`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-vinalia-1"></a>`v-vinalia-1`
 
 <strong>Smith's <em>Dictionary</em> says that the Vinalia was linked with Venus only because its name was misunderstood.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > were connected with this goddess only by a misinterpretation of the name
 
@@ -1116,7 +1129,7 @@ Main version: rank 10 (`fasti`). This variant: rank 20 (`smith`). ✅ The main v
 
   ✅ Found word for word on scan page 277.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > led courtesans to regard the 23d of April as a holiday of their own
 
@@ -1173,9 +1186,15 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-24
+- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
 - [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
-- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
+
+<sub>[↑ contents](#contents)</sub>
+
+## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): The father of Cupid. The one listed Roman passage that names a father is the index of the Metamorphoses (p. 499): “the mother of Cupid (according to one account, by Mars)”. Is that enough for the main version? Recommended: yes, as the union that the child comes from; no sentence of the page says so. **Answer:** Mars is given as the other parent, on this page and on the page of Mars (standing rule of the owner, 2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1191,7 +1210,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/venus` | `en` | `sha256:f3d28d4a8abd074b0f2c174a509eead18f2c462cc3461347dffc99660d26b6c2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/venus` | `en` | `sha256:7b12dd0768eee3c0a2fc64f2bc2f4f630700813639dfba3e7f2ca87d76189d13` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:venus-antefix-met` | `en` | `sha256:406ef752a76d01c89df0e116654502694e87c992cc2ba7ff48fa8bde67348815` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/venus en` prints it from the content file.

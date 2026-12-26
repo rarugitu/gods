@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hermes.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hermes`, [`content/gods/greek/hermes.yaml`](../../../content/gods/greek/hermes.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 59 · **texts without a Polish form:** 0
-- **Notes of the language check:** 0 open · 2 answered
+- **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb`
+- **Fingerprint of the Polish text:** `sha256:40e945078f11957f31d4e0f438d492f07de104dd9ec5f88022b386a670b6ca94`
 
 ## <a id="contents"></a>Contents
 
@@ -42,6 +42,8 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `parent-maia` | Maia | Maja |
 | Relative `consort-polymele` | Polymele | Polimela |
 | Relative `consort-daughter-of-dryops` | The daughter of Dryops | Córka Dryopsa |
+| Relative `consort-chione` | Chione | Chione |
+| Relative `consort-cleobule` | Cleobule | Kleobule |
 | Relative `consort-penelope` | Penelope | Penelopa |
 | Relative `child-eudorus` | Eudorus | Eudoros |
 | Relative `child-pan` | Pan | Pan |
@@ -57,7 +59,8 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Title of the myth `odyssey` | Helping Odysseus | Pomoc Odyseuszowi |
 | Title of the variant `v-lyre` | The lyre made after the theft | Lira zrobiona po kradzieży |
 | Title of the variant `v-divination` | Hermes learns divination | Hermes uczy się wróżenia |
-| Title of the variant `v-pan` | Other parents of Pan | Inni rodzice boga Pana |
+| Title of the variant `v-pan` | Penelope as the mother of Pan | Penelopa jako matka boga Pana |
+| Title of the variant `v-hybris` | Pan as a son of Zeus | Bóg Pan jako syn Zeusa |
 
 The same in every language: Ἑρμῆς (`grc`, Ancient Greek); Mercury (`en`, English); Merkury (`pl`, Polski); Hermejas (`pl`, Polski).
 
@@ -77,6 +80,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 Notes of the language check on names, labels and the file:
 
+- The file as a whole: **Flag, answered** (drafter, 2026-12-26): Which Polish forms have Chione and Cleobule? Recommended: Chione and Kleobule, close to the Greek like the other names of these pages. **Answer:** Chione and Kleobule are taken. (standing rule of the owner, 2026-12-24)
 - The file as a whole: **Flag, answered** (translator, 2026-12-24): Polish names that the guide does not list: Kyllene, Pieria, Alfejos, Dryops, Polimela, Eudoros, Autolykos, Abderos, Myrtilos, Hybris, Kirke, Argejfontes (Argiphontes) and moly. Which forms? Recommended: these; Polimela also stands in Dmochowski’s \*Iliada\*, and Kirke is on the page of Hades. „Pan” is also the Polish word for “lord” and “sir”, so „Narodziny Pana” could be misread. Recommended: „boga Pana” in the two titles. **Answer:** These forms are taken, with „boga Pana” in the titles; later Greek pages follow them. (standing rule of the owner, 2026-12-24)
 - The file as a whole: **Flag, answered** (translator, 2026-12-24): The wand of Hermes in Polish: „różdżka” or „laska”? Siemieński’s \*Odyseja\* has „laska”, and the entry must tell the wand from the herald's staff. Recommended: „złota różdżka” for “golden wand”, „laska” for “staff”: the herald's staff, the magic staff of Smith's \*Dictionary\* and the staff with three branches. **Answer:** „Różdżka” for the wand, „laska” for the staff. (standing rule of the owner, 2026-12-24)
 
@@ -178,11 +182,16 @@ Notes of the language check on names, labels and the file:
 | <a id="st-v-divination-1"></a>`v-divination-1` | In Apollodorus, Apollo offers Hermes his <ins>golden wand</ins><sup>→ glossary:golden-wand</sup> for a shepherd's pipe that Hermes has made. | U Apollodorosa Apollo proponuje Hermesowi swoją <ins>złotą różdżkę</ins><sup>→ glossary:golden-wand</sup> za pasterską piszczałkę, którą Hermes zrobił. |
 | <a id="st-v-divination-2"></a>`v-divination-2` | Hermes wants the art of divination as well, so he gives the pipe and learns to divine by pebbles. | Hermes chce posiąść także sztukę wróżenia, więc oddaje piszczałkę i uczy się wróżyć z kamyków. |
 
-### Variant: Other parents of Pan
+### Variant: Penelope as the mother of Pan
 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-pan-1"></a>`v-pan-1` | Apollodorus reports that, as some say, the goat-footed god Pan was born to Hermes by Penelope, the wife of Odysseus. | Apollodoros podaje, że według niektórych koźlonogiego boga Pana urodziła Hermesowi Penelopa, żona Odyseusza. |
+
+### Variant: Pan as a son of Zeus
+
+|   | English | Polish |
+|---|---|---|
 | <a id="st-v-pan-2"></a>`v-pan-2` | In the <em>Library</em>, Apollodorus calls Pan the son of Zeus and Hybris. | W <em>Bibliotece</em> Apollodoros nazywa Pana synem Zeusa i Hybris. |
 
 ## <a id="sec-citations"></a>Citations
@@ -204,6 +213,10 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Homeric Hymns* 4\.24–25, trans. Evelyn-White | *Hymny homeryckie* 4\.24–25, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 16\.179–186, trans. Murray | Homer, *Iliada* 16\.179–186, przeł. Murray (ang.) |
 | *Homeric Hymns* 19\.28–36, trans. Evelyn-White | *Hymny homeryckie* 19\.28–36, przeł. Evelyn-White (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Autolycus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Autolycus |
+| Hyginus, *Fabulae*, fab. 201, p. 127 (our translation) | Hyginus, *Fabulae*, fab. 201, s. 127 (przekład własny) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Myrtilus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Myrtilus |
+| Hyginus, *Fabulae*, fab. 224, p. 132 (our translation) | Hyginus, *Fabulae*, fab. 224, s. 132 (przekład własny) |
 | Apollodorus, *Epitome* 7\.38, trans. Frazer | Apollodoros, *Epitome* 7\.38, przeł. Frazer (ang.) |
 | *Homeric Hymns* 19\.1–2, trans. Evelyn-White | *Hymny homeryckie* 19\.1–2, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 1\.9.16, trans. Frazer | Apollodoros, *Biblioteka* 1\.9.16, przeł. Frazer (ang.) |
@@ -335,7 +348,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-argus"></a>Argus (`glossary:argus`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -373,8 +386,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hermes` | `pl` | `sha256:c5c49b1b5ab6be004b0884b1d22585c051302ba6a884521eb35795b3eee7e3cb` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:argus` | `pl` | `sha256:98d2d1fef7d331c9378b7a61555ef2cdb853a0d91fbbbfe52c9a8aa716b56e18`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hermes` | `pl` | `sha256:40e945078f11957f31d4e0f438d492f07de104dd9ec5f88022b386a670b6ca94` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:argus` | `pl` | `sha256:d8cc0fe886599a861347e4bbb2501b6f3abe723c5b529f7b66bd2c806b3d4b18`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:golden-wand` | `pl` | `sha256:6dcc7b77b27bb65c0ef79c84a4d50d337be1c892c8151a4580ccc1fa45cfa0c9`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:hermes-ring-met` | `pl` | `sha256:24febc9eabd283b6b524ba77cc7e0c6e0983bc5d7d016d8238fb27c2fb51bcba` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hathor.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/hathor`, [`content/gods/egyptian/hathor.yaml`](../../../content/gods/egyptian/hathor.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Sentences:** 38 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 39 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:6ef697b4a6c0269f09501943265a75c444708abbc6835ccdd8078f4acd85dd38`
+- **Fingerprint of the Polish text:** `sha256:143350084f2df18d0b842bac6d755a7fe08dee955df31cfd606dd2c3ae5b7e55`
 
 ## <a id="contents"></a>Contents
 
@@ -41,7 +41,6 @@ Nothing on this sheet is marked for attention.
 | Relative `nut` | Nut | Nut |
 | Relative `ra-consort` | Ra | Ra |
 | Relative `horus-consort` | Horus | Horus |
-| Relative `ra-child` | Ra | Ra |
 | Relative `shu` | Shu | Szu |
 | Relative `ehi` | Ehi | Ehi |
 | Relative `aphrodite` | Aphrodite | Afrodyta |
@@ -50,6 +49,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `west` | Lady of the West | Pani Zachodu |
 | Title of the myth `seven` | The seven Hathors | Siedem Hathor |
 | Title of the variant `v-ra` | Mother or daughter of Ra | Matka albo córka Ra |
+| Title of the variant `v-shu` | Mother of Shu | Matka Szu |
 
 The same in every language: Ḥet-Ḥert (`egy-Latn`, Ancient Egyptian); Hat-hor (`en`, English); Hator (`pl`, Polski).
 
@@ -130,6 +130,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-v-ra-1"></a>`v-ra-1` | The <em>Book of the Dead</em> calls Hathor the daughter or eye of Ra, but a hymn in it calls her his mother. | <em>Księga Umarłych</em> nazywa Hathor córką albo okiem Ra, ale jeden z hymnów w tej księdze nazywa ją matką tego boga. |
 
+### Variant: Mother of Shu
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-shu-1"></a>`v-shu-1` | Budge calls the god Shu the first-born son of Ra by Hathor; in the creation legend, he writes, one god brings Shu forth alone. | Budge nazywa boga Szu pierworodnym synem Ra i Hathor; w legendzie o stworzeniu świata, jak pisze, jeden bóg sam wydaje Szu na świat. |
+
 ### Worship
 
 |   | English | Polish |
@@ -167,7 +173,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 52, p. 194, trans. Budge | *Księga Umarłych*, rozdz. 52, s. 194, przeł. Budge (ang.) |
 | Müller, *Egyptian Mythology*, p. 41 | Müller, *Egyptian Mythology*, s. 41 |
 | Müller, *Egyptian Mythology*, p. 102 | Müller, *Egyptian Mythology*, s. 102 |
-| *The Book of the Dead, texts outside the chapters*, p. 15, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 15, przeł. Budge (ang.) |
 | Müller, *Egyptian Mythology*, p. 133 | Müller, *Egyptian Mythology*, s. 133 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 430 | Budge, *The Gods of the Egyptians, t. 1*, s. 430 |
 | *Legends of the Gods*, p. 19, trans. Budge | *Legends of the Gods*, s. 19, przeł. Budge (ang.) |
@@ -181,6 +186,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 63, p. 208, trans. Budge | *Księga Umarłych*, rozdz. 63, s. 208, przeł. Budge (ang.) |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 434 | Budge, *The Gods of the Egyptians, t. 1*, s. 434 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 102 | Budge, *The Gods of the Egyptians, t. 1*, s. 102 |
+| *The Book of the Dead, texts outside the chapters*, p. 15, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 15, przeł. Budge (ang.) |
+| *Legends of the Gods (Budge)*, p. xix | *Legends of the Gods (Budge)*, s. xix |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 431 | Budge, *The Gods of the Egyptians, t. 1*, s. 431 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 92 | Budge, *The Gods of the Egyptians, t. 1*, s. 92 |
 | Budge, *The Gods of the Egyptians, vol. 1*, p. 93 | Budge, *The Gods of the Egyptians, t. 1*, s. 93 |
@@ -246,7 +253,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/hathor` | `pl` | `sha256:6ef697b4a6c0269f09501943265a75c444708abbc6835ccdd8078f4acd85dd38` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/hathor` | `pl` | `sha256:143350084f2df18d0b842bac6d755a7fe08dee955df31cfd606dd2c3ae5b7e55` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hathor-panel-met` | `pl` | `sha256:156a03210d959efc8b8d8beb9f093404973988e3d052a013b4cc002f83ad9ce0` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/hathor pl` prints it from the content file.

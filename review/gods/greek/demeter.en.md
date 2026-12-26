@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/demeter`, [`content/gods/greek/demeter.yaml`](../../../content/gods/greek/demeter.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 69 (48 sentences, 3 domains, 4 symbols, 14 relatives)
-- **Checker's verdicts:** 69 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 71 (48 sentences, 5 domains, 4 symbols, 14 relatives)
+- **Checker's verdicts:** 71 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 1 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 173; 173 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:dad57ac9c709f0b16846872c12e7ed965b6289ea278e3a49c0f22130353f29f5`
+- **Quoted passages:** 176; 176 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:ea3c9f1b7f45628b029e4f4cdbb1832712fb036fdfe5fc1a2a09ed0188f5c519`
 
 ## <a id="contents"></a>Contents
 
@@ -66,6 +66,24 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
+#### <a id="st--domain-farming"></a>`domain:farming`
+
+<strong>Domain: Farming</strong>
+
+- Hesiod, *Works and Days* 465–469, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 93](https://archive.org/details/hesiodhomerichym00hesi_0/page/n92/mode/1up) (printed 37)
+
+  > Pray to Zeus of the Earth and to pure Demeter to make Demeter’s holy grain sound and heavy, when first you begin: ploughing
+
+  ✅ Found word for word on scan page 93.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 978](https://archive.org/details/dictionaryofgre01smituoft/page/n977/mode/1up) (printed 960)
+
+  > more especially of the earth as producing fruit, and consequently of agriculture
+
+  ✅ Found word for word on scan page 978.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st--domain-fertility"></a>`domain:fertility`
 
 <strong>Domain: Fertility</strong>
@@ -76,7 +94,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 379.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 978](https://archive.org/details/dictionaryofgre01smituoft/page/n977/mode/1up) (printed 960)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 978](https://archive.org/details/dictionaryofgre01smituoft/page/n977/mode/1up) (printed 960)
 
   > Demeter was the goddess of the earth
 
@@ -104,6 +122,18 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
+#### <a id="st--domain-laws"></a>`domain:laws`
+
+<strong>Domain: Laws</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 978](https://archive.org/details/dictionaryofgre01smituoft/page/n977/mode/1up) (printed 960)
+
+  > as a law-giving goddess
+
+  ✅ Found word for word on scan page 978.
+
+✅ **Checker: supported** (2026-12-26).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-symbols"></a>Symbols
@@ -118,7 +148,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > she wore a garland of corn-ears or a simple ribband, and in her hand she held a sceptre, corn-ears or a poppy
 
@@ -140,7 +170,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 349.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > in her hand she held a sceptre, corn-ears or a poppy, sometimes also a torch and the mystic basket
 
@@ -152,7 +182,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: poppy</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > in her hand she held a sceptre, corn-ears or a poppy
 
@@ -178,7 +208,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos</strong>
+<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -194,11 +224,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-rhea"></a>`parent-rhea`
 
-<strong>Parents: Rhea</strong>
+<strong>Parents: Rhea<sup>→ greek/rhea, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -220,7 +250,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 351.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-hestia"></a>`sibling-hestia`
 
@@ -348,7 +378,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-iasion"></a>`consort-iasion`
 
-<strong>Unions: Iasion</strong>
+<strong>Unions: Iasion<sup>→ greek/iasion, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 969–974, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 207](https://archive.org/details/hesiodhomerichym00hesi_0/page/n206/mode/1up) (printed 151)
 
@@ -356,7 +386,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 207.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-poseidon"></a>`consort-poseidon`
 
@@ -372,19 +402,19 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-persephone"></a>`child-persephone`
 
-<strong>Children: Persephone</strong>
+<strong>Children: Persephone<sup>→ greek/persephone, no page yet</sup> · otherParent: `consort-zeus`</strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
-  > Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone
+  > Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-plutus"></a>`child-plutus`
 
-<strong>Children: Plutus</strong>
+<strong>Children: Plutus<sup>→ greek/plutus, no page yet</sup> · otherParent: `consort-iasion`</strong>
 
 - Hesiod, *Theogony* 969–974, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 207](https://archive.org/details/hesiodhomerichym00hesi_0/page/n206/mode/1up) (printed 151)
 
@@ -392,11 +422,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 207.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-arion"></a>`child-arion`
 
-<strong>Children: Arion</strong>
+<strong>Children: Arion<sup>→ greek/arion, no page yet</sup> · otherParent: `consort-poseidon`</strong>
 
 - Apollodorus, *The Library* 3\.6.8, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 439](https://archive.org/details/apollodoruslibra01apol/page/n436/mode/1up) (printed 373)
 
@@ -404,13 +434,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 439.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-ceres"></a>`counterpart-ceres`
 
 <strong>Counterparts: Ceres<sup>→ roman/ceres</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily.
 
@@ -1230,7 +1260,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith’s <em>Dictionary</em>, the Thesmophoria and the Eleusinia were the chief of her many festivals.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > festivals celebrated in her honour, the Thesmopboria and Eleusinia were the principal ones.
 
@@ -1306,9 +1336,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ### <a id="var-v-styx"></a>Variant `v-styx`: Another mother of Persephone
 
-Differs from [`child-persephone`](#st-child-persephone) (Relatives): Children: Persephone
+Differs from [`child-persephone`](#st-child-persephone) (Relatives): Children: Persephone<sup>→ greek/persephone, no page yet</sup> · otherParent: `consort-zeus`
 
 Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The main version has the higher-ranked source.
+
+No relative carries this variant. Reason given: The version takes Persephone away from Demeter: her parents in it are Zeus and Styx, and Demeter gets no other relative.
 
 #### <a id="st-v-styx-1"></a>`v-styx-1`
 
@@ -1525,7 +1557,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/demeter` | `en` | `sha256:dad57ac9c709f0b16846872c12e7ed965b6289ea278e3a49c0f22130353f29f5` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/demeter` | `en` | `sha256:ea3c9f1b7f45628b029e4f4cdbb1832712fb036fdfe5fc1a2a09ed0188f5c519` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:eleusis` | `en` | `sha256:e06502c9864bf825b9f79934255a7da556870359e15737e76b600de495d402c5`<br>recorded with `with: greek/demeter` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:demeter-figurine-cleveland` | `en` | `sha256:b9672656f6353b71d1372d7f4e5ce742080315fa0a1cf7dc8cae9fdeb5cca826` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

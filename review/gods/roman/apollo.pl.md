@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](apollo.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/apollo`, [`content/gods/roman/apollo.yaml`](../../../content/gods/roman/apollo.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 29 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:80b0adcf8ad1b6667cca2dc02677e5fed4c37d47527591dfe3bb6aa35aad0df1`
+- **Fingerprint of the Polish text:** `sha256:853f4dc91104d5d6908c62c65bdd192cd7e6ec4f23acc31be4f4b71db7cb6d85`
 
 ## <a id="contents"></a>Contents
 
@@ -241,7 +241,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/apollo` | `pl` | `sha256:80b0adcf8ad1b6667cca2dc02677e5fed4c37d47527591dfe3bb6aa35aad0df1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/apollo` | `pl` | `sha256:853f4dc91104d5d6908c62c65bdd192cd7e6ec4f23acc31be4f4b71db7cb6d85` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:apollo-relief-cleveland` | `pl` | `sha256:0a35283ff27befaba8cfb9cf3bcab298110802baab9a94628357eb6064e263cd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/apollo pl` prints it from the content file.

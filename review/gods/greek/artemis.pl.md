@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](artemis.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/artemis`, [`content/gods/greek/artemis.yaml`](../../../content/gods/greek/artemis.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 51 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:7a68d69d4cc99c99030643b3e67cacf8fabda385acccb7f8145fbfacae975e5b`
+- **Fingerprint of the Polish text:** `sha256:a340fbf49e5b6351b4b4f601b195717735a3af339d5f99b5e3e65e5f58750019`
 
 ## <a id="contents"></a>Contents
 
@@ -38,6 +38,7 @@ Nothing on this sheet is marked for attention.
 | Symbol `hound` | hound | pies myśliwski |
 | Relative `parent-zeus` | Zeus | Zeus |
 | Relative `parent-leto` | Leto | Leto |
+| Relative `parent-demeter` | Demeter | Demeter |
 | Relative `sibling-apollo` | Apollo | Apollo |
 | Relative `counterpart-diana` | Diana | Diana |
 | Title of the myth `huntress` | The maiden huntress | Dziewicza łowczyni |
@@ -46,11 +47,11 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `hunters` | Orion and Actaeon | Orion i Akteon |
 | Title of the myth `iphigenia` | The sacrifice of Iphigenia | Ofiara z Ifigenii |
 | Title of the myth `hera` | Beaten by Hera | Pobita przez Herę |
+| Title of the variant `v-demeter` | Demeter as the mother of Artemis | Demeter jako matka Artemidy |
 | Title of the variant `v-birth` | The birth of Artemis on Delos | Narodziny Artemidy na Delos |
 | Title of the variant `v-niobe` | The children of Niobe who survive | Ocalałe dzieci Niobe |
 | Title of the variant `v-orion` | Why Artemis kills Orion | Dlaczego Artemida zabija Oriona |
 | Title of the variant `v-actaeon` | Actaeon and Semele | Akteon i Semele |
-| Title of the variant `v-iphigenia` | Iphigenia made immortal | Ifigenia obdarzona nieśmiertelnością |
 
 The same in every language: Ἄρτεμις (`grc`, Ancient Greek); Diana (`en`, English); Dyana (`pl`, Polski); Artemis (`pl`, Polski).
 
@@ -154,6 +155,12 @@ Notes of the language check on names, labels and the file:
 | <a id="st-hera-5"></a>`hera-5` | Artemis flees in tears, like a dove from a falcon, and Leto gathers up the bow and the arrows. | Artemida ucieka z płaczem jak gołębica przed sokołem, a Leto zbiera łuk i strzały. |
 | <a id="st-hera-6"></a>`hera-6` | On <ins>Olympus</ins><sup>→ glossary:olympus</sup> Artemis sits weeping on the knees of Zeus, who laughs gently and asks who has hurt her. | Na <ins>Olimpie</ins><sup>→ glossary:olympus</sup> Artemida siedzi, płacząc, na kolanach Zeusa, który śmieje się łagodnie i pyta, kto ją skrzywdził. |
 
+### Variant: Demeter as the mother of Artemis
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-demeter-1"></a>`v-demeter-1` | Smith's <em>Dictionary</em> reports a tradition, found in Aeschylus, that Artemis is a daughter of <ins>Demeter</ins><sup>→ greek/demeter</sup> and not of Leto. | <em>Słownik</em> Smitha podaje tradycję, znaną z Ajschylosa, według której Artemida jest córką <ins>Demeter</ins><sup>→ greek/demeter</sup>, a nie Leto. |
+
 ### Variant: The birth of Artemis on Delos
 
 |   | English | Polish |
@@ -178,12 +185,6 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-actaeon-1"></a>`v-actaeon-1` | The writer Acusilaus, whom Apollodorus names, says that Actaeon died because Zeus was angry with him for wooing <ins>Semele</ins><sup>→ glossary:semele</sup>, the mother of <ins>Dionysus</ins><sup>→ greek/dionysus</sup>. | Pisarz Akuzilaos, którego wymienia Apollodoros, mówi, że Akteon zginął, ponieważ Zeus rozgniewał się na niego za zaloty do <ins>Semele</ins><sup>→ glossary:semele</sup>, matki <ins>Dionizosa</ins><sup>→ greek/dionysus</sup>. |
-
-### Variant: Iphigenia made immortal
-
-|   | English | Polish |
-|---|---|---|
-| <a id="st-v-iphigenia-1"></a>`v-iphigenia-1` | Some, says Apollodorus, tell that Artemis made Iphigenia immortal. | Niektórzy, mówi Apollodoros, opowiadają, że Artemida uczyniła Ifigenię nieśmiertelną. |
 
 ## <a id="sec-citations"></a>Citations
 
@@ -286,7 +287,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/artemis` | `pl` | `sha256:7a68d69d4cc99c99030643b3e67cacf8fabda385acccb7f8145fbfacae975e5b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/artemis` | `pl` | `sha256:a340fbf49e5b6351b4b4f601b195717735a3af339d5f99b5e3e65e5f58750019` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:artemis-statuette-met` | `pl` | `sha256:52aac1db5dfcb9f235d6becb2a7efca32a8e6ae38a7e807e36b2149c6c66669e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/artemis pl` prints it from the content file.

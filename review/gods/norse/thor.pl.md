@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](thor.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/thor`, [`content/gods/norse/thor.yaml`](../../../content/gods/norse/thor.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 49 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a`
+- **Fingerprint of the Polish text:** `sha256:cea53adfd80dfc6fe1a76b8f9ed18872b266288fce9a0335e9f0fa4d1bf2e8e1`
 
 ## <a id="contents"></a>Contents
 
@@ -200,6 +200,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Poetic Edda*, Hymiskvitha 35, trans. Bellows | *Edda poetycka*, Hymiskvitha 35, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 58, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 58, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 183, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 183, przeł. Anderson (ang.) |
+| *Prose Edda (Anderson)*, p. 183 | *Edda prozaiczna (Anderson)*, s. 183 |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 4 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 4 (przekład własny) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson (ang.) |
 | *Poetic Edda*, Harbarthsljoth 22–23, trans. Bellows | *Edda poetycka*, Harbarthsljoth 22–23, przeł. Bellows (ang.) |
@@ -309,7 +310,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/thor` | `pl` | `sha256:19929cc8029a15c09298aa89a663edb8b83b03247dcf6d9722fe1f057b40b63a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/thor` | `pl` | `sha256:cea53adfd80dfc6fe1a76b8f9ed18872b266288fce9a0335e9f0fa4d1bf2e8e1` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:thor-engraving-smk` | `pl` | `sha256:06157c34b2ef775797d126bd842e74b4d99d025583f05414631fc0939f8acd21` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/thor pl` prints it from the content file.

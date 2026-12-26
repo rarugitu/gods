@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hephaestus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hephaestus`, [`content/gods/greek/hephaestus.yaml`](../../../content/gods/greek/hephaestus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 49 · **texts without a Polish form:** 0
-- **Notes of the language check:** 0 open · 1 answered
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 50 · **texts without a Polish form:** 0
+- **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:22a7b293be569d952cac1ef2835ca95b732e33cab2771f814ff304d8d27b8bab`
+- **Fingerprint of the Polish text:** `sha256:d234d4058a7a57eace1634a9a90e04c90d6d8a13b271bfc755f5d84133827fb9`
 
 ## <a id="contents"></a>Contents
 
@@ -42,6 +42,8 @@ Nothing on this sheet is marked for attention.
 | Relative `parent-hera` | Hera | Hera |
 | Relative `parent-zeus` | Zeus | Zeus |
 | Relative `consort-aglaea` | Aglaea | Aglaja |
+| Relative `consort-earth` | Earth | Ziemia |
+| Relative `consort-anticlia` | Anticlia | Antyklea |
 | Relative `consort-charis` | Charis | Charis |
 | Relative `consort-aphrodite` | Aphrodite | Afrodyta |
 | Relative `child-erichthonius` | Erichthonius | Erichtonios |
@@ -54,7 +56,8 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `net` | The bonds of Ares and Aphrodite | Więzy Aresa i Afrodyty |
 | Title of the myth `crafts` | Works for gods and mortals | Dzieła dla bogów i śmiertelnych |
 | Title of the variant `v-father` | Zeus as the father of Hephaestus | Zeus jako ojciec Hefajstosa |
-| Title of the variant `v-wife` | The wife of Hephaestus | Żona Hefajstosa |
+| Title of the variant `v-wife` | Charis as the wife of Hephaestus | Charis jako żona Hefajstosa |
+| Title of the variant `v-aphrodite` | Aphrodite as the wife of Hephaestus | Afrodyta jako żona Hefajstosa |
 | Title of the variant `v-lame` | How Hephaestus becomes lame | Jak Hefajstos staje się kulawy |
 
 The same in every language: Ἥφαιστος (`grc`, Ancient Greek); Hephaistos (`en`, English); Vulcan (`en`, English); Wulkan (`pl`, Polski); Hefajst (`pl`, Polski).
@@ -72,6 +75,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 Notes of the language check on names, labels and the file:
 
+- The file as a whole: **Flag, answered** (drafter, 2026-12-26): Which Polish form has Anticlia, the mother of Periphetes? Recommended: Antyklea, the usual Polish form of the name. **Answer:** Antyklea is taken. (standing rule of the owner, 2026-12-24)
 - The file as a whole: **Flag, answered** (translator, 2026-12-24): Polish names that the guide does not list, besides those of the earlier Greek pages: Charis (not declined, like Koronis), Perifetes, Sintyjczycy (the Sintian folk), Lemnos, Ksantos (the river Xanthus), Kaukaz. Which forms? Recommended: these. Ksantos stands with the word „rzeka”, so its verb is feminine; Dmochowski’s „Xant” is an old form. **Answer:** These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)
 
 ## <a id="sec-sentences"></a>Sentences
@@ -92,7 +96,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-birth-1"></a>`birth-1` | Very angry and at odds with <ins>Zeus</ins><sup>→ greek/zeus</sup>, her husband, <ins>Hera</ins><sup>→ greek/hera</sup> bears Hephaestus without union with Zeus. | <ins>Hera</ins><sup>→ greek/hera</sup>, bardzo rozgniewana na swojego męża, <ins>Zeusa</ins><sup>→ greek/zeus</sup>, i skłócona z nim, rodzi Hefajstosa, nie łącząc się z Zeusem. |
 | <a id="st-birth-2"></a>`birth-2` | In the <em>Iliad</em>, Hephaestus says that he fell far by the will of his mother, who wished to hide him because he was lame. | W <em>Iliadzie</em> Hefajstos mówi, że spadł daleko – z woli swojej matki, która chciała go ukryć, ponieważ był kulawy. |
-| <a id="st-birth-3"></a>`birth-3` | The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Oceanus, took him in, he says. | Mówi, że przygarnęły go bogini Tetyda, jedna z córek morza, i Eurynome, córka Okeanosa. |
+| <a id="st-birth-3"></a>`birth-3` | The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Ocean, took him in, he says. | Mówi, że przygarnęły go bogini Tetyda, jedna z córek morza, i Eurynome, córka Okeanosa. |
 | <a id="st-birth-4"></a>`birth-4` | For nine years, he says, unknown to other gods and to mortals, he forged brooches and necklaces with them in their cave. | Jak opowiada, przez dziewięć lat bez wiedzy innych bogów i śmiertelnych wykuwał u nich w jaskini zapinki i naszyjniki. |
 | <a id="st-birth-5"></a>`birth-5` | In the <em>Homeric Hymns</em>, Hera says that she cast him out with her own hands, and that he fell into the great sea. | W <em>Hymnach homeryckich</em> Hera mówi, że wyrzuciła go własnymi rękami, a on wpadł do wielkiego morza. |
 | <a id="st-birth-6"></a>`birth-6` | Smith's <em>Dictionary</em> reports accounts in which he punishes his mother with a golden chair and releases her only when <ins>Dionysus</ins><sup>→ greek/dionysus</sup> persuades him. | <em>Słownik</em> Smitha przytacza przekazy, w których karze on matkę złotym krzesłem i uwalnia ją dopiero wtedy, gdy nakłoni go do tego <ins>Dionizos</ins><sup>→ greek/dionysus</sup>. |
@@ -151,6 +155,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-crafts-3"></a>`crafts-3` | Zeus has him shape a maiden, Pandora, out of earth as an evil for men; the story is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Zeus każe mu ulepić z ziemi dziewczynę, Pandorę, jako zło dla ludzi; można o tym przeczytać na stronie <ins>Zeusa</ins><sup>→ greek/zeus</sup>. |
 | <a id="st-crafts-4"></a>`crafts-4` | In Apollodorus, Zeus also orders him to nail Prometheus, who has given men fire, to Mount Caucasus. | U Apollodorosa Zeus każe mu też przybić do góry Kaukaz Prometeusza, który dał ludziom ogień. |
 | <a id="st-crafts-5"></a>`crafts-5` | Some, Apollodorus says, call Erichthonius, a king of Athens, a son of Hephaestus and Atthis, others of Hephaestus and <ins>Athena</ins><sup>→ greek/athena</sup>. | Niektórzy, mówi Apollodoros, nazywają Erichtoniosa, króla Aten, synem Hefajstosa i Attydy, a inni synem Hefajstosa i <ins>Ateny</ins><sup>→ greek/athena</sup>. |
+| <a id="st-crafts-6"></a>`crafts-6` | In the second story, Athena refuses Hephaestus, and the child comes out of the ground. | W drugiej opowieści Atena odtrąca Hefajstosa, a dziecko wychodzi z ziemi. |
 
 ### Variant: Zeus as the father of Hephaestus
 
@@ -159,12 +164,17 @@ Notes of the language check on names, labels and the file:
 | <a id="st-v-father-1"></a>`v-father-1` | Elsewhere the <em>Theogony</em> calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One. | Gdzie indziej <em>Teogonia</em> nazywa Zeusa ojcem Utykającego Boga, a Hefajstosa Kulawym. |
 | <a id="st-v-father-2"></a>`v-father-2` | In the <em>Iliad</em>, Hera too, speaking to Zeus, calls Hephaestus his dear son. | W <em>Iliadzie</em> także Hera, mówiąc do Zeusa, nazywa Hefajstosa jego drogim synem. |
 
-### Variant: The wife of Hephaestus
+### Variant: Charis as the wife of Hephaestus
 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-wife-1"></a>`v-wife-1` | Hesiod calls Aglaea, the youngest of the Graces, the wife of Hephaestus, but in the <em>Iliad</em> his wife is Charis. | Hezjod nazywa żoną Hefajstosa Aglaję, najmłodszą z Charyt, ale w <em>Iliadzie</em> jego żoną jest Charis. |
-| <a id="st-v-wife-2"></a>`v-wife-2` | In the <em>Odyssey</em> it is <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, for whom he has given her father gifts of wooing. | W <em>Odysei</em> jest nią <ins>Afrodyta</ins><sup>→ greek/aphrodite</sup>, której ojcu dał on dary, starając się o jej rękę. |
+
+### Variant: Aphrodite as the wife of Hephaestus
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-aphrodite-1"></a>`v-aphrodite-1` | In the <em>Odyssey</em>, the wife of Hephaestus is <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, for whom he has given her father gifts of wooing. | W <em>Odysei</em> żoną Hefajstosa jest <ins>Afrodyta</ins><sup>→ greek/aphrodite</sup>, której ojcu dał on dary, starając się o jej rękę. |
 
 ### Variant: How Hephaestus becomes lame
 
@@ -189,11 +199,12 @@ Each citation of the page once, as the English and the Polish page print it.
 | Hesiod, *Theogony* 578–580, trans. Evelyn-White | Hezjod, *Teogonia* 578–580, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 945–946, trans. Evelyn-White | Hezjod, *Teogonia* 945–946, przeł. Evelyn-White (ang.) |
 | Homer, *Iliad* 14\.329–341, trans. Murray | Homer, *Iliada* 14\.329–341, przeł. Murray (ang.) |
-| Homer, *Iliad* 18\.382–392, trans. Murray | Homer, *Iliada* 18\.382–392, przeł. Murray (ang.) |
-| Homer, *Odyssey* 8\.308–320, trans. Murray | Homer, *Odyseja* 8\.308–320, przeł. Murray (ang.) |
 | Apollodorus, *The Library* 3\.14.6, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.6, przeł. Frazer (ang.) |
+| *Apollodorus, The Library (Frazer), vol. 2*, p. 91 | *Apollodoros, Biblioteka (Frazer), t. 2*, s. 91 |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Erichthonius | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Erichthonius |
 | Apollodorus, *The Library* 3\.16.1, trans. Frazer | Apollodoros, *Biblioteka* 3\.16.1, przeł. Frazer (ang.) |
+| Homer, *Iliad* 18\.382–392, trans. Murray | Homer, *Iliada* 18\.382–392, przeł. Murray (ang.) |
+| Homer, *Odyssey* 8\.308–320, trans. Murray | Homer, *Odyseja* 8\.308–320, przeł. Murray (ang.) |
 | Homer, *Iliad* 1\.606–608, trans. Murray | Homer, *Iliada* 1\.606–608, przeł. Murray (ang.) |
 | Homer, *Iliad* 18\.614–617, trans. Murray | Homer, *Iliada* 18\.614–617, przeł. Murray (ang.) |
 | Homer, *Iliad* 19\.10–18, trans. Murray | Homer, *Iliada* 19\.10–18, przeł. Murray (ang.) |
@@ -310,7 +321,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-achilles"></a>Achilles (`glossary:achilles`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -334,8 +345,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hephaestus` | `pl` | `sha256:22a7b293be569d952cac1ef2835ca95b732e33cab2771f814ff304d8d27b8bab` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:achilles` | `pl` | `sha256:0c5b311a1b3c1e0112e67db0d3e71e4e2a29633e598cb66a8f301d99d873286f`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hephaestus` | `pl` | `sha256:d234d4058a7a57eace1634a9a90e04c90d6d8a13b271bfc755f5d84133827fb9` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:achilles` | `pl` | `sha256:2ee13bf792ccf9bd09104254fd58cb6c32ccfeeacecfc028fb0a00729c49e57e`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hephaestus-etching-met` | `pl` | `sha256:bdd117d7fc56b3d62063bcac209138c5bdfdaef3ebd78cd9229c91ece9ac5e26` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hephaestus pl` prints it from the content file.

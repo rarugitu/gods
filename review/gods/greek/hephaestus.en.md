@@ -5,18 +5,18 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hephaestus`, [`content/gods/greek/hephaestus.yaml`](../../../content/gods/greek/hephaestus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 61 (46 sentences, 2 domains, 5 symbols, 8 relatives)
-- **Checker's verdicts:** 61 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 1 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 64 (47 sentences, 2 domains, 5 symbols, 10 relatives)
+- **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 193; 193 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:b11c8067190cbdf839330f4534937ea12c7dc9be9cc234f6157bf88078fa0832`
+- **Quoted passages:** 202; 202 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:d043acb9ca565563ef41bf40dbf084a1ef18e08e427e0bb4c37352d97e15a52d`
 
 ## <a id="contents"></a>Contents
 
-- [Needs attention](#attention) (1)
+- [Needs attention](#attention) (2)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -27,16 +27,18 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
+- [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
 ## <a id="attention"></a>Needs attention
 
-1 statement to look at, the most serious first. Each links to its entry below.
+2 statements to look at, the most serious first. Each links to its entry below.
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`child-erichthonius`](#st-child-erichthonius)<br>Relatives | Children: Erichthonius | **Flag, answered** (drafter, 2026-12-24): Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say. **Answer:** Yes, he stands in the main line, and the text gives the two accounts with their hedge (standing rule of the owner, 2026-12-24). |
+| [`child-erichthonius`](#st-child-erichthonius)<br>Relatives | Children: Erichthonius<sup>→ greek/erichthonius, no page yet</sup> · otherParent: `consort-earth` | **Flag, answered** (drafter, 2026-12-24): Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say. **Answer:** Yes, he stands in the main line, and the text gives the two accounts with their hedge (standing rule of the owner, 2026-12-24). |
+| [`crafts-5`](#st-crafts-5)<br>Myth: Works for gods and mortals | Some, Apollodorus says, call Erichthonius, a king of Athens, a son of Hephaestus and Atthis, others of Hephaestus and <ins>Athena</ins><sup>→ greek/athena</sup>. | **Flag, answered** (checker, 2026-12-26): The relatives give Earth as the mother of Erichthonius, but the text names only Atthis and Athena, so a reader finds two answers and no bridge between them. Recommended: add after this sentence “In the second story, Athena refuses him, and the child comes out of the ground.” (Apollodorus, Library 3.14.6, scan pages 101 and 103). **Answer:** Added as crafts-6, with the name for “him” (standing rule of the owner, 2026-12-24) |
 
 ## <a id="sec-names"></a>Names
 
@@ -62,7 +64,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 443.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > Hephaestus is the god of fire
 
@@ -106,7 +108,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 333.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > is characterised by his hammer or some other instrument, his oval cap
 
@@ -170,7 +172,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 333.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > twenty bellows, which worked spontaneously at his bidding
 
@@ -182,7 +184,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: oval cap</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > is characterised by his hammer or some other instrument, his oval cap
 
@@ -242,7 +244,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 #### <a id="st-consort-aglaea"></a>`consort-aglaea`
 
-<strong>Unions: Aglaea</strong>
+<strong>Unions: Aglaea<sup>→ greek/aglaea, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 945–946, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -250,11 +252,51 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-earth"></a>`consort-earth`
+
+<strong>Unions: Earth<sup>→ greek/earth, no page yet</sup></strong>
+
+- Apollodorus, *The Library* 3\.14.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 101](https://archive.org/details/apollodoruslibra02apol/page/n100/mode/1up) (printed 89), [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
+
+  > he was ason of Hephaestus and Athena
+
+  ✅ Found word for word on scan page 101.
+
+  > the seed fell on the ground, Erichthonius was produced
+
+  ✅ Found word for word on scan page 103.
+
+- *Apollodorus, The Library (Frazer), vol. 2*, p. 91<br>source `edition-notes` · rank 28 · group B · volume `apollodorus-2` · [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
+
+  > Erichthonius was reported to be a son of Hephaestus and Earth
+
+  ✅ Found word for word on scan page 103.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Erichthonius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 62](https://archive.org/details/dictionaryofgree02smituoft/page/n61/mode/1up) (printed 48)
+
+  > When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son
+
+  ✅ Found word for word on scan page 62.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-anticlia"></a>`consort-anticlia`
+
+<strong>Unions: Anticlia<sup>→ greek/anticlia, no page yet</sup></strong>
+
+- Apollodorus, *The Library* 3\.16.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 135](https://archive.org/details/apollodoruslibra02apol/page/n134/mode/1up) (printed 123)
+
+  > he slew Periphetes, son of Hephaestus and Anticlia
+
+  ✅ Found word for word on scan page 135.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-charis"></a>`consort-charis`
 
-<strong>Unions: Charis</strong>
+<strong>Unions: Charis<sup>→ greek/charis, no page yet</sup></strong>
 
 Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
@@ -272,13 +314,13 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 327.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-aphrodite"></a>`consort-aphrodite`
 
 <strong>Unions: Aphrodite<sup>→ greek/aphrodite</sup></strong>
 
-Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
+Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main version.
 
 - Homer, *Odyssey* 8\.308–320, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 305](https://archive.org/details/odyssey01home/page/n302/mode/1up) (printed 281)
 
@@ -290,37 +332,47 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 305.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite
 
   ✅ Found word for word on scan page 398.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-erichthonius"></a>`child-erichthonius`
 
-<strong>Children: Erichthonius</strong>
+<strong>Children: Erichthonius<sup>→ greek/erichthonius, no page yet</sup> · otherParent: `consort-earth`</strong>
 
-- Apollodorus, *The Library* 3\.14.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 101](https://archive.org/details/apollodoruslibra02apol/page/n100/mode/1up) (printed 89)
+- Apollodorus, *The Library* 3\.14.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 101](https://archive.org/details/apollodoruslibra02apol/page/n100/mode/1up) (printed 89), [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
 
   > Some say that this Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus, and some that he was ason of Hephaestus and Athena
 
   ✅ Found word for word on scan page 101.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Erichthonius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 62](https://archive.org/details/dictionaryofgree02smituoft/page/n61/mode/1up) (printed 48)
+  > the seed fell on the ground, Erichthonius was produced
+
+  ✅ Found word for word on scan page 103.
+
+- *Apollodorus, The Library (Frazer), vol. 2*, p. 91<br>source `edition-notes` · rank 28 · group B · volume `apollodorus-2` · [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
+
+  > Erichthonius was reported to be a son of Hephaestus and Earth
+
+  ✅ Found word for word on scan page 103.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Erichthonius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 62](https://archive.org/details/dictionaryofgree02smituoft/page/n61/mode/1up) (printed 48)
 
   > The story of Erichthonius is related thus: When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son
 
   ✅ Found word for word on scan page 62.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 **Flag, answered** (drafter, 2026-12-24): Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say. **Answer:** Yes, he stands in the main line, and the text gives the two accounts with their hedge (standing rule of the owner, 2026-12-24).
 
 #### <a id="st-child-periphetes"></a>`child-periphetes`
 
-<strong>Children: Periphetes</strong>
+<strong>Children: Periphetes<sup>→ greek/periphetes, no page yet</sup> · otherParent: `consort-anticlia`</strong>
 
 - Apollodorus, *The Library* 3\.16.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 135](https://archive.org/details/apollodoruslibra02apol/page/n134/mode/1up) (printed 123)
 
@@ -328,13 +380,13 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 135.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-vulcan"></a>`counterpart-vulcan`
 
 <strong>Counterparts: Vulcan<sup>→ roman/vulcan</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 399](https://archive.org/details/dictionaryofgree02smituoft/page/n398/mode/1up) (printed 385)
 
   > The Romans, when speaking of the Greek Hephaestus, call him Vulcaniis, although Vulcanus was an original Italian divinity
 
@@ -368,7 +420,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, he is the god of fire, especially of the fire of volcanic lands and of the arts.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > Hephaestus is the god of fire, especially in so far as it manifests itself as a power of physical nature in volcanic districts, and in so far as it is the indispensable means in arts and manufactures
 
@@ -482,7 +534,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 #### <a id="st-birth-3"></a>`birth-3`
 
-<strong>The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Oceanus, took him in, he says.</strong>
+<strong>The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Ocean, took him in, he says.</strong>
 
 - Homer, *Iliad* 18\.391–399, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 327](https://archive.org/details/in.ernet.dli.2015.57762/page/n327/mode/1up) (printed 317)
 
@@ -512,7 +564,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 331.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-birth-4"></a>`birth-4`
 
@@ -566,7 +618,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 <strong>Smith's <em>Dictionary</em> reports accounts in which he punishes his mother with a golden chair and releases her only when <ins>Dionysus</ins><sup>→ greek/dionysus</sup> persuades him.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > It was, according to some accounts, during this period that he made the golden chair by which he punished his mother for her want of affection, and from which he would not release her, till he was prevailed upon by Dionysus
 
@@ -658,7 +710,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 75.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > the island of Lemnos
 
@@ -1016,7 +1068,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite
 
@@ -1038,7 +1090,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Helios<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 389](https://archive.org/details/dictionaryofgree02smituoft/page/n388/mode/1up) (printed 375)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Helios<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 389](https://archive.org/details/dictionaryofgree02smituoft/page/n388/mode/1up) (printed 375)
 
   > that is, the sun, or the god of the sun
 
@@ -1226,7 +1278,7 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, the two gods had temples and festivals in common at Athens.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > Hephaestus is among the male what Athena is among the female deities
 
@@ -1304,6 +1356,24 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
 
 ✅ **Checker: supported** (2026-12-24).
 
+**Flag, answered** (checker, 2026-12-26): The relatives give Earth as the mother of Erichthonius, but the text names only Atthis and Athena, so a reader finds two answers and no bridge between them. Recommended: add after this sentence “In the second story, Athena refuses him, and the child comes out of the ground.” (Apollodorus, Library 3.14.6, scan pages 101 and 103). **Answer:** Added as crafts-6, with the name for “him” (standing rule of the owner, 2026-12-24)
+
+#### <a id="st-crafts-6"></a>`crafts-6`
+
+<strong>In the second story, Athena refuses Hephaestus, and the child comes out of the ground.</strong>
+
+- Apollodorus, *The Library* 3\.14.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 101](https://archive.org/details/apollodoruslibra02apol/page/n100/mode/1up) (printed 89), [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
+
+  > she, being a chaste virgin, would not submit to him
+
+  ✅ Found word for word on scan page 103.
+
+  > the seed fell on the ground, Erichthonius was produced
+
+  ✅ Found word for word on scan page 103.
+
+✅ **Checker: supported** (2026-12-26).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-variants"></a>Variants
@@ -1358,13 +1428,13 @@ Relatives that belong to this variant: [`parent-zeus`](#st-parent-zeus).
 
 ✅ **Checker: supported** (2026-12-24).
 
-### <a id="var-v-wife"></a>Variant `v-wife`: The wife of Hephaestus
+### <a id="var-v-wife"></a>Variant `v-wife`: Charis as the wife of Hephaestus
 
-Differs from [`consort-aglaea`](#st-consort-aglaea) (Relatives): Unions: Aglaea
+Differs from [`consort-aglaea`](#st-consort-aglaea) (Relatives): Unions: Aglaea<sup>→ greek/aglaea, no page yet</sup>
 
 Main version: rank 1 (`hesiod`). This variant: rank 1 (`hesiod`). Both rest on the same source.
 
-Relatives that belong to this variant: [`consort-charis`](#st-consort-charis), [`consort-aphrodite`](#st-consort-aphrodite).
+Relatives that belong to this variant: [`consort-charis`](#st-consort-charis).
 
 #### <a id="st-v-wife-1"></a>`v-wife-1`
 
@@ -1392,9 +1462,17 @@ Relatives that belong to this variant: [`consort-charis`](#st-consort-charis), [
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st-v-wife-2"></a>`v-wife-2`
+### <a id="var-v-aphrodite"></a>Variant `v-aphrodite`: Aphrodite as the wife of Hephaestus
 
-<strong>In the <em>Odyssey</em> it is <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, for whom he has given her father gifts of wooing.</strong>
+Differs from [`consort-aglaea`](#st-consort-aglaea) (Relatives): Unions: Aglaea<sup>→ greek/aglaea, no page yet</sup>
+
+Main version: rank 1 (`hesiod`). This variant: rank 4 (`odyssey`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`consort-aphrodite`](#st-consort-aphrodite).
+
+#### <a id="st-v-aphrodite-1"></a>`v-aphrodite-1`
+
+<strong>In the <em>Odyssey</em>, the wife of Hephaestus is <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup>, for whom he has given her father gifts of wooing.</strong>
 
 - Homer, *Odyssey* 8\.308–320, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 305](https://archive.org/details/odyssey01home/page/n302/mode/1up) (printed 281)
 
@@ -1406,13 +1484,13 @@ Relatives that belong to this variant: [`consort-charis`](#st-consort-charis), [
 
   ✅ Found word for word on scan page 305.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hephaestus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 398](https://archive.org/details/dictionaryofgree02smituoft/page/n397/mode/1up) (printed 384)
 
   > The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite
 
   ✅ Found word for word on scan page 398.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 ### <a id="var-v-lame"></a>Variant `v-lame`: How Hephaestus becomes lame
 
@@ -1485,8 +1563,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-achilles"></a>Achilles (`glossary:achilles`)
 
-- **File:** [`content/glossary/achilles.yaml`](../../../content/glossary/achilles.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/achilles.yaml`](../../../content/glossary/achilles.yaml) · Person · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Achilles
 
 #### <a id="g-achilles--g1"></a>`g1`
@@ -1576,7 +1654,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
-- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
+
+<sub>[↑ contents](#contents)</sub>
+
+## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): Who is the other parent of Erichthonius? Apollodorus says that some name Atthis and some Athena, but in the story he tells the child comes out of the ground, and Athena refuses Hephaestus; Smith says “by Ge or by Atthis”. Recommended: Earth, as on the page of Athena, where the story from the ground is the main line and Atthis the variant; crafts-5 goes on to name both mothers. **Answer:** Earth stands under the unions and is the other parent. (standing rule of the owner, 2026-12-24)
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1592,8 +1676,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hephaestus` | `en` | `sha256:b11c8067190cbdf839330f4534937ea12c7dc9be9cc234f6157bf88078fa0832` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:achilles` | `en` | `sha256:7b70e69db8c120c24bb577f7d7d44564b4542727f4ab2c7c97a77cc12ff3aae8`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/hephaestus` | `en` | `sha256:d043acb9ca565563ef41bf40dbf084a1ef18e08e427e0bb4c37352d97e15a52d` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:achilles` | `en` | `sha256:7133d8cd34ca5f58e972a8b1f256cc9e016e462da9fff2e946d02f669b6ead40`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hephaestus-etching-met` | `en` | `sha256:6959eca759cde75dcb7b2a71c24c47a9ca76399262e4669fa93bed2cc27bdc8d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hephaestus en` prints it from the content file.

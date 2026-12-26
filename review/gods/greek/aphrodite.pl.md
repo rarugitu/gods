@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](aphrodite.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/aphrodite`, [`content/gods/greek/aphrodite.yaml`](../../../content/gods/greek/aphrodite.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 63 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:8f0990ae557752731b512a36f3d06249670afe5e19e437d2296e802cfa1749e5`
+- **Fingerprint of the Polish text:** `sha256:aed56bba4482637b2518e5f3672c34fa525ceb7d4c26ad75c0a3b5b6d7c2a3dd`
 
 ## <a id="contents"></a>Contents
 
@@ -35,7 +35,7 @@ Nothing on this sheet is marked for attention.
 |---|---|---|
 | Main name | Aphrodite | Afrodyta |
 | Symbol `band` | embroidered band | haftowana przepaska |
-| Symbol `dove` | dove | gołębica |
+| Symbol `dove` | dove | gołąb |
 | Symbol `rose` | rose | róża |
 | Symbol `myrtle` | myrtle | mirt |
 | Symbol `apple` | apple | jabłko |
@@ -321,7 +321,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-aeneas"></a>Aeneas (`glossary:aeneas`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -335,7 +335,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-cadmus"></a>Cadmus (`glossary:cadmus`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -374,9 +374,9 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/aphrodite` | `pl` | `sha256:8f0990ae557752731b512a36f3d06249670afe5e19e437d2296e802cfa1749e5` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:aeneas` | `pl` | `sha256:e40a5667e6cbfb4e051cd50d201517c157145ff6bb814dd5aa5126faba306f50`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:cadmus` | `pl` | `sha256:074364f632f173187d33c3b27be51d485a958b3a20ab23f46c18255a7563f610`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/aphrodite` | `pl` | `sha256:aed56bba4482637b2518e5f3672c34fa525ceb7d4c26ad75c0a3b5b6d7c2a3dd` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:aeneas` | `pl` | `sha256:97ce76ba38cd5304201d19cec617aceeb45c52e8903bbeaa6e7793a4cfbdd612`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:cadmus` | `pl` | `sha256:43c6a59b4e47cd0b05c831e0002170b68f2fd7680e0926a6b511ece537aeffb0`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:diomedes` | `pl` | `sha256:8b8eb2b6dedfb0b91e1bcced7af4b658d1a2870f60f8ca6aa25c1ef1a320582d`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:aphrodite-statuette-met` | `pl` | `sha256:abe52e7abc60a226a91a96adb73387a2791f9e6f8b9b82decbc348c296cb06b6` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

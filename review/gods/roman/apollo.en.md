@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/apollo`, [`content/gods/roman/apollo.yaml`](../../../content/gods/roman/apollo.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 44 (29 sentences, 4 domains, 4 symbols, 6 relatives, 1 cited name form)
 - **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 117; 117 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:6ffdcb43fe23f052b3c30d7ff2dc8e36d960ba5cdecfffb139392e114855b678`
+- **Fingerprint of the English text and its evidence:** `sha256:316ffeb3f01870cb6f6bcafc0f14edc36fb9285a1d6c0691b75a658af535525c`
 
 ## <a id="contents"></a>Contents
 
@@ -83,7 +83,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 533.
 
-- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
+- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
 
   > Apollo, son of Jupiter
 
@@ -109,7 +109,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 59.
 
-- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
+- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
 
   > Apollo, son of Jupiter
 
@@ -135,7 +135,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 339.
 
-- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
+- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
 
   > Apollo, son of Jupiter
 
@@ -161,7 +161,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 339.
 
-- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
+- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
 
   > Apollo, son of Jupiter
 
@@ -255,7 +255,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 59.
 
-- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
+- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
 
   > Apollo, son of Jupiter
 
@@ -265,7 +265,7 @@ Name forms that carry a citation:
 
 #### <a id="st-parent-latona"></a>`parent-latona`
 
-<strong>Parents: Latona</strong>
+<strong>Parents: Latona<sup>→ roman/latona, no page yet</sup></strong>
 
 - Ovid, *Metamorphoses* 6\.204–215, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 323](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n322/mode/1up) (printed 303)
 
@@ -277,7 +277,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 323.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-diana"></a>`sibling-diana`
 
@@ -289,7 +289,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 323.
 
-- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
+- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
 
   > Latona; twin brother of Diana
 
@@ -299,7 +299,7 @@ Name forms that carry a citation:
 
 #### <a id="st-consort-coronis"></a>`consort-coronis`
 
-<strong>Unions: Coronis</strong>
+<strong>Unions: Coronis<sup>→ roman/coronis, no page yet</sup></strong>
 
 - Ovid, *Fasti* 1\.291, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 57](https://archive.org/details/fastiofovid0001jame/page/n56/mode/1up) (printed 19)
 
@@ -307,11 +307,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 57.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-aesculapius"></a>`child-aesculapius`
 
-<strong>Children: Aesculapius</strong>
+<strong>Children: Aesculapius<sup>→ roman/aesculapius, no page yet</sup> · otherParent: `consort-coronis`</strong>
 
 - Ovid, *Metamorphoses* 15\.638–639, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 421](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n420/mode/1up) (printed 411)
 
@@ -319,19 +319,19 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 421.
 
-- *Metamorphoses (Miller), vol. 2*, p. 434<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 444](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n443/mode/1up) (printed 434)
+- *Metamorphoses (Miller), vol. 2*, p. 434<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 444](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n443/mode/1up) (printed 434)
 
   > Aesculapius, son of Apollo and Coronis
 
   ✅ Found word for word on scan page 444.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-apollo"></a>`counterpart-apollo`
 
 <strong>Counterparts: Apollo<sup>→ greek/apollo</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > The Romans be- came acquainted with this divinity through the Greeks, and adopted all their notions and ideas about him from the latter people.
 
@@ -357,7 +357,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 323.
 
-- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
+- *Metamorphoses (Miller), vol. 2*, p. 438<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 448](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n447/mode/1up) (printed 438)
 
   > Apollo, son of Jupiter
 
@@ -397,7 +397,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, the early Romans show no trace of his worship and came to know him through the Greeks.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > In the religion of the early Romans there is no trace of the worship of Apollo. The Romans be- came acquainted with this divinity through the Greeks
 
@@ -575,7 +575,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 319.
 
-- *Metamorphoses (Miller), vol. 2*, p. 491<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 501](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n500/mode/1up) (printed 491)
+- *Metamorphoses (Miller), vol. 2*, p. 491<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 501](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n500/mode/1up) (printed 491)
 
   > Sibylla, the priestess of Apollo at his temple in Cumae
 
@@ -715,13 +715,13 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 421.
 
-- *Metamorphoses (Miller), vol. 2*, p. 454<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 464](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n463/mode/1up) (printed 454)
+- *Metamorphoses (Miller), vol. 2*, p. 454<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 464](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n463/mode/1up) (printed 454)
 
   > Epidaurius, from Epidaurus, a city of Argolis, sacred to Aescu- lapius
 
   ✅ Found word for word on scan page 464.
 
-- *Metamorphoses (Miller), vol. 2*, p. 434<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 444](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n443/mode/1up) (printed 434)
+- *Metamorphoses (Miller), vol. 2*, p. 434<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 444](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n443/mode/1up) (printed 434)
 
   > Aesculapius, son of Apollo and Coronis
 
@@ -825,13 +825,13 @@ Name forms that carry a citation:
 
 Differs from [`daphne-5`](#st-daphne-5) (Myth: Daphne and the laurel): Her hair turns to leaves, her arms to branches and her feet to roots.
 
-Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 11 (`metamorphoses`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-laurel-1"></a>`v-laurel-1`
 
 <strong>Smith's <em>Dictionary</em> tells that Daphne, pursued by Apollo, prays to her mother, the Earth, who takes her in and creates the laurel to console him.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Daphne<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 957](https://archive.org/details/dictionaryofgre01smituoft/page/n956/mode/1up) (printed 939)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Daphne<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 957](https://archive.org/details/dictionaryofgre01smituoft/page/n956/mode/1up) (printed 939)
 
   > loved and pursued by Apollo
 
@@ -841,7 +841,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
   ✅ Found word for word on scan page 957.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Gaea<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 209](https://archive.org/details/dictionaryofgree02smituoft/page/n208/mode/1up) (printed 195)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Gaea<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 209](https://archive.org/details/dictionaryofgree02smituoft/page/n208/mode/1up) (printed 195)
 
   > the personification of the earth
 
@@ -859,7 +859,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
 <strong>His worship in Rome is first heard of, says Smith's <em>Dictionary</em>, when a temple was raised in the 5th century BC to avert a plague.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > But the first time that we hear of the worship of Apollo at Rome is in the year b. c. 430, when, for the purpose of averting a plague, a temple was raised to him
 
@@ -905,7 +905,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
   ✅ Found word for word on scan page 123.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augustus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augustus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
 
   > AUGUSTUS, the first emperor of the Roman empire
 
@@ -917,7 +917,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
 <strong>According to Smith's <em>Dictionary</em>, Augustus dedicated a temple to him on the Palatine, a hill in Rome, in memory of that battle.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Palatinus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 105](https://archive.org/details/dictionaryofgree03smituoft/page/n104/mode/1up) (printed 93)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Palatinus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 105](https://archive.org/details/dictionaryofgree03smituoft/page/n104/mode/1up) (printed 93)
 
   > a surname of Apollo at Rome, where Augustus, in commemoration of the battle of Actium, dedicated a temple to the god on the Pala- tine hill
 
@@ -955,7 +955,7 @@ Main version: rank 11 (`metamorphoses`). This variant: rank 20 (`smith`). ✅ Th
 
 <strong>According to Smith's <em>Dictionary</em>, the <em>ludi Apollinares</em><sup>la</sup>, games in honour of Apollo, were founded in 212 BC.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Apollo<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 250](https://archive.org/details/dictionaryofgre01smituoft/page/n249/mode/1up) (printed 232)
 
   > in b. c. 212, the ludi ApoUinares were instituted in honour of Apollo
 
@@ -1012,8 +1012,8 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-24
-- [`glossary:delphi`](../greek/apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-24
+- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
+- [`glossary:delphi`](../greek/apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
 - [`glossary:asclepius`](../greek/apollo.en.md#g-asclepius) Asclepius: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1030,7 +1030,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/apollo` | `en` | `sha256:6ffdcb43fe23f052b3c30d7ff2dc8e36d960ba5cdecfffb139392e114855b678` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/apollo` | `en` | `sha256:316ffeb3f01870cb6f6bcafc0f14edc36fb9285a1d6c0691b75a658af535525c` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:apollo-relief-cleveland` | `en` | `sha256:cf8496332cb3ffe6a0ec9e08b843baa133f897559aea6b7d92f7b9f64a4e0963` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/apollo en` prints it from the content file.

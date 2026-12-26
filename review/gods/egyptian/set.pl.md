@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](set.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/set`, [`content/gods/egyptian/set.yaml`](../../../content/gods/egyptian/set.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-25
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Sentences:** 48 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 49 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:b6c7a74b7b9b41e4079541e67dba4d1de6e6c2958752e406284437935abe3a97`
+- **Fingerprint of the Polish text:** `sha256:9c9ca0cbb761e8016cfc419983d1e17db21d5394a6fe2aacf9eee357c394035c`
 
 ## <a id="contents"></a>Contents
 
@@ -47,6 +47,7 @@ Nothing on this sheet is marked for attention.
 | Relative `isis` | Isis | Izyda |
 | Relative `nephthys` | Nephthys | Neftyda |
 | Relative `horus-the-elder` | Horus the Elder | Horus Starszy |
+| Relative `horus` | Horus | Horus |
 | Relative `nephthys-consort` | Nephthys | Neftyda |
 | Relative `anubis` | Anubis | Anubis |
 | Title of the myth `plot` | The plot against Osiris | Spisek przeciw Ozyrysowi |
@@ -54,6 +55,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `disk` | Beaten by the Winged Disk | Pokonany przez uskrzydloną tarczę |
 | Title of the myth `helper` | Helper of Ra and the dead | Pomocnik Ra i zmarłych |
 | Title of the variant `v-shu` | Son of Shu and Tefnut | Syn Szu i Tefnut |
+| Title of the variant `v-horus` | Brother of Horus | Brat Horusa |
 | Title of the variant `v-anubis` | Father of Anubis | Ojciec Anubisa |
 | Title of the variant `v-nedyt` | Struck down at Nedyt | Powalony w Nedyt |
 | Title of the variant `v-end` | Other ends | Inne zakończenia |
@@ -137,6 +139,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-v-shu-1"></a>`v-shu-1` | A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents. | Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej Szu i Tefnut są dziadkami Seta, w drugiej jego rodzicami. |
 
+### Variant: Brother of Horus
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-horus-1"></a>`v-horus-1` | In a spell of the <em>Book of the Dead</em> Horus and Set are “the two brother-gods”. | W jednym z zaklęć <em>Księgi Umarłych</em> Horus i Set to „dwaj bogowie bracia”. |
+
 ### Variant: Father of Anubis
 
 |   | English | Polish |
@@ -191,6 +199,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 243 | Budge, *The Gods of the Egyptians, t. 2*, s. 243 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 41 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 41 |
 | *The Book of the Dead*, ch. 112, p. 337, trans. Budge | *Księga Umarłych*, rozdz. 112, s. 337, przeł. Budge (ang.) |
+| *Legends of the Gods (Budge)*, p. 209 | *Legends of the Gods (Budge)*, s. 209 |
 | Plutarch, *On Isis and Osiris* 50, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 50, przeł. Mead (ang.) |
 | *Legends of the Gods*, p. 7, trans. Budge | *Legends of the Gods*, s. 7, przeł. Budge (ang.) |
 | *The Book of the Dead*, ch. 86, p. 276, trans. Budge | *Księga Umarłych*, rozdz. 86, s. 276, przeł. Budge (ang.) |
@@ -198,6 +207,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Diodorus, *Historical Library*, book 1, p. 27, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 27, przeł. Booth (ang.) |
 | *Legends of the Gods*, p. 157, trans. Budge | *Legends of the Gods*, s. 157, przeł. Budge (ang.) |
 | Plutarch, *On Isis and Osiris* 12, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 12, przeł. Mead (ang.) |
+| *The Book of the Dead*, ch. 38, p. 165, trans. Budge | *Księga Umarłych*, rozdz. 38, s. 165, przeł. Budge (ang.) |
 | *Legends of the Gods (Budge)*, p. 217 | *Legends of the Gods (Budge)*, s. 217 |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 241 | Budge, *The Gods of the Egyptians, t. 2*, s. 241 |
 | *Legends of the Gods (Budge)*, p. xx | *Legends of the Gods (Budge)*, s. xx |
@@ -328,7 +338,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/set` | `pl` | `sha256:b6c7a74b7b9b41e4079541e67dba4d1de6e6c2958752e406284437935abe3a97` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/set` | `pl` | `sha256:9c9ca0cbb761e8016cfc419983d1e17db21d5394a6fe2aacf9eee357c394035c` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:apep` | `pl` | `sha256:b5c03a2f2c958bd7a3a79bc434f106033c0073dff3ed7232a772f0b3e7aa272c`<br>recorded with `with: egyptian/set` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:set-amulet-chicago` | `pl` | `sha256:273d8eefd2196719d0151519ca937dac53ebed85059dca952295267d6e779d29` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

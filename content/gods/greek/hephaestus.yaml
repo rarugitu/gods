@@ -225,12 +225,6 @@ relatives:
             page: 101
           - text: "the seed fell on the ground, Erichthonius was produced"
             page: 103
-      - source: smith
-        passage: "Erichthonius"
-        volume: smith-2
-        pages: [62]
-        quotes:
-          - text: "When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
       - source: edition-notes
         work: apollodorus-2
         passage: p. 91
@@ -238,10 +232,16 @@ relatives:
         pages: [103]
         quotes:
           - text: "Erichthonius was reported to be a son of Hephaestus and Earth"
+      - source: smith
+        passage: "Erichthonius"
+        volume: smith-2
+        pages: [62]
+        quotes:
+          - text: "When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
     check:
       verdict: supported
       date: 2026-12-26
-      fingerprint: sha256:e07ba997dbcedf9d
+      fingerprint: sha256:3505ef89a9479135
   - id: consort-anticlia
     kind: consort
     name: { en: Anticlia, pl: Antyklea }
@@ -315,12 +315,6 @@ relatives:
             page: 101
           - text: "the seed fell on the ground, Erichthonius was produced"
             page: 103
-      - source: smith
-        passage: Erichthonius
-        volume: smith-2
-        pages: [62]
-        quotes:
-          - text: "The story of Erichthonius is related thus: When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
       - source: edition-notes
         work: apollodorus-2
         passage: p. 91
@@ -328,10 +322,16 @@ relatives:
         pages: [103]
         quotes:
           - text: "Erichthonius was reported to be a son of Hephaestus and Earth"
+      - source: smith
+        passage: Erichthonius
+        volume: smith-2
+        pages: [62]
+        quotes:
+          - text: "The story of Erichthonius is related thus: When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
     check:
       verdict: supported
       date: 2026-12-26
-      fingerprint: sha256:ba52fbc32b859762
+      fingerprint: sha256:ac7978f6a45fe6ca
     flags:
       - note: "Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say."
         by: drafter
@@ -1457,17 +1457,17 @@ flags:
 checked:
   en:
     date: 2026-12-26
-    fingerprint: sha256:f669a2195582b3310d8e996dbde2069eab6f92bde31abb46d09ddb0cc7da839a
+    fingerprint: sha256:d043acb9ca565563ef41bf40dbf084a1ef18e08e427e0bb4c37352d97e15a52d
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:22a7b293be569d952cac1ef2835ca95b732e33cab2771f814ff304d8d27b8bab
-    of: sha256:9f99832ffc7296462739ef0a7d822f2f5f67bc868815526054c22407d464f537
+    date: 2026-12-26
+    fingerprint: sha256:d234d4058a7a57eace1634a9a90e04c90d6d8a13b271bfc755f5d84133827fb9
+    of: sha256:2a9a906a72a28803ea8002d73d89f24ef98623e6f8aff107d686dca5a9299f6b
 approvals:
   en:
     by: checks
     date: 2026-12-26
-    fingerprint: sha256:f669a2195582b3310d8e996dbde2069eab6f92bde31abb46d09ddb0cc7da839a
+    fingerprint: sha256:d043acb9ca565563ef41bf40dbf084a1ef18e08e427e0bb4c37352d97e15a52d
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:22a7b293be569d952cac1ef2835ca95b732e33cab2771f814ff304d8d27b8bab
+    date: 2026-12-26
+    fingerprint: sha256:d234d4058a7a57eace1634a9a90e04c90d6d8a13b271bfc755f5d84133827fb9

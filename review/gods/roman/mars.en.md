@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/mars`, [`content/gods/roman/mars.yaml`](../../../content/gods/roman/mars.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 41 (25 sentences, 2 domains, 6 symbols, 8 relatives)
-- **Checker's verdicts:** 41 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 5 answered
-- **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 114; 114 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7`
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 43 (25 sentences, 2 domains, 6 symbols, 10 relatives)
+- **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 6 answered
+- **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
+- **Quoted passages:** 136; 136 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:0b3e4cc0591fc3f83aaeb46189e390e41faa2243ecb6bba812e3653ea332db32`
 
 ## <a id="contents"></a>Contents
 
@@ -38,9 +38,9 @@ This sheet is the record of the check of the **English** text: every statement w
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`v-father-2`](#st-v-father-2)<br>Variant: Jupiter as the father | So do the lists of families of the gods in Hyginus. | Rests only on **our own translation** of the source |
 | [`twins-2`](#st-twins-2)<br>Myth: Silvia and the twins | Mars rapes her while she sleeps. | **Flag, answered** (drafter, 2026-12-24): Which word for the act? Ovid says that Mars sees Silvia asleep, and that “his desire was followed by possession” before she wakes (Fasti 3.21–23); Livy says that the Vestal “was ravished” (1.4.2), Smith that Mars “overpowered her”. Another place of Ovid is milder: she “found favour in the eyes of Mars” (Fasti 4.55). Recommended: “rapes”, because she is asleep and cannot consent, and two further sources name force; the act is named once and without detail. **Answer:** “Rapes”, once and without detail (standing rule of the owner, 2026-12-24). |
 | [`shared-1`](#st-shared-1)<br>Myth: Shared myths | Ovid tells how <ins>Vulcan</ins><sup>→ roman/vulcan</sup>, the husband of <ins>Venus</ins><sup>→ roman/venus</sup>, catches her and Mars in a net; it is told on the page of <ins>Ares</ins><sup>→ greek/ares</sup>. | **Flag, answered** (checker, 2026-12-24): Vulcan is not explained, and without him being the husband the story cannot be understood. Recommended: “Ovid tells how Vulcan, the husband of \[\[venus\|Venus\]\], catches her and Mars in a net; it is told on the page of \[\[greek/ares\|Ares\]\].” (4.173 calls Vulcan “the goddess' husband”.) **Answer:** Vulcan is called the husband of Venus, as recommended (standing rule of the owner, 2026-12-24). |
+| [`v-father-1`](#st-v-father-1)<br>Variant: Jupiter as the father | Miller's index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno. | **Flag, answered** (checker, 2026-12-26): Length. The sentence has 26 words; the ceiling is 25 (guide, section 3). Recommended: "Miller's index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno." **Answer:** Shortened as recommended (standing rule of the owner, 2026-12-24) |
 | [`v-doubt-1`](#st-v-doubt-1)<br>Variant: Livy's doubt | Livy writes that the priestess named Mars as the twins' father, either because she believed it or because a god made her fault seem less. | **Flag, answered** (checker, 2026-12-24): On the page this stands in the section of variants, away from the story, and does not say whose father Mars is. Recommended: “Livy writes that the priestess named Mars as the twins' father, either because she believed it or because a god made her fault seem less.” (25 words) **Answer:** The sentence says whose father, as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-1`](#st-worship-1)<br>Worship | According to Livy, King Numa gave Mars a <em>flamen</em><sup>la</sup>, a priest of his own, and chose twelve other priests, the Salii, for him. | **Flag, answered** (checker, 2026-12-24): The Salii are not explained. Livy lists them under the appointment of priests (1.20.1). Recommended: “According to Livy, King Numa gave Mars a {{la\|flamen}}, a priest of his own, and chose twelve other priests, the Salii, for him.”, citing 1.20.1–4. **Answer:** The Salii are called priests and the citation is 1.20.1–4, as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-2`](#st-worship-2)<br>Worship | They went through the city with divine shields, singing hymns and dancing. | **Flag, answered** (checker, 2026-12-24): “Sacred shields” is weaker than Livy's “divine shields”. Recommended: “They went through the city with divine shields, singing hymns and dancing.” **Answer:** “Divine shields”, as recommended (standing rule of the owner, 2026-12-24). |
@@ -83,7 +83,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Farming</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > sacrifices were offered to him for the prosperity of the fields and flocks
 
@@ -109,7 +109,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 153.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
 
   > a lance was honoured at Rome as well as at Praeneste as the symbol of Mars
 
@@ -169,7 +169,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 163.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > The wolf also was sacred to Mars
 
@@ -187,7 +187,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 155.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Romulus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 671](https://archive.org/details/dictionaryofgree03smituoft/page/n670/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Romulus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 671](https://archive.org/details/dictionaryofgree03smituoft/page/n670/mode/1up) (printed 659)
 
   > the woodpecker, a bird sacred to Mars, brought it to them
 
@@ -213,7 +213,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 303.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > Mars (and see Mavors), son of Jupiter and Juno, the god of war
 
@@ -227,19 +227,63 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+The page of the relative does not record this. Reason given: The page of Jupiter leaves the disagreement about the father of Mars to this page (an answer of the owner there, 2026-12-24).
+
+- Ovid, *Metamorphoses* 14\.806–811, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 367](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n366/mode/1up) (printed 357), [scan page 369](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n368/mode/1up) (printed 359)
+
+  > thus addressed the father of gods and men
+
+  ✅ Found word for word on scan page 367.
+
+  > The time is come, O father
+
+  ✅ Found word for word on scan page 367.
+
+  > the reward which was promised to me and to thy worthy grandson
+
+  ✅ Found word for word on scan page 369.
+
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > Mars (and see Mavors), son of Jupiter and Juno, the god of war
 
   ✅ Found word for word on scan page 478.
 
-- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
+- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
 
   > ex love et lunone Mars
 
   ✅ Found word for word on scan page 74.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-sibling-vulcan"></a>`sibling-vulcan`
+
+<strong>Siblings: Vulcan<sup>→ roman/vulcan</sup></strong>
+
+- Ovid, *Fasti* 5\.255–258, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 303](https://archive.org/details/fastiofovid0001jame/page/n302/mode/1up) (printed 265)
+
+  > touched Juno, and she conceived when it touched her bosom
+
+  ✅ Found word for word on scan page 303.
+
+  > Mars was born
+
+  ✅ Found word for word on scan page 303.
+
+- Ovid, *Metamorphoses* 4\.173–174, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 211](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n210/mode/1up) (printed 191)
+
+  > Vulcan, Juno's son
+
+  ✅ Found word for word on scan page 211.
+
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+
+  > wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars
+
+  ✅ Found word for word on scan page 474.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-venus"></a>`consort-venus`
 
@@ -261,7 +305,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 #### <a id="st-consort-silvia"></a>`consort-silvia`
 
-<strong>Unions: Silvia</strong>
+<strong>Unions: Silvia<sup>→ roman/silvia, no page yet</sup></strong>
 
 - Ovid, *Fasti* 3\.11–24, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 153](https://archive.org/details/fastiofovid0001jame/page/n152/mode/1up) (printed 115)
 
@@ -277,11 +321,25 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 153.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-romulus"></a>`child-romulus`
 
-<strong>Children: Romulus<sup>→ glossary:romulus</sup></strong>
+<strong>Children: Romulus<sup>→ glossary:romulus</sup> · otherParent: `consort-silvia`</strong>
+
+- Ovid, *Fasti* 3\.11–42, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 153](https://archive.org/details/fastiofovid0001jame/page/n152/mode/1up) (printed 115), [scan page 155](https://archive.org/details/fastiofovid0001jame/page/n154/mode/1up) (printed 117)
+
+  > Silvia the Vestal
+
+  ✅ Found word for word on scan page 153.
+
+  > Mars saw her
+
+  ✅ Found word for word on scan page 153.
+
+  > Remus was growing, and growing, too, was Quirinus
+
+  ✅ Found word for word on scan page 155.
 
 - Ovid, *Fasti* 4\.55–56, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 221](https://archive.org/details/fastiofovid0001jame/page/n220/mode/1up) (printed 183)
 
@@ -289,17 +347,31 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 221.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > father by Ilia of Romulus and Remus
 
   ✅ Found word for word on scan page 478.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-remus"></a>`child-remus`
 
-<strong>Children: Remus</strong>
+<strong>Children: Remus<sup>→ roman/remus, no page yet</sup> · otherParent: `consort-silvia`</strong>
+
+- Ovid, *Fasti* 3\.11–42, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 153](https://archive.org/details/fastiofovid0001jame/page/n152/mode/1up) (printed 115), [scan page 155](https://archive.org/details/fastiofovid0001jame/page/n154/mode/1up) (printed 117)
+
+  > Silvia the Vestal
+
+  ✅ Found word for word on scan page 153.
+
+  > Mars saw her
+
+  ✅ Found word for word on scan page 153.
+
+  > Remus was growing, and growing, too, was Quirinus
+
+  ✅ Found word for word on scan page 155.
 
 - Ovid, *Fasti* 4\.55–56, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 221](https://archive.org/details/fastiofovid0001jame/page/n220/mode/1up) (printed 183)
 
@@ -307,37 +379,53 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 221.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > father by Ilia of Romulus and Remus
 
   ✅ Found word for word on scan page 478.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-harmonia"></a>`child-harmonia`
 
-<strong>Children: Harmonia</strong>
+<strong>Children: Harmonia<sup>→ roman/harmonia, no page yet</sup> · otherParent: `consort-venus`</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- Ovid, *Metamorphoses* 3\.131–133, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 153](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n152/mode/1up) (printed 133)
+
+  > O Cadmus, even in exile, a happy man
+
+  ✅ Found word for word on scan page 153.
+
+  > hast obtained Mars and Venus, too, as parents of thy bride
+
+  ✅ Found word for word on scan page 153.
+
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > father by Venus of Har-monia, wife of Cadmus
 
   ✅ Found word for word on scan page 478.
 
-- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
+✅ **Checker: supported** (2026-12-26).
 
-  > ex Venere et Marte Harmonia et
+#### <a id="st-child-cupid"></a>`child-cupid`
 
-  ✅ Found word for word on scan page 74.
+<strong>Children: Cupid<sup>→ roman/cupid, no page yet</sup> · otherParent: `consort-venus`</strong>
 
-✅ **Checker: supported** (2026-12-24).
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+
+  > is the mother of Cupid (according to one account, by Mars)
+
+  ✅ Found word for word on scan page 509.
+
+✅ **Checker: supported** (2026-12-26). The index adds "according to one account". No other listed Roman passage names a father, and the choice is settled in the flag on the page of Venus.
 
 #### <a id="st-counterpart-ares"></a>`counterpart-ares`
 
 <strong>Counterparts: Ares<sup>→ greek/ares</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961)
 
   > early period identified by the Romans with the Greek Ares
 
@@ -401,7 +489,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, only <ins>Jupiter</ins><sup>→ roman/jupiter</sup> was honoured more at Rome, and Mars also protected farming.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mars<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 975](https://archive.org/details/dictionaryofgree02smituoft/page/n974/mode/1up) (printed 961), [scan page 976](https://archive.org/details/dictionaryofgree02smituoft/page/n975/mode/1up) (printed 962)
 
   > Next to Jupiter, Mars enjoyed the liighest honours at Rome
 
@@ -755,7 +843,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 147.
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > serpent slain by Cadmus
 
@@ -771,33 +859,49 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 Differs from [`birth-2`](#st-birth-2) (Myth: The birth of Mars): Flora touches her with a flower from her garden, Juno conceives, and Mars is born, a son without a father.
 
-Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ The main version has the higher-ranked source.
+Main version: rank 10 (`fasti`). This variant: rank 11 (`metamorphoses`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`parent-jupiter`](#st-parent-jupiter).
 
+#### <a id="st-v-father-3"></a>`v-father-3`
+
+<strong>In Ovid's <em>Metamorphoses</em>, Mars himself calls Jupiter his father and Romulus Jupiter's grandson.</strong>
+
+- Ovid, *Metamorphoses* 14\.806–811, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 367](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n366/mode/1up) (printed 357), [scan page 369](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n368/mode/1up) (printed 359)
+
+  > thus addressed the father of gods and men
+
+  ✅ Found word for word on scan page 367.
+
+  > The time is come, O father
+
+  ✅ Found word for word on scan page 367.
+
+  > the reward which was promised to me and to thy worthy grandson
+
+  ✅ Found word for word on scan page 369.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-v-father-1"></a>`v-father-1`
 
-<strong>The index of Miller's edition of Ovid's <em>Metamorphoses</em> calls Mars a son of Jupiter and Juno.</strong>
+<strong>Miller's index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno.</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
+- *Metamorphoses (Miller), vol. 2*, p. 468<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 478](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n477/mode/1up) (printed 468)
 
   > Mars (and see Mavors), son of Jupiter and Juno, the god of war
 
   ✅ Found word for word on scan page 478.
 
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-v-father-2"></a>`v-father-2`
-
-<strong>So do the lists of families of the gods in Hyginus.</strong>
-
-- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
+- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
 
   > ex love et lunone Mars
 
   ✅ Found word for word on scan page 74.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+**Flag, answered** (checker, 2026-12-26): Length. The sentence has 26 words; the ceiling is 25 (guide, section 3). Recommended: "Miller's index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno." **Answer:** Shortened as recommended (standing rule of the owner, 2026-12-24)
 
 ### <a id="var-v-doubt"></a>Variant `v-doubt`: Livy's doubt
 
@@ -899,7 +1003,7 @@ Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main ve
 
   ✅ Found word for word on scan page 325.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augustus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augustus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 442](https://archive.org/details/dictionaryofgre01smituoft/page/n441/mode/1up) (printed 424)
 
   > AUGUSTUS, the first emperor of the Roman empire
 
@@ -913,7 +1017,7 @@ Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main ve
 
 #### <a id="st-festivals-1"></a>`festivals-1`
 
-<strong>The Equirria, horse races on his own field, were held near the end of February.</strong>
+<strong>The Equirria, horse races on his own field, were held near the end of February, and a second time on 14 March.</strong>
 
 - Ovid, *Fasti* 2\.857–861, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 147](https://archive.org/details/fastiofovid0001jame/page/n146/mode/1up) (printed 109), [scan page 149](https://archive.org/details/fastiofovid0001jame/page/n148/mode/1up) (printed 111)
 
@@ -939,7 +1043,27 @@ Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main ve
 
   ✅ Found word for word on scan page 91.
 
-✅ **Checker: supported** (2026-12-24).
+- Ovid, *Fasti* 3\.1–4, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 153](https://archive.org/details/fastiofovid0001jame/page/n152/mode/1up) (printed 115)
+
+  > COME, warlike Mars
+
+  ✅ Found word for word on scan page 153.
+
+  > From thee the month which now I sing doth take its name
+
+  ✅ Found word for word on scan page 153.
+
+- Ovid, *Fasti* 3\.517–523, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 187](https://archive.org/details/fastiofovid0001jame/page/n186/mode/1up) (printed 149), [scan page 189](https://archive.org/details/fastiofovid0001jame/page/n188/mode/1up) (printed 151)
+
+  > six times have lifted up his disc and as often sunk it low,
+
+  ✅ Found word for word on scan page 187.
+
+  > thou shalt a second time behold horse races
+
+  ✅ Found word for word on scan page 189.
+
+✅ **Checker: supported** (2026-12-26). The month rests on Fasti 3.1–4 (the month named after Mars), the day on the date that Frazer prints above line 517 (the day before the Ides, 14th).
 
 #### <a id="st-festivals-2"></a>`festivals-2`
 
@@ -1098,7 +1222,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:cadmus`](../greek/aphrodite.en.md#g-cadmus) Cadmus: approved by the checks on 2026-12-24
+- [`glossary:cadmus`](../greek/aphrodite.en.md#g-cadmus) Cadmus: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1114,7 +1238,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mars` | `en` | `sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/mars` | `en` | `sha256:0b3e4cc0591fc3f83aaeb46189e390e41faa2243ecb6bba812e3653ea332db32` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:romulus` | `en` | `sha256:3c59a0282bc4daff96b70232033db582e3678f053c7fc360e62c51243bdf430c`<br>recorded with `with: roman/mars` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:mars-relief-cleveland` | `en` | `sha256:816a804b6b11011d282a77bfedcc1335b847e2cfff06c74fa435c8b59534afc2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

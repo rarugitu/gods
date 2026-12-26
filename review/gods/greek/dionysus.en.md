@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/dionysus`, [`content/gods/greek/dionysus.yaml`](../../../content/gods/greek/dionysus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 60 (43 sentences, 4 domains, 5 symbols, 8 relatives)
-- **Checker's verdicts:** 60 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 0 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 62 (45 sentences, 4 domains, 5 symbols, 8 relatives)
+- **Checker's verdicts:** 62 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 1 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 147; 147 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:a50233977d0429ba0e15d3e6d9ca95b661bcfd4747863e13dfd7dc821ab60293`
+- **Quoted passages:** 152; 152 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:7085d3bcbd7e3159c8fd9fb1e2f4ec92da67f3e85e21db74459f22511149d60b`
 
 ## <a id="contents"></a>Contents
 
@@ -27,6 +27,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
+- [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -54,7 +55,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 105.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > the god of wine, the inventor and teacher of its cultivation
 
@@ -94,7 +95,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Domain: Theatre</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > regarded as the god of tragic art, and as the protector of theatres
 
@@ -116,7 +117,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 487.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
 
   > we may notice the vine, ivy, laurel, and asphodel
 
@@ -134,7 +135,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 507.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
 
   > we may notice the vine, ivy, laurel, and asphodel
 
@@ -158,7 +159,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: panther</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
 
   > the dolphin, serpent, tiger, lynx, panther, and ass
 
@@ -170,7 +171,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: dolphin</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1067](https://archive.org/details/dictionaryofgre01smituoft/page/n1066/mode/1up) (printed 1049)
 
   > the dolphin, serpent, tiger, lynx, panther, and ass
 
@@ -232,11 +233,11 @@ Nothing on this sheet is marked for attention.
 
 #### <a id="st-parent-persephone"></a>`parent-persephone`
 
-<strong>Parents: Persephone</strong>
+<strong>Parents: Persephone<sup>→ greek/persephone, no page yet</sup></strong>
 
 Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
   > a surname of the mystic Dionysus
 
@@ -246,7 +247,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 1321.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-ariadne"></a>`consort-ariadne`
 
@@ -266,7 +267,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
 #### <a id="st-child-thoas"></a>`child-thoas`
 
-<strong>Children: Thoas</strong>
+<strong>Children: Thoas<sup>→ greek/thoas, no page yet</sup> · otherParent: `consort-ariadne`</strong>
 
 - Apollodorus, *Epitome* 1\.9, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 149](https://archive.org/details/apollodoruslibra02apol/page/n148/mode/1up) (printed 137)
 
@@ -278,11 +279,11 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 149.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-staphylus"></a>`child-staphylus`
 
-<strong>Children: Staphylus</strong>
+<strong>Children: Staphylus<sup>→ greek/staphylus, no page yet</sup> · otherParent: `consort-ariadne`</strong>
 
 - Apollodorus, *Epitome* 1\.9, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 149](https://archive.org/details/apollodoruslibra02apol/page/n148/mode/1up) (printed 137)
 
@@ -294,11 +295,11 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 149.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-oenopion"></a>`child-oenopion`
 
-<strong>Children: Oenopion</strong>
+<strong>Children: Oenopion<sup>→ greek/oenopion, no page yet</sup> · otherParent: `consort-ariadne`</strong>
 
 - Apollodorus, *Epitome* 1\.9, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 149](https://archive.org/details/apollodoruslibra02apol/page/n148/mode/1up) (printed 137)
 
@@ -310,11 +311,11 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 149.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-peparethus"></a>`child-peparethus`
 
-<strong>Children: Peparethus</strong>
+<strong>Children: Peparethus<sup>→ greek/peparethus, no page yet</sup> · otherParent: `consort-ariadne`</strong>
 
 - Apollodorus, *Epitome* 1\.9, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 149](https://archive.org/details/apollodoruslibra02apol/page/n148/mode/1up) (printed 137)
 
@@ -326,7 +327,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 149.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -356,7 +357,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, he is the god of wine and teacher of its cultivation, and was also regarded as the god of tragic art.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > the god of wine, the inventor and teacher of its cultivation
 
@@ -450,7 +451,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 385.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1064](https://archive.org/details/dictionaryofgre01smituoft/page/n1063/mode/1up) (printed 1046)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1064](https://archive.org/details/dictionaryofgre01smituoft/page/n1063/mode/1up) (printed 1046)
 
   > the son of Zeus and Semele, the daughter of Cadmus of Thebes
 
@@ -872,7 +873,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 397.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Agave<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 84](https://archive.org/details/dictionaryofgre01smituoft/page/n83/mode/1up) (printed 66)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Agave<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 84](https://archive.org/details/dictionaryofgre01smituoft/page/n83/mode/1up) (printed 66)
 
   > mount Cithaeron
 
@@ -1054,7 +1055,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
 Differs from [`parent-semele`](#st-parent-semele) (Relatives): Parents: Semele<sup>→ glossary:semele</sup>
 
-Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`parent-persephone`](#st-parent-persephone).
 
@@ -1062,7 +1063,7 @@ Relatives that belong to this variant: [`parent-persephone`](#st-parent-persepho
 
 <strong>Smith's <em>Dictionary</em> tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
   > a surname of the mystic Dionysus
 
@@ -1078,7 +1079,7 @@ Relatives that belong to this variant: [`parent-persephone`](#st-parent-persepho
 
 <strong>The <ins>Titans</ins><sup>→ glossary:titans</sup> tear Zagreus to pieces, and <ins>Athena</ins><sup>→ greek/athena</sup> carries his heart to Zeus.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
   > He was torn to pieces by the Titans
 
@@ -1089,6 +1090,48 @@ Relatives that belong to this variant: [`parent-persephone`](#st-parent-persepho
   ✅ Found word for word on scan page 1321.
 
 ✅ **Checker: supported** (2026-12-24).
+
+### <a id="var-v-birthplace"></a>Variant `v-birthplace`: The place of his birth
+
+Differs from the myth [`birth`](#myth-birth) (Born from the thigh of Zeus).
+
+Main version: rank 6 (`homeric-hymns`). This variant: rank 6 (`homeric-hymns`). Both rest on the same source.
+
+#### <a id="st-v-birthplace-1"></a>`v-birthplace-1`
+
+<strong>One of the <em>Homeric Hymns</em> names Thebes and four other places where Dionysus is said to be born, and calls all these reports lies.</strong>
+
+- *Homeric Hymns* 1\.1–6, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 343](https://archive.org/details/hesiodhomerichym00hesi_0/page/n342/mode/1up) (printed 287)
+
+  > For some say, at Dracanum
+
+  ✅ Found word for word on scan page 343.
+
+  > some, in Naxos, O Heaven-born, Insewn
+
+  ✅ Found word for word on scan page 343.
+
+  > others by the deep-eddying river Alpheus that pregnant Semele bare you to Zeus the thunder-lover. And others yet, lord, say you were born in Thebes; but all these lie.
+
+  ✅ Found word for word on scan page 343.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-v-birthplace-2"></a>`v-birthplace-2`
+
+<strong>Zeus bears him far from people and in secret from Hera, it says, and it goes on to name the high, wooded mountain Nysa.</strong>
+
+- *Homeric Hymns* 1\.1–9, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 343](https://archive.org/details/hesiodhomerichym00hesi_0/page/n342/mode/1up) (printed 287)
+
+  > pregnant Semele bare you to Zeus the thunder-lover
+
+  ✅ Found word for word on scan page 343.
+
+  > The Father of men and gods gave you birth remote from men and secretly from white-armed Hera. There is a certain Nysa, a mountain most high and richly grown with woods
+
+  ✅ Found word for word on scan page 343.
+
+✅ **Checker: supported** (2026-12-26).
 
 ### <a id="var-v-pirates"></a>Variant `v-pirates`: The hired ship
 
@@ -1303,8 +1346,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-semele"></a>Semele (`glossary:semele`)
 
-- **File:** [`content/glossary/semele.yaml`](../../../content/glossary/semele.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/semele.yaml`](../../../content/glossary/semele.yaml) · Person · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Semele
 
 #### <a id="g-semele--g1"></a>`g1`
@@ -1365,7 +1408,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>The thyrsus is a staff entwined with ivy and headed with a pine-cone, according to Smith's <em>Dictionary</em>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > carrying in their hands thyrsus-staffs (entwined with ivy, and headed with pine-cones)
 
@@ -1377,7 +1420,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>In works of art, the women who follow <ins>Dionysus</ins><sup>→ greek/dionysus</sup> carry it in their hands.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Dionysus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 1066](https://archive.org/details/dictionaryofgre01smituoft/page/n1065/mode/1up) (printed 1048)
 
   > by Bacchantic women
 
@@ -1411,10 +1454,16 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:cadmus`](aphrodite.en.md#g-cadmus) Cadmus: approved by the checks on 2026-12-24
+- [`glossary:cadmus`](aphrodite.en.md#g-cadmus) Cadmus: approved by the checks on 2026-12-26
 - [`glossary:diomedes`](aphrodite.en.md#g-diomedes) Diomedes: approved by the checks on 2026-12-24
-- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
+- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
+
+<sub>[↑ contents](#contents)</sub>
+
+## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): Does the Homeric Hymn say that Dionysus is born on Nysa? It rejects five birthplaces, says that Zeus bears him far from people, and then names the mountain; there the fragment breaks off. Recommended: say in v-birthplace-2 only that the hymn goes on to name Nysa. **Answer:** The sentence names Nysa and does not call it his birthplace. (standing rule of the owner, 2026-12-24)
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1430,9 +1479,9 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/dionysus` | `en` | `sha256:a50233977d0429ba0e15d3e6d9ca95b661bcfd4747863e13dfd7dc821ab60293` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/dionysus` | `en` | `sha256:7085d3bcbd7e3159c8fd9fb1e2f4ec92da67f3e85e21db74459f22511149d60b` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:ariadne` | `en` | `sha256:ffb60a3e50aacf2be5f3d0e915712c2793f0f04feef5ff7ebd7e443f3550a720`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:semele` | `en` | `sha256:21215167989f57570638bbd3ddd05bcb20f441f5b2d5105a00d182ba6e61c565`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:semele` | `en` | `sha256:6d05593990941ca4b30a84fb9774792ff0e9f9eba8c3db2b9c82d96b268a6866`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:thyrsus` | `en` | `sha256:d4a32c27ee1a011a91ba8035241cb8832d299660a1a82e102328baa583c36ba7`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:dionysus-statuette-met` | `en` | `sha256:56177464a474fef9b93b79af9f51a3491ef6d511abde8e14fda1d19c095ce0ab` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/vulcan`, [`content/gods/roman/vulcan.yaml`](../../../content/gods/roman/vulcan.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 40 (26 sentences, 2 domains, 1 symbol, 9 relatives, 2 cited name forms)
-- **Checker's verdicts:** 38 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 41 (26 sentences, 2 domains, 1 symbol, 10 relatives, 2 cited name forms)
+- **Checker's verdicts:** 39 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 97; 97 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:0906c0d6c4f6fb463046f6c73cc3237bc2c56f536dfc66189d8e35b9d11d3e87`
+- **Quoted passages:** 105; 105 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:f1bcc913e944ecaec956bea6e9608b768c9954151043170cd1722b86628d6b66`
 
 ## <a id="contents"></a>Contents
 
@@ -55,7 +55,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Vulcanus (`la`, Latin)</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > NUS, the Roman god of fire
 
@@ -89,7 +89,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 101.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > the Roman god of fire
 
@@ -115,7 +115,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 101.
 
-- *Metamorphoses (Miller), vol. 2*, p. 500<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 510](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n509/mode/1up) (printed 500)
+- *Metamorphoses (Miller), vol. 2*, p. 500<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 510](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n509/mode/1up) (printed 500)
 
   > he is the god of fire, the blacksmith god, very skilful in working in metals
 
@@ -127,7 +127,7 @@ Name forms that carry a citation:
 
 ## <a id="sec-symbols"></a>Symbols
 
-#### <a id="st-flame"></a>`flame`
+#### <a id="st-fire"></a>`fire`
 
 <strong>Symbol: fire</strong>
 
@@ -169,7 +169,7 @@ Name forms that carry a citation:
 
 <strong>Parents: Jupiter<sup>→ roman/jupiter</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > luppiter, the son of Saturn and Rhea (see Saturnius)
 
@@ -185,7 +185,23 @@ Name forms that carry a citation:
 
 <strong>Siblings: Mars<sup>→ roman/mars</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- Ovid, *Fasti* 5\.255–258, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 303](https://archive.org/details/fastiofovid0001jame/page/n302/mode/1up) (printed 265)
+
+  > touched Juno, and she conceived when it touched her bosom
+
+  ✅ Found word for word on scan page 303.
+
+  > Mars was born
+
+  ✅ Found word for word on scan page 303.
+
+- Ovid, *Metamorphoses* 4\.173–174, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 211](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n210/mode/1up) (printed 191)
+
+  > Vulcan, Juno's son
+
+  ✅ Found word for word on scan page 211.
+
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > luppiter, the son of Saturn and Rhea (see Saturnius)
 
@@ -195,7 +211,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 474.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-venus"></a>`consort-venus`
 
@@ -217,9 +233,29 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-24).
 
+#### <a id="st-consort-ocresia"></a>`consort-ocresia`
+
+<strong>Unions: Ocresia<sup>→ roman/ocresia, no page yet</sup></strong>
+
+- Ovid, *Fasti* 6\.627–634, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 381](https://archive.org/details/fastiofovid0001jame/page/n380/mode/1up) (printed 343)
+
+  > the father of Tullius was Vulcan
+
+  ✅ Found word for word on scan page 381.
+
+  > Ocresia of Corniculum
+
+  ✅ Found word for word on scan page 381.
+
+  > conceived Servius
+
+  ✅ Found word for word on scan page 381.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-child-cacus"></a>`child-cacus`
 
-<strong>Children: Cacus</strong>
+<strong>Children: Cacus<sup>→ roman/cacus, no page yet</sup> · otherParent: `unknown`</strong>
 
 - Virgil, *Aeneid* 8\.193–199, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 85](https://archive.org/details/virgil0002hrus/page/n84/mode/1up) (printed 73), [scan page 87](https://archive.org/details/virgil0002hrus/page/n86/mode/1up) (printed 75)
 
@@ -231,11 +267,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 87.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-caeculus"></a>`child-caeculus`
 
-<strong>Children: Caeculus</strong>
+<strong>Children: Caeculus<sup>→ roman/caeculus, no page yet</sup> · otherParent: `unknown`</strong>
 
 - Virgil, *Aeneid* 7\.678–681, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 61](https://archive.org/details/virgil0002hrus/page/n60/mode/1up) (printed 49), [scan page 63](https://archive.org/details/virgil0002hrus/page/n62/mode/1up) (printed 51)
 
@@ -247,11 +283,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 63.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-servius"></a>`child-servius`
 
-<strong>Children: Servius Tullius</strong>
+<strong>Children: Servius Tullius<sup>→ roman/servius-tullius, no page yet</sup> · otherParent: `consort-ocresia`</strong>
 
 - Ovid, *Fasti* 6\.627–634, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 381](https://archive.org/details/fastiofovid0001jame/page/n380/mode/1up) (printed 343)
 
@@ -263,25 +299,31 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 381.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-erichthonius"></a>`child-erichthonius`
 
-<strong>Children: Erichthonius</strong>
+<strong>Children: Erichthonius<sup>→ roman/erichthonius, no page yet</sup> · otherParent: `none`</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 454<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 464](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n463/mode/1up) (printed 454)
+- Ovid, *Metamorphoses* 2\.553, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 119](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n118/mode/1up) (printed 99)
 
-  > Erichthonius, a son of Vulcan
+  > named Erichthonius, a child without a mother
+
+  ✅ Found word for word on scan page 119.
+
+- *Metamorphoses (Miller), vol. 2*, p. 454<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 464](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n463/mode/1up) (printed 454)
+
+  > Erichthonius, a son of Vulcan, born without mother
 
   ✅ Found word for word on scan page 464.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-hephaestus"></a>`counterpart-hephaestus`
 
 <strong>Counterparts: Hephaestus<sup>→ greek/hephaestus</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > related of the Greek Hephaestus to their own Vulcan, the two divinities having in the course of time been completely identified
 
@@ -307,7 +349,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 101.
 
-- *Metamorphoses (Miller), vol. 2*, p. 500<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 510](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n509/mode/1up) (printed 500)
+- *Metamorphoses (Miller), vol. 2*, p. 500<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 510](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n509/mode/1up) (printed 500)
 
   > Vulcan, son of Juno
 
@@ -317,7 +359,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 510.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > the Roman god of fire
 
@@ -357,7 +399,7 @@ Name forms that carry a citation:
 
 <strong>According to Smith's <em>Dictionary</em>, Roman poets tell of him all the stories of the Greek <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > The Roman poets transfer all the stories which are related of the Greek Hephaestus to their own Vulcan
 
@@ -389,7 +431,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 99.
 
-- *Metamorphoses (Miller), vol. 2*, p. 497<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 507](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n506/mode/1up) (printed 497)
+- *Metamorphoses (Miller), vol. 2*, p. 497<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 507](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n506/mode/1up) (printed 497)
 
   > Turnus, a king of the Rutuli in Italy, who opposes the peaceful entrance of Aeneas into Latium
 
@@ -459,7 +501,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 101.
 
-- *Metamorphoses (Miller), vol. 2*, p. 491<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 501](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n500/mode/1up) (printed 491)
+- *Metamorphoses (Miller), vol. 2*, p. 491<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 501](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n500/mode/1up) (printed 491)
 
   > Sicania, a name for Sicily
 
@@ -619,7 +661,7 @@ Name forms that carry a citation:
 
 <strong>Smith's <em>Dictionary</em> tells of a woman who sits by the hearth when a spark falls into her lap, and so she becomes a mother.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
 
   > while she was sitting by the fire of the hearth, a spark fell into her lap, whereby
 
@@ -635,7 +677,7 @@ Name forms that carry a citation:
 
 <strong>She abandons her son Caeculus, and girls find him lying beside a fire.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
 
   > whom she exposed near the temple of Jupiter. Here the infant was found, lying by the side of a fire, by maidens
 
@@ -661,7 +703,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 63.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
 
   > built the town of Prae-neste
 
@@ -677,7 +719,7 @@ Name forms that carry a citation:
 
 <strong>They do not believe him until he prays to Vulcan and a bright flame surrounds the whole crowd.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Caeculus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 549](https://archive.org/details/dictionaryofgre01smituoft/page/n548/mode/1up) (printed 531)
 
   > when the people disbelieved his assertions, he prayed Vulcan to send a sign, whereupon the whole assembly was surrounded by a bright flame
 
@@ -715,13 +757,19 @@ Name forms that carry a citation:
 
 <strong>Virgil mentions the armour that Vulcan makes for the hero <ins>Achilles</ins><sup>→ glossary:achilles</sup>; the story is told on the page of <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup>.</strong>
 
+- Virgil, *Aeneid* 8\.383–384, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 99](https://archive.org/details/virgil0002hrus/page/n98/mode/1up) (printed 87)
+
+  > Thee the daughter of Nereus, thee the spouse of Tithonus, could sway with tears
+
+  ✅ Found word for word on scan page 99.
+
 - Virgil, *Aeneid* 11\.438–440, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 277](https://archive.org/details/virgil0002hrus/page/n276/mode/1up) (printed 265)
 
   > even though he match the great Achilles and don like armour, wrought by Vulean’s hands
 
   ✅ Found word for word on scan page 277.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 **Flag, answered** (checker, 2026-12-24): The sentence names no author, and "that page" is no link. Recommended: Virgil mentions the armour that Vulcan makes for the hero \[\[glossary:achilles\|Achilles\]\]; the story is told on the page of \[\[greek/hephaestus\|Hephaestus\]\]. **Answer:** The recommended sentence is taken (standing rule of the owner, 2026-12-24).
 
@@ -757,13 +805,15 @@ Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main ve
 
 Differs from [`parent-jupiter`](#st-parent-jupiter) (Relatives): Parents: Jupiter<sup>→ roman/jupiter</sup>
 
-Main version: rank 19 (`edition-notes`). This variant: rank 23 (`hyginus`). ✅ The main version has the higher-ranked source.
+Main version: rank 28 (`edition-notes`). This variant: rank 36 (`hyginus`). ✅ The main version has the higher-ranked source.
+
+No relative carries this variant. Reason given: The version takes the father away and adds nobody: Juno, who bears him alone, stands as his mother already.
 
 #### <a id="st-v-birth-1"></a>`v-birth-1`
 
 <strong>The lists of families of the gods in Hyginus say that Juno had Vulcan without a father.</strong>
 
-- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
+- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
 
   > ex lunone sine patre Vulcanus
 
@@ -779,7 +829,7 @@ Main version: rank 19 (`edition-notes`). This variant: rank 23 (`hyginus`). ✅ 
 
 <strong>According to Smith's <em>Dictionary</em>, a temple of Vulcan is said to have stood in Rome as early as the time of King <ins>Romulus</ins><sup>→ glossary:romulus</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > a temple is said to have been erected to him close by the comitiura as early as the time of Romulus and Tatius
 
@@ -817,7 +867,7 @@ Main version: rank 19 (`edition-notes`). This variant: rank 23 (`hyginus`). ✅ 
 
 <strong>According to Smith, Vulcan's great festival, the Vulcanalia, was celebrated on 23 August.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Vulcanus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1297](https://archive.org/details/dictionaryofgree03smituoft/page/n1296/mode/1up) (printed 1285)
 
   > his great festival was called Vulcanalia, and was celebrated on the 23d of August
 
@@ -896,9 +946,9 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-24
-- [`glossary:cyclopes`](../greek/hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-24
-- [`glossary:achilles`](../greek/hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
+- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
+- [`glossary:cyclopes`](../greek/hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
+- [`glossary:achilles`](../greek/hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
 - [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -915,7 +965,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/vulcan` | `en` | `sha256:0906c0d6c4f6fb463046f6c73cc3237bc2c56f536dfc66189d8e35b9d11d3e87` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/vulcan` | `en` | `sha256:f1bcc913e944ecaec956bea6e9608b768c9954151043170cd1722b86628d6b66` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:vulcan-engraving-rijksmuseum` | `en` | `sha256:6738c86af25bbfbc93bc29afb0184a62cbd63922e221af72a3efcf366cb3fa61` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/vulcan en` prints it from the content file.

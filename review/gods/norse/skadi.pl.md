@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](skadi.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/skadi`, [`content/gods/norse/skadi.yaml`](../../../content/gods/norse/skadi.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:ce21142280d9239d31f58ec918ded336bec9b2c7f7d6ad954ad878dc70285618`
+- **Fingerprint of the Polish text:** `sha256:82b870d9b497f677d18eb88c36349b7f9a63016173f89712d6debea53f8b734f`
 
 ## <a id="contents"></a>Contents
 
@@ -221,7 +221,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/skadi` | `pl` | `sha256:ce21142280d9239d31f58ec918ded336bec9b2c7f7d6ad954ad878dc70285618` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/skadi` | `pl` | `sha256:82b870d9b497f677d18eb88c36349b7f9a63016173f89712d6debea53f8b734f` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:skadi-illustration-california` | `pl` | `sha256:9f0bef5115900e2806d961d8789ac31820df54407e0e90fc1003eb89317c3d5f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/skadi pl` prints it from the content file.

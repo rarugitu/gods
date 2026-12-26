@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/heimdall`, [`content/gods/norse/heimdall.yaml`](../../../content/gods/norse/heimdall.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 49 (43 sentences, 1 domain, 3 symbols, 2 relatives)
 - **Checker's verdicts:** 49 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 3 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 124; 122 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:a86283a05ee7a00943a8af5a254a355cde73a6333391610a94d5d78104748b9f`
+- **Fingerprint of the English text and its evidence:** `sha256:25588855baf1786f3f4018d5119f4df508290a1894b83bf74328762573fb0c9d`
 
 ## <a id="contents"></a>Contents
 
@@ -141,7 +141,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-nine-mothers"></a>`parent-nine-mothers`
 
-<strong>Parents: nine mothers, all sisters</strong>
+<strong>Parents: nine sisters<sup>→ norse/nine-sisters, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 27, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 96](https://archive.org/details/youngereddaalsoc00snoruoft/page/n95/mode/1up) (printed 88)
 
@@ -153,13 +153,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 96.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-odin"></a>`parent-odin`
 
 <strong>Parents: Odin<sup>→ norse/odin</sup></strong>
 
-- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
   > Heimdall: besides being the watchman of the gods
 
@@ -169,7 +169,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 207.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > ie umfchreibt man Heimdall?
 
@@ -221,7 +221,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 96.
 
-- *The Poetic Edda (Bellows)*, p. 90<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 130](https://archive.org/details/poeticedda00edda/page/n129/mode/1up) (printed 90)
+- *The Poetic Edda (Bellows)*, p. 90<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 130](https://archive.org/details/poeticedda00edda/page/n129/mode/1up) (printed 90)
 
   > the bridge Bifrost (the rainbow)
 
@@ -255,7 +255,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 150.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -467,7 +467,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 270.
 
-- *The Poetic Edda (Bellows)*, p. 229<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 269](https://archive.org/details/poeticedda00edda/page/n268/mode/1up) (printed 229)
+- *The Poetic Edda (Bellows)*, p. 229<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 269](https://archive.org/details/poeticedda00edda/page/n268/mode/1up) (printed 229)
 
   > The names of his nine giantess mothers
 
@@ -485,7 +485,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Bellows also calls Heimdall a son of <ins>Odin</ins><sup>→ norse/odin</sup>, and so does the German edition of the <em>Prose Edda</em>.</strong>
 
-- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
   > Heimdall: besides being the watchman of the gods
 
@@ -495,7 +495,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 207.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > ie umfchreibt man Heimdall?
 
@@ -523,7 +523,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 218.
 
-- *The Poetic Edda (Bellows)*, p. 176<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 216](https://archive.org/details/poeticedda00edda/page/n215/mode/1up) (printed 176)
+- *The Poetic Edda (Bellows)*, p. 176<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 216](https://archive.org/details/poeticedda00edda/page/n215/mode/1up) (printed 176)
 
   > Hlorrithi: Thor.
 
@@ -591,7 +591,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>To Bellows, the words "whitest of the gods" suggest that he is the god of light as well as the watchman.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 178<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 218](https://archive.org/details/poeticedda00edda/page/n217/mode/1up) (printed 178)
+- *The Poetic Edda (Bellows)*, p. 178<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 218](https://archive.org/details/poeticedda00edda/page/n217/mode/1up) (printed 178)
 
   > Heimdall : the phrase “whitest of the gods” suggests that Heimdall was the god of light as well as being the watchman.
 
@@ -605,7 +605,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>The German edition of the <em>Prose Edda</em> names Loki as the stubborn enemy of Heimdall.</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 16 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143), [scan page 151](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n151/mode/1up) (printed 144)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 16 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143), [scan page 151](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n151/mode/1up) (printed 144)
 
   > ie umfchreibt man Loki?
 
@@ -631,7 +631,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 105.
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > als er den Aandel mit Loßi hatte um das Brifingenhalsband
 
@@ -663,7 +663,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-- *The Poetic Edda (Bellows)*, p. 152<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+- *The Poetic Edda (Bellows)*, p. 152<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
   > Ægir: the sea-god
 
@@ -711,7 +711,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 52.
 
-- *The Poetic Edda (Bellows)*, p. 3<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 43](https://archive.org/details/poeticedda00edda/page/n42/mode/1up) (printed 3)
+- *The Poetic Edda (Bellows)*, p. 3<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 43](https://archive.org/details/poeticedda00edda/page/n42/mode/1up) (printed 3)
 
   > In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing.
 
@@ -723,7 +723,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Bellows explains that this tree is <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>, and that the horn lies there until the last battle.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 12<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 52](https://archive.org/details/poeticedda00edda/page/n51/mode/1up) (printed 12)
+- *The Poetic Edda (Bellows)*, p. 12<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 52](https://archive.org/details/poeticedda00edda/page/n51/mode/1up) (printed 12)
 
   > with which Heimdall, watchman of the gods, will summon them to the last battle. Till that time the horn is buried under Yggdrasil.
 
@@ -828,7 +828,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 243.
 
-- *The Poetic Edda (Bellows)*, p. 202<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 242](https://archive.org/details/poeticedda00edda/page/n241/mode/1up) (printed 202)
+- *The Poetic Edda (Bellows)*, p. 202<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 242](https://archive.org/details/poeticedda00edda/page/n241/mode/1up) (printed 202)
 
   > annotator identifies Rig with Heimdall, but there is nothing in the poem itself, and very little anywhere else, to warrant this
 
@@ -974,7 +974,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Bellows thinks it probable that Rig is Odin, and not Heimdall.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 203<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 243](https://archive.org/details/poeticedda00edda/page/n242/mode/1up) (printed 203)
+- *The Poetic Edda (Bellows)*, p. 203<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 243](https://archive.org/details/poeticedda00edda/page/n242/mode/1up) (printed 203)
 
   > It seems probable that the annotator was wrong, and that Rig is Othin, and not Heimdall.
 
@@ -990,13 +990,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Differs from [`horn-6`](#st-horn-6) (Myth: The horn and the last battle): In the battle Heimdall fights Loki, and they kill each other.
 
-Main version: rank 15 (`prose-edda`). This variant: rank 24 (`juengere-edda`). ✅ The main version has the higher-ranked source.
+Main version: rank 15 (`prose-edda`). This variant: rank 37 (`juengere-edda`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-death-1"></a>`v-death-1`
 
 <strong>The German edition of the <em>Prose Edda</em> also reports a tale in which Heimdall is killed with a man's head.</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > „Heimdalls Haupt“ ift ein Schwert; man erzählt, er fei mit einem Manneshaupt entzweigehauen worden.
 
@@ -1010,7 +1010,7 @@ Main version: rank 15 (`prose-edda`). This variant: rank 24 (`juengere-edda`). �
 
 <strong>It says that since then a head has been called "Heimdall's fate".</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 8 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 149](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n149/mode/1up) (printed 142)
 
   > und feitdem heißt ein aupt Heimdalls Schifal
 
@@ -1167,7 +1167,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 150.
 
-- *The Poetic Edda (Bellows)*, p. 73<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 113](https://archive.org/details/poeticedda00edda/page/n112/mode/1up) (printed 73)
+- *The Poetic Edda (Bellows)*, p. 73<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 113](https://archive.org/details/poeticedda00edda/page/n112/mode/1up) (printed 73)
 
   > Surt: the ruler of the fire-world
 
@@ -1217,7 +1217,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 150.
 
-- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
+- *Prose Edda (Anderson)*, p. 286<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 294](https://archive.org/details/youngereddaalsoc00snoruoft/page/n293/mode/1up) (printed 286)
 
   > Ragnarok. The last day; the dissolution of the gods and the world
 
@@ -1260,7 +1260,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/heimdall` | `en` | `sha256:a86283a05ee7a00943a8af5a254a355cde73a6333391610a94d5d78104748b9f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/heimdall` | `en` | `sha256:25588855baf1786f3f4018d5119f4df508290a1894b83bf74328762573fb0c9d` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:bifrost` | `en` | `sha256:3ef618d09f89d99ddadc6eff5860b724c452119e8214acc3d36e0521877332fa`<br>recorded with `with: norse/heimdall` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:gjallarhorn` | `en` | `sha256:db9493ec628d184beed2ce3e7b8e59e5be9db546d78a86a18e2e525bd12c9ff2`<br>recorded with `with: norse/heimdall` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:heimdall-illustration-toronto` | `en` | `sha256:8dadd93a436626f19f6e935485e7783fe49e846278b71d60dd313e749f0848f9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

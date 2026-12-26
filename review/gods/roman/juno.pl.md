@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](juno.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/juno`, [`content/gods/roman/juno.yaml`](../../../content/gods/roman/juno.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 31 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 32 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:4c39df0484bee19af6f953087f3f96f46ed9be1403556ac8201d2434131d4073`
+- **Fingerprint of the Polish text:** `sha256:80e36e2ff405866a6a23b2c5ceb4d43e1d9a679924da4966fa20c8998c6463a1`
 
 ## <a id="contents"></a>Contents
 
@@ -38,6 +38,7 @@ Nothing on this sheet is marked for attention.
 | Symbol `chariot` | chariot | rydwan |
 | Relative `parent-saturn` | Saturn | Saturn |
 | Relative `parent-ops` | Ops | Ops |
+| Relative `parent-rhea` | Rhea | Rea |
 | Relative `sibling-jupiter` | Jupiter | Jowisz |
 | Relative `sibling-neptune` | Neptune | Neptun |
 | Relative `sibling-pluto` | Pluto | Pluton |
@@ -52,10 +53,11 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `flower` | The flower that gave her Mars | Kwiat, który dał jej Marsa |
 | Title of the myth `echo` | Echo loses her voice | Echo traci głos |
 | Title of the myth `shared` | Shared myths | Wspólne mity |
+| Title of the variant `v-rhea` | Rhea as her mother | Rea jako jej matka |
 | Title of the variant `v-mars` | The father of Mars | Ojciec Marsa |
 | Title of the variant `v-june` | The name of June | Łacińska nazwa czerwca |
 
-The same in every language: Iuno (`la`, Latin); Juno (`pl`, Polski).
+The same in every language: Iuno (`la`, Latin); Saturnia (`la`, Latin); Juno (`pl`, Polski).
 
 Labels the page takes from the data files. They are shared by all pages and are not part of this page's approval:
 
@@ -127,6 +129,12 @@ Notes of the language check on names, labels and the file:
 | <a id="st-shared-2"></a>`shared-2` | Ovid tells how Juno has <ins>Argus</ins><sup>→ glossary:argus</sup> guard Io, whom Jupiter has turned into a heifer; it is told on the page of <ins>Hera</ins><sup>→ greek/hera</sup>. | Owidiusz opowiada, jak Junona każe <ins>Argusowi</ins><sup>→ glossary:argus</sup> pilnować Io, którą Jowisz zamienił w jałówkę; można o tym przeczytać na stronie <ins>Hery</ins><sup>→ greek/hera</sup>. |
 | <a id="st-shared-3"></a>`shared-3` | Ovid tells how, disguised as an old nurse, she deceives <ins>Semele</ins><sup>→ glossary:semele</sup>; it is told on the page of <ins>Dionysus</ins><sup>→ greek/dionysus</sup>. | Owidiusz opowiada, jak Junona w przebraniu starej piastunki oszukuje <ins>Semele</ins><sup>→ glossary:semele</sup>; można o tym przeczytać na stronie <ins>Dionizosa</ins><sup>→ greek/dionysus</sup>. |
 
+### Variant: Rhea as her mother
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-rhea-1"></a>`v-rhea-1` | In one passage of the <em>Fasti</em>, Ovid makes Ops the mother of Juno; in another, Rhea bears the children of Saturn. | W jednym miejscu <em>Fasti</em> Owidiusz czyni Ops matką Junony; w innym dzieci Saturna rodzi Rea. |
+
 ### Variant: The father of Mars
 
 |   | English | Polish |
@@ -162,6 +170,8 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
+| *Metamorphoses (Miller), vol. 2*, p. 490 | *Metamorfozy (Miller), t. 2*, s. 490 |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnia | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Saturnia |
 | Virgil, *Aeneid* 4\.59, trans. Fairclough | Wergiliusz, *Eneida* 4\.59, przeł. Fairclough (ang.) |
 | Ovid, *Metamorphoses* 6\.428–429, trans. Miller | Owidiusz, *Metamorfozy* 6\.428–429, przeł. Miller (ang.) |
 | Ovid, *Fasti* 3\.247–256, trans. Frazer | Owidiusz, *Fasti* 3\.247–256, przeł. Frazer (ang.) |
@@ -174,11 +184,14 @@ Each citation of the page once, as the English and the Polish page print it.
 | Virgil, *Aeneid* 1\.15–17, trans. Fairclough | Wergiliusz, *Eneida* 1\.15–17, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 12\.829–841, trans. Fairclough | Wergiliusz, *Eneida* 12\.829–841, przeł. Fairclough (ang.) |
 | Ovid, *Fasti* 6\.285–286, trans. Frazer | Owidiusz, *Fasti* 6\.285–286, przeł. Frazer (ang.) |
-| *Metamorphoses (Miller), vol. 2*, p. 490 | *Metamorfozy (Miller), t. 2*, s. 490 |
+| Ovid, *Fasti* 4\.197–202, trans. Frazer | Owidiusz, *Fasti* 4\.197–202, przeł. Frazer (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 463 | *Metamorfozy (Miller), t. 2*, s. 463 |
 | Virgil, *Aeneid* 1\.125–130, trans. Fairclough | Wergiliusz, *Eneida* 1\.125–130, przeł. Fairclough (ang.) |
-| Ovid, *Fasti* 5\.255–258, trans. Frazer | Owidiusz, *Fasti* 5\.255–258, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.239–258, trans. Frazer | Owidiusz, *Fasti* 5\.239–258, przeł. Frazer (ang.) |
 | Ovid, *Metamorphoses* 4\.173–174, trans. Miller | Owidiusz, *Metamorfozy* 4\.173–174, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 464 | *Metamorfozy (Miller), t. 2*, s. 464 |
 | Ovid, *Metamorphoses* 9\.400–401, trans. Miller | Owidiusz, *Metamorfozy* 9\.400–401, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 457 | *Metamorfozy (Miller), t. 2*, s. 457 |
 | Virgil, *Aeneid* 1\.12–16, trans. Fairclough | Wergiliusz, *Eneida* 1\.12–16, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 1\.15–23, trans. Fairclough | Wergiliusz, *Eneida* 1\.15–23, przeł. Fairclough (ang.) |
 | Virgil, *Aeneid* 1\.23–32, trans. Fairclough | Wergiliusz, *Eneida* 1\.23–32, przeł. Fairclough (ang.) |
@@ -197,6 +210,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Fasti* 5\.239–242, trans. Frazer | Owidiusz, *Fasti* 5\.239–242, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 5\.246–250, trans. Frazer | Owidiusz, *Fasti* 5\.246–250, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 5\.248–256, trans. Frazer | Owidiusz, *Fasti* 5\.248–256, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 5\.255–258, trans. Frazer | Owidiusz, *Fasti* 5\.255–258, przeł. Frazer (ang.) |
 | Ovid, *Metamorphoses* 3\.356–364, trans. Miller | Owidiusz, *Metamorfozy* 3\.356–364, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 3\.362–365, trans. Miller | Owidiusz, *Metamorfozy* 3\.362–365, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 3\.362–367, trans. Miller | Owidiusz, *Metamorfozy* 3\.362–367, przeł. Miller (ang.) |
@@ -205,7 +219,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Virgil, *Aeneid* 1\.36–37, trans. Fairclough | Wergiliusz, *Eneida* 1\.36–37, przeł. Fairclough (ang.) |
 | Ovid, *Metamorphoses* 1\.601–628, trans. Miller | Owidiusz, *Metamorfozy* 1\.601–628, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 3\.273–288, trans. Miller | Owidiusz, *Metamorfozy* 3\.273–288, przeł. Miller (ang.) |
-| *Metamorphoses (Miller), vol. 2*, p. 464 | *Metamorfozy (Miller), t. 2*, s. 464 |
 | Ovid, *Fasti* 6\.65–88, trans. Frazer | Owidiusz, *Fasti* 6\.65–88, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 6\.91–100, trans. Frazer | Owidiusz, *Fasti* 6\.91–100, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 6\.183–184, trans. Frazer | Owidiusz, *Fasti* 6\.183–184, przeł. Frazer (ang.) |
@@ -274,7 +287,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/juno` | `pl` | `sha256:4c39df0484bee19af6f953087f3f96f46ed9be1403556ac8201d2434131d4073` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/juno` | `pl` | `sha256:80e36e2ff405866a6a23b2c5ceb4d43e1d9a679924da4966fa20c8998c6463a1` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:juno-statuette-met` | `pl` | `sha256:042c3ab3f8f15f1453ffdc95985c6258953f7e2b5fe2c85f66dfe155d2673a75` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/juno pl` prints it from the content file.

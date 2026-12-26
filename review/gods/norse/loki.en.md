@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/loki`, [`content/gods/norse/loki.yaml`](../../../content/gods/norse/loki.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 60 (44 sentences, 1 domain, 3 symbols, 12 relatives)
-- **Checker's verdicts:** 60 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 3 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 59 (44 sentences, 1 domain, 1 symbol, 13 relatives)
+- **Checker's verdicts:** 59 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 132; 131 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:f8ab721e70ddea8965d0122c954f6b00774d91daeea2175c496612544b45a8bf`
+- **Quoted passages:** 134; 133 found word for word on the cited scan page, ⚠️ **1 not**
+- **Fingerprint of the English text and its evidence:** `sha256:0b05cc13b916d239515fef0dcce97749478b2cfac26c1f320bc8406a298da0ee`
 
 ## <a id="contents"></a>Contents
 
@@ -27,6 +27,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
+- [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -75,34 +76,6 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ## <a id="sec-symbols"></a>Symbols
 
-#### <a id="st-salmon"></a>`salmon`
-
-<strong>Symbol: salmon</strong>
-
-- *Poetic Edda*, Lokasenna 65, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 212](https://archive.org/details/poeticedda00edda/page/n211/mode/1up) (printed 172)
-
-  > Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
-
-  ✅ Found word for word on scan page 212.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-net"></a>`net`
-
-<strong>Symbol: fishing net</strong>
-
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 54, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 145](https://archive.org/details/youngereddaalsoc00snoruoft/page/n144/mode/1up) (printed 137)
-
-  > he took flax and yarn and worked them into meshes, in the manner that nets have since been made
-
-  ✅ Found word for word on scan page 145.
-
-  > Loke immediately sprang up, cast the net on the fire
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-24).
-
 #### <a id="st-shoes"></a>`shoes`
 
 <strong>Symbol: shoes for air and sea</strong>
@@ -113,7 +86,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 200.
 
-✅ **Checker: supported** (2026-12-24).
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 195, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 203](https://archive.org/details/youngereddaalsoc00snoruoft/page/n202/mode/1up) (printed 195)
+
+  > But when Odin had taken his spear, and Loke his shoes, so that they had nothing more to fear
+
+  ✅ Found word for word on scan page 203.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -121,7 +100,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-farbauti"></a>`parent-farbauti`
 
-<strong>Parents: Farbauti</strong>
+<strong>Parents: Farbauti<sup>→ norse/farbauti, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 33, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
 
@@ -133,11 +112,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-laufey"></a>`parent-laufey`
 
-<strong>Parents: Laufey</strong>
+<strong>Parents: Laufey<sup>→ norse/laufey, no page yet</sup></strong>
 
 - *Poetic Edda*, Thrymskvitha 17, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 218](https://archive.org/details/poeticedda00edda/page/n217/mode/1up) (printed 178)
 
@@ -155,11 +134,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-byleist"></a>`sibling-byleist`
 
-<strong>Siblings: Byleist</strong>
+<strong>Siblings: Byleist<sup>→ norse/byleist, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 33, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
 
@@ -171,11 +150,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-helblindi"></a>`sibling-helblindi`
 
-<strong>Siblings: Helblindi</strong>
+<strong>Siblings: Helblindi<sup>→ norse/helblindi, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 33, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
 
@@ -187,11 +166,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-sigyn"></a>`consort-sigyn`
 
-<strong>Unions: Sigyn</strong>
+<strong>Unions: Sigyn<sup>→ norse/sigyn, no page yet</sup></strong>
 
 - *Poetic Edda*, Lokasenna 65, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 212](https://archive.org/details/poeticedda00edda/page/n211/mode/1up) (printed 172)
 
@@ -199,11 +178,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 212.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-angrboda"></a>`consort-angrboda`
 
-<strong>Unions: Angrboda</strong>
+<strong>Unions: Angrboda<sup>→ norse/angrboda, no page yet</sup></strong>
 
 - *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
 
@@ -211,11 +190,29 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 270.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-svadilfari"></a>`consort-svadilfari`
+
+<strong>Unions: Svadilfari<sup>→ norse/svadilfari, no page yet</sup></strong>
+
+- *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
+
+  > The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;
+
+  ✅ Found word for word on scan page 270.
+
+- *The Poetic Edda (Bellows)*, p. 230<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
+
+  > Sleipnir: Othin’s eight-legged horse, born of the stallion Svathilfari and of Loki in the guise of a mare
+
+  ✅ Found word for word on scan page 270.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-fenrir"></a>`child-fenrir`
 
-<strong>Children: Fenrir<sup>→ glossary:fenrir</sup></strong>
+<strong>Children: Fenrir<sup>→ glossary:fenrir</sup> · otherParent: `consort-angrboda`</strong>
 
 - *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
 
@@ -233,11 +230,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-midgard-serpent"></a>`child-midgard-serpent`
 
-<strong>Children: Midgard serpent<sup>→ glossary:midgard-serpent</sup></strong>
+<strong>Children: Midgard serpent<sup>→ glossary:midgard-serpent</sup> · otherParent: `consort-angrboda`</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
 
@@ -249,11 +246,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-hel"></a>`child-hel`
 
-<strong>Children: Hel<sup>→ norse/hel</sup></strong>
+<strong>Children: Hel<sup>→ norse/hel</sup> · otherParent: `consort-angrboda`</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 34, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
 
@@ -265,11 +262,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 99.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-sleipnir"></a>`child-sleipnir`
 
-<strong>Children: Sleipnir<sup>→ glossary:sleipnir</sup></strong>
+<strong>Children: Sleipnir<sup>→ glossary:sleipnir</sup> · otherParent: `consort-svadilfari`</strong>
 
 - *Poetic Edda*, Hyndluljoth 42, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 270](https://archive.org/details/poeticedda00edda/page/n269/mode/1up) (printed 230)
 
@@ -277,11 +274,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 270.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-narfi"></a>`child-narfi`
 
-<strong>Children: Narfi</strong>
+<strong>Children: Narfi<sup>→ norse/narfi, no page yet</sup> · otherParent: `consort-sigyn`</strong>
 
 - *Poetic Edda*, Lokasenna 65, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 212](https://archive.org/details/poeticedda00edda/page/n211/mode/1up) (printed 172)
 
@@ -293,11 +290,21 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 212.
 
-✅ **Checker: supported** (2026-12-24).
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 33, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 99](https://archive.org/details/youngereddaalsoc00snoruoft/page/n98/mode/1up) (printed 91)
+
+  > His name is Loke, or Lopt.
+
+  ✅ Found word for word on scan page 99.
+
+  > His wife hight Sygin, and their son, Nare, or Narfe.
+
+  ✅ Found word for word on scan page 99.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-vali"></a>`child-vali`
 
-<strong>Children: Vali</strong>
+<strong>Children: Vali<sup>→ norse/vali-son-of-loki, no page yet</sup> · otherParent: `unknown`</strong>
 
 - *Poetic Edda*, Lokasenna 65, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 212](https://archive.org/details/poeticedda00edda/page/n211/mode/1up) (printed 172)
 
@@ -309,7 +316,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 212.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -815,7 +822,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 193.
 
-- *The Poetic Edda (Bellows)*, p. 139<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 179](https://archive.org/details/poeticedda00edda/page/n178/mode/1up) (printed 139)
+- *The Poetic Edda (Bellows)*, p. 139<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 179](https://archive.org/details/poeticedda00edda/page/n178/mode/1up) (printed 139)
 
   > Ægir: a giant who is also the god of the sea
 
@@ -1316,6 +1323,12 @@ Entries this page links to that are reviewed on another sheet:
 
 <sub>[↑ contents](#contents)</sub>
 
+## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): Symbols. A symbol is a sign or a steady attribute, not a thing used in one story (guide, section 7). The salmon and the net belong to the one story of his capture; the shoes are called his in two stories (Poetical Diction, pp. 192 and 195). Recommended: keep the shoes only; the salmon and the net stay in the story. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
+<sub>[↑ contents](#contents)</sub>
+
 ## <a id="approval"></a>Approval
 
 **The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
@@ -1328,7 +1341,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/loki` | `en` | `sha256:f8ab721e70ddea8965d0122c954f6b00774d91daeea2175c496612544b45a8bf` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/loki` | `en` | `sha256:0b05cc13b916d239515fef0dcce97749478b2cfac26c1f320bc8406a298da0ee` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:midgard-serpent` | `en` | `sha256:c17ebb89dd084e884e392e354ee23983b48df0346fe60393f0d6d5704099a909`<br>recorded with `with: norse/loki` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:mjolnir` | `en` | `sha256:9a1170c5d8f01f1c9a94ca72fe05ecd4cdb4a91917b5e3327d9805ccf635fbba`<br>recorded with `with: norse/loki` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:loki-illustration-toronto` | `en` | `sha256:5777089bed0115165c1af497b01598bcbf0e18d7b1a2fd150e16227d26189c1a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

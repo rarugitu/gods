@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/jupiter`, [`content/gods/roman/jupiter.yaml`](../../../content/gods/roman/jupiter.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 64 (33 sentences, 5 domains, 5 symbols, 21 relatives)
-- **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 12 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 70 (34 sentences, 5 domains, 5 symbols, 25 relatives, 1 cited name form)
+- **Checker's verdicts:** 69 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 14 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 176; 176 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:6b722c2d2c308ce90bc31e41a6dfd2803fd29aabf9c2d5dded7f878b70fce40f`
+- **Quoted passages:** 198; 198 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:6f4ed77c9ec5f9413dcf7f5fc46ecfc60fd61b21d7c15ec2b8834d734e1a8ab0`
 
 ## <a id="contents"></a>Contents
 
@@ -39,7 +39,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`parent-ops`](#st-parent-ops)<br>Relatives | Parents: Ops | **Flag, answered** (checker, 2026-12-24): The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it? (Checker, second check: closed because the next flag asks the same question about the passages cited now.)<br>**Flag, answered** (drafter, 2026-12-24): The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship. (Checker adds: Ovid is the higher-ranked source, and by the guide, section 7, rule 1, the main version follows the highest rank. Against that, Ovid himself names Ops as the mother of Juno, Ceres and Vesta by Saturn, Fasti 6.285–286.) **Answer:** Ops is the name to show (owner, 2026-12-24). |
+| [`parent-ops`](#st-parent-ops)<br>Relatives | Parents: Ops<sup>→ roman/ops, no page yet</sup> | **Flag, answered** (checker, 2026-12-24): The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it? (Checker, second check: closed because the next flag asks the same question about the passages cited now.)<br>**Flag, answered** (drafter, 2026-12-24): The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship. (Checker adds: Ovid is the higher-ranked source, and by the guide, section 7, rule 1, the main version follows the highest rank. Against that, Ovid himself names Ops as the mother of Juno, Ceres and Vesta by Saturn, Fasti 6.285–286.) **Answer:** Ops is the name to show (owner, 2026-12-24). |
 | [`shield-4`](#st-shield-4)<br>Myth: Numa and the shield from heaven | The god tells the king to cut off a head, and Numa offers an onion. | **Flag, answered** (checker, 2026-12-24): The story leaves out what the king asks for. In Fasti 3.333–336 Numa begs the god for a sure way to atone for thunderbolts, and the god answers in riddles; in 3.341 he adds “A man’s”, and Numa offers hair. Without the request, the reader cannot tell why Jupiter speaks of cutting off a head, or that the onion and the fish are offered in place of a human life. |
 | [`shared-2`](#st-shared-2)<br>Myth: Shared myths | Ovid tells how Saturn, dethroned by Jupiter, stirs up the <ins>Titans</ins><sup>→ glossary:titans</sup>; their war is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Is this only a shared myth? The war is told in the Theogony, but Ovid goes on with a story of his own (Fasti 3.799–808): Briareus is about to burn the entrails of a bull and so conquer the gods, and at Jupiter’s command a kite snatches them away and is set among the stars. The page of Zeus does not tell this, and there Briareos fights on the side of Zeus. Guide, section 8, rules 2 and 3: a different version belongs on the page of Zeus as a variant, a story found only in Roman sources on this page. Is the one line enough? **Answer:** The one sentence is enough (owner, 2026-12-24). |
 | [`shared-3`](#st-shared-3)<br>Myth: Shared myths | Ovid writes that <ins>Minerva</ins><sup>→ roman/minerva</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Guide, section 5, rule 4 (“the source itself reports hearsay: keep the hedge and name the source”): Ovid says that Minerva “is said to have leaped forth”, and says it in a question about the meaning of her name Capta. “Ovid tells how” makes a plain story of it. |
@@ -51,7 +51,25 @@ This sheet is the record of the check of the **English** text: every statement w
 
 - **Main name:** Jupiter
 - **Original form:** Iuppiter (`la`, Latin)
-- **Other spellings:** Jove (`en`, English); Juppiter (`en`, English); Jupiter (`pl`, Polski)
+- **Other spellings:** Jove (`en`, English); Juppiter (`en`, English); Saturnius (`la`, Latin); Jupiter (`pl`, Polski)
+
+Name forms that carry a citation:
+
+#### <a id="st--other-name-2"></a>`other-name:2`
+
+<strong>Other spelling: Saturnius (`la`, Latin)</strong>
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+
+  > Saturnius, belonging to Saturn; applied (1) to Jupiter
+
+  ✅ Found word for word on scan page 500.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnius<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+
+  > that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune
+
+  ✅ Found word for word on scan page 738.
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -67,7 +85,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 285.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > As Jupiter was the lord of heaven, the Romans attributed to him power over all the changes in
 
@@ -93,7 +111,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 177.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > the thunderbolt, which was ever at his command
 
@@ -127,7 +145,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Domain: Justice</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
 
   > Jupiter was considered as the guardian of law, and as the protector of justice and virtue : he maintained the sanctity of an oath
 
@@ -145,7 +163,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 317.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hospitalis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 544](https://archive.org/details/dictionaryofgree02smituoft/page/n543/mode/1up) (printed 530)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hospitalis<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 544](https://archive.org/details/dictionaryofgree02smituoft/page/n543/mode/1up) (printed 530)
 
   > great protector of hospitality was Jupiter, at Rome called Jupiter hospitalis
 
@@ -167,7 +185,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 53.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > the thunderbolt, which was ever at his command
 
@@ -185,7 +203,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 85.
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > his sacred bird is the eagle, which bears his thunderbolts in its talons
 
@@ -203,7 +221,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 405.
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > his sacred tree is the oak
 
@@ -215,7 +233,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: sceptre</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > the sacred symbols of Jupiter, viz. the sceptre and flint stone
 
@@ -227,7 +245,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: flint stone</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > As the pebble or flint stone was regarded as the symbol of lightning, Jupiter was frequently represented with such a stone in his hand instead of a thunderbolt
 
@@ -253,7 +271,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 369.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnius<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune
 
@@ -263,9 +281,15 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-ops"></a>`parent-ops`
 
-<strong>Parents: Ops</strong>
+<strong>Parents: Ops<sup>→ roman/ops, no page yet</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
+
+  > Juno and Ceres were born of Ops by Saturn’s seed
+
+  ✅ Found word for word on scan page 357.
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
 
@@ -279,59 +303,85 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 500.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Rhea<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 661](https://archive.org/details/dictionaryofgree03smituoft/page/n660/mode/1up) (printed 649)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Rhea<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 661](https://archive.org/details/dictionaryofgree03smituoft/page/n660/mode/1up) (printed 649)
 
   > they had from the earliest times worshipped Jupiter and his mother Ops, the wife of Saturn
 
   ✅ Found word for word on scan page 661.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 **Flag, answered** (checker, 2026-12-24): The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it? (Checker, second check: closed because the next flag asks the same question about the passages cited now.)
 
 **Flag, answered** (drafter, 2026-12-24): The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship. (Checker adds: Ovid is the higher-ranked source, and by the guide, section 7, rule 1, the main version follows the highest rank. Against that, Ovid himself names Ops as the mother of Juno, Ceres and Vesta by Saturn, Fasti 6.285–286.) **Answer:** Ops is the name to show (owner, 2026-12-24).
 
-#### <a id="st-sibling-vesta"></a>`sibling-vesta`
+#### <a id="st-parent-rhea"></a>`parent-rhea`
 
-<strong>Siblings: Vesta<sup>→ roman/vesta</sup></strong>
+<strong>Parents: Rhea<sup>→ roman/rhea, no page yet</sup></strong>
 
-- Ovid, *Fasti* 6\.379–384, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 363](https://archive.org/details/fastiofovid0001jame/page/n362/mode/1up) (printed 325)
+Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
-  > Only do thou, Vesta, look to it
+- Ovid, *Fasti* 4\.197–206, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 229](https://archive.org/details/fastiofovid0001jame/page/n228/mode/1up) (printed 191), [scan page 231](https://archive.org/details/fastiofovid0001jame/page/n230/mode/1up) (printed 193)
 
-  ✅ Found word for word on scan page 363.
+  > Saturn was given this oracle
 
-  > So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command
+  ✅ Found word for word on scan page 229.
 
-  ✅ Found word for word on scan page 363.
+  > Many a time did Rhea grumble, to be so often big with child, yet never be a mother
 
-✅ **Checker: supported** (2026-12-24).
+  ✅ Found word for word on scan page 229.
 
-#### <a id="st-sibling-ceres"></a>`sibling-ceres`
+  > Then Jove
 
-<strong>Siblings: Ceres<sup>→ roman/ceres</sup></strong>
+  ✅ Found word for word on scan page 229.
 
-- Ovid, *Metamorphoses* 5\.564–565, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 297](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n296/mode/1up) (printed 277)
+  > was born.
 
-  > Jove, holding the balance between his brother and his grieving sister, divides the revolving year into two equal parts
+  ✅ Found word for word on scan page 231.
 
-  ✅ Found word for word on scan page 297.
+✅ **Checker: supported** (2026-12-26).
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+#### <a id="st-sibling-neptune"></a>`sibling-neptune`
+
+<strong>Siblings: Neptune<sup>→ roman/neptune</sup></strong>
+
+- Ovid, *Metamorphoses* 1\.274–275, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 41](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n40/mode/1up) (printed 21)
+
+  > The wrath of Jove is not content with the waters from his own sky ; his sea-god brother aids him with auxiliary waves
+
+  ✅ Found word for word on scan page 41.
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
 
   ✅ Found word for word on scan page 500.
 
-  > his children by her were the three sons
-
-  ✅ Found word for word on scan page 500.
-
-  > also Juno, Ceres, and Vesta
-
-  ✅ Found word for word on scan page 500.
-
 ✅ **Checker: supported** (2026-12-24).
+
+#### <a id="st-sibling-pluto"></a>`sibling-pluto`
+
+<strong>Siblings: Pluto<sup>→ roman/pluto, no page yet</sup></strong>
+
+- Ovid, *Metamorphoses* 5\.395, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 285](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n284/mode/1up) (printed 265)
+
+  > did Pluto see and love and carry her away
+
+  ✅ Found word for word on scan page 285.
+
+- Ovid, *Metamorphoses* 5\.527–528, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 295](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n294/mode/1up) (printed 275)
+
+  > how great a thing it is to be Jove's brother
+
+  ✅ Found word for word on scan page 295.
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+
+  > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+
+  ✅ Found word for word on scan page 500.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-juno"></a>`sibling-juno`
 
@@ -349,45 +399,45 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st-sibling-neptune"></a>`sibling-neptune`
+#### <a id="st-sibling-ceres"></a>`sibling-ceres`
 
-<strong>Siblings: Neptune<sup>→ roman/neptune</sup></strong>
+<strong>Siblings: Ceres<sup>→ roman/ceres</sup></strong>
 
-- Ovid, *Metamorphoses* 1\.274–275, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 41](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n40/mode/1up) (printed 21)
+- Ovid, *Metamorphoses* 5\.564–565, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 297](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n296/mode/1up) (printed 277)
 
-  > The wrath of Jove is not content with the waters from his own sky ; his sea-god brother aids him with auxiliary waves
+  > Jove, holding the balance between his brother and his grieving sister, divides the revolving year into two equal parts
 
-  ✅ Found word for word on scan page 41.
+  ✅ Found word for word on scan page 297.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+
+  ✅ Found word for word on scan page 500.
+
+  > his children by her were the three sons
+
+  ✅ Found word for word on scan page 500.
+
+  > also Juno, Ceres, and Vesta
 
   ✅ Found word for word on scan page 500.
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st-sibling-pluto"></a>`sibling-pluto`
+#### <a id="st-sibling-vesta"></a>`sibling-vesta`
 
-<strong>Siblings: Pluto</strong>
+<strong>Siblings: Vesta<sup>→ roman/vesta</sup></strong>
 
-- Ovid, *Metamorphoses* 5\.395, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 285](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n284/mode/1up) (printed 265)
+- Ovid, *Fasti* 6\.379–384, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 363](https://archive.org/details/fastiofovid0001jame/page/n362/mode/1up) (printed 325)
 
-  > did Pluto see and love and carry her away
+  > Only do thou, Vesta, look to it
 
-  ✅ Found word for word on scan page 285.
+  ✅ Found word for word on scan page 363.
 
-- Ovid, *Metamorphoses* 5\.527–528, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 295](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n294/mode/1up) (printed 275)
+  > So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command
 
-  > how great a thing it is to be Jove's brother
-
-  ✅ Found word for word on scan page 295.
-
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
-
-  > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
-
-  ✅ Found word for word on scan page 500.
+  ✅ Found word for word on scan page 363.
 
 ✅ **Checker: supported** (2026-12-24).
 
@@ -435,7 +485,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-maia"></a>`consort-maia`
 
-<strong>Unions: Maia</strong>
+<strong>Unions: Maia<sup>→ roman/maia, no page yet</sup></strong>
 
 - Ovid, *Fasti* 5\.85–88, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 291](https://archive.org/details/fastiofovid0001jame/page/n290/mode/1up) (printed 253), [scan page 293](https://archive.org/details/fastiofovid0001jame/page/n292/mode/1up) (printed 255)
 
@@ -447,13 +497,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 293.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-latona"></a>`consort-latona`
 
-<strong>Unions: Latona</strong>
+<strong>Unions: Latona<sup>→ roman/latona, no page yet</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > luppiter, the son of Saturn and Rhea (see Saturnius)
 
@@ -467,11 +517,59 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 474.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-dione"></a>`consort-dione`
+
+<strong>Unions: Dione<sup>→ roman/dione, no page yet</sup></strong>
+
+- Virgil, *Aeneid* 3\.18–20, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 375](https://archive.org/details/virgilwithenglis01virg/page/n370/mode/1up) (printed 349)
+
+  > I was offering sacrifice to my mother, Dione's daughter
+
+  ✅ Found word for word on scan page 375.
+
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+
+  > Venus, daughter of Jupiter and Dione
+
+  ✅ Found word for word on scan page 509.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-semele"></a>`consort-semele`
+
+<strong>Unions: Semele<sup>→ glossary:semele</sup></strong>
+
+- Ovid, *Metamorphoses* 3\.260–261, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 163](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n162/mode/1up) (printed 143)
+
+  > Semele was pregnant with the seed of mighty Jove
+
+  ✅ Found word for word on scan page 163.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-alcmena"></a>`consort-alcmena`
+
+<strong>Unions: Alcmena<sup>→ roman/alcmena, no page yet</sup></strong>
+
+- Ovid, *Metamorphoses* 9\.23–24, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 15](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n14/mode/1up) (printed 5)
+
+  > Jove, from whom you boast that you have sprung, O son of Alcmena
+
+  ✅ Found word for word on scan page 15.
+
+- *Metamorphoses (Miller), vol. 2*, p. 435<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 445](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n444/mode/1up) (printed 435)
+
+  > mother of Hercules by Jupiter
+
+  ✅ Found word for word on scan page 445.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-venus"></a>`child-venus`
 
-<strong>Children: Venus<sup>→ roman/venus</sup></strong>
+<strong>Children: Venus<sup>→ roman/venus</sup> · otherParent: `consort-dione`</strong>
 
 - Virgil, *Aeneid* 1\.223–256, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 283](https://archive.org/details/virgilwithenglis01virg/page/n278/mode/1up) (printed 257), [scan page 285](https://archive.org/details/virgilwithenglis01virg/page/n280/mode/1up) (printed 259)
 
@@ -487,11 +585,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 285.
 
-✅ **Checker: supported** (2026-12-24).
+- *Metamorphoses (Miller), vol. 2*, p. 499<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 509](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n508/mode/1up) (printed 499)
+
+  > Venus, daughter of Jupiter and Dione
+
+  ✅ Found word for word on scan page 509.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-mercury"></a>`child-mercury`
 
-<strong>Children: Mercury<sup>→ roman/mercury</sup></strong>
+<strong>Children: Mercury<sup>→ roman/mercury</sup> · otherParent: `consort-maia`</strong>
 
 - Virgil, *Aeneid* 4\.222–223, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-1` · [scan page 437](https://archive.org/details/virgilwithenglis01virg/page/n432/mode/1up) (printed 411)
 
@@ -503,17 +607,27 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 437.
 
+- Ovid, *Fasti* 5\.85–88, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 291](https://archive.org/details/fastiofovid0001jame/page/n290/mode/1up) (printed 253), [scan page 293](https://archive.org/details/fastiofovid0001jame/page/n292/mode/1up) (printed 255)
+
+  > Maia is said to have surpassed her sisters in beauty and to have lain with sovran
+
+  ✅ Found word for word on scan page 291.
+
+  > Jove. She on the ridge of Mount Cyllene
+
+  ✅ Found word for word on scan page 293.
+
 - Ovid, *Metamorphoses* 2\.741–744, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 133](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n132/mode/1up) (printed 113)
 
   > I am he who carry my father's messages through the air. My father is Jove himself
 
   ✅ Found word for word on scan page 133.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-minerva"></a>`child-minerva`
 
-<strong>Children: Minerva<sup>→ roman/minerva</sup></strong>
+<strong>Children: Minerva<sup>→ roman/minerva</sup> · otherParent: `none`</strong>
 
 - Ovid, *Fasti* 5\.231–232, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 301](https://archive.org/details/fastiofovid0001jame/page/n300/mode/1up) (printed 263)
 
@@ -521,17 +635,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 301.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > is said to have wielded the thunderbolts of Jupiter, her father
 
   ✅ Found word for word on scan page 1104.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-apollo"></a>`child-apollo`
 
-<strong>Children: Apollo<sup>→ roman/apollo</sup></strong>
+<strong>Children: Apollo<sup>→ roman/apollo</sup> · otherParent: `consort-latona`</strong>
 
 - Ovid, *Metamorphoses* 1\.517, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 59](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n58/mode/1up) (printed 39)
 
@@ -539,7 +653,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 59.
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > luppiter, the son of Saturn and Rhea (see Saturnius)
 
@@ -553,13 +667,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 474.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-diana"></a>`child-diana`
 
-<strong>Children: Diana<sup>→ roman/diana</sup></strong>
+<strong>Children: Diana<sup>→ roman/diana</sup> · otherParent: `consort-latona`</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > luppiter, the son of Saturn and Rhea (see Saturnius)
 
@@ -573,13 +687,13 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 474.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-vulcan"></a>`child-vulcan`
 
-<strong>Children: Vulcan<sup>→ roman/vulcan</sup></strong>
+<strong>Children: Vulcan<sup>→ roman/vulcan</sup> · otherParent: `consort-juno`</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
+- *Metamorphoses (Miller), vol. 2*, p. 464<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 474](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n473/mode/1up) (printed 464)
 
   > luppiter, the son of Saturn and Rhea (see Saturnius)
 
@@ -589,11 +703,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 474.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-bacchus"></a>`child-bacchus`
 
-<strong>Children: Bacchus</strong>
+<strong>Children: Bacchus<sup>→ roman/bacchus, no page yet</sup> · otherParent: `consort-semele`</strong>
 
 - Ovid, *Metamorphoses* 3\.260–261, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 163](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n162/mode/1up) (printed 143)
 
@@ -615,11 +729,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 167.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-proserpina"></a>`child-proserpina`
 
-<strong>Children: Proserpina</strong>
+<strong>Children: Proserpina<sup>→ roman/proserpina, no page yet</sup> · otherParent: `consort-ceres`</strong>
 
 - Ovid, *Fasti* 4\.585–588, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 257](https://archive.org/details/fastiofovid0001jame/page/n256/mode/1up) (printed 219)
 
@@ -645,11 +759,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 295.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-hercules"></a>`child-hercules`
 
-<strong>Children: Hercules</strong>
+<strong>Children: Hercules<sup>→ roman/hercules, no page yet</sup> · otherParent: `consort-alcmena`</strong>
 
 - Virgil, *Aeneid* 8\.301, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 93](https://archive.org/details/virgil0002hrus/page/n92/mode/1up) (printed 81)
 
@@ -663,13 +777,19 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 69.
 
-✅ **Checker: supported** (2026-12-24).
+- *Metamorphoses (Miller), vol. 2*, p. 435<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 445](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n444/mode/1up) (printed 435)
+
+  > mother of Hercules by Jupiter
+
+  ✅ Found word for word on scan page 445.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-zeus"></a>`counterpart-zeus`
 
 <strong>Counterparts: Zeus<sup>→ greek/zeus</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
 
   > When the Romans became acquainted with the religion of the Greeks, they naturally identified Jupiter with Zeus
 
@@ -729,7 +849,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>According to Smith's <em>Dictionary</em>, the Romans believed that he decided the course of human affairs.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659)
 
   > Jupiter, according to the belief of the Romans, determined the course of all earthly and human affairs
 
@@ -1191,7 +1311,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 209.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > is said to have wielded the thunderbolts of Jupiter, her father
 
@@ -1253,7 +1373,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>Smith's <em>Dictionary</em> names rams for every month.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659), [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Jupiter<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 673](https://archive.org/details/dictionaryofgree02smituoft/page/n672/mode/1up) (printed 659), [scan page 674](https://archive.org/details/dictionaryofgree02smituoft/page/n673/mode/1up) (printed 660)
 
   > rams were sacrificed to Jupiter on the
 
@@ -1264,6 +1384,48 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
   ✅ Found word for word on scan page 674.
 
 ✅ **Checker: supported** (2026-12-24).
+
+### <a id="var-v-rhea"></a>Variant `v-rhea`: Rhea as his mother
+
+Differs from [`parent-ops`](#st-parent-ops) (Relatives): Parents: Ops<sup>→ roman/ops, no page yet</sup>
+
+Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on the same source.
+
+Relatives that belong to this variant: [`parent-rhea`](#st-parent-rhea).
+
+#### <a id="st-v-rhea-1"></a>`v-rhea-1`
+
+<strong>In one passage of the <em>Fasti</em>, Ovid names Ops as the mother of Jupiter's sisters; in another, Rhea bears Jupiter himself.</strong>
+
+- Ovid, *Fasti* 4\.197–206, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 229](https://archive.org/details/fastiofovid0001jame/page/n228/mode/1up) (printed 191), [scan page 231](https://archive.org/details/fastiofovid0001jame/page/n230/mode/1up) (printed 193)
+
+  > Saturn was given this oracle
+
+  ✅ Found word for word on scan page 229.
+
+  > Many a time did Rhea grumble, to be so often big with child, yet never be a mother
+
+  ✅ Found word for word on scan page 229.
+
+  > Then Jove
+
+  ✅ Found word for word on scan page 229.
+
+  > was born.
+
+  ✅ Found word for word on scan page 231.
+
+- Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
+
+  > Juno and Ceres were born of Ops by Saturn’s seed
+
+  ✅ Found word for word on scan page 357.
+
+  > third daughter was Vesta
+
+  ✅ Found word for word on scan page 357.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1311,7 +1473,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, Juno and Minerva shared it.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Penates<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 195](https://archive.org/details/dictionaryofgree03smituoft/page/n194/mode/1up) (printed 183)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Penates<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 195](https://archive.org/details/dictionaryofgree03smituoft/page/n194/mode/1up) (printed 183)
 
   > Jupiter, Juno, and Minerva, to whom Tarquinius built a common temple on the Capitol
 
@@ -1377,7 +1539,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
   ✅ Found word for word on scan page 279.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mezentius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1087](https://archive.org/details/dictionaryofgree02smituoft/page/n1086/mode/1up) (printed 1073)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Mezentius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1087](https://archive.org/details/dictionaryofgree02smituoft/page/n1086/mode/1up) (printed 1073)
 
   > on the twenty-third of April, when the new wine was tasted, and a libation made in front of the temple of Venus, and a sacrifice offered to Jupiter
 
@@ -1391,7 +1553,7 @@ Main version: rank 10 (`fasti`). This variant: rank 10 (`fasti`). Both rest on t
 
 <strong>According to Smith's <em>Dictionary</em>, Rome and the Latin towns honoured him every year with the <em>feriae Latinae</em><sup>la</sup>, the Latin festival.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Latialis<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 739](https://archive.org/details/dictionaryofgree02smituoft/page/n738/mode/1up) (printed 725)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Latialis<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 739](https://archive.org/details/dictionaryofgree02smituoft/page/n738/mode/1up) (printed 725)
 
   > The Latin towns and Rome celebrated to him every year the feriae Latinae, on the Alban mount
 
@@ -1450,13 +1612,16 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:semele`](../greek/dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-26
+- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
-- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the owner on 2026-12-24
+- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (checker, 2026-12-26): Length. Guide, section 4.2: a Roman page has 200 to 500 words. With the variant v-rhea there are 521. Is that acceptable? Recommended: let it stand; the variant is needed, and every sentence says something of its own. **Answer:** It stands as it is (standing rule of the owner, 2026-12-24)
 
 - **Flag, answered** (checker, 2026-12-24): Rank of the sources. Guide, section 2, rule 6: Hyginus (group C) is used only where groups A and B are silent. Latona as a union of Jupiter and Diana as his child rest on Hyginus alone, and Hyginus is the only passage that names all of the brothers and sisters. The index of the listed Metamorphoses (edition-notes, group B) says the same: “Latona, Apollo and Diana” under Iuppiter (metamorphoses-2, p. 464), and under Saturn that by his wife Ops he had Jupiter, Neptune and Pluto, “also Juno, Ceres, and Vesta” (p. 490).
 
@@ -1465,6 +1630,8 @@ Entries this page links to that are reviewed on another sheet:
 - **Flag, answered** (checker, 2026-12-24): Guide, sections 3 and 5: the page names without explanation the Sabines (stayer-1), the Capitol (worship-2), the Alban Mount (festivals-3) and the Titans (shared-2). The Titans have a glossary entry, but the sentence does not link to it.
 
 - **Flag, answered** (checker, 2026-12-24): Length. Guide, section 4.2: worship and festivals together have two to six sentences. With the new sentence on Juno and Minerva (worship-4) there are seven. Is that acceptable? **Answer:** Seven sentences are accepted here (owner, 2026-12-24).
+
+- **Flag, answered** (drafter, 2026-12-26): The mother of Jupiter. Ops is the name to show (owner, 2026-12-24), but no line of Ovid names Ops as the mother of Jupiter himself: Fasti 6.285–286 names Ops as the mother of Juno and Ceres, his sisters, and the index of the Metamorphoses (p. 490) adds the three sons. In Fasti 4.197–206 Rhea bears Jupiter. Recommended: Ops stays in the main version and cites Fasti 6.285–286 beside the index; Rhea stands as a variant. **Answer:** Ops stays, and Rhea is a variant, as recommended (standing rule of the owner, 2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1480,7 +1647,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/jupiter` | `en` | `sha256:6b722c2d2c308ce90bc31e41a6dfd2803fd29aabf9c2d5dded7f878b70fce40f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/jupiter` | `en` | `sha256:6f4ed77c9ec5f9413dcf7f5fc46ecfc60fd61b21d7c15ec2b8834d734e1a8ab0` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:jupiter-statuette-met` | `en` | `sha256:bb89d3b7567f0e36d3723bb4d9c2f3a306ed1f1c2107c8a9e2e1cac1741f41fd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter en` prints it from the content file.

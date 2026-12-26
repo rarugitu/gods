@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 86 (60 sentences, 4 domains, 5 symbols, 17 relatives)
-- **Checker's verdicts:** 86 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 11 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 92 (61 sentences, 5 domains, 5 symbols, 21 relatives)
+- **Checker's verdicts:** 92 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 12 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 200; 198 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:54ea78ca1b4d3dd1342c02ba89778bef9a049d58263320e2a8e7eb5df1ef76b2`
+- **Quoted passages:** 223; 221 found word for word on the cited scan page, ⚠️ **2 not**
+- **Fingerprint of the English text and its evidence:** `sha256:f1e11cfb7170a7642a8e4830f023789cd2e2b445efae3fec2a132e0a11d57035`
 
 ## <a id="contents"></a>Contents
 
@@ -39,7 +39,7 @@ This sheet is the record of the check of the **English** text: every statement w
 |---|---|---|
 | [`wisdom-9`](#st-wisdom-9)<br>Myth: The search for wisdom | At the end the giant admits that Odin is always the wiser. | ❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images |
 | [`hall-6`](#st-hall-6)<br>Myth: The lord of Valhalla | Each day Hugin and Munin fly over the earth, and Odin says that he fears for them. | ❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images |
-| [`child-hod`](#st-child-hod)<br>Relatives | Children: Hod | Rests only on **our own translation** of the source |
+| [`child-hod`](#st-child-hod)<br>Relatives | Children: Hod<sup>→ norse/hod, no page yet</sup> · otherParent: `unknown` | Rests only on **our own translation** of the source |
 | [`world-6`](#st-world-6)<br>Myth: The making of the world | In the <em>Poetic Edda</em>, three gods find the man Ask and the woman Embla, who have neither soul nor sense. | **Flag, answered** (checker, 2026-12-24): First mention (guide, section 3): "Ask and Embla" are named without saying who they are. The reader learns that they are a man and a woman only two sentences later, in world-8. |
 | [`wisdom-5`](#st-wisdom-5)<br>Myth: The search for wisdom | With a shriek Odin takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back. | **Flag, answered** (checker, 2026-12-24): Special term (guide, section 5): "runes" stands here for the first time and is nowhere explained, neither in the sentence nor by a glossary entry. A listed source has an explanation: Bellows's note to Voluspo 60 says that the runes "were both magic signs, generally carved on wood, and sung or spoken charms" (poetic-edda, printed page 25, scan page 65). Should the page explain the word, or is it familiar enough? |
 | [`mead-1`](#st-mead-1)<br>Myth: The mead of poetry | The giant Suttung owns a mead that makes whoever drinks it a poet. | **Flag, answered** (checker, 2026-12-24): The two translations of the Prose Edda differ. Anderson: whoever drinks the mead "becomes a skald and sage". Neckel and Niedner: "Skalde oder Gelehrter", a poet or a scholar (juengere-edda, scan pages 127-128). The guide (section 2, rule 7) says not to use Anderson's reading where the two disagree. Should "and a sage" be dropped, or is the difference small enough to keep it? |
@@ -134,6 +134,28 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
+#### <a id="st--domain-dead"></a>`domain:dead`
+
+<strong>Domain: The dead</strong>
+
+- *Poetic Edda*, Grimnismol 14, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 130](https://archive.org/details/poeticedda00edda/page/n129/mode/1up) (printed 90), [scan page 131](https://archive.org/details/poeticedda00edda/page/n130/mode/1up) (printed 91)
+
+  > The ninth is Folkvang, where Freyja decrees
+
+  ✅ Found word for word on scan page 130.
+
+  > The half of the dead each day does she choose, And half does Othin have.
+
+  ✅ Found word for word on scan page 131.
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 24, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 94](https://archive.org/details/youngereddaalsoc00snoruoft/page/n93/mode/1up) (printed 86)
+
+  > one half of the slain belong to her, and the other half to Odin.
+
+  ✅ Found word for word on scan page 94.
+
+✅ **Checker: supported** (2026-12-26).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-symbols"></a>Symbols
@@ -226,7 +248,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-bur"></a>`parent-bur`
 
-<strong>Parents: Bur</strong>
+<strong>Parents: Bur<sup>→ norse/bur, no page yet</sup></strong>
 
 - *Poetic Edda*, Hyndluljoth 31, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 268](https://archive.org/details/poeticedda00edda/page/n267/mode/1up) (printed 228)
 
@@ -246,11 +268,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 68.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-bestla"></a>`parent-bestla`
 
-<strong>Parents: Bestla</strong>
+<strong>Parents: Bestla<sup>→ norse/bestla, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
@@ -258,11 +280,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 68.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-vili"></a>`sibling-vili`
 
-<strong>Siblings: Vili</strong>
+<strong>Siblings: Vili<sup>→ norse/vili, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
@@ -270,11 +292,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 68.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-ve"></a>`sibling-ve`
 
-<strong>Siblings: Ve</strong>
+<strong>Siblings: Ve<sup>→ norse/ve, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 68](https://archive.org/details/youngereddaalsoc00snoruoft/page/n67/mode/1up) (printed 60)
 
@@ -282,7 +304,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 68.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-frigg"></a>`consort-frigg`
 
@@ -298,7 +320,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-jord"></a>`consort-jord`
 
-<strong>Unions: Jord</strong>
+<strong>Unions: Jord<sup>→ norse/jord, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
 
@@ -310,11 +332,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 73.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-rind"></a>`consort-rind`
 
-<strong>Unions: Rind</strong>
+<strong>Unions: Rind<sup>→ norse/rind, no page yet</sup></strong>
 
 - *Poetic Edda*, Baldrs Draumar 11, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198)
 
@@ -328,11 +350,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 97.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-gunnlod"></a>`consort-gunnlod`
 
-<strong>Unions: Gunnlod</strong>
+<strong>Unions: Gunnlod<sup>→ norse/gunnlod, no page yet</sup></strong>
 
 - Snorri Sturluson, *Prose Edda*, Brage's Talk 5, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 170](https://archive.org/details/youngereddaalsoc00snoruoft/page/n169/mode/1up) (printed 162), [scan page 171](https://archive.org/details/youngereddaalsoc00snoruoft/page/n170/mode/1up) (printed 163), [scan page 172](https://archive.org/details/youngereddaalsoc00snoruoft/page/n171/mode/1up) (printed 164)
 
@@ -348,7 +370,57 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 172.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-grid"></a>`consort-grid`
+
+<strong>Unions: Grid<sup>→ norse/grid, no page yet</sup></strong>
+
+- *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
+
+  > and Vithar, the son of Othin
+
+  ✅ Found word for word on scan page 192.
+
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 177, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 185](https://archive.org/details/youngereddaalsoc00snoruoft/page/n184/mode/1up) (printed 177)
+
+  > On his way Thor visited the giantess whose name is Grid. She was the mother of Vidar the Silent.
+
+  ✅ Found word for word on scan page 185.
+
+- *Prose Edda (Anderson)*, p. 289<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 297](https://archive.org/details/youngereddaalsoc00snoruoft/page/n296/mode/1up) (printed 289)
+
+  > Son of Odin and the giantess Grid.
+
+  ✅ Found word for word on scan page 297.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-nine-sisters"></a>`consort-nine-sisters`
+
+<strong>Unions: nine sisters<sup>→ norse/nine-sisters, no page yet</sup></strong>
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 27, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 96](https://archive.org/details/youngereddaalsoc00snoruoft/page/n95/mode/1up) (printed 88)
+
+  > Heimdal is the name of one.
+
+  ✅ Found word for word on scan page 96.
+
+  > born of nine maidens, all of whom were sisters.
+
+  ✅ Found word for word on scan page 96.
+
+- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+
+  > Heimdall
+
+  ✅ Found word for word on scan page 206.
+
+  > He was a son of Othin, born of nine sisters
+
+  ✅ Found word for word on scan page 207.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-skadi"></a>`consort-skadi`
 
@@ -374,7 +446,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-child-thor"></a>`child-thor`
 
-<strong>Children: Thor<sup>→ norse/thor</sup></strong>
+<strong>Children: Thor<sup>→ norse/thor</sup> · otherParent: `consort-jord`</strong>
 
 - *Poetic Edda*, Harbarthsljoth 9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 165](https://archive.org/details/poeticedda00edda/page/n164/mode/1up) (printed 125)
 
@@ -382,11 +454,17 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 165.
 
-✅ **Checker: supported** (2026-12-24).
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+
+  > Jord (earth) was his daughter and his wife ; with her he begat his first son, and that is Asa-Thor.
+
+  ✅ Found word for word on scan page 73.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-baldr"></a>`child-baldr`
 
-<strong>Children: Baldr<sup>→ norse/baldr</sup></strong>
+<strong>Children: Baldr<sup>→ norse/baldr</sup> · otherParent: `consort-frigg`</strong>
 
 - *Poetic Edda*, Voluspo 32, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
 
@@ -394,11 +472,17 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 54.
 
-✅ **Checker: supported** (2026-12-24).
+- *The Poetic Edda (Bellows)*, p. 14<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
+
+  > The death of Baldr, the son of Othin and Frigg
+
+  ✅ Found word for word on scan page 54.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-vali"></a>`child-vali`
 
-<strong>Children: Vali</strong>
+<strong>Children: Vali<sup>→ norse/vali, no page yet</sup> · otherParent: `consort-rind`</strong>
 
 - *Poetic Edda*, Baldrs Draumar 11, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198)
 
@@ -406,11 +490,11 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 238.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-vidar"></a>`child-vidar`
 
-<strong>Children: Vidar</strong>
+<strong>Children: Vidar<sup>→ norse/vidar, no page yet</sup> · otherParent: `consort-grid`</strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
@@ -418,25 +502,31 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 192.
 
-✅ **Checker: supported** (2026-12-24).
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 177, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 185](https://archive.org/details/youngereddaalsoc00snoruoft/page/n184/mode/1up) (printed 177)
+
+  > On his way Thor visited the giantess whose name is Grid. She was the mother of Vidar the Silent.
+
+  ✅ Found word for word on scan page 185.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-hod"></a>`child-hod`
 
-<strong>Children: Hod</strong>
+<strong>Children: Hod<sup>→ norse/hod, no page yet</sup> · otherParent: `unknown`</strong>
 
-- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143)
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143)
 
   > Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn
 
   ✅ Found word for word on scan page 150.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-heimdall"></a>`child-heimdall`
 
-<strong>Children: Heimdall<sup>→ norse/heimdall</sup></strong>
+<strong>Children: Heimdall<sup>→ norse/heimdall</sup> · otherParent: `consort-nine-sisters`</strong>
 
-- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
+- *The Poetic Edda (Bellows)*, pp. 166–167<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166), [scan page 207](https://archive.org/details/poeticedda00edda/page/n206/mode/1up) (printed 167)
 
   > Heimdall
 
@@ -446,31 +536,79 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 207.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-bragi"></a>`child-bragi`
 
-<strong>Children: Bragi<sup>→ norse/bragi</sup></strong>
+<strong>Children: Bragi<sup>→ norse/bragi</sup> · otherParent: `unknown`</strong>
 
-- *Prose Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 19 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
+- *Prose Edda (Anderson)*, p. 276<br>source `edition-notes` · rank 28 · group B · volume `prose-edda` · [scan page 284](https://archive.org/details/youngereddaalsoc00snoruoft/page/n283/mode/1up) (printed 276)
 
   > a son of Odin; the best of skalds
 
   ✅ Found word for word on scan page 284.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-hermod"></a>`child-hermod`
 
-<strong>Children: Hermod</strong>
+<strong>Children: Hermod<sup>→ norse/hermod, no page yet</sup> · otherParent: `unknown`</strong>
 
-- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
+- *The Poetic Edda (Bellows)*, p. 218<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 258](https://archive.org/details/poeticedda00edda/page/n257/mode/1up) (printed 218)
 
   > Hermoth: mentioned in the Prose Edda as a son of Othin
 
   ✅ Found word for word on scan page 258.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-jord"></a>`child-jord`
+
+<strong>Children: Jord<sup>→ norse/jord, no page yet</sup> · otherParent: `unknown`</strong>
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+
+  > Odin seated himself there in the high-seat
+
+  ✅ Found word for word on scan page 73.
+
+  > Jord (earth) was his daughter and his wife
+
+  ✅ Found word for word on scan page 73.
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 10, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+
+  > He had a daughter by name Night.
+
+  ✅ Found word for word on scan page 73.
+
+  > Afterward she was married to Annar. Jord hight their daughter.
+
+  ✅ Found word for word on scan page 73.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-saeming"></a>`child-saeming`
+
+<strong>Children: Saeming<sup>→ norse/saeming, no page yet</sup> · otherParent: `consort-skadi`</strong>
+
+Belongs to the variant [`v-king`](#var-v-king), not to the main version.
+
+- Snorri Sturluson, *Heimskringla*, Ynglinga Saga 9, trans. Laing<br>source `heimskringla` · rank 18 · group A · volume `heimskringla-1` · [scan page 247](https://archive.org/details/heimskringlaorch00snor/page/n238/mode/1up) (printed 223)
+
+  > Niord took a wife called Skada
+
+  ✅ Found word for word on scan page 247.
+
+  > live with him, but married afterwards Odin, and had
+
+  ✅ Found word for word on scan page 247.
+
+  > many sons by him, of whom one was called Saeming
+
+  ✅ Found word for word on scan page 247.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -730,6 +868,28 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 ✅ **Checker: supported** (2026-12-24).
 
+#### <a id="st-world-9"></a>`world-9`
+
+<strong>The <em>Prose Edda</em> calls Jord, the Earth, both Odin's daughter and his wife, but soon after it names Night and Annar as her parents.</strong>
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+
+  > Jord (earth) was his daughter and his wife ; with her he begat his first son, and that is Asa-Thor.
+
+  ✅ Found word for word on scan page 73.
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 10, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+
+  > He had a daughter by name Night.
+
+  ✅ Found word for word on scan page 73.
+
+  > Afterward she was married to Annar. Jord hight their daughter.
+
+  ✅ Found word for word on scan page 73.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-world-6"></a>`world-6`
 
 <strong>In the <em>Poetic Edda</em>, three gods find the man Ask and the woman Embla, who have neither soul nor sense.</strong>
@@ -849,7 +1009,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 <strong>Bellows, the translator of the <em>Poetic Edda</em>, explains the tree as the ash <ins>Yggdrasil</ins><sup>→ glossary:yggdrasil</sup>.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 60<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
+- *The Poetic Edda (Bellows)*, p. 60<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 100](https://archive.org/details/poeticedda00edda/page/n99/mode/1up) (printed 60)
 
   > The windy tree: the ash Yggdrasil
 
@@ -1583,7 +1743,7 @@ Differs from [`s1`](#st-s1) (Summary): Odin is the greatest of the gods, and the
 
 Main version: rank 14 (`poetic-edda`). This variant: rank 18 (`heimskringla`). ✅ The main version has the higher-ranked source.
 
-Relatives that belong to this variant: [`consort-skadi`](#st-consort-skadi).
+Relatives that belong to this variant: [`consort-skadi`](#st-consort-skadi), [`child-saeming`](#st-child-saeming).
 
 #### <a id="st-v-king-1"></a>`v-king-1`
 
@@ -2070,7 +2230,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>An editor of the <em>Poetic Edda</em> explains the runes as magic signs, generally carved on wood, and as sung or spoken charms.</strong>
 
-- *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 19 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
+- *The Poetic Edda (Bellows)*, p. 25<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 65](https://archive.org/details/poeticedda00edda/page/n64/mode/1up) (printed 25)
 
   > The runes were both magic signs, generally carved on wood, and sung or spoken charms.
 
@@ -2308,7 +2468,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 136.
 
-- Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 15 (our translation)<br>source `juengere-edda` · rank 24 · group C · volume `juengere-edda` · [scan page 69](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n69/mode/1up) (printed 62), [scan page 70](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n70/mode/1up) (printed 63)
+- Snorri Sturluson, *Die jüngere Edda*, Gylfis Betörung 15 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 69](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n69/mode/1up) (printed 62), [scan page 70](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n70/mode/1up) (printed 63)
 
   > Eſche Nggdrafil, da ſollen die Goͤtter jeden Tag Bericht hal⸗
 
@@ -2330,6 +2490,8 @@ Entries this page links to that are reviewed on another sheet:
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
 
+- **Flag, answered** (drafter, 2026-12-26): Jord (relatives, world-9). Gylfe 9 calls her Odin's daughter and his wife; Gylfe 10 makes her a daughter of Night and Annar, and the German Edda (Dichtersprache 24) calls her daughter of Onar and of Night. Recommended: record her among his children, because the passage of the union says so in the same words; cite both passages and say in the text that they disagree (guide, section 7, rule 5). **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
 - **Flag, answered** (checker, 2026-12-24): A son with a page of his own is missing. Tyr is one of the 14 Norse gods of the site, and the German Edda calls him a son of Odin (Dichtersprache 9, juengere-edda, scan page 149), in the same list that the page uses for Hod. In the Hymiskvitha of the Poetic Edda he calls the giant Hymir his father; Bellows's note there says that he is elsewhere spoken of as a son of Othin. Should Tyr be listed among the children, here or as a variant, or be left for his own page? **Answer:** Leave it to Tyr's own page (owner, 2026-12-24).
 
 - **Flag, answered** (checker, 2026-12-24): Sizes (guide, sections 3 and 4.1). Three stories are longer than the target of 3 to 8 sentences: "The search for wisdom" (9), "The mead of poetry" (11) and "The death of Baldr" (9); none is above 160 words. Seven sentences rest on three or four citations, where the guide says to split: s2, s4, s5, world-1, wisdom-5, hall-6 and end-6 (in hall-6 one of them is only for the Polish quote). Is this acceptable, as these are targets?
@@ -2350,7 +2512,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/odin` | `en` | `sha256:54ea78ca1b4d3dd1342c02ba89778bef9a049d58263320e2a8e7eb5df1ef76b2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/odin` | `en` | `sha256:f1e11cfb7170a7642a8e4830f023789cd2e2b445efae3fec2a132e0a11d57035` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:asgard` | `en` | `sha256:827dfdf889f1627aeabf895e6cce2ffae0b92e8d425fa06bb696f6bfb2512b83`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:draupnir` | `en` | `sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:fenrir` | `en` | `sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

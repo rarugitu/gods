@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](idun.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/idun`, [`content/gods/norse/idun.yaml`](../../../content/gods/norse/idun.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-25
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Sentences:** 37 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 38 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:e56b357962336145576ca4bfac64e56e1ce143bfe55c1f04b0c846e0f8e765f9`
+- **Fingerprint of the Polish text:** `sha256:02ef0721f08b81efa67c47847b366906df6d57074bf80cda306e20c2c636f807`
 
 ## <a id="contents"></a>Contents
 
@@ -40,6 +40,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Title of the myth `theft` | The theft of Idun | Porwanie Idun |
 | Title of the myth `flight` | The falcon and the nut | Sokół i orzech |
 | Title of the myth `quarrel` | Idun at Aegir's feast | Idun na uczcie u Aegira |
+| Title of the variant `v-loki` | Loki brings her to the giant | Loki przyprowadza ją do olbrzyma |
 
 The same in every language: Iðunn (`non`, Old Norse); Ithun (`en`, English); Iduna (`en`, English).
 
@@ -124,6 +125,12 @@ Notes of the language check on names, labels and the file:
 | <a id="st-quarrel-5"></a>`quarrel-5` | Idun answers that she speaks no spiteful words to Loki. | Idun odpowiada, że nie mówi do Lokiego złośliwych słów. |
 | <a id="st-quarrel-6"></a>`quarrel-6` | She says that she is calming Bragi, who is hot with beer, because she does not want the two to fight. | Mówi, że uspokaja Bragiego, rozgrzanego piwem, bo nie chce, by ci dwaj ze sobą walczyli. |
 
+### Variant: Loki brings her to the giant
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-loki-1"></a>`v-loki-1` | In the song Haustlong, which the <em>Prose Edda</em> quotes, Loki himself brings Idun to the home of the giant. | W pieśni Haustlong, którą przytacza <em>Edda prozaiczna</em>, sam Loki przyprowadza Idun do siedziby olbrzyma. |
+
 ## <a id="sec-citations"></a>Citations
 
 Each citation of the page once, as the English and the Polish page print it.
@@ -148,6 +155,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Poetic Edda (Bellows)*, p. 158 | *Edda poetycka (Bellows)*, s. 158 |
 | *Poetic Edda*, Lokasenna 18, trans. Bellows | *Edda poetycka*, Lokasenna 18, przeł. Bellows (ang.) |
 | *Edda (1828)*, p. 58, trans. Lelewel (Polish) | *Edda (1828)*, s. 58, przeł. Lelewel |
+| Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 186, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 186, przeł. Anderson (ang.) |
+| *Die jüngere Edda (Neckel and Niedner)*, p. 165 | *Die jüngere Edda (Neckel i Niedner)*, s. 165 |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
@@ -210,7 +219,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/idun` | `pl` | `sha256:e56b357962336145576ca4bfac64e56e1ce143bfe55c1f04b0c846e0f8e765f9` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `norse/idun` | `pl` | `sha256:02ef0721f08b81efa67c47847b366906df6d57074bf80cda306e20c2c636f807` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:idun-illustration-california` | `pl` | `sha256:a430c760f95c83ebf430fcb4b42c0e80ba5b45ded98faf0a67105a0d8143ff89` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/idun pl` prints it from the content file.

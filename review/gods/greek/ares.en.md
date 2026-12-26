@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/ares`, [`content/gods/greek/ares.yaml`](../../../content/gods/greek/ares.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 61 (42 sentences, 2 domains, 3 symbols, 14 relatives)
-- **Checker's verdicts:** 61 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 62 (43 sentences, 2 domains, 3 symbols, 14 relatives)
+- **Checker's verdicts:** 62 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 147; 147 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:98a0b35371cadcb46118e9e812a060b887b39cccaaad4883ee47a164ac4b9011`
+- **Quoted passages:** 148; 148 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:533859bb2e65ff6fb4bad2c35e61a9f3cd01d836e1e1563208cfc64b5a04cfe6`
 
 ## <a id="contents"></a>Contents
 
@@ -65,7 +65,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 253.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > the god of war and one of the great Olympian gods of the Greeks
 
@@ -203,7 +203,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-sibling-hebe"></a>`sibling-hebe`
 
-<strong>Siblings: Hebe</strong>
+<strong>Siblings: Hebe<sup>→ greek/hebe, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -217,11 +217,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 79.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-eileithyia"></a>`sibling-eileithyia`
 
-<strong>Siblings: Eileithyia</strong>
+<strong>Siblings: Eileithyia<sup>→ greek/eileithyia, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -235,7 +235,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 79.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-aphrodite"></a>`consort-aphrodite`
 
@@ -257,7 +257,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-astyoche"></a>`consort-astyoche`
 
-<strong>Unions: Astyoche</strong>
+<strong>Unions: Astyoche<sup>→ greek/astyoche, no page yet</sup></strong>
 
 - Homer, *Iliad* 2\.511–516, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 115](https://archive.org/details/iliadmurray01homeuoft/page/n114/mode/1up) (printed 89)
 
@@ -265,11 +265,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 115.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-agraulus"></a>`consort-agraulus`
 
-<strong>Unions: Agraulus</strong>
+<strong>Unions: Agraulus<sup>→ greek/agraulus, no page yet</sup></strong>
 
 - Apollodorus, *The Library* 3\.14.2, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 93](https://archive.org/details/apollodoruslibra02apol/page/n92/mode/1up) (printed 81)
 
@@ -285,11 +285,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-panic"></a>`child-panic`
 
-<strong>Children: Panic</strong>
+<strong>Children: Panic<sup>→ greek/panic, no page yet</sup> · otherParent: `consort-aphrodite`</strong>
 
 - Hesiod, *Theogony* 933–937, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -297,11 +297,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-fear"></a>`child-fear`
 
-<strong>Children: Fear</strong>
+<strong>Children: Fear<sup>→ greek/fear, no page yet</sup> · otherParent: `consort-aphrodite`</strong>
 
 - Hesiod, *Theogony* 933–937, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -309,11 +309,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-harmonia"></a>`child-harmonia`
 
-<strong>Children: Harmonia</strong>
+<strong>Children: Harmonia<sup>→ greek/harmonia, no page yet</sup> · otherParent: `consort-aphrodite`</strong>
 
 - Hesiod, *Theogony* 933–937, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -327,11 +327,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 383.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-ascalaphus"></a>`child-ascalaphus`
 
-<strong>Children: Ascalaphus</strong>
+<strong>Children: Ascalaphus<sup>→ greek/ascalaphus, no page yet</sup> · otherParent: `consort-astyoche`</strong>
 
 - Homer, *Iliad* 2\.511–516, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 115](https://archive.org/details/iliadmurray01homeuoft/page/n114/mode/1up) (printed 89)
 
@@ -339,11 +339,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 115.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-ialmenus"></a>`child-ialmenus`
 
-<strong>Children: Ialmenus</strong>
+<strong>Children: Ialmenus<sup>→ greek/ialmenus, no page yet</sup> · otherParent: `consort-astyoche`</strong>
 
 - Homer, *Iliad* 2\.511–516, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 115](https://archive.org/details/iliadmurray01homeuoft/page/n114/mode/1up) (printed 89)
 
@@ -351,11 +351,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 115.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-alcippe"></a>`child-alcippe`
 
-<strong>Children: Alcippe</strong>
+<strong>Children: Alcippe<sup>→ greek/alcippe, no page yet</sup> · otherParent: `consort-agraulus`</strong>
 
 - Apollodorus, *The Library* 3\.14.2, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 93](https://archive.org/details/apollodoruslibra02apol/page/n92/mode/1up) (printed 81)
 
@@ -371,19 +371,19 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 93.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > Alcippe, the daughter of Ares
 
   ✅ Found word for word on scan page 294.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-mars"></a>`counterpart-mars`
 
 <strong>Counterparts: Mars<sup>→ roman/mars</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > The Romans identified their god Mars with the Greek Ares.
 
@@ -405,7 +405,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 203.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > the god of war and one of the great Olympian gods of the Greeks
 
@@ -545,7 +545,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Smith's <em>Dictionary</em> calls this son Phobus and says that Deimos is his brother and Aphrodite his mother.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Phobus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 350](https://archive.org/details/dictionaryofgree03smituoft/page/n349/mode/1up) (printed 338)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Phobus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 350](https://archive.org/details/dictionaryofgree03smituoft/page/n349/mode/1up) (printed 338)
 
   > the personi- fication of fear, is described as a son of Ares and Cythereia, a brother of Deimos, and is one of the ordinary companions of Ares
 
@@ -555,7 +555,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 350.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cythera<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cythera<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
 
   > surname of Aphrodite
 
@@ -1163,7 +1163,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Frazer, the translator of Apollodorus, notes that the name Areopagus was commonly supposed to mean “the hill of Ares”.</strong>
 
-- *Apollodorus, The Library (Frazer), vol. 2*, pp. 81–82<br>source `edition-notes` · rank 19 · group B · volume `apollodorus-2` · [scan page 93](https://archive.org/details/apollodoruslibra02apol/page/n92/mode/1up) (printed 81), [scan page 94](https://archive.org/details/apollodoruslibra02apol/page/n93/mode/1up) (printed 82)
+- *Apollodorus, The Library (Frazer), vol. 2*, pp. 81–82<br>source `edition-notes` · rank 28 · group B · volume `apollodorus-2` · [scan page 93](https://archive.org/details/apollodoruslibra02apol/page/n92/mode/1up) (printed 81), [scan page 94](https://archive.org/details/apollodoruslibra02apol/page/n93/mode/1up) (printed 82)
 
   > The name Areopagus was
 
@@ -1175,11 +1175,23 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ✅ **Checker: supported** (2026-12-24).
 
+#### <a id="st-trial-6"></a>`trial-6`
+
+<strong>Perhaps, Frazer adds, the name more probably meant “the hill of curses”.</strong>
+
+- *Apollodorus, The Library (Frazer), vol. 2*, p. 82<br>source `edition-notes` · rank 28 · group B · volume `apollodorus-2` · [scan page 94](https://archive.org/details/apollodoruslibra02apol/page/n93/mode/1up) (printed 82)
+
+  > But more probably, perhaps, the name meant ‘‘ the hill of curses.”
+
+  ✅ Found word for word on scan page 94.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-trial-5"></a>`trial-5`
 
 <strong>According to Smith's <em>Dictionary</em>, the name was believed to come from this trial.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Ares<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 294](https://archive.org/details/dictionaryofgre01smituoft/page/n293/mode/1up) (printed 276)
 
   > Ares was acquitted, and this event was believed to have given rise to the name Areiopagus.
 
@@ -1193,15 +1205,17 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ### <a id="var-v-harmonia"></a>Variant `v-harmonia`: The parents of Harmonia
 
-Differs from [`child-harmonia`](#st-child-harmonia) (Relatives): Children: Harmonia
+Differs from [`child-harmonia`](#st-child-harmonia) (Relatives): Children: Harmonia<sup>→ greek/harmonia, no page yet</sup> · otherParent: `consort-aphrodite`
 
-Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
+
+No relative carries this variant. Reason given: The version takes Harmonia away from Ares: her parents in it are Zeus and Electra, and Ares gets no other relative.
 
 #### <a id="st-v-harmonia-1"></a>`v-harmonia-1`
 
 <strong>According to others, says Smith's <em>Dictionary</em>, Harmonia is not a daughter of Ares and Aphrodite, but of Zeus and Electra, a daughter of Atlas.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Harmonia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 364](https://archive.org/details/dictionaryofgree02smituoft/page/n363/mode/1up) (printed 350)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Harmonia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 364](https://archive.org/details/dictionaryofgree02smituoft/page/n363/mode/1up) (printed 350)
 
   > a daughter of Ares and Aphrodite, or, according to others, of Zeus and Electra, the daughter of Atlas
 
@@ -1213,13 +1227,13 @@ Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main v
 
 Differs from [`dragon-4`](#st-dragon-4) (Myth: The dragon at the spring): To atone for the slaughter, Cadmus serves Ares for an “eternal year”, which was then as long as eight years.
 
-Main version: rank 7 (`apollodorus`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 7 (`apollodorus`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 #### <a id="st-v-service-1"></a>`v-service-1`
 
 <strong>Some, says Smith's <em>Dictionary</em>, tell that Cadmus had to serve only one year for killing the dragon, and not eight.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cadmus<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 542](https://archive.org/details/dictionaryofgre01smituoft/page/n541/mode/1up) (printed 524)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cadmus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 542](https://archive.org/details/dictionaryofgre01smituoft/page/n541/mode/1up) (printed 524)
 
   > Cadmus was punished for having slain the dragon by being obliged to serve for a certain period of time, some say one year, others eight years.
 
@@ -1274,10 +1288,10 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:diomedes`](aphrodite.en.md#g-diomedes) Diomedes: approved by the checks on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
-- [`glossary:cadmus`](aphrodite.en.md#g-cadmus) Cadmus: approved by the checks on 2026-12-24
+- [`glossary:cadmus`](aphrodite.en.md#g-cadmus) Cadmus: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1301,7 +1315,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/ares` | `en` | `sha256:98a0b35371cadcb46118e9e812a060b887b39cccaaad4883ee47a164ac4b9011` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/ares` | `en` | `sha256:533859bb2e65ff6fb4bad2c35e61a9f3cd01d836e1e1563208cfc64b5a04cfe6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:ares-drawing-chicago` | `en` | `sha256:e04eda61dc6943760aacfe7e3920d07c491ab3907a3321ee79385f5ef55aa481` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/ares en` prints it from the content file.

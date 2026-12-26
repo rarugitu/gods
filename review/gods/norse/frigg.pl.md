@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](frigg.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/frigg`, [`content/gods/norse/frigg.yaml`](../../../content/gods/norse/frigg.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 38 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:bd65f6b61e6a3fdc6d03ca1e746d0f16a2be833d1d9e4db7189eece6f3dac21f`
+- **Fingerprint of the Polish text:** `sha256:b7b5e959e503c242f3216735415a772e32bead0fedd18e9078c3cf66a6414303`
 
 ## <a id="contents"></a>Contents
 
@@ -33,9 +33,11 @@ This sheet is the record of the language check of the **Polish** text. That chec
 |   | English | Polish |
 |---|---|---|
 | Main name | Frigg | Frigg |
-| Symbol `falcon-guise` | a falcon guise | sokola szata |
+| Symbol `falcon-guise` | falcon guise | sokola szata |
 | Relative `parent-fjorgvin` | Fjorgvin | Fjorgwin |
 | Relative `consort-odin` | Odin | Odyn |
+| Relative `consort-vili` | Vili | Wili |
+| Relative `consort-ve` | Ve | We |
 | Relative `child-baldr` | Baldr | Baldur |
 | Title of the myth `household` | Frigg and her household | Frigg i jej domownicy |
 | Title of the myth `mother` | The mother of Baldr | Matka Baldura |
@@ -133,8 +135,8 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-brothers-1"></a>`v-brothers-1` | In the <em>Heimskringla</em>, Odin, a chief in Asia, is away so long that his two brothers share his wife, Frigg. | W <em>Heimskringli</em> Odyn, wódz w Azji, jest nieobecny tak długo, że jego dwaj bracia dzielą się jego żoną, Frigg. |
-| <a id="st-v-brothers-2"></a>`v-brothers-2` | Then he comes home and takes her back. | Potem Odyn wraca do domu i bierze Frigg z powrotem do siebie. |
+| <a id="st-v-brothers-3"></a>`v-brothers-3` | In the <em>Poetic Edda</em>, Loki insults Frigg by saying that Odin's brothers, Vili and Ve, have shared her bed. | W <em>Eddzie poetyckiej</em> Loki znieważa Frigg, mówiąc, że bracia Odyna, Wili i We, dzielili z nią łoże. |
+| <a id="st-v-brothers-1"></a>`v-brothers-1` | In the <em>Heimskringla</em>, Odin, a chief in Asia, is away so long that his brothers share Frigg, until he returns and takes her back. | W <em>Heimskringli</em> Odyn, wódz w Azji, jest nieobecny tak długo, że bracia dzielą się jego żoną, Frigg, dopóki on nie wróci i nie weźmie jej z powrotem do siebie. |
 
 ## <a id="sec-citations"></a>Citations
 
@@ -144,11 +146,14 @@ Each citation of the page once, as the English and the Polish page print it.
 |---|---|
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 36, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 176, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Extracts from the Poetical Diction, s. 176, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (przekład własny) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson (ang.) |
 | *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows (ang.) |
+| *Poetic Edda*, Lokasenna 26, trans. Bellows | *Edda poetycka*, Lokasenna 26, przeł. Bellows (ang.) |
+| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 3, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 3, przeł. Laing (ang.) |
+| *The Poetic Edda (Bellows)*, p. 160 | *Edda poetycka (Bellows)*, s. 160 |
 | *Poetic Edda*, Lokasenna 27, trans. Bellows | *Edda poetycka*, Lokasenna 27, przeł. Bellows (ang.) |
 | *The Poetic Edda (Bellows)*, p. 14 | *Edda poetycka (Bellows)*, s. 14 |
-| Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 19 (przekład własny) |
 | *Poetic Edda*, Lokasenna 29, trans. Bellows | *Edda poetycka*, Lokasenna 29, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 20, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 20, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 50, przeł. Anderson (ang.) |
@@ -173,7 +178,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Saxo Grammaticus, *Danish History*, book 1, p. 31, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 1, s. 31, przeł. Elton (ang.) |
 | Saxo Grammaticus, *Danish History*, book 1, pp. 31–32, trans. Elton | Saxo Gramatyk, *Gesta Danorum*, ks. 1, s. 31–32, przeł. Elton (ang.) |
 | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 2–3, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 2–3, przeł. Laing (ang.) |
-| Snorri Sturluson, *Heimskringla*, Ynglinga Saga 3, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 3, przeł. Laing (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
@@ -217,7 +221,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/frigg` | `pl` | `sha256:bd65f6b61e6a3fdc6d03ca1e746d0f16a2be833d1d9e4db7189eece6f3dac21f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/frigg` | `pl` | `sha256:b7b5e959e503c242f3216735415a772e32bead0fedd18e9078c3cf66a6414303` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:frigg-engraving-smk` | `pl` | `sha256:3804ac42ed41daea913f3a8267e452a601e45e0856d944fc7854c0d52ec3851d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/frigg pl` prints it from the content file.

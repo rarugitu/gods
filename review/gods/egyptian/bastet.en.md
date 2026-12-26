@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/bastet`, [`content/gods/egyptian/bastet.yaml`](../../../content/gods/egyptian/bastet.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 45 (28 sentences, 3 domains, 3 symbols, 7 relatives, 4 cited name forms)
-- **Checker's verdicts:** 41 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 48 (28 sentences, 4 domains, 3 symbols, 9 relatives, 4 cited name forms)
+- **Checker's verdicts:** 44 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 117; 117 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:877a871f532f322228957f95514bfb372638987dcaa1f329e36102acb3f4e0b7`
+- **Quoted passages:** 125; 125 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:070f370aa63be6b6555fe5a4d4daf37cfc4f5dd745c05836cdd5a93c41116aaa`
 
 ## <a id="contents"></a>Contents
 
@@ -132,6 +132,22 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st--domain-moon"></a>`domain:moon`
+
+<strong>Domain: Moon</strong>
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 448<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 521](https://archive.org/details/cu31924092320500/page/n521/mode/1up) (printed 448)
+
+  > Bast was, at all events in dynastic times, a personification of the moon
+
+  ✅ Found word for word on scan page 521.
+
+  > when she is given the head of a cat her connexion with the moon is undoubted
+
+  ✅ Found word for word on scan page 521.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st--domain-childbirth"></a>`domain:childbirth`
 
 <strong>Domain: Childbirth</strong>
@@ -230,9 +246,53 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st-ra-consort"></a>`ra-consort`
+
+<strong>Unions: Ra<sup>→ egyptian/ra</sup></strong>
+
+- Müller, *Egyptian Mythology*, p. 137<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 167](https://archive.org/details/themythologyofal12alexuoft/page/n166/mode/1up) (printed 137)
+
+  > Mi-hos (inferior reading
+
+  ✅ Found word for word on scan page 167.
+
+  > as the son of the solar deity Re
+
+  ✅ Found word for word on scan page 167.
+
+  > the cat or lioness Ubastet
+
+  ✅ Found word for word on scan page 167.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-ptah"></a>`ptah`
+
+<strong>Unions: Ptah<sup>→ egyptian/ptah</sup></strong>
+
+Belongs to the variant [`v-nefertem`](#var-v-nefertem), not to the main version.
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 520<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 641](https://archive.org/details/cu31924092320500/page/n641/mode/1up)
+
+  > Nefer-Tem
+
+  ✅ Found word for word on scan page 641.
+
+  > who is the son of Ptah and
+
+  ✅ Found word for word on scan page 641.
+
+  > or of Ptah and Bast
+
+  ✅ Found word for word on scan page 641.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-nefertem"></a>`nefertem`
 
-<strong>Children: Nefertem</strong>
+<strong>Children: Nefertem<sup>→ egyptian/nefertem, no page yet</sup> · otherParent: `ptah`</strong>
+
+Belongs to the variant [`v-nefertem`](#var-v-nefertem), not to the main version.
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 520<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 641](https://archive.org/details/cu31924092320500/page/n641/mode/1up)
 
@@ -254,11 +314,11 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 170.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-mihos"></a>`mihos`
 
-<strong>Children: Mi-hos</strong>
+<strong>Children: Mi-hos<sup>→ egyptian/mi-hos, no page yet</sup> · otherParent: `ra-consort`</strong>
 
 - Müller, *Egyptian Mythology*, p. 137<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 167](https://archive.org/details/themythologyofal12alexuoft/page/n166/mode/1up) (printed 137)
 
@@ -274,11 +334,13 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 167.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-artemis"></a>`artemis`
 
 <strong>Counterparts: Artemis<sup>→ greek/artemis</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Herodotus, *History* 2\.137, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 194](https://archive.org/details/historyofherodo01hero/page/n193/mode/1up) (printed 180)
 
@@ -292,13 +354,15 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 180.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-osiris"></a>`osiris`
 
 <strong>Parents: Osiris<sup>→ egyptian/osiris</sup></strong>
 
 Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
+
+The page of the relative does not record this. Reason given: The page of Osiris holds five variants already, the most a page may have.
 
 - Herodotus, *History* 2\.42, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 149](https://archive.org/details/historyofherodo01hero/page/n148/mode/1up) (printed 135)
 
@@ -320,7 +384,7 @@ Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 
   ✅ Found word for word on scan page 204.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-isis"></a>`isis`
 
@@ -328,6 +392,8 @@ Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 
 Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 
+The page of the relative does not record this. Reason given: The page of Isis holds five variants already, the most a page may have.
+
 - Herodotus, *History* 2\.156, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 204](https://archive.org/details/historyofherodo01hero/page/n203/mode/1up) (printed 190)
 
   > Now they say that Apollo and Artemis are children of Dionysos and of Isis
@@ -338,7 +404,7 @@ Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 
   ✅ Found word for word on scan page 204.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-horus"></a>`horus`
 
@@ -346,6 +412,8 @@ Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 
 Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 
+The page of the relative does not record this. Reason given: The relation follows from the other parents that Herodotus gives Bastet; the parents of Horus stay the same, so his page has no variant to carry it.
+
 - Herodotus, *History* 2\.156, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 204](https://archive.org/details/historyofherodo01hero/page/n203/mode/1up) (printed 190)
 
   > Now they say that Apollo and Artemis are children of Dionysos and of Isis
@@ -356,7 +424,7 @@ Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 
   ✅ Found word for word on scan page 204.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -710,28 +778,6 @@ Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 
 ✅ **Checker: supported** (2026-12-25).
 
-#### <a id="st-nature-6"></a>`nature-6`
-
-<strong>Both scholars name Nefertem as her son, but also as the son of Sekhmet.</strong>
-
-- Budge, *The Gods of the Egyptians, vol. 1*, p. 520<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 641](https://archive.org/details/cu31924092320500/page/n641/mode/1up)
-
-  > who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
-
-  ✅ Found word for word on scan page 641.
-
-- Müller, *Egyptian Mythology*, p. 140<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 170](https://archive.org/details/themythologyofal12alexuoft/page/n169/mode/1up) (printed 140)
-
-  > Ptah and Sekhmet as their son, while as the offspring
-
-  ✅ Found word for word on scan page 170.
-
-  > of Ubastet
-
-  ✅ Found word for word on scan page 170.
-
-✅ **Checker: supported** (2026-12-25).
-
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-variants"></a>Variants
@@ -769,6 +815,36 @@ Relatives that belong to this variant: [`osiris`](#st-osiris), [`isis`](#st-isis
   ✅ Found word for word on scan page 204.
 
 ✅ **Checker: supported** (2026-12-25).
+
+### <a id="var-v-nefertem"></a>Variant `v-nefertem`: Mother of Nefertem
+
+Differs from [`summary-4`](#st-summary-4) (Summary): She and the lioness goddess <ins>Sekhmet</ins><sup>→ egyptian/sekhmet</sup>, Budge writes, are closely connected, and both are goddesses of fire.
+
+Main version: rank 31 (`gods-of-the-egyptians`). This variant: rank 31 (`gods-of-the-egyptians`). Both rest on the same source.
+
+Relatives that belong to this variant: [`ptah`](#st-ptah), [`nefertem`](#st-nefertem).
+
+#### <a id="st-v-nefertem-1"></a>`v-nefertem-1`
+
+<strong>Budge and Müller name Nefertem as her son, but also as the son of Sekhmet.</strong>
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 520<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 641](https://archive.org/details/cu31924092320500/page/n641/mode/1up)
+
+  > who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
+
+  ✅ Found word for word on scan page 641.
+
+- Müller, *Egyptian Mythology*, p. 140<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 170](https://archive.org/details/themythologyofal12alexuoft/page/n169/mode/1up) (printed 140)
+
+  > Ptah and Sekhmet as their son, while as the offspring
+
+  ✅ Found word for word on scan page 170.
+
+  > of Ubastet
+
+  ✅ Found word for word on scan page 170.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1054,7 +1130,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/bastet` | `en` | `sha256:877a871f532f322228957f95514bfb372638987dcaa1f329e36102acb3f4e0b7` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/bastet` | `en` | `sha256:070f370aa63be6b6555fe5a4d4daf37cfc4f5dd745c05836cdd5a93c41116aaa` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:bastet-statuette-met` | `en` | `sha256:16fa0b83f11d0dfaa13e9f3306d1cff0e2313edc805d96915016df8ceb0aa6f4` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/bastet en` prints it from the content file.

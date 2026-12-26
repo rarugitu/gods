@@ -5,18 +5,18 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/aphrodite`, [`content/gods/greek/aphrodite.yaml`](../../../content/gods/greek/aphrodite.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 72 (53 sentences, 3 domains, 5 symbols, 11 relatives)
 - **Checker's verdicts:** 72 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 2 answered
+- **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 203; 203 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:46ce87364d1a26f1660b5c6c006bcfe8f9e882738af40248d6302597a1e5dd38`
+- **Quoted passages:** 204; 204 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:11344251f302a2c89c4b08c170c5474c2f4f88ecf8c976ba6bb08e82423c40bf`
 
 ## <a id="contents"></a>Contents
 
-- [Needs attention](#attention) (0)
+- [Needs attention](#attention) (1)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -33,7 +33,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ## <a id="attention"></a>Needs attention
 
-Nothing on this sheet is marked for attention.
+1 statement to look at, the most serious first. Each links to its entry below.
+
+| Statement | It says | Why it is listed |
+|---|---|---|
+| [`child-eros`](#st-child-eros)<br>Relatives | Children: Eros<sup>→ greek/eros, no page yet</sup> · otherParent: `none` | **Flag, answered** (drafter, 2026-12-26): Who is the father of Eros in this version? Smith's article gives several (Hermes, Ares, Zeus) and says that the poets sometimes name none; it prefers none of them. Recommended: “unknown”, because no single father can be taken from it. **Answer:** Changed after the check: “unknown” would say that the books name nobody. The other parent is “none”, as in the poets who, by Smith, give Eros a mother but not a father. (standing rule of the owner, 2026-12-24) |
 
 ## <a id="sec-names"></a>Names
 
@@ -75,7 +79,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Domain: Beauty</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > was, according to the popular and poetical notions of the Greeks, the goddess of love and beauty
 
@@ -123,7 +127,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: dove</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228), [scan page 247](https://archive.org/details/dictionaryofgre01smituoft/page/n246/mode/1up) (printed 229)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228), [scan page 247](https://archive.org/details/dictionaryofgre01smituoft/page/n246/mode/1up) (printed 229)
 
   > The animals sacred to her, which are often mentioned as drawing her
 
@@ -139,7 +143,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: rose</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
 
@@ -151,7 +155,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: myrtle</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
 
@@ -163,7 +167,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>Symbol: apple</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her.
 
@@ -180,6 +184,8 @@ Nothing on this sheet is marked for attention.
 <strong>Parents: Zeus<sup>→ greek/zeus</sup></strong>
 
 Belongs to the variant [`v-birth`](#var-v-birth), not to the main version.
+
+The page of the relative does not record this. Reason given: The page of Zeus has five variants already, the most that the guide allows, and no sentence on it says whose daughter Aphrodite is, so this version would differ from nothing there. For the same reason his union with Dione stands only here, in the two parents of this variant.
 
 - Homer, *Iliad* 5\.311–313, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 243](https://archive.org/details/iliadmurray01homeuoft/page/n242/mode/1up) (printed 217)
 
@@ -201,11 +207,11 @@ Belongs to the variant [`v-birth`](#var-v-birth), not to the main version.
 
   ✅ Found word for word on scan page 81.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-dione"></a>`parent-dione`
 
-<strong>Parents: Dione</strong>
+<strong>Parents: Dione<sup>→ greek/dione, no page yet</sup></strong>
 
 Belongs to the variant [`v-birth`](#var-v-birth), not to the main version.
 
@@ -233,7 +239,7 @@ Belongs to the variant [`v-birth`](#var-v-birth), not to the main version.
 
   ✅ Found word for word on scan page 81.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-ares"></a>`consort-ares`
 
@@ -255,7 +261,7 @@ Belongs to the variant [`v-birth`](#var-v-birth), not to the main version.
 
 #### <a id="st-consort-anchises"></a>`consort-anchises`
 
-<strong>Unions: Anchises</strong>
+<strong>Unions: Anchises<sup>→ greek/anchises, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 1008–1010, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 209](https://archive.org/details/hesiodhomerichym00hesi_0/page/n208/mode/1up) (printed 153)
 
@@ -269,7 +275,7 @@ Belongs to the variant [`v-birth`](#var-v-birth), not to the main version.
 
   ✅ Found word for word on scan page 137.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-hephaestus"></a>`consort-hephaestus`
 
@@ -287,7 +293,7 @@ Belongs to the variant [`v-husband`](#var-v-husband), not to the main version.
 
   ✅ Found word for word on scan page 305.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > Aphrodite was married to Hephaestus
 
@@ -297,7 +303,7 @@ Belongs to the variant [`v-husband`](#var-v-husband), not to the main version.
 
 #### <a id="st-child-panic"></a>`child-panic`
 
-<strong>Children: Panic</strong>
+<strong>Children: Panic<sup>→ greek/panic, no page yet</sup> · otherParent: `consort-ares`</strong>
 
 - Hesiod, *Theogony* 195–198, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 149](https://archive.org/details/hesiodhomerichym00hesi_0/page/n148/mode/1up) (printed 93)
 
@@ -311,11 +317,11 @@ Belongs to the variant [`v-husband`](#var-v-husband), not to the main version.
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-fear"></a>`child-fear`
 
-<strong>Children: Fear</strong>
+<strong>Children: Fear<sup>→ greek/fear, no page yet</sup> · otherParent: `consort-ares`</strong>
 
 - Hesiod, *Theogony* 195–198, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 149](https://archive.org/details/hesiodhomerichym00hesi_0/page/n148/mode/1up) (printed 93)
 
@@ -329,11 +335,11 @@ Belongs to the variant [`v-husband`](#var-v-husband), not to the main version.
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-harmonia"></a>`child-harmonia`
 
-<strong>Children: Harmonia</strong>
+<strong>Children: Harmonia<sup>→ greek/harmonia, no page yet</sup> · otherParent: `consort-ares`</strong>
 
 - Hesiod, *Theogony* 933–937, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -347,11 +353,11 @@ Belongs to the variant [`v-husband`](#var-v-husband), not to the main version.
 
   ✅ Found word for word on scan page 207.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-aeneas"></a>`child-aeneas`
 
-<strong>Children: Aeneas<sup>→ glossary:aeneas</sup></strong>
+<strong>Children: Aeneas<sup>→ glossary:aeneas</sup> · otherParent: `consort-anchises`</strong>
 
 - Hesiod, *Theogony* 1008–1010, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 209](https://archive.org/details/hesiodhomerichym00hesi_0/page/n208/mode/1up) (printed 153)
 
@@ -365,27 +371,33 @@ Belongs to the variant [`v-husband`](#var-v-husband), not to the main version.
 
   ✅ Found word for word on scan page 137.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-eros"></a>`child-eros`
 
-<strong>Children: Eros</strong>
+<strong>Children: Eros<sup>→ greek/eros, no page yet</sup> · otherParent: `none`</strong>
 
 Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Eros<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 64](https://archive.org/details/dictionaryofgree02smituoft/page/n63/mode/1up) (printed 50)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Eros<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 64](https://archive.org/details/dictionaryofgree02smituoft/page/n63/mode/1up) (printed 50)
 
   > generally described as a son of Aphrodite
 
   ✅ Found word for word on scan page 64.
 
-✅ **Checker: supported** (2026-12-24).
+  > or they say that he had indeed a mother, but not a father
+
+  ✅ Found word for word on scan page 64.
+
+✅ **Checker: supported** (2026-12-26).
+
+**Flag, answered** (drafter, 2026-12-26): Who is the father of Eros in this version? Smith's article gives several (Hermes, Ares, Zeus) and says that the poets sometimes name none; it prefers none of them. Recommended: “unknown”, because no single father can be taken from it. **Answer:** Changed after the check: “unknown” would say that the books name nobody. The other parent is “none”, as in the poets who, by Smith, give Eros a mother but not a father. (standing rule of the owner, 2026-12-24)
 
 #### <a id="st-counterpart-venus"></a>`counterpart-venus`
 
 <strong>Counterparts: Venus<sup>→ roman/venus</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Venus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1251](https://archive.org/details/dictionaryofgree03smituoft/page/n1250/mode/1up) (printed 1239)
 
   > VENUS, the goddess of love among the Ro- mans
 
@@ -567,7 +579,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
   **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cythera<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cythera<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 943](https://archive.org/details/dictionaryofgre01smituoft/page/n942/mode/1up) (printed 925)
 
   > from the island of Cythera, where the goddess was said to have first landed
 
@@ -1235,7 +1247,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
   ✅ Found word for word on scan page 99.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Adonis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 38](https://archive.org/details/dictionaryofgre01smituoft/page/n37/mode/1up) (printed 20)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Adonis<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 38](https://archive.org/details/dictionaryofgre01smituoft/page/n37/mode/1up) (printed 20)
 
   > cyclic poet Panyasis
 
@@ -1333,7 +1345,7 @@ Belongs to the variant [`v-eros`](#var-v-eros), not to the main version.
 
 <strong>After his death, Smith's <em>Dictionary</em> adds, he is allowed to spend six months of every year with her in the upper world.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Adonis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 38](https://archive.org/details/dictionaryofgre01smituoft/page/n37/mode/1up) (printed 20)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Adonis<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 38](https://archive.org/details/dictionaryofgre01smituoft/page/n37/mode/1up) (printed 20)
 
   > On his death Adonis was obliged to descend into the lower world, but he was allowed to spend six months out of every year with his beloved Aphrodite in the upper world.
 
@@ -1529,7 +1541,7 @@ Relatives that belong to this variant: [`consort-hephaestus`](#st-consort-hephae
 
   ✅ Found word for word on scan page 305.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Aphrodite<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 246](https://archive.org/details/dictionaryofgre01smituoft/page/n245/mode/1up) (printed 228)
 
   > Aphrodite was married to Hephaestus
 
@@ -1545,7 +1557,7 @@ Relatives that belong to this variant: [`consort-hephaestus`](#st-consort-hephae
 
 Differs from [`birth-5`](#st-birth-5) (Myth: Born from the foam): Eros, or Love, one of the first beings of all, goes with her, and Desire follows her into the assembly of the gods.
 
-Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`child-eros`](#st-child-eros).
 
@@ -1553,7 +1565,7 @@ Relatives that belong to this variant: [`child-eros`](#st-child-eros).
 
 <strong>Later poets, says Smith's <em>Dictionary</em>, make Eros one of the youngest gods, and he is generally described as a son of Aphrodite.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Eros<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 64](https://archive.org/details/dictionaryofgree02smituoft/page/n63/mode/1up) (printed 50)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Eros<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 64](https://archive.org/details/dictionaryofgree02smituoft/page/n63/mode/1up) (printed 50)
 
   > The Eros of later poets, on the other hand
 
@@ -1618,8 +1630,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-aeneas"></a>Aeneas (`glossary:aeneas`)
 
-- **File:** [`content/glossary/aeneas.yaml`](../../../content/glossary/aeneas.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/aeneas.yaml`](../../../content/glossary/aeneas.yaml) · Person · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Aeneas
 
 #### <a id="g-aeneas--g1"></a>`g1`
@@ -1670,8 +1682,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-cadmus"></a>Cadmus (`glossary:cadmus`)
 
-- **File:** [`content/glossary/cadmus.yaml`](../../../content/glossary/cadmus.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/cadmus.yaml`](../../../content/glossary/cadmus.yaml) · Person · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Cadmus
 
 #### <a id="g-cadmus--g1"></a>`g1`
@@ -1840,7 +1852,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1865,9 +1877,9 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/aphrodite` | `en` | `sha256:46ce87364d1a26f1660b5c6c006bcfe8f9e882738af40248d6302597a1e5dd38` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:aeneas` | `en` | `sha256:d739a9e323cbab3238532b9efc089ca2746efe0b14a24d892c285cfebb2f3b8e`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:cadmus` | `en` | `sha256:3d1e21a557fbd102e11a999164b84af094bcbb582a376b13c9eecc82aef3118f`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/aphrodite` | `en` | `sha256:11344251f302a2c89c4b08c170c5474c2f4f88ecf8c976ba6bb08e82423c40bf` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:aeneas` | `en` | `sha256:96610c8cd5692454db48f58bbcb0e9e1eed30b949773d1efe8bb4210a18e048b`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:cadmus` | `en` | `sha256:92517145ae3ca0377bf3861dae87901c7b055683b3ad1bfeb2d77d26420f7b4f`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:diomedes` | `en` | `sha256:f83c946a0a352adeebcd1cb59725ab1f53b297ba09ccad6027d3fae2eb79318a`<br>recorded with `with: greek/aphrodite` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:aphrodite-statuette-met` | `en` | `sha256:24661356f25c7f9a41a42194914f0a1de3520c9dd2069ba6d1cfc116685ae32b` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/anubis`, [`content/gods/egyptian/anubis.yaml`](../../../content/gods/egyptian/anubis.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 54 (39 sentences, 4 domains, 4 symbols, 6 relatives, 1 cited name form)
-- **Checker's verdicts:** 53 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 55 (39 sentences, 4 domains, 4 symbols, 7 relatives, 1 cited name form)
+- **Checker's verdicts:** 54 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 162; 162 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:9518b6285f1184af593c100e1d53a0f59c1459a56213bf763e1cc9e9252d35c0`
+- **Quoted passages:** 164; 164 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:adedb8943b702c260f43847550eed2ed57ea28237032279197db1562d1fb7e3d`
 
 ## <a id="contents"></a>Contents
 
@@ -345,7 +345,7 @@ Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
 #### <a id="st-macedo"></a>`macedo`
 
-<strong>Siblings: Macedo</strong>
+<strong>Siblings: Macedo<sup>→ egyptian/macedo, no page yet</sup></strong>
 
 Belongs to the variant [`v-march`](#var-v-march), not to the main version.
 
@@ -363,11 +363,27 @@ Belongs to the variant [`v-march`](#var-v-march), not to the main version.
 
   ✅ Found word for word on scan page 27.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-anupet"></a>`anupet`
+
+<strong>Unions: Anupet<sup>→ egyptian/anupet, no page yet</sup></strong>
+
+- Müller, *Egyptian Mythology*, p. 131<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 161](https://archive.org/details/themythologyofal12alexuoft/page/n160/mode/1up) (printed 131)
+
+  > Anupet, once termed "the female greyhound," was the
+
+  ✅ Found word for word on scan page 161.
+
+  > consort or female form of Amibis at Kynopolis
+
+  ✅ Found word for word on scan page 161.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-kebehet"></a>`kebehet`
 
-<strong>Children: Kebehet</strong>
+<strong>Children: Kebehet<sup>→ egyptian/kebehet, no page yet</sup> · otherParent: `unknown`</strong>
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 112<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 136](https://archive.org/details/developmentofrel00brea/page/n135/mode/1up) (printed 112)
 
@@ -381,7 +397,7 @@ Belongs to the variant [`v-march`](#var-v-march), not to the main version.
 
   ✅ Found word for word on scan page 175.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1371,7 +1387,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/anubis` | `en` | `sha256:9518b6285f1184af593c100e1d53a0f59c1459a56213bf763e1cc9e9252d35c0` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/anubis` | `en` | `sha256:adedb8943b702c260f43847550eed2ed57ea28237032279197db1562d1fb7e3d` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:byblos` | `en` | `sha256:21b04fe7da8fb3bfaa1c671fd97ee59375f2915638136c36811e9a4b1a2482d8`<br>recorded with `with: egyptian/anubis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:anubis-facsimile-met` | `en` | `sha256:3bda6bcdddba874a0988dff3566c334b7d1a48dfe5732c417a7da76b949dee1b` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

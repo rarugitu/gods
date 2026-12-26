@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/horus`, [`content/gods/egyptian/horus.yaml`](../../../content/gods/egyptian/horus.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 68 (51 sentences, 3 domains, 5 symbols, 9 relatives)
-- **Checker's verdicts:** 68 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 70 (52 sentences, 3 domains, 5 symbols, 10 relatives)
+- **Checker's verdicts:** 70 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 1 exempt sentence · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 173; 173 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:6f760d0d8b918cb68acdc27c7c1314bc59606f3a1ffcfae712fec283b77d30e2`
+- **Quoted passages:** 175; 175 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:4c4e8239b675e85c69c25f842156259c4f37f6cd01907fe8f47bed81df2e4d36`
 
 ## <a id="contents"></a>Contents
 
@@ -41,7 +41,7 @@ This sheet is the record of the check of the **English** text: every statement w
 |---|---|---|
 | [`summary-3`](#st-summary-3)<br>Summary | This page is about the son of Isis and names any other Horus by his fuller name. | **Exempt** from citation: Says what the page holds and how it uses the names; states nothing about mythology. |
 | [`disk-2`](#st-disk-2)<br>Myth: Horus of Edfu | When enemies conspire against Ra, this Horus flies up as a winged disk and attacks them. | **Flag, answered** (checker, 2026-12-25): “When enemies conspire against Ra, he flies up”: read as it stands, “he” is Ra, the last god named here and the subject of the clause before. The one who flies up is Horus of Edfu (Heru-Behutet). Recommended: “When enemies conspire against Ra, this Horus flies up as a winged disk and attacks them.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`v-hathor-1`](#st-v-hathor-1)<br>Variant: Son of Hathor or of Ptah | In the <em>Book of the Dead</em> one man is called Horus, son of <ins>Hathor</ins><sup>→ egyptian/hathor</sup>, and another Horus, begotten by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>. | **Flag, answered** (checker, 2026-12-25): “In two other chapters” does not say of which book: this variant stands under a title of its own, and a variant names its source in the text (guide, section 7, rule 2). Recommended, and one word shorter: “In the \*Book of the Dead\* one man is called Horus, son of Hathor, and another Horus, begotten by Ptah.” The links stay. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`v-hathor-1`](#st-v-hathor-1)<br>Variant: Son of Hathor | In a spell of the <em>Book of the Dead</em> a man is called Horus, son of <ins>Hathor</ins><sup>→ egyptian/hathor</sup>. | **Flag, answered** (checker, 2026-12-25): “In two other chapters” does not say of which book: this variant stands under a title of its own, and a variant names its source in the text (guide, section 7, rule 2). Recommended, and one word shorter: “In the \*Book of the Dead\* one man is called Horus, son of Hathor, and another Horus, begotten by Ptah.” The links stay. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`g1`](#g-eye-of-horus--g1)<br>Glossary entry: Eye of Horus | The Eye of Horus, Breasted writes, is the eye that <ins>Horus</ins><sup>→ egyptian/horus</sup> loses in his battle with <ins>Set</ins><sup>→ egyptian/set</sup> and that <ins>Thoth</ins><sup>→ egyptian/thoth</sup> heals. | **Flag, answered** (checker, 2026-12-25): The sentence rests on Breasted alone and does not name him (guide, sections 4.6 and 5, rule 3); the page of Horus tells first another story of the hurt eye, from the Book of the Dead. Recommended: “The Eye of Horus, Breasted writes, is the eye that Horus loses in his battle with Set and that Thoth heals.” and, in g2, “It became a sign of every offering, he adds, and was copied in glaze and costly stone.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
@@ -234,23 +234,25 @@ This sheet is the record of the check of the **English** text: every statement w
 
 Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
-- *The Book of the Dead*, ch. 19, p. 125, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 233](https://archive.org/details/bookofdeadenglis0001unse/page/n232/mode/1up) (printed 125)
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 487<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 582](https://archive.org/details/cu31924092320500/page/n582/mode/1up) (printed 487)
 
-  > Horus, son of Isis
+  > the matter of the paternity of Horus
 
-  ✅ Found word for word on scan page 233.
+  ✅ Found word for word on scan page 582.
 
-  > upon the throne of thy (3) father Ra
+  > Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra
 
-  ✅ Found word for word on scan page 233.
+  ✅ Found word for word on scan page 582.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-hathor"></a>`hathor`
 
 <strong>Parents: Hathor<sup>→ egyptian/hathor</sup></strong>
 
 Belongs to the variant [`v-hathor`](#var-v-hathor), not to the main version.
+
+The page of the relative does not record this. Reason given: The spell only calls a dead man Horus, son of Hathor; on her page it would outrank every statement about her children, and a variant may not do that.
 
 - *The Book of the Dead*, ch. 166, p. 545, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 33](https://archive.org/details/bookofdeadenglis0003unse/page/n32/mode/1up) (printed 545)
 
@@ -262,13 +264,15 @@ Belongs to the variant [`v-hathor`](#var-v-hathor), not to the main version.
 
   ✅ Found word for word on scan page 33.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-ptah"></a>`ptah`
 
 <strong>Parents: Ptah<sup>→ egyptian/ptah</sup></strong>
 
-Belongs to the variant [`v-hathor`](#var-v-hathor), not to the main version.
+Belongs to the variant [`v-ptah`](#var-v-ptah), not to the main version.
+
+The page of the relative does not record this. Reason given: The spell only calls a dead man Horus, begotten by Ptah; on his page it would outrank every statement about his children, and a variant may not do that.
 
 - *The Book of the Dead*, ch. 170, p. 579, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 67](https://archive.org/details/bookofdeadenglis0003unse/page/n66/mode/1up) (printed 579)
 
@@ -280,7 +284,7 @@ Belongs to the variant [`v-hathor`](#var-v-hathor), not to the main version.
 
   ✅ Found word for word on scan page 67.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-set"></a>`set`
 
@@ -308,9 +312,9 @@ Belongs to the variant [`v-set`](#var-v-set), not to the main version.
 
 ✅ **Checker: supported** (2026-12-25).
 
-#### <a id="st-four-sons"></a>`four-sons`
+#### <a id="st-isis-consort"></a>`isis-consort`
 
-<strong>Children: Four sons of Horus<sup>→ glossary:four-sons-of-horus</sup></strong>
+<strong>Unions: Isis<sup>→ egyptian/isis</sup></strong>
 
 - *The Book of the Dead*, ch. 112, p. 337, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 133](https://archive.org/details/bookofdeadenglis0002unse/page/n132/mode/1up) (printed 337)
 
@@ -322,11 +326,29 @@ Belongs to the variant [`v-set`](#var-v-set), not to the main version.
 
   ✅ Found word for word on scan page 133.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-four-sons"></a>`four-sons`
+
+<strong>Children: Four sons of Horus<sup>→ glossary:four-sons-of-horus</sup> · otherParent: `isis-consort`</strong>
+
+- *The Book of the Dead*, ch. 112, p. 337, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 133](https://archive.org/details/bookofdeadenglis0002unse/page/n132/mode/1up) (printed 337)
+
+  > Now the father of Mesthi, Hapi, Tuamautef
+
+  ✅ Found word for word on scan page 133.
+
+  > Qebhsennuf is Horus, and their mother is Isis
+
+  ✅ Found word for word on scan page 133.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-apollo"></a>`apollo`
 
 <strong>Counterparts: Apollo<sup>→ greek/apollo</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Herodotus, *History* 2\.144, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 197](https://archive.org/details/historyofherodo01hero/page/n196/mode/1up) (printed 183), [scan page 198](https://archive.org/details/historyofherodo01hero/page/n197/mode/1up) (printed 184)
 
@@ -338,7 +360,7 @@ Belongs to the variant [`v-set`](#var-v-set), not to the main version.
 
   ✅ Found word for word on scan page 198.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1178,17 +1200,17 @@ Relatives that belong to this variant: [`ra`](#st-ra).
 
 ✅ **Checker: supported** (2026-12-25).
 
-### <a id="var-v-hathor"></a>Variant `v-hathor`: Son of Hathor or of Ptah
+### <a id="var-v-hathor"></a>Variant `v-hathor`: Son of Hathor
 
 Differs from [`summary-1`](#st-summary-1) (Summary): Horus is the son of <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Osiris</ins><sup>→ egyptian/osiris</sup> and heir to his father’s throne.
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
 
-Relatives that belong to this variant: [`hathor`](#st-hathor), [`ptah`](#st-ptah).
+Relatives that belong to this variant: [`hathor`](#st-hathor).
 
 #### <a id="st-v-hathor-1"></a>`v-hathor-1`
 
-<strong>In the <em>Book of the Dead</em> one man is called Horus, son of <ins>Hathor</ins><sup>→ egyptian/hathor</sup>, and another Horus, begotten by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>.</strong>
+<strong>In a spell of the <em>Book of the Dead</em> a man is called Horus, son of <ins>Hathor</ins><sup>→ egyptian/hathor</sup>.</strong>
 
 - *The Book of the Dead*, ch. 166, pp. 544–545, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 32](https://archive.org/details/bookofdeadenglis0003unse/page/n31/mode/1up) (printed 544), [scan page 33](https://archive.org/details/bookofdeadenglis0003unse/page/n32/mode/1up) (printed 545)
 
@@ -1204,6 +1226,22 @@ Relatives that belong to this variant: [`hathor`](#st-hathor), [`ptah`](#st-ptah
 
   ✅ Found word for word on scan page 33.
 
+✅ **Checker: supported** (2026-12-26).
+
+**Flag, answered** (checker, 2026-12-25): “In two other chapters” does not say of which book: this variant stands under a title of its own, and a variant names its source in the text (guide, section 7, rule 2). Recommended, and one word shorter: “In the \*Book of the Dead\* one man is called Horus, son of Hathor, and another Horus, begotten by Ptah.” The links stay. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
+### <a id="var-v-ptah"></a>Variant `v-ptah`: Son of Ptah
+
+Differs from [`summary-1`](#st-summary-1) (Summary): Horus is the son of <ins>Isis</ins><sup>→ egyptian/isis</sup> and <ins>Osiris</ins><sup>→ egyptian/osiris</sup> and heir to his father’s throne.
+
+Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
+
+Relatives that belong to this variant: [`ptah`](#st-ptah).
+
+#### <a id="st-v-ptah-1"></a>`v-ptah-1`
+
+<strong>In a spell of the <em>Book of the Dead</em> a dead man is called Horus, son of Isis, begotten by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>.</strong>
+
 - *The Book of the Dead*, ch. 170, p. 579, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 67](https://archive.org/details/bookofdeadenglis0003unse/page/n66/mode/1up) (printed 579)
 
   > Hail, Osiris, the am-khent, Nefer-uben-f, thou
@@ -1218,9 +1256,7 @@ Relatives that belong to this variant: [`hathor`](#st-hathor), [`ptah`](#st-ptah
 
   ✅ Found word for word on scan page 67.
 
-✅ **Checker: supported** (2026-12-25).
-
-**Flag, answered** (checker, 2026-12-25): “In two other chapters” does not say of which book: this variant stands under a title of its own, and a variant names its source in the text (guide, section 7, rule 2). Recommended, and one word shorter: “In the \*Book of the Dead\* one man is called Horus, son of Hathor, and another Horus, begotten by Ptah.” The links stay. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 ### <a id="var-v-set"></a>Variant `v-set`: Brother of Set
 
@@ -1737,7 +1773,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/horus` | `en` | `sha256:6f760d0d8b918cb68acdc27c7c1314bc59606f3a1ffcfae712fec283b77d30e2` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/horus` | `en` | `sha256:4c4e8239b675e85c69c25f842156259c4f37f6cd01907fe8f47bed81df2e4d36` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:abydos` | `en` | `sha256:909eb1a6f9a71b6a76c73334c22a5966265aedc79a1cb9209066c2ca21238e37`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:eye-of-horus` | `en` | `sha256:47128741b81684797c21501b1750c5d7c37a4252cfc0ec9c791569d1bf69dc5e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:four-sons-of-horus` | `en` | `sha256:ca8246ad252a8f90d6b87b52ae547b1ef3e0ed02c8be1785f2b3eb93586ba16e`<br>recorded with `with: egyptian/horus` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

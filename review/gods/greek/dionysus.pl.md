@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](dionysus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/dionysus`, [`content/gods/greek/dionysus.yaml`](../../../content/gods/greek/dionysus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 51 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 53 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:01abdd323f48126d369ced3988dfeb536bc859d0810b5a9bcd50aa4de98b077f`
+- **Fingerprint of the Polish text:** `sha256:b786a38768a165440ffcf5ab68163d9ecdb5e380675b60b39c4c8f6c2230685a`
 
 ## <a id="contents"></a>Contents
 
@@ -53,6 +53,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `wanderings` | The wanderings and Pentheus | Wędrówki i Penteusz |
 | Title of the myth `ariadne` | Ariadne and Semele | Ariadna i Semele |
 | Title of the variant `v-zagreus` | Zagreus, a son of Persephone | Zagreus, syn Persefony |
+| Title of the variant `v-birthplace` | The place of his birth | Miejsce narodzin |
 | Title of the variant `v-pirates` | The hired ship | Wynajęty okręt |
 | Title of the variant `v-lycurgus` | The madness of Lycurgus | Obłęd Likurga |
 | Title of the variant `v-ariadne` | The death of Ariadne | Śmierć Ariadny |
@@ -151,6 +152,13 @@ Notes of the language check on names, labels and the file:
 | <a id="st-v-zagreus-1"></a>`v-zagreus-1` | Smith's <em>Dictionary</em> tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone. | <em>Słownik</em> Smitha mówi o mistycznym Dionizosie, zwanym Zagreusem, którego Zeus pod postacią smoka miał spłodzić z Persefoną. |
 | <a id="st-v-zagreus-2"></a>`v-zagreus-2` | The <ins>Titans</ins><sup>→ glossary:titans</sup> tear Zagreus to pieces, and <ins>Athena</ins><sup>→ greek/athena</sup> carries his heart to Zeus. | <ins>Tytani</ins><sup>→ glossary:titans</sup> rozszarpują Zagreusa, a <ins>Atena</ins><sup>→ greek/athena</sup> zanosi jego serce Zeusowi. |
 
+### Variant: The place of his birth
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-birthplace-1"></a>`v-birthplace-1` | One of the <em>Homeric Hymns</em> names Thebes and four other places where Dionysus is said to be born, and calls all these reports lies. | Jeden z <em>Hymnów homeryckich</em> wymienia Teby i cztery inne miejsca, w których miał się urodzić Dionizos, i nazywa wszystkie te wieści kłamstwem. |
+| <a id="st-v-birthplace-2"></a>`v-birthplace-2` | Zeus bears him far from people and in secret from Hera, it says, and it goes on to name the high, wooded mountain Nysa. | Mówi, że Zeus rodzi go z dala od ludzi i w tajemnicy przed Herą, po czym wymienia wysoką, lesistą górę Nysa. |
+
 ### Variant: The hired ship
 
 |   | English | Polish |
@@ -217,6 +225,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | Apollodorus, *The Library* 3\.14.7, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.7, przeł. Frazer (ang.) |
 | Apollodorus, *Epitome* 1\.8–9, trans. Frazer | Apollodoros, *Epitome* 1\.8–9, przeł. Frazer (ang.) |
 | Apollodorus, *The Library* 3\.5.3, trans. Frazer | Apollodoros, *Biblioteka* 3\.5.3, przeł. Frazer (ang.) |
+| *Homeric Hymns* 1\.1–6, trans. Evelyn-White | *Hymny homeryckie* 1\.1–6, przeł. Evelyn-White (ang.) |
+| *Homeric Hymns* 1\.1–9, trans. Evelyn-White | *Hymny homeryckie* 1\.1–9, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 3\.5.2–3, trans. Frazer | Apollodoros, *Biblioteka* 3\.5.2–3, przeł. Frazer (ang.) |
 | Homer, *Odyssey* 9\.19–21, trans. Murray | Homer, *Odyseja* 9\.19–21, przeł. Murray (ang.) |
 | Homer, *Odyssey* 11\.321–325, trans. Murray | Homer, *Odyseja* 11\.321–325, przeł. Murray (ang.) |
@@ -286,7 +296,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-semele"></a>Semele (`glossary:semele`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 
 |   | English | Polish |
 |---|---|---|
@@ -324,9 +334,9 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/dionysus` | `pl` | `sha256:01abdd323f48126d369ced3988dfeb536bc859d0810b5a9bcd50aa4de98b077f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/dionysus` | `pl` | `sha256:b786a38768a165440ffcf5ab68163d9ecdb5e380675b60b39c4c8f6c2230685a` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:ariadne` | `pl` | `sha256:2e264ce95932a914b4e7dbe8f5e3596ebf4fbcfce958305ba7bc2040dc0346ba`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:semele` | `pl` | `sha256:0e27f8c208948466ca03ba24077877c1ea67f202db690f9cfd12b74bb767f3ad`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:semele` | `pl` | `sha256:75e7492e92317615db8e640d8e542126700dbb31b424f0ff2366f73a9f1666df`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:thyrsus` | `pl` | `sha256:a1cab33117d8014cbe0b7d06664b07040f19d7eafb9b393d22d9259dd8cf4653`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:dionysus-statuette-met` | `pl` | `sha256:14facac8cddcf790ed79c1c2d76dc5e48dba4075af092bf80610ba80164fff4f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

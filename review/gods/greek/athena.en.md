@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/athena`, [`content/gods/greek/athena.yaml`](../../../content/gods/greek/athena.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 67 (53 sentences, 4 domains, 5 symbols, 5 relatives)
-- **Checker's verdicts:** 67 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 70 (55 sentences, 4 domains, 5 symbols, 6 relatives)
+- **Checker's verdicts:** 70 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 188; 188 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:2ba439ac02b99927dd35d56f65ff4932633ea331bfed0a5bb296480259ebccc9`
+- **Quoted passages:** 190; 190 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:e1d03576cdc86a0d02a0b1d6ad641b2ac451747c6a66ce91c10f3bd50a43e133`
 
 ## <a id="contents"></a>Contents
 
@@ -113,7 +113,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 35.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
 
   > later writers make her the goddess of all wisdom, knowledge, and art
 
@@ -193,7 +193,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 275.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
 
   > The helmet, which she usually wears on her head
 
@@ -215,7 +215,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 91.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
 
   > Among the things sacred to her we may mention the owl, serpent, cock, and olive-tree
 
@@ -227,7 +227,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Symbol: owl</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 417](https://archive.org/details/dictionaryofgre01smituoft/page/n416/mode/1up) (printed 399)
 
   > Among the things sacred to her we may mention the owl, serpent, cock, and olive-tree
 
@@ -257,7 +257,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-metis"></a>`parent-metis`
 
-<strong>Parents: Metis</strong>
+<strong>Parents: Metis<sup>→ greek/metis, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 886–889, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 199](https://archive.org/details/hesiodhomerichym00hesi_0/page/n198/mode/1up) (printed 143)
 
@@ -275,41 +275,57 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 203.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-pallas"></a>`parent-pallas`
 
-<strong>Parents: Pallas</strong>
+<strong>Parents: Pallas<sup>→ greek/pallas, no page yet</sup></strong>
 
 Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 415](https://archive.org/details/dictionaryofgre01smituoft/page/n414/mode/1up) (printed 397)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 415](https://archive.org/details/dictionaryofgre01smituoft/page/n414/mode/1up) (printed 397)
 
   > as the daughter of Pallas, the winged giant
 
   ✅ Found word for word on scan page 415.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-poseidon"></a>`parent-poseidon`
 
 <strong>Parents: Poseidon<sup>→ greek/poseidon</sup></strong>
 
-Belongs to the variant [`v-father`](#var-v-father), not to the main version.
+Belongs to the variant [`v-poseidon`](#var-v-poseidon), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+The page of the relative does not record this. Reason given: The page of Poseidon has twelve children already, the most that the guide allows, and no sentence on it says whose daughter Athena is, so this version, one line of Smith's Dictionary, would differ from nothing there.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
 
   > calls Athena a daughter of Poseidon and Tritonis
 
   ✅ Found word for word on scan page 416.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-parent-tritonis"></a>`parent-tritonis`
+
+<strong>Parents: Tritonis<sup>→ greek/tritonis, no page yet</sup></strong>
+
+Belongs to the variant [`v-poseidon`](#var-v-poseidon), not to the main version.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+
+  > calls Athena a daughter of Poseidon and Tritonis
+
+  ✅ Found word for word on scan page 416.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-minerva"></a>`counterpart-minerva`
 
 <strong>Counterparts: Minerva<sup>→ roman/minerva</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1104](https://archive.org/details/dictionaryofgree02smituoft/page/n1103/mode/1up) (printed 1090)
 
   > the Romans easily identified her with the Greek Athena
 
@@ -1433,25 +1449,53 @@ Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The m
 
 Differs from [`parent-zeus`](#st-parent-zeus) (Relatives): Parents: Zeus<sup>→ greek/zeus</sup>
 
-Main version: rank 1 (`hesiod`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
-Relatives that belong to this variant: [`parent-pallas`](#st-parent-pallas), [`parent-poseidon`](#st-parent-poseidon).
+Relatives that belong to this variant: [`parent-pallas`](#st-parent-pallas).
 
 #### <a id="st-v-father-1"></a>`v-father-1`
 
-<strong>Smith's <em>Dictionary</em> also reports traditions in which the father of Athena is the winged giant Pallas, or Poseidon.</strong>
+<strong>Smith's <em>Dictionary</em> also reports a tradition in which the father of Athena is the winged giant Pallas.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 415](https://archive.org/details/dictionaryofgre01smituoft/page/n414/mode/1up) (printed 397), [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 415](https://archive.org/details/dictionaryofgre01smituoft/page/n414/mode/1up) (printed 397)
 
   > as the daughter of Pallas, the winged giant
 
   ✅ Found word for word on scan page 415.
 
-  > calls Athena a daughter of Poseidon and Tritonis
+✅ **Checker: supported** (2026-12-26).
+
+### <a id="var-v-poseidon"></a>Variant `v-poseidon`
+
+Differs from [`parent-zeus`](#st-parent-zeus) (Relatives): Parents: Zeus<sup>→ greek/zeus</sup>
+
+Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`parent-poseidon`](#st-parent-poseidon), [`parent-tritonis`](#st-parent-tritonis).
+
+#### <a id="st-v-poseidon-1"></a>`v-poseidon-1`
+
+<strong>In a third tradition, which Smith's <em>Dictionary</em> places in Libya, Athena is a daughter of <ins>Poseidon</ins><sup>→ greek/poseidon</sup> and Tritonis.</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+
+  > A third tradition carries us to Libya, and calls Athena a daughter of Poseidon and Tritonis
 
   ✅ Found word for word on scan page 416.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-v-poseidon-2"></a>`v-poseidon-2`
+
+<strong>She once becomes angry with her father and goes to Zeus, who makes her his own daughter.</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Athena<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 416](https://archive.org/details/dictionaryofgre01smituoft/page/n415/mode/1up) (printed 398)
+
+  > Athena, says Herodotus (iv. 180), on one occasion became angry with her father and went to Zeus, who made her his own daughter
+
+  ✅ Found word for word on scan page 416.
+
+✅ **Checker: supported** (2026-12-26).
 
 ### <a id="var-v-atthis"></a>Variant `v-atthis`
 
@@ -1552,7 +1596,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 221.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Perseus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 217](https://archive.org/details/dictionaryofgree03smituoft/page/n216/mode/1up) (printed 205)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Perseus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 217](https://archive.org/details/dictionaryofgree03smituoft/page/n216/mode/1up) (printed 205)
 
   > was a son of Zeus and Danae, and a grandson of Acrisius
 
@@ -1602,8 +1646,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aegis`](zeus.en.md#g-aegis) aegis: approved by the owner on 2026-12-24
-- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:aegis`](zeus.en.md#g-aegis) aegis: approved by the checks on 2026-12-26
+- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
 - [`glossary:medusa`](poseidon.en.md#g-medusa) Medusa: approved by the checks on 2026-12-24
 - [`glossary:diomedes`](aphrodite.en.md#g-diomedes) Diomedes: approved by the checks on 2026-12-24
@@ -1637,7 +1681,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/athena` | `en` | `sha256:2ba439ac02b99927dd35d56f65ff4932633ea331bfed0a5bb296480259ebccc9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/athena` | `en` | `sha256:e1d03576cdc86a0d02a0b1d6ad641b2ac451747c6a66ce91c10f3bd50a43e133` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:perseus` | `en` | `sha256:1c0143e7b46a82976f8967044d77cb491edf585e525a67ec25b4f607d0c5e307`<br>recorded with `with: greek/athena` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:athena-lekythos-cleveland` | `en` | `sha256:63339cea74dd97f57a99ef8875d1527a2bc8c8cc1b2dc570ef5367636e8cae00` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

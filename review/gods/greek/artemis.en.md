@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/artemis`, [`content/gods/greek/artemis.yaml`](../../../content/gods/greek/artemis.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 62 (51 sentences, 4 domains, 3 symbols, 4 relatives)
-- **Checker's verdicts:** 62 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 5 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 63 (51 sentences, 4 domains, 3 symbols, 5 relatives)
+- **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 146; 146 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:4bf2524073a167022315f83705541d138a7f57d881ff35cc6a2b9accee43695e`
+- **Fingerprint of the English text and its evidence:** `sha256:8000e37c3310f42088ab7a90a6d6887b79f2074a7f02eb307ff8ca444c69b3f0`
 
 ## <a id="contents"></a>Contents
 
@@ -106,7 +106,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 89.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Eileithyia<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 20](https://archive.org/details/dictionaryofgree02smituoft/page/n19/mode/1up) (printed 6)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Eileithyia<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 20](https://archive.org/details/dictionaryofgree02smituoft/page/n19/mode/1up) (printed 6)
 
   > Artemis was believed to avert evil, and to protect what was young and tender, and sometimes she even assisted women in labour.
 
@@ -144,7 +144,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 257.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
 
   > Her attributes are the bow, quiver, and arrows, or a spear, stags, and dogs.
 
@@ -162,7 +162,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 509.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
 
   > Her attributes are the bow, quiver, and arrows, or a spear, stags, and dogs.
 
@@ -188,7 +188,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-leto"></a>`parent-leto`
 
-<strong>Parents: Leto</strong>
+<strong>Parents: Leto<sup>→ greek/leto, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -196,7 +196,23 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-parent-demeter"></a>`parent-demeter`
+
+<strong>Parents: Demeter<sup>→ greek/demeter</sup></strong>
+
+Belongs to the variant [`v-demeter`](#var-v-demeter), not to the main version.
+
+The page of the relative does not record this. Reason given: One line of Smith's Dictionary gives this version, and no sentence on the page of Demeter says who the children of Leto are, so it would differ from nothing there.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 393](https://archive.org/details/dictionaryofgre01smituoft/page/n392/mode/1up) (printed 375)
+
+  > Artemis was a daughter of Demeter, and not of Leto
+
+  ✅ Found word for word on scan page 393.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-apollo"></a>`sibling-apollo`
 
@@ -214,7 +230,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Counterparts: Diana<sup>→ roman/diana</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 394](https://archive.org/details/dictionaryofgre01smituoft/page/n393/mode/1up) (printed 376)
 
   > The Romans iden- tified their goddess Diana with the Greek Artemis
 
@@ -1102,6 +1118,26 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ## <a id="sec-variants"></a>Variants
 
+### <a id="var-v-demeter"></a>Variant `v-demeter`: Demeter as the mother of Artemis
+
+Differs from [`parent-leto`](#st-parent-leto) (Relatives): Parents: Leto<sup>→ greek/leto, no page yet</sup>
+
+Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`parent-demeter`](#st-parent-demeter).
+
+#### <a id="st-v-demeter-1"></a>`v-demeter-1`
+
+<strong>Smith's <em>Dictionary</em> reports a tradition, found in Aeschylus, that Artemis is a daughter of <ins>Demeter</ins><sup>→ greek/demeter</sup> and not of Leto.</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Artemis<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 393](https://archive.org/details/dictionaryofgre01smituoft/page/n392/mode/1up) (printed 375)
+
+  > According to a tradition which Pausanias (viii. 37. § 3) found in Aeschylus, Artemis was a daughter of Demeter, and not of Leto
+
+  ✅ Found word for word on scan page 393.
+
+✅ **Checker: supported** (2026-12-26).
+
 ### <a id="var-v-birth"></a>Variant `v-birth`: The birth of Artemis on Delos
 
 Differs from [`huntress-1`](#st-huntress-1) (Myth: The maiden huntress): In the <em>Homeric Hymns</em>, Leto bears Artemis in Ortygia, but her brother on the island of <ins>Delos</ins><sup>→ glossary:delos</sup>.
@@ -1216,28 +1252,6 @@ Main version: rank 7 (`apollodorus`). This variant: rank 7 (`apollodorus`). Both
 
 ✅ **Checker: supported** (2026-12-24).
 
-### <a id="var-v-iphigenia"></a>Variant `v-iphigenia`: Iphigenia made immortal
-
-Differs from [`iphigenia-6`](#st-iphigenia-6) (Myth: The sacrifice of Iphigenia): At the altar the goddess puts a deer in the girl's place and carries her off to the Taurians, a people of Scythia.
-
-Main version: rank 7 (`apollodorus`). This variant: rank 7 (`apollodorus`). Both rest on the same source.
-
-#### <a id="st-v-iphigenia-1"></a>`v-iphigenia-1`
-
-<strong>Some, says Apollodorus, tell that Artemis made Iphigenia immortal.</strong>
-
-- Apollodorus, *Epitome* 3\.22, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 203](https://archive.org/details/apollodoruslibra02apol/page/n202/mode/1up) (printed 191), [scan page 205](https://archive.org/details/apollodoruslibra02apol/page/n204/mode/1up) (printed 193)
-
-  > asked for Iphigenia
-
-  ✅ Found word for word on scan page 203.
-
-  > but some say that Artemis made her immortal.
-
-  ✅ Found word for word on scan page 205.
-
-✅ **Checker: supported** (2026-12-24).
-
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-template"></a>Page template
@@ -1286,15 +1300,17 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:delos`](apollo.en.md#g-delos) Delos: approved by the checks on 2026-12-24
-- [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-24
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
-- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
-- [`glossary:semele`](dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-24
+- [`glossary:semele`](dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): The page has five variants, the most that the guide allows, and none of them is about the parents of Artemis, though Smith reports from Aeschylus that Demeter is her mother. Which one makes room? Recommended: v-iphigenia (some say that Artemis made Iphigenia immortal); versions of the family come first (guide, section 7, rule 4), and this one said least about Artemis. **Answer:** v-iphigenia is taken out and v-demeter put in. (standing rule of the owner, 2026-12-24)
 
 - **Flag, answered** (drafter, 2026-12-24): Where does Artemis belong among the goddesses of childbirth? Hesiod, Homer and the Homeric Hymns do not say it; Apollodorus tells that she helps at the birth of Apollo, and Smith that she was believed to help women in labour “sometimes”. Is the domain “childbirth” right on this footing? Recommended: yes, as the last of her domains. **Answer:** Kept, as the last domain (standing rule of the owner, 2026-12-24).
 
@@ -1316,7 +1332,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/artemis` | `en` | `sha256:4bf2524073a167022315f83705541d138a7f57d881ff35cc6a2b9accee43695e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/artemis` | `en` | `sha256:8000e37c3310f42088ab7a90a6d6887b79f2074a7f02eb307ff8ca444c69b3f0` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:artemis-statuette-met` | `en` | `sha256:bd60c9ea53ba7d8203d14186dcd95668e78e97f3f715c0b93e871ff9b4a19376` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/artemis en` prints it from the content file.

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](mars.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/mars`, [`content/gods/roman/mars.yaml`](../../../content/gods/roman/mars.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e`
+- **Fingerprint of the Polish text:** `sha256:a61f05fd8d84b9ed75d27c1af4aa6cceda709e4ac1b23016d7f865805e83d533`
 
 ## <a id="contents"></a>Contents
 
@@ -42,11 +42,13 @@ Nothing on this sheet is marked for attention.
 | Symbol `woodpecker` | woodpecker | dzięcioł |
 | Relative `parent-juno` | Juno | Junona |
 | Relative `parent-jupiter` | Jupiter | Jowisz |
+| Relative `sibling-vulcan` | Vulcan | Wulkan |
 | Relative `consort-venus` | Venus | Wenus |
 | Relative `consort-silvia` | Silvia | Sylwia |
 | Relative `child-romulus` | Romulus | Romulus |
 | Relative `child-remus` | Remus | Remus |
 | Relative `child-harmonia` | Harmonia | Harmonia |
+| Relative `child-cupid` | Cupid | Kupidyn |
 | Relative `counterpart-ares` | Ares | Ares |
 | Title of the myth `birth` | The birth of Mars | Narodziny Marsa |
 | Title of the myth `twins` | Silvia and the twins | Sylwia i bliźnięta |
@@ -64,6 +66,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Domain `war` | War | Wojna |
 | Domain `farming` | Farming | Rolnictwo |
 | Heading over relatives of kind `parent` | Parents | Rodzice |
+| Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
 | Heading over relatives of kind `counterpart` | Counterparts | Odpowiedniki |
@@ -123,8 +126,8 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-father-1"></a>`v-father-1` | The index of Miller's edition of Ovid's <em>Metamorphoses</em> calls Mars a son of Jupiter and Juno. | Indeks do wydania <em>Metamorfoz</em> Owidiusza w opracowaniu Millera nazywa Marsa synem Jowisza i Junony. |
-| <a id="st-v-father-2"></a>`v-father-2` | So do the lists of families of the gods in Hyginus. | Tak samo podają spisy boskich rodów u Hyginusa. |
+| <a id="st-v-father-3"></a>`v-father-3` | In Ovid's <em>Metamorphoses</em>, Mars himself calls Jupiter his father and Romulus Jupiter's grandson. | W <em>Metamorfozach</em> Owidiusza Mars sam nazywa Jowisza swoim ojcem, a Romulusa jego wnukiem. |
+| <a id="st-v-father-1"></a>`v-father-1` | Miller's index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno. | Indeks do wydania tego poematu w opracowaniu Millera i spisy boskich rodów u Hyginusa nazywają Marsa synem Jowisza i Junony. |
 
 ### Variant: Livy's doubt
 
@@ -144,7 +147,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-festivals-1"></a>`festivals-1` | The Equirria, horse races on his own field, were held near the end of February. | Ekwiria, wyścigi konne na jego własnym polu, odbywały się pod koniec lutego. |
+| <a id="st-festivals-1"></a>`festivals-1` | The Equirria, horse races on his own field, were held near the end of February, and a second time on 14 March. | Ekwiria, wyścigi konne na jego własnym polu, odbywały się pod koniec lutego i po raz drugi 14 marca. |
 | <a id="st-festivals-2"></a>`festivals-2` | On 1 June he had a festival; his temple stood outside the city's Capene Gate. | Dnia 1 czerwca miał swoje święto; jego świątynia stała poza miastem, za Bramą Kapeńską. |
 
 ## <a id="sec-citations"></a>Citations
@@ -165,11 +168,17 @@ Each citation of the page once, as the English and the Polish page print it.
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Romulus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Romulus |
 | Ovid, *Fasti* 5\.255–258, trans. Frazer | Owidiusz, *Fasti* 5\.255–258, przeł. Frazer (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 468 | *Metamorfozy (Miller), t. 2*, s. 468 |
+| Ovid, *Metamorphoses* 14\.806–811, trans. Miller | Owidiusz, *Metamorfozy* 14\.806–811, przeł. Miller (ang.) |
 | Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation) | Hyginus, *Fabulae, genealogie wstępne*, s. 12 (przekład własny) |
+| Ovid, *Metamorphoses* 4\.173–174, trans. Miller | Owidiusz, *Metamorfozy* 4\.173–174, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 464 | *Metamorfozy (Miller), t. 2*, s. 464 |
 | Ovid, *Fasti* 4\.129–130, trans. Frazer | Owidiusz, *Fasti* 4\.129–130, przeł. Frazer (ang.) |
 | Ovid, *Metamorphoses* 4\.171–172, trans. Miller | Owidiusz, *Metamorfozy* 4\.171–172, przeł. Miller (ang.) |
 | Ovid, *Fasti* 3\.11–24, trans. Frazer | Owidiusz, *Fasti* 3\.11–24, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 3\.11–42, trans. Frazer | Owidiusz, *Fasti* 3\.11–42, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 4\.55–56, trans. Frazer | Owidiusz, *Fasti* 4\.55–56, przeł. Frazer (ang.) |
+| Ovid, *Metamorphoses* 3\.131–133, trans. Miller | Owidiusz, *Metamorfozy* 3\.131–133, przeł. Miller (ang.) |
+| *Metamorphoses (Miller), vol. 2*, p. 499 | *Metamorfozy (Miller), t. 2*, s. 499 |
 | Ovid, *Fasti* 3\.72–86, trans. Frazer | Owidiusz, *Fasti* 3\.72–86, przeł. Frazer (ang.) |
 | Livy, *History of Rome* 1\.7.3, trans. Foster | Liwiusz, *Dzieje Rzymu* 1\.7.3, przeł. Foster (ang.) |
 | Livy, *History of Rome, Preface* 7, trans. Foster | Liwiusz, *Dzieje Rzymu, przedmowa* 7, przeł. Foster (ang.) |
@@ -202,6 +211,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Augustus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Augustus |
 | Ovid, *Fasti* 2\.857–861, trans. Frazer | Owidiusz, *Fasti* 2\.857–861, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 2\.1–2, trans. Frazer | Owidiusz, *Fasti* 2\.1–2, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 3\.1–4, trans. Frazer | Owidiusz, *Fasti* 3\.1–4, przeł. Frazer (ang.) |
+| Ovid, *Fasti* 3\.517–523, trans. Frazer | Owidiusz, *Fasti* 3\.517–523, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 6\.96–101, trans. Frazer | Owidiusz, *Fasti* 6\.96–101, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 6\.191–192, trans. Frazer | Owidiusz, *Fasti* 6\.191–192, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 3\.41–48, trans. Frazer | Owidiusz, *Fasti* 3\.41–48, przeł. Frazer (ang.) |
@@ -281,7 +292,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mars` | `pl` | `sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/mars` | `pl` | `sha256:a61f05fd8d84b9ed75d27c1af4aa6cceda709e4ac1b23016d7f865805e83d533` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:romulus` | `pl` | `sha256:267582986670877321e49b09401e7dc85b272e8713ada67a0cf41b8152938472`<br>recorded with `with: roman/mars` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:mars-relief-cleveland` | `pl` | `sha256:bce8b96d8ead8ba2aa91ae101fbbd112d03e75512df32c6097f7388c49e1647f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

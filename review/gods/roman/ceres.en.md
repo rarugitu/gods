@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/ceres`, [`content/gods/roman/ceres.yaml`](../../../content/gods/roman/ceres.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 43 (26 sentences, 4 domains, 3 symbols, 10 relatives)
-- **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 2 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 45 (27 sentences, 4 domains, 3 symbols, 11 relatives)
+- **Checker's verdicts:** 45 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 122; 122 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:38953bc37ad1e96e740d87db54ab12f8de488f808399400fb68325b872f716c1`
+- **Quoted passages:** 130; 130 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6`
 
 ## <a id="contents"></a>Contents
 
@@ -132,7 +132,7 @@ Nothing on this sheet is marked for attention.
 
 ## <a id="sec-symbols"></a>Symbols
 
-#### <a id="st-ears-of-corn"></a>`ears-of-corn`
+#### <a id="st-grain"></a>`grain`
 
 <strong>Symbol: ears of grain</strong>
 
@@ -142,7 +142,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 259.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Memmius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1040](https://archive.org/details/dictionaryofgree02smituoft/page/n1039/mode/1up) (printed 1026)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Memmius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1040](https://archive.org/details/dictionaryofgree02smituoft/page/n1039/mode/1up) (printed 1026)
 
   > represents Ceres sitting ; a serpent at her feet ; in her right hand, three ears of corn
 
@@ -196,7 +196,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
+- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
 
   > Ceres, the daughter of Saturn and Rhea, sister of Jupiter
 
@@ -206,7 +206,7 @@ Nothing on this sheet is marked for attention.
 
 #### <a id="st-parent-ops"></a>`parent-ops`
 
-<strong>Parents: Ops</strong>
+<strong>Parents: Ops<sup>→ roman/ops, no page yet</sup></strong>
 
 - Ovid, *Fasti* 6\.285–286, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 357](https://archive.org/details/fastiofovid0001jame/page/n356/mode/1up) (printed 319)
 
@@ -214,7 +214,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > his wife was Ops, his sister
 
@@ -224,19 +224,71 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-parent-rhea"></a>`parent-rhea`
+
+<strong>Parents: Rhea<sup>→ roman/rhea, no page yet</sup></strong>
+
+Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
+
+- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
+
+  > Ceres, the daughter of Saturn and Rhea
+
+  ✅ Found word for word on scan page 456.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-jupiter"></a>`sibling-jupiter`
 
 <strong>Siblings: Jupiter<sup>→ roman/jupiter</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
+- Ovid, *Metamorphoses* 5\.564–565, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 297](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n296/mode/1up) (printed 277)
+
+  > Jove, holding the balance between his brother and his grieving sister
+
+  ✅ Found word for word on scan page 297.
+
+- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
 
   > Ceres, the daughter of Saturn and Rhea, sister of Jupiter
 
   ✅ Found word for word on scan page 456.
 
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-sibling-neptune"></a>`sibling-neptune`
+
+<strong>Siblings: Neptune<sup>→ roman/neptune</sup></strong>
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+
+  > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+
+  ✅ Found word for word on scan page 500.
+
+  > also Juno, Ceres, and Vesta
+
+  ✅ Found word for word on scan page 500.
+
 ✅ **Checker: supported** (2026-12-24).
+
+#### <a id="st-sibling-pluto"></a>`sibling-pluto`
+
+<strong>Siblings: Pluto<sup>→ roman/pluto, no page yet</sup></strong>
+
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+
+  > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+
+  ✅ Found word for word on scan page 500.
+
+  > also Juno, Ceres, and Vesta
+
+  ✅ Found word for word on scan page 500.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-juno"></a>`sibling-juno`
 
@@ -266,38 +318,6 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st-sibling-neptune"></a>`sibling-neptune`
-
-<strong>Siblings: Neptune<sup>→ roman/neptune</sup></strong>
-
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
-
-  > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
-
-  ✅ Found word for word on scan page 500.
-
-  > also Juno, Ceres, and Vesta
-
-  ✅ Found word for word on scan page 500.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="st-sibling-pluto"></a>`sibling-pluto`
-
-<strong>Siblings: Pluto</strong>
-
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
-
-  > he was dethroned by his three sons (Jupiter, Neptune, and Pluto
-
-  ✅ Found word for word on scan page 500.
-
-  > also Juno, Ceres, and Vesta
-
-  ✅ Found word for word on scan page 500.
-
-✅ **Checker: supported** (2026-12-24).
-
 #### <a id="st-consort-jupiter"></a>`consort-jupiter`
 
 <strong>Unions: Jupiter<sup>→ roman/jupiter</sup></strong>
@@ -316,7 +336,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 295.
 
-- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
+- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
 
   > sister of Jupiter
 
@@ -330,7 +350,7 @@ Nothing on this sheet is marked for attention.
 
 #### <a id="st-child-proserpina"></a>`child-proserpina`
 
-<strong>Children: Proserpina</strong>
+<strong>Children: Proserpina<sup>→ roman/proserpina, no page yet</sup> · otherParent: `consort-jupiter`</strong>
 
 - Ovid, *Metamorphoses* 5\.376–395, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 285](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n284/mode/1up) (printed 265)
 
@@ -342,19 +362,19 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 285.
 
-- *Metamorphoses (Miller), vol. 2*, p. 487<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 497](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n496/mode/1up) (printed 487)
+- *Metamorphoses (Miller), vol. 2*, p. 487<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 497](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n496/mode/1up) (printed 487)
 
   > Proserpina, daughter of Ceres and Jupiter
 
   ✅ Found word for word on scan page 497.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-demeter"></a>`counterpart-demeter`
 
 <strong>Counterparts: Demeter<sup>→ greek/demeter</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily
 
@@ -380,7 +400,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 83.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The first temple of Ceres at Rome
 
@@ -398,7 +418,7 @@ Nothing on this sheet is marked for attention.
 
   ✅ Found word for word on scan page 357.
 
-- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
+- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
 
   > Ceres, the daughter of Saturn and Rhea, sister of Jupiter
 
@@ -452,7 +472,7 @@ Nothing on this sheet is marked for attention.
 
 <strong>According to Smith's <em>Dictionary</em>, the Romans received the worship of <ins>Demeter</ins><sup>→ greek/demeter</sup> from Sicily and gave her the name of Ceres.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The Romans received the worship of Demeter, to whom they applied the name of Ceres, from Sicily
 
@@ -828,21 +848,41 @@ Nothing on this sheet is marked for attention.
 
 ### <a id="var-v-rhea"></a>Variant `v-rhea`: Rhea as her mother
 
-Differs from [`parent-ops`](#st-parent-ops) (Relatives): Parents: Ops
+Differs from [`parent-ops`](#st-parent-ops) (Relatives): Parents: Ops<sup>→ roman/ops, no page yet</sup>
 
-Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ The main version has the higher-ranked source.
+Main version: rank 10 (`fasti`). This variant: rank 28 (`edition-notes`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`parent-rhea`](#st-parent-rhea).
 
 #### <a id="st-v-rhea-1"></a>`v-rhea-1`
 
 <strong>The index of Miller's edition of the <em>Metamorphoses</em> names Rhea as the mother of Ceres.</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
+- *Metamorphoses (Miller), vol. 2*, p. 446<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 456](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n455/mode/1up) (printed 446)
 
   > Ceres, the daughter of Saturn and Rhea
 
   ✅ Found word for word on scan page 456.
 
 ✅ **Checker: supported** (2026-12-24).
+
+### <a id="var-v-cerealia"></a>Variant `v-cerealia`: The date of the Cerealia
+
+Differs from [`festivals-1`](#st-festivals-1) (Festivals): In the <em>Fasti</em>, the games of Ceres came in April; at her festival, the Cerealia, horses raced in the Circus on 19 April.
+
+Main version: rank 10 (`fasti`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
+
+#### <a id="st-v-cerealia-1"></a>`v-cerealia-1`
+
+<strong>Smith's <em>Dictionary</em> places the festival of Ceres directly before that of the earth goddess on 15 April.</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Gaea<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 210](https://archive.org/details/dictionaryofgree02smituoft/page/n209/mode/1up) (printed 196)
+
+  > Her festival was celebrated on the 15th of April, immediately after that of Ceres
+
+  ✅ Found word for word on scan page 210.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -852,7 +892,7 @@ Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ Th
 
 <strong>According to Smith's <em>Dictionary</em>, the Roman dictator Postumius Albinus vowed her first temple in Rome in 496 BC, to avert a famine.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > The first temple of Ceres at Rome was vowed by the dictator A. Postumius Albinus, in b. c. 496, for the purpose of averting a famine
 
@@ -884,7 +924,7 @@ Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ Th
 
 <strong>Smith writes that a Greek priestess, usually from Naples or Velia, had care of her worship.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 20 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 979](https://archive.org/details/dictionaryofgre01smituoft/page/n978/mode/1up) (printed 961)
 
   > to a Greek priestess, who was usually taken from Naples or Velia
 
@@ -902,15 +942,41 @@ Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ Th
 
 #### <a id="st-festivals-1"></a>`festivals-1`
 
-<strong>Smith reports that her festival, the Cerealia, came directly before 15 April.</strong>
+<strong>In the <em>Fasti</em>, the games of Ceres came in April; at her festival, the Cerealia, horses raced in the Circus on 19 April.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Gaea<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 210](https://archive.org/details/dictionaryofgree02smituoft/page/n209/mode/1up) (printed 196)
+- Ovid, *Fasti* 4\.393–394, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 243](https://archive.org/details/fastiofovid0001jame/page/n242/mode/1up) (printed 205)
 
-  > Her festival was celebrated on the 15th of April, immediately after that of Ceres
+  > Next come the games of Ceres
 
-  ✅ Found word for word on scan page 210.
+  ✅ Found word for word on scan page 243.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Memmius<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1040](https://archive.org/details/dictionaryofgree02smituoft/page/n1039/mode/1up) (printed 1026)
+- Ovid, *Fasti* 4\.19–20, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 217](https://archive.org/details/fastiofovid0001jame/page/n216/mode/1up) (printed 179)
+
+  > thou hast in April matter of concern
+
+  ✅ Found word for word on scan page 217.
+
+- Ovid, *Fasti* 4\.677–682, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 263](https://archive.org/details/fastiofovid0001jame/page/n262/mode/1up) (printed 225), [scan page 265](https://archive.org/details/fastiofovid0001jame/page/n264/mode/1up) (printed 227)
+
+  > when you shall have counted the fourth day after the Ides, the Hyades will set
+
+  ✅ Found word for word on scan page 263.
+
+  > When the third morn shall have risen after the disappearance of the Hyades, the horses will be in the Circus, each
+
+  ✅ Found word for word on scan page 263.
+
+  > team in its separate stall
+
+  ✅ Found word for word on scan page 265.
+
+- Ovid, *Fasti* 4\.711–712, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 267](https://archive.org/details/fastiofovid0001jame/page/n266/mode/1up) (printed 229)
+
+  > a fox is burned at the festival of Ceres
+
+  ✅ Found word for word on scan page 267.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Memmius<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1040](https://archive.org/details/dictionaryofgree02smituoft/page/n1039/mode/1up) (printed 1026)
 
   > The date of the introduction of the Cerealia at Rome
 
@@ -920,7 +986,7 @@ Main version: rank 10 (`fasti`). This variant: rank 19 (`edition-notes`). ✅ Th
 
   ✅ Found word for word on scan page 1040.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-festivals-2"></a>`festivals-2`
 
@@ -1005,6 +1071,8 @@ The image has a record and an approval of its own.
 
 ## <a id="sec-flags"></a>Flags on the file as a whole
 
+- **Flag, answered** (drafter, 2026-12-26): The date of the Cerealia. By Ovid's count of days (Fasti 4.677–682) the races are on 19 April, and he goes on to the fox burned at the festival of Ceres. Smith (Gaea) puts the festival directly before 15 April. Recommended: Ovid, the higher rank, in the main version, and Smith as a variant. **Answer:** Ovid's date in the main version, Smith's as a variant (standing rule of the owner, 2026-12-24).
+
 - **Flag, answered** (checker, 2026-12-24): The page says corn, the page of Demeter says grain, and many readers take corn for maize. Recommended: grain in the running text and in the symbol (ears of grain); quotes stay as printed. **Answer:** Grain in the text and in the symbol; the quotes stay as printed (standing rule of the owner, 2026-12-24).
 
 - **Flag, answered** (checker, 2026-12-24): The statement it is set against, cyane-7, gives no number, so the variant contradicts nothing. Recommended: drop the variant, and let cyane-7 rest on Metamorphoses 5.523-538 alone, since the story is told as that of the Metamorphoses. **Answer:** The variant v-seeds is dropped and cyane-7 rests on the Metamorphoses alone; the flag stood at v-seeds-1 (standing rule of the owner, 2026-12-24).
@@ -1023,7 +1091,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/ceres` | `en` | `sha256:38953bc37ad1e96e740d87db54ab12f8de488f808399400fb68325b872f716c1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/ceres` | `en` | `sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:ceres-fresco-met` | `en` | `sha256:07274c479c0ae4d86fcaf0a4266002ce4695c0930837911543d9a63af5a83bcd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/ceres en` prints it from the content file.

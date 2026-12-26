@@ -5,18 +5,18 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/hathor`, [`content/gods/egyptian/hathor.yaml`](../../../content/gods/egyptian/hathor.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 56 (38 sentences, 5 domains, 4 symbols, 8 relatives, 1 cited name form)
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 56 (39 sentences, 5 domains, 4 symbols, 7 relatives, 1 cited name form)
 - **Checker's verdicts:** 55 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 1 answered
+- **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 146; 146 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:5f868dd8b61984680707c07a052b2a2db09d99ca5d09f11e46c473f6c514b346`
+- **Quoted passages:** 147; 147 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:e205f3f7d33d6ac2ee1d208b5f3de5ccfb7b2906f648ea52607d3a814579206f`
 
 ## <a id="contents"></a>Contents
 
-- [Needs attention](#attention) (1)
+- [Needs attention](#attention) (2)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -34,11 +34,12 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ## <a id="attention"></a>Needs attention
 
-1 statement to look at, the most serious first. Each links to its entry below.
+2 statements to look at, the most serious first. Each links to its entry below.
 
 | Statement | It says | Why it is listed |
 |---|---|---|
 | [`summary-1`](#st-summary-1)<br>Summary | Hathor, the scholars Budge and Müller write, is a goddess of the sky, of love and of music. | **Flag, answered** (checker, 2026-12-25): The sentence rests only on Budge and Müller (group B) and names neither (guide, sections 4.6 and 5; compare summary-1 of Maat). Recommended: “Hathor, the scholars Budge and Müller write, is a goddess of the sky, of love and of music.” The citations stay. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`v-ra-1`](#st-v-ra-1)<br>Variant: Mother or daughter of Ra | The <em>Book of the Dead</em> calls Hathor the daughter or eye of Ra, but a hymn in it calls her his mother. | **Flag, answered** (drafter, 2026-12-26): A relative “Ra, child” stood here for the hymn of Nekht (Book of the Dead, other-texts p. 15). The same hymn calls Nut his mother (p. 17), and it tells of no birth. Recommended by the guide, section 7, “What makes a relation”: the sentence stays, the relation goes. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
 
@@ -262,7 +263,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut</strong>
+<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 435<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 500](https://archive.org/details/cu31924092320500/page/n500/mode/1up)
 
@@ -270,7 +271,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-ra-consort"></a>`ra-consort`
 
@@ -302,27 +303,13 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-25).
 
-#### <a id="st-ra-child"></a>`ra-child`
-
-<strong>Children: Ra<sup>→ egyptian/ra</sup></strong>
-
-Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
-
-- *The Book of the Dead, texts outside the chapters*, p. 15, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 123](https://archive.org/details/bookofdeadenglis0001unse/page/n122/mode/1up) (printed 15)
-
-  > A Hymn or Praise To Ra by Nekht
-
-  ✅ Found word for word on scan page 123.
-
-  > “Disk within thy mother Hathor
-
-  ✅ Found word for word on scan page 123.
-
-✅ **Checker: supported** (2026-12-25).
-
 #### <a id="st-shu"></a>`shu`
 
-<strong>Children: Shu</strong>
+<strong>Children: Shu<sup>→ egyptian/shu, no page yet</sup> · otherParent: `ra-consort`</strong>
+
+Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
+
+The page of the relative does not record this. Reason given: The page of Ra holds five variants already, the most a page may have; its main version lets Ra bring Shu forth alone.
 
 - *The Book of the Dead (Budge), vol. 1*, p. 93<br>source `edition-notes` · rank 28 · group B · volume `book-of-the-dead-1` · [scan page 201](https://archive.org/details/bookofdeadenglis0001unse/page/n200/mode/1up) (printed 93)
 
@@ -330,11 +317,11 @@ Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-ehi"></a>`ehi`
 
-<strong>Children: Ehi</strong>
+<strong>Children: Ehi<sup>→ egyptian/ehi, no page yet</sup> · otherParent: `unknown`</strong>
 
 - Müller, *Egyptian Mythology*, p. 133<br>source `mueller` · rank 33 · group B · volume `mythology-of-all-races-12` · [scan page 163](https://archive.org/details/themythologyofal12alexuoft/page/n162/mode/1up) (printed 133)
 
@@ -342,11 +329,13 @@ Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
   ✅ Found word for word on scan page 163.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-aphrodite"></a>`aphrodite`
 
 <strong>Counterparts: Aphrodite<sup>→ greek/aphrodite</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 435<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 500](https://archive.org/details/cu31924092320500/page/n500/mode/1up)
 
@@ -358,7 +347,7 @@ Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
   ✅ Found word for word on scan page 500.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -992,7 +981,7 @@ Differs from [`ra`](#st-ra) (Relatives): Parents: Ra<sup>→ egyptian/ra</sup>
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
 
-Relatives that belong to this variant: [`ra-child`](#st-ra-child).
+No relative carries this variant. Reason given: The hymn addresses the sun god as being within his mother Hathor and calls Nut his mother too; it tells of no birth.
 
 #### <a id="st-v-ra-1"></a>`v-ra-1`
 
@@ -1023,6 +1012,38 @@ Relatives that belong to this variant: [`ra-child`](#st-ra-child).
   ✅ Found word for word on scan page 123.
 
 ✅ **Checker: supported** (2026-12-25).
+
+**Flag, answered** (drafter, 2026-12-26): A relative “Ra, child” stood here for the hymn of Nekht (Book of the Dead, other-texts p. 15). The same hymn calls Nut his mother (p. 17), and it tells of no birth. Recommended by the guide, section 7, “What makes a relation”: the sentence stays, the relation goes. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
+### <a id="var-v-shu"></a>Variant `v-shu`: Mother of Shu
+
+Differs from [`ra-consort`](#st-ra-consort) (Relatives): Unions: Ra<sup>→ egyptian/ra</sup>
+
+Main version: rank 28 (`edition-notes`). This variant: rank 28 (`edition-notes`). Both rest on the same source.
+
+Relatives that belong to this variant: [`shu`](#st-shu).
+
+#### <a id="st-v-shu-1"></a>`v-shu-1`
+
+<strong>Budge calls the god Shu the first-born son of Ra by Hathor; in the creation legend, he writes, one god brings Shu forth alone.</strong>
+
+- *The Book of the Dead (Budge), vol. 1*, p. 93<br>source `edition-notes` · rank 28 · group B · volume `book-of-the-dead-1` · [scan page 201](https://archive.org/details/bookofdeadenglis0001unse/page/n200/mode/1up) (printed 93)
+
+  > Shu was the first-born son of Ra, by the goddess Hathor
+
+  ✅ Found word for word on scan page 201.
+
+- *Legends of the Gods (Budge)*, p. xix<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 49](https://archive.org/details/india.history.resource.91924/page/n49/mode/1up) (printed XIX)
+
+  > Khepera had, in some form, union with his own shadow, and so begot
+
+  ✅ Found word for word on scan page 49.
+
+  > of the gods Shu and Tefaut
+
+  ✅ Found word for word on scan page 49.
+
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1256,7 +1277,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/hathor` | `en` | `sha256:5f868dd8b61984680707c07a052b2a2db09d99ca5d09f11e46c473f6c514b346` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/hathor` | `en` | `sha256:e205f3f7d33d6ac2ee1d208b5f3de5ccfb7b2906f648ea52607d3a814579206f` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hathor-panel-met` | `en` | `sha256:2cf7fe13518295f81b4dd60b799aaa9b5957066b1c3daa00639235c8dbab9853` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/hathor en` prints it from the content file.

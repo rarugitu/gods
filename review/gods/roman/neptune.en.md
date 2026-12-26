@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/neptune`, [`content/gods/roman/neptune.yaml`](../../../content/gods/roman/neptune.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Statements:** 45 (28 sentences, 2 domains, 1 symbol, 13 relatives, 1 cited name form)
-- **Checker's verdicts:** 44 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 5 answered
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 46 (28 sentences, 2 domains, 1 symbol, 14 relatives, 1 cited name form)
+- **Checker's verdicts:** 45 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 107; 107 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:260a64a1d9661cf0eef3e90fe487a4e004c0dc2000c32dfbf9771901838eda25`
+- **Quoted passages:** 114; 114 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:59f2fd647d55ab5ff1bc9d511a08a165c55552aeb2013f207dad7f2375164a16`
 
 ## <a id="contents"></a>Contents
 
@@ -29,6 +29,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Page template](#sec-template)
 - [Image](#sec-image)
 - [Glossary entries](#sec-glossary)
+- [Flags on the file as a whole](#sec-flags)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -55,7 +56,7 @@ Name forms that carry a citation:
 
 <strong>Other spelling: Saturnius (`la`, Latin)</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnius<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnius<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
   > that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune
 
@@ -79,7 +80,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 277.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > the chief marine divinity of the Romans
 
@@ -97,7 +98,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 75.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Equester<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 56](https://archive.org/details/dictionaryofgree02smituoft/page/n55/mode/1up) (printed 42)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Equester<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 56](https://archive.org/details/dictionaryofgree02smituoft/page/n55/mode/1up) (printed 42)
 
   > surname of several divinities, such as Poseidon (Neptune), who had created the horse, and in whose honour horse-races were held
 
@@ -123,7 +124,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 277.
 
-- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
+- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
 
   > the symbol of his power is the trident
 
@@ -153,9 +154,9 @@ Name forms that carry a citation:
 
 #### <a id="st-parent-ops"></a>`parent-ops`
 
-<strong>Parents: Ops</strong>
+<strong>Parents: Ops<sup>→ roman/ops, no page yet</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > his wife was Ops, his sister
 
@@ -169,25 +170,43 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 500.
 
-- Hyginus, *Fabulae, the opening genealogies*, p. 11 (our translation)<br>source `hyginus` · rank 23 · group C · volume `hyginus` · [scan page 73](https://archive.org/details/hyginifabulaeed01hygigoog/page/n72/mode/1up) (printed 11)
+- Hyginus, *Fabulae, the opening genealogies*, p. 11 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 73](https://archive.org/details/hyginifabulaeed01hygigoog/page/n72/mode/1up) (printed 11)
 
   > Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter
 
   ✅ Found word for word on scan page 73.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-jupiter"></a>`sibling-jupiter`
 
 <strong>Siblings: Jupiter<sup>→ roman/jupiter</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
+- Ovid, *Metamorphoses* 1\.274–275, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 41](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n40/mode/1up) (printed 21)
+
+  > The wrath of Jove is not content with the waters from his own sky ; his sea-god brother aids him
+
+  ✅ Found word for word on scan page 41.
+
+- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
 
   > Neptunus, the son of Saturn, brother of Jupiter and Pluto
 
   ✅ Found word for word on scan page 484.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-sibling-pluto"></a>`sibling-pluto`
+
+<strong>Siblings: Pluto<sup>→ roman/pluto, no page yet</sup></strong>
+
+- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
+
+  > Neptunus, the son of Saturn, brother of Jupiter and Pluto
+
+  ✅ Found word for word on scan page 484.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-juno"></a>`sibling-juno`
 
@@ -205,23 +224,11 @@ Name forms that carry a citation:
 
 ✅ **Checker: supported** (2026-12-24).
 
-#### <a id="st-sibling-pluto"></a>`sibling-pluto`
-
-<strong>Siblings: Pluto</strong>
-
-- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
-
-  > Neptunus, the son of Saturn, brother of Jupiter and Pluto
-
-  ✅ Found word for word on scan page 484.
-
-✅ **Checker: supported** (2026-12-24).
-
 #### <a id="st-sibling-ceres"></a>`sibling-ceres`
 
 <strong>Siblings: Ceres<sup>→ roman/ceres</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > by his three sons (Jupiter, Neptune, and Pluto
 
@@ -241,7 +248,7 @@ Name forms that carry a citation:
 
 <strong>Siblings: Vesta<sup>→ roman/vesta</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
+- *Metamorphoses (Miller), vol. 2*, p. 490<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 500](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n499/mode/1up) (printed 490)
 
   > by his three sons (Jupiter, Neptune, and Pluto
 
@@ -259,33 +266,51 @@ Name forms that carry a citation:
 
 #### <a id="st-consort-amphitrite"></a>`consort-amphitrite`
 
-<strong>Unions: Amphitrite</strong>
+<strong>Unions: Amphitrite<sup>→ roman/amphitrite, no page yet</sup></strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 436<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 446](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n445/mode/1up) (printed 436)
+- *Metamorphoses (Miller), vol. 2*, p. 436<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 446](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n445/mode/1up) (printed 436)
 
   > Amphitrite, daughter of Nereus, wife of Neptune, a sea-goddess
 
   ✅ Found word for word on scan page 446.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-salacia"></a>`consort-salacia`
 
-<strong>Unions: Salacia</strong>
+<strong>Unions: Salacia<sup>→ roman/salacia, no page yet</sup></strong>
 
 Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Salacia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 705](https://archive.org/details/dictionaryofgree03smituoft/page/n704/mode/1up) (printed 693)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Salacia<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 705](https://archive.org/details/dictionaryofgree03smituoft/page/n704/mode/1up) (printed 693)
 
   > the female divinity of the sea among the Romans, and the wife of Neptune
 
   ✅ Found word for word on scan page 705.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-calyce"></a>`consort-calyce`
+
+<strong>Unions: Calyce<sup>→ roman/calyce, no page yet</sup></strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cycnus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 927](https://archive.org/details/dictionaryofgre01smituoft/page/n926/mode/1up) (printed 909)
+
+  > A son of Poseidon by Calyce
+
+  ✅ Found word for word on scan page 927.
+
+- Hyginus, *Fabulae*, fab. 157, p. 14 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 76](https://archive.org/details/hyginifabulaeed01hygigoog/page/n75/mode/1up) (printed 14)
+
+  > Cyenus ex Calyce Hecatonis filia
+
+  ✅ Found word for word on scan page 76.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-messapus"></a>`child-messapus`
 
-<strong>Children: Messapus</strong>
+<strong>Children: Messapus<sup>→ roman/messapus, no page yet</sup> · otherParent: `unknown`</strong>
 
 - Virgil, *Aeneid* 7\.691–692, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 63](https://archive.org/details/virgil0002hrus/page/n62/mode/1up) (printed 51)
 
@@ -293,11 +318,11 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 63.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-cygnus"></a>`child-cygnus`
 
-<strong>Children: Cygnus</strong>
+<strong>Children: Cygnus<sup>→ roman/cygnus, no page yet</sup> · otherParent: `consort-calyce`</strong>
 
 - Ovid, *Metamorphoses* 12\.72–73, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 195](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n194/mode/1up) (printed 185)
 
@@ -305,25 +330,49 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 195.
 
-✅ **Checker: supported** (2026-12-24).
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cycnus<br>source `smith` · rank 29 · group B · volume `smith-1` · [scan page 927](https://archive.org/details/dictionaryofgre01smituoft/page/n926/mode/1up) (printed 909)
+
+  > A son of Poseidon by Calyce
+
+  ✅ Found word for word on scan page 927.
+
+- Hyginus, *Fabulae*, fab. 157, p. 14 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 76](https://archive.org/details/hyginifabulaeed01hygigoog/page/n75/mode/1up) (printed 14)
+
+  > Cyenus ex Calyce Hecatonis filia
+
+  ✅ Found word for word on scan page 76.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-triton"></a>`child-triton`
 
-<strong>Children: Triton</strong>
+<strong>Children: Triton<sup>→ roman/triton, no page yet</sup> · otherParent: `consort-amphitrite`</strong>
 
-- *Metamorphoses (Miller), vol. 2*, p. 497<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 507](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n506/mode/1up) (printed 497)
+- *Metamorphoses (Miller), vol. 2*, p. 497<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 507](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n506/mode/1up) (printed 497)
 
   > Triton, a sea-god, half man, half fish, son of Neptune
 
   ✅ Found word for word on scan page 507.
 
-✅ **Checker: supported** (2026-12-24).
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Triton<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1188](https://archive.org/details/dictionaryofgree03smituoft/page/n1187/mode/1up) (printed 1176)
+
+  > A son of Poseidon and Amphitrite (or Celaeno)
+
+  ✅ Found word for word on scan page 1188.
+
+- Hyginus, *Fabulae, the opening genealogies*, p. 12 (our translation)<br>source `hyginus` · rank 36 · group C · volume `hyginus` · [scan page 74](https://archive.org/details/hyginifabulaeed01hygigoog/page/n73/mode/1up) (printed 12)
+
+  > ex Neptuno et Àmphitrite Triton
+
+  ✅ Found word for word on scan page 74.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-poseidon"></a>`counterpart-poseidon`
 
 <strong>Counterparts: Poseidon<sup>→ greek/poseidon</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > In the Roman poets Neptunus is, completely identified with the Greek Poseidon
 
@@ -349,7 +398,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 525.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > the chief marine divinity of the Romans
 
@@ -371,7 +420,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 277.
 
-- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
+- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
 
   > Neptunus, the son of Saturn
 
@@ -389,7 +438,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
 <strong>According to Smith's <em>Dictionary</em>, the early Romans had little to do with the sea, and the Roman poets identify him completely with <ins>Poseidon</ins><sup>→ greek/poseidon</sup>.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > As the early Romans were not a maritime people, and had not much to do with the sea
 
@@ -615,7 +664,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 529.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Palinurus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 106](https://archive.org/details/dictionaryofgree03smituoft/page/n105/mode/1up) (printed 94)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Palinurus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 106](https://archive.org/details/dictionaryofgree03smituoft/page/n105/mode/1up) (printed 94)
 
   > and helmsman of Aeneas
 
@@ -721,7 +770,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 75.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Equester<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 56](https://archive.org/details/dictionaryofgree02smituoft/page/n55/mode/1up) (printed 42)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Equester<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 56](https://archive.org/details/dictionaryofgree02smituoft/page/n55/mode/1up) (printed 42)
 
   > surname of several divinities, such as Poseidon (Neptune), who had created the horse
 
@@ -809,7 +858,7 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
   ✅ Found word for word on scan page 313.
 
-- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 19 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
+- *Metamorphoses (Miller), vol. 2*, p. 474<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 484](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n483/mode/1up) (printed 474)
 
   > Neptunus, the son of Saturn
 
@@ -849,9 +898,9 @@ Belongs to the variant [`v-salacia`](#var-v-salacia), not to the main version.
 
 ### <a id="var-v-salacia"></a>Variant `v-salacia`: The wife of Neptune
 
-Differs from [`consort-amphitrite`](#st-consort-amphitrite) (Relatives): Unions: Amphitrite
+Differs from [`consort-amphitrite`](#st-consort-amphitrite) (Relatives): Unions: Amphitrite<sup>→ roman/amphitrite, no page yet</sup>
 
-Main version: rank 19 (`edition-notes`). This variant: rank 20 (`smith`). ✅ The main version has the higher-ranked source.
+Main version: rank 28 (`edition-notes`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
 Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
@@ -859,7 +908,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
 <strong>According to Smith's <em>Dictionary</em>, the wife of Neptune is Salacia, the goddess of the sea among the Romans.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Salacia<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 705](https://archive.org/details/dictionaryofgree03smituoft/page/n704/mode/1up) (printed 693)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Salacia<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 705](https://archive.org/details/dictionaryofgree03smituoft/page/n704/mode/1up) (printed 693)
 
   > the female divinity of the sea among the Romans, and the wife of Neptune
 
@@ -881,7 +930,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
   ✅ Found word for word on scan page 69.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > His temple stood in the Campus Martins
 
@@ -893,7 +942,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
 <strong>Smith adds that a Roman commander who sailed out with a fleet first offered him a sacrifice, which was thrown into the sea.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > When a Roman commander sailed out with a fleet, he first offered up a sacrifice to Neptunus, which was thrown into the sea
 
@@ -911,7 +960,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
 <strong>Smith writes that the day of Neptune's festival is not certain, but seems to have been 23 July.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > know with any certainty Avhat day in the year was set apart as the festival of Neptunus, though it seems to have been the 23rd of July
 
@@ -923,7 +972,7 @@ Relatives that belong to this variant: [`consort-salacia`](#st-consort-salacia).
 
 <strong>Smith adds that people made huts from the branches of trees, and probably feasted and drank in them.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 20 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Neptunus<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 1173](https://archive.org/details/dictionaryofgree02smituoft/page/n1172/mode/1up) (printed 1159)
 
   > the people formed tents
 
@@ -986,10 +1035,16 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:trident`](../greek/poseidon.en.md#g-trident) trident: approved by the checks on 2026-12-24
-- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-24
+- [`glossary:trident`](../greek/poseidon.en.md#g-trident) trident: approved by the checks on 2026-12-26
+- [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
 - [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
-- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-24
+- [`glossary:troy`](../greek/hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
+
+<sub>[↑ contents](#contents)</sub>
+
+## <a id="sec-flags"></a>Flags on the file as a whole
+
+- **Flag, answered** (drafter, 2026-12-26): The mother of Cygnus. Ovid names none. Smith (Cycnus, No. 2) names Calyce first, “Harpale, or Scamandrodice” beside her; Hyginus (Fabulae 157) names Calyce alone. Recommended: Calyce. **Answer:** Calyce is given as the mother (standing rule of the owner, 2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1005,7 +1060,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/neptune` | `en` | `sha256:260a64a1d9661cf0eef3e90fe487a4e004c0dc2000c32dfbf9771901838eda25` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/neptune` | `en` | `sha256:59f2fd647d55ab5ff1bc9d511a08a165c55552aeb2013f207dad7f2375164a16` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:neptune-bust-met` | `en` | `sha256:0dfccccfb51c2fdc9abc102179e1c4dda2f822d09db730b31202fb2c841df849` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/neptune en` prints it from the content file.

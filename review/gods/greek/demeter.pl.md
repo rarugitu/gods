@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](demeter.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/demeter`, [`content/gods/greek/demeter.yaml`](../../../content/gods/greek/demeter.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 51 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:8fac67c4f6127dea5be104d681c93021e4473152c17d124039d249bba0d8cd99`
+- **Fingerprint of the Polish text:** `sha256:c8d23a11c1f6ceeede617cd1e5dfd8a4488932a34ab64d7db6bcbd6aeefe55da`
 
 ## <a id="contents"></a>Contents
 
@@ -70,8 +70,10 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | Domain `harvest` | Harvest | Plony |
+| Domain `farming` | Farming | Rolnictwo |
 | Domain `fertility` | Fertility | Płodność |
 | Domain `mysteries` | Mysteries | Misteria |
+| Domain `laws` | Laws | Prawa |
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
 | Heading over relatives of kind `consort` | Unions | Związki |
@@ -191,8 +193,8 @@ Each citation of the page once, as the English and the Polish page print it.
 |---|---|
 | Hesiod, *Works and Days* 388–395, trans. Evelyn-White | Hezjod, *Prace i dni* 388–395, przeł. Evelyn-White (ang.) |
 | Hesiod, *Works and Days* 465–469, trans. Evelyn-White | Hezjod, *Prace i dni* 465–469, przeł. Evelyn-White (ang.) |
-| *Homeric Hymns* 2\.470–473, trans. Evelyn-White | *Hymny homeryckie* 2\.470–473, przeł. Evelyn-White (ang.) |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Demeter | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Demeter |
+| *Homeric Hymns* 2\.470–473, trans. Evelyn-White | *Hymny homeryckie* 2\.470–473, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 2\.470–476, trans. Evelyn-White | *Hymny homeryckie* 2\.470–476, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 2\.47–54, trans. Evelyn-White | *Hymny homeryckie* 2\.47–54, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 2\.4, trans. Evelyn-White | *Hymny homeryckie* 2\.4, przeł. Evelyn-White (ang.) |
@@ -335,7 +337,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/demeter` | `pl` | `sha256:8fac67c4f6127dea5be104d681c93021e4473152c17d124039d249bba0d8cd99` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/demeter` | `pl` | `sha256:c8d23a11c1f6ceeede617cd1e5dfd8a4488932a34ab64d7db6bcbd6aeefe55da` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:eleusis` | `pl` | `sha256:f73b882fa81c51de877113495d8cbdda16157a07e6bb51eff1c5947cae96c0e8`<br>recorded with `with: greek/demeter` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:demeter-figurine-cleveland` | `pl` | `sha256:c52bcd9df05a23cf741a841e808899e52534a2cd489522b3a7c000df65ce8eb9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

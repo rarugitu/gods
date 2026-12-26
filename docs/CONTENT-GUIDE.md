@@ -458,6 +458,21 @@ Everything in these tables was proposed by Claude. A doubtful form is settled by
 - Murray's *Iliad* and *Odyssey* print "Pallas" only in "Pallas Athene". In `hesiod`, "Pluto" is a daughter of Ocean, not Hades.
 - Hestia is not named in the *Iliad*, the *Odyssey* or their Polish translations (`absent` in those name maps).
 
+#### Greek and Roman people without a page, in Polish
+
+Settled with the data review of 2026-12-26 (translator and language checker) by modern Polish usage; `content/data/people.yaml` holds every name. The genitive stands in brackets.
+
+| English | Polish | Note |
+|---|---|---|
+| Tritonis, Diomede, Iphimedeia, Euryte, Hybris | Trytonis, Diomede, Ifimedeja, Euryte, Hybris | Not declined |
+| Chione, Cleobule, Calyce, Pleione | Chione, Kleobule, Kalyke, Plejone | Not declined |
+| Anticlia, Philyra, Alcmena, Metis | Antyklea (Antyklei), Filyra (Filyry), Alkmena (Alkmeny), Metyda (Metydy) | |
+| Ocresia, Eileithyia | Okrezja (Okrezji), Ejlejtyja (Ejlejtyi) | |
+| Otus, Ephialtes, Halirrhothius | Otos (Otosa), Efialtes (Efialtesa), Halirrotios (Halirrotiosa) | |
+| Amyclas, Typhaon | Amyklas (Amyklasa), Tyfaon (Tyfaona) | |
+| Majesty (Ovid) | bogini Majestatu | A description, which shows the link with *maj* |
+| Cerealia, the Circus | Cerealia (Cerealiów), Cyrk | The Circus in Rome has a capital letter |
+
 ### Roman
 
 | ID | English | Polish (genitive) | Original (la) | Other spellings |

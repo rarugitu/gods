@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/osiris`, [`content/gods/egyptian/osiris.yaml`](../../../content/gods/egyptian/osiris.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
-- **Statements:** 77 (52 sentences, 5 domains, 4 symbols, 15 relatives, 1 cited name form)
-- **Checker's verdicts:** 76 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Statements:** 81 (55 sentences, 5 domains, 4 symbols, 16 relatives, 1 cited name form)
+- **Checker's verdicts:** 80 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 199; 199 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:ba3fe4f2810702a7407747ba1c1fde818b093aeec461b6c0c7fdc8892d23bc96`
+- **Quoted passages:** 213; 213 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:ddba62c2efa3acabcc2bb307ec079cfcaee8fd5df30db6afb721758e3007d43f`
 
 ## <a id="contents"></a>Contents
 
@@ -265,7 +265,17 @@ Name forms that carry a citation:
 
 #### <a id="st-geb"></a>`geb`
 
-<strong>Parents: Geb</strong>
+<strong>Parents: Geb<sup>→ egyptian/geb, no page yet</sup></strong>
+
+- *The Book of the Dead, texts outside the chapters*, p. 18, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 126](https://archive.org/details/bookofdeadenglis0001unse/page/n125/mode/1up) (printed 18)
+
+  > Glory be to Osiris Un-nefer
+
+  ✅ Found word for word on scan page 126.
+
+  > engendered by Seb
+
+  ✅ Found word for word on scan page 126.
 
 - *The Book of the Dead*, ch. 128, p. 387, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 183](https://archive.org/details/bookofdeadenglis0002unse/page/n182/mode/1up) (printed 387)
 
@@ -277,11 +287,21 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 183.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut</strong>
+<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+
+- *The Book of the Dead, texts outside the chapters*, p. 18, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 126](https://archive.org/details/bookofdeadenglis0001unse/page/n125/mode/1up) (printed 18)
+
+  > Glory be to Osiris Un-nefer
+
+  ✅ Found word for word on scan page 126.
+
+  > Eldest son of the (2) womb of Nut
+
+  ✅ Found word for word on scan page 126.
 
 - *The Book of the Dead*, ch. 128, p. 387, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 183](https://archive.org/details/bookofdeadenglis0002unse/page/n182/mode/1up) (printed 387)
 
@@ -293,7 +313,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 183.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-ra"></a>`ra`
 
@@ -301,21 +321,23 @@ Name forms that carry a citation:
 
 Belongs to the variant [`v-ra`](#var-v-ra), not to the main version.
 
-- *The Book of the Dead*, ch. 175, p. 598, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 86](https://archive.org/details/bookofdeadenglis0003unse/page/n85/mode/1up) (printed 598)
+- *The Book of the Dead*, ch. 17, p. 94, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-1` · [scan page 202](https://archive.org/details/bookofdeadenglis0001unse/page/n201/mode/1up) (printed 94)
 
-  > Osiris, thou hast done for me that which thy father
+  > of the meeting of the dead Osiris with his father Ra
 
-  ✅ Found word for word on scan page 86.
+  ✅ Found word for word on scan page 202.
 
-  > Ra did for thee
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
 
-  ✅ Found word for word on scan page 86.
+  > Osiris and Aroueris were from Helios
 
-✅ **Checker: supported** (2026-12-25).
+  ✅ Found word for word on scan page 302.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Parents: Shu</strong>
+<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -325,11 +347,11 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-tefnut"></a>`tefnut`
 
-<strong>Parents: Tefnut</strong>
+<strong>Parents: Tefnut<sup>→ egyptian/tefnut, no page yet</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -339,7 +361,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-isis"></a>`isis`
 
@@ -397,7 +419,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 #### <a id="st-horus-the-elder"></a>`horus-the-elder`
 
-<strong>Siblings: Horus the Elder</strong>
+<strong>Siblings: Horus the Elder<sup>→ egyptian/horus-the-elder, no page yet</sup></strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278), [scan page 301](https://archive.org/details/thricegreatesthe01hermuoft/page/n300/mode/1up) (printed 279)
 
@@ -417,7 +439,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-isis-consort"></a>`isis-consort`
 
@@ -459,23 +481,27 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 #### <a id="st-horus"></a>`horus`
 
-<strong>Children: Horus<sup>→ egyptian/horus</sup></strong>
+<strong>Children: Horus<sup>→ egyptian/horus</sup> · otherParent: `isis-consort`</strong>
 
 - *Legends of the Gods*, p. 105, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 231](https://archive.org/details/india.history.resource.91924/page/n231/mode/1up) (printed 105)
 
-  > the coming of Horus, the son of Osiris
+  > the coming of Horus, the son of Osiris, whose heart is firmly stablished, the triumphant one, the son of Isis
 
   ✅ Found word for word on scan page 231.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-anubis"></a>`anubis`
 
-<strong>Children: Anubis<sup>→ egyptian/anubis</sup></strong>
+<strong>Children: Anubis<sup>→ egyptian/anubis</sup> · otherParent: `nephthys-consort`</strong>
 
 - Plutarch, *On Isis and Osiris* 14, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 306](https://archive.org/details/thricegreatesthe01hermuoft/page/n305/mode/1up) (printed 284)
 
   > Osiris in ignorance had fallen in love and united him- self with her sister
+
+  ✅ Found word for word on scan page 306.
+
+  > wreath which he had left behind with Nephthys
 
   ✅ Found word for word on scan page 306.
 
@@ -493,11 +519,33 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 27.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-horus-the-elder-child"></a>`horus-the-elder-child`
+
+<strong>Children: Horus the Elder<sup>→ egyptian/horus-the-elder, no page yet</sup> · otherParent: `isis-consort`</strong>
+
+Belongs to the variant [`v-elder`](#var-v-elder), not to the main version.
+
+The page of the relative does not record this. Reason given: The page of Isis holds five variants already, the most a page may have.
+
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
+
+  > Isis and Osiris being in love with each other, united even before they were born
+
+  ✅ Found word for word on scan page 302.
+
+  > Some, moreover, say that Aroueris thus came to birth, and that he is called Elder Horus by Egyptians
+
+  ✅ Found word for word on scan page 302.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-dionysus"></a>`dionysus`
 
 <strong>Counterparts: Dionysus<sup>→ greek/dionysus</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Herodotus, *History* 2\.144, trans. Macaulay<br>source `herodotus` · rank 25 · group A · volume `herodotus-1` · [scan page 198](https://archive.org/details/historyofherodo01hero/page/n197/mode/1up) (printed 184)
 
@@ -505,11 +553,13 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 198.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-hades"></a>`hades`
 
 <strong>Counterparts: Hades<sup>→ greek/hades</sup></strong>
+
+The page of the relative does not record this. Reason given: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
 
 - Plutarch, *On Isis and Osiris* 78, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 384](https://archive.org/details/thricegreatesthe01hermuoft/page/n383/mode/1up) (printed 362)
 
@@ -521,7 +571,7 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
   ✅ Found word for word on scan page 384.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-26).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1049,6 +1099,22 @@ Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
 ✅ **Checker: supported** (2026-12-25).
 
+#### <a id="st-raised-9"></a>`raised-9`
+
+<strong>In Plutarch’s story, however, Horus is already being brought up when Set tears the body.</strong>
+
+- Plutarch, *On Isis and Osiris* 18, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 310](https://archive.org/details/thricegreatesthe01hermuoft/page/n309/mode/1up) (printed 288)
+
+  > Isis had gone a journey to her son Horus, who was being reared at Boutos
+
+  ✅ Found word for word on scan page 310.
+
+  > recognising the body, tore it into fourteen pieces
+
+  ✅ Found word for word on scan page 310.
+
+✅ **Checker: supported** (2026-12-26).
+
 #### <a id="st-raised-5"></a>`raised-5`
 
 <strong>The <em>Book of the Dead</em>, the scholar Budge writes, is a funeral work that scribes copied for rich and poor alike.</strong>
@@ -1361,6 +1427,28 @@ Relatives that belong to this variant: [`ra`](#st-ra).
 
 **Flag, answered** (checker, 2026-12-25): The title says “sun god”, the sentence does not, and Ra comes in here for the first time without a word on who he is (guide, section 3). Recommended: “In two spells of the \*Book of the Dead\* his father is the sun god \[\[egyptian/ra\|Ra\]\], not Geb.”, with the citation of edition-notes, legends-of-the-gods p. 53 (scan page 179, “were the three principal forms of the Sun- god”), that summary-5 of the page of Isis has. The number of words stays the same. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
+#### <a id="st-v-ra-2"></a>`v-ra-2`
+
+<strong>Plutarch too makes him a son of the sun god, whom he calls Helios.</strong>
+
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
+
+  > Osiris and Aroueris were from Helios
+
+  ✅ Found word for word on scan page 302.
+
+- *Legends of the Gods (Budge)*, p. 215<br>source `edition-notes` · rank 28 · group B · volume `legends-of-the-gods` · [scan page 341](https://archive.org/details/india.history.resource.91924/page/n341/mode/1up) (printed 215)
+
+  > was discovered by Helios
+
+  ✅ Found word for word on scan page 341.
+
+  > Le, Ra, o7 Rie
+
+  ✅ Found word for word on scan page 341.
+
+✅ **Checker: supported** (2026-12-26).
+
 ### <a id="var-v-shu"></a>Variant `v-shu`: Son of Shu and Tefnut
 
 Differs from [`summary-2`](#st-summary-2) (Summary): He is the first-born son of the earth god Geb and the sky goddess Nut.
@@ -1394,6 +1482,30 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
   ✅ Found word for word on scan page 139.
 
 ✅ **Checker: supported** (2026-12-25).
+
+### <a id="var-v-elder"></a>Variant `v-elder`: Father of Horus the Elder
+
+Differs from [`horus-the-elder`](#st-horus-the-elder) (Relatives): Siblings: Horus the Elder<sup>→ egyptian/horus-the-elder, no page yet</sup>
+
+Main version: rank 23 (`isis-and-osiris`). This variant: rank 23 (`isis-and-osiris`). Both rest on the same source.
+
+Relatives that belong to this variant: [`horus-the-elder-child`](#st-horus-the-elder-child).
+
+#### <a id="st-v-elder-1"></a>`v-elder-1`
+
+<strong>Some, Plutarch writes, make Horus the Elder a son of Osiris and Isis, who united before they were born.</strong>
+
+- Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 302](https://archive.org/details/thricegreatesthe01hermuoft/page/n301/mode/1up) (printed 280)
+
+  > Isis and Osiris being in love with each other, united even before they were born
+
+  ✅ Found word for word on scan page 302.
+
+  > Some, moreover, say that Aroueris thus came to birth, and that he is called Elder Horus by Egyptians
+
+  ✅ Found word for word on scan page 302.
+
+✅ **Checker: supported** (2026-12-26).
 
 ### <a id="var-v-death"></a>Variant `v-death`: Struck down or drowned
 
@@ -1775,7 +1887,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-djed"></a>Djed pillar (`glossary:djed`)
 
 - **File:** [`content/glossary/djed.yaml`](../../../content/glossary/djed.yaml) · Object · Egyptian
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Djed pillar
 
 #### <a id="g-djed--g1"></a>`g1`
@@ -1827,6 +1939,40 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ✅ **Checker: supported** (2026-12-25).
 
 **Flag, answered** (checker, 2026-12-25): The words cited are Budge's footnote 2 on p. 116, not the text of chapter 18, and a footnote must be cited as \`edition-notes\` (\`book-of-the-dead-1\`, p. 116, the same scan page 224). Recommended: change the citation so, and say “at Mendes”, as the note does. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
+
+#### <a id="g-djed--g3"></a>`g3`
+
+<strong>In two other places he names the city of Busiris instead.</strong>
+
+- *The Book of the Dead (Budge), vol. 1*, p. lxix<br>source `edition-notes` · rank 28 · group B · volume `book-of-the-dead-1` · [scan page 81](https://archive.org/details/bookofdeadenglis0001unse/page/n80/mode/1up) (printed LXIX)
+
+  > near Tattu, or Busiris
+
+  ✅ Found word for word on scan page 81.
+
+  > here that the solemn ceremony of setting up the
+
+  ✅ Found word for word on scan page 81.
+
+  > backbone of Osiris, was performed each year
+
+  ✅ Found word for word on scan page 81.
+
+- Budge, *The Gods of the Egyptians, vol. 2*, p. 122<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 194](https://archive.org/details/godsofegyptianso02budg/page/n193/mode/1up) (printed 122)
+
+  > in Tettu the reconstruction of
+
+  ✅ Found word for word on scan page 194.
+
+  > the solemn ceremony of setting up his backbone was performed
+
+  ✅ Found word for word on scan page 194.
+
+  > Busiris by the Greeks
+
+  ✅ Found word for word on scan page 194.
+
+✅ **Checker: supported** (2026-12-26).
 
 ### <a id="g-ennead"></a>Ennead (`glossary:ennead`)
 
@@ -1985,10 +2131,10 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/osiris` | `en` | `sha256:ba3fe4f2810702a7407747ba1c1fde818b093aeec461b6c0c7fdc8892d23bc96` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `egyptian/osiris` | `en` | `sha256:ddba62c2efa3acabcc2bb307ec079cfcaee8fd5df30db6afb721758e3007d43f` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:ammit` | `en` | `sha256:6599188a44699555ea463e4df22892172f64c5807c9dde83e6b301e0446c4612`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:apis` | `en` | `sha256:e238f1c682d33897b334acd7d2a6ac1706303a358ae115e7fc7098ba003f85d1`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
-| `glossary:djed` | `en` | `sha256:2328c9e1bcae89e706ae5a7d935b70a5f33b3e1d1036071a48607875d530f856`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `glossary:djed` | `en` | `sha256:744fb97981d5f7036b95141bd86593ac086cc948b90c88df249084a8f6950110`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:ennead` | `en` | `sha256:0ebd7b6eb20ba20b79d3338dc9e809cb12501a7b183da1a006046e8a97955697`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:field-of-reeds` | `en` | `sha256:170811eb7463501435c54ac6a4e50f369c5e7bd9d04000accd78ef3ddb2edb78`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:osiris-statuette-cleveland` | `en` | `sha256:772ea384276c896985769679535e8e4e7590b5753db36fdd8dd796094eaed802` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |

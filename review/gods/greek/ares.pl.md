@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](ares.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/ares`, [`content/gods/greek/ares.yaml`](../../../content/gods/greek/ares.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 42 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 43 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:52c32a69a71aadb81dd4de5f622fca28ee865fdef978276bb752a4c4aa4f8cf6`
+- **Fingerprint of the Polish text:** `sha256:73c70a7bfe62c78faee59166bc18371901c315a8c6b50942c6c36379bd56bb05`
 
 ## <a id="contents"></a>Contents
 
@@ -153,6 +153,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-trial-2"></a>`trial-2` | Halirrhothius, a son of Poseidon, tries to rape Alcippe, and Ares kills him. | Halirrotios, syn Posejdona, próbuje zgwałcić Alkippe, a Ares go zabija. |
 | <a id="st-trial-3"></a>`trial-3` | Poseidon accuses Ares, who is tried in the Areopagus before the twelve gods and acquitted. | Posejdon oskarża Aresa, który staje na Areopagu przed sądem dwunastu bogów i zostaje uniewinniony. |
 | <a id="st-trial-4"></a>`trial-4` | Frazer, the translator of Apollodorus, notes that the name Areopagus was commonly supposed to mean “the hill of Ares”. | Frazer, tłumacz Apollodorosa, zauważa, że nazwa Areopag miała, jak powszechnie sądzono, znaczyć „wzgórze Aresa”. |
+| <a id="st-trial-6"></a>`trial-6` | Perhaps, Frazer adds, the name more probably meant “the hill of curses”. | Być może, dodaje Frazer, nazwa ta raczej znaczyła „wzgórze klątw”. |
 | <a id="st-trial-5"></a>`trial-5` | According to Smith's <em>Dictionary</em>, the name was believed to come from this trial. | Według <em>Słownika</em> Smitha wierzono, że nazwa ta pochodzi od tego sądu. |
 
 ### Variant: The parents of Harmonia
@@ -221,6 +222,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Apollodorus, *The Library* 3\.4.1, trans. Frazer | Apollodoros, *Biblioteka* 3\.4.1, przeł. Frazer (ang.) |
 | Apollodorus, *The Library* 3\.14.1, trans. Frazer | Apollodoros, *Biblioteka* 3\.14.1, przeł. Frazer (ang.) |
 | *Apollodorus, The Library (Frazer), vol. 2*, pp. 81–82 | *Apollodoros, Biblioteka (Frazer), t. 2*, s. 81–82 |
+| *Apollodorus, The Library (Frazer), vol. 2*, p. 82 | *Apollodoros, Biblioteka (Frazer), t. 2*, s. 82 |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Harmonia | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Harmonia |
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Cadmus | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Cadmus |
 
@@ -283,7 +285,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/ares` | `pl` | `sha256:52c32a69a71aadb81dd4de5f622fca28ee865fdef978276bb752a4c4aa4f8cf6` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/ares` | `pl` | `sha256:73c70a7bfe62c78faee59166bc18371901c315a8c6b50942c6c36379bd56bb05` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:ares-drawing-chicago` | `pl` | `sha256:215b6dc1a95179fa5e1d16a59f71d9a0a0473accd08e8bca713915b2767525c2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/ares pl` prints it from the content file.

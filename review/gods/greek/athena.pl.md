@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](athena.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/athena`, [`content/gods/greek/athena.yaml`](../../../content/gods/greek/athena.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
-- **Sentences:** 56 · **texts without a Polish form:** 0
-- **Notes of the language check:** 0 open · 1 answered
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **Sentences:** 58 · **texts without a Polish form:** 0
+- **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:631c0086a43d6ea5303d296bf83ed7a222ff50cc25cee4a224b73dc66f1754b7`
+- **Fingerprint of the Polish text:** `sha256:f541a7117bddb0a27a42a0675ce7f40e36d8155134ab9e512f4218932a8729fd`
 
 ## <a id="contents"></a>Contents
 
@@ -43,6 +43,7 @@ Nothing on this sheet is marked for attention.
 | Relative `parent-metis` | Metis | Metyda |
 | Relative `parent-pallas` | Pallas | Pallas |
 | Relative `parent-poseidon` | Poseidon | Posejdon |
+| Relative `parent-tritonis` | Tritonis | Trytonis |
 | Relative `counterpart-minerva` | Minerva | Minerwa |
 | Title of the myth `birth` | Born from the head of Zeus | Zrodzona z głowy Zeusa |
 | Title of the myth `attica` | The olive tree of Attica | Drzewo oliwne Attyki |
@@ -66,6 +67,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 Notes of the language check on names, labels and the file:
 
+- The file as a whole: **Flag, answered** (drafter, 2026-12-26): Which Polish form has Tritonis, the mother of Athena in the Libyan version? Recommended: Trytonis, not declined, like Tryton for the river. **Answer:** Trytonis is taken. (standing rule of the owner, 2026-12-24)
 - The file as a whole: **Flag, answered** (translator, 2026-12-24): Polish names that the guide does not list, on this page and in the entry on Perseus: Erichtonios, Erechteusz, Attyda (Atthis), Kranaos, Tydeus, Diomedes, Danae, Akrizjos, Polidektes, Serifos, and Tryton for the river, which the English calls Trito after Hesiod and Triton after Apollodorus. Which forms? Recommended: these. Attyda follows Metyda and Tetyda and is not to be taken for the god Attis; the river has one Polish name, always with the word „rzeka”, so that it is not taken for the son of Poseidon. **Answer:** These forms are taken; later Greek pages follow them (standing rule of the owner, 2026-12-24).
 
 ## <a id="sec-sentences"></a>Sentences
@@ -165,7 +167,14 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-father-1"></a>`v-father-1` | Smith's <em>Dictionary</em> also reports traditions in which the father of Athena is the winged giant Pallas, or Poseidon. | <em>Słownik</em> Smitha podaje też tradycje, według których ojcem Ateny jest skrzydlaty olbrzym Pallas albo Posejdon. |
+| <a id="st-v-father-1"></a>`v-father-1` | Smith's <em>Dictionary</em> also reports a tradition in which the father of Athena is the winged giant Pallas. | <em>Słownik</em> Smitha podaje też tradycję, według której ojcem Ateny jest skrzydlaty olbrzym Pallas. |
+
+### Variant: v-poseidon
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-poseidon-1"></a>`v-poseidon-1` | In a third tradition, which Smith's <em>Dictionary</em> places in Libya, Athena is a daughter of <ins>Poseidon</ins><sup>→ greek/poseidon</sup> and Tritonis. | Według trzeciej tradycji, którą <em>Słownik</em> Smitha umieszcza w Libii, Atena jest córką <ins>Posejdona</ins><sup>→ greek/poseidon</sup> i Trytonis. |
+| <a id="st-v-poseidon-2"></a>`v-poseidon-2` | She once becomes angry with her father and goes to Zeus, who makes her his own daughter. | Pewnego razu gniewa się ona na ojca i idzie do Zeusa, a ten czyni ją własną córką. |
 
 ### Variant: v-atthis
 
@@ -329,7 +338,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/athena` | `pl` | `sha256:631c0086a43d6ea5303d296bf83ed7a222ff50cc25cee4a224b73dc66f1754b7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/athena` | `pl` | `sha256:f541a7117bddb0a27a42a0675ce7f40e36d8155134ab9e512f4218932a8729fd` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:perseus` | `pl` | `sha256:0d97b036fe24a854dd17807581a351e6f43ba51d04a421172fd84316950c7ad5`<br>recorded with `with: greek/athena` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:athena-lekythos-cleveland` | `pl` | `sha256:4c654db5e997f3b76dd40017dbf90a7833dfe431882a3a339a7e9218137c493d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Statements:** 97 (59 sentences, 5 domains, 4 symbols, 29 relatives)
 - **Checker's verdicts:** 97 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 10 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 227; 227 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:6d79c12534108175df256adfbd8315a5838fd4cf61b296223f6e59a0abe8330d`
+- **Quoted passages:** 229; 229 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:354478a07542edc68663baaf96fdb1788924429ba2efa28263a97eb7b5137872`
 
 ## <a id="contents"></a>Contents
 
@@ -221,7 +221,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 271.
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
 
   > At Dodona Zeus was mainly a prophetic god, and the oaktree was sacred to him
 
@@ -235,7 +235,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos</strong>
+<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -247,11 +247,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-parent-rhea"></a>`parent-rhea`
 
-<strong>Parents: Rhea</strong>
+<strong>Parents: Rhea<sup>→ greek/rhea, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -263,7 +263,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-sibling-hestia"></a>`sibling-hestia`
 
@@ -391,7 +391,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-metis"></a>`consort-metis`
 
-<strong>Unions: Metis</strong>
+<strong>Unions: Metis<sup>→ greek/metis, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 886–893, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 199](https://archive.org/details/hesiodhomerichym00hesi_0/page/n198/mode/1up) (printed 143), [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -399,11 +399,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 199.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-themis"></a>`consort-themis`
 
-<strong>Unions: Themis</strong>
+<strong>Unions: Themis<sup>→ greek/themis, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 901–906, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -417,11 +417,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 199.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-eurynome"></a>`consort-eurynome`
 
-<strong>Unions: Eurynome</strong>
+<strong>Unions: Eurynome<sup>→ greek/eurynome, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 907–911, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -435,7 +435,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 199.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-demeter"></a>`consort-demeter`
 
@@ -457,7 +457,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-mnemosyne"></a>`consort-mnemosyne`
 
-<strong>Unions: Mnemosyne</strong>
+<strong>Unions: Mnemosyne<sup>→ greek/mnemosyne, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 53–62, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 139](https://archive.org/details/hesiodhomerichym00hesi_0/page/n138/mode/1up) (printed 83)
 
@@ -469,11 +469,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-leto"></a>`consort-leto`
 
-<strong>Unions: Leto</strong>
+<strong>Unions: Leto<sup>→ greek/leto, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -481,11 +481,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-maia"></a>`consort-maia`
 
-<strong>Unions: Maia</strong>
+<strong>Unions: Maia<sup>→ greek/maia, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 938–939, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -493,11 +493,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-semele"></a>`consort-semele`
 
-<strong>Unions: Semele</strong>
+<strong>Unions: Semele<sup>→ glossary:semele</sup></strong>
 
 - Hesiod, *Theogony* 940–942, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -515,11 +515,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 489.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-consort-alcmene"></a>`consort-alcmene`
 
-<strong>Unions: Alcmene</strong>
+<strong>Unions: Alcmene<sup>→ greek/alcmene, no page yet</sup></strong>
 
 - Hesiod, *Theogony* 943–944, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -527,11 +527,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-athena"></a>`child-athena`
 
-<strong>Children: Athena<sup>→ greek/athena</sup></strong>
+<strong>Children: Athena<sup>→ greek/athena</sup> · otherParent: `consort-metis`</strong>
 
 - Hesiod, *Theogony* 11–13, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 135](https://archive.org/details/hesiodhomerichym00hesi_0/page/n134/mode/1up) (printed 79)
 
@@ -539,11 +539,21 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 135.
 
-✅ **Checker: supported** (2026-12-23).
+- Hesiod, *Theogony* 886–893, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 199](https://archive.org/details/hesiodhomerichym00hesi_0/page/n198/mode/1up) (printed 143)
+
+  > made; Metis his wife first
+
+  ✅ Found word for word on scan page 199.
+
+  > about to bring forth the goddess bright-eyed Athene
+
+  ✅ Found word for word on scan page 199.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-apollo"></a>`child-apollo`
 
-<strong>Children: Apollo<sup>→ greek/apollo</sup></strong>
+<strong>Children: Apollo<sup>→ greek/apollo</sup> · otherParent: `consort-leto`</strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -551,11 +561,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-artemis"></a>`child-artemis`
 
-<strong>Children: Artemis<sup>→ greek/artemis</sup></strong>
+<strong>Children: Artemis<sup>→ greek/artemis</sup> · otherParent: `consort-leto`</strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -563,11 +573,29 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-hebe"></a>`child-hebe`
+
+<strong>Children: Hebe<sup>→ greek/hebe, no page yet</sup> · otherParent: `consort-hera`</strong>
+
+- Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
+
+  > Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia
+
+  ✅ Found word for word on scan page 203.
+
+- Hesiod, *Theogony* 950–953, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
+
+  > made Hebe the child of great Zeus and gold-shod Hera his shy wife in snowy Olympus
+
+  ✅ Found word for word on scan page 205.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-ares"></a>`child-ares`
 
-<strong>Children: Ares<sup>→ greek/ares</sup></strong>
+<strong>Children: Ares<sup>→ greek/ares</sup> · otherParent: `consort-hera`</strong>
 
 - Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
 
@@ -581,11 +609,29 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 79.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-eileithyia"></a>`child-eileithyia`
+
+<strong>Children: Eileithyia<sup>→ greek/eileithyia, no page yet</sup> · otherParent: `consort-hera`</strong>
+
+- Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
+
+  > Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia
+
+  ✅ Found word for word on scan page 203.
+
+- Apollodorus, *The Library* 1\.3.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 79](https://archive.org/details/apollodoruslibra01apol/page/n78/mode/1up) (printed 15)
+
+  > Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
+
+  ✅ Found word for word on scan page 79.
+
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-hermes"></a>`child-hermes`
 
-<strong>Children: Hermes<sup>→ greek/hermes</sup></strong>
+<strong>Children: Hermes<sup>→ greek/hermes</sup> · otherParent: `consort-maia`</strong>
 
 - Hesiod, *Theogony* 938–939, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -593,11 +639,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-dionysus"></a>`child-dionysus`
 
-<strong>Children: Dionysus<sup>→ greek/dionysus</sup></strong>
+<strong>Children: Dionysus<sup>→ greek/dionysus</sup> · otherParent: `consort-semele`</strong>
 
 - Hesiod, *Theogony* 940–942, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -615,11 +661,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 489.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-hephaestus"></a>`child-hephaestus`
 
-<strong>Children: Hephaestus<sup>→ greek/hephaestus</sup></strong>
+<strong>Children: Hephaestus<sup>→ greek/hephaestus</sup> · otherParent: `consort-hera`</strong>
 
 Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main version.
 
@@ -645,11 +691,11 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 73.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-persephone"></a>`child-persephone`
 
-<strong>Children: Persephone</strong>
+<strong>Children: Persephone<sup>→ greek/persephone, no page yet</sup> · otherParent: `consort-demeter`</strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -663,11 +709,11 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 423.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-child-heracles"></a>`child-heracles`
 
-<strong>Children: Heracles</strong>
+<strong>Children: Heracles<sup>→ glossary:heracles</sup> · otherParent: `consort-alcmene`</strong>
 
 - Hesiod, *Theogony* 943–944, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
 
@@ -675,49 +721,13 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 205.
 
-✅ **Checker: supported** (2026-12-23).
-
-#### <a id="st-child-hebe"></a>`child-hebe`
-
-<strong>Children: Hebe</strong>
-
-- Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
-
-  > Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia
-
-  ✅ Found word for word on scan page 203.
-
-- Hesiod, *Theogony* 950–953, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 205](https://archive.org/details/hesiodhomerichym00hesi_0/page/n204/mode/1up) (printed 149)
-
-  > made Hebe the child of great Zeus and gold-shod Hera his shy wife in snowy Olympus
-
-  ✅ Found word for word on scan page 205.
-
-✅ **Checker: supported** (2026-12-23).
-
-#### <a id="st-child-eileithyia"></a>`child-eileithyia`
-
-<strong>Children: Eileithyia</strong>
-
-- Hesiod, *Theogony* 921–923, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 203](https://archive.org/details/hesiodhomerichym00hesi_0/page/n202/mode/1up) (printed 147)
-
-  > Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia
-
-  ✅ Found word for word on scan page 203.
-
-- Apollodorus, *The Library* 1\.3.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 79](https://archive.org/details/apollodoruslibra01apol/page/n78/mode/1up) (printed 15)
-
-  > Now Zeus wedded Hera and begat Hebe, Ilithyia, and Ares
-
-  ✅ Found word for word on scan page 79.
-
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-counterpart-jupiter"></a>`counterpart-jupiter`
 
 <strong>Counterparts: Jupiter<sup>→ roman/jupiter</sup></strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1335](https://archive.org/details/dictionaryofgree03smituoft/page/n1334/mode/1up) (printed 1323)
 
   > were recognised not only by the Greeks, but were adopted also by the Romans, who, in particular, identified their Jupiter with the Greek Zeus.
 
@@ -1899,7 +1909,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The m
 
   ✅ Found word for word on scan page 113.
 
-- *Apollodorus, The Library (Frazer), vol. 1*, p. 47<br>source `edition-notes` · rank 19 · group B · volume `apollodorus-1` · [scan page 111](https://archive.org/details/apollodoruslibra01apol/page/n110/mode/1up) (printed 47)
+- *Apollodorus, The Library (Frazer), vol. 1*, p. 47<br>source `edition-notes` · rank 28 · group B · volume `apollodorus-1` · [scan page 111](https://archive.org/details/apollodoruslibra01apol/page/n110/mode/1up) (printed 47)
 
   > As to Typhon, or Typhoeus, as he is also called
 
@@ -1976,8 +1986,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-aegis"></a>aegis (`glossary:aegis`)
 
-- **File:** [`content/glossary/aegis.yaml`](../../../content/glossary/aegis.yaml) · Object · Greek
-- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/aegis.yaml`](../../../content/glossary/aegis.yaml) · Object · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** aegis
 
 #### <a id="g-aegis--g1"></a>`g1`
@@ -2026,6 +2036,38 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ✅ **Checker: supported** (2026-12-23).
 
+#### <a id="g-aegis--g4"></a>`g4`
+
+<strong><ins>Athena</ins><sup>→ greek/athena</sup> flings the aegis about her shoulders for battle.</strong>
+
+- Homer, *Iliad* 5\.733–742, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 275](https://archive.org/details/iliadmurray01homeuoft/page/n274/mode/1up) (printed 249)
+
+  > But Athene, daughter of Zeus that beareth the aegis
+
+  ✅ Found word for word on scan page 275.
+
+  > arrayed her in armour for tearful war. About her shoulders she flung the
+
+  ✅ Found word for word on scan page 275.
+
+  > tasselled aegis, fraught with terror
+
+  ✅ Found word for word on scan page 275.
+
+✅ **Checker: supported** (2026-12-26).
+
+#### <a id="g-aegis--g5"></a>`g5`
+
+<strong>Ovid asks <ins>Minerva</ins><sup>→ roman/minerva</sup> to hold hers before Rome's leaders.</strong>
+
+- Ovid, *Fasti* 3\.847–848, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 211](https://archive.org/details/fastiofovid0001jame/page/n210/mode/1up) (printed 173)
+
+  > O Pallas, do thou hold thine aegis ever before our leaders
+
+  ✅ Found word for word on scan page 211.
+
+✅ **Checker: supported** (2026-12-26).
+
 ### <a id="g-olympus"></a>Olympus (`glossary:olympus`)
 
 - **File:** [`content/glossary/olympus.yaml`](../../../content/glossary/olympus.yaml) · Place · Greek
@@ -2068,7 +2110,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 <strong>According to Smith's <em>Dictionary</em>, the Homeric poems place the gods on Mount Olympus in Thessaly.</strong>
 
-- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 20 · group B · volume `smith-3` · [scan page 1334](https://archive.org/details/dictionaryofgree03smituoft/page/n1333/mode/1up) (printed 1322)
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zeus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1334](https://archive.org/details/dictionaryofgree03smituoft/page/n1333/mode/1up) (printed 1322)
 
   > According to the Homeric account Zeus, like the other Olympian gods, dwelt on Mount Olympus in Thessaly, which was believed to penetrate with its lofty summit into heaven itself
 
@@ -2078,8 +2120,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
-- **File:** [`content/glossary/tartarus.yaml`](../../../content/glossary/tartarus.yaml) · Place · Greek
-- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/tartarus.yaml`](../../../content/glossary/tartarus.yaml) · Place · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Tartarus
 - **Original form:** Τάρταρος (`grc`, Ancient Greek)
 
@@ -2115,8 +2157,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-titans"></a>Titans (`glossary:titans`)
 
-- **File:** [`content/glossary/titans.yaml`](../../../content/glossary/titans.yaml) · Being · Greek
-- **State:** English: approved by the owner on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/titans.yaml`](../../../content/glossary/titans.yaml) · Being · Greek, Roman, Egyptian
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
 - **Term:** Titans
 
 #### <a id="g-titans--g1"></a>`g1`
@@ -2159,7 +2201,9 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-24
+- [`glossary:semele`](dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-26
+- [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2185,11 +2229,11 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/zeus` | `en` | `sha256:6d79c12534108175df256adfbd8315a5838fd4cf61b296223f6e59a0abe8330d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:aegis` | `en` | `sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/zeus` | `en` | `sha256:354478a07542edc68663baaf96fdb1788924429ba2efa28263a97eb7b5137872` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:aegis` | `en` | `sha256:d51effc638573d384ac752c74f794946211f8d75163f9b29d441115eebcd2837`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:tartarus` | `en` | `sha256:a5d98bf6ab48134087c1c542f5cafdfcca3ca1bc32766709c0ba1cdfbbc39d44`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:titans` | `en` | `sha256:fb8178a4320687bdfc142e4a250873dfff2077ae2dabcb5f214c072c8225966b`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:tartarus` | `en` | `sha256:ee83397bc6496e5aef581c6902dd5abbf81e89bb91b4d96ab739230204b930b8`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:titans` | `en` | `sha256:7a70ddaa123080fb8824c7535be91f518ac2cc2bd7ee8b162c5d52021e09e365`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:zeus-tetradrachm-cleveland` | `en` | `sha256:ae345735af9695b1f2cf708a143c47fa3d730bec4824176ebab2e023e3f5bc6d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus en` prints it from the content file.

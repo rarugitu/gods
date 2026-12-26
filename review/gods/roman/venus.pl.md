@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](venus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/venus`, [`content/gods/roman/venus.yaml`](../../../content/gods/roman/venus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-24
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-24
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
 - **Sentences:** 26 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:e4d13e16ab0a027a3028c1bbd0fa14c7dcd24624d1eefbf528038e0ed4e908bf`
+- **Fingerprint of the Polish text:** `sha256:0c0699655314fbc1dc40488ce692b496388d42292992b7aad2a314c79ae957d5`
 
 ## <a id="contents"></a>Contents
 
@@ -175,6 +175,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Ovid, *Fasti* 4\.35–37, trans. Frazer | Owidiusz, *Fasti* 4\.35–37, przeł. Frazer (ang.) |
 | Ovid, *Metamorphoses* 10\.524–533, trans. Miller | Owidiusz, *Metamorfozy* 10\.524–533, przeł. Miller (ang.) |
 | Virgil, *Aeneid* 1\.657–664, trans. Fairclough | Wergiliusz, *Eneida* 1\.657–664, przeł. Fairclough (ang.) |
+| Ovid, *Metamorphoses* 3\.131–133, trans. Miller | Owidiusz, *Metamorfozy* 3\.131–133, przeł. Miller (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 468 | *Metamorfozy (Miller), t. 2*, s. 468 |
 | Ovid, *Fasti* 4\.153–160, trans. Frazer | Owidiusz, *Fasti* 4\.153–160, przeł. Frazer (ang.) |
 | Ovid, *Fasti* 4\.23–60, trans. Frazer | Owidiusz, *Fasti* 4\.23–60, przeł. Frazer (ang.) |
@@ -268,7 +269,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/venus` | `pl` | `sha256:e4d13e16ab0a027a3028c1bbd0fa14c7dcd24624d1eefbf528038e0ed4e908bf` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/venus` | `pl` | `sha256:0c0699655314fbc1dc40488ce692b496388d42292992b7aad2a314c79ae957d5` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:venus-antefix-met` | `pl` | `sha256:79c01d32017a3c0952abd6b35d0f06a913f648ff7736cea42658e64eda1c5e2f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/venus pl` prints it from the content file.
