@@ -127,20 +127,21 @@ const InterfaceTextsSchema = z.strictObject({
     /** For someone whose other unions stand in the tree. */
     otherUnions: text,
     siblings: text,
-    parents: text,
     otherParents: text,
     cut: text,
     circle: textWith("{names}"),
+    /** Read out before the source of a dashed link. */
+    inOther: text,
+    /** Over the link that the tree leaves out where it is cut. */
+    notDrawn: text,
     legendMain: text,
     legendOther: text,
     legendRank: text,
-    legendBooks: text,
     inWords: text,
+    /** On the page of a god, to the place in the tree. */
+    link: text,
     mainVersion: text,
     otherVersions: text,
-    /** The link from a child to its own family; `family` is its full name. */
-    family: textWith("{name}"),
-    toFamily: text,
   }),
   /** The labels of a god or group page. */
   page: z.strictObject({

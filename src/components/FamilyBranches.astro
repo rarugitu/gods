@@ -1,5 +1,6 @@
 ---
-// Design A, "Branches": someone and everyone below, in one connected tree.
+// Someone of a family tree with everyone below, in one connected tree: each
+// name with its branches, one for every other parent.
 import Citation from "./Citation.astro";
 import FamilyPerson from "./FamilyPerson.astro";
 import FamilyRemarks from "./FamilyRemarks.astro";
@@ -64,13 +65,15 @@ const plain = (child: ChildView): boolean =>
                   ) : (
                     <p class="tree-name">
                       <FamilyPerson person={child.person} at={child.at} />
-                      <span class="tree-source">
-                        {child.cut
-                          ? texts.cut
-                          : child.version !== null && (
-                              <Citation segments={child.version.source} />
-                            )}
-                      </span>
+                      {child.version !== null && (
+                        <span class="tree-source">
+                          <span class="visually-hidden">{texts.inOther} </span>
+                          <Citation segments={child.version.source} />
+                        </span>
+                      )}
+                      {child.cut && (
+                        <span class="tree-source">{texts.cut}</span>
+                      )}
                     </p>
                   )}
                 </li>

@@ -3,7 +3,6 @@
 // words, each relation with the note of its sources.
 import Content from "./Content.astro";
 import FamilyBranches from "../FamilyBranches.astro";
-import FamilyHouses from "../FamilyHouses.astro";
 import NoteMark from "../NoteMark.astro";
 import { viewOptions } from "../../lib/content.ts";
 import { familyView } from "../../lib/family-view.ts";
@@ -18,7 +17,7 @@ interface Props {
 
 const { page } = Astro.props;
 const language = languageOf(page.lang);
-const texts = textsFor(language).family;
+const { family: texts, page: pageTexts } = textsFor(language);
 const view = familyView(page.pantheon.id, page.pages, viewOptions(page.lang));
 const mythology = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
 const parentsOf = (line: FamilyLineView): string => {
@@ -30,7 +29,14 @@ const parentsOf = (line: FamilyLineView): string => {
 const inWords = [
   { title: texts.mainVersion, lines: view.lines },
   { title: texts.otherVersions, lines: view.versions },
+  { title: texts.notDrawn, lines: view.circles.map(({ line }) => line) },
 ].filter(({ lines }) => lines.length > 0);
+const pairs = [
+  { title: texts.unions, items: view.unions },
+  { title: texts.siblings, items: view.siblings },
+]
+  .filter(({ items }) => items.length > 0)
+  .map(({ title, items }) => ({ title: title.replace(/:$/u, ""), items }));
 ---
 
 <Content
@@ -55,19 +61,15 @@ const inWords = [
   {view.circles.map(({ names }) => (
     <p class="prose">{texts.circle.replace("{names}", names.join(" → "))}</p>
   ))}
-  {page.design === "a" ? (
-    <div class="tree">
-      {view.roots.map((root) => (
-        <FamilyBranches place={root} language={language} />
-      ))}
-    </div>
-  ) : (
-    <FamilyHouses roots={view.roots} language={language} />
-  )}
+  <div class="tree">
+    {view.roots.map((root) => (
+      <FamilyBranches place={root} language={language} />
+    ))}
+  </div>
   <section aria-labelledby="family_words">
     <h2 id="family_words">{texts.inWords}</h2>
     <p class="prose">
-      {texts.legendRank} {texts.legendBooks}
+      {texts.legendRank} {page.pantheon.familyNote?.[page.lang]}
     </p>
     {inWords.map(({ title, lines }) => (
       <Fragment>
@@ -88,6 +90,22 @@ const inWords = [
             </div>
           ))}
         </dl>
+      </Fragment>
+    ))}
+    {pairs.map(({ title, items }) => (
+      <Fragment>
+        <h3>{title}</h3>
+        <ul class="family-lines">
+          {items.map(({ names: [first, second], otherVersion, note }) => (
+            <li>
+              {texts.pair.replace("{first}", first).replace("{second}", second)}
+              {otherVersion && (
+                <span class="muted"> ({pageTexts.otherVersion})</span>
+              )}
+              <NoteMark note={note} language={language} />
+            </li>
+          ))}
+        </ul>
       </Fragment>
     ))}
   </section>

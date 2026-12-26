@@ -20,6 +20,9 @@ import type {
   RelativeEntry,
 } from "./content-schema.ts";
 
+/** Last part of the address of a family tree. No god has this name. */
+export const FAMILY_SEGMENT = "family-tree";
+
 /** Someone of the family: a page, a glossary entry or a person of the list. */
 export interface FamilyPerson {
   /** `<pantheon>/<id>` or `glossary:<id>`. */
@@ -196,6 +199,21 @@ function cutCircles(model: ContentModel, births: OpenBirth[]): CutLink[] {
       cites: byRank(model, weakest.edge.cites),
     });
   }
+}
+
+/** True when pages tell of a birth or a union: there is a tree to draw. */
+export function tellsOfFamily(
+  model: ContentModel,
+  pages: readonly LoadedGodPage[],
+): boolean {
+  const kinds = model.relations.flatMap((kind) =>
+    kind.otherParent === undefined
+      ? []
+      : [kind.id, kind.inverse, kind.otherParent],
+  );
+  return pages.some((page) =>
+    (page.relatives ?? []).some((entry) => kinds.includes(entry.kind)),
+  );
 }
 
 /** The family that a set of pages of one pantheon tells of. */

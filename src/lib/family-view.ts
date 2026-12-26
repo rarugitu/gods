@@ -10,11 +10,10 @@ import { citationParts } from "../../tools/lib/content.ts";
 import type { Citation, LoadedGodPage } from "../../tools/lib/content.ts";
 import { byRank, familyOf } from "../../tools/lib/family.ts";
 import type { Birth, FamilyVersion } from "../../tools/lib/family.ts";
-import { PageBuilder, listedImage } from "./views.ts";
+import { PageBuilder } from "./views.ts";
 import type {
   CitationSegment,
   DraftNotice,
-  ListedPage,
   NoteView,
   ViewOptions,
 } from "./views.ts";
@@ -25,7 +24,6 @@ export interface PersonView {
   readonly link: string | null;
   /** True for a god with a page. */
   readonly page: boolean;
-  readonly image: ListedPage["image"];
 }
 
 /** Another version: the source that tells it. */
@@ -89,10 +87,21 @@ export interface FamilyLineView {
   }[];
 }
 
+/** A line of the text version about two people. */
+export interface FamilyPairView {
+  readonly names: readonly [string, string];
+  readonly otherVersion: boolean;
+  readonly note: NoteView | null;
+}
+
 export interface FamilyView {
   readonly roots: readonly PlaceView[];
+  /** In words: the births and the versions of births that differ. */
   readonly lines: readonly FamilyLineView[];
   readonly versions: readonly FamilyLineView[];
+  /** In words: every union, and siblings no parents are named of. */
+  readonly unions: readonly FamilyPairView[];
+  readonly siblings: readonly FamilyPairView[];
   /**
    * The circles that are cut: the names, each a parent of the next and the
    * last of the first, and the link that is not drawn.
@@ -103,6 +112,23 @@ export interface FamilyView {
   }[];
   readonly notes: readonly NoteView[];
   readonly drafts: readonly DraftNotice[];
+}
+
+/** The id of a person's place, for the address of the tree: `#person_zeus`. */
+export function placeId(key: string): string {
+  return `person_${key.startsWith("glossary:") ? key.replace(":", "_") : (key.split("/")[1] ?? key)}`;
+}
+
+/** The ids of everyone who has a place in a tree. */
+export function placeIds(places: readonly PlaceView[]): string[] {
+  return places.flatMap((place) => [
+    place.id,
+    ...placeIds(
+      place.branches
+        .flatMap((branch) => branch.children)
+        .flatMap((child) => (child.place === null ? [] : [child.place])),
+    ),
+  ]);
 }
 
 export function familyView(
@@ -139,13 +165,10 @@ export function familyView(
       name: nameOf(key),
       link: builder.link(key, null),
       page: page !== undefined,
-      image: page === undefined ? null : listedImage(builder, page),
     };
     people.set(key, view);
     return view;
   };
-  const idOf = (key: string): string =>
-    `person_${key.startsWith("glossary:") ? key.replace(":", "_") : (key.split("/")[1] ?? key)}`;
   const versionOf = (
     version: FamilyVersion | null,
     cites: readonly Citation[],
@@ -189,7 +212,7 @@ export function familyView(
   );
   const placed = new Set([...under.keys(), ...roots]);
   const at = (key: string): string | null =>
-    placed.has(key) ? idOf(key) : null;
+    placed.has(key) ? placeId(key) : null;
 
   const branchesOf = (key: string): BranchView[] => {
     const branches = new Map<
@@ -268,13 +291,13 @@ export function familyView(
       ]);
     }
     return {
-      id: idOf(key),
+      id: placeId(key),
       person: personOf(key),
       parents: (born.get(key)?.parents ?? []).map(personOf),
       branches: branchesOf(key),
       elsewhere: [...elsewhere].map(([partner, children]) => ({
         partner: personOf(partner),
-        at: idOf(partner),
+        at: placeId(partner),
         children,
       })),
       unions: family.unions
@@ -334,6 +357,17 @@ export function familyView(
     }));
   };
 
+  const pairView = (
+    [first, second]: readonly [string, string],
+    version: FamilyVersion | null,
+    cites: readonly Citation[],
+  ): FamilyPairView => ({
+    names: [nameOf(first), nameOf(second)],
+    otherVersion: version !== null,
+    note: builder.note(cites, false),
+  });
+
+  // In the order of the page, which is the order of the notes.
   return {
     roots: roots.map(placeOf).sort((a, b) => size(b) - size(a)),
     lines: linesOf(main),
@@ -360,6 +394,12 @@ export function familyView(
         },
       };
     }),
+    unions: family.unions.map(({ partners, version, cites }) =>
+      pairView(partners, version, cites),
+    ),
+    siblings: family.siblings.map(({ pair, version, cites }) =>
+      pairView(pair, version, cites),
+    ),
     notes: builder.notes,
     drafts: builder.drafts,
   };

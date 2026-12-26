@@ -2018,7 +2018,7 @@ test("broken data files are reported, and the content files are then not checked
   );
   assertOneProblem(
     unknownKey,
-    /pantheons\.yaml:\d+ mockish\.colour: unknown key "colour"; the keys allowed here are: name, mythology, gods, order, accent, sections$/,
+    /pantheons\.yaml:\d+ mockish\.colour: unknown key "colour"; the keys allowed here are: name, mythology, gods, order, accent, sections, familyNote$/,
   );
 
   const root = copyOfSample();

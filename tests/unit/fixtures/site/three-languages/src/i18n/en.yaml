@@ -66,25 +66,23 @@ family:
   unions: "Unions:"
   otherUnions: "Other unions:"
   siblings: "Siblings:"
-  parents: "Parents:"
   otherParents: "Parents in another version:"
   cut: the tree is cut here
   circle: >-
     The sources close a circle: {names}. Each is a parent of the next, and the
     last is a parent of the first. The tree is cut at the link that rests on
     the lowest-ranked source.
+  inOther: "in another version:"
+  notDrawn: The link that is not drawn
   legendMain: The main version, from the highest-ranked source
   legendOther: Another version, with its source
   legendRank: >-
     When the sources differ, the main version follows the one that stands
     highest in the list of sources.
-  legendBooks: >-
-    An Egyptian text quoted in a modern book has the rank of that book.
   inWords: The tree in words
+  link: See in the family tree
   mainVersion: Main version
   otherVersions: Other versions
-  family: "Family of {name}"
-  toFamily: Family
 
 page:
   pantheon: pantheon (en)

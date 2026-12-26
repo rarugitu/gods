@@ -80,6 +80,9 @@ roman:
   order: 2 # position in lists; lower comes first; no two alike
   accent: accent-roman # the name of the accent colour among the design values
   sections: [worship, festivals] # optional: kinds of section that belong to this pantheon's page template
+  familyNote: # optional: a remark on its sources, shown under its family tree; nothing about the gods, which would need a citation
+    en: A text quoted in a modern book has the rank of that book.
+    pl: Tekst przytoczony w nowożytnej książce ma rangę tej książki.
 ```
 
 The key is the pantheon's id: the folder of its pages and the second part of their addresses.
