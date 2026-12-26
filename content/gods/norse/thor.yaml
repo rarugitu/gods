@@ -209,6 +209,7 @@ relatives:
     name:
       en: Jord
       pl: Jord
+    ref: jord
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -234,6 +235,36 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:22cf2df107a25397
+  - id: parent-munon
+    kind: parent
+    name:
+      en: Munon
+      pl: Munon
+    ref: munon
+    variant: v-troy
+    cites:
+      - source: prose-edda
+        work: foreword
+        passage: "9"
+        volume: prose-edda
+        pages: [52]
+        quotes:
+          - text: "A king in Troy hight Munon or Mennon, his wife was a daughter of the head-king Priamos and hight Troan; they had a son who hight Tror, him we call Thor."
+  - id: parent-troan
+    kind: parent
+    name:
+      en: Troan
+      pl: Troan
+    ref: troan
+    variant: v-troy
+    cites:
+      - source: prose-edda
+        work: foreword
+        passage: "9"
+        volume: prose-edda
+        pages: [52]
+        quotes:
+          - text: "A king in Troy hight Munon or Mennon, his wife was a daughter of the head-king Priamos and hight Troan; they had a son who hight Tror, him we call Thor."
   - id: sibling-baldr
     kind: sibling
     name:
@@ -266,6 +297,7 @@ relatives:
     name:
       en: Meili
       pl: Meili
+    ref: meili
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -284,6 +316,7 @@ relatives:
     name:
       en: Sif
       pl: Sif
+    ref: sif
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -306,6 +339,7 @@ relatives:
     name:
       en: Jarnsaxa
       pl: Jarnsaxa
+    ref: jarnsaxa
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -324,6 +358,8 @@ relatives:
     name:
       en: Magni
       pl: Magni
+    ref: magni
+    otherParent: consort-jarnsaxa
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -333,6 +369,13 @@ relatives:
           - 165
         quotes:
           - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 173
+        volume: prose-edda
+        pages: [181]
+        quotes:
+          - text: "Then came Magne, the son of Thor and Jarnsaxa."
     check:
       verdict: supported
       date: 2026-12-24
@@ -342,6 +385,8 @@ relatives:
     name:
       en: Modi
       pl: Modi
+    ref: modi
+    otherParent: unknown
     cites:
       - source: poetic-edda
         work: hymiskvitha
@@ -368,6 +413,8 @@ relatives:
     name:
       en: Thrud
       pl: Thrud
+    ref: thrud
+    otherParent: consort-sif
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -378,6 +425,13 @@ relatives:
         quotes:
           - text: Against Thruda's* father.
           - text: With gory hammer fared Thor.
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 183
+        volume: prose-edda
+        pages: [191]
+        quotes:
+          - text: "Thruda was a daughter of Thor and Sif."
       - source: juengere-edda
         work: skaldskaparmal
         passage: "4"
@@ -1490,6 +1544,39 @@ myths:
           date: 2026-12-24
           fingerprint: sha256:936967b8d2d78b3f
 variants:
+  - id: v-troy
+    of: parent-odin
+    title:
+      en: A son of Troy
+      pl: Syn Troi
+    claims:
+      - id: v-troy-1
+        text:
+          en: "In the Foreword of the *Prose Edda*, Thor is the son of Munon, a king in Troy, and of Troan, a daughter of Priam."
+          pl: "W Przedmowie do *Eddy prozaicznej* Thor jest synem Munona, króla w Troi, i Troan, córki Priama."
+        cites:
+          - source: prose-edda
+            work: foreword
+            passage: "9"
+            volume: prose-edda
+            pages: [52]
+            quotes:
+              - text: "A king in Troy hight Munon or Mennon, his wife was a daughter of the head-king Priamos and hight Troan; they had a son who hight Tror, him we call Thor."
+      - id: v-troy-2
+        text:
+          en: "Many generations later, Odin is born of his line."
+          pl: "Wiele pokoleń później w jego rodzie rodzi się Odyn."
+        cites:
+          - source: prose-edda
+            work: foreword
+            passage: "9"
+            volume: prose-edda
+            pages: [52, 53]
+            quotes:
+              - text: "Their son was Loride (Hloride), who was like his father; his son was Henrede"
+                page: 52
+              - text: "he had the son who is called Vodin, whom we call Odin"
+                page: 53
   - id: v-line
     of: kettle-5
     title:
@@ -1667,6 +1754,11 @@ sections:
           date: 2026-12-24
           fingerprint: sha256:aedc637e1263eef8
 flags:
+  - note: "The Foreword (v-troy). It stands in Anderson's book only: the German Edda leaves it out as probably not genuine (juengere-edda, scan page 18), so the comparison the guide asks for (section 2, rule 7) cannot be made. Leave it out, or give it as a variant? Recommended: a variant that names the Foreword, because the sentence reports only what that text says."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - note: "The hall that turns out to be a glove (utgard-2): „dwór” or „sala”? Recommended: „dwór”, the word for a hall on every Norse page; the travellers take it for a building."
     by: checker
     lang: pl

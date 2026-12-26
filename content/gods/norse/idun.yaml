@@ -911,8 +911,40 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:3625e03e93767d74
-notKnown:
-  - variants
+variants:
+  - id: v-loki
+    of: theft-3
+    title:
+      en: Loki brings her to the giant
+      pl: Loki przyprowadza ją do olbrzyma
+    claims:
+      - id: v-loki-1
+        text:
+          en: "In the song Haustlong, which the *Prose Edda* quotes, Loki himself brings Idun to the home of the giant."
+          pl: "W pieśni Haustlong, którą przytacza *Edda prozaiczna*, sam Loki przyprowadza Idun do siedziby olbrzyma."
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 184
+            volume: prose-edda
+            pages: [192]
+            quotes:
+              - text: "From this saga Thjodolf, of Hvin, composed the following song in his Haustlong"
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 186
+            volume: prose-edda
+            pages: [194]
+            quotes:
+              - text: "Brisingamen's thief Afterward brought Idun To the gard of the giant."
+          - source: edition-notes
+            work: juengere-edda
+            passage: p. 165
+            volume: juengere-edda
+            pages: [172]
+            quotes:
+              - text: "Der Dieb des Brifingemen: Eoli."
+              - text: "Loki hatte fie ihm um den Preis feiner Sreiheit ausgeliefert."
 flags:
   - note: "The quote of quarrel-6: Lelewel prints „Braga”, from his form „Brag”. Shown as „Bragiego”, or as printed? Recommended: „Bragiego”; the modern form of a god’s own name takes no mark (guide, 10.3), as with „Baldura” for „Baldera”. The check warns of the changed name; the page image was compared."
     by: checker

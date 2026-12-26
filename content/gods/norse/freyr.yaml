@@ -11,6 +11,16 @@ original:
 otherNames:
   - text: Frey
     lang: en
+  - text: Yngve
+    lang: en
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "12"
+        volume: heimskringla-1
+        pages: [249]
+        quotes:
+          - text: "Freyr was called by another name, Yngve ; and this name Yngve was considered long after in his race as a name of honour"
 domains:
   - domain: harvest
     cites:
@@ -196,6 +206,7 @@ relatives:
     name:
       en: Njord's sister
       pl: siostra Njorda
+    ref: njord-sister
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -259,6 +270,7 @@ relatives:
     name:
       en: Gerd
       pl: Gerd
+    ref: gerd
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -277,6 +289,8 @@ relatives:
     name:
       en: Fiolner
       pl: Fiolner
+    ref: fiolner
+    otherParent: consort-gerd
     cites:
       - source: heimskringla
         work: ynglinga-saga

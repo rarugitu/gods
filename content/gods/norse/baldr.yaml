@@ -134,6 +134,7 @@ relatives:
     name:
       en: Hod
       pl: Hod
+    ref: hod
     cites:
       - source: edition-notes
         work: poetic-edda
@@ -158,6 +159,7 @@ relatives:
     name:
       en: Hermod
       pl: Hermod
+    ref: hermod
     cites:
       - source: prose-edda
         work: gylfe
@@ -176,6 +178,7 @@ relatives:
     name:
       en: Vali
       pl: Wali
+    ref: vali
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -193,6 +196,7 @@ relatives:
     name:
       en: Nanna
       pl: Nanna
+    ref: nanna
     cites:
       - source: prose-edda
         work: gylfe
@@ -210,6 +214,8 @@ relatives:
     name:
       en: Forseti
       pl: Forseti
+    ref: forseti
+    otherParent: consort-nanna
     cites:
       - source: prose-edda
         work: gylfe
@@ -1194,6 +1200,53 @@ myths:
           fingerprint: sha256:93370051faa891ad
 
 variants:
+  - id: v-nanna
+    of: consort-nanna
+    title:
+      en: The wife of Hother
+      pl: Żona Hothera
+    noRelative: "The version takes the union away and adds nobody: Nanna marries Hother, and no wife of Baldr is named."
+    claims:
+      - id: v-nanna-1
+        text:
+          en: "In Saxo's *Danish History*, Nanna refuses Baldr and marries his rival, Hother."
+          pl: "W *Gesta Danorum* Saxo Gramatyka Nanna odmawia Baldurowi i wychodzi za jego rywala, Hothera."
+        cites:
+          - source: saxo
+            passage: 3 p. 88–89
+            volume: saxo
+            pages: [224, 225]
+            quotes:
+              - text: "With this shuffling answer she eluded the suit of Balder, and shrewdly wove excuses to refuse his hand."
+                page: 224
+              - text: "When Hother heard this from Gewar, he complained long to Helgi of Balder 's insolence."
+                page: 224
+              - text: "to prevent any more troublesome business delaying his hopes of marriage, he went back to Gewar and enjoyed the coveted embraces of Nanna."
+                page: 225
+              - text: "he brought his new queen back to Sweden"
+                page: 225
+  - id: v-death
+    of: mistletoe-7
+    title:
+      en: Death by the sword
+      pl: Śmierć od miecza
+    claims:
+      - id: v-death-1
+        text:
+          en: "In Saxo's *Danish History*, Hother wounds Baldr with a sword, and three days later Baldr dies."
+          pl: "W *Gesta Danorum* Saxo Gramatyka Hother rani Baldura mieczem, a trzy dni później Baldur umiera."
+        cites:
+          - source: saxo
+            passage: 3 p. 92–93
+            volume: saxo
+            pages: [228, 229]
+            quotes:
+              - text: "But Hother, when he had wandered through remotest by- ways"
+                page: 228
+              - text: "meeting Balder plunged his sword into his side, and laid him low half-dead."
+                page: 229
+              - text: "when three days had passed, Balder perished from the excessive torture of his wound"
+                page: 229
   - id: v-domain
     of: s2
     title:

@@ -92,6 +92,25 @@ domains:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:87c11caaa2aa5baf
+  - domain: dead
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "14"
+        volume: poetic-edda
+        pages: [130, 131]
+        quotes:
+          - text: "The ninth is Folkvang, where Freyja decrees"
+            page: 130
+          - text: "The half of the dead each day does she choose, And half does Othin have."
+            page: 131
+      - source: prose-edda
+        work: gylfe
+        passage: "24"
+        volume: prose-edda
+        pages: [94]
+        quotes:
+          - text: "one half of the slain belong to her, and the other half to Odin."
 symbols:
   - id: ravens
     name:
@@ -212,6 +231,7 @@ relatives:
     name:
       en: Bur
       pl: Bur
+    ref: bur
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -246,6 +266,7 @@ relatives:
     name:
       en: Bestla
       pl: Bestla
+    ref: bestla
     cites:
       - source: prose-edda
         work: gylfe
@@ -264,6 +285,7 @@ relatives:
     name:
       en: Vili
       pl: Wili
+    ref: vili
     cites:
       - source: prose-edda
         work: gylfe
@@ -282,6 +304,7 @@ relatives:
     name:
       en: Ve
       pl: We
+    ref: ve
     cites:
       - source: prose-edda
         work: gylfe
@@ -319,6 +342,7 @@ relatives:
     name:
       en: Jord
       pl: Jord
+    ref: jord
     cites:
       - source: prose-edda
         work: gylfe
@@ -338,6 +362,7 @@ relatives:
     name:
       en: Rind
       pl: Rind
+    ref: rind
     cites:
       - source: poetic-edda
         work: baldrs-draumar
@@ -364,6 +389,7 @@ relatives:
     name:
       en: Gunnlod
       pl: Gunnlod
+    ref: gunnlod
     cites:
       - source: prose-edda
         work: brage
@@ -384,6 +410,59 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:5f36c0de985f3335
+  - id: consort-grid
+    kind: consort
+    name:
+      en: Grid
+      pl: Grid
+    ref: grid
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages: [192]
+        quotes:
+          - text: "and Vithar, the son of Othin"
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 177
+        volume: prose-edda
+        pages: [185]
+        quotes:
+          - text: "On his way Thor visited the giantess whose name is Grid. She was the mother of Vidar the Silent."
+      - source: edition-notes
+        work: prose-edda
+        passage: p. 289
+        volume: prose-edda
+        pages: [297]
+        quotes:
+          - text: "Son of Odin and the giantess Grid."
+  - id: consort-nine-sisters
+    kind: consort
+    name:
+      en: nine sisters
+      pl: dziewięć sióstr
+    ref: nine-sisters
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "27"
+        volume: prose-edda
+        pages: [96]
+        quotes:
+          - text: "Heimdal is the name of one."
+          - text: "born of nine maidens, all of whom were sisters."
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 166–167
+        volume: poetic-edda
+        pages: [206, 207]
+        quotes:
+          - text: "Heimdall"
+            page: 206
+          - text: "He was a son of Othin, born of nine sisters"
+            page: 207
   - id: consort-skadi
     kind: consort
     name:
@@ -412,6 +491,7 @@ relatives:
       en: Thor
       pl: Thor
     ref: thor
+    otherParent: consort-jord
     cites:
       - source: poetic-edda
         work: harbarthsljoth
@@ -421,6 +501,13 @@ relatives:
           - 165
         quotes:
           - text: I am Othin’s son, Meili’s brother, and Magni’s father, The strong one of the gods; with Thor now speech canst thou get.
+      - source: prose-edda
+        work: gylfe
+        passage: "9"
+        volume: prose-edda
+        pages: [73]
+        quotes:
+          - text: "Jord (earth) was his daughter and his wife ; with her he begat his first son, and that is Asa-Thor."
     check:
       verdict: supported
       date: 2026-12-24
@@ -431,6 +518,7 @@ relatives:
       en: Baldr
       pl: Baldur
     ref: baldr
+    otherParent: consort-frigg
     cites:
       - source: poetic-edda
         work: voluspo
@@ -440,6 +528,13 @@ relatives:
           - 54
         quotes:
           - text: I saw for Baldr, the bleeding god, The son of Othin
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 14
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "The death of Baldr, the son of Othin and Frigg"
     check:
       verdict: supported
       date: 2026-12-24
@@ -449,6 +544,8 @@ relatives:
     name:
       en: Vali
       pl: Wali
+    ref: vali
+    otherParent: consort-rind
     cites:
       - source: poetic-edda
         work: baldrs-draumar
@@ -467,6 +564,8 @@ relatives:
     name:
       en: Vidar
       pl: Widar
+    ref: vidar
+    otherParent: consort-grid
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -476,6 +575,13 @@ relatives:
           - 192
         quotes:
           - text: and Vithar, the son of Othin
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 177
+        volume: prose-edda
+        pages: [185]
+        quotes:
+          - text: "On his way Thor visited the giantess whose name is Grid. She was the mother of Vidar the Silent."
     check:
       verdict: supported
       date: 2026-12-24
@@ -485,6 +591,8 @@ relatives:
     name:
       en: Hod
       pl: Hod
+    ref: hod
+    otherParent: unknown
     cites:
       - source: juengere-edda
         work: skaldskaparmal
@@ -504,6 +612,7 @@ relatives:
       en: Heimdall
       pl: Heimdall
     ref: heimdall
+    otherParent: consort-nine-sisters
     cites:
       - source: edition-notes
         work: poetic-edda
@@ -527,6 +636,7 @@ relatives:
       en: Bragi
       pl: Bragi
     ref: bragi
+    otherParent: unknown
     cites:
       - source: edition-notes
         work: prose-edda
@@ -545,6 +655,8 @@ relatives:
     name:
       en: Hermod
       pl: Hermod
+    ref: hermod
+    otherParent: unknown
     cites:
       - source: edition-notes
         work: poetic-edda
@@ -558,6 +670,48 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:1e6a0ce1831aa801
+  - id: child-jord
+    kind: child
+    name:
+      en: Jord
+      pl: Jord
+    ref: jord
+    otherParent: unknown
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "9"
+        volume: prose-edda
+        pages: [73]
+        quotes:
+          - text: "Odin seated himself there in the high-seat"
+          - text: "Jord (earth) was his daughter and his wife"
+      - source: prose-edda
+        work: gylfe
+        passage: "10"
+        volume: prose-edda
+        pages: [73]
+        quotes:
+          - text: "He had a daughter by name Night."
+          - text: "Afterward she was married to Annar. Jord hight their daughter."
+  - id: child-saeming
+    kind: child
+    name:
+      en: Saeming
+      pl: Saeming
+    ref: saeming
+    variant: v-king
+    otherParent: consort-skadi
+    cites:
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "9"
+        volume: heimskringla-1
+        pages: [247]
+        quotes:
+          - text: "Niord took a wife called Skada"
+          - text: "live with him, but married afterwards Odin, and had"
+          - text: "many sons by him, of whom one was called Saeming"
 image: odin-watercolour-smk
 
 summary:
@@ -861,6 +1015,26 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:8f79df6f4317f3d6
+      - id: world-9
+        text:
+          en: "The *Prose Edda* calls Jord, the Earth, both Odin's daughter and his wife, but soon after it names Night and Annar as her parents."
+          pl: "*Edda prozaiczna* nazywa Jord, Ziemię, zarazem córką i żoną Odyna, ale zaraz potem podaje, że jej rodzicami są Noc i Annar."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "9"
+            volume: prose-edda
+            pages: [73]
+            quotes:
+              - text: "Jord (earth) was his daughter and his wife ; with her he begat his first son, and that is Asa-Thor."
+          - source: prose-edda
+            work: gylfe
+            passage: "10"
+            volume: prose-edda
+            pages: [73]
+            quotes:
+              - text: "He had a daughter by name Night."
+              - text: "Afterward she was married to Annar. Jord hight their daughter."
       - id: world-6
         text:
           en: In the *Poetic Edda*, three gods find the man Ask and the woman Embla, who have neither soul nor sense.
@@ -2138,6 +2312,11 @@ variants:
           date: 2026-12-24
           fingerprint: sha256:e0338c22b8b15266
 flags:
+  - note: "Jord (relatives, world-9). Gylfe 9 calls her Odin's daughter and his wife; Gylfe 10 makes her a daughter of Night and Annar, and the German Edda (Dichtersprache 24) calls her daughter of Onar and of Night. Recommended: record her among his children, because the passage of the union says so in the same words; cite both passages and say in the text that they disagree (guide, section 7, rule 5)."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - note: "A son with a page of his own is missing. Tyr is one of the 14 Norse gods of the site, and the German Edda calls him a son of Odin (Dichtersprache 9, juengere-edda, scan page 149), in the same list that the page uses for Hod. In the Hymiskvitha of the Poetic Edda he calls the giant Hymir his father; Bellows's note there says that he is elsewhere spoken of as a son of Othin. Should Tyr be listed among the children, here or as a variant, or be left for his own page?"
     by: checker
     date: 2026-12-24

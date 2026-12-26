@@ -82,10 +82,10 @@ symbols:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:4e3e628c5eb55d5f
-  - id: feather-dress
+  - id: falcon-guise
     name:
-      en: feather dress
-      pl: szata z piór
+      en: falcon guise
+      pl: sokola szata
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -104,6 +104,13 @@ symbols:
           - 165
         quotes:
           - text: if Freyja would lend him the falcon-guise that she had
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 175
+        volume: poetic-edda
+        pages: [215]
+        quotes:
+          - text: "this flying equipment of Freyja’s is also used in the story of Thjazi, wherein Loki again borrows the “hawk’s dress” of Freyja, this time to rescue Ithun"
     check:
       verdict: supported
       date: 2026-12-24
@@ -160,6 +167,7 @@ relatives:
     name:
       en: Njord's sister
       pl: siostra Njorda
+    ref: njord-sister
     cites:
       - source: heimskringla
         work: ynglinga-saga
@@ -218,6 +226,7 @@ relatives:
     name:
       en: Od
       pl: Od
+    ref: od
     cites:
       - source: poetic-edda
         work: voluspo
@@ -252,6 +261,8 @@ relatives:
     name:
       en: Hnoss
       pl: Hnoss
+    ref: hnoss
+    otherParent: consort-od
     cites:
       - source: prose-edda
         work: gylfe
@@ -271,7 +282,9 @@ relatives:
     name:
       en: Gerseme
       pl: Gerseme
+    ref: gerseme
     variant: v-daughters
+    otherParent: consort-od
     cites:
       - source: heimskringla
         work: ynglinga-saga

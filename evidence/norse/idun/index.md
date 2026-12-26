@@ -9,10 +9,10 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-24 | full | 4 | 5 | `names`, `domains`, `symbols`, `parents`, `children`, `birth`, `worship`, `festivals`, `variant`, `other` |
-| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 12 | 26 | `parents`, `siblings`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 12 | 28 | `parents`, `siblings`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 | 17 | `saxo` | [saxo.yaml](saxo.yaml) | 2026-12-24 | full | 0 | 0 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
 | 18 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 0 | 0 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 9 | 15 | `parents`, `children`, `birth`, `worship`, `festivals`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 10 | 17 | `parents`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 1 | 1 | `names`, `parents`, `siblings`, `children`, `birth`, `myth`, `worship`, `festivals`, `appearance` |
 | 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 9 | 14 | `parents`, `siblings`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 
@@ -154,7 +154,7 @@ Silent:
 
 ### `myth`
 
-21 passages in 2 stories: under "By story" below.
+22 passages in 2 stories: under "By story" below.
 
 Silent:
 
@@ -205,7 +205,8 @@ Silent:
 
 ### `variant`
 
-No passage.
+- `prose-edda#p186a` `poetical-diction p. 186`: Thjodolf's poem Haustlong tells the same story. The giant demands the maid who keeps the apples of the asas' youth, and Loke brings her to him. The… Note: Cross-check: juengere-edda skaldskaparmal 22, stanzas 100 and 101 (scan pages 171, 172, translated by Niedner), agrees in substance except: 'the…
+- `edition-notes#ju-p165` `juengere-edda p. 165`: In stanza 100 of the Haustlöng the thief of the Brisingamen is Loki. He handed Idun over to the giant as the price of his freedom. Note: Footnotes 1 and 3 to the end of stanza 100, on the page after its beginning. Found with the data of phase 2 (2026-12-26).
 
 Silent:
 
@@ -244,6 +245,7 @@ Silent:
 - `prose-edda#p186b` `poetical-diction p. 186–187`: The gods find Loke and bind him. He is threatened unless he brings back the maid who gladdens the gods. He flies off in the shape of a falcon, the…
 - `edition-notes#be-p128` `poetic-edda p. 128`: The giant Thjazi got hold of Ithun and her apples by a trick and carried her off to Jotunheim. Loki, through whose fault it happened, flew after her…
 - `edition-notes#ju-p26` `juengere-edda p. 26–27`: Idun is the goddess of rejuvenation and Bragi's wife. The first story that Bragi tells Ægir is the one of Thiazi, Loki and Idun; it lies near him…
+- `edition-notes#ju-p165` `juengere-edda p. 165`: In stanza 100 of the Haustlöng the thief of the Brisingamen is Loki. He handed Idun over to the giant as the price of his freedom.
 - `juengere-edda#sk1a` `skaldskaparmal 1`: Odin, Loki and Hönir wanted to cook an ox in a 'Seydir', but it stayed raw through the doing of an eagle in the oak. Loki struck him with a pole and…
 - `juengere-edda#sk1b` `skaldskaparmal 1`: Loki lured Idun before the gates of Asgard and into a wood with talk of apples that she would like, and had her bring her own to compare. The giant…
 - `juengere-edda#sk1c` `skaldskaparmal 1`: Loki found Idun alone, for Thjazi had rowed out to sea. He changed her into the shape of a nut and flew away with her in his claws. Thjazi followed as…

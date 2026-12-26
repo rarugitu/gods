@@ -31,41 +31,6 @@ domains:
       date: 2026-12-24
       fingerprint: sha256:f5f2329f609de569
 symbols:
-  - id: salmon
-    name:
-      en: salmon
-      pl: łosoś
-    cites:
-      - source: poetic-edda
-        work: lokasenna
-        passage: "65"
-        volume: poetic-edda
-        pages:
-          - 212
-        quotes:
-          - text: Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:983179f5c1ea9236
-  - id: net
-    name:
-      en: fishing net
-      pl: sieć rybacka
-    cites:
-      - source: prose-edda
-        work: gylfe
-        passage: "54"
-        volume: prose-edda
-        pages:
-          - 145
-        quotes:
-          - text: he took flax and yarn and worked them into meshes, in the manner that nets have since been made
-          - text: Loke immediately sprang up, cast the net on the fire
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:e27526f56b8bdf72
   - id: shoes
     name:
       en: shoes for air and sea
@@ -79,6 +44,13 @@ symbols:
           - 200
         quotes:
           - text: Loke was far away, for he had the shoes with which he could run through the air and over the sea.
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 195
+        volume: prose-edda
+        pages: [203]
+        quotes:
+          - text: "But when Odin had taken his spear, and Loke his shoes, so that they had nothing more to fear"
     check:
       verdict: supported
       date: 2026-12-24
@@ -89,6 +61,7 @@ relatives:
     name:
       en: Farbauti
       pl: Farbauti
+    ref: farbauti
     cites:
       - source: prose-edda
         work: gylfe
@@ -108,6 +81,7 @@ relatives:
     name:
       en: Laufey
       pl: Laufey
+    ref: laufey
     cites:
       - source: poetic-edda
         work: thrymskvitha
@@ -135,6 +109,7 @@ relatives:
     name:
       en: Byleist
       pl: Byleist
+    ref: byleist
     cites:
       - source: prose-edda
         work: gylfe
@@ -154,6 +129,7 @@ relatives:
     name:
       en: Helblindi
       pl: Helblindi
+    ref: helblindi
     cites:
       - source: prose-edda
         work: gylfe
@@ -173,6 +149,7 @@ relatives:
     name:
       en: Sigyn
       pl: Sigyn
+    ref: sigyn
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -191,6 +168,7 @@ relatives:
     name:
       en: Angrboda
       pl: Angrboda
+    ref: angrboda
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -204,12 +182,34 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:f83828bdab7f7146
+  - id: consort-svadilfari
+    kind: consort
+    name:
+      en: Svadilfari
+      pl: Swadilfari
+    ref: svadilfari
+    cites:
+      - source: poetic-edda
+        work: hyndluljoth
+        passage: "42"
+        volume: poetic-edda
+        pages: [270]
+        quotes:
+          - text: "The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;"
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 230
+        volume: poetic-edda
+        pages: [270]
+        quotes:
+          - text: "Sleipnir: Othin’s eight-legged horse, born of the stallion Svathilfari and of Loki in the guise of a mare"
   - id: child-fenrir
     kind: child
     name:
       en: Fenrir
       pl: Fenrir
     ref: glossary:fenrir
+    otherParent: consort-angrboda
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -238,6 +238,7 @@ relatives:
       en: Midgard serpent
       pl: wąż Midgardu
     ref: glossary:midgard-serpent
+    otherParent: consort-angrboda
     cites:
       - source: prose-edda
         work: gylfe
@@ -258,6 +259,7 @@ relatives:
       en: Hel
       pl: Hel
     ref: hel
+    otherParent: consort-angrboda
     cites:
       - source: prose-edda
         work: gylfe
@@ -278,6 +280,7 @@ relatives:
       en: Sleipnir
       pl: Sleipnir
     ref: glossary:sleipnir
+    otherParent: consort-svadilfari
     cites:
       - source: poetic-edda
         work: hyndluljoth
@@ -296,6 +299,8 @@ relatives:
     name:
       en: Narfi
       pl: Narfi
+    ref: narfi
+    otherParent: consort-sigyn
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -306,6 +311,14 @@ relatives:
         quotes:
           - text: Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
           - text: He was bound with the bowels of his son Vali, but his son Narfi was changed to a wolf.
+      - source: prose-edda
+        work: gylfe
+        passage: "33"
+        volume: prose-edda
+        pages: [99]
+        quotes:
+          - text: "His name is Loke, or Lopt."
+          - text: "His wife hight Sygin, and their son, Nare, or Narfe."
     check:
       verdict: supported
       date: 2026-12-24
@@ -315,6 +328,8 @@ relatives:
     name:
       en: Vali
       pl: Wali
+    ref: vali-son-of-loki
+    otherParent: consort-sigyn
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -325,6 +340,13 @@ relatives:
         quotes:
           - text: Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
           - text: He was bound with the bowels of his son Vali, but his son Narfi was changed to a wolf.
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 167
+        volume: poetic-edda
+        pages: [207]
+        quotes:
+          - text: "Narfi — and presumably Vali — were the sons of Loki and his wife, Sigyn."
     check:
       verdict: supported
       date: 2026-12-24
@@ -1331,6 +1353,11 @@ variants:
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 flags:
+  - note: "Symbols. A symbol is a sign or a steady attribute, not a thing used in one story (guide, section 7). The salmon and the net belong to the one story of his capture; the shoes are called his in two stories (Poetical Diction, pp. 192 and 195). Recommended: keep the shoes only; the salmon and the net stay in the story."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - note: "Names new with this page. Recommended: Farbauti (Farbautiego), Helblindi (Helblindiego) and Narfi (Narfiego), like Loki; Byleist (Byleista); Wali, Loki's son, declined like Odin's son; Laufey and Sigyn not declined."
     by: translator
     lang: pl

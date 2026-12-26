@@ -11,7 +11,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-24 | full | 15 | 31 | `children`, `birth`, `festivals` |
 | 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 11 | 30 | `birth`, `festivals` |
 | 18 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 4 | 5 | `symbols`, `birth`, `myth`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 12 | 21 | `children`, `birth`, `worship`, `festivals` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 12 | 22 | `children`, `birth`, `worship`, `festivals` |
 | 30 | `bulfinch` | [bulfinch.yaml](bulfinch.yaml) | 2026-12-24 | full | 4 | 6 | `names`, `parents`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 | 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 5 | 11 | `birth`, `festivals` |
 

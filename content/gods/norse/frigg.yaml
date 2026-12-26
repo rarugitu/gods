@@ -28,7 +28,7 @@ domains:
 symbols:
   - id: falcon-guise
     name:
-      en: a falcon guise
+      en: falcon guise
       pl: sokola szata
     cites:
       - source: prose-edda
@@ -38,6 +38,14 @@ symbols:
         pages: [184]
         quotes:
           - text: when he once flew out to amuse himself in Frigg's falcon-guise
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "19"
+        volume: juengere-edda
+        pages: [168]
+        quotes:
+          - text: "Man nennt fie Sjörgyns Tochter, Ddins Weib, Balders Mutter"
+          - text: "Herrin der Sulla, des Salfengewandes und von Senfalir"
     check:
       verdict: supported
       date: 2026-12-24
@@ -48,6 +56,7 @@ relatives:
     name:
       en: Fjorgvin
       pl: Fjorgwin
+    ref: fjorgvin
     cites:
       - source: prose-edda
         work: gylfe
@@ -78,12 +87,75 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:213a2738074ad0d0
+  - id: consort-vili
+    kind: consort
+    name:
+      en: Vili
+      pl: Wili
+    ref: vili
+    variant: v-brothers
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "26"
+        volume: poetic-edda
+        pages: [200]
+        quotes:
+          - text: "Be silent, Frigg! thou art Fjorgyn’s wife"
+          - text: "For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain."
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "3"
+        volume: heimskringla-1
+        pages: [242]
+        quotes:
+          - text: "that his two brothers took it upon themselves to divide his estate ; but both of them took his wife Frigg to themselves."
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 160
+        volume: poetic-edda
+        pages: [200]
+        quotes:
+          - text: "Vili and Ve: Othin’s brothers"
+          - text: "during one of Othin’s protracted absences, his two brothers took Frigg as their mistress"
+  - id: consort-ve
+    kind: consort
+    name:
+      en: Ve
+      pl: We
+    ref: ve
+    variant: v-brothers
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "26"
+        volume: poetic-edda
+        pages: [200]
+        quotes:
+          - text: "Be silent, Frigg! thou art Fjorgyn’s wife"
+          - text: "For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain."
+      - source: heimskringla
+        work: ynglinga-saga
+        passage: "3"
+        volume: heimskringla-1
+        pages: [242]
+        quotes:
+          - text: "that his two brothers took it upon themselves to divide his estate ; but both of them took his wife Frigg to themselves."
+      - source: edition-notes
+        work: poetic-edda
+        passage: p. 160
+        volume: poetic-edda
+        pages: [200]
+        quotes:
+          - text: "Vili and Ve: Othin’s brothers"
+          - text: "during one of Othin’s protracted absences, his two brothers took Frigg as their mistress"
   - id: child-baldr
     kind: child
     name:
       en: Baldr
       pl: Baldur
     ref: baldr
+    otherParent: consort-odin
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -902,6 +974,26 @@ variants:
       en: Odin's two brothers
       pl: Dwaj bracia Odyna
     claims:
+      - id: v-brothers-3
+        text:
+          en: "In the *Poetic Edda*, Loki insults Frigg by saying that Odin's brothers, Vili and Ve, have shared her bed."
+          pl: "W *Eddzie poetyckiej* Loki znieważa Frigg słowami, że bracia Odyna, Wili i We, dzielili z nią łoże."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "26"
+            volume: poetic-edda
+            pages: [200]
+            quotes:
+              - text: "Be silent, Frigg! thou art Fjorgyn’s wife"
+              - text: "For Vili and Ve, thou wife of Vithrir, Both in thy bosom have lain."
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 160
+            volume: poetic-edda
+            pages: [200]
+            quotes:
+              - text: "Vili and Ve: Othin’s brothers"
       - id: v-brothers-1
         text:
           en: In the *Heimskringla*, Odin, a chief in Asia, is away so long that his two brothers share his wife, Frigg.
@@ -962,6 +1054,11 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
+  - note: "The symbol again: this replaces the answer of the flag before it for the list of symbols. Bellows (p. 175) takes the feather dress and the falcon guise of Freyja for one thing, and one thing has one name on every page (guide, section 7). Recommended: “falcon guise”, „sokola szata”, for both goddesses; the sentences that retell the poem keep the feather dress."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - note: "Names new with this page. Recommended: Geirrod (Geirroda), Agnar (Agnara), Fjorgwin (Fjorgwina), Fulla (Fulli), Grimnir (Grimnira, but „pod imieniem Grimnir”), Longobardowie (Longobardów), Gotlandia (Gotlandii); Hlin, Gna and Fensalir not declined; Saxo’s Paulus stays Paulus, as in the English."
     by: checker
     lang: pl
