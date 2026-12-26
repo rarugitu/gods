@@ -1,6 +1,6 @@
 # Design
 
-Status: version 1.1, 2026-12-26 (task P2.2: the family trees). The owner has picked the design; section 7 lists what is still open.
+Status: version 1.2, 2026-12-26 (tasks P2.2 and P2.3: the family trees and Compare). The owner has picked the design; section 7 lists what is still open.
 
 The design follows section 10 of [`PRD.md`](PRD.md): museum-like and light, calm light pages, serif headings, artworks as the centrepiece, one accent colour per pantheon, usable on a phone, WCAG 2.2 AA. Plain CSS, no framework, no scripts.
 
@@ -118,7 +118,7 @@ What the tree says is worked out in `tools/lib/family.ts` and laid out in `src/l
 
 ### Compare
 
-Styles: `src/styles/compare.css`. Script: `public/scripts/compare.js`. The design waits for the owner's word (task P2.3).
+Styles: `src/styles/compare.css`. Script: `public/scripts/compare.js`. The owner approved this design on 2026-12-26 (task P2.3).
 
 | Part | Where | What it does |
 |---|---|---|
@@ -234,6 +234,7 @@ On every page: styles 10 (5.9), scripts 12 (6.1). The index of the search: 160 (
 - [x] **Which design:** B, "Gallery" (gate G3, 2026-12-24).
 - [x] The three accent colours (2026-12-24).
 - [x] **The family trees:** design A, "Branches" (task P2.2, 2026-12-26).
+- [x] **Compare:** the design as shown in pictures (task P2.3, 2026-12-26).
 - [x] The artwork of Zeus: the silver coin of the Cleveland Museum of Art (task 3.4, 2026-12-24). A page without an artwork still shows the grey field, in the draft only.
 - [ ] The two draft-only texts of the placeholder (`draft.placeholder`, `draft.placeholderCaption` in `src/i18n/`).
 
