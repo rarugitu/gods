@@ -9,6 +9,22 @@ original:
   text: Iuno
   lang: la
 otherNames:
+  - text: Saturnia
+    lang: la
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "Saturnia, an epithet of Juno as the daughter of Saturn"
+      - source: smith
+        passage: Saturnia
+        volume: smith-3
+        pages: [735]
+        quotes:
+          - text: "that is, a daughter of Saturnus, and accordingly used as a surname of Juno and Vesta"
   - text: Juno
     lang: pl
 domains:
@@ -137,6 +153,7 @@ relatives:
   - id: parent-ops
     kind: parent
     name: { en: Ops, pl: Ops }
+    ref: ops
     cites:
       - source: fasti
         passage: 6.285–286
@@ -156,6 +173,27 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:500150f912195581
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea, pl: Rea }
+    ref: rhea
+    variant: v-rhea
+    cites:
+      - source: fasti
+        passage: 4.197–202
+        volume: fasti-1
+        pages: [229]
+        quotes:
+          - text: "Saturn was given this oracle"
+          - text: "the god devoured his offspring as fast as they were born"
+          - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 463
+        volume: metamorphoses-2
+        pages: [473]
+        quotes:
+          - text: "Iuno, daughter of Saturn (see Saturnia) and Rhea"
   - id: sibling-jupiter
     kind: sibling
     name: { en: Jupiter, pl: Jowisz }
@@ -191,6 +229,7 @@ relatives:
   - id: sibling-pluto
     kind: sibling
     name: { en: Pluto, pl: Pluton }
+    ref: pluto
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -271,14 +310,16 @@ relatives:
     kind: child
     name: { en: Mars, pl: Mars }
     ref: mars
+    otherParent: none
     cites:
       - source: fasti
-        passage: 5.255–258
+        passage: 5.239–258
         volume: fasti-1
         pages: [303]
         quotes:
+          - text: "becoming a mother without a husband, and of bringing forth without contact with a man"
           - text: "touched Juno, and she conceived when it touched her bosom"
-          - text: "her wish was granted, and Mars was born"
+          - text: "Mars was born"
     check:
       verdict: supported
       date: 2026-12-24
@@ -287,6 +328,7 @@ relatives:
     kind: child
     name: { en: Vulcan, pl: Wulkan }
     ref: vulcan
+    otherParent: consort-jupiter
     cites:
       - source: metamorphoses
         passage: 4.173–174
@@ -294,6 +336,13 @@ relatives:
         pages: [211]
         quotes:
           - text: "Vulcan, Juno's son"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 464
+        volume: metamorphoses-2
+        pages: [474]
+        quotes:
+          - text: "wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars"
     check:
       verdict: supported
       date: 2026-12-24
@@ -301,6 +350,8 @@ relatives:
   - id: child-hebe
     kind: child
     name: { en: Hebe, pl: Hebe }
+    ref: hebe
+    otherParent: none
     cites:
       - source: metamorphoses
         passage: 9.400–401
@@ -308,6 +359,13 @@ relatives:
         pages: [41]
         quotes:
           - text: "Hebe, Juno’s daughter"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 457
+        volume: metamorphoses-2
+        pages: [467]
+        quotes:
+          - text: "Hebe, daughter of Juno, born without father"
     check:
       verdict: supported
       date: 2026-12-24
@@ -870,6 +928,31 @@ myths:
           date: 2026-12-24
           fingerprint: sha256:e349bc86d20b30c6
 variants:
+  - id: v-rhea
+    of: parent-ops
+    title:
+      en: "Rhea as her mother"
+      pl: "Rea jako jej matka"
+    claims:
+      - id: v-rhea-1
+        text:
+          en: "In one passage of the *Fasti*, Ovid makes Ops the mother of Juno; in another, Rhea bears the children of Saturn."
+          pl: "W jednym miejscu *Fasti* Owidiusz czyni Ops matką Junony; w innym dzieci Saturna rodzi Rea."
+        cites:
+          - source: fasti
+            passage: 4.197–202
+            volume: fasti-1
+            pages: [229]
+            quotes:
+              - text: "Saturn was given this oracle"
+              - text: "the god devoured his offspring as fast as they were born"
+              - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+          - source: fasti
+            passage: 6.285–286
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "Juno and Ceres were born of Ops by Saturn’s seed"
   - id: v-mars
     of: flower-5
     title:

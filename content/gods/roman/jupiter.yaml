@@ -13,6 +13,22 @@ otherNames:
     lang: en
   - text: Juppiter
     lang: en
+  - text: Saturnius
+    lang: la
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "Saturnius, belonging to Saturn; applied (1) to Jupiter"
+      - source: smith
+        passage: Saturnius
+        volume: smith-3
+        pages: [738]
+        quotes:
+          - text: "that is, a son of Saturnus, and accordingly used as a surname of Jupiter and Neptune"
   - text: Jupiter
     lang: pl
 domains:
@@ -261,7 +277,14 @@ relatives:
     name:
       en: Ops
       pl: Ops
+    ref: ops
     cites:
+      - source: fasti
+        passage: 6.285–286
+        volume: fasti-1
+        pages: [357]
+        quotes:
+          - text: "Juno and Ceres were born of Ops by Saturn’s seed"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 490
@@ -293,74 +316,25 @@ relatives:
         date: 2026-12-24
         status: resolved
         answer: "Ops is the name to show (owner, 2026-12-24)."
-  - id: sibling-vesta
-    kind: sibling
-    name:
-      en: Vesta
-      pl: Westa
-    ref: vesta
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea, pl: Rea }
+    ref: rhea
+    variant: v-rhea
     cites:
       - source: fasti
-        passage: 6.379–384
+        passage: 4.197–206
         volume: fasti-1
-        pages:
-          - 363
+        pages: [229, 231]
         quotes:
-          - text: Only do thou, Vesta, look to it
-          - text: So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ec51eb9470e290a2
-  - id: sibling-ceres
-    kind: sibling
-    name:
-      en: Ceres
-      pl: Ceres
-    ref: ceres
-    cites:
-      - source: metamorphoses
-        passage: 5.564–565
-        volume: metamorphoses-1
-        pages:
-          - 297
-        quotes:
-          - text:
-              Jove, holding the balance between his brother and his grieving sister, divides the revolving
-              year into two equal parts
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages:
-          - 500
-        quotes:
-          - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
-          - text: his children by her were the three sons
-          - text: also Juno, Ceres, and Vesta
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:e0dea896170a6dec
-  - id: sibling-juno
-    kind: sibling
-    name:
-      en: Juno
-      pl: Junona
-    ref: juno
-    cites:
-      - source: aeneid
-        passage: 1.46–48
-        volume: aeneid-1
-        pages:
-          - 271
-        quotes:
-          - text: Yet I, who move as queen of gods, sister at once and wife of Jove
-          - text: will any still worship Juno's godhead
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:8ccfd26740b3983a
+          - text: "Saturn was given this oracle"
+            page: 229
+          - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+            page: 229
+          - text: "Then Jove"
+            page: 229
+          - text: "was born."
+            page: 231
   - id: sibling-neptune
     kind: sibling
     name:
@@ -394,6 +368,7 @@ relatives:
     name:
       en: Pluto
       pl: Pluton
+    ref: pluto
     cites:
       - source: metamorphoses
         passage: "5.395"
@@ -421,6 +396,74 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:d90180f341b9899b
+  - id: sibling-juno
+    kind: sibling
+    name:
+      en: Juno
+      pl: Junona
+    ref: juno
+    cites:
+      - source: aeneid
+        passage: 1.46–48
+        volume: aeneid-1
+        pages:
+          - 271
+        quotes:
+          - text: Yet I, who move as queen of gods, sister at once and wife of Jove
+          - text: will any still worship Juno's godhead
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:8ccfd26740b3983a
+  - id: sibling-ceres
+    kind: sibling
+    name:
+      en: Ceres
+      pl: Ceres
+    ref: ceres
+    cites:
+      - source: metamorphoses
+        passage: 5.564–565
+        volume: metamorphoses-1
+        pages:
+          - 297
+        quotes:
+          - text:
+              Jove, holding the balance between his brother and his grieving sister, divides the revolving
+              year into two equal parts
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages:
+          - 500
+        quotes:
+          - text: he was dethroned by his three sons (Jupiter, Neptune, and Pluto
+          - text: his children by her were the three sons
+          - text: also Juno, Ceres, and Vesta
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:e0dea896170a6dec
+  - id: sibling-vesta
+    kind: sibling
+    name:
+      en: Vesta
+      pl: Westa
+    ref: vesta
+    cites:
+      - source: fasti
+        passage: 6.379–384
+        volume: fasti-1
+        pages:
+          - 363
+        quotes:
+          - text: Only do thou, Vesta, look to it
+          - text: So Jupiter commanded, and the virgin daughter of Saturn assented to her brother’s command
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:ec51eb9470e290a2
   - id: consort-juno
     kind: consort
     name:
@@ -472,6 +515,7 @@ relatives:
     name:
       en: Maia
       pl: Maja
+    ref: maia
     cites:
       - source: fasti
         passage: 5.85–88
@@ -493,6 +537,7 @@ relatives:
     name:
       en: Latona
       pl: Latona
+    ref: latona
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -508,12 +553,60 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:35d5399218b8ad22
+  - id: consort-dione
+    kind: consort
+    name: { en: Dione, pl: Dione }
+    ref: dione
+    cites:
+      - source: aeneid
+        passage: 3.18–20
+        volume: aeneid-1
+        pages: [375]
+        quotes:
+          - text: "I was offering sacrifice to my mother, Dione's daughter"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "Venus, daughter of Jupiter and Dione"
+  - id: consort-semele
+    kind: consort
+    name: { en: Semele, pl: Semele }
+    ref: glossary:semele
+    cites:
+      - source: metamorphoses
+        passage: 3.260–261
+        volume: metamorphoses-1
+        pages: [163]
+        quotes:
+          - text: "Semele was pregnant with the seed of mighty Jove"
+  - id: consort-alcmena
+    kind: consort
+    name: { en: Alcmena, pl: Alkmena }
+    ref: alcmena
+    cites:
+      - source: metamorphoses
+        passage: 9.23–24
+        volume: metamorphoses-2
+        pages: [15]
+        quotes:
+          - text: "Jove, from whom you boast that you have sprung, O son of Alcmena"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 435
+        volume: metamorphoses-2
+        pages: [445]
+        quotes:
+          - text: "mother of Hercules by Jupiter"
   - id: child-venus
     kind: child
     name:
       en: Venus
       pl: Wenus
     ref: venus
+    otherParent: consort-dione
     cites:
       - source: aeneid
         passage: 1.223–256
@@ -528,6 +621,13 @@ relatives:
             page: 283
           - text: the Father of men and gods gently kissed his daughter's lips
             page: 285
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 499
+        volume: metamorphoses-2
+        pages: [509]
+        quotes:
+          - text: "Venus, daughter of Jupiter and Dione"
     check:
       verdict: supported
       date: 2026-12-24
@@ -538,6 +638,7 @@ relatives:
       en: Mercury
       pl: Merkury
     ref: mercury
+    otherParent: consort-maia
     cites:
       - source: aeneid
         passage: 4.222–223
@@ -547,6 +648,15 @@ relatives:
         quotes:
           - text: Then thus to Mercury he speaks and gives this charge
           - text: Go forth, my son, call the Zephyrs, glide on thy wings
+      - source: fasti
+        passage: 5.85–88
+        volume: fasti-1
+        pages: [291, 293]
+        quotes:
+          - text: "Maia is said to have surpassed her sisters in beauty and to have lain with sovran"
+            page: 291
+          - text: "Jove. She on the ridge of Mount Cyllene"
+            page: 293
       - source: metamorphoses
         passage: 2.741–744
         volume: metamorphoses-1
@@ -564,6 +674,7 @@ relatives:
       en: Minerva
       pl: Minerwa
     ref: minerva
+    otherParent: none
     cites:
       - source: fasti
         passage: 5.231–232
@@ -591,6 +702,7 @@ relatives:
       en: Apollo
       pl: Apollo
     ref: apollo
+    otherParent: consort-latona
     cites:
       - source: metamorphoses
         passage: "1.517"
@@ -619,6 +731,7 @@ relatives:
       en: Diana
       pl: Diana
     ref: diana
+    otherParent: consort-latona
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -640,6 +753,7 @@ relatives:
       en: Vulcan
       pl: Wulkan
     ref: vulcan
+    otherParent: consort-juno
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -659,6 +773,8 @@ relatives:
     name:
       en: Bacchus
       pl: Bachus
+    ref: bacchus
+    otherParent: consort-semele
     cites:
       - source: metamorphoses
         passage: 3.260–261
@@ -685,6 +801,8 @@ relatives:
     name:
       en: Proserpina
       pl: Prozerpina
+    ref: proserpina
+    otherParent: consort-ceres
     cites:
       - source: fasti
         passage: 4.585–588
@@ -712,6 +830,8 @@ relatives:
     name:
       en: Hercules
       pl: Herkules
+    ref: hercules
+    otherParent: consort-alcmena
     cites:
       - source: aeneid
         passage: "8.301"
@@ -728,6 +848,13 @@ relatives:
           - 69
         quotes:
           - text: Hail, Hercules, son of Jupiter !
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 435
+        volume: metamorphoses-2
+        pages: [445]
+        quotes:
+          - text: "mother of Hercules by Jupiter"
     check:
       verdict: supported
       date: 2026-12-24
@@ -1444,6 +1571,37 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:fb63b5bd19768390
+  - id: v-rhea
+    of: parent-ops
+    title:
+      en: "Rhea as his mother"
+      pl: "Rea jako jego matka"
+    claims:
+      - id: v-rhea-1
+        text:
+          en: "In one passage of the *Fasti*, Ovid names Ops as the mother of Jupiter's sisters; in another, Rhea bears Jupiter himself."
+          pl: "W jednym miejscu *Fasti* Owidiusz podaje Ops jako matkę sióstr Jowisza; w innym samego Jowisza rodzi Rea."
+        cites:
+          - source: fasti
+            passage: 4.197–206
+            volume: fasti-1
+            pages: [229, 231]
+            quotes:
+              - text: "Saturn was given this oracle"
+                page: 229
+              - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+                page: 229
+              - text: "Then Jove"
+                page: 229
+              - text: "was born."
+                page: 231
+          - source: fasti
+            passage: 6.285–286
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+              - text: "third daughter was Vesta"
 sections:
   - kind: worship
     claims:
@@ -1637,6 +1795,11 @@ flags:
     date: 2026-12-24
     status: resolved
     answer: "Seven sentences are accepted here (owner, 2026-12-24)."
+  - note: "The mother of Jupiter. Ops is the name to show (owner, 2026-12-24), but no line of Ovid names Ops as the mother of Jupiter himself: Fasti 6.285–286 names Ops as the mother of Juno and Ceres, his sisters, and the index of the Metamorphoses (p. 490) adds the three sons. In Fasti 4.197–206 Rhea bears Jupiter. Recommended: Ops stays in the main version and cites Fasti 6.285–286 beside the index; Rhea stands as a variant."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Ops stays, and Rhea is a variant, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-24

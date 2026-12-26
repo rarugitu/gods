@@ -52,7 +52,7 @@ domains:
       date: 2026-12-24
       fingerprint: sha256:62598c2b9130d5ee
 symbols:
-  - id: fire-symbol
+  - id: fire
     name:
       en: fire
       pl: ogień
@@ -120,6 +120,7 @@ relatives:
     name:
       en: Ops
       pl: Ops
+    ref: ops
     cites:
       - source: fasti
         passage: 6.285–286
@@ -140,6 +141,20 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:004a32a2ef0c2631
+  - id: parent-rhea
+    kind: parent
+    name: { en: Rhea, pl: Rea }
+    ref: rhea
+    variant: v-rhea
+    cites:
+      - source: fasti
+        passage: 4.197–202
+        volume: fasti-1
+        pages: [229]
+        quotes:
+          - text: "Saturn was given this oracle"
+          - text: "the god devoured his offspring as fast as they were born"
+          - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
   - id: sibling-jupiter
     kind: sibling
     name:
@@ -158,6 +173,44 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:be1c966ff98b517e
+  - id: sibling-neptune
+    kind: sibling
+    name:
+      en: Neptune
+      pl: Neptun
+    ref: neptune
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:dad06da2b99abfa5
+  - id: sibling-pluto
+    kind: sibling
+    name:
+      en: Pluto
+      pl: Pluton
+    ref: pluto
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 490
+        volume: metamorphoses-2
+        pages: [500]
+        quotes:
+          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
+          - text: "also Juno, Ceres, and Vesta"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:d220d821284d8b2e
   - id: sibling-juno
     kind: sibling
     name:
@@ -194,43 +247,6 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:b2494a922c491ce7
-  - id: sibling-neptune
-    kind: sibling
-    name:
-      en: Neptune
-      pl: Neptun
-    ref: neptune
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages: [500]
-        quotes:
-          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
-          - text: "also Juno, Ceres, and Vesta"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:dad06da2b99abfa5
-  - id: sibling-pluto
-    kind: sibling
-    name:
-      en: Pluto
-      pl: Pluton
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 490
-        volume: metamorphoses-2
-        pages: [500]
-        quotes:
-          - text: "he was dethroned by his three sons (Jupiter, Neptune, and Pluto"
-          - text: "also Juno, Ceres, and Vesta"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d220d821284d8b2e
   - id: counterpart-hestia
     kind: counterpart
     name:
@@ -589,6 +605,32 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:84e9ee2b89b33e9c
+  - id: v-rhea
+    of: parent-ops
+    title:
+      en: "Rhea as her mother"
+      pl: "Rea jako jej matka"
+    claims:
+      - id: v-rhea-1
+        text:
+          en: "In one passage of the *Fasti*, Ovid makes Ops the mother of Vesta; in another, Rhea bears the children of Saturn."
+          pl: "W jednym miejscu *Fasti* Owidiusz czyni Ops matką Westy; w innym dzieci Saturna rodzi Rea."
+        cites:
+          - source: fasti
+            passage: 4.197–202
+            volume: fasti-1
+            pages: [229]
+            quotes:
+              - text: "Saturn was given this oracle"
+              - text: "the god devoured his offspring as fast as they were born"
+              - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+          - source: fasti
+            passage: 6.285–286
+            volume: fasti-1
+            pages: [357]
+            quotes:
+              - text: "Juno and Ceres were born of Ops by Saturn’s seed"
+              - text: "third daughter was Vesta"
 sections:
   - kind: worship
     claims:

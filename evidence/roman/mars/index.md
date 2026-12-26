@@ -10,17 +10,19 @@ An overview in three parts: the sources that were harvested; what they have on e
 |---|---|---|---|---|---|---|---|
 | 8 | `aeneid` | [aeneid.yaml](aeneid.yaml) | 2026-12-24 | full | 15 | 25 | `parents`, `siblings`, `birth`, `festivals` |
 | 10 | `fasti` | [fasti.yaml](fasti.yaml) | 2026-12-24 | full | 30 | 67 | `siblings` |
-| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 8 | 15 | `parents`, `siblings`, `birth`, `festivals` |
+| 11 | `metamorphoses` | [metamorphoses.yaml](metamorphoses.yaml) | 2026-12-24 | full | 8 | 16 | `siblings`, `birth`, `festivals` |
 | 13 | `livy` | [livy.yaml](livy.yaml) | 2026-12-24 | full | 5 | 9 | `parents`, `festivals`, `appearance` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 2 | 3 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 23 | 46 | `parents`, `birth`, `festivals`, `appearance` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | partial | 3 | 4 | `names`, `symbols`, `worship`, `festivals` |
 
 Not read, where the coverage is partial:
 
+- `edition-notes`: The rest of that index, and every note to the other volumes.
 - `smith`: The hits in articles about persons, artists and Greek figures were seen only as single lines. The refs in the notes were copied from the articles and were not looked up.
 - `hyginus`: The Greek fables with a hit were not read again here; evidence/greek/ares/hyginus.yaml has them. They were left out on purpose.
 
-No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `eneida`, `przemiany`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -104,12 +106,13 @@ Silent:
 - `fasti#b5-229` `5.229–244`: Flora tells that Mars was born by her help, which Jupiter does not know. Juno was grieved that Jupiter had brought forth Minerva without her, and…
 - `fasti#b5-245` `5.245–260`: Flora fears Jupiter's anger, but Juno begs her and swears by the Styx to keep her name secret. Flora touches Juno with a flower from the fields of…
 - `fasti#b6-53` `6.53–54`: Juno says that Mavors himself entrusted the walls of Rome to her and told her that she would be mighty in the city of her grandson.
+- `metamorphoses#b14-805` `14.805–815`: Tatius is dead and Romulus rules both peoples with equal laws. Mars takes off his helmet and speaks to the father of gods and men: the Roman state…
+- `edition-notes#me-p468` `metamorphoses-2 p. 468`: Mars is a son of Jupiter and Juno, and the father by Venus of Harmonia.
 - `hyginus#g12-1` `genealogies p. 12`: Of Jupiter and Juno was born Mars.
 
 Silent:
 
 - `aeneid`: No hit names his father or mother.
-- `metamorphoses`: No hit names his father or mother.
 - `livy`: No hit names his parents.
 - `smith`: The article Mars names no parents, nor does any other article read.
 
@@ -132,6 +135,7 @@ Silent:
 - `fasti#b4-129` `4.129–130`: Venus, in the calendar as elsewhere, is attached to her dear Mars.
 - `metamorphoses#b4-171` `4.171–189`: The Sun is the first to see the adultery of Mars and Venus and tells her husband Vulcan. Vulcan makes a net of bronze links too fine to see, spreads…
 - `livy#l1-4-1` `history 1.4.1–3`: The Vestal is ravished and bears twin sons. She names Mars as their father, either because she believes it or because a god made her fault seem less.…
+- `edition-notes#me-p468` `metamorphoses-2 p. 468`: Mars is a son of Jupiter and Juno, and the father by Venus of Harmonia.
 - `smith#mars-5` `Mars`: A very old sanctuary was dedicated to Mars on the Quirinal hill, near the temple of Dius Fidius, and from it he had the surname Quirinus. He was…
 - `smith#mars-10` `Mars`: Mars was thought of as accompanied by female divinities. One of them, Nerio or Neriene, is even described as his wife.
 - `smith#bellona-1` `Bellona`: Roman poets often mention Bellona, the goddess of war, as the companion of Mars, or even as his sister or his wife.
@@ -158,6 +162,8 @@ Silent:
 - `metamorphoses#b15-862` `15.862–863`: The poet prays to the gods of Rome for Augustus, among them Quirinus, father of the city, and Gradivus, father of unconquered Quirinus.
 - `livy#lp-7` `preface 7`: The Romans call Mars their father and the father of their founder. Livy says that their glory in war is so great that other nations may well accept…
 - `livy#l1-4-1` `history 1.4.1–3`: The Vestal is ravished and bears twin sons. She names Mars as their father, either because she believes it or because a god made her fault seem less.…
+- `edition-notes#me-p468` `metamorphoses-2 p. 468`: Mars is a son of Jupiter and Juno, and the father by Venus of Harmonia.
+- `edition-notes#me-p499` `metamorphoses-2 p. 499`: Venus is the mother of Cupid, by one account by Mars.
 - `smith#mars-5` `Mars`: A very old sanctuary was dedicated to Mars on the Quirinal hill, near the temple of Dius Fidius, and from it he had the surname Quirinus. He was…
 - `smith#romulus-1` `Romulus`: Amulius made Silvia, the daughter of Numitor, one of the Vestal virgins. When she went into the sacred grove for water a wolf met her, and she fled…
 - `smith#romulus-3` `Romulus`: While Romulus was reviewing his people in the Campus Martius the sun was suddenly eclipsed and a storm scattered the people. When daylight returned he…

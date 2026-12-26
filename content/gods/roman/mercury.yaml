@@ -175,6 +175,7 @@ relatives:
   - id: parent-maia
     kind: parent
     name: { en: Maia, pl: Maja }
+    ref: maia
     cites:
       - source: aeneid
         passage: 8.138–139
@@ -186,9 +187,34 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:5e06f73accb2ccb9
+  - id: consort-chione
+    kind: consort
+    name: { en: Chione, pl: Chione }
+    ref: chione
+    cites:
+      - source: metamorphoses
+        passage: 11.301–313
+        volume: metamorphoses-2
+        pages: [151, 153]
+        quotes:
+          - text: "He had a daughter, Chione"
+            page: 151
+          - text: "son of Maia"
+            page: 153
+          - text: "a son was born to the wing-footed god, Autolycus"
+            page: 153
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 441
+        volume: metamorphoses-2
+        pages: [451]
+        quotes:
+          - text: "Autolycus, son of Mercury and Chione"
   - id: child-autolycus
     kind: child
     name: { en: Autolycus, pl: Autolykos }
+    ref: autolycus
+    otherParent: consort-chione
     cites:
       - source: metamorphoses
         passage: 11.303–313
@@ -199,11 +225,11 @@ relatives:
           - text: "a son was born to the wing-footed god, Autolycus"
       - source: edition-notes
         work: metamorphoses-2
-        passage: p. 470
+        passage: p. 441
         volume: metamorphoses-2
-        pages: [480]
+        pages: [451]
         quotes:
-          - text: "Mercurius, the son of Jupiter and Maia"
+          - text: "Autolycus, son of Mercury and Chione"
     check:
       verdict: supported
       date: 2026-12-24
@@ -745,9 +771,20 @@ variants:
     claims:
       - id: v-may-1
         text:
-          en: In Ovid's *Fasti*, the Muse Urania derives the name of May from the elders, in Latin {{la|maiores}}.
-          pl: "W *Fasti* Owidiusza Muza Urania wywodzi nazwę maja od starszych, po łacinie {{la|maiores}}."
+          en: "In Ovid's *Fasti*, the Muse Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin {{la|maiores}}."
+          pl: "W *Fasti* Owidiusza Muza Polihymnia wywodzi nazwę maja od bogini Majestatu, a Urania od starszych, po łacinie {{la|maiores}}."
         cites:
+          - source: fasti
+            passage: 5.9–53
+            volume: fasti-1
+            pages: [287, 289]
+            quotes:
+              - text: "of them Polyhymnia began the first"
+                page: 287
+              - text: "From that union sprang Majesty"
+                page: 289
+              - text: "Polyhymnia ended. Clio and Thalia, mistress of the curved lyre, approved her words"
+                page: 289
           - source: fasti
             passage: "5.55"
             volume: fasti-1
@@ -766,9 +803,15 @@ variants:
           fingerprint: sha256:40fbfe2c0cbb4589
       - id: v-may-2
         text:
-          en: The Muse Calliope derives it from Maia, the mother of Mercury, and Ovid does not decide between them.
-          pl: "Muza Kalliope wywodzi ją od Mai, matki Merkurego, a Owidiusz nie rozstrzyga, która z Muz ma rację."
+          en: "The Muse Calliope derives it from Maia, the mother of Mercury; there Ovid does not decide, but elsewhere he himself names the elders."
+          pl: "Muza Kalliope wywodzi ją od Mai, matki Merkurego; Owidiusz tam nie rozstrzyga, ale w innych miejscach sam wskazuje starszych."
         cites:
+          - source: fasti
+            passage: "1.41"
+            volume: fasti-1
+            pages: [43]
+            quotes:
+              - text: "The third month took its name from the old"
           - source: fasti
             passage: 5.79–88
             volume: fasti-1
@@ -783,6 +826,12 @@ variants:
             quotes:
               - text: "thou didst bestow thy mother’s name upon the month"
               - text: "Each side has the same number of votes"
+          - source: fasti
+            passage: "5.427"
+            volume: fasti-1
+            pages: [315]
+            quotes:
+              - text: "It was the month of May, so named after our forefathers"
           - source: edition-notes
             work: metamorphoses-2
             passage: p. 470

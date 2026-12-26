@@ -199,6 +199,7 @@ relatives:
   - id: parent-latona
     kind: parent
     name: { en: Latona, pl: Latona }
+    ref: latona
     cites:
       - source: metamorphoses
         passage: 6.204–215
@@ -236,6 +237,7 @@ relatives:
   - id: consort-coronis
     kind: consort
     name: { en: Coronis, pl: Koronis }
+    ref: coronis
     cites:
       - source: fasti
         passage: "1.291"
@@ -250,6 +252,8 @@ relatives:
   - id: child-aesculapius
     kind: child
     name: { en: Aesculapius, pl: Eskulap }
+    ref: aesculapius
+    otherParent: consort-coronis
     cites:
       - source: metamorphoses
         passage: 15.638–639

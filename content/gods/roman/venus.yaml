@@ -173,6 +173,7 @@ relatives:
   - id: parent-dione
     kind: parent
     name: { en: Dione, pl: Dione }
+    ref: dione
     cites:
       - source: aeneid
         passage: 3.18–20
@@ -241,6 +242,7 @@ relatives:
   - id: consort-anchises
     kind: consort
     name: { en: Anchises, pl: Anchizes }
+    ref: anchises
     cites:
       - source: aeneid
         passage: 1.617–618
@@ -261,6 +263,7 @@ relatives:
   - id: consort-adonis
     kind: consort
     name: { en: Adonis, pl: Adonis }
+    ref: adonis
     cites:
       - source: metamorphoses
         passage: 10.524–533
@@ -279,6 +282,7 @@ relatives:
     kind: child
     name: { en: Aeneas, pl: Eneasz }
     ref: glossary:aeneas
+    otherParent: consort-anchises
     cites:
       - source: aeneid
         passage: 1.617–618
@@ -299,6 +303,8 @@ relatives:
   - id: child-cupid
     kind: child
     name: { en: Cupid, pl: Kupidyn }
+    ref: cupid
+    otherParent: consort-mars
     cites:
       - source: aeneid
         passage: 1.657–664
@@ -313,7 +319,7 @@ relatives:
         volume: metamorphoses-2
         pages: [509]
         quotes:
-          - text: "is the mother of Cupid"
+          - text: "is the mother of Cupid (according to one account, by Mars)"
     check:
       verdict: supported
       date: 2026-12-24
@@ -321,7 +327,16 @@ relatives:
   - id: child-harmonia
     kind: child
     name: { en: Harmonia, pl: Harmonia }
+    ref: harmonia
+    otherParent: consort-mars
     cites:
+      - source: metamorphoses
+        passage: 3.131–133
+        volume: metamorphoses-1
+        pages: [153]
+        quotes:
+          - text: "O Cadmus, even in exile, a happy man"
+          - text: "hast obtained Mars and Venus, too, as parents of thy bride"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 468
@@ -843,6 +858,7 @@ myths:
 variants:
   - id: v-sea
     of: parent-dione
+    noRelative: "The version takes the mother away and adds nobody: the sea and its foam are no person."
     title:
       en: Born from the sea
       pl: "Zrodzona z morza"
@@ -1022,6 +1038,11 @@ sections:
           date: 2026-12-24
           fingerprint: sha256:b4b8abccdd79db9a
 flags:
+  - note: "The father of Cupid. The one listed Roman passage that names a father is the index of the Metamorphoses (p. 499): “the mother of Cupid (according to one account, by Mars)”. Is that enough for the main version? Recommended: yes, as the union that the child comes from; no sentence of the page says so."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Mars is given as the other parent, on this page and on the page of Mars (standing rule of the owner, 2026-12-24)."
   - note: "Polish names that the guide does not list: Pigmalion, Pafos, Kupidyn, Orfeusz, Brama Kollińska, Eryks, Odmieniająca Serca (for Verticordia, “the Changer of the Heart”; the plural is the usual Polish turn). Recommended: these forms."
     by: translator
     lang: pl

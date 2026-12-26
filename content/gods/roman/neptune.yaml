@@ -100,6 +100,7 @@ relatives:
   - id: parent-ops
     kind: parent
     name: { en: Ops, pl: Ops }
+    ref: ops
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -126,6 +127,12 @@ relatives:
     name: { en: Jupiter, pl: Jowisz }
     ref: jupiter
     cites:
+      - source: metamorphoses
+        passage: 1.274–275
+        volume: metamorphoses-1
+        pages: [41]
+        quotes:
+          - text: "The wrath of Jove is not content with the waters from his own sky ; his sea-god brother aids him"
       - source: edition-notes
         work: metamorphoses-2
         passage: p. 474
@@ -137,6 +144,22 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:ebe3d4ff7f6d424b
+  - id: sibling-pluto
+    kind: sibling
+    name: { en: Pluto, pl: Pluton }
+    ref: pluto
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 474
+        volume: metamorphoses-2
+        pages: [484]
+        quotes:
+          - text: "Neptunus, the son of Saturn, brother of Jupiter and Pluto"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:55721bade8e11546
   - id: sibling-juno
     kind: sibling
     name: { en: Juno, pl: Junona }
@@ -153,21 +176,6 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:a10db78698f34d4f
-  - id: sibling-pluto
-    kind: sibling
-    name: { en: Pluto, pl: Pluton }
-    cites:
-      - source: edition-notes
-        work: metamorphoses-2
-        passage: p. 474
-        volume: metamorphoses-2
-        pages: [484]
-        quotes:
-          - text: "Neptunus, the son of Saturn, brother of Jupiter and Pluto"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:55721bade8e11546
   - id: sibling-ceres
     kind: sibling
     name: { en: Ceres, pl: Ceres }
@@ -207,6 +215,7 @@ relatives:
   - id: consort-amphitrite
     kind: consort
     name: { en: Amphitrite, pl: Amfitryta }
+    ref: amphitrite
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -222,6 +231,7 @@ relatives:
   - id: consort-salacia
     kind: consort
     name: { en: Salacia, pl: Salacja }
+    ref: salacia
     variant: v-salacia
     cites:
       - source: smith
@@ -234,9 +244,29 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:fa1fa807d8776fca
+  - id: consort-calyce
+    kind: consort
+    name: { en: Calyce, pl: Kalyke }
+    ref: calyce
+    cites:
+      - source: smith
+        passage: Cycnus
+        volume: smith-1
+        pages: [927]
+        quotes:
+          - text: "A son of Poseidon by Calyce"
+      - source: hyginus
+        work: fabulae
+        passage: 157 p. 14
+        volume: hyginus
+        pages: [76]
+        quotes:
+          - text: "Cyenus ex Calyce Hecatonis filia"
   - id: child-messapus
     kind: child
     name: { en: Messapus, pl: Messapus }
+    ref: messapus
+    otherParent: unknown
     cites:
       - source: aeneid
         passage: 7.691–692
@@ -251,6 +281,8 @@ relatives:
   - id: child-cygnus
     kind: child
     name: { en: Cygnus, pl: Cyknus }
+    ref: cygnus
+    otherParent: consort-calyce
     cites:
       - source: metamorphoses
         passage: 12.72–73
@@ -258,6 +290,19 @@ relatives:
         pages: [195]
         quotes:
           - text: "Neptune's son, Cygnus"
+      - source: smith
+        passage: Cycnus
+        volume: smith-1
+        pages: [927]
+        quotes:
+          - text: "A son of Poseidon by Calyce"
+      - source: hyginus
+        work: fabulae
+        passage: 157 p. 14
+        volume: hyginus
+        pages: [76]
+        quotes:
+          - text: "Cyenus ex Calyce Hecatonis filia"
     check:
       verdict: supported
       date: 2026-12-24
@@ -265,6 +310,8 @@ relatives:
   - id: child-triton
     kind: child
     name: { en: Triton, pl: Tryton }
+    ref: triton
+    otherParent: consort-amphitrite
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -273,6 +320,19 @@ relatives:
         pages: [507]
         quotes:
           - text: "Triton, a sea-god, half man, half fish, son of Neptune"
+      - source: smith
+        passage: Triton
+        volume: smith-3
+        pages: [1188]
+        quotes:
+          - text: "A son of Poseidon and Amphitrite (or Celaeno)"
+      - source: hyginus
+        work: genealogies
+        passage: p. 12
+        volume: hyginus
+        pages: [74]
+        quotes:
+          - text: "ex Neptuno et Àmphitrite Triton"
     check:
       verdict: supported
       date: 2026-12-24
@@ -920,6 +980,11 @@ sections:
             status: resolved
             answer: "The recommended sentence is taken (standing rule of the owner, 2026-12-24)."
 flags:
+  - note: "The mother of Cygnus. Ovid names none. Smith (Cycnus, No. 2) names Calyce first, “Harpale, or Scamandrodice” beside her; Hyginus (Fabulae 157) names Calyce alone. Recommended: Calyce."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Calyce is given as the mother (standing rule of the owner, 2026-12-24)."
   - note: "Polish names that the guide does not list: Eol, Palinur, Salacja, Amfitryta, Messapus, Cyknus, Tryton, Konsus, Konsualia, Neptun Konny (the equestrian Neptune), Campus Martius with Pole Marsowe. Which forms? Recommended: these. Eol and Palinur also stand in Dmochowski’s *Eneida*, Cyknus in the *Przemiany*; Messapus keeps its ending like Pikus and Kwirynus, though the *Eneida* prints „Messap”."
     by: translator
     lang: pl
