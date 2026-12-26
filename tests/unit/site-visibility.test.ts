@@ -196,6 +196,7 @@ test("the released site has the pages of ready files, and no empty list", () => 
       "/en/about/",
       "/en/sources/",
       "/en/gods/",
+      "/en/compare/",
       "/en/search/",
     ],
   );
@@ -211,10 +212,11 @@ test("the released site has the pages of ready files, and no empty list", () => 
       "/pl/about/",
       "/pl/sources/",
       "/pl/gods/",
+      "/pl/compare/",
       "/pl/search/",
     ],
   );
-  assert.equal(paths.length, 18);
+  assert.equal(paths.length, 20);
   const pages = sitePages(model, "released");
   const pantheon = pages.find((page) => page.path === "/en/testian/");
   assert.ok(pantheon?.kind === "pantheon");
@@ -283,7 +285,7 @@ test("without a public page there is no list and no search", () => {
   const paths = (plainPages: typeof model.plainPages) =>
     sitePages({ ...empty, plainPages }, "released").map((page) => page.path);
   const none = paths(new Map());
-  assert.ok(!none.some((path) => /\/(?:gods|search)\/$/.test(path)));
+  assert.ok(!none.some((path) => /\/(?:gods|compare|search)\/$/.test(path)));
   // One plain page can be searched, but there is still no god to list.
   const some = paths(model.plainPages);
   assert.ok(some.includes("/en/search/"));
@@ -304,6 +306,7 @@ test("the draft build has every page, and the table of drafts", () => {
     "/en/glossary/",
     "/en/method/",
     "/en/gods/",
+    "/en/compare/",
     "/pl/search/",
     "/pl/mockish/umbra/",
     "/preview/en/",
@@ -314,7 +317,7 @@ test("the draft build has every page, and the table of drafts", () => {
   // An English draft has no Polish page.
   assert.ok(!paths.includes("/pl/testian/testia/"));
   // Fifteen pages in English, fourteen in Polish, two tables of drafts.
-  assert.equal(paths.length, 31);
+  assert.equal(paths.length, 33);
   assert.equal(new Set(paths).size, paths.length);
 });
 

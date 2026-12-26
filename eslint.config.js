@@ -48,6 +48,7 @@ export default defineConfig(
     languageOptions: {
       sourceType: "script",
       globals: {
+        DOMParser: "readonly",
         document: "readonly",
         fetch: "readonly",
         history: "readonly",

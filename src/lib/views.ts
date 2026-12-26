@@ -277,6 +277,36 @@ export class PageBuilder {
     );
   }
 
+  /**
+   * The citations in one line, for a place where they stand in the text: as in
+   * the notes, but without the translators, and the passages of one book after
+   * its title.
+   */
+  shortCitations(cites: readonly Citation[]): CitationSegment[] {
+    const line: CitationSegment[] = [];
+    let before = "";
+    for (const cite of cites) {
+      const parts = citationParts(this.model, cite, this.lang);
+      delete parts.translator;
+      delete parts.language;
+      const book = JSON.stringify([parts.source, parts.work]);
+      if (book === before) {
+        line.push({ text: `, ${parts.passage}`, title: false });
+        continue;
+      }
+      if (before !== "") line.push({ text: "; ", title: false });
+      before = book;
+      line.push(
+        ...citationSegments(
+          parts,
+          this.words,
+          titleLanguages(this.model, parts, this.lang),
+        ),
+      );
+    }
+    return line;
+  }
+
   /** How a quote in our own translation is marked, beside its citation. */
   private markOfOurs(cite: Citation): string {
     return isOurTranslation(this.model, cite.source)

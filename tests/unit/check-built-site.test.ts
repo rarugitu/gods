@@ -298,6 +298,7 @@ test("public is: approved in every language, the image too", async () => {
       pages: [
         "404.html",
         "en/about/index.html",
+        "en/compare/index.html",
         "en/glossary/index.html",
         "en/gods/index.html",
         "en/index.html",
@@ -308,6 +309,7 @@ test("public is: approved in every language, the image too", async () => {
         "en/testian/testus/index.html",
         "index.html",
         "pl/about/index.html",
+        "pl/compare/index.html",
         "pl/glossary/index.html",
         "pl/gods/index.html",
         "pl/index.html",
@@ -558,7 +560,7 @@ test("after the release the pages of public files pass, and a name may be plain 
   });
   const result = await checkReleased(directory, model, OPTIONS);
   assert.deepEqual(messages(result.problems), []);
-  assert.equal(result.pages, 20);
+  assert.equal(result.pages, 22);
   assert.ok(result.needles > 20);
 });
 
@@ -1151,6 +1153,7 @@ test("after the release a name that is not public fails on what the site makes i
   const cases: readonly (readonly [string, string, string])[] = [
     ["en/gods/index.html", page("<li>Testus</li><li>Testia</li>"), "Testia"],
     ["pl/gods/index.html", page("<li>Umbra</li>"), "Umbra"],
+    ["en/compare/index.html", page("<option>Umbra</option>"), "Umbra"],
     ["en/testian/index.html", page("<li>Testia</li>"), "Testia"],
     ["en/index.html", page("Umbra"), "Umbra"],
     ["pl/index.html", page("Kamień Rachuby"), "Kamień Rachuby"],

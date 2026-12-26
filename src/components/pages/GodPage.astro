@@ -1,7 +1,8 @@
 ---
 // A god page or a group page: every part of the page template in order,
 // each statement with the mark of its source note. The order here is the
-// order of reading; the styles place the parts (docs/DESIGN.md).
+// order of reading; the styles place the parts (docs/DESIGN.md). Compare
+// copies those with `data-part` (public/scripts/compare.js).
 import Claims from "../Claims.astro";
 import Content from "./Content.astro";
 import Figure from "../Figure.astro";
@@ -10,7 +11,8 @@ import Name from "../Name.astro";
 import NoteMark from "../NoteMark.astro";
 import Part from "../Part.astro";
 import Quotes from "../Quotes.astro";
-import { familyPlaceOf, viewOptions } from "../../lib/content.ts";
+import { compareState } from "../../lib/compare-view.ts";
+import { familyPlaceOf, pageOfKind, viewOptions } from "../../lib/content.ts";
 import { textsFor } from "../../lib/i18n-texts.ts";
 import type { SitePage } from "../../lib/pages.ts";
 import { build, href, languageOf } from "../../lib/site.ts";
@@ -25,6 +27,7 @@ const { page } = Astro.props;
 const language = languageOf(page.lang);
 const texts = textsFor(language);
 const view = godView(page.doc, viewOptions(page.lang));
+const compare = pageOfKind("compare", page.lang);
 const inTree = familyPlaceOf(page.doc, page.lang);
 // A part that is neither filled nor marked is shown in the preview only.
 const shown = (part: { state: string }): boolean =>
@@ -63,7 +66,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
       </p>
       <h1 class:list={{ "long-name": view.longName }}>{view.name}</h1>
       {shown(view.original) && (
-        <div class="god-original">
+        <div class="god-original" data-part="original">
           <span
             class:list={{ "visually-hidden": view.original.state === "filled" }}
           >
@@ -83,6 +86,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
       language={language}
       showQuotes={false}
       class="lead"
+      part="summary"
     />
   </div>
   <Quotes quotes={view.summary.quotes} />
@@ -92,10 +96,10 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
       {shown(view.domains) && (
         <div class="fact">
           <dt>{texts.page.domains}</dt>
-          <dd>
+          <dd data-part="domains">
             <Part state={view.domains.state} language={language}>
               {view.domains.state === "filled" && (
-                <LabelList items={view.domains.value} language={language} />
+                <LabelList items={view.domains.value} language={language} ids />
               )}
             </Part>
           </dd>
@@ -104,7 +108,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
       {shown(view.symbols) && (
         <div class="fact">
           <dt>{texts.page.symbols}</dt>
-          <dd>
+          <dd data-part="symbols">
             <Part state={view.symbols.state} language={language}>
               {view.symbols.state === "filled" && (
                 <LabelList items={view.symbols.value} language={language} />
@@ -116,7 +120,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
       {shown(view.otherNames) && (
         <div class="fact">
           <dt>{texts.page.otherNames}</dt>
-          <dd>
+          <dd data-part="names">
             <Part state={view.otherNames.state} language={language}>
               {view.otherNames.state === "filled" && (
                 <ul class="fact-list">
@@ -151,7 +155,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
               {view.relatives.value.map((group) => (
                 <div class="fact">
                   <dt>{group.label}</dt>
-                  <dd>
+                  <dd data-part={`relation-${group.kind}`}>
                     <ul class="fact-list">
                       {group.relatives.map((relative) => (
                         <li data-relative={relative.id}>
@@ -182,6 +186,13 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
         {inTree !== null && (
           <p class="family-link">
             <a href={href(inTree)}>{texts.family.link}</a>
+          </p>
+        )}
+        {compare !== undefined && (
+          <p class="family-link">
+            <a href={href(`${compare.path}#${compareState([page.doc.key])}`)}>
+              {texts.compare.link}
+            </a>
           </p>
         )}
       </section>

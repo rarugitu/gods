@@ -1,0 +1,227 @@
+/*
+ * Compare: two or three gods side by side. Part of design.css, and like it in
+ * no layer.
+ *
+ * Every row says in each cell whose it is, so the cells can stand side by
+ * side or, where the names have no room for that, one under the other.
+ */
+.page.compare {
+  max-width: none;
+  container-type: inline-size;
+}
+
+.compare-status {
+  color: var(--color-text-muted);
+}
+
+.page .comparison {
+  gap: var(--space-4);
+}
+
+.comparison > h2:focus {
+  outline: none;
+}
+
+.page .compare-pairings {
+  padding: 0;
+  font-size: var(--text-small);
+  list-style: none;
+}
+
+.compare-heads,
+.compare-cells {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.compare-heads {
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  grid-template-columns: none;
+}
+
+.compare-head {
+  border-top: 3px solid var(--accent);
+}
+
+.compare-head p {
+  margin: 0;
+}
+
+.compare-head-name {
+  font-family: var(--font-heading);
+  font-size: max(1rem, min(2.25rem, 5cqi));
+  font-weight: 500;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.compare-head-name a {
+  display: inline-block;
+  min-width: 1.625rem;
+  padding-block: 0.25rem;
+  color: var(--accent);
+}
+
+.compare-head .muted {
+  font-size: var(--text-small);
+}
+
+.page .compare-row {
+  gap: var(--space-2) var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-line);
+}
+
+.compare-row h3 {
+  margin: 0;
+}
+
+.compare-common {
+  font-weight: 600;
+}
+
+.compare-cell {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.compare-cell a {
+  color: var(--accent);
+}
+
+.compare-name {
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.compare-cell .lead {
+  font-size: var(--text-body);
+}
+
+.page .compare-cell .fact-list {
+  padding: 0;
+  list-style: none;
+}
+
+.compare-shared {
+  font-weight: 700;
+}
+
+/* Nothing there: said, and seen to be said on purpose. */
+.compare-cell :is(.compare-none, .not-known) {
+  padding-left: var(--space-2);
+  border-left: 2px solid var(--color-line);
+  font-size: var(--text-small);
+  color: var(--color-text-muted);
+}
+
+.page .pairing-groups ul {
+  display: grid;
+  gap: var(--space-2) var(--space-5);
+  padding: 0;
+  list-style: none;
+}
+
+.page .pairing-groups li {
+  margin: 0;
+}
+
+.pairing-groups,
+.page .pairing-groups section {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.pairing-groups {
+  gap: var(--space-5);
+}
+
+.pairing-groups a {
+  display: inline-block;
+  padding-block: 0.125rem;
+  font-weight: 600;
+}
+
+.pairing-groups .muted {
+  display: block;
+  font-size: var(--text-small);
+}
+
+/* Two short lists have room beside each other on a phone; sentences do not. */
+@container (min-width: 20rem) {
+  [data-count="2"] .compare-row:not([data-row="summary"]) > .compare-cells {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@container (min-width: 40rem) {
+  .comparison .compare-row > .compare-cells {
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    gap: var(--space-4);
+  }
+
+  .compare-heads {
+    gap: var(--space-4);
+  }
+
+  .compare-head .god-card-art {
+    aspect-ratio: 4 / 3;
+    padding: 5%;
+  }
+
+  .page .pairing-groups ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* The name of a row stands beside it. */
+@container (min-width: 60rem) {
+  .page .compare-row {
+    grid-template-columns: 13rem minmax(0, 1fr);
+  }
+
+  .compare-row > h3 {
+    grid-row: 1 / span 2;
+  }
+
+  .compare-row > :not(h3) {
+    grid-column: 2;
+  }
+
+  .compare-heads {
+    padding-left: calc(13rem + var(--space-4));
+  }
+
+  .page .pairing-groups ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  .page .comparison,
+  .pairing-groups {
+    display: block;
+  }
+
+  .compare-row,
+  .pairing-groups li {
+    break-inside: avoid;
+  }
+
+  .comparison > * + *,
+  .pairing-groups > * + * {
+    margin-top: var(--space-3);
+  }
+
+  .compare-status {
+    display: none;
+  }
+}
