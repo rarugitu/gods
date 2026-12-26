@@ -22,9 +22,10 @@ const view = familyView(page.pantheon.id, page.pages, viewOptions(page.lang));
 const mythology = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
 const parentsOf = (line: FamilyLineView): string => {
   const [first = "", second] = line.parents;
-  return second === undefined
-    ? `${first} (${line.alone ? texts.alone : texts.unnamed})`
-    : texts.pair.replace("{first}", first).replace("{second}", second);
+  if (second !== undefined)
+    return texts.pair.replace("{first}", first).replace("{second}", second);
+  if (line.second === null) return first;
+  return `${first} (${line.second === "none" ? texts.alone : texts.unnamed})`;
 };
 const inWords = [
   { title: texts.mainVersion, lines: view.lines },
@@ -57,9 +58,15 @@ const pairs = [
   <ul class="tree-legend">
     <li class="legend-main">{texts.legendMain}</li>
     <li class="legend-other">{texts.legendOther}</li>
+    {view.circles.length > 0 && <li class="legend-cut">{texts.legendCut}</li>}
   </ul>
   {view.circles.map(({ names }) => (
-    <p class="prose">{texts.circle.replace("{names}", names.join(" → "))}</p>
+    <p class="prose">
+      {texts.circle.replace(
+        "{names}",
+        names.map((circle) => circle.join(" → ")).join("; "),
+      )}
+    </p>
   ))}
   <div class="tree">
     {view.roots.map((root) => (

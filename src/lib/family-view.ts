@@ -9,8 +9,12 @@
 import { citationParts } from "../../tools/lib/content.ts";
 import type { Citation, LoadedGodPage } from "../../tools/lib/content.ts";
 import { byRank, familyOf } from "../../tools/lib/family.ts";
-import type { Birth, FamilyVersion } from "../../tools/lib/family.ts";
-import { PageBuilder } from "./views.ts";
+import type {
+  Birth,
+  FamilyVersion,
+  SecondParent,
+} from "../../tools/lib/family.ts";
+import { PageBuilder, citationSegments, titleLanguages } from "./views.ts";
 import type {
   CitationSegment,
   DraftNotice,
@@ -26,7 +30,7 @@ export interface PersonView {
   readonly page: boolean;
 }
 
-/** Another version: the source that tells it. */
+/** Another version: every passage that tells it. */
 export interface VersionView {
   readonly source: readonly CitationSegment[];
 }
@@ -45,23 +49,22 @@ export interface ChildView {
 /** The children of one couple, or of one parent. */
 export interface BranchView {
   readonly partner: PersonView | null;
-  /** Without a partner: whether a source says that there was none. */
-  readonly alone: boolean;
+  readonly second: SecondParent;
   readonly children: readonly ChildView[];
 }
 
 export interface PlaceView {
   readonly id: string;
   readonly person: PersonView;
-  readonly parents: readonly PersonView[];
   readonly branches: readonly BranchView[];
   /** Children who stand under the other parent. */
   readonly elsewhere: readonly {
     readonly partner: PersonView;
     readonly at: string;
     readonly children: readonly string[];
+    readonly otherVersion: boolean;
   }[];
-  /** Unions without a child in the tree. */
+  /** Unions that no child here or elsewhere shows. */
   readonly unions: readonly {
     readonly person: PersonView;
     readonly version: VersionView | null;
@@ -80,7 +83,7 @@ export interface PlaceView {
 /** A line of the text version: parents and their children, each with its note. */
 export interface FamilyLineView {
   readonly parents: readonly string[];
-  readonly alone: boolean;
+  readonly second: SecondParent;
   readonly children: readonly {
     readonly name: string;
     readonly note: NoteView | null;
@@ -103,11 +106,12 @@ export interface FamilyView {
   readonly unions: readonly FamilyPairView[];
   readonly siblings: readonly FamilyPairView[];
   /**
-   * The circles that are cut: the names, each a parent of the next and the
-   * last of the first, and the link that is not drawn.
+   * The circles that are cut, by the child at the cut: the names on each
+   * circle, every one a parent of the next and the first again at the end,
+   * and the link that is not drawn.
    */
   readonly circles: readonly {
-    readonly names: readonly string[];
+    readonly names: readonly (readonly string[])[];
     readonly line: FamilyLineView;
   }[];
   readonly notes: readonly NoteView[];
@@ -173,20 +177,29 @@ export function familyView(
     version: FamilyVersion | null,
     cites: readonly Citation[],
   ): VersionView | null => {
-    const [first] = cites;
-    if (version === null || first === undefined) return null;
-    const parts = citationParts(model, first, lang);
-    const title = parts.title ?? parts.work;
+    if (version === null || cites.length === 0) return null;
     const source: CitationSegment[] = [];
-    if (parts.author !== undefined)
-      source.push({
-        text: `${parts.author}${title === undefined ? "" : ", "}`,
-        title: false,
-      });
-    if (title !== undefined) source.push({ text: title, title: true });
-    if (parts.title !== undefined && parts.work !== undefined)
-      source.push({ text: `, ${parts.work}`, title: false });
-    source.push({ text: ` ${parts.passage}`, title: false });
+    let before = "";
+    for (const cite of cites) {
+      // As in the notes, but short: the notes name the translator.
+      const parts = citationParts(model, cite, lang);
+      delete parts.translator;
+      delete parts.language;
+      const book = JSON.stringify([parts.source, parts.work]);
+      if (book === before) {
+        source.push({ text: `, ${parts.passage}`, title: false });
+        continue;
+      }
+      if (before !== "") source.push({ text: "; ", title: false });
+      before = book;
+      source.push(
+        ...citationSegments(
+          parts,
+          options.words,
+          titleLanguages(model, parts, lang),
+        ),
+      );
+    }
     return { source };
   };
 
@@ -204,26 +217,48 @@ export function familyView(
   const under = new Map(main.map((birth) => [birth.child, lineParent(birth)]));
   const heads = new Set(under.values());
   const roots = [...family.people.keys()].filter(
-    (key) =>
-      !under.has(key) &&
-      (heads.has(key) ||
-        (byKey.has(key) &&
-          !family.unions.some(({ partners }) => partners.includes(key)))),
+    (key) => !under.has(key) && heads.has(key),
   );
   const placed = new Set([...under.keys(), ...roots]);
+  /** Those whom a birth or a union names together with someone. */
+  const beside = (key: string): string[] =>
+    [
+      ...family.unions.map(({ partners }): readonly string[] => partners),
+      ...main.map((birth) => birth.parents),
+    ]
+      .filter((names) => names.includes(key))
+      .flat()
+      .filter((name) => name !== key);
+  // A god with a page is in the tree: beside someone who has a place, or in
+  // a place of their own.
+  for (const key of byKey.keys()) {
+    if (placed.has(key) || beside(key).some((name) => placed.has(name)))
+      continue;
+    roots.push(key);
+    placed.add(key);
+  }
+  /** The parent another version is drawn under; undefined for none. */
+  const versionUnder = (birth: Birth): string | undefined =>
+    birth.parents
+      .filter((item) => placed.has(item))
+      .sort((a, b) => count(b) - count(a))[0];
   const at = (key: string): string | null =>
     placed.has(key) ? placeId(key) : null;
 
   const branchesOf = (key: string): BranchView[] => {
     const branches = new Map<
       string,
-      { partner: string | null; alone: boolean; children: ChildView[] }
+      {
+        partner: string | null;
+        second: SecondParent;
+        children: ChildView[];
+      }
     >();
     const add = (birth: Birth, partner: string | null, child: ChildView) => {
-      const id = `${partner ?? ""}|${partner === null && birth.alone ? "alone" : ""}`;
+      const id = `${partner ?? ""}|${birth.second ?? ""}`;
       const branch = branches.get(id) ?? {
         partner,
-        alone: birth.alone && partner === null,
+        second: birth.second,
         children: [],
       };
       branches.set(id, branch);
@@ -240,10 +275,7 @@ export function familyView(
       });
     }
     for (const birth of others) {
-      const parent = birth.parents
-        .filter((item) => placed.has(item))
-        .sort((a, b) => count(b) - count(a))[0];
-      if (parent !== key) continue;
+      if (versionUnder(birth) !== key) continue;
       add(birth, birth.parents.find((other) => other !== key) ?? null, {
         person: personOf(birth.child),
         place: null,
@@ -260,7 +292,7 @@ export function familyView(
       const birth: Birth = {
         child,
         parents,
-        alone: false,
+        second: null,
         version: null,
         cites: [],
       };
@@ -272,40 +304,56 @@ export function familyView(
         cut: true,
       });
     }
-    return [...branches.values()].map(({ partner, alone, children }) => ({
+    // Without a name over it, a branch comes first: further down, its children
+    // would seem to be those of the couple named above them.
+    const bare = (branch: { partner: string | null; second: SecondParent }) =>
+      branch.partner === null && branch.second === null ? 0 : 1;
+    const ordered = [...branches.values()].sort((x, y) => bare(x) - bare(y));
+    return ordered.map(({ partner, second, children }) => ({
       partner: partner === null ? null : personOf(partner),
-      alone,
+      second,
       children,
     }));
   };
 
   const placeOf = (key: string): PlaceView => {
-    const elsewhere = new Map<string, string[]>();
-    for (const birth of main) {
-      const parent = under.get(birth.child);
+    const elsewhere = new Map<
+      string,
+      { parent: string; otherVersion: boolean; children: string[] }
+    >();
+    for (const birth of family.births) {
+      const otherVersion = birth.version !== null;
+      const parent = otherVersion
+        ? versionUnder(birth)
+        : under.get(birth.child);
       if (parent === undefined || parent === key) continue;
       if (!birth.parents.includes(key)) continue;
-      elsewhere.set(parent, [
-        ...(elsewhere.get(parent) ?? []),
-        nameOf(birth.child),
-      ]);
+      const id = `${parent}|${String(otherVersion)}`;
+      const line = elsewhere.get(id) ?? { parent, otherVersion, children: [] };
+      elsewhere.set(id, line);
+      line.children.push(nameOf(birth.child));
     }
     return {
       id: placeId(key),
       person: personOf(key),
-      parents: (born.get(key)?.parents ?? []).map(personOf),
       branches: branchesOf(key),
-      elsewhere: [...elsewhere].map(([partner, children]) => ({
-        partner: personOf(partner),
-        at: placeId(partner),
-        children,
-      })),
+      elsewhere: [...elsewhere.values()].map(
+        ({ parent, otherVersion, children }) => ({
+          partner: personOf(parent),
+          at: placeId(parent),
+          children,
+          otherVersion,
+        }),
+      ),
       unions: family.unions
         .filter(
-          ({ partners }) =>
+          ({ partners, version }) =>
             partners.includes(key) &&
-            !family.births.some((birth) =>
-              partners.every((partner) => birth.parents.includes(partner)),
+            // A child of another version does not show a union of the main one.
+            !family.births.some(
+              (birth) =>
+                partners.every((partner) => birth.parents.includes(partner)) &&
+                (birth.version === null || version !== null),
             ),
         )
         .map(({ partners, version, cites }) => ({
@@ -344,12 +392,12 @@ export function familyView(
   const linesOf = (births: readonly Birth[]): FamilyLineView[] => {
     const lines = new Map<string, Birth[]>();
     for (const birth of births) {
-      const id = `${[...birth.parents].sort().join("+")}|${String(birth.alone)}`;
+      const id = `${[...birth.parents].sort().join("+")}|${birth.second ?? ""}`;
       lines.set(id, [...(lines.get(id) ?? []), birth]);
     }
     return [...lines.values()].map((same) => ({
       parents: (same[0]?.parents ?? []).map(nameOf),
-      alone: same[0]?.alone ?? false,
+      second: same[0]?.second ?? null,
       children: same.map((birth) => ({
         name: nameOf(birth.child),
         note: builder.note(birth.cites, false),
@@ -375,10 +423,10 @@ export function familyView(
     circles: [...new Set(family.cuts.map((cut) => cut.child))].map((child) => {
       const cuts = family.cuts.filter((cut) => cut.child === child);
       return {
-        names: (cuts[0]?.circle ?? []).map(nameOf),
+        names: cuts.map((cut) => [...cut.circle, cut.child].map(nameOf)),
         line: {
           parents: cuts.map((cut) => nameOf(cut.parent)),
-          alone: false,
+          second: null,
           children: [
             {
               name: nameOf(child),

@@ -69,13 +69,14 @@ family:
   otherParents: "Parents in another version:"
   cut: the tree is cut here
   circle: >-
-    The sources close a circle: {names}. Each is a parent of the next, and the
-    last is a parent of the first. The tree is cut at the link that rests on
-    the lowest-ranked source.
+    The sources close a circle: {names}. An arrow leads from a parent to a
+    child. The tree is cut at the link with the weakest support: the
+    lowest-ranked source, and between equal sources the fewest passages.
   inOther: "in another version:"
   notDrawn: The link that is not drawn
   legendMain: The main version, from the highest-ranked source
   legendOther: Another version, with its source
+  legendCut: "A link that closes a circle: the tree is cut here"
   legendRank: >-
     When the sources differ, the main version follows the one that stands
     highest in the list of sources.

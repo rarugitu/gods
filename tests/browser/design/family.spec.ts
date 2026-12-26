@@ -81,6 +81,32 @@ test("a tree that is cut says where, and gives the link in words", async ({
   await expect(page.locator(".tree-cut")).toHaveCount(0);
 });
 
+test("a tree is printed without grids that lose what a page cuts", async ({
+  page,
+}) => {
+  await page.goto("en/greek/family-tree/");
+  await page.emulateMedia({ media: "print" });
+  const displays = await page
+    .locator(".tree, .family-lines, .family > section, .notes")
+    .evaluateAll((parts) => [
+      ...new Set(parts.map((part) => getComputedStyle(part).display)),
+    ]);
+  expect(displays).toEqual(["block"]);
+});
+
+test("a union of another version says so, and titles keep their language", async ({
+  page,
+}) => {
+  await page.goto("en/greek/family-tree/");
+  await expect(page.locator("#person_aphrodite > .tree-person")).toContainText(
+    /Hephaestus\s+\(in another version:/,
+  );
+  await page.goto("pl/norse/family-tree/");
+  await expect(
+    page.locator(".tree cite", { hasText: "Die jüngere Edda" }).first(),
+  ).toHaveAttribute("lang", "de");
+});
+
 test("the pages of a mythology and of a god lead to the tree", async ({
   page,
 }) => {

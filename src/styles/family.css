@@ -51,6 +51,10 @@
   border-top-style: dashed;
 }
 
+.tree-legend .legend-cut::before {
+  border-top-style: dotted;
+}
+
 .tree-name {
   line-height: 1.3;
 }
@@ -124,8 +128,12 @@
   content: "";
 }
 
-.tree-child:is(.tree-other, .tree-cut)::after {
+.tree-child.tree-other::after {
   border-top-style: dashed;
+}
+
+.tree-child.tree-cut::after {
+  border-top-style: dotted;
 }
 
 .tree-child > .tree-name {
@@ -171,8 +179,18 @@
     content: "";
   }
 
-  .tree-branch:first-child > .tree-caption::before {
+  .tree-branch:first-child > .tree-caption::before,
+  .tree-branch:first-child
+    > .tree-children:first-child
+    > .tree-child:first-child::before {
     top: calc(var(--tree-at) - var(--tree-line));
+  }
+
+  /* An only child without a name over it: the line goes straight on. */
+  .tree-branch:only-child
+    > .tree-children:first-child
+    > .tree-child:only-child::before {
+    display: none;
   }
 }
 
@@ -216,4 +234,27 @@
   display: inline-block;
   padding-block: 0.25rem;
   font-weight: 600;
+}
+
+/* No grid that runs over a page break: it can lose its end. */
+@media print {
+  .tree,
+  .family-lines,
+  .page.family > section {
+    display: block;
+  }
+
+  .tree > * + *,
+  .page.family > section > * + * {
+    margin-top: var(--space-4);
+  }
+
+  .tree-name,
+  .family-lines > * {
+    break-inside: avoid;
+  }
+
+  .family-lines > * + * {
+    margin-top: var(--space-2);
+  }
 }

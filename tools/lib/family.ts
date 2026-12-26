@@ -20,7 +20,10 @@ import type {
   RelativeEntry,
 } from "./content-schema.ts";
 
-/** Last part of the address of a family tree. No god has this name. */
+/**
+ * Last part of the address of a family tree. A god page of this name would
+ * have the same address, and the build stops at that (src/lib/pages.ts).
+ */
 export const FAMILY_SEGMENT = "family-tree";
 
 /** Someone of the family: a page, a glossary entry or a person of the list. */
@@ -37,12 +40,19 @@ export interface FamilyVersion {
   readonly id: string;
 }
 
+/**
+ * What a page says of the second parent where it names one alone: that there
+ * was `none`, or that no source names one (`unknown`). Null where two are
+ * named, and where the page says nothing: a version may name only the parent
+ * in whom it differs.
+ */
+export type SecondParent = "none" | "unknown" | null;
+
 export interface Birth {
   readonly child: string;
   /** One or two. */
   readonly parents: readonly string[];
-  /** With one parent: whether a source says that there was no other. */
-  readonly alone: boolean;
+  readonly second: SecondParent;
   /** Null for the main version. */
   readonly version: FamilyVersion | null;
   readonly cites: readonly Citation[];
@@ -87,14 +97,17 @@ interface Edge {
 interface OpenBirth {
   child: string;
   edges: Edge[];
-  alone: boolean;
+  second: SecondParent;
   version: FamilyVersion | null;
 }
 
 const has = (birth: OpenBirth, parent: string): boolean =>
   birth.edges.some((edge) => edge.parent === parent);
 
-/** True when one of the two names nobody the other does not name. */
+/**
+ * True when one of the two names nobody the other does not name: the page of
+ * a child may name one parent where the page of that parent names both.
+ */
 function sameParents(a: OpenBirth, b: OpenBirth): boolean {
   return (
     a.edges.every((edge) => has(b, edge.parent)) ||
@@ -139,7 +152,7 @@ function addBirth(births: OpenBirth[], birth: OpenBirth): void {
     if (known === undefined) same.edges.push(edge);
     else known.cites.push(...edge.cites);
   }
-  same.alone = (same.alone || birth.alone) && same.edges.length === 1;
+  same.second = same.edges.length === 1 ? (same.second ?? birth.second) : null;
 }
 
 /** The way from one person down to another in the main version; null when there is none. */
@@ -266,7 +279,7 @@ export function familyOf(
       const birth = own.get(entry.variant) ?? {
         child: self,
         edges: [],
-        alone: false,
+        second: null,
         version: version(entry),
       };
       own.set(entry.variant, birth);
@@ -291,7 +304,10 @@ export function familyOf(
               ? []
               : [{ parent: partner, cites: [...cites] }]),
           ],
-          alone: entry.otherParent === "none",
+          second:
+            entry.otherParent === "none" || entry.otherParent === "unknown"
+              ? entry.otherParent
+              : null,
           version: version(entry),
         });
       } else if (entry.kind === unionKind || equalKinds.includes(entry.kind)) {
@@ -365,7 +381,7 @@ export function familyOf(
       .map((birth) => ({
         child: birth.child,
         parents: birth.edges.map((edge) => edge.parent),
-        alone: birth.alone,
+        second: birth.second,
         version: birth.version,
         cites: byRank(
           model,

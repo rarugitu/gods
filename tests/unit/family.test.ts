@@ -78,8 +78,8 @@ function pagesWith(all: Record<string, Entry[]>): LoadedGodPage[] {
 const short = (key: string): string => key.replace("testian/", "");
 const birthsOf = (family: Family): string[] =>
   family.births.map(
-    ({ child, parents, version, alone }) =>
-      `${parents.map(short).sort().join("+")}${alone ? " alone" : ""} > ${short(child)}${version === null ? "" : " ~"}`,
+    ({ child, parents, version, second }) =>
+      `${parents.map(short).sort().join("+")}${second === null ? "" : ` ${second}`} > ${short(child)}${version === null ? "" : " ~"}`,
   );
 const familyFrom = (all: Record<string, Entry[]>): Family =>
   familyOf({ ...model, people: null }, "testian", pagesWith(all));
@@ -110,7 +110,7 @@ function line(place: PlaceView): string {
         ? line(child.place)
         : `${child.cut ? "cut" : "~"} ${child.person.name}`,
     );
-    const other = branch.partner?.name ?? (branch.alone ? "alone" : "?");
+    const other = branch.partner?.name ?? branch.second ?? "-";
     return `${other}: ${children.join(", ")}`;
   });
   return `${place.person.name}${branches.length === 0 ? "" : ` (${branches.join("; ")})`}`;
@@ -121,7 +121,7 @@ test("a birth told on three pages is one birth, and a version is its own", () =>
   const family = familyOf(model, "testian", pages);
   assert.deepEqual(birthsOf(family), [
     "genitor+genitrix > natus",
-    "genitor alone > solus",
+    "genitor none > solus",
     "altera > natus ~",
   ]);
   assert.equal(family.unions.length, 1);
@@ -222,8 +222,8 @@ test("a child stands under one parent, and the other points there", () => {
     ],
   });
   assert.deepEqual(tree.roots.map(line), [
-    "elder (?: father (mother: kid))",
-    "mother (alone: lone)",
+    "elder (-: father (mother: kid))",
+    "mother (none: lone)",
   ]);
   const [, mother] = tree.roots;
   assert.deepEqual(
@@ -256,7 +256,7 @@ test("another version is added to the tree with its source", () => {
       { kind: "parent", to: "stranger", variant: "w" },
     ],
   });
-  assert.deepEqual(tree.roots.map(line), ["a (?: b (?: ~ c), c)"]);
+  assert.deepEqual(tree.roots.map(line), ["a (unknown: b (unknown: ~ c), c)"]);
   const [b, c] = tree.roots[0]?.branches[0]?.children ?? [];
   const other = b?.place?.branches[0]?.children[0];
   assert.equal(other?.at, "person_c");
@@ -322,4 +322,197 @@ test("the released site prints no relation of a page that is not ready", () => {
       }),
     /testian\/natus is not ready for the public site/,
   );
+});
+
+test("a parent named alone is not said to be the only one", () => {
+  // The version names the parent in whom it differs, and nothing of a second.
+  const tree = viewFrom({
+    a: [{ kind: "child", to: "b", otherParent: "unknown" }],
+    b: [
+      { kind: "parent", to: "a" },
+      { kind: "parent", to: "c", variant: "v" },
+    ],
+    c: [{ kind: "child", to: "d", otherParent: "none" }],
+  });
+  assert.deepEqual(tree.roots.map(line), [
+    "a (unknown: b)",
+    "c (-: ~ b; none: d)",
+  ]);
+  assert.deepEqual(
+    [...tree.lines, ...tree.versions].map(({ parents, second }) => [
+      ...parents,
+      second,
+    ]),
+    [
+      ["a", "unknown"],
+      ["c", "none"],
+      ["c", null],
+    ],
+  );
+});
+
+test("a version in the tree names every passage that tells it", () => {
+  const second: Citation = { ...high, passage: "2" };
+  const tree = viewFrom({
+    a: [
+      { kind: "child", to: "b", otherParent: "none" },
+      {
+        kind: "child",
+        to: "c",
+        otherParent: "none",
+        variant: "v",
+        cites: [high, second, low],
+      },
+    ],
+  });
+  const version = tree.roots[0]?.branches[0]?.children[1]?.version;
+  const text = version?.source.map((segment) => segment.text).join("") ?? "";
+  // The passages of one book after its title, the next book after a ";".
+  assert.match(text, /1, 2; \S/);
+  assert.doesNotMatch(text, /trans\./);
+});
+
+test("a child of another version does not hide a union of the main one", () => {
+  const tree = viewFrom({
+    a: [
+      { kind: "consort", to: "b", id: "u" },
+      { kind: "child", to: "x", otherParent: "none" },
+      { kind: "child", to: "c", otherParent: "u", variant: "v" },
+    ],
+    b: [{ kind: "child", to: "y", otherParent: "none" }],
+  });
+  const [a, b] = tree.roots;
+  assert.deepEqual(
+    [a, b].map((place) => place?.unions.map(({ person }) => person.name)),
+    [["b"], ["a"]],
+  );
+  // The other of the two points to the child too.
+  assert.deepEqual(
+    b?.elsewhere.map(({ partner, children, otherVersion }) => [
+      partner.name,
+      children,
+      otherVersion,
+    ]),
+    [["a", ["c"], true]],
+  );
+});
+
+test("a couple without a child is in the tree", () => {
+  const tree = viewFrom({
+    a: [{ kind: "consort", to: "b" }],
+    b: [{ kind: "consort", to: "a" }],
+  });
+  assert.deepEqual(tree.roots.map(line), ["a"]);
+  assert.deepEqual(
+    tree.roots[0]?.unions.map(({ person }) => person.name),
+    ["b"],
+  );
+});
+
+test("with one of two parents cut, nothing is said of a second", () => {
+  const tree = viewFrom({
+    a: [
+      { kind: "parent", to: "c", cites: [low] },
+      { kind: "parent", to: "z", cites: [low] },
+    ],
+    b: [{ kind: "parent", to: "a" }],
+    c: [{ kind: "parent", to: "b" }],
+  });
+  assert.deepEqual(tree.roots.map(line), ["z (-: a (-: b (-: c (-: cut a))))"]);
+  assert.deepEqual(tree.circles[0]?.names, [["a", "b", "c", "a"]]);
+});
+
+test("the trees of the site show every relation of its pages, in its version", () => {
+  const site = loadContent(process.cwd());
+  const child = site.relations.find((kind) => kind.otherParent !== undefined);
+  assert.ok(child?.otherParent !== undefined);
+  for (const { id: pantheon } of site.pantheons) {
+    const pages = [...site.gods.values()].filter(
+      (page) => page.pantheon === pantheon,
+    );
+    const tree = familyView(pantheon, pages, {
+      model: site,
+      state: "draft",
+      lang: "en",
+      words: loadInterfaceTexts("en").notes,
+      images: new Map(),
+    });
+    // What the tree shows: "parent > child" once each, and unions by place.
+    const links: string[] = [];
+    const unions = new Set<string>();
+    const walk = (place: PlaceView): void => {
+      const self = place.person.name;
+      const pair = (other: string, status: string): void => {
+        unions.add([self, other].sort().join(" + ") + status);
+      };
+      for (const { person, version } of place.unions)
+        pair(person.name, version === null ? "" : " ~");
+      for (const { partner, otherVersion } of place.elsewhere)
+        pair(partner.name, otherVersion ? " ~" : "");
+      for (const { parents } of place.otherParents)
+        for (const { name } of parents) links.push(`${name} > ${self} ~`);
+      for (const branch of place.branches) {
+        for (const item of branch.children) {
+          const status = item.cut ? " cut" : item.version === null ? "" : " ~";
+          links.push(`${self} > ${item.person.name}${status}`);
+          if (branch.partner !== null) {
+            links.push(`${branch.partner.name} > ${item.person.name}${status}`);
+            pair(branch.partner.name, status);
+          }
+          if (item.version !== null)
+            assert.ok(item.version.source.length > 0, item.person.name);
+          if (item.place !== null) walk(item.place);
+        }
+      }
+    };
+    tree.roots.forEach(walk);
+    // Two people may have one name (the sons of Odin and of Loki, both Vali).
+    assert.equal(new Set(links).size, links.length, pantheon);
+    const words = new Set(
+      [
+        ...tree.lines.map((item) => ({ item, status: "" })),
+        ...tree.versions.map((item) => ({ item, status: " ~" })),
+        ...tree.circles.map(({ line: item }) => ({ item, status: " cut" })),
+      ].flatMap(({ item, status }) =>
+        item.children.flatMap(({ name, note }) => {
+          assert.ok(note !== null, name);
+          return item.parents.map((parent) => `${parent} > ${name}${status}`);
+        }),
+      ),
+    );
+    assert.deepEqual([...words].sort(), [...links].sort(), pantheon);
+
+    let told = 0;
+    for (const page of pages) {
+      const self = page.name["en"] ?? "";
+      for (const entry of page.relatives ?? []) {
+        const other = entry.name["en"] ?? "";
+        const status = entry.variant === undefined ? "" : " ~";
+        const link =
+          entry.kind === child.id
+            ? `${self} > ${other}`
+            : entry.kind === child.inverse
+              ? `${other} > ${self}`
+              : null;
+        if (link !== null) {
+          told += 1;
+          assert.ok(words.has(link + status), `${page.key}: ${link}${status}`);
+        } else if (entry.kind === child.otherParent) {
+          told += 1;
+          const pair = [self, other].sort().join(" + ");
+          assert.ok(unions.has(pair + status), `${page.key}: ${pair}${status}`);
+          assert.ok(
+            tree.unions.some(
+              ({ names, otherVersion, note }) =>
+                [...names].sort().join(" + ") === pair &&
+                otherVersion === (status !== "") &&
+                note !== null,
+            ),
+            `${page.key}: ${pair}, in words`,
+          );
+        }
+      }
+    }
+    assert.ok(told > 20, pantheon);
+  }
 });

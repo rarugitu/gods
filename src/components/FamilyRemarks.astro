@@ -13,7 +13,7 @@ interface Props {
 }
 
 const { place, language } = Astro.props;
-const texts = textsFor(language).family;
+const { family: texts, page: pageTexts } = textsFor(language);
 const lists = [
   {
     label:
@@ -27,9 +27,10 @@ const lists = [
 ];
 ---
 
-{place.elsewhere.map(({ partner, at, children }) => (
+{place.elsewhere.map(({ partner, at, children, otherVersion }) => (
   <p class="tree-remark">
-    {texts.and.replace("{name}", partner.name)}: {children.join(", ")} (
+    {texts.and.replace("{name}", partner.name)}
+    {otherVersion && ` (${pageTexts.otherVersion})`}: {children.join(", ")} (
     <a href={`#${at}`}>{texts.see.replace("{name}", partner.name)}</a>)
   </p>
 ))}
@@ -45,7 +46,7 @@ const lists = [
           {version !== null && (
             <span class="tree-source">
               {" "}
-              (<Citation segments={version.source} />)
+              ({texts.inOther} <Citation segments={version.source} />)
             </span>
           )}
         </Fragment>

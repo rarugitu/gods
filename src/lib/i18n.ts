@@ -136,6 +136,7 @@ const InterfaceTextsSchema = z.strictObject({
     notDrawn: text,
     legendMain: text,
     legendOther: text,
+    legendCut: text,
     legendRank: text,
     inWords: text,
     /** On the page of a god, to the place in the tree. */

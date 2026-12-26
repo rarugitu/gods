@@ -15,12 +15,13 @@ interface Props {
 
 const { place, language } = Astro.props;
 const texts = textsFor(language).family;
-const caption = (branch: BranchView): string =>
-  branch.partner !== null
-    ? texts.and.replace("{name}", branch.partner.name)
-    : branch.alone
-      ? texts.alone
-      : texts.unnamed;
+/** The other parent over the children; null where the page says nothing of one. */
+const caption = (branch: BranchView): string | null => {
+  if (branch.partner !== null)
+    return texts.and.replace("{name}", branch.partner.name);
+  if (branch.second === null) return null;
+  return branch.second === "none" ? texts.alone : texts.unnamed;
+};
 /** Someone without a page and without a family: a name in a line is enough. */
 const plain = (child: ChildView): boolean =>
   !child.person.page &&
@@ -30,7 +31,8 @@ const plain = (child: ChildView): boolean =>
   child.place.branches.length +
     child.place.elsewhere.length +
     child.place.unions.length +
-    child.place.siblings.length ===
+    child.place.siblings.length +
+    child.place.otherParents.length ===
     0;
 ---
 
@@ -48,7 +50,9 @@ const plain = (child: ChildView): boolean =>
         const others = branch.children.filter((child) => !plain(child));
         return (
           <li class="tree-branch">
-            <p class="tree-caption">{caption(branch)}</p>
+            {caption(branch) !== null && (
+              <p class="tree-caption">{caption(branch)}</p>
+            )}
             <ul class="tree-children">
               {others.map((child) => (
                 <li

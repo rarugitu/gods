@@ -105,14 +105,16 @@ Styles: `src/styles/family.css`. No script. Two designs were shown at phone and 
 | Page | `FamilyPage.astro` | One per pantheon that tells of a birth or a union: `/<lang>/<pantheon>/family-tree/`. Legend, the circles that are cut, the tree, the tree in words, the sources |
 | Tree | `FamilyBranches.astro` | From left to right where the page is 70 rem wide, else indented. Everyone stands in one place, under one parent; the other parent is named over the children. Children without a page and a family of their own share a line. The indent shrinks where large text meets a narrow window |
 | Beside a name | `FamilyRemarks.astro` | Children who stand under the other parent, with the way there; unions without a child in the tree; siblings of whom no common parent is named; parents of another version who have no place |
-| Another version | `FamilyBranches.astro` | A dashed line and the source in words, which a screen reader hears as "in another version". The name is set smaller than in its own place |
+| Another version | `FamilyBranches.astro` | A dashed line and its sources in words, which a screen reader hears as "in another version". The name is set smaller than in its own place |
 | In words | `FamilyPage.astro` | Every birth, the versions that differ, the link that is not drawn, every union and the siblings, each with its note |
 
 What the tree says is worked out in `tools/lib/family.ts` and laid out in `src/lib/family-view.ts`:
 
 - **One birth is one thing**, whichever pages tell it; its note has the citations of all of them, the highest-ranked source first.
 - **A child stands under the parent** who has parents in the tree; of two, the one with a page; then the one with more children.
-- **A circle is cut** at the link on the lowest-ranked source, and between equal sources at the one with the fewest passages. In the Egyptian tree Nut is the mother of Ra and descends from him: the link to her parents, Shu and Tefnut, is not drawn.
+- **What a page does not say, the tree does not say.** "Second parent not named" stands only where the data says so (`otherParent: unknown`); a version that names one parent is printed with that one alone.
+- **Another version names every passage** that tells it, and a union or siblings of another version say so in words.
+- **A circle is cut** at the link on the lowest-ranked source, and between equal sources at the one with the fewest passages. In the Egyptian tree Nut is the mother of Ra and descends from him: the link to her parents, Shu and Tefnut, is dotted, and the page says why.
 
 ### Sources, glossary and footer
 
