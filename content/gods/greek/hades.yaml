@@ -115,7 +115,7 @@ symbols:
       date: 2026-12-24
       fingerprint: sha256:ab0cae9e61e6e53f
   - id: chariot
-    name: { en: golden chariot, pl: złoty rydwan }
+    name: { en: chariot, pl: rydwan }
     cites:
       - source: homeric-hymns
         passage: "2.347–376"
@@ -146,6 +146,7 @@ relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -162,6 +163,7 @@ relatives:
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony
@@ -273,6 +275,7 @@ relatives:
   - id: consort-persephone
     kind: consort
     name: { en: Persephone, pl: Persefona }
+    ref: persephone
     cites:
       - source: hesiod
         work: theogony
@@ -743,8 +746,8 @@ myths:
             answer: "Theogony 912–914 is cited first and the hymn 2.77–79 second; the hymn 2.54–57 is dropped (standing rule of the owner, 2026-12-24)."
       - id: taking-2
         text:
-          en: "To please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus."
-          pl: "Chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz."
+          en: "By the will of Zeus and to please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus."
+          pl: "Z woli Zeusa i chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz."
         cites:
           - source: homeric-hymns
             passage: "2.2–11"

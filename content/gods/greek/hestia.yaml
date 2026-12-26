@@ -25,10 +25,22 @@ domains:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:84e80486ab681091
+  - domain: fire
+    cites:
+      - source: smith
+        passage: "Hestia"
+        volume: smith-2
+        pages: [458, 459]
+        quotes:
+          - text: "the goddess of the hearth, or rather the fire burning on the hearth"
+            page: 458
+          - text: "the goddess of the sacred fire of the altar"
+            page: 459
 relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -45,6 +57,7 @@ relatives:
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony

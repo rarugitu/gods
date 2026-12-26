@@ -128,6 +128,7 @@ relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -144,6 +145,7 @@ relatives:
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony
@@ -280,41 +282,11 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:bf0101423d84aa3c
-  - id: child-ares
-    kind: child
-    name: { en: Ares, pl: Ares }
-    ref: ares
-    cites:
-      - source: hesiod
-        work: theogony
-        passage: "921–923"
-        volume: hesiod-hymns
-        pages: [203]
-        quotes:
-          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:66a2d4fa72af3420
-  - id: child-hephaestus
-    kind: child
-    name: { en: Hephaestus, pl: Hefajstos }
-    ref: hephaestus
-    cites:
-      - source: hesiod
-        work: theogony
-        passage: "927–929"
-        volume: hesiod-hymns
-        pages: [203]
-        quotes:
-          - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:0c2fe660ac01d842
   - id: child-hebe
     kind: child
     name: { en: Hebe, pl: Hebe }
+    ref: hebe
+    otherParent: consort-zeus
     cites:
       - source: hesiod
         work: theogony
@@ -327,9 +299,28 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:1263f8ddb1b1a815
+  - id: child-ares
+    kind: child
+    name: { en: Ares, pl: Ares }
+    ref: ares
+    otherParent: consort-zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "921–923"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "Lastly, he made Hera his blooming wife: and she was joined in love with the king of gods and men, and brought forth Hebe and Ares and Hileithyia"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:66a2d4fa72af3420
   - id: child-eileithyia
     kind: child
     name: { en: Eileithyia, pl: Ejlejtyja }
+    ref: eileithyia
+    otherParent: consort-zeus
     cites:
       - source: hesiod
         work: theogony
@@ -349,9 +340,28 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:810ceca0e8b7a998
+  - id: child-hephaestus
+    kind: child
+    name: { en: Hephaestus, pl: Hefajstos }
+    ref: hephaestus
+    otherParent: none
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "927–929"
+        volume: hesiod-hymns
+        pages: [203]
+        quotes:
+          - text: "But Hera without union with Zeus—for she was very angry and quarrelled with her mate—bare famous Hephaestus"
+    check:
+      verdict: supported
+      date: 2026-12-24
+      fingerprint: sha256:0c2fe660ac01d842
   - id: child-typhaon
     kind: child
     name: { en: Typhaon, pl: Tyfaon }
+    ref: typhaon
+    otherParent: none
     cites:
       - source: homeric-hymns
         passage: "3.305–309"
@@ -362,6 +372,17 @@ relatives:
             page: 401
           - text: "Zeus, when the Son of Cronos bare"
             page: 403
+      - source: homeric-hymns
+        passage: "3.331–352"
+        volume: hesiod-hymns
+        pages: [403, 405]
+        quotes:
+          - text: "large- eyed queenly Hera prayed, striking the ground flatwise with her hand"
+            page: 403
+          - text: "grant that I may bear a child apart from Zeus"
+            page: 405
+          - text: "she bare one neither like the gods nor mortal men, fell, cruel Typhaon, to be a plague to men"
+            page: 405
     check:
       verdict: supported
       date: 2026-12-24

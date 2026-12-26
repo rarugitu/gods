@@ -206,6 +206,7 @@ relatives:
   - id: parent-metis
     kind: parent
     name: { en: Metis, pl: Metyda }
+    ref: metis
     cites:
       - source: hesiod
         work: theogony
@@ -229,6 +230,7 @@ relatives:
   - id: parent-pallas
     kind: parent
     name: { en: Pallas, pl: Pallas }
+    ref: pallas
     variant: v-father
     cites:
       - source: smith
@@ -245,7 +247,8 @@ relatives:
     kind: parent
     name: { en: Poseidon, pl: Posejdon }
     ref: poseidon
-    variant: v-father
+    variant: v-poseidon
+    oneSided: "The page of Poseidon has twelve children already, the most that the guide allows, and no sentence on it says whose daughter Athena is, so this version, one line of Smith's Dictionary, would differ from nothing there."
     cites:
       - source: smith
         passage: Athena
@@ -257,6 +260,18 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:180ae93eee87329e
+  - id: parent-tritonis
+    kind: parent
+    name: { en: Tritonis, pl: Trytonis }
+    ref: tritonis
+    variant: v-poseidon
+    cites:
+      - source: smith
+        passage: "Athena"
+        volume: smith-1
+        pages: [416]
+        quotes:
+          - text: "calls Athena a daughter of Poseidon and Tritonis"
   - id: counterpart-minerva
     kind: counterpart
     name: { en: Minerva, pl: Minerwa }
@@ -1479,23 +1494,45 @@ variants:
       - id: v-father-1
         text:
           en:
-            Smith's *Dictionary* also reports traditions in which the father of Athena is the
-            winged giant Pallas, or Poseidon.
-          pl: "*Słownik* Smitha podaje też tradycje, według których ojcem Ateny jest skrzydlaty olbrzym Pallas albo Posejdon."
+            Smith's *Dictionary* also reports a tradition in which the father of Athena is the
+            winged giant Pallas.
+          pl: "*Słownik* Smitha podaje też tradycję, według której ojcem Ateny jest skrzydlaty olbrzym Pallas."
         cites:
           - source: smith
             passage: Athena
             volume: smith-1
-            pages: [415, 416]
+            pages: [415]
             quotes:
               - text: "as the daughter of Pallas, the winged giant"
-                page: 415
-              - text: "calls Athena a daughter of Poseidon and Tritonis"
-                page: 416
         check:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:f2dde89b349a2545
+  - id: v-poseidon
+    of: parent-zeus
+    claims:
+      - id: v-poseidon-1
+        text:
+          en: "In a third tradition, which Smith's *Dictionary* places in Libya, Athena is a daughter of [[poseidon|Poseidon]] and Tritonis."
+          pl: "Według trzeciej tradycji, którą *Słownik* Smitha umieszcza w Libii, Atena jest córką [[poseidon|Posejdona]] i Trytonis."
+        cites:
+          - source: smith
+            passage: "Athena"
+            volume: smith-1
+            pages: [416]
+            quotes:
+              - text: "A third tradition carries us to Libya, and calls Athena a daughter of Poseidon and Tritonis"
+      - id: v-poseidon-2
+        text:
+          en: "She once becomes angry with her father and goes to Zeus, who makes her his own daughter."
+          pl: "Pewnego razu gniewa się ona na ojca i idzie do Zeusa, a ten czyni ją własną córką."
+        cites:
+          - source: smith
+            passage: "Athena"
+            volume: smith-1
+            pages: [416]
+            quotes:
+              - text: "Athena, says Herodotus (iv. 180), on one occasion became angry with her father and went to Zeus, who made her his own daughter"
   - id: v-atthis
     of: erichthonius-2
     claims:
@@ -1520,6 +1557,12 @@ variants:
           fingerprint: sha256:932de62923e9930f
 
 flags:
+  - note: "Which Polish form has Tritonis, the mother of Athena in the Libyan version? Recommended: Trytonis, not declined, like Tryton for the river."
+    by: drafter
+    lang: pl
+    date: 2026-12-26
+    status: resolved
+    answer: "Trytonis is taken. (standing rule of the owner, 2026-12-24)"
   - note: "Which version of the birth is the main one? The owner wants both accounts of the Theogony on this page. Recommended: both stand in one block, the first as the main line, the second named as the second account; Apollodorus is the variant."
     by: drafter
     date: 2026-12-24

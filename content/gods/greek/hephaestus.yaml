@@ -197,6 +197,7 @@ relatives:
   - id: consort-aglaea
     kind: consort
     name: { en: Aglaea, pl: Aglaja }
+    ref: aglaea
     cites:
       - source: hesiod
         work: theogony
@@ -209,9 +210,43 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:9c5c1bb24cd595a0
+  - id: consort-earth
+    kind: consort
+    name: { en: Earth, pl: Ziemia }
+    ref: earth
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.14.6"
+        volume: apollodorus-2
+        pages: [101, 103]
+        quotes:
+          - text: "he was ason of Hephaestus and Athena"
+            page: 101
+          - text: "the seed fell on the ground, Erichthonius was produced"
+            page: 103
+      - source: smith
+        passage: "Erichthonius"
+        volume: smith-2
+        pages: [62]
+        quotes:
+          - text: "When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
+  - id: consort-anticlia
+    kind: consort
+    name: { en: Anticlia, pl: Antyklea }
+    ref: anticlia
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.16.1"
+        volume: apollodorus-2
+        pages: [135]
+        quotes:
+          - text: "he slew Periphetes, son of Hephaestus and Anticlia"
   - id: consort-charis
     kind: consort
     name: { en: Charis, pl: Charis }
+    ref: charis
     variant: v-wife
     cites:
       - source: iliad
@@ -230,7 +265,7 @@ relatives:
     kind: consort
     name: { en: Aphrodite, pl: Afrodyta }
     ref: aphrodite
-    variant: v-wife
+    variant: v-aphrodite
     cites:
       - source: odyssey
         passage: "8.308–320"
@@ -252,6 +287,8 @@ relatives:
   - id: child-erichthonius
     kind: child
     name: { en: Erichthonius, pl: Erichtonios }
+    ref: erichthonius
+    otherParent: consort-earth
     cites:
       - source: apollodorus
         work: library
@@ -279,6 +316,8 @@ relatives:
   - id: child-periphetes
     kind: child
     name: { en: Periphetes, pl: Perifetes }
+    ref: periphetes
+    otherParent: consort-anticlia
     cites:
       - source: apollodorus
         work: library
@@ -1270,8 +1309,8 @@ variants:
   - id: v-wife
     of: consort-aglaea
     title:
-      en: The wife of Hephaestus
-      pl: "Żona Hefajstosa"
+      en: Charis as the wife of Hephaestus
+      pl: "Charis jako żona Hefajstosa"
     claims:
       - id: v-wife-1
         text:
@@ -1297,10 +1336,16 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:f4472761e7c4daa5
-      - id: v-wife-2
+  - id: v-aphrodite
+    of: consort-aglaea
+    title:
+      en: Aphrodite as the wife of Hephaestus
+      pl: "Afrodyta jako żona Hefajstosa"
+    claims:
+      - id: v-aphrodite-1
         text:
-          en: In the *Odyssey* it is [[aphrodite|Aphrodite]], for whom he has given her father gifts of wooing.
-          pl: "W *Odysei* jest nią [[aphrodite|Afrodyta]], której ojcu dał on dary, starając się o jej rękę."
+          en: In the *Odyssey*, the wife of Hephaestus is [[aphrodite|Aphrodite]], for whom he has given her father gifts of wooing.
+          pl: "W *Odysei* żoną Hefajstosa jest [[aphrodite|Afrodyta]], której ojcu dał on dary, starając się o jej rękę."
         cites:
           - source: odyssey
             passage: "8.308–320"
@@ -1315,10 +1360,6 @@ variants:
             pages: [398]
             quotes:
               - text: "The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite"
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:176f75ae2ed50b65
   - id: v-lame
     of: birth-2
     title:
@@ -1343,6 +1384,17 @@ variants:
           date: 2026-12-24
           fingerprint: sha256:2fb48540a923174d
 flags:
+  - note: "Who is the other parent of Erichthonius? Apollodorus says that some name Atthis and some Athena, but in the story he tells the child comes out of the ground, and Athena refuses Hephaestus; Smith says “by Ge or by Atthis”. Recommended: Earth, as on the page of Athena, where the story from the ground is the main line and Atthis the variant; crafts-5 goes on to name both mothers."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Earth stands under the unions and is the other parent. (standing rule of the owner, 2026-12-24)"
+  - note: "Which Polish form has Anticlia, the mother of Periphetes? Recommended: Antyklea, the usual Polish form of the name."
+    by: drafter
+    lang: pl
+    date: 2026-12-26
+    status: resolved
+    answer: "Antyklea is taken. (standing rule of the owner, 2026-12-24)"
   - note: "Polish names that the guide does not list, besides those of the earlier Greek pages: Charis (not declined, like Koronis), Perifetes, Sintyjczycy (the Sintian folk), Lemnos, Ksantos (the river Xanthus), Kaukaz. Which forms? Recommended: these. Ksantos stands with the word „rzeka”, so its verb is feminine; Dmochowski’s „Xant” is an old form."
     by: translator
     lang: pl

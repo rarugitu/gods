@@ -95,7 +95,7 @@ symbols:
   - id: dove
     name:
       en: dove
-      pl: "gołębica"
+      pl: "gołąb"
     cites:
       - source: smith
         passage: Aphrodite
@@ -168,6 +168,7 @@ relatives:
       pl: "Zeus"
     ref: greek/zeus
     variant: v-birth
+    oneSided: "The page of Zeus has five variants already, the most that the guide allows, and no sentence on it says whose daughter Aphrodite is, so this version would differ from nothing there. For the same reason his union with Dione stands only here, in the two parents of this variant."
     cites:
       - source: iliad
         passage: 5.311–313
@@ -199,6 +200,7 @@ relatives:
     name:
       en: Dione
       pl: "Dione"
+    ref: dione
     variant: v-birth
     cites:
       - source: iliad
@@ -258,6 +260,7 @@ relatives:
     name:
       en: Anchises
       pl: "Anchizes"
+    ref: anchises
     cites:
       - source: hesiod
         work: theogony
@@ -310,6 +313,8 @@ relatives:
     name:
       en: Panic
       pl: "Panika"
+    ref: panic
+    otherParent: consort-ares
     cites:
       - source: hesiod
         work: theogony
@@ -336,6 +341,8 @@ relatives:
     name:
       en: Fear
       pl: "Strach"
+    ref: fear
+    otherParent: consort-ares
     cites:
       - source: hesiod
         work: theogony
@@ -362,6 +369,8 @@ relatives:
     name:
       en: Harmonia
       pl: "Harmonia"
+    ref: harmonia
+    otherParent: consort-ares
     cites:
       - source: hesiod
         work: theogony
@@ -389,6 +398,7 @@ relatives:
       en: Aeneas
       pl: "Eneasz"
     ref: glossary:aeneas
+    otherParent: consort-anchises
     cites:
       - source: hesiod
         work: theogony
@@ -414,7 +424,9 @@ relatives:
     name:
       en: Eros
       pl: "Eros"
+    ref: eros
     variant: v-eros
+    otherParent: unknown
     cites:
       - source: smith
         passage: Eros
@@ -427,6 +439,12 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:023549117bb2b00c
+    flags:
+      - note: "Who is the father of Eros in this version? Smith's article gives several (Hermes, Ares, Zeus) and says that the poets sometimes name none; it prefers none of them. Recommended: “unknown”, because no single father can be taken from it."
+        by: drafter
+        date: 2026-12-26
+        status: resolved
+        answer: "The other parent is “unknown”. (standing rule of the owner, 2026-12-24)"
   - id: counterpart-venus
     kind: counterpart
     name:

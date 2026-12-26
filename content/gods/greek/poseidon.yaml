@@ -152,6 +152,7 @@ relatives:
   - id: parent-cronos
     kind: parent
     name: { en: Cronos, pl: Kronos }
+    ref: cronos
     cites:
       - source: hesiod
         work: theogony
@@ -175,6 +176,7 @@ relatives:
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
+    ref: rhea
     cites:
       - source: hesiod
         work: theogony
@@ -321,6 +323,7 @@ relatives:
   - id: consort-amphitrite
     kind: consort
     name: { en: Amphitrite, pl: Amfitryta }
+    ref: amphitrite
     cites:
       - source: hesiod
         work: theogony
@@ -383,6 +386,7 @@ relatives:
   - id: consort-thoosa
     kind: consort
     name: { en: Thoosa, pl: Toosa }
+    ref: thoosa
     cites:
       - source: odyssey
         passage: "1.71–73"
@@ -398,6 +402,7 @@ relatives:
   - id: consort-periboea
     kind: consort
     name: { en: Periboea, pl: Periboja }
+    ref: periboea
     cites:
       - source: odyssey
         passage: "7.61–62"
@@ -412,6 +417,7 @@ relatives:
   - id: consort-tyro
     kind: consort
     name: { en: Tyro, pl: Tyro }
+    ref: tyro
     cites:
       - source: odyssey
         passage: "11.235–254"
@@ -430,9 +436,42 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:1c516b85d96ab45a
+  - id: consort-iphimedeia
+    kind: consort
+    name: { en: Iphimedeia, pl: Ifimedeja }
+    ref: iphimedeia
+    cites:
+      - source: odyssey
+        passage: "11.305–308"
+        volume: odyssey-1
+        pages: [431]
+        quotes:
+          - text: "Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon"
+          - text: "two sons, but short of life were they"
+      - source: apollodorus
+        work: library
+        passage: "1.7.4"
+        volume: apollodorus-1
+        pages: [123]
+        quotes:
+          - text: "Poseidon met her and begat two sons, Otus and Ephialtes"
+  - id: consort-euryte
+    kind: consort
+    name: { en: Euryte, pl: Euryte }
+    ref: euryte
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.14.2"
+        volume: apollodorus-2
+        pages: [93]
+        quotes:
+          - text: "Halirrhothius, son of Poseidon and a nymph Euryte"
   - id: child-triton
     kind: child
     name: { en: Triton, pl: Tryton }
+    ref: triton
+    otherParent: consort-amphitrite
     cites:
       - source: hesiod
         work: theogony
@@ -456,6 +495,7 @@ relatives:
     kind: child
     name: { en: Pegasus, pl: Pegaz }
     ref: glossary:pegasus
+    otherParent: consort-medusa
     cites:
       - source: hesiod
         work: theogony
@@ -485,6 +525,8 @@ relatives:
   - id: child-chrysaor
     kind: child
     name: { en: Chrysaor, pl: Chrysaor }
+    ref: chrysaor
+    otherParent: consort-medusa
     cites:
       - source: hesiod
         work: theogony
@@ -513,6 +555,7 @@ relatives:
     kind: child
     name: { en: Polyphemus, pl: Polifem }
     ref: glossary:polyphemus
+    otherParent: consort-thoosa
     cites:
       - source: odyssey
         passage: "1.70–73"
@@ -536,6 +579,8 @@ relatives:
   - id: child-nausithous
     kind: child
     name: { en: Nausithous, pl: Nausitoos }
+    ref: nausithous
+    otherParent: consort-periboea
     cites:
       - source: odyssey
         passage: "7.61–62"
@@ -550,12 +595,16 @@ relatives:
   - id: child-pelias
     kind: child
     name: { en: Pelias, pl: Pelias }
+    ref: pelias
+    otherParent: consort-tyro
     cites:
       - source: odyssey
-        passage: "11.241–254"
+        passage: "11.235–254"
         volume: odyssey-1
         pages: [425, 427]
         quotes:
+          - text: "Tyro, who said that she was the daughter of noble Salmoneus"
+            page: 425
           - text: "earth took his form, and lay with her at the mouths of the eddying river"
             page: 425
           - text: "I am Poseidon, the shaker of the earth"
@@ -569,12 +618,16 @@ relatives:
   - id: child-neleus
     kind: child
     name: { en: Neleus, pl: Neleus }
+    ref: neleus
+    otherParent: consort-tyro
     cites:
       - source: odyssey
-        passage: "11.241–254"
+        passage: "11.235–254"
         volume: odyssey-1
         pages: [425, 427]
         quotes:
+          - text: "Tyro, who said that she was the daughter of noble Salmoneus"
+            page: 425
           - text: "earth took his form, and lay with her at the mouths of the eddying river"
             page: 425
           - text: "I am Poseidon, the shaker of the earth"
@@ -585,9 +638,51 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:49faab186cbf6b33
+  - id: child-otus
+    kind: child
+    name: { en: Otus, pl: Otos }
+    ref: otus
+    otherParent: consort-iphimedeia
+    cites:
+      - source: odyssey
+        passage: "11.305–308"
+        volume: odyssey-1
+        pages: [431]
+        quotes:
+          - text: "Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon"
+          - text: "two sons, but short of life were they, godlike Otus, and far-famed Ephialtes"
+      - source: apollodorus
+        work: library
+        passage: "1.7.4"
+        volume: apollodorus-1
+        pages: [123]
+        quotes:
+          - text: "Poseidon met her and begat two sons, Otus and Ephialtes"
+  - id: child-ephialtes
+    kind: child
+    name: { en: Ephialtes, pl: Efialtes }
+    ref: ephialtes
+    otherParent: consort-iphimedeia
+    cites:
+      - source: odyssey
+        passage: "11.305–308"
+        volume: odyssey-1
+        pages: [431]
+        quotes:
+          - text: "Iphimedeia, wife of Aloeus, who declared that she had lain with Poseidon"
+          - text: "two sons, but short of life were they, godlike Otus, and far-famed Ephialtes"
+      - source: apollodorus
+        work: library
+        passage: "1.7.4"
+        volume: apollodorus-1
+        pages: [123]
+        quotes:
+          - text: "Poseidon met her and begat two sons, Otus and Ephialtes"
   - id: child-arion
     kind: child
     name: { en: Arion, pl: Arion }
+    ref: arion
+    otherParent: consort-demeter
     cites:
       - source: apollodorus
         work: library
@@ -600,9 +695,24 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:38bcce29d1788836
+  - id: child-halirrhothius
+    kind: child
+    name: { en: Halirrhothius, pl: Halirrotios }
+    ref: halirrhothius
+    otherParent: consort-euryte
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "3.14.2"
+        volume: apollodorus-2
+        pages: [93]
+        quotes:
+          - text: "Halirrhothius, son of Poseidon and a nymph Euryte"
   - id: child-rhode
     kind: child
     name: { en: Rhode, pl: Rode }
+    ref: rhode
+    otherParent: consort-amphitrite
     cites:
       - source: apollodorus
         work: library
@@ -616,21 +726,6 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:9e5a2d82503d4b38
-  - id: child-benthesicyme
-    kind: child
-    name: { en: Benthesicyme, pl: Bentesikyme }
-    cites:
-      - source: apollodorus
-        work: library
-        passage: "3.15.4"
-        volume: apollodorus-2
-        pages: [121]
-        quotes:
-          - text: "But Poseidon picked him up and conveyed him to Ethiopia, and gave him to Benthesicyme (a daughter of his own by Amphitrite) to bring up"
-    check:
-      verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:c53e12fb76cfdebe
   - id: counterpart-neptune
     kind: counterpart
     name: { en: Neptune, pl: Neptun }
@@ -1842,6 +1937,22 @@ variants:
           date: 2026-12-24
           fingerprint: sha256:2cb4a073c4231ccb
 flags:
+  - note: "Are Otus and Ephialtes sons of Poseidon in the main line? The Iliad (5.385) calls them the sons of Aloeus. The Odyssey calls Aloeus the husband of their mother, who says that she lay with Poseidon, and Apollodorus says plainly that Poseidon is their father. Recommended: yes; “sons of Aloeus” names the husband of their mother and does not deny the god."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "They stand under the children of Poseidon. (standing rule of the owner, 2026-12-24)"
+  - note: "With Otus, Ephialtes and Halirrhothius the page would have 13 children, and the guide allows 12. Who is left out? Recommended: Benthesicyme, whom no sentence of this page or of another names, and whom Apollodorus mentions only in passing."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Benthesicyme is taken out. (standing rule of the owner, 2026-12-24)"
+  - note: "Which Polish forms have Iphimedeia and Euryte? Recommended: Ifimedeja and Euryte, not declined; Otos, Efialtes and Halirrotios stand on the page of Ares already."
+    by: drafter
+    lang: pl
+    date: 2026-12-26
+    status: resolved
+    answer: "These forms are taken. (standing rule of the owner, 2026-12-24)"
   - note: "Polish names that the guide does not list, on the pages of Poseidon, Demeter and Hades and in their glossary entries: Persajos, Pajeon (Peon in the old printings), Rode, Bentesikyme, Feakowie (also Feacy), Pejritoos (Pirytoos), Jazjon (Jazon in the *Odyseja*), and Ilion for Ilios. Which forms? Recommended: the first of each, close to the Greek; Jazjon is not to be taken for Jason; Ilion, declined, is the usual Polish form and stands in Dmochowski's *Iliada*."
     by: checker
     lang: pl

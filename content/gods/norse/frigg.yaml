@@ -996,8 +996,8 @@ variants:
               - text: "Vili and Ve: Othin’s brothers"
       - id: v-brothers-1
         text:
-          en: In the *Heimskringla*, Odin, a chief in Asia, is away so long that his two brothers share his wife, Frigg.
-          pl: W *Heimskringli* Odyn, wódz w Azji, jest nieobecny tak długo, że jego dwaj bracia dzielą się jego żoną, Frigg.
+          en: In the *Heimskringla*, Odin, a chief in Asia, is away so long that his brothers share Frigg, until he returns and takes her back.
+          pl: W *Heimskringli* Odyn, wódz w Azji, jest nieobecny tak długo, że jego bracia dzielą się Frigg, dopóki on nie wróci i nie weźmie jej z powrotem do siebie.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -1013,28 +1013,12 @@ variants:
                 page: 241
               - text: had been so long away that the people of Asa doubted if he would ever return home,
                 page: 242
-              - text: both of them took his wife Frigg to themselves.
+              - text: both of them took his wife Frigg to themselves. Odin soon after returned home, and took his mfe back.
                 page: 242
         check:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:4faaf05d3546534e
-      - id: v-brothers-2
-        text:
-          en: Then he comes home and takes her back.
-          pl: Potem Odyn wraca do domu i bierze Frigg z powrotem do siebie.
-        cites:
-          - source: heimskringla
-            work: ynglinga-saga
-            passage: "3"
-            volume: heimskringla-1
-            pages: [242]
-            quotes:
-              - text: both of them took his wife Frigg to themselves. Odin soon after returned home, and took his mfe back.
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:d06818491a2c6b14
 
 flags:
   - note: "Name in running text. The guide (section 12) allows only the main name there, whatever the book prints. Recommended: write Frigg for Frigga in golden-image-1, golden-image-2 and golden-image-4; the form Frigga stays among the other spellings."

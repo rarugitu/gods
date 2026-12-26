@@ -189,6 +189,7 @@ relatives:
     name:
       en: Hebe
       pl: "Hebe"
+    ref: hebe
     cites:
       - source: hesiod
         work: theogony
@@ -215,6 +216,7 @@ relatives:
     name:
       en: Eileithyia
       pl: "Ejlejtyja"
+    ref: eileithyia
     cites:
       - source: hesiod
         work: theogony
@@ -268,6 +270,7 @@ relatives:
     name:
       en: Astyoche
       pl: "Astyoche"
+    ref: astyoche
     cites:
       - source: iliad
         passage: 2.511–516
@@ -285,6 +288,7 @@ relatives:
     name:
       en: Agraulus
       pl: "Agraulos"
+    ref: agraulus
     cites:
       - source: apollodorus
         work: library
@@ -305,6 +309,8 @@ relatives:
     name:
       en: Panic
       pl: "Panika"
+    ref: panic
+    otherParent: consort-aphrodite
     cites:
       - source: hesiod
         work: theogony
@@ -323,6 +329,8 @@ relatives:
     name:
       en: Fear
       pl: "Strach"
+    ref: fear
+    otherParent: consort-aphrodite
     cites:
       - source: hesiod
         work: theogony
@@ -341,6 +349,8 @@ relatives:
     name:
       en: Harmonia
       pl: "Harmonia"
+    ref: harmonia
+    otherParent: consort-aphrodite
     cites:
       - source: hesiod
         work: theogony
@@ -367,6 +377,8 @@ relatives:
     name:
       en: Ascalaphus
       pl: "Askalafos"
+    ref: ascalaphus
+    otherParent: consort-astyoche
     cites:
       - source: iliad
         passage: 2.511–516
@@ -384,6 +396,8 @@ relatives:
     name:
       en: Ialmenus
       pl: "Jalmenos"
+    ref: ialmenus
+    otherParent: consort-astyoche
     cites:
       - source: iliad
         passage: 2.511–516
@@ -401,6 +415,8 @@ relatives:
     name:
       en: Alcippe
       pl: "Alkippe"
+    ref: alcippe
+    otherParent: consort-agraulus
     cites:
       - source: apollodorus
         work: library
@@ -1302,6 +1318,18 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:4db54c3d666d521c
+      - id: trial-6
+        text:
+          en: "Perhaps, Frazer adds, the name more probably meant “the hill of curses”."
+          pl: "Być może, dodaje Frazer, nazwa ta raczej znaczyła „wzgórze klątw”."
+        cites:
+          - source: edition-notes
+            work: apollodorus-2
+            passage: "p. 82"
+            volume: apollodorus-2
+            pages: [94]
+            quotes:
+              - text: "But more probably, perhaps, the name meant ‘‘ the hill of curses.”"
       - id: trial-5
         text:
           en: According to Smith's *Dictionary*, the name was believed to come from this trial.
@@ -1321,6 +1349,7 @@ myths:
 variants:
   - id: v-harmonia
     of: child-harmonia
+    noRelative: "The version takes Harmonia away from Ares: her parents in it are Zeus and Electra, and Ares gets no other relative."
     title:
       en: The parents of Harmonia
       pl: "Rodzice Harmonii"

@@ -162,6 +162,7 @@ relatives:
     name:
       en: Leto
       pl: Leto
+    ref: leto
     cites:
       - source: hesiod
         work: theogony
@@ -174,6 +175,19 @@ relatives:
       verdict: supported
       date: 2026-12-24
       fingerprint: sha256:34c1d24866e36a5c
+  - id: parent-demeter
+    kind: parent
+    name: { en: Demeter, pl: Demeter }
+    ref: greek/demeter
+    variant: v-demeter
+    oneSided: "One line of Smith's Dictionary gives this version, and no sentence on the page of Demeter says who the children of Leto are, so it would differ from nothing there."
+    cites:
+      - source: smith
+        passage: "Artemis"
+        volume: smith-1
+        pages: [393]
+        quotes:
+          - text: "Artemis was a daughter of Demeter, and not of Leto"
   - id: sibling-apollo
     kind: sibling
     name:
@@ -1130,6 +1144,23 @@ myths:
           date: 2026-12-24
           fingerprint: sha256:1da1a8b8a317583a
 variants:
+  - id: v-demeter
+    of: parent-leto
+    title:
+      en: Demeter as the mother of Artemis
+      pl: Demeter jako matka Artemidy
+    claims:
+      - id: v-demeter-1
+        text:
+          en: "Smith's *Dictionary* reports a tradition, found in Aeschylus, that Artemis is a daughter of [[demeter|Demeter]] and not of Leto."
+          pl: "*Słownik* Smitha podaje tradycję, znaną z Ajschylosa, według której Artemida jest córką [[demeter|Demeter]], a nie Leto."
+        cites:
+          - source: smith
+            passage: "Artemis"
+            volume: smith-1
+            pages: [393]
+            quotes:
+              - text: "According to a tradition which Pausanias (viii. 37. § 3) found in Aeschylus, Artemis was a daughter of Demeter, and not of Leto"
   - id: v-birth
     of: huntress-1
     title:
@@ -1252,32 +1283,12 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:880acc7617c78bdd
-  - id: v-iphigenia
-    of: iphigenia-6
-    title:
-      en: Iphigenia made immortal
-      pl: Ifigenia obdarzona nieśmiertelnością
-    claims:
-      - id: v-iphigenia-1
-        text:
-          en: "Some, says Apollodorus, tell that Artemis made Iphigenia immortal."
-          pl: "Niektórzy, mówi Apollodoros, opowiadają, że Artemida uczyniła Ifigenię nieśmiertelną."
-        cites:
-          - source: apollodorus
-            work: epitome
-            passage: "3.22"
-            volume: apollodorus-2
-            pages: [203, 205]
-            quotes:
-              - text: "asked for Iphigenia"
-                page: 203
-              - text: "but some say that Artemis made her immortal."
-                page: 205
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:2ef4bde87a60c959
 flags:
+  - note: "The page has five variants, the most that the guide allows, and none of them is about the parents of Artemis, though Smith reports from Aeschylus that Demeter is her mother. Which one makes room? Recommended: v-iphigenia (some say that Artemis made Iphigenia immortal); versions of the family come first (guide, section 7, rule 4), and this one said least about Artemis."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "v-iphigenia is taken out and v-demeter put in. (standing rule of the owner, 2026-12-24)"
   - note: "Where does Artemis belong among the goddesses of childbirth? Hesiod, Homer and the Homeric Hymns do not say it; Apollodorus tells that she helps at the birth of Apollo, and Smith that she was believed to help women in labour “sometimes”. Is the domain “childbirth” right on this footing? Recommended: yes, as the last of her domains."
     by: drafter
     date: 2026-12-24

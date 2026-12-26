@@ -5,6 +5,7 @@ term:
   pl: egida
 pantheons:
   - greek
+  - roman
 claims:
   - id: g1
     text:
@@ -70,6 +71,30 @@ claims:
       verdict: supported
       date: 2026-12-23
       fingerprint: sha256:fb0afda2f3d9806c
+  - id: g4
+    text:
+      en: "[[greek/athena|Athena]] flings the aegis about her shoulders for battle."
+      pl: "[[greek/athena|Atena]] zarzuca egidę na ramiona, idąc do walki."
+    cites:
+      - source: iliad
+        passage: "5.733–742"
+        volume: iliad-1
+        pages: [275]
+        quotes:
+          - text: "But Athene, daughter of Zeus that beareth the aegis"
+          - text: "arrayed her in armour for tearful war. About her shoulders she flung the"
+          - text: "tasselled aegis, fraught with terror"
+  - id: g5
+    text:
+      en: "Ovid asks [[roman/minerva|Minerva]] to hold hers before Rome's leaders."
+      pl: "Owidiusz prosi [[roman/minerva|Minerwę]], aby trzymała swoją przed wodzami Rzymu."
+    cites:
+      - source: fasti
+        passage: "3.847–848"
+        volume: fasti-1
+        pages: [211]
+        quotes:
+          - text: "O Pallas, do thou hold thine aegis ever before our leaders"
 checked:
   en:
     date: 2026-12-24

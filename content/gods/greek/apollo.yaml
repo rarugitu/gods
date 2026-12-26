@@ -165,6 +165,7 @@ relatives:
     name:
       en: Leto
       pl: Leto
+    ref: leto
     cites:
       - source: hesiod
         work: theogony
@@ -200,6 +201,7 @@ relatives:
     name:
       en: Coronis
       pl: Koronis
+    ref: coronis
     cites:
       - source: homeric-hymns
         passage: "16.1–4"
@@ -217,6 +219,7 @@ relatives:
     name:
       en: Arsinoe
       pl: Arsinoe
+    ref: arsinoe
     cites:
       - source: apollodorus
         work: library
@@ -235,13 +238,14 @@ relatives:
       en: Asclepius
       pl: Asklepios
     ref: glossary:asclepius
+    otherParent: consort-coronis
     cites:
       - source: homeric-hymns
         passage: "16.1–4"
         volume: hesiod-hymns
         pages: [497]
         quotes:
-          - text: "Asclepius, son of Apollo and healer of sicknesses."
+          - text: "Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him"
     check:
       verdict: supported
       date: 2026-12-24
@@ -952,8 +956,24 @@ myths:
     claims:
       - id: loves-1
         text:
-          en: "In Apollodorus, Apollo loves Hyacinth, a son of the Muse Clio, and kills him by accident with a quoit."
-          pl: "U Apollodorosa Apollo kocha Hiacynta, syna Muzy Klio, i przypadkiem zabija go dyskiem."
+          en: "In Apollodorus, Apollo loves Hyacinth and kills him by accident with a quoit."
+          pl: "U Apollodorosa Apollo kocha Hiacynta i przypadkiem zabija go dyskiem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.3"
+            volume: apollodorus-1
+            pages: [83]
+            quotes:
+              - text: "But afterwards Apollo loved Hyacinth and killed him involuntarily by the cast of a quoit."
+        check:
+          verdict: supported
+          date: 2026-12-24
+          fingerprint: sha256:5b8adeb2ff1bf344
+      - id: loves-7
+        text:
+          en: "In one place the book makes Hyacinth a son of the Muse Clio, in another of Amyclas and Diomede."
+          pl: "W jednym miejscu księga podaje, że Hiacynt jest synem Muzy Klio, a w innym, że Amyklasa i Diomede."
         cites:
           - source: hesiod
             work: theogony
@@ -970,11 +990,14 @@ myths:
             quotes:
               - text: "Clio fell in love with Pierus"
               - text: "she bore him a son Hyacinth"
-              - text: "But afterwards Apollo loved Hyacinth and killed him involuntarily by the cast of a quoit."
-        check:
-          verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:5b8adeb2ff1bf344
+          - source: apollodorus
+            work: library
+            passage: "3.10.3"
+            volume: apollodorus-2
+            pages: [23]
+            quotes:
+              - text: "Amyclas and Diomede, daughter of Lapithus, had sons, Cynortes and Hyacinth"
+              - text: "They say that this Hyacinth was beloved of Apollo"
       - id: loves-2
         text:
           en: "He also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot."
