@@ -16,6 +16,7 @@ import type { AddFinding, Finding, RuleInput } from "./content-rules-core.ts";
 import { otherParentValues } from "./content-schema.ts";
 import type {
   LoadedGodPage,
+  LoadedPlainPage,
   PathSegment,
   RelativeEntry,
 } from "./content-schema.ts";
@@ -102,6 +103,60 @@ function checkInverse(model: ContentModel, place: Place, add: AddFinding) {
   }
 }
 
+/**
+ * Whom the page of someone names as the parents, version by version: the
+ * main version first, then each variant that has an entry of its own.
+ */
+function versionsOf(
+  page: LoadedGodPage,
+  kind: string,
+): { main: string[]; variants: string[][] } {
+  const main: string[] = [];
+  const variants = new Map<string, string[]>();
+  for (const { entry, key } of placesOf(page)) {
+    if (entry.kind !== kind) continue;
+    // A name without a reference counts, and is nobody a page could name.
+    const who = key ?? `?${entry.id}`;
+    if (entry.variant === undefined) main.push(who);
+    else
+      variants.set(entry.variant, [
+        ...(variants.get(entry.variant) ?? []),
+        who,
+      ]);
+  }
+  return { main, variants: [...variants.values()] };
+}
+
+/**
+ * True when no version fits what the page of one of the parents says: that
+ * `self` and `partner` are the two, or, with `partner` null, that `self` is
+ * the only one named. A variant that names one of them alone takes the place
+ * of one of the main pair, so the other may be of the main version.
+ */
+function parentsDisagree(
+  versions: { main: string[]; variants: string[][] },
+  self: string,
+  partner: string | null,
+  inMain: boolean,
+): boolean {
+  const { main, variants } = versions;
+  const others = (names: string[]): string[] =>
+    names.filter((name) => name !== self);
+  if (inMain) {
+    return partner === null ? others(main).length > 0 : !main.includes(partner);
+  }
+  return !variants.some((names) => {
+    if (partner === null)
+      return names.includes(self) && others(names).length === 0;
+    if (names.length > 1)
+      return names.includes(self) && names.includes(partner);
+    return (
+      (names[0] === self && main.includes(partner)) ||
+      (names[0] === partner && main.includes(self))
+    );
+  });
+}
+
 /** Everyone born of a god names the second of the parents, and the other pages say the same. */
 function checkOtherParents(model: ContentModel, place: Place, add: AddFinding) {
   const { page, entry, path, key } = place;
@@ -119,41 +174,28 @@ function checkOtherParents(model: ContentModel, place: Place, add: AddFinding) {
   }
   const at = [...path, "otherParent"];
   const offspring = key === null ? undefined : model.gods.get(key);
-  const parents =
-    offspring === undefined
-      ? []
-      : placesOf(offspring).filter(
-          (other) =>
-            other.entry.kind === kind.inverse && other.key !== page.key,
-        );
-  if ((otherParentValues as readonly string[]).includes(given)) {
-    const main = parents.find(isMain);
-    if (isMain(place) && main !== undefined) {
-      add(
-        "relation-other-parent",
-        page,
-        at,
-        `"${given}", but "${offspring?.key ?? ""}" names two parents in the main version, the second as "${main.entry.id}"`,
-      );
-    }
-    return;
-  }
   const union = placesOf(page).find((other) => other.entry.id === given);
-  if (union === undefined || union.key === null) return;
+  const single = (otherParentValues as readonly string[]).includes(given);
+  if (!single && (union === undefined || union.key === null)) return;
   if (offspring !== undefined) {
-    const fits = parents.some(
-      (other) => other.key === union.key && (!isMain(place) || isMain(other)),
+    if (entry.oneSided !== undefined) return;
+    const fault = parentsDisagree(
+      versionsOf(offspring, kind.inverse),
+      page.key,
+      single ? null : (union?.key ?? null),
+      isMain(place),
     );
-    if (!fits && entry.oneSided === undefined) {
+    if (fault) {
       add(
         "relation-other-parent",
         page,
         at,
-        `"otherParent" is "${union.key}" here, and "${offspring.key}" does not name them among its parents${isMain(place) ? " in the main version" : ""}`,
+        `"otherParent" is "${single ? given : (union?.key ?? given)}" here, and "${offspring.key}" does not name the same parents${isMain(place) ? " in the main version" : " in any variant"}`,
       );
     }
     return;
   }
+  if (union === undefined || union.key === null) return;
   // Someone without a page: the page of the second of the parents, if any.
   const partner = model.gods.get(union.key);
   if (partner === undefined || key === null) return;
@@ -250,15 +292,18 @@ function checkVariants(page: LoadedGodPage, add: AddFinding) {
   });
 }
 
+/** True when a key leads to a page, a glossary entry or a person of the list. */
+function isKnown(model: ContentModel, key: string | null): boolean {
+  if (key === null) return false;
+  return key.startsWith("glossary:")
+    ? model.glossary.has(key.slice("glossary:".length))
+    : model.gods.has(key) || personOf(model, key) !== undefined;
+}
+
 /** Every relative is someone the site can tell apart. */
 function checkPersons(model: ContentModel, place: Place, add: AddFinding) {
   const { page, entry, path, key } = place;
-  const known =
-    key !== null &&
-    (key.startsWith("glossary:")
-      ? model.glossary.has(key.slice("glossary:".length))
-      : model.gods.has(key) || personOf(model, key) !== undefined);
-  if (known) return;
+  if (isKnown(model, key)) return;
   add(
     "relative-person",
     page,
@@ -267,6 +312,36 @@ function checkPersons(model: ContentModel, place: Place, add: AddFinding) {
       ? `"${entry.id}" has no "ref": name a page, a glossary entry or a person of the list (${model.people?.sourceFile ?? ""})`
       : `"${key}" is no page, no glossary entry and no person of the list (${model.people?.sourceFile ?? ""})`,
   );
+}
+
+/**
+ * The relations of the list lead to someone who has no page: what a page can
+ * hold stands on the page.
+ */
+function checkListRelations(model: ContentModel, add: AddFinding) {
+  const list = model.people;
+  if (list === null) return;
+  for (const [key, person] of Object.entries(list.people)) {
+    (person.relatives ?? []).forEach((entry, i) => {
+      const other = refKey(entry.ref, key.split("/")[0] ?? "");
+      const path = ["people", key, "relatives", i];
+      if (other !== null && model.gods.has(other)) {
+        add(
+          "relative-person",
+          list,
+          path,
+          `"${other}" has a page: record the relation there, and take it out of this list`,
+        );
+      } else if (!isKnown(model, other)) {
+        add(
+          "relative-person",
+          list,
+          path,
+          `"${other ?? entry.id}" is no page, no glossary entry and no person of this list`,
+        );
+      }
+    });
+  }
 }
 
 /** One name for one person, unless the list says that there are two. */
@@ -326,31 +401,32 @@ function checkPeopleNames(model: ContentModel, add: AddFinding) {
 /** A glossary entry lists the pantheon of every page that refers to it. */
 function checkGlossaryPantheons(
   model: ContentModel,
-  page: LoadedGodPage,
+  page: LoadedGodPage | LoadedPlainPage,
   add: AddFinding,
 ) {
+  const home = page.pantheon;
+  if (home === undefined) return;
   const seen = new Set<string>();
   const look = (key: string | null, path: PathSegment[]): void => {
     if (key?.startsWith("glossary:") !== true || seen.has(key)) return;
     seen.add(key);
     const entry = model.glossary.get(key.slice("glossary:".length));
-    if (
-      entry?.pantheons === undefined ||
-      entry.pantheons.includes(page.pantheon)
-    )
+    if (entry?.pantheons === undefined || entry.pantheons.includes(home))
       return;
     add(
       "glossary-pantheon",
       page,
       path,
-      `the entry "${entry.id}" is listed for ${entry.pantheons.join(", ")}, and this page of "${page.pantheon}" refers to it: add the pantheon to ${entry.sourceFile}`,
+      `the entry "${entry.id}" is listed for ${entry.pantheons.join(", ")}, and this page of "${home}" refers to it: add the pantheon to ${entry.sourceFile}`,
     );
   };
-  for (const { entry, path } of placesOf(page))
-    look(refKey(entry.ref, page.pantheon), path);
-  (page.symbols ?? []).forEach(({ ref }, i) => {
-    look(refKey(ref, page.pantheon), ["symbols", i]);
-  });
+  if (page.fileType === "god-page") {
+    for (const { entry, path } of placesOf(page))
+      look(refKey(entry.ref, home), path);
+    (page.symbols ?? []).forEach(({ ref }, i) => {
+      look(refKey(ref, home), ["symbols", i]);
+    });
+  }
   for (const site of textSites(page)) {
     if (!site.rich || typeof site.value === "string") continue;
     for (const [lang, text] of Object.entries(site.value)) {
@@ -376,6 +452,9 @@ export function relationRules(input: RuleInput): Finding[] {
     checkVariants(page, add);
     checkGlossaryPantheons(model, page, add);
   }
+  for (const page of model.plainPages.values())
+    checkGlossaryPantheons(model, page, add);
+  checkListRelations(model, add);
   checkPeopleNames(model, add);
   return findings;
 }

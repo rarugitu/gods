@@ -306,6 +306,12 @@ function statementLines(
       "",
     );
   }
+  if (citable.kind === "relative" && citable.item.oneSided !== undefined) {
+    lines.push(
+      `The page of the relative does not record this. Reason given: ${escapeMarkdown(citable.item.oneSided)}`,
+      "",
+    );
+  }
   if (citable.kind === "claim" && citable.item.exempt !== undefined) {
     lines.push(
       `No citation: the sentence is **exempt**. Reason given: ${escapeMarkdown(citable.item.exempt)}`,
@@ -450,6 +456,12 @@ function variantLines(
       view.citable.kind === "relative" &&
       view.citable.item.variant === variant.id,
   );
+  if (variant.noRelative !== undefined) {
+    lines.push(
+      `No relative carries this variant. Reason given: ${escapeMarkdown(variant.noRelative)}`,
+      "",
+    );
+  }
   if (relatives.length > 0) {
     lines.push(
       `Relatives that belong to this variant: ${relatives.map((view) => link(code(view.citable.ref), `#${view.anchor}`)).join(", ")}.`,

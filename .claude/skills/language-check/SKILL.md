@@ -5,7 +5,7 @@ description: Step 6 of the content chain. A fresh agent with the ear of a Polish
 
 # Language check
 
-**Arguments:** file keys: `<pantheon>/<god>` and the glossary entries translated with it (`glossary:<id>`), `image:<id>`, `page:<id>`, `data:sources-page`; for a re-check, the ids that changed.
+**Arguments:** file keys: `<pantheon>/<god>` and the glossary entries translated with it (`glossary:<id>`), `image:<id>`, `page:<id>`, `data:sources-page`, `data:people` (its Polish names, against the guide's rules and the pages); for a re-check, the ids that changed.
 
 **Who:** a fresh agent, never the Translator of these texts.
 

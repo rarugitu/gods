@@ -260,6 +260,9 @@ export function visibleContent(
           id: variant.id,
           of: variant.of,
           title: inLanguage(variant.title, lang),
+          ...(variant.noRelative === undefined || lang !== doc.defaultLanguage
+            ? {}
+            : { noRelative: variant.noRelative }),
           claims: visibleClaims(variant.claims, cover),
         })),
         sections: (doc.sections ?? []).map((section) => ({
@@ -320,6 +323,9 @@ export function visibleContent(
           key,
           name: inLanguage(person.name, lang),
           is: person.is ?? null,
+          ...(person.distinct === undefined || lang !== doc.defaultLanguage
+            ? {}
+            : { distinct: person.distinct }),
           relatives: (person.relatives ?? []).map((entry) => ({
             id: entry.id,
             kind: entry.kind,
@@ -414,7 +420,15 @@ export function checkedContent(citable: Citable, lang: string): Json {
         // Only where there is one, as with the reference of a symbol.
         ...(citable.item.otherParent === undefined
           ? {}
-          : { otherParent: citable.item.otherParent }),
+          : {
+              otherParent: citable.otherParentRef ?? citable.item.otherParent,
+            }),
+        ...(citable.item.oneSided === undefined
+          ? {}
+          : { oneSided: citable.item.oneSided }),
+        // On a page the statement is about its god; in the list of the
+        // people without a page it is about the person it stands under.
+        ...(citable.where === "relatives" ? {} : { of: citable.where }),
         cites: checkedCites(citable.item.cites, lang),
       };
     case "name":

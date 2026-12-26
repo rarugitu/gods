@@ -37,6 +37,7 @@ Every file states its own `id`, and it must be the file's name. A god page also 
 | `content/images/testus-statue.yaml` | `image:testus-statue` | none |
 | `content/pages/about.yaml` | `page:about` | by its `place` (section 9) |
 | `content/data/sources-page.yaml` | `data:sources-page` | `/<lang>/sources/` |
+| `content/data/people.yaml` | `data:people` | none |
 
 The **key** names a file among all content. The pantheon is part of a god's key, so the two Apollos do not clash. Addresses start with the language code and are otherwise the same in every language, so the language switch stays on the same page. The site puts its address prefix (`/gods`) in front.
 
@@ -133,7 +134,7 @@ approvals: { … }
 ```
 
 - A relative refers to such a person as to a page: `ref: protos`, or `ref: testian/protos` from another pantheon. The site shows plain text. When the person gets a page, the entry leaves the list and no `ref` changes.
-- The list holds the main version only: a relation in it has no `variant`.
+- The list holds the main version only: a relation in it has no `variant`. A relation to a god with a page stands on that page, not here.
 - The file is checked, stamped and approved like a page, under the key `data:people`.
 - A root without the file has no such list, and the rules that need one do not run.
 
@@ -525,13 +526,14 @@ Rules the content check enforces, because the trees and the comparison read the 
 - **One variant is one version of the family.** It gives at most two parents, and two parents with pages have a union on one of the two pages. Two separate alternatives are two variants.
 - **A variant about a relative** is carried by a relative with its id, or says in `noRelative` why there is none.
 - **Every relative has a `ref`:** to a page, a glossary entry or a person of `people.yaml`. One name is one person, unless `distinct` says otherwise.
-- **A glossary entry lists the pantheon** of every page that refers to it.
+- **A glossary entry lists the pantheon** of every page that refers to it, introductions included.
+- **The reasons are read too.** The verdict of a relative covers `oneSided`; the stamp and the approval in the default language cover `noRelative` and `distinct`. The review sheet prints all three.
 
 The rest of what the format check enforces:
 
 - **The first sentence of `summary`** is also the description in the head of the page, which a search engine may show: plain text, without its links and marks.
 - **The page template** is: `original`, `otherNames`, `domains`, `symbols`, `relatives`, `myths`, `variants`, `image`, and the `sections` its pantheon lists in `pantheons.yaml`. `name` and `summary` are always needed. A part is either filled or listed in `notKnown`, never both; a part that is neither is *missing* and the page is not done (`templateStatus`). The site prints "not known from the sources" for a part listed in `notKnown`.
-- **Names of the other pantheon.** In sentences, titles, and the names of symbols and relatives, a name that belongs only to a god of a pantheon paired with the page's own is a warning (`name-other-pantheon`, from the content check). Two pantheons are paired by the relatives that lead from one to the other. The names come from the pages and from the name map (`sources/names/`), with the inflected forms these give; a form that no data gives is not found. No finding: a name both pantheons share, the page's own names and `otherNames`, a relative of the kind that pairs the two, a reference to that god's page, the title of a work (`*…*`) and a quote.
+- **Names of the other pantheon.** In sentences, titles, and the names of symbols and relatives, a name that belongs only to a god of a pantheon paired with the page's own is a warning (`name-other-pantheon`, from the content check). Two pantheons are paired by the relatives that lead from one to the other. The names come from the pages and from the name map (`sources/names/`), with the inflected forms these give; a form that no data gives is not found. No finding: a name both pantheons share, the page's own names and `otherNames`, a relative of the kind that pairs the two, a person of `people.yaml` (names such as Earth, Adonis or Cronos stand in several mythologies, and the list cannot tell which use is meant), a reference to that god's page, the title of a work (`*…*`) and a quote.
 - A Roman page with one line that points to the Greek page is a claim with a reference, cited or `exempt` as the content guide says.
 
 ## 7. Glossary entry
@@ -668,7 +670,7 @@ check:
   fingerprint: sha256:3f0c2a9d51b7e846 # of what was checked
 ```
 
-The `fingerprint` ties the verdict to what the checker compared: the statement in the default language (of a relative or a symbol its `ref` too), its citations (source, work, passage, volume, pages) and its quoted passages. It is `sha256:` and the first 16 hex digits of a sha256, and is printed by
+The `fingerprint` ties the verdict to what the checker compared: the statement in the default language (of a relative or a symbol its `ref` too; of a relative also whom `otherParent` leads to, the reason in `oneSided`, and in `people.yaml` the person it stands under), its citations (source, work, passage, volume, pages) and its quoted passages. It is `sha256:` and the first 16 hex digits of a sha256, and is printed by
 
 ```
 node tools/content/validate.ts --check-fingerprint <file key> <ref>
@@ -782,9 +784,10 @@ What a reader sees, in every language:
 
 | File | Covered |
 |---|---|
-| God or group page | id, pantheon, type; the main name in the language; the original form and the other spellings with their tags; domains; symbols and relatives (ids, kind, name in the language, `ref`, `variant`; a symbol without a `ref` counts exactly as before symbols could have one); every claim of the summary, the myths, the variants and the sections (id, sentence in the language); the titles in the language; variant ids and `of`; `notKnown`; the id of the image; and **every citation** of all of these |
+| God or group page | id, pantheon, type; the main name in the language; the original form and the other spellings with their tags; domains; symbols and relatives (ids, kind, name in the language, `ref`, `variant`, `otherParent`; a symbol without a `ref` counts exactly as before symbols could have one); every claim of the summary, the myths, the variants and the sections (id, sentence in the language); the titles in the language; variant ids and `of`; `notKnown`; the id of the image; and **every citation** of all of these |
 | Glossary entry | id, kind, term in the language, original form, other spellings, pantheons, the claims and their citations |
 | Image record | id, file name, **the sha256 of the image file**, title, creator, date, origin, licence, institution, credit and alt text in the language, `aiGenerated`, the AI tool and the citations of an AI image |
+| People without a page | of every person the key, the name in the language, `is`, the relations with their citations; in the default language `distinct` too |
 | Plain page | id, place, pantheon, subject, title, every block and claim in the language, and their citations |
 | Sources page | the title and the whole page as it is printed in the language: the texts before and after the list with their numbers filled in, the headings of the groups, and of every row the work, the people, the language, the year, the pantheons, the basis, the links and the printing |
 

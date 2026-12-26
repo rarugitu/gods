@@ -206,3 +206,57 @@ test("a verdict and an approval cover otherParent, and stand where there is none
   assert.notEqual(lone, lone2);
   assert.deepEqual([union, kid], [union2, kid2]);
 });
+
+test("a verdict falls when the relation is about someone else", () => {
+  const print = (model: ContentModel, key: string, ref: string): string => {
+    const doc = docByKey(model, key);
+    const item = doc && citables(doc).find((citable) => citable.ref === ref);
+    assert.ok(item !== undefined);
+    return checkFingerprint(item, "en");
+  };
+  // The same entry under another person of the list.
+  const altera = "    name: { en: Altera, pl: Altera }\n";
+  assert.notEqual(
+    print(family(PEOPLE, SOLUS, SOLUS + RELATION), PEOPLE_KEY, "solus-parent"),
+    print(
+      family(PEOPLE, altera, altera + RELATION),
+      PEOPLE_KEY,
+      "solus-parent",
+    ),
+  );
+  // The union the child names is with another.
+  const key = "testian/genitor";
+  assert.notEqual(
+    print(family(), key, "kid"),
+    print(
+      family(GENITOR, "    ref: genitrix\n", "    ref: altera\n"),
+      key,
+      "kid",
+    ),
+  );
+  // The reason for a one-sided relation is part of what is judged.
+  assert.notEqual(
+    print(family(), key, "lone"),
+    print(
+      family(
+        GENITOR,
+        "otherParent: none\n",
+        "otherParent: none\n    oneSided: Why.\n",
+      ),
+      key,
+      "lone",
+    ),
+  );
+});
+
+test("the stamp covers who a person of the list is, in the default language", () => {
+  const before = family().people;
+  const after = family(
+    PEOPLE,
+    SOLUS,
+    `${SOLUS}    distinct: A river.\n`,
+  ).people;
+  assert.ok(before !== null && after !== null);
+  assert.notEqual(fingerprint(before, "en"), fingerprint(after, "en"));
+  assert.equal(fingerprint(before, "pl"), fingerprint(after, "pl"));
+});

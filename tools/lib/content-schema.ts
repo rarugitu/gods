@@ -625,7 +625,7 @@ interface CitableBase {
   ref: string;
   /**
    * The part of the file it stands in: `summary`, `myth:<id>`,
-   * `variant:<id>`, `section:<kind>`, `claims`, `body:<n>`, `domains`,
+   * `variant:<id>`, `section:<kind>`, `person:<key>`, `claims`, `body:<n>`, `domains`,
    * `symbols`, `relatives`, `names`.
    */
   where: string;
@@ -637,5 +637,10 @@ export type Citable =
   | (CitableBase & { kind: "claim"; item: Claim })
   | (CitableBase & { kind: "domain"; item: DomainEntry })
   | (CitableBase & { kind: "symbol"; item: SymbolEntry })
-  | (CitableBase & { kind: "relative"; item: RelativeEntry })
+  | (CitableBase & {
+      kind: "relative";
+      item: RelativeEntry;
+      /** The reference of the relative that `otherParent` names, where it names one. */
+      otherParentRef?: string;
+    })
   | (CitableBase & { kind: "name"; item: NameForm });

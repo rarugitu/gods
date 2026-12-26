@@ -333,6 +333,12 @@ const RECORDED: GodNames = {
   ],
 };
 
+/** Gives Solus, a person of the list, a parent. */
+function addRelation(id: string, name: string): (text: string) => string {
+  return (text) =>
+    `${text}    relatives:\n      - id: solus-parent\n        kind: parent\n        name: { en: ${name}, pl: ${name} }\n        ref: testian/${id}\n        cites:\n          - source: testament\n            work: trials\n            passage: "1"\n            volume: testament-1\n            pages: [1]\n`;
+}
+
 const CASES: Case[] = [
   // --- 1. Every page exists in every language -----------------------------
   {
@@ -2355,7 +2361,7 @@ const CASES: Case[] = [
     file: GENITOR,
     severity: "error",
     message:
-      /^"none", but "testian\/natus" names two parents in the main version, the second as "mother"$/,
+      /^"otherParent" is "none" here, and "testian\/natus" does not name the same parents in the main version$/,
     path: "relatives[1].otherParent",
     overlay: "family",
     breakIt: (root) => {
@@ -2443,6 +2449,86 @@ const CASES: Case[] = [
     overlay: "family",
     breakIt: (root) => {
       edit(root, GENITOR, swap("    ref: solus\n", ""));
+    },
+  },
+  {
+    name: "a variant whose page joins other parents than the child names",
+    code: "relation-other-parent",
+    file: GENITOR,
+    severity: "error",
+    message:
+      /^"otherParent" is "none" here, and "testian\/natus" does not name the same parents in any variant$/,
+    path: "relatives[1].otherParent",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(
+        root,
+        NATUS,
+        swap("ref: genitor\n", "ref: genitor\n    variant: v-birth\n"),
+      );
+      edit(
+        root,
+        GENITOR,
+        swap("otherParent: union\n", "otherParent: none\n    variant: v-kid\n"),
+      );
+      edit(
+        root,
+        GENITOR,
+        (text) =>
+          `${text}variants:\n  - id: v-kid\n    of: s1\n    claims:\n      - id: v1\n        text: { en: An invented version., pl: Zmyślona wersja. }\n        exempt: An invented reason.\n`,
+      );
+    },
+  },
+  {
+    name: "a relation of the list to someone who is nowhere",
+    code: "relative-person",
+    file: PEOPLE,
+    severity: "error",
+    message:
+      /^"testian\/altra" is no page, no glossary entry and no person of this list$/,
+    path: "people.testian/solus.relatives[0]",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, PEOPLE, addRelation("altra", "Altra"));
+    },
+    pass: {
+      change: (root) => {
+        edit(root, PEOPLE, addRelation("altera", "Altera"));
+      },
+    },
+  },
+  {
+    name: "a relation of the list that a page can hold",
+    code: "relative-person",
+    file: PEOPLE,
+    severity: "error",
+    message: /^"testian\/genitrix" has a page: record the relation there/,
+    path: "people.testian/solus.relatives[0]",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, PEOPLE, addRelation("genitrix", "Genitrix"));
+    },
+  },
+  {
+    name: "an introduction that uses an entry of another pantheon",
+    code: "glossary-pantheon",
+    file: INTRO,
+    severity: "error",
+    message: /^the entry "mock-mountain" is listed for mockish/,
+    breakIt: (root) => {
+      edit(
+        root,
+        INTRO,
+        swap(
+          "en: The pages below tell their stories.",
+          "en: The [[glossary:mock-mountain|mountain]] tells their stories.",
+        ),
+      );
+      edit(
+        root,
+        MOUNTAIN,
+        swap("pantheons: [testian]", "pantheons: [mockish]"),
+      );
     },
   },
   {

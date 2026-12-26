@@ -128,13 +128,16 @@ export function citables(doc: ContentDoc): Citable[] {
         item,
       });
     });
-    (doc.relatives ?? []).forEach((item, i) => {
+    const relatives = doc.relatives ?? [];
+    relatives.forEach((item, i) => {
+      const other = relatives.find(({ id }) => id === item.otherParent)?.ref;
       out.push({
         kind: "relative",
         ref: item.id,
         where: "relatives",
         path: ["relatives", i],
         item,
+        ...(other === undefined ? {} : { otherParentRef: other }),
       });
     });
   } else if (doc.fileType === "glossary") {
