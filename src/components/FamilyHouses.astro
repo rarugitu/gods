@@ -1,0 +1,141 @@
+---
+// Design B, "Houses": a small tree with portraits for each parent, from the
+// oldest generation to the youngest.
+import Citation from "./Citation.astro";
+import FamilyPerson from "./FamilyPerson.astro";
+import FamilyRemarks from "./FamilyRemarks.astro";
+import { textsFor } from "../lib/i18n-texts.ts";
+import { href } from "../lib/site.ts";
+import type { Language } from "../lib/site.ts";
+import type { BranchView, PlaceView } from "../lib/family-view.ts";
+
+interface Props {
+  roots: readonly PlaceView[];
+  language: Language;
+}
+
+const { roots, language } = Astro.props;
+const texts = textsFor(language).family;
+const caption = (branch: BranchView): string =>
+  branch.partner !== null
+    ? texts.and.replace("{name}", branch.partner.name)
+    : branch.alone
+      ? texts.alone
+      : texts.unnamed;
+const houses: PlaceView[] = [];
+let generation: PlaceView[] = [...roots];
+while (generation.length > 0) {
+  houses.push(...generation.filter((place) => place.branches.length > 0));
+  generation = generation.flatMap((place) =>
+    place.branches.flatMap((branch) =>
+      branch.children.flatMap((child) =>
+        child.place === null ? [] : [child.place],
+      ),
+    ),
+  );
+}
+const own = new Set(houses.map((house) => house.id));
+const sizeOf = (house: PlaceView): string => {
+  const width = house.branches.reduce(
+    (sum, branch) => sum + Math.max(1, branch.children.length),
+    0,
+  );
+  return width > 5 ? "large" : width > 2 ? "middle" : "small";
+};
+---
+
+<div class="houses">
+  {houses.map((house) => (
+    <section
+      class="house"
+      data-size={sizeOf(house)}
+      id={house.id}
+      aria-labelledby={`${house.id}_name`}
+    >
+      <header class="house-head">
+        {house.person.image !== null && (
+          <img
+            src={href(house.person.image.src)}
+            width={house.person.image.width}
+            height={house.person.image.height}
+            alt=""
+            loading="lazy"
+          />
+        )}
+        <div>
+          <h2 class="house-name" id={`${house.id}_name`}>
+            <FamilyPerson person={house.person} />
+          </h2>
+          {house.parents.length > 0 && (
+            <p class="tree-remark">
+              {texts.parents}{" "}
+              {house.parents.map((person) => person.name).join(", ")}
+            </p>
+          )}
+          <FamilyRemarks place={house} language={language} />
+        </div>
+      </header>
+      <ul class="house-branches">
+        {house.branches.map((branch) => (
+          <li class="house-branch">
+            <p class="tree-caption">{caption(branch)}</p>
+            <ul class="house-children">
+              {branch.children.map((child) => {
+                const id = child.place?.id;
+                const house = id !== undefined && own.has(id);
+                return (
+                  <li
+                    id={house ? undefined : id}
+                    class:list={[
+                      "house-child",
+                      {
+                        "tree-other": child.version !== null,
+                        "tree-cut": child.cut,
+                        "house-page": child.person.page,
+                      },
+                    ]}
+                  >
+                    {child.person.image !== null && (
+                      <img
+                        src={href(child.person.image.src)}
+                        width={child.person.image.width}
+                        height={child.person.image.height}
+                        alt=""
+                        loading="lazy"
+                      />
+                    )}
+                    <p class="tree-name">
+                      <FamilyPerson person={child.person} />
+                    </p>
+                    {house && (
+                      <p class="tree-remark">
+                        <a
+                          href={`#${id}`}
+                          aria-label={texts.family.replace(
+                            "{name}",
+                            child.person.name,
+                          )}
+                        >
+                          {texts.toFamily} ↓
+                        </a>
+                      </p>
+                    )}
+                    {!house && child.place !== null && (
+                      <FamilyRemarks place={child.place} language={language} />
+                    )}
+                    {child.cut && <p class="tree-source">{texts.cut}</p>}
+                    {child.version !== null && (
+                      <p class="tree-source">
+                        <Citation segments={child.version.source} />
+                      </p>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</div>

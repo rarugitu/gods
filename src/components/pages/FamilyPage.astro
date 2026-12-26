@@ -1,0 +1,94 @@
+---
+// The family tree of a pantheon: the tree, its legend, and the same in
+// words, each relation with the note of its sources.
+import Content from "./Content.astro";
+import FamilyBranches from "../FamilyBranches.astro";
+import FamilyHouses from "../FamilyHouses.astro";
+import NoteMark from "../NoteMark.astro";
+import { viewOptions } from "../../lib/content.ts";
+import { familyView } from "../../lib/family-view.ts";
+import type { FamilyLineView } from "../../lib/family-view.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { href, languageOf } from "../../lib/site.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "family" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const texts = textsFor(language).family;
+const view = familyView(page.pantheon.id, page.pages, viewOptions(page.lang));
+const mythology = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
+const parentsOf = (line: FamilyLineView): string => {
+  const [first = "", second] = line.parents;
+  return second === undefined
+    ? `${first} (${line.alone ? texts.alone : texts.unnamed})`
+    : texts.pair.replace("{first}", first).replace("{second}", second);
+};
+const inWords = [
+  { title: texts.mainVersion, lines: view.lines },
+  { title: texts.otherVersions, lines: view.versions },
+].filter(({ lines }) => lines.length > 0);
+---
+
+<Content
+  page={page}
+  title={texts.title}
+  about={mythology}
+  drafts={view.drafts}
+  notes={view.notes}
+  pantheon={page.pantheon.id}
+  class="wide family"
+>
+  <header>
+    <p class="god-pantheon">
+      <a href={href(`/${page.lang}/${page.pantheon.id}/`)}>{mythology}</a>
+    </p>
+    <h1>{texts.title}</h1>
+  </header>
+  <ul class="tree-legend">
+    <li class="legend-main">{texts.legendMain}</li>
+    <li class="legend-other">{texts.legendOther}</li>
+  </ul>
+  {view.circles.map(({ names }) => (
+    <p class="prose">{texts.circle.replace("{names}", names.join(" → "))}</p>
+  ))}
+  {page.design === "a" ? (
+    <div class="tree">
+      {view.roots.map((root) => (
+        <FamilyBranches place={root} language={language} />
+      ))}
+    </div>
+  ) : (
+    <FamilyHouses roots={view.roots} language={language} />
+  )}
+  <section aria-labelledby="family_words">
+    <h2 id="family_words">{texts.inWords}</h2>
+    <p class="prose">
+      {texts.legendRank} {texts.legendBooks}
+    </p>
+    {inWords.map(({ title, lines }) => (
+      <Fragment>
+        <h3>{title}</h3>
+        <dl class="family-lines">
+          {lines.map((line) => (
+            <div>
+              <dt>{parentsOf(line)}</dt>
+              <dd>
+                {line.children.map((child, index) => (
+                  <Fragment>
+                    {index > 0 ? ", " : ""}
+                    {child.name}
+                    <NoteMark note={child.note} language={language} />
+                  </Fragment>
+                ))}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </Fragment>
+    ))}
+  </section>
+</Content>

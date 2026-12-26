@@ -90,6 +90,36 @@ search:
   without: Wyszukiwarka działa w przeglądarce i wymaga JavaScriptu. Poniższe listy działają bez niego.
   lists: Przeglądaj listy
 
+family:
+  title: Drzewo rodowe
+  and: "i {name}"
+  pair: "{first} i {second}"
+  alone: bez drugiego rodzica
+  unnamed: drugi rodzic nieznany
+  see: "zob. {name}"
+  unions: "Związki:"
+  otherUnions: "Inne związki:"
+  siblings: "Rodzeństwo:"
+  parents: "Rodzice:"
+  otherParents: "Rodzice w innej wersji:"
+  cut: tu drzewo jest przecięte
+  circle: >-
+    Źródła zamykają tu krąg: {names}. Każda z tych postaci jest rodzicem
+    następnej, a ostatnia rodzicem pierwszej. Drzewo jest przecięte tam, gdzie
+    więź opiera się na źródle o najniższej randze.
+  legendMain: Wersja główna, według źródła o najwyższej randze
+  legendOther: Inna wersja, ze swoim źródłem
+  legendRank: >-
+    Gdy źródła się różnią, wersja główna idzie za tym, które stoi najwyżej na
+    liście źródeł.
+  legendBooks: >-
+    Tekst egipski przytoczony w nowożytnej książce ma rangę tej książki.
+  inWords: Drzewo w słowach
+  mainVersion: Wersja główna
+  otherVersions: Inne wersje
+  family: "Rodzina: {name}"
+  toFamily: Rodzina
+
 page:
   pantheon: Mitologia
   original: Forma oryginalna

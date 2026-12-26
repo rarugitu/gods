@@ -228,7 +228,7 @@ export interface ViewOptions {
 }
 
 /** Works through one page: resolves references and numbers the notes. */
-class PageBuilder {
+export class PageBuilder {
   readonly model: ContentModel;
   readonly state: SiteState;
   readonly lang: string;
@@ -848,7 +848,7 @@ export interface ListedPage {
 }
 
 /** The artwork of a page in a list: the smallest file, whole. */
-function listedImage(
+export function listedImage(
   builder: PageBuilder,
   doc: LoadedGodPage,
 ): ListedPage["image"] {

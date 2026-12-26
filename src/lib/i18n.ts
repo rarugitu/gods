@@ -111,6 +111,37 @@ const InterfaceTextsSchema = z.strictObject({
     /** Over the links to the lists. */
     lists: text,
   }),
+  /** The family tree of a pantheon. */
+  family: z.strictObject({
+    title: text,
+    /** Over the children: the other parent. */
+    and: textWith("{name}"),
+    /** Two names in one line. */
+    pair: textWith("{first}", "{second}"),
+    /** One parent: a source says that there was no other, or none is named. */
+    alone: text,
+    unnamed: text,
+    /** Children who stand in another place. */
+    see: textWith("{name}"),
+    unions: text,
+    /** For someone whose other unions stand in the tree. */
+    otherUnions: text,
+    siblings: text,
+    parents: text,
+    otherParents: text,
+    cut: text,
+    circle: textWith("{names}"),
+    legendMain: text,
+    legendOther: text,
+    legendRank: text,
+    legendBooks: text,
+    inWords: text,
+    mainVersion: text,
+    otherVersions: text,
+    /** The link from a child to its own family; `family` is its full name. */
+    family: textWith("{name}"),
+    toFamily: text,
+  }),
   /** The labels of a god or group page. */
   page: z.strictObject({
     pantheon: text,

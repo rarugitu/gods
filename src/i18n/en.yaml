@@ -84,6 +84,36 @@ search:
   without: The search runs in the browser and needs JavaScript. The lists below work without it.
   lists: Browse the lists
 
+family:
+  title: Family tree
+  and: "and {name}"
+  pair: "{first} and {second}"
+  alone: no second parent
+  unnamed: second parent not named
+  see: "see {name}"
+  unions: "Unions:"
+  otherUnions: "Other unions:"
+  siblings: "Siblings:"
+  parents: "Parents:"
+  otherParents: "Parents in another version:"
+  cut: the tree is cut here
+  circle: >-
+    The sources close a circle: {names}. Each is a parent of the next, and the
+    last is a parent of the first. The tree is cut at the link that rests on
+    the lowest-ranked source.
+  legendMain: The main version, from the highest-ranked source
+  legendOther: Another version, with its source
+  legendRank: >-
+    When the sources differ, the main version follows the one that stands
+    highest in the list of sources.
+  legendBooks: >-
+    An Egyptian text quoted in a modern book has the rank of that book.
+  inWords: The tree in words
+  mainVersion: Main version
+  otherVersions: Other versions
+  family: "Family of {name}"
+  toFamily: Family
+
 page:
   pantheon: Mythology
   original: Original form

@@ -1,0 +1,63 @@
+---
+// What is known of someone besides their children: children who stand under
+// the other parent, other unions, siblings, parents of another version.
+import Citation from "./Citation.astro";
+import FamilyPerson from "./FamilyPerson.astro";
+import { textsFor } from "../lib/i18n-texts.ts";
+import type { Language } from "../lib/site.ts";
+import type { PlaceView } from "../lib/family-view.ts";
+
+interface Props {
+  place: PlaceView;
+  language: Language;
+}
+
+const { place, language } = Astro.props;
+const texts = textsFor(language).family;
+const lists = [
+  {
+    label:
+      place.elsewhere.length > 0 ||
+      place.branches.some((branch) => branch.partner !== null)
+        ? texts.otherUnions
+        : texts.unions,
+    items: place.unions,
+  },
+  { label: texts.siblings, items: place.siblings },
+];
+---
+
+{place.elsewhere.map(({ partner, at, children }) => (
+  <p class="tree-remark">
+    {texts.and.replace("{name}", partner.name)}: {children.join(", ")} (
+    <a href={`#${at}`}>{texts.see.replace("{name}", partner.name)}</a>)
+  </p>
+))}
+{lists
+  .filter(({ items }) => items.length > 0)
+  .map(({ label, items }) => (
+    <p class="tree-remark">
+      {label}{" "}
+      {items.map(({ person, version }, index) => (
+        <Fragment>
+          {index > 0 ? ", " : ""}
+          <FamilyPerson person={person} />
+          {version !== null && (
+            <span class="tree-source">
+              {" "}
+              (<Citation segments={version.source} />)
+            </span>
+          )}
+        </Fragment>
+      ))}
+    </p>
+  ))}
+{place.otherParents.map(({ parents, version }) => (
+  <p class="tree-remark tree-remark-other">
+    {texts.otherParents} {parents.map((person) => person.name).join(", ")}
+    <span class="tree-source">
+      {" ("}
+      <Citation segments={version.source} />)
+    </span>
+  </p>
+))}

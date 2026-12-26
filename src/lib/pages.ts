@@ -47,6 +47,14 @@ export type SitePage =
       pages: LoadedGodPage[];
     })
   | (PageBase & { kind: "god"; doc: LoadedGodPage })
+  /** The family tree of a pantheon. */
+  | (PageBase & {
+      kind: "family";
+      pantheon: Pantheon;
+      pages: LoadedGodPage[];
+      /** While the owner chooses: which of the two designs. */
+      design: "a" | "b";
+    })
   | (PageBase & { kind: "glossary"; entries: LoadedGlossaryEntry[] })
   | (PageBase & { kind: "plain"; doc: LoadedPlainPage })
   /** The ranked list of the sources (tools/lib/sources-view.ts). */
@@ -63,6 +71,9 @@ export type SitePage =
  * language code (too long to be one), so it clashes with no page.
  */
 export const PREVIEW_SEGMENT = "preview";
+
+/** Last part of the address of a family tree. No god has this name. */
+export const FAMILY_SEGMENT = "family-tree";
 
 /** The kinds of page the search finds, in the order of equally good results. */
 export const SEARCHED_KINDS = ["god", "pantheon", "glossary", "plain"] as const;
@@ -113,6 +124,17 @@ export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
           intro,
           pages: gods,
         });
+      }
+      if (gods.some((page) => (page.relatives ?? []).length > 0)) {
+        for (const design of ["a", "b"] as const) {
+          pages.push({
+            kind: "family",
+            ...inLanguage(lang, `/${pantheon.id}/${FAMILY_SEGMENT}-${design}/`),
+            pantheon,
+            pages: gods,
+            design,
+          });
+        }
       }
       listed.push(...gods);
       for (const doc of gods) {
