@@ -50,7 +50,7 @@ test("a fragment that holds a state sets fields the page has, to choices it offe
   mkdirSync(join(directory, "list"));
   writeFileSync(
     join(directory, "list", "index.html"),
-    `<input name="q"><select name="first"><option value="">–</option><option value="a/b">B</option></select>`,
+    `<input name="q"><select name="first"><option value="">–</option><option value="a/b">B</option></select><select><option value="a/c">C</option></select>`,
   );
   const states = [
     "first=a%2Fb",

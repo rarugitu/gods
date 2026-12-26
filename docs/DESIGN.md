@@ -125,12 +125,12 @@ Styles: `src/styles/compare.css`. Script: `public/scripts/compare.js`. The desig
 | Page | `ComparePage.astro` | `/<lang>/compare/`, in the main menu; the page of every god links to it with the god chosen. Three lists of all gods, the comparison, the pairs that the sources make |
 | The gods | `compare.js` | The artwork on the wall of the pantheon, the name, the mythology, the original form |
 | A row | `ComparePage.astro` | In short, domains, symbols, other names, then every kind of relation. A row that no page fills is left out. Each cell says whose it is, so the cells can stand side by side or under each other: two short lists do so from 20 rem, everything from 40 rem |
-| Empty field | `compare.js` | "Not known from the sources." where the page of the god says so, else "Nothing on the page."; behind a grey line, so that it is seen to be meant |
+| Empty field | `compare.js` | "Not known from the sources." where the page of the god says so, else "Nothing on the page."; where only the page of the other god records the pair, it says that; behind a grey line, so that it is seen to be meant |
 | Pairs | `src/lib/compare-view.ts` | Every pairing with its sources, by the two mythologies |
 
 - **The facts are those of the pages of the gods.** The script loads these pages and copies the parts marked with `data-part`, with their source notes, which it numbers anew. So nothing is written twice, and what is not public cannot stand here.
 - **Only domains are matched**, by their id: those in common stand in bold and in words over the row. Symbols stand beside each other and are not matched: one name can mean two things.
-- **A pair is suggested only where a listed source makes it**, on the page of either god (`tools/lib/compare.ts`). For any other choice the page says that the pages name no source.
+- **A pair is suggested only where a listed source makes it**, on the page of either god (`tools/lib/compare.ts`). Of two other gods of two mythologies the page says that the pages do not record them as counterparts, and not that no book does; of gods of one mythology it says nothing.
 - **The choice is in the address**, behind the "#": it can be linked to, Back returns, and the other language opens with it.
 - **Without scripts** the page says so, leads to the list of all gods, and shows the pairs with their sources.
 

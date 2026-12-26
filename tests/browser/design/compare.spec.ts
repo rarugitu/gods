@@ -143,7 +143,7 @@ test("domains are matched, symbols are not, and an empty field says so", async (
   ).toHaveCount(0);
   await compare(page, "en", "greek/hestia", "norse/baldr");
   await expect(domains.locator(".compare-common")).toHaveText(
-    "These pages have no domain in common.",
+    "These gods have no domain in common on their pages.",
   );
   await expect(cells(page, "domains").nth(1)).toContainText(
     "Not known from the sources.",
@@ -153,14 +153,34 @@ test("domains are matched, symbols are not, and an empty field says so", async (
   );
 });
 
-test("a pair names the source that makes it, any other says that there is none", async ({
+test("a pair names the source that makes it, others only that the pages have no such pair", async ({
   page,
 }) => {
   await compare(page, "en", "roman/mars", "greek/ares", "norse/thor");
   await expect(page.locator("[data-pairings] li")).toHaveText([
     /^Mars and Ares are paired by: Smith, .*, s\.v\.\sAres, s\.v\.\sMars$/,
-    "Mars and Thor: the pages name no source that pairs them.",
-    "Ares and Thor: the pages name no source that pairs them.",
+    "Mars and Thor: the pages do not record them as counterparts.",
+    "Ares and Thor: the pages do not record them as counterparts.",
+  ]);
+});
+
+test("of a couple of one mythology nothing is said about pairs", async ({
+  page,
+}) => {
+  await compare(page, "en", "greek/zeus", "greek/hera");
+  await expect(page.locator("[data-pairings]")).toBeHidden();
+});
+
+test("a pair that one page records is not denied beside the other", async ({
+  page,
+}) => {
+  await compare(page, "en", "greek/hades", "egyptian/osiris", "norse/thor");
+  const row = page.locator("[data-row][data-pairs]");
+  await expect(row).toHaveCount(1);
+  await expect(row.locator(".compare-cell")).toContainText([
+    "The page of the other god records this pair.",
+    "Hades",
+    "Nothing on the page.",
   ]);
 });
 
@@ -236,16 +256,90 @@ test("the page of a god leads here with the god chosen", async ({ page }) => {
   await expect(page.getByLabel("First god")).toHaveValue("norse/odin");
 });
 
-test("a page that does not come is said, and tried again", async ({ page }) => {
-  await page.route("**/en/roman/jupiter/", (route) => route.abort());
+for (const [fault, answer] of [
+  ["does not come", null],
+  ["is another page", "<p>Log in</p>"],
+] as const) {
+  test(`a page that ${fault} is said, and tried again`, async ({ page }) => {
+    const errors: Error[] = [];
+    page.on("pageerror", (error) => errors.push(error));
+    await page.route("**/en/roman/jupiter/", (route) =>
+      answer === null
+        ? route.abort()
+        : route.fulfill({ contentType: "text/html", body: answer }),
+    );
+    await page.goto("en/compare/");
+    const pair = page.getByRole("link", { name: "Zeus and Jupiter" });
+    const failure = page.getByText("The pages could not be loaded.");
+    await pair.click();
+    await expect(failure).toBeVisible();
+    await expect(comparison(page)).toBeHidden();
+    await expectNoViolations(page);
+    // Still away: said again.
+    await page.getByRole("button", { name: "Try again" }).click();
+    await expect(failure).toBeVisible();
+    await page.unroute("**/en/roman/jupiter/");
+    if (answer === null) await pair.click();
+    else await page.getByRole("button", { name: "Try again" }).click();
+    await expect(
+      page.getByRole("heading", { name: "Zeus and Jupiter" }),
+    ).toBeFocused();
+    await expect(page.getByRole("button", { name: "Try again" })).toBeHidden();
+    expect(errors).toEqual([]);
+  });
+}
+
+test("a slow page does not come over a later choice", async ({ page }) => {
+  let release = (): void => undefined;
+  const held = new Promise<void>((resolve) => {
+    release = resolve;
+  });
+  await page.route("**/en/roman/jupiter/", async (route) => {
+    await held;
+    await route.continue();
+  });
   await page.goto(`en/compare/${state("greek/zeus", "roman/jupiter")}`);
-  await expect(page.locator("[data-status]")).toContainText(
-    "could not be loaded",
+  await expect(page.locator("[data-status]")).toHaveText(
+    "Loading the pages of the gods…",
   );
-  await expect(comparison(page)).toBeHidden();
-  await page.unroute("**/en/roman/jupiter/");
-  await page.getByLabel("Third god").selectOption("greek/hera");
-  await expect(comparison(page)).toBeVisible();
+  await page.getByLabel("Second god").selectOption("greek/hera");
+  const title = page.locator("[data-title]");
+  await expect(title).toHaveText("Zeus and Hera");
+  const late = page.waitForResponse("**/en/roman/jupiter/");
+  release();
+  await (await late).finished();
+  await expect(title).toHaveText("Zeus and Hera");
+});
+
+test("a pair opened in a new tab changes nothing here", async ({
+  page,
+  context,
+}) => {
+  await compare(page, "en", "greek/zeus", "roman/jupiter");
+  for (const name of ["Zeus and Jupiter", "Ares and Mars"]) {
+    const opened = context.waitForEvent("page");
+    await page
+      .getByRole("link", { name })
+      .click({ modifiers: ["ControlOrMeta"] });
+    await (await opened).close();
+  }
+  const third = page.getByLabel("Third god");
+  await third.focus();
+  await third.selectOption("egyptian/amun");
+  await expect(page.locator("[data-title]")).toHaveText(
+    "Zeus, Jupiter, and Amun",
+  );
+  await expect(third).toBeFocused();
+});
+
+test("Polish names are joined as the pages are set", async ({ page }) => {
+  await compare(page, "pl", "greek/apollo", "roman/apollo");
+  expect(await page.locator("[data-title]").textContent()).toBe(
+    "Apollo (mitologia grecka) i\u00a0Apollo (mitologia rzymska)",
+  );
+  await expect(page.locator(".pairing-groups h3").first()).toHaveText(
+    /^Mitologia grecka i\smitologia rzymska$/,
+  );
 });
 
 test.describe("without scripts", () => {

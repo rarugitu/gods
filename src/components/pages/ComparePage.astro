@@ -9,6 +9,7 @@ import { model, pageOfKind, viewOptions } from "../../lib/content.ts";
 import { textsFor } from "../../lib/i18n-texts.ts";
 import type { SitePage } from "../../lib/pages.ts";
 import { href, languageOf } from "../../lib/site.ts";
+import { pairingKinds } from "../../../tools/lib/content-rules-names.ts";
 
 interface Props {
   page: Extract<SitePage, { kind: "compare" }>;
@@ -16,20 +17,34 @@ interface Props {
 
 const { page } = Astro.props;
 const language = languageOf(page.lang);
-const { browse, compare: texts, notes, page: parts } = textsFor(language);
+const {
+  browse,
+  compare: texts,
+  mythologyInside,
+  notes,
+  page: parts,
+  shortWords,
+} = textsFor(language);
 const view = compareView(page.pages, viewOptions(page.lang));
 const list = pageOfKind("browse", page.lang);
+const pairing = pairingKinds(model);
 /** The parts of a god page that are compared (`data-part` in GodPage.astro). */
 const rows = [
-  { part: "summary", label: texts.summary },
-  { part: "domains", label: parts.domains },
-  { part: "symbols", label: parts.symbols },
-  { part: "names", label: parts.otherNames },
+  { part: "summary", label: texts.summary, pairs: false },
+  { part: "domains", label: parts.domains, pairs: false },
+  { part: "symbols", label: parts.symbols, pairs: false },
+  { part: "names", label: parts.otherNames, pairs: false },
   ...model.relations.map((kind) => ({
     part: `relation-${kind.id}`,
+    pairs: pairing.has(kind.id),
     label: kind.label[page.lang],
   })),
 ];
+/** The name of a mythology inside a phrase. */
+const inside = (name: string): string =>
+  mythologyInside === "lower"
+    ? name.slice(0, 1).toLocaleLowerCase(language.code) + name.slice(1)
+    : name;
 const pair = (first: string, second: string): string =>
   texts.pair.replace("{first}", first).replace("{second}", second);
 ---
@@ -55,6 +70,7 @@ const pair = (first: string, second: string): string =>
       data-root={href(`/${page.lang}/`)}
       data-note={notes.note}
       data-back={notes.back}
+      data-short-words={shortWords?.join(" ")}
       hidden
     >
       {CHOICES.map((name) => (
@@ -63,7 +79,7 @@ const pair = (first: string, second: string): string =>
           <select id={`compare_${name}`} name={name}>
             <option value="">{texts.nobody}</option>
             {view.choices.map((group) => (
-              <optgroup label={group.label}>
+              <optgroup label={group.label} data-inside={inside(group.label)}>
                 {group.gods.map((god) => (
                   <option value={god.key}>{god.name}</option>
                 ))}
@@ -86,6 +102,9 @@ const pair = (first: string, second: string): string =>
     data-failed={texts.failed}
     data-shown={texts.shown}
   ></p>
+  <p class="compare-retry" data-retry hidden>
+    <button type="button">{texts.retry}</button>
+  </p>
   <section
     class="comparison"
     aria-labelledby="comparison_title"
@@ -96,6 +115,7 @@ const pair = (first: string, second: string): string =>
     data-no-common={texts.noCommon}
     data-paired={texts.paired}
     data-not-paired={texts.notPaired}
+    data-paired-by-other={texts.pairedByOther}
     hidden
   >
     <h2 id="comparison_title" tabindex="-1" data-title></h2>
@@ -106,6 +126,7 @@ const pair = (first: string, second: string): string =>
         class="compare-row"
         aria-labelledby={`compare_${row.part}`}
         data-row={row.part}
+        data-pairs={row.pairs ? "" : undefined}
       >
         <h3 id={`compare_${row.part}`}>{row.label}</h3>
         <div class="compare-cells" data-cells></div>
@@ -123,7 +144,7 @@ const pair = (first: string, second: string): string =>
       <div class="pairing-groups">
         {view.pairings.map((group) => (
           <section>
-            <h3>{pair(...group.mythologies)}</h3>
+            <h3>{pair(group.mythologies[0], inside(group.mythologies[1]))}</h3>
             <ul>
               {group.pairs.map(({ gods: [first, second], state, source }) => (
                 <li data-pair={`${first.key} ${second.key}`}>

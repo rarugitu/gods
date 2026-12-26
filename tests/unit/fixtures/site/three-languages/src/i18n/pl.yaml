@@ -56,6 +56,9 @@ search:
   failed: failed (pl)
   without: without (pl)
   lists: lists (pl)
+# Inside a phrase the name of a mythology begins with a small letter.
+mythologyInside: lower
+
 compare:
   title: Porównaj
   link: Porównaj z innymi bogami
@@ -66,7 +69,8 @@ compare:
   clear: Wyczyść wybór
   choose: Wybierz dwoje lub troje bogów.
   loading: Wczytywanie stron bogów…
-  failed: Nie udało się wczytać stron. Sprawdź połączenie i wybierz ponownie.
+  failed: Nie udało się wczytać stron. Sprawdź połączenie.
+  retry: Spróbuj ponownie
   shown: "Obok siebie: {names}"
   without: >-
     Porównanie wymaga JavaScriptu. Bez niego strony bogów można otworzyć
@@ -75,13 +79,12 @@ compare:
   none: Strona nic tu nie podaje.
   common: "Wspólne: {domains}"
   commonSome: "Wspólne ({names}): {domains}"
-  noCommon: Te strony nie mają wspólnej domeny.
+  noCommon: Ci bogowie nie mają na swoich stronach wspólnych domen.
   paired: "{names} – tę parę łączy:"
-  notPaired: "{names} – strony nie podają źródła, które łączyłoby tę parę."
+  notPaired: "{names} – strony nie podają ich jako odpowiedników."
+  pairedByOther: Tę parę podaje strona drugiego boga.
   pairings: Pary, które łączą źródła
-  pairingsHint: >-
-    Każdą z tych par łączy źródło z listy, podane obok. Wyżej można wybrać
-    dowolnych innych bogów.
+  pairingsHint: Każdą z tych par łączy źródło podane pod nią.
   pair: "{first} i {second}"
 
 family:

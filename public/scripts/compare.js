@@ -6,14 +6,18 @@
 //   form[data-compare]     hidden until this script runs
 //     data-root            the address before the value of every choice
 //     data-note, data-back the words of the links to and from a note
+//     data-short-words     as on the search page (search.js)
+//     optgroup             a mythology; data-inside: its name in a phrase
 //     select[name]         one choice; its value is the path of a god page
 //     button[type=reset]   clears them
 //   [data-status]          says what goes on: choose, loading, failed, shown
+//   [data-retry]           after a failure: a button that tries again
 //   [data-comparison]      the comparison, with its words in `data-`
 //     [data-title]         the names
 //     [data-pairings]      which sources pair these gods, or that none does
 //     [data-heads]         the gods: picture, name, mythology
 //     [data-row=<part>]    a row; [data-cells] in it takes a cell for each god
+//       data-pairs         on the row of those a god is paired with
 //     [data-notes]         the source notes
 //   [data-pair]            a pairing that a source makes: "<value> <value>"
 //     [data-citations]     its sources
@@ -22,6 +26,7 @@
 // What it reads on a page of a god (src/components/pages/GodPage.astro):
 // `h1`, `[data-part]` and in it `[data-id]`, `.note-mark a`, the notes.
 import { followAddress, readAddress, writeAddress } from "./address.js";
+import { bindShortWords } from "./search-match.js";
 
 /** Two changes of one choice within this time are one step for Back. */
 const ONE_STEP = 1000;
@@ -34,6 +39,7 @@ function start(form) {
   const choices = [...form.querySelectorAll("select")];
   const clear = form.querySelector("button[type=reset]");
   const status = document.querySelector("[data-status]");
+  const retry = document.querySelector("[data-retry]");
   const comparison = document.querySelector("[data-comparison]");
   const title = comparison.querySelector("[data-title]");
   const pairings = comparison.querySelector("[data-pairings]");
@@ -43,7 +49,10 @@ function start(form) {
   const pairs = [...document.querySelectorAll("[data-pair]")];
   const words = comparison.dataset;
   const pageTitle = document.title;
-  const list = new Intl.ListFormat(document.documentElement.lang);
+  const joined = new Intl.ListFormat(document.documentElement.lang);
+  const shortWords = form.dataset.shortWords?.split(" ") ?? [];
+  // No line ends with a short word, as in the texts of the built pages.
+  const list = (names) => bindShortWords([joined.format(names)], shortWords)[0];
 
   /** The heading says what is shown; a reader who does not see it hears it. */
   const say = (text, heard = false) => {
@@ -70,11 +79,23 @@ function start(form) {
           if (!response.ok) throw new Error(String(response.status));
           return response.text();
         })
-        .then((text) => ({
-          key,
-          path,
-          root: new DOMParser().parseFromString(text, "text/html"),
-        }));
+        .then((text) => {
+          const root = new DOMParser().parseFromString(text, "text/html");
+          const name = root.querySelector("h1")?.textContent.trim();
+          const place = root.querySelector(".god-pantheon");
+          // Something answered that is not the page: a network that asks for
+          // a login first.
+          if (!name || place === null)
+            throw new Error(`${path} is no god page`);
+          return {
+            key,
+            path,
+            root,
+            name,
+            mythology: place.textContent.trim(),
+            accent: root.documentElement.dataset.accent,
+          };
+        });
       page.catch(() => loaded.delete(key));
       loaded.set(key, page);
     }
@@ -182,7 +203,16 @@ function start(form) {
       );
       cell.dataset.accent = god.accent;
       if (parts[index] === null) {
-        cell.append(element("p", "compare-none", words.none));
+        const known =
+          row.dataset.pairs !== undefined &&
+          gods.some((other) => other !== god && pairOf(god, other));
+        cell.append(
+          element(
+            "p",
+            "compare-none",
+            known ? words.pairedByOther : words.none,
+          ),
+        );
       } else {
         const made = copy(god, parts[index]);
         for (const item of made.querySelectorAll("[data-id]")) {
@@ -198,7 +228,7 @@ function start(form) {
         "p",
         "",
         fill(owners.length === gods.length ? words.common : words.commonSome, {
-          names: list.format(owners.map((god) => god.label)),
+          names: list(owners.map((god) => god.label)),
           domains: labels.join(", "),
         }),
       ),
@@ -207,15 +237,27 @@ function start(form) {
     cells.before(element("div", "compare-common", ...lines));
   };
 
-  /** For each two of the gods the source that pairs them, or that none does. */
+  /** The pantheon of a god, as the list of choices groups them. */
+  const groupOf = ({ key }) =>
+    [...choices[0].options].find(({ value }) => value === key).parentElement;
+  const pairOf = (first, second) =>
+    pairs.find((pair) => {
+      const keys = pair.dataset.pair.split(" ");
+      return keys.includes(first.key) && keys.includes(second.key);
+    });
+
+  /**
+   * For each two gods of two mythologies the source that pairs them, or that
+   * the pages have no such pair.
+   */
   const pairingsOf = (gods) =>
     gods.flatMap((first, index) =>
-      gods.slice(index + 1).map((second) => {
-        const names = list.format([first.label, second.label]);
-        const found = pairs.find((pair) => {
-          const keys = pair.dataset.pair.split(" ");
-          return keys.includes(first.key) && keys.includes(second.key);
-        });
+      gods.slice(index + 1).flatMap((second) => {
+        const names = list([first.label, second.label]);
+        const found = pairOf(first, second);
+        // Gods of one mythology are no counterparts: nothing to say.
+        if (found === undefined && groupOf(first) === groupOf(second))
+          return [];
         if (found === undefined)
           return element("li", "", fill(words.notPaired, { names }));
         const citations = found
@@ -232,24 +274,19 @@ function start(form) {
     );
 
   const fillIn = (pages) => {
-    const gods = pages.map((page) => {
-      const place = page.root.querySelector(".god-pantheon");
-      return {
-        ...page,
-        accent: page.root.documentElement.dataset.accent,
-        name: page.root.querySelector("h1").textContent.trim(),
-        mythology: place.textContent.trim(),
-      };
-    });
+    const gods = pages.map((page) => ({ ...page }));
     // Two gods of two mythologies can have one name.
     for (const god of gods) {
       const twice = gods.filter(({ name }) => name === god.name).length > 1;
-      god.label = twice ? `${god.name} (${god.mythology})` : god.name;
+      god.label = twice
+        ? `${god.name} (${groupOf(god).dataset.inside})`
+        : god.name;
     }
     comparison.dataset.count = String(gods.length);
     noteList.replaceChildren();
-    title.textContent = list.format(gods.map((god) => god.label));
+    title.textContent = list(gods.map((god) => god.label));
     pairings.replaceChildren(...pairingsOf(gods));
+    pairings.hidden = pairings.children.length === 0;
     heads.replaceChildren(...gods.map(headOf));
     for (const row of rows) fillRow(row, gods);
     return title.textContent;
@@ -274,6 +311,7 @@ function start(form) {
     }
     const goThere = followed;
     followed = false;
+    retry.hidden = true;
     if (keys.length < 2) {
       comparison.hidden = true;
       document.title = pageTitle;
@@ -292,6 +330,7 @@ function start(form) {
       comparison.hidden = true;
       document.title = pageTitle;
       say(status.dataset.failed);
+      retry.hidden = false;
       return;
     } finally {
       clearTimeout(slow);
@@ -344,15 +383,22 @@ function start(form) {
     // The button is gone now; the keyboard goes on from the first choice.
     choices[0]?.focus();
   });
+  retry.querySelector("button").addEventListener("click", () => {
+    // The button goes away with the failure.
+    followed = true;
+    void show();
+  });
   form.addEventListener("submit", (event) => event.preventDefault());
   for (const pair of pairs) {
     pair.querySelector("a").addEventListener("click", (event) => {
+      // These open the link somewhere else.
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
+        return;
       followed = true;
-      // The address is this one already: nothing would tell the page.
+      // The address is this one already: nothing else would tell the page.
       if (event.currentTarget.hash === location.hash) {
-        followed = false;
         event.preventDefault();
-        title.focus();
+        void show();
       }
     });
   }

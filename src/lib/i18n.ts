@@ -111,6 +111,11 @@ const InterfaceTextsSchema = z.strictObject({
     /** Over the links to the lists. */
     lists: text,
   }),
+  /**
+   * For a language in which the name of a mythology begins with a small letter
+   * inside a phrase; the data has it as it stands alone.
+   */
+  mythologyInside: z.literal("lower").optional(),
   /** Two or three gods side by side. */
   compare: z.strictObject({
     title: text,
@@ -125,6 +130,7 @@ const InterfaceTextsSchema = z.strictObject({
     choose: text,
     loading: text,
     failed: text,
+    retry: text,
     shown: textWith("{names}"),
     /** Without scripts, before the link to the list of all gods. */
     without: text,
@@ -138,7 +144,10 @@ const InterfaceTextsSchema = z.strictObject({
     noCommon: text,
     /** Before the sources that pair two gods. */
     paired: textWith("{names}"),
+    /** Of two gods of two mythologies. Says nothing of what the books hold. */
     notPaired: textWith("{names}"),
+    /** For an empty field, when the page of the other god has the pair. */
+    pairedByOther: text,
     pairings: text,
     pairingsHint: text,
     pair: textWith("{first}", "{second}"),

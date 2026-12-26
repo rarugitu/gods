@@ -122,9 +122,10 @@ function fieldsOfPage(
   let choices: Set<string> | null = null;
   for (const element of elements) {
     const name = element.attributes.get("name");
-    if (element.name === "select" && name !== undefined) {
+    if (element.name === "select") {
+      // The options of a list without a name belong to no other list.
       choices = new Set();
-      fields.set(name, choices);
+      if (name !== undefined) fields.set(name, choices);
     } else if (element.name === "input" && name !== undefined) {
       fields.set(name, null);
     } else if (element.name === "option") {
