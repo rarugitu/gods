@@ -214,8 +214,8 @@ relatives:
           - text: "ex love et lunone Mars"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:744f72d20595407f
+      date: 2026-12-26
+      fingerprint: sha256:cdba6f20e33099eb
   - id: sibling-vulcan
     kind: sibling
     name: { en: Vulcan, pl: Wulkan }
@@ -241,6 +241,10 @@ relatives:
         pages: [474]
         quotes:
           - text: "wife, who is also his sister, is Juno, and his sons by her are Vulcan and Mars"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:ca3c7d2a05153579
   - id: consort-venus
     kind: consort
     name: { en: Venus, pl: Wenus }
@@ -277,8 +281,8 @@ relatives:
           - text: "within her womb there was Rome’s founder"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:976d28dec711cd6b
+      date: 2026-12-26
+      fingerprint: sha256:6b77b588332bb3cf
   - id: child-romulus
     kind: child
     name: { en: Romulus, pl: Romulus }
@@ -311,8 +315,8 @@ relatives:
           - text: "father by Ilia of Romulus and Remus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9bd729a555a17fa3
+      date: 2026-12-26
+      fingerprint: sha256:de8af0902727af01
   - id: child-remus
     kind: child
     name: { en: Remus, pl: Remus }
@@ -345,8 +349,8 @@ relatives:
           - text: "father by Ilia of Romulus and Remus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:3854b0763168aee0
+      date: 2026-12-26
+      fingerprint: sha256:1ed5c0a0489e7227
   - id: child-harmonia
     kind: child
     name: { en: Harmonia, pl: Harmonia }
@@ -369,8 +373,8 @@ relatives:
           - text: "father by Venus of Har-monia, wife of Cadmus"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:02ffefdb3aa33010
+      date: 2026-12-26
+      fingerprint: sha256:4149a673d9df5715
   - id: child-cupid
     kind: child
     name: { en: Cupid, pl: Kupidyn }
@@ -384,6 +388,11 @@ relatives:
         pages: [509]
         quotes:
           - text: "is the mother of Cupid (according to one account, by Mars)"
+    check:
+      verdict: supported
+      note: 'The index adds "according to one account". No other listed Roman passage names a father, and the choice is settled in the flag on the page of Venus.'
+      date: 2026-12-26
+      fingerprint: sha256:a78ed850b88fd474
   - id: counterpart-ares
     kind: counterpart
     name: { en: Ares, pl: Ares }
@@ -827,9 +836,13 @@ variants:
                 page: 367
               - text: "the reward which was promised to me and to thy worthy grandson"
                 page: 369
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:768f630265271dd4
       - id: v-father-1
         text:
-          en: "The index of Miller's edition of the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno."
+          en: "Miller's index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno."
           pl: "Indeks do wydania tego poematu w opracowaniu Millera i spisy boskich rodów u Hyginusa nazywają go synem Jowisza i Junony."
         cites:
           - source: edition-notes
@@ -848,8 +861,14 @@ variants:
               - text: "ex love et lunone Mars"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:f10021be142a15ef
+          date: 2026-12-26
+          fingerprint: sha256:a1ee53d755667f6f
+        flags:
+          - note: 'Length. The sentence has 26 words; the ceiling is 25 (guide, section 3). Recommended: "Miller''s index to the poem and the lists of families of the gods in Hyginus call him a son of Jupiter and Juno."'
+            by: checker
+            date: 2026-12-26
+            status: resolved
+            answer: "Shortened as recommended (standing rule of the owner, 2026-12-24)"
   - id: v-doubt
     of: twins-2
     title:
@@ -992,6 +1011,13 @@ sections:
               - text: "JANUARY is over"
               - text: "even as this second month, so may my second book proceed"
           - source: fasti
+            passage: 3.1–4
+            volume: fasti-1
+            pages: [153]
+            quotes:
+              - text: "COME, warlike Mars"
+              - text: "From thee the month which now I sing doth take its name"
+          - source: fasti
             passage: 3.517–523
             volume: fasti-1
             pages: [187, 189]
@@ -1002,8 +1028,9 @@ sections:
                 page: 189
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:f4aca2e02653fe9d
+          note: "The month rests on Fasti 3.1–4 (the month named after Mars), the day on the date that Frazer prints above line 517 (the day before the Ides, 14th)."
+          date: 2026-12-26
+          fingerprint: sha256:025971c885ed8d7b
       - id: festivals-2
         text:
           en: On 1 June he had a festival; his temple stood outside the city's Capene Gate.
@@ -1041,8 +1068,8 @@ flags:
     answer: "„Wąż” and „heros”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7
+    date: 2026-12-26
+    fingerprint: sha256:0b3e4cc0591fc3f83aaeb46189e390e41faa2243ecb6bba812e3653ea332db32
   pl:
     date: 2026-12-24
     fingerprint: sha256:0c0a121c01714cbcf029c205d25c6606e556bbb08b187670a2cc15ccede9369e
@@ -1050,8 +1077,8 @@ checked:
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:eae8729139158089c5457c5846a1b942d062f3f5e15bf0c67e16ba35066414d7
+    date: 2026-12-26
+    fingerprint: sha256:0b3e4cc0591fc3f83aaeb46189e390e41faa2243ecb6bba812e3653ea332db32
   pl:
     by: checks
     date: 2026-12-24

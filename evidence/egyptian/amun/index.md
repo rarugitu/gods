@@ -14,7 +14,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-25 | full | 12 | 22 | `parents`, `siblings`, `consorts`, `children`, `birth` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-25 | full | 10 | 16 | `parents`, `siblings`, `birth`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 3 | 5 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 23 | 47 | `siblings`, `festivals` |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 24 | 48 | `siblings`, `festivals` |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | partial | 17 | 34 | `consorts`, `children`, `appearance` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 16 | 25 | `myth`, `festivals` |
 
@@ -166,6 +166,7 @@ Silent:
 - `diodorus#p97` `1 p. 97`: Every year the Egyptians carry the shrine of Jupiter over the river to the African side and bring it back a few days later, as if the god were…
 - `edition-notes#me-337` `thrice-greatest-hermes-1 p. 337`: Mut, whose name means 'Mother', is the wife of Amen.
 - `edition-notes#mu-402` `mythology-of-all-races-12 p. 402`: Later he is also shown as the sun hawk, usually with a man's head, very rarely as a crocodile. His wife Amonet was sometimes mixed up with Mut.
+- `gods-of-the-egyptians#n0` `vol-1 p. 88`: Mut, the consort of Amen, might be counted among the company of gods that he headed.
 - `gods-of-the-egyptians#n1` `vol-2 p. 1–2`: Amen and his consort Ament are already named in the Pyramid Texts, after Nau and Nen and beside Shu and Tefnut. Nothing is known of what he was then…
 - `gods-of-the-egyptians#c1` `vol-2 p. 28`: In the New Empire the principal female counterpart of Amen-Ra was Mut, whose name means mother. She is usually a woman with the crowns of the South…
 - `gods-of-the-egyptians#c2` `vol-2 p. 33`: The third of the great triad of Thebes was Khensu, the son of Amen-Ra and Mut, a god of the moon. His name seems to mean the traveller.

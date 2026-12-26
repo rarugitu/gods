@@ -84,6 +84,10 @@ claims:
           - text: "But Athene, daughter of Zeus that beareth the aegis"
           - text: "arrayed her in armour for tearful war. About her shoulders she flung the"
           - text: "tasselled aegis, fraught with terror"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:e1f70544075fc175
   - id: g5
     text:
       en: "Ovid asks [[roman/minerva|Minerva]] to hold hers before Rome's leaders."
@@ -95,19 +99,23 @@ claims:
         pages: [211]
         quotes:
           - text: "O Pallas, do thou hold thine aegis ever before our leaders"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:fd1bc35cdec2572a
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927
+    date: 2026-12-26
+    fingerprint: sha256:d51effc638573d384ac752c74f794946211f8d75163f9b29d441115eebcd2837
   pl:
     date: 2026-12-24
     fingerprint: sha256:270c22e6d80bf2a214613953c710abf6c7051d1f2c09820176599667ab5296c2
     of: sha256:5a13642c6841fed40ef442cb667883ff8f857cde07056dc347cc9127adcd0db3
 approvals:
   en:
-    by: owner
-    date: 2026-12-24
-    fingerprint: sha256:95c10fa41737f45d76a337dcbefa3bf09af91d490dcf424931e2fe84075e3927
+    by: checks
+    date: 2026-12-26
+    fingerprint: sha256:d51effc638573d384ac752c74f794946211f8d75163f9b29d441115eebcd2837
     with: greek/zeus
   pl:
     by: checks

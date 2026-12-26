@@ -225,8 +225,8 @@ relatives:
           - text: "even Metis, Athena’s mother"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:8d0d1a642bafa9f5
+      date: 2026-12-26
+      fingerprint: sha256:18bb340d9995c94b
   - id: parent-pallas
     kind: parent
     name: { en: Pallas, pl: Pallas }
@@ -241,8 +241,8 @@ relatives:
           - text: "as the daughter of Pallas, the winged giant"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:07e55f64ccf7a18c
+      date: 2026-12-26
+      fingerprint: sha256:9120e547c7f972eb
   - id: parent-poseidon
     kind: parent
     name: { en: Poseidon, pl: Posejdon }
@@ -258,8 +258,8 @@ relatives:
           - text: "calls Athena a daughter of Poseidon and Tritonis"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:180ae93eee87329e
+      date: 2026-12-26
+      fingerprint: sha256:70f5d4942f261b49
   - id: parent-tritonis
     kind: parent
     name: { en: Tritonis, pl: Trytonis }
@@ -272,6 +272,10 @@ relatives:
         pages: [416]
         quotes:
           - text: "calls Athena a daughter of Poseidon and Tritonis"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:9eb8bb6793d7b934
   - id: counterpart-minerva
     kind: counterpart
     name: { en: Minerva, pl: Minerwa }
@@ -1506,8 +1510,8 @@ variants:
               - text: "as the daughter of Pallas, the winged giant"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:f2dde89b349a2545
+          date: 2026-12-26
+          fingerprint: sha256:6bd17d9b758541d6
   - id: v-poseidon
     of: parent-zeus
     claims:
@@ -1522,6 +1526,10 @@ variants:
             pages: [416]
             quotes:
               - text: "A third tradition carries us to Libya, and calls Athena a daughter of Poseidon and Tritonis"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:d5e3bfc18b50b443
       - id: v-poseidon-2
         text:
           en: "She once becomes angry with her father and goes to Zeus, who makes her his own daughter."
@@ -1533,6 +1541,10 @@ variants:
             pages: [416]
             quotes:
               - text: "Athena, says Herodotus (iv. 180), on one occasion became angry with her father and went to Zeus, who made her his own daughter"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:13bc54424611a19c
   - id: v-atthis
     of: erichthonius-2
     claims:
@@ -1596,8 +1608,8 @@ flags:
     answer: "These forms are taken; later Greek pages follow them (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:2ba439ac02b99927dd35d56f65ff4932633ea331bfed0a5bb296480259ebccc9
+    date: 2026-12-26
+    fingerprint: sha256:e1d03576cdc86a0d02a0b1d6ad641b2ac451747c6a66ce91c10f3bd50a43e133
   pl:
     date: 2026-12-24
     fingerprint: sha256:631c0086a43d6ea5303d296bf83ed7a222ff50cc25cee4a224b73dc66f1754b7
@@ -1605,8 +1617,8 @@ checked:
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:2ba439ac02b99927dd35d56f65ff4932633ea331bfed0a5bb296480259ebccc9
+    date: 2026-12-26
+    fingerprint: sha256:e1d03576cdc86a0d02a0b1d6ad641b2ac451747c6a66ce91c10f3bd50a43e133
   pl:
     by: checks
     date: 2026-12-24

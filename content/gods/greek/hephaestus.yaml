@@ -208,8 +208,8 @@ relatives:
           - text: "And Hephaestus, the famous Lame One, made Aglaea, youngest of the Graces, his buxom wife"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9c5c1bb24cd595a0
+      date: 2026-12-26
+      fingerprint: sha256:3aa2f67b92592444
   - id: consort-earth
     kind: consort
     name: { en: Earth, pl: Ziemia }
@@ -231,6 +231,17 @@ relatives:
         pages: [62]
         quotes:
           - text: "When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
+      - source: edition-notes
+        work: apollodorus-2
+        passage: p. 91
+        volume: apollodorus-2
+        pages: [103]
+        quotes:
+          - text: "Erichthonius was reported to be a son of Hephaestus and Earth"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:e07ba997dbcedf9d
   - id: consort-anticlia
     kind: consort
     name: { en: Anticlia, pl: Antyklea }
@@ -243,6 +254,10 @@ relatives:
         pages: [135]
         quotes:
           - text: "he slew Periphetes, son of Hephaestus and Anticlia"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:91f18dd4c9b72a24
   - id: consort-charis
     kind: consort
     name: { en: Charis, pl: Charis }
@@ -259,8 +274,8 @@ relatives:
           - text: "the famous god of the two strong arms answered her"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:3fcb3478c771e958
+      date: 2026-12-26
+      fingerprint: sha256:310ef2da607014d7
   - id: consort-aphrodite
     kind: consort
     name: { en: Aphrodite, pl: Afrodyta }
@@ -282,8 +297,8 @@ relatives:
           - text: "The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:e9eea53d5bdc42c4
+      date: 2026-12-26
+      fingerprint: sha256:6894c1bd95a2875e
   - id: child-erichthonius
     kind: child
     name: { en: Erichthonius, pl: Erichtonios }
@@ -294,19 +309,29 @@ relatives:
         work: library
         passage: "3.14.6"
         volume: apollodorus-2
-        pages: [101]
+        pages: [101, 103]
         quotes:
           - text: "Some say that this Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus, and some that he was ason of Hephaestus and Athena"
+            page: 101
+          - text: "the seed fell on the ground, Erichthonius was produced"
+            page: 103
       - source: smith
         passage: Erichthonius
         volume: smith-2
         pages: [62]
         quotes:
           - text: "The story of Erichthonius is related thus: When Hephaestus wished to embrace Athena, and the goddess repulsed him, he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
+      - source: edition-notes
+        work: apollodorus-2
+        passage: p. 91
+        volume: apollodorus-2
+        pages: [103]
+        quotes:
+          - text: "Erichthonius was reported to be a son of Hephaestus and Earth"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:cb36d14e1605696f
+      date: 2026-12-26
+      fingerprint: sha256:ba52fbc32b859762
     flags:
       - note: "Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say."
         by: drafter
@@ -328,8 +353,8 @@ relatives:
           - text: "he slew Periphetes, son of Hephaestus and Anticlia"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:bcc5727e7563be64
+      date: 2026-12-26
+      fingerprint: sha256:0cc38413596f4145
   - id: counterpart-vulcan
     kind: counterpart
     name: { en: Vulcan, pl: Wulkan }
@@ -495,7 +520,7 @@ myths:
           fingerprint: sha256:0b8385b4ac8be018
       - id: birth-3
         text:
-          en: The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Oceanus, took him in, he says.
+          en: The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Ocean, took him in, he says.
           pl: "Mówi, że przygarnęły go bogini Tetyda, jedna z córek morza, i Eurynome, córka Okeanosa."
         cites:
           - source: iliad
@@ -516,8 +541,8 @@ myths:
               - text: "Of all the daughters of the sea he subdued me alone to a mortal"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:380fa7d52921fd2f
+          date: 2026-12-26
+          fingerprint: sha256:1882f0def47bd181
       - id: birth-4
         text:
           en: For nine years, he says, unknown to other gods and to mortals, he forged brooches and necklaces with them in their cave.
@@ -1257,7 +1282,31 @@ myths:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:b48aa08f1fd33a7c
-
+        flags:
+          - note: "The relatives give Earth as the mother of Erichthonius, but the text names only Atthis and Athena, so a reader finds two answers and no bridge between them. Recommended: add after this sentence “In the second story, Athena refuses him, and the child comes out of the ground.” (Apollodorus, Library 3.14.6, scan pages 101 and 103)."
+            by: checker
+            date: 2026-12-26
+            status: resolved
+            answer: "Added as crafts-6, with the name for “him” (standing rule of the owner, 2026-12-24)"
+      - id: crafts-6
+        text:
+          en: "In the second story, Athena refuses Hephaestus, and the child comes out of the ground."
+          pl: "W drugiej opowieści Atena odtrąca Hefajstosa, a dziecko wychodzi z ziemi."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.14.6"
+            volume: apollodorus-2
+            pages: [101, 103]
+            quotes:
+              - text: "she, being a chaste virgin, would not submit to him"
+                page: 103
+              - text: "the seed fell on the ground, Erichthonius was produced"
+                page: 103
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:b3e9e3e375dd5056
 variants:
   - id: v-father
     of: birth-1
@@ -1360,6 +1409,10 @@ variants:
             pages: [398]
             quotes:
               - text: "The wife of Hephaestus also lived in his palace : in the Iliad she is called a Charis, in the Odyssey Aphrodite"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:fcac93672a95a8f6
   - id: v-lame
     of: birth-2
     title:
@@ -1403,8 +1456,8 @@ flags:
     answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:b11c8067190cbdf839330f4534937ea12c7dc9be9cc234f6157bf88078fa0832
+    date: 2026-12-26
+    fingerprint: sha256:f669a2195582b3310d8e996dbde2069eab6f92bde31abb46d09ddb0cc7da839a
   pl:
     date: 2026-12-24
     fingerprint: sha256:22a7b293be569d952cac1ef2835ca95b732e33cab2771f814ff304d8d27b8bab
@@ -1412,8 +1465,8 @@ checked:
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:b11c8067190cbdf839330f4534937ea12c7dc9be9cc234f6157bf88078fa0832
+    date: 2026-12-26
+    fingerprint: sha256:f669a2195582b3310d8e996dbde2069eab6f92bde31abb46d09ddb0cc7da839a
   pl:
     by: checks
     date: 2026-12-24

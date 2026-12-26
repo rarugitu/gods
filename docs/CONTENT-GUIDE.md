@@ -589,6 +589,9 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | Gulltopp | Gulltopp (Gulltoppa) | „na koniu Gulltoppie” |
 | Rig, Karl, Jarl, Thraell | Rig (Riga), Karl (Karla), Jarl (Jarla), Thraell (Thraella) | „ae” for „æ” |
 | Dyggve, Gylfi | Dyggwe (Dyggwego), Gylfi (Gylfiego) | |
+| Alvaldi, Buri, Yngvi | Alwaldi (Alwaldiego), Buri (Buriego), Yngwi (Yngwiego) | Like Loki |
+| Bolthorn, Annar | Bolthorn (Bolthorna), Annar (Annara) | |
+| Grid, Haustlong | Grid, Haustlong | Not declined |
 | Proserpine | Prozerpina (Prozerpiny) | |
 | Gleipnir | the same | Not declined: „pęta Gleipnir” |
 | Gnipa cave | jaskinia Gnipa | The name is not declined |

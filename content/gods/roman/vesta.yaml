@@ -139,22 +139,8 @@ relatives:
           - text: "also Juno, Ceres, and Vesta"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:004a32a2ef0c2631
-  - id: parent-rhea
-    kind: parent
-    name: { en: Rhea, pl: Rea }
-    ref: rhea
-    variant: v-rhea
-    cites:
-      - source: fasti
-        passage: 4.197–202
-        volume: fasti-1
-        pages: [229]
-        quotes:
-          - text: "Saturn was given this oracle"
-          - text: "the god devoured his offspring as fast as they were born"
-          - text: "Many a time did Rhea grumble, to be so often big with child, yet never be a mother"
+      date: 2026-12-26
+      fingerprint: sha256:05aa04212d9ed811
   - id: sibling-jupiter
     kind: sibling
     name:
@@ -209,8 +195,8 @@ relatives:
           - text: "also Juno, Ceres, and Vesta"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d220d821284d8b2e
+      date: 2026-12-26
+      fingerprint: sha256:ed7a07f21316007e
   - id: sibling-juno
     kind: sibling
     name:
@@ -608,8 +594,9 @@ variants:
   - id: v-rhea
     of: parent-ops
     title:
-      en: "Rhea as her mother"
-      pl: "Rea jako jej matka"
+      en: "Ops or Rhea"
+      pl: "Ops czy Rea"
+    noRelative: "No passage names Rhea as the mother of Vesta herself; the second one speaks only of the children of Saturn."
     claims:
       - id: v-rhea-1
         text:
@@ -631,6 +618,10 @@ variants:
             quotes:
               - text: "Juno and Ceres were born of Ops by Saturn’s seed"
               - text: "third daughter was Vesta"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:48a30bf709e41970
 sections:
   - kind: worship
     claims:
@@ -849,8 +840,8 @@ flags:
     answer: "These forms are taken; later Roman pages follow them (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:5b5701f3874b623b49a958e9a4e30b3d1560726765b412bc547985dbfa22a5c6
+    date: 2026-12-26
+    fingerprint: sha256:ad65b5fcb0348dc333fbd311420393cbca94ce90ed44dfc1903238165008c572
   pl:
     date: 2026-12-24
     fingerprint: sha256:751f8f9cb403493a3dad2b9f90d1bc243ef6a6435d25e8736219e1092f81c947
@@ -858,8 +849,8 @@ checked:
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:5b5701f3874b623b49a958e9a4e30b3d1560726765b412bc547985dbfa22a5c6
+    date: 2026-12-26
+    fingerprint: sha256:ad65b5fcb0348dc333fbd311420393cbca94ce90ed44dfc1903238165008c572
   pl:
     by: checks
     date: 2026-12-24

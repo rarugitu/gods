@@ -184,8 +184,8 @@ relatives:
           - text: "also Juno, Ceres, and Vesta"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6a388097cf267750
+      date: 2026-12-26
+      fingerprint: sha256:ce08a47101bf4ba4
   - id: parent-rhea
     kind: parent
     name: { en: Rhea, pl: Rea }
@@ -199,6 +199,10 @@ relatives:
         pages: [456]
         quotes:
           - text: "Ceres, the daughter of Saturn and Rhea"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:19cb77050eac9efa
   - id: sibling-jupiter
     kind: sibling
     name:
@@ -221,8 +225,8 @@ relatives:
           - text: "Ceres, the daughter of Saturn and Rhea, sister of Jupiter"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:55a3005f67fa7fe1
+      date: 2026-12-26
+      fingerprint: sha256:3eb016e21325e949
   - id: sibling-neptune
     kind: sibling
     name:
@@ -259,8 +263,8 @@ relatives:
           - text: "also Juno, Ceres, and Vesta"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d220d821284d8b2e
+      date: 2026-12-26
+      fingerprint: sha256:ed7a07f21316007e
   - id: sibling-juno
     kind: sibling
     name:
@@ -350,8 +354,8 @@ relatives:
           - text: "Proserpina, daughter of Ceres and Jupiter"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:1b55caf472667f41
+      date: 2026-12-26
+      fingerprint: sha256:0296f0e3417d9c77
   - id: counterpart-demeter
     kind: counterpart
     name:
@@ -815,6 +819,10 @@ variants:
             pages: [210]
             quotes:
               - text: "Her festival was celebrated on the 15th of April, immediately after that of Ceres"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:ee266f7f9007604c
 sections:
   - kind: worship
     claims:
@@ -880,6 +888,12 @@ sections:
             quotes:
               - text: "Next come the games of Ceres"
           - source: fasti
+            passage: 4.19–20
+            volume: fasti-1
+            pages: [217]
+            quotes:
+              - text: "thou hast in April matter of concern"
+          - source: fasti
             passage: 4.677–682
             volume: fasti-1
             pages: [263, 265]
@@ -905,8 +919,8 @@ sections:
               - text: "represents Ceres sitting"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:dfdf9ef4f23f5637
+          date: 2026-12-26
+          fingerprint: sha256:dc90608c13a26183
       - id: festivals-2
         text:
           en: Ovid asks people to wear white at her festival, because white is her colour.
@@ -980,8 +994,8 @@ flags:
     answer: "„Staw”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:38953bc37ad1e96e740d87db54ab12f8de488f808399400fb68325b872f716c1
+    date: 2026-12-26
+    fingerprint: sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6
   pl:
     date: 2026-12-24
     fingerprint: sha256:dea321ebc5fb26306c57c35c1d659c74f1736a842a88637211c0c9c45100de3f
@@ -989,8 +1003,8 @@ checked:
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:38953bc37ad1e96e740d87db54ab12f8de488f808399400fb68325b872f716c1
+    date: 2026-12-26
+    fingerprint: sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6
   pl:
     by: checks
     date: 2026-12-24

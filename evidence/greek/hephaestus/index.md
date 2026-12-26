@@ -13,14 +13,16 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-24 | full | 15 | 26 | `siblings`, `children`, `worship`, `festivals` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-24 | full | 5 | 9 | `symbols`, `siblings`, `consorts`, `children`, `festivals` |
 | 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-24 | full | 22 | 28 | `names`, `siblings`, `festivals`, `other` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-26 | partial | 1 | 1 | – |
 | 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 36 | 54 | `siblings` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 9 | 17 | `names`, `domains`, `worship`, `festivals`, `appearance` |
 
 Not read, where the coverage is partial:
 
+- `edition-notes`: The other notes of the listed editions
 - `smith`: Many of the hits in articles on heroes, places, artists and writers were seen only as a line in the search; Vulcanus belongs to roman/vulcan and was not harvested. The articles Aetnaeus, Amphigyeeis, Palicus and Cedalion speak of the god but are not in the index of passages, so they cannot be cited and were left out.
 
-No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `metamorphoses`, `przemiany`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `metamorphoses`, `przemiany`, `bulfinch`, `originals`.
 
 No topic is one that every source above is silent on.
 
@@ -152,6 +154,7 @@ Silent:
 - `apollodorus#a16` `library 3.14.6`: Some say that Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus, and some that he was a son of Hephaestus and Athena.
 - `apollodorus#a17` `library 3.14.6`: Athena comes to Hephaestus, desirous of fashioning arms. He, "being forsaken by Aphrodite", falls in love with her and pursues her; she flees. He gets…
 - `apollodorus#a19` `library 3.16.1`: Periphetes, son of Hephaestus and Anticlia, surnamed the Clubman, is "crazy on his legs" and kills passers-by at Epidaurus with an iron club; Theseus…
+- `edition-notes#ap2-p91` `apollodorus-2 p. 91`: Frazer reports that Pausanias calls Erichthonius a son of Hephaestus and Earth.
 - `smith#hephaestus-12` `Hephaestus`: His wife is a Charis in the Iliad, Aphrodite in the Odyssey, and in Hesiod Aglaia, the youngest of the Charites. The Odyssey tells of Aphrodite's…
 - `smith#cabeiri` `Cabeiri`: The Cabeiri are linked with him. Acusilaus made Camillus his son by Cabeiro and the three Cabeiri the sons of Camillus. Pherecydes made the three…
 - `hyginus#f148` `fabulae 148 p. 21–22`: Vulcan learned that Venus lay with Mars in secret, and that he could not withstand the strength of Mars. He made a chain of adamant and set it round…
@@ -166,6 +169,7 @@ Silent:
 - `apollodorus#a16` `library 3.14.6`: Some say that Erichthonius was a son of Hephaestus and Atthis, daughter of Cranaus, and some that he was a son of Hephaestus and Athena.
 - `apollodorus#a18` `library 3.14.6`: Athena, a chaste virgin, does not submit to him, and he drops his seed on her leg. In disgust she wipes it off with wool and throws it on the ground…
 - `apollodorus#a19` `library 3.16.1`: Periphetes, son of Hephaestus and Anticlia, surnamed the Clubman, is "crazy on his legs" and kills passers-by at Epidaurus with an iron club; Theseus…
+- `edition-notes#ap2-p91` `apollodorus-2 p. 91`: Frazer reports that Pausanias calls Erichthonius a son of Hephaestus and Earth.
 - `smith#hephaestus-13` `Hephaestus`: Homer names no descendants of Hephaestus, but later writers give him many children.
 - `smith#aetna` `Aetna`: Simonides said that the nymph Aetna judged between Hephaestus and Demeter in their dispute about who should have Sicily. By Zeus or Hephaestus she…
 - `smith#athena-2` `Athena`: Some late traditions make Athena a mother: Apollo is called a son of Hephaestus and Athena, and so is Lychnus.

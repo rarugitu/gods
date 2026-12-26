@@ -53,8 +53,8 @@ symbols:
           - text: "But when Odin had taken his spear, and Loke his shoes, so that they had nothing more to fear"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:5577b27cd15c75dd
+      date: 2026-12-26
+      fingerprint: sha256:ff92987dbe9db5c4
 relatives:
   - id: parent-farbauti
     kind: parent
@@ -74,8 +74,8 @@ relatives:
           - text: His father is the giant Farbaute
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:742187ecb50956a9
+      date: 2026-12-26
+      fingerprint: sha256:347e7b1ca37e132c
   - id: parent-laufey
     kind: parent
     name:
@@ -102,8 +102,8 @@ relatives:
           - text: his mother's name is Laufey, or Nal.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:28a57d542044ada5
+      date: 2026-12-26
+      fingerprint: sha256:0d74d887a8c45f24
   - id: sibling-byleist
     kind: sibling
     name:
@@ -122,8 +122,8 @@ relatives:
           - text: His brothers are Byleist and Helblinde.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6ce7961556cbb4e6
+      date: 2026-12-26
+      fingerprint: sha256:6865f1ba80210ec8
   - id: sibling-helblindi
     kind: sibling
     name:
@@ -142,8 +142,8 @@ relatives:
           - text: His brothers are Byleist and Helblinde.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d9462651043244eb
+      date: 2026-12-26
+      fingerprint: sha256:b3a78102637274c7
   - id: consort-sigyn
     kind: consort
     name:
@@ -161,8 +161,8 @@ relatives:
           - text: Sigyn, Loki’s wife, sat there
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:fe17108b7bdf53f4
+      date: 2026-12-26
+      fingerprint: sha256:c1ae43e359386d2d
   - id: consort-angrboda
     kind: consort
     name:
@@ -180,8 +180,8 @@ relatives:
           - text: The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:f83828bdab7f7146
+      date: 2026-12-26
+      fingerprint: sha256:bd3a33b9803645c4
   - id: consort-svadilfari
     kind: consort
     name:
@@ -203,6 +203,10 @@ relatives:
         pages: [270]
         quotes:
           - text: "Sleipnir: Othin’s eight-legged horse, born of the stallion Svathilfari and of Loki in the guise of a mare"
+    check:
+      verdict: supported
+      date: 2026-12-26
+      fingerprint: sha256:618c76c73865db42
   - id: child-fenrir
     kind: child
     name:
@@ -230,8 +234,8 @@ relatives:
           - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:e7575ae534f50ff3
+      date: 2026-12-26
+      fingerprint: sha256:7dc54e16c371909c
   - id: child-midgard-serpent
     kind: child
     name:
@@ -251,8 +255,8 @@ relatives:
           - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:6dd083fed6a6a633
+      date: 2026-12-26
+      fingerprint: sha256:4ad44c91e924af7d
   - id: child-hel
     kind: child
     name:
@@ -272,8 +276,8 @@ relatives:
           - text: A giantess in Jotunheim, hight Angerboda. With her he be- gat three children. The first was the Fenris-wolf ; the second, Jormungand, that is, the Midgard- serpent, and the third, Hel.
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:166483fd9bc42082
+      date: 2026-12-26
+      fingerprint: sha256:e2842cd7310820dc
   - id: child-sleipnir
     kind: child
     name:
@@ -292,8 +296,8 @@ relatives:
           - text: The wolf did Loki with Angrbotha win, And Sleipnir bore he to Svathilfari ;
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:2474c11223022794
+      date: 2026-12-26
+      fingerprint: sha256:84255e9e03fe5e35
   - id: child-narfi
     kind: child
     name:
@@ -321,15 +325,15 @@ relatives:
           - text: "His wife hight Sygin, and their son, Nare, or Narfe."
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:421d314fe540ab6e
+      date: 2026-12-26
+      fingerprint: sha256:35d9bc39048c73d3
   - id: child-vali
     kind: child
     name:
       en: Vali
       pl: Wali
     ref: vali-son-of-loki
-    otherParent: consort-sigyn
+    otherParent: unknown
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -340,17 +344,10 @@ relatives:
         quotes:
           - text: Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him.
           - text: He was bound with the bowels of his son Vali, but his son Narfi was changed to a wolf.
-      - source: edition-notes
-        work: poetic-edda
-        passage: p. 167
-        volume: poetic-edda
-        pages: [207]
-        quotes:
-          - text: "Narfi — and presumably Vali — were the sons of Loki and his wife, Sigyn."
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:9e426e531cca8a37
+      date: 2026-12-26
+      fingerprint: sha256:fe5686f3e5f31652
 image: loki-illustration-toronto
 summary:
   - id: s1
@@ -1366,18 +1363,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:f8ab721e70ddea8965d0122c954f6b00774d91daeea2175c496612544b45a8bf
+    date: 2026-12-26
+    fingerprint: sha256:0b05cc13b916d239515fef0dcce97749478b2cfac26c1f320bc8406a298da0ee
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:64be24d0e468a87e534955e898c5717974d3ffe1feb0084bfd75582e90e73d24
-    of: sha256:30fd4e3aadbcf57cc157f462d54d1e4abab30c061b68aba4eb8acbe361180988
+    date: 2026-12-26
+    fingerprint: sha256:21076942dbb22e9aa7404a93af097ae630e9e16d0ef5efe13955d8dce422cba5
+    of: sha256:8dff6eb801da8d8c0bcc24ff2dbe9d04037ac658e1200609a95bb0e8cad4caea
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:f8ab721e70ddea8965d0122c954f6b00774d91daeea2175c496612544b45a8bf
+    date: 2026-12-26
+    fingerprint: sha256:0b05cc13b916d239515fef0dcce97749478b2cfac26c1f320bc8406a298da0ee
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:64be24d0e468a87e534955e898c5717974d3ffe1feb0084bfd75582e90e73d24
+    date: 2026-12-26
+    fingerprint: sha256:21076942dbb22e9aa7404a93af097ae630e9e16d0ef5efe13955d8dce422cba5

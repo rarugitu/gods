@@ -176,8 +176,8 @@ relatives:
           - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:34c1d24866e36a5c
+      date: 2026-12-26
+      fingerprint: sha256:a4602a150dc14f11
   - id: sibling-artemis
     kind: sibling
     name:
@@ -211,8 +211,8 @@ relatives:
           - text: "Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:fe1208af6b1a4536
+      date: 2026-12-26
+      fingerprint: sha256:49a7d63574117a30
   - id: consort-arsinoe
     kind: consort
     variant: v-mother
@@ -230,8 +230,8 @@ relatives:
           - text: "Leucippus begat Arsinoe: with her Apollo had intercourse, and she bore Aesculapius."
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:a575da0d6319122a
+      date: 2026-12-26
+      fingerprint: sha256:710391570733f654
   - id: child-asclepius
     kind: child
     name:
@@ -248,8 +248,8 @@ relatives:
           - text: "Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:11dd2f66bd8bfbb3
+      date: 2026-12-26
+      fingerprint: sha256:df7ab1d514f37a49
   - id: counterpart-apollo
     kind: counterpart
     name:
@@ -968,8 +968,8 @@ myths:
               - text: "But afterwards Apollo loved Hyacinth and killed him involuntarily by the cast of a quoit."
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:5b8adeb2ff1bf344
+          date: 2026-12-26
+          fingerprint: sha256:9fba83a877391e79
       - id: loves-7
         text:
           en: "In one place the book makes Hyacinth a son of the Muse Clio, in another of Amyclas and Diomede."
@@ -998,10 +998,14 @@ myths:
             quotes:
               - text: "Amyclas and Diomede, daughter of Lapithus, had sons, Cynortes and Hyacinth"
               - text: "They say that this Hyacinth was beloved of Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-26
+          fingerprint: sha256:86a0325c90b6e3e9
       - id: loves-2
         text:
-          en: "He also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot."
-          pl: "Stara się też o rękę kobiety imieniem Marpessa, ale mężczyzna imieniem Idas porywa ją skrzydlatym rydwanem."
+          en: "Apollo also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot."
+          pl: "Apollo stara się też o rękę kobiety imieniem Marpessa, ale mężczyzna imieniem Idas porywa ją skrzydlatym rydwanem."
         cites:
           - source: apollodorus
             work: library
@@ -1012,8 +1016,14 @@ myths:
               - text: "Evenus begat Marpessa, who was wooed by Apollo, but Idas, son of Aphareus, carried her off in a winged chariot"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:bf3beaf07bbc6869
+          date: 2026-12-26
+          fingerprint: sha256:8bf1daac47951f9d
+        flags:
+          - note: "Since loves-7 was put before this sentence, “He” seems to mean Hyacinth, the last person spoken of, and not the god. Recommended: “Apollo also woos a woman named Marpessa, but a man named Idas carries her off in a winged chariot.”"
+            by: checker
+            date: 2026-12-26
+            status: resolved
+            answer: "Done, in both languages (standing rule of the owner, 2026-12-24)"
       - id: loves-3
         text:
           en: "When the two fight over her, Zeus parts them and lets her choose."
@@ -1415,8 +1425,8 @@ flags:
     answer: "These forms are taken; later Greek pages follow them (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7
+    date: 2026-12-26
+    fingerprint: sha256:d5dc53cc86b942eccc8df8b88b70b29ba9d17dccea189ee916a3b649f17c05c8
   pl:
     date: 2026-12-24
     fingerprint: sha256:7437fa9ad2d8e738b649bfd0161f76017ac6e2555cb73e77a062190e772f646f
@@ -1424,8 +1434,8 @@ checked:
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:46fbe5c371863284df14189ec937962812d3feec93baa84858a6a7d2ff98b1e7
+    date: 2026-12-26
+    fingerprint: sha256:d5dc53cc86b942eccc8df8b88b70b29ba9d17dccea189ee916a3b649f17c05c8
   pl:
     by: checks
     date: 2026-12-24
