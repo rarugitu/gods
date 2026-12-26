@@ -19,6 +19,7 @@ import type {
   LoadedPlainPage,
   Pantheon,
 } from "../../tools/lib/content.ts";
+import { COMPARE_SEGMENT } from "../../tools/lib/compare.ts";
 import { FAMILY_SEGMENT, tellsOfFamily } from "../../tools/lib/family.ts";
 import {
   BROWSE_SEGMENT,
@@ -60,6 +61,8 @@ export type SitePage =
   | (PageBase & { kind: "sources"; sources: SourcesPage })
   /** The list of every god of every pantheon, with its filters. */
   | (PageBase & { kind: "browse"; pages: LoadedGodPage[] })
+  /** Two or three gods side by side, chosen from every pantheon. */
+  | (PageBase & { kind: "compare"; pages: LoadedGodPage[] })
   /** The search, in the pages of its language. */
   | (PageBase & { kind: "search" })
   /** The table of every file and its state. Draft build only. */
@@ -172,6 +175,13 @@ export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
       pages.push({
         kind: "browse",
         ...inLanguage(lang, `/${BROWSE_SEGMENT}/`),
+        pages: listed,
+      });
+    }
+    if (listed.length > 1) {
+      pages.push({
+        kind: "compare",
+        ...inLanguage(lang, `/${COMPARE_SEGMENT}/`),
         pages: listed,
       });
     }

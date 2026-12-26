@@ -11,7 +11,10 @@
 //   - it leads to a directory without the closing "/",
 //   - it is relative to the page and stands in 404.html, which the host serves
 //     at every missing address,
-//   - its `#fragment` names an id that the target page does not have.
+//   - its `#fragment` names an id that the target page does not have,
+//   - its fragment is a state of the target page (`#first=greek%2Fzeus`,
+//     public/scripts/address.js) and names a field the page does not have, or
+//     a choice that its list does not offer.
 //
 // Addresses of other sites are not followed: the check makes no request.
 
@@ -111,6 +114,26 @@ function idsOfPage(elements: readonly HtmlElement[]): Set<string> {
   return ids;
 }
 
+/** The fields of a page by name: the choices of a list, null for free words. */
+function fieldsOfPage(
+  elements: readonly HtmlElement[],
+): Map<string, Set<string> | null> {
+  const fields = new Map<string, Set<string> | null>();
+  let choices: Set<string> | null = null;
+  for (const element of elements) {
+    const name = element.attributes.get("name");
+    if (element.name === "select" && name !== undefined) {
+      choices = new Set();
+      fields.set(name, choices);
+    } else if (element.name === "input" && name !== undefined) {
+      fields.set(name, null);
+    } else if (element.name === "option") {
+      choices?.add(element.attributes.get("value") ?? "");
+    }
+  }
+  return fields;
+}
+
 function decode(value: string): string | undefined {
   try {
     return decodeURIComponent(value);
@@ -133,12 +156,20 @@ export function checkLinks(options: LinkCheckOptions): LinkCheckResult {
   // Read every page once: its elements, and the ids a fragment may name.
   const pages = new Map<
     string,
-    { elements: HtmlElement[]; ids: Set<string> }
+    {
+      elements: HtmlElement[];
+      ids: Set<string>;
+      fields: Map<string, Set<string> | null>;
+    }
   >();
   for (const file of files) {
     if (!file.endsWith(".html")) continue;
     const elements = scanHtml(readFileSync(join(directory, file), "utf8"));
-    pages.set(file, { elements, ids: idsOfPage(elements) });
+    pages.set(file, {
+      elements,
+      ids: idsOfPage(elements),
+      fields: fieldsOfPage(elements),
+    });
   }
 
   // The public address of a file: `en/index.html` is served as `<base>/en/`.
@@ -225,6 +256,21 @@ export function checkLinks(options: LinkCheckOptions): LinkCheckResult {
     // `#top` is the top of any page, and `#:~:text=` is a text search, not an id.
     if (fragment.toLowerCase() === "top" || fragment.startsWith(":~:")) return;
     const page = pages.get(targetFile);
+    if (page !== undefined && fragment.includes("=")) {
+      for (const [name, value] of new URLSearchParams(target.hash.slice(1))) {
+        const choices = page.fields.get(name);
+        if (choices === undefined) {
+          report(
+            `sets "${name}", but ${directory}/${targetFile} has no field of that name`,
+          );
+        } else if (choices !== null && !choices.has(value)) {
+          report(
+            `sets "${name}" to "${value}", which the list in ${directory}/${targetFile} does not offer`,
+          );
+        }
+      }
+      return;
+    }
     if (page !== undefined && !page.ids.has(fragment)) {
       report(
         `names the fragment "#${fragment}", but ${directory}/${targetFile} has no element with that id`,

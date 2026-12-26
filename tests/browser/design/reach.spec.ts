@@ -16,6 +16,9 @@ const PATHS = languages.flatMap(({ code }) =>
   [
     "",
     "gods/",
+    "compare/",
+    // Two gods chosen, one of them with the narrowest name.
+    "compare/#first=greek%2Fzeus&second=norse%2Fhel",
     "greek/",
     "greek/family-tree/",
     "egyptian/family-tree/",
@@ -42,8 +45,12 @@ const LARGE_TEXT = "html { font-size: 200% !important }";
 
 async function open(page: Page, path: string, width: number): Promise<void> {
   await page.setViewportSize({ width, height: 800 });
+  // An address that differs in its fragment alone would load nothing anew.
+  if (path.includes("#")) await page.goto("about:blank");
   const response = await page.goto(path);
   expect(response?.status()).toBe(200);
+  if (path.includes("#"))
+    await expect(page.locator("[data-comparison]")).toBeVisible();
   await page.evaluate(() => document.fonts.ready);
 }
 
@@ -98,7 +105,7 @@ for (const path of PATHS) {
       const small = await page.evaluate(() => {
         // Links in a sentence are free of the rule: their line sets the size.
         const targets = document.querySelectorAll(
-          ".god-pantheon a, .family-link a, .tree-name a, .fact-list a, .notes a, .uses a, figcaption a, nav a, .site-footer a, button, select, input",
+          ".god-pantheon a, .family-link a, .tree-name a, .compare-head-name a, .pairing-groups a, .fact-list a, .notes a, .uses a, figcaption a, nav a, .site-footer a, button, select, input",
         );
         return [...targets]
           .filter((element) =>

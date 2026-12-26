@@ -55,7 +55,12 @@ const status = pageOfKind("status", language.code);
 const isStart = path === localizedPath(language, "/");
 // Only a page that belongs to a language leads to the lists in it. Before the
 // release there are none.
-const menu = (["browse", "search"] as const).flatMap((kind) => {
+const names = {
+  browse: texts.browse.link,
+  compare: texts.compare.title,
+  search: texts.search.title,
+};
+const menu = (["browse", "compare", "search"] as const).flatMap((kind) => {
   const page =
     versions === undefined ? undefined : pageOfKind(kind, language.code);
   return page === undefined
@@ -63,7 +68,7 @@ const menu = (["browse", "search"] as const).flatMap((kind) => {
     : [
         {
           path: page.path,
-          name: kind === "browse" ? texts.browse.link : texts.search.title,
+          name: names[kind],
         },
       ];
 });

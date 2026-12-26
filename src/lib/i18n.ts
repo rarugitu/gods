@@ -111,6 +111,38 @@ const InterfaceTextsSchema = z.strictObject({
     /** Over the links to the lists. */
     lists: text,
   }),
+  /** Two or three gods side by side. */
+  compare: z.strictObject({
+    title: text,
+    /** The link on the page of a god. */
+    link: text,
+    first: text,
+    second: text,
+    third: text,
+    /** The choice that chooses nobody. */
+    nobody: text,
+    clear: text,
+    choose: text,
+    loading: text,
+    failed: text,
+    shown: textWith("{names}"),
+    /** Without scripts, before the link to the list of all gods. */
+    without: text,
+    /** The heading of the first sentences of the pages. */
+    summary: text,
+    /** A page that has nothing in a row. */
+    none: text,
+    common: textWith("{domains}"),
+    /** Of three gods, those domains that two have. */
+    commonSome: textWith("{names}", "{domains}"),
+    noCommon: text,
+    /** Before the sources that pair two gods. */
+    paired: textWith("{names}"),
+    notPaired: textWith("{names}"),
+    pairings: text,
+    pairingsHint: text,
+    pair: textWith("{first}", "{second}"),
+  }),
   /** The family tree of a pantheon. */
   family: z.strictObject({
     title: text,

@@ -1,0 +1,142 @@
+---
+// Compare: two or three gods side by side. The page holds the choices, the
+// pairings that a listed source makes, and the empty rows of the comparison;
+// public/scripts/compare.js fills them from the pages of the chosen gods.
+import Citation from "../Citation.astro";
+import Content from "./Content.astro";
+import { CHOICES, compareView } from "../../lib/compare-view.ts";
+import { model, pageOfKind, viewOptions } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { href, languageOf } from "../../lib/site.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "compare" }>;
+}
+
+const { page } = Astro.props;
+const language = languageOf(page.lang);
+const { browse, compare: texts, notes, page: parts } = textsFor(language);
+const view = compareView(page.pages, viewOptions(page.lang));
+const list = pageOfKind("browse", page.lang);
+/** The parts of a god page that are compared (`data-part` in GodPage.astro). */
+const rows = [
+  { part: "summary", label: texts.summary },
+  { part: "domains", label: parts.domains },
+  { part: "symbols", label: parts.symbols },
+  { part: "names", label: parts.otherNames },
+  ...model.relations.map((kind) => ({
+    part: `relation-${kind.id}`,
+    label: kind.label[page.lang],
+  })),
+];
+const pair = (first: string, second: string): string =>
+  texts.pair.replace("{first}", first).replace("{second}", second);
+---
+
+<Content page={page} title={texts.title} class="compare">
+  <script
+    is:inline
+    type="module"
+    slot="head"
+    src={href("/scripts/compare.js")}
+  ></script>
+  <h1>{texts.title}</h1>
+  <div class="scripted">
+    <p data-without>
+      {texts.without}
+      {list !== undefined && <a href={href(list.path)}>{browse.title}</a>}
+    </p>
+    <form
+      class="filters"
+      aria-label={texts.choose}
+      autocomplete="off"
+      data-compare
+      data-root={href(`/${page.lang}/`)}
+      data-note={notes.note}
+      data-back={notes.back}
+      hidden
+    >
+      {CHOICES.map((name) => (
+        <p>
+          <label for={`compare_${name}`}>{texts[name]}</label>
+          <select id={`compare_${name}`} name={name}>
+            <option value="">{texts.nobody}</option>
+            {view.choices.map((group) => (
+              <optgroup label={group.label}>
+                {group.gods.map((god) => (
+                  <option value={god.key}>{god.name}</option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+        </p>
+      ))}
+      <button type="reset" hidden>
+        {texts.clear}
+      </button>
+    </form>
+  </div>
+  <p
+    class="compare-status"
+    role="status"
+    data-status
+    data-choose={texts.choose}
+    data-loading={texts.loading}
+    data-failed={texts.failed}
+    data-shown={texts.shown}
+  ></p>
+  <section
+    class="comparison"
+    aria-labelledby="comparison_title"
+    data-comparison
+    data-none={texts.none}
+    data-common={texts.common}
+    data-common-some={texts.commonSome}
+    data-no-common={texts.noCommon}
+    data-paired={texts.paired}
+    data-not-paired={texts.notPaired}
+    hidden
+  >
+    <h2 id="comparison_title" tabindex="-1" data-title></h2>
+    <ul class="compare-pairings" data-pairings></ul>
+    <div class="compare-heads" data-heads></div>
+    {rows.map((row) => (
+      <section
+        class="compare-row"
+        aria-labelledby={`compare_${row.part}`}
+        data-row={row.part}
+      >
+        <h3 id={`compare_${row.part}`}>{row.label}</h3>
+        <div class="compare-cells" data-cells></div>
+      </section>
+    ))}
+    <section class="notes" aria-labelledby="notes_title">
+      <h2 id="notes_title">{notes.title}</h2>
+      <ol data-notes></ol>
+    </section>
+  </section>
+  {view.pairings.length > 0 && (
+    <section class="pairings" aria-labelledby="pairings_title">
+      <h2 id="pairings_title">{texts.pairings}</h2>
+      <p>{texts.pairingsHint}</p>
+      <div class="pairing-groups">
+        {view.pairings.map((group) => (
+          <section>
+            <h3>{pair(...group.mythologies)}</h3>
+            <ul>
+              {group.pairs.map(({ gods: [first, second], state, source }) => (
+                <li data-pair={`${first.key} ${second.key}`}>
+                  <a href={`#${state}`}>{pair(first.name, second.name)}</a>
+                  <span class="muted" data-citations>
+                    <Citation segments={source} />
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </section>
+  )}
+</Content>

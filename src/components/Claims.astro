@@ -15,6 +15,8 @@ interface Props {
   /** False when the page prints the quotes in a place of their own. */
   showQuotes?: boolean;
   class?: string;
+  /** The name of the part, when Compare copies the sentences. */
+  part?: string;
 }
 
 const {
@@ -23,6 +25,7 @@ const {
   list = false,
   showQuotes = true,
   class: className,
+  part,
 } = Astro.props;
 ---
 
@@ -36,7 +39,7 @@ const {
     ))}
   </ul>
 ) : (
-  <p class={className}>
+  <p class={className} data-part={part}>
     {claims.sentences.map((sentence, index) => (
       <Fragment>
         {index > 0 ? " " : ""}

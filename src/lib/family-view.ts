@@ -6,7 +6,6 @@
 // place points here. What is not of the main version is added to it: a
 // dashed link with its source.
 
-import { citationParts } from "../../tools/lib/content.ts";
 import type { Citation, LoadedGodPage } from "../../tools/lib/content.ts";
 import { byRank, familyOf } from "../../tools/lib/family.ts";
 import type {
@@ -14,7 +13,7 @@ import type {
   FamilyVersion,
   SecondParent,
 } from "../../tools/lib/family.ts";
-import { PageBuilder, citationSegments, titleLanguages } from "./views.ts";
+import { PageBuilder } from "./views.ts";
 import type {
   CitationSegment,
   DraftNotice,
@@ -178,29 +177,7 @@ export function familyView(
     cites: readonly Citation[],
   ): VersionView | null => {
     if (version === null || cites.length === 0) return null;
-    const source: CitationSegment[] = [];
-    let before = "";
-    for (const cite of cites) {
-      // As in the notes, but short: the notes name the translator.
-      const parts = citationParts(model, cite, lang);
-      delete parts.translator;
-      delete parts.language;
-      const book = JSON.stringify([parts.source, parts.work]);
-      if (book === before) {
-        source.push({ text: `, ${parts.passage}`, title: false });
-        continue;
-      }
-      if (before !== "") source.push({ text: "; ", title: false });
-      before = book;
-      source.push(
-        ...citationSegments(
-          parts,
-          options.words,
-          titleLanguages(model, parts, lang),
-        ),
-      );
-    }
-    return { source };
+    return { source: builder.shortCitations(cites) };
   };
 
   // The parent a child stands under.

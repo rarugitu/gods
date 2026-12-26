@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 
@@ -40,6 +42,39 @@ test("a link to a page that does not exist fails", () => {
     problems[0]?.message ?? "",
     /leads nowhere: .*pl\/index\.html does not exist/,
   );
+});
+
+test("a fragment that holds a state sets fields the page has, to choices it offers", (t) => {
+  const directory = mkdtempSync(join(tmpdir(), "links-test-"));
+  t.after(() => rmSync(directory, { recursive: true, force: true }));
+  mkdirSync(join(directory, "list"));
+  writeFileSync(
+    join(directory, "list", "index.html"),
+    `<input name="q"><select name="first"><option value="">–</option><option value="a/b">B</option></select>`,
+  );
+  const states = [
+    "first=a%2Fb",
+    "q=any+words",
+    "first=a%2Fb&q=x",
+    "first=a%2Fc",
+    "second=a%2Fb",
+    "first=a%2Fb&second=a%2Fb",
+  ];
+  writeFileSync(
+    join(directory, "index.html"),
+    states.map((state) => `<a href="/list/#${state}">x</a>`).join("\n"),
+  );
+  const { problems } = checkLinks({
+    directory,
+    site: "https://example.org",
+    base: "/",
+  });
+  assert.deepEqual(
+    problems.map(({ url }) => url),
+    states.slice(3).map((state) => `/list/#${state}`),
+  );
+  assert.match(problems[0]?.message ?? "", /"a\/c".*does not offer/);
+  assert.match(problems[1]?.message ?? "", /no field of that name/);
 });
 
 test("a fragment that names no id of the target page fails", () => {

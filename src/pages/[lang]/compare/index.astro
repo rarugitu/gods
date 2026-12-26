@@ -1,0 +1,23 @@
+---
+// Compare: `/<lang>/compare/`. The list of pages (src/lib/pages.ts) decides
+// whether it exists; the folder has the name of COMPARE_SEGMENT
+// (tools/lib/compare.ts).
+import ComparePage from "../../../components/pages/ComparePage.astro";
+import { pagesOfKind } from "../../../lib/content.ts";
+import type { SitePage } from "../../../lib/pages.ts";
+
+export function getStaticPaths() {
+  return pagesOfKind("compare").map((page) => ({
+    params: { lang: page.lang },
+    props: { page },
+  }));
+}
+
+interface Props {
+  page: Extract<SitePage, { kind: "compare" }>;
+}
+
+const { page } = Astro.props;
+---
+
+<ComparePage page={page} />

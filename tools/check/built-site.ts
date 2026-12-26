@@ -33,6 +33,7 @@ import {
   textSites,
 } from "../lib/content.ts";
 import type { ContentDoc, ContentModel, LoadedImage } from "../lib/content.ts";
+import { COMPARE_SEGMENT } from "../lib/compare.ts";
 import { FAMILY_SEGMENT, tellsOfFamily } from "../lib/family.ts";
 import { servedBytes, servedImage, versionStem } from "../lib/images.ts";
 import {
@@ -101,7 +102,7 @@ export interface ExpectedFiles {
  * public file its page in every language, the list of a pantheon that has a
  * public page or introduction, its family tree when a public page tells of a
  * birth or a union, the glossary when it has a public entry, the
- * list of all gods when there is a public one, the search with its index when
+ * list of all gods when there is a public one, Compare when there are two, the search with its index when
  * there is something to find, the page of the sources when the content has its
  * texts, and the images of public pages. Nothing else.
  * The versions of the images are made anew here, not taken from the cache of
@@ -129,6 +130,8 @@ export async function releasedFiles(
         if (image !== undefined) shown.add(image);
       }
     }
+    const gods = [...model.gods.values()].filter((doc) => isPublic(model, doc));
+    if (gods.length > 1) pages.add(fileOfPath(`/${code}/${COMPARE_SEGMENT}/`));
     for (const pantheon of model.pantheons) {
       const intro = introductionOf(model, pantheon.id);
       if (intro !== undefined && isPublic(model, intro)) {
@@ -890,6 +893,8 @@ export function checkOwnPages(
     };
     set("", [...plainPages("home").flatMap(shownOf), ...godsOf()]);
     set(`${BROWSE_SEGMENT}/`, godsOf());
+    // Compare prints the names and the sources that pair two gods.
+    set(`${COMPARE_SEGMENT}/`, godsOf());
     set(`${SEARCH_SEGMENT}/`, []);
     // Whether this page may be there at all is the business of `checkFileSet`.
     set(`${SOURCES_SEGMENT}/`, [

@@ -10,9 +10,11 @@ import type { LabelledView } from "../lib/views.ts";
 interface Props {
   items: readonly LabelledView[];
   language: Language;
+  /** True to give each item its id, by which Compare matches them. */
+  ids?: boolean;
 }
 
-const { items, language } = Astro.props;
+const { items, language, ids = false } = Astro.props;
 
 function capitalised(label: string): string {
   const [first = "", ...rest] = label;
@@ -22,7 +24,10 @@ function capitalised(label: string): string {
 
 <ul class="fact-list">
   {items.map((item) => (
-    <li>
+    <li
+      data-id={ids ? item.id : undefined}
+      data-label={ids ? capitalised(item.label) : undefined}
+    >
       {item.link !== null ? (
         <a href={href(item.link)}>{capitalised(item.label)}</a>
       ) : (

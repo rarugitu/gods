@@ -116,6 +116,24 @@ What the tree says is worked out in `tools/lib/family.ts` and laid out in `src/l
 - **Another version names every passage** that tells it, and a union or siblings of another version say so in words.
 - **A circle is cut** at the link on the lowest-ranked source, and between equal sources at the one with the fewest passages. In the Egyptian tree Nut is the mother of Ra and descends from him: the link to her parents, Shu and Tefnut, is dotted, and the page says why.
 
+### Compare
+
+Styles: `src/styles/compare.css`. Script: `public/scripts/compare.js`. The design waits for the owner's word (task P2.3).
+
+| Part | Where | What it does |
+|---|---|---|
+| Page | `ComparePage.astro` | `/<lang>/compare/`, in the main menu; the page of every god links to it with the god chosen. Three lists of all gods, the comparison, the pairs that the sources make |
+| The gods | `compare.js` | The artwork on the wall of the pantheon, the name, the mythology, the original form |
+| A row | `ComparePage.astro` | In short, domains, symbols, other names, then every kind of relation. A row that no page fills is left out. Each cell says whose it is, so the cells can stand side by side or under each other: two short lists do so from 20 rem, everything from 40 rem |
+| Empty field | `compare.js` | "Not known from the sources." where the page of the god says so, else "Nothing on the page."; behind a grey line, so that it is seen to be meant |
+| Pairs | `src/lib/compare-view.ts` | Every pairing with its sources, by the two mythologies |
+
+- **The facts are those of the pages of the gods.** The script loads these pages and copies the parts marked with `data-part`, with their source notes, which it numbers anew. So nothing is written twice, and what is not public cannot stand here.
+- **Only domains are matched**, by their id: those in common stand in bold and in words over the row. Symbols stand beside each other and are not matched: one name can mean two things.
+- **A pair is suggested only where a listed source makes it**, on the page of either god (`tools/lib/compare.ts`). For any other choice the page says that the pages name no source.
+- **The choice is in the address**, behind the "#": it can be linked to, Back returns, and the other language opens with it.
+- **Without scripts** the page says so, leads to the list of all gods, and shows the pairs with their sources.
+
 ### Sources, glossary and footer
 
 Styles: `src/styles/sources.css`.
@@ -177,6 +195,8 @@ The display serif holds the weights 400 to 600 only. The letters of Polish, of L
 | The index of the public build holds public texts only | `tools/check/built-site.ts` |
 | The Sources page and the glossary: axe at 390 and 1280 px, no sideways scrolling from 320 px, in both languages | `tests/browser/design/` |
 | The family trees: axe at 390 and 1280 px, no sideways scrolling from 320 px, everyone in one place, dashed lines with their source, in both languages | `tests/browser/design/family.spec.ts` |
+| Compare: every fact and note as on the pages of the gods, axe at 320, 390 and 1280 px, no sideways scrolling, the address, the keyboard, a page that does not load, no scripts | `tests/browser/design/compare.spec.ts` |
+| The pairs are those the pages record, each with its sources | `tests/unit/compare.test.ts` |
 | Births, unions, versions and circles from the relations of the pages | `tests/unit/family.test.ts` |
 | The Sources page agrees with `docs/SOURCES.md`; every page has its own report link | `tools/check/sources-page.ts`, `tools/check/report-links.ts` |
 | A version is the whole picture in its own colours, with no text inside, and the same bytes each time | `tests/unit/images.test.ts` |
@@ -192,6 +212,7 @@ What a first visit loads before the reader scrolls, in kB (1,000 bytes): text pa
 |---|---|---|---|
 | God | 16 (9.5) | 200 (122) | 350 (147) |
 | Mythology | 8 (1.4) | 200 (93) | 300 (39) |
+| Compare (2026-12-26, before a choice) | 10 (4.0) | 120 (101) | none |
 | Family tree (2026-12-26, 56 gods) | 24 (8.3) | 200 (101) | none |
 | List of all gods | 14 (2.1) | 200 (93) | 300 (34) |
 | Glossary | 60 (5.1) | 200 (129) | none |

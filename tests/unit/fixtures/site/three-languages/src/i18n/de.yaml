@@ -56,6 +56,34 @@ search:
   failed: failed (de)
   without: without (de)
   lists: lists (de)
+compare:
+  title: Compare
+  link: Compare with other gods
+  first: First god
+  second: Second god
+  third: Third god
+  nobody: "–"
+  clear: Clear the choice
+  choose: Choose two or three gods.
+  loading: Loading the pages of the gods…
+  failed: The pages could not be loaded. Check the connection and choose again.
+  shown: "Side by side: {names}"
+  without: >-
+    The comparison needs JavaScript. Without it, open the pages of the gods from
+    the list:
+  summary: In short
+  none: Nothing on the page.
+  common: "In common: {domains}"
+  commonSome: "In common ({names}): {domains}"
+  noCommon: These pages have no domain in common.
+  paired: "{names} are paired by:"
+  notPaired: "{names}: the pages name no source that pairs them."
+  pairings: Pairs that the sources make
+  pairingsHint: >-
+    Each pair is made by a listed source, which is named beside it. Any other
+    gods can be chosen above.
+  pair: "{first} and {second}"
+
 family:
   title: Family tree
   and: "and {name}"
