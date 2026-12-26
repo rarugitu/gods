@@ -283,6 +283,8 @@ relatives:
     name:
       en: Nefertem
       pl: Nefertem
+    ref: nefertem
+    otherParent: ptah
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -556,6 +558,19 @@ myths:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:762162b8c25f617a
+      - id: night-6
+        text:
+          en: In his introduction to the legend Budge calls the goddess who crushes the mandrakes Sekti.
+          pl: We wstępie do tej legendy Budge nazywa boginię, która rozgniata mandragory, Sekti.
+        cites:
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xxvi
+            volume: legends-of-the-gods
+            pages:
+              - 56
+            quotes:
+              - text: The mandrakes were given to Sekti, a goddess of Heliopolis, to crush and grind up
       - id: night-5
         text:
           en: In the scholar Müller’s translation Ra promises Hathor power over human beings, and the text adds that this was the origin of Sekhmet.
@@ -879,6 +894,7 @@ variants:
     title:
       en: The mother of Nefertem
       pl: Matka Nefertema
+    noRelative: It gives Nefertem another mother, Bastet or Pakht, and adds nobody to the family of Sekhmet; the page of Bastet carries it.
     claims:
       - id: v-nefertem-1
         text:

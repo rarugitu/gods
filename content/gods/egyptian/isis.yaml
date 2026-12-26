@@ -134,10 +134,10 @@ domains:
       date: 2026-12-25
       fingerprint: sha256:da004a3ce77d824d
 symbols:
-  - id: cow-horns
+  - id: horns-and-disk
     name:
-      en: Cow’s horns with the sun disk
-      pl: krowie rogi z tarczą słoneczną
+      en: Horns with the sun disk
+      pl: rogi z tarczą słoneczną
     cites:
       - source: herodotus
         passage: "2.41"
@@ -267,6 +267,7 @@ relatives:
     name:
       en: Geb
       pl: Geb
+    ref: geb
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -286,6 +287,7 @@ relatives:
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -305,6 +307,7 @@ relatives:
     name:
       en: Shu
       pl: Szu
+    ref: shu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -324,6 +327,7 @@ relatives:
     name:
       en: Tefnut
       pl: Tefnut
+    ref: tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -441,6 +445,7 @@ relatives:
     name:
       en: Horus the Elder
       pl: Horus Starszy
+    ref: horus-the-elder
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -484,12 +489,29 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:927a17d4258dc0ba
+  - id: horus-consort
+    kind: consort
+    name:
+      en: Horus
+      pl: Horus
+    ref: horus
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 112 p. 337
+        volume: book-of-the-dead-2
+        pages:
+          - 133
+        quotes:
+          - text: Now the father of Mesthi, Hapi, Tuamautef
+          - text: Qebhsennuf is Horus, and their mother is Isis
   - id: horus
     kind: child
     name:
       en: Horus
       pl: Horus
     ref: horus
+    otherParent: osiris-consort
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -511,12 +533,30 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:c29b17b1aacc4a0f
+  - id: four-sons
+    kind: child
+    name:
+      en: Four sons of Horus
+      pl: Czterej synowie Horusa
+    ref: glossary:four-sons-of-horus
+    otherParent: horus-consort
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 112 p. 337
+        volume: book-of-the-dead-2
+        pages:
+          - 133
+        quotes:
+          - text: Now the father of Mesthi, Hapi, Tuamautef
+          - text: Qebhsennuf is Horus, and their mother is Isis
   - id: demeter
     kind: counterpart
     name:
       en: Demeter
       pl: Demeter
     ref: greek/demeter
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: herodotus
         passage: "2.59"
@@ -535,6 +575,7 @@ relatives:
       en: Ceres
       pl: Ceres
     ref: roman/ceres
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: golden-ass
         passage: "11.5"

@@ -105,10 +105,10 @@ symbols:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:ac763480700e2fe5
-  - id: horns
+  - id: horns-and-disk
     name:
-      en: Horns and disk
-      pl: rogi i tarcza
+      en: Horns with the sun disk
+      pl: rogi z tarczą słoneczną
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -126,7 +126,7 @@ symbols:
           - 136
         quotes:
           - text: the obscure goddess Nephthys
-          - text: Horns and the disk sometimes symbolized her
+          - text: Horns and the disk sometimes symbolized her as mistress of the sunny sky
     check:
       verdict: supported
       date: 2026-12-25
@@ -173,6 +173,7 @@ relatives:
     name:
       en: Geb
       pl: Geb
+    ref: geb
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -192,6 +193,7 @@ relatives:
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -210,6 +212,7 @@ relatives:
     name:
       en: Shu
       pl: Szu
+    ref: shu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -229,6 +232,7 @@ relatives:
     name:
       en: Tefnut
       pl: Tefnut
+    ref: tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -322,6 +326,7 @@ relatives:
     name:
       en: Horus the Elder
       pl: Horus Starszy
+    ref: horus-the-elder
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -335,9 +340,9 @@ relatives:
             page: 300
           - text: And on the second [they say] Aroueris
             page: 301
+          - text: whom they call Apollo, and some call Elder Horus
+            page: 301
           - text: On the fifth Nephthys
-            page: 302
-          - text: that he is called Elder Horus by Egyptians
             page: 302
     check:
       verdict: supported
@@ -394,6 +399,7 @@ relatives:
       en: Anubis
       pl: Anubis
     ref: anubis
+    otherParent: osiris-consort
     cites:
       - source: isis-and-osiris
         passage: "14"
@@ -421,6 +427,7 @@ relatives:
       en: Aphrodite
       pl: Afrodyta
     ref: greek/aphrodite
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -1034,6 +1041,7 @@ variants:
     title:
       en: The father of Anubis
       pl: Ojciec Anubisa
+    noRelative: It changes the father of Anubis alone; Osiris and Set both stand above as unions, and the page of Anubis carries Set as the other father.
     claims:
       - id: v-anubis-1
         text:

@@ -301,6 +301,7 @@ relatives:
     name:
       en: Macedo
       pl: Makedon
+    ref: macedo
     variant: v-march
     cites:
       - source: diodorus
@@ -316,11 +317,28 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:5134e7c13e50c753
+  - id: anupet
+    kind: consort
+    name:
+      en: Anupet
+      pl: Anupet
+    ref: anupet
+    cites:
+      - source: mueller
+        passage: p. 131
+        volume: mythology-of-all-races-12
+        pages:
+          - 161
+        quotes:
+          - text: Anupet, once termed "the female greyhound," was the
+          - text: consort or female form of Amibis at Kynopolis
   - id: kebehet
     kind: child
     name:
       en: Kebehet
       pl: Kebehet
+    ref: kebehet
+    otherParent: unknown
     cites:
       - source: breasted
         passage: p. 112

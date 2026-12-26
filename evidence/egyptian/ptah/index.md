@@ -15,7 +15,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 7 | 8 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 19 | 40 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | full | 9 | 15 | `parents`, `consorts`, `appearance` |
-| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 13 | 22 | `parents`, `festivals` |
+| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 14 | 24 | `parents`, `festivals` |
 
 Not read, where the coverage is partial:
 
@@ -147,6 +147,7 @@ Silent:
 - `gods-of-the-egyptians#c1` `vol-1 p. 514`: The principal female counterpart of Ptah was Sekhet, at once his sister and wife and the mother of his son Nefer-Tem.
 - `gods-of-the-egyptians#c2` `vol-1 p. 520`: The third of the triad of Memphis is Nefer-Tem, son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast. He is usually a man with a lotus…
 - `mueller#m145f` `p. 145`: Sokhmet is his wife and Nefer-tem his son.
+- `mueller#m140` `p. 140`: Nefer-tem is grouped at Memphis with Ptah and Sekhmet as their son; as the child of Ubastet he belongs also to Heliopolis.
 
 Silent:
 
@@ -167,6 +168,7 @@ Silent:
 - `gods-of-the-egyptians#c2` `vol-1 p. 520`: The third of the triad of Memphis is Nefer-Tem, son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast. He is usually a man with a lotus…
 - `gods-of-the-egyptians#c3` `vol-1 p. 522`: Another son of Ptah, I-em-hetep, was also held to be the third of the triad of Memphis. His name means he who comes in peace. He was a god of learning…
 - `mueller#m145f` `p. 145`: Sokhmet is his wife and Nefer-tem his son.
+- `mueller#m140` `p. 140`: Nefer-tem is grouped at Memphis with Ptah and Sekhmet as their son; as the child of Ubastet he belongs also to Heliopolis.
 
 Silent:
 

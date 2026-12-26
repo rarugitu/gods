@@ -245,6 +245,7 @@ relatives:
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -303,32 +304,15 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:3c6af09ab36177c8
-  - id: ra-child
-    kind: child
-    name:
-      en: Ra
-      pl: Ra
-    ref: ra
-    variant: v-ra
-    cites:
-      - source: book-of-the-dead
-        work: other-texts
-        passage: p. 15
-        volume: book-of-the-dead-1
-        pages:
-          - 123
-        quotes:
-          - text: A Hymn or Praise To Ra by Nekht
-          - text: “Disk within thy mother Hathor
-    check:
-      verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:3e4ac4d2b9540bb7
   - id: shu
     kind: child
     name:
       en: Shu
       pl: Szu
+    ref: shu
+    variant: v-shu
+    otherParent: ra-consort
+    oneSided: The page of Ra holds five variants already, the most a page may have; its main version lets Ra bring Shu forth alone.
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -347,6 +331,8 @@ relatives:
     name:
       en: Ehi
       pl: Ehi
+    ref: ehi
+    otherParent: unknown
     cites:
       - source: mueller
         passage: p. 133
@@ -365,6 +351,7 @@ relatives:
       en: Aphrodite
       pl: Afrodyta
     ref: greek/aphrodite
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -1037,6 +1024,7 @@ variants:
     title:
       en: Mother or daughter of Ra
       pl: Matka albo córka Ra
+    noRelative: The hymn addresses the sun god as being within his mother Hathor and calls Nut his mother too; it tells of no birth.
     claims:
       - id: v-ra-1
         text:
@@ -1066,6 +1054,40 @@ variants:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:928236b19b204cbe
+        flags:
+          - note: "A relative “Ra, child” stood here for the hymn of Nekht (Book of the Dead, other-texts p. 15). The same hymn calls Nut his mother (p. 17), and it tells of no birth. Recommended by the guide, section 7, “What makes a relation”: the sentence stays, the relation goes."
+            by: drafter
+            date: 2026-12-26
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-shu
+    of: ra-consort
+    title:
+      en: Mother of Shu
+      pl: Matka Szu
+    claims:
+      - id: v-shu-1
+        text:
+          en: Budge calls the god Shu the first-born son of Ra by Hathor; in the creation legend, he writes, one god brings Shu forth alone.
+          pl: Budge nazywa boga Szu pierworodnym synem Ra i Hathor; w legendzie o stworzeniu świata, jak pisze, Szu pochodzi od jednego tylko boga.
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: p. 93
+            volume: book-of-the-dead-1
+            pages:
+              - 201
+            quotes:
+              - text: Shu was the first-born son of Ra, by the goddess Hathor
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. xix
+            volume: legends-of-the-gods
+            pages:
+              - 49
+            quotes:
+              - text: Khepera had, in some form, union with his own shadow, and so begot
+              - text: of the gods Shu and Tefaut
 sections:
   - kind: worship
     claims:

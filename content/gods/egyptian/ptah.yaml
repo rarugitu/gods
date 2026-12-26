@@ -29,7 +29,7 @@ domains:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:a920e1b9764f4502
-  - domain: beginnings
+  - domain: creation
     cites:
       - source: breasted
         passage: p. 45
@@ -164,11 +164,31 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:9906b1fcc67fd133
+  - id: bastet
+    kind: consort
+    name:
+      en: Bastet
+      pl: Bastet
+    ref: bastet
+    variant: v-nefertem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 520
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 641
+        quotes:
+          - text: Nefer-Tem
+          - text: who is the son of Ptah and
+          - text: or of Ptah and Bast
   - id: nefertem
     kind: child
     name:
       en: Nefertem
       pl: Nefertem
+    ref: nefertem
+    otherParent: sekhmet
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -195,6 +215,8 @@ relatives:
     name:
       en: Imhotep
       pl: Imhotep
+    ref: imhotep
+    otherParent: unknown
     cites:
       - source: legends-of-the-gods
         passage: p. 123
@@ -223,6 +245,7 @@ relatives:
       en: Hephaestus
       pl: Hefajstos
     ref: greek/hephaestus
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -264,6 +287,7 @@ relatives:
       pl: Amon
     ref: amun
     variant: v-children
+    otherParent: unknown
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -285,6 +309,25 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:eebaddf54d3e90ec
+  - id: nefertem-bastet
+    kind: child
+    name:
+      en: Nefertem
+      pl: Nefertem
+    ref: nefertem
+    variant: v-nefertem
+    otherParent: bastet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 520
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 641
+        quotes:
+          - text: Nefer-Tem
+          - text: who is the son of Ptah and
+          - text: or of Ptah and Bast
 image: ptah-statuette-met
 summary:
   - id: summary-1
@@ -819,6 +862,35 @@ variants:
             date: 2026-12-25
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-nefertem
+    of: nefertem
+    title:
+      en: Another mother of Nefertem
+      pl: Inna matka Nefertema
+    claims:
+      - id: v-nefertem-1
+        text:
+          en: Budge and Müller also name [[egyptian/bastet|Bastet]] as the mother of Nefertem.
+          pl: Budge i Müller wymieniają jako matkę Nefertema także [[egyptian/bastet|Bastet]].
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 520
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 641
+            quotes:
+              - text: Nefer-Tem
+              - text: who is the son of Ptah and
+              - text: or of Ptah and Bast
+          - source: mueller
+            passage: p. 140
+            volume: mythology-of-all-races-12
+            pages:
+              - 170
+            quotes:
+              - text: Nefer-tem, adored at Memphis
+              - text: as the offspring of Ubastet
 sections:
   - kind: worship
     claims:

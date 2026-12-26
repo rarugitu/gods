@@ -10,7 +10,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 |---|---|---|---|---|---|---|---|
 | 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-25 | full | 11 | 30 | `siblings`, `consorts`, `birth`, `festivals` |
 | 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-25 | full | 3 | 6 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
-| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 7 | 9 | – |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 8 | 10 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 17 | 30 | `festivals` |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | full | 1 | 2 | `domains`, `parents`, `consorts`, `myth`, `appearance` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | full | 9 | 15 | `festivals` |
@@ -136,7 +136,7 @@ Silent:
 
 ### `myth`
 
-10 passages in 4 stories: under "By story" below.
+11 passages in 4 stories: under "By story" below.
 
 Silent:
 
@@ -207,6 +207,7 @@ Silent:
 - `legends-of-the-gods#d2` `p. 21`: Ra gives the mandrakes to Sekhet, the goddess who dwells in Annu (Heliopolis), to crush. They are put into the beer.
 - `edition-notes#mu-381` `mythology-of-all-races-12 p. 381`: A calendar says that in the night of the 25th day of Thout Sekhmet went to the eastern mountain to strike the companions of Seth. She is often named…
 - `edition-notes#bd-69` `book-of-the-dead-1 p. 69`: From Heracleopolis Magna Sekhet set out to destroy mankind, because they had rebelled against Ra, who had grown old.
+- `edition-notes#bu-xxvi` `legends-of-the-gods p. xxvi`: The mandrakes for the drink that saves mankind are given to Sekti, a goddess of Heliopolis, who crushes them.
 - `gods-of-the-egyptians#o3` `vol-2 p. 59`: When Ra sent Sekhet to destroy mankind because they had mocked his age, she set out from Henen-su (Herakleopolis).
 - `mueller#m75` `p. 75`: The eye of Re' went out as Hat-hor and killed the rebels. The sun-god said that she should have power over men; 'this was the origin of Sekhmet', the…
 

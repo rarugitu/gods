@@ -243,7 +243,17 @@ relatives:
     name:
       en: Geb
       pl: Geb
+    ref: geb
     cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 18
+        volume: book-of-the-dead-1
+        pages:
+          - 126
+        quotes:
+          - text: Glory be to Osiris Un-nefer
+          - text: engendered by Seb
       - source: book-of-the-dead
         work: chapters
         passage: 128 p. 387
@@ -262,7 +272,17 @@ relatives:
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
+      - source: book-of-the-dead
+        work: other-texts
+        passage: p. 18
+        volume: book-of-the-dead-1
+        pages:
+          - 126
+        quotes:
+          - text: Glory be to Osiris Un-nefer
+          - text: Eldest son of the (2) womb of Nut
       - source: book-of-the-dead
         work: chapters
         passage: 128 p. 387
@@ -286,13 +306,19 @@ relatives:
     cites:
       - source: book-of-the-dead
         work: chapters
-        passage: 175 p. 598
-        volume: book-of-the-dead-3
+        passage: 17 p. 94
+        volume: book-of-the-dead-1
         pages:
-          - 86
+          - 202
         quotes:
-          - text: Osiris, thou hast done for me that which thy father
-          - text: Ra did for thee
+          - text: of the meeting of the dead Osiris with his father Ra
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 302
+        quotes:
+          - text: Osiris and Aroueris were from Helios
     check:
       verdict: supported
       date: 2026-12-25
@@ -302,6 +328,7 @@ relatives:
     name:
       en: Shu
       pl: Szu
+    ref: shu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -320,6 +347,7 @@ relatives:
     name:
       en: Tefnut
       pl: Tefnut
+    ref: tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -410,6 +438,7 @@ relatives:
     name:
       en: Horus the Elder
       pl: Horus Starszy
+    ref: horus-the-elder
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -485,6 +514,7 @@ relatives:
       en: Horus
       pl: Horus
     ref: horus
+    otherParent: isis-consort
     cites:
       - source: legends-of-the-gods
         passage: p. 105
@@ -492,7 +522,7 @@ relatives:
         pages:
           - 231
         quotes:
-          - text: the coming of Horus, the son of Osiris
+          - text: the coming of Horus, the son of Osiris, whose heart is firmly stablished, the triumphant one, the son of Isis
     check:
       verdict: supported
       date: 2026-12-25
@@ -503,6 +533,7 @@ relatives:
       en: Anubis
       pl: Anubis
     ref: anubis
+    otherParent: nephthys-consort
     cites:
       - source: isis-and-osiris
         passage: "14"
@@ -511,6 +542,7 @@ relatives:
           - 306
         quotes:
           - text: Osiris in ignorance had fallen in love and united him- self with her sister
+          - text: wreath which he had left behind with Nephthys
           - text: being called Anubis
       - source: diodorus
         passage: 1 p. 24
@@ -524,12 +556,31 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:91b3bbaefc4ab406
+  - id: horus-the-elder-child
+    kind: child
+    name:
+      en: Horus the Elder
+      pl: Horus Starszy
+    ref: horus-the-elder
+    variant: v-elder
+    oneSided: The page of Isis holds five variants already, the most a page may have.
+    otherParent: isis-consort
+    cites:
+      - source: isis-and-osiris
+        passage: "12"
+        volume: thrice-greatest-hermes-1
+        pages:
+          - 302
+        quotes:
+          - text: Isis and Osiris being in love with each other, united even before they were born
+          - text: Some, moreover, say that Aroueris thus came to birth, and that he is called Elder Horus by Egyptians
   - id: dionysus
     kind: counterpart
     name:
       en: Dionysus
       pl: Dionizos
     ref: greek/dionysus
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: herodotus
         passage: "2.144"
@@ -548,6 +599,7 @@ relatives:
       en: Hades
       pl: Hades
     ref: greek/hades
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: isis-and-osiris
         passage: "78"
@@ -1156,6 +1208,19 @@ myths:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:967e944cb3b5dbff
+      - id: raised-9
+        text:
+          en: In Plutarch’s story, however, Horus is already being brought up when Set tears the body.
+          pl: W opowieści Plutarcha Horus jest jednak już wychowywany, gdy Set rozrywa ciało.
+        cites:
+          - source: isis-and-osiris
+            passage: "18"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 310
+            quotes:
+              - text: Isis had gone a journey to her son Horus, who was being reared at Boutos
+              - text: recognising the body, tore it into fourteen pieces
       - id: raised-5
         text:
           en: The *Book of the Dead*, the scholar Budge writes, is a funeral work that scribes copied for rich and poor alike.
@@ -1493,6 +1558,27 @@ variants:
             date: 2026-12-25
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: v-ra-2
+        text:
+          en: Plutarch too makes him a son of the sun god, whom he calls Helios.
+          pl: Także Plutarch czyni go synem boga słońca, którego nazywa Heliosem.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: Osiris and Aroueris were from Helios
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: p. 215
+            volume: legends-of-the-gods
+            pages:
+              - 341
+            quotes:
+              - text: was discovered by Helios
+              - text: Le, Ra, o7 Rie
   - id: v-shu
     of: summary-2
     title:
@@ -1524,6 +1610,25 @@ variants:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:444b0f01aa3903fc
+  - id: v-elder
+    of: horus-the-elder
+    title:
+      en: Father of Horus the Elder
+      pl: Ojciec Horusa Starszego
+    claims:
+      - id: v-elder-1
+        text:
+          en: Some, Plutarch writes, make Horus the Elder a son of Osiris and Isis, who united before they were born.
+          pl: Niektórzy, pisze Plutarch, uważają Horusa Starszego za syna Ozyrysa i Izydy, którzy połączyli się jeszcze przed swoimi narodzinami.
+        cites:
+          - source: isis-and-osiris
+            passage: "12"
+            volume: thrice-greatest-hermes-1
+            pages:
+              - 302
+            quotes:
+              - text: Isis and Osiris being in love with each other, united even before they were born
+              - text: Some, moreover, say that Aroueris thus came to birth, and that he is called Elder Horus by Egyptians
   - id: v-death
     of: chest-6
     title:

@@ -133,6 +133,14 @@ symbols:
           - 133
         quotes:
           - text: Now the black pig was Suti who had transformed
+      - source: edition-notes
+        work: legends-of-the-gods
+        passage: p. 209
+        volume: legends-of-the-gods
+        pages:
+          - 335
+        quotes:
+          - text: The pig was associated with Set, or Typhon
     check:
       verdict: supported
       date: 2026-12-25
@@ -194,6 +202,7 @@ relatives:
     name:
       en: Geb
       pl: Geb
+    ref: geb
     cites:
       - source: legends-of-the-gods
         passage: p. 7
@@ -213,6 +222,7 @@ relatives:
     name:
       en: Nut
       pl: Nut
+    ref: nut
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -231,6 +241,7 @@ relatives:
     name:
       en: Shu
       pl: Szu
+    ref: shu
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -250,6 +261,7 @@ relatives:
     name:
       en: Tefnut
       pl: Tefnut
+    ref: tefnut
     variant: v-shu
     cites:
       - source: legends-of-the-gods
@@ -333,6 +345,7 @@ relatives:
     name:
       en: Horus the Elder
       pl: Horus Starszy
+    ref: horus-the-elder
     cites:
       - source: isis-and-osiris
         passage: "12"
@@ -340,20 +353,35 @@ relatives:
         pages:
           - 300
           - 301
-          - 302
         quotes:
           - text: They say that when Ehea
             page: 300
           - text: And on the second [they say] Aroueris
             page: 301
+          - text: whom they call Apollo, and some call Elder Horus
+            page: 301
           - text: On the third that Typhon
             page: 301
-          - text: that he is called Elder Horus by Egyptians
-            page: 302
     check:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:37ea9c793e0ffd62
+  - id: horus
+    kind: sibling
+    name:
+      en: Horus
+      pl: Horus
+    ref: horus
+    variant: v-horus
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 38 p. 165
+        volume: book-of-the-dead-1
+        pages:
+          - 273
+        quotes:
+          - text: the two brother-gods Horus and Set
   - id: nephthys-consort
     kind: consort
     name:
@@ -379,6 +407,7 @@ relatives:
       pl: Anubis
     ref: anubis
     variant: v-anubis
+    otherParent: nephthys-consort
     cites:
       - source: edition-notes
         work: legends-of-the-gods
@@ -1199,6 +1228,25 @@ variants:
             date: 2026-12-25
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-horus
+    of: nut
+    title:
+      en: Brother of Horus
+      pl: Brat Horusa
+    claims:
+      - id: v-horus-1
+        text:
+          en: In a spell of the *Book of the Dead* Horus and Set are “the two brother-gods”.
+          pl: W jednym z zaklęć *Księgi Umarłych* Horus i Set to „dwaj bogowie bracia”.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 38 p. 165
+            volume: book-of-the-dead-1
+            pages:
+              - 273
+            quotes:
+              - text: the two brother-gods Horus and Set
   - id: v-anubis
     of: nephthys-consort
     title:
@@ -1536,6 +1584,12 @@ sections:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:f5230939888f65fa
+flags:
+  - note: "A magic papyrus that Müller quotes (p. 108) tells Set to throw down the enemies of “thy father Re”. Is Ra a parent of Set in a variant? Recommended by the guide, section 7, “What makes a relation”: no; the line addresses him and tells of no descent."
+    by: drafter
+    date: 2026-12-26
+    status: resolved
+    answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-25

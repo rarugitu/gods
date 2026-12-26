@@ -86,6 +86,17 @@ domains:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:5aa505b3912e2460
+  - domain: moon
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 448
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 521
+        quotes:
+          - text: Bast was, at all events in dynastic times, a personification of the moon
+          - text: when she is given the head of a cat her connexion with the moon is undoubted
   - domain: childbirth
     cites:
       - source: gods-of-the-egyptians
@@ -196,11 +207,48 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:13736825696a6bb8
+  - id: ra-consort
+    kind: consort
+    name:
+      en: Ra
+      pl: Ra
+    ref: ra
+    cites:
+      - source: mueller
+        passage: p. 137
+        volume: mythology-of-all-races-12
+        pages:
+          - 167
+        quotes:
+          - text: Mi-hos (inferior reading
+          - text: as the son of the solar deity Re
+          - text: the cat or lioness Ubastet
+  - id: ptah
+    kind: consort
+    name:
+      en: Ptah
+      pl: Ptah
+    ref: ptah
+    variant: v-nefertem
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 520
+        volume: gods-of-the-egyptians-1
+        pages:
+          - 641
+        quotes:
+          - text: Nefer-Tem
+          - text: who is the son of Ptah and
+          - text: or of Ptah and Bast
   - id: nefertem
     kind: child
     name:
       en: Nefertem
       pl: Nefertem
+    ref: nefertem
+    variant: v-nefertem
+    otherParent: ptah
     cites:
       - source: gods-of-the-egyptians
         work: vol-1
@@ -228,6 +276,8 @@ relatives:
     name:
       en: Mi-hos
       pl: Mihos
+    ref: mi-hos
+    otherParent: ra-consort
     cites:
       - source: mueller
         passage: p. 137
@@ -248,6 +298,7 @@ relatives:
       en: Artemis
       pl: Artemida
     ref: greek/artemis
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: herodotus
         passage: "2.137"
@@ -274,6 +325,7 @@ relatives:
       pl: Ozyrys
     ref: osiris
     variant: v-parents
+    oneSided: The page of Osiris holds five variants already, the most a page may have.
     cites:
       - source: herodotus
         passage: "2.42"
@@ -302,6 +354,7 @@ relatives:
       pl: Izyda
     ref: isis
     variant: v-parents
+    oneSided: The page of Isis holds five variants already, the most a page may have.
     cites:
       - source: herodotus
         passage: "2.156"
@@ -322,6 +375,7 @@ relatives:
       pl: Horus
     ref: horus
     variant: v-parents
+    oneSided: The relation follows from the other parents that Herodotus gives Bastet; the parents of Horus stay the same, so his page has no variant to carry it.
     cites:
       - source: herodotus
         passage: "2.156"
@@ -741,31 +795,6 @@ myths:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:aac08421a4c10c73
-      - id: nature-6
-        text:
-          en: Both scholars name Nefertem as her son, but also as the son of Sekhmet.
-          pl: Obaj uczeni wymieniają Nefertema jako syna Bastet, ale także jako syna Sachmet.
-        cites:
-          - source: gods-of-the-egyptians
-            work: vol-1
-            passage: p. 520
-            volume: gods-of-the-egyptians-1
-            pages:
-              - 641
-            quotes:
-              - text: who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
-          - source: mueller
-            passage: p. 140
-            volume: mythology-of-all-races-12
-            pages:
-              - 170
-            quotes:
-              - text: Ptah and Sekhmet as their son, while as the offspring
-              - text: of Ubastet
-        check:
-          verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:b267566720d823f4
 variants:
   - id: v-parents
     of: ra
@@ -798,6 +827,33 @@ variants:
           verdict: supported
           date: 2026-12-25
           fingerprint: sha256:632b9e42b2e082ac
+  - id: v-nefertem
+    of: summary-4
+    title:
+      en: Mother of Nefertem
+      pl: Matka Nefertema
+    claims:
+      - id: v-nefertem-1
+        text:
+          en: Budge and Müller name Nefertem as her son, but also as the son of Sekhmet.
+          pl: Budge i Müller wymieniają Nefertema jako jej syna, ale także jako syna Sachmet.
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: p. 520
+            volume: gods-of-the-egyptians-1
+            pages:
+              - 641
+            quotes:
+              - text: who is the son of Ptah and Sekhet, or of Ptah and Pakht, or of Ptah and Bast
+          - source: mueller
+            passage: p. 140
+            volume: mythology-of-all-races-12
+            pages:
+              - 170
+            quotes:
+              - text: Ptah and Sekhmet as their son, while as the offspring
+              - text: of Ubastet
 sections:
   - kind: worship
     claims:

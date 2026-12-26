@@ -222,15 +222,15 @@ relatives:
     ref: ra
     variant: v-ra
     cites:
-      - source: book-of-the-dead
-        work: chapters
-        passage: 19 p. 125
-        volume: book-of-the-dead-1
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: p. 487
+        volume: gods-of-the-egyptians-1
         pages:
-          - 233
+          - 582
         quotes:
-          - text: Horus, son of Isis
-          - text: upon the throne of thy (3) father Ra
+          - text: the matter of the paternity of Horus
+          - text: Isis is invariably regarded as his mother, his father is sometimes said to be Osiris, and sometimes Ra
     check:
       verdict: supported
       date: 2026-12-25
@@ -242,6 +242,7 @@ relatives:
       pl: Hathor
     ref: hathor
     variant: v-hathor
+    oneSided: The spell only calls a dead man Horus, son of Hathor; on her page it would outrank every statement about her children, and a variant may not do that.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -262,7 +263,8 @@ relatives:
       en: Ptah
       pl: Ptah
     ref: ptah
-    variant: v-hathor
+    variant: v-ptah
+    oneSided: The spell only calls a dead man Horus, begotten by Ptah; on his page it would outrank every statement about his children, and a variant may not do that.
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -315,12 +317,29 @@ relatives:
       verdict: supported
       date: 2026-12-25
       fingerprint: sha256:081d4dbfb69c3abf
+  - id: isis-consort
+    kind: consort
+    name:
+      en: Isis
+      pl: Izyda
+    ref: isis
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: 112 p. 337
+        volume: book-of-the-dead-2
+        pages:
+          - 133
+        quotes:
+          - text: Now the father of Mesthi, Hapi, Tuamautef
+          - text: Qebhsennuf is Horus, and their mother is Isis
   - id: four-sons
     kind: child
     name:
       en: Four sons of Horus
       pl: Czterej synowie Horusa
     ref: glossary:four-sons-of-horus
+    otherParent: isis-consort
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -341,6 +360,7 @@ relatives:
       en: Apollo
       pl: Apollo
     ref: greek/apollo
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: herodotus
         passage: "2.144"
@@ -1280,13 +1300,13 @@ variants:
   - id: v-hathor
     of: summary-1
     title:
-      en: Son of Hathor or of Ptah
-      pl: Syn Hathor albo Ptaha
+      en: Son of Hathor
+      pl: Syn Hathor
     claims:
       - id: v-hathor-1
         text:
-          en: In the *Book of the Dead* one man is called Horus, son of [[egyptian/hathor|Hathor]], and another Horus, begotten by [[egyptian/ptah|Ptah]].
-          pl: W *Księdze Umarłych* jeden człowiek nazwany jest Horusem, synem [[egyptian/hathor|Hathor]], a inny Horusem, spłodzonym przez [[egyptian/ptah|Ptaha]].
+          en: In a spell of the *Book of the Dead* a man is called Horus, son of [[egyptian/hathor|Hathor]].
+          pl: W jednym z zaklęć *Księgi Umarłych* pewien człowiek nazwany jest Horusem, synem [[egyptian/hathor|Hathor]].
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -1302,16 +1322,6 @@ variants:
                 page: 33
               - text: son of Hathor
                 page: 33
-          - source: book-of-the-dead
-            work: chapters
-            passage: 170 p. 579
-            volume: book-of-the-dead-3
-            pages:
-              - 67
-            quotes:
-              - text: Hail, Osiris, the am-khent, Nefer-uben-f, thou
-              - text: art Horus, the son of Isis, begotten of
-              - text: Ptah
         check:
           verdict: supported
           date: 2026-12-25
@@ -1322,6 +1332,27 @@ variants:
             date: 2026-12-25
             status: resolved
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-ptah
+    of: summary-1
+    title:
+      en: Son of Ptah
+      pl: Syn Ptaha
+    claims:
+      - id: v-ptah-1
+        text:
+          en: In a spell of the *Book of the Dead* a dead man is called Horus, son of Isis, begotten by [[egyptian/ptah|Ptah]].
+          pl: W jednym z zaklęć *Księgi Umarłych* zmarły nazwany jest Horusem, synem Izydy, spłodzonym przez [[egyptian/ptah|Ptaha]].
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 170 p. 579
+            volume: book-of-the-dead-3
+            pages:
+              - 67
+            quotes:
+              - text: Hail, Osiris, the am-khent, Nefer-uben-f, thou
+              - text: art Horus, the son of Isis, begotten of
+              - text: Ptah
   - id: v-set
     of: summary-1
     title:

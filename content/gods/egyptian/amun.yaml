@@ -49,7 +49,7 @@ otherNames:
         quotes:
           - text: Ammun bowiem Aegypcianie
 domains:
-  - domain: beginnings
+  - domain: creation
     cites:
       - source: book-of-the-dead
         work: other-texts
@@ -230,6 +230,7 @@ relatives:
     name:
       en: Mut
       pl: Mut
+    ref: mut
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -256,6 +257,7 @@ relatives:
     name:
       en: Amonet
       pl: Amonet
+    ref: amonet
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -281,6 +283,8 @@ relatives:
     name:
       en: Khonsu
       pl: Chonsu
+    ref: khonsu
+    otherParent: mut
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -301,6 +305,7 @@ relatives:
       en: Zeus
       pl: Zeus
     ref: greek/zeus
+    oneSided: The books about Egypt make the equation; the tools join the two pages, so the other page need not repeat it.
     cites:
       - source: isis-and-osiris
         passage: "9"
