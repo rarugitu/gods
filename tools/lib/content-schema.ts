@@ -477,6 +477,8 @@ export const PantheonsFileSchema = z.record(
       ),
     /** Kinds of section (content/data/sections.yaml) that belong to this pantheon's page template. */
     sections: z.array(id).min(1).optional(),
+    /** A remark on its sources, shown under its family tree. */
+    familyNote: langLines.optional(),
   }),
 );
 

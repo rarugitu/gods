@@ -33,6 +33,7 @@ import {
   textSites,
 } from "../lib/content.ts";
 import type { ContentDoc, ContentModel, LoadedImage } from "../lib/content.ts";
+import { FAMILY_SEGMENT, tellsOfFamily } from "../lib/family.ts";
 import { servedBytes, servedImage, versionStem } from "../lib/images.ts";
 import {
   BROWSE_SEGMENT,
@@ -98,7 +99,8 @@ export interface ExpectedFiles {
 /**
  * The pages and images of the public site after the release: for every
  * public file its page in every language, the list of a pantheon that has a
- * public page or introduction, the glossary when it has a public entry, the
+ * public page or introduction, its family tree when a public page tells of a
+ * birth or a union, the glossary when it has a public entry, the
  * list of all gods when there is a public one, the search with its index when
  * there is something to find, the page of the sources when the content has its
  * texts, and the images of public pages. Nothing else.
@@ -119,6 +121,9 @@ export async function releasedFiles(
       if (doc.fileType === "god-page") {
         pages.add(fileOfPath(`/${code}/${doc.pantheon}/`));
         pages.add(fileOfPath(`/${code}/${BROWSE_SEGMENT}/`));
+        if (tellsOfFamily(model, [doc])) {
+          pages.add(fileOfPath(`/${code}/${doc.pantheon}/${FAMILY_SEGMENT}/`));
+        }
         const image =
           doc.image === undefined ? undefined : model.images.get(doc.image);
         if (image !== undefined) shown.add(image);
@@ -903,6 +908,17 @@ export function checkOwnPages(
       set(`${id}/`, [
         ...plainPages("pantheon", id).flatMap(shownOf),
         ...godsOf(id),
+      ]);
+      // The tree prints the relations of the pages, with their sources.
+      set(`${id}/${FAMILY_SEGMENT}/`, [
+        ...publicDocs
+          .filter(
+            (doc) =>
+              (doc.fileType === "god-page" && doc.pantheon === id) ||
+              doc.fileType === "people",
+          )
+          .flatMap(shownOf),
+        ...publicDocs.flatMap(namesOf),
       ]);
     }
   }

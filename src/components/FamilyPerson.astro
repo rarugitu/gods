@@ -1,0 +1,23 @@
+---
+// The name of someone in a family tree, with the link to the page.
+import { href } from "../lib/site.ts";
+import type { PersonView } from "../lib/family-view.ts";
+
+interface Props {
+  person: PersonView;
+  /** The place of the person in the tree, for a name that stands elsewhere. */
+  at?: string | null;
+}
+
+const { person, at = null } = Astro.props;
+const to =
+  at !== null ? `#${at}` : person.link !== null ? href(person.link) : null;
+---
+
+{to === null ? (
+  <span class:list={{ god: person.page }}>{person.name}</span>
+) : (
+  <a href={to} class:list={{ god: person.page }}>
+    {person.name}
+  </a>
+)}

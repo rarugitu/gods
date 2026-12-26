@@ -19,6 +19,7 @@ import type {
   LoadedPlainPage,
   Pantheon,
 } from "../../tools/lib/content.ts";
+import { FAMILY_SEGMENT, tellsOfFamily } from "../../tools/lib/family.ts";
 import {
   BROWSE_SEGMENT,
   SEARCH_SEGMENT,
@@ -47,6 +48,12 @@ export type SitePage =
       pages: LoadedGodPage[];
     })
   | (PageBase & { kind: "god"; doc: LoadedGodPage })
+  /** The family tree of a pantheon. */
+  | (PageBase & {
+      kind: "family";
+      pantheon: Pantheon;
+      pages: LoadedGodPage[];
+    })
   | (PageBase & { kind: "glossary"; entries: LoadedGlossaryEntry[] })
   | (PageBase & { kind: "plain"; doc: LoadedPlainPage })
   /** The ranked list of the sources (tools/lib/sources-view.ts). */
@@ -111,6 +118,14 @@ export function sitePages(model: ContentModel, state: SiteState): SitePage[] {
           ...inLanguage(lang, `/${pantheon.id}/`),
           pantheon,
           intro,
+          pages: gods,
+        });
+      }
+      if (tellsOfFamily(model, gods)) {
+        pages.push({
+          kind: "family",
+          ...inLanguage(lang, `/${pantheon.id}/${FAMILY_SEGMENT}/`),
+          pantheon,
           pages: gods,
         });
       }

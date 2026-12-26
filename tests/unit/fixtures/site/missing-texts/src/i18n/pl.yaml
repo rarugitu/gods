@@ -55,6 +55,35 @@ search:
   failed: failed (pl)
   without: without (pl)
   lists: lists (pl)
+family:
+  title: Drzewo rodowe
+  and: "i {name}"
+  pair: "{first} i {second}"
+  alone: bez drugiego rodzica
+  unnamed: źródła nie podają drugiego rodzica
+  see: "zob. {name}"
+  unions: "Związki:"
+  otherUnions: "Inne związki:"
+  siblings: "Rodzeństwo:"
+  otherParents: "Rodzice w innej wersji:"
+  cut: tu drzewo jest przecięte
+  circle: >-
+    Źródła zamykają tu krąg: {names}. Strzałka prowadzi od rodzica do dziecka.
+    Drzewo jest przecięte przy więzi, która ma najsłabsze oparcie: w źródle
+    o najniższej randze, a przy równych źródłach w najmniejszej liczbie miejsc.
+  inOther: "w innej wersji:"
+  notDrawn: Więź, której drzewo nie pokazuje
+  legendMain: Wersja główna, według źródła o najwyższej randze
+  legendOther: Inna wersja, ze swoim źródłem
+  legendCut: "Więź, która zamyka krąg: tu drzewo jest przecięte"
+  legendRank: >-
+    Gdy źródła się różnią, wersja główna idzie za tym, które stoi najwyżej na
+    liście źródeł.
+  inWords: Drzewo w słowach
+  link: Zobacz w drzewie rodowym
+  mainVersion: Wersja główna
+  otherVersions: Inne wersje
+
 page:
   pantheon: pantheon (pl)
   original: original (pl)

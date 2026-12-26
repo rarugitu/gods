@@ -60,6 +60,7 @@ const WITHOUT_GREEK = 120 * kB;
 
 /** The most a page of each type may load, in bytes. */
 export const LIMITS = {
+  family: { ...SHARED, page: 24 * kB, fonts: WITH_GREEK, images: 0 },
   god: { ...SHARED, page: 16 * kB, fonts: WITH_GREEK, images: 350 * kB },
   mythology: { ...SHARED, page: 8 * kB, fonts: WITH_GREEK, images: 300 * kB },
   list: { ...SHARED, page: 14 * kB, fonts: WITH_GREEK, images: 300 * kB },
@@ -93,6 +94,7 @@ const TYPE_OF_KIND: Readonly<Record<SitePage["kind"], PageType | null>> = {
   home: "start",
   pantheon: "mythology",
   god: "god",
+  family: "family",
   glossary: "glossary",
   plain: "plain",
   sources: "sources",

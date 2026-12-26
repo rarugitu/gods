@@ -1,6 +1,6 @@
 # Design
 
-Status: version 1.0, 2026-12-24 (task 3.2). The owner has picked the design; section 7 lists what is still open.
+Status: version 1.1, 2026-12-26 (task P2.2: the family trees). The owner has picked the design; section 7 lists what is still open.
 
 The design follows section 10 of [`PRD.md`](PRD.md): museum-like and light, calm light pages, serif headings, artworks as the centrepiece, one accent colour per pantheon, usable on a phone, WCAG 2.2 AA. Plain CSS, no framework, no scripts.
 
@@ -77,7 +77,7 @@ In the order of reading: pantheon, name and original form; artwork; summary; the
 | Other versions | `GodPage.astro` | A version without a title of its own gets no heading |
 | Not known | `Part.astro` | "Not known from the sources." in the place of the part |
 
-The family tree (phase 2) has no place marked on the page. It would follow the relations.
+Under the relations a link leads to the place of the god in the family tree. A god who is named there beside someone else only (Idun) has no place and no link.
 
 ### Lists and search
 
@@ -95,6 +95,26 @@ Styles: `src/styles/lists.css`. Scripts: `public/scripts/`.
 - **The filters and the searched words stand behind `#` in the address**, which a browser never sends to a server. A filtered list can be linked, and the Back button returns to it. The scripts store nothing.
 - **The index of the search** is one file per language, made by the build from the texts the pages show, and loaded when the reader first looks for something. The public build is checked word for word: the index holds nothing that its public pages do not.
 - **A word is found from its beginning.** Accents, capitals, ł, ø, þ and æ do not matter. There is no list of inflected forms.
+
+### Family trees
+
+Styles: `src/styles/family.css`. No script. Two designs were shown at phone and desktop width: A, "Branches", one connected tree in text, and B, "Houses", a small tree with portraits for each parent. The owner picked A as it was (2026-12-26). B is deleted; it is in the history of the branch.
+
+| Part | Component | Rule |
+|---|---|---|
+| Page | `FamilyPage.astro` | One per pantheon that tells of a birth or a union: `/<lang>/<pantheon>/family-tree/`. Legend, the circles that are cut, the tree, the tree in words, the sources |
+| Tree | `FamilyBranches.astro` | From left to right where the page is 70 rem wide, else indented. Everyone stands in one place, under one parent; the other parent is named over the children. Children without a page and a family of their own share a line. The indent shrinks where large text meets a narrow window |
+| Beside a name | `FamilyRemarks.astro` | Children who stand under the other parent, with the way there; unions without a child in the tree; siblings of whom no common parent is named; parents of another version who have no place |
+| Another version | `FamilyBranches.astro` | A dashed line and its sources in words, which a screen reader hears as "in another version". The name is set smaller than in its own place |
+| In words | `FamilyPage.astro` | Every birth, the versions that differ, the link that is not drawn, every union and the siblings, each with its note |
+
+What the tree says is worked out in `tools/lib/family.ts` and laid out in `src/lib/family-view.ts`:
+
+- **One birth is one thing**, whichever pages tell it; its note has the citations of all of them, the highest-ranked source first.
+- **A child stands under the parent** who has parents in the tree; of two, the one with a page; then the one with more children.
+- **What a page does not say, the tree does not say.** "Second parent not named" stands only where the data says so (`otherParent: unknown`); a version that names one parent is printed with that one alone.
+- **Another version names every passage** that tells it, and a union or siblings of another version say so in words.
+- **A circle is cut** at the link on the lowest-ranked source, and between equal sources at the one with the fewest passages. In the Egyptian tree Nut is the mother of Ra and descends from him: the link to her parents, Shu and Tefnut, is dotted, and the page says why.
 
 ### Sources, glossary and footer
 
@@ -156,6 +176,8 @@ The display serif holds the weights 400 to 600 only. The letters of Polish, of L
 | The fixed list of test searches on the site's own pages | `tests/browser/design/search.spec.ts` |
 | The index of the public build holds public texts only | `tools/check/built-site.ts` |
 | The Sources page and the glossary: axe at 390 and 1280 px, no sideways scrolling from 320 px, in both languages | `tests/browser/design/` |
+| The family trees: axe at 390 and 1280 px, no sideways scrolling from 320 px, everyone in one place, dashed lines with their source, in both languages | `tests/browser/design/family.spec.ts` |
+| Births, unions, versions and circles from the relations of the pages | `tests/unit/family.test.ts` |
 | The Sources page agrees with `docs/SOURCES.md`; every page has its own report link | `tools/check/sources-page.ts`, `tools/check/report-links.ts` |
 | A version is the whole picture in its own colours, with no text inside, and the same bytes each time | `tests/unit/images.test.ts` |
 | The public build holds the images of approved pages only, each as the build makes it of the approved file | `tools/check/built-site.ts` |
@@ -170,6 +192,7 @@ What a first visit loads before the reader scrolls, in kB (1,000 bytes): text pa
 |---|---|---|---|
 | God | 16 (9.5) | 200 (122) | 350 (147) |
 | Mythology | 8 (1.4) | 200 (93) | 300 (39) |
+| Family tree (2026-12-26, 56 gods) | 24 (8.3) | 200 (101) | none |
 | List of all gods | 14 (2.1) | 200 (93) | 300 (34) |
 | Glossary | 60 (5.1) | 200 (129) | none |
 | Sources | 10 (5.4) | 120 (99) | none |
@@ -189,6 +212,7 @@ On every page: styles 10 (5.9), scripts 12 (6.1). The index of the search: 160 (
 
 - [x] **Which design:** B, "Gallery" (gate G3, 2026-12-24).
 - [x] The three accent colours (2026-12-24).
+- [x] **The family trees:** design A, "Branches" (task P2.2, 2026-12-26).
 - [x] The artwork of Zeus: the silver coin of the Cleveland Museum of Art (task 3.4, 2026-12-24). A page without an artwork still shows the grey field, in the draft only.
 - [ ] The two draft-only texts of the placeholder (`draft.placeholder`, `draft.placeholderCaption` in `src/i18n/`).
 

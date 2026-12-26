@@ -9,6 +9,8 @@
 # accent     the name of the pantheon's accent colour among the design values
 # sections   kinds of section (sections.yaml) that belong to the page
 #            template of this pantheon, besides the fixed parts
+# familyNote  one or two sentences under its family tree, about its sources;
+#            nothing about the gods, which would need a citation
 greek:
   name: { en: Greek, pl: grecki }
   mythology: { en: Greek mythology, pl: Mitologia grecka }
@@ -35,3 +37,6 @@ egyptian:
   order: 4
   accent: accent-egyptian
   sections: [worship, festivals]
+  familyNote:
+    en: An Egyptian text quoted in a modern book has the rank of that book.
+    pl: Tekst egipski przytoczony w nowożytnej książce ma rangę tej książki.

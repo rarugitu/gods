@@ -6,10 +6,10 @@
 import Blocks from "../Blocks.astro";
 import Content from "./Content.astro";
 import GodCards from "../GodCards.astro";
-import { viewOptions } from "../../lib/content.ts";
+import { pagesOfKind, viewOptions } from "../../lib/content.ts";
 import { textsFor } from "../../lib/i18n-texts.ts";
 import type { SitePage } from "../../lib/pages.ts";
-import { build, languageOf } from "../../lib/site.ts";
+import { build, href, languageOf } from "../../lib/site.ts";
 import { listedPages, plainView } from "../../lib/views.ts";
 
 interface Props {
@@ -22,6 +22,9 @@ const texts = textsFor(language);
 const options = viewOptions(page.lang);
 const intro = plainView(page.intro, options);
 const list = listedPages(page.pages, options);
+const tree = pagesOfKind("family").find(
+  (other) => other.lang === page.lang && other.pantheon.id === page.pantheon.id,
+);
 const title = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
 ---
 
@@ -38,6 +41,11 @@ const title = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
     <div class="prose">
       <Blocks blocks={intro.blocks} language={language} />
     </div>
+  )}
+  {tree !== undefined && (
+    <p class="family-link">
+      <a href={href(tree.path)}>{texts.family.title}</a>
+    </p>
   )}
   {(list.length > 0 || build.state === "draft") && (
     <h2>{page.pantheon.gods[page.lang]}</h2>

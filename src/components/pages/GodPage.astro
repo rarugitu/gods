@@ -10,7 +10,7 @@ import Name from "../Name.astro";
 import NoteMark from "../NoteMark.astro";
 import Part from "../Part.astro";
 import Quotes from "../Quotes.astro";
-import { viewOptions } from "../../lib/content.ts";
+import { familyPlaceOf, viewOptions } from "../../lib/content.ts";
 import { textsFor } from "../../lib/i18n-texts.ts";
 import type { SitePage } from "../../lib/pages.ts";
 import { build, href, languageOf } from "../../lib/site.ts";
@@ -25,6 +25,7 @@ const { page } = Astro.props;
 const language = languageOf(page.lang);
 const texts = textsFor(language);
 const view = godView(page.doc, viewOptions(page.lang));
+const inTree = familyPlaceOf(page.doc, page.lang);
 // A part that is neither filled nor marked is shown in the preview only.
 const shown = (part: { state: string }): boolean =>
   part.state !== "missing" || build.state === "draft";
@@ -178,6 +179,11 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
             </dl>
           )}
         </Part>
+        {inTree !== null && (
+          <p class="family-link">
+            <a href={href(inTree)}>{texts.family.link}</a>
+          </p>
+        )}
       </section>
     )}
   </div>
