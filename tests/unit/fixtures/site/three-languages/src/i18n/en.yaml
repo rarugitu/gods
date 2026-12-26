@@ -56,6 +56,35 @@ search:
   failed: failed (en)
   without: without (en)
   lists: lists (en)
+family:
+  title: Family tree
+  and: "and {name}"
+  pair: "{first} and {second}"
+  alone: no second parent
+  unnamed: second parent not named
+  see: "see {name}"
+  unions: "Unions:"
+  otherUnions: "Other unions:"
+  siblings: "Siblings:"
+  otherParents: "Parents in another version:"
+  cut: the tree is cut here
+  circle: >-
+    The sources close a circle: {names}. An arrow leads from a parent to a
+    child. The tree is cut at the link with the weakest support: the
+    lowest-ranked source, and between equal sources the fewest passages.
+  inOther: "in another version:"
+  notDrawn: The link that is not drawn
+  legendMain: The main version, from the highest-ranked source
+  legendOther: Another version, with its source
+  legendCut: "A link that closes a circle: the tree is cut here"
+  legendRank: >-
+    When the sources differ, the main version follows the one that stands
+    highest in the list of sources.
+  inWords: The tree in words
+  link: See in the family tree
+  mainVersion: Main version
+  otherVersions: Other versions
+
 page:
   pantheon: pantheon (en)
   original: original (en)

@@ -1,0 +1,105 @@
+---
+// Someone of a family tree with everyone below, in one connected tree: each
+// name with its branches, one for every other parent.
+import Citation from "./Citation.astro";
+import FamilyPerson from "./FamilyPerson.astro";
+import FamilyRemarks from "./FamilyRemarks.astro";
+import { textsFor } from "../lib/i18n-texts.ts";
+import type { Language } from "../lib/site.ts";
+import type { BranchView, ChildView, PlaceView } from "../lib/family-view.ts";
+
+interface Props {
+  place: PlaceView;
+  language: Language;
+}
+
+const { place, language } = Astro.props;
+const texts = textsFor(language).family;
+/** The other parent over the children; null where the page says nothing of one. */
+const caption = (branch: BranchView): string | null => {
+  if (branch.partner !== null)
+    return texts.and.replace("{name}", branch.partner.name);
+  if (branch.second === null) return null;
+  return branch.second === "none" ? texts.alone : texts.unnamed;
+};
+/** Someone without a page and without a family: a name in a line is enough. */
+const plain = (child: ChildView): boolean =>
+  !child.person.page &&
+  child.version === null &&
+  !child.cut &&
+  child.place !== null &&
+  child.place.branches.length +
+    child.place.elsewhere.length +
+    child.place.unions.length +
+    child.place.siblings.length +
+    child.place.otherParents.length ===
+    0;
+---
+
+<div class="tree-place" id={place.id}>
+  <div class="tree-person">
+    <p class="tree-name">
+      <FamilyPerson person={place.person} />
+    </p>
+    <FamilyRemarks place={place} language={language} />
+  </div>
+  {place.branches.length > 0 && (
+    <ul class="tree-branches">
+      {place.branches.map((branch) => {
+        const names = branch.children.filter(plain);
+        const others = branch.children.filter((child) => !plain(child));
+        return (
+          <li class="tree-branch">
+            {caption(branch) !== null && (
+              <p class="tree-caption">{caption(branch)}</p>
+            )}
+            <ul class="tree-children">
+              {others.map((child) => (
+                <li
+                  class:list={[
+                    "tree-child",
+                    {
+                      "tree-other": child.version !== null,
+                      "tree-cut": child.cut,
+                    },
+                  ]}
+                >
+                  {child.place !== null ? (
+                    <Astro.self place={child.place} language={language} />
+                  ) : (
+                    <p class="tree-name">
+                      <FamilyPerson person={child.person} at={child.at} />
+                      {child.version !== null && (
+                        <span class="tree-source">
+                          <span class="visually-hidden">{texts.inOther} </span>
+                          <Citation segments={child.version.source} />
+                        </span>
+                      )}
+                      {child.cut && (
+                        <span class="tree-source">{texts.cut}</span>
+                      )}
+                    </p>
+                  )}
+                </li>
+              ))}
+              {names.length > 0 && (
+                <li class="tree-child">
+                  <p class="tree-name tree-names">
+                    {names.map((child, index) => (
+                      <Fragment>
+                        {index > 0 ? ", " : ""}
+                        <span id={child.place?.id}>
+                          <FamilyPerson person={child.person} />
+                        </span>
+                      </Fragment>
+                    ))}
+                  </p>
+                </li>
+              )}
+            </ul>
+          </li>
+        );
+      })}
+    </ul>
+  )}
+</div>

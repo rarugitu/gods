@@ -57,6 +57,8 @@ export interface Pantheon {
   accent: string;
   /** Kinds of section that belong to this pantheon's page template. */
   sections: string[];
+  /** A remark on its sources, shown under its family tree. */
+  familyNote?: LangMap;
 }
 
 export interface Labelled {

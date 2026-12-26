@@ -306,6 +306,8 @@ export function loadData(
       checkLabels(context, add, [id, "name"], entry.name);
       checkLabels(context, add, [id, "mythology"], entry.mythology);
       checkLabels(context, add, [id, "gods"], entry.gods);
+      if (entry.familyNote !== undefined)
+        checkLabels(context, add, [id, "familyNote"], entry.familyNote);
       const own = OWN_ADDRESSES.get(id);
       if (own !== undefined) {
         add(
@@ -340,6 +342,9 @@ export function loadData(
         order: entry.order,
         accent: entry.accent,
         sections: entry.sections ?? [],
+        ...(entry.familyNote === undefined
+          ? {}
+          : { familyNote: entry.familyNote }),
       });
     }
     data.pantheons.sort((a, b) => a.order - b.order);

@@ -17,6 +17,8 @@ const PATHS = languages.flatMap(({ code }) =>
     "",
     "gods/",
     "greek/",
+    "greek/family-tree/",
+    "egyptian/family-tree/",
     ...GODS,
     // Have the narrowest names, Hel and Ra, in their lists of relatives.
     "norse/loki/",
@@ -96,7 +98,7 @@ for (const path of PATHS) {
       const small = await page.evaluate(() => {
         // Links in a sentence are free of the rule: their line sets the size.
         const targets = document.querySelectorAll(
-          ".god-pantheon a, .fact-list a, .notes a, .uses a, figcaption a, nav a, .site-footer a, button, select, input",
+          ".god-pantheon a, .family-link a, .tree-name a, .fact-list a, .notes a, .uses a, figcaption a, nav a, .site-footer a, button, select, input",
         );
         return [...targets]
           .filter((element) =>

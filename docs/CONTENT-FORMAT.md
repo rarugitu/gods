@@ -80,6 +80,9 @@ roman:
   order: 2 # position in lists; lower comes first; no two alike
   accent: accent-roman # the name of the accent colour among the design values
   sections: [worship, festivals] # optional: kinds of section that belong to this pantheon's page template
+  familyNote: # optional: a remark on its sources, shown under its family tree; nothing about the gods, which would need a citation
+    en: A text quoted in a modern book has the rank of that book.
+    pl: Tekst przytoczony w nowożytnej książce ma rangę tej książki.
 ```
 
 The key is the pantheon's id: the folder of its pages and the second part of their addresses.
@@ -517,7 +520,7 @@ Rules the format check enforces:
 - **Symbols.** A symbol may have a `ref` too, to a glossary entry only (`glossary:<id>`). It is held to the same rule: when the entry exists, the name of the symbol must be the entry's term in each language; when it does not, the reference is listed as a note and the name is plain text until it does. The site and the review sheet show it as a link. A page that names an entry this way refers to it, as one whose sentence links to it does, so the entry may be approved `with` that page.
 - **Variants.** `of` names something of the main version: not a variant, not a claim inside one, not a relative marked with a `variant`. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
 - **The other parent.** `otherParent` stands on a child alone. It names the union (a relative of the kind `consort`) that the child comes from; `none` is a birth from one parent alone, as a listed source tells it; `unknown` says that the listed sources name no other parent. A union marked with a `variant` serves only a child of the same variant.
-- **Family trees** (phase 2) read `relatives`: the entries without `variant` are the main line, those with one are the other versions, each with its source.
+- **Family trees** read `relatives` (`tools/lib/family.ts`): the entries without `variant` are the main line, those with one are the other versions, each with its source. A relation that stands on two pages is one relation with the citations of both. The relations of `people.yaml` join in for the people the pages lead to.
 
 Rules the content check enforces, because the trees and the comparison read the pages together (`tools/lib/content-rules-relations.ts`):
 

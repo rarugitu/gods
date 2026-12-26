@@ -1,8 +1,10 @@
 // The content of this build, read once, and the pages made from it. The
 // build stops here when the content may not be built (site-content.ts).
 
+import type { LoadedGodPage } from "../../tools/lib/content.ts";
 import { servedImage } from "../../tools/lib/images.ts";
 import type { ServedImage } from "../../tools/lib/images.ts";
+import { familyView, placeId, placeIds } from "./family-view.ts";
 import { textsFor } from "./i18n-texts.ts";
 import { pageAt, sitePages, versionsOf } from "./pages.ts";
 import type { SitePage } from "./pages.ts";
@@ -70,3 +72,28 @@ export function pageOfKind<K extends SitePage["kind"]>(
 }
 
 export { pageAt };
+
+const familyPlaces = new Map<string, ReadonlySet<string>>();
+
+/**
+ * Where the family tree of its pantheon shows a god: the path of the tree
+ * with the place in it. Null when this build has no such tree, or when the
+ * god is named in it beside someone else only, and has no place.
+ */
+export function familyPlaceOf(doc: LoadedGodPage, lang: string): string | null {
+  const tree = pagesOfKind("family").find(
+    (page) => page.lang === lang && page.pantheon.id === doc.pantheon,
+  );
+  if (tree === undefined) return null;
+  const known = familyPlaces.get(tree.path);
+  const places =
+    known ??
+    new Set(
+      placeIds(
+        familyView(tree.pantheon.id, tree.pages, viewOptions(lang)).roots,
+      ),
+    );
+  if (known === undefined) familyPlaces.set(tree.path, places);
+  const id = placeId(doc.key);
+  return places.has(id) ? `${tree.path}#${id}` : null;
+}

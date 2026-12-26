@@ -2,22 +2,27 @@
 // God pages and group pages: `/<lang>/<pantheon>/<id>/`. The list of pages
 // (src/lib/pages.ts) decides which exist; before the release the public
 // build has none.
+import FamilyPage from "../../../../components/pages/FamilyPage.astro";
 import GodPage from "../../../../components/pages/GodPage.astro";
 import { pagesOfKind } from "../../../../lib/content.ts";
 import type { SitePage } from "../../../../lib/pages.ts";
 
 export function getStaticPaths() {
-  return pagesOfKind("god").map((page) => ({
-    params: { lang: page.lang, section: page.doc.pantheon, id: page.doc.id },
+  return [...pagesOfKind("god"), ...pagesOfKind("family")].map((page) => ({
+    params: {
+      lang: page.lang,
+      section: page.slug.split("/")[1],
+      id: page.slug.split("/")[2],
+    },
     props: { page },
   }));
 }
 
 interface Props {
-  page: Extract<SitePage, { kind: "god" }>;
+  page: Extract<SitePage, { kind: "god" | "family" }>;
 }
 
 const { page } = Astro.props;
 ---
 
-<GodPage page={page} />
+{page.kind === "god" ? <GodPage page={page} /> : <FamilyPage page={page} />}
