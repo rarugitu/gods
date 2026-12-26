@@ -9,6 +9,8 @@
 import { checkFingerprint, shownQuotes } from "./content-fingerprint.ts";
 import { parseInline, parseTarget } from "./content-inline.ts";
 import type { RefTarget } from "./content-inline.ts";
+import { PEOPLE_KEY } from "./content-people.ts";
+import type { Person } from "./content-people.ts";
 import { TEMPLATE_FIELDS } from "./content-schema.ts";
 import type {
   Citable,
@@ -18,6 +20,7 @@ import type {
   LoadedGlossaryEntry,
   LoadedGodPage,
   LoadedImage,
+  LoadedPeople,
   LoadedPlainPage,
   PathSegment,
   Variant,
@@ -64,6 +67,16 @@ export interface Labelled {
 export interface RelationKind extends Labelled {
   /** The kind seen from the other side. */
   inverse: string;
+  /**
+   * Set on the kind that leads to the children of a god: the kind of the relatives that
+   * its `otherParent` may name.
+   */
+  otherParent?: string;
+}
+
+export interface Domain extends Labelled {
+  /** What the domain covers, in one line. */
+  means: LangMap;
 }
 
 export interface Licence extends Labelled {
@@ -122,7 +135,7 @@ export interface ContentModel {
   defaultLanguage: string;
   /** In display order. */
   pantheons: Pantheon[];
-  domains: Labelled[];
+  domains: Domain[];
   relations: RelationKind[];
   glossaryKinds: Labelled[];
   /** Language tags for names and words that are in no language of the site. */
@@ -138,6 +151,11 @@ export interface ContentModel {
    * Null when the data has none, and the site no such page.
    */
   sourcesPage: SourcesPage | null;
+  /**
+   * The people without a page (content-people.ts), checked and approved like
+   * a page. Null when the data has no such list.
+   */
+  people: LoadedPeople | null;
   /** God and group pages by key: `<pantheon>/<id>`. */
   gods: Map<string, LoadedGodPage>;
   /** Glossary entries by id. */
@@ -226,6 +244,8 @@ export const DATA_FILES = {
   sources: "sources.yaml",
   /** Optional: a root without it has no Sources page (tools/lib/sources-page.ts). */
   sourcesPage: "sources-page.yaml",
+  /** Optional: the people without a page (tools/lib/content-people.ts). */
+  people: "people.yaml",
 } as const;
 
 /** Throws a `ContentError` that lists every problem of the model. */
@@ -245,7 +265,13 @@ export function pageKey(pantheon: string, id: string): string {
   return `${pantheon}/${id}`;
 }
 
-/** Finds a content file by key: `<pantheon>/<id>`, `glossary:<id>`, `image:<id>`, `page:<id>`, `data:sources-page`. */
+/** A person without a page, by the key their page would have. */
+export function personOf(model: ContentModel, key: string): Person | undefined {
+  const people = model.people?.people ?? {};
+  return Object.hasOwn(people, key) ? people[key] : undefined;
+}
+
+/** Finds a content file by key: `<pantheon>/<id>`, `glossary:<id>`, `image:<id>`, `page:<id>`, `data:sources-page`, `data:people`. */
 export function docByKey(
   model: ContentModel,
   key: string,
@@ -257,12 +283,14 @@ export function docByKey(
   if (key.startsWith("page:"))
     return model.plainPages.get(key.slice("page:".length));
   if (key === SOURCES_PAGE_KEY) return model.sourcesPage ?? undefined;
+  if (key === PEOPLE_KEY) return model.people ?? undefined;
   return model.gods.get(key);
 }
 
 /**
  * Every content file of the model that is checked and approved: pages,
- * glossary entries, images, plain pages and the Sources page.
+ * glossary entries, images, plain pages, the Sources page and the people
+ * without a page.
  */
 export function allDocs(model: ContentModel): ContentDoc[] {
   return [
@@ -271,6 +299,7 @@ export function allDocs(model: ContentModel): ContentDoc[] {
     ...model.images.values(),
     ...model.plainPages.values(),
     ...(model.sourcesPage === null ? [] : [model.sourcesPage]),
+    ...(model.people === null ? [] : [model.people]),
   ];
 }
 
@@ -345,6 +374,7 @@ export function pathOf(doc: ContentDoc, lang: string): string | null {
     case "sources-page":
       return `/${lang}/${SOURCES_SEGMENT}/`;
     case "image":
+    case "people":
       return null;
   }
 }

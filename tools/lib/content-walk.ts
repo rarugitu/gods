@@ -67,9 +67,10 @@ export function claimLists(doc: ContentDoc): ClaimList[] {
         }
       });
       break;
-    // Neither has a statement of its own.
+    // None has a sentence of its own.
     case "image":
     case "sources-page":
+    case "people":
       break;
   }
   return lists;
@@ -138,6 +139,18 @@ export function citables(doc: ContentDoc): Citable[] {
     });
   } else if (doc.fileType === "glossary") {
     out.push(...nameCitables(doc.original, doc.otherNames));
+  } else if (doc.fileType === "people") {
+    for (const [key, person] of Object.entries(doc.people)) {
+      (person.relatives ?? []).forEach((item, i) => {
+        out.push({
+          kind: "relative",
+          ref: item.id,
+          where: `person:${key}`,
+          path: ["people", key, "relatives", i],
+          item,
+        });
+      });
+    }
   }
   for (const list of claimLists(doc)) {
     list.claims.forEach((item, i) => {
@@ -239,6 +252,14 @@ export function textSites(doc: ContentDoc): TextSite[] {
     case "sources-page":
       plain(["title"], doc.title);
       sites.push(...sourcesPageSites(doc.views));
+      break;
+    case "people":
+      for (const [key, person] of Object.entries(doc.people)) {
+        plain(["people", key, "name"], person.name);
+        (person.relatives ?? []).forEach((relative, i) => {
+          plain(["people", key, "relatives", i, "name"], relative.name);
+        });
+      }
       break;
   }
   for (const list of claimLists(doc)) {

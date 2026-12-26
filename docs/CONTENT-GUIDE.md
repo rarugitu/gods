@@ -202,9 +202,22 @@ Violent and sexual myths are stated plainly and briefly, without graphic detail 
 1. The **main version** comes from the highest-ranked source that speaks to the point. It is stated plainly in the summary, the relatives or the myth, and cites that source first. A check enforces this.
 2. Each **alternative** goes into the Variants field as one or two sentences, attributed by name in the text and cited: "In Homer, X is the child of Z." Each entry says which statement on the page it differs from.
 3. An alternative for a **relative** is also recorded with that relative, because the family tree draws it as a dashed link (phase 2).
+   - One variant is one version of the family. Two alternatives that do not belong together (the father is X in one book, Y in another) are two variants.
+   - A relation is recorded on the pages of both gods. Where a limit or a good reason keeps it off one of them, the other says why (`oneSided`).
 4. Keep **at most five** variants. *(assumed)* First those about birth, parents, consorts and children; then death; then others, higher-ranked sources first. Lists of minor versions in a reference book are not copied out.
 5. Two passages of the **same work** that disagree are both cited, and the sentence says so.
 6. Do not blend. Never build one story from two versions.
+
+**What makes a relation** *(settled by the recommended option, 2026-12-26, after the review of the data for phase 2)*:
+
+- **"Father" in a hymn or a prayer** is a parent only when the passage tells of descent. A god who is praised as "father of the gods", or addressed as the son of several gods in one breath, has no parent by that line.
+- **Insults, and claims the source itself rejects,** make no relation. What Loki says of Freyja and Freyr, and what Saxo argues against, may be told in a sentence.
+- **The other parent of a child** is recorded with the child: the union it comes from, "none" where a source says that one parent bore it alone, "unknown" where the listed sources are silent.
+- **Order.** The children of one family stand in one order on every page, that of the highest-ranked list. For the children of Cronos it is Hesiod's (*Theogony* 453–458): Hestia, Demeter, Hera, Hades, Poseidon, Zeus.
+- **Typhaon and Typhoeus** are two: Smith says that Hesiod has two.
+- **An Egyptian text quoted in a modern book** has the rank of that book.
+
+**What makes a domain or a symbol:** a god has a domain when a source gives the god what the line `means` in `content/data/domains.yaml` says, and then on every page alike. A symbol is what a source gives the god as a sign or a steady attribute, not a thing used in one story. The same thing has the same id and the same name on every page.
 
 ## 8. Greek and Roman gods are kept apart; names in the text
 

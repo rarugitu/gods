@@ -135,6 +135,7 @@ function dataModel(root: string, listed: readonly Source[]): ContentModel {
     contentDir: CONTENT_DIR,
     ...data,
     sourcesPage: null,
+    people: null,
     defaultLanguage:
       data.languages.find((language) => language.default)?.code ?? "",
     sources,

@@ -245,6 +245,7 @@ export function sheetPath(doc: ContentDoc, lang: string): string {
     case "plain-page":
       return `pages/${doc.id}.${lang}.md`;
     case "sources-page":
+    case "people":
       return `data/${doc.id}.${lang}.md`;
   }
 }
@@ -283,6 +284,8 @@ export function docTitle(doc: ContentDoc, lang: string): string {
     case "plain-page":
     case "sources-page":
       return doc.title[lang] ?? doc.id;
+    case "people":
+      return "People without a page";
   }
 }
 
@@ -908,7 +911,8 @@ export function statementWords(
       const kind = escapeMarkdown(
         relationLabel(model, citable.item.kind, lang),
       );
-      return `${kind}: ${name === undefined ? missing : escapeMarkdown(name)}${refNote(context, view.doc, citable.item.ref, lang)}`;
+      const other = citable.item.otherParent;
+      return `${kind}: ${name === undefined ? missing : escapeMarkdown(name)}${refNote(context, view.doc, citable.item.ref, lang)}${other === undefined ? "" : ` · otherParent: ${code(other)}`}`;
     }
     case "name":
       return `${citable.ref === "original" ? "Original form" : "Other spelling"}: ${nameForm(model, citable.item)}`;

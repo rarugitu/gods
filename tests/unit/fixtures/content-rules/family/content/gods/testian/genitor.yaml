@@ -1,0 +1,56 @@
+id: genitor
+pantheon: testian
+type: god
+name: { en: Genitor, pl: Genitor }
+relatives:
+  - id: union
+    kind: consort
+    name: { en: Genitrix, pl: Genitrix }
+    ref: genitrix
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+  - id: kid
+    kind: child
+    name: { en: Natus, pl: Natus }
+    ref: natus
+    otherParent: union
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+  - id: lone
+    kind: child
+    name: { en: Solus, pl: Solus }
+    ref: solus
+    otherParent: none
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.
+summary:
+  - id: s1
+    text:
+      en: Genitor is one of the sample family.
+      pl: Genitor należy do rodziny na próbę.
+    cites:
+      - source: testament
+        work: trials
+        passage: "1"
+        volume: testament-1
+        pages: [1]
+        quotes:
+          - text: Protos begat them both before the first trial was run.

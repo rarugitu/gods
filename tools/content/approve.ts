@@ -68,6 +68,8 @@ function withDoc(model: ContentModel, doc: ContentDoc): ContentModel {
       };
     case "sources-page":
       return { ...model, sourcesPage: doc };
+    case "people":
+      return { ...model, people: doc };
   }
 }
 

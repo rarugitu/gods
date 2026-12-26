@@ -1,127 +1,323 @@
 # The domains a god can have, for the page and the filters. The order of
 # this file is the display order. The list is short on purpose: a domain is
 # added when a page needs it and a source supports it.
+#
+# label  the name of the domain, as the page and the filters print it
+# means  what it covers, in one line. A god has the domain when a source gives
+#        the god what this line says, on whatever page the god is: two gods
+#        whose sources say the same have the same domain
 sky:
   label: { en: Sky, pl: Niebo }
+  means:
+    en: "the sky itself, or rule over it"
+    pl: "samo niebo albo władza nad nim"
 sun:
   label: { en: Sun, pl: Słońce }
+  means:
+    en: "the sun itself, or its light and heat"
+    pl: "samo słońce albo jego światło i żar"
 moon:
   label: { en: Moon, pl: Księżyc }
+  means:
+    en: "the moon itself, or its light"
+    pl: "sam księżyc albo jego światło"
 sea:
   label: { en: Sea, pl: Morze }
+  means:
+    en: "the sea, its waves, and those who sail on it"
+    pl: "morze, jego fale i ci, którzy po nim żeglują"
 earthquakes:
   label: { en: Earthquakes, pl: Trzęsienia ziemi }
+  means:
+    en: "the shaking of the earth"
+    pl: "drżenie ziemi"
 horses:
   label: { en: Horses, pl: Konie }
+  means:
+    en: "horses, their taming and their races"
+    pl: "konie, ich oswajanie i wyścigi"
 war:
   label: { en: War, pl: Wojna }
+  means:
+    en: "battle, warriors and victory"
+    pl: "bitwa, wojownicy i zwycięstwo"
 courage:
   label: { en: Courage, pl: Odwaga }
+  means:
+    en: "boldness in danger, given or shown"
+    pl: "śmiałość w niebezpieczeństwie, dawana lub okazywana"
 archery:
   label: { en: Archery, pl: Łucznictwo }
+  means:
+    en: "the bow and its use"
+    pl: "łuk i władanie nim"
 hunting:
   label: { en: Hunting, pl: Łowy }
+  means:
+    en: "the chase, and those who hunt"
+    pl: "polowanie i ci, którzy polują"
 wild-animals:
   label: { en: Wild animals, pl: Dzikie zwierzęta }
+  means:
+    en: "the beasts of the wild and power over them"
+    pl: "dzikie zwierzęta i władza nad nimi"
 love:
   label: { en: Love, pl: Miłość }
+  means:
+    en: "love and desire between people or gods"
+    pl: "miłość i pożądanie między ludźmi lub bogami"
 beauty:
   label: { en: Beauty, pl: Piękno }
+  means:
+    en: "the god’s own beauty, or beauty given to others"
+    pl: "piękno samego bóstwa albo dawane innym"
 marriage:
   label: { en: Marriage, pl: Małżeństwo }
+  means:
+    en: "weddings and married life"
+    pl: "zaślubiny i życie małżeńskie"
 childbirth:
   label: { en: Childbirth, pl: Porody }
+  means:
+    en: "help for women who give birth"
+    pl: "pomoc rodzącym kobietom"
 motherhood:
   label: { en: Motherhood, pl: Macierzyństwo }
+  means:
+    en: "the god as a mother, and as an example of one"
+    pl: "bóstwo jako matka i jej wzór"
 wisdom:
   label: { en: Wisdom, pl: Mądrość }
+  means:
+    en: "knowledge and good counsel"
+    pl: "wiedza i dobra rada"
 writing:
   label: { en: Writing, pl: Pismo }
+  means:
+    en: "script, scribes and records"
+    pl: "pismo, pisarze i zapisy"
 harvest:
   label: { en: Harvest, pl: Plony }
+  means:
+    en: "the crop in the field and its yield"
+    pl: "zboże na polu i plon"
 farming:
   label: { en: Farming, pl: Rolnictwo }
+  means:
+    en: "ploughing, sowing and other work on the land"
+    pl: "orka, siew i inna praca na roli"
 plants:
   label: { en: Plant life, pl: Roślinność }
+  means:
+    en: "everything that grows, wild or sown"
+    pl: "wszystko, co rośnie, dzikie i siane"
 fertility:
   label: { en: Fertility, pl: Płodność }
+  means:
+    en: "the bearing of young and of fruit by people, animals and the land"
+    pl: "płodność ludzi, zwierząt i ziemi"
 mysteries:
   label: { en: Mysteries, pl: Misteria }
+  means:
+    en: "secret rites for the initiated"
+    pl: "tajemne obrzędy dla wtajemniczonych"
 prophecy:
   label: { en: Prophecy, pl: Wróżby i proroctwa }
+  means:
+    en: "oracles and the telling of what is to come"
+    pl: "wyrocznie i zapowiadanie przyszłości"
 healing:
   label: { en: Healing, pl: Uzdrawianie }
+  means:
+    en: "the cure of illness and wounds"
+    pl: "leczenie chorób i ran"
 music:
   label: { en: Music, pl: Muzyka }
+  means:
+    en: "song, dance and instruments"
+    pl: "śpiew, taniec i instrumenty"
 underworld:
   label: { en: Underworld, pl: Świat podziemny }
+  means:
+    en: "the land of the dead as a place that is ruled"
+    pl: "kraina zmarłych jako miejsce, którym się włada"
 dead:
   label: { en: The dead, pl: Zmarli }
+  means:
+    en: "the dead themselves: receiving, guiding or caring for them"
+    pl: "sami zmarli: przyjmowanie ich, prowadzenie i opieka nad nimi"
 wealth:
   label: { en: Wealth, pl: Bogactwo }
+  means:
+    en: "riches, owned or given"
+    pl: "bogactwa, posiadane lub dawane"
 hearth:
   label: { en: Hearth, pl: Ognisko domowe }
+  means:
+    en: "the fire of the home and of the city, as the centre of both"
+    pl: "ogień domu i miasta jako ich środek"
 craft:
   label: { en: Craft, pl: Rzemiosło }
+  means:
+    en: "the work of the hands, from weaving to the forge"
+    pl: "praca rąk, od tkactwa po kuźnię"
 fire:
   label: { en: Fire, pl: Ogień }
+  means:
+    en: "fire itself, as a force or a tool"
+    pl: "sam ogień, jako siła albo narzędzie"
 wine:
   label: { en: Wine, pl: Wino }
+  means:
+    en: "the vine and its drink"
+    pl: "winorośl i napój z niej"
 frenzy:
   label: { en: Frenzy, pl: Szał }
+  means:
+    en: "madness and ecstasy sent by the god"
+    pl: "szał i uniesienie zsyłane przez bóstwo"
 theatre:
   label: { en: Theatre, pl: Teatr }
+  means:
+    en: "plays and their performance"
+    pl: "sztuki teatralne i ich wystawianie"
 cities:
   label: { en: Cities, pl: Miasta }
+  means:
+    en: "the guarding of a city"
+    pl: "strzeżenie miasta"
+creation:
+  label: { en: Creation, pl: Stworzenie }
+  means:
+    en: "the making of the world, of gods or of people"
+    pl: "stworzenie świata, bogów albo ludzi"
 beginnings:
   label: { en: Beginnings, pl: Początki }
+  means:
+    en: "the start of a year, a day or an undertaking"
+    pl: "początek roku, dnia albo przedsięwzięcia"
 doorways:
   label: { en: Doors and gates, pl: Drzwi i bramy }
+  means:
+    en: "doors, gates and passages"
+    pl: "drzwi, bramy i przejścia"
 thunder:
   label: { en: Thunder and lightning, pl: Grom i błyskawica }
+  means:
+    en: "thunder, lightning and the storm that brings them"
+    pl: "grom, błyskawica i burza, która je niesie"
 kingship:
   label: { en: Kingship, pl: Władza królewska }
+  means:
+    en: "rule as king or queen, over gods or people, or the giving of it"
+    pl: "władza królewska nad bogami lub ludźmi albo jej nadawanie"
 justice:
   label: { en: Justice, pl: Sprawiedliwość }
+  means:
+    en: "judgment, and right done to people"
+    pl: "sąd i oddawanie ludziom sprawiedliwości"
 truth:
   label: { en: Truth and order, pl: Prawda i ład }
+  means:
+    en: "truth, and the right order of the world"
+    pl: "prawda i właściwy ład świata"
 laws:
   label: { en: Laws, pl: Prawa }
+  means:
+    en: "the giving of laws"
+    pl: "nadawanie praw"
 hospitality:
   label: { en: Hospitality, pl: Gościnność }
+  means:
+    en: "the bond between guest and host"
+    pl: "więź gościa i gospodarza"
 messages:
   label: { en: Messages, pl: Poselstwa }
+  means:
+    en: "carrying the word of the gods"
+    pl: "przekazywanie słów bogów"
 travel:
   label: { en: Travel, pl: Podróże }
+  means:
+    en: "roads and those on them"
+    pl: "drogi i ci, którzy nimi idą"
 trade:
   label: { en: Trade, pl: Handel }
+  means:
+    en: "buying, selling and gain"
+    pl: "kupno, sprzedaż i zysk"
 herds:
   label: { en: Herds, pl: Stada }
+  means:
+    en: "cattle, sheep and other flocks"
+    pl: "bydło, owce i inne stada"
 theft:
   label: { en: Theft, pl: Kradzież }
+  means:
+    en: "stealing and thieves"
+    pl: "kradzież i złodzieje"
 poetry:
   label: { en: Poetry, pl: Poezja }
+  means:
+    en: "verse and the skill of making it"
+    pl: "wiersze i sztuka ich układania"
 magic:
   label: { en: Magic, pl: Magia }
+  means:
+    en: "spells and words of power"
+    pl: "zaklęcia i słowa mocy"
 strength:
   label: { en: Strength, pl: Siła }
+  means:
+    en: "great force of the body"
+    pl: "wielka siła ciała"
 protection:
   label: { en: Protection, pl: Opieka }
+  means:
+    en: "shielding gods, people or the dead from harm"
+    pl: "osłanianie bogów, ludzi lub zmarłych od złego"
 cunning:
   label: { en: Cunning and deceit, pl: Spryt i podstęp }
+  means:
+    en: "tricks and lies"
+    pl: "podstępy i kłamstwa"
 weather:
   label: { en: Weather, pl: Pogoda }
+  means:
+    en: "rain, sunshine and wind"
+    pl: "deszcz, słoneczna pogoda i wiatr"
 peace:
   label: { en: Peace, pl: Pokój }
+  means:
+    en: "peace among people"
+    pl: "pokój między ludźmi"
 skiing:
   label: { en: Skiing, pl: Narciarstwo }
+  means:
+    en: "travel on skis"
+    pl: "jazda na nartach"
 youth:
   label: { en: Youth, pl: Młodość }
+  means:
+    en: "staying or becoming young"
+    pl: "zachowanie lub odzyskanie młodości"
 eloquence:
   label: { en: Eloquence, pl: Krasomówstwo }
+  means:
+    en: "skill in speech"
+    pl: "biegłość w mowie"
 watch:
   label: { en: Keeping watch, pl: Straż }
+  means:
+    en: "guarding a place and giving the alarm"
+    pl: "pilnowanie miejsca i wszczynanie alarmu"
 desert:
   label: { en: Desert, pl: Pustynia }
+  means:
+    en: "the dry land beyond the fields"
+    pl: "sucha ziemia za polami uprawnymi"
 embalming:
   label: { en: Embalming, pl: Balsamowanie }
+  means:
+    en: "the preparation of a body for burial"
+    pl: "przygotowanie ciała do pogrzebu"

@@ -90,7 +90,7 @@ sky:
   label: { en: Sky, pl: Niebo }
 ```
 
-- `domains.yaml`: what a god can be the god of, for the page and the filters. Kept short; a domain is added when a page needs it.
+- `domains.yaml`: what a god can be the god of, for the page and the filters. Kept short; a domain is added when a page needs it. Beside its `label`, each has `means`: one line that says what it covers.
 - `glossary-kinds.yaml`: `being`, `person`, `place`, `object`, `event`.
 - `foreign-languages.yaml`: language tags for names and words that are in no language of the site (`grc`, `la`, `non`). The key is a BCP 47 tag; a script can be part of it (`grc-Latn`). The site marks such words with the tag in the HTML. The codes of `languages.yaml` are valid tags too.
 
@@ -103,12 +103,39 @@ parent:
 child:
   label: { en: Children, pl: Dzieci }
   inverse: parent
+  otherParent: consort # only on the kind that leads to a child: the kind that `otherParent` of such a relative names
 sibling:
   label: { en: Siblings, pl: Rodzeństwo }
   inverse: sibling # a kind may be its own inverse
 ```
 
 Two kinds that are each other's inverse must name each other.
+
+### `people.yaml`: the people without a page
+
+Whom the pages name as relatives, and who have no page and no glossary entry. The list gives each of them one id: two pages mean the same person by the same `ref`, and two people of one name stay two.
+
+```yaml
+people:
+  testian/protos: # the key their page would have
+    name: { en: Protos, pl: Protos } # as every page prints it
+    is: unnamed # optional: `group` (several under one name) or `unnamed` (the sources give no name)
+    distinct: The father of Testus; not the river of that name. # optional: who this is, where a name is used twice
+    relatives: # optional: relations that no page can hold, those to another person of the list first of all
+      - id: protos-father # unique in the file
+        kind: parent
+        name: { en: Archos, pl: Archos }
+        ref: testian/archos # needed here, and with its pantheon
+        cites: [ … ]
+        check: { … }
+checked: { … } # section 10
+approvals: { … }
+```
+
+- A relative refers to such a person as to a page: `ref: protos`, or `ref: testian/protos` from another pantheon. The site shows plain text. When the person gets a page, the entry leaves the list and no `ref` changes.
+- The list holds the main version only: a relation in it has no `variant`.
+- The file is checked, stamped and approved like a page, under the key `data:people`.
+- A root without the file has no such list, and the rules that need one do not run.
 
 ### `licences.yaml`, `sections.yaml`
 
@@ -438,6 +465,13 @@ relatives:
     name: { en: Nulla, pl: Nulla }
     ref: nulla # no page yet: plain text until there is one
     variant: mother-nulla # this relation belongs to that variant, not to the main version
+    oneSided: The page of Nulla has five variants already. # optional: why the page of the relative does not record the relation; not shown
+    cites: [ … ]
+  - id: rel-filius
+    kind: child
+    name: { en: Filius, pl: Filius }
+    ref: filius
+    otherParent: rel-uxor # the id of a union in this file, or `none`, or `unknown`
     cites: [ … ]
 
 summary: # claims (section 5); at least one
@@ -457,6 +491,7 @@ variants: # versions that differ from the main one
   - id: keeper-testia
     of: s1 # the id of the claim, myth, symbol or relative of the main version it differs from
     title: { en: Testia as the keeper, pl: Testia jako strażniczka } # optional
+    noRelative: Nobody is added; the version only leaves the father out. # optional: why no relative carries a variant that is about one; not shown
     claims:
       - id: v1
         text: { … }
@@ -480,7 +515,20 @@ Rules the format check enforces:
 - **Relatives.** `name` is always given, so the page reads the same before and after the relative gets a page. When `ref` leads to a file that exists, the name must be that file's main name in each language. `ref` is a god or group page or a glossary entry.
 - **Symbols.** A symbol may have a `ref` too, to a glossary entry only (`glossary:<id>`). It is held to the same rule: when the entry exists, the name of the symbol must be the entry's term in each language; when it does not, the reference is listed as a note and the name is plain text until it does. The site and the review sheet show it as a link. A page that names an entry this way refers to it, as one whose sentence links to it does, so the entry may be approved `with` that page.
 - **Variants.** `of` names something of the main version: not a variant, not a claim inside one, not a relative marked with a `variant`. "The main version cites the highest-ranked source" is then a comparison of two sets of citations: those of what `of` names (for a myth, all its claims) and those of the variant's own claims and of the relatives marked with it. The loader gives both sets (`variantTargets`, `variantStatements`, `bestRank`).
+- **The other parent.** `otherParent` stands on a child alone. It names the union (a relative of the kind `consort`) that the child comes from; `none` is a birth from one parent alone, as a listed source tells it; `unknown` says that the listed sources name no other parent. A union marked with a `variant` serves only a child of the same variant.
 - **Family trees** (phase 2) read `relatives`: the entries without `variant` are the main line, those with one are the other versions, each with its source.
+
+Rules the content check enforces, because the trees and the comparison read the pages together (`tools/lib/content-rules-relations.ts`):
+
+- **A relation is read from both pages.** Each relation to a god with a page has its inverse there, and it is of the main version on both or of a variant on both. Where one page does not record it, the other says why in `oneSided`; the relation counts all the same.
+- **Every child says who its other parent is,** and the page of the child, or of the other parent, says the same.
+- **One variant is one version of the family.** It gives at most two parents, and two parents with pages have a union on one of the two pages. Two separate alternatives are two variants.
+- **A variant about a relative** is carried by a relative with its id, or says in `noRelative` why there is none.
+- **Every relative has a `ref`:** to a page, a glossary entry or a person of `people.yaml`. One name is one person, unless `distinct` says otherwise.
+- **A glossary entry lists the pantheon** of every page that refers to it.
+
+The rest of what the format check enforces:
+
 - **The first sentence of `summary`** is also the description in the head of the page, which a search engine may show: plain text, without its links and marks.
 - **The page template** is: `original`, `otherNames`, `domains`, `symbols`, `relatives`, `myths`, `variants`, `image`, and the `sections` its pantheon lists in `pantheons.yaml`. `name` and `summary` are always needed. A part is either filled or listed in `notKnown`, never both; a part that is neither is *missing* and the page is not done (`templateStatus`). The site prints "not known from the sources" for a part listed in `notKnown`.
 - **Names of the other pantheon.** In sentences, titles, and the names of symbols and relatives, a name that belongs only to a god of a pantheon paired with the page's own is a warning (`name-other-pantheon`, from the content check). Two pantheons are paired by the relatives that lead from one to the other. The names come from the pages and from the name map (`sources/names/`), with the inflected forms these give; a form that no data gives is not found. No finding: a name both pantheons share, the page's own names and `otherNames`, a relative of the kind that pairs the two, a reference to that god's page, the title of a work (`*…*`) and a quote.

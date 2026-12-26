@@ -245,6 +245,9 @@ export function visibleContent(
           name: inLanguage(entry.name, lang),
           ref: entry.ref ?? null,
           variant: entry.variant ?? null,
+          ...(entry.otherParent === undefined
+            ? {}
+            : { otherParent: entry.otherParent }),
           cites: visibleCites(entry.cites, cover),
         })),
         summary: visibleClaims(doc.summary, cover),
@@ -308,6 +311,22 @@ export function visibleContent(
           type: block.type,
           text: inLanguage(block.text, lang),
           claims: visibleClaims(block.claims, cover),
+        })),
+      };
+    case "people":
+      return {
+        ...head,
+        people: Object.entries(doc.people).map(([key, person]) => ({
+          key,
+          name: inLanguage(person.name, lang),
+          is: person.is ?? null,
+          relatives: (person.relatives ?? []).map((entry) => ({
+            id: entry.id,
+            kind: entry.kind,
+            name: inLanguage(entry.name, lang),
+            ref: entry.ref ?? null,
+            cites: visibleCites(entry.cites, cover),
+          })),
         })),
       };
     case "sources-page":
@@ -392,6 +411,10 @@ export function checkedContent(citable: Citable, lang: string): Json {
         name: inLanguage(citable.item.name, lang),
         ref: citable.item.ref ?? null,
         variant: citable.item.variant ?? null,
+        // Only where there is one, as with the reference of a symbol.
+        ...(citable.item.otherParent === undefined
+          ? {}
+          : { otherParent: citable.item.otherParent }),
         cites: checkedCites(citable.item.cites, lang),
       };
     case "name":

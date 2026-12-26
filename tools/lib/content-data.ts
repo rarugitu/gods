@@ -10,6 +10,7 @@ import type { z } from "zod";
 import { markInPlainText } from "./content-inline.ts";
 import { DATA_DIR, DATA_FILES, OWN_ADDRESSES } from "./content-model.ts";
 import type {
+  Domain,
   Labelled,
   Language,
   Licence,
@@ -167,7 +168,7 @@ function checkKeys(
 interface Data {
   languages: Language[];
   pantheons: Pantheon[];
-  domains: Labelled[];
+  domains: Domain[];
   relations: RelationKind[];
   glossaryKinds: Labelled[];
   foreignLanguages: Labelled[];
@@ -347,7 +348,7 @@ export function loadData(
   }
   const labelled = (
     name: string,
-    schema: typeof DomainsFileSchema,
+    schema: typeof GlossaryKindsFileSchema,
     target: Labelled[],
   ): void => {
     const { parsed, add } = read(name, schema, ID_PATTERN, ID_EXPECTED);
@@ -356,7 +357,19 @@ export function loadData(
       target.push({ id, label: entry.label });
     }
   };
-  labelled(DATA_FILES.domains, DomainsFileSchema, data.domains);
+  {
+    const { parsed, add } = read(
+      DATA_FILES.domains,
+      DomainsFileSchema,
+      ID_PATTERN,
+      ID_EXPECTED,
+    );
+    for (const [id, entry] of Object.entries(parsed ?? {})) {
+      checkLabels(context, add, [id, "label"], entry.label);
+      checkLabels(context, add, [id, "means"], entry.means);
+      data.domains.push({ id, label: entry.label, means: entry.means });
+    }
+  }
   labelled(
     DATA_FILES.glossaryKinds,
     GlossaryKindsFileSchema,
@@ -398,7 +411,22 @@ export function loadData(
           `the inverse of "${id}" is "${entry.inverse}", but the inverse of "${entry.inverse}" is "${inverse.inverse}"; the two must name each other`,
         );
       }
-      data.relations.push({ id, label: entry.label, inverse: entry.inverse });
+      const kind: RelationKind = {
+        id,
+        label: entry.label,
+        inverse: entry.inverse,
+      };
+      if (entry.otherParent !== undefined) {
+        kind.otherParent = entry.otherParent;
+        if (all[entry.otherParent] === undefined) {
+          add(
+            "reference",
+            [id, "otherParent"],
+            `unknown kind of relation "${entry.otherParent}" (known: ${listOf(Object.keys(all))})`,
+          );
+        }
+      }
+      data.relations.push(kind);
     }
   }
   {

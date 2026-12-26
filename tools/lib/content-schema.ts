@@ -11,6 +11,7 @@
 
 import { z } from "zod";
 
+import type { PeopleFile } from "./content-people.ts";
 import type { SourcesPage } from "./sources-page.ts";
 
 // ---------------------------------------------------------------------------
@@ -255,10 +256,21 @@ export const RelativeEntrySchema = z.strictObject({
   ref: line.optional(),
   /** The id of the variant this relation belongs to; left out for the main version. */
   variant: id.optional(),
+  /**
+   * Who the second of the parents is: the id of a relative of this file
+   * (of the kind that relations.yaml names), `none` for a birth from one
+   * of them alone, `unknown` when the listed sources name nobody else.
+   */
+  otherParent: id.optional(),
+  /** Why the page of the relative does not record the same relation. Not shown. */
+  oneSided: line.optional(),
   cites,
   check: CheckSchema.optional(),
   flags,
 });
+
+/** What `otherParent` may say besides the id of a relative. */
+export const otherParentValues = ["none", "unknown"] as const;
 
 const claims = z.array(ClaimSchema).min(1);
 
@@ -273,6 +285,8 @@ export const VariantSchema = z.strictObject({
   /** The id of the claim, myth, symbol or relative this version differs from. */
   of: id,
   title: langLines.optional(),
+  /** Why no relative carries this variant, though it is about a relation. Not shown. */
+  noRelative: line.optional(),
   claims,
 });
 
@@ -468,7 +482,14 @@ export const PantheonsFileSchema = z.record(
 
 const labelled = z.strictObject({ label: langLines });
 
-export const DomainsFileSchema = z.record(z.string(), labelled);
+export const DomainsFileSchema = z.record(
+  z.string(),
+  z.strictObject({
+    label: langLines,
+    /** What the domain covers, in one line: when a god has it and when not. */
+    means: langLines,
+  }),
+);
 export const GlossaryKindsFileSchema = z.record(z.string(), labelled);
 export const ForeignLanguagesFileSchema = z.record(z.string(), labelled);
 
@@ -479,6 +500,11 @@ export const RelationsFileSchema = z.record(
     label: langLines,
     /** The kind seen from the other side. */
     inverse: id,
+    /**
+     * Only for the kind that leads to the children of a god: the kind of the relatives
+     * that `otherParent` of such an entry may name.
+     */
+    otherParent: id.optional(),
   }),
 );
 
@@ -545,14 +571,15 @@ export type SourceLabelsFile = z.infer<typeof SourceLabelsFileSchema>;
 // What the loader returns for each content file
 
 export type FileType =
-  "god-page" | "glossary" | "image" | "plain-page" | "sources-page";
+  "god-page" | "glossary" | "image" | "plain-page" | "sources-page" | "people";
 
 export interface Loaded<T extends FileType> {
   fileType: T;
   /**
    * The key of the file among all content: `<pantheon>/<id>` for a god or
    * group page, `glossary:<id>`, `image:<id>`, `page:<id>`; for the texts of
-   * the Sources page, `data:sources-page`.
+   * the Sources page, `data:sources-page`; for the people without a page,
+   * `data:people`.
    */
   key: string;
   /** The file, relative to the project root, with forward slashes. */
@@ -574,13 +601,15 @@ export type LoadedImage = ImageRecord &
     fileSha256: string | null;
   };
 export type LoadedPlainPage = PlainPage & Loaded<"plain-page">;
+export type LoadedPeople = PeopleFile & Loaded<"people"> & { id: string };
 
 export type ContentDoc =
   | LoadedGodPage
   | LoadedGlossaryEntry
   | LoadedImage
   | LoadedPlainPage
-  | SourcesPage;
+  | SourcesPage
+  | LoadedPeople;
 
 // ---------------------------------------------------------------------------
 // Things that carry citations

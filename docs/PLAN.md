@@ -224,6 +224,17 @@ Decision 11 in section 12. The work of E2 to E5 is done on one branch and merged
 | E4 | **Pages.** The chain of section 7 for the 14 gods, their images and glossary entries, and the introduction. Osiris first, then rounds of four or five | Every file is approved by the checks in both languages | L | done |
 | E5 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | done: the owner merged pull request 11 on 2026-12-25, which is the final yes; the release gets the tag `v1.1.0` |
 
+### Phase 2: family trees and compare
+
+Decision 13 in section 12. P2.1 comes first because the trees and the comparison read the relations, domains and symbols of all pages together. Each task has its own branch and pull request.
+
+| ID | Task | Done when | Size | Status |
+|---|---|---|---|---|
+| P2.1 | **Plan and data check.** The review of the data of the 56 pages (2026-12-25): settle its questions D1 to D11, extend the format (people without a page, the other parent, reasons for one-sided relations, a definition for each domain), add its six checks, correct its findings on the pages | Every finding of the review is corrected or answered with a reason; the new rules find nothing; every changed file is approved by the checks in both languages | L | doing |
+| P2.2 | **Family trees.** One per pantheon, from the relations of both pages. The main line follows the highest-ranked source; other versions are dashed links with their source; a text version. A second relation between two gods is a link of its own. A circle (Egyptian: Ra, Nut and Shu) is cut where the lower-ranked link closes it, and the page says so; the legend says that an Egyptian text quoted in a modern book has that book's rank | The owner picks one of two designs, shown at phone and desktop width; browser and accessibility tests pass in both languages | L | todo |
+| P2.3 | **Compare.** Two or three gods side by side with their cited facts. Pairings are suggested only where a listed source makes them, from both sides of a recorded counterpart, with the passage that makes the pairing; for other gods free choice. Domains are compared as lists by id, symbols never by raw id or name; an empty field has a designed cell; the row of unions and marriages is headed "Unions" | Browser and accessibility tests pass in both languages | M | todo |
+| P2.4 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | todo |
+
 ## 7. The content chain for one page
 
 | Step | Who | Works from | Produces | Must pass |
@@ -264,6 +275,7 @@ Added by this plan:
 - The Sources page agrees with `SOURCES.md`.
 - The accessibility test passes on every page type, and the test searches pass. The review by hand is in [`ACCESSIBILITY.md`](ACCESSIBILITY.md).
 - No page loads more than its type may (`DESIGN.md`, section 6).
+- The pages agree on who is whose relative: both sides of a relation, the other parent of a child, one id for each person without a page, one variant for one version of the family (`CONTENT-FORMAT.md`, section 6).
 - A warning, not a failure: a Roman god's name on a Greek page outside quotes and name lists, and the reverse.
 
 ## 9. What the owner does
@@ -326,3 +338,4 @@ Decided on 2026-12-23, unless the row gives another date.
 | 10 | Final yes to phase 1 (2026-12-25) | "yes, release it". The release switch is on; all 42 pages go public together |
 | 11 | Egyptian gods (2026-12-25) | "before phase 2, I'd like to have Egyptian gods". They are phase 1b in the PRD. The books that pass the public-domain rule are added to `SOURCES.md` |
 | 12 | Auto-merge (2026-12-25) | "Please do auto merge on from the next PR onward". Every pull request after number 11 has auto-merge on. The rules of `main` still ask for a green `ci` and the owner's approval |
+| 13 | Phase 2 begins with the data (2026-12-26) | The owner had the data of the 56 pages reviewed and said: "read it, and act on it". The recommended answers to its questions D1 to D11 are taken; they stand in `CONTENT-FORMAT.md` (section 6), in `CONTENT-GUIDE.md` (section 7) and in the tasks P2.2 and P2.3 |

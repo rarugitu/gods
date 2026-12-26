@@ -70,6 +70,10 @@ const SISTERS = "content/gods/testian/sample-sisters.yaml";
 const MOCKISH_TESTUS = "content/gods/mockish/testus.yaml";
 const MOCKUS = "content/gods/mockish/mockus.yaml";
 const MOUNTAIN = "content/glossary/mock-mountain.yaml";
+const GENITOR = "content/gods/testian/genitor.yaml";
+const GENITRIX = "content/gods/testian/genitrix.yaml";
+const NATUS = "content/gods/testian/natus.yaml";
+const PEOPLE = "content/data/people.yaml";
 const STATUE = "content/images/testus-statue.yaml";
 const LAMP = "content/images/testia-lamp.yaml";
 const ABOUT = "content/pages/about.yaml";
@@ -2276,6 +2280,245 @@ const CASES: Case[] = [
         throw new NamesError(["a fault"]);
       },
     }),
+  },
+  // --- 9. The relations of the pages agree --------------------------------
+  {
+    name: "a relation that the page of the relative does not record",
+    code: "relation-one-sided",
+    file: GENITRIX,
+    severity: "error",
+    message:
+      /^"testian\/natus" does not list "testian\/genitrix" as "parent": record the relation there too, or say here in "oneSided" why it is not$/,
+    path: "relatives[1]",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, NATUS, swap("ref: genitrix\n", "ref: altera\n"));
+      edit(
+        root,
+        NATUS,
+        swap("en: Genitrix, pl: Genitrix", "en: Altera, pl: Altera"),
+      );
+    },
+  },
+  {
+    name: "a reason for a one-sided relation that both pages record",
+    code: "relation-one-sided",
+    file: GENITRIX,
+    severity: "error",
+    message: /^"testian\/natus" does record the relation: take "oneSided" out$/,
+    path: "relatives[1].oneSided",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(
+        root,
+        GENITRIX,
+        swap(
+          "otherParent: union\n",
+          "otherParent: union\n    oneSided: An invented reason.\n",
+        ),
+      );
+    },
+  },
+  {
+    name: "a relation of the main version here and of a variant there",
+    code: "relation-status",
+    file: GENITRIX,
+    severity: "error",
+    message:
+      /^the relation is of the main version here and of a variant on "testian\/natus"$/,
+    path: "relatives[1]",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, NATUS, swap("    of: mother\n", "    of: father\n"));
+      edit(
+        root,
+        NATUS,
+        swap("ref: genitrix\n", "ref: genitrix\n    variant: v-birth\n"),
+      );
+    },
+  },
+  {
+    name: "a child without a word on its other parent",
+    code: "relation-other-parent",
+    file: GENITOR,
+    severity: "error",
+    message: /^"lone" does not say who the second of the parents is/,
+    path: "relatives[2]",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, GENITOR, swap("    otherParent: none\n", ""));
+    },
+  },
+  {
+    name: "a child of one parent alone whose page names two",
+    code: "relation-other-parent",
+    file: GENITOR,
+    severity: "error",
+    message:
+      /^"none", but "testian\/natus" names two parents in the main version, the second as "mother"$/,
+    path: "relatives[1].otherParent",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, GENITOR, swap("otherParent: union", "otherParent: none"));
+    },
+  },
+  {
+    name: "a child without a page that the other parent does not record",
+    code: "relation-other-parent",
+    file: GENITOR,
+    severity: "error",
+    message:
+      /^"otherParent" is "testian\/genitrix" here, and that page does not record "testian\/solus"/,
+    path: "relatives[2].otherParent",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, GENITOR, swap("otherParent: none", "otherParent: union"));
+    },
+  },
+  {
+    name: "one variant with two parents who are no couple",
+    code: "relation-couple",
+    file: NATUS,
+    severity: "error",
+    message:
+      /^the variant "v-birth" joins "testian\/testia" and "testian\/testus", and neither page records a union of the two/,
+    path: "relatives[2]",
+    overlay: "family",
+    breakIt: (root) => {
+      const entry = (id: string, name: string): string =>
+        `  - id: ${id}\n    kind: parent\n    name: { en: ${name} }\n    ref: ${name.toLowerCase()}\n    variant: v-birth\n    cites:\n      - source: testament\n        work: trials\n        passage: "1"\n        volume: testament-1\n        pages: [1]\n`;
+      edit(
+        root,
+        NATUS,
+        swap("  - id: father\n", `${entry("one", "Testia")}  - id: father\n`),
+      );
+      edit(
+        root,
+        NATUS,
+        swap("  - id: mother\n", `${entry("two", "Testus")}  - id: mother\n`),
+      );
+      edit(
+        root,
+        NATUS,
+        swap("    ref: altera\n    variant: v-birth\n", "    ref: altera\n"),
+      );
+      edit(root, NATUS, (text) =>
+        text.replaceAll(/, pl: \w+ }/g, " }").replaceAll(/^ +pl: .*\n/gm, ""),
+      );
+    },
+  },
+  {
+    name: "a variant about a relative that no relative carries",
+    code: "variant-relative",
+    file: NATUS,
+    severity: "error",
+    message:
+      /^the variant "v-birth" is about the relative "mother", but no relative carries it/,
+    path: "variants[0]",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, NATUS, swap("    variant: v-birth\n", ""));
+    },
+    pass: {
+      change: (root) => {
+        edit(root, NATUS, swap("    variant: v-birth\n", ""));
+        edit(
+          root,
+          NATUS,
+          swap(
+            "    of: mother\n",
+            "    of: mother\n    noRelative: An invented reason.\n",
+          ),
+        );
+      },
+    },
+  },
+  {
+    name: "a relative who is neither a page nor an entry nor a person of the list",
+    code: "relative-person",
+    file: GENITOR,
+    severity: "error",
+    message: /^"lone" has no "ref"/,
+    path: "relatives[2]",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(root, GENITOR, swap("    ref: solus\n", ""));
+    },
+  },
+  {
+    name: "two people of one name with no word on who is who",
+    code: "person-name",
+    file: PEOPLE,
+    severity: "error",
+    message: /^"Solus" is also the name of "testian\/solus"/,
+    path: "people.testian/altera",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(
+        root,
+        PEOPLE,
+        swap("en: Altera, pl: Altera", "en: Solus, pl: Solus"),
+      );
+      edit(root, NATUS, swap("en: Altera, pl: Altera", "en: Solus, pl: Solus"));
+    },
+    pass: {
+      change: (root) => {
+        for (const name of ["altera", "solus"]) {
+          edit(
+            root,
+            PEOPLE,
+            swap(
+              `  testian/${name}:\n`,
+              `  testian/${name}:\n    distinct: An invented word on ${name}.\n`,
+            ),
+          );
+        }
+        edit(
+          root,
+          PEOPLE,
+          swap("en: Altera, pl: Altera", "en: Solus, pl: Solus"),
+        );
+        edit(
+          root,
+          NATUS,
+          swap("en: Altera, pl: Altera", "en: Solus, pl: Solus"),
+        );
+      },
+    },
+  },
+  {
+    name: "a person of the list whom nobody names",
+    code: "person-unused",
+    file: PEOPLE,
+    severity: "warning",
+    message: /^nobody names "testian\/nemo" as a relative$/,
+    path: "people.testian/nemo",
+    overlay: "family",
+    breakIt: (root) => {
+      edit(
+        root,
+        PEOPLE,
+        swap(
+          "people:\n",
+          "people:\n  testian/nemo:\n    name: { en: Nemo, pl: Nemo }\n",
+        ),
+      );
+    },
+  },
+  {
+    name: "a glossary entry that does not list the pantheon of a page that uses it",
+    code: "glossary-pantheon",
+    file: TESTUS,
+    severity: "error",
+    message:
+      /^the entry "mock-mountain" is listed for mockish, and this page of "testian" refers to it/,
+    breakIt: (root) => {
+      edit(
+        root,
+        MOUNTAIN,
+        swap("pantheons: [testian]", "pantheons: [mockish]"),
+      );
+    },
   },
 ];
 

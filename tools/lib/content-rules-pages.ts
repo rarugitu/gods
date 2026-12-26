@@ -118,6 +118,7 @@ function aboutMythology(doc: ContentDoc): boolean {
   return (
     doc.fileType === "god-page" ||
     doc.fileType === "glossary" ||
+    doc.fileType === "people" ||
     (doc.fileType === "plain-page" && doc.subject === "mythology")
   );
 }

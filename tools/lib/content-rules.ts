@@ -18,7 +18,8 @@
 // The rules are split by subject: content-rules-citations.ts (volumes, pages,
 // quotes, passage addresses), content-rules-pages.ts (languages, template,
 // exempt sentences, ranks, approvals, verdicts, flags, images),
-// content-rules-names.ts (names of another pantheon) and
+// content-rules-names.ts (names of another pantheon),
+// content-rules-relations.ts (do the pages agree on who is whose relative) and
 // content-rules-readiness.ts (is a file ready for the release).
 
 import { allDocs } from "./content-model.ts";
@@ -32,6 +33,7 @@ import type {
   Severity,
 } from "./content-rules-core.ts";
 import { nameRules } from "./content-rules-names.ts";
+import { relationRules } from "./content-rules-relations.ts";
 import {
   approvalRules,
   claimRules,
@@ -50,6 +52,7 @@ export * from "./content-rules-library.ts";
 export * from "./content-rules-names.ts";
 export * from "./content-rules-pages.ts";
 export * from "./content-rules-readiness.ts";
+export * from "./content-rules-relations.ts";
 
 /** Every rule, in the order of section 8 of the plan. */
 export const CONTENT_RULES: readonly Rule[] = [
@@ -63,6 +66,7 @@ export const CONTENT_RULES: readonly Rule[] = [
   flagRules,
   imageRules,
   nameRules,
+  relationRules,
   pendingRules,
 ];
 

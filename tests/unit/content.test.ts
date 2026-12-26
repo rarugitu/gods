@@ -1947,10 +1947,10 @@ test("plain pages are checked", () => {
 test("broken data files are reported, and the content files are then not checked", () => {
   const label = broken(
     "content/data/domains.yaml",
-    swap("label: { en: Lamps, pl: Lampy }", "label: { en: Lamps }"),
+    swap("  label: { en: Lamps, pl: Lampy }", "  label: { en: Lamps }"),
   );
   assert.deepEqual(label, [
-    'content/data/domains.yaml:4 lamps.label: no text in "pl"; a data file gives every text in every language (en, pl)',
+    'content/data/domains.yaml:5 lamps.label: no text in "pl"; a data file gives every text in every language (en, pl)',
     "content: the content files were not checked: correct the problems above first",
   ]);
 
