@@ -1,0 +1,132 @@
+god: egyptian/two-ladies
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/two-ladies --source
+      legends-of-the-gods --content text: 17 hits; Uatchet is Wadjet,
+      all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: w1
+    passage: "p. 63"
+    volume: legends-of-the-gods
+    pages: [189]
+    topics: [appearance, myth]
+    story: winged-disk
+    says: >-
+      Horus of Behutet becomes the Winged Disk at the front of the Boat
+      of Ra. He sets both goddesses, Nekhebet and Uatchet, beside him as
+      two serpents, to make the enemies quake who have taken the forms
+      of crocodiles and hippopotami.
+    quotes:
+      - text: "the goddess Nekhebet’ and the goddess Uatchet,? in the form of two serpents, that they might make the enemies to quake"
+        page: 189
+    names: [Heru-Behutet, Winged Disk, Nekhebet, Uatchet]
+
+  - id: w2
+    passage: "p. 91"
+    volume: legends-of-the-gods
+    pages: [217]
+    topics: [appearance, myth]
+    story: winged-disk
+    says: >-
+      In Ta-sti he does so again: Nekhebit and Uatchit are with him in
+      the form of serpents. The fiends lose their boldness through fear
+      and die straightway.
+    quotes:
+      - text: "in the form of serpents, so that they might make the Sebau fiends to quake"
+        page: 217
+      - text: "they made no resistance whatsoever, and they died straightway"
+        page: 217
+    names: [Heru-Behutet, Nekhebit, Uatchit, Sebau]
+
+  - id: w3
+    passage: "p. 91"
+    volume: legends-of-the-gods
+    pages: [217]
+    topics: [names, myth]
+    story: winged-disk
+    says: >-
+      The gods praise the deed done by means of the two Serpent
+      Goddesses. Ra Heru-khuti says that the great one of the two shall
+      be called Ur-Uatchti.
+    quotes:
+      - text: "by means of the two “Serpent Goddesses"
+        page: 217
+      - text: "The great one of the two"
+        page: 217
+      - text: "Ur-Uatchti’® from this day onwards"
+        page: 217
+    names: [Serpent Goddesses, Heru-Behutet, Ur-Uatchti]
+    note: >-
+      The text does not say which of the two is the great one.
+
+  - id: w4
+    passage: "p. 93–95"
+    volume: legends-of-the-gods
+    pages: [219, 221]
+    topics: [domains, symbols, worship]
+    says: >-
+      On the Winged Disk of the temples Nekhebit, as a serpent, belongs
+      to Horus of Behutet on the right, the president of the South;
+      Uatchit, as a serpent, to him on the left, the president of the
+      North.
+    quotes:
+      - text: "the president of the Ater of the South, he it is who is made to-be on the right hand"
+        page: 219
+      - text: "on whom the goddess Nekhebit is placed in the form of a serpent"
+        page: 219
+      - text: "on whom the goddess Uatchit is placed is in the form of a serpent"
+        page: 221
+    names: [Heru-Behutet, Nekhebit, Uatchit]
+    note: >-
+      The Winged Disk is set in every temple to drive away evil (p. 93).
+
+  - id: k1
+    passage: "p. 121"
+    volume: legends-of-the-gods
+    pages: [247]
+    topics: [names, domains]
+    says: >-
+      The King of the South and North has the title 'Lord of the Shrines
+      of Uatchit and Nekhebit', of both goddesses.
+    quotes:
+      - text: "the Lord of the Shrines of Uatchit and Nekhebit"
+        page: 247
+    names: [Uatchit, Nekhebit]
+    note: >-
+      The titles of King Tcheser.
+
+silent:
+  - topic: parents
+    how: >-
+      No hit names the father or mother of either goddess.
+  - topic: consorts
+    how: >-
+      No hit names a husband of either goddess.
+  - topic: festivals
+    how: >-
+      No hit names a day or a feast of either goddess.
+  - topic: birth
+    how: >-
+      The tale of Isis and her child in the marshes (pp. 171–195) names
+      neither goddess as nurse.

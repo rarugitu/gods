@@ -1,0 +1,60 @@
+god: egyptian/two-ladies
+source: diodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/two-ladies --source diodorus:
+      1 hit, all read in context
+  - how: >-
+      The passage was found by the name Elithia; which Egyptian goddess
+      is meant is said by another listed book, named in the note
+  - how: >-
+      The pages at the hits were read in context, not book I as a whole
+      again. Booth's footnotes are not harvested
+  - how: >-
+      Of the two goddesses only Nekhbet occurs; Wadjet does not
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    passage: "1 p. 21"
+    volume: diodorus-1
+    pages: [24]
+    topics: [worship]
+    says: >-
+      Elithia, that is Nekhbet, is among the old gods who built cities
+      in Egypt.
+    quotes:
+      - text: "many cities built by the antient gods, as by Jupiter^ Sol, Mercury, Apollo, Pan, Elithia, and many others"
+        page: 24
+    names: [Elithia]
+    note: >-
+      Elithia is the Greek Eileithyia, with whom the Greeks identified
+      Nekhbet: mueller p. 143. gods-of-the-egyptians 1 p. 438 names
+      Nekhebet's city Eileithyiaspolis. The passage speaks of Nekhbet
+      only.
+
+silent:
+  - topic: names
+    how: >-
+      The one passage has nothing on it.
+  - topic: domains
+    how: >-
+      The one passage has nothing on it.
+  - topic: symbols
+    how: >-
+      The one passage has nothing on it.
+  - topic: parents
+    how: >-
+      The one passage has nothing on it.
+  - topic: consorts
+    how: >-
+      The one passage has nothing on it.
+  - topic: myth
+    how: >-
+      The one passage has nothing on it.
+  - topic: appearance
+    how: >-
+      The one passage has nothing on it.

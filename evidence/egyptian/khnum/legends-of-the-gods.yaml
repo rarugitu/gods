@@ -1,0 +1,315 @@
+god: egyptian/khnum
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/khnum --source
+      legends-of-the-gods --content text: 24 hits, 12 of them the
+      running title of the legend, all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: d1
+    passage: "p. 37–39"
+    volume: legends-of-the-gods
+    pages: [163, 165]
+    topics: [other]
+    says: >-
+      The Aged One, Ra, says that his soul is the soul of Shu, of Khnemu
+      and of other gods.
+    quotes:
+      - text: "It is the Soul of"
+        page: 163
+      - text: "Shu, it is the Soul of Khnemu (?), it is the Soul of “Heh"
+        page: 165
+    names: [Shu, Khnemu, Heh]
+    note: >-
+      The translator puts a question mark after the name.
+
+  - id: f1
+    passage: "p. 121"
+    volume: legends-of-the-gods
+    pages: [247]
+    topics: [myth]
+    story: khnum-and-the-seven-years-famine
+    says: >-
+      In the eighteenth year of King Tcheser the Nile has not risen to
+      its proper height for seven years, and grain is very scarce. The
+      king writes to Matar, the governor in the South.
+    quotes:
+      - text: "hath not come forth® in my-time to the [proper] “height for seven years. Grain is very scarce"
+        page: 247
+    names: [Neter-Khat, Matar, Hapi]
+    note: >-
+      The frame of the legend; Khnemu is not named here. The stored text
+      spoils the king's name in the first line; the footnote on scan
+      page 247 has 'Tcheser'.
+
+  - id: f2
+    passage: "p. 125"
+    volume: legends-of-the-gods
+    pages: [251]
+    topics: [domains, myth]
+    story: khnum-and-the-seven-years-famine
+    says: >-
+      Matar tells the king of the city Abu, where the Nile rises. The
+      god Khnemu is there: he smites the ground with his sandals, draws
+      the bolt with his hand and throws open the double door through
+      which the water comes.
+    quotes:
+      - text: "the god Khnemu in[Abu. He smiteth the ground] “ with his sandals, and [its] fulness becometh abundant"
+        page: 251
+      - text: "he openeth the bolt of the door with his hand, and he “throweth open the double door of the opening through “which the water cometh"
+        page: 251
+    names: [Hapi, Abu, Khnemu]
+    note: >-
+      The words in square brackets are the translator's additions.
+
+  - id: f3
+    passage: "p. 125–127"
+    volume: legends-of-the-gods
+    pages: [251, 253]
+    topics: [names, domains]
+    says: >-
+      At Abu he dwells in the form of the god Shu, as lord over his own
+      territory. There he keeps an account of the products of the South
+      and the North, in order to give every god his proper share.
+    quotes:
+      - text: "he dwelleth there in the form of the"
+        page: 251
+      - text: "god Shu,’ as one who is lord over his own territory"
+        page: 253
+      - text: "in order to give unto every god his proper share"
+        page: 253
+    names: [Khnemu, Shu]
+    note: >-
+      Matar's report to King Tcheser.
+
+  - id: f4
+    passage: "p. 127–129"
+    volume: legends-of-the-gods
+    pages: [253, 255]
+    topics: [worship]
+    says: >-
+      His house has an opening towards the south-east, and Ra stands
+      opposite to it every day. Stones for temples, statues and pyramids
+      are quarried round about, and offerings are laid before Khnemu
+      during his circuit.
+    quotes:
+      - text: "His God-house hath an opening towards the “south-east, and Ra (or, the Sun) standeth immediately “opposite thereto every day"
+        page: 253
+      - text: "offerings are presented before the face of the god “Khnemu during his circuit"
+        page: 255
+    names: [Ra, Khnemu]
+    note: >-
+      Matar's report to King Tcheser.
+
+  - id: f5
+    passage: "p. 129"
+    volume: legends-of-the-gods
+    pages: [255]
+    topics: [worship]
+    says: >-
+      In the divine house of Khnemu dwell the goddess of the star Sept
+      (Sothis), the goddess Anqet, Hap the Nile-god, Shu, Keb, Nut,
+      Osiris, Horus, Isis and Nephthys.
+    quotes:
+      - text: "the names of the gods who dwell “in the Divine House of Khnemu: The goddess of the “star Sept (Sothis), the goddess Anget, Hap (the Nile- “ god), Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        page: 255
+    names: [Khnemu, Sept, Sothis, Anget, Hap, Shu, Keb, Nut, Osiris, Horus, Isis, Nephthys]
+    note: >-
+      The stored text prints 'Anget'. The text does not call any of them
+      his wife.
+
+  - id: f6
+    passage: "p. 131–133"
+    volume: legends-of-the-gods
+    pages: [257, 259]
+    topics: [myth, domains]
+    story: khnum-and-the-seven-years-famine
+    says: >-
+      The king offers in the temple and finds the god standing before
+      him. The god says that he is Khnemu, who fashioned the king: his
+      hands knitted together the body, made the limbs healthy and gave
+      the heart.
+    quotes:
+      - text: "And I found the God standing in front of me"
+        page: 257
+      - text: "I. am Khnemu,’ “who fashioned thee. My two hands were about thee- “and knitted together thy body"
+        page: 259
+      - text: "it is I who “gave thee thy heart"
+        page: 259
+    names: [Khnemu]
+    note: >-
+      It is a dream: 'Then I woke up' (p. 135).
+
+  - id: f7
+    passage: "p. 133"
+    volume: legends-of-the-gods
+    pages: [259]
+    topics: [myth, worship]
+    story: khnum-and-the-seven-years-famine
+    says: >-
+      Khnemu complains that precious stones have lain in the ground from
+      of old and that no man has worked them to build or restore the
+      houses of the gods.
+    quotes:
+      - text: "no man hath worked them “in order to build the houses of the god"
+        page: 259
+      - text: "notwithstand- “ing that I am the Lord and the Creator"
+        page: 259
+    names: [Khnemu]
+
+  - id: f8
+    passage: "p. 133"
+    volume: legends-of-the-gods
+    pages: [259]
+    topics: [names, domains, birth]
+    says: >-
+      He calls himself the Creator, the one who created himself, Nu who
+      was at the beginning, Hapi who rises at his will, the father of
+      the gods, Shu, the chief of the earth. The two halves of the sky
+      are a dwelling below him.
+    quotes:
+      - text: "I am the Lord and the Creator"
+        page: 259
+      - text: "Nu, the Great “[God], who came into being at the beginning, [and] “ Hapi, who riseth"
+        page: 259
+      - text: "Father of the Gods, Shu, the Great One, the Chief of “the Earth"
+        page: 259
+    names: [Nu, Hapi, Shu]
+    note: >-
+      Khnemu speaks. The stored text spoils 'created himself' ('creatéd
+      himsclf').
+
+  - id: f9
+    passage: "p. 135"
+    volume: legends-of-the-gods
+    pages: [261]
+    topics: [myth, domains]
+    story: khnum-and-the-seven-years-famine
+    says: >-
+      Khnemu promises that the Nile will rise for the king and fail in
+      no year. Plants and trees will bend under their fruit, misery will
+      pass away and the empty granaries will be filled.
+    quotes:
+      - text: "and [in] no year “shall [he] fail, and he shall spread himself out in rest ‘‘upon every land"
+        page: 261
+      - text: "Misery shall pass away, and the “emptiness of their store-houses of grain shall come “to an end"
+        page: 261
+    names: [Hap, Renenet]
+
+  - id: f10
+    passage: "p. 135–137"
+    volume: legends-of-the-gods
+    pages: [261, 263]
+    topics: [myth, worship, names]
+    story: khnum-and-the-seven-years-famine
+    says: >-
+      The king wakes and makes a decree in the temple: Khnemu, lord of
+      the city of Qebhet and governor of Ta-Sti, receives the land on
+      both banks for twenty measures round Abu.
+    quotes:
+      - text: "The king giveth an offering to Khnemu,? the Lord “of the-city of Qebhet,? the Governor of Ta-Sti"
+        page: 261
+      - text: "for a space of twenty measures,’ on the east side and “on the west side"
+        page: 263
+    names: [Khnemu, Qebhet, Ta-Sti, Abu]
+
+  - id: f11
+    passage: "p. 137"
+    volume: legends-of-the-gods
+    pages: [263]
+    topics: [worship]
+    says: >-
+      The god is to have a tenth of what fishermen, fowlers and hunters
+      catch, of the calves, and of the gold, ivory, ebony and spices
+      brought in.
+    quotes:
+      - text: "one tenth of them shall be demanded"
+        page: 263
+      - text: "the gift of one tenth shall be levied “upon the gold, ivory, ebony, spices"
+        page: 263
+    names: [Khentiu]
+    note: >-
+      The king's decree for the temple of Khnemu (p. 135).
+
+  - id: f12
+    passage: "p. 141"
+    volume: legends-of-the-gods
+    pages: [267]
+    topics: [worship, names]
+    says: >-
+      The decree is to be cut upon a stele in the holy place, with
+      figures of the god and the overseers of the temple, so that the
+      king's name may last in the house of Khnemu-Ra, lord of Abu
+      (Elephantine).
+    quotes:
+      - text: "a copy of this decree shall be inscribed “upon a stele"
+        page: 267
+      - text: "Khnemu-Ra, the lord of Abu (Elephantine), for ever"
+        page: 267
+    names: [Khnemu-Ra, Abu, Elephantine]
+
+  - id: h1
+    passage: "p. 155"
+    volume: legends-of-the-gods
+    pages: [281]
+    topics: [names, other]
+    says: >-
+      In the texts against poison the speaker drives back a fiend with
+      the words 'I am Khnemu, the Lord of Her-urt'.
+    quotes:
+      - text: "Khnemu, the Lord of Her-urt"
+        page: 281
+    names: [Khnemu, Sebau]
+
+  - id: h2
+    passage: "p. 177"
+    volume: legends-of-the-gods
+    pages: [303]
+    topics: [domains]
+    says: >-
+      Khnemu built the calves of Horus, and the goddess Isis covered
+      them with flesh.
+    quotes:
+      - text: "Thy calves are to thee, Horus; the god Khnemu “hath builded [them], 159 and the goddess Isis hath “covered them with flesh"
+        page: 303
+    names: [Horus, Khnemu, Isis]
+    note: >-
+      The speaker is Thoth (p. 175). 159 is a line number of the
+      Egyptian text.
+
+silent:
+  - topic: parents
+    how: >-
+      No hit names a father or a mother; he says that he created himself
+      (p. 133).
+  - topic: consorts
+    how: >-
+      No hit names a wife; the goddesses Sept and Anqet dwell in his
+      house (p. 129).
+  - topic: appearance
+    how: >-
+      The translation describes no shape of the god, neither a ram nor a
+      potter's wheel.
+  - topic: festivals
+    how: >-
+      No hit names a day or a feast of the god.

@@ -1,0 +1,65 @@
+god: egyptian/sobek
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/sobek --source
+      legends-of-the-gods --content text: 1 hit; the word crocodile was
+      searched besides, all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: d1
+    passage: "p. 39"
+    volume: legends-of-the-gods
+    pages: [165]
+    topics: [names, symbols]
+    says: >-
+      The soul of Ra is also the soul of 'the Sebak Crocodile-gods' and
+      of the crocodiles.
+    quotes:
+      - text: "the Sebak Crocodile-gods and -of the Crocodiles"
+        page: 165
+    names: [Sebak]
+    note: >-
+      The only place in the translation. The name stands for crocodile
+      gods in the plural, not for the one god.
+
+silent:
+  - topic: domains
+    how: >-
+      The book has the name once, in a list (p. 39), and says nothing
+      more of the god.
+  - topic: parents
+    how: >-
+      The book has the name once, in a list (p. 39), and says nothing
+      more of the god.
+  - topic: consorts
+    how: >-
+      The book has the name once, in a list (p. 39), and says nothing
+      more of the god.
+  - topic: worship
+    how: >-
+      The book has the name once, in a list (p. 39), and says nothing
+      more of the god.
+  - topic: festivals
+    how: >-
+      The book has the name once, in a list (p. 39), and says nothing
+      more of the god.

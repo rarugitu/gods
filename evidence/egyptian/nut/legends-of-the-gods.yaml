@@ -1,0 +1,274 @@
+god: egyptian/nut
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/nut --source
+      legends-of-the-gods --content text: 21 hits, 20 of them in the
+      legends, all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [parents, consorts, children, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Shu and Tefnut bring forth Seb and Nut. Seb and Nut bring forth
+      Osiris, Heru-khent-an-maati, Set, Isis and Nephthys at one birth,
+      one after the other.
+    quotes:
+      - text: "Tefnut brought forth [Seb and] Nut; and Seb and “Nut brought forth Osiris, and Heru-khent-an-maati"
+        page: 133
+      - text: "at one birth"
+        page: 133
+    names: [Shu, Tefnut, Seb, Nut, Osiris, Heru-khent-an-maati, Set, Nephthys]
+    note: >-
+      The speaker is Neb-er-tcher in the form of Khepera (p. 3). '[Seb
+      and]' is the translator's addition at the first place. The stored
+      text spoils 'Isis' as '[sis'. The second version of the legend (p.
+      13) leaves Seb and Nut out.
+
+  - id: c2
+    passage: "p. 13"
+    volume: legends-of-the-gods
+    pages: [139]
+    topics: [children, variant]
+    says: >-
+      In the second version of the creation Shu and Tefnut themselves
+      bring forth Osiris, Heru-khenti-an-maa, Set, Isis and Nephthys.
+      Nut is not named.
+    quotes:
+      - text: "Then Shu and Tefnut brought forth Osiris, ,“and Heru-khenti-an-maa, and Set"
+        page: 139
+    names: [Shu, Tefnut, Osiris, Heru-khenti-an-maa, Set, Isis, Nephthys]
+    note: >-
+      Disagrees with p. 7 (version A), where the five are the children
+      of Seb and Nut. The speaker is Neb-er-tcher in the form of Khepera
+      (p. 3).
+
+  - id: d1
+    passage: "p. 15"
+    volume: legends-of-the-gods
+    pages: [141]
+    topics: [myth]
+    story: destruction-of-mankind
+    says: >-
+      Ra calls Nut to him, with his Eye, Shu, Tefnut, Seb and the
+      father-gods and mother-gods who were with him in Nu, to take
+      counsel about the men who complain of him.
+    quotes:
+      - text: "bring to me my Eye, and “Shu, and Tefnut, and Seb, and Nut, and the “father-gods, and the mother-gods who were with “me"
+        page: 141
+    names: [Shu, Tefnut, Seb, Nut, Nu]
+    note: >-
+      The speaker is Ra.
+
+  - id: d2
+    passage: "p. 25"
+    volume: legends-of-the-gods
+    pages: [151]
+    topics: [parents, appearance, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Nu tells Nut to take Ra. She asks her father Nu how this can be;
+      then she becomes a cow and sets Ra upon her back. Men see the god
+      there.
+    quotes:
+      - text: "O my father Nu?"
+        page: 151
+      - text: "the goddess straightway became [a cow], and she set the Majesty of Ra upon [her] back"
+        page: 151
+      - text: "men and women saw the god Ra upon the back"
+        page: 151
+    names: [Nu, Nut, Ra]
+    note: >-
+      The text has gaps. '[a cow]' is the translator's addition here;
+      'the Cow' stands in the text on p. 29. She calls Nu her father; on
+      p. 7 she is the child of Shu and Tefnut, on p. 27 Ra calls her his
+      daughter.
+
+  - id: d3
+    passage: "p. 25–27"
+    volume: legends-of-the-gods
+    pages: [151, 153]
+    topics: [myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra tells Nut that he has placed himself on his back to stretch
+      himself out. The text explains this: he united himself with Nut.
+    quotes:
+      - text: "I have placed myself upon my back “in order to stretch myself out"
+        page: 151
+      - text: "It meaneth that he united (?) himself with Nut"
+        page: 153
+    names: [Nut]
+    note: >-
+      'The Majesty of this god' is Ra. The translator marks 'united'
+      with a question mark.
+
+  - id: d4
+    passage: "p. 27"
+    volume: legends-of-the-gods
+    pages: [153]
+    topics: [parents, domains, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Nut trembles because of the height. Ra decrees that supports shall
+      bear her up, and the props of heaven come into being. He bids his
+      son Shu set himself under his daughter Nut, guard the supports,
+      take the goddess upon his head and act as nurse for her.
+    quotes:
+      - text: "Then the goddess Nut trembled ‘because of the height"
+        page: 153
+      - text: "thereupon the props of heaven (heh) came into being"
+        page: 153
+      - text: "set thyself under [my] “daughter Nut, and guard thou for me the supports"
+        page: 153
+      - text: "Take thou the - goddess “upon thy head, and act thou as nurse for her"
+        page: 153
+    names: [Nut, Ra, Shu]
+    note: >-
+      '[my]' before 'daughter' is the translator's addition. The text
+      derives from this the custom of a son nursing a daughter and of a
+      father carrying a son upon his head.
+
+  - id: d5
+    passage: "p. 29"
+    volume: legends-of-the-gods
+    pages: [155]
+    topics: [appearance, symbols]
+    says: >-
+      The words are to be said over a painted figure of the Cow. Nine
+      stars are on her belly, supporters stand by her shoulder and her
+      side, Shu is under her belly with his arms under the stars, and a
+      boat with Ra in it is there. On her flanks is written 'The
+      exterior heaven'.
+    quotes:
+      - text: "SHALL BE SAID OVER [A FIGURE OF] THE Cow"
+        page: 155
+      - text: "nine stars shall be on her belly"
+        page: 155
+      - text: "Shu, under her belly"
+        page: 155
+      - text: "The exterior heaven"
+        page: 155
+    names: [Cow, Heh-enti, Set, Shu, Aten, Ra]
+    note: >-
+      The passage does not name Nut: the Cow is the goddess who became a
+      cow and took Ra on her back (p. 25). A rule for a picture. No
+      passage of the translation calls Nut goddess of the sky in so many
+      words; 'Sky-goddess' is Budge's term (p. xx).
+
+  - id: w1
+    passage: "p. 65"
+    volume: legends-of-the-gods
+    pages: [191]
+    topics: [children, variant]
+    says: >-
+      Ra calls Heru-Behutet his exalted son, who came forth from Nut.
+    quotes:
+      - text: "Thou art my exalted son who “didst proceed from Nut"
+        page: 191
+    names: [Ri-Harmachis, Heru-Behutet, Nut]
+    note: >-
+      The speaker is Ra-Harmachis. Elsewhere in this book Nut's children
+      are the five gods of p. 7.
+
+  - id: o1
+    passage: "p. 101"
+    volume: legends-of-the-gods
+    pages: [227]
+    topics: [children]
+    says: >-
+      Osiris is the beloved of his mother Nut. He is the eldest, the
+      first of his brothers.
+    quotes:
+      - text: "Thou art the beloved one of thy mother Nut"
+        page: 227
+      - text: "Thou art the eldest, the first of thy brethren"
+        page: 227
+    names: [Nut, Keb]
+    note: >-
+      The hymn speaks to Osiris (p. 97).
+
+  - id: o2
+    passage: "p. 103"
+    volume: legends-of-the-gods
+    pages: [229]
+    topics: [children, names]
+    says: >-
+      Osiris is called 'the son of Nut'; the land of the desert belongs
+      to him by right, and the Two Lands are glad to see him rise upon
+      the throne of his father.
+    quotes:
+      - text: "The land of the desert! belongeth by right to 12 the son of Nut"
+        page: 229
+    names: [Nut]
+    note: >-
+      The hymn speaks to Osiris (p. 97). The stored text prints an
+      exclamation mark for the number of a footnote, and the line number
+      12 stands inside the sentence.
+
+  - id: k1
+    passage: "p. 129"
+    volume: legends-of-the-gods
+    pages: [255]
+    topics: [worship]
+    says: >-
+      Nut is among the gods who dwell in the divine house of Khnemu at
+      Abu (Elephantine), with Sept, Anqet, the Nile-god, Shu, Keb,
+      Osiris, Horus, Isis and Nephthys.
+    quotes:
+      - text: "the names of the gods who dwell “in the Divine House of Khnemu"
+        page: 255
+      - text: "Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        page: 255
+    names: [Khnemu, Sept, Anget, Hap, Shu, Keb, Nut, Osiris, Horus, Isis, Nephthys]
+    note: >-
+      Matar's report to King Tcheser. The stored text prints 'Anget';
+      Budge's introduction (p. lxv) names the goddess too.
+
+  - id: h1
+    passage: "p. 173"
+    volume: legends-of-the-gods
+    pages: [299]
+    topics: [children, variant, other]
+    says: >-
+      Thoth says to Horus that his father Keb commanded him to recite
+      his spells and that his mother Nut gave them to him.
+    quotes:
+      - text: "which thy “father Keb commanded thee [to recite], and thy “mother 111 Nut gave to thee"
+        page: 299
+    names: [Keb, Nut]
+    note: >-
+      The hymn is spoken to Horus, who a few lines before is said to be
+      brought forth by the goddess Isis from Osiris (p. 173): Nut as his
+      mother disagrees with that.
+
+silent:
+  - topic: festivals
+    how: >-
+      No hit names a day or a feast of the goddess.
+  - topic: birth
+    how: >-
+      That she was brought forth is said (p. 7), but no birth is told.

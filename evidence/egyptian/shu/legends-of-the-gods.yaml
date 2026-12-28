@@ -1,0 +1,346 @@
+god: egyptian/shu
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/shu --source
+      legends-of-the-gods --content text: 27 hits, all in the legends,
+      all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 3"
+    volume: legends-of-the-gods
+    pages: [129]
+    topics: [birth, myth]
+    story: creation
+    says: >-
+      At the beginning the creator was one by himself: he had not yet
+      sent forth from himself the god Shu, nor spat out from himself the
+      goddess Tefnut.
+    quotes:
+      - text: "for I had not emitted from “myself the god Shu, and I had not spit out from “myself the goddess Tefnut"
+        page: 129
+    names: [Shu, Tefnut]
+    note: >-
+      The speaker is Neb-er-tcher in the form of Khepera (p. 3).
+
+  - id: c2
+    passage: "p. 5"
+    volume: legends-of-the-gods
+    pages: [131]
+    topics: [parents, birth, myth]
+    story: creation
+    says: >-
+      The creator has union with his closed hand, embraces his shadow as
+      a wife and pours seed into his own mouth; so he sends forth the
+      gods Shu and Tefnut, and from one god becomes three.
+    quotes:
+      - text: "I “had union with my closed hand, and I embraced “my shadow as a wife, and I poured seed into “my own mouth"
+        page: 131
+      - text: "issue in the form of the gods Shu and Tefnut"
+        page: 131
+      - text: "from being one god I “became three gods"
+        page: 131
+    names: [Shu, Tefnut]
+    note: >-
+      The speaker is Neb-er-tcher in the form of Khepera (p. 3). Version
+      B (p. 11) tells the same with the hand and the mouth, without the
+      shadow.
+
+  - id: c3
+    passage: "p. 5"
+    volume: legends-of-the-gods
+    pages: [131]
+    topics: [myth]
+    story: creation
+    says: >-
+      Shu and Tefnut rejoice from out of the inert watery mass in which
+      they were, and bring the creator his Eye, the Sun, after two hen
+      periods.
+    quotes:
+      - text: "Then Shu and Tefnut rejoiced from “out of the inert watery mass wherein they “were, and. they brought to me my Eye"
+        page: 131
+      - text: "two hen periods had passed"
+        page: 131
+    names: [Nu, Shu, Tefnut, Eye]
+    note: >-
+      The speaker is Neb-er-tcher in the form of Khepera (p. 3). 'The
+      Sun' is the translator's explanation in brackets.
+
+  - id: c4
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [consorts, children, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Shu and Tefnut bring forth Seb and Nut.
+    quotes:
+      - text: "Shu and “Tefnut brought forth [Seb and] Nut"
+        page: 133
+    names: [Shu, Tefnut, Seb, Nut]
+    note: >-
+      The speaker is Neb-er-tcher in the form of Khepera (p. 3). '[Seb
+      and]' is the translator's addition; the two stand together in the
+      next words.
+
+  - id: c5
+    passage: "p. 11"
+    volume: legends-of-the-gods
+    pages: [137]
+    topics: [parents, birth, myth]
+    story: creation
+    says: >-
+      In the second version the creator has union with his hand, the
+      seed falls into his mouth, and he sends forth the gods Shu and
+      Tefnut. They are raised up out of Nu, in which they were.
+    quotes:
+      - text: "I had union with my hand"
+        page: 137
+      - text: "and the seed fell into my mouth, and I emitted “from myself the gods. Shu and Tefnut"
+        page: 137
+      - text: "rejoiced (or, were raised “up) from out of Nu in which they were"
+        page: 137
+    names: [Shu, Tefnut, Nu]
+    note: >-
+      The speaker is Neb-er-tcher in the form of Khepera (p. 3).
+
+  - id: c6
+    passage: "p. 13"
+    volume: legends-of-the-gods
+    pages: [139]
+    topics: [children, variant]
+    says: >-
+      In the second version Shu and Tefnut bring forth Osiris,
+      Heru-khenti-an-maa, Set, Isis and Nephthys.
+    quotes:
+      - text: "Then Shu and Tefnut brought forth Osiris, ,“and Heru-khenti-an-maa, and Set"
+        page: 139
+    names: [Shu, Tefnut, Osiris, Heru-khenti-an-maa, Set, Isis, Nephthys]
+    note: >-
+      Disagrees with p. 7 (version A), where the five are the children
+      of Seb and Nut, and Seb and Nut the children of Shu and Tefnut.
+      The speaker is Neb-er-tcher in the form of Khepera (p. 3).
+
+  - id: d1
+    passage: "p. 15"
+    volume: legends-of-the-gods
+    pages: [141]
+    topics: [myth]
+    story: destruction-of-mankind
+    says: >-
+      Ra calls Shu to him, with his Eye, Tefnut, Seb, Nut and the gods
+      who were with him in Nu, to take counsel about the men who
+      complain of him.
+    quotes:
+      - text: "bring to me my Eye, and “Shu, and Tefnut, and Seb, and Nut"
+        page: 141
+    names: [Shu, Tefnut, Seb, Nut, Nu]
+    note: >-
+      The speaker is Ra.
+
+  - id: d2
+    passage: "p. 25"
+    volume: legends-of-the-gods
+    pages: [151]
+    topics: [parents, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      The god Nu tells his son Shu to be the Eye for his father and to
+      avenge him.
+    quotes:
+      - text: "O son Shu, be thou the Eye “for thy father ..... and avenge(?) him"
+        page: 151
+    names: [Nu, Shu]
+    note: >-
+      The text has a gap, and the translator marks 'avenge' with a
+      question mark. The father is Ra, who calls Shu his son on p. 27;
+      the speaker Nu too says 'son'.
+
+  - id: d3
+    passage: "p. 27"
+    volume: legends-of-the-gods
+    pages: [153]
+    topics: [parents, domains, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra bids his son Shu set himself under Nut, guard the supports of
+      the millions who live in darkness, take the goddess upon his head
+      and act as nurse for her. From this comes the custom of a father
+      carrying a son upon his head.
+    quotes:
+      - text: "my son Shu, I pray thee to set thyself under [my] “daughter Nut, and guard thou for me the supports “(heh) of the millions (heh) which are there, and “which live in darkness"
+        page: 153
+      - text: "Take thou the - goddess “upon thy head, and act thou as nurse for her"
+        page: 153
+    names: [Ra, Shu, Nut]
+
+  - id: d4
+    passage: "p. 29"
+    volume: legends-of-the-gods
+    pages: [155]
+    topics: [appearance]
+    says: >-
+      In the picture of the Cow Shu is under her belly, painted green.
+      His two arms are under the stars, and his name, 'Shu himself', is
+      written between them.
+    quotes:
+      - text: "Shu, under her belly, and he shall be made (i.e, painted) in green"
+        page: 155
+      - text: "His two arms shall be under the stars"
+        page: 155
+      - text: "Shu himself"
+        page: 155
+    names: [Shu]
+    note: >-
+      A rule for the picture over which the words are to be said. The
+      Cow is Nut, who became a cow on p. 25.
+
+  - id: d5
+    passage: "p. 37–39"
+    volume: legends-of-the-gods
+    pages: [163, 165]
+    topics: [other]
+    says: >-
+      The Aged One, Ra, says that his soul is older than time: it is the
+      soul of Shu, of Khnemu and of other gods.
+    quotes:
+      - text: "It is the Soul of"
+        page: 163
+      - text: "Shu, it is the Soul of Khnemu (?), it is the Soul of “Heh"
+        page: 165
+    names: [Shu, Khnemu, Heh]
+    note: >-
+      'The Aged One himself (i.e. R&)' speaks. The sentence runs over a
+      page of hieroglyphs.
+
+  - id: d6
+    passage: "p. 41"
+    volume: legends-of-the-gods
+    pages: [167]
+    topics: [domains, other]
+    says: >-
+      In a prayer the lord of eternity is he upon whom the heavens rest
+      and to whom Shu stretches out his two hands.
+    quotes:
+      - text: "upon’ whom the heavens rest, and to whom Shu stretcheth out his two. hands"
+        page: 167
+    names: [Shu, Thoth]
+    note: >-
+      The prayer opens on p. 39: 'thou lord of eternity'. The passage
+      does not print the god's name.
+
+  - id: k1
+    passage: "p. 125–127"
+    volume: legends-of-the-gods
+    pages: [251, 253]
+    topics: [other]
+    says: >-
+      Khnemu dwells at Abu (Elephantine) in the form of the god Shu.
+    quotes:
+      - text: "he dwelleth there in the form of the"
+        page: 251
+      - text: "god Shu,’ as one who is lord over his own territory"
+        page: 253
+    names: [Khnemu, Shu]
+    note: >-
+      Matar's report to King Tcheser.
+
+  - id: k2
+    passage: "p. 129"
+    volume: legends-of-the-gods
+    pages: [255]
+    topics: [worship]
+    says: >-
+      Shu is among the gods who dwell in the divine house of Khnemu at
+      Abu (Elephantine).
+    quotes:
+      - text: "the names of the gods who dwell “in the Divine House of Khnemu"
+        page: 255
+      - text: "Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        page: 255
+    names: [Khnemu, Shu, Keb, Nut]
+    note: >-
+      Matar's report to King Tcheser.
+
+  - id: k3
+    passage: "p. 133"
+    volume: legends-of-the-gods
+    pages: [259]
+    topics: [other, names]
+    says: >-
+      Khnemu, speaking to the king, calls himself the father of the
+      gods, 'Shu, the Great One, the Chief of the Earth'.
+    quotes:
+      - text: "Father of the Gods, Shu, the Great One, the Chief of “the Earth"
+        page: 259
+    names: [Khnemu, Shu]
+
+  - id: h1
+    passage: "p. 151"
+    volume: legends-of-the-gods
+    pages: [277]
+    topics: [consorts]
+    says: >-
+      In a spell for a stung cat Ra is called to come to his daughter,
+      Shu to his wife and Isis to her sister.
+    quotes:
+      - text: "O Shu, “come to thy wife"
+        page: 277
+    names: [Ra, Shu, Isis]
+    note: >-
+      The wife is not named here.
+
+  - id: h2
+    passage: "p. 177"
+    volume: legends-of-the-gods
+    pages: [303]
+    topics: [symbols, siblings, parents]
+    says: >-
+      The right eye of Horus is like Shu and his left eye like Tefnut,
+      the children of Ra.
+    quotes:
+      - text: "thy “right eye 150 is like Shu, and thy left eye like Tefnut, “who are the children 151 of Ra"
+        page: 303
+    names: [Horus, Shu, Tefnut, Ra]
+    note: >-
+      The speaker is Thoth, to Horus (p. 175). The numbers are lines of
+      the Egyptian text.
+
+  - id: h3
+    passage: "p. 185"
+    volume: legends-of-the-gods
+    pages: [311]
+    topics: [domains]
+    says: >-
+      Horus is the heir, the lord of the diadems of the kingdoms of Shu.
+    quotes:
+      - text: "the Heir, the Lord of the diadems (?) of the kingdoms “of Shu"
+        page: 311
+    names: [Horus, Shu]
+    note: >-
+      The speaker is Isis, lamenting over Horus.
+
+silent:
+  - topic: festivals
+    how: >-
+      No hit names a day or a feast of the god.

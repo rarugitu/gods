@@ -1,0 +1,98 @@
+god: egyptian/geb
+source: diodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/geb --source diodorus: 7 hits,
+      all read in context
+  - how: >-
+      The passages were found by the names Saturn and Rhea; which
+      Egyptian god is meant is said by another listed book, named in the
+      notes
+  - how: >-
+      The pages at the hits were read in context, not book I as a whole
+      again. Booth's footnotes are not harvested
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    passage: "1 p. 21"
+    volume: diodorus-1
+    pages: [24]
+    topics: [names, other]
+    says: >-
+      The priests tell of gods of the earth who had been mortals and won
+      immortality by wisdom and good deeds. Some were kings of Egypt:
+      Sol, Saturn, Rhea, Jupiter, Juno, Vulcan, Vesta and last Mercury.
+    quotes:
+      - text: "they report that Sol, Saturn, Rhea, Jupiter, (surnamed by some Ammon), Juno, Vulcan, Vesta, and lastly. Mercury, reigned in Egypt"
+        page: 24
+    names: [Sol, Saturn, Rhea, Jupiter, Ammon, Juno, Vulcan, Vesta, Mercury]
+    note: >-
+      The book does not say which Egyptian god is meant. Budge does for
+      the same pair in Plutarch, the parents of Osiris: Kronos is Seb
+      (Geb), Rhea is Nut (gods-of-the-egyptians 2 p. 124;
+      legends-of-the-gods p. 215, notes).
+
+  - id: a2
+    passage: "1 p. 22"
+    volume: diodorus-1
+    pages: [25]
+    topics: [siblings, consorts, children, variant]
+    says: >-
+      Saturn reigned, married his sister Rhea and begot Osiris and Isis.
+      Others say that Jupiter and Juno were the parents of the five gods
+      Osiris, Isis, Typhon, Apollo and Venus, born on the five added
+      days of the year.
+    quotes:
+      - text: "married his akter'Rhis^ -and that he begat of her Osiris andlsis; but others say» Jupiter and Juno"
+        page: 25
+    names: [Osiris, Jupiter, Juno, Isis, Typhon, Apollo, Venus]
+    note: >-
+      The book gives two accounts of the parents; legends-of-the-gods p.
+      7 has Seb and Nut as parents of all five. The stored text prints
+      'Satam' for Saturn, 'Rhis' for Rhea and 'akter' for sister. The
+      book does not say which Egyptian god is meant. Budge does for the
+      same pair in Plutarch, the parents of Osiris: Kronos is Seb (Geb),
+      Rhea is Nut (gods-of-the-egyptians 2 p. 124; legends-of-the-gods
+      p. 215, notes).
+
+  - id: a3
+    passage: "1 p. 33"
+    volume: diodorus-1
+    pages: [36]
+    topics: [children]
+    says: >-
+      On a pillar in Nysa Isis calls herself the eldest daughter of
+      Saturn, the youngest of the gods. On the other pillar Osiris calls
+      himself Saturn's eldest son.
+    quotes:
+      - text: "daughter of the youngest god, Saturn. I am the wife and sister"
+        page: 36
+      - text: "Saturn, the youngest of all the gods. I am Osiris"
+        page: 36
+      - text: "I am the eldest son of Saturn"
+        page: 36
+    names: [Isis, Saturn, Osiris]
+    note: >-
+      Diodorus reports it from 'some writers'. The book does not say
+      which Egyptian god is meant. Budge does for the same pair in
+      Plutarch, the parents of Osiris: Kronos is Seb (Geb), Rhea is Nut
+      (gods-of-the-egyptians 2 p. 124; legends-of-the-gods p. 215,
+      notes).
+
+silent:
+  - topic: domains
+    how: >-
+      No hit calls him god of the earth.
+  - topic: worship
+    how: >-
+      No hit speaks of a cult.
+  - topic: appearance
+    how: >-
+      No hit describes the god.
+  - topic: festivals
+    how: >-
+      No hit names a feast.

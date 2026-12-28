@@ -1,0 +1,53 @@
+god: egyptian/neith
+source: breasted
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/neith --source breasted
+      --content text: 1 hit, sure, all read in context
+  - how: >-
+      Read whole: printed pp. 8–48, 107–145 and every other page with a
+      hit; pages without a hit outside these were only searched. The
+      entry of the god in Breasted's index was compared with the hits
+  - how: >-
+      Breasted quotes ancient texts in his own translation; the note
+      says which. 'Pyr.' in his footnotes means the Pyramid Texts. Where
+      the note says 'Breasted's words', no text is quoted
+coverage: full
+unread: ""
+
+passages:
+  - id: b125
+    passage: "p. 125"
+    volume: breasted
+    pages: [149]
+    topics: [names, domains]
+    says: >-
+      Neit is one of four goddesses who guarded the throne; the others
+      are Isis, Nephthys and Serket. Nun, the first ocean, protected
+      them on that day.
+    quotes:
+      - text: "as Nun (the primeval ocean) protected these four goddesses on the day when they protected the throne, (even) Isis, Nephthys, Neit, and Serket"
+        page: 149
+    names: [Nun, Isis, Nephthys, Neit, Serket]
+    note: >-
+      Quoted: Pyramid Texts Utterance 362. The words are spoken to Atum.
+      Whose throne it is, the quotation does not say.
+
+silent:
+  - topic: worship
+    how: >-
+      The one place that names her says nothing of a cult.
+  - topic: symbols
+    how: >-
+      Nothing.
+  - topic: appearance
+    how: >-
+      Nothing.
+  - topic: children
+    how: >-
+      Nothing.
+  - topic: myth
+    how: >-
+      No story is told of her.

@@ -1,0 +1,124 @@
+god: egyptian/sobek
+source: book-of-the-dead-renouf
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/sobek --source
+      book-of-the-dead-renouf --content text: 23 hits (16 sure, 7
+      flagged), all read with at least four lines on either side,
+      or with the whole page where the sense needed it. Pages
+      without a hit were only searched, not read
+  - how: >-
+      The name is written Sebak and Sebek; Sebak-aa and
+      Sebak-em-saf are persons
+  - how: >-
+      The same chapters stand in Budge's translation (evidence
+      file book-of-the-dead). Kept here is only what this
+      translation says and Budge's does not, says more plainly, or
+      says otherwise; the other hits were read and left out. The
+      translators' notes stand on the same pages and are not
+      harvested here
+coverage: full
+unread: ""
+
+passages:
+  - id: r88
+    passage: "88 p. 157"
+    volume: book-of-the-dead-renouf
+    pages: [239]
+    topics: [names, symbols, appearance]
+    says: >-
+      In the chapter of taking the form of the crocodile god,
+      whose title names Sebak, the dead man says that he is the
+      crocodile god in all his terrors and in the form of man, who
+      carries off with violence.
+    quotes:
+      - text: "For I am the Crocodile god in all his terrors"
+        page: 239
+      - text: "I am the Crocodile god in the form of man"
+        page: 239
+      - text: "carrieth off with violence"
+        page: 239
+    names: [Sebak]
+    note: >-
+      The dead man speaks. The name stands only in Renouf's title
+      (spoiled in the stored text); his note says that Sebak is
+      not always named in the papyri.
+
+  - id: r113
+    passage: "113 p. 186"
+    volume: book-of-the-dead-renouf
+    pages: [284]
+    topics: [myth, domains, names]
+    story: hands-of-horus
+    says: >-
+      The mother of Horus calls for Sebak, the lord of the
+      marshes. He nets them on the strand and finds the two arms
+      of Horus, which had become fishes; his mother fastens them
+      in their places.
+    quotes:
+      - text: "Sebak, the Lord of the Marshes, be brought to us"
+        page: 284
+      - text: "the traces of them under my fingers on the strand. I netted them in"
+        page: 284
+      - text: "and he hath found the two arms of Horus for him, which had"
+        page: 284
+      - text: "become fishes"
+        page: 284
+    names: [Horus, Sebak, Ra]
+    note: >-
+      That the arms had become fishes is said here; Budge has 'the
+      hands and arms of Horus … in the land of fish' (113 p. 339).
+
+  - id: r153
+    passage: "153 p. 315"
+    volume: book-of-the-dead-renouf
+    pages: [475]
+    topics: [other]
+    says: >-
+      The dead man, coming out of the net, will shine like Sebak.
+    quotes:
+      - text: "I will come out of its bars (3) and shine like Sebak"
+        page: 475
+    names: [Hunnu, Sebak]
+    note: >-
+      Naville's translation; Budge has 'rise up like the god
+      Sebek' (153 p. 511).
+
+  - id: r171
+    passage: "171 p. 347"
+    volume: book-of-the-dead-renouf
+    pages: [513]
+    topics: [names, worship]
+    says: >-
+      Among the gods who are asked for a pure garment for the dead
+      man are Sebek of Shet and Sebek in all his names and in all
+      the abodes that his ka likes.
+    quotes:
+      - text: "Sebek of Shet, Sebek in all his manifold names"
+        page: 513
+    names: [Sebek, Shet]
+    note: >-
+      Naville's translation. Budge has 'Sebek of the two Meht'
+      (171 p. 580).
+
+silent:
+  - topic: parents
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: siblings
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: consorts
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: children
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: birth
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: festivals
+    how: >-
+      No hit in the text says anything of it; all hits were read.
