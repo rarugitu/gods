@@ -7,18 +7,20 @@ questions:
     level: easy
     text:
       en: "Which god reigns in the sky and holds the lightning?"
+      pl: "Który bóg króluje w niebie i dzierży błyskawicę?"
     options:
       - id: poseidon
-        text: { en: "Poseidon" }
+        text: { en: "Poseidon", pl: "Posejdon" }
       - id: zeus
         right: true
-        text: { en: "Zeus" }
+        text: { en: "Zeus", pl: "Zeus" }
       - id: apollo
-        text: { en: "Apollo" }
+        text: { en: "Apollo", pl: "Apollo" }
       - id: hades
-        text: { en: "Hades" }
+        text: { en: "Hades", pl: "Hades" }
     explanation:
       en: "[[greek/zeus|Zeus]] reigns in the sky and holds the lightning and the thunderbolt. He is the king of the gods."
+      pl: "[[greek/zeus|Zeus]] króluje w niebie i dzierży błyskawicę oraz piorun. Jest królem bogów."
     from:
       - page: greek/zeus
         statement: s4
@@ -34,18 +36,20 @@ questions:
     level: easy
     text:
       en: "Which goddess is the goddess of grain and of the fruits of the earth?"
+      pl: "Która bogini jest boginią zboża i płodów ziemi?"
     options:
       - id: artemis
-        text: { en: "Artemis" }
+        text: { en: "Artemis", pl: "Artemida" }
       - id: hestia
-        text: { en: "Hestia" }
+        text: { en: "Hestia", pl: "Hestia" }
       - id: hera
-        text: { en: "Hera" }
+        text: { en: "Hera", pl: "Hera" }
       - id: demeter
         right: true
-        text: { en: "Demeter" }
+        text: { en: "Demeter", pl: "Demeter" }
     explanation:
       en: "Hesiod tells the farmer to pray to [[greek/demeter|Demeter]] for heavy grain when he begins to plough."
+      pl: "Hezjod każe rolnikowi modlić się do [[greek/demeter|Demeter]] o ciężkie ziarno, gdy zaczyna orkę."
     from:
       - page: greek/demeter
         statement: s1
@@ -61,18 +65,20 @@ questions:
     level: easy
     text:
       en: "Which Greek god has the trident as his symbol?"
+      pl: "Który grecki bóg ma za symbol trójząb?"
     options:
       - id: poseidon
         right: true
-        text: { en: "Poseidon" }
+        text: { en: "Poseidon", pl: "Posejdon" }
       - id: hades
-        text: { en: "Hades" }
+        text: { en: "Hades", pl: "Hades" }
       - id: ares
-        text: { en: "Ares" }
+        text: { en: "Ares", pl: "Ares" }
       - id: hephaestus
-        text: { en: "Hephaestus" }
+        text: { en: "Hephaestus", pl: "Hefajstos" }
     explanation:
       en: "In Apollodorus, the one-eyed Cyclopes give [[greek/poseidon|Poseidon]] his trident in the war with the Titans."
+      pl: "U Apollodorosa jednoocy Cyklopi dają [[greek/poseidon|Posejdonowi]] trójząb w wojnie z Tytanami."
     from:
       - page: greek/poseidon
         statement: trident
@@ -88,18 +94,20 @@ questions:
     level: easy
     text:
       en: "What guards the house of Hades and lets nobody out again?"
+      pl: "Jakie stworzenie strzeże domu Hadesa i nikogo nie wypuszcza z powrotem?"
     options:
       - id: dragon
-        text: { en: "A dragon" }
+        text: { en: "A dragon", pl: "Smok" }
       - id: lion
-        text: { en: "A lion" }
+        text: { en: "A lion", pl: "Lew" }
       - id: hound
         right: true
-        text: { en: "A hound" }
+        text: { en: "A hound", pl: "Pies" }
       - id: bull
-        text: { en: "A bull" }
+        text: { en: "A bull", pl: "Byk" }
     explanation:
       en: "The hound at the gates of [[greek/hades|Hades]] fawns on those who go in but devours anyone he catches going out."
+      pl: "Pies u bram [[greek/hades|Hadesa]] łasi się do tych, którzy wchodzą, ale pożera każdego, kogo przyłapie na wychodzeniu."
     from:
       - page: greek/hades
         statement: s3
@@ -115,18 +123,20 @@ questions:
     level: easy
     text:
       en: "Who is the mother of Apollo?"
+      pl: "Kto jest matką Apollina?"
     options:
       - id: maia
-        text: { en: "Maia" }
+        text: { en: "Maia", pl: "Maja" }
       - id: leto
         right: true
-        text: { en: "Leto" }
+        text: { en: "Leto", pl: "Leto" }
       - id: hera
-        text: { en: "Hera" }
+        text: { en: "Hera", pl: "Hera" }
       - id: semele
-        text: { en: "Semele" }
+        text: { en: "Semele", pl: "Semele" }
     explanation:
       en: "Leto bears [[greek/apollo|Apollo]] and his sister [[greek/artemis|Artemis]] to Zeus."
+      pl: "Leto rodzi Zeusowi [[greek/apollo|Apollina]] i jego siostrę [[greek/artemis|Artemidę]]."
     from:
       - page: greek/apollo
         statement: s1
@@ -142,18 +152,20 @@ questions:
     level: easy
     text:
       en: "According to Smith's *Dictionary*, which goddess is the goddess of the hearth?"
+      pl: "Która bogini jest według *Słownika* Smitha boginią ogniska domowego?"
     options:
       - id: hera
-        text: { en: "Hera" }
+        text: { en: "Hera", pl: "Hera" }
       - id: athena
-        text: { en: "Athena" }
+        text: { en: "Athena", pl: "Atena" }
       - id: hestia
         right: true
-        text: { en: "Hestia" }
+        text: { en: "Hestia", pl: "Hestia" }
       - id: aphrodite
-        text: { en: "Aphrodite" }
+        text: { en: "Aphrodite", pl: "Afrodyta" }
     explanation:
       en: "[[greek/hestia|Hestia]] is the goddess of the hearth, or rather of the fire that burns on it."
+      pl: "[[greek/hestia|Hestia]] jest boginią ogniska domowego, a właściwie ognia, który na nim płonie."
     from:
       - page: greek/hestia
         statement: s2
@@ -167,18 +179,20 @@ questions:
     level: easy
     text:
       en: "Which god does Hesiod's *Theogony* call the herald of the gods?"
+      pl: "Którego boga *Teogonia* Hezjoda nazywa heroldem bogów?"
     options:
       - id: hermes
         right: true
-        text: { en: "Hermes" }
+        text: { en: "Hermes", pl: "Hermesa" }
       - id: dionysus
-        text: { en: "Dionysus" }
+        text: { en: "Dionysus", pl: "Dionizosa" }
       - id: ares
-        text: { en: "Ares" }
+        text: { en: "Ares", pl: "Aresa" }
       - id: apollo
-        text: { en: "Apollo" }
+        text: { en: "Apollo", pl: "Apollina" }
     explanation:
       en: "[[greek/hermes|Hermes]], the son of Zeus and the nymph Maia, is the herald of the gods."
+      pl: "Heroldem bogów jest [[greek/hermes|Hermes]], syn Zeusa i nimfy Mai."
     from:
       - page: greek/hermes
         statement: s2
@@ -194,18 +208,20 @@ questions:
     level: easy
     text:
       en: "Which goddess do the *Homeric Hymns* praise as a huntress with golden arrows?"
+      pl: "Którą boginię *Hymny homeryckie* sławią jako łowczynię o złotych strzałach?"
     options:
       - id: athena
-        text: { en: "Athena" }
+        text: { en: "Athena", pl: "Atenę" }
       - id: demeter
-        text: { en: "Demeter" }
+        text: { en: "Demeter", pl: "Demeter" }
       - id: aphrodite
-        text: { en: "Aphrodite" }
+        text: { en: "Aphrodite", pl: "Afrodytę" }
       - id: artemis
         right: true
-        text: { en: "Artemis" }
+        text: { en: "Artemis", pl: "Artemidę" }
     explanation:
       en: "The hymns praise [[greek/artemis|Artemis]] as a pure maiden, an archer and a huntress. The *Iliad* calls her the queen of the wild beasts."
+      pl: "Hymny sławią [[greek/artemis|Artemidę]] jako czystą dziewicę, łuczniczkę i łowczynię. *Iliada* nazywa ją królową dzikich zwierząt."
     from:
       - page: greek/artemis
         statement: s2
@@ -221,18 +237,20 @@ questions:
     level: easy
     text:
       en: "From which part of the body of Zeus is Athena born?"
+      pl: "Z której części ciała Zeusa rodzi się Atena?"
     options:
       - id: his-thigh
-        text: { en: "His thigh" }
+        text: { en: "His thigh", pl: "Z uda" }
       - id: his-shoulder
-        text: { en: "His shoulder" }
+        text: { en: "His shoulder", pl: "Z barku" }
       - id: his-head
         right: true
-        text: { en: "His head" }
+        text: { en: "His head", pl: "Z głowy" }
       - id: his-side
-        text: { en: "His side" }
+        text: { en: "His side", pl: "Z boku" }
     explanation:
       en: "Zeus gives birth to [[greek/athena|Athena]] by way of his head. In Apollodorus, it is [[greek/dionysus|Dionysus]] who is born from his thigh."
+      pl: "Zeus wydaje [[greek/athena|Atenę]] na świat ze swojej głowy. U Apollodorosa z jego uda rodzi się [[greek/dionysus|Dionizos]]."
     from:
       - page: greek/athena
         statement: s3
@@ -246,18 +264,20 @@ questions:
     level: easy
     text:
       en: "In Hesiod's *Theogony*, what does Aphrodite grow in before she comes to Cyprus?"
+      pl: "Gdzie według *Teogonii* Hezjoda wyrasta Afrodyta, zanim przybędzie na Cypr?"
     options:
       - id: foam-of-the-sea
         right: true
-        text: { en: "The foam of the sea" }
+        text: { en: "The foam of the sea", pl: "W morskiej pianie" }
       - id: trunk-of-a-myrrh-tree
-        text: { en: "The trunk of a myrrh tree" }
+        text: { en: "The trunk of a myrrh tree", pl: "W pniu drzewa mirrowego" }
       - id: cave-in-the-mountains
-        text: { en: "A cave in the mountains" }
+        text: { en: "A cave in the mountains", pl: "W jaskini w górach" }
       - id: field-of-grain
-        text: { en: "A field of grain" }
+        text: { en: "A field of grain", pl: "W łanie zboża" }
     explanation:
       en: "[[greek/aphrodite|Aphrodite]] grows in the foam of the sea and then comes to Cyprus. In the *Iliad*, she is a daughter of Zeus and the goddess Dione."
+      pl: "[[greek/aphrodite|Afrodyta]] wyrasta w morskiej pianie, a potem przybywa na Cypr. W *Iliadzie* jest córką Zeusa i bogini Dione."
     from:
       - page: greek/aphrodite
         statement: s2
@@ -266,7 +286,7 @@ questions:
     follows:
       source: hesiod
       work: theogony
-      words: { en: "In Hesiod's Theogony" }
+      words: { en: "In Hesiod's Theogony", pl: "według Teogonii Hezjoda" }
     check:
       verdict: supported
       date: 2026-12-28
@@ -277,18 +297,20 @@ questions:
     level: easy
     text:
       en: "Who forges the armour of Achilles in the *Iliad*?"
+      pl: "Kto w *Iliadzie* wykuwa zbroję Achillesa?"
     options:
       - id: prometheus
-        text: { en: "Prometheus" }
+        text: { en: "Prometheus", pl: "Prometeusz" }
       - id: hephaestus
         right: true
-        text: { en: "Hephaestus" }
+        text: { en: "Hephaestus", pl: "Hefajstos" }
       - id: athena
-        text: { en: "Athena" }
+        text: { en: "Athena", pl: "Atena" }
       - id: cyclopes
-        text: { en: "The Cyclopes" }
+        text: { en: "The Cyclopes", pl: "Cyklopi" }
     explanation:
       en: "Thetis asks [[greek/hephaestus|Hephaestus]] for new armour, because that of her son Achilles was lost when the Trojans killed his comrade."
+      pl: "Tetyda prosi [[greek/hephaestus|Hefajstosa]] o nową zbroję, ponieważ zbroja jej syna Achillesa przepadła, gdy Trojanie zabili jego towarzysza."
     from:
       - page: greek/hephaestus
         statement: s4
@@ -304,18 +326,20 @@ questions:
     level: easy
     text:
       en: "In the *Homeric Hymns*, what do the pirates who have seized Dionysus turn into?"
+      pl: "W co zamieniają się w *Hymnach homeryckich* piraci, którzy porwali Dionizosa?"
     options:
       - id: snakes
-        text: { en: "Snakes" }
+        text: { en: "Snakes", pl: "W węże" }
       - id: fish
-        text: { en: "Fish" }
+        text: { en: "Fish", pl: "W ryby" }
       - id: seals
-        text: { en: "Seals" }
+        text: { en: "Seals", pl: "W foki" }
       - id: dolphins
         right: true
-        text: { en: "Dolphins" }
+        text: { en: "Dolphins", pl: "W delfiny" }
     explanation:
       en: "When [[greek/dionysus|Dionysus]] turns into a lion on board, the sailors leap into the sea and are changed into dolphins."
+      pl: "Gdy [[greek/dionysus|Dionizos]] zamienia się na okręcie w lwa, żeglarze skaczą do morza i zostają zamienieni w delfiny."
     from:
       - page: greek/dionysus
         statement: s3
@@ -325,7 +349,7 @@ questions:
         statement: pirates-5
     follows:
       source: homeric-hymns
-      words: { en: "In the Homeric Hymns" }
+      words: { en: "In the Homeric Hymns", pl: "w Hymnach homeryckich" }
     check:
       verdict: supported
       date: 2026-12-28
@@ -336,18 +360,20 @@ questions:
     level: medium
     text:
       en: "In Hesiod's *Theogony*, what does Cronos swallow in place of the new-born Zeus?"
+      pl: "Co w *Teogonii* Hezjoda połyka Kronos zamiast nowo narodzonego Zeusa?"
     options:
       - id: foal
-        text: { en: "A foal" }
+        text: { en: "A foal", pl: "Źrebię" }
       - id: wooden-image
-        text: { en: "A wooden image" }
+        text: { en: "A wooden image", pl: "Drewniany posąg" }
       - id: lamb
-        text: { en: "A lamb" }
+        text: { en: "A lamb", pl: "Jagnię" }
       - id: stone
         right: true
-        text: { en: "A stone" }
+        text: { en: "A stone", pl: "Kamień" }
     explanation:
       en: "Earth gives Cronos a great stone wrapped in swaddling clothes. When [[greek/zeus|Zeus]] later vanquishes him, he brings his children up again, the stone first."
+      pl: "Ziemia daje Kronosowi wielki kamień owinięty w powijaki. Gdy [[greek/zeus|Zeus]] później pokonuje Kronosa, ten zwraca najpierw kamień, a potem połknięte dzieci."
     from:
       - page: greek/zeus
         statement: birth-6
@@ -363,18 +389,20 @@ questions:
     level: medium
     text:
       en: "According to Smith's *Dictionary*, to the tail of which bird does Hera move the eyes of Argus?"
+      pl: "Na ogon jakiego ptaka według *Słownika* Smitha Hera przenosi oczy Argusa?"
     options:
       - id: cuckoo
-        text: { en: "The cuckoo" }
+        text: { en: "The cuckoo", pl: "Kukułki" }
       - id: peacock
         right: true
-        text: { en: "The peacock" }
+        text: { en: "The peacock", pl: "Pawia" }
       - id: owl
-        text: { en: "The owl" }
+        text: { en: "The owl", pl: "Sowy" }
       - id: dove
-        text: { en: "The dove" }
+        text: { en: "The dove", pl: "Gołębia" }
     explanation:
       en: "The peacock is the favourite bird of [[greek/hera|Hera]]. Argus the All-seeing had guarded the cow Io for her until Hermes killed him."
+      pl: "Paw jest ulubionym ptakiem [[greek/hera|Hery]]. Argus Wszystkowidzący strzegł dla niej krowy Io, dopóki nie zabił go Hermes."
     from:
       - page: greek/hera
         statement: io-5
@@ -392,18 +420,20 @@ questions:
     level: medium
     text:
       en: "On which island is Apollo born?"
+      pl: "Na której wyspie rodzi się Apollo?"
     options:
       - id: crete
-        text: { en: "Crete" }
+        text: { en: "Crete", pl: "Na Krecie" }
       - id: cyprus
-        text: { en: "Cyprus" }
+        text: { en: "Cyprus", pl: "Na Cyprze" }
       - id: delos
         right: true
-        text: { en: "Delos" }
+        text: { en: "Delos", pl: "Na Delos" }
       - id: lemnos
-        text: { en: "Lemnos" }
+        text: { en: "Lemnos", pl: "Na Lemnos" }
     explanation:
       en: "In the *Homeric Hymns*, all other lands and islands tremble and dare not receive [[greek/apollo|Apollo]]. Delos is promised his altar and more honour than any other place."
+      pl: "W *Hymnach homeryckich* wszystkie inne lądy i wyspy drżą i nie mają odwagi przyjąć [[greek/apollo|Apollina]]. Wyspa Delos otrzymuje obietnicę, że stanie na niej jego ołtarz i że będzie czczona bardziej niż jakiekolwiek inne miejsce."
     from:
       - page: greek/apollo
         statement: birth-2
@@ -419,18 +449,20 @@ questions:
     level: medium
     text:
       en: "Which tree does Athena plant in Attica when Poseidon claims the country too?"
+      pl: "Jakie drzewo sadzi Atena w Attyce, gdy do tego kraju rości sobie prawo także Posejdon?"
     options:
       - id: olive-tree
         right: true
-        text: { en: "An olive tree" }
+        text: { en: "An olive tree", pl: "Oliwkę" }
       - id: laurel-tree
-        text: { en: "A laurel tree" }
+        text: { en: "A laurel tree", pl: "Wawrzyn" }
       - id: oak-tree
-        text: { en: "An oak tree" }
+        text: { en: "An oak tree", pl: "Dąb" }
       - id: myrtle-tree
-        text: { en: "A myrtle tree" }
+        text: { en: "A myrtle tree", pl: "Mirt" }
     explanation:
       en: "King Cecrops testifies that [[greek/athena|Athena]] was the first to plant the olive, and the twelve gods give her the country."
+      pl: "Król Kekrops zaświadcza, że to [[greek/athena|Atena]] pierwsza zasadziła oliwkę, a dwunastu bogów przyznaje jej ten kraj."
     from:
       - page: greek/athena
         statement: attica-3
@@ -448,18 +480,20 @@ questions:
     level: medium
     text:
       en: "In the *Homeric Hymn to Demeter*, what has Persephone tasted in the lower world when she comes back to her mother?"
+      pl: "Czego w *Hymnie homeryckim do Demeter* Persefona skosztowała w świecie podziemnym, zanim wróciła do matki?"
     options:
       - id: poppy-seed
-        text: { en: "A poppy seed" }
+        text: { en: "A poppy seed", pl: "Ziarna maku" }
       - id: ear-of-grain
-        text: { en: "An ear of grain" }
+        text: { en: "An ear of grain", pl: "Kłosa zboża" }
       - id: pomegranate-seed
         right: true
-        text: { en: "A pomegranate seed" }
+        text: { en: "A pomegranate seed", pl: "Ziarna granatu" }
       - id: grape
-        text: { en: "A grape" }
+        text: { en: "A grape", pl: "Winogrona" }
     explanation:
       en: "Hades gave Persephone the seed. Because she has eaten below, [[greek/demeter|Demeter]] says, she must spend a third part of every year there."
+      pl: "Ziarno dał Persefonie Hades. [[greek/demeter|Demeter]] mówi, że skoro córka jadła w podziemiach, musi spędzać tam trzecią część każdego roku."
     from:
       - page: greek/demeter
         statement: return-5
@@ -467,7 +501,11 @@ questions:
         statement: return-3
     follows:
       source: homeric-hymns
-      words: { en: "In the Homeric Hymn to Demeter" }
+      words:
+        {
+          en: "In the Homeric Hymn to Demeter",
+          pl: "w Hymnie homeryckim do Demeter",
+        }
     check:
       verdict: supported
       date: 2026-12-28
@@ -478,16 +516,18 @@ questions:
     level: medium
     text:
       en: "In the *Iliad*, whose cap does Athena put on so that Ares cannot see her?"
+      pl: "Czyją czapkę wkłada w *Iliadzie* Atena, żeby Ares nie mógł jej zobaczyć?"
     options:
       - id: hermes
-        text: { en: "The cap of Hermes" }
+        text: { en: "The cap of Hermes", pl: "Czapkę Hermesa" }
       - id: hades
         right: true
-        text: { en: "The cap of Hades" }
+        text: { en: "The cap of Hades", pl: "Czapkę Hadesa" }
       - id: hephaestus
-        text: { en: "The cap of Hephaestus" }
+        text: { en: "The cap of Hephaestus", pl: "Czapkę Hefajstosa" }
     explanation:
       en: "Whoever wears the cap of [[greek/hades|Hades]] cannot be seen by others. [[greek/athena|Athena]] wears it in the battle against Ares at Troy."
+      pl: "Kto nosi czapkę [[greek/hades|Hadesa]], tego inni nie widzą. [[greek/athena|Atena]] ma ją na głowie pod Troją, w bitwie przeciw Aresowi."
     from:
       - page: greek/hades
         statement: dreaded-5
@@ -505,18 +545,20 @@ questions:
     level: medium
     text:
       en: "In the *Homeric Hymns*, what does Hermes give Apollo after their quarrel over the stolen cattle?"
+      pl: "Co w *Hymnach homeryckich* Hermes daje Apollinowi po kłótni o skradzione bydło?"
     options:
       - id: whip
-        text: { en: "A whip" }
+        text: { en: "A whip", pl: "Bicz" }
       - id: shepherd-s-pipe
-        text: { en: "A shepherd's pipe" }
+        text: { en: "A shepherd's pipe", pl: "Pasterską piszczałkę" }
       - id: golden-staff
-        text: { en: "A golden staff" }
+        text: { en: "A golden staff", pl: "Złotą laskę" }
       - id: lyre
         right: true
-        text: { en: "A lyre" }
+        text: { en: "A lyre", pl: "Lirę" }
     explanation:
       en: "[[greek/hermes|Hermes]] gives Apollo the lyre, and Apollo hands him his whip and makes him keeper of herds. Zeus is glad and makes them both friends."
+      pl: "[[greek/hermes|Hermes]] daje Apollinowi lirę, a Apollo wręcza mu swój bicz i czyni go opiekunem stad. Zeus cieszy się i sprawia, że obaj zostają przyjaciółmi."
     from:
       - page: greek/hermes
         statement: gifts-3
@@ -524,7 +566,7 @@ questions:
         statement: gifts-4
     follows:
       source: homeric-hymns
-      words: { en: "In the Homeric Hymns" }
+      words: { en: "In the Homeric Hymns", pl: "w Hymnach homeryckich" }
     check:
       verdict: supported
       date: 2026-12-28
@@ -535,18 +577,20 @@ questions:
     level: medium
     text:
       en: "Which warrior wounds Ares in the *Iliad*, with the help of Athena?"
+      pl: "Który wojownik z pomocą Ateny rani w *Iliadzie* Aresa?"
     options:
       - id: diomedes
         right: true
-        text: { en: "Diomedes" }
+        text: { en: "Diomedes", pl: "Diomedes" }
       - id: hector
-        text: { en: "Hector" }
+        text: { en: "Hector", pl: "Hektor" }
       - id: achilles
-        text: { en: "Achilles" }
+        text: { en: "Achilles", pl: "Achilles" }
       - id: odysseus
-        text: { en: "Odysseus" }
+        text: { en: "Odysseus", pl: "Odyseusz" }
     explanation:
       en: "Athena, whom [[greek/ares|Ares]] cannot see, drives the spear of Diomedes into him. Zeus answers his complaint angrily, but has him healed."
+      pl: "Atena, której [[greek/ares|Ares]] nie może zobaczyć, wbija w niego włócznię Diomedesa. Zeus gniewnie odpowiada na skargę Aresa, ale każe go uleczyć."
     from:
       - page: greek/ares
         statement: wound-6
@@ -562,16 +606,22 @@ questions:
     level: medium
     text:
       en: "In Apollodorus, what does Aphrodite promise Paris when he judges the beauty of three goddesses?"
+      pl: "Co u Apollodorosa Afrodyta obiecuje Parysowi, gdy ten ocenia piękność trzech bogiń?"
     options:
       - id: kingdom-over-all-men
-        text: { en: "The kingdom over all men" }
+        text:
+          {
+            en: "The kingdom over all men",
+            pl: "Władzę królewską nad wszystkimi ludźmi",
+          }
       - id: hand-of-helen
         right: true
-        text: { en: "The hand of Helen" }
+        text: { en: "The hand of Helen", pl: "Rękę Heleny" }
       - id: gift-of-prophecy
-        text: { en: "The gift of prophecy" }
+        text: { en: "The gift of prophecy", pl: "Dar wieszczenia" }
     explanation:
       en: "Paris decides in favour of [[greek/aphrodite|Aphrodite]] and takes Helen, the wife of King Menelaus, from Sparta to Troy."
+      pl: "Parys rozstrzyga na korzyść [[greek/aphrodite|Afrodyty]] i zabiera Helenę, żonę króla Menelaosa, ze Sparty do Troi."
     from:
       - page: greek/aphrodite
         statement: paris-2
@@ -589,18 +639,20 @@ questions:
     level: medium
     text:
       en: "In the *Iliad*, on which island does Hephaestus come down when Zeus hurls him from heaven?"
+      pl: "Na którą wyspę spada w *Iliadzie* Hefajstos, gdy Zeus zrzuca go z nieba?"
     options:
       - id: naxos
-        text: { en: "Naxos" }
+        text: { en: "Naxos", pl: "Na Naksos" }
       - id: cythera
-        text: { en: "Cythera" }
+        text: { en: "Cythera", pl: "Na Cyterę" }
       - id: lemnos
         right: true
-        text: { en: "Lemnos" }
+        text: { en: "Lemnos", pl: "Na Lemnos" }
       - id: delos
-        text: { en: "Delos" }
+        text: { en: "Delos", pl: "Na Delos" }
     explanation:
       en: "[[greek/hephaestus|Hephaestus]] falls the whole day long and comes down on Lemnos at sunset. There the Sintian folk make haste to tend him."
+      pl: "[[greek/hephaestus|Hefajstos]] leci w dół przez cały dzień i o zachodzie słońca spada na Lemnos. Tam szybko opiekuje się nim lud Sintyjczyków."
     from:
       - page: greek/hephaestus
         statement: fall-3
@@ -618,18 +670,32 @@ questions:
     level: medium
     text:
       en: "Why does Artemis send a wild boar against Oeneus, the king of Calydon?"
+      pl: "Dlaczego Artemida nasyła dzika na Ojneusa, króla Kalidonu?"
     options:
       - id: offerings
         right: true
-        text: { en: "He has left her out of his offerings" }
+        text:
+          {
+            en: "He has left her out of his offerings",
+            pl: "Pominął ją przy składaniu ofiar",
+          }
       - id: shooting
-        text: { en: "He has compared his shooting with hers" }
+        text:
+          {
+            en: "He has compared his shooting with hers",
+            pl: "Porównał się z nią w strzelaniu",
+          }
       - id: mother
-        text: { en: "He has set himself above her mother" }
+        text:
+          {
+            en: "He has set himself above her mother",
+            pl: "Wywyższał się nad jej matkę",
+          }
       - id: bathing
-        text: { en: "He has seen her bathing" }
+        text: { en: "He has seen her bathing", pl: "Zobaczył ją w kąpieli" }
     explanation:
       en: "Oeneus gives the other gods rich offerings, but [[greek/artemis|Artemis]] no first fruits of his harvest. The boar tears up many tall trees in his orchard."
+      pl: "Innym bogom Ojneus składa bogate ofiary, ale [[greek/artemis|Artemidzie]] nie daje pierwocin ze swoich zbiorów. Dzik wyrywa z ziemi wiele wysokich drzew w jego sadzie."
     from:
       - page: greek/artemis
         statement: s5
@@ -647,25 +713,27 @@ questions:
     level: medium
     text:
       en: "According to Hesiod, whom does Dionysus make his wife?"
+      pl: "Kto według Hezjoda zostaje żoną Dionizosa?"
     options:
       - id: semele
-        text: { en: "Semele" }
+        text: { en: "Semele", pl: "Semele" }
       - id: agave
-        text: { en: "Agave" }
+        text: { en: "Agave", pl: "Agaue" }
       - id: ino
-        text: { en: "Ino" }
+        text: { en: "Ino", pl: "Ino" }
       - id: ariadne
         right: true
-        text: { en: "Ariadne" }
+        text: { en: "Ariadne", pl: "Ariadna" }
     explanation:
       en: "[[greek/dionysus|Dionysus]] makes Ariadne, the daughter of Minos, his wife, and Zeus makes her deathless and unageing."
+      pl: "[[greek/dionysus|Dionizos]] bierze za żonę Ariadnę, córkę Minosa, a Zeus sprawia, że ona nie umiera i się nie starzeje."
     from:
       - page: greek/dionysus
         statement: ariadne-1
     follows:
       source: hesiod
       work: theogony
-      words: { en: "According to Hesiod" }
+      words: { en: "According to Hesiod", pl: "według Hezjoda" }
     check:
       verdict: supported
       date: 2026-12-28
@@ -676,18 +744,20 @@ questions:
     level: hard
     text:
       en: "In Hesiod's *Theogony*, who is the first wife of Zeus?"
+      pl: "Kto w *Teogonii* Hezjoda jest pierwszą żoną Zeusa?"
     options:
       - id: hera
-        text: { en: "Hera" }
+        text: { en: "Hera", pl: "Hera" }
       - id: themis
-        text: { en: "Themis" }
+        text: { en: "Themis", pl: "Temida" }
       - id: metis
         right: true
-        text: { en: "Metis" }
+        text: { en: "Metis", pl: "Metyda" }
       - id: leto
-        text: { en: "Leto" }
+        text: { en: "Leto", pl: "Leto" }
     explanation:
       en: "Metis, the wisest among gods and mortal men, is the first wife of [[greek/zeus|Zeus]]. The last goddess whom he makes his wife is [[greek/hera|Hera]]."
+      pl: "Metyda, najmądrzejsza wśród bogów i śmiertelnych ludzi, jest pierwszą żoną [[greek/zeus|Zeusa]]. Ostatnią boginią, którą Zeus bierze za żonę, jest [[greek/hera|Hera]]."
     from:
       - page: greek/zeus
         statement: athena-1
@@ -703,18 +773,20 @@ questions:
     level: hard
     text:
       en: "In Hesiod's *Theogony*, which child does Hera bear in anger, without union with Zeus?"
+      pl: "Które dziecko w *Teogonii* Hezjoda Hera rodzi w gniewie, nie łącząc się z Zeusem?"
     options:
       - id: hephaestus
         right: true
-        text: { en: "Hephaestus" }
+        text: { en: "Hephaestus", pl: "Hefajstosa" }
       - id: ares
-        text: { en: "Ares" }
+        text: { en: "Ares", pl: "Aresa" }
       - id: hebe
-        text: { en: "Hebe" }
+        text: { en: "Hebe", pl: "Hebe" }
       - id: eileithyia
-        text: { en: "Eileithyia" }
+        text: { en: "Eileithyia", pl: "Ejlejtyję" }
     explanation:
       en: "[[greek/hera|Hera]] bears Hephaestus alone, but Hebe, Ares and Eileithyia to Zeus. Elsewhere the same poem calls Zeus the father of the Limping God, and it calls Hephaestus the Lame One."
+      pl: "[[greek/hera|Hera]] rodzi Hefajstosa sama, a Hebe, Aresa i Ejlejtyję rodzi Zeusowi. Gdzie indziej ten sam poemat nazywa Zeusa ojcem Utykającego Boga, a Hefajstosa Kulawym."
     from:
       - page: greek/hera
         statement: anger-1
@@ -725,7 +797,7 @@ questions:
     follows:
       source: hesiod
       work: theogony
-      words: { en: "In Hesiod's Theogony" }
+      words: { en: "In Hesiod's Theogony", pl: "w Teogonii Hezjoda" }
     check:
       verdict: supported
       date: 2026-12-28
@@ -736,25 +808,27 @@ questions:
     level: hard
     text:
       en: "According to Apollodorus, what does Poseidon bring forth on the acropolis with one blow?"
+      pl: "Co według Apollodorosa Posejdon wydobywa jednym uderzeniem na akropolu?"
     options:
       - id: horse
-        text: { en: "A horse" }
+        text: { en: "A horse", pl: "Konia" }
       - id: sea
         right: true
-        text: { en: "A sea" }
+        text: { en: "A sea", pl: "Morze" }
       - id: bull
-        text: { en: "A bull" }
+        text: { en: "A bull", pl: "Byka" }
       - id: mountain
-        text: { en: "A mountain" }
+        text: { en: "A mountain", pl: "Górę" }
     explanation:
       en: "[[greek/poseidon|Poseidon]] brings forth a sea. Smith's *Dictionary* gives as the common tradition that he creates the horse."
+      pl: "[[greek/poseidon|Posejdon]] wydobywa morze. Według *Słownika* Smitha powszechna tradycja głosi, że Posejdon stwarza konia."
     from:
       - page: greek/poseidon
         statement: attica-3
     follows:
       source: apollodorus
       work: library
-      words: { en: "According to Apollodorus" }
+      words: { en: "According to Apollodorus", pl: "według Apollodorosa" }
     check:
       verdict: supported
       date: 2026-12-28
@@ -765,18 +839,28 @@ questions:
     level: hard
     text:
       en: "In the *Odyssey*, what does Poseidon do to the ship that has carried Odysseus home to Ithaca?"
+      pl: "Co w *Odysei* robi Posejdon z okrętem, który odwiózł Odyseusza do domu, na Itakę?"
     options:
       - id: wave
-        text: { en: "He breaks it up with a great wave" }
+        text:
+          {
+            en: "He breaks it up with a great wave",
+            pl: "Rozbija go wielką falą",
+          }
       - id: snake
-        text: { en: "He turns its mast into a snake" }
+        text:
+          {
+            en: "He turns its mast into a snake",
+            pl: "Zamienia jego maszt w węża",
+          }
       - id: mountain
-        text: { en: "He buries it under a mountain" }
+        text: { en: "He buries it under a mountain", pl: "Grzebie go pod górą" }
       - id: stone
         right: true
-        text: { en: "He turns it to stone" }
+        text: { en: "He turns it to stone", pl: "Zamienia go w kamień" }
     explanation:
       en: "The ship belongs to the Phaeacians. [[greek/poseidon|Poseidon]] turns it to stone on its way back, on the advice of Zeus."
+      pl: "Okręt należy do Feaków. Gdy wraca, [[greek/poseidon|Posejdon]] za radą Zeusa zamienia go w kamień."
     from:
       - page: greek/poseidon
         statement: odysseus-6
@@ -792,18 +876,36 @@ questions:
     level: hard
     text:
       en: "On what condition does Hades send up Eurydice, the dead wife of Orpheus?"
+      pl: "Pod jakim warunkiem Hades odsyła na górę Eurydykę, zmarłą żonę Orfeusza?"
     options:
       - id: weapons
-        text: { en: "Orpheus must come without his weapons" }
+        text:
+          {
+            en: "Orpheus must come without his weapons",
+            pl: "Orfeusz musi przyjść bez broni",
+          }
       - id: turning-round
         right: true
-        text: { en: "Orpheus must not turn round on the way" }
+        text:
+          {
+            en: "Orpheus must not turn round on the way",
+            pl: "Orfeusz nie może się odwrócić po drodze",
+          }
       - id: silence
-        text: { en: "Orpheus must keep silent about the dead" }
+        text:
+          {
+            en: "Orpheus must keep silent about the dead",
+            pl: "Orfeusz musi milczeć o zmarłych",
+          }
       - id: every-year
-        text: { en: "Orpheus must send her back every year" }
+        text:
+          {
+            en: "Orpheus must send her back every year",
+            pl: "Orfeusz musi co roku odsyłać ją z powrotem",
+          }
     explanation:
       en: "[[greek/hades|Hades]] forbids Orpheus to turn round before he reaches his own house. Orpheus turns round and sees his wife, and she goes back."
+      pl: "[[greek/hades|Hades]] zabrania Orfeuszowi odwracać się, dopóki ten nie dotrze do własnego domu. Orfeusz odwraca się i widzi żonę, a ona zawraca."
     from:
       - page: greek/hades
         statement: visitors-2
@@ -821,18 +923,20 @@ questions:
     level: hard
     text:
       en: "In Apollodorus, to whom does Demeter give wheat and a chariot of winged dragons?"
+      pl: "Komu u Apollodorosa Demeter daje pszenicę i rydwan zaprzężony w skrzydlate smoki?"
     options:
       - id: celeus
-        text: { en: "Celeus" }
+        text: { en: "Celeus", pl: "Keleosowi" }
       - id: iasion
-        text: { en: "Iasion" }
+        text: { en: "Iasion", pl: "Jazjonowi" }
       - id: triptolemus
         right: true
-        text: { en: "Triptolemus" }
+        text: { en: "Triptolemus", pl: "Triptolemosowi" }
       - id: demophoon
-        text: { en: "Demophoon" }
+        text: { en: "Demophoon", pl: "Demofontowi" }
     explanation:
       en: "Carried through the sky, Triptolemus sows the whole inhabited earth. He is the elder child of Metaneira, whose little son [[greek/demeter|Demeter]] nursed at Eleusis."
+      pl: "Unoszony po niebie, Triptolemos obsiewa całą zamieszkaną ziemię. Jest starszym z dzieci Metanejry, której małym synem [[greek/demeter|Demeter]] opiekowała się w Eleusis."
     from:
       - page: greek/demeter
         statement: mysteries-4
@@ -848,18 +952,20 @@ questions:
     level: hard
     text:
       en: "Which two gods seek to marry Hestia?"
+      pl: "Którzy dwaj bogowie starają się o rękę Hestii?"
     options:
       - id: zeus-and-hades
-        text: { en: "Zeus and Hades" }
+        text: { en: "Zeus and Hades", pl: "Zeus i Hades" }
       - id: ares-and-hermes
-        text: { en: "Ares and Hermes" }
+        text: { en: "Ares and Hermes", pl: "Ares i Hermes" }
       - id: hephaestus-and-dionysus
-        text: { en: "Hephaestus and Dionysus" }
+        text: { en: "Hephaestus and Dionysus", pl: "Hefajstos i Dionizos" }
       - id: poseidon-and-apollo
         right: true
-        text: { en: "Poseidon and Apollo" }
+        text: { en: "Poseidon and Apollo", pl: "Posejdon i Apollo" }
     explanation:
       en: "[[greek/hestia|Hestia]] refuses both. Touching the head of Zeus, she swears a great oath to be a maiden all her days."
+      pl: "[[greek/hestia|Hestia]] odmawia obu. Dotykając głowy Zeusa, składa wielką przysięgę, że przez wszystkie swoje dni pozostanie dziewicą."
     from:
       - page: greek/hestia
         statement: oath-2
@@ -877,18 +983,20 @@ questions:
     level: hard
     text:
       en: "In the *Odyssey*, in whose likeness does Athena sail with Telemachus, the son of Odysseus?"
+      pl: "Pod czyją postacią Atena w *Odysei* wypływa z Telemachem, synem Odyseusza?"
     options:
       - id: mentor
         right: true
-        text: { en: "Mentor" }
+        text: { en: "Mentor", pl: "Mentora" }
       - id: calchas
-        text: { en: "Calchas" }
+        text: { en: "Calchas", pl: "Kalchasa" }
       - id: acamas
-        text: { en: "Acamas" }
+        text: { en: "Acamas", pl: "Akamasa" }
       - id: phoenix
-        text: { en: "Phoenix" }
+        text: { en: "Phoenix", pl: "Fojniksa" }
     explanation:
       en: "Mentor is a comrade of Odysseus. In his likeness [[greek/athena|Athena]] sails with Telemachus to seek news of his father."
+      pl: "Mentor jest towarzyszem Odyseusza. Pod jego postacią [[greek/athena|Atena]] wypływa z Telemachem, by szukać wieści o Odyseuszu."
     from:
       - page: greek/athena
         statement: odysseus-2
@@ -902,18 +1010,20 @@ questions:
     level: hard
     text:
       en: "In Apollodorus, who teaches Asclepius, the son of Apollo, the art of healing?"
+      pl: "Kto u Apollodorosa uczy Asklepiosa, syna Apollina, sztuki leczenia?"
     options:
       - id: pan
-        text: { en: "Pan" }
+        text: { en: "Pan", pl: "Pan" }
       - id: chiron
         right: true
-        text: { en: "Chiron" }
+        text: { en: "Chiron", pl: "Chiron" }
       - id: themis
-        text: { en: "Themis" }
+        text: { en: "Themis", pl: "Temida" }
       - id: paeeon
-        text: { en: "Paeeon" }
+        text: { en: "Paeeon", pl: "Pajeon" }
     explanation:
       en: "[[greek/apollo|Apollo]] brings the child to the centaur Chiron, who teaches him healing. Later Asclepius even raises the dead."
+      pl: "[[greek/apollo|Apollo]] zanosi dziecko do centaura Chirona, który uczy je sztuki leczenia. Później Asklepios wskrzesza nawet zmarłych."
     from:
       - page: greek/apollo
         statement: asclepius-4
@@ -929,18 +1039,20 @@ questions:
     level: hard
     text:
       en: "In the *Iliad*, in what do Otus and Ephialtes keep Ares bound?"
+      pl: "Gdzie w *Iliadzie* Otos i Efialtes trzymają związanego Aresa?"
     options:
       - id: golden-chair
-        text: { en: "In a golden chair" }
+        text: { en: "In a golden chair", pl: "Na złotym krześle" }
       - id: wooden-chest
-        text: { en: "In a wooden chest" }
+        text: { en: "In a wooden chest", pl: "W drewnianej skrzyni" }
       - id: bronze-jar
         right: true
-        text: { en: "In a bronze jar" }
+        text: { en: "In a bronze jar", pl: "W spiżowym dzbanie" }
       - id: mountain-cave
-        text: { en: "In a mountain cave" }
+        text: { en: "In a mountain cave", pl: "W górskiej jaskini" }
     explanation:
       en: "[[greek/ares|Ares]] is kept in the jar for 13 months, until the stepmother of the two tells Hermes, who steals him away."
+      pl: "Otos i Efialtes trzymają [[greek/ares|Aresa]] w dzbanie przez 13 miesięcy, aż ich macocha powiadamia Hermesa, który go wykrada."
     from:
       - page: greek/ares
         statement: bonds-1
@@ -956,24 +1068,26 @@ questions:
     level: hard
     text:
       en: "In the *Iliad*, who is the wife of Hephaestus?"
+      pl: "Kto w *Iliadzie* jest żoną Hefajstosa?"
     options:
       - id: aphrodite
-        text: { en: "Aphrodite" }
+        text: { en: "Aphrodite", pl: "Afrodyta" }
       - id: aglaea
-        text: { en: "Aglaea" }
+        text: { en: "Aglaea", pl: "Aglaja" }
       - id: thetis
-        text: { en: "Thetis" }
+        text: { en: "Thetis", pl: "Tetyda" }
       - id: charis
         right: true
-        text: { en: "Charis" }
+        text: { en: "Charis", pl: "Charis" }
     explanation:
       en: "In the *Iliad*, the wife of [[greek/hephaestus|Hephaestus]] is Charis. Hesiod names Aglaea, the youngest of the Graces, and the *Odyssey* Aphrodite."
+      pl: "W *Iliadzie* żoną [[greek/hephaestus|Hefajstosa]] jest Charis. Hezjod wymienia Aglaję, najmłodszą z Charyt, a *Odyseja* Afrodytę."
     from:
       - page: greek/hephaestus
         statement: v-wife-1
     follows:
       source: iliad
-      words: { en: "In the Iliad" }
+      words: { en: "In the Iliad", pl: "w Iliadzie" }
     check:
       verdict: supported
       date: 2026-12-28
@@ -984,18 +1098,20 @@ questions:
     level: hard
     text:
       en: "In the *Iliad*, who receives Dionysus when he flees from Lycurgus into the sea?"
+      pl: "Kto w *Iliadzie* przyjmuje Dionizosa, gdy ten ucieka przed Likurgiem do morza?"
     options:
       - id: thetis
         right: true
-        text: { en: "Thetis" }
+        text: { en: "Thetis", pl: "Tetyda" }
       - id: amphitrite
-        text: { en: "Amphitrite" }
+        text: { en: "Amphitrite", pl: "Amfitryta" }
       - id: eurynome
-        text: { en: "Eurynome" }
+        text: { en: "Eurynome", pl: "Eurynome" }
       - id: calypso
-        text: { en: "Calypso" }
+        text: { en: "Calypso", pl: "Kalipso" }
     explanation:
       en: "Lycurgus strikes the nurses of [[greek/dionysus|Dionysus]] with an ox-goad, and the god flees in dread into the sea, where the sea goddess Thetis receives him."
+      pl: "Likurg bije piastunki [[greek/dionysus|Dionizosa]] ościeniem na woły, a bóg ucieka w trwodze do morza, gdzie przyjmuje go morska bogini Tetyda."
     from:
       - page: greek/dionysus
         statement: lycurgus-3
@@ -1009,8 +1125,16 @@ checked:
   en:
     date: 2026-12-28
     fingerprint: sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:e87955634949d056e0d3f041911e2e63ff3c05f272d3bffe9bf2d27f901e1918
+    of: sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65
 approvals:
   en:
     by: checks
     date: 2026-12-28
     fingerprint: sha256:e6525dff14d278555e389e4ff09ea88df8ca646f7d119aaaa78cbc578e1d5a65
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:e87955634949d056e0d3f041911e2e63ff3c05f272d3bffe9bf2d27f901e1918
