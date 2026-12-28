@@ -243,9 +243,9 @@ What a first visit loads before the reader scrolls, in kB (1,000 bytes): text pa
 | Start, "coming soon", "not found", bare address | 8 (1.6) | 120 (64) | none |
 | Plain page | 8 (3.3) | 120 (92) | none |
 
-On every page: styles 10 (8.5), scripts 12 (10.6). The index of the search: 160 (11), loaded when a reader first searches. Any one file of an image: 800 (302); an icon: 10 (1.7).
+On every page: styles 10 (8.5), scripts 12 (10.6). The index of the search: 240 (177, the Polish one, 2026-12-28), loaded when a reader first searches. Any one file of an image: 800 (302); an icon: 10 (1.7).
 
-- **The room** is for 42 gods: about 150 entries in the glossary, and an index of about 125 kB. The numbers in it are estimates from the three pages there are.
+- **The room** was planned for 42 gods, with about 150 entries in the glossary; the numbers were estimates from the first three pages. For 100 gods one limit was raised: the index of the search, from 160 to 240 kB (the owner, 2026-12-28). It holds the whole text of every page, and the other way was to leave text out of the search.
 - **What a limit catches:** an artwork served as it is stored, a list whose pictures all load at once, a page that needs the large font files again, a script or a style nobody meant to add.
 - **What a script loads later is not counted.** On a quiz that is the picture of the open question: one file of 5 to 122 kB, half of them under 20 kB.
 - **What it does not know is an error:** a page that the content does not have, and any other way to load a file than those the site uses (`<source>`, `modulepreload`, `url()` outside `@font-face` and so on). Who needs one teaches the check to count it.

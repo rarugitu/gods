@@ -77,8 +77,11 @@ export const LIMITS = {
 } as const satisfies Record<string, Sizes>;
 export type PageType = keyof typeof LIMITS;
 
-/** The index of the search, packed. */
-export const INDEX_LIMIT = 160 * kB;
+/**
+ * The index of the search, packed: the whole text of 100 gods. It was 160 kB
+ * for 42 gods (the owner, 2026-12-28).
+ */
+export const INDEX_LIMIT = 240 * kB;
 /** Any file of an image, the one for the sharpest screens included. */
 export const IMAGE_LIMIT = 800 * kB;
 /** Each icon of the site. */
