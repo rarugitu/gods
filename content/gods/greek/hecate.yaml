@@ -5,6 +5,7 @@ pantheon: greek
 type: god
 name:
   en: Hecate
+  pl: Hekate
 original:
   text: Ἑκάτη
   lang: grc
@@ -103,7 +104,7 @@ domains:
       fingerprint: sha256:1dde487461be91b4
 symbols:
   - id: torch
-    name: { en: torch }
+    name: { en: torch, pl: pochodnia }
     cites:
       - source: homeric-hymns
         passage: "2.51–52"
@@ -122,7 +123,7 @@ symbols:
       date: 2026-12-28
       fingerprint: sha256:18ae46fe0fb37ad2
   - id: dog
-    name: { en: dog }
+    name: { en: dog, pl: pies }
     cites:
       - source: edition-notes
         work: apollodorus-2
@@ -144,7 +145,7 @@ symbols:
 relatives:
   - id: parent-perses
     kind: parent
-    name: { en: Perses }
+    name: { en: Perses, pl: Perses }
     ref: perses
     cites:
       - source: hesiod
@@ -167,7 +168,7 @@ relatives:
       fingerprint: sha256:0d1528dab48618a6
   - id: parent-asteria
     kind: parent
-    name: { en: Asteria }
+    name: { en: Asteria, pl: Asteria }
     ref: asteria
     cites:
       - source: hesiod
@@ -190,7 +191,7 @@ relatives:
       fingerprint: sha256:6fff501b11504e13
   - id: parent-zeus
     kind: parent
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     variant: v-demeter
     oneSided: The page of Zeus was approved before this page was written.
@@ -207,7 +208,7 @@ relatives:
       fingerprint: sha256:4f4595183ebcd7e2
   - id: parent-demeter
     kind: parent
-    name: { en: Demeter }
+    name: { en: Demeter, pl: Demeter }
     ref: demeter
     variant: v-demeter
     oneSided: The page of Demeter was approved before this page was written.
@@ -224,7 +225,7 @@ relatives:
       fingerprint: sha256:1a466ebf527a1863
   - id: consort-aeetes
     kind: consort
-    name: { en: Aeetes }
+    name: { en: Aeetes, pl: Ajetes }
     ref: aeetes
     variant: v-children
     cites:
@@ -240,7 +241,7 @@ relatives:
       fingerprint: sha256:0ce5a7cd187465b9
   - id: consort-phorcys
     kind: consort
-    name: { en: Phorcys }
+    name: { en: Phorcys, pl: Forkys }
     ref: phorcys
     variant: v-children
     cites:
@@ -262,7 +263,7 @@ relatives:
       fingerprint: sha256:13d335761d79e9b7
   - id: child-medea
     kind: child
-    name: { en: Medea }
+    name: { en: Medea, pl: Medea }
     ref: medea
     otherParent: consort-aeetes
     variant: v-children
@@ -279,7 +280,7 @@ relatives:
       fingerprint: sha256:aa8378ee8f82b782
   - id: child-scylla
     kind: child
-    name: { en: Scylla }
+    name: { en: Scylla, pl: Scylla }
     ref: scylla
     otherParent: consort-phorcys
     variant: v-children
@@ -300,11 +301,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:95cf62a427bb6fa6
+image: hecate-plate-toronto
 
 summary:
   - id: s1
     text:
       en: "Hecate is a goddess with power on earth, in heaven and in the sea."
+      pl: "Hekate jest boginią, która ma władzę na ziemi, w niebie i na morzu."
     cites:
       - source: hesiod
         work: theogony
@@ -323,6 +326,7 @@ summary:
   - id: s2
     text:
       en: "Her parents are Perses and Asteria, a sister of [[leto|Leto]]."
+      pl: "Jej rodzicami są Perses i Asteria, siostra [[leto|Leto]]."
     cites:
       - source: hesiod
         work: theogony
@@ -340,6 +344,7 @@ summary:
   - id: s3
     text:
       en: "[[zeus|Zeus]] honours her above all and leaves her everything that was hers under the older gods."
+      pl: "[[zeus|Zeus]] czci ją bardziej niż wszystkich innych i pozostawia jej wszystko, co należało do niej za czasów starszych bogów."
     cites:
       - source: hesiod
         work: theogony
@@ -358,6 +363,7 @@ summary:
   - id: s4
     text:
       en: "She hears the cry of [[persephone|Persephone]], whom [[hades|Hades]] carries off, and later becomes her companion."
+      pl: "Hekate słyszy krzyk [[persephone|Persefony]], którą porywa [[hades|Hades]], a później zostaje jej towarzyszką."
     cites:
       - source: homeric-hymns
         passage: "2.22–81"
@@ -385,6 +391,7 @@ summary:
   - id: s5
     text:
       en: "In Ovid's *Metamorphoses*, Medea, the daughter of King Aeetes, prays to her as the goddess who helps magicians with their spells."
+      pl: "W *Metamorfozach* Owidiusza Medea, córka króla Ajetesa, modli się do Hekate jako do bogini, która pomaga czarownikom w ich zaklęciach."
     cites:
       - source: metamorphoses
         passage: "7.9–11"
@@ -405,7 +412,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:1a61272bc84c0ab7
+      fingerprint: sha256:6b582eed4e6b6215
     flags:
       - note: "Medea is named here for the first time without a word on who she is (guide, section 3); the page explains her only in medea-1. Recommended: 'In Ovid's *Metamorphoses*, Medea, the daughter of King Aeetes, prays to her as the goddess who helps magicians with their spells.', with Metamorphoses 7.9–11 (scan page 363) cited for these words."
         by: checker
@@ -417,10 +424,12 @@ myths:
   - id: honour
     title:
       en: "Honoured by Zeus"
+      pl: "Czczona przez Zeusa"
     claims:
       - id: honour-1
         text:
           en: "In Hesiod's *Theogony*, Zeus gives Hecate splendid gifts and a share of the earth and the sea."
+          pl: "W *Teogonii* Hezjoda Zeus daje Hekate wspaniałe dary oraz udział w ziemi i morzu."
         cites:
           - source: hesiod
             work: theogony
@@ -436,6 +445,7 @@ myths:
       - id: honour-2
         text:
           en: "She is honoured in heaven too, and the immortal gods honour her greatly."
+          pl: "Także w niebie Hekate cieszy się czcią, a nieśmiertelni bogowie bardzo ją szanują."
         cites:
           - source: hesiod
             work: theogony
@@ -452,6 +462,7 @@ myths:
       - id: honour-3
         text:
           en: "Zeus takes nothing away from what was her portion among the earlier gods, the [[titans|Titans]]."
+          pl: "Zeus nie odbiera jej niczego z tego, co przypadło jej w udziale wśród wcześniejszych bogów, [[titans|Tytanów]]."
         cites:
           - source: hesiod
             work: theogony
@@ -475,6 +486,7 @@ myths:
       - id: honour-4
         text:
           en: "She is her mother's only child, but she is honoured no less for that, because Zeus honours her."
+          pl: "Hekate jest jedynym dzieckiem swojej matki, ale nie doznaje przez to mniejszej czci, ponieważ czci ją Zeus."
         cites:
           - source: hesiod
             work: theogony
@@ -497,6 +509,7 @@ myths:
       - id: honour-5
         text:
           en: "He also makes her a nurse of the young."
+          pl: "Zeus czyni ją też piastunką młodych."
         cites:
           - source: hesiod
             work: theogony
@@ -513,10 +526,12 @@ myths:
   - id: gifts
     title:
       en: "What she gives to people"
+      pl: "Co Hekate daje ludziom"
     claims:
       - id: gifts-1
         text:
           en: "To this day, Hesiod says, whoever offers rich sacrifices and prays according to custom calls upon Hecate."
+          pl: "Po dziś dzień, mówi Hezjod, każdy, kto składa bogate ofiary i modli się zgodnie ze zwyczajem, wzywa Hekatę."
         cites:
           - source: hesiod
             work: theogony
@@ -533,6 +548,7 @@ myths:
       - id: gifts-2
         text:
           en: "She gives wealth to those whose prayers she receives with favour."
+          pl: "Bogini obdarza bogactwem tych, których modlitwy przyjmuje życzliwie."
         cites:
           - source: hesiod
             work: theogony
@@ -549,6 +565,7 @@ myths:
       - id: gifts-3
         text:
           en: "She sits beside kings when they judge."
+          pl: "Zasiada obok królów, gdy ci sprawują sądy."
         cites:
           - source: hesiod
             work: theogony
@@ -564,6 +581,7 @@ myths:
       - id: gifts-4
         text:
           en: "When men arm for battle, she gives victory and glory to those she chooses."
+          pl: "Gdy mężczyźni zbroją się do bitwy, Hekate daje zwycięstwo i chwałę tym, których wybierze."
         cites:
           - source: hesiod
             work: theogony
@@ -580,6 +598,7 @@ myths:
       - id: gifts-5
         text:
           en: "She also helps men who compete in the games, and she stands by horsemen."
+          pl: "Pomaga też mężczyznom, którzy współzawodniczą w igrzyskach, i staje u boku jeźdźców."
         cites:
           - source: hesiod
             work: theogony
@@ -596,6 +615,7 @@ myths:
       - id: gifts-6
         text:
           en: "To those who work on the sea and pray to her and [[poseidon|Poseidon]], she easily gives a great catch, or takes it away."
+          pl: "Tym, którzy pracują na morzu i modlą się do niej i do [[poseidon|Posejdona]], z łatwością daje obfity połów albo go odbiera."
         cites:
           - source: hesiod
             work: theogony
@@ -618,6 +638,7 @@ myths:
       - id: gifts-7
         text:
           en: "With [[hermes|Hermes]] she helps herds to grow, and if she wishes, she makes many animals into few."
+          pl: "Razem z [[hermes|Hermesem]] pomaga powiększać stada, a jeśli zechce, sprawia, że z wielu zwierząt zostaje niewiele."
         cites:
           - source: hesiod
             work: theogony
@@ -634,10 +655,12 @@ myths:
   - id: cry
     title:
       en: "The cry of Persephone"
+      pl: "Krzyk Persefony"
     claims:
       - id: cry-1
         text:
           en: "When Hades carries off Persephone, Hecate hears the girl's cry from her cave."
+          pl: "Gdy Hades porywa Persefonę, Hekate słyszy ze swojej jaskini krzyk dziewczyny."
         cites:
           - source: homeric-hymns
             passage: "2.20–25"
@@ -663,6 +686,7 @@ myths:
       - id: cry-2
         text:
           en: "The *Homeric Hymn to Demeter*, which tells this story, calls Hecate's father Persaeus, where Hesiod has Perses."
+          pl: "*Hymn homerycki do Demeter*, który opowiada tę historię, nazywa ojca Hekate Persajosem, podczas gdy u Hezjoda jest nim Perses."
         cites:
           - source: hesiod
             work: theogony
@@ -685,6 +709,7 @@ myths:
       - id: cry-3
         text:
           en: "[[demeter|Demeter]] searches for her daughter for nine days, and on the tenth Hecate meets her, carrying a torch."
+          pl: "[[demeter|Demeter]] szuka córki przez dziewięć dni, a dziesiątego dnia spotyka ją Hekate, niosąca pochodnię."
         cites:
           - source: homeric-hymns
             passage: "2.43–54"
@@ -702,6 +727,7 @@ myths:
       - id: cry-4
         text:
           en: "She says that she heard Persephone's voice but did not see who took her."
+          pl: "Hekate mówi, że słyszała głos Persefony, ale nie widziała, kto ją zabrał."
         cites:
           - source: homeric-hymns
             passage: "2.54–59"
@@ -712,6 +738,9 @@ myths:
               - text: "For I heard her voice, yet saw not with my eyes who it was."
                 shown:
                   en: {}
+                  pl:
+                    text: "Słyszałam bowiem jej głos, lecz nie widziałam na własne oczy, kto to był."
+                    ours: true
               - text: "So, then, said Hecate"
         check:
           verdict: supported
@@ -720,6 +749,7 @@ myths:
       - id: cry-5
         text:
           en: "Together the two goddesses hurry to [[helios|Helios]], who watches over gods and men."
+          pl: "Obie boginie razem spieszą do [[helios|Heliosa]], który czuwa nad bogami i ludźmi."
         cites:
           - source: homeric-hymns
             passage: "2.59–62"
@@ -736,6 +766,7 @@ myths:
       - id: cry-6
         text:
           en: "Helios tells Demeter that Zeus gave the girl to Hades, who seized her."
+          pl: "Helios mówi Demeter, że Zeus oddał dziewczynę Hadesowi, a ten ją pochwycił."
         cites:
           - source: homeric-hymns
             passage: "2.64–81"
@@ -759,6 +790,7 @@ myths:
       - id: cry-7
         text:
           en: "When mother and daughter are together again, Hecate comes to them and often embraces Persephone."
+          pl: "Gdy matka i córka znów są razem, Hekate przychodzi do nich i wiele razy obejmuje Persefonę."
         cites:
           - source: homeric-hymns
             passage: "2.434–440"
@@ -775,6 +807,7 @@ myths:
       - id: cry-8
         text:
           en: "From that time she is Persephone's minister and companion."
+          pl: "Od tego czasu jest służebnicą i towarzyszką Persefony."
         cites:
           - source: homeric-hymns
             passage: "2.438–440"
@@ -789,10 +822,12 @@ myths:
   - id: giants
     title:
       en: "Torches against the Giants"
+      pl: "Pochodnie przeciw Gigantom"
     claims:
       - id: giants-1
         text:
           en: "In Apollodorus, the Giants, sons of [[gaia|Gaia]], the Earth, throw rocks and burning oaks at the sky."
+          pl: "U Apollodorosa Giganci, synowie [[gaia|Gai]], czyli Ziemi, ciskają w niebo skały i płonące dęby."
         cites:
           - source: apollodorus
             work: library
@@ -805,10 +840,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:4d697c0250bc2aed
+          fingerprint: sha256:cd2d8c6d2304d531
       - id: giants-2
         text:
           en: "The gods can destroy them only with the help of a mortal, so Zeus calls in [[glossary:heracles|Heracles]]."
+          pl: "Bogowie mogą ich zgładzić tylko z pomocą śmiertelnika, dlatego Zeus wzywa [[glossary:heracles|Heraklesa]]."
         cites:
           - source: apollodorus
             work: library
@@ -827,6 +863,7 @@ myths:
       - id: giants-3
         text:
           en: "In the battle, Hecate kills the giant Clytius with torches."
+          pl: "W bitwie Hekate zabija pochodniami giganta Klytiosa."
         cites:
           - source: apollodorus
             work: library
@@ -843,6 +880,7 @@ myths:
       - id: giants-4
         text:
           en: "The gods win: Zeus strikes the remaining Giants down with thunderbolts, and Heracles shoots them as they die."
+          pl: "Bogowie zwyciężają: Zeus powala piorunami pozostałych Gigantów, a Herakles strzela do nich z łuku, gdy umierają."
         cites:
           - source: apollodorus
             work: library
@@ -859,10 +897,12 @@ myths:
   - id: medea
     title:
       en: "The goddess of Medea"
+      pl: "Bogini Medei"
     claims:
       - id: medea-1
         text:
           en: "In Ovid's *Metamorphoses*, Medea, the daughter of King Aeetes, goes to an old altar of Hecate in a forest."
+          pl: "W *Metamorfozach* Owidiusza Medea, córka króla Ajetesa, idzie do starego ołtarza Hekate w lesie."
         cites:
           - source: hesiod
             work: theogony
@@ -889,10 +929,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:5621708edf51838b
+          fingerprint: sha256:a8d2e9400b3aed62
       - id: medea-2
         text:
           en: "There the hero Jason, who must perform great tasks to win the golden fleece, asks for her help and promises to marry her."
+          pl: "Tam heros Jazon, który musi wykonać wielkie zadania, by zdobyć złote runo, prosi Medeę o pomoc i obiecuje, że się z nią ożeni."
         cites:
           - source: metamorphoses
             passage: "7.7–8"
@@ -919,10 +960,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:a9d604caa165332f
+          fingerprint: sha256:48068bd33bcb591c
       - id: medea-3
         text:
           en: "He swears by the rites of the threefold goddess, Hecate, to keep his promise."
+          pl: "Jazon przysięga na obrzędy potrójnej bogini, Hekate, że dotrzyma obietnicy."
         cites:
           - source: metamorphoses
             passage: "7.92–97"
@@ -946,6 +988,7 @@ myths:
       - id: medea-4
         text:
           en: "Medea gives him magic herbs, and with them he wins the golden fleece."
+          pl: "Medea daje mu magiczne zioła i dzięki nim Jazon zdobywa złote runo."
         cites:
           - source: metamorphoses
             passage: "7.98–99"
@@ -967,6 +1010,7 @@ myths:
       - id: medea-5
         text:
           en: "Later she hopes that Hecate will help her to make Jason's old father, Aeson, young again."
+          pl: "Później Medea ma nadzieję, że Hekate pomoże jej odmłodzić Ajsona, starego ojca Jazona."
         cites:
           - source: metamorphoses
             passage: "7.162–178"
@@ -990,6 +1034,7 @@ myths:
       - id: medea-6
         text:
           en: "At midnight she calls on Night, the stars, the Earth and three-formed Hecate."
+          pl: "O północy wzywa Noc, gwiazdy, Ziemię i Hekatę o trzech postaciach."
         cites:
           - source: metamorphoses
             passage: "7.182–196"
@@ -1014,6 +1059,11 @@ myths:
             pages: [92]
             quotes:
               - text: "Ty Tlekate potrójną twarzą okazała, Co świadoma mych życzeń, zawsześ je wspierała!"
+                shown:
+                  pl:
+                    text: |-
+                      Ty Hekate potrójną twarzą okazała,
+                      Co świadoma mych życzeń, zawsześ je wspierała!
         check:
           verdict: supported
           date: 2026-12-28
@@ -1021,6 +1071,7 @@ myths:
       - id: medea-7
         text:
           en: "She builds two altars of turf, one to Hecate and one to Youth, and sacrifices a black sheep."
+          pl: "Buduje z darni dwa ołtarze, jeden dla Hekate, a drugi dla Młodości, i składa w ofierze czarną owcę."
         cites:
           - source: metamorphoses
             passage: "7.238–245"
@@ -1037,6 +1088,7 @@ myths:
       - id: medea-8
         text:
           en: "When Aeson has drunk her brew, he has the strength of youth again."
+          pl: "Gdy Ajson wypija wywar Medei, znów ma siłę młodości."
         cites:
           - source: metamorphoses
             passage: "7.287–293"
@@ -1052,10 +1104,12 @@ myths:
   - id: night
     title:
       en: "Goddess of ghosts and crossroads"
+      pl: "Bogini zjaw i rozstajnych dróg"
     claims:
       - id: night-1
         text:
           en: "According to Smith's *Dictionary*, Hecate does not appear as a goddess of the lower world before the Greek tragic poets."
+          pl: "Według *Słownika* Smitha Hekate jako bogini świata podziemnego pojawia się dopiero u greckich poetów tragicznych."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1070,6 +1124,7 @@ myths:
       - id: night-2
         text:
           en: "She is then described, it says, as a mighty ruler over the souls of the dead, accompanied by dogs."
+          pl: "Przedstawia się ją wtedy, podaje *Słownik*, jako potężną władczynię dusz zmarłych, której towarzyszą psy."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1085,6 +1140,7 @@ myths:
       - id: night-3
         text:
           en: "It adds that she was believed to send demons and phantoms up from the lower world at night."
+          pl: "Jak dodaje, wierzono, że nocą Hekate wysyła ze świata podziemnego demony i zjawy."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1099,6 +1155,7 @@ myths:
       - id: night-4
         text:
           en: "The howling of dogs, it says, announced her when she wandered about with the souls of the dead."
+          pl: "Gdy błąkała się z duszami zmarłych, podaje *Słownik*, jej nadejście zapowiadały wyjące psy."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1113,6 +1170,7 @@ myths:
       - id: night-5
         text:
           en: "She was described, it says, with three bodies or three heads: those of a horse, a dog and a lion."
+          pl: "Opisywano ją, mówi *Słownik*, jako boginię o trzech ciałach albo trzech głowach: konia, psa i lwa."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1127,6 +1185,7 @@ myths:
       - id: night-6
         text:
           en: "The sculptor Alcamenes, the *Dictionary* says, made the first three-formed Hecate, on the Acropolis at Athens."
+          pl: "Pierwszą Hekatę o trzech postaciach, mówi *Słownik*, wykonał rzeźbiarz Alkamenes; stała na Akropolu w Atenach."
         cites:
           - source: smith
             passage: "Alcamenes"
@@ -1144,6 +1203,7 @@ myths:
       - id: night-7
         text:
           en: "It also tells that small images of her stood at Athens in front of houses, inside them and at crossroads."
+          pl: "Podaje też, że w Atenach małe wizerunki Hekate stały przed domami, w domach i na rozstajnych drogach."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1158,6 +1218,7 @@ myths:
       - id: night-8
         text:
           en: "At each month's end, it says, food for her and other averters of evil was set out at crossroads, and poor people ate it."
+          pl: "Pod koniec każdego miesiąca, mówi *Słownik*, na rozstajnych drogach wystawiano jedzenie dla niej i dla innych bóstw odwracających zło, a zjadali je ubodzy."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1168,17 +1229,19 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:3f8fb5f71cb74054
+          fingerprint: sha256:d8cb36b84d762281
 
 variants:
   - id: v-demeter
     of: parent-perses
     title:
       en: "A daughter of Zeus and Demeter"
+      pl: "Córka Zeusa i Demeter"
     claims:
       - id: v-demeter-1
         text:
           en: "Others, Smith's *Dictionary* says, make Hecate a daughter of Zeus and Demeter, whom her father sent out to look for Persephone."
+          pl: "Inni, mówi *Słownik* Smitha, uważają Hekatę za córkę Zeusa i Demeter i podają, że ojciec wysłał ją na poszukiwanie Persefony."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1194,10 +1257,12 @@ variants:
     of: medea-1
     title:
       en: "Hecate as a mother"
+      pl: "Hekate jako matka"
     claims:
       - id: v-children-1
         text:
           en: "In Hesiod, Medea's mother is Idyia, a daughter of Ocean, but others, Smith's *Dictionary* says, make Medea a daughter of Hecate."
+          pl: "U Hezjoda matką Medei jest Idyja, córka Okeanosa, ale inni, mówi *Słownik* Smitha, uważają Medeę za córkę Hekate."
         cites:
           - source: hesiod
             work: theogony
@@ -1216,7 +1281,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:eb993562578a3f2b
+          fingerprint: sha256:bc055fa5c4618332
         flags:
           - note: "The main version, Idyia as the mother of Medea, stands here on Smith alone, though the highest-ranked source on the list tells it: Theogony 956–962 (hesiod-hymns, scan page 207) has Aeetes marry Idyia, daughter of Ocean, who bears him Medea (guide, section 2, rules 4 and 5, and section 7, rule 1). Recommended: name Hesiod for Idyia and cite these lines first, and keep Smith for the others who make Hecate the mother."
             by: checker
@@ -1226,6 +1291,7 @@ variants:
       - id: v-children-3
         text:
           en: "In Homer, Scylla, a monster that barks like a dog, is a daughter of Crataeis."
+          pl: "U Homera Scylla, potwór, który szczeka jak pies, jest córką Krateis."
         cites:
           - source: odyssey
             passage: "12.124–125"
@@ -1239,9 +1305,14 @@ variants:
             pages: [774]
             quotes:
               - text: "according to Homer, Scylla, a daughter of Crataeis, a fearful monster, barking like a dog"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:16f61d117b87bd7a
       - id: v-children-2
         text:
           en: "Smith's *Dictionary* also calls her a daughter of Hecate by Phorcys, the old man of the sea."
+          pl: "*Słownik* Smitha nazywa też Scyllę córką Hekate i Forkysa, morskiego starca."
         cites:
           - source: smith
             passage: "Hecate"
@@ -1257,10 +1328,9 @@ variants:
               - text: "the old man of the sea"
               - text: "by Hecate or Cratais, he was the father of Scylla"
         check:
-          verdict: partly
-          note: 'Not carried: "god". Smith calls Phorcys "an old man ruling over the sea, or ''the old man of the sea''", and neither cited entry says that he is a god. The rest is carried: Phorcys as the father, Hecate as the mother, Scylla as a fearful monster, barking like a dog.'
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:d0881972593cf649
+          fingerprint: sha256:8dc3c9a3b68a7be9
         flags:
           - note: 'The sentence gives Hecate as the mother of Scylla and is silent on the other mother, whom the cited entries themselves name: "by Hecate or Cratais" (Phorcus), and "according to Homer, Scylla, a daughter of Crataeis" (Scylla). Homer ranks above Smith, so his version is the main one (guide, section 7, rule 1). Recommended: two sentences, ''In Homer, Scylla, a monster that barks like a dog, is a daughter of Crataeis. Smith''s *Dictionary* also calls her a daughter of Hecate by Phorcys, the old man of the sea.'', with Odyssey 12.124–125 (scan page 463: "call upon Crataiis, the mother of Scylla", Circe speaking) cited for the first.'
             by: checker
@@ -1271,11 +1341,13 @@ variants:
     of: s2
     title:
       en: "Iphigenia becomes Hecate"
+      pl: "Ifigenia przemieniona w Hekatę"
     noRelative: "The version adds no parent, consort or child to the page: it makes Iphigenia herself into Hecate."
     claims:
       - id: v-iphigenia-1
         text:
           en: "Some traditions in Smith's *Dictionary* tell that Iphigenia, a daughter of Agamemnon, did not die but was changed by [[artemis|Artemis]] into Hecate."
+          pl: "Niektóre podania w *Słowniku* Smitha mówią, że Ifigenia, córka Agamemnona, nie umarła, lecz [[artemis|Artemida]] przemieniła ją w Hekatę."
         cites:
           - source: edition-notes
             work: hesiod-hymns
@@ -1304,3 +1376,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "Yes, the story stays here, with Ovid named (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:03a479bc817f36b4585fb22efc7ecb9c59e6c8c088d7665506180d7b086e5823
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:021093387401f521073ade02ee90598fd35a55250c424d77dbf1eb2ae775833a
+    of: sha256:7ca3740f1b76052d1e14ef327c8082493609716ae8b6316b4065ce18adecb0ab
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:03a479bc817f36b4585fb22efc7ecb9c59e6c8c088d7665506180d7b086e5823
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:021093387401f521073ade02ee90598fd35a55250c424d77dbf1eb2ae775833a

@@ -7,6 +7,7 @@ pantheon: greek
 type: group
 name:
   en: Furies
+  pl: Erynie
 original:
   text: Ἐρινύες
   lang: grc
@@ -62,7 +63,7 @@ domains:
       fingerprint: sha256:ea7894193c63d4fc
 symbols:
   - id: snake
-    name: { en: snake }
+    name: { en: snake, pl: wąż }
     cites:
       - source: metamorphoses
         passage: "4.451–454"
@@ -82,7 +83,7 @@ symbols:
       date: 2026-12-28
       fingerprint: sha256:4c86218657736e55
   - id: torch
-    name: { en: torch }
+    name: { en: torch, pl: pochodnia }
     cites:
       - source: metamorphoses
         passage: "6.430–431"
@@ -103,7 +104,7 @@ symbols:
       date: 2026-12-28
       fingerprint: sha256:cc44a88d6a150a26
   - id: turtle-dove
-    name: { en: white turtle-dove }
+    name: { en: white turtle-dove, pl: biała turkawka }
     cites:
       - source: smith
         passage: "Eumenides"
@@ -117,7 +118,7 @@ symbols:
       date: 2026-12-28
       fingerprint: sha256:476b575df599dafc
   - id: narcissus
-    name: { en: narcissus }
+    name: { en: narcissus, pl: narcyz }
     cites:
       - source: smith
         passage: "Eumenides"
@@ -133,7 +134,7 @@ symbols:
 relatives:
   - id: parent-gaia
     kind: parent
-    name: { en: Gaia }
+    name: { en: Gaia, pl: Gaja }
     ref: gaia
     cites:
       - source: hesiod
@@ -156,7 +157,7 @@ relatives:
       fingerprint: sha256:0127b3f6ff455f61
   - id: parent-heaven
     kind: parent
-    name: { en: Heaven }
+    name: { en: Heaven, pl: Niebo }
     ref: heaven
     cites:
       - source: hesiod
@@ -185,7 +186,7 @@ relatives:
       fingerprint: sha256:fa5ae751336bd403
   - id: parent-cronos
     kind: parent
-    name: { en: Cronos }
+    name: { en: Cronos, pl: Kronos }
     ref: cronos
     variant: v-epimenides
     cites:
@@ -202,7 +203,7 @@ relatives:
       fingerprint: sha256:15de7115db26195a
   - id: parent-euonyme
     kind: parent
-    name: { en: Euonyme }
+    name: { en: Euonyme, pl: Euonyme }
     ref: euonyme
     variant: v-epimenides
     cites:
@@ -219,7 +220,7 @@ relatives:
       fingerprint: sha256:add9cf4821026170
   - id: parent-night
     kind: parent
-    name: { en: Night }
+    name: { en: Night, pl: Noc }
     ref: night
     variant: v-night
     cites:
@@ -242,7 +243,7 @@ relatives:
       fingerprint: sha256:b829945de6d95919
   - id: parent-hades
     kind: parent
-    name: { en: Hades }
+    name: { en: Hades, pl: Hades }
     ref: hades
     variant: v-hades
     oneSided: The page of Hades was approved before this page was written.
@@ -265,7 +266,7 @@ relatives:
       fingerprint: sha256:dcef3c17a9f723b6
   - id: parent-persephone
     kind: parent
-    name: { en: Persephone }
+    name: { en: Persephone, pl: Persefona }
     ref: persephone
     variant: v-hades
     cites:
@@ -282,7 +283,7 @@ relatives:
       fingerprint: sha256:fdb6d34ec5160e77
   - id: sibling-fates
     kind: sibling
-    name: { en: Fates }
+    name: { en: Fates, pl: Mojry }
     ref: fates
     variant: v-epimenides
     cites:
@@ -299,7 +300,7 @@ relatives:
       fingerprint: sha256:41bb2ebbbd0364e1
   - id: member-alecto
     kind: member
-    name: { en: Alecto }
+    name: { en: Alecto, pl: Alekto }
     ref: alecto
     cites:
       - source: apollodorus
@@ -315,7 +316,7 @@ relatives:
       fingerprint: sha256:22b6a94723b2bcb2
   - id: member-tisiphone
     kind: member
-    name: { en: Tisiphone }
+    name: { en: Tisiphone, pl: Tyzyfone }
     ref: tisiphone
     cites:
       - source: apollodorus
@@ -331,7 +332,7 @@ relatives:
       fingerprint: sha256:ed265c8836e42ecd
   - id: member-megaera
     kind: member
-    name: { en: Megaera }
+    name: { en: Megaera, pl: Megajra }
     ref: megaera
     cites:
       - source: apollodorus
@@ -345,10 +346,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:29f7ace5427d1eb7
+image: furies-etching-rijksmuseum
+
 summary:
   - id: s1
     text:
       en: "The Furies, or Erinyes, are goddesses of vengeance."
+      pl: "Erynie, czyli Furie, są boginiami zemsty."
     cites:
       - source: iliad
         passage: "19.258–260"
@@ -370,6 +374,7 @@ summary:
   - id: s2
     text:
       en: "In Hesiod's *Theogony*, [[gaia|Gaia]] bears them from the blood of Heaven."
+      pl: "W *Teogonii* Hezjoda [[gaia|Gaja]] rodzi je z krwi Nieba."
     cites:
       - source: hesiod
         work: theogony
@@ -398,6 +403,7 @@ summary:
   - id: s3
     text:
       en: "In the *Iliad*, they take vengeance under the earth on men who have sworn falsely."
+      pl: "W *Iliadzie* mszczą się pod ziemią na ludziach, którzy złożyli fałszywą przysięgę."
     cites:
       - source: iliad
         passage: "19.258–260"
@@ -412,6 +418,7 @@ summary:
   - id: s4
     text:
       en: "In the same poem, a father who curses his son calls on them."
+      pl: "W tym samym poemacie wzywa je ojciec, który przeklina syna."
     cites:
       - source: iliad
         passage: "9.447–456"
@@ -426,6 +433,7 @@ summary:
   - id: s5
     text:
       en: "They pursue Orestes, who has killed his mother, and he is tried and acquitted in Athens."
+      pl: "Ścigają Orestesa, który zabił swoją matkę, a on staje w Atenach przed sądem i zostaje uniewinniony."
     cites:
       - source: apollodorus
         work: epitome
@@ -445,10 +453,12 @@ myths:
   - id: birth
     title:
       en: Born of blood
+      pl: "Zrodzone z krwi"
     claims:
       - id: birth-1
         text:
           en: "In the *Theogony*, Heaven hides his children away in the earth as soon as each is born."
+          pl: "W *Teogonii* Niebo ukrywa w ziemi każde ze swoich dzieci, gdy tylko przyjdzie ono na świat."
         cites:
           - source: hesiod
             work: theogony
@@ -466,6 +476,7 @@ myths:
       - id: birth-2
         text:
           en: "Gaia asks her sons to punish him, and [[cronos|Cronos]] castrates his father with a sickle."
+          pl: "Gaja prosi synów, by ukarali ojca, a [[cronos|Kronos]] kastruje go sierpem."
         cites:
           - source: hesiod
             work: theogony
@@ -486,6 +497,7 @@ myths:
       - id: birth-3
         text:
           en: "Drops of blood fall on Gaia, and as the seasons move round she bears the Furies."
+          pl: "Na Gaję spadają krople krwi, a gdy mijają kolejne pory roku, bogini rodzi Erynie."
         cites:
           - source: hesiod
             work: theogony
@@ -510,6 +522,7 @@ myths:
       - id: birth-4
         text:
           en: "From the same blood come the great Giants and the nymphs called Meliae."
+          pl: "Z tej samej krwi pochodzą wielcy Giganci i nimfy zwane Meliadami."
         cites:
           - source: hesiod
             work: theogony
@@ -526,10 +539,12 @@ myths:
   - id: three-sisters
     title:
       en: The three sisters
+      pl: "Trzy siostry"
     claims:
       - id: sisters-1
         text:
           en: "According to Smith's *Dictionary*, neither Homer nor Hesiod gives the Furies names or a number."
+          pl: "Według *Słownika* Smitha ani Homer, ani Hezjod nie podaje imion Erynii ani ich liczby."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -544,6 +559,7 @@ myths:
       - id: sisters-2
         text:
           en: "Apollodorus names three: Alecto, Tisiphone and Megaera."
+          pl: "Apollodoros wymienia trzy: Alekto, Tyzyfone i Megajrę."
         cites:
           - source: apollodorus
             work: library
@@ -559,6 +575,7 @@ myths:
       - id: sisters-3
         text:
           en: "According to Smith's *Dictionary*, the tragic poet Aeschylus describes them as like the [[glossary:medusa|Gorgons]], with snakes twined in their hair."
+          pl: "Według *Słownika* Smitha tragik Ajschylos opisuje je jako podobne do [[glossary:medusa|Gorgon]], z wężami wplecionymi we włosy."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -575,6 +592,7 @@ myths:
       - id: alecto-1
         text:
           en: "In Virgil's *Aeneid*, Alecto is called up to sow war in Italy, as the page of [[roman/juno|Juno]] tells."
+          pl: "W *Eneidzie* Wergiliusza Alekto zostaje wezwana z podziemi, by siać wojnę w Italii; można o tym przeczytać na stronie [[roman/juno|Junony]]."
         cites:
           - source: aeneid
             passage: "7.323–340"
@@ -600,6 +618,7 @@ myths:
       - id: tisiphone-1
         text:
           en: "Tisiphone is the avenger of murder, according to Smith's *Dictionary*."
+          pl: "Tyzyfone jest według *Słownika* Smitha mścicielką morderstw."
         cites:
           - source: smith
             passage: "Tisiphone"
@@ -614,6 +633,7 @@ myths:
       - id: tisiphone-2
         text:
           en: "In Ovid's *Metamorphoses*, she drives Athamas and his wife Ino mad at the wish of [[hera|Hera]]."
+          pl: "W *Metamorfozach* Owidiusza Tyzyfone na życzenie [[hera|Hery]] wpędza w obłęd Atamasa i jego żonę Ino."
         cites:
           - source: metamorphoses
             passage: "4.430–431"
@@ -639,13 +659,13 @@ myths:
               - text: "over the breasts of both she poured this maddening poison brew"
                 page: 233
         check:
-          verdict: partly
-          note: "4.470–499 carry the wish of Juno (Hera) that the Fury-sisters drive Athamas mad, Tisiphone's promise, and the snakes whose stroke the minds of both feel. Not carried is that Ino goes mad too, and that Hera wishes it: there she is only “mad with terror” at the sight. The poison poured over the breasts of both, “this maddening poison brew”, follows in 4.500–506, on the same scan page; the wish “Why should not Ino be stung to madness too” stands in 4.430–431 (scan page 229)."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:085ba81af583a95c
+          fingerprint: sha256:6a12a4a1bfae723b
       - id: megaera-1
         text:
           en: "The *Aeneid* calls Megaera hellish and makes her a daughter of Night."
+          pl: "*Eneida* nazywa Megajrę piekielną i czyni ją córką Nocy."
         cites:
           - source: aeneid
             passage: "12.845–847"
@@ -660,10 +680,12 @@ myths:
   - id: oaths-and-curses
     title:
       en: Oaths and curses
+      pl: "Przysięgi i klątwy"
     claims:
       - id: oaths-1
         text:
           en: "In the *Iliad*, King Agamemnon calls on [[zeus|Zeus]], Gaia, [[helios|Helios]] and the Furies to witness his oath."
+          pl: "W *Iliadzie* król Agamemnon wzywa na świadków swojej przysięgi [[zeus|Zeusa]], Gaję, [[helios|Heliosa]] i Erynie."
         cites:
           - source: iliad
             passage: "19.249–261"
@@ -686,10 +708,17 @@ myths:
                   Ty ziemio! i ty Słońce! wy Jędze pitkiełne,
                   Srogą krzywoprzysiezcom gotuiące kare! „
                   Zaświadczcie mą przysięgę i ftwierdźcie iey wiarę;
+                shown:
+                  pl:
+                    text: |-
+                      [Zeusie]! piastujący berło nieśmiertelne,
+                      Ty ziemio! i ty Słońce! wy [Erynie] piekielne,
+                      Srogą krzywoprzysięzcom gotujące karę!
+                      Zaświadczcie mą przysięgę i stwierdźcie jej wiarę;
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:00c2f03ad05b3242
+          fingerprint: sha256:c34bf040aab6f48e
         flags:
           - note: '“Earth” and “Sun” are the goddess and the god whom the site calls Gaia and Helios (this page has “Gaia bears them”, and the page of Helios lets Agamemnon call on Helios): a reader takes them for two others. Recommended: "In the *Iliad*, King Agamemnon calls on [[zeus|Zeus]], Gaia, [[helios|Helios]] and the Furies to witness his oath."'
             by: checker
@@ -697,9 +726,16 @@ myths:
             date: 2026-12-28
             status: resolved
             answer: "The sentence now names Gaia and Helios, with a link to Helios (standing rule of the owner, 2026-12-24)."
+          - note: "Names in the Polish quote: „Jowiszu” is a Roman name and „Jędze” the printing's word for the Erinyes, so both stand in brackets as [Zeusie] and [Erynie]. „ziemio” and „Słońce” are Polish words, no Roman names, and the English quote beside it keeps “Earth and Sun” in the same way; bracketing them too would make four brackets, where the guide (section 10.3) allows two. Recommended: leave „ziemio” and „Słońce” as printed."
+            by: translator
+            date: 2026-12-28
+            lang: pl
+            status: resolved
+            answer: "The words stay as printed, as recommended (standing rule of the owner, 2026-12-24)."
       - id: oaths-2
         text:
           en: "Hesiod's *Works and Days* reports that they assist at the birth of Oath, who troubles those who swear falsely."
+          pl: "*Prace i dni* Hezjoda podają, że Erynie pomagają przy narodzinach Przysięgi, która dręczy krzywoprzysięzców."
         cites:
           - source: hesiod
             work: works-and-days
@@ -716,6 +752,7 @@ myths:
       - id: curses-1
         text:
           en: "In the *Iliad*, the old horseman Phoenix tells how he slept with his father's concubine because his mother begged him to."
+          pl: "W *Iliadzie* stary jeździec Fojniks opowiada, jak spał z nałożnicą swojego ojca, ponieważ błagała go o to matka."
         cites:
           - source: iliad
             passage: "9.432–433"
@@ -734,7 +771,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:b7187c5ef5e5b957
+          fingerprint: sha256:a41fd9c3b9942f2e
         flags:
           - note: 'What Phoenix tells of himself stands as told by the poet, and curses-4 then says that he “also tells” of Althaea. Recommended: "In the *Iliad*, the old horseman Phoenix tells how he slept with his father''s concubine because his mother begged him to."'
             by: checker
@@ -745,6 +782,7 @@ myths:
       - id: curses-2
         text:
           en: "His father curses him and calls on the Furies, so that no child of Phoenix may ever sit on his knees."
+          pl: "Ojciec rzuca na niego klątwę i wzywa Erynie, by nigdy nie usiadło mu na kolanach żadne dziecko Fojniksa."
         cites:
           - source: iliad
             passage: "9.432–433"
@@ -765,6 +803,7 @@ myths:
       - id: curses-3
         text:
           en: "The gods fulfil the curse."
+          pl: "Bogowie spełniają tę klątwę."
         cites:
           - source: iliad
             passage: "9.456–457"
@@ -779,6 +818,7 @@ myths:
       - id: curses-4
         text:
           en: "Phoenix also tells of Althaea, who grieves for her slain brother and prays for the death of her son Meleager."
+          pl: "Fojniks opowiada też o Altei, która opłakuje zabitego brata i modli się o śmierć swojego syna Meleagra."
         cites:
           - source: iliad
             passage: "9.432–433"
@@ -802,6 +842,7 @@ myths:
       - id: curses-5
         text:
           en: "The Fury who walks in darkness hears her."
+          pl: "Słyszy ją Erynia, która kroczy w ciemności."
         cites:
           - source: iliad
             passage: "9.571"
@@ -818,6 +859,9 @@ myths:
             pages: [264]
             quotes:
               - text: "Twarde Jędze z Erebu słyszały te śluby."
+                shown:
+                  pl:
+                    text: "Twarde [Erynie] z Erebu słyszały te śluby."
         check:
           verdict: supported
           date: 2026-12-28
@@ -825,6 +869,7 @@ myths:
       - id: curses-6
         text:
           en: "Smith's *Dictionary* adds that she overtakes Meleager, who never comes home from battle."
+          pl: "*Słownik* Smitha dodaje, że Erynia dosięga Meleagra, który nigdy nie wraca z bitwy do domu."
         cites:
           - source: smith
             passage: "Meleager"
@@ -839,6 +884,7 @@ myths:
       - id: order-1
         text:
           en: "The Furies always support the elder-born, as the goddess Iris reminds [[poseidon|Poseidon]] when he defies his elder brother Zeus."
+          pl: "Erynie zawsze wspierają starszego z rodzeństwa, jak przypomina [[poseidon|Posejdonowi]] bogini Iris, gdy ten sprzeciwia się starszemu bratu, Zeusowi."
         cites:
           - source: iliad
             passage: "15.165–206"
@@ -862,6 +908,7 @@ myths:
       - id: horse-1
         text:
           en: "When the horse Xanthus foretells the death of [[glossary:achilles|Achilles]], they stop its voice."
+          pl: "Gdy koń Ksantos przepowiada śmierć [[glossary:achilles|Achillesa]], Erynie odbierają koniowi głos."
         cites:
           - source: iliad
             passage: "19.404–419"
@@ -883,10 +930,12 @@ myths:
   - id: avengers-of-mothers
     title:
       en: Avengers of mothers
+      pl: "Mścicielki matek"
     claims:
       - id: orestes-1
         text:
           en: "In Apollodorus, Clytaemnestra murders her husband Agamemnon, with her lover Aegisthus, when he comes home to Mycenae."
+          pl: "U Apollodorosa Klitajmestra wraz z kochankiem, Ajgistosem, morduje swojego męża Agamemnona, gdy ten wraca do domu, do Myken."
         cites:
           - source: apollodorus
             work: epitome
@@ -912,7 +961,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:5899fc66ba3121fd
+          fingerprint: sha256:77903f36f811315d
         flags:
           - note: 'Aegisthus is named without a word on who he is, and that Clytaemnestra is the wife of Agamemnon is left unsaid (guide, section 3, “Say who someone is at first mention”). Recommended: "In Apollodorus, Clytaemnestra murders her husband Agamemnon, with her lover Aegisthus, when he comes home to Mycenae.", with Epitome 2.16 (apollodorus-2, scan page 183: “And Agamemnon reigned over the Mycenaeans and married Clytaemnestra”) and Epitome 6.9 (scan page 261: “Clytaemnestra with Aegisthus”) added.'
             by: checker
@@ -923,6 +972,7 @@ myths:
       - id: orestes-2
         text:
           en: "With the leave of the god at [[glossary:delphi|Delphi]], his son Orestes kills them both, though Clytaemnestra is his mother."
+          pl: "Za przyzwoleniem boga z [[glossary:delphi|Delf]] syn Agamemnona, Orestes, zabija oboje morderców, choć Klitajmestra jest jego matką."
         cites:
           - source: apollodorus
             work: epitome
@@ -945,6 +995,7 @@ myths:
       - id: orestes-3
         text:
           en: "Mad and pursued by the Furies, he comes to Athens and is tried in the court of the Areopagus."
+          pl: "W obłędzie, ścigany przez Erynie, przybywa do Aten i staje przed sądem Areopagu."
         cites:
           - source: apollodorus
             work: epitome
@@ -966,6 +1017,7 @@ myths:
       - id: orestes-4
         text:
           en: "According to Apollodorus, some say that the Furies bring him to trial, and others name other accusers."
+          pl: "Według Apollodorosa jedni mówią, że przed sąd stawiają go Erynie, a inni wymieniają innych oskarżycieli."
         cites:
           - source: apollodorus
             work: epitome
@@ -977,7 +1029,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:224cc864912df4d7
+          fingerprint: sha256:99117e702d3b4d66
         flags:
           - note: 'The source reports hearsay (“He is variously said”), and the sentence keeps the hedge without naming the source (guide, section 5, rule 4). Recommended: "According to Apollodorus, some say that the Furies bring him to trial, and others name other accusers."'
             by: checker
@@ -988,6 +1040,7 @@ myths:
       - id: orestes-5
         text:
           en: "The votes are equal, and he is acquitted, at the command of [[athena|Athena]] according to Smith's *Dictionary*."
+          pl: "Głosy rozkładają się po równo i Orestes zostaje uniewinniony, według *Słownika* Smitha na rozkaz [[athena|Ateny]]."
         cites:
           - source: apollodorus
             work: epitome
@@ -1009,6 +1062,7 @@ myths:
       - id: alcmaeon-1
         text:
           en: "Alcmaeon, too, kills his mother, Eriphyle, in accordance with an oracle of [[apollo|Apollo]]."
+          pl: "Także Alkmeon zabija swoją matkę, Eryfyle, zgodnie z wyrocznią [[apollo|Apollina]]."
         cites:
           - source: apollodorus
             work: library
@@ -1027,6 +1081,7 @@ myths:
       - id: alcmaeon-2
         text:
           en: "The Fury of her murder visits him, and he goes mad."
+          pl: "Nawiedza go Erynia matkobójstwa i Alkmeon popada w obłęd."
         cites:
           - source: apollodorus
             work: library
@@ -1042,6 +1097,7 @@ myths:
       - id: alcmaeon-3
         text:
           en: "In the end he goes to the springs of the river Achelous, and the river god purifies him."
+          pl: "W końcu udaje się do źródeł rzeki Acheloos, a bóg tej rzeki go oczyszcza."
         cites:
           - source: apollodorus
             work: library
@@ -1065,10 +1121,12 @@ myths:
   - id: kinder-name
     title:
       en: A kinder name
+      pl: "Łagodniejsze imię"
     claims:
       - id: name-1
         text:
           en: "The Furies are also called the Eumenides, “well-meaning” or “soothed goddesses” according to Smith's *Dictionary*."
+          pl: "Erynie nazywa się też Eumenidami, czyli według *Słownika* Smitha „życzliwymi” albo „ułagodzonymi boginiami”."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -1084,6 +1142,7 @@ myths:
       - id: name-2
         text:
           en: "It explains that people were afraid to call them by their real name."
+          pl: "*Słownik* wyjaśnia, że ludzie bali się nazywać je prawdziwym imieniem."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -1098,6 +1157,7 @@ myths:
       - id: oedipus-1
         text:
           en: "In Apollodorus, King Oedipus of Thebes blinds himself after it comes to light that he has married his mother."
+          pl: "U Apollodorosa Edyp, król Teb, oślepia się, gdy wychodzi na jaw, że ożenił się z własną matką."
         cites:
           - source: apollodorus
             work: library
@@ -1118,6 +1178,7 @@ myths:
       - id: oedipus-2
         text:
           en: "Driven from Thebes, he sits down as a suppliant in the precinct of the Eumenides at Colonus in Attica."
+          pl: "Wypędzony z Teb, siada jako błagalnik w świętym okręgu Eumenid w Kolonos w Attyce."
         cites:
           - source: apollodorus
             work: library
@@ -1138,6 +1199,7 @@ myths:
       - id: oedipus-3
         text:
           en: "He is received kindly there, and he dies not long afterwards."
+          pl: "Zostaje tam życzliwie przyjęty i niedługo potem umiera."
         cites:
           - source: apollodorus
             work: library
@@ -1159,6 +1221,7 @@ sections:
       - id: worship-1
         text:
           en: "According to Smith's *Dictionary*, the Furies had a sanctuary and a cave near the Areopagus in Athens."
+          pl: "Według *Słownika* Smitha Erynie miały sanktuarium i grotę w pobliżu Areopagu w Atenach."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -1176,6 +1239,7 @@ sections:
       - id: worship-2
         text:
           en: "Their statues there had nothing frightening about them."
+          pl: "W ich tamtejszych posągach nie było nic przerażającego."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -1191,6 +1255,7 @@ sections:
       - id: worship-3
         text:
           en: "They received black sheep and a drink of honey mixed with water."
+          pl: "Składano im w ofierze czarne owce i napój z miodu zmieszanego z wodą."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -1207,6 +1272,7 @@ sections:
       - id: festivals-1
         text:
           en: "Smith's *Dictionary* names a festival in their honour at Athens, the Eumenideia."
+          pl: "*Słownik* Smitha wymienia święto obchodzone ku ich czci w Atenach, Eumenideia."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -1224,10 +1290,12 @@ variants:
     of: parent-gaia
     title:
       en: Daughters of Night
+      pl: "Córki Nocy"
     claims:
       - id: v-night-1
         text:
           en: "In Ovid's *Metamorphoses*, the Furies are sisters born of Night."
+          pl: "W *Metamorfozach* Owidiusza Erynie są siostrami zrodzonymi z Nocy."
         cites:
           - source: metamorphoses
             passage: "4.451–452"
@@ -1242,6 +1310,7 @@ variants:
       - id: v-night-2
         text:
           en: "Smith's *Dictionary* says that Aeschylus, too, calls them the daughters of Night."
+          pl: "*Słownik* Smitha mówi, że także Ajschylos nazywa je córkami Nocy."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -1258,10 +1327,12 @@ variants:
     of: parent-heaven
     title:
       en: Daughters of Cronos
+      pl: "Córki Kronosa"
     claims:
       - id: v-epimenides-1
         text:
           en: "According to Smith's *Dictionary*, Epimenides, a poet of Crete, calls them daughters of Cronos and Euonyme and sisters of the [[fates|Fates]]."
+          pl: "Według *Słownika* Smitha Epimenides, poeta z Krety, nazywa je córkami Kronosa i Euonyme oraz siostrami [[fates|Mojr]]."
         cites:
           - source: smith
             passage: "Eumenides"
@@ -1284,10 +1355,12 @@ variants:
     of: parent-heaven
     title:
       en: Daughters of Hades
+      pl: "Córki Hadesa"
     claims:
       - id: v-hades-1
         text:
           en: "Smith's *Dictionary* also reports that they are said to be daughters of [[persephone|Persephone]] and [[hades|Hades]]."
+          pl: "*Słownik* Smitha podaje też, że Erynie uchodzą za córki [[persephone|Persefony]] i [[hades|Hadesa]]."
         cites:
           - source: smith
             passage: "Hades"
@@ -1322,3 +1395,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "The length of the block “Oaths and curses” is accepted (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:3d5437e5131e5dc674cafc7ba3096cad39d0e9402e82477d636115b501fab197
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:f36e8f8fdd4cd138dce8733852214790259d49eb1e764a47cbf689a731da17c3
+    of: sha256:4c3c02001c1a9d0964d5991faf542082f9e3d7b356e1533469e215ff71d61594
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:3d5437e5131e5dc674cafc7ba3096cad39d0e9402e82477d636115b501fab197
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:f36e8f8fdd4cd138dce8733852214790259d49eb1e764a47cbf689a731da17c3
