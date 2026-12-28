@@ -1,0 +1,78 @@
+god: greek/muses
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/muses --source iliad --content text: 9 hits, all read in context"
+  - how: "The opening of the poem (1.1) calls on a \"goddess\" to sing, without a name; it was not kept"
+  - how: "Scenes read whole: 1.601–611; 2.484–493; 2.591–602"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-601
+    passage: "1.601–604"
+    volume: iliad-1
+    pages: [75]
+    topics: [domains]
+    says: >-
+      The gods feast all day until sunset. Apollo plays the lyre and the Muses
+      sing, answering one another with sweet voices.
+    quotes:
+      - text: "nor of the beauteous lyre, that Apollo held, nor yet of the Muses, that sang, replying one to the other with sweet voices"
+        page: 75
+    names: ["Muses", "Apollo"]
+  - id: b2-484
+    passage: "2.484–493"
+    volume: iliad-1
+    pages: [113]
+    topics: [domains, parents, names]
+    says: >-
+      The poet asks the Muses, who live on Olympus, to tell him who the
+      captains of the Danaans were. They are goddesses, are present and know
+      everything; men only hear rumour. Without the Muses of Olympus,
+      daughters of Zeus, he could not name all who came to Ilios.
+    quotes:
+      - text: "Tell me now, ye Muses that have dwellings on Olympus—for ye are goddesses and are at hand and know all things, whereas we hear but a rumour"
+        page: 113
+      - text: "did not the Muses of Olympus, daughters of Zeus that beareth the aegis, call to my mind all them that came beneath Ilios"
+        page: 113
+    names: ["Muses", "the Muses of Olympus"]
+    note: "The poet asks them again at 2.761 (one \"Muse\"), 11.218, 14.508 and 16.112. No mother is named."
+  - id: b2-594
+    passage: "2.594–600"
+    volume: iliad-1
+    pages: [121]
+    topics: [myth]
+    story: thamyris
+    says: >-
+      At Dorium the Muses met Thamyris the Thracian, who had boasted that he
+      would win even if the Muses themselves sang against him. In anger they
+      maimed him, took away his wondrous song and made him forget his
+      minstrelsy.
+    quotes:
+      - text: "the Muses met Thamyris the Thracian and made an end of his singing"
+        page: 121
+      - text: "but they in their wrath maimed him, and took from him his wondrous song, and made him forget his minstrelsy"
+        page: 121
+    names: ["Muses", "the daughters of Zeus that beareth the aegis"]
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

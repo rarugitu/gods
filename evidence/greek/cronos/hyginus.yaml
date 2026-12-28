@@ -1,0 +1,239 @@
+god: greek/cronos
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/cronos --source hyginus
+      --content text: 17 hits, all read in context. The forms are
+      those of roman/saturn (Saturnus, Saturni, Saturno, Saturnum)
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+  - how: >-
+      Left to evidence/roman/saturn/hyginus.yaml: the temple of Saturn
+      at Rome (fable 261). In the list of the Horae (fable 183)
+      Jupiter is only called "son of Saturn"
+coverage: full
+unread: ""
+
+passages:
+  - id: g9
+    work: genealogies
+    passage: "p. 9–10"
+    volume: hyginus
+    pages: [71, 72]
+    topics: [parents, siblings, variant]
+    says: >-
+      From Aether and Earth: Tartarus, Pontus and the Titans; in the
+      list that follows stand Oceanus, Tethys, Hyperion, Thia, Polus,
+      Phoebe, Saturn, Ops, Crius, Iapetus, Themis, Moneta and Dione.
+    quotes:
+      - text: "Ex Aethere et Terra Tartarus Pontus"
+        page: 71
+      - text: "Saturnus Ops"
+        page: 72
+    names: [Aethere, Terra, Titanes, Saturnus, Ops]
+    note: >-
+      Variant: the father is Aether, not Sky (Caelum), who is here a
+      child of Aether and Day. The list is damaged and its order is
+      the editor's; that Saturn is one of the Titans follows from the
+      layout. Thia, Phoebe, Crius, Iapetus and Themis are supplied by
+      the editor (page images looked at).
+
+  - id: g11a
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [consorts, children]
+    says: >-
+      From Saturn and Ops: Vesta, Ceres, Juno, Pluto, Neptune,
+      Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: [Saturno, Ope, Vesta, Ceres, Iuno, Pluto, Neptunus, Iupiter]
+    note: >-
+      The book has Ops as his wife and nowhere prints Rhea. The order
+      of the three brothers is the editor's.
+
+  - id: g11b
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [consorts, children]
+    says: >-
+      From Saturn and Philyra: Chiron and Dolops.
+    quotes:
+      - text: "Ex Saturno et Philyra: Chiron Dolops"
+        page: 73
+    names: [Saturno, Philyra, Chiron, Dolops]
+    note: ""
+
+  - id: f139a
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [myth, children, variant]
+    story: birth-of-zeus
+    says: >-
+      Saturn had cast Orcus down under Tartarus and Neptune under the
+      waves, because he knew that if any child of his lived on it
+      would take his kingship from him.
+    quotes:
+      - text: "quoniam Saturnus Orcum sub tartara deiecerat et Neptunum sub undas"
+        page: 79
+    names: [Saturnus, Orcum, Neptunum]
+    note: >-
+      Variant: he does not swallow these two sons but casts them down.
+      The reason rests partly on words the editor supplied
+      ("superesset fatum").
+
+  - id: f139b
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [myth, consorts, children]
+    story: birth-of-zeus
+    says: >-
+      When Ops had borne Jupiter, Saturn asked where the child was.
+      She showed him a wrapped stone, and Saturn swallowed it. When he
+      noticed, he began to look for Jupiter through the lands; but
+      Juno took the child to Crete.
+    quotes:
+      - text: "Postquam Opis lovem ex Saturno peperit"
+        page: 79
+      - text: "illa lapidem *involutum ostendit"
+        page: 79
+      - text: "quod cum sensisset, coepit lovem quaerere per terras"
+        page: 79
+    names: [Opis, Iovem, Saturno, Saturnus, Iuno]
+    note: >-
+      Who bears the child to whom is in the first quote; "she" (illa)
+      is Opis.
+
+  - id: f138
+    work: fabulae
+    passage: "138 p. 16"
+    volume: hyginus
+    pages: [78]
+    topics: [myth, consorts, children]
+    story: philyra
+    says: >-
+      While Saturn looked for Jupiter through the lands, he changed
+      himself into a horse in Thrace and lay with Philyra, daughter of
+      Ocean. She bore the centaur Chiron, who is said to have been the
+      first to find the art of healing. Seeing that she had borne an
+      unknown shape, she asked Jupiter to change her, and she became a
+      linden.
+    quotes:
+      - text: "Oceani filia in equum conversus concubuit"
+        page: 78
+      - text: "qui artem medicam prìmus invenisse dicitur"
+        page: 78
+      - text: "philyram hoc est tiliam commutata est"
+        page: 78
+    names: [Saturnus, Iovem, Philyra, Oceani, Chironem]
+    note: >-
+      The subject Saturnus stands at the head of the fable (stored
+      "ISaturnus").
+
+  - id: f150
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Juno, angry that Epaphus, the son of a rival, had such a
+      kingdom, urged the Titans to drive Jupiter from his rule and to
+      give it back to Saturn. When they tried to climb to heaven,
+      Jupiter with Minerva, Apollo and Diana threw them down into
+      Tartarus.
+    quotes:
+      - text: "hortatur, lovem ut regno pellant Satumoque restituant"
+        page: 87
+    names: [Iuno, Epapho, Titanosque, Iovem, Saturnoque, Minerva, Apolline, Diana]
+    note: >-
+      Saturn takes no part himself. Stored "Satumoque" is Saturnoque.
+
+  - id: f54
+    work: fabulae
+    passage: "54 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth]
+    story: zeus-and-thetis
+    says: >-
+      Prometheus warned Jupiter not to lie with Thetis, lest a
+      stronger son be born who would cast Jupiter out of his kingship,
+      as Jupiter himself had done to Saturn.
+    quotes:
+      - text: "ne sì fortior nasceretur lovem de regno deiiceret, quemadmodum et ipse Saturno fecerat"
+        page: 121
+    names: [Prometheus, Thetide, Iovem, Saturno]
+    note: >-
+      The only place that says Jupiter cast him from the kingship; how
+      is not told.
+
+  - id: f220
+    work: fabulae
+    passage: "220 p. 130"
+    volume: hyginus
+    pages: [192]
+    topics: [myth]
+    story: cura
+    says: >-
+      Cura (Care) had shaped a figure of clay, Jupiter had given it
+      breath and Tellus its body, and they quarrelled over its name.
+      They took Saturn as judge: Care, who first shaped it, should
+      possess it as long as it lived, and it should be called homo,
+      since it seems to be made from humus, earth.
+    quotes:
+      - text: "sumpserunt Satumum iudicem"
+        page: 192
+      - text: "homo vocetur quoniam ex humo videtur esse factus"
+        page: 192
+    names: [Cura, Iovis, Tellus, Saturnum, Saturnus]
+    note: >-
+      The verdict has a gap. The play on homo and humus works in Latin
+      only. Stored "Satumum" is Saturnum.
+
+silent:
+  - topic: names
+    how: >-
+      The Greek name does not stand in the text, only Saturnus; no
+      meaning is given.
+  - topic: domains
+    how: >-
+      No hit says what he is god of; he had the kingship (fables 139,
+      150).
+  - topic: symbols
+    how: >-
+      No hit names an object or animal as his.
+  - topic: worship
+    how: >-
+      Only the temple at Rome (fable 261), which is Roman Saturn.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit, except the shape of a horse in fable 138.
+  - topic: birth
+    how: >-
+      Only the list of the genealogies (g9).

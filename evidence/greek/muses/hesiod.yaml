@@ -1,0 +1,263 @@
+god: greek/muses
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/muses --source hesiod --content text:
+      29 hits (23 sure, 6 to read), all read in context. Erato (Theogony 246)
+      is a daughter of Nereus, Urania (350) a daughter of Ocean, Thaleia (909)
+      a Grace: not the Muses
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      "Hesiod and the Muses" is told at Theogony 22–34 and recalled at Works
+      and Days 658–662.
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "1–10"
+    volume: hesiod-hymns
+    pages: [135]
+    topics: [domains, worship, appearance]
+    says: >-
+      The Heliconian Muses hold the great and holy mount of Helicon. They
+      dance on soft feet about the deep-blue spring and the altar of the son
+      of Cronos, wash in Permessus or the Horse's Spring or Olmeius, dance on
+      highest Helicon, and go out by night, veiled in thick mist, and sing.
+    quotes:
+      - text: "dance on soft feet about the deep-blue spring and the altar of the almighty son of Cronos"
+        page: 135
+      - text: "Thence they arise and go abroad by night, veiled in thick mist, and utter their song with lovely voice"
+        page: 135
+    names: ["Heliconian Muses", "Helicon", "son of Cronos"]
+
+  - id: th2
+    work: theogony
+    passage: "22–34"
+    volume: hesiod-hymns
+    pages: [135, 137]
+    topics: [myth, symbols]
+    story: hesiod-and-the-muses
+    says: >-
+      The Muses taught Hesiod glorious song while he was tending his lambs
+      under holy Helicon. They told him that they can speak many false things
+      as though they were true, and true things when they will. They gave him
+      a rod, a shoot of olive, breathed a divine voice into him, and bade him
+      sing of the gods and of themselves first and last.
+    quotes:
+      - text: "And one day they taught Hesiod glorious song while he was shepherding his lambs under holy"
+        page: 135
+      - text: "we know how to speak many false things as though they were true; but we know, when we will, to utter true things"
+        page: 137
+      - text: "they plucked and gave me a rod, a shoot of sturdy olive, a marvellous thing, and breathed into me a divine voice"
+        page: 137
+    names: ["Muses of Olympus, daughters of Zeus", "Hesiod"]
+    note: >-
+      The poet speaks of himself: "Hesiod" at 22 and "me" from 24.
+
+  - id: th3
+    work: theogony
+    passage: "36–52"
+    volume: hesiod-hymns
+    pages: [137, 139]
+    topics: [domains, parents]
+    says: >-
+      The Muses gladden their father Zeus in Olympus with their songs and tell
+      of things that are, that shall be and that were. They sing first of the
+      race of the gods whom Earth and Heaven begot, then of Zeus, and then of
+      men and strong giants.
+    quotes:
+      - text: "the Muses who gladden the great spirit of their father Zeus in Olympus"
+        page: 137
+      - text: "telling of things that are and that shall be and that were aforetime"
+        page: 137
+      - text: "the race of men and strong giants"
+        page: 139
+    names: ["Muses", "Olympian Muses, daughters of Zeus", "Zeus", "Earth", "Heaven"]
+
+  - id: th4
+    work: theogony
+    passage: "53–62"
+    volume: hesiod-hymns
+    pages: [139]
+    topics: [parents, birth]
+    says: >-
+      Mnemosyne (Memory) bore them in Pieria to the son of Cronos, to be a
+      forgetting of ills and a rest from sorrow. Zeus lay with her for nine
+      nights, and after a year she bore nine daughters, all of one mind, whose
+      hearts are set on song, a little way from the topmost peak of Olympus.
+    quotes:
+      - text: "Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos, a forgetting of ills"
+        page: 139
+      - text: "she bare nine daughters, all of one mind, whose hearts are set upon song and their spirit free from care"
+        page: 139
+    names: ["Mnemosyne (Memory)", "son of Cronos", "wise Zeus"]
+    note: >-
+      "Them" are the Olympian Muses of the sentence before (52).
+
+  - id: th5
+    work: theogony
+    passage: "63–71"
+    volume: hesiod-hymns
+    pages: [139]
+    topics: [other]
+    says: >-
+      On Olympus are their bright dancing-places and beautiful homes, and
+      beside them live the Graces and Himerus (Desire). They went to Olympus
+      to their father, singing, and the dark earth resounded about them.
+    quotes:
+      - text: "There are their bright dancing-places and beautiful homes, and beside them the Graces and Himerus (Desire) live in delight."
+        page: 139
+    names: ["Graces", "Himerus"]
+
+  - id: th6
+    work: theogony
+    passage: "75–79"
+    volume: hesiod-hymns
+    pages: [139, 141]
+    topics: [names, parents, siblings]
+    says: >-
+      The Muses are nine daughters begotten by great Zeus: Cleio, Euterpe,
+      Thaleia, Melpomene, Terpsichore, Erato, Polyhymnia, Urania and Calliope,
+      who is the chiefest of them all.
+    quotes:
+      - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+        page: 139
+      - text: "who is the chiefest of them all"
+        page: 141
+    names: ["Muses", "Cleio", "Euterpe", "Thaleia", "Melpomene", "Terpsichore", "Erato", "Polyhymnia", "Urania", "Calliope", "great Zeus"]
+    note: >-
+      Members. The poem gives none of the nine an art of her own.
+
+  - id: th7
+    work: theogony
+    passage: "79–93"
+    volume: hesiod-hymns
+    pages: [141]
+    topics: [domains]
+    says: >-
+      Calliope attends on worshipful princes. When the daughters of Zeus
+      honour a prince at his birth, they pour sweet dew on his tongue, and
+      gracious words flow from his lips; he settles causes with true
+      judgements and ends even a great quarrel. Such is the holy gift of the
+      Muses to men.
+    quotes:
+      - text: "she attends on worshipful princes"
+        page: 141
+      - text: "they pour sweet dew upon his tongue, and from his lips flow gracious words"
+        page: 141
+      - text: "such is the holy gift of the Muses to men"
+        page: 141
+    names: ["Calliope", "daughters of great Zeus", "Muses"]
+    note: >-
+      Member: Calliope (79–80); the rest is of all the Muses.
+
+  - id: th8
+    work: theogony
+    passage: "94–103"
+    volume: hesiod-hymns
+    pages: [141]
+    topics: [domains]
+    says: >-
+      Through the Muses and far-shooting Apollo there are singers and harpers
+      on the earth. Happy is he whom the Muses love: sweet speech flows from
+      his mouth. When a singer, the servant of the Muses, sings of the men of
+      old and the gods, a man in grief forgets his sorrows at once.
+    quotes:
+      - text: "For it is through the Muses and far-shooting Apollo that there are singers and harpers upon the earth"
+        page: 141
+      - text: "happy is he whom the Muses love: sweet flows speech from his mouth"
+        page: 141
+      - text: "the servant of the Muses, chants the glorious deeds of men of old and the blessed gods"
+        page: 141
+    names: ["Muses", "far-shooting Apollo"]
+
+  - id: th9
+    work: theogony
+    passage: "104–115"
+    volume: hesiod-hymns
+    pages: [141, 143]
+    topics: [domains]
+    says: >-
+      The poet asks the children of Zeus for lovely song and calls on the
+      Muses, who dwell in the house of Olympus, to tell him from the beginning
+      how the gods and the world came to be.
+    quotes:
+      - text: "Hail, children of Zeus! Grant lovely song and"
+        page: 141
+      - text: "These things declare to me from the beginning, ye Muses who"
+        page: 143
+    names: ["children of Zeus", "Muses"]
+
+  - id: th10
+    work: theogony
+    passage: "915–917"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [parents, appearance, domains]
+    says: >-
+      Zeus loved Mnemosyne with the beautiful hair, and of her were born the
+      nine gold-crowned Muses, who delight in feasts and the pleasures of
+      song.
+    quotes:
+      - text: "of her the nine gold-crowned Muses were born who delight in feasts and the pleasures of song"
+        page: 201
+    names: ["nine gold-crowned Muses", "Mnemosyne"]
+
+  - id: wd1
+    work: works-and-days
+    passage: "1–2"
+    volume: hesiod-hymns
+    pages: [59]
+    topics: [names, domains]
+    says: >-
+      The poet calls the Muses of Pieria, who give glory through song, to tell
+      of Zeus their father.
+    quotes:
+      - text: "Muses of Pieria who give glory through song, come hither, tell of Zeus your father and chant his praise"
+        page: 59
+    names: ["Muses of Pieria", "Zeus"]
+
+  - id: wd2
+    work: works-and-days
+    passage: "654–662"
+    volume: hesiod-hymns
+    pages: [107]
+    topics: [worship, domains]
+    says: >-
+      At the games of Amphidamas in Chalcis the poet won with a song and
+      carried off a tripod with handles. He dedicated it to the Muses of
+      Helicon in the place where they first set him in the way of clear song;
+      they have taught him to sing in marvellous song.
+    quotes:
+      - text: "carried off an handled tripod which I dedicated to the Muses of Helicon, in the place where they first set me in the way of clear song"
+        page: 107
+      - text: "for the Muses have taught me to sing in marvellous song"
+        page: 107
+    names: ["Muses of Helicon", "Muses", "Amphidamas"]
+
+silent:
+  - topic: consorts
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.

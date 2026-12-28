@@ -1,0 +1,98 @@
+god: greek/fates
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/fates --source hesiod --content text:
+      14 hits (11 sure, 3 to read), all read in context. The "Fates" that
+      sicknesses bring upon men (Works and Days 92) and "black Fate" (Theogony
+      211) are other beings, called Ker or Keres in the Greek of the facing
+      pages (scan pages 64 and 150, read on the images), and are not harvested
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "217–222"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [parents, names, domains]
+    says: >-
+      Night bore the Destinies and the ruthless avenging Fates, Clotho,
+      Lachesis and Atropos, who give men at their birth both evil and good.
+      They pursue the transgressions of men and of gods, and never cease from
+      their anger until they punish the sinner.
+    quotes:
+      - text: "Also she bare the Destinies and ruthless avenging Fates, Clotho and Lachesis and Atropos"
+        page: 151
+      - text: "who give men at their birth both evil and good to have, and they pursue the transgressions of men and of gods"
+        page: 151
+      - text: "never cease from their dread anger until they punish the sinner with a sore"
+        page: 151
+    names: ["Destinies", "Fates", "Clotho", "Lachesis", "Atropos"]
+    note: >-
+      "She" is "the goddess murky Night, though she lay with none" (213). In
+      the Greek (scan page 150, image) the Destinies are the Moirai and the
+      avenging Fates are the Keres; the three names follow. So the pursuit of
+      transgressions may belong to the Keres: state it with care. The other
+      parentage is at 904–906.
+
+  - id: th2
+    work: theogony
+    passage: "901–906"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [parents, siblings, names, domains, variant]
+    says: >-
+      Zeus married bright Themis, who bore the Horae (Hours), Eunomia (Order),
+      Dike (Justice) and Eirene (Peace), and the Moerae (Fates), Clotho,
+      Lachesis and Atropos. Wise Zeus gave them the greatest honour, and they
+      give mortal men evil and good to have.
+    quotes:
+      - text: "and the Moerae (Fates) to whom wise Zeus gave the greatest honour, Clotho, and Lachesis, and Atropos who give mortal men evil and good to have"
+        page: 201
+    names: ["Moerae (Fates)", "Clotho", "Lachesis", "Atropos", "Themis", "Zeus", "Horae", "Eunomia", "Diké", "Eirene"]
+    note: >-
+      Disagrees with 217–222 of the same poem, where Night bears them without
+      a father.
+
+silent:
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: myth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

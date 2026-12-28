@@ -1,0 +1,461 @@
+god: greek/fates
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/fates --source smith: 46 sure hits and 25 to read"
+  - how: "The article MOIRA was read whole (smith-2, scan pages 1123-1125), and Themis, Galinthias and Laius; Meleager, Admetus, Thoon, Pelops, Theocosmus and Tyche as far as they speak of the Fates"
+  - how: "The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: the
+  Keres as their sisters, the Fates among the protectors of marriage, Nyx as
+  their mother, Zeus and Apollo as leaders of the Fates, and later books in
+  which they are speaking characters (Lucian, and the poem on Proserpina
+  described in smith-1, scan page 783). The Roman Parcae, Nona, Decuma and
+  Morta were not harvested here.
+
+passages:
+  - id: moira-1
+    passage: "Moira"
+    volume: smith-2
+    pages: [1123]
+    topics: [names, domains]
+    says: >-
+      Moira means "a share". As a person she is the deity who gives every
+      human being a fate or share. Homer mostly speaks of only one Moira and
+      names several only once.
+    quotes:
+      - text: "properly signifies \"a share,\""
+        page: 1123
+      - text: "usually speaks of only one Moira, and only once mentions"
+        page: 1123
+    names: [Moira, Fates]
+    note: "Refs: Il. xxiv. 29 for the plural."
+
+  - id: moira-2
+    passage: "Moira"
+    volume: smith-2
+    pages: [1123]
+    topics: [domains, symbols]
+    says: >-
+      In Homer Moira spins the thread of a person's life at birth, follows
+      their steps and guides what comes of their deeds, as the gods have
+      decided.
+    quotes:
+      - text: "at the birth of man, spins out the thread of his future life"
+        page: 1123
+      - text: "follows his steps, and directs the consequences of his actions according to the counsel of the gods."
+        page: 1123
+    names: [Moira]
+    note: "Refs: Il. xxiv. 209, v. 613, xx. 5."
+
+  - id: moira-3
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [other]
+    says: >-
+      Homer gives her no appearance, no attributes and no parents.
+    quotes:
+      - text: "he mentions no particular appearance of the goddess, no attributes, and no parentage"
+        page: 1124
+    names: [Moira]
+    note: ""
+
+  - id: moira-4
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [domains, other]
+    says: >-
+      Homer's Moira is not a fixed fate to which the gods must bow. Zeus
+      weighs out the fate of gods and men, and if he wishes he can save even
+      those whom their fate is about to seize.
+    quotes:
+      - text: "an inflexible fate, to which the gods themselves must bow; but, on the contrary, Zeus, as the father of gods and men, weighs out their fate to them"
+        page: 1124
+      - text: "he has the power of saving even those who are already on the point of being seized by their fate"
+        page: 1124
+    names: [Moira, Zeus]
+    note: "The first quote is what Smith denies (\"is not, as some have thought\"). Refs: Il. viii. 69, xxii. 209, xix. 108, xvi. 434, 441, 443."
+
+  - id: moira-5
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [domains, variant]
+    says: >-
+      In later authors the Moirae stand on their own at the helm of necessity
+      and guard the fate given to every being by eternal laws; Zeus must
+      submit to them like the other gods and men.
+    quotes:
+      - text: "at the helm of necessity, direct fate, and watch that the fate assigned to every being by eternal laws may take its course without obstruction"
+        page: 1124
+      - text: "and Zeus, as well as the other gods and men, must submit to them."
+        page: 1124
+    names: [Zeus, Moirae]
+    note: "Disagrees with moira-4 on the power of Zeus. Refs: Aeschyl. Prom. 511, 515; Herod. i. 91."
+
+  - id: moira-6
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [domains]
+    says: >-
+      Since a life ends with death, the goddess of fate also becomes a goddess
+      of death. Homer names her beside death itself and Apollo, who brings
+      death.
+    quotes:
+      - text: "the goddess of fate at the close of life becomes the goddess of death"
+        page: 1124
+      - text: "mentioned along with death itself, and with Apollo, the bringer of death."
+        page: 1124
+    names: [Apollo]
+    note: "Refs: Od. xxiv. 29, ii. 100, iii. 238; Il. iii. 101, v. 83, xvi. 434, 853, &c."
+
+  - id: moira-7
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [names, parents, siblings, domains]
+    says: >-
+      Hesiod calls the Moirae, together with the Keres, daughters of Night and
+      names three: Clotho, who spins; Lachesis, who gives each their lot; and
+      Atropos, the fate that cannot be avoided.
+    quotes:
+      - text: "together with the Keres, daughters of Night; and distinguishes three, viz. Clotho, or the spinning fate; Lachesis, or the one who assigns to man his fate; and Atropos, or the fate that cannot be avoided."
+        page: 1124
+    names: [Keres, Night, Clotho, Lachesis, Atropos]
+    note: "Refs: Hes. Theog. 217, &c., 904; Apollod. i. 3. § 1."
+
+  - id: themis-1
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [parents, siblings, variant]
+    says: >-
+      By another account in Hesiod they are daughters of Zeus and Themis, and
+      sisters of the Horae.
+    quotes:
+      - text: "was married to Zeus, by whom she became the mother of the Horae, Eunomia, Dice"
+        page: 1035
+      - text: "and the Moerae."
+        page: 1035
+    names: [Zeus, Themis, Horae, Moerae]
+    note: "Disagrees with moira-7. Refs: Hes. Theog. 901, &c.; Apollod. i. 3. § 1."
+
+  - id: moira-8
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [parents, variant]
+    says: >-
+      Later writers call them children of Erebus and Night, of Cronos and
+      Night, of Ge and Oceanus, or of Ananke, Necessity.
+    quotes:
+      - text: "children of Erebus and Night"
+        page: 1124
+      - text: "of Cronos and Night"
+        page: 1124
+      - text: "or lastly of Ananke or Necessity."
+        page: 1124
+    names: [Erebus, Night, Cronos, Ge, Oceanus, Ananke]
+    note: "Disagrees with moira-7. Refs: Cic. de Nat. Deor. iii. 17; Tzetz. ad Lyc. 406; Athenag. 15; Lycoph. 144; Plat. de Re Publ. p. 617."
+
+  - id: moira-9
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [other, worship]
+    says: >-
+      As daughters of Zeus they agree with his counsels. He is called their
+      guide, and they were shown with him in temples and works of art, as at
+      Megara, in Arcadia and at Delphi. They cut the decrees of Zeus into
+      tablets that cannot be destroyed.
+    quotes:
+      - text: "the guide or leader of the Moirae"
+        page: 1124
+      - text: "as engraving on indestructible tables the decrees of their father Zeus."
+        page: 1124
+    names: [Moirae, Zeus]
+    note: "Refs: Paus. v. 15. § 4, i. 40. § 3, viii. 37. § 1, x. 24. § 4; Claudian, xv. 202; Ov. Met. xv. 808."
+
+  - id: moira-10
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [siblings, other]
+    says: >-
+      They give the Erinnyes, who punish evil deeds, their proper tasks, and
+      guide fate together with them. So they are sometimes called the sisters
+      of the Erinnyes.
+    quotes:
+      - text: "They assign to the Erinnyes, who"
+        page: 1124
+      - text: "they are sometimes called the sisters of the Erinnyes."
+        page: 1124
+    names: [Erinnyes]
+    note: "Refs: Aeschyl. Eum. 335, 962, Prom. 516, 696, 895; Tzetz. ad Lyc. 406."
+
+  - id: moira-11
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [names, variant]
+    says: >-
+      At Delphi there were only two of them, for birth and for death. Smith
+      supposes that the Greeks first had one Moira, then two and at last
+      three.
+    quotes:
+      - text: "their number was two, as at Delphi."
+        page: 1124
+      - text: "we may perhaps infer that originally the Greeks conceived of only one Moira"
+        page: 1124
+    names: [Moira]
+    note: "Disagrees with moira-7 on the number. The development is Smith's guess. Refs: Paus. x. 24. § 4; Plut. de Tranq. An. 15."
+
+  - id: moira-12
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [domains]
+    says: >-
+      As goddesses of birth they spin the thread of a new life and foretell
+      the fate of the newborn. Eileithyia is called their companion.
+    quotes:
+      - text: "As goddesses of birth, who spin the thread of beginning life, and even prophesy the fate of the newly born, they are mentioned along with Eileithyia, who is called their companion"
+        page: 1124
+    names: [Eileithyia]
+    note: "Refs: Paus. viii. 21. § 2; Plat. Sympos. p. 206; Pind. Ol. vi. 70, Nem. vii. 1; Anton. Lib. 29."
+
+  - id: moira-13
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [symbols]
+    says: >-
+      Their sign, or rather Clotho's, is the spindle. Some poets tell that
+      they break or cut the thread when a life is to end.
+    quotes:
+      - text: "is a spindle, and the idea implied in it was carried out so far, that sometimes we read of their breaking or cutting off the thread when life is to end."
+        page: 1124
+    names: [Clotho]
+    note: "In Ovid and Tibullus all three spin. Refs: Ov. Am. ii. 6. 46; Plat. de Re Publ. p. 616."
+
+  - id: moira-14
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [domains]
+    says: >-
+      They know the future and sometimes reveal it, and so are goddesses of
+      prophecy too.
+    quotes:
+      - text: "know the future, which at times they reveal, and thus become prophetic divinities."
+        page: 1124
+    names: []
+    note: "Refs: Ov. Met. viii. 454, Trist. v. 3. 25; Tibull. i. 8. 1, iv. 5. 3; Catull. 64. 307."
+
+  - id: meleager-1
+    passage: "Meleager"
+    volume: smith-2
+    pages: [1030]
+    topics: [myth]
+    story: meleagers-brand
+    says: >-
+      When Meleager was seven days old they came and said that he would die as
+      soon as the piece of wood on the hearth had burned up. His mother
+      Althaea put out the brand and hid it. When he had killed her brothers
+      she lit it, and he died.
+    quotes:
+      - text: "the Moerae appeared, declaring that the boy would die as soon as the piece of wood that was burning on the hearth should be consumed."
+        page: 1030
+    names: [Moerae, Meleager, Althaea]
+    note: "The account after Homer. Refs: Apollod. i. 8. § 2, &c.; Hygin. Fab. 171; Diod. iv. 34; Ov. Met. viii. 450, &c."
+
+  - id: admetus-1
+    passage: "Admetus"
+    volume: smith-1
+    pages: [37]
+    topics: [myth]
+    story: alcestis
+    says: >-
+      Apollo won from them that Admetus should be spared from death if his
+      father, mother or wife would die for him.
+    quotes:
+      - text: "Moirae to grant to Admetus deliverance from death, if at the hour of his death his father, mother, or wife would die for him."
+        page: 37
+    names: [Apollo, Moirae, Admetus]
+    note: "His wife Alcestis did so. Ref: Apollod. i. 9. § 15."
+
+  - id: galinthias-1
+    passage: "Galinthias"
+    volume: smith-2
+    pages: [232]
+    topics: [myth]
+    story: galinthias
+    says: >-
+      At Hera's request they and Eileithyia tried to hold back the birth of
+      Heracles. Galinthias ran in with the false news that the child was born.
+      They dropped their arms in surprise, the spell broke, and in revenge
+      they turned Galinthias into a weasel or cat.
+    quotes:
+      - text: "at the request of Hera, were endeavouring to prevent or delay the birth"
+        page: 232
+      - text: "were so surprised at this information that they dropped their arms. Thus the charm was broken"
+        page: 232
+    names: [Moerae, Eileithyia, Hera, Galinthias, Alcmene, Heracles]
+    note: "Refs: Ov. Met. ix. 306; Anton. Lib. 29; Aelian, H. A. xii. 5."
+
+  - id: thoon-1
+    passage: "Thoon"
+    volume: smith-3
+    pages: [1117]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      They killed Thoon, one of the Gigantes.
+    quotes:
+      - text: "One of the Gigantes, was killed by the Moerae."
+        page: 1117
+    names: [Moerae, Thoon, Gigantes]
+    note: "Ref: Apollod. i. 6. § 2."
+
+  - id: laius-1
+    passage: "Laius"
+    volume: smith-2
+    pages: [727]
+    topics: [myth]
+    story: thieves-of-the-sacred-honey
+    says: >-
+      Four Cretans went into the holy cave of bees to steal honey and saw the
+      cradle of the infant Zeus. Zeus wanted to strike them with lightning,
+      but the Moerae and Themis stopped him, because nobody might be killed in
+      that place. The thieves were turned into birds.
+    quotes:
+      - text: "the Moerae and Themis prevented him, as no one was allowed to be killed on that sacred spot"
+        page: 727
+    names: [Moerae, Themis, Zeus]
+    note: "Refs: Anton. Lib. 19; Plin. H. N. x. 60, 79."
+
+  - id: pelops-1
+    passage: "Pelops"
+    volume: smith-3
+    pages: [193]
+    topics: [myth]
+    story: pelops
+    says: >-
+      Clotho took the boy Pelops out of the cauldron in which the gods had
+      made him whole again.
+    quotes:
+      - text: "took him out of the cauldron"
+        page: 193
+    names: [Clotho, Pelops]
+    note: "Clotho is stored as \"Ciotho\". Refs: Pind. Ol. i. 37, &c. with the Schol.; Hygin. Fab. 83."
+
+  - id: moira-15
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Together with the Charites they lead Persephone out of the lower world
+      up into the light.
+    quotes:
+      - text: "they lead Persephone out of the lower world into the regions of light"
+        page: 1124
+    names: [Charites, Persephone]
+    note: "Ref: Orph. Hymn.; Ov. Fast. vi. 157 is given for Pluto and Charon beside them."
+
+  - id: moira-16
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [worship]
+    says: >-
+      They had sanctuaries in many places in Greece, such as Corinth, Sparta,
+      Olympia and Thebes. Near Sicyon they were given the same yearly
+      sacrifices as the Erinnyes.
+    quotes:
+      - text: "had sanctuaries in many parts of Greece, such as Corinth"
+        page: 1124
+      - text: "the annual sacrifices offered to them were the same as those offered to the Erinnyes."
+        page: 1124
+    names: [Erinnyes]
+    note: "Refs: Paus. ii. 4. § 7, iii. 11. § 8, v. 15. § 4, ix. 25. § 4, ii. 11. § 4. The article Themis (smith-3, scan page 1035) adds that at Thebes they shared a sanctuary with her and Zeus Agoraeus."
+
+  - id: theocosmus-1
+    passage: "Theocosmus"
+    volume: smith-3
+    pages: [1042]
+    topics: [worship, appearance]
+    says: >-
+      At Megara the Hours and the Fates stood above the head of the statue of
+      Zeus by Theocosmus.
+    quotes:
+      - text: "were the Hours and the Fates"
+        page: 1042
+    names: [Hours, Fates, Zeus]
+    note: "Ref: Paus. i. 40. § 3."
+
+  - id: moira-17
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [symbols, appearance]
+    says: >-
+      The oldest artists gave them staffs or sceptres, the sign of rule, and
+      Plato even speaks of their crowns.
+    quotes:
+      - text: "represented by the earliest artists with staffs or sceptres, the symbol of dominion"
+        page: 1124
+    names: []
+    note: "Ref: Plat. de Re Publ. p. 617."
+
+  - id: moira-18
+    passage: "Moira"
+    volume: smith-2
+    pages: [1125]
+    topics: [appearance, symbols]
+    says: >-
+      Poets sometimes describe them as old, ugly and even lame women. In art
+      they are grave maidens: Clotho with a spindle or a scroll, Lachesis
+      pointing with a staff to a globe, Atropos with scales, a sundial or a
+      cutting tool.
+    quotes:
+      - text: "as aged and hideous women"
+        page: 1125
+      - text: "in works of art they are represented as grave maidens, with different attributes, viz., Clotho with a spindle or a roll (the book of fate); Lachesis pointing with a staff to the horoscope on the globe"
+        page: 1125
+    names: [Clotho, Lachesis, Atropos]
+    note: "\"Lame\" is stored as \"hime\"; the reason given is the slow march of fate. Refs: Catull. 64. 306; Ov. Met. xv. 781; Tzetz. ad Lyc. 584."
+
+  - id: tyche-1
+    passage: "Tyche"
+    volume: smith-3
+    pages: [1206]
+    topics: [names, variant]
+    says: >-
+      Tyche, the goddess of chance, is called one of the Moerae as the one who
+      steers the affairs of the world with her rudder.
+    quotes:
+      - text: "in this respect she is called one of the Moerae"
+        page: 1206
+    names: [Tyche, Moerae]
+    note: "Disagrees with the three names in moira-7. Refs: Paus. vii. 26. § 3; Pind. Fragm. 75. An inscription at Athens called Aphrodite Urania the oldest of the Moirae (article Moira, scan page 1125; Paus. i. 19. § 2)."
+
+silent:
+  - topic: children
+    how: "No article read names children of the Fates."
+  - topic: festivals
+    how: "No article read names a festival of the Fates."
+  - topic: birth
+    how: "No tale of their birth stands in the articles read, only their parents."

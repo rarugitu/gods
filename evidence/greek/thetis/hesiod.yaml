@@ -1,0 +1,83 @@
+god: greek/thetis
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/thetis --source hesiod --content text:
+      2 hits, both sure, both read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "240–264"
+    volume: hesiod-hymns
+    pages: [153, 155]
+    topics: [parents, siblings]
+    says: >-
+      Thetis is one of the daughters of Nereus and rich-haired Doris, daughter
+      of Ocean, among them Amphitrite, Galene, Galatea and Psamathe. The fifty
+      daughters are skilled in excellent crafts.
+    quotes:
+      - text: "And of Nereus and rich-haired Doris, daughter of Ocean the perfect river, were born children"
+        page: 153
+      - text: "Amphitrite, and Eudora, and Thetis, Galene"
+        page: 153
+      - text: "blameless Nereus, skilled in excellent crafts"
+        page: 155
+    names: ["Thetis", "Nereus", "Doris", "Ocean", "Amphitrite", "Galatea", "Psamathe"]
+
+  - id: th2
+    work: theogony
+    passage: "1006–1007"
+    volume: hesiod-hymns
+    pages: [209]
+    topics: [consorts, children, names]
+    says: >-
+      The silver-shod goddess Thetis was joined to Peleus and brought forth
+      lion-hearted Achilles, the destroyer of men.
+    quotes:
+      - text: "the silver-shod goddess Thetis was subject to Peleus and brought forth lion-hearted Achilles, the destroyer of men"
+        page: 209
+    names: ["silver-shod goddess Thetis", "Peleus", "Achilles"]
+    note: >-
+      She stands in the list of goddesses "who lay with mortal men" (967–968,
+      1019–1020).
+
+silent:
+  - topic: domains
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: myth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

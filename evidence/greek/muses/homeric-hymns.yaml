@@ -1,0 +1,208 @@
+god: greek/muses
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/muses --source homeric-hymns --content
+      text: 22 hits, all read in context; "Muse" in the opening line of
+      several hymns is a call to one of them and is kept once
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "3.188–193"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [domains]
+    says: >-
+      When Apollo comes to Olympus with his lyre, all the Muses together,
+      voice sweetly answering voice, sing of the unending gifts the gods enjoy
+      and of the sufferings of men, who live witless and helpless and find no
+      healing for death.
+    quotes:
+      - text: "all the Muses together, voice"
+        page: 395
+      - text: "hymn the unending gifts the gods enjoy and the sufferings of men"
+        page: 395
+    names: ["Muses", "Apollo"]
+
+  - id: hm2
+    passage: "3.514–519"
+    volume: hesiod-hymns
+    pages: [417]
+    topics: [domains]
+    says: >-
+      The Cretans follow Apollo to Pytho singing the paean, like singers in
+      whose hearts the heavenly Muse has put sweet-voiced song.
+    quotes:
+      - text: "those in whose hearts the heavenly Muse has put sweet-voiced song"
+        page: 417
+    names: ["heavenly Muse", "Apollo"]
+
+  - id: hm3
+    passage: "4.429–430"
+    volume: hesiod-hymns
+    pages: [451]
+    topics: [parents]
+    says: >-
+      Hermes sings to his lyre of the gods and honours Mnemosyne, mother of
+      the Muses, first among them.
+    quotes:
+      - text: "First among the gods he honoured Mnemosyne, mother of the Muses, in his song"
+        page: 451
+    names: ["Muses", "Mnemosyne"]
+    note: >-
+      "He" is the son of Maia, Hermes.
+
+  - id: hm4
+    passage: "4.450–453"
+    volume: hesiod-hymns
+    pages: [453]
+    topics: [domains]
+    says: >-
+      Apollo calls himself a follower of the Olympian Muses, who love dances,
+      the bright path of song, the full-toned chant and the thrill of flutes.
+    quotes:
+      - text: "I am a follower of the Olympian Muses who love dances and the bright path of song—the full-toned chant and ravishing thrill of flutes"
+        page: 453
+    names: ["Olympian Muses"]
+    note: >-
+      Apollo speaks to Hermes.
+
+  - id: hm5
+    passage: "5.1–2"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [domains]
+    says: >-
+      The singer asks the Muse to tell him the deeds of golden Aphrodite.
+    quotes:
+      - text: "tell me the deeds of golden Aphrodite the Cyprian"
+        page: 463
+    names: ["Muse", "Aphrodite"]
+    note: >-
+      The first word is stored as "Muss". Other hymns call the Muse, or the
+      Muses, in the same way (14.1, 19.1, 20.1, 31.1, 32.1, 33.1).
+
+  - id: hm6
+    passage: "25.1–5"
+    volume: hesiod-hymns
+    pages: [507]
+    topics: [domains, parents, worship]
+    says: >-
+      Through the Muses and Apollo there are singers and players of the lyre
+      upon the earth, but kings are from Zeus. Happy is he whom the Muses
+      love: sweet speech flows from his lips. The singer greets them as
+      children of Zeus and asks them to honour his song.
+    quotes:
+      - text: "it is through the Muses and Apollo that there are singers upon the earth and players upon the lyre"
+        page: 507
+      - text: "Happy is he whom the Muses love : sweet flows speech from his lips"
+        page: 507
+    names: ["Muses", "Apollo", "Zeus", "children of Zeus"]
+
+  - id: hm7
+    passage: "27.13–20"
+    volume: hesiod-hymns
+    pages: [509]
+    topics: [domains]
+    says: >-
+      Artemis goes to the house of Apollo in the rich land of Delphi to order
+      the lovely dance of the Muses and Graces. She leads the dances, while
+      they all sing how neat-ankled Leto bore children supreme among the gods.
+    quotes:
+      - text: "there to order the lovely dance of the Muses and Graces"
+        page: 509
+      - text: "singing how neat-ankled Leto bare children supreme among the immortals"
+        page: 509
+    names: ["Muses", "Graces", "Artemis", "Leto"]
+
+  - id: hm8
+    passage: "31.1–2"
+    volume: hesiod-hymns
+    pages: [515]
+    topics: [names, parents, siblings]
+    says: >-
+      The singer calls the Muse Calliope, daughter of Zeus, to sing of glowing
+      Helios.
+    quotes:
+      - text: "O Muse Calliope, daughter of Zeus, begin to sing of glowing Helios"
+        page: 515
+    names: ["Muse Calliope", "Zeus"]
+    note: >-
+      Member: Calliope, the only Muse named in the hymns.
+
+  - id: hm9
+    passage: "31.18–19"
+    volume: hesiod-hymns
+    pages: [515]
+    topics: [domains]
+    says: >-
+      The Muses have showed to mankind the deeds of the race of mortal men
+      half-divine.
+    quotes:
+      - text: "mortal men half-divine whose deeds the Muses have showed to mankind"
+        page: 515
+    names: ["Muses"]
+
+  - id: hm10
+    passage: "32.1–2"
+    volume: hesiod-hymns
+    pages: [515]
+    topics: [parents, domains]
+    says: >-
+      The singer calls the sweet-voiced Muses, daughters of Zeus, well skilled
+      in song, to tell of the long-winged Moon.
+    quotes:
+      - text: "sweet voiced Muses, daughters of Zeus, well-skilled in song"
+        page: 515
+    names: ["Muses", "Zeus"]
+
+  - id: hm11
+    passage: "32.18–20"
+    volume: hesiod-hymns
+    pages: [517]
+    topics: [worship]
+    says: >-
+      Minstrels are the servants of the Muses and celebrate the deeds of
+      half-divine men with lovely lips.
+    quotes:
+      - text: "whose deeds minstrels, the servants of the Muses, celebrate with lovely lips"
+        page: 517
+    names: ["Muses"]
+
+silent:
+  - topic: symbols
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: myth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      The hymns were read whole: nothing on this in them.

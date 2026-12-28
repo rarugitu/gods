@@ -1,0 +1,127 @@
+god: greek/furies
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/furies --source bulfinch --content text: 27 hits, all read in context"
+  - how: "Chapter 1 was read whole (scan pages 23–35), chapter 2 too (36–44)"
+  - how: "The story of Ibycus was read as far as the Furies are in it (25 p. 271–274)"
+  - how: "Left out: Tisiphone and the Fury at the tables in the lower world (32 p. 357–361) and Alecto in Latium (33 p. 370), which are Virgil's; the Furies weeping at the song of Orpheus (24 p. 256) and Althaea's prayer (18 p. 194), which are Ovid's; a line of Byron"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-20a
+    passage: "1 p. 20"
+    volume: bulfinch
+    pages: [32]
+    topics: [names, domains]
+    says: >-
+      The Erinnyes, or Furies, were three goddesses: Alecto, Tisiphone and
+      Megaera. With secret stings they punished the crimes of those who
+      escaped public justice or defied it. They were also called Eumenides.
+    quotes:
+      - text: "The Erinnyes, or Furies, were three goddesses who pun- ished by their secret stings the crimes of those who es- caped or defied public justice."
+        page: 32
+      - text: "Their names were Alecto, Tisiphone, and Megsera. They were also called Eu- menides."
+        page: 32
+    names: ["Erinnyes", "Furies", "Alecto", "Tisiphone", "Megaera", "Eumenides"]
+
+  - id: b1-20b
+    passage: "1 p. 20"
+    volume: bulfinch
+    pages: [32]
+    topics: [appearance, symbols]
+    says: >-
+      Snakes were wreathed round the heads of the Furies, and all of their
+      appearance was terrible.
+    quotes:
+      - text: "The heads of the Furies were wreathed with serpents, and their whole appearance was terrific"
+        page: 32
+    names: ["Furies"]
+
+  - id: b25-271
+    passage: "25 p. 271"
+    volume: bulfinch
+    pages: [283]
+    topics: [other]
+    says: >-
+      It is recorded that Aeschylus once brought the Furies on the stage in a
+      chorus of fifty. The spectators were so terrified that many fainted, and
+      the magistrates forbade such a show for the future.
+    quotes:
+      - text: "represented the Furies in a chorus of fifty performers, the terror of the spectators was such that many fainted and were thrown into convulsions, and the magistrates forbade a like representation for the future"
+        page: 283
+    names: ["Aeschylus", "Furies"]
+
+  - id: b25-273a
+    passage: "25 p. 273"
+    volume: bulfinch
+    pages: [285]
+    topics: [appearance]
+    says: >-
+      The chorus that plays the Furies in the theatre at Corinth is dressed in
+      black. In their fleshless hands they carry torches with a pitchy flame.
+      Their cheeks are bloodless, and snakes writhe on their brows in place of
+      hair.
+    quotes:
+      - text: "The Choristers, clad in black, bore in their fleshless hands torches blazing with a pitchy flame. Their cheeks were bloodless, and in place of hair, writhing and swelling serpents curled around their brows."
+        page: 285
+    names: ["Furies"]
+    note: >-
+      The performers on the stage in the story of Ibycus. Bulfinch says that
+      the picture 'is not exaggerated' (25 p. 271).
+
+  - id: b25-273b
+    passage: "25 p. 273"
+    volume: bulfinch
+    pages: [285]
+    topics: [domains, parents]
+    says: >-
+      The Furies of the chorus sing that they do not touch a man whose heart
+      is pure of guilt. They fasten on the one who has done secret murder,
+      follow him wherever he flies, bring him down with their snakes, and give
+      him no rest to the end of life. They call themselves the family of
+      Night.
+    quotes:
+      - text: "Him we avengers touch not"
+        page: 285
+      - text: "We the fearful family of Night fasten ourselves upon his whole being"
+        page: 285
+      - text: "still on and on to the end of life, w^e give him no peace nor rest"
+        page: 285
+    names: ["Eumenides", "Night"]
+    note: >-
+      Sung by the chorus; the text calls them Eumenides after the song.
+      'Family of Night' does not say more on their birth.
+
+  - id: b28-316
+    passage: "28 p. 316–317"
+    volume: bulfinch
+    pages: [328, 329]
+    topics: [myth, worship]
+    story: trial-of-orestes
+    says: >-
+      Orestes killed his mother on the word of Apollo's oracle. The Eumenides,
+      avenging deities, drove him mad from land to land. He took refuge with
+      Minerva at Athens. She set the court of the Areopagus to judge him; the
+      Erinyes accused him, the votes were equal, and by Minerva's command he
+      was acquitted.
+    quotes:
+      - text: "The Eumenides, avenging deities, seized upon Orestes, and drove him frantic from land to land."
+        page: 328
+      - text: "The Erinyes brought forward their accusation"
+        page: 329
+      - text: "the voices were equally divided, Orestes was acquitted by the command of Minerva"
+        page: 329
+    names: ["Eumenides", "Erinyes", "Orestes", "Minerva", "Areopagus"]
+
+silent:
+  - topic: consorts
+    how: "Every hit was read in context; none tells it."
+  - topic: children
+    how: "Every hit was read in context; none tells it."
+  - topic: birth
+    how: "Every hit was read in context; none tells it."
+  - topic: festivals
+    how: "Every hit was read in context; none tells it."

@@ -1,0 +1,125 @@
+god: greek/fates
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/fates --source metamorphoses --content text: 41 hits (1 sure, 40 to read), all read in context"
+  - how: "\"fates\" with a small letter means destiny in more than thirty places. They were read and left out, except 5.532, where the Latin names the Parcae"
+  - how: "The Latin side of every opening was searched for Parca, sorores, triplices and tres deae"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-654
+    passage: "2.654"
+    volume: metamorphoses-1
+    pages: [127]
+    topics: [domains, symbols]
+    says: >-
+      Ocyrhoe foretells that three goddesses will loose the thread of
+      Chiron's life, so that he can die.
+    quotes:
+      - text: "the three goddesses shall loose thy thread"
+        page: 127
+    names: [three goddesses]
+    note: >-
+      Ocyrhoe speaks to her father Chiron. The goddesses are not called
+      Fates here.
+  - id: b5-530
+    passage: "5.530–532"
+    volume: metamorphoses-1
+    pages: [295]
+    topics: [domains]
+    says: >-
+      Proserpina may return to heaven only if she has eaten nothing in
+      the lower world: so the fates have decreed.
+    quotes:
+      - text: "For so have the fates decreed"
+        page: 295
+    names: [fates]
+    note: >-
+      Jove speaks, in the song of the Muse. The translation prints a
+      small letter; the Latin has the goddesses, the Parcae.
+  - id: b8-451
+    passage: "8.451–457"
+    volume: metamorphoses-1
+    pages: [459]
+    topics: [myth, symbols, domains]
+    story: meleagers-brand
+    says: >-
+      When the daughter of Thestius had borne her son, the three sisters
+      laid a billet of wood on the fire, spun the threads of life with
+      firm thumb and sang that the child and the wood should have an
+      equal span. When they had gone the mother snatched the brand from
+      the fire and quenched it.
+    quotes:
+      - text: "the three sisters threw into the fire and, spinning the threads of life with firm-pressed thumb, they sang"
+        page: 459
+      - text: "An equal span of life we give to thee and to this wood, O babe new-born"
+        page: 459
+      - text: "When the three goddesses had sung this prophecy and vanished, the mother snatched the blazing brand from the fire"
+        page: 459
+    names: [three sisters, three goddesses]
+    note: >-
+      The poet speaks. The son is Meleager of Calydon, the mother
+      Althaea; neither is named in these lines.
+  - id: b9-429
+    passage: "9.429–436"
+    volume: metamorphoses-2
+    pages: [43, 45]
+    topics: [domains]
+    says: >-
+      Jupiter tells the quarrelling gods that he too is ruled by the
+      Fates: if he could change them, Aeacus, Rhadamanthus and Minos
+      would not be bent by age.
+    quotes:
+      - text: "me also the Fates control. If I could change them, old age would not bend low my Aeacus"
+        page: 45
+    names: [Fates]
+    note: >-
+      Jupiter speaks.
+  - id: b15-780
+    passage: "15.780–782"
+    volume: metamorphoses-2
+    pages: [431]
+    topics: [domains]
+    says: >-
+      The gods are moved by the prayers of Venus for Caesar, but cannot
+      break the iron decrees of the ancient sisters; they can only send
+      signs of the coming grief.
+    quotes:
+      - text: "they were not able to break the iron decrees of the ancient sisters"
+        page: 431
+    names: [ancient sisters]
+    note: >-
+      The poet speaks, of the murder of Julius Caesar at Rome.
+  - id: b15-807
+    passage: "15.807–815"
+    volume: metamorphoses-2
+    pages: [433]
+    topics: [symbols, domains]
+    says: >-
+      Jupiter tells Venus that in the house of the three sisters she can
+      see the records of all that happens, on huge tablets of brass and
+      solid iron that fear neither thunder nor lightning; there the
+      fates of her descendant are cut in everlasting adamant.
+    quotes:
+      - text: "Thou thyself mayst enter the abode of the three sisters. Thou shalt there behold the records of all that happens on tablets of brass and solid iron"
+        page: 433
+      - text: "There shalt thou find engraved on everlasting adamant thy descendant’s fates"
+        page: 433
+    names: [three sisters]
+    note: >-
+      Jupiter speaks to Venus. The descendant is Julius Caesar, and the
+      matter is Roman.
+
+silent:
+  - topic: names
+    how: "No single Fate is named in the poem; Clotho, Lachesis and Atropos have no hit in the text."
+  - topic: parents
+    how: "No hit."
+  - topic: worship
+    how: "No hit."
+  - topic: appearance
+    how: "No hit describes them; only \"ancient\"."

@@ -1,0 +1,95 @@
+god: greek/cronos
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/cronos --source homeric-hymns --content
+      text: 35 hits, all to read: most are the name inside "Son of Cronos"
+      (Zeus, and in Hymn 2 also Hades) or "daughter of Cronos" (Hestia, scan
+      page 513); all read in context
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "3.334–339"
+    volume: hesiod-hymns
+    pages: [405]
+    topics: [myth]
+    story: birth-of-typhaon
+    says: >-
+      Hera prays for a child apart from Zeus, no less strong than he, but as
+      much stronger than Zeus as all-seeing Zeus is than Cronos.
+    quotes:
+      - text: "let him be as much stronger than Zeus as all-seeing Zeus than Cronos"
+        page: 405
+    names: ["Cronos", "Zeus", "Titan gods"]
+    note: >-
+      Hera speaks; "queenly Hera prayed" (3.332–333, scan page 403).
+
+  - id: hm2
+    passage: "5.21–23"
+    volume: hesiod-hymns
+    pages: [463]
+    topics: [children, names]
+    says: >-
+      Hestia was the first-born child of wily Cronos and also the youngest, by
+      the will of Zeus who holds the aegis.
+    quotes:
+      - text: "She was the first-born child of wily Cronos and youngest too"
+        page: 463
+    names: ["wily Cronos", "Hestia", "Zeus"]
+    note: >-
+      The hymn does not explain this; the editor's footnote does, by the
+      swallowing of the children.
+
+  - id: hm3
+    passage: "5.40–44"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [consorts, children]
+    says: >-
+      Hera, sister and wife of Zeus and grandest in beauty among the
+      goddesses, is the child of wily Cronos and her mother Rhea.
+    quotes:
+      - text: "most glorious is she whom wily Cronos with her mother Rhea did beget"
+        page: 465
+    names: ["wily Cronos", "Rhea", "Hera"]
+
+silent:
+  - topic: domains
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: parents
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: siblings
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      The hymns were read whole: nothing on this in them.

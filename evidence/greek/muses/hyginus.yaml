@@ -1,0 +1,197 @@
+god: greek/muses
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/muses --source hyginus
+      --content text: 16 hits, all read in context (the group,
+      Calliope, Melpomene, Urania)
+  - how: >-
+      The other names of the Muses were searched for: Erato and
+      Polyhymno are nymphs (fable 182), Thalia a Nereid (genealogies
+      p. 10); Clio, Euterpe and Terpsichore do not stand in the text
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+  - how: >-
+      One hit is the editor's conjecture (scan page 195), one the name
+      of a dog (Urania, scan page 99)
+coverage: full
+unread: ""
+
+passages:
+  - id: g12a
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents, variant]
+    says: >-
+      From Jupiter and Moneta, the Muses.
+    quotes:
+      - text: "Ex love et Moneta Musae"
+        page: 74
+    names: [Iove, Moneta, Musae]
+    note: >-
+      Variant: the mother is called Moneta. Mnemosyne stands in the
+      next line as a daughter of Jupiter and Clymene.
+
+  - id: g12b
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [children, consorts]
+    says: >-
+      From Achelous and Melpomene the Sirens: Thelxiope, Molpe,
+      Pisinoe.
+    quotes:
+      - text: "Ex Acheloo et Melpomene Sirenes: Thelxiope Molpe Pisinoe"
+        page: 74
+    names: [Acheloo, Melpomene, Sirenes, Thelxiope, Molpe, Pisinoe]
+    note: >-
+      Fables 141 and 125 (f141, f125) call Melpomene here a Muse.
+
+  - id: f141
+    work: fabulae
+    passage: "141 p. 22"
+    volume: hyginus
+    pages: [84]
+    topics: [children, myth]
+    story: abduction-of-persephone
+    says: >-
+      The Sirens, daughters of the river Achelous and the Muse
+      Melpomene, wandered after the seizure of Proserpina and were
+      made winged because they had not helped her.
+    quotes:
+      - text: "Sirenes Acheloi fluminis et Melpomenes Musae filiae"
+        page: 84
+    names: [Sirenes, Acheloi, Melpomenes, Musae, Proserpinae]
+    note: >-
+      The Muse herself does nothing in the fable.
+
+  - id: f125
+    work: fabulae
+    passage: "125 p. 108"
+    volume: hyginus
+    pages: [170]
+    topics: [children, myth]
+    story: return-of-odysseus
+    says: >-
+      Ulysses came to the Sirens, daughters of the Muse Melpomene and
+      Achelous, who were women above and hens below; they were fated
+      to live only as long as no mortal who heard their song had
+      sailed past.
+    quotes:
+      - text: "ad Sirenas Melpomenes musae"
+        page: 170
+      - text: "et Acheloi filias venit"
+        page: 170
+    names: [Sirenas, Melpomenes, Acheloi, Ulysses]
+    note: ""
+
+  - id: f161
+    work: fabulae
+    passage: "161 p. 15"
+    volume: hyginus
+    pages: [77]
+    topics: [children, consorts]
+    says: >-
+      Among the sons of Apollo: Linus, by the Muse Urania.
+    quotes:
+      - text: "Linus ex Urania musa"
+        page: 77
+    names: [Apollinis, Linus, Urania]
+    note: ""
+
+  - id: f14
+    work: fabulae
+    passage: "14 p. 44"
+    volume: hyginus
+    pages: [106]
+    topics: [children, consorts]
+    says: >-
+      The Argonaut Orpheus was a son of Oeagrus and the Muse Calliope,
+      a Thracian.
+    quotes:
+      - text: "Oeagri et Calliopes Musae filius, Thrax"
+        page: 106
+    names: [Orpheus, Oeagri, Calliopes]
+    note: ""
+
+  - id: f165
+    work: fabulae
+    passage: "165 p. 19"
+    volume: hyginus
+    pages: [81]
+    topics: [myth]
+    story: marsyas
+    says: >-
+      When Apollo came with the lyre to the contest with Marsyas and
+      his pipes, they took the Muses as judges. Marsyas was already
+      leaving as the winner when Apollo turned his lyre round and the
+      sound was the same; Marsyas could not do that with the pipes.
+    quotes:
+      - text: "quo ut Apollo venit, Musas iudices sumpserunt"
+        page: 81
+    names: [Apollo, Musas, Marsyas]
+    note: >-
+      How the Muses judged at the end is not said.
+
+  - id: f224
+    work: fabulae
+    passage: "224 p. 132"
+    volume: hyginus
+    pages: [194]
+    topics: [other]
+    says: >-
+      Among those who from mortals became immortal: Crotus, son of Pan
+      and Eupheme and foster brother of the Muses, became the
+      constellation Sagittarius.
+    quotes:
+      - text: "Grotos Panis et Euphemes filius"
+        page: 194
+      - text: "conlactius Musanim in stellam"
+        page: 194
+    names: [Crotos, Panis, Euphemes, Musarum]
+    note: >-
+      "Conlactius" is one nursed on the same milk. The stored lines
+      run through two columns. The manuscript has Croton; Crotos is a
+      conjecture.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains a name, and the book gives no list and no number
+      of the Muses.
+  - topic: domains
+    how: >-
+      No hit assigns an art; they judge a contest of music (f165).
+  - topic: symbols
+    how: >-
+      No hit.
+  - topic: siblings
+    how: >-
+      No hit, except the foster brother Crotus (f224).
+  - topic: birth
+    how: >-
+      No hit beyond the parents.
+  - topic: worship
+    how: >-
+      No hit in the text of the author.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

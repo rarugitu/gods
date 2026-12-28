@@ -1,0 +1,166 @@
+god: greek/fates
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/fates --source hyginus
+      --content text: 25 hits, all read in context (Parcae, Clotho,
+      Lachesis, Atropos)
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+  - how: >-
+      "Fatum" (fate) in fables 54, 63, 141 and others names no goddess
+      and was not kept
+coverage: full
+unread: ""
+
+passages:
+  - id: g9
+    work: genealogies
+    passage: "p. 9"
+    volume: hyginus
+    pages: [71]
+    topics: [parents, siblings, names]
+    says: >-
+      From Night and Erebus, among many others Fate, Death, Sleep,
+      Dreams, Nemesis, Discord, Old Age and Styx: the three Parcae,
+      that is Clotho, Lachesis and Atropos.
+    quotes:
+      - text: "Parcae tres id est"
+        page: 71
+    names: [Nocte, Erebo, Parcae, Clotho, Lachesis, Atropos]
+    note: >-
+      The list of the brothers and sisters is damaged and partly put
+      in order by the editor (page image looked at).
+
+  - id: f171
+    work: fabulae
+    passage: "171 p. 27–28"
+    volume: hyginus
+    pages: [89, 90]
+    topics: [myth, domains]
+    story: meleagers-brand
+    says: >-
+      On the night Meleager was born the Parcae suddenly appeared in
+      the palace and sang his fate: Clotho said that he would be
+      noble, Lachesis brave; Atropos looked at a brand burning on the
+      hearth and said that he would live only as long as it was not
+      burned up. His mother Althaea sprang from her bed, put out the
+      brand and buried it in the palace.
+    quotes:
+      - text: "Clotho dixit eum generosum futurum, Lachesis fortem, Atropos"
+        page: 89
+      - text: "tamdiu hic vivet, quamdiu hic tìtio"
+        page: 90
+    names: [Parcae, Clotho, Lachesis, Atropos, Meleager, Althaea]
+    note: >-
+      The names at "Parcae" are bracketed; those of the three sayings
+      are not.
+
+  - id: f174a
+    work: fabulae
+    passage: "174 p. 29"
+    volume: hyginus
+    pages: [91]
+    topics: [myth, variant]
+    story: meleagers-brand
+    says: >-
+      At the birth of Meleager a burning brand is said to have
+      appeared in the palace. The Parcae came there and sang to
+      Meleager his fate: he would live as long as that brand was
+      unharmed. Althaea locked it in a chest.
+    quotes:
+      - text: "huc Parcae venerunt et Meleagro fata cecinerunt"
+        page: 91
+    names: [Parcae, Meleagro, Althaea]
+    note: >-
+      Variant: all three speak together, and the brand appears by
+      itself (against f171).
+
+  - id: f174b
+    work: fabulae
+    passage: "174 p. 29"
+    volume: hyginus
+    pages: [91]
+    topics: [myth]
+    story: meleagers-brand
+    says: >-
+      When Meleager had killed her brothers, Althaea, mindful of what
+      the Parcae had laid down, took the brand from the chest and
+      threw it into the fire; and he died.
+    quotes:
+      - text: "memor parcarum praecepti titionem ex arca prolatum in ignem coniecit"
+        page: 91
+    names: [Althaea, Meleagri, Parcarum]
+    note: >-
+      His death is given by "filium interfecit", she killed her son.
+
+  - id: f251
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [domains]
+    says: >-
+      A chapter lists those who came back from the lower world by
+      leave of the Parcae: Ceres, father Liber, Hercules, Asclepius,
+      Castor and Pollux, Protesilaus, Alcestis, Theseus, Hippolytus,
+      Orpheus, Adonis, Glaucus, Ulysses, Aeneas and Mercury.
+    quotes:
+      - text: "Qui licentia Parcarum ab inferis redierunt"
+        page: 201
+    names: [Parcarum, Ceres, Liber, Hercules, Asclepius, Alcestis, Theseus, Adonis]
+    note: >-
+      The words on the Parcae are the heading of the chapter only.
+
+  - id: f277
+    work: fabulae
+    passage: "277 p. 152"
+    volume: hyginus
+    pages: [214]
+    topics: [myth]
+    story: invention-of-letters
+    says: >-
+      In the list of inventors: the Parcae, Clotho, Lachesis and
+      Atropos, found seven Greek letters; others say that Mercury
+      found them from the flight of cranes.
+    quotes:
+      - text: "Atropos invenerunt literas graecas septem"
+        page: 214
+    names: [Parcae, Clotho, Lachesis, Atropos, Mercurium]
+    note: >-
+      The letters are badly stored ("ABiHTlY").
+
+silent:
+  - topic: symbols
+    how: >-
+      No hit; no thread or spindle is named.
+  - topic: birth
+    how: >-
+      No hit beyond the parents.
+  - topic: children
+    how: >-
+      No hit.
+  - topic: consorts
+    how: >-
+      No hit.
+  - topic: worship
+    how: >-
+      No hit.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

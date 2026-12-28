@@ -1,0 +1,431 @@
+god: greek/prometheus
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/prometheus --source smith: 0 sure hits and 81 to read (the name is shared with other persons and with the title of plays)"
+  - how: "The article PROMETHEUS was read whole (smith-3, scan pages 556-557), and the articles Pandora, Heracles, Iapetus and Moira as far as they speak of him"
+  - how: "The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only. Most
+  speak of the plays called Prometheus, of works of art, or name him as
+  somebody's father (Aetnaeus, Deucalion, Hellen, Isis, Thebe and others). The
+  article Io was not read for him.
+
+passages:
+  - id: prometheus-1
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [parents, siblings, names]
+    says: >-
+      Prometheus is sometimes called a Titan, though he was only the son of
+      one: his father was Iapetus, his mother Clymene, his brothers Atlas,
+      Menoetius and Epimetheus. His name means "forethought", as Epimetheus
+      means "afterthought".
+    quotes:
+      - text: "sometimes called a Titan, though in reality he did not belong to the Titans, but was only a son of the Titan"
+        page: 556
+      - text: "by Clymene, so that he was a brother of Atlas, Menoetius, and Epimetheus"
+        page: 556
+      - text: "His name signifies \"forethought,\" as that of his brother Epimetheus denotes \"afterthought.\""
+        page: 556
+    names: [Clymene, Atlas, Menoetius, Epimetheus]
+    note: "Iapetus is stored as \"lapetus\". Refs: Hes. Theog. 507, 528; Apollon. Rhod. iii. 1087."
+
+  - id: prometheus-2
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [variant, parents]
+    says: >-
+      Others call him a son of Themis, or of Uranus and Clymene, or of the
+      Titan Eurymedon and Hera.
+    quotes:
+      - text: "a son of Themis"
+        page: 556
+      - text: "or of Uranus and Clymene, or of the Titan Eurymedon and Hera"
+        page: 556
+    names: [Prometheus, Themis, Uranus, Clymene, Eurymedon, Hera]
+    note: "Disagrees with prometheus-1. Refs: Aeschyl. Prom. 18; Eustath. ad Hom. p. 987."
+
+  - id: prometheus-3
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [consorts, children, variant]
+    says: >-
+      By Pandora, Hesione or Axiothea he was the father of Deucalion, by
+      Pyrrha or Clymene of Hellen, and by Celaeno of Lycus and Chimareus.
+      Herodotus calls his wife Asia.
+    quotes:
+      - text: "Pandora, Hesione, or Axiothea, he is said to have been the father of Deucalion"
+        page: 556
+      - text: "by Pyrrha or Clymene he begot Hellen"
+        page: 556
+      - text: "Celaeno he was the father of Lycus and Chimareus"
+        page: 556
+    names: [Pandora, Hesione, Axiothea, Deucalion, Pyrrha, Clymene, Hellen, Celaeno, Lycus, Chimareus]
+    note: "The accounts disagree on wives and mothers. Refs: Aesch. Prom. 560; Tzetz. ad Lyc. 1283, 132, 219; Schol. ad Apollon. Rhod. ii. 1086; Schol. ad Pind. Ol. ix. 68; Herod. iv. 45."
+
+  - id: prometheus-4
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth]
+    story: prometheus-at-mecone
+    says: >-
+      Gods and men were once disputing at Mecone. To deceive Zeus, Prometheus
+      cut up a bull and made two heaps: the best parts in the skin with the
+      stomach on top, and the bones covered with fat. Zeus saw through the
+      trick but, in his anger, chose the bones.
+    quotes:
+      - text: "with a view to deceive Zeus and rival him in prudence, cut up a bull and divided it into two parts"
+        page: 556
+      - text: "in his anger, and seeing through the stratagem of Prometheus, chose the heap of bones covered with the fat."
+        page: 556
+    names: [Zeus, Prometheus, Mecone]
+    note: "Refs for the whole of prometheus-4 to -6: Hes. Theog. 521, &c., Op. et Dies, 47, &c.; Hygin. Poet. Astr. ii. 15; Apollod. ii. 5. § 11. Mecone is the later Sicyon."
+
+  - id: prometheus-5
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth, symbols]
+    story: prometheus
+    says: >-
+      Zeus took his revenge by keeping fire from mortals, but Prometheus stole
+      it in a hollow tube, a stalk of ferula.
+    quotes:
+      - text: "avenged himself by withholding fire from mortals, but Prometheus stole it in a hollow tube"
+        page: 556
+    names: [Prometheus]
+    note: "Ref: Aeschyl. Prom. 110. \"Ferula\" stands in the bracket after \"tube\", followed by a damaged Greek word."
+
+  - id: prometheus-6
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      He was chained to a pillar, where an eagle sent by Zeus ate his liver by
+      day and it grew back every night. At last Heracles killed the eagle and
+      freed him, with the consent of Zeus, whose son so won undying fame.
+    quotes:
+      - text: "was put in chains, and fastened to a pillar, where an eagle sent by Zeus consumed in the daytime his liver, which, in every succeeding night, was restored again."
+        page: 556
+      - text: "Heracles killed the eagle and delivered the"
+        page: 556
+    names: [Zeus, Heracles, Prometheus]
+    note: "\"Sufferer\" is stored as \"Buflferer\"."
+
+  - id: prometheus-7
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth, siblings]
+    story: pandora
+    says: >-
+      To punish men Zeus had Hephaestus make a girl, Pandora, out of earth.
+      Prometheus had warned his brother Epimetheus to take no gift from Zeus,
+      but he accepted her. She lifted the lid of the vessel in which
+      Prometheus had hidden all evils; they came out and only deceitful hope
+      stayed behind.
+    quotes:
+      - text: "Prometheus had cautioned his brother Epimetheus against accepting any present from Zeus"
+        page: 556
+      - text: "Pandora then lifted the lid of the vessel in which the foresight of Prometheus had concealed all the evils which might torment mortals in life."
+        page: 556
+    names: [Prometheus, Epimetheus, Zeus, Pandora]
+    note: "Refs: Hes. Op. et Dies, 83, &c.; Horat. Carm. i. 3. 25, &c. The article Pandora (smith-3, scan page 123) tells it without the part of Prometheus in the vessel, and adds the later version of a vessel full of blessings."
+
+  - id: prometheus-8
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [domains, other]
+    says: >-
+      In Aeschylus he is an immortal god, friend of mankind, giver of fire,
+      inventor of the useful arts, an all-knowing seer and a heroic sufferer,
+      whom the greater power of Zeus overcomes but whose mind does not bend.
+    quotes:
+      - text: "the friend of the human race, the giver of fire, the inventor of the useful arts, an omniscient seer, an heroic sufferer, who is overcome by the superior power of Zeus, but will not bend his inflexible mind."
+        page: 556
+    names: [Prometheus, Zeus]
+    note: "From Aeschylus' Prometheus plays."
+
+  - id: prometheus-9
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      In Aeschylus he belongs to the Titans himself, and yet helped Zeus
+      against them.
+    quotes:
+      - text: "Although he himself belonged to the Titans, he is nevertheless represented as having assisted Zeus against the Titans"
+        page: 556
+    names: [Titans, Zeus]
+    note: "Disagrees with prometheus-1 on whether he is a Titan. Ref: Aeschyl. Prom. 218."
+
+  - id: prometheus-10
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth]
+    story: birth-of-athena
+    says: >-
+      He is also said to have opened the head of Zeus when Athena was born
+      from it.
+    quotes:
+      - text: "he is further said to have opened the head of Zeus when the latter gave birth to Athena"
+        page: 556
+    names: [Zeus, Athena]
+    note: "\"He\" is Prometheus. Ref: Apollod. i. 3. § 6."
+
+  - id: prometheus-11
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      When Zeus wanted to wipe out mankind and put a new race in its place,
+      Prometheus stopped the plan and saved men.
+    quotes:
+      - text: "Prometheus prevented the execution of the scheme, and saved the human race from destruction"
+        page: 556
+    names: [Prometheus]
+    note: "Ref: Aeschyl. Prom. 228, 233."
+
+  - id: prometheus-12
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth, domains]
+    story: prometheus
+    says: >-
+      He took from men the knowledge of the future and gave them hope instead.
+      He taught them fire, building, astronomy, mathematics, writing, the care
+      of animals, sailing, medicine, prophecy, metalwork and all the other
+      arts.
+    quotes:
+      - text: "He deprived them of their knowledge of the future, and gave them hope instead"
+        page: 556
+      - text: "made them acquainted with architecture, astronomy, mathematics, the art of writing, the treatment of domestic animals, navigation, medicine, the art of prophecy, working in metal, and all the other arts"
+        page: 556
+    names: []
+    note: "\"He\" is Prometheus, \"them\" mankind. Ref: Aeschyl. Prom. 248, &c., 252, 445, &c., 480, &c."
+
+  - id: prometheus-13
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth, variant]
+    story: prometheus
+    says: >-
+      In Aeschylus Hephaestus chains him, at the order of Zeus, to a rock in
+      Scythia, with Cratos and Bia looking on. There the Oceanides visit him,
+      and he tells Io the wanderings and pains still before her, and her final
+      release.
+    quotes:
+      - text: "to chain him to a rock in Scythia, which was done in the presence of Cratos and Bia, two ministers of Zeus."
+        page: 556
+      - text: "her the wanderings and sufferings which were yet in store for her, as well as her final relief"
+        page: 556
+    names: [Zeus, Cratos, Bia, Oceanides]
+    note: "The rock in Scythia stands against the pillar of prometheus-6 (Hesiod). Io is stored as \"lo\". Ref: Aeschyl. Prom. 703, &c."
+
+  - id: prometheus-14
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth]
+    story: promise-to-thetis
+    says: >-
+      Prometheus knew by what woman Zeus would beget a son who would dethrone
+      him. Hermes came to ask for the secret, Prometheus refused, and Zeus
+      hurled him, rock and all, into Tartarus with a thunderbolt.
+    quotes:
+      - text: "Prometheus knew that by a certain woman Zeus would beget a son, who was to dethrone his father"
+        page: 556
+      - text: "Prometheus steadfastly refused to reveal the decree of fate, whereupon Zeus, by a thunderbolt, sent Prometheus, together with the rock to which he was chained, into Tartarus"
+        page: 556
+    names: [Prometheus, Zeus, Hermes, Tartarus]
+    note: "Refs: Aeschyl. Prom.; Horat. Carm. ii. 18, 35."
+
+  - id: prometheus-15
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Much later he came back to the upper world to new pain: he was fastened
+      to Mount Caucasus, where an eagle ate his liver every day, or every
+      third day.
+    quotes:
+      - text: "he was now fastened to mount Caucasus, and tormented by an eagle, which every day, or every third day, devoured his liver, which was restored again in the night"
+        page: 556
+    names: [Prometheus]
+    note: "Refs: Apollon. Rhod. ii. 1247, &c., iii. 853; Strab. xv. p. 688; Philostr. Vit. Apoll. ii. 3; Hygin. Poet. Astr. ii. 15; Aeschyl. Prom. 1015, &c."
+
+  - id: prometheus-16
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [556, 557]
+    topics: [myth]
+    story: death-of-chiron
+    says: >-
+      His pain was to last until another god took his place of his own free
+      will and went down to Tartarus for him. Cheiron, wounded by Heracles,
+      wished to go to Hades, and Zeus let him take the place of Prometheus.
+    quotes:
+      - text: "until some other god, of his own accord, should take his place, and descend into Tartarus for him"
+        page: 556
+      - text: "into Hades; and Zeus allowed him to supply the place of Prometheus"
+        page: 557
+    names: [Tartarus, Hades, Zeus, Prometheus]
+    note: "The sentence on Cheiron runs over the page. Refs: Aeschyl. Prom. 1025; Apollod. ii. 5. § 4."
+
+  - id: prometheus-17
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [557]
+    topics: [myth, variant]
+    story: promise-to-thetis
+    says: >-
+      By another account Zeus himself freed him once he had told the secret:
+      that the son of Zeus and Thetis would take the rule from his father.
+    quotes:
+      - text: "himself delivered Prometheus, when at length the Titan was prevailed upon to reveal to Zeus the decree of fate"
+        page: 557
+    names: [Prometheus, Zeus, Thetis]
+    note: "Disagrees with prometheus-6 and -16 on who freed him. Refs: Serv. ad Virg. Eclog. vi. 42; Apollod. iii. 13. § 5; Hygin. Fab. 54."
+
+  - id: prometheus-18
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [557]
+    topics: [myth]
+    story: first-humans
+    says: >-
+      One account said that Prometheus made men out of earth and water, at the
+      beginning of mankind or after the flood of Deucalion, when Zeus told him
+      and Athena to make men of mud and the winds to breathe life into them.
+      He gave men something of the qualities of all other animals.
+    quotes:
+      - text: "created men out of earth and water, at the very beginning of the human race, or after the flood of Deucalion"
+        page: 557
+      - text: "something of all the qualities possessed by the other animals"
+        page: 557
+    names: [Prometheus, Deucalion, Zeus, Athena]
+    note: "Refs: Apollod. i. 7. § 1; Ov. Met. i. 81; Etym. Mag.; Horat. Carm. i. 16. 13."
+
+  - id: prometheus-19
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [557]
+    topics: [worship, other]
+    says: >-
+      The kind of earth from which he formed men was shown in later times near
+      Panopeus in Phocis.
+    quotes:
+      - text: "earth out of which Prometheus formed men was shown in later times near Panopeus in Phocis"
+        page: 557
+    names: [Prometheus]
+    note: "Ref: Paus. x. 4. § 3."
+
+  - id: prometheus-20
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [557]
+    topics: [myth]
+    story: flood-of-deucalion
+    says: >-
+      It was on his advice that Deucalion, when the flood came near, built a
+      ship and stocked it with food for himself and Pyrrha.
+    quotes:
+      - text: "at his suggestion that Deucalion, when the flood approached, built a ship, and carried into it provisions"
+        page: 557
+    names: [Deucalion, Pyrrha]
+    note: "\"His\" is Prometheus. Ref: Apollod. i. 7. § 2."
+
+  - id: prometheus-21
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [557]
+    topics: [myth, variant]
+    story: prometheus
+    says: >-
+      He often appears with Athena. By one tale he was punished on Mount
+      Caucasus because he loved her; by another she helped him up to heaven,
+      where he secretly lit his torch at the chariot of Helios to bring fire
+      down to man.
+    quotes:
+      - text: "punished on mount Caucasus for the criminal love he entertained for her"
+        page: 557
+      - text: "secretly to have lighted his torch at the chariot of Helios, in order to bring down the fire to man"
+        page: 557
+    names: [Athena, Helios]
+    note: "\"He\" is Prometheus. Disagrees with prometheus-5 on the way of the theft and the cause of the punishment. Refs: Schol. ad Apollon. Rhod. ii. 1249; Serv. ad Virg. Eclog. vi. 42."
+
+  - id: prometheus-22
+    passage: "Prometheus"
+    volume: smith-3
+    pages: [557]
+    topics: [worship, festivals]
+    says: >-
+      At Athens Prometheus had a sanctuary in the Academy, and a torch-race in
+      his honour started there.
+    quotes:
+      - text: "At Athens Prometheus had a sanctuary in the Academy"
+        page: 557
+    names: [Prometheus]
+    note: "The race is in the same sentence (\"from wlience a torch-race took place in honour of him\"). Refs: Paus. i. 30. § 2; Schol. ad Soph. Oed. Col. 55; Harpocrat."
+
+  - id: heracles-1
+    passage: "Heracles"
+    volume: smith-2
+    pages: [411]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      On the way to the golden apples of the Hesperides Heracles killed, on
+      Mount Caucasus, the vulture that ate the liver of Prometheus. Prometheus
+      advised him not to fetch the apples himself but to send Atlas and hold
+      up the sky meanwhile.
+    quotes:
+      - text: "he killed the vulture which consumed the liver of Prometheus, and thus saved the Titan."
+        page: 411
+      - text: "Prometheus had advised him not to fetch the apples himself, but to send Atlas"
+        page: 411
+    names: [Prometheus, Heracles, Atlas]
+    note: "The bird is a vulture here, an eagle in the article Prometheus. Ref: Apollod. ii. 5. § 11, among others."
+
+  - id: moira-1
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [other]
+    says: >-
+      As goddesses of birth the Moirae are joined with Prometheus, the shaper
+      or creator of mankind.
+    quotes:
+      - text: "they are also joined with Prometheus"
+        page: 1124
+    names: [Prometheus, Moirae]
+    note: "\"Former\" in the stored text (\"the former, or creator of the human race in general\") means the one who forms. Ref: Hygin. Poet. Astr. ii. 15."
+
+silent:
+  - topic: appearance
+    how: "The article Prometheus describes no work of art."

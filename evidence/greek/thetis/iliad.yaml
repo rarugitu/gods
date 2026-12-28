@@ -1,0 +1,521 @@
+god: greek/thetis
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/thetis --source iliad --content text: 45 hits, all read in context"
+  - how: "All hits were read, and with them the places where she is only \"his mother\" or \"my mother\" of Achilles, found by a search for \"mother\""
+  - how: "Scenes read whole: 1.348–569; 18.1–147; 18.369–467; 18.609–617; 19.1–39; 24.59–140"
+  - how: "Mentions that add nothing were not kept: 4.512, 8.370, 11.794, 13.350, 15.76, 16.34, 16.51, 16.574, 16.860, 18.332"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-351
+    passage: "1.351–363"
+    volume: iliad-1
+    pages: [55, 57]
+    topics: [myth, parents]
+    story: wrath-of-achilles
+    says: >-
+      Achilles, weeping by the sea, prays to his mother, who bore him to so
+      brief a life. She hears him in the depths of the sea, where she sits
+      beside the old man, her father. She rises from the sea like a mist, sits
+      down before him, strokes him and asks why he weeps.
+    quotes:
+      - text: "My mother, seeing thou didst bear me, though to so brief a span of life"
+        page: 55
+      - text: "heard him, as she sat in the depths of the sea beside the old man, her father"
+        page: 57
+      - text: "forth from the grey sea like a mist, and sate her down before his face"
+        page: 57
+    names: ["his queenly mother"]
+    note: "Thetis is not named on these pages; she is at 1.413 (scan page 61)."
+  - id: b1-396
+    passage: "1.396–406"
+    volume: iliad-1
+    pages: [59]
+    topics: [myth]
+    story: plot-to-bind-zeus
+    says: >-
+      Achilles has often heard her say that she alone among the immortals
+      saved Zeus, when Hera, Poseidon and Pallas Athene and the other
+      Olympians wanted to put him in bonds. She freed him and called to
+      Olympus the one with a hundred hands, whom gods call Briareus and men
+      Aegaeon; the gods were afraid and did not bind Zeus.
+    quotes:
+      - text: "declaring that thou alone among the immortals"
+        page: 59
+      - text: "didst ward off shameful ruin from the son of Cronos, lord of the dark clouds, on the day when the other"
+        page: 59
+      - text: "didst loose him from his bonds, when thou hadst with speed called to high Olympus him of the hundred hands"
+        page: 59
+    names: ["goddess", "Briareus", "Aegaeon"]
+    note: "Achilles speaks to his mother, who is named at 1.413 (scan page 61)."
+  - id: b1-413
+    passage: "1.413–427"
+    volume: iliad-1
+    pages: [61]
+    topics: [myth]
+    story: promise-to-thetis
+    says: >-
+      Thetis weeps that she bore her son to an evil fate and a short life. She
+      tells him to stay by the ships and keep out of battle; when Zeus comes
+      back from the Ethiopians on the twelfth day, she will clasp his knees
+      and ask him.
+    quotes:
+      - text: "therefore to an evil fate did I bear thee in our halls"
+        page: 61
+      - text: "then will I go to the house of Zeus with threshold of bronze"
+        page: 61
+    names: ["Thetis"]
+  - id: b1-495
+    passage: "1.495–510"
+    volume: iliad-1
+    pages: [67]
+    topics: [myth]
+    story: promise-to-thetis
+    says: >-
+      At early morning Thetis rises from the sea to Olympus. She sits down
+      before Zeus, clasps his knees with her left hand and his chin with her
+      right, and asks him to honour her son by giving might to the Trojans
+      until the Achaeans make amends.
+    quotes:
+      - text: "laid hold of his knees with her left hand, while with her right she clasped him beneath the chin"
+        page: 67
+      - text: "do honour to my son, who is doomed to a speedy death beyond all men beside"
+        page: 67
+    names: ["Thetis"]
+  - id: b1-511
+    passage: "1.511–532"
+    volume: iliad-1
+    pages: [67, 69]
+    topics: [myth]
+    story: promise-to-thetis
+    says: >-
+      Zeus is silent; Thetis clings to his knees and asks again. He fears a
+      quarrel with Hera, but bows his head in promise. Thetis leaps from
+      Olympus into the deep sea.
+    quotes:
+      - text: "Yet Thetis, even as she had clasped his knees, so held to him, clinging close, and questioned him again"
+        page: 67
+      - text: "she leapt straightway into the deep sea from gleaming Olympus"
+        page: 69
+    names: ["Thetis"]
+  - id: b1-536
+    passage: "1.536–559"
+    volume: iliad-1
+    pages: [69, 71]
+    topics: [names, parents, myth]
+    story: promise-to-thetis
+    says: >-
+      Hera notices that silver-footed Thetis, daughter of the old man of the
+      sea, has taken counsel with Zeus, and fears that she has beguiled him
+      into honouring Achilles.
+    quotes:
+      - text: "had taken counsel with him"
+        page: 69
+      - text: "Thetis, daughter of the old man of the sea, have beguiled thee"
+        page: 71
+    names: ["silver-footed Thetis", "daughter of the old man of the sea"]
+  - id: b6-135
+    passage: "6.135–137"
+    volume: iliad-1
+    pages: [299]
+    topics: [myth]
+    story: lycurgus
+    says: >-
+      Dionysus, fleeing in terror from Lycurgus, plunges into the sea, and
+      Thetis receives him in her bosom.
+    quotes:
+      - text: "fled, and plunged beneath the wave of the sea, and Thetis received him in her bosom, filled with dread"
+        page: 299
+    names: ["Thetis"]
+    note: "Diomedes tells it."
+  - id: b9-410
+    passage: "9.410–416"
+    volume: iliad-1
+    pages: [437, 439]
+    topics: [myth, names]
+    story: wrath-of-achilles
+    says: >-
+      The goddess, silver-footed Thetis, has told her son that two fates carry
+      him towards death: if he stays and fights at Troy, he loses his
+      homecoming but wins undying renown; if he goes home, he loses the renown
+      but lives long.
+    quotes:
+      - text: "For my mother the goddess, silver-footed Thetis, telleth me that"
+        page: 437
+      - text: "if I abide here and war about the city of the Trojans, then lost is my home-return, but my renown shall be imperishable"
+        page: 439
+    names: ["silver-footed Thetis"]
+    note: "Achilles speaks to the envoys."
+  - id: b16-221
+    passage: "16.221–224"
+    volume: iliad-2
+    pages: [191]
+    topics: [other]
+    says: >-
+      Silver-footed Thetis put a fine chest on her son's ship for him to take
+      along, filled with tunics, cloaks against the wind and woollen rugs.
+    quotes:
+      - text: "Thetis had set on his ship for him to carry with him, when she had filled it well with tunics, and cloaks to keep off the wind, and woollen rugs"
+        page: 191
+    names: ["silver-footed Thetis"]
+  - id: b17-408
+    passage: "17.408–411"
+    volume: iliad-2
+    pages: [271]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      Achilles' mother often told him in secret the purposes of great Zeus,
+      but did not tell him that his dearest comrade had been killed.
+    quotes:
+      - text: "for full often had he heard this from his mother, listening to her privily, whenso she brought him tidings of the purpose of great Zeus"
+        page: 271
+    names: ["his mother"]
+    note: "She is not named here. At 18.8–11 Achilles remembers that she foretold him the death of the best of the Myrmidons while he himself still lived."
+  - id: b18-35
+    passage: "18.35–51"
+    volume: iliad-2
+    pages: [301, 303]
+    topics: [myth, parents, siblings]
+    story: death-of-patroclus
+    says: >-
+      Achilles groans aloud for Patroclus. His mother hears him in the depths
+      of the sea beside the old man her father, and cries out. All the
+      daughters of Nereus in the deep of the sea gather about her, fill the
+      bright cave and beat their breasts; Thetis leads the lament.
+    quotes:
+      - text: "the goddesses thronged about her, even all the daughters of Nereus that were in the deep of the sea"
+        page: 301
+      - text: "the bright cave was filled, and they all alike beat their breasts, and Thetis was leader in their lamenting"
+        page: 303
+    names: ["Thetis", "the daughters of Nereus", "Nereids"]
+    note: "Thirty-three of the sisters are named (18.39–48); at 18.52 she calls them \"sister Nereids\"."
+  - id: b18-54
+    passage: "18.52–64"
+    volume: iliad-2
+    pages: [303]
+    topics: [myth, children]
+    story: death-of-patroclus
+    says: >-
+      Thetis tells the Nereids her sorrow: she bore the best of men, he shot
+      up like a sapling, she reared him like a tree in a rich orchard and sent
+      him to Troy; she will never welcome him home to the house of Peleus, and
+      she cannot help him.
+    quotes:
+      - text: "Ah, woe is me unhappy, woe is me that bare to my sorrow the best of men"
+        page: 303
+      - text: "never again shall I"
+        page: 303
+      - text: "neither can I anywise help him, though I go to him"
+        page: 303
+    names: ["Thetis", "sister Nereids"]
+  - id: b18-65
+    passage: "18.65–73"
+    volume: iliad-2
+    pages: [303]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      Thetis leaves the cave with the weeping nymphs; the waves part around
+      them. They step ashore at Troy, and she clasps the head of her son and
+      asks why he weeps.
+    quotes:
+      - text: "and around them the waves of the sea were cloven asunder"
+        page: 303
+      - text: "she clasped the head of her son"
+        page: 303
+    names: ["his queenly mother"]
+  - id: b18-82
+    passage: "18.82–90"
+    volume: iliad-2
+    pages: [305]
+    topics: [consorts, myth]
+    story: zeus-and-thetis
+    says: >-
+      The armour that Hector took from Patroclus was a gift of the gods to
+      Peleus on the day they laid Thetis in the bed of a mortal man. Achilles
+      wishes that she had stayed with the immortal maidens of the sea and
+      Peleus had married a mortal woman.
+    quotes:
+      - text: "on the day when they laid thee in the bed of a mortal man"
+        page: 305
+      - text: "Would thou hadst remained where thou wast amid the immortal maidens of the sea, and that Peleus had taken to his home a mortal bride"
+        page: 305
+    names: ["My mother"]
+    note: "Achilles speaks to his mother. She is named on the same page (18.94)."
+  - id: b18-94
+    passage: "18.94–96"
+    volume: iliad-2
+    pages: [305]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      Thetis tells Achilles that he is doomed to a speedy death: straightway
+      after Hector his own death is ready.
+    quotes:
+      - text: "straightway after Hector is thine own death ready at hand"
+        page: 305
+    names: ["Thetis"]
+  - id: b18-127
+    passage: "18.127–147"
+    volume: iliad-2
+    pages: [307, 309]
+    topics: [myth, names]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Silver-footed Thetis agrees that Achilles must save his comrades, but
+      asks him not to fight before she returns at sunrise with armour from
+      Hephaestus. She sends her sisters to the old man of the sea and goes up
+      to Olympus.
+    quotes:
+      - text: "For in the morning will I return at the rising of the sun, bearing fair armour from the lord Hephaestus"
+        page: 309
+      - text: "to visit the old man of the sea, and the halls of our father, and tell him all"
+        page: 309
+    names: ["Thetis"]
+  - id: b18-394
+    passage: "18.394–407"
+    volume: iliad-2
+    pages: [327, 329]
+    topics: [myth]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hephaestus says that Thetis and Eurynome, daughter of Oceanus, saved him
+      when he was in pain after a far fall. He had fallen through the will of
+      his mother, who wanted to hide him away because he was lame. For nine
+      years he made ornaments in their hollow cave by the stream of Oceanus,
+      and no one else, god or man, knew of it. He owes Thetis the full price
+      for his life.
+    quotes:
+      - text: "even she that saved me when pain was come upon me after I had fallen afar through the will of my shameless mother"
+        page: 327
+      - text: "not Eurynome and Thetis received me into their"
+        page: 327
+      - text: "to pay unto fair-tressed Thetis the full price for the saving of my life"
+        page: 329
+    names: ["Thetis", "fair-tressed Thetis", "Eurynome"]
+    note: "Charis had received her as an honoured guest who had not been wont to come (18.382–387)."
+  - id: b18-429
+    passage: "18.429–441"
+    volume: iliad-2
+    pages: [331]
+    topics: [consorts, children, myth]
+    story: zeus-and-thetis
+    says: >-
+      Thetis says that Zeus gave her more sorrows than any goddess on Olympus.
+      He subdued her alone of all the daughters of the sea to a mortal,
+      Peleus, son of Aeacus, and she endured his bed much against her will. He
+      now lies in his halls worn out by old age, and her son will never come
+      home.
+    quotes:
+      - text: "Of all the daughters of the sea he subdued me alone to a mortal, even to Peleus, son of Aeacus, and I endured the bed of a mortal albeit sore against my will"
+        page: 331
+      - text: "fordone with grievous old age"
+        page: 331
+    names: ["Thetis", "Peleus"]
+    note: "She speaks to Hephaestus."
+  - id: b18-457
+    passage: "18.457–467"
+    volume: iliad-2
+    pages: [333]
+    topics: [myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Thetis begs Hephaestus at his knees for shield, helmet, greaves and
+      corselet for her son, who is doomed to a speedy death. He promises
+      armour at which men will marvel.
+    quotes:
+      - text: "Therefore am I now come to thy knees, if so be thou wilt be minded to give my son, that is doomed to a speedy death, shield and helmet"
+        page: 333
+    names: ["Thetis"]
+    note: "She is named at 18.428 on the page before."
+  - id: b18-614
+    passage: "18.614–617"
+    volume: iliad-2
+    pages: [345]
+    topics: [myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      Hephaestus lays the finished armour before the mother of Achilles, and
+      she springs down from snowy Olympus with it like a falcon.
+    quotes:
+      - text: "And like a falcon she sprang down from snowy Olympus, bearing the flashing armour from Hephaestus"
+        page: 345
+    names: ["the mother of Achilles"]
+  - id: b19-3
+    passage: "19.3–19"
+    volume: iliad-2
+    pages: [347]
+    topics: [myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      At dawn Thetis brings the armour to the ships. She finds her son
+      clasping the body of Patroclus and lays the arms before him; they ring
+      aloud, and the Myrmidons do not dare to look at them.
+    quotes:
+      - text: "Thetis came to the ships bearing the gifts from the god"
+        page: 347
+      - text: "set down the arms in front of Achilles, and they all rang aloud in their splendour"
+        page: 347
+    names: ["Thetis"]
+  - id: b19-28
+    passage: "19.28–39"
+    volume: iliad-2
+    pages: [349]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      Thetis promises to keep the flies from the body of Patroclus, so that it
+      stays sound even for a year. She fills Achilles with courage and sheds
+      ambrosia and red nectar through the dead man's nostrils.
+    quotes:
+      - text: "she filled him with dauntless courage, and on Patroclus she shed ambrosia and ruddy nectar through his nostrils, that his flesh might be sound"
+        page: 349
+    names: ["Thetis"]
+  - id: b20-105
+    passage: "20.105–107"
+    volume: iliad-2
+    pages: [389]
+    topics: [parents, other]
+    says: >-
+      Apollo tells Aeneas that his mother Aphrodite is a daughter of Zeus, but
+      Achilles comes from a lesser goddess, a daughter of the old man of the
+      sea.
+    quotes:
+      - text: "while he is sprung from a lesser goddess"
+        page: 389
+      - text: "thy mother is daughter of Zeus, and his of the old man of the sea"
+        page: 389
+    names: ["a lesser goddess"]
+    note: "She is not named here; at 20.206–207 Aeneas says that the mother of Achilles is \"fair-tressed Thetis, a daughter of the sea\"."
+  - id: b21-276
+    passage: "21.275–278"
+    volume: iliad-2
+    pages: [439]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      Achilles, in danger of drowning, says that his mother foretold him death
+      beneath the wall of the Trojans by the arrows of Apollo.
+    quotes:
+      - text: "saying that beneath the wall of the mail-clad Trojans I should perish by the swift missiles of Apollo"
+        page: 439
+    names: ["my dear mother"]
+    note: "She is not named here. Achilles says that she \"beguiled\" him."
+  - id: b23-14
+    passage: "23.13–14"
+    volume: iliad-2
+    pages: [505]
+    topics: [myth]
+    story: funeral-games-of-patroclus
+    says: >-
+      When the Myrmidons drive three times around the body of Patroclus,
+      Thetis rouses in them the desire to wail.
+    quotes:
+      - text: "and among them Thetis roused desire of wailing"
+        page: 505
+    names: ["Thetis"]
+  - id: b23-91
+    passage: "23.91–92"
+    volume: iliad-2
+    pages: [511]
+    topics: [other]
+    says: >-
+      Achilles has from his queenly mother a golden coffer with two handles.
+      The ghost of Patroclus asks that it hold the bones of both.
+    quotes:
+      - text: "let one coffer enfold our bones, a golden coffer with handles twain, the which thy queenly mother gave thee"
+        page: 511
+    names: ["thy queenly mother"]
+    note: "She is not named here."
+  - id: b24-59
+    passage: "24.59–63"
+    volume: iliad-2
+    pages: [577]
+    topics: [birth, consorts, myth]
+    story: zeus-and-thetis
+    says: >-
+      Hera says that she herself fostered and reared the goddess who is the
+      mother of Achilles, and gave her as wife to Peleus, who was dear to the
+      immortals. All the gods came to the wedding, and Apollo sat at the feast
+      with his lyre.
+    quotes:
+      - text: "Achilles is the child of a goddess that I mine own self fostered and reared, and gave to a warrior to be his wife, even to Peleus"
+        page: 577
+      - text: "And all of you, O ye gods, came to her marriage"
+        page: 577
+    names: ["a goddess"]
+    note: "Hera speaks to Apollo. The goddess is not named here; Zeus names her at 24.74 (scan page 579)."
+  - id: b24-83
+    passage: "24.77–102"
+    volume: iliad-2
+    pages: [579, 581]
+    topics: [myth, appearance]
+    story: ransom-of-hector
+    says: >-
+      Iris dives into the sea and finds Thetis in her hollow cave among the
+      other sea goddesses, weeping for the fate of her son. Thetis is ashamed
+      to go among the immortals in her grief, but takes a dark veil, blacker
+      than any raiment, and goes. She sits down beside Zeus, Athene making
+      room for her, and Hera puts a golden cup in her hand.
+    quotes:
+      - text: "And she found Thetis in the hollow cave, and round about her other goddesses of the sea sat in a throng"
+        page: 579
+      - text: "took a dark-hued veil, than which was no raiment more black"
+        page: 579
+      - text: "Then she sate her down beside father Zeus, and Athene gave place"
+        page: 579
+    names: ["Thetis", "the silver-footed goddess"]
+  - id: b24-104
+    passage: "24.104–119"
+    volume: iliad-2
+    pages: [581]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      Zeus knows the grief of Thetis and wants to keep her reverence and love.
+      He sends her to tell her son that the gods are angry with him, and he
+      most of all, for keeping Hector's body.
+    quotes:
+      - text: "Thou art come to Olympus, goddess Thetis, for all thy sorrow"
+        page: 581
+      - text: "keep in time to come thy worship"
+        page: 581
+      - text: "unto thy son my bidding"
+        page: 581
+    names: ["goddess Thetis"]
+  - id: b24-120
+    passage: "24.120–140"
+    volume: iliad-2
+    pages: [581, 583]
+    topics: [myth]
+    story: ransom-of-hector
+    says: >-
+      Thetis darts down from Olympus to the hut of her son, sits close beside
+      him, strokes him and gives him the message of Zeus. She tells him that
+      he has not long to live. Achilles agrees to give back the body for a
+      ransom.
+    quotes:
+      - text: "sate her down close by his side and stroked him with her hand"
+        page: 581
+      - text: "thou shalt not thyself be long in life, but even now doth death stand hard by thee"
+        page: 583
+      - text: "I am a messenger unto thee from Zeus"
+        page: 583
+    names: ["Thetis", "his queenly mother"]
+
+silent:
+  - topic: domains
+    how: "No hit says what is ruled or cared for."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."

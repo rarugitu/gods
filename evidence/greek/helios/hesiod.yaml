@@ -1,0 +1,107 @@
+god: greek/helios
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/helios --source hesiod --content text:
+      7 hits, all sure, all read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "371–374"
+    volume: hesiod-hymns
+    pages: [163]
+    topics: [parents, siblings]
+    says: >-
+      Theia was joined in love with Hyperion and bore great Helius (Sun),
+      clear Selene (Moon) and Eos (Dawn).
+    quotes:
+      - text: "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)"
+        page: 163
+    names: ["great Helius (Sun)", "Theia", "Hyperion", "Selene", "Eos"]
+
+  - id: th2
+    work: theogony
+    passage: "758–761"
+    volume: hesiod-hymns
+    pages: [191]
+    topics: [domains]
+    says: >-
+      The glowing Sun never looks with his beams upon Sleep and Death, the
+      children of Night, neither as he goes up into heaven nor as he comes
+      down from it.
+    quotes:
+      - text: "glowing Sun never looks upon them with his beams, neither as he goes up into heaven, nor as he comes down from heaven"
+        page: 191
+    names: ["glowing Sun", "Sleep", "Death", "Night"]
+
+  - id: th3
+    work: theogony
+    passage: "956–962"
+    volume: hesiod-hymns
+    pages: [207]
+    topics: [consorts, children, domains]
+    says: >-
+      Perseis, daughter of Ocean, bore Circe and Aeetes the king to unwearying
+      Helios, who shows light to men. Aeetes married Idyia, who bore him
+      Medea.
+    quotes:
+      - text: "And Perseis, the daughter of Ocean, bare to unwearying Helios Circe and"
+        page: 207
+      - text: "the son of Helios who shows light to men"
+        page: 207
+    names: ["unwearying Helios", "Perseis", "Circe", "Aeétes", "Idyia", "Medea"]
+
+  - id: th4
+    work: theogony
+    passage: "1011–1014"
+    volume: hesiod-hymns
+    pages: [209, 211]
+    topics: [children, parents]
+    says: >-
+      Circe, the daughter of Helius, Hyperion's son, loved Odysseus and bore
+      Agrius, Latinus and Telegonus.
+    quotes:
+      - text: "And Circe the daughter of Helius, Hyperion’s son, loved steadfast Odysseus"
+        page: 209
+    names: ["Helius, Hyperion’s son", "Circe", "Odysseus", "Agrius", "Latinus", "Telegonus"]
+
+silent:
+  - topic: names
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: myth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

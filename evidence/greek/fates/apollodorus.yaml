@@ -1,0 +1,130 @@
+god: greek/fates
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/fates --source apollodorus
+      --content text: 10 hits, of which 8 stand in Apollodorus's own
+      text; all were read in context, the hits in Frazer's footnotes far
+      enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79]
+    topics: [parents, names, siblings]
+    says: >-
+      By Themis, daughter of Sky, Zeus has as daughters the Seasons,
+      Peace, Order and Justice, and the Fates, Clotho, Lachesis and
+      Atropus.
+    quotes:
+      - text: "By Themis, daughter of Sky, he had daughters, the Seasons, to wit, Peace, Order, and Justice; also the Fates, to wit, Clotho, Lachesis, and Atropus"
+        page: 79
+    names: [Themis, Sky, Seasons, Peace, Order, Justice, Fates, Clotho, Lachesis, Atropus]
+    note: >-
+      'He' is Zeus: 'Now Zeus wedded Hera' (same page).
+
+  - id: a2
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [111]
+    topics: [symbols, myth]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants the Fates, fighting with brazen
+      clubs, kill Agrius and Thoas.
+    quotes:
+      - text: "the Fates, fighting with brazen clubs, killed Agrius and Thoas"
+        page: 111
+    names: [Fates, Agrius, Thoas]
+
+  - id: a3
+    work: library
+    passage: "1.6.3"
+    volume: apollodorus-1
+    pages: [115]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When Zeus pursues Typhon to the mountain called Nysa, the Fates
+      beguile the fugitive: persuaded that he will be strengthened by
+      them, he tastes of the ephemeral fruits.
+    quotes:
+      - text: "the Fates beguiled the fugitive"
+        page: 115
+      - text: "he tasted of the ephemeral fruits in the persuasion that he would be strengthened thereby"
+        page: 115
+    names: [Zeus, Typhon, Nysa, Fates]
+
+  - id: a4
+    work: library
+    passage: "1.8.2"
+    volume: apollodorus-1
+    pages: [129]
+    topics: [domains, myth]
+    story: meleagers-brand
+    says: >-
+      When Meleager, son of Althaea, is seven days old, the Fates come
+      and declare that he shall die when the brand burning on the hearth
+      is burnt out. Althaea snatches up the brand and puts it in a
+      chest.
+    quotes:
+      - text: "when he was seven days old, the Fates came and declared that Meleager should die when the brand burning on the hearth was burnt out"
+        page: 129
+    names: [Fates, Meleager, Althaea]
+    note: >-
+      1.8.3 (scan page 133) tells the end: Althaea, grieving for her
+      brothers whom he slew, kindles the brand, and Meleager at once
+      expires.
+
+  - id: a5
+    work: library
+    passage: "1.9.15"
+    volume: apollodorus-1
+    pages: [159]
+    topics: [domains, myth]
+    story: alcestis
+    says: >-
+      Apollo obtains as a favour of the Fates that Admetus, when he is
+      about to die, may be released from death if someone chooses to die
+      for him; his wife Alcestis does.
+    quotes:
+      - text: "obtained as a favour of the Fates that, when Admetus should be about to die, he might be released from death if someone should choose voluntarily to die for him"
+        page: 159
+    names: [Apollo, Fates, Admetus, Alcestis]
+
+silent:
+  - topic: consorts
+    how: "No passage names a consort."
+  - topic: children
+    how: "No passage names a child."
+  - topic: birth
+    how: "Only the parents are named (1.3.1)."
+  - topic: worship
+    how: "No passage names a cult or a sacrifice."
+  - topic: festivals
+    how: "No passage names a feast of theirs."
+  - topic: appearance
+    how: "No passage describes them; the brazen clubs (1.6.2) are their weapons."
+  - topic: variant
+    how: "The text gives one parentage and reports no other."
+  - topic: other
+    how: "'It was fated' with a small letter (1.9.21, 1.9.22, 2.4.7 and elsewhere) does not name them."

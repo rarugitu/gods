@@ -1,0 +1,265 @@
+god: greek/helios
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/helios --source apollodorus
+      --content text: 39 hits, of which 16 stand in Apollodorus's own
+      text; all were read in context, the hits in Frazer's footnotes far
+      enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+  - how: >-
+      'sun' with a small letter was read too and left out: 'the sun’s
+      rays' that heal Orion (1.4.3, scan page 97) and the sun that sets
+      in the east for Atreus (Epitome 2.12, scan page 177) are not told
+      as deeds of the god. The Phaethon of 3.14.3 (volume 2, scan page
+      95) is a son of Tithonus, not of the Sun
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.2.2"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [parents, siblings]
+    says: >-
+      To Hyperion and Thia are born Dawn, Sun and Moon.
+    quotes:
+      - text: "to Hyperion and Thia were born Dawn, Sun, and Moon"
+        page: 77
+    names: [Hyperion, Thia, Dawn, Sun, Moon]
+
+  - id: a2
+    work: library
+    passage: "1.4.5"
+    volume: apollodorus-1
+    pages: [99]
+    topics: [consorts]
+    says: >-
+      Rhode, a daughter of Poseidon and Amphitrite, is married to the
+      Sun.
+    quotes:
+      - text: "there were born to him Triton"
+        page: 99
+      - text: "Rhode, who was married to the Sun"
+        page: 99
+    names: [Poseidon, Amphitrite, Triton, Rhode, Sun]
+    note: >-
+      'Him' is Poseidon: 'Poseidon wedded Amphitrite' (same page).
+      Frazer's summary counts these lines as 1.4.6; no number stands in
+      the Greek margin.
+
+  - id: a3
+    work: library
+    passage: "1.6.1"
+    volume: apollodorus-1
+    pages: [107]
+    topics: [symbols, myth]
+    story: gigantomachy
+    says: >-
+      The giant Alcyoneus drives away the cows of the Sun from Erythia.
+    quotes:
+      - text: "He also drove away the cows of the Sun from Erythia"
+        page: 107
+    names: [Alcyoneus, Sun, Erythia]
+    note: >-
+      'He' is Alcyoneus by the order of the sentences: 'Porphyrion and
+      Alcyoneus, who was even immortal so long as he fought in the land
+      of his birth'.
+
+  - id: a4
+    work: library
+    passage: "1.6.1"
+    volume: apollodorus-1
+    pages: [109]
+    topics: [domains, myth]
+    story: gigantomachy
+    says: >-
+      Zeus forbids the Dawn, the Moon and the Sun to shine, and before
+      anybody else can get it he culls the simple with which Earth
+      wanted to save the giants.
+    quotes:
+      - text: "Zeus forbade the Dawn and the Moon and the Sun to shine"
+        page: 109
+    names: [Zeus, Dawn, Moon, Sun]
+
+  - id: a5
+    work: library
+    passage: "1.9.1"
+    volume: apollodorus-1
+    pages: [143]
+    topics: [consorts, children]
+    says: >-
+      Aeetes, king of the Colchians, is a son of the Sun and of Perseis,
+      and brother of Circe and Pasiphae.
+    quotes:
+      - text: "Aeetes, son of the Sun and of Perseis, and brother of Circe and Pasiphae, whom Minos married"
+        page: 143
+    names: [Aeetes, Sun, Perseis, Circe, Pasiphae, Minos]
+
+  - id: a6
+    work: library
+    passage: "1.9.25"
+    volume: apollodorus-1
+    pages: [181]
+    topics: [symbols, worship]
+    says: >-
+      The Argonauts pass by the Island of Thrinacia, where the kine of
+      the Sun are.
+    quotes:
+      - text: "Having passed by the Island of Thrinacia, where are the kine of the Sun"
+        page: 181
+    names: [Thrinacia, Sun]
+
+  - id: a7
+    work: library
+    passage: "1.9.28"
+    volume: apollodorus-1
+    pages: [189]
+    topics: [symbols, myth]
+    story: medea
+    says: >-
+      After killing her children, Medea gets from the Sun a car drawn by
+      winged dragons and flees on it to Athens.
+    quotes:
+      - text: "having got from the Sun a car drawn by winged dragons she fled on it to Athens"
+        page: 189
+    names: [Medea, Sun, Athens]
+    note: >-
+      'She' is Medea, named on the same page. That her father Aeetes is
+      a son of the Sun stands in 1.9.1; this passage does not say it.
+
+  - id: a8
+    work: library
+    passage: "2.5.5"
+    volume: apollodorus-1
+    pages: [261]
+    topics: [children, variant]
+    says: >-
+      Augeas, king of Elis and owner of many herds of cattle, is said by
+      some to be a son of the Sun, by others a son of Poseidon, and by
+      others a son of Phorbas.
+    quotes:
+      - text: "some say that he was a son of the Sun, others that he was a son of"
+        page: 261
+      - text: "and others that he was a son of Phorbas"
+        page: 261
+    names: [Augeas, Elis, Sun, Poseidon, Phorbas]
+    note: >-
+      The passage gives three fathers. The list of the Argonauts
+      (1.9.16, scan page 163) says plainly 'Augeas, son of the Sun'.
+
+  - id: a9
+    work: library
+    passage: "2.5.10"
+    volume: apollodorus-1
+    pages: [277, 279]
+    topics: [symbols, myth]
+    story: labours-of-heracles
+    says: >-
+      On his way to fetch the kine of Geryon Hercules, heated by the
+      Sun, bends his bow at the god, who in admiration of his hardihood
+      gives him a golden goblet in which he crosses the ocean.
+    quotes:
+      - text: "being heated by the Sun on his journey, he bent his bow at the god, who in admiration of his"
+        page: 279
+      - text: "gave him a golden goblet in which he crossed the ocean"
+        page: 279
+    names: [Sun, Hercules, Geryon]
+
+  - id: a10
+    work: library
+    passage: "2.5.10"
+    volume: apollodorus-1
+    pages: [281]
+    topics: [symbols, myth]
+    story: labours-of-heracles
+    says: >-
+      Hercules embarks the kine in the goblet, sails across to Tartessus
+      and gives the goblet back to the Sun.
+    quotes:
+      - text: "sailing across to Tartessus, gave back the goblet to the Sun"
+        page: 281
+    names: [Hercules, Tartessus, Sun]
+    note: >-
+      On the way to the apples of the Hesperides he receives the goblet
+      from the Sun again (2.5.11, scan page 295).
+
+  - id: a11
+    work: library
+    passage: "3.1.2"
+    volume: apollodorus-1
+    pages: [369]
+    topics: [consorts, children, variant]
+    says: >-
+      Minos marries Pasiphae, daughter of the Sun and Perseis; but
+      Asclepiades says that his wife was Crete, daughter of Asterius.
+    quotes:
+      - text: "married Pasiphae, daughter of the Sun"
+        page: 369
+      - text: "and Perseis; but Asclepiades says that his wife was Crete, daughter of Asterius"
+        page: 369
+    names: [Minos, Pasiphae, Sun, Perseis, Asclepiades, Crete, Asterius]
+    note: >-
+      The disagreement is about the wife of Minos, not about the parents
+      of Pasiphae.
+
+  - id: e1
+    work: epitome
+    passage: "7.14"
+    volume: apollodorus-2
+    pages: [299]
+    topics: [consorts, children]
+    says: >-
+      Circe, who inhabits the Aeaean isle and is skilled in all
+      enchantments, is a daughter of the Sun and of Perse, and a sister
+      of Aeetes.
+    quotes:
+      - text: "Circe, a daughter of the Sun and of Perse, and a sister of Aeetes"
+        page: 299
+    names: [Circe, Sun, Perse, Aeetes]
+    note: >-
+      The mother is 'Perse' here and 'Perseis' in 1.9.1 and 3.1.2.
+
+  - id: e2
+    work: epitome
+    passage: "7.22"
+    volume: apollodorus-2
+    pages: [307]
+    topics: [symbols, worship, myth]
+    story: cattle-of-helios
+    says: >-
+      Ulysses comes to Thrinacia, an island of the Sun, where kine are
+      grazing. His comrades, for lack of food, slaughter some of them;
+      the Sun reports it to Zeus, and when Ulysses puts out to sea, Zeus
+      strikes him with a thunderbolt.
+    quotes:
+      - text: "Thrinacia, an island of the Sun, where kine were grazing"
+        page: 307
+      - text: "the Sun reported it to Zeus, and when Ulysses put out to sea, Zeus struck him with a thunderbolt"
+        page: 307
+    names: [Thrinacia, Sun, Zeus, Ulysses]
+
+silent:
+  - topic: names
+    how: "The translation prints only 'Sun'; no passage explains the name or gives a by-name."
+  - topic: birth
+    how: "Only the parents are named (1.2.2)."
+  - topic: festivals
+    how: "No passage names a feast of his."
+  - topic: appearance
+    how: "No passage describes the god."

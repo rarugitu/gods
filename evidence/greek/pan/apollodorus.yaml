@@ -1,0 +1,90 @@
+god: greek/pan
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/pan --source apollodorus
+      --content text: 9 hits, of which 3 stand in Apollodorus's own
+      text, one of them the first half of 'Pan-dion' at a line end; all
+      were read in context, the hits in Frazer's footnotes far enough to
+      see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+  - how: >-
+      Aegipan, who with Hermes steals back the sinews of Zeus from
+      Typhon's guard (1.6.3, volume 1, scan page 113), is not said in
+      this book to be Pan; the passage was left out
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [91]
+    topics: [parents, domains, variant]
+    says: >-
+      Apollo learns the art of prophecy from Pan, the son of Zeus and
+      Hybris, before he comes to Delphi.
+    quotes:
+      - text: "Apollo learned the art of prophecy from Pan, theson of Zeus and Hybris"
+        page: 91
+    names: [Apollo, Pan, Zeus, Hybris, Delphi]
+    note: >-
+      Epitome 7.38 gives other parents: Hermes and Penelope. The author
+      does not say whether he means one Pan or two; Frazer's note on
+      scan page 91 speaks of two. 'theson' is the stored text for 'the
+      son'.
+
+  - id: e1
+    work: epitome
+    passage: "7.38"
+    volume: apollodorus-2
+    pages: [317]
+    topics: [parents, birth, variant]
+    says: >-
+      Some say that Penelope was seduced by Antinous and sent away by
+      Ulysses to her father Icarius, and that when she came to Mantinea
+      in Arcadia she bore Pan to Hermes.
+    quotes:
+      - text: "some say that Penelope was seduced by"
+        page: 317
+      - text: "and sent away by Ulysses to her father Icarius, and that when she came to Mantinea in Arcadia she bore Pan to Hermes"
+        page: 317
+    names: [Penelope, Antinous, Ulysses, Icarius, Mantinea, Arcadia, Pan, Hermes]
+    note: >-
+      1.4.1 (volume 1, scan page 91) calls Pan the son of Zeus and
+      Hybris. The version is one of three that the Epitome reports on
+      the end of Penelope.
+
+silent:
+  - topic: names
+    how: "The name is printed without a meaning or a by-name."
+  - topic: symbols
+    how: "No passage names an attribute of his."
+  - topic: siblings
+    how: "No passage names a brother or a sister of his."
+  - topic: consorts
+    how: "No passage names a consort."
+  - topic: children
+    how: "No passage names a child."
+  - topic: myth
+    how: "No story is told in which he acts; he only teaches Apollo (1.4.1)."
+  - topic: worship
+    how: "No passage names a cult or a sacrifice."
+  - topic: festivals
+    how: "No passage names a feast of his."
+  - topic: appearance
+    how: "No passage describes him."

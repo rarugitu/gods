@@ -1,0 +1,110 @@
+god: greek/leto
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/leto --source hesiod --content text: 4
+      hits, all sure, all read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "404–408"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [parents, appearance]
+    says: >-
+      Phoebe came to the embrace of Coeus and brought forth dark-gowned Leto,
+      always mild, kind to men and to the gods, mild from the beginning,
+      gentlest in all Olympus.
+    quotes:
+      - text: "Phoebe came to the desired embrace of Coeus"
+        page: 165
+      - text: "dark-gowned Leto, always mild, kind to men and to the deathless gods, mild from the beginning, gentlest in all Olympus"
+        page: 165
+    names: ["dark-gowned Leto", "Phoebe", "Coeus"]
+
+  - id: th2
+    work: theogony
+    passage: "409–411"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [siblings]
+    says: >-
+      Phoebe also bore Asteria of happy name, whom Perses led to his house as
+      his wife.
+    quotes:
+      - text: "Also she bare Asteria of happy name, whom Perses once led to his great house to be called his dear wife"
+        page: 165
+    names: ["Asteria", "Perses"]
+    note: >-
+      "She" is Phoebe (404).
+
+  - id: th3
+    work: theogony
+    passage: "918–920"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children]
+    says: >-
+      Leto was joined in love with Zeus and bore Apollo and Artemis, children
+      lovely above all the sons of Heaven.
+    quotes:
+      - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis delighting in arrows, children lovely above all the sons of Heaven"
+        page: 201
+    names: ["Leto", "Zeus", "Apollo", "Artemis"]
+
+  - id: wd1
+    work: works-and-days
+    passage: "770–771"
+    volume: hesiod-hymns
+    pages: [115]
+    topics: [children, festivals]
+    says: >-
+      The first, fourth and seventh days of the month are holy; on the seventh
+      Leto bore Apollo with the blade of gold.
+    quotes:
+      - text: "on which Leto bare Apollo with the"
+        page: 115
+      - text: "blade of gold"
+        page: 115
+    names: ["Leto", "Apollo"]
+    note: >-
+      The seventh is Apollo's day; the lines give no feast of Leto.
+
+silent:
+  - topic: names
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: domains
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Nothing on her own birth beyond her parents. That of her children is
+      under children.
+  - topic: myth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.

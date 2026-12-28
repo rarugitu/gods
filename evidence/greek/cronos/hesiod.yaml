@@ -1,0 +1,338 @@
+god: greek/cronos
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/cronos --source hesiod --content text:
+      40 hits, all to read: 21 are the name inside "son of Cronos" (Zeus) and
+      one stands in an editor's footnote; the rest are Cronos himself; all
+      read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "132–138"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [parents, siblings, names, birth]
+    says: >-
+      Cronos the wily was born to Earth and Heaven after Oceanus, Coeus,
+      Crius, Hyperion, Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe and
+      Tethys. He was the youngest and most terrible of her children, and he
+      hated his lusty sire.
+    quotes:
+      - text: "After them was born Cronos"
+        page: 145
+      - text: "youngest and most terrible of her children, and he hated his lusty sire"
+        page: 145
+    names: ["Cronos", "Oceanus", "Rhea"]
+    note: >-
+      "Her" is Earth (126, scan page 143); the father is Heaven (133).
+
+  - id: th2
+    work: theogony
+    passage: "159–172"
+    volume: hesiod-hymns
+    pages: [147]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      Earth, groaning within because Heaven hid her children in her, made a
+      great sickle of grey flint and asked her sons to punish their father.
+      Fear seized them all, but great Cronos the wily took courage and
+      answered that he would do the deed, for his father first thought of
+      doing shameful things.
+    quotes:
+      - text: "But great Cronos the wily took courage and answered his dear mother"
+        page: 147
+      - text: "Mother, I will undertake to do this deed, for I reverence not our father of evil name, for he first thought of doing shameful things."
+        page: 147
+    names: ["great Cronos the wily", "Earth"]
+
+  - id: th3
+    work: theogony
+    passage: "173–182"
+    volume: hesiod-hymns
+    pages: [147, 149]
+    topics: [myth, symbols]
+    story: castration-of-sky
+    says: >-
+      Earth hid him in an ambush, put a jagged sickle in his hands and told
+      him the whole plot. When Heaven came and lay about Earth, the son
+      stretched out his left hand from the ambush, took the long sickle in his
+      right, cut off his father's members and threw them behind him.
+    quotes:
+      - text: "set and hid him in an ambush, and put in his hands a jagged sickle, and revealed to him the whole plot"
+        page: 147
+      - text: "long sickle with jagged teeth, and swiftly lopped off his own father’s members and cast them away to fall behind him"
+        page: 149
+    names: ["Earth", "Heaven"]
+    note: >-
+      Cronos is not named in these lines; "him" is "great Cronos the wily" of
+      168 (scan page 147).
+
+  - id: th4
+    work: theogony
+    passage: "207–210"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [names, myth]
+    story: castration-of-sky
+    says: >-
+      Heaven called "these sons" Titans in reproach and said that they had
+      done a fearful deed, and that vengeance for it would come afterwards.
+    quotes:
+      - text: "a fearful deed, and that vengeance for it would come afterwards"
+        page: 151
+    names: ["Titans"]
+    note: >-
+      Cronos is not named; the deed is his (178–182).
+
+  - id: th5
+    work: theogony
+    passage: "453–458"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [consorts, children]
+    says: >-
+      Rhea was joined in love to Cronos and bore splendid children: Hestia,
+      Demeter, gold-shod Hera, strong Hades, the loud-crashing Earth-Shaker
+      and wise Zeus.
+    quotes:
+      - text: "But Rhea was subject in love to Cronos and bare"
+        page: 169
+      - text: "and strong Hades, pitiless in heart"
+        page: 169
+    names: ["Cronos", "Rhea", "Hestia", "Demeter", "Hera", "Hades", "Earth-Shaker", "Zeus"]
+
+  - id: th6
+    work: theogony
+    passage: "459–467"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Cronos swallowed each child as it came from the womb, so that no other
+      of the sons of Heaven should be king among the gods. He had learned from
+      Earth and Heaven that he was destined to be overcome by his own son.
+    quotes:
+      - text: "These great Cronos swallowed as each came forth from the womb to his"
+        page: 169
+      - text: "For he learned from Earth and starry Heaven that he was destined to be overcome by his own son, strong though he was"
+        page: 169
+    names: ["great Cronos", "Earth", "starry Heaven", "Zeus"]
+
+  - id: th7
+    work: theogony
+    passage: "468–478"
+    volume: hesiod-hymns
+    pages: [169, 171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Rhea asked Earth and Heaven for a plan to hide the birth of Zeus, so
+      that retribution might overtake great, crafty Cronos for his own father
+      and for the children he had swallowed. They told her all that was to
+      happen touching Cronos the king and his son, and sent her to Lyctus in
+      Crete.
+    quotes:
+      - text: "and that retribution might overtake great, crafty Cronos for his own father and also for the"
+        page: 169
+      - text: "her all that was destined to happen touching Cronos"
+        page: 171
+      - text: "the king and his stout-hearted son"
+        page: 171
+    names: ["great, crafty Cronos", "Cronos the king", "Rhea", "Zeus", "Earth", "Heaven"]
+
+  - id: th8
+    work: theogony
+    passage: "485–491"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth, names]
+    story: birth-of-zeus
+    says: >-
+      The son of Heaven, the earlier king of the gods, was given a great stone
+      wrapped in swaddling clothes. He thrust it down into his belly and did
+      not know that his son was left behind, who would soon overcome him by
+      force, drive him from his honours and reign himself.
+    quotes:
+      - text: "but to the mightily ruling son of Heaven, the earlier king of the gods, she gave a great stone wrapped in swaddling clothes"
+        page: 171
+      - text: "Then he took it in his hands and thrust it down into his belly"
+        page: 171
+    names: ["the mightily ruling son of Heaven", "the earlier king of the gods"]
+    note: >-
+      Cronos is not named in these lines; he is "Cronos the king" at 476 (same
+      page). "She" follows a sentence whose subject is Earth; the lines do not
+      say Rhea.
+
+  - id: th9
+    work: theogony
+    passage: "493–500"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      As the years went on Cronos the wily was beguiled by the deep
+      suggestions of Earth and brought up his children again, vanquished by
+      the arts and might of his own son. First he vomited up the stone, which
+      he had swallowed last, and Zeus set it up at Pytho under Parnassus as a
+      sign.
+    quotes:
+      - text: "great Cronos the wily"
+        page: 171
+      - text: "brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last"
+        page: 171
+      - text: "And Zeus set it fast in the wide-pathed earth at goodly Pytho"
+        page: 171
+    names: ["great Cronos the wily", "Earth", "Zeus", "Pytho"]
+
+  - id: th10
+    work: theogony
+    passage: "71–74"
+    volume: hesiod-hymns
+    pages: [139]
+    topics: [myth, children]
+    story: titanomachy
+    says: >-
+      The father of the Muses was reigning in heaven, holding the lightning
+      and thunderbolt, when he had overcome his father Cronos by might.
+    quotes:
+      - text: "when he had overcome by might his father Cronos"
+        page: 139
+    names: ["Cronos"]
+    note: >-
+      "He" is Zeus, father of the Muses (75–76, same page).
+
+  - id: th11
+    work: theogony
+    passage: "392–396"
+    volume: hesiod-hymns
+    pages: [163, 165]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Zeus promised that whoever had been without office or right under Cronos
+      would be raised to both.
+    quotes:
+      - text: "he who was without office or right under Cronos, should be raised to both office and rights as is just"
+        page: 165
+    names: ["Cronos"]
+    note: >-
+      The speaker is "the Olympian Lightener" (390, scan page 163), Zeus.
+
+  - id: th12
+    work: theogony
+    passage: "629–638"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The Titan gods and those who sprang from Cronos fought for ten full
+      years, the Titans from Othrys, the gods whom Rhea bore to Cronos from
+      Olympus.
+    quotes:
+      - text: "For the Titan gods and as many as sprang from Cronos had long been fighting together"
+        page: 181
+      - text: "whom rich-haired Rhea bare in union with Cronos, from Olympus"
+        page: 181
+    names: ["Cronos", "Rhea", "Titan gods"]
+    note: >-
+      The poem does not say what Cronos himself did in the war.
+
+  - id: th13
+    work: theogony
+    passage: "850–852"
+    volume: hesiod-hymns
+    pages: [197]
+    topics: [other]
+    says: >-
+      The Titans under Tartarus live with Cronos; they tremble at the battle
+      of Zeus and Typhoeus.
+    quotes:
+      - text: "and the Titans under Tartarus who live with Cronos"
+        page: 197
+    names: ["Titans", "Cronos"]
+    note: >-
+      Compare Works and Days 169–169a, where Cronos has been released.
+
+  - id: wd1
+    work: works-and-days
+    passage: "109–120"
+    volume: hesiod-hymns
+    pages: [67]
+    topics: [myth]
+    story: ages-of-man
+    says: >-
+      The gods first made a golden race of men, who lived in the time of
+      Cronos, when he was reigning in heaven. They lived like gods, free from
+      toil, grief and old age, and the earth bore them fruit unforced.
+    quotes:
+      - text: "lived in the time of Cronos when he was reigning in"
+        page: 67
+      - text: "they lived like gods without sorrow of heart, remote and free from toil and"
+        page: 67
+    names: ["Cronos"]
+    note: >-
+      The stored text of "golden race" is damaged ("made a sa race"); the
+      later lines say "like the golden race" (129, same page).
+
+  - id: wd2
+    work: works-and-days
+    passage: "167–169a"
+    volume: hesiod-hymns
+    pages: [71]
+    topics: [myth, variant, domains]
+    story: ages-of-man
+    says: >-
+      Zeus settled some of the heroes in the islands of the blessed, along the
+      shore of Ocean at the ends of the earth. There, far from the gods,
+      Cronos rules over them, for the father of men and gods released him from
+      his bonds.
+    quotes:
+      - text: "islands of the blessed along the shore of deep"
+        page: 71
+      - text: "and Cronos rules"
+        page: 71
+      - text: "over them ; for the father of men and gods released"
+        page: 71
+      - text: "him from his bonds"
+        page: 71
+    names: ["Cronos", "Zeus the son of Cronos", "Ocean"]
+    note: >-
+      Disagrees with Theogony 850–852, where Cronos lives with the Titans
+      under Tartarus. The edition prints line 169 after 173 and then 169a to
+      169d; its note on the Greek page (scan page 70, read on the image) says
+      that 169 is preserved only by Proclus and that the lines after it stand
+      only in a papyrus and are partly restored.
+
+silent:
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

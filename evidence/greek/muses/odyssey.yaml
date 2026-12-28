@@ -1,0 +1,115 @@
+god: greek/muses
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/muses --source odyssey --content text: 7 hits, all read in context"
+  - how: "Scenes read whole: 1.1–10; 8.62–82; 8.471–498; 24.47–75"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-1
+    passage: "1.1–10"
+    volume: odyssey-1
+    pages: [27]
+    topics: [domains, parents]
+    says: >-
+      The poet asks the Muse, a goddess and daughter of Zeus, to tell him of
+      the man of many devices who wandered far after he had sacked Troy.
+    quotes:
+      - text: "O Muse, of the man of many devices"
+        page: 27
+      - text: "goddess, daughter of Zeus, beginning where thou wilt, tell thou even unto us"
+        page: 27
+    names: ["Muse", "daughter of Zeus"]
+  - id: b8-62
+    passage: "8.62–64"
+    volume: odyssey-1
+    pages: [287]
+    topics: [myth]
+    story: demodocus
+    says: >-
+      The Muse loved the minstrel Demodocus above all other men and gave him
+      both good and evil: she took his sight and gave him the gift of sweet
+      song.
+    quotes:
+      - text: "and gave him both good and evil; of his sight she deprived him, but gave him the gift of sweet song"
+        page: 287
+    names: ["Muse"]
+    note: "The minstrel is named at 8.44 (scan page 285)."
+  - id: b8-73
+    passage: "8.73–75"
+    volume: odyssey-1
+    pages: [287]
+    topics: [domains]
+    says: >-
+      After the meal the Muse moves the minstrel to sing of the glorious deeds
+      of warriors.
+    quotes:
+      - text: "moved the minstrel to sing of the glorious deeds of warriors"
+        page: 287
+    names: ["Muse"]
+  - id: b8-479
+    passage: "8.479–481"
+    volume: odyssey-1
+    pages: [317]
+    topics: [domains]
+    says: >-
+      Minstrels win honour and reverence among all men, because the Muse has
+      taught them the paths of song and loves their tribe.
+    quotes:
+      - text: "the Muse has taught them the paths of song, and loves the tribe of minstrels"
+        page: 317
+    names: ["Muse"]
+    note: "Odysseus speaks."
+  - id: b8-487
+    passage: "8.487–491"
+    volume: odyssey-1
+    pages: [317]
+    topics: [domains, parents]
+    says: >-
+      Odysseus praises Demodocus: either the Muse, the daughter of Zeus,
+      taught him, or Apollo, for he sings of the Achaeans as if he had been
+      there.
+    quotes:
+      - text: "whether it was the Muse, the daughter of Zeus, that taught thee, or Apollo"
+        page: 317
+    names: ["Muse", "the daughter of Zeus", "Apollo"]
+  - id: b24-60
+    passage: "24.60–62"
+    volume: odyssey-2
+    pages: [419]
+    topics: [myth, names]
+    story: death-of-achilles
+    says: >-
+      The Muses, nine in all, lead the dirge for the dead Achilles, answering
+      one another with sweet voices. The clear-toned Muse moves every Argive
+      to tears.
+    quotes:
+      - text: "nine in all, replying to one another with sweet voices, led the dirge"
+        page: 419
+      - text: "so deeply did the clear-toned Muse move their hearts"
+        page: 419
+    names: ["Muses", "the clear-toned Muse"]
+    note: "The ghost of Agamemnon tells it to Achilles. The only place in the poem that gives their number; none is named."
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

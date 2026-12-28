@@ -1,0 +1,664 @@
+god: greek/persephone
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/persephone --source smith: 144 sure hits and 50 to read"
+  - how: "The article PERSEPHONE was read whole (smith-3, scan pages 216-217), and the articles Demeter, Hades, Core, Cyane, Hercyna, Zagreus, Adonis, Ascalaphus, Epaine, Melitodes, Sirenes, Horae and Moira as far as they speak of her"
+  - how: "The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: among
+  them the playmates and companions of Persephone, lists of temples of Demeter
+  and her daughter, and further surnames (Auxesia, Axiocersa, Azesia,
+  Hermione, Meliboea, Praxidice). The Roman articles (Ceres, Libera,
+  Proserpina as a Roman goddess) are left to the Roman pages.
+
+passages:
+  - id: persephone-1
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [parents, names]
+    says: >-
+      Persephone, in Latin Proserpina, is the daughter of Zeus and Demeter.
+      The form Persephone is first found in Hesiod; Homer has Persephoneia.
+    quotes:
+      - text: "the daughter of Zeus and Demeter."
+        page: 216
+      - text: "the form Persephone occurs first in Hesiod"
+        page: 216
+      - text: "Homeric form being Persephoneia"
+        page: 216
+    names: [Persephone, Persephoneia, Zeus, Demeter]
+    note: "Refs: Hom. Il. xiv. 326, Od. xi. 216; Hes. Theog. 912, &c.; Apollod. i. 5. § 1. For the form: Hes. Theog. 913, compared with the Homeric hymn to Demeter. The Latin name is stored damaged (\"Proserjmia\")."
+
+  - id: persephone-2
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [names, other]
+    says: >-
+      Her name is commonly derived from Greek words that mean "to bring" or
+      "cause death". The Latin Proserpina is probably only a corruption of the
+      Greek name; the Romans wrongly derived it from proserpere, "to shoot
+      forth".
+    quotes:
+      - text: "Her name is commonly derived from"
+        page: 216
+      - text: "Proserpina, which is probably only a corruption of the Greek, was erroneously derived by the Romans from proserpere, \"to shoot forth.\""
+        page: 216
+    names: [Proserpina]
+    note: "The article's own judgement on the names. The Greek words are noise in the stored text; it gives their sense as \"to bring\" or \"cause death\". Ref for the Roman derivation: Cic. de Nat. Deor. ii. 26."
+
+  - id: persephone-3
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [variant, parents]
+    says: >-
+      As the infernal goddess of death she is also called a daughter of Zeus
+      and Styx. In Arcadia she was worshipped as Despoena, a daughter of
+      Poseidon Hippius and Demeter, and was said to have been brought up by
+      the Titan Anytus.
+    quotes:
+      - text: "Being the infernal goddess of death, she is also called a daughter of Zeus and Styx"
+        page: 216
+      - text: "in Arcadia she was worshipped under the name of Despoena, and was called a daughter of Poseidon, Hippius, and Demeter, and said to have been brought up by the Titan Anytus."
+        page: 216
+    names: [Despoena, Zeus, Styx, Poseidon, Demeter, Anytus]
+    note: "Disagrees with persephone-1 on the parents. Refs: Apollod. i. 3. § 1; Paus. viii. 37. §§ 3, 6, 25. § 5."
+
+  - id: persephone-4
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [consorts, domains]
+    says: >-
+      In Homer she is the wife of Hades and the formidable, venerable and
+      majestic queen of the Shades. With her husband she carries out the
+      curses of men upon the souls of the dead.
+    quotes:
+      - text: "wife of Hades, and the formidable, venerable, and majestic queen of the Shades, who exercises her power, and carries into effect the curses of men upon the souls of the dead, along with her husband."
+        page: 216
+    names: [Hades]
+    note: "Refs: Hom. Od. x. 494, xi. 226, 385, 634, Il. ix. 457, 569; Apollod. i. 9. § 15."
+
+  - id: persephone-5
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [names, children]
+    says: >-
+      Later writers call her the infernal Juno, and the Erinnyes are said to
+      be her daughters by Pluto.
+    quotes:
+      - text: "the Erinnyes are said to have been daughters of her by Pluto."
+        page: 216
+    names: [Erinnyes, Pluto]
+    note: "The three Latin names (Juno Inferna, Averna, Stygia; refs Virg. Aen. vi. 138, Ov. Met. xiv. 114) are damaged in the stored text and so not quoted. Ref for the Erinnyes: Orph. Hymn. 29. 6, 70. 3."
+
+  - id: persephone-6
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [other]
+    says: >-
+      Homer places groves sacred to her at the western end of the earth, on
+      the border of the lower world, which is itself called the house of
+      Persephone.
+    quotes:
+      - text: "Groves sacred to her are said by Homer to be in the western extremity of the earth, on the frontiers of the lower world, which is itself called the house of Persephone."
+        page: 216
+    names: [Persephone]
+    note: "Ref: Od. x. 491, 509."
+
+  - id: persephone-7
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      Homer does not tell that Pluto carried her off against her will: he
+      simply calls her his wife and queen. The abduction is first mentioned by
+      Hesiod.
+    quotes:
+      - text: "The story of her being carried off by Pluto, against her will, is not mentioned by Homer, who simply describes her as his wife and queen"
+        page: 216
+      - text: "abduction is first mentioned by Hesiod"
+        page: 216
+    names: [Pluto]
+    note: "Homer has nothing of the story that the later passages tell. Ref: Hes. Theog. 914."
+
+  - id: persephone-8
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus advised Pluto, who loved the beautiful Persephone, to carry her
+      off, because Demeter was not likely to let her daughter go down to
+      Hades. Pluto did so while she was gathering flowers with Artemis and
+      Athena.
+    quotes:
+      - text: "advised Pluto, who was in love with the beautiful Persephone, to carry her off, as her mother, Demeter, was not likely to allow her daughter to go down to Hades."
+        page: 216
+      - text: "carried her off while she was gathering flowers with Artemis and Athena"
+        page: 216
+    names: [Persephone, Pluto, Demeter, Artemis, Athena, Zeus]
+    note: "Refs: Hygin. Fab. 146; Diod. v. 3."
+
+  - id: persephone-9
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      Demeter searched the whole earth with torches. Her anger made Zeus ask
+      Pluto to send Persephone back. Pluto gave her a kernel of a pomegranate
+      to eat, which bound her to the lower world; so it was agreed that she
+      spend a third of every year with Pluto (later writers say half) and the
+      rest with the gods above.
+    quotes:
+      - text: "searched for her all over the earth with torches"
+        page: 216
+      - text: "a kernel of a pomegranate to eat, whereby she"
+        page: 216
+      - text: "Persephone should spend one third (later writers say"
+        page: 216
+      - text: "of every year in Hades with Pluto, and the remaining two thirds with the gods above."
+        page: 216
+    names: [Persephone, Cora, Pluto, Demeter, Zeus, Hades]
+    note: "The later writers' half of the year disagrees with the third; the word \"one half\" is noise in the stored text (\"owe ha/f\"). Refs: Apollod. i. 5. § 1, &c.; Ov. Met. v. 565."
+
+  - id: persephone-10
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      The place where she was carried off differs. The Sicilians named the
+      meadows near Enna and said that the well Cyane rose where Pluto went
+      down with her. The Cretans named their own island; the Eleusinians the
+      plain of Nysa in Boeotia; later accounts Attica near Athens, Erineos
+      near Eleusis, or the neighbourhood of Lerna.
+    quotes:
+      - text: "Pluto found her in the meadows near Enna, and that the well Cyane arose on the spot where he descended with her into the lower world."
+        page: 216
+      - text: "their own island had been the scene of the rape"
+        page: 216
+      - text: "mentioned the Nysaean plain in Boeotia"
+        page: 216
+    names: [Persephone, Pluto, Cyane]
+    note: "The places disagree with one another. Refs: Diod. v. 3, &c.; Lydus, De Mens. p. 286; Ov. Fast. iv. 422; Schol. ad Hes. Theog. 913; Schol. ad Soph. Oed. Col. 1590; Paus. i. 38. § 5, ii. 36. § 7. The article Demeter (smith-1, scan page 978) gives a longer list, and places the Nysa of the Homeric hymn in Asia."
+
+  - id: persephone-11
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [domains]
+    says: >-
+      Because she spends part of the year below the earth and part with the
+      gods above, the ancients themselves made her the symbol of vegetation,
+      which shoots up in spring and withdraws into the earth at other seasons.
+      Plutarch identifies her with spring; Cicero calls her the seed of the
+      fruits of the field.
+    quotes:
+      - text: "the symbol of vegetation which shoots forth in spring, and the power of which withdraws into the earth at other seasons of the year."
+        page: 216
+      - text: "Plutarch identifies her with spring"
+        page: 216
+      - text: "the seed of the fruits of the field."
+        page: 216
+    names: [Persephone]
+    note: "Refs: Schol. ad Theocrit. iii. 48; Cic. De Nat. Deor. ii. 26; Lydus, De Mens. pp. 90, 284; Porphyr. De Ant. Nymph. p. 118."
+
+  - id: persephone-12
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [domains, worship]
+    says: >-
+      In the mysteries of Eleusis the return of Cora from the lower world was
+      seen as the symbol of immortality, and so she was often shown on
+      sarcophagi.
+    quotes:
+      - text: "the return of Cora from the lower world was regarded as the symbol of"
+        page: 216
+      - text: "she was frequently represented on sarcophagi."
+        page: 216
+    names: [Cora]
+    note: "\"Immortality\" is stored as \"immortalitj'\"."
+
+  - id: persephone-13
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [domains, other]
+    says: >-
+      In the mystical teaching of the Orphics and Platonists Cora is the
+      goddess of nature who pervades everything, and both produces and
+      destroys all things.
+    quotes:
+      - text: "the all-pervading goddess of nature, who both produces and destroys every thing"
+        page: 216
+    names: [Cora]
+    note: "A teaching of the mystics, who also identified her with Isis, Rhea, Ge, Hestia, Pandora, Artemis and Hecate. Ref: Orph. Hymn. 29. 16."
+
+  - id: persephone-14
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [children]
+    says: >-
+      The Persephone of the mystics is also said to be the mother, by Zeus, of
+      Dionysus, Iacchus, Zagreus or Sabazius.
+    quotes:
+      - text: "This mystic Persephone is further said to have become by Zeus the mother of Dionysus, lacchus, Zagreus or Sabazius."
+        page: 216
+    names: [Persephone, Zeus, Dionysus, Zagreus, Sabazius]
+    note: "Iacchus is stored as \"lacchus\". Refs: Hesych.; Schol. ad Eurip. Or. 952; Aristoph. Ran. 326; Diod. iv. 4; Arrian; Lydus; Cic. de Nat. Deor. iii. 23."
+
+  - id: persephone-15
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216]
+    topics: [worship]
+    says: >-
+      She was commonly worshipped together with Demeter and with the same
+      mysteries. Zeus was said to have given her Thebes in thanks for a
+      favour, and Sicily was said to have been given to her at her wedding.
+    quotes:
+      - text: "worshipped along with Demeter, and with the same mysteries"
+        page: 216
+      - text: "Zeus is said to have given to her as an acknowledgment for a favour she had bestowed on him"
+        page: 216
+      - text: "Sicily was said to have been given to her at her wedding"
+        page: 216
+    names: [Demeter, Zeus]
+    note: "\"Her\" is Persephone. Refs: Paus. ix. 25. § 5, 6; Schol. ad Eurip. Phoen. 687; Pind. Nem. i. 17; Diod. v. 2; Schol. ad Theocrit. xv. 14."
+
+  - id: persephone-16
+    passage: "Persephone"
+    volume: smith-3
+    pages: [216, 217]
+    topics: [festivals]
+    says: >-
+      In Sicily two festivals were held in her honour, one at the time of
+      sowing and one at the time of harvest.
+    quotes:
+      - text: "two festivals were celebrated in her honour in the island, the one at the time of"
+        page: 216
+      - text: "sowing, and the other at the time of harvest."
+        page: 217
+    names: []
+    note: "The sentence runs over the page. \"Her\" is Persephone, the island Sicily. Refs: Diod. v. 4; Athen. iv. p. 647."
+
+  - id: persephone-17
+    passage: "Persephone"
+    volume: smith-3
+    pages: [217]
+    topics: [worship, festivals]
+    says: >-
+      The Eleusinian mysteries belonged to Demeter and Cora together. To her
+      alone belonged the mysteries held at Athens in the month of
+      Anthesterion.
+    quotes:
+      - text: "belonged to Demeter and Cora in common, and to her alone were dedicated the mysteries celebrated at Athens in the month of Anthesterion."
+        page: 217
+    names: [Demeter, Cora]
+    note: "Ref: Paus. i. 31. § 1, &c."
+
+  - id: persephone-18
+    passage: "Persephone"
+    volume: smith-3
+    pages: [217]
+    topics: [worship]
+    says: >-
+      Temples of Persephone are mentioned at Corinth, Megara, Sparta and at
+      Locri in southern Italy.
+    quotes:
+      - text: "are mentioned at Corinth, Megara, Sparta"
+        page: 217
+    names: [Persephone]
+    note: "Locri is stored as \"Loeri\". Refs: Paus. iii. 13. § 2; Liv. xxix. 8, 18; Appian, iii. 12."
+
+  - id: persephone-19
+    passage: "Persephone"
+    volume: smith-3
+    pages: [217]
+    topics: [appearance, symbols]
+    says: >-
+      Works of art show her often: with the grave and severe look of an
+      infernal Juno, or as a mystical divinity with a sceptre and a little
+      box, but mostly as she is carried off by Pluto.
+    quotes:
+      - text: "bears the grave and severe character of an infernal Juno, or she appears as a mystical divinity with a sceptre and a little box, but she was mostly represented in the act of being carried off by Pluto."
+        page: 217
+    names: [Pluto, Juno]
+    note: "\"She\" is Persephone. Ref: Paus. viii. 37. § 2; the rest are modern works on art."
+
+  - id: core-1
+    passage: "Core"
+    volume: smith-1
+    pages: [870]
+    topics: [names]
+    says: >-
+      Core, "the maiden", is a name often given to Persephone.
+    quotes:
+      - text: "the maiden, a name by which Persephone is often called."
+        page: 870
+    names: [Core, Persephone]
+    note: "The Greek word is noise in the stored text."
+
+  - id: demeter-1
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus had promised Persephone to Pluto without Demeter's knowledge, and
+      made flowers grow to tempt the girl. While she picked them the earth
+      opened and Aidoneus carried her off. Only Hecate and Helios heard her
+      cries.
+    quotes:
+      - text: "while the unsuspecting maiden was gathering flowers which Zeus had caused to grow in order to tempt her"
+        page: 978
+      - text: "the earth suddenly opened and she was carried off by Aidoneus (Pluto). Her cries of anguish were heard only by Hecate and Helios."
+        page: 978
+    names: [Persephone, Pluto, Aidoneus, Hecate, Helios, Zeus, Demeter]
+    note: "From the article's account of the Homeric hymn to Demeter."
+
+  - id: demeter-2
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sent Hermes to Erebus to fetch her back. Aidoneus agreed, but gave
+      her part of a pomegranate to eat so that she should not always stay with
+      Demeter. Hermes brought her in Pluto's chariot to her mother at Eleusis,
+      and Hecate joined them and remained Persephone's companion.
+    quotes:
+      - text: "into Erebus to fetch back Persephone. Aidoneus consented, indeed, to Persephone returning, but gave her a part of a pomegranate to eat, in order that she might not always remain with Demeter."
+        page: 978
+      - text: "chariot to Eleusis to her mother"
+        page: 978
+      - text: "who henceforth remained the attendant and companion of Persephone."
+        page: 978
+    names: [Persephone, Aidoneus, Demeter, Pluto, Hermes, Hecate]
+    note: "Hermes is stored as \"Hennes\" where he is first sent. From the account of the Homeric hymn."
+
+  - id: demeter-3
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus granted that Persephone should spend only a part of the year, the
+      winter, in the darkness under the earth and the rest of the year with
+      her mother.
+    quotes:
+      - text: "should spend only a part of the year"
+        page: 978
+      - text: "the winter) in subterraneous darkness, and that during the rest of the year she should remain with her mother"
+        page: 978
+    names: [Persephone, Zeus]
+    note: "That the part is the winter is the article's gloss in brackets. Refs: Ov. Met. v. 565, Fast. iv. 614; Hygin. Fab. 146."
+
+  - id: demeter-4
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [other]
+    says: >-
+      Smith reads the story so: Persephone, who has eaten of the pomegranate,
+      is the fertilised flower that returns in spring, lives for a part of the
+      year in the light, and feeds men and animals with her fruits. Later
+      philosophers, and perhaps the mysteries, saw in her going and return the
+      burial of the body and the immortality of the soul.
+    quotes:
+      - text: "Persephone, who has eaten of the pomegranate, is the fructified flower that returns in spring, dwells in the region of light during a portion of the year, and nourishes men and animals with her fruits."
+        page: 978
+      - text: "referred the disappearance and return of Persephone to the burial of the body of man and the immortality of his soul."
+        page: 978
+    names: [Persephone]
+    note: "Smith's own reading of the myth, not an ancient statement; the second sentence reports later philosophical writers."
+
+  - id: hades-1
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      When Hades carried off Persephone he rode in a golden chariot drawn by
+      four black immortal horses. She shares his throne in his palace.
+    quotes:
+      - text: "shared his throne with his consort Persephone. When he carried off Persephone from the upper world, he rode in a golden chariot drawn by four black"
+        page: 333
+    names: [Persephone]
+    note: "\"He\" is Hades. \"Immortal\" is stored as \"inmiortal\". Refs: Orph. Argon. 1192, Hymn. 17. 14; Ov. Met. v. 404; Hom. Hymn. in Cer. 19; Claudian, Rapt. Proserp. i."
+
+  - id: hades-2
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [worship]
+    says: >-
+      The sacrifices to Hades and Persephone were black sheep, male and
+      female, and the person who offered them had to turn away the face.
+    quotes:
+      - text: "to him and Persephone consisted of black male and female sheep"
+        page: 333
+    names: [Persephone]
+    note: "\"Him\" is Hades. Refs: Od. x. 527; Serv. ad Virg. Georg. ii. 380."
+
+  - id: hades-3
+    passage: "Hades"
+    volume: smith-2
+    pages: [333]
+    topics: [myth]
+    story: minthe
+    says: >-
+      Persephone changed the nymph Mintho, whom Hades loved, into the plant
+      mint.
+    quotes:
+      - text: "Mintho, whom he loved, was metamorphosed by Persephone into the plant called mint"
+        page: 333
+    names: [Persephone, Mintho]
+    note: "Refs: Strab. viii. p. 344; Ov. Met. x. 728. The article Mintha (smith-2, scan page 1105) says \"by Demeter or Persephone\", or that she became dust from which Hades let the plant grow."
+
+  - id: adonis-1
+    passage: "Adonis"
+    volume: smith-1
+    pages: [38]
+    topics: [myth]
+    story: adonis
+    says: >-
+      Aphrodite hid the infant Adonis in a chest and gave it to Persephone,
+      who, when she found the child, refused to give it back. Zeus decided
+      that Adonis should spend four months of the year by himself, four with
+      Persephone and four with Aphrodite.
+    quotes:
+      - text: "when the latter discovered the treasure she had in her keeping, she refused to give it up."
+        page: 38
+      - text: "during four months he should belong to Persephone, and during the remaining four to Aphrodite."
+        page: 38
+    names: [Persephone, Adonis, Aphrodite, Zeus]
+    note: "\"The latter\" is Persephone. Told after Panyasis."
+
+  - id: ascalaphus-1
+    passage: "Ascalaphus"
+    volume: smith-1
+    pages: [398]
+    topics: [myth, variant]
+    story: ascalaphus
+    says: >-
+      Pluto let Persephone return if she had eaten nothing, but Ascalaphus
+      declared that she had eaten part of a pomegranate. Demeter punished him;
+      in Ovid it is Persephone herself who turns him into an owl with water of
+      the river Phlegethon.
+    quotes:
+      - text: "declared that she had eaten part of a pomegranate."
+        page: 398
+      - text: "According to Ovid, Persephone herself changed him into an owl by sprinkling him with water of the river Phlegethon."
+        page: 398
+    names: [Persephone, Ascalaphus, Pluto, Demeter]
+    note: "Ovid disagrees with Apollodorus (i. 5. § 3, ii. 5. § 12), where Demeter punishes him."
+
+  - id: hercyna-1
+    passage: "Hercyna"
+    volume: smith-2
+    pages: [420]
+    topics: [myth]
+    story: hercyna
+    says: >-
+      Once Cora played with Hercyna, daughter of Trophonius, in his grove near
+      Lebadeia. Hercyna let a goose fly away and it hid under a stone in a
+      cave; when Cora pulled it out a spring rose from under the stone, called
+      Hercyna.
+    quotes:
+      - text: "while she was playing with Cora"
+        page: 420
+      - text: "When Cora pulled the bird forth from its hiding place, a well gushed forth from under the stone, which was called Hercyna."
+        page: 420
+    names: [Cora, Hercyna, Trophonius, Demeter]
+    note: "Ref: Paus. ix. 39. § 2."
+
+  - id: cyane-1
+    passage: "Cyane"
+    volume: smith-1
+    pages: [925]
+    topics: [festivals]
+    says: >-
+      At the spring Cyane, a playmate of Proserpina who wept herself into a
+      well, the Syracusans kept a yearly festival, said to have been founded
+      by Heracles, at which a bull was sunk into the well as a sacrifice.
+    quotes:
+      - text: "was changed through grief at the loss of Proserpina into a well. The Syracusans celebrated an annual festival on that spot, which Heracles was said to have instituted, and at which a bull was sunk into the well"
+        page: 925
+    names: [Proserpina, Cyane, Heracles]
+    note: "Refs: Diod. v. 4; Ov. Met. v. 412, &c."
+
+  - id: zagreus-1
+    passage: "Zagreus"
+    volume: smith-3
+    pages: [1321]
+    topics: [children, birth]
+    says: >-
+      Zeus, in the form of a dragon, is said to have begotten the mystic
+      Dionysus, Zagreus, by Persephone before Pluto carried her off.
+    quotes:
+      - text: "the form of a dragon, is said to have begotten by"
+        page: 1321
+    names: [Zagreus, Zeus, Dionysus]
+    note: "Persephone is stored as \"Persephojie\", Pluto as \"Phito\". Refs: Callim. Fragm. 171; Etym. Magn.; Orph. Hymn. 29; Ov. Met. vi. 114; Nonnus, Dionys. vi. 264. The same is said in persephone-14, without the dragon."
+
+  - id: horae-1
+    passage: "Horae"
+    volume: smith-2
+    pages: [531]
+    topics: [other]
+    says: >-
+      The Hora of spring goes with Persephone every year when she comes up
+      from the lower world.
+    quotes:
+      - text: "The Hora of spring accompanies Persephone every year on her ascent from the lower world"
+        page: 531
+    names: [Persephone, Horae]
+    note: "Refs: Orph. Hymn. xlii. 7; Pind. Fragm. xlv. 13."
+
+  - id: moira-1
+    passage: "Moira"
+    volume: smith-2
+    pages: [1124]
+    topics: [other]
+    says: >-
+      The Moirae, together with the Charites, lead Persephone out of the lower
+      world into the light.
+    quotes:
+      - text: "along with the Charites, they lead Persephone out of the lower world into the regions of light"
+        page: 1124
+    names: [Persephone, Moirae, Charites]
+    note: "\"They\" are the Moirae. Ref: Orph. Hymn. 428 (so stored)."
+
+  - id: epaine-1
+    passage: "Epaine"
+    volume: smith-2
+    pages: [36]
+    topics: [names]
+    says: >-
+      Epaine, "the fearful", is a surname of Persephone; Plutarch derives it
+      from a word that would make it "the praised goddess".
+    quotes:
+      - text: "that is, the fearful, a surname of Persephone."
+        page: 36
+      - text: "it might also be understood in a euphemistic sense as the praised goddess."
+        page: 36
+    names: [Epaine, Persephone]
+    note: "Refs: Hom. Il. ix. 457; Plut. de Aud. poet. p. 23."
+
+  - id: melitodes-1
+    passage: "Melitodes"
+    volume: smith-2
+    pages: [1039]
+    topics: [names]
+    says: >-
+      Melitodes, "sweet as honey", is a kind name used for Persephone in place
+      of a feared one.
+    quotes:
+      - text: "sweet as honey, occurs as a Euphemistic surname of Persephone."
+        page: 1039
+    names: [Persephone]
+    note: "Refs: Theocrit. xv. 94; Porphyr. Antr. Nymph. p. 261."
+
+  - id: sirenes-1
+    passage: "Sirenes"
+    volume: smith-3
+    pages: [852]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      The Sirens are said to have asked for their wings so that they could
+      search for Persephone; others say they got them as a punishment from
+      Demeter because they had not helped her.
+    quotes:
+      - text: "request, in order to be able to search after Persephone"
+        page: 852
+      - text: "as a punishment from Demeter for not"
+        page: 852
+    names: [Persephone, Demeter]
+    note: "The two accounts disagree on the wings (a third names Aphrodite). Refs: Ov. Met. v. 552; Hygin. Fab. 141; Eustath."
+
+  - id: theseus-1
+    passage: "Theseus"
+    volume: smith-3
+    pages: [1112]
+    topics: [myth, variant]
+    story: theseus-and-pirithous
+    says: >-
+      Theseus helped Peirithous in his attempt to carry Persephone off from
+      the lower world. Peirithous perished, and Theseus was held there until
+      Hercules set him free. Later writers turned the story into history: the
+      girl became Core, daughter of Aidoneus, a king of the Molossians.
+    quotes:
+      - text: "assisted Peirithous in his attempt to carry off Persephone from the lower world."
+        page: 1112
+      - text: "by making Peirithous attempt to carry off Core, the daughter of Aidoneus"
+        page: 1112
+    names: [Persephone, Core, Theseus, Peirithous, Aidoneus]
+    note: "Ref: Plut. Thes. 31. The article Aidoneus (smith-1, scan page 106) tells the later account at length."

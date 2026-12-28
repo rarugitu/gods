@@ -1,0 +1,238 @@
+god: greek/leto
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/leto --source homeric-hymns --content
+      text: 40 hits, all read in context; many are "son of Leto", Apollo
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "3.1–13"
+    volume: hesiod-hymns
+    pages: [381]
+    topics: [children, consorts]
+    says: >-
+      The gods tremble and spring up when Apollo comes into the house of Zeus.
+      Leto alone stays by the side of Zeus; she unstrings his bow, closes his
+      quiver, hangs his archery on a golden peg and leads him to a seat. Zeus
+      gives him nectar, and queenly Leto rejoices because she bore a mighty
+      son and an archer.
+    quotes:
+      - text: "But Leto alone stays by the side of Zeus who delights in thunder; and then she unstrings his bow, and closes his quiver"
+        page: 381
+      - text: "queenly Leto rejoices because she bare a mighty son and an archer"
+        page: 381
+    names: ["Leto", "queenly Leto", "Zeus", "Apollo"]
+
+  - id: hm2
+    passage: "3.14–18"
+    volume: hesiod-hymns
+    pages: [381]
+    topics: [children, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The singer greets blessed Leto, who bore glorious children, Apollo and
+      Artemis: her in Ortygia and him in rocky Delos, as she rested against
+      the Cynthian hill by a palm-tree by the streams of Inopus.
+    quotes:
+      - text: "Rejoice, blessed Leto, for you bare glorious children, the lord Apollo and Artemis who delights in arrows; her in Ortygia, and him in rocky Delos"
+        page: 381
+    names: ["blessed Leto", "Apollo", "Artemis", "Ortygia", "Delos"]
+
+  - id: hm3
+    passage: "3.30–50"
+    volume: hesiod-hymns
+    pages: [383, 385]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto went through many lands, from Crete, Athens and Aegina to Lemnos,
+      Ida and Chios, to find one that would make a home for her son. They
+      greatly trembled and feared, and none dared to receive him, until she
+      set foot on Delos.
+    quotes:
+      - text: "so far roamed Leto in travail with the god who shoots afar, to see if any land would be willing to make a dwelling for her son"
+        page: 383
+      - text: "Leto set foot on Delos"
+        page: 385
+    names: ["Leto", "queenly Leto", "Phoebus", "Delos"]
+
+  - id: hm4
+    passage: "3.51–60"
+    volume: hesiod-hymns
+    pages: [385]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      She asks Delos to be the home of her son Phoebus Apollo and to make him
+      a rich temple. No other will touch the island, for its soil is poor; but
+      with the temple all men will bring hecatombs and gather there.
+    quotes:
+      - text: "if you would be willing to be the abode of my son Phoebus Apollo and make him a rich temple"
+        page: 385
+      - text: "if you have the temple of far-shooting Apollo, all men will bring you hecatombs and gather here"
+        page: 385
+    names: ["Leto", "Delos", "Phoebus Apollo"]
+    note: >-
+      Leto speaks to the island.
+
+  - id: hm5
+    passage: "3.61–78"
+    volume: hesiod-hymns
+    pages: [385]
+    topics: [myth, parents]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Delos rejoices and answers Leto, most glorious daughter of great Coeus:
+      it would gladly receive the child, but fears that Apollo will be
+      haughty, scorn the rocky island and thrust it down into the sea.
+    quotes:
+      - text: "Leto, most glorious daughter of great Coeus, joyfully would I receive your child the far-shooting lord"
+        page: 385
+    names: ["Leto, most glorious daughter of great Coeus", "Delos", "Apollo"]
+
+  - id: hm6
+    passage: "3.79–90"
+    volume: hesiod-hymns
+    pages: [387]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Delos asks for a great oath that Apollo will build his first temple
+      there. Leto swears by Earth, wide Heaven and the water of Styx that
+      Phoebus shall have his altar and precinct there and honour the island
+      above all.
+    quotes:
+      - text: "And Leto sware the great oath of the gods"
+        page: 387
+      - text: "surely Phoebus shall have here his fragrant altar"
+        page: 387
+    names: ["Leto", "Delos", "Earth", "wide Heaven", "Styx", "Phoebus"]
+
+  - id: hm7
+    passage: "3.91–101"
+    volume: hesiod-hymns
+    pages: [387]
+    topics: [myth, appearance]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto was racked nine days and nine nights with pangs beyond wont. Dione,
+      Rhea, Ichnaea, Themis, Amphitrite and the other goddesses were with her,
+      save Hera. Eilithyia had not heard of it, for Hera kept her close
+      through envy, because Leto with the lovely tresses was to bear a
+      faultless and strong son.
+    quotes:
+      - text: "But Leto was racked nine days and nine nights with pangs beyond wont."
+        page: 387
+      - text: "because Leto with the lovely tresses was soon to bear a son faultless and strong"
+        page: 387
+    names: ["Leto with the lovely tresses", "Dione", "Rhea", "Ichnaea", "Themis", "Amphitrite", "Hera", "Eilithyia"]
+
+  - id: hm8
+    passage: "3.115–119"
+    volume: hesiod-hymns
+    pages: [389]
+    topics: [myth, symbols]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      When Eilithyia set foot on Delos, Leto cast her arms about a palm tree
+      and kneeled on the soft meadow, and the earth laughed for joy beneath.
+      The child leaped forth to the light, and all the goddesses raised a cry.
+    quotes:
+      - text: "so she cast"
+        page: 389
+      - text: "her arms about a palm tree and kneeled on the soft meadow while the earth laughed for joy beneath"
+        page: 389
+    names: ["Leto", "Eilithyia", "Delos"]
+    note: >-
+      The palm stands at the birth; the hymn does not call it a sign of Leto.
+
+  - id: hm9
+    passage: "3.123–126"
+    volume: hesiod-hymns
+    pages: [389]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto did not give Apollo her breast; Themis poured him nectar and
+      ambrosia. Leto was glad because she had borne a strong son and an
+      archer.
+    quotes:
+      - text: "Now Leto did not give Apollo, bearer of the golden blade, her breast"
+        page: 389
+      - text: "Leto was glad because she had borne a strong son and an archer"
+        page: 389
+    names: ["Leto", "Apollo", "Themis"]
+
+  - id: hm10
+    passage: "3.156–161"
+    volume: hesiod-hymns
+    pages: [391]
+    topics: [worship]
+    says: >-
+      The girls of Delos, hand-maidens of Apollo, praise Apollo first, and
+      also Leto and Artemis, and then sing of men and women of past days.
+    quotes:
+      - text: "when they have praised Apollo first, and also Leto and Artemis who delights in arrows"
+        page: 391
+    names: ["Leto", "Apollo", "Artemis"]
+
+  - id: hm11
+    passage: "3.201–206"
+    volume: hesiod-hymns
+    pages: [395]
+    topics: [appearance, children]
+    says: >-
+      Gold-tressed Leto and wise Zeus rejoice in their great hearts as they
+      watch their dear son Apollo playing his lyre among the gods.
+    quotes:
+      - text: "gold-tressed Leto and wise Zeus, rejoice in their great hearts as they watch their dear son playing among the undying gods"
+        page: 395
+    names: ["gold-tressed Leto", "wise Zeus", "Apollo"]
+
+  - id: hm12
+    passage: "27.18–22"
+    volume: hesiod-hymns
+    pages: [509]
+    topics: [children, appearance]
+    says: >-
+      The Muses and Graces sing how neat-ankled Leto bore children supreme
+      among the immortals in thought and in deed. The singer greets the
+      children of Zeus and rich-haired Leto.
+    quotes:
+      - text: "singing how neat-ankled Leto bare children supreme among the immortals both in thought and in deed"
+        page: 509
+    names: ["neat-ankled Leto", "rich-haired Leto", "Zeus"]
+
+silent:
+  - topic: names
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: domains
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: siblings
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Nothing on her own birth. That of her children is under children and
+      myth.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.

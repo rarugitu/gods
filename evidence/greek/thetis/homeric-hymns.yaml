@@ -1,0 +1,65 @@
+god: greek/thetis
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/thetis --source homeric-hymns --content
+      text: 1 hit, sure, read in context
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "3.316–321"
+    volume: hesiod-hymns
+    pages: [403]
+    topics: [myth, parents, siblings, appearance]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hera says that she threw her son Hephaestus, who was shrivelled of foot,
+      into the great sea, but silver-shod Thetis, the daughter of Nereus, took
+      him and cared for him with her sisters.
+    quotes:
+      - text: "silver-shod Thetis the daughter of Nereus took and cared for him with her sisters: would that she had done other service to the blessed gods"
+        page: 403
+    names: ["silver-shod Thetis", "Nereus", "Hephaestus", "Hera"]
+    note: >-
+      Hera speaks (3.309–311).
+
+silent:
+  - topic: names
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: domains
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.

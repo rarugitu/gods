@@ -1,0 +1,140 @@
+god: greek/cronos
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/cronos --source iliad --content text: 107 hits, all read in context"
+  - how: "The hits outside the phrase \"son of Cronos\" were read with their scene. The hits inside it were read one by one in a window of a line or two: one son means Zeus each time, and once the \"sons\" are Zeus and Poseidon (13.345). \"Daughter of great Cronos\" is Hera (5.721, 8.383, 14.194, 14.243)"
+  - how: "Scenes read whole: 4.50–72; 8.453–483; 13.345–360; 14.188–351; 15.184–235"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b4-58
+    passage: "4.57–61"
+    volume: iliad-1
+    pages: [183]
+    topics: [children, names]
+    says: >-
+      Hera says that she is of the same stock as Zeus: crooked-counselling
+      Cronos begot her as the most honoured of his daughters, for she is the
+      eldest and is called the wife of Zeus.
+    quotes:
+      - text: "my birth is from the stock whence is thine own"
+        page: 183
+      - text: "Cronos begat me as the most honoured of his daughters in twofold wise, for that I am eldest, and am called thy wife"
+        page: 183
+    names: ["Cronos"]
+    note: "Hera speaks to Zeus. The by-name is printed \"crooked-counselling\", cut at a line end; it stands before the name of Cronos whenever Zeus is \"the son of crooked-counselling Cronos\" (2.205 and often)."
+  - id: b8-478
+    passage: "8.478–481"
+    volume: iliad-1
+    pages: [399, 401]
+    topics: [other]
+    says: >-
+      Zeus speaks of the nethermost bounds of earth and sea, where Iapetus and
+      Cronos abide. They have no joy in the rays of Helios Hyperion nor in any
+      breeze; deep Tartarus is round about them.
+    quotes:
+      - text: "the nethermost bounds of earth and sea, where abide Iapetus and Cronos, and have"
+        page: 399
+      - text: "joy neither in the rays of Helios Hyperion nor in any breeze, but deep Tartarus is round about them"
+        page: 401
+    names: ["Iapetus", "Cronos", "Tartarus"]
+    note: "Zeus speaks to Hera: he would not care for her anger even if she went there."
+  - id: b13-345
+    passage: "13.345–355"
+    volume: iliad-2
+    pages: [39]
+    topics: [children]
+    says: >-
+      Zeus and Poseidon are the two mighty sons of Cronos. They are of one
+      stock and one parentage, but Zeus is the elder and the wiser.
+    quotes:
+      - text: "Thus were the two mighty sons of Cronos, divided in purpose"
+        page: 39
+      - text: "Both the twain verily were of one stock and of one parentage, but Zeus was the elder born and the wiser"
+        page: 39
+    names: ["sons of Cronos"]
+  - id: b14-200
+    passage: "14.200–204"
+    volume: iliad-2
+    pages: [91]
+    topics: [myth, children]
+    story: titanomachy
+    says: >-
+      When Zeus thrust Cronos down to dwell beneath the earth and the
+      unresting sea, Oceanus and Tethys took Hera from Rhea and brought her up
+      in their halls.
+    quotes:
+      - text: "when they had taken me from Rhea, what time Zeus, whose voice is borne afar, thrust Cronos down to dwell beneath earth and the unresting sea"
+        page: 91
+    names: ["Cronos", "Rhea", "Zeus", "Oceanus", "Tethys"]
+    note: "Hera tells it to Aphrodite, who has just called her \"daughter of great Cronos\" (14.194). It is part of her pretext for a journey."
+  - id: b14-271
+    passage: "14.271–279"
+    volume: iliad-2
+    pages: [97]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      Sleep asks Hera to swear by the water of Styx, with the gods that are
+      below with Cronos as witnesses. She swears, and calls by name on all the
+      gods below Tartarus that are called Titans.
+    quotes:
+      - text: "even the gods that are below with Cronos"
+        page: 97
+      - text: "invoked by name all the gods below Tartarus, that are called Titans"
+        page: 97
+    names: ["Cronos", "Titans", "Tartarus"]
+  - id: b15-187
+    passage: "15.187–193"
+    volume: iliad-2
+    pages: [131]
+    topics: [myth, children, consorts]
+    story: division-of-the-world
+    says: >-
+      Poseidon says that Zeus, he himself and Hades are three brothers,
+      begotten of Cronos and born of Rhea. Everything was divided in three by
+      lot: Poseidon got the sea, Hades the murky darkness, Zeus the broad
+      heaven.
+    quotes:
+      - text: "For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades"
+        page: 131
+      - text: "when the lots were shaken, won for my portion the grey sea"
+        page: 131
+    names: ["Cronos", "Rhea", "Zeus", "Hades"]
+    note: "Poseidon speaks to Iris. The passage does not say that Cronos ruled before them."
+  - id: b15-224
+    passage: "15.221–228"
+    volume: iliad-2
+    pages: [133]
+    topics: [other]
+    says: >-
+      Zeus says that if Poseidon had not given way, their strife would have
+      been heard even by the gods that are in the world below with Cronos.
+    quotes:
+      - text: "else verily had others too heard of our strife, even the gods that are in the world below with Cronos"
+        page: 133
+    names: ["Cronos"]
+    note: "Zeus speaks to Apollo."
+
+silent:
+  - topic: domains
+    how: "No hit says what is ruled or cared for."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

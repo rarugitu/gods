@@ -1,0 +1,162 @@
+god: greek/eos
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/eos --source hyginus --content
+      text: 11 hits, all read in context (Aurora)
+  - how: >-
+      "Eous" (fable 183) is a horse of the Sun. Memnon was looked for:
+      fable 112 and fable 223 name him without a mother
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+coverage: full
+unread: ""
+
+passages:
+  - id: g11a
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      From Hyperion and Thia: the Sun, the Moon and Aurora.
+    quotes:
+      - text: "Ex Hyperione et Thia: Sol Luna Aurora"
+        page: 73
+    names: [Hyperione, Thia, Sol, Luna, Aurora]
+    note: ""
+
+  - id: g11b
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [children, consorts]
+    says: >-
+      From Astraeus and Aurora the winds Zephyrus, Boreas, Notus and
+      Favonius.
+    quotes:
+      - text: "Ex Astraeo et Aurora: Zephyrus Boreas Notus Favonius"
+        page: 73
+    names: [Astraeo, Aurora, Zephyrus, Boreas, Notus, Favonius]
+    note: >-
+      That they are winds is the harvester's word; the line gives the
+      names only.
+
+  - id: f189a
+    work: fabulae
+    passage: "189 p. 120"
+    volume: hyginus
+    pages: [182]
+    topics: [myth, consorts]
+    story: cephalus-and-procris
+    says: >-
+      Cephalus and Procris loved each other and had sworn to lie with
+      no one else. When Cephalus went out to hunt at dawn, Aurora, the
+      wife of Tithonus, fell in love with him and asked him to lie
+      with her. He refused because of his promise. Aurora said: "I do
+      not want you to break your word unless she has broken hers
+      first."
+    quotes:
+      - text: "coniunx eum adamavit petitque ab eo concubitum"
+        page: 182
+      - text: "tunc Aurora ait: ^nolo ut fallas fidem, nisi illa prior fefellerìf"
+        page: 182
+    names: [Procris, Cephalus, Aurora, Tithoni]
+    note: >-
+      "Aurora Tithoni" goes before the first quote (stored "Aurora
+      Tit|h|oni").
+
+  - id: f189b
+    work: fabulae
+    passage: "189 p. 120"
+    volume: hyginus
+    pages: [182]
+    topics: [myth]
+    story: cephalus-and-procris
+    says: >-
+      Aurora changed Cephalus into the shape of a stranger and gave
+      him splendid gifts for Procris. He won her with them, and Aurora
+      took the stranger's shape from him. Procris saw that Aurora had
+      deceived her and fled to Crete, where Diana was hunting.
+    quotes:
+      - text: "in hospitis figuram atque dat munera speciosa quae Procri deferret"
+        page: 182
+      - text: "sensit se ab Aurora deceptam et inde profiigit in Cretam insulam"
+        page: 182
+    names: [Cephalus, Procri, Aurora, Cretam, Diana]
+    note: ""
+
+  - id: f189c
+    work: fabulae
+    passage: "189 p. 121"
+    volume: hyginus
+    pages: [183]
+    topics: [myth]
+    story: cephalus-and-procris
+    says: >-
+      Reconciled with Cephalus, Procris still feared Aurora. She
+      followed him in the morning to watch him and hid in the bushes;
+      he saw them move, threw the spear that never misses and killed
+      her.
+    quotes:
+      - text: "timens Àuroram matatìno tempore secuta eum, ut observaret"
+        page: 183
+    names: [Procrin, Auroram, Cephalus]
+    note: ""
+
+  - id: f270
+    work: fabulae
+    passage: "270 p. 145"
+    volume: hyginus
+    pages: [207]
+    topics: [consorts]
+    says: >-
+      In the list of the most beautiful men: Cephalus, son of Pandion,
+      whom Aurora loved, and Tithonus, son of Laomedon, the husband of
+      Aurora.
+    quotes:
+      - text: "Cephalus Pandionis filius quem Aurora amavit"
+        page: 207
+      - text: "Tithonus Laomedontis filius Aurorae coniunx"
+        page: 207
+    names: [Cephalus, Aurora, Tithonus, Laomedontis, Aurorae]
+    note: >-
+      Cephalus is a son of Pandion here, of Deion in fable 189.
+      Nothing is said of the old age of Tithonus.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name; the Greek name is not printed.
+  - topic: domains
+    how: >-
+      No hit says it; she comes "in the morning time" (f189a).
+  - topic: symbols
+    how: >-
+      No hit.
+  - topic: birth
+    how: >-
+      No hit beyond the parents.
+  - topic: worship
+    how: >-
+      No hit.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

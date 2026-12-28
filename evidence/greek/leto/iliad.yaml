@@ -1,0 +1,163 @@
+god: greek/leto
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/leto --source iliad --content text: 12 hits, all read in context"
+  - how: "Scenes read whole: 1.1–42; 5.431–453; 14.313–328; 20.31–75; 21.468–513; 24.599–609"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-8
+    passage: "1.8–9"
+    volume: iliad-1
+    pages: [29]
+    topics: [children, consorts]
+    says: >-
+      The son of Leto and Zeus sets Achilles and Agamemnon against each other:
+      in his anger he sends a pestilence on the host.
+    quotes:
+      - text: "Who then of the gods was it that brought these"
+        page: 29
+      - text: "The son of Leto and"
+        page: 29
+      - text: "for he in wrath against the king roused"
+        page: 29
+    names: ["Leto"]
+    note: "The page is damaged at the left edge (\"eus\" for Zeus). The god is Apollo, named at 1.14 on the same page."
+  - id: b1-36
+    passage: "1.35–36"
+    volume: iliad-1
+    pages: [31]
+    topics: [children, appearance]
+    says: >-
+      Fair-haired Leto is the mother of Apollo.
+    quotes:
+      - text: "pray to the prince, Apollo"
+        page: 31
+      - text: "haired Leto bare"
+        page: 31
+    names: ["fair-haired Leto"]
+    note: "The sentence reads \"Apollo, whom fair-haired Leto bare\"; a stray sign stands inside \"fair-haired\" in the stored text. Achilles' horse says the same of the god who slew Patroclus (19.413, iliad-2 scan page 377)."
+  - id: b5-445
+    passage: "5.445–448"
+    volume: iliad-1
+    pages: [253]
+    topics: [myth, worship]
+    story: rescue-of-aeneas
+    says: >-
+      Apollo sets the wounded Aeneas down in sacred Pergamus, where his temple
+      stands. There, in the great sanctuary, Leto and the archer Artemis heal
+      him and glorify him.
+    quotes:
+      - text: "There Leto and the archer Artemis healed him in the great sanctuary, and glorified him"
+        page: 253
+    names: ["Leto", "Artemis"]
+  - id: b14-326
+    passage: "14.313–328"
+    volume: iliad-2
+    pages: [101]
+    topics: [consorts, names]
+    says: >-
+      Zeus tells Hera that no desire for a goddess or a mortal woman ever
+      overcame him like this, not even for glorious Leto; he names her last
+      among those he loved, after Demeter.
+    quotes:
+      - text: "nor of Demeter, the fair-tressed queen; nor of glorious Leto; nay, nor yet of thine own self"
+        page: 101
+    names: ["glorious Leto"]
+    note: "Zeus speaks."
+  - id: b20-38
+    passage: "20.38–40"
+    volume: iliad-2
+    pages: [383]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      When the gods take sides, Leto goes to the Trojans with Ares, Phoebus,
+      Artemis, Xanthus and Aphrodite.
+    quotes:
+      - text: "the Trojans went Ares, of the flashing helm, and with him Phoebus, of the unshorn locks, and Artemis, the archer, and Leto and Xanthus"
+        page: 383
+    names: ["Leto"]
+  - id: b20-72
+    passage: "20.72–73"
+    volume: iliad-2
+    pages: [385, 387]
+    topics: [myth]
+    story: battle-of-the-gods
+    says: >-
+      In the battle of the gods the strong helper Hermes stands forth against
+      Leto.
+    quotes:
+      - text: "against Leto stood forth the"
+        page: 385
+      - text: "strong helper"
+        page: 387
+    names: ["Leto", "Hermes"]
+  - id: b21-497
+    passage: "21.497–501"
+    volume: iliad-2
+    pages: [455]
+    topics: [myth, consorts]
+    story: battle-of-the-gods
+    says: >-
+      The messenger god tells Leto that he will not fight her: it is hard to
+      exchange blows with the wives of Zeus. She may boast among the gods that
+      she beat him by her strength.
+    quotes:
+      - text: "to bandy blows with the wives of Zeus"
+        page: 455
+      - text: "nay, with a right ready heart boast thou among the immortal gods that thou didst vanquish me with thy great might"
+        page: 455
+    names: ["Leto", "the wives of Zeus"]
+    note: "The speaker's name, Argeiphontes, is damaged in the stored text; at 20.72 Leto's opponent is Hermes."
+  - id: b21-502
+    passage: "21.502–504"
+    volume: iliad-2
+    pages: [455]
+    topics: [myth, children]
+    story: battle-of-the-gods
+    says: >-
+      Leto picks up the bow and the arrows of her daughter Artemis, which lay
+      scattered in the dust, and goes back with them.
+    quotes:
+      - text: "Leto gathered up the curved bow and the arrows that had fallen hither and thither amid the whirl of dust"
+        page: 455
+    names: ["Leto"]
+    note: "Artemis, beaten by Hera, had fled weeping and left them (21.489–496, same page)."
+  - id: b24-602
+    passage: "24.602–609"
+    volume: iliad-2
+    pages: [617]
+    topics: [myth, children]
+    story: niobe
+    says: >-
+      Niobe compared herself with fair-cheeked Leto: the goddess had borne
+      only two children, she herself many. So the two killed all of Niobe's:
+      Apollo her six sons with his silver bow, the archer Artemis her six
+      daughters.
+    quotes:
+      - text: "for that Niobe had matched her with fair-cheeked Leto, saying that the goddess had borne but twain, while herself was mother to many"
+        page: 617
+      - text: "wherefore they, for all they were but twain, destroyed them all"
+        page: 617
+    names: ["fair-cheeked Leto", "Apollo", "Artemis"]
+    note: "Achilles tells it to Priam."
+
+silent:
+  - topic: domains
+    how: "No hit says what is ruled or cared for."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: festivals
+    how: "No hit names a festival."

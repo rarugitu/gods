@@ -1,0 +1,118 @@
+god: greek/gaia
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/gaia --source iliad --content text: 44 hits, all read in context"
+  - how: "The hits are nearly all by-names of Poseidon; each was looked at"
+  - how: "\"earth\" with a small letter was searched in oaths and beside \"bare\", \"bore\" and \"divine\"; it was not read at every place"
+  - how: "Scenes read whole: 2.546–551; 3.97–123; 3.264–291; 14.342–351; 15.34–46; 19.249–265"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-546
+    passage: "2.546–551"
+    volume: iliad-1
+    pages: [117]
+    topics: [children, myth]
+    story: erechtheus
+    says: >-
+      The people of Athens are the people of Erechtheus. The earth, the giver
+      of grain, bore him; Athene fostered him and settled him in her own rich
+      sanctuary in Athens.
+    quotes:
+      - text: "the land of great-hearted Erechtheus, whom of old Athene, daughter of Zeus, fostered, when the earth, the giver of grain, had borne him"
+        page: 117
+    names: ["the earth"]
+    note: "Printed with a small letter; the earth is not called a goddess here."
+  - id: b3-103
+    passage: "3.103–104"
+    volume: iliad-1
+    pages: [151]
+    topics: [worship]
+    says: >-
+      Menelaus asks for two lambs for the oath before the duel, a white ram
+      and a black ewe, for Earth and Sun, and another for Zeus.
+    quotes:
+      - text: "Bring ye two lambs, a white ram and a black ewe, for Earth and Sun, and for Zeus we will bring another"
+        page: 151
+    names: ["Earth", "Sun", "Zeus"]
+    note: "Menelaus speaks (\"good at the war-cry\", 3.96–97; at 3.98 he speaks of \"my quarrel and Alexander's beginning thereof\"). The text does not say in words which lamb is for which."
+  - id: b3-276
+    passage: "3.276–280"
+    volume: iliad-1
+    pages: [163]
+    topics: [worship]
+    says: >-
+      Agamemnon prays to Zeus, the Sun, the rivers, the earth and those who
+      punish perjurers in the world below, and asks them to be witnesses and
+      to watch over the oaths.
+    quotes:
+      - text: "and ye rivers and thou earth, and ye that in the world below take vengeance on men"
+        page: 163
+      - text: "be ye witnesses, and watch over the oaths of faith"
+        page: 163
+    names: ["thou earth"]
+    note: "\"earth\" has a small letter here."
+  - id: b14-346
+    passage: "14.346–349"
+    volume: iliad-2
+    pages: [103]
+    topics: [other]
+    says: >-
+      When Zeus takes Hera in his arms on Ida, the divine earth beneath them
+      makes fresh grass grow, and dewy lotus, crocus and thick, soft hyacinth.
+    quotes:
+      - text: "beneath them the divine earth made fresh-sprung grass to grow, and dewy lotus, and crocus, and hyacinth, thick and soft"
+        page: 103
+    names: ["the divine earth"]
+    note: "Printed with a small letter; it may be the ground and not the goddess."
+  - id: b15-36
+    passage: "15.36–38"
+    volume: iliad-2
+    pages: [119]
+    topics: [other]
+    says: >-
+      Hera swears an oath to Zeus with Earth, the broad Heaven above and the
+      down-flowing water of Styx as witnesses. The Styx is the greatest and
+      most dread oath for the gods.
+    quotes:
+      - text: "Hereto now be Earth my witness and the broad Heaven above, and the down-flowing water of Styx, which is the greatest and most dread oath for the blessed gods"
+        page: 119
+    names: ["Earth", "Heaven", "Styx"]
+  - id: b19-258
+    passage: "19.258–265"
+    volume: iliad-2
+    pages: [365, 367]
+    topics: [worship]
+    says: >-
+      Agamemnon swears over a boar that he never laid hand on Briseis. He
+      calls as witnesses Zeus first, then Earth and Sun and the Erinyes, who
+      take vengeance under the earth on those who swear falsely.
+    quotes:
+      - text: "Be Zeus my witness first, highest and best of gods, and Earth and Sun, and the Erinyes"
+        page: 365
+    names: ["Earth", "Sun", "Zeus", "Erinyes"]
+
+silent:
+  - topic: names
+    how: "No hit gives a by-name or explains the name."
+  - topic: domains
+    how: "No hit says what is ruled or cared for."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

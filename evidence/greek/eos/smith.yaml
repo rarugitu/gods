@@ -1,0 +1,322 @@
+god: greek/eos
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/eos --source smith: 55 sure hits and 15 to read"
+  - how: "The article EOS was read whole (smith-2, scan page 35), and the articles Memnon, Tithonus, Cephalus, Astraeus, Pegasus and Ganymedes as far as they speak of her"
+  - how: "The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: her
+  children under their own articles (Emathion, Hesperus, Phosphorus,
+  Zephyrus), the surname Pallantias, a statue group at Olympia in the life of
+  Lycius, and the Latin name Aurora, which is also a common word.
+
+passages:
+  - id: eos-1
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [domains, names, parents, siblings]
+    says: >-
+      Eos, in Latin Aurora, is the goddess of the red of morning, who brings
+      up the light of day from the east. She is a daughter of Hyperion and
+      Theia or Euryphaessa, and a sister of Helios and Selene.
+    quotes:
+      - text: "in Latin Aurora, the goddess of the morning red, who brings up the light of day from the east. She was a daughter of Hyperion and Theia or Euryphassa, and a sister of Helios and Selene."
+        page: 35
+    names: [Aurora, Hyperion, Theia, Helios, Selene]
+    note: "Refs: Hes. Theog. 371, &c.; Hom. Hymn. in Sol. ii."
+
+  - id: eos-2
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [parents, variant]
+    says: >-
+      Ovid calls her a daughter of Pallas.
+    quotes:
+      - text: "calls her a daughter of Pallas."
+        page: 35
+    names: [Pallas]
+    note: "Disagrees with eos-1. Refs: Ov. Met. ix. 420, Fast. iv. 372."
+
+  - id: eos-3
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [symbols, domains]
+    says: >-
+      At the end of the night she rises from the bed of her beloved Tithonus
+      and drives up from the river Oceanus to heaven, in a chariot drawn by
+      the swift horses Lampus and Phaeton, to tell gods and mortals that the
+      light of the sun is coming.
+    quotes:
+      - text: "she rose from the couch of her beloved Tithonus, and on a chariot drawn by the swift horses Lampus and Phaeton she ascended up to heaven from the river Oceanus, to announce the coming light of the sun"
+        page: 35
+    names: [Tithonus, Lampus, Phaeton, Oceanus]
+    note: "Refs: Od. v. 1, &c., xxiii. 244; Virg. Aen. iv. 129, Georg. i. 446; Hom. Hymn. in Merc. 185; Theocrit. ii. 148, xiii. 11."
+
+  - id: eos-4
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [domains, names]
+    says: >-
+      In Homer she does not only announce Helios but goes with him all day
+      until the evening. The tragic poets make her one with Hemera, the day,
+      of whom the same tales are later told.
+    quotes:
+      - text: "not only announces the coming Helios, but accompanies him throughout the day, and her career is not complete till the evening"
+        page: 35
+      - text: "completely identify her with Hemera"
+        page: 35
+    names: [Helios, Hemera]
+    note: "Refs: Od. v. 390, x. 144; Paus. i. 3. § 1, iii. 18. § 7."
+
+  - id: eos-5
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [myth, consorts]
+    story: orion
+    says: >-
+      She carried off Orion, but the gods were angry with her for it, until
+      Artemis killed him with a gentle arrow. Apollodorus says that she took
+      him to Delos and that Aphrodite kept driving her on.
+    quotes:
+      - text: "carried away Orion, but the gods were angry at her for it, until Artemis with a gentle arrow killed him."
+        page: 35
+      - text: "carried Orion to Delos, and was ever stimulated by Aphrodite."
+        page: 35
+    names: [Orion, Artemis, Aphrodite]
+    note: "Refs: Od. v. 121; Apollod. i. 4. § 4."
+
+  - id: eos-6
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [myth]
+    story: eos-and-cleitus
+    says: >-
+      She carried Cleitus, son of Mantius, off to the home of the immortal
+      gods because of his beauty.
+    quotes:
+      - text: "was carried by Eos to the seats of the immortal gods"
+        page: 35
+    names: [Cleitus, Eos, Mantius]
+    note: "Ref: Od. xv. 250."
+
+  - id: eos-7
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [myth, consorts, children]
+    story: tithonus
+    says: >-
+      She took Tithonus in the same way, and bore him Emathion and Memnon. She
+      asked Zeus to make him immortal but forgot to ask for eternal youth.
+      While he was young she lived with him at the end of the earth by
+      Oceanus.
+    quotes:
+      - text: "to make -him immortal, but forgot to request him to add eternal youth. So long as he was young and beautiful, she lived with him at the end of the earth, on the banks of Oceanus"
+        page: 35
+    names: [Tithonus, Emathion, Memnon, Zeus, Oceanus]
+    note: "The stray mark before \"him\" is in the stored text. Refs: Hom. Hymn. in Ven. 218, &c.; Horat. Carm. i. 22. 8, ii. 16. 30; Apollod. iii. 12. § 4; Hes. Theog. 984."
+
+  - id: eos-8
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [myth]
+    story: tithonus
+    says: >-
+      When he grew old she nursed him, until his voice was gone and his body
+      had dried up. Then she locked it in her chamber, or turned it into a
+      cricket.
+    quotes:
+      - text: "when he grew old, she nursed him, until at length his voice disappeared and his body became quite dry. She then locked the body up in her chamber, or metamorphosed it into a cricket."
+        page: 35
+    names: [Tithonus]
+    note: "Refs as for eos-7, with Serv. ad Virg. Georg. i. 447, iii. 328, Aen. iv. 585."
+
+  - id: tithonus-1
+    passage: "Tithonus"
+    volume: smith-3
+    pages: [1169]
+    topics: [names, consorts]
+    says: >-
+      From him a worn-out old man was called "a Tithonus" in a saying.
+    quotes:
+      - text: "in his old age, whence an old decrepit man was proverbially called Tithonus."
+        page: 1169
+    names: [Tithonus]
+    note: "He is a son of Laomedon and brother of Priam; others make him a brother of Laomedon, or a son of Cephalus and Eos (scan page 1168; Apollod. iii. 14. § 3)."
+
+  - id: eos-9
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [myth, children]
+    story: memnon
+    says: >-
+      When her son Memnon was going to fight Achilles she asked Hephaestus to
+      give her arms for him. When he was killed her tears fell as morning dew.
+    quotes:
+      - text: "she asked Hephaestus to give her arms for him, and when Memnon was killed, her tears fell down in the form of morning dew."
+        page: 35
+    names: [Memnon, Achilles, Hephaestus]
+    note: "Ref: Virg. Aen. viii. 384."
+
+  - id: memnon-1
+    passage: "Memnon"
+    volume: smith-2
+    pages: [1042]
+    topics: [myth]
+    story: memnon
+    says: >-
+      She begged Zeus to make her dead son immortal and carried his body from
+      the field. She wept for him every morning, and the dewdrops of the
+      morning are her tears.
+    quotes:
+      - text: "Eos prayed to Zeus to grant her son immortality, and removed his body from the field of battle. She wept for him every morning; and the dew-drops which appear in the morning are the tears of Eos."
+        page: 1042
+    names: [Eos, Zeus, Memnon]
+    note: "Refs: Serv. ad Aen. i. 493; Ov. Met. xiii. 622."
+
+  - id: memnon-2
+    passage: "Memnon"
+    volume: smith-2
+    pages: [1042]
+    topics: [myth, variant]
+    story: memnon
+    says: >-
+      In Ovid she asked Zeus for an honour for her son to comfort her. He made
+      birds in two swarms fight over the pyre until some of them fell upon the
+      ashes. They came back to the grave every year and were called
+      Memnonides.
+    quotes:
+      - text: "to confer an honour on her son, to console her for his loss. He accordingly caused a number of birds, divided into two swarms, to fight in the air over the funeral sacrifice until a portion of them fell down upon the ashes"
+        page: 1042
+    names: [Eos, Zeus, Memnon]
+    note: "Disagrees with the account just before it, in which the birds are his companions, changed by the gods (Serv. ad Aen. i. 755). Refs: Ov. Met. xiii. 576, &c.; Paus. x. 31. § 2 for the yearly visit."
+
+  - id: memnon-3
+    passage: "Memnon"
+    volume: smith-2
+    pages: [1042]
+    topics: [other]
+    says: >-
+      When the Greeks came to know Egypt they took the great statue near
+      Thebes, which gave out a sound like a breaking string when the first
+      rays of the sun met it, for the son of Eos.
+    quotes:
+      - text: "they looked upon that statue as representing the son of Eos"
+        page: 1042
+    names: [Eos, Memnon]
+    note: "The Greeks knew that the Egyptians called the statue Amenophis. Ref: Paus. i. 42. § 2."
+
+  - id: eos-10
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [children, consorts]
+    says: >-
+      By Astraeus she is the mother of the winds Zephyrus, Boreas and Notus,
+      of Heosphorus, the morning star, and of the other stars.
+    quotes:
+      - text: "Eos became the mother of Zephyrus, Boreas, Notus, Heosphorus, and the other stars."
+        page: 35
+    names: [Astraeus, Eos, Zephyrus, Boreas, Notus, Heosphorus]
+    note: "Ref: Hes. Theog. 378. The article Astraeus (smith-1, scan page 407) calls Eosphorus the morning star; the article Hesperus (smith-2, scan page 458) gives the evening star the same parents."
+
+  - id: eos-11
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [myth, consorts, children]
+    story: cephalus-and-procris
+    says: >-
+      She carried Cephalus off from the top of Mount Hymettus to Syria and had
+      a son by him, Phaeton or Tithonus. Later she gave him back to his wife
+      Procris.
+    quotes:
+      - text: "from the summit of mount Hymettus to Syria, and by him she became the mother of Phaeton or Tithonus, the father of Phaeton; but afterwards she restored her beloved to his wife Procris."
+        page: 35
+    names: [Cephalus, Phaeton, Tithonus, Procris]
+    note: "The writers disagree on the son. Refs: Hes. Theog. 984; Apollod. iii. 14. § 3; Paus. i. 3. § 1; Ov. Met. vii. 703, &c.; Hygin. Fab. 189."
+
+  - id: cephalus-1
+    passage: "Cephalus"
+    volume: smith-1
+    pages: [685]
+    topics: [myth, variant]
+    story: cephalus-and-procris
+    says: >-
+      By another account Cephalus refused her because he and Procris had
+      promised to be faithful to each other. Eos told him to test his wife
+      first, changed him into a stranger and gave him rich presents to tempt
+      her, and Procris broke her word.
+    quotes:
+      - text: "The goddess then bade him not break his vow until Procris had broken hers, but advised him to try her fidelity. She then metamorphosed him into a stranger, and gave him rich presents with which he was to tempt Procris."
+        page: 685
+    names: [Procris, Cephalus]
+    note: "\"The goddess\" is Eos. Disagrees with eos-11. Ref: Hygin. Fab. 189."
+
+  - id: pegasus-1
+    passage: "Pegasus"
+    volume: smith-3
+    pages: [177]
+    topics: [symbols]
+    says: >-
+      Later writers call Pegasus the horse of Eos.
+    quotes:
+      - text: "later writers describe him as the horse of Eos"
+        page: 177
+    names: [Pegasus, Eos]
+    note: "Older poets make him the thundering horse of Zeus. Refs: Schol. ad Hom. Il. vi. 155; Tzetz. ad Lyc. 17."
+
+  - id: ganymedes-1
+    passage: "Ganymedes"
+    volume: smith-2
+    pages: [244]
+    topics: [myth, variant]
+    story: ganymede
+    says: >-
+      By one tradition it was Eos who carried off Ganymedes.
+    quotes:
+      - text: "stated that he was carried off by Eos."
+        page: 244
+    names: [Eos]
+    note: "\"He\" is Ganymedes. Disagrees with the usual tale, in which Zeus takes him. Ref: Schol. ad Apollon. Rhod. iii. 115."
+
+  - id: eos-12
+    passage: "Eos"
+    volume: smith-2
+    pages: [35]
+    topics: [appearance]
+    says: >-
+      At Athens she was shown on the gable of the king's stoa carrying off
+      Cephalus, and so too on the throne of Apollo at Amyclae; at Olympia she
+      was shown begging Zeus for Memnon. In the works that survive she has
+      wings, or drives a chariot with four horses.
+    quotes:
+      - text: "she was represented in the act of praying to Zeus for Memnon."
+        page: 35
+      - text: "she appears as a winged goddess or in a chariot drawn by four horses."
+        page: 35
+    names: [Zeus, Memnon]
+    note: "Refs: Paus. i. 3. § 1, iii. 18. § 7, v. 22. § 2. The article Cephalus (smith-1, scan page 685) says that the first two showed Hemera, not Eos."
+
+silent:
+  - topic: worship
+    how: "No article read names a temple, altar or sacrifice of Eos."
+  - topic: festivals
+    how: "No article read names a festival of Eos."

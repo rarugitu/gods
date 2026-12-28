@@ -1,0 +1,246 @@
+god: greek/persephone
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/persephone --source hyginus
+      --content text: 15 hits, all read in context
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+  - how: >-
+      The apparatus was not harvested; two of the hits are a chapter
+      heading and a number of the editor
+coverage: full
+unread: ""
+
+passages:
+  - id: g12
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [parents]
+    says: >-
+      From Jupiter and Ceres, Proserpina.
+    quotes:
+      - text: "ex love et Cerere Proserpina"
+        page: 74
+    names: [Iove, Cerere, Proserpina]
+    note: ""
+
+  - id: f155
+    work: fabulae
+    passage: "155 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [children, consorts]
+    says: >-
+      The list of the sons of Jupiter begins with Liber by Proserpina,
+      whom the Titans tore apart. A second Liber is the son of Semele.
+    quotes:
+      - text: "Liber ex Proserpina quem Titanes carpserunt"
+        page: 75
+    names: [Liber, Proserpina, Titanes, Semele]
+    note: >-
+      That Proserpina is Jupiter's own daughter stands in the
+      genealogies (g12), not here. Fable 167 (f167) joins the two
+      Libers into one born twice.
+
+  - id: f167
+    work: fabulae
+    passage: "167 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [children, myth]
+    story: zagreus
+    says: >-
+      Liber, son of Jupiter and Proserpina, was torn apart by the
+      Titans; Jupiter gave his crushed heart to Semele in a drink, and
+      she became pregnant from it.
+    quotes:
+      - text: "Liber lovis et Proserpinae filius a Titanis est distractus, cuius"
+        page: 82
+    names: [Liber, Iovis, Proserpinae, Titanis, Semelae]
+    note: >-
+      The apparatus says that one scholar (Bursian) rejected the whole
+      chapter.
+
+  - id: f146a
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [consorts, parents, myth]
+    story: abduction-of-persephone
+    says: >-
+      Pluto asked Jupiter for Proserpina, his daughter by Ceres, as
+      his wife. Jupiter said that Ceres would not bear her daughter to
+      be in gloomy Tartarus, but told him to carry her off while she
+      gathered flowers on Mount Etna in Sicily.
+    quotes:
+      - text: "Pluton petit ab love Proserpinam filiam eius et Cereris in coniugium"
+        page: 82
+      - text: "lovis negavit Cererem passuram ut filia sua in tartaro tenebricoso sit"
+        page: 82
+      - text: "eam flores legentem in monte Aetna, qui est in Sicilia"
+        page: 82
+    names: [Pluton, Iove, Iovis, Proserpinam, Cereris, Cererem, Aetna, Sicilia]
+    note: >-
+      The heading "Proserpina" is supplied.
+
+  - id: f146b
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      While Proserpina gathered flowers there with Venus, Diana and
+      Minerva, Pluto came with a four-horse chariot and seized her.
+    quotes:
+      - text: "Proserpina dum flores cum Venere et Diana et Minerva legit, Pluton quadrigis venit"
+        page: 82
+    names: [Proserpina, Venere, Diana, Minerva, Pluton]
+    note: >-
+      The words "et eam rapuit" follow, broken by the line number.
+
+  - id: f146c
+    work: fabulae
+    passage: "146 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth, variant]
+    story: abduction-of-persephone
+    says: >-
+      Afterwards Ceres obtained from Jupiter that Proserpina should be
+      half of the year with her and half with Pluto.
+    quotes:
+      - text: "quod postea Ceres ab love impetravit, ut dimidia parte anni apud se, dimidia apud Plutonem esset"
+        page: 82
+    names: [Ceres, Iove, Plutonem]
+    note: >-
+      Variant: half the year, against the third part of the year in
+      Apollodorus. No pomegranate is mentioned.
+
+  - id: f147
+    work: fabulae
+    passage: "147 p. 21"
+    volume: hyginus
+    pages: [83]
+    topics: [myth]
+    story: triptolemus
+    says: >-
+      Ceres, looking for her daughter Proserpina, came to King
+      Eleusinus and offered herself as nurse to his son Triptolemus.
+    quotes:
+      - text: "Cum Ceres Proserpinam filiam suam quaereret devenit ad Eleusinum regem"
+        page: 83
+    names: [Ceres, Proserpinam, Eleusinum, Triptolemum]
+    note: >-
+      The rest of the fable is about Triptolemus and does not name
+      her.
+
+  - id: f141
+    work: fabulae
+    passage: "141 p. 22"
+    volume: hyginus
+    pages: [84]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      The Sirens, daughters of the river Achelous and the Muse
+      Melpomene, wandered after the seizure of Proserpina and came to
+      the rock of Apollo. There, by the will of Ceres, they were made
+      winged, because they had brought Proserpina no help.
+    quotes:
+      - text: "raptu aberrantes ad Apollinis petram venerunt"
+        page: 84
+      - text: "quod Proserpinae auxilium non tulerant, volaticae sunt factae"
+        page: 84
+    names: [Sirenes, Acheloi, Melpomenes, Proserpinae, Apollinis, Cereris]
+    note: >-
+      The first quote follows the words "Froserpinae raptu"
+      (Proserpinae). That the wings were a punishment is not said.
+
+  - id: f79
+    work: fabulae
+    passage: "79 p. 81"
+    volume: hyginus
+    pages: [143]
+    topics: [consorts, myth]
+    story: theseus-and-pirithous
+    says: >-
+      At Jupiter's bidding in a dream Theseus and Pirithous asked
+      Pluto for Proserpina as a wife for Pirithous. They went down to
+      the lower world; the Furies laid them out and tore them for a
+      long time, until Hercules obtained them from Pluto and led them
+      out.
+    quotes:
+      - text: "peterent ambo a Plutone Pirithoo Proserpinam in coniugium"
+        page: 143
+      - text: "a furiis strati diuque lacerati sunt"
+        page: 143
+    names: [Plutone, Plutoni, Pirithoo, Proserpinam, furiis, Hercules]
+    note: >-
+      Proserpina herself does nothing in the fable.
+
+  - id: f251
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      The list of those who by leave of the Fates came back from the
+      lower world begins with Ceres, looking for her daughter
+      Proserpina.
+    quotes:
+      - text: "Ceres Proserpinam filiam suam quaerens"
+        page: 201
+    names: [Ceres, Proserpinam, Parcarum]
+    note: >-
+      So Ceres went down herself; whether Proserpina came back with
+      her is not said.
+
+silent:
+  - topic: names
+    how: >-
+      No other name of hers and no meaning of the name; no word
+      beginning Perse(ph/p)- names her.
+  - topic: domains
+    how: >-
+      No hit says what she rules; in fable 79 she is only Pluto's
+      wife.
+  - topic: symbols
+    how: >-
+      No hit; the flowers she gathers in fable 146 are part of the
+      story.
+  - topic: siblings
+    how: >-
+      No hit calls anyone her brother or sister.
+  - topic: birth
+    how: >-
+      No hit tells of her birth or childhood.
+  - topic: worship
+    how: >-
+      No hit names a cult; the Thesmophoria of fable 147 are founded
+      for Ceres alone.
+  - topic: festivals
+    how: >-
+      As for worship.
+  - topic: appearance
+    how: >-
+      No hit describes her.

@@ -1,0 +1,225 @@
+god: greek/prometheus
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/prometheus --source hyginus
+      --content text: 10 hits, all read in context
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+coverage: full
+unread: ""
+
+passages:
+  - id: g11
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      From Iapetus and Clymene: Atlas, Epimetheus, Prometheus.
+    quotes:
+      - text: "et Clymene: Atlas Epimetheus Prometheus"
+        page: 73
+    names: [Iapeto, Clymene, Atlas, Epimetheus, Prometheus]
+    note: >-
+      The line opens "Ex Iapeto" (stored "lapeto").
+
+  - id: f142a
+    work: fabulae
+    passage: "142 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth, parents]
+    story: first-humans
+    says: >-
+      Prometheus, son of Iapetus, was the first to shape men out of
+      clay.
+    quotes:
+      - text: "prìmus homines ex luto finxit"
+        page: 85
+    names: [Prometheus, Iapeti]
+    note: >-
+      The subject "Prometheus Iapeti filius" opens the fable. In the
+      next lines Minerva gives life to Pandora (f142b); who gave it to
+      the first men is not said.
+
+  - id: f142b
+    work: fabulae
+    passage: "142 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth, siblings]
+    story: pandora
+    says: >-
+      Afterwards Vulcan, at Jupiter's command, made the figure of a
+      woman out of clay. Minerva gave her life and the other gods each
+      a gift, and so they named her Pandora. She was given in marriage
+      to Epimetheus, his brother; from them was born Pyrrha.
+    quotes:
+      - text: "ob idque Pandoram nominarunt ea data in coniugium Epimetheo * fratri, inde nata est Pyrrha"
+        page: 85
+    names: [Vulcanus, Iovis, Minerva, Pandoram, Epimetheo, Pyrrha]
+    note: >-
+      "Brother" (fratri) is without "of Prometheus"; the asterisk is
+      the editor's mark of a gap. The heading "Pandora" is supplied.
+      No jar and no warning are mentioned.
+
+  - id: f144a
+    work: fabulae
+    passage: "144 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Men used to ask the immortals for fire and did not know how to
+      keep it for ever. Prometheus brought it down to earth in a
+      fennel stalk and showed men how to keep it covered with ash.
+    quotes:
+      - text: "Homines antea ab immortalibus ignem petebant neque in perpetuum servare sciebant"
+        page: 85
+      - text: "quod postea Prometheus in ferula detulit in terras hominibusque monstravit"
+        page: 85
+    names: [Prometheus]
+    note: >-
+      That he stole it is not said in so many words.
+
+  - id: f144b
+    work: fabulae
+    passage: "144 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      For this Mercury, at Jupiter's command, bound him to a rock on
+      Mount Caucasus with iron nails and set an eagle beside him to
+      eat out his heart; as much as it had eaten by day grew again by
+      night.
+    quotes:
+      - text: "Mercurìus lovis iussu deligavit eum in monte Caucaso ad saxum clavis ferreis et aquilam apposuit, quae cor eius"
+        page: 85
+      - text: "quantum die ederat tantum nocte crescebat"
+        page: 85
+    names: [Mercurius, Iovis, Caucaso]
+    note: >-
+      The eagle eats the heart (cor). "Him" is Prometheus, the subject
+      of the sentence before.
+
+  - id: f144c
+    work: fabulae
+    passage: "144 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      After thirty years Hercules killed the eagle and freed him.
+    quotes:
+      - text: "aquilam post trìginta annos Hercules interfecit eumque liberavit"
+        page: 85
+    names: [Hercules]
+    note: ""
+
+  - id: f54a
+    work: fabulae
+    passage: "54 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth]
+    story: zeus-and-thetis
+    says: >-
+      It was fated that the son of the Nereid Thetis would be stronger
+      than his father. Nobody knew this but Prometheus. When Jupiter
+      wished to lie with her, Prometheus promised to warn him if he
+      freed him from his chains; when Jupiter had given his word, he
+      warned him not to lie with Thetis, lest a stronger son cast him
+      from his kingship.
+    quotes:
+      - text: "Hoc praeter Prometheum cum sciret nemo"
+        page: 121
+      - text: "se eum praemoniturum , si se vinculis liberasset"
+        page: 121
+    names: [Thetidi, Prometheum, Prometheus, Iovis, Iovem]
+    note: ""
+
+  - id: f54b
+    work: fabulae
+    passage: "54 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth]
+    story: zeus-and-thetis
+    says: >-
+      So Thetis was given to Peleus, and Hercules was sent to kill the
+      eagle that ate out Prometheus's heart. When it was killed,
+      Prometheus was released from Mount Caucasus after thirty years.
+    quotes:
+      - text: "mittitur Hercules, ut aquilam interficiat, quae eius cor exedebat; eaque interfecta Prometheus post trìginta *annos de monte Caucaso est solutus"
+        page: 121
+    names: [Thetis, Peleo, Hercules, Prometheus, Caucaso]
+    note: >-
+      In fable 144 (f144c) the freeing has no such ground. The
+      asterisk marks the editor's doubt about the number.
+
+  - id: f31
+    work: fabulae
+    passage: "31 p. 65"
+    volume: hyginus
+    pages: [127]
+    topics: [myth]
+    story: labours-of-heracles
+    says: >-
+      Among the lesser deeds of Hercules: he killed with arrows
+      Aethon, the eagle that ate out Prometheus's heart.
+    quotes:
+      - text: "aquilam quae Prometheo cor exedebat sagittis interfecit"
+        page: 127
+    names: [Aethonem, Prometheo]
+    note: >-
+      The eagle's name, stored "Aetho- nem", stands just before the
+      quote.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name.
+  - topic: domains
+    how: >-
+      No hit; he shapes men and brings the fire (f142, f144a).
+  - topic: symbols
+    how: >-
+      No hit names an object as his; the fire comes in a fennel stalk
+      (f144a).
+  - topic: children
+    how: >-
+      No child of his is named. Pyrrha is the daughter of Epimetheus;
+      Deucalion stands without a father.
+  - topic: consorts
+    how: >-
+      No hit.
+  - topic: birth
+    how: >-
+      No hit beyond the parents.
+  - topic: worship
+    how: >-
+      No hit.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

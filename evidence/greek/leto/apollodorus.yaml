@@ -1,0 +1,152 @@
+god: greek/leto
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/leto --source apollodorus
+      --content text: 8 hits, of which 5 stand in Apollodorus's own
+      text, and a sixth place (apollodorus-1, scan page 77) has the name
+      broken at the line end; all were read in context, the hits in
+      Frazer's footnotes far enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.2.2"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [parents, siblings]
+    says: >-
+      To Coeus and Phoebe are born Asteria and Latona.
+    quotes:
+      - text: "to Coeus and Phoebe were born Asteria and"
+        page: 77
+    names: [Coeus, Phoebe, Asteria, Latona]
+    note: >-
+      'Latona' is broken at the line end ('La-/tona') and is cut from
+      the quote.
+
+  - id: a2
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [89]
+    topics: [siblings]
+    says: >-
+      Of the daughters of Coeus, Asteria throws herself into the sea in
+      the likeness of a quail to escape the amorous advances of Zeus; a
+      city was formerly called Asteria after her, and afterwards Delos.
+    quotes:
+      - text: "Of the daughters of Coeus, Asteria in the likeness of a quail flung herself into the sea in order to escape the amorous advances of Zeus"
+        page: 89
+      - text: "a city was formerly called after her Asteria, but afterwards it was named Delos"
+        page: 89
+    names: [Coeus, Asteria, Zeus, Delos]
+    note: >-
+      The next sentence turns to Latona as the other daughter of Coeus.
+
+  - id: a3
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [89]
+    topics: [consorts, children, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      For her intrigue with Zeus Latona is hunted by Hera over the whole
+      earth, until she comes to Delos and brings forth first Artemis,
+      with whose help as midwife she then gives birth to Apollo.
+    quotes:
+      - text: "Latona for her intrigue with Zeus was hunted by Hera over the whole earth"
+        page: 89
+      - text: "brought forth first Artemis, by the help of whose midwifery she afterwards gave birth to Apollo"
+        page: 89
+    names: [Latona, Zeus, Hera, Delos, Artemis, Apollo]
+
+  - id: a4
+    work: library
+    passage: "1.4.1"
+    volume: apollodorus-1
+    pages: [91, 93]
+    topics: [myth]
+    story: tityus
+    says: >-
+      When Latona comes to Delphi, Tityus, a son of Zeus and Elare, sees
+      her and, overpowered by lust, draws her to him. She calls her
+      children to her aid, and they shoot him down with their arrows.
+      Vultures eat his heart in Hades.
+    quotes:
+      - text: "When Latona came to Delphi, Tityus beheld her, and overpowered by lust drew her to him"
+        page: 93
+      - text: "she called her children to her aid, and they shot him down with their arrows"
+        page: 93
+    names: [Latona, Delphi, Tityus, Zeus, Elare, Hades]
+
+  - id: a5
+    work: library
+    passage: "3.5.6"
+    volume: apollodorus-1
+    pages: [407, 409]
+    topics: [myth]
+    story: niobe
+    says: >-
+      Niobe says that she is more blessed with children than Latona.
+      Stung by the taunt, Latona incites Artemis and Apollo against
+      them: Artemis shoots down the females in the house, and Apollo
+      kills the males as they hunt on Cithaeron.
+    quotes:
+      - text: "Niobe said that she was more blessed with children than Latona. Stung by the taunt, Latona incited Artemis and Apollo against them"
+        page: 409
+    names: [Niobe, Latona, Artemis, Apollo, Cithaeron]
+
+  - id: a6
+    work: library
+    passage: "3.10.4"
+    volume: apollodorus-2
+    pages: [31, 33]
+    topics: [myth]
+    story: death-of-asclepius
+    says: >-
+      Apollo has slain the Cyclopes who fashioned the thunderbolt for
+      Zeus, and Zeus would hurl him to Tartarus; at the intercession of
+      Latona he orders him instead to serve as a thrall to a man for a
+      year.
+    quotes:
+      - text: "Zeus would have hurled him to Tartarus"
+        page: 31
+      - text: "at the intercession of Latona he ordered him to serve as a thrall to a man for a year"
+        page: 33
+    names: [Apollo, Cyclopes, Zeus, Tartarus, Latona]
+
+silent:
+  - topic: names
+    how: "The translation prints only 'Latona'; no passage explains the name or gives a by-name."
+  - topic: domains
+    how: "No passage says what she rules or is goddess of."
+  - topic: symbols
+    how: "No passage names an attribute of hers."
+  - topic: birth
+    how: "Only the parents are named (1.2.2)."
+  - topic: worship
+    how: "No passage names a cult or a sacrifice."
+  - topic: festivals
+    how: "No passage names a feast of hers."
+  - topic: appearance
+    how: "No passage describes her."
+  - topic: variant
+    how: "The text gives one account of her and reports no other."

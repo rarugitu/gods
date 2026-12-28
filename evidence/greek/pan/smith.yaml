@@ -1,0 +1,562 @@
+god: greek/pan
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/pan --source smith: 110 hits, all to read (the name is short and stands in many other words)"
+  - how: "The article PAN was read whole (smith-3, scan pages 118-119), and Aegipan, Syrinx, Pitys, Iynx, Crotus and Lyterius; Heracles, Selene, Pheidippides, Artemis, Midas and Lycaeus as far as they speak of him"
+  - how: "The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: his
+  surnames (Aegocerus, Nomius), altars shared with other gods, Pan at the
+  restoring of Pelops, Pan's advice to Terambus, Silenus as his son, the cult
+  that Evander brought to Italy, statues and paintings, and a poem by
+  Simonides for his statue. The article Faunus is left to the Roman page.
+
+passages:
+  - id: pan-1
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [domains, names]
+    says: >-
+      Pan is the great god of flocks and shepherds among the Greeks. Smith
+      connects his name with a word for grazing, and leaves aside the later
+      idea that he is the universe.
+    quotes:
+      - text: "the great god of flocks and shepherds among the Greeks"
+        page: 118
+      - text: "the god the symbol of the universe, cannot be taken into consideration here."
+        page: 118
+    names: [Pan]
+    note: "The Greek word is damaged in the stored text; its Latin parallel is pasco. The derivation is Smith's (\"probably\")."
+
+  - id: pan-2
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [parents, variant]
+    says: >-
+      Most writers call him a son of Hermes, by the daughter of Dryops, by
+      Callisto, by Oeneis or Thymbris, or by Penelope, whom Hermes visited in
+      the shape of a ram.
+    quotes:
+      - text: "a son of Hermes by the daughter of Dryops"
+        page: 118
+      - text: "or as the son of Hermes by Penelope, whom the god visited in the shape of a ram"
+        page: 118
+    names: [Hermes, Dryops, Callisto, Oeneis, Thymbris, Penelope]
+    note: "The writers disagree on the mother. Refs: Hom. Hymn. vii. 34; Schol. ad Theocr. i. 3, 123; Apollod. i. 4. § 1; Herod. ii. 145; Serv. ad Aen. ii. 43."
+
+  - id: pan-3
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [parents, variant]
+    says: >-
+      Others make him a son of Penelope by Odysseus or by all her suitors, a
+      son of Aether and Oeneis or a Nereid, or a son of Uranus and Ge.
+    quotes:
+      - text: "or of Penelope by Odysseus, or by all her suitors in common."
+        page: 118
+      - text: "or a Nereid, or a son of Uranus and Ge."
+        page: 118
+    names: [Penelope, Odysseus, Aether, Oeneis, Uranus, Ge]
+    note: "Disagrees with pan-2, where Hermes is the father. Refs: Serv. ad Virg. Georg. i. 16; Schol. ad Lycoph. 766; Schol. ad Theocrit. i. 3, 123."
+
+  - id: pan-4
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [birth, appearance, myth]
+    story: birth-of-pan
+    says: >-
+      He was fully formed at birth, with horns, beard, snub nose, tail, goat's
+      feet and hair all over. His mother ran away in fear when she saw him.
+      Hermes carried him to Olympus, where all the gods were delighted with
+      him, Dionysus most of all.
+    quotes:
+      - text: "he had his horns, beard, puck nose, tail, goats' feet, and was covered with hair, so that his mother ran away with fear when she saw him; but Hermes carried him into Olympus"
+        page: 118
+      - text: "the gods were delighted with him, and especially Dionysus."
+        page: 118
+    names: [Hermes, Dionysus]
+    note: "Ref: Hom. Hymn. vii. 36, &c."
+
+  - id: pan-5
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [birth]
+    says: >-
+      He was brought up by nymphs.
+    quotes:
+      - text: "He was brought up by nymphs."
+        page: 118
+    names: []
+    note: "Ref: Paus. viii. 30. § 2."
+
+  - id: heracles-1
+    passage: "Heracles"
+    volume: smith-2
+    pages: [413]
+    topics: [other]
+    says: >-
+      Heracles, Dionysus and Pan were held to be the youngest of the gods.
+    quotes:
+      - text: "Dionysus and Pan, were regarded as the youngest gods"
+        page: 413
+    names: [Heracles, Dionysus, Pan]
+    note: "Ref: Herod. ii. 44, 145."
+
+  - id: pan-6
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [worship]
+    says: >-
+      The chief seat of his worship was Arcadia, from where it spread to other
+      parts of Greece. It came to Athens only at the time of the battle of
+      Marathon.
+    quotes:
+      - text: "The principal seat of his worship was Arcadia"
+        page: 118
+      - text: "at Athens his worship was not introduced till the time of the battle of Marathon."
+        page: 118
+    names: [Pan]
+    note: "Refs: Paus. viii. 26. § 2; Virg. Eclog. x. 26; Herod. ii. 145."
+
+  - id: pan-7
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [domains]
+    says: >-
+      In Arcadia he was the god of forests, pastures, flocks and shepherds. He
+      lived in caves, roamed over mountain tops and through valleys, hunted,
+      or led the dances of the nymphs.
+    quotes:
+      - text: "god of forests, pastures, flocks, and shepherds, and dwelt in grottoes"
+        page: 118
+      - text: "wandered on the summits of mountains and rocks, and in valleys, either amusing himself with the chase, or leading the dances of the nymphs."
+        page: 118
+    names: [nymphs]
+    note: "Refs: Eurip. Ion, 501; Ov. Met. xiv. 515; Aeschyl. Pers. 448; Hom. Hymn. vii. 6, 13, 20; Paus. viii. 42. § 2."
+
+  - id: pan-8
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [domains, worship]
+    says: >-
+      Hunters owed their luck to him. In Arcadia they whipped his statue when
+      they had hunted in vain.
+    quotes:
+      - text: "hunters owed their success to him, who at the same time might prevent their being successful."
+        page: 118
+      - text: "In Arcadia hunters used to scourge the statue, if they hunted in vain"
+        page: 118
+    names: [Pan]
+    note: "Refs: Hesych.; Theocrit. vii. 107."
+
+  - id: pan-9
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [other]
+    says: >-
+      In the heat of midday he slept, and he was very angry when anyone
+      disturbed him.
+    quotes:
+      - text: "he used to slumber, and was very indignant when any one disturbed him."
+        page: 118
+    names: [Pan]
+    note: "Ref: Theocrit. i. 16. The words before the quote are \"during the heat of mid-day\"."
+
+  - id: pan-10
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [domains]
+    says: >-
+      As god of flocks he also protected the bees, and the coast where
+      fishermen worked.
+    quotes:
+      - text: "bees also were under his protection, as well as the coast where fishermen carried on their pursuit."
+        page: 118
+    names: [Pan]
+    note: "Refs: Theocrit. v. 15; Anthol. Palat. vi. 239, x. 10."
+
+  - id: pan-11
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [myth, symbols, domains]
+    story: invention-of-the-pipes
+    says: >-
+      He loved music and invented the syrinx, the shepherd's flute. He played
+      it like a master and taught others, Daphnis among them.
+    quotes:
+      - text: "fond of music, and the inventor of the syrinx or shepherd's flute, which he himself played in a masterly manner, and in which he instructed others also, such as Daphnis."
+        page: 118
+    names: [Daphnis]
+    note: "Refs: Hom. Hymn. vii. 15; Theocrit. i. 3; Virg. Eclog. i. 32, iv. 58."
+
+  - id: syrinx-1
+    passage: "Syrinx"
+    volume: smith-3
+    pages: [978]
+    topics: [myth, symbols, consorts]
+    story: syrinx
+    says: >-
+      He pursued the Arcadian nymph Syrinx. She fled into the river Ladon and
+      was turned, at her own wish, into a reed, from which Pan made his flute.
+    quotes:
+      - text: "being pursued by Pan, fled into the river Ladon, and at her own request was metamorphosed into a reed, of which Pan then made his flute."
+        page: 978
+    names: [Pan, Syrinx, Ladon]
+    note: "Ref: Ov. Met. i. 690, &c."
+
+  - id: pan-12
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [myth, consorts, children]
+    story: echo
+    says: >-
+      In his forests he fell in love with Echo. By her, or by Peitho, he
+      became the father of Iynx.
+    quotes:
+      - text: "he fell in love with Echo, by whom or by Peitho he became the father of"
+        page: 118
+    names: [Echo, Peitho, Iynx]
+    note: "The accounts disagree on the mother. The stored text has \"lynx\" for Iynx."
+
+  - id: iynx-1
+    passage: "Iynx"
+    volume: smith-2
+    pages: [706]
+    topics: [children, myth]
+    story: iynx
+    says: >-
+      His daughter Iynx tried to win Zeus by magic, for herself or for Io, and
+      Hera turned her into the bird that bears her name.
+    quotes:
+      - text: "She endeavoured to charm Zeus, or make him, by magic means, fall in love with"
+        page: 706
+      - text: "Hera metamorphosed her into the bird called"
+        page: 706
+    names: [Zeus, Hera, Pan, Peitho, Echo]
+    note: "Refs: Schol. ad Theocrit. ii. 17; Tzetz. ad Lycoph. 310. Another story makes her a daughter of Pierus."
+
+  - id: pitys-1
+    passage: "Pitys"
+    volume: smith-3
+    pages: [392]
+    topics: [myth, consorts]
+    story: pitys
+    says: >-
+      The nymph Pitys, whom he loved, was turned into a fir tree.
+    quotes:
+      - text: "a nymph beloved by Pan, was changed into a fir tree."
+        page: 392
+    names: [Pan, Pitys]
+    note: "Refs: Lucian, Dial. Deor. 22. 4; Virg. Eclog. vii. 24."
+
+  - id: selene-1
+    passage: "Selene"
+    volume: smith-3
+    pages: [780]
+    topics: [myth, consorts]
+    story: pan-and-selene
+    says: >-
+      He is said to have made love to the moon goddess Selene in the shape of
+      a white ram.
+    quotes:
+      - text: "connexion with her in the shape of a white ram"
+        page: 780
+    names: [Pan, Selene]
+    note: "Ref: Virg. Georg. iii. 391."
+
+  - id: crotus-1
+    passage: "Crotus"
+    volume: smith-1
+    pages: [916]
+    topics: [children]
+    says: >-
+      Crotus, his son by Eupheme, the nurse of the Muses, grew up with them.
+      At their wish he was set among the stars as Sagittarius, for he had been
+      a good archer.
+    quotes:
+      - text: "a son of Pan by Eupheme, the nurse of the Muses, with whom he was brought up, and at whose request he was placed among the stars"
+        page: 916
+    names: [Pan, Eupheme, Muses, Crotus]
+    note: "Refs: Hygin. Fab. 224, Poet. Astr."
+
+  - id: pan-13
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [domains]
+    says: >-
+      Travellers feared him, because he sometimes appeared to them and gave
+      them a sudden fright.
+    quotes:
+      - text: "was dreaded by travellers to whom he sometimes appeared, and whom he startled with a sudden awe or terror."
+        page: 118
+    names: [Pan]
+    note: "Ref: Eurip. Rhes. 36."
+
+  - id: pheidippides-1
+    passage: "Pheidippides"
+    volume: smith-3
+    pages: [267]
+    topics: [myth, worship, festivals]
+    story: pan-and-pheidippides
+    says: >-
+      On his run to Sparta Pheidippides met Pan on Mount Parthenium near
+      Tegea. The god asked why the Athenians paid him no worship, though he
+      was their friend. After Marathon they gave him a temple, yearly
+      sacrifices and a torch race.
+    quotes:
+      - text: "fallen in with Pan, on Mount Parthenium, near Tegea"
+        page: 267
+      - text: "a temple to Pan, after the battle of Marathon, and honoured him thenceforth with annual sacrifices and a torch-race"
+        page: 267
+    names: [Pan, Pheidippides, Athenians]
+    note: "The run was made to ask for help against the Persians. Refs: Herod. vi. 105, 106 (the article prints v.); Paus. i. 28, viii. 54; Corn. Nep. Milt. 4."
+
+  - id: pan-14
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [myth, variant]
+    story: pan-and-pheidippides
+    says: >-
+      In the article on Pan he promises Pheidippides to frighten the Persians
+      if the Athenians will worship him.
+    quotes:
+      - text: "promised to terrify the barbarians, if the Athenians would worship him."
+        page: 118
+    names: [Pan, Athenians, Pheidippides]
+    note: "Disagrees in tone with pheidippides-1, where he asks why they do not worship him. Refs: Herod. vi. 105; Paus. viii. 54. § 5, i. 28. § 4."
+
+  - id: pan-15
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      He had a terrible voice, and with it he is said to have frightened the
+      Titans in their war with the gods.
+    quotes:
+      - text: "had a terrific voice"
+        page: 118
+      - text: "to have frightened the Titans in their fight with the gods."
+        page: 118
+    names: [Titans]
+    note: "Refs: Val. Flacc. iii. 31; Eratosth. Catast. 27. In the article Titan (scan page 1168) the Titans whom he drives off with his shell-trumpet are a people at Cnosos."
+
+  - id: pan-16
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [other]
+    says: >-
+      Because he loved noise and riot he was seen as the servant and companion
+      of Cybele and Dionysus.
+    quotes:
+      - text: "the minister and companion of Cybele and Dionysus."
+        page: 118
+    names: [Cybele, Dionysus]
+    note: "That his love of noise was the reason is Smith's guess (\"it seems\")."
+
+  - id: pan-17
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [domains]
+    says: >-
+      He had the gift of prophecy and even taught it to Apollo.
+    quotes:
+      - text: "possessed of prophetic powers, and to have even instructed Apollo in this art."
+        page: 118
+    names: [Apollo]
+    note: "Ref: Apollod. i. 4. § 1."
+
+  - id: artemis-1
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [other]
+    says: >-
+      He gave Artemis her dogs.
+    quotes:
+      - text: "Pan provided her with dogs."
+        page: 393
+    names: [Pan, Artemis]
+    note: "Ref: Callim. Hymn. in Dian. 13, 81, 90, &c."
+
+  - id: midas-1
+    passage: "Midas"
+    volume: smith-2
+    pages: [1098]
+    topics: [myth]
+    story: midas
+    says: >-
+      Pan and Apollo held a contest on the flute and the lyre. Tmolus gave the
+      prize to Apollo and all agreed but King Midas, to whom Apollo gave the
+      ears of an ass for it.
+    quotes:
+      - text: "Pan and Apollo were engaged in a musical contest on the flute and lyre"
+        page: 1098
+      - text: "decided in favour of Apollo, and all agreed in it except Midas. To punish him for this, Apollo changed his ears into those of an ass."
+        page: 1098
+    names: [Pan, Apollo, Tmolus, Midas]
+    note: "By others Midas himself is the judge. The article names Hygin. Fab. 191 for the contest with Marsyas instead of Pan."
+
+  - id: pan-18
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [other]
+    says: >-
+      He is said to have loved the poet Pindar and to have sung and danced his
+      songs. Pindar built him a sanctuary in front of his house.
+    quotes:
+      - text: "to have loved the poet Pindar, and to have sung and danced his lyric songs, in return for which Pindar erected to him a sanctuary in front of his house."
+        page: 118
+    names: [Pan, Pindar]
+    note: "Refs: Pind. Pyth. iii. 139, with the Schol.; Plut. Num. 4."
+
+  - id: lyterius-1
+    passage: "Lyterius"
+    volume: smith-2
+    pages: [887]
+    topics: [names, worship]
+    says: >-
+      At Troezen he had a sanctuary as Lyterius, the Deliverer, because during
+      a plague he was believed to have shown in dreams how to cure it.
+    quotes:
+      - text: "a surname of Pan, under which he had a sanctuary at Troezene, because he was believed during a plague to have revealed in dreams the proper remedy against the"
+        page: 887
+    names: [Pan, Lyterius]
+    note: "The quote stops before the last word, which the stored text breaks."
+
+  - id: lycaeus-1
+    passage: "Lycaeus"
+    volume: smith-2
+    pages: [857]
+    topics: [names, birth, worship]
+    says: >-
+      He was called the Lycaean because he was born on Mount Lycaeon in
+      Arcadia and had a sanctuary there.
+    quotes:
+      - text: "was called the Lycaean, because he was born and had a sanctuary on mount Lycaeon"
+        page: 857
+    names: [Pan, Lycaean]
+    note: "Refs: Paus. viii. 38. § 4; Strab. viii. p. 388; Virg. Aen. viii. 344."
+
+  - id: pan-19
+    passage: "Pan"
+    volume: smith-3
+    pages: [118]
+    topics: [symbols, worship]
+    says: >-
+      The fir was sacred to him. People sacrificed cows, rams, lambs, milk and
+      honey to him, and shared offerings with Dionysus and the nymphs.
+    quotes:
+      - text: "Fir-trees were sacred to him"
+        page: 118
+      - text: "to him consisted of cows, rams, lambs, milk, and honey."
+        page: 118
+    names: [Pitys]
+    note: "The Pitys story gives the reason for the fir. Refs: Propert. i. 18. 20; Theocrit. v. 58; Paus. ii. 24. § 7."
+
+  - id: pan-20
+    passage: "Pan"
+    volume: smith-3
+    pages: [119]
+    topics: [worship]
+    says: >-
+      Near Acacesium a fire burned in his temple without end, and there was an
+      old oracle there whose priestess had been the nymph Erato. He had
+      sanctuaries also at Megalopolis, Sicyon, Oropus and Athens, near
+      Marathon, on the island of Psyttaleia and in the Corycian cave on
+      Parnassus.
+    quotes:
+      - text: "near Acacesium, where a perpetual fire was burning in his temple, and where at the same time there was an ancient oracle, at which the nymph Erato had been his priestess"
+        page: 119
+      - text: "in the Corycian grotto near mount Parnassus"
+        page: 119
+    names: [Erato]
+    note: "Refs: Paus. viii. 37. § 8, &c., viii. 30. § 2, ii. 10. § 2, i. 34. § 2, i. 28. § 4, i. 36. § 2, x. 32. § 5."
+
+  - id: pan-21
+    passage: "Pan"
+    volume: smith-3
+    pages: [119]
+    topics: [other]
+    says: >-
+      The Romans identified their god Inuus with him, and sometimes Faunus.
+    quotes:
+      - text: "The Romans identified with Pan their own god Inuus, and sometimes also Faunus."
+        page: 119
+    names: [Pan, Inuus, Faunus]
+    note: ""
+
+  - id: pan-22
+    passage: "Pan"
+    volume: smith-3
+    pages: [119]
+    topics: [appearance]
+    says: >-
+      Works of art show him as a lustful being with horns, a snub nose and
+      goat's feet, dancing or playing the syrinx.
+    quotes:
+      - text: "voluptuous and sensual being, with horns, puck-nose, and goat's feet, sometimes in the act of dancing, and sometimes playing on the syrinx."
+        page: 119
+    names: [Pan]
+    note: ""
+
+  - id: aegipan-1
+    passage: "Aegipan"
+    volume: smith-1
+    pages: [44]
+    topics: [names, variant, myth]
+    story: birth-of-pan
+    says: >-
+      Aegipan, "Goat-Pan", is by some a separate being and by others Pan
+      himself. He is a son of Zeus and a goat, or of Zeus and Aega, Pan's
+      wife. Others make him the father of Pan. He was shown as half goat and
+      half fish.
+    quotes:
+      - text: "that is, Goat-Pan, was according to some statements a being distinct from Pan, while others regard him as identical with Pan."
+        page: 44
+      - text: "represented as half goat and half fish."
+        page: 44
+    names: [Aegipan, Pan, Zeus, Aega]
+    note: "The writers disagree on who Aegipan is. Smith calls the story of late origin. Refs: Hygin. Fab. 155, Poet. Astr. ii. 13. § 28; Eratosth. Catast. 27."
+
+  - id: aegipan-2
+    passage: "Aegipan"
+    volume: smith-1
+    pages: [44]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When Zeus had lost the sinews of his hands and feet in his fight, Hermes
+      and Aegipan secretly put them back.
+    quotes:
+      - text: "Hermes and Aegipan secretly restored them to him and fitted them in their proper places."
+        page: 44
+    names: [Hermes, Aegipan, Zeus]
+    note: "Smith places it in the contest with the Titans; the reference is Apollod. i. 6. § 3, which was not compared. Also Hygin. Poet. Astr."

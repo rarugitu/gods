@@ -1,0 +1,488 @@
+god: greek/muses
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/muses --source smith: about 214 sure hits and 165 to read"
+  - how: "The article MUSAE was read whole (smith-2, scan pages 1138-1140), and the articles Pierides, Pierus, Pegasus, Thamyris, Mneme, Mnemosyne, Urania (No. 1), Orpheus, Marsyas, Adonis, Sphinx and Charites as far as they speak of the Muses"
+  - how: "The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only:
+  surnames from places (Aganippides, Castalides, Libethrides, Pimpleis,
+  Thespiades and others), the single Muses as mothers of heroes and bards,
+  books named after the Muses, and statues of the Muses in the lives of
+  artists. The article Camenae is left to the Roman side.
+
+passages:
+  - id: musae-1
+    passage: "Musae"
+    volume: smith-2
+    pages: [1138, 1139]
+    topics: [domains, names]
+    says: >-
+      For the earliest writers the Muses are the goddesses who inspire song;
+      later they watch over the kinds of poetry, the arts and the sciences.
+    quotes:
+      - text: "the earliest writers, were the inspiring goddesses of song, and, according to later notions, divinities"
+        page: 1138
+      - text: "presiding over the different kinds of poetry, and over the arts and sciences."
+        page: 1139
+    names: []
+    note: "The sentence runs over the page; its subject is \"The Muses\"."
+
+  - id: musae-2
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [domains, worship]
+    says: >-
+      At first they were the nymphs of inspiring springs, worshipped near them
+      under different names, until the worship of the nine Muses spread from
+      Boeotia over Greece.
+    quotes:
+      - text: "originally regarded as the nymphs of"
+        page: 1139
+      - text: "bore different names in different places, until the"
+        page: 1139
+    names: []
+    note: "The words between are broken by a stray point in the stored text (\"nymphs of. inspiring wells\"). Refs: Schol. ad Theocrit. vii. 92; Hesych.; Steph. Byz.; Serv. ad Virg. Eclog. vii. 21."
+
+  - id: musae-3
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [parents, birth]
+    says: >-
+      The common account makes them daughters of Zeus and Mnemosyne, born in
+      Pieria at the foot of Mount Olympus.
+    quotes:
+      - text: "they were the daughters of Zeus and Mnemosyne, and born in Pieria, at the foot of Mount Olympus"
+        page: 1139
+    names: [Zeus, Mnemosyne, Pieria]
+    note: "Refs: Hes. Theog. 52, &c., 915; Il. ii. 491; Apollod. i. 3. § 1."
+
+  - id: musae-4
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [variant, parents]
+    says: >-
+      Others call them daughters of Uranus and Gaea, of Pierus and a nymph, of
+      Apollo, of Zeus and Plusia, Moneta or Minerva, or of Aether and Gaea.
+    quotes:
+      - text: "daughters of Uranus and Gaea"
+        page: 1139
+      - text: "others daughters of Pierus and a Pimpleian nymph"
+        page: 1139
+      - text: "or of Apollo, or of Zeus and Plusia, or of Zeus and Moneta"
+        page: 1139
+    names: [Uranus, Gaea, Pierus, Apollo, Zeus, Plusia, Moneta]
+    note: "Disagrees with musae-3. Refs: Schol. ad Pind. Nem. iii. 16; Paus. ix. 29. § 2; Diod. iv. 7; Cic. De Nat. Deor. iii. 21; Isid. Orig. iii. 14; Hygin. Fab. Praef."
+
+  - id: musae-5
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [variant, names, worship]
+    says: >-
+      On Mount Helicon there were three at first: Melete (meditation), Mneme
+      (memory) and Aoede (song). Ephialtes and Otus are said to have brought
+      in their worship and their names. Sicyon and Delphi had three as well.
+    quotes:
+      - text: "originally three were worshipped on Mount Helicon in Boeotia, namely, Melete (meditation), Mneme (memory), and Aoede (song); and their worship and names are said to have been first introduced by Ephialtes and Otus."
+        page: 1139
+    names: [Melete, Mneme, Aoede, Ephialtes, Otus]
+    note: "Refs: Paus. ix. 29. § 1, &c.; Plut. Sympos. ix. 14. The three of Delphi had the names of the low, middle and high string of the lyre: Nete, Mese, Hypate."
+
+  - id: musae-6
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [variant, names]
+    says: >-
+      Others count four, seven or eight Muses.
+    quotes:
+      - text: "we find mention of four Muses"
+        page: 1139
+      - text: "mention seven Muses"
+        page: 1139
+      - text: "and others, lastly, mention eight, which is also said to have been the number recognised at Athens."
+        page: 1139
+    names: []
+    note: "Disagrees with musae-5 and -7 on the number. Refs: Cic., Arnob., Tzetz.; Serv. ad Aen. i. 12; Plat. De Re Publ. p. 116."
+
+  - id: musae-7
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [names]
+    says: >-
+      In the end nine became the number in all Greece. Homer once speaks of
+      nine but gives no names; Hesiod is the first to name them: Cleio,
+      Euterpe, Thaleia, Melpomene, Terpsichore, Erato, Polymnia, Urania and
+      Calliope.
+    quotes:
+      - text: "is the first that states the names of all the nine, and these nine names henceforth became established. They are Cleio, Euterpe, Thaleia, Melpomene, Terpsichore, Erato, Polymnia, Urania, and Calliope."
+        page: 1139
+    names: [Cleio, Euterpe, Thaleia, Melpomene, Terpsichore, Erato, Polymnia, Urania, Calliope]
+    note: "Refs: Od. xxiv. 60; Hes. Theog. 77, &c."
+
+  - id: musae-8
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [domains, other]
+    says: >-
+      In Homer they live on Olympus, sing at the feasts of the gods, and sang
+      the lament at the funeral of a hero.
+    quotes:
+      - text: "they are the goddesses of song and poetry, and live in Olympus."
+        page: 1139
+      - text: "There they sing the festive songs at the repasts of the immortals"
+        page: 1139
+    names: []
+    note: "The article says \"at the funeral of Patroclus\"; the place it cites, Od. xxiv. 60, tells of the funeral of Achilles (see odyssey.yaml, b24-60). Refs: Il. ii. 484, i. 604; Pind. Isthm. viii. 126."
+
+  - id: musae-9
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [domains]
+    says: >-
+      They bring before the poet's mind the events that he has to tell, give
+      him the gift of song and make his words graceful.
+    quotes:
+      - text: "bringing before the mind of the mortal poet the events which he has to relate; and that of conferring upon him the gift of song, and of giving gracefulness to what he utters."
+        page: 1139
+    names: []
+    note: "\"They\" are the Muses. Refs: Il. ii. 484, 491, 761, Od. i. 1, viii. 63, &c., 481, 488."
+
+  - id: musae-10
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [myth]
+    story: thamyris
+    says: >-
+      The bard Thamyris claimed to sing better than the Muses. They took back
+      the gift they had given him and struck him blind.
+    quotes:
+      - text: "Thamyris, who presumed to excel the Muses, was deprived by them of the gift they had bestowed on him, and punished with blindness."
+        page: 1139
+    names: [Thamyris]
+    note: "Refs: Il. ii. 594, &c.; Apollod. i. 3. § 3. In the article Thamyris (smith-3, scan page 1032) he is shown with a broken lyre in his hand (Paus. ix. 30. § 2)."
+
+  - id: musae-11
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139, 1140]
+    topics: [myth, appearance]
+    story: muses-and-sirens
+    says: >-
+      The Sirens too ventured on a contest with them and lost the feathers of
+      their wings, which the Muses put on as an ornament. So some pictures
+      show the Muses with feathers on their heads.
+    quotes:
+      - text: "deprived of the feathers of their wings, and the Muses themselves put them on as an ornament"
+        page: 1139
+      - text: "Muses are seen with feathers on their heads, alluding to their contest with the Seirens."
+        page: 1140
+    names: [Seirens]
+    note: "Ref: Eustath. ad Hom. p. 85. The article Sirenes (smith-3, scan page 852) says that Hera talked them into it (Paus. ix. 34. § 2)."
+
+  - id: pierus-1
+    passage: "Pierus"
+    volume: smith-3
+    pages: [378]
+    topics: [myth]
+    story: contest-of-the-pierides
+    says: >-
+      Pierus, king of Emathia, gave his nine daughters the names of the Muses.
+      They challenged the Muses to a contest, lost, and were turned into
+      birds.
+    quotes:
+      - text: "daughters, to whom he gave the names of the nine Muses"
+        page: 378
+      - text: "with the Muses, and being conquered, they were metamorphosed into birds"
+        page: 378
+    names: [Pierus]
+    note: "Refs: Anton. Lib. 9; Paus. ix. 29. § 2; Ov. Met. v. 295, &c."
+
+  - id: pegasus-1
+    passage: "Pegasus"
+    volume: smith-3
+    pages: [178]
+    topics: [myth, symbols]
+    story: contest-of-the-pierides
+    says: >-
+      When the daughters of Pierus sang on Helicon all went dark; when the
+      Muses sang, heaven, sea and rivers stood still, and Helicon rose toward
+      the sky with delight, until Pegasus kicked it with his hoof. From the
+      kick came Hippocrene, the spring of the Muses.
+    quotes:
+      - text: "during the song of the Muses, heaven, the sea, and all the rivers stood still to listen, and Helicon rose heavenward with delight"
+        page: 178
+      - text: "from this kick there arose Hippocrene"
+        page: 178
+    names: [Pegasus, Helicon, Hippocrene, Pierus, Poseidon]
+    note: "Poseidon advised the kick. Refs: Anton. Lib. 9; Ov. Met. v. 256. The article adds that the ancients knew no other link between Pegasus and the Muses."
+
+  - id: musae-12
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [children, variant]
+    says: >-
+      Poets are often called their pupils or sons. Linus is a son of Urania,
+      or of Calliope or Terpsichore; Hyacinthus of Cleio; Orpheus of Calliope
+      or Cleio; Thamyris of Erato. The more general idea was that they were
+      virgins.
+    quotes:
+      - text: "Hyacinthus a son of Pierus and Cleio"
+        page: 1139
+      - text: "Orpheus a son of Calliope or Cleio, and Thamyris a son of Erato."
+        page: 1139
+      - text: "they were virgin"
+        page: 1139
+    names: [Linus, Urania, Calliope, Terpsichore, Hyacinthus, Pierus, Cleio, Orpheus, Thamyris, Erato]
+    note: "The accounts disagree. Refs: Paus. ix. 29. § 3; Apollod. i. 3. § 2, 3."
+
+  - id: musae-13
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [domains, other]
+    says: >-
+      As goddesses of song they belong with Apollo, the god of the lyre, whom
+      later times call the leader of their choir. From him, and as nymphs of
+      inspiring springs, they have the gift of prophecy; they taught it to
+      Aristaeus.
+    quotes:
+      - text: "they are naturally connected with Apollo, the god of the lyre"
+        page: 1139
+      - text: "the leader of the choir of the Muses"
+        page: 1139
+      - text: "they instructed, for example, Aristaeus in the art of prophecy."
+        page: 1139
+    names: [Apollo, Aristaeus]
+    note: "Refs: Il. i. 603, Od. viii. 488; Diod. i. 18; Apollon. Rhod. ii. 512."
+
+  - id: musae-14
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [other]
+    says: >-
+      Because they loved to live on Helicon they were also linked with
+      Dionysus and the drama, and are called his companions, playmates or
+      nurses.
+    quotes:
+      - text: "they are described as the companions, playmates, or nurses of Dionysus."
+        page: 1139
+    names: [Dionysus]
+    note: "The link by the mountain is the article's own explanation."
+
+  - id: musae-15
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139, 1140]
+    topics: [worship]
+    says: >-
+      Their worship came from Thrace and Pieria near Olympus to Boeotia. On
+      Helicon they had a sanctuary with statues, and the sacred springs
+      Aganippe and Hippocrene; on Mount Leibethrion a sacred cave.
+    quotes:
+      - text: "The worship of the Muses points originally to Thrace and Pieria about mount Olympus, from whence it was introduced into Boeotia"
+        page: 1139
+      - text: "the sacred wells Aganippe and Hippocrene"
+        page: 1140
+    names: [Pieria, Aganippe, Hippocrene]
+    note: "Refs: Paus. ix. 29. § 1, &c., 30. § 1, 31. § 3; Strab. pp. 410, 471; Serv. ad Virg. Eclog. x. 11."
+
+  - id: musae-16
+    passage: "Musae"
+    volume: smith-2
+    pages: [1140]
+    topics: [festivals, worship]
+    says: >-
+      At Thespiae, at the foot of Helicon, they had a temple and statues, and
+      the Thespians held a solemn festival of the Muses on the mountain.
+    quotes:
+      - text: "temple and statues, and the Thespians celebrated a solemn festival of the Muses on mount Helicon"
+        page: 1140
+    names: []
+    note: "The Greek name of the festival is noise in the stored text. Refs: Paus. ix. 27. § 4, 31. § 3; Diod. xvii. 16. The Macedonian Pierus is said to have brought in the worship of the nine there (Paus. ix. 29. § 2)."
+
+  - id: musae-17
+    passage: "Musae"
+    volume: smith-2
+    pages: [1140]
+    topics: [worship]
+    says: >-
+      Mount Parnassus with the Castalian spring was sacred to them. They had a
+      temple in the Academy at Athens; the Spartans sacrificed to them before
+      battle; at Troezen they shared sacrifices with Hypnos, the god of sleep;
+      at Rome an altar with Hercules.
+    quotes:
+      - text: "Mount Parnassus was likewise sacred to them"
+        page: 1140
+      - text: "at Sparta sacrifices were offered to them before fighting a battle"
+        page: 1140
+      - text: "conjointly with Hypnos, the god of sleep"
+        page: 1140
+    names: [Hypnos, Hercules]
+    note: "Refs: Plut. De Pyth. Orac. 17; Paus. i. 30. § 2, iii. 17. § 5, iii. 31. § 4, &c.; Pers. Sat. Prol. 4; Plut. Quaest. Rom. 59."
+
+  - id: musae-18
+    passage: "Musae"
+    volume: smith-2
+    pages: [1140]
+    topics: [worship]
+    says: >-
+      They were offered water, milk and honey.
+    quotes:
+      - text: "consisted of libations of water or milk, and of honey."
+        page: 1140
+    names: []
+    note: "Refs: Schol. ad Soph. Oed. Col. 100; Serv. ad Virg. Eclog. vii. 21."
+
+  - id: musae-19
+    passage: "Musae"
+    volume: smith-2
+    pages: [1140]
+    topics: [appearance, symbols, domains]
+    says: >-
+      The oldest works of art show only three Muses with musical instruments.
+      Later artists gave each of the nine her own sign: Calliope, of epic
+      poetry, tablet and stylus; Cleio, of history, an open roll; Euterpe, of
+      lyric poetry, a flute.
+    quotes:
+      - text: "In the most ancient works of art we find only three Muses, and their attributes are musical instruments"
+        page: 1140
+      - text: "Calliope, the Muse of epic poetry, appears with a tablet and stylus"
+        page: 1140
+      - text: "Cleio, the Muse of history"
+        page: 1140
+      - text: "Euterpe, the Muse of lyric poetry, with a flute"
+        page: 1140
+    names: [Calliope, Cleio, Euterpe]
+    note: "The list goes on in musae-20."
+
+  - id: musae-20
+    passage: "Musae"
+    volume: smith-2
+    pages: [1140]
+    topics: [appearance, symbols, domains]
+    says: >-
+      Melpomene, of tragedy, has a tragic mask, club or sword; Terpsichore, of
+      choral dance, and Erato, of love poetry, the lyre; Polymnia, of the
+      hymn, stands thinking without a sign; Urania, of astronomy, points a
+      staff at a globe; Thaleia, of comedy, has the comic mask, a shepherd's
+      staff or a wreath of ivy.
+    quotes:
+      - text: "with a tragic mask, the club of Heracles, or a sword"
+        page: 1140
+      - text: "the Muse of choral dance and song, appears with the lyre and the plectrum; 6. Erato, the Muse of erotic poetry"
+        page: 1140
+      - text: "the Muse of the sublime hymn, usually appears without any attribute, in a pensive"
+        page: 1140
+      - text: "Urania, the Muse of astronomy, with a staff pointing to a globe"
+        page: 1140
+      - text: "the Muse of comedy and of merry or idyllic poetry"
+        page: 1140
+    names: [Erato, Urania, Terpsichore, Thaleia, Melpomene, Polymnia]
+    note: "A summary after a modern handbook of images (Hirt)."
+
+  - id: pierides-1
+    passage: "Pierides"
+    volume: smith-3
+    pages: [378]
+    topics: [names]
+    says: >-
+      They are also called Pierides, after Pieria near Mount Olympus, where
+      Thracians first worshipped them; some said after a king Pierus.
+    quotes:
+      - text: "a surname of the Muses, which they derived from Pieria, near Mount Olympus, where they were first worshipped among the Thracians"
+        page: 378
+    names: [Pieris, Pieria]
+    note: "Refs: Hes. Theog. 53; Pind. Pyth. vi. 49; Paus. ix. 29. § 2."
+
+  - id: orpheus-1
+    passage: "Orpheus"
+    volume: smith-3
+    pages: [73]
+    topics: [myth]
+    story: burial-of-orpheus
+    says: >-
+      After Orpheus was torn to pieces the Muses gathered his limbs and buried
+      them at Leibethra at the foot of Olympus, where the nightingale sang
+      sweetly over his grave.
+    quotes:
+      - text: "and buried them at Leibethra at the foot of Olympus, where the nightingale sang sweetly over his grave."
+        page: 73
+    names: [Orpheus]
+    note: "The words before are \"the Muses collected the fragments of his body\"."
+
+  - id: sphinx-1
+    passage: "Sphinx"
+    volume: smith-3
+    pages: [907]
+    topics: [myth]
+    story: sphinx-at-thebes
+    says: >-
+      The Sphinx is said to have learnt her riddle from the Muses.
+    quotes:
+      - text: "she there proposed, she is said to have learnt from the Muses"
+        page: 907
+    names: [Sphinx]
+    note: "Ref: Apollod. iii. 5. § 8."
+
+  - id: marsyas-1
+    passage: "Marsyas"
+    volume: smith-2
+    pages: [976]
+    topics: [myth, variant]
+    story: marsyas
+    says: >-
+      The Muses, or by other accounts the Nysaeans, were the judges when
+      Marsyas challenged Apollo.
+    quotes:
+      - text: "Muses, or, according to others, the Nysaeans, were the umpires."
+        page: 976
+    names: [Marsyas, Apollo]
+    note: "The two accounts disagree on the judges."
+
+  - id: adonis-1
+    passage: "Adonis"
+    volume: smith-1
+    pages: [38]
+    topics: [myth, variant]
+    story: adonis
+    says: >-
+      By some accounts Zeus made the Muse Calliope judge between Aphrodite and
+      Persephone over Adonis.
+    quotes:
+      - text: "settled by Calliope, whom Zeus appointed as mediator between them."
+        page: 38
+    names: [Calliope, Zeus]
+    note: "Disagrees with the account in the same article in which Zeus decides. Ref: Hygin. Poet. Astron. ii. 7."
+
+  - id: charis-1
+    passage: "Charis"
+    volume: smith-1
+    pages: [704]
+    topics: [other]
+    says: >-
+      The Charites are the friends of the Muses and live with them on Olympus.
+    quotes:
+      - text: "friends of the Muses, with whom they live together in Olympus."
+        page: 704
+    names: [Charites]
+    note: "Refs: Hes. Theog. 64; Eurip. Herc. Fur. 673; Theocrit. xvi."

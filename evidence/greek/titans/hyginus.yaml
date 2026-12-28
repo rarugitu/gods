@@ -1,0 +1,441 @@
+god: greek/titans
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/titans --source hyginus
+      --content text: 70 hits, all read in context (the group,
+      Oceanus, Tethys, Hyperion, Iapetus, Themis, Thia, Phoebe, Polus,
+      Moneta, Mnemosyne, Dione, Ops)
+  - how: >-
+      Coeus and Rhea were searched for: Coeus is only a Giant
+      (genealogies p. 10), Rhea does not stand in the book
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+  - how: >-
+      Read and not kept: Phoebe the daughter of the Sun or of
+      Leucippus, Dione the daughter of Atlas, Opis the Nereid and the
+      mother of Eurypylus, Iapetus the father of Dryas (fable 173),
+      and bare descent from Ocean given once already. Saturn has his
+      own file (greek/cronos)
+coverage: full
+unread: ""
+
+passages:
+  - id: g9
+    work: genealogies
+    passage: "p. 9–10"
+    volume: hyginus
+    pages: [71, 72]
+    topics: [parents, siblings, variant]
+    says: >-
+      From Aether and Earth: Tartarus, Pontus and the Titans. In the
+      list that follows stand Oceanus, Tethys, Hyperion, Thia, Polus,
+      Phoebe, Saturn, Ops, Crius, Iapetus, Themis, Moneta and Dione.
+    quotes:
+      - text: "Ex Aethere et Terra Tartarus Pontus"
+        page: 71
+      - text: "Oceanus Tethys Hyperion"
+        page: 72
+      - text: "Moneta Dione"
+        page: 72
+    names: [Aethere, Terra, Titanes, Oceanus, Tethys, Hyperion, Thia, Polus, Phoebe, Saturnus, Ops, Crius, Iapetus, Themis, Moneta, Dione]
+    note: >-
+      Variant: the father is Aether, not Sky. The list is damaged: the
+      editor put it in order and supplied Thia, Phoebe, Crius, Iapetus
+      and Themis (upright strokes; page images looked at). Briareus,
+      Gyes, Cottus and three Cyclopes stand before Oceanus, the Furies
+      after Dione; which of all these are the Titans follows from the
+      layout only. Coeus and Mnemosyne are missing.
+
+  - id: g10
+    work: genealogies
+    passage: "p. 10"
+    volume: hyginus
+    pages: [72]
+    topics: [variant, other]
+    says: >-
+      In the list of the Giants, the children of Earth and Tartarus,
+      stand also a Coeus and an Iapetus.
+    quotes:
+      - text: "Ex Terra et Tartaro Gigantes"
+        page: 72
+      - text: "colophomus lapetus"
+        page: 72
+    names: [Terra, Tartaro, Gigantes, Coeus, Iapetus]
+    note: >-
+      Variant: the names of two Titans among the Giants. Coeus is a
+      correction of the manuscript's "coems". That they are the Titans
+      is not said.
+
+  - id: g11a
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [consorts, children]
+    says: >-
+      Ocean and Tethys: from them the Oceanids, among them Eurynome,
+      Clytie, Menippe and Argia, and of the same seed the rivers,
+      among them Strymon, Nile, Euphrates, Tigris, Indus, Achelous,
+      Simois, Inachus and Alpheus.
+    quotes:
+      - text: "[Ex Oceano et Tethye| Oceanitides"
+        page: 73
+      - text: "eiusdem seminis flumina"
+        page: 73
+    names: [Oceano, Tethye, Oceanitides, Strymon, Nilus, Euphrates, Achelous, Inachus]
+    note: >-
+      The words "Ex Oceano et Tethye" are supplied by the editor. Many
+      names are corrupt.
+
+  - id: g11b
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [consorts, children]
+    says: >-
+      From Polus and Phoebe: Latona and Asterie.
+    quotes:
+      - text: "Ex Polo et Phoebe: Latona Asterie"
+        page: 73
+    names: [Polo, Phoebe, Latona, Asterie]
+    note: >-
+      Member: Phoebe. Her husband is called Polus here; that he is
+      Coeus is not said. A third, corrupt name follows.
+
+  - id: g11c
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [consorts, children]
+    says: >-
+      From Iapetus and Clymene: Atlas, Epimetheus, Prometheus.
+    quotes:
+      - text: "et Clymene: Atlas Epimetheus Prometheus"
+        page: 73
+    names: [Iapeto, Clymene, Atlas, Epimetheus, Prometheus]
+    note: >-
+      Member: Iapetus. The line opens "Ex Iapeto" (stored "lapeto").
+      Menoetius is not in the list.
+
+  - id: g11d
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [consorts, children]
+    says: >-
+      From Hyperion and Thia: the Sun, the Moon and Aurora.
+    quotes:
+      - text: "Ex Hyperione et Thia: Sol Luna Aurora"
+        page: 73
+    names: [Hyperione, Thia, Sol, Luna, Aurora]
+    note: >-
+      Members: Hyperion and Theia (Thia).
+
+  - id: g11e
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [consorts, children]
+    says: >-
+      From Saturn and Ops: Vesta, Ceres, Juno, Pluto, Neptune,
+      Jupiter.
+    quotes:
+      - text: "Ex Saturno et Ope: Vesta Ceres luno Pluto Neptunus lupiter"
+        page: 73
+    names: [Saturno, Ope, Vesta, Ceres, Iuno, Pluto, Neptunus, Iupiter]
+    note: >-
+      The wife of Saturn is always Ops in this book; that she is Rhea
+      is not said.
+
+  - id: g12a
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      From Jupiter and Themis, the Horae.
+    quotes:
+      - text: "Ex love et Themide Horae"
+        page: 74
+    names: [Iove, Themide, Horae]
+    note: >-
+      Member: Themis. The Parcae are not her daughters here but
+      children of Night (genealogies p. 9).
+
+  - id: g12b
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children, variant]
+    says: >-
+      From Jupiter and Moneta, the Muses; from Jupiter and Clymene,
+      Mnemosyne.
+    quotes:
+      - text: "Ex love et Moneta Musae"
+        page: 74
+      - text: "Ex love et Clymene Mnemosyne"
+        page: 74
+    names: [Iove, Moneta, Musae, Clymene, Mnemosyne]
+    note: >-
+      Member: Mnemosyne. Variant: she is a daughter of Jupiter here,
+      and the mother of the Muses is Moneta, who stands in the list of
+      the Titans (g9). That the two are one is not said.
+
+  - id: g12c
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      From Dione and Jupiter, Venus.
+    quotes:
+      - text: "Ex Dione et love Venus"
+        page: 74
+    names: [Dione, Iove, Venus]
+    note: >-
+      Dione stands in the list of the Titans (g9). Another Dione, a
+      daughter of Atlas, is the mother of Pelops (fable 83).
+
+  - id: f183
+    work: fabulae
+    passage: "183 p. 36"
+    volume: hyginus
+    pages: [98]
+    topics: [children]
+    says: >-
+      The names of the Horae, the daughters of Jupiter, son of Saturn,
+      and of Themis: Auxo, Eunomia, Pherusa, Carpo, Dice, Euporie,
+      Thallo, Irene, Orthosie. Others give ten others.
+    quotes:
+      - text: "hae sunt lovis Saturni filii et"
+        page: 98
+      - text: "filiae Titanidae"
+        page: 98
+    names: [Horarum, Iovis, Saturni, Themidis, Titanidae, Eunomia, Dice, Irene]
+    note: >-
+      Member: Themis. "Themidis" stands broken over the line end
+      ("Tbe- midis"). "Titanidae" goes with the daughters, so Themis
+      is a Titaness.
+
+  - id: f139
+    work: fabulae
+    passage: "139 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      When Ops had borne Jupiter to Saturn, Juno asked her to give him
+      up to her. When Saturn asked where the child was, Ops showed him
+      a wrapped stone, and he swallowed it.
+    quotes:
+      - text: "Postquam Opis lovem ex Saturno peperit, petit luno ut sibi eum concederet"
+        page: 79
+      - text: "illa lapidem *involutum ostendit"
+        page: 79
+    names: [Opis, Iovem, Saturno, Iuno, Opem]
+    note: >-
+      Ops, the wife of Saturn; the Greek name Rhea is not printed.
+
+  - id: f150a
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      When Juno saw that Epaphus, the son of a rival, had such a
+      kingdom, she had him killed while hunting and urged the Titans
+      to drive Jupiter from his rule and give it back to Saturn.
+    quotes:
+      - text: "curat, in venata ut Epaphus necetur"
+        page: 87
+      - text: "hortatur, lovem ut regno pellant Satumoque restituant"
+        page: 87
+    names: [Iuno, Epapho, Titanosque, Iovem, Saturnoque]
+    note: >-
+      The heading "Titanomachia" is supplied. Variant only in the
+      cause: the war comes after Jupiter's rule has begun, at Juno's
+      urging.
+
+  - id: f150b
+    work: fabulae
+    passage: "150 p. 25"
+    volume: hyginus
+    pages: [87]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      When the Titans tried to climb to heaven, Jupiter with Minerva,
+      Apollo and Diana threw them down into Tartarus. On Atlas, who
+      had been their leader, he laid the vault of heaven; he is said
+      to hold up the sky to this day.
+    quotes:
+      - text: "eos lovis cum Minerva et Apolline et Diana in tartarum deiecit, Atlanti autem, qui dux eorum fuit, coelifornicem super humeros imposuit"
+        page: 87
+    names: [Iovis, Minerva, Apolline, Diana, Atlanti]
+    note: >-
+      No fight of ten years and no Hundred-handers are mentioned.
+
+  - id: f155
+    work: fabulae
+    passage: "155 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [myth]
+    story: zagreus
+    says: >-
+      The Titans tore apart Liber, the son of Jupiter by Proserpina.
+    quotes:
+      - text: "Liber ex Proserpina quem Titanes carpserunt"
+        page: 75
+    names: [Liber, Proserpina, Titanes]
+    note: ""
+
+  - id: f167
+    work: fabulae
+    passage: "167 p. 20"
+    volume: hyginus
+    pages: [82]
+    topics: [myth]
+    story: zagreus
+    says: >-
+      Liber, son of Jupiter and Proserpina, was torn apart by the
+      Titans; Jupiter gave his crushed heart to Semele in a drink, and
+      from it she became pregnant with him.
+    quotes:
+      - text: "Liber lovis et Proserpinae filius a Titanis est distractus, cuius"
+        page: 82
+      - text: "cor contrìtum lovis Semelae dedit in potionem"
+        page: 82
+    names: [Liber, Iovis, Proserpinae, Titanis, Semelae]
+    note: >-
+      The apparatus says that one scholar (Bursian) rejected the whole
+      chapter.
+
+  - id: f177
+    work: fabulae
+    passage: "177 p. 30"
+    volume: hyginus
+    pages: [92]
+    topics: [myth, consorts]
+    story: callisto
+    says: >-
+      Jupiter set Callisto among the stars as the Bear. Tethys, the
+      wife of Ocean and nurse of Juno, does not let this constellation
+      set in the Ocean.
+    quotes:
+      - text: "Tethys enim Oceani uxor nutrix lunonis prohibet"
+        page: 92
+    names: [Callisto, Tethys, Oceani, Iunonis, Oceanum]
+    note: >-
+      Members: Tethys and Ocean. The verses quoted after it say the
+      same (scan page 93).
+
+  - id: f53
+    work: fabulae
+    passage: "53 p. 58–59"
+    volume: hyginus
+    pages: [120, 121]
+    topics: [children, myth]
+    story: asteria
+    says: >-
+      Jupiter loved Asterie, the daughter of a Titan; she scorned him,
+      and he changed her into a quail.
+    quotes:
+      - text: "lovis cum Asterien * Titanis filiam amaret, illa eum contempsit"
+        page: 120
+      - text: "a quo in avem ortygem commutata est, quam nos coturnicem dicimus"
+        page: 121
+    names: [Iovis, Asterien, Titanis]
+    note: >-
+      The asterisk marks a gap where the Titan's name may have stood.
+      In the genealogies (g11b) her father is Polus.
+
+  - id: f138
+    work: fabulae
+    passage: "138 p. 16"
+    volume: hyginus
+    pages: [78]
+    topics: [children]
+    says: >-
+      Philyra, whom Saturn made the mother of Chiron, was a daughter
+      of Ocean.
+    quotes:
+      - text: "Oceani filia in equum conversus concubuit"
+        page: 78
+    names: [Philyra, Oceani, Saturnus, Chironem]
+    note: >-
+      Member: Ocean. The story itself is in greek/cronos.
+
+  - id: f143
+    work: fabulae
+    passage: "143 p. 23"
+    volume: hyginus
+    pages: [85]
+    topics: [children]
+    says: >-
+      Inachus, a son of Ocean, begot by his sister Argia Phoroneus,
+      who is said to have been the first of mortals to be king.
+    quotes:
+      - text: "Inachus Oceani filius ex Argia sorore sua procreavit Phoroneum"
+        page: 85
+    names: [Inachus, Oceani, Argia, Phoroneum]
+    note: >-
+      Member: Ocean.
+
+  - id: f182
+    work: fabulae
+    passage: "182 p. 35"
+    volume: hyginus
+    pages: [97]
+    topics: [children]
+    says: >-
+      The daughters of Ocean, Idothea, Amalthea and Adrastea, whom
+      others call daughters of Melisseus, were the nurses of Jupiter.
+    quotes:
+      - text: "Oceani filiae Idothea"
+        page: 97
+      - text: "lovis nutrices"
+        page: 97
+    names: [Oceani, Idothea, Amalthea, Adrastea, Melissei, Iovis]
+    note: >-
+      Member: Ocean. The opening of the fable is in square brackets.
+
+silent:
+  - topic: symbols
+    how: >-
+      No hit.
+  - topic: worship
+    how: >-
+      No hit.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.
+  - topic: names
+    how: >-
+      No hit explains a name.

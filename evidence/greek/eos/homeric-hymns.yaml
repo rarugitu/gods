@@ -1,0 +1,128 @@
+god: greek/eos
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/eos --source homeric-hymns --content
+      text: 7 hits, all read in context. One of them is the word "Eros" on
+      scan page 433, which is a misprint for Eos (see hm1)
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "4.184–185"
+    volume: hesiod-hymns
+    pages: [433]
+    topics: [names, domains]
+    says: >-
+      The early-born was rising from deep-flowing Ocean, bringing light to
+      men, when Apollo came to Onchestus.
+    quotes:
+      - text: "Eros the early born was rising from deep-flowing"
+        page: 433
+      - text: "bringing light to men, when Apollo"
+        page: 433
+    names: ["Eros the early born", "Ocean", "Apollo"]
+    note: >-
+      The book prints "Eros" (read on the page image); the facing Greek, line
+      184 on scan page 432, has Eos, the Dawn. Do not quote the name as Eros.
+
+  - id: hm2
+    passage: "4.325–326"
+    volume: hesiod-hymns
+    pages: [443]
+    topics: [appearance]
+    says: >-
+      The gods were gathering on snowy Olympus after the hour of gold-throned
+      Dawn.
+    quotes:
+      - text: "the immortals who perish not were gathering after the hour of gold-throned Dawn"
+        page: 443
+    names: ["gold-throned Dawn"]
+
+  - id: hm3
+    passage: "5.218–224"
+    volume: hesiod-hymns
+    pages: [477]
+    topics: [myth, consorts]
+    story: tithonus
+    says: >-
+      Golden-throned Eos carried off Tithonus, who was like the gods, and
+      asked Zeus that he should be deathless and live for ever. Zeus granted
+      it. Queenly Eos was too simple: she did not think to ask youth for him.
+    quotes:
+      - text: "So also golden-throned Eos rapt away Tithonus who was of your race and like the deathless gods."
+        page: 477
+      - text: "Too simple was queenly Eos: she thought not in her heart to ask youth for him"
+        page: 477
+    names: ["golden-throned Eos", "queenly Eos", "Tithonus", "Son of Cronos", "Zeus"]
+    note: >-
+      Aphrodite speaks to Anchises: "your race" is his.
+
+  - id: hm4
+    passage: "5.225–238"
+    volume: hesiod-hymns
+    pages: [477, 479]
+    topics: [myth]
+    story: tithonus
+    says: >-
+      While he was young he lived with Eos by the streams of Ocean at the ends
+      of the earth. When his first grey hairs came she kept away from his bed,
+      though she fed him with ambrosia and gave him rich clothing. When he
+      could no longer move, she laid him in a room and closed the shining
+      doors; there he babbles endlessly.
+    quotes:
+      - text: "golden-throned Eos, the early-born, by the streams"
+        page: 477
+      - text: "nourished him with food and ambrosia and gave him rich clothing"
+        page: 479
+      - text: "she laid him in a room and put to the shining doors. There he babbles endlessly"
+        page: 479
+    names: ["golden-throned Eos, the early-born", "Tithonus", "Ocean"]
+    note: >-
+      The stored text has "queenly Kos" on scan page 479.
+
+  - id: hm5
+    passage: "31.4–7"
+    volume: hesiod-hymns
+    pages: [515]
+    topics: [parents, siblings, appearance, variant]
+    says: >-
+      Hyperion wedded Euryphaessa, his own sister, who bore him rosy-armed
+      Eos, rich-tressed Selene and tireless Helios.
+    quotes:
+      - text: "who bare him lovely children, rosy-armed Eos and"
+        page: 515
+    names: ["rosy-armed Eos", "Hyperion", "Euryphaéssa", "Selene", "Helios"]
+    note: >-
+      Disagrees with Hesiod, Theogony 371–374, where the mother is Theia.
+
+silent:
+  - topic: symbols
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.

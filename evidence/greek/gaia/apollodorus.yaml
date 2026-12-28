@@ -1,0 +1,316 @@
+god: greek/gaia
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/gaia --source apollodorus
+      --content text: 45 hits, of which 17 stand in Apollodorus's own
+      text, all of them the goddess; all were read in context, the hits
+      in Frazer's footnotes far enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+  - how: >-
+      'earth-born' and 'a son of the soil' with a small letter (Orion
+      1.4.3, Argus 2.1.3, Pelasgus 2.1.1, Cecrops 3.14.1, Erichthonius
+      3.14.6 and others) do not name the goddess and were left out
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.1.1–2"
+    volume: apollodorus-1
+    pages: [67, 69]
+    topics: [consorts, children, domains]
+    says: >-
+      Sky, the first who ruled over the whole world, weds Earth. He
+      begets by her first the Hundred-handed, Briareus, Gyes and Cottus,
+      and after them she bears him the Cyclopes, Arges, Steropes and
+      Brontes.
+    quotes:
+      - text: "having wedded Earth, he begat first the Hundred-handed, as they are named: Briareus, Gyes, Cottus"
+        page: 67
+      - text: "After these, Earth bore him the Cyclopes"
+        page: 67
+    names: [Sky, Earth, Hundred-handed, Briareus, Gyes, Cottus, Cyclopes, Arges, Steropes, Brontes]
+    note: >-
+      'Earth' with a capital is the goddess; Frazer's note on scan page
+      66 of the volume names her '(Gaia)'.
+
+  - id: a2
+    work: library
+    passage: "1.1.3"
+    volume: apollodorus-1
+    pages: [69]
+    topics: [children]
+    says: >-
+      By Earth Sky begets the Titans Ocean, Coeus, Hyperion, Crius,
+      Iapetus and Cronus, and the Titanides Tethys, Rhea, Themis,
+      Mnemosyne, Phoebe, Dione and Thia.
+    quotes:
+      - text: "he begat children by Earth, to wit, the Titans as they are named: Ocean, Coeus, Hyperion, Crius, Iapetus, and, youngest of all, Cronus"
+        page: 69
+      - text: "the Titanides as they are called: Tethys, Rhea, Themis, Mnemosyne, Phoebe, Dione, Thia"
+        page: 69
+    names: [Earth, Titans, Ocean, Coeus, Hyperion, Crius, Iapetus, Cronus, Titanides, Tethys, Rhea, Themis, Mnemosyne, Phoebe, Dione, Thia]
+    note: >-
+      'He' is Sky: 'But them Sky bound' (same page).
+
+  - id: a3
+    work: library
+    passage: "1.1.4"
+    volume: apollodorus-1
+    pages: [69]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      Earth, grieved at the destruction of her children who had been
+      cast into Tartarus, persuades the Titans to attack their father
+      and gives Cronus an adamantine sickle; Cronus cuts off his
+      father's genitals.
+    quotes:
+      - text: "Earth, grieved at the destruction of her"
+        page: 69
+      - text: "who had been cast into Tartarus, persuaded the Titans to attack their father and gave Cronus an adamantine sickle"
+        page: 69
+    names: [Earth, Tartarus, Titans, Cronus]
+    note: >-
+      'Sky' is the god; the nearest line that prints his name is on scan
+      page 67: 'Sky was the first who ruled over the whole world'.
+
+  - id: a4
+    work: library
+    passage: "1.1.5"
+    volume: apollodorus-1
+    pages: [71]
+    topics: [domains, myth]
+    story: birth-of-zeus
+    says: >-
+      Earth and Sky foretell Cronus that he will be dethroned by his own
+      son.
+    quotes:
+      - text: "both Earth and Sky foretold him that he would be dethroned by his own son"
+        page: 71
+    names: [Earth, Sky]
+    note: >-
+      'Him' is Cronus: 'and committed the sovereignty to Cronus' (same
+      page).
+
+  - id: a5
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [73, 75]
+    topics: [domains, myth]
+    story: titanomachy
+    says: >-
+      In the war with the Titans Earth prophesies victory to Zeus if he
+      has as allies those who had been hurled down to Tartarus.
+    quotes:
+      - text: "Earth prophesied victory"
+        page: 75
+      - text: "to Zeus if he should have as allies those who had been hurled down to Tartarus"
+        page: 75
+    names: [Earth, Zeus, Tartarus]
+
+  - id: a6
+    work: library
+    passage: "1.2.6"
+    volume: apollodorus-1
+    pages: [77, 79]
+    topics: [consorts, children]
+    says: >-
+      To Sea (Pontus) and Earth are born Phorcus, Thaumas, Nereus,
+      Eurybia and Ceto.
+    quotes:
+      - text: "to Sea (Pontus) and Earth were born Phorcus"
+        page: 77
+      - text: "Thaumas, Nereus, Eurybia, and Ceto"
+        page: 79
+    names: [Sea (Pontus), Earth, Phorcus, Thaumas, Nereus, Eurybia, Ceto]
+
+  - id: a7
+    work: library
+    passage: "1.3.6"
+    volume: apollodorus-1
+    pages: [87, 89]
+    topics: [domains, myth]
+    story: birth-of-athena
+    says: >-
+      Zeus swallows Metis when she is with child, because Earth said
+      that after the maiden then in her womb she would bear a son who
+      should be the lord of heaven.
+    quotes:
+      - text: "swallowed her, because Earth said that, after giving birth to the maiden who was then in her womb, Metis would bear a son who should be the lord of heaven"
+        page: 89
+    names: [Earth, Metis]
+    note: >-
+      The one who swallows her is Zeus, named at the foot of scan page
+      87.
+
+  - id: a8
+    work: library
+    passage: "1.5.2"
+    volume: apollodorus-1
+    pages: [103]
+    topics: [consorts, children, variant]
+    says: >-
+      Pherecydes says that Triptolemus was a son of Ocean and Earth.
+    quotes:
+      - text: "says that he was a son of Ocean and Earth"
+        page: 103
+    names: [Pherecydes, Ocean, Earth]
+    note: >-
+      'He' is Triptolemus, named in the sentence before. The text itself
+      makes him the elder of Metanira's children, and Panyasis a son of
+      Eleusis.
+
+  - id: a9
+    work: library
+    passage: "1.6.1"
+    volume: apollodorus-1
+    pages: [107]
+    topics: [children, consorts, myth]
+    story: gigantomachy
+    says: >-
+      Vexed on account of the Titans, Earth brings forth the giants,
+      whom she had by Sky: matchless in bulk, invincible in might, with
+      long locks and with the scales of dragons for feet.
+    quotes:
+      - text: "Earth, vexed on account of the Titans, brought forth the giants, whom she had by Sky"
+        page: 107
+    names: [Earth, Titans, giants, Sky]
+
+  - id: a10
+    work: library
+    passage: "1.6.1"
+    volume: apollodorus-1
+    pages: [107, 109]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      An oracle says that the giants can be ended only with the help of
+      a mortal. Earth seeks a simple to prevent them from being
+      destroyed even by a mortal; but Zeus forbids the Dawn, the Moon
+      and the Sun to shine and culls the simple himself.
+    quotes:
+      - text: "Learning of this, Earth sought for a simple to prevent the giants from being destroyed even by"
+        page: 107
+      - text: "before anybody else could get it, he culled the simple himself"
+        page: 109
+    names: [Earth, giants, Zeus, Dawn, Moon, Sun]
+
+  - id: a11
+    work: library
+    passage: "1.6.3"
+    volume: apollodorus-1
+    pages: [111]
+    topics: [consorts, children, myth]
+    story: typhoeus
+    says: >-
+      When the gods have overcome the giants, Earth, still more enraged,
+      has intercourse with Tartarus and brings forth Typhon in Cilicia,
+      a hybrid between man and beast, who surpasses all her offspring in
+      size and strength.
+    quotes:
+      - text: "Earth, still more enraged, had intercourse with Tartarus and brought forth Typhon in Cilicia"
+        page: 111
+      - text: "In size and strength he surpassed all the offspring of Earth"
+        page: 111
+    names: [Earth, Tartarus, Typhon, Cilicia]
+
+  - id: a12
+    work: library
+    passage: "2.1.2"
+    volume: apollodorus-1
+    pages: [197]
+    topics: [consorts, children]
+    says: >-
+      Echidna, who used to carry off passers-by and was slain in her
+      sleep by Argus, is a daughter of Tartarus and Earth.
+    quotes:
+      - text: "daughter of Tartarus and Earth, who used to carry off passers-by, was caught asleep and slain by Argus"
+        page: 197
+    names: [Echidna, Tartarus, Earth, Argus]
+
+  - id: a13
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [287]
+    topics: [symbols, myth]
+    story: marriage-of-zeus-and-hera
+    says: >-
+      The golden apples of the Hesperides were presented by Earth to
+      Zeus after his marriage with Hera.
+    quotes:
+      - text: "by Earth to Zeus after his marriage with Hera"
+        page: 287
+    names: [Earth, Zeus, Hera, Hesperides]
+    note: >-
+      'They' are the golden apples: 'golden apples from the' (scan page
+      285) 'Hesperides' (287).
+
+  - id: a14
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [289]
+    topics: [children, variant]
+    says: >-
+      Antaeus, son of Poseidon, who forces strangers to wrestle, waxes
+      stronger whenever he touches earth; therefore some said that he
+      was a son of Earth. Hercules lifts him aloft and kills him.
+    quotes:
+      - text: "when he touched earth so it was that he waxed stronger, wherefore some said that he was a son of Earth"
+        page: 289
+    names: [Antaeus, Poseidon, Hercules, Earth]
+    note: >-
+      The passage itself calls him 'son of Poseidon'; 'some said' gives
+      the other parent.
+
+  - id: a15
+    work: library
+    passage: "3.8.1"
+    volume: apollodorus-1
+    pages: [457, 459, 461]
+    topics: [myth]
+    story: lycaon
+    says: >-
+      When Zeus blasts Lycaon and his sons with thunderbolts, Earth is
+      quick enough to lay hold of his right hand and so appeases his
+      wrath; the youngest son, Nyctimus, is spared.
+    quotes:
+      - text: "all but Nyctimus, the youngest ; for Earth was quick enough"
+        page: 459
+      - text: "to lay hold of the right hand of Zeus and so appease his wrath"
+        page: 461
+    names: [Zeus, Lycaon, Nyctimus, Earth]
+
+silent:
+  - topic: names
+    how: "The translation prints only 'Earth'; no passage explains the name or gives a by-name."
+  - topic: parents
+    how: "No passage names a parent of hers; the book begins with Sky, 'the first who ruled over the whole world' (1.1.1)."
+  - topic: siblings
+    how: "No passage names a brother or a sister of hers."
+  - topic: birth
+    how: "No passage tells of her birth."
+  - topic: worship
+    how: "No passage names a cult. The oracle at Delphi is held by Themis before Apollo (1.4.1); that it was once Earth's stands only in a note of Frazer's."
+  - topic: festivals
+    how: "No passage names a feast of hers."
+  - topic: appearance
+    how: "No passage describes her."

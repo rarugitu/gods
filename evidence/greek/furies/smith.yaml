@@ -1,0 +1,488 @@
+god: greek/furies
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/furies --source smith: 62 sure hits and 71 to read"
+  - how: "The article EUMENIDES was read whole (smith-2, scan pages 105-106), and Tisiphone, Maniae, Menippe and Tilphusa; Titan, Orestes, Alcmaeon, Oedipus, Meleager, Harpyiae, Adonis, Amata, Hades and Turnus as far as they speak of the Furies"
+  - how: "The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: Poena
+  and Dice beside them, the curse of Myrtilus on the house of Pelops, Alpheius
+  haunted by them, Demeter called Erinnys, Pandora beside them in the Orphic
+  poems, statues by Scopas, and the play of Aeschylus. Hits for the consul
+  names and for people called Eumenes or Tisiphone were passed over.
+
+passages:
+  - id: eumenides-1
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [names, domains]
+    says: >-
+      The Eumenides, also called Erinnyes, in Latin Furiae or Dirae, were at
+      first the curses themselves spoken over a guilty person and thought of
+      as persons.
+    quotes:
+      - text: "by the Romans Furiae or Dirae, were originally nothing but a personification of curses pronounced upon a guilty criminal."
+        page: 105
+    names: [Eumenides, Erinnyes, Furiae, Dirae]
+    note: "That they were \"originally nothing but\" this is Smith's view. Refs for the word used as \"curse\": Il. ix. 454, xxi. 412, Od. xi. 280; Aeschyl. Choeph. 406."
+
+  - id: eumenides-2
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [names]
+    says: >-
+      Erinnys is the older name. The Greeks took it from a word for hunting up
+      or pursuing, or from an Arcadian word for being angry.
+    quotes:
+      - text: "the Erinnyes were either the angry goddesses, or the goddesses who hunt up or search after the criminal."
+        page: 105
+    names: [Erinnyes]
+    note: "Refs: Aeschyl. Eum. 499; Pind. Ol. ii. 45; Cic. de Nat. Deor. iii. 18."
+
+  - id: eumenides-3
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [names]
+    says: >-
+      Eumenides, "the well-meaning" or "soothed goddesses", is a kinder name,
+      because people were afraid to use the real one. At Athens they were also
+      called the venerable goddesses.
+    quotes:
+      - text: "because people dreaded to call these fearful goddesses by their real name"
+        page: 105
+      - text: "or the venerable goddesses."
+        page: 105
+    names: [Eumenides]
+    note: "The name is said to have been first used after Orestes was acquitted, when their anger had been soothed. Refs: Soph. Oed. Col. 128; Schol. ad Oed. Col. 42; Paus. i. 28. § 6."
+
+  - id: eumenides-4
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [domains]
+    says: >-
+      In Homer they rest in Erebos until a curse spoken over a guilty person
+      wakes them.
+    quotes:
+      - text: "Erebos, where they rest until some curse pronounced upon a criminal calls them to life and activity."
+        page: 105
+    names: [Erebos]
+    note: "Refs: Il. ix. 571, Od. xv. 234."
+
+  - id: eumenides-5
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [domains]
+    says: >-
+      They punish disobedience to parents, disrespect for old age, perjury,
+      murder, breach of the law of hospitality and wrong done to those who beg
+      for protection.
+    quotes:
+      - text: "disobedience towards parents, violation of the respect due to old age, perjury, murder, violation of the law of hospitality, and improper conduct towards suppliants."
+        page: 105
+    names: []
+    note: "Refs: Il. ix. 454, xv. 204, xix. 259, Od. ii. 136, xvii. 475."
+
+  - id: eumenides-6
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [domains]
+    says: >-
+      A parent's curse was thought to take all peace of mind from the one it
+      fell on, to ruin the family's happiness and to keep that person from
+      having children.
+    quotes:
+      - text: "curse takes from him upon whom it is pronounced all peace of mind, destroys the happiness of his family, and prevents his being blessed with children."
+        page: 105
+    names: []
+    note: "Smith gives this as the thought behind the belief (\"seems to be\"). Refs: Herod. iv. 149; Aeschyl. Eum. 835."
+
+  - id: eumenides-7
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [domains, other]
+    says: >-
+      Because they punish the living as well as the dead they were also seen
+      as goddesses of fate. Beside Zeus and the Moerae they lead those who
+      must suffer into misery, and they keep people from learning too much of
+      the future.
+    quotes:
+      - text: "conceived also as goddesses of fate, who, together with Zeus and the Moerae or Parcae, led such men as were doomed to suffer into misery and misfortunes."
+        page: 105
+    names: [Eumenides, Zeus, Moerae, Parcae]
+    note: "Refs: Il. xix. 87, 418, Od. xv. 234."
+
+  - id: eumenides-8
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [parents, birth]
+    says: >-
+      In Hesiod they are daughters of Ge, who conceived them from the drops of
+      blood that fell on her from the body of Uranus.
+    quotes:
+      - text: "the daughters of Ge, who conceived them in the drops of blood that fell upon her from the body of Uranus."
+        page: 105
+    names: [Erinnyes, Ge, Uranus]
+    note: "Refs: Hes. Theog. 185; Apollod. i. 1. § 4. The story of the wounding is told in the article Titan (titan-1)."
+
+  - id: titan-1
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [names, birth, myth]
+    story: castration-of-sky
+    says: >-
+      When Cronus had unmanned his father Uranus with a sickle, the Erinnyes
+      Alecto, Tisiphone and Megaera rose from the drops of blood.
+    quotes:
+      - text: "the drops of his blood there arose the Erinnyes, Alecto, Tisiphone, and Megaera."
+        page: 1168
+    names: [Erinnyes, Alecto, Tisiphone, Megaera, Cronus]
+    note: "Ref: Apollod. i. §§ 1-5."
+
+  - id: eumenides-9
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [parents, siblings, variant]
+    says: >-
+      Epimenides makes them daughters of Cronos and Euonyme and sisters of the
+      Moerae, Aeschylus daughters of Night, Sophocles daughters of Scotos,
+      Darkness, and Ge.
+    quotes:
+      - text: "daughters of Cronos and Euonyme, and sisters of the Moerae"
+        page: 105
+      - text: "calls them the daughters of Night"
+        page: 105
+    names: [Cronos, Euonyme, Moerae, Night, Scotos, Ge]
+    note: "Disagrees with eumenides-8. Refs: Tzetz. ad Lycoph. 406; Aeschyl. Eum. 321 (stored \"821\"); Soph. Oed. Col. 40, 106. The article Hades (smith-2, scan page 333) names him too as their father (Serv. ad Aen. i. 86)."
+
+  - id: eumenides-10
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105, 106]
+    topics: [names, variant]
+    says: >-
+      Neither Homer nor Hesiod nor the tragic poets gives them names or a
+      fixed number. Only later writers mostly count three: Tisiphone, Alecto
+      and Megaera. At Athens there were statues of only two.
+    quotes:
+      - text: "does not mention any particular names of the Erinnyes, nor does he seem to know of any definite number."
+        page: 105
+      - text: "is limited to three, and their names are"
+        page: 106
+      - text: "there were statues of only two."
+        page: 106
+    names: [Erinnyes, Tisiphone, Alecto, Megaera]
+    note: "The sources disagree on the number. Tisiphone is stored as \"Tisiphoue\". Refs: Orph. Hymn. 68; Tzetz. ad Lycoph. 406; Virg. Aen. xii. 845; Schol. ad Oed. Col. 42."
+
+  - id: tisiphone-1
+    passage: "Tisiphone"
+    volume: smith-3
+    pages: [1166]
+    topics: [names, domains]
+    says: >-
+      Tisiphone is the one who avenges murder.
+    quotes:
+      - text: "one of the Erinnyes (the avenger of murder"
+        page: 1166
+    names: [Tisiphone, Erinnyes]
+    note: "Ref: Orph. Arg."
+
+  - id: eumenides-11
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [other]
+    says: >-
+      No prayer, no sacrifice and no tears can move them. When they fear that
+      a guilty person may escape them they call on Dice, Justice, for help.
+    quotes:
+      - text: "sacrifice, and no tears can move them, or protect the object of their persecution"
+        page: 105
+      - text: "they call in the assistance of Dice, with whom they are closely connected"
+        page: 105
+    names: [Dice]
+    note: "Refs: Aeschyl. Agam., Eum. 384, 511, 786; Orph. Argon.; Plut. de Exil. 11."
+
+  - id: eumenides-12
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [other]
+    says: >-
+      They were older than the gods of Olympus and so not under the rule of
+      Zeus, though they honoured him. They lived in the deep darkness of
+      Tartarus, feared by gods and people.
+    quotes:
+      - text: "not under the rule of Zeus, though they honoured and esteemed him"
+        page: 105
+      - text: "they dwelt in the deep darkness of Tartarus, dreaded by gods and men."
+        page: 105
+    names: [Erinnyes, Zeus, Tartarus]
+    note: "Ref: Aeschyl. Eum. 918, 1002."
+
+  - id: orestes-1
+    passage: "Orestes"
+    volume: smith-3
+    pages: [54]
+    topics: [myth]
+    story: orestes-and-the-furies
+    says: >-
+      As soon as Orestes had killed his mother madness seized him. He saw her
+      Erinnyes and fled, and they hunted him from land to land.
+    quotes:
+      - text: "he perceived the Erinnyes of his mother and took to flight."
+        page: 54
+      - text: "Orestes fled from land to land, pursued by the Erinnyes of his mother."
+        page: 54
+    names: [Orestes, Erinnyes, Clytaemnestra]
+    note: "Refs: Aeschyl. Choeph.; Euripides. Smith notes that Sophocles does not tell of this."
+
+  - id: orestes-2
+    passage: "Orestes"
+    volume: smith-3
+    pages: [54]
+    topics: [myth]
+    story: trial-of-orestes
+    says: >-
+      On Apollo's advice Orestes went to Athena at Athens. She set up the
+      court of the Areiopagus, and there the Erinnyes accused him. The votes
+      were equal, and Athena had him acquitted.
+    quotes:
+      - text: "The Erinnyes brought forward their accusation, and Orestes made the command of the Delphic oracle his excuse."
+        page: 54
+      - text: "Orestes was acquitted by the command of Athena."
+        page: 54
+    names: [Erinnyes, Orestes, Athena, Apollo]
+    note: "Ref: Aeschyl. Eumenides."
+
+  - id: alcmaeon-1
+    passage: "Alcmaeon"
+    volume: smith-1
+    pages: [122]
+    topics: [myth]
+    story: alcmaeon-and-eriphyle
+    says: >-
+      Alcmaeon killed his mother on the advice of an oracle of Apollo, went
+      mad and was haunted by the Erinnyes. The oracle sent him to land that
+      had not existed when he did the murder and so lay under no curse, at the
+      mouth of the river Achelous.
+    quotes:
+      - text: "became mad, and was haunted by the Erinnyes."
+        page: 122
+      - text: "a country which had been formed subsequent to the murder of his mother, and was therefore under no curse."
+        page: 122
+    names: [Alcmaeon, Erinnyes, Apollo, Achelous]
+    note: "Refs: Apollod. iii. 7. § 2, &c.; Paus. viii. 24. § 4; Thucyd. ii. 102."
+
+  - id: oedipus-1
+    passage: "Oedipus"
+    volume: smith-3
+    pages: [28]
+    topics: [myth, variant]
+    story: oedipus
+    says: >-
+      After long wandering Oedipus came to the grove of the Eumenides near
+      Colonus, and they took him away from the earth. In Homer he goes on
+      ruling at Thebes, tormented by his mother's Erinnyes.
+    quotes:
+      - text: "according to an oracle, the Eumenides removed him from the earth, and no one was allowed to approach his tomb"
+        page: 28
+      - text: "tormented by the Erinnyes of his mother, continued to reign at Thebes after her death"
+        page: 28
+    names: [Eumenides, Oedipus, Theseus, Erinnyes]
+    note: "The two accounts disagree on his end. Refs: Soph. Oed. Col. 1661, &c.; Od. xi. 270, &c., Il. xxiii. 679."
+
+  - id: meleager-1
+    passage: "Meleager"
+    volume: smith-2
+    pages: [1030]
+    topics: [myth, variant]
+    story: calydonian-boar
+    says: >-
+      In Homer Meleager's mother cursed him because he had killed her
+      brothers. The Erinnys heard it and caught up with him, and he never came
+      home from the battle.
+    quotes:
+      - text: "never returned home, for the Erinnys, who had heard the curse of his mother, overtook him."
+        page: 1030
+    names: [Erinnys, Meleager, Althaea]
+    note: "Disagrees with the later tale of the burning brand in the same article. Ref: Il. ix. 527-600."
+
+  - id: harpyiae-1
+    passage: "Harpyiae"
+    volume: smith-2
+    pages: [367]
+    topics: [myth]
+    story: daughters-of-pandareus
+    says: >-
+      The Harpies carried off the daughters of King Pandareus and gave them to
+      the Erinnyes as servants.
+    quotes:
+      - text: "carried off the daughters of king Pandareus, and gave them as servants to the Erinnyes."
+        page: 367
+    names: [Harpies, Pandareus, Erinnyes]
+    note: "Ref: Od. xx. 78."
+
+  - id: menippe-1
+    passage: "Menippe"
+    volume: smith-2
+    pages: [1055]
+    topics: [myth, worship]
+    story: coronides
+    says: >-
+      When a plague struck Aonia, Apollo's oracle told the people to win over
+      the two Erinnyes by the death of two girls who would offer themselves.
+      Menippe and Metioche did so, and Persephone and Hades turned them into
+      comets.
+    quotes:
+      - text: "propitiate the two Erinnyes by the sacrifice of two maidens, who were to offer themselves to death of their own accord."
+        page: 1055
+    names: [Erinnyes, Menippe, Metioche, Persephone, Hades, Apollo]
+    note: "Refs: Ov. Met. xiii. 685; Anton. Lib. 25."
+
+  - id: adonis-1
+    passage: "Adonis"
+    volume: smith-1
+    pages: [38]
+    topics: [myth, variant]
+    story: myrrha
+    says: >-
+      Ovid says that the furies woke Myrrha's love for her own father.
+    quotes:
+      - text: "love of her father was excited"
+        page: 38
+    names: [Myrrha, Adonis]
+    note: "The next words are stored as \"hy the furies\". Disagrees with the first account in the article, where Aphrodite does it. Ref: Ov. Met. x. 300, &c."
+
+  - id: amata-1
+    passage: "Amata"
+    volume: smith-1
+    pages: [155]
+    topics: [myth]
+    story: war-in-latium
+    says: >-
+      At Juno's request Alecto drove Queen Amata to stir up the war with
+      Aeneas, who wanted to marry her daughter Lavinia.
+    quotes:
+      - text: "instigated by Alecto, who acted according to the request of Juno, to stir up the war"
+        page: 155
+    names: [Alecto, Juno, Amata, Turnus]
+    note: "Ref: Virg. Aen. vii. In the article Turnus (smith-3, scan page 1203) Alecto also stirs up Turnus against Aeneas (vii. 408, &c.)."
+
+  - id: tilphusa-1
+    passage: "Tilphusa"
+    volume: smith-3
+    pages: [1141]
+    topics: [children, consorts, variant]
+    says: >-
+      By an Erinnys called Tilphusa Ares was the father of the dragon that
+      Cadmus killed.
+    quotes:
+      - text: "A surname of the Erinnys by whom Ares"
+        page: 1141
+      - text: "became the father of the dragon which was slain by"
+        page: 1141
+    names: [Tilphusa, Erinnys, Ares, Cadmus]
+    note: "Refs: only a modern book, Müller, Orchomenos, p. 142; no ancient writer is named."
+
+  - id: eumenides-13
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [appearance]
+    says: >-
+      In Aeschylus they look like Gorgons: their bodies are covered in black,
+      snakes are twined in their hair and blood drips from their eyes.
+      Euripides and later poets give them wings.
+    quotes:
+      - text: "as Gorgo-like, their bodies covered with black, serpents twined in their hair, and blood dripping from their eyes"
+        page: 105
+      - text: "other later poets describe them as winged beings."
+        page: 105
+    names: [Gorgo]
+    note: "Refs: Eurip. Orest. 317, Iphig. Taur. 290; Virg. Aen. xii. 848; Orph. Hymn. 68. 5."
+
+  - id: eumenides-14
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [106]
+    topics: [appearance, symbols]
+    says: >-
+      On the stage and in art they were made less terrible: grave maidens in
+      the rich dress of huntresses, with a band of snakes round the head and
+      snakes or torches in their hands.
+    quotes:
+      - text: "maidens of a grave and solemn mien, in the richly adorned attire of huntresses, with a band of serpents around their heads, and serpents or torches in their hands."
+        page: 106
+    names: []
+    note: "The softening is said at the foot of scan page 105."
+
+  - id: eumenides-15
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [106]
+    topics: [worship, symbols]
+    says: >-
+      Black sheep were sacrificed to them, and a drink of honey and water.
+      White turtle-doves and the narcissus were sacred to them.
+    quotes:
+      - text: "consisted of black sheep and"
+        page: 106
+      - text: "drink of honey mixed with water."
+        page: 106
+      - text: "white turtledoves, and the narcissus."
+        page: 106
+    names: []
+    note: "Refs: Paus. ii. 11. § 4; Aeschyl. Eum. 107; Aelian, H. A. x. 33; Eustath. ad Hom. p. 87."
+
+  - id: eumenides-16
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [106]
+    topics: [worship, festivals]
+    says: >-
+      At Athens they had a sanctuary and a cave near the Areiopagus, with
+      statues that were not frightening at all, and a festival, the
+      Eumenideia. At Colonus there was a sanctuary with a grove that nobody
+      was allowed to enter.
+    quotes:
+      - text: "they had a sanctuary and a grotto near the Areiopagus"
+        page: 106
+      - text: "no one was allowed to enter, existed at Colonus."
+        page: 106
+    names: [Eumenideia]
+    note: "The festival is stored as \"Euraenideia\". Refs: Paus. i. 28. § 6; Soph. Oed. Col. 37."
+
+  - id: maniae-1
+    passage: "Maniae"
+    volume: smith-2
+    pages: [931]
+    topics: [names, worship]
+    says: >-
+      Near Megalopolis in Arcadia there was a sanctuary of the Maniae, whom
+      Pausanias took to be the same as the Eumenides.
+    quotes:
+      - text: "who had a sanctuary in the neighbourhood of Megalopolis, in Arcadia, and whom Pausanias"
+        page: 931
+      - text: "considered to be the same as the Eumenides."
+        page: 931
+    names: [Maniae, Eumenides]
+    note: "Ref: Paus. viii. 34. § 1. They were worshipped also on the Asopus and at Ceryneia (article Eumenides, scan page 106)."

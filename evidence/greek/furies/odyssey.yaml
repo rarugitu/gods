@@ -1,0 +1,103 @@
+god: greek/furies
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/furies --source odyssey --content text: 5 hits, all read in context"
+  - how: "\"avenge\", \"curse\" and \"vengeance\" were searched for places where they are meant without the name"
+  - how: "\"Alecto\", \"Tisiphone\" and \"Megaera\": no hit"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-134
+    passage: "2.134–137"
+    volume: odyssey-1
+    pages: [71]
+    topics: [domains]
+    says: >-
+      Telemachus will not send his mother away from the house: she would call
+      on the dread Avengers as she left, and men too would blame him.
+    quotes:
+      - text: "for my mother as she leaves the house will invoke the dread Avengers"
+        page: 71
+    names: ["the dread Avengers"]
+  - id: b11-277
+    passage: "11.277–280"
+    volume: odyssey-1
+    pages: [429]
+    topics: [myth, domains]
+    story: oedipus
+    says: >-
+      Epicaste, who had unwittingly married her own son, hangs herself. She
+      leaves him many woes, all that the Avengers of a mother bring to pass.
+    quotes:
+      - text: "overpowered by her sorrow, but for him she left behind woes full many, even all that the Avengers of a mother bring to pass"
+        page: 429
+    names: ["the Avengers of a mother"]
+    note: "Epicaste, \"the mother of Oedipodes\", is named at 11.271 on the page before (scan page 427)."
+  - id: b15-233
+    passage: "15.231–234"
+    volume: odyssey-2
+    pages: [103]
+    topics: [myth, names]
+    story: melampus
+    says: >-
+      The goddess, the Erinys, who brings houses to ruin, laid a terrible
+      blindness of heart on Melampus; he lay bound in the halls of Phylacus
+      because of the daughter of Neleus.
+    quotes:
+      - text: "and the terrible blindness of heart which the goddess, the Erinys, who brings houses to ruin"
+        page: 103
+    names: ["the goddess, the Erinys", "Melampus"]
+    note: "Murray's footnote gives another rendering of the by-name: \"who smites heavily\"."
+  - id: b17-475
+    passage: "17.475–476"
+    volume: odyssey-2
+    pages: [199]
+    topics: [domains]
+    says: >-
+      The beggar Odysseus, struck by Antinous, wishes him death before his
+      marriage, if there are gods and avengers for beggars.
+    quotes:
+      - text: "if for beggars there are gods and avengers, may the doom of death come upon Antinous before his marriage"
+        page: 199
+    names: ["avengers"]
+    note: "\"avengers\" has a small letter here; at 2.135 and 11.280 the book prints \"Avengers\"."
+  - id: b20-77
+    passage: "20.76–78"
+    volume: odyssey-2
+    pages: [291]
+    topics: [myth]
+    story: daughters-of-pandareus
+    says: >-
+      While Aphrodite asks Zeus for a happy marriage for the daughters of
+      Pandareus, the spirits of the storm snatch the maidens away and give
+      them to the hateful Erinyes to deal with.
+    quotes:
+      - text: "the spirits of the storm snatched away the maidens and gave them to the hateful Erinyes to deal with"
+        page: 291
+    names: ["the hateful Erinyes"]
+    note: "Penelope tells it in her prayer to Artemis."
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

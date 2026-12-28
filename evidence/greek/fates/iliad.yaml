@@ -1,0 +1,198 @@
+god: greek/fates
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/fates --source iliad --content text: 8 hits, all read in context"
+  - how: "\"fate\" with a small letter is the common word (about 90 places). It was read for places that speak of its power over gods and men; three were kept and are marked in their notes"
+  - how: "\"spun\" and \"spin\" were searched: 20.128, 24.210, 24.525"
+  - how: "Two hits are not the Fates: 18.535, kept with a note, and noise of the recognition on iliad-2 scan page 251"
+  - how: "\"Clotho\", \"Lachesis\" and \"Atropos\": no hit"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b16-433
+    passage: "16.433–443"
+    volume: iliad-2
+    pages: [207]
+    topics: [myth, other]
+    story: death-of-sarpedon
+    says: >-
+      Zeus grieves that his son Sarpedon is fated to be slain by Patroclus and
+      thinks of carrying him out of the war alive. Hera answers that a mortal
+      man was long since doomed by fate; if Zeus saves him, the other gods
+      will not all approve.
+    quotes:
+      - text: "Ah, woe is me, for that it is fated that Sarpedon, dearest of men to me, be slain by Patroclus"
+        page: 207
+      - text: "A man that is mortal, doomed long since by fate, art thou minded to deliver again from dolorous death"
+        page: 207
+    names: ["fate"]
+    note: "\"fate\" has a small letter; no goddess is meant with certainty. At 16.522 Sarpedon is called the son of Zeus."
+  - id: b16-849
+    passage: "16.849–850"
+    volume: iliad-2
+    pages: [237]
+    topics: [myth]
+    story: death-of-patroclus
+    says: >-
+      The dying Patroclus says that it was baneful Fate and the son of Leto
+      that killed him, and of men Euphorbus.
+    quotes:
+      - text: "it was baneful Fate and the son of Leto that slew me, and of men Euphorbus"
+        page: 237
+    names: ["baneful Fate"]
+    note: "Patroclus speaks to Hector."
+  - id: b18-117
+    passage: "18.117–119"
+    volume: iliad-2
+    pages: [307]
+    topics: [other]
+    says: >-
+      Achilles says that not even mighty Heracles escaped death, though he was
+      most dear to Zeus: fate overcame him, and the wrath of Hera.
+    quotes:
+      - text: "but fate overcame him, and the dread wrath of Hera"
+        page: 307
+    names: ["fate"]
+    note: "\"fate\" has a small letter."
+  - id: b18-535
+    passage: "18.535–538"
+    volume: iliad-2
+    pages: [339]
+    topics: [appearance]
+    says: >-
+      In the battle on the shield of Achilles deadly Fate moves with Strife
+      and Tumult. She holds one man alive, fresh-wounded, another unhurt, and
+      drags a dead one by the feet; the raiment on her shoulders is red with
+      blood.
+    quotes:
+      - text: "deadly Fate, grasping one man alive, fresh-wounded, another without a wound, and another she dragged dead through the mellay by the feet"
+        page: 339
+      - text: "the raiment that she had about her shoulders was red with the blood of men"
+        page: 339
+    names: ["deadly Fate", "Strife", "Tumult"]
+    note: "A figure of death in battle. The passage does not say that she spins or that she is one of the Fates."
+  - id: b19-86
+    passage: "19.86–89"
+    volume: iliad-2
+    pages: [353]
+    topics: [myth]
+    story: wrath-of-achilles
+    says: >-
+      Agamemnon says that not he is to blame, but Zeus and Fate and Erinys
+      that walks in darkness: they cast fierce blindness on his soul on the
+      day he took the prize of Achilles.
+    quotes:
+      - text: "that walketh in darkness"
+        page: 353
+      - text: "they cast upon my soul fierce blindness on that day"
+        page: 353
+    names: ["Fate", "Erinys", "Zeus"]
+    note: "The stored text prints \"Zeus and Tate and Hrinys\"; on the page image (iliad-2 scan page 353) it is \"Zeus and Fate and Erinys\"."
+  - id: b19-409
+    passage: "19.409–410"
+    volume: iliad-2
+    pages: [377]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      The horse Xanthus tells Achilles that his day of doom is near, and that
+      the cause will be a mighty god and overpowering Fate.
+    quotes:
+      - text: "nor shall we be the cause"
+        page: 377
+      - text: "but a mighty god and overpowering"
+        page: 377
+    names: ["Fate"]
+    note: "The stored text prints \"late\" for \"Fate\"; the page image (iliad-2 scan page 377) has \"Fate\"."
+  - id: b20-127
+    passage: "20.127–128"
+    volume: iliad-2
+    pages: [391]
+    topics: [domains]
+    says: >-
+      Achilles will suffer whatever Fate spun for him with her thread at his
+      birth, when his mother bore him.
+    quotes:
+      - text: "he suffer whatever Fate spun for him with her thread at his birth, when his mother bare him"
+        page: 391
+    names: ["Fate"]
+    note: "Hera speaks. The sentence begins on the page before (scan page 389)."
+  - id: b22-209
+    passage: "22.209–213"
+    volume: iliad-2
+    pages: [481]
+    topics: [myth]
+    story: scales-of-zeus
+    says: >-
+      Zeus lifts his golden scales and sets in them two fates of death, one
+      for Achilles and one for Hector. Hector's day of doom sinks, and Apollo
+      leaves him.
+    quotes:
+      - text: "the Father lifted on high his golden scales, and set therein two fates of grievous death, one for Achilles, and one for horse-taming Hector"
+        page: 481
+    names: ["fates"]
+    note: "\"fates\" has a small letter: they are the lots, not the goddesses. \"The Father\" is Zeus."
+  - id: b24-49
+    passage: "24.48–49"
+    volume: iliad-2
+    pages: [577]
+    topics: [domains]
+    says: >-
+      The Fates have given men an enduring soul, so that a man who has lost a
+      brother or a son weeps and then makes an end.
+    quotes:
+      - text: "for an enduring soul have the Fates given unto men"
+        page: 577
+    names: ["Fates"]
+    note: "Apollo speaks. The only place in the poem with the plural name."
+  - id: b24-209
+    passage: "24.209–212"
+    volume: iliad-2
+    pages: [587, 589]
+    topics: [domains]
+    says: >-
+      Mighty Fate spun with her thread for Hector at his birth, when his
+      mother bore him, that he should be food for dogs far from his parents.
+    quotes:
+      - text: "On this wise for him did mighty Fate spin with her thread at his birth, when myself did bear him, that he should glut swift-footed dogs"
+        page: 587
+    names: ["mighty Fate"]
+    note: "Hecabe speaks to Priam."
+  - id: b24-525
+    passage: "24.525–526"
+    volume: iliad-2
+    pages: [611]
+    topics: [variant]
+    says: >-
+      It is the gods who have spun the thread for wretched mortals, that they
+      should live in pain, while they themselves are without sorrow.
+    quotes:
+      - text: "For on this wise have the gods spun the thread for wretched mortals, that they should live in pain; and themselves are sorrowless"
+        page: 611
+    names: ["the gods"]
+    note: "Achilles speaks to Priam. Elsewhere in the poem Fate spins (20.127–128, 24.209–210)."
+
+silent:
+  - topic: names
+    how: "No hit gives a by-name or explains the name."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."

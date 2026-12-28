@@ -1,0 +1,227 @@
+god: greek/cronos
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/cronos --source apollodorus
+      --content text: 22 hits, of which 9 stand in Apollodorus's own
+      text; all were read in context, the hits in Frazer's footnotes far
+      enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.1.3"
+    volume: apollodorus-1
+    pages: [69]
+    topics: [parents, siblings]
+    says: >-
+      Sky begets by Earth the Titans: Ocean, Coeus, Hyperion, Crius,
+      Iapetus and, youngest of all, Cronus; and the daughters called
+      Titanides: Tethys, Rhea, Themis, Mnemosyne, Phoebe, Dione and
+      Thia.
+    quotes:
+      - text: "he begat children by Earth, to wit, the Titans as they are named: Ocean, Coeus, Hyperion, Crius, Iapetus, and, youngest of all, Cronus"
+        page: 69
+      - text: "daughters, the Titanides as they are called: Tethys, Rhea, Themis, Mnemosyne, Phoebe, Dione, Thia"
+        page: 69
+    names: [Earth, Titans, Ocean, Coeus, Hyperion, Crius, Iapetus, Cronus, Titanides, Tethys, Rhea, Themis, Mnemosyne, Phoebe, Dione, Thia]
+    note: >-
+      'He' is Sky: 'But them Sky bound' (same page).
+
+  - id: a2
+    work: library
+    passage: "1.1.4"
+    volume: apollodorus-1
+    pages: [69]
+    topics: [symbols, myth]
+    story: castration-of-sky
+    says: >-
+      Earth, grieved that her children have been cast into Tartarus,
+      persuades the Titans to attack their father and gives Cronus an
+      adamantine sickle. All but Ocean attack him; Cronus cuts off his
+      father's genitals and throws them into the sea.
+    quotes:
+      - text: "persuaded the Titans to attack their father and gave Cronus an adamantine sickle"
+        page: 69
+      - text: "Cronus cut off his father’s genitals and threw them into the sea"
+        page: 69
+    names: [Earth, Tartarus, Titans, Cronus, Ocean]
+    note: >-
+      The father is Sky: 'But them Sky bound and cast into Tartarus'
+      (same page). The children cast into Tartarus are the
+      Hundred-handed and the Cyclopes (1.1.1–2).
+
+  - id: a3
+    work: library
+    passage: "1.1.4"
+    volume: apollodorus-1
+    pages: [69, 71]
+    topics: [domains, myth]
+    story: castration-of-sky
+    says: >-
+      Having dethroned their father, the Titans bring up their brethren
+      who had been hurled down to Tartarus and commit the sovereignty to
+      Cronus.
+    quotes:
+      - text: "having dethroned their father, they brought up their"
+        page: 69
+      - text: "brethren who had been hurled down to Tartarus, and committed the sovereignty to Cronus"
+        page: 71
+    names: [Tartarus, Cronus]
+    note: >-
+      'They' are the Titans, named earlier on scan page 69.
+
+  - id: a4
+    work: library
+    passage: "1.1.5"
+    volume: apollodorus-1
+    pages: [71]
+    topics: [consorts, siblings, myth]
+    story: birth-of-zeus
+    says: >-
+      Cronus binds the brethren again, shuts them up in Tartarus, and
+      weds his sister Rhea.
+    quotes:
+      - text: "he again bound and shut them up in Tartarus, and wedded his sister Rhea"
+        page: 71
+    names: [Tartarus, Rhea]
+    note: >-
+      'He' is Cronus, the last word of the sentence before; 'them' are
+      the brethren freed by the Titans.
+
+  - id: a5
+    work: library
+    passage: "1.1.5"
+    volume: apollodorus-1
+    pages: [71]
+    topics: [children, myth]
+    story: birth-of-zeus
+    says: >-
+      Earth and Sky foretell him that he will be dethroned by his own
+      son, so he swallows his offspring at birth: first Hestia, then
+      Demeter and Hera, and after them Pluto and Poseidon.
+    quotes:
+      - text: "since both Earth and Sky foretold him that he would be dethroned by his own son, he used to swallow his offspring at birth"
+        page: 71
+      - text: "His first-born Hestia he swallowed, then Demeter and Hera, and after them Pluto and Poseidon"
+        page: 71
+    names: [Earth, Sky, Hestia, Demeter, Hera, Pluto, Poseidon]
+    note: >-
+      'He' is Cronus: 'and committed the sovereignty to Cronus' (same
+      page, 1.1.4).
+
+  - id: a6
+    work: library
+    passage: "1.1.6–7"
+    volume: apollodorus-1
+    pages: [71, 73]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Rhea, enraged, goes to Crete and bears Zeus in a cave of Dicte.
+      The Curetes guard him, clashing their spears on their shields so
+      that Cronus may not hear the child's voice.
+    quotes:
+      - text: "Rhea repaired to Crete, when she was big with Zeus, and brought him forth in a cave of Dicte"
+        page: 71
+      - text: "clashing their spears on their shields in order that Cronus might not hear the child’s voice"
+        page: 73
+    names: [Rhea, Crete, Zeus, Dicte, Curetes, Cronus]
+
+  - id: a7
+    work: library
+    passage: "1.1.7"
+    volume: apollodorus-1
+    pages: [73]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Rhea wraps a stone in swaddling clothes and gives it to Cronus to
+      swallow, as if it were the new-born child.
+    quotes:
+      - text: "Rhea wrapped a stone in swaddling clothes and gave it to Cronus to swallow, as if it were the new-born child"
+        page: 73
+    names: [Rhea, Cronus]
+
+  - id: a8
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [73]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      When Zeus is full-grown, Metis, daughter of Ocean, gives Cronus a
+      drug that forces him to disgorge first the stone and then the
+      children whom he had swallowed. With their aid Zeus wages war
+      against Cronus and the Titans.
+    quotes:
+      - text: "she gave Cronus a drug to swallow, which forced him to disgorge first the stone and then the children whom he had"
+        page: 73
+      - text: "with their aid Zeus waged the war against Cronus and the Titans"
+        page: 73
+    names: [Zeus, Metis, Ocean, Cronus, Titans]
+
+  - id: a9
+    work: library
+    passage: "1.2.1"
+    volume: apollodorus-1
+    pages: [73, 75]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The war lasts ten years. The gods overcome the Titans, shut them
+      up in Tartarus and appoint the Hundred-handers their guards; they
+      themselves cast lots for the sovereignty.
+    quotes:
+      - text: "overcame the Titans, shut them up in Tartarus, and appointed the Hundred-handers their guards"
+        page: 75
+      - text: "they themselves cast lots for the sovereignty"
+        page: 75
+    names: [Titans, Tartarus, Hundred-handers]
+    note: >-
+      The lines do not name Cronus apart from the Titans; the war was
+      'against Cronus and the Titans' (scan page 73).
+
+  - id: a10
+    work: library
+    passage: "1.2.4"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [consorts, children]
+    says: >-
+      Chiron, a centaur of double form, is born to Cronus and Philyra.
+    quotes:
+      - text: "to Cronus and Philyra was born Chiron, a centaur of double form"
+        page: 77
+    names: [Cronus, Philyra, Chiron]
+
+silent:
+  - topic: names
+    how: "The name is printed without a meaning or a by-name."
+  - topic: birth
+    how: "Only the parents are named, and that he was the youngest (1.1.3)."
+  - topic: worship
+    how: "No passage names a cult, a temple or a sacrifice."
+  - topic: festivals
+    how: "No passage names a feast of his."
+  - topic: appearance
+    how: "No passage describes him."
+  - topic: variant
+    how: "The text gives one account of him and reports no other."

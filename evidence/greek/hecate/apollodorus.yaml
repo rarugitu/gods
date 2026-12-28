@@ -1,0 +1,77 @@
+god: greek/hecate
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/hecate --source apollodorus
+      --content text: 8 hits, of which 2 stand in Apollodorus's own
+      text; all were read in context, the hits in Frazer's footnotes far
+      enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.2.4"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [parents]
+    says: >-
+      Hecate is born to Perses and Asteria.
+    quotes:
+      - text: "to Perses and Asteria was born Hecate"
+        page: 77
+    names: [Perses, Asteria, Hecate]
+    note: >-
+      Perses is a son of Crius and Eurybia, Asteria a daughter of Coeus
+      and Phoebe (1.2.2, same page).
+
+  - id: a2
+    work: library
+    passage: "1.6.2"
+    volume: apollodorus-1
+    pages: [109]
+    topics: [symbols, myth]
+    story: gigantomachy
+    says: >-
+      In the battle with the giants Hecate kills Clytius with torches.
+    quotes:
+      - text: "with a thyrsus, and Clytius by Hecate with torches"
+        page: 109
+    names: [Eurytus, Dionysus, Clytius, Hecate]
+
+silent:
+  - topic: names
+    how: "The name is printed without a meaning or a by-name."
+  - topic: domains
+    how: "No passage says what she rules or is goddess of."
+  - topic: siblings
+    how: "No passage names a brother or a sister of hers."
+  - topic: consorts
+    how: "No passage names a consort."
+  - topic: children
+    how: "No passage names a child."
+  - topic: birth
+    how: "Only the parents are named (1.2.4)."
+  - topic: worship
+    how: "No passage names a cult or a sacrifice; the witchcraft of Medea (1.9.23) is told without her."
+  - topic: festivals
+    how: "No passage names a feast of hers."
+  - topic: appearance
+    how: "No passage describes her; the torches (1.6.2) are her weapon."
+  - topic: variant
+    how: "The text gives one parentage; others stand only in Frazer's note on scan page 77."

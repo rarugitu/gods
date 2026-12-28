@@ -1,0 +1,88 @@
+god: greek/furies
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/furies --source hesiod --content text:
+      2 hits, both sure, both read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      Theogony 217–222 speaks of "ruthless avenging Fates" who pursue
+      transgressions; the poem does not call them Erinyes.
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "183–187"
+    volume: hesiod-hymns
+    pages: [149]
+    topics: [parents, birth, siblings, myth]
+    story: castration-of-sky
+    says: >-
+      Earth received the bloody drops that gushed from Heaven's wound, and as
+      the seasons moved round she bore the strong Erinyes, the great Giants in
+      gleaming armour, and the Nymphs called Meliae.
+    quotes:
+      - text: "the bloody drops that gushed forth"
+        page: 149
+      - text: "she bare the strong Erinyes and the great Giants with gleaming armour"
+        page: 149
+    names: ["strong Erinyes", "Earth", "Giants", "Meliae"]
+    note: >-
+      The wound is that of Heaven, whom his son has cut (178–182).
+
+  - id: wd1
+    work: works-and-days
+    passage: "802–804"
+    volume: hesiod-hymns
+    pages: [119]
+    topics: [domains, other]
+    says: >-
+      Fifth days are unkindly and terrible. On a fifth, they say, the Erinyes
+      assisted at the birth of Horcus (Oath), whom Eris (Strife) bore to
+      trouble those who swear falsely.
+    quotes:
+      - text: "On a fifth, they say, the Erinyes assisted at the birth of Horcus (Oath)"
+        page: 119
+    names: ["Erinyes", "Horcus (Oath)", "Eris"]
+    note: >-
+      The stored text has "Eris ae!" for the gloss after the name; Strife
+      bears Oath at Theogony 226–232.
+
+silent:
+  - topic: names
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

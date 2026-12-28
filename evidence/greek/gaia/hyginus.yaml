@@ -1,0 +1,245 @@
+god: greek/gaia
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/gaia --source hyginus --content
+      text: 12 hits, all read in context (Terra, Terrae, Tellus)
+  - how: >-
+      The small-letter terra, terram was looked at in the fables read:
+      it is the ground there. In fable 166 Erichthonius is born from
+      seed that fell "on the earth" (in terram); no goddess is named,
+      and the passage was not kept
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+coverage: full
+unread: ""
+
+passages:
+  - id: g9a
+    work: genealogies
+    passage: "p. 9"
+    volume: hyginus
+    pages: [71]
+    topics: [parents, siblings, birth, variant]
+    says: >-
+      From Aether and Day: Earth, Sky and Sea.
+    quotes:
+      - text: "Ex Aethere et Die Terra Caelum Mare"
+        page: 71
+    names: [Aethere, Die, Terra, Caelum, Mare]
+    note: >-
+      Variant: here she has parents, and Sky is her brother, not her
+      son or husband.
+
+  - id: g9b
+    work: genealogies
+    passage: "p. 9–10"
+    volume: hyginus
+    pages: [71, 72]
+    topics: [children, consorts, variant]
+    says: >-
+      From Aether and Earth: Tartarus, Pontus and the Titans; in the
+      list that follows stand Briareus, Gyes and Cottus, Brontes,
+      Steropes and Arges, then Oceanus and the other Titans, and the
+      three Furies.
+    quotes:
+      - text: "Ex Aethere et Terra Tartarus Pontus"
+        page: 71
+    names: [Aethere, Terra, Tartarus, Pontus, Titanes, Briareus, Gyes, Steropes, Arges, Furiae]
+    note: >-
+      Variant: the father is Aether, not Sky. The list is damaged;
+      what belongs to this couple follows from the layout and the
+      editor's order (page images looked at). Cottus and Brontes are
+      supplied.
+
+  - id: g10a
+    work: genealogies
+    passage: "p. 10"
+    volume: hyginus
+    pages: [72]
+    topics: [children, consorts]
+    says: >-
+      From Earth and Tartarus the Giants, among them Enceladus,
+      Pallas, Ephialtes, Eurytus, Typhon and Polybotes.
+    quotes:
+      - text: "Ex Terra et Tartaro Gigantes"
+        page: 72
+      - text: "Typhon Polybotes"
+        page: 72
+    names: [Terra, Tartaro, Gigantes, Enceladus, Coeus, Pallas, Ephialtes, Eurytus, Typhon, Polybotes, Iapetus]
+    note: >-
+      Many names in the list are corrupt.
+
+  - id: g10b
+    work: genealogies
+    passage: "p. 10"
+    volume: hyginus
+    pages: [72]
+    topics: [children, consorts]
+    says: >-
+      From Pontus and Earth: Thaumas, Ceto, Nereus.
+    quotes:
+      - text: "Ex Ponto et Terra"
+        page: 72
+    names: [Ponto, Terra, Thaumas, Ceto, Nereus]
+    note: >-
+      The names after Thaumas are partly corrupt; Ceto and Nereus are
+      the editor's reading.
+
+  - id: f152
+    work: fabulae
+    passage: "152 p. 26"
+    volume: hyginus
+    pages: [88]
+    topics: [children, consorts, myth]
+    story: typhoeus
+    says: >-
+      Tartarus begot by Earth Typhon, of monstrous size and shape,
+      with a hundred dragon heads growing from his shoulders. He
+      challenged Jupiter for the kingship; Jupiter struck him with the
+      thunderbolt and laid Mount Etna on him.
+    quotes:
+      - text: "[Tartarus ex Terra procreavit Typhonem immani magnitudine specieque portentosa"
+        page: 88
+    names: [Tartarus, Terra, Typhonem, Iovem, Aetnam]
+    note: >-
+      The chapter is in square brackets: the editor holds it to be a
+      later addition.
+
+  - id: f140
+    work: fabulae
+    passage: "140 p. 17"
+    volume: hyginus
+    pages: [79]
+    topics: [children, myth]
+    story: apollo-and-the-dragon
+    says: >-
+      Python, a huge dragon, was a son of Earth; before Apollo he used
+      to give answers from the oracle on Mount Parnassus.
+    quotes:
+      - text: "Python Terrae filius draco ingens"
+        page: 79
+    names: [Python, Terrae, Apollinem, Parnasso]
+    note: >-
+      The fable goes on with the birth of Apollo and the death of
+      Python; Earth is not named again.
+
+  - id: f55
+    work: fabulae
+    passage: "55 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [children, myth]
+    story: tityus
+    says: >-
+      Because Latona had lain with Jupiter, Juno ordered Tityus, a son
+      of Earth of monstrous size, to do her violence. Jupiter killed
+      him with the thunderbolt.
+    quotes:
+      - text: "Tityo Terrae filio immani magnitudine iusserat"
+        page: 121
+    names: [Latona, Iove, Iuno, Tityo, Terrae]
+    note: ""
+
+  - id: f31
+    work: fabulae
+    passage: "31 p. 65"
+    volume: hyginus
+    pages: [127]
+    topics: [children, myth]
+    story: labours-of-heracles
+    says: >-
+      Antaeus, a son of Earth, forced strangers in Libya to wrestle
+      with him and killed them when they were tired. Hercules killed
+      him in wrestling.
+    quotes:
+      - text: "Àntaeum Terrae filium in Libya occidit"
+        page: 127
+    names: [Antaeum, Terrae, Libya]
+    note: >-
+      Hercules is the subject of the whole chapter.
+
+  - id: f48
+    work: fabulae
+    passage: "48 p. 72"
+    volume: hyginus
+    pages: [134]
+    topics: [children]
+    says: >-
+      Cecrops, the first in the list of the kings of the Athenians, is
+      a son of Earth.
+    quotes:
+      - text: "Gecrops Terrae filius"
+        page: 134
+    names: [Cecrops, Terrae]
+    note: >-
+      Stored "Gecrops" is Cecrops.
+
+  - id: f203
+    work: fabulae
+    passage: "203 p. 128"
+    volume: hyginus
+    pages: [190]
+    topics: [myth]
+    story: daphne
+    says: >-
+      Daphne, daughter of the river Peneus, fled from Apollo and asked
+      Earth for protection. Earth took her in and changed her into a
+      laurel tree; Apollo broke a branch from it and set it on his
+      head.
+    quotes:
+      - text: "illa a Terra praesidium petit quae eam recepit in se et in arborem laurum commutavit"
+        page: 190
+    names: [Daphnen, Apollo, Terra]
+    note: ""
+
+  - id: f220
+    work: fabulae
+    passage: "220 p. 130"
+    volume: hyginus
+    pages: [192]
+    topics: [myth, names]
+    story: cura
+    says: >-
+      Cura shaped a figure of clay and Jupiter gave it breath. When
+      they quarrelled over its name, Tellus rose too and said that it
+      should bear hers, since she had given her body. Saturn judged
+      that it should be called homo, because it seems to be made from
+      humus, earth.
+    quotes:
+      - text: "surrexit et Tellus suumque nomen ei imponi debere dicebat, quandoquidem corpus suum praebuisset"
+        page: 192
+    names: [Cura, Iovis, Tellus, Saturnus]
+    note: >-
+      The only place with the name Tellus. What Tellus receives by the
+      verdict stands in a gap.
+
+silent:
+  - topic: domains
+    how: >-
+      No hit says what she is goddess of.
+  - topic: symbols
+    how: >-
+      No hit.
+  - topic: worship
+    how: >-
+      No hit; the oracle on Parnassus belongs to her son Python
+      (f140).
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

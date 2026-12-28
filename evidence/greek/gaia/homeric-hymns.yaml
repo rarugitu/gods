@@ -1,0 +1,178 @@
+god: greek/gaia
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/gaia --source homeric-hymns --content
+      text: 17 hits, all to read: the form is the word "Earth" with a capital;
+      Shaker and Holder of the Earth (Poseidon) are not the goddess; all read
+      in context
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+  - how: >-
+      The hymn To the Mother of the Gods (Hymn 14, scan page 495) names no
+      goddess, so it is not counted for her, although Hymn 30 greets Earth as
+      "Mother of the gods".
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "2.8–18"
+    volume: hesiod-hymns
+    pages: [345, 347]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Earth made the narcissus grow at the will of Zeus, to please the Host of
+      Many and to be a snare for the girl. When she reached for the flower,
+      the wide-pathed earth yawned in the plain of Nysa.
+    quotes:
+      - text: "which Earth made to grow at the will of Zeus and to please the Host of Many"
+        page: 345
+      - text: "but the wide-pathed earth yawned there in the plain"
+        page: 345
+    names: ["Earth", "Zeus", "Host of Many"]
+    note: >-
+      The girl is Persephone. In the second quote "earth" has a small letter.
+
+  - id: hm2
+    passage: "3.83–88"
+    volume: hesiod-hymns
+    pages: [387]
+    topics: [worship, myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Leto swears the great oath of the gods and calls Earth, wide Heaven
+      above and the dropping water of Styx to hear it.
+    quotes:
+      - text: "and wide Heaven above, and dropping water of Styx (this is the strongest and most awful oath for the blessed gods)"
+        page: 387
+    names: ["Earth", "wide Heaven", "Styx", "Leto"]
+    note: >-
+      The stored text has "Karth" for "Earth".
+
+  - id: hm3
+    passage: "3.332–342"
+    volume: hesiod-hymns
+    pages: [403, 405]
+    topics: [myth, worship]
+    story: birth-of-typhaon
+    says: >-
+      Hera struck the ground with her hand and prayed to Earth, wide Heaven
+      and the Titan gods for a child apart from Zeus. She lashed the earth
+      with her strong hand, and the life-giving earth was moved; Hera was glad
+      when she saw it, for she thought her prayer would be fulfilled.
+    quotes:
+      - text: "Hear now, I pray, Earth and wide Heaven above"
+        page: 405
+      - text: "Then the life-giving earth, ‘was moved: and when Hera saw it she was glad in heart"
+        page: 405
+    names: ["Earth", "wide Heaven", "Titan gods", "Hera"]
+    note: >-
+      In the second quote the stored text has a stray mark before "was".
+
+  - id: hm4
+    passage: "3.363–369"
+    volume: hesiod-hymns
+    pages: [407]
+    topics: [myth]
+    story: apollo-and-the-dragon
+    says: >-
+      Apollo boasts over the dying dragoness that neither Typhoeus nor Chimera
+      will help her, but the Earth and shining Hyperion will make her rot
+      there.
+    quotes:
+      - text: "neither Typhoeus shall avail you nor ill-famed Chimera"
+        page: 407
+      - text: "shining Hyperion make you rot"
+        page: 407
+    names: ["Earth", "Hyperion", "Typhoeus", "Chimera"]
+    note: >-
+      The stored text has "here shall the Rarth, _and shining Hyperion" for
+      "here shall the Earth, and shining Hyperion".
+
+  - id: hm5
+    passage: "30.1–4"
+    volume: hesiod-hymns
+    pages: [513]
+    topics: [names, domains]
+    says: >-
+      The hymn sings of well-founded Earth, mother of all, eldest of all
+      beings. She feeds all creatures in the world, on the land, in the paths
+      of the seas and in the air, from her store.
+    quotes:
+      - text: "well-founded Earth, mother of all, eldest of all beings. She feeds all creatures that are in the world"
+        page: 513
+    names: ["well-founded Earth", "mother of all"]
+
+  - id: hm6
+    passage: "30.5–16"
+    volume: hesiod-hymns
+    pages: [513]
+    topics: [domains]
+    says: >-
+      Through her men are blessed in children and harvests; it belongs to her
+      to give means of life to mortals and to take it away. Whoever she
+      honours has corn on his land, cattle on his pastures and a house filled
+      with good things; his sons exult and his daughters play among the
+      flowers of the field.
+    quotes:
+      - text: "Through you, O queen, men are blessed in their children and blessed in their harvests, and to you it belongs to give means of life to mortal men and to take it away"
+        page: 513
+    names: ["queen", "holy goddess, bountiful spirit"]
+
+  - id: hm7
+    passage: "30.17–19"
+    volume: hesiod-hymns
+    pages: [513]
+    topics: [names, consorts, children]
+    says: >-
+      The singer greets her as Mother of the gods and wife of starry Heaven,
+      and asks for substance that cheers the heart in return for his song.
+    quotes:
+      - text: "Hail, Mother of the gods, wife of starry Heaven"
+        page: 513
+    names: ["Mother of the gods", "wife of starry Heaven"]
+
+  - id: hm8
+    passage: "31.2–4"
+    volume: hesiod-hymns
+    pages: [515]
+    topics: [children]
+    says: >-
+      Hyperion, husband of Euryphaessa, is the Son of Earth and starry Heaven.
+    quotes:
+      - text: "bare to the Son of Earth and starry Heaven"
+        page: 515
+    names: ["Earth", "starry Heaven", "Hyperion"]
+
+silent:
+  - topic: symbols
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: parents
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: siblings
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      The hymns were read whole: nothing on this in them.

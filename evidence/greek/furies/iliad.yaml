@@ -1,0 +1,148 @@
+god: greek/furies
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/furies --source iliad --content text: 7 hits, all read in context"
+  - how: "\"avenge\", \"vengeance\" and \"curse\" were searched for places where they are meant without the name; one was kept (3.278)"
+  - how: "\"Alecto\", \"Tisiphone\" and \"Megaera\": no hit"
+  - how: "Scenes read whole: 3.264–291; 9.439–465, 9.549–572; 15.184–217; 19.76–96; 19.249–265; 19.392–424; 21.400–417"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b3-278
+    passage: "3.278–280"
+    volume: iliad-1
+    pages: [163]
+    topics: [domains, worship]
+    says: >-
+      Agamemnon calls as witnesses those who in the world below take vengeance
+      on dead men who have sworn a false oath.
+    quotes:
+      - text: "and ye that in the world below take vengeance on men that are done with life, whosoever hath sworn a false oath"
+        page: 163
+    names: []
+    note: "They are not named here. In the like oath at 19.259 it is \"the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath\"."
+  - id: b9-453
+    passage: "9.453–457"
+    volume: iliad-1
+    pages: [441]
+    topics: [myth, domains]
+    story: curse-of-phoenix
+    says: >-
+      Amyntor's son Phoenix lay with his father's concubine, as his mother had
+      begged him. The father cursed him and called on the dire Erinyes, that
+      no child of Phoenix should ever sit on his knees. The gods fulfilled the
+      curse.
+    quotes:
+      - text: "my father was ware thereof forthwith and cursed: me mightily, and invoked the dire Erinyes that never should there sit upon his knees a dear child begotten of me"
+        page: 441
+    names: ["the dire Erinyes", "Zeus of the nether world", "Persephone"]
+    note: "Phoenix tells it to Achilles."
+  - id: b9-571
+    passage: "9.566–572"
+    volume: iliad-1
+    pages: [449, 451]
+    topics: [myth, appearance]
+    story: calydonian-boar
+    says: >-
+      Althaea prays to Hades and Persephone for the death of her son Meleager.
+      The Erinys that walks in darkness hears her from Erebus.
+    quotes:
+      - text: "they should bring death upon her son"
+        page: 449
+      - text: "and the Erinys that walketh in darkness heard her from Erebus"
+        page: 449
+    names: ["the Erinys that walketh in darkness"]
+    note: "Phoenix tells it. \"Her\" is Althaea, named at 9.555 on the same page."
+  - id: b15-204
+    passage: "15.204"
+    volume: iliad-2
+    pages: [131]
+    topics: [domains]
+    says: >-
+      The Erinyes always follow to aid the elder-born.
+    quotes:
+      - text: "how the Erinyes ever follow to aid the elder-born"
+        page: 131
+    names: ["Erinyes"]
+    note: "Iris reminds Poseidon of it when he will not obey Zeus; Zeus is the elder (13.355)."
+  - id: b19-86
+    passage: "19.86–89"
+    volume: iliad-2
+    pages: [353]
+    topics: [myth]
+    story: wrath-of-achilles
+    says: >-
+      Agamemnon says that Zeus and Fate and Erinys that walks in darkness cast
+      fierce blindness on his soul on the day he took the prize of Achilles.
+    quotes:
+      - text: "that walketh in darkness"
+        page: 353
+      - text: "they cast upon my soul fierce blindness on that day"
+        page: 353
+    names: ["Erinys", "Fate", "Zeus"]
+    note: "The stored text prints \"Zeus and Tate and Hrinys\"; on the page image (iliad-2 scan page 353) it is \"Zeus and Fate and Erinys\"."
+  - id: b19-259
+    passage: "19.258–260"
+    volume: iliad-2
+    pages: [365]
+    topics: [domains, worship]
+    says: >-
+      Agamemnon calls the Erinyes as witnesses of his oath, with Zeus, Earth
+      and Sun. Under the earth they take vengeance on men who have sworn
+      falsely.
+    quotes:
+      - text: "the Erinyes, that under earth take vengeance on men, whosoever hath sworn a false oath"
+        page: 365
+    names: ["Erinyes"]
+  - id: b19-418
+    passage: "19.418"
+    volume: iliad-2
+    pages: [377]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      When Achilles' horse Xanthus has foretold his master's death, the
+      Erinyes check his voice.
+    quotes:
+      - text: "When he had thus spoken, the Erinyes"
+        page: 377
+    names: ["Erinyes"]
+    note: "The last word of the page, \"checked\", is damaged in the stored text and was read on the page image (iliad-2 scan page 377); the sentence ends on scan page 379 with \"his voice\". Hera had given the horse speech (19.407)."
+  - id: b21-412
+    passage: "21.410–414"
+    volume: iliad-2
+    pages: [449]
+    topics: [myth, domains]
+    story: battle-of-the-gods
+    says: >-
+      Athene, having struck Ares down, tells him that he is paying the
+      Avengers invoked by his mother, who is angry with him because he has
+      left the Achaeans and helps the Trojans.
+    quotes:
+      - text: "On this wise shalt thou satisfy to the full the Avengers invoked of thy mother, who in her wrath deviseth evil against thee"
+        page: 449
+    names: ["the Avengers"]
+    note: "His mother is Hera (5.892–893)."
+
+silent:
+  - topic: names
+    how: "No hit gives a by-name or explains the name."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: festivals
+    how: "No hit names a festival."

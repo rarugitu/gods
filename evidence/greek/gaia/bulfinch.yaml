@@ -1,0 +1,102 @@
+god: greek/gaia
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/gaia --source bulfinch --content text: 17 hits, all read in context. Nine of them are the goddess; the others are the planet, the ground or a poet's word"
+  - how: "Chapter 1 was read whole (scan pages 23–35), chapter 2 too (36–44)"
+  - how: "Left out, because they retell Ovid: Earth's prayer to Jupiter when Phaeton burns the world (5 p. 66–67), the riddle of the mother's bones after the flood (2 p. 30–31), Medea's prayer to Tellus (17 p. 186)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-15a
+    passage: "1 p. 15"
+    volume: bulfinch
+    pages: [27]
+    topics: [parents, children, consorts]
+    says: >-
+      The Titans were the children of Earth and Heaven, which sprang from
+      Chaos.
+    quotes:
+      - text: "who were the children of Earth and Heaven, which sprang from Chaos"
+        page: 27
+    names: ["Earth", "Heaven", "Titans", "Chaos"]
+
+  - id: b1-15b
+    passage: "1 p. 15"
+    volume: bulfinch
+    pages: [27]
+    topics: [birth, variant, myth]
+    story: creation-of-the-world
+    says: >-
+      In another account of the creation Earth, Erebus and Love were the first
+      of beings. Love came from the egg of Night, which floated on Chaos.
+    quotes:
+      - text: "There is another cosmogony, or account of the creation, according to which Earth, Erebus, and Love were the first of beings."
+        page: 27
+      - text: "issued from the egg of Night, which floated on Chaos"
+        page: 27
+    names: ["Earth", "Erebus", "Love", "Eros", "Night", "Chaos"]
+    note: >-
+      Disagrees with b1-15a on this page, where Earth and Heaven spring from
+      Chaos. Bulfinch names no source.
+
+  - id: b19-202
+    passage: "19 p. 202"
+    volume: bulfinch
+    pages: [214]
+    topics: [myth]
+    story: marriage-of-zeus-and-hera
+    says: >-
+      Juno received the golden apples at her wedding from the goddess of the
+      Earth. She gave them to the daughters of Hesperis to keep, with a
+      watchful dragon.
+    quotes:
+      - text: "These were the apples which Juno had received at her wedding from the goddess of the Earth"
+        page: 214
+    names: ["Juno", "Earth", "Hesperis"]
+    note: >-
+      Told in the story of Hercules, who has to fetch the apples.
+
+  - id: b19-203
+    passage: "19 p. 203"
+    volume: bulfinch
+    pages: [215]
+    topics: [names, children, myth]
+    story: labours-of-heracles
+    says: >-
+      Antaeus, a giant and wrestler, was the son of Terra, the Earth. Nobody
+      could beat him as long as he touched his mother Earth; he rose from
+      every fall with new strength. Hercules lifted him up and strangled him
+      in the air.
+    quotes:
+      - text: "Antaeus, tlie son of Terra, the Earth, was a mighty giant and wrestler, whose strength was invincible so long as he remained in contact with his mother Earth"
+        page: 215
+      - text: "he lifted him up from the earth and strangled him in the air"
+        page: 215
+    names: ["Antaeus", "Terra", "Earth", "Hercules"]
+
+  - id: b34-395
+    passage: "34 p. 395"
+    volume: bulfinch
+    pages: [407]
+    topics: [worship]
+    says: >-
+      The prophetic power of the cleft at Delphi was at first ascribed to the
+      goddess Earth, to Neptune, to Themis and others. In the end it was
+      assigned to Apollo alone.
+    quotes:
+      - text: "The prophetic influence was at first variously attributed to the goddess Eai'th, to Neptune, Themis, and others, but it was at length assigned to Apollo"
+        page: 407
+    names: ["Earth", "Neptune", "Themis", "Apollo", "Delphi"]
+    note: >-
+      The stored text misreads 'Earth' as 'Eai'th'.
+
+silent:
+  - topic: symbols
+    how: "Every hit was read in context; none tells it."
+  - topic: siblings
+    how: "Every hit was read in context; none tells it."
+  - topic: festivals
+    how: "Every hit was read in context; none tells it."

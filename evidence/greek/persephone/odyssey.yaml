@@ -1,0 +1,136 @@
+god: greek/persephone
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/persephone --source odyssey --content text: 11 hits, all read in context"
+  - how: "Scenes read whole: 10.490–545; 11.13–54; 11.192–232; 11.385–391; 11.614–640"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b10-490
+    passage: "10.490–495"
+    volume: odyssey-1
+    pages: [403]
+    topics: [myth, domains]
+    story: odysseus-in-the-underworld
+    says: >-
+      Circe tells Odysseus that he must go to the house of Hades and dread
+      Persephone to ask the spirit of the blind Theban seer Teiresias. To him
+      alone among the dead Persephone has granted reason; the others flit
+      about as shadows.
+    quotes:
+      - text: "come to the house of Hades and dread Persephone"
+        page: 403
+      - text: "To him even in death Persephone has granted reason, that he alone should have understanding"
+        page: 403
+    names: ["dread Persephone", "Persephone", "Hades", "Teiresias"]
+    note: "Circe speaks."
+  - id: b10-508
+    passage: "10.508–512"
+    volume: odyssey-1
+    pages: [403]
+    topics: [other]
+    says: >-
+      Beyond the stream of Oceanus lie a level shore and the groves of
+      Persephone, with tall poplars and willows that shed their fruit. From
+      there the way goes to the dank house of Hades.
+    quotes:
+      - text: "where is a level shore and the groves of"
+        page: 403
+      - text: "tall poplars, and willows that shed their"
+        page: 403
+      - text: "but go thyself to the dank house of Hades"
+        page: 403
+    names: ["Persephone", "Hades"]
+    note: "Circe speaks. The name is cut at a line end in the stored text (\"Perse-\" / \"phone\")."
+  - id: b10-531
+    passage: "10.531–534"
+    volume: odyssey-1
+    pages: [405]
+    topics: [worship]
+    says: >-
+      Circe tells Odysseus to have his men flay and burn the slain sheep and
+      pray to mighty Hades and dread Persephone.
+    quotes:
+      - text: "bid them flay and burn the sheep that lie there, slain by the pitiless bronze, and make prayer to the gods, to mighty Hades and to dread"
+        page: 405
+    names: ["dread Persephone", "mighty Hades"]
+    note: "He does so at 11.44–47 (scan page 411)."
+  - id: b11-213
+    passage: "11.213–218"
+    volume: odyssey-1
+    pages: [423]
+    topics: [parents, myth]
+    story: odysseus-in-the-underworld
+    says: >-
+      Odysseus cannot clasp the spirit of his mother and asks whether august
+      Persephone has sent him only a phantom. She answers that Persephone, the
+      daughter of Zeus, does not deceive him: this is the way with mortals
+      when they die.
+    quotes:
+      - text: "Is this but a phantom that august Persephone"
+        page: 423
+      - text: "does Persephone, the daughter of Zeus, deceive thee, but this is the appointed way with mortals when one dies"
+        page: 423
+    names: ["august Persephone", "the daughter of Zeus"]
+    note: "His mother is Anticleia (11.85, scan page 415). No mother of Persephone is named."
+  - id: b11-225
+    passage: "11.225–227"
+    volume: odyssey-1
+    pages: [425]
+    topics: [myth, domains]
+    story: odysseus-in-the-underworld
+    says: >-
+      Persephone sends the spirits of women, wives and daughters of
+      chieftains, to Odysseus at the pit of blood.
+    quotes:
+      - text: "women came, for august Persephone sent them forth, even all those that had been the wives and the daughters of chieftains"
+        page: 425
+    names: ["august Persephone"]
+  - id: b11-385
+    passage: "11.385–389"
+    volume: odyssey-1
+    pages: [435]
+    topics: [myth, names]
+    story: odysseus-in-the-underworld
+    says: >-
+      Holy Persephone scatters the spirits of the women this way and that;
+      then the spirit of Agamemnon comes up.
+    quotes:
+      - text: "When then holy Persephone had scattered this way and that the spirits of the women"
+        page: 435
+    names: ["holy Persephone"]
+  - id: b11-633
+    passage: "11.632–637"
+    volume: odyssey-1
+    pages: [453]
+    topics: [myth]
+    story: odysseus-in-the-underworld
+    says: >-
+      The dead crowd up with a wondrous cry, and Odysseus fears that august
+      Persephone may send the head of the Gorgon, the awful monster, out of
+      the house of Hades. He goes back to his ship at once.
+    quotes:
+      - text: "lest august Persephone might send forth upon me from out the house of Hades the head of the Gorgon, that awful monster"
+        page: 453
+    names: ["august Persephone", "Gorgon"]
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

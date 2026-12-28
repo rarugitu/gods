@@ -1,0 +1,131 @@
+god: greek/eos
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/eos --source odyssey --content text: 51 hits, all read in context"
+  - how: "All hits are printed \"Dawn\"; most are the formula \"as soon as early Dawn appeared, the rosy-fingered\" or \"waited for the bright Dawn\", read and kept once"
+  - how: "\"Memnon\", \"Tithonus\", \"Orion\" and \"Cleitus\" were searched"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-1
+    passage: "2.1"
+    volume: odyssey-1
+    pages: [61]
+    topics: [names, appearance]
+    says: >-
+      Early Dawn is called the rosy-fingered.
+    quotes:
+      - text: "Soon as early Dawn appeared, the rosy-fingered"
+        page: 61
+    names: ["early Dawn", "the rosy-fingered"]
+    note: "The line comes back at the start of many days. Dawn is also \"fair-tressed\" (5.390), \"fair-throned\" (6.48) and \"golden-throned\" (10.541)."
+  - id: b4-187
+    passage: "4.187–188"
+    volume: odyssey-1
+    pages: [145]
+    topics: [children]
+    says: >-
+      The glorious son of the bright Dawn killed Antilochus.
+    quotes:
+      - text: "Antilochus, whom the glorious son of the bright Dawn"
+        page: 145
+    names: ["the bright Dawn", "Antilochus"]
+    note: "The text does not name the son; Murray's footnote on the page says that he is Memnon, leader of the Ethiopians. The poem names \"goodly Memnon\" at 11.522 without his mother."
+  - id: b5-1
+    passage: "5.1–2"
+    volume: odyssey-1
+    pages: [195]
+    topics: [consorts, domains]
+    says: >-
+      Dawn rises from her couch beside lordly Tithonus to bear light to the
+      immortals and to mortal men.
+    quotes:
+      - text: "Now Dawn arose from her couch from beside lordly Tithonus, to bear light to the immortals and to mortal men"
+        page: 195
+    names: ["Dawn", "Tithonus"]
+  - id: b5-121
+    passage: "5.118–124"
+    volume: odyssey-1
+    pages: [203]
+    topics: [consorts, myth]
+    story: orion
+    says: >-
+      Rosy-fingered Dawn took Orion to herself. The gods begrudged her this,
+      until in Ortygia chaste Artemis killed him with her gentle shafts.
+    quotes:
+      - text: "when rosy-fingered Dawn took to herself Orion, ye gods that live at ease begrudged her, till in Ortygia chaste Artemis"
+        page: 203
+    names: ["rosy-fingered Dawn", "Orion", "Artemis"]
+    note: "Calypso tells it to Hermes as an example of how the gods envy goddesses who love mortals."
+  - id: b12-3
+    passage: "12.3–4"
+    volume: odyssey-1
+    pages: [455]
+    topics: [other]
+    says: >-
+      On the Aeaean isle early Dawn has her dwelling and her dancing-lawns,
+      and there the sun rises.
+    quotes:
+      - text: "of early Dawn and her dancing-lawns, and the risings of the sun"
+        page: 455
+    names: ["early Dawn"]
+  - id: b15-250
+    passage: "15.249–251"
+    volume: odyssey-2
+    pages: [105]
+    topics: [myth, consorts]
+    story: eos-and-cleitus
+    says: >-
+      Golden-throned Dawn carried off Cleitus, son of Mantius, because of his
+      beauty, so that he might live with the immortals.
+    quotes:
+      - text: "Now Cleitus golden-throned Dawn snatched away by reason of his beauty, that he might dwell with the immortals"
+        page: 105
+    names: ["golden-throned Dawn", "Cleitus"]
+    note: "The passage does not say in words that he became her husband or lover."
+  - id: b23-241
+    passage: "23.241–246"
+    volume: odyssey-2
+    pages: [403]
+    topics: [myth, symbols]
+    story: return-of-odysseus
+    says: >-
+      To lengthen the night for Odysseus and Penelope, Athene holds Dawn back
+      at the streams of Oceanus and does not let her yoke her swift horses.
+      They are Lampus and Phaethon, the colts that bear Dawn and bring light
+      to men.
+    quotes:
+      - text: "would not suffer her to yoke her swift-footed horses that bring light to men, Lampus and Phaethon, who are the colts that bear the Dawn"
+        page: 403
+    names: ["rosy-fingered Dawn", "golden-throned Dawn", "Lampus", "Phaethon"]
+  - id: b23-347
+    passage: "23.347–348"
+    volume: odyssey-2
+    pages: [411]
+    topics: [myth, domains]
+    story: return-of-odysseus
+    says: >-
+      When Odysseus has slept, Athene rouses golden-throned Dawn from Oceanus
+      to bring light to men.
+    quotes:
+      - text: "straightway she roused from Oceanus golden-throned Dawn to bring light to men"
+        page: 411
+    names: ["golden-throned Dawn"]
+    note: "\"She\" is Athene (23.344, same page)."
+
+silent:
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."

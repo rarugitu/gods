@@ -1,0 +1,62 @@
+god: greek/gaia
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/gaia --source odyssey --content text: 2 hits, all read in context"
+  - how: "\"Earth\" with a capital is always a by-name of Poseidon or the ground; it was searched and nothing was kept"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b7-321
+    passage: "7.321–324"
+    volume: odyssey-1
+    pages: [279]
+    topics: [children]
+    says: >-
+      Tityus is a son of Gaea. The Phaeacians once carried fair-haired
+      Rhadamanthus to visit him in Euboea.
+    quotes:
+      - text: "when they carried fair-haired Rhadamanthus to visit Tityus, the son of Gaea"
+        page: 279
+    names: ["Gaea", "Tityus"]
+    note: "Alcinous speaks."
+  - id: b11-576
+    passage: "11.576–581"
+    volume: odyssey-1
+    pages: [449]
+    topics: [children, myth, names]
+    story: tityus
+    says: >-
+      In the house of Hades Odysseus sees Tityos, son of glorious Gaea,
+      stretched over nine roods of ground. Two vultures tear his liver,
+      because he offered violence to Leto.
+    quotes:
+      - text: "And I saw Tityos, son of glorious Gaea, lying on the ground"
+        page: 449
+      - text: "For he had offered violence to Leto"
+        page: 449
+    names: ["glorious Gaea", "Tityos"]
+
+silent:
+  - topic: domains
+    how: "No hit says what is ruled or cared for."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."
