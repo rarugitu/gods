@@ -1,0 +1,130 @@
+god: norse/gefjon
+source: prose-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/gefjon --source prose-edda --content text: 6 hits, all sure, all read in context"
+  - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  - id: g1a
+    work: gylfe
+    passage: "1"
+    volume: prose-edda
+    pages: [57]
+    topics: [myth, names]
+    story: gefjons-ploughing
+    says: >-
+      King Gylfe of Svithjod, now Sweden, gives a wandering woman, as
+      a reward for entertaining him with her stories, as much
+      plough-land as four oxen can plough in a day and a night. She is
+      of the race of the asas and her name is Gefjun.
+    quotes:
+      - text: "he gave to a wayfaring woman, as a reward for the entertainment she had afforded him by her story-telling, a plow-lan(J. in his realm, as large as four oxen could plow it in a day and a night. But this woman was of the asa-race ; her name was Gefjun."
+        page: 57
+    names: [Gefjun, Gylfe]
+    note: "Cross-check: juengere-edda gylfaginning 1 (scan page 56, the prose) agrees."
+
+  - id: g1b
+    work: gylfe
+    passage: "1"
+    volume: prose-edda
+    pages: [57]
+    topics: [myth, children, consorts, symbols]
+    story: gefjons-ploughing
+    says: >-
+      Gefjun takes four oxen from Jotunheim in the north, who are her
+      own sons by a giant, and sets them before the plough.
+    quotes:
+      - text: "She took from the north, from Jo- tunheim, four oxen, which were the sons of a giant and her, and set them before the plow."
+        page: 57
+    names: [Gefjun]
+    note: "Cross-check: juengere-edda gylfaginning 1 (scan page 56, the prose) agrees. The giant is not named. See g36: there she is a maid."
+
+  - id: g1c
+    work: gylfe
+    passage: "1"
+    volume: prose-edda
+    pages: [57, 58]
+    topics: [myth]
+    story: gefjons-ploughing
+    says: >-
+      The plough tears up the land and the oxen draw it westward into
+      the sea until it stands still in a sound. Gefjun fastens it
+      there and names it Seeland. Where it had been, a lake came to
+      be, now called Logrinn in Sweden; its bays answer to the capes
+      of Seeland.
+    quotes:
+      - text: "Then went the plow so hard and deep that it tore up the land, and the oxen drew it westward into the sea, until it stood still in a sound. There Gef- jun set the land, gave it a name and called it See- land."
+        page: 57
+      - text: "And in the Malar Lake the bays cor-"
+        page: 57
+      - text: "respond to the capes in Seeland."
+        page: 58
+    names: [Gefjun]
+    note: "Cross-check: juengere-edda gylfaginning 1 (scan page 56, the prose) agrees. That Logrinn is the Malar Lake stands in brackets in Anderson's text; the German names it 'der Mälar'."
+
+  - id: g1d
+    work: gylfe
+    passage: "1"
+    volume: prose-edda
+    pages: [58]
+    topics: [myth]
+    story: gefjons-ploughing
+    says: >-
+      The old skald Brage sang of it: Gefjun, glad, drew from Gylfe
+      the excellent land, Denmark's increase, so that it steamed from
+      the running beasts; the oxen had four heads and eight eyes.
+    quotes:
+      - text: "Gefjun glad Drew from Gylfe The excellent land, Denmark's increase, So that it reeked From the running beasts. Four heads and eight eyes Bore the oxen"
+        page: 58
+    names: [Gefjun, Gylfe, Brage]
+    note: "Cross-check: not possible, the German verse is excluded."
+
+  - id: g36
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [105]
+    topics: [names, domains, variant]
+    says: >-
+      Gefjun is the fourth of the goddesses. She is a maid, and those
+      who die as maids become her attendants.
+    quotes:
+      - text: "The fourth is Gefjun, who is a may, and those who die maids become her hand-maidens."
+        page: 105
+    names: [Gefjun]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 87) agrees. Disagrees with gylfe 1 of the same book, where she has four sons by a giant."
+
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [other]
+    says: >-
+      Gefjun is one of the goddesses at the feast in Asgard to which
+      Æger comes.
+    quotes:
+      - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+        page: 161
+    names: [Gefjun]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees. She is also named among the guests at Æger's own feast (p. 187, scan page 195, printed 'Ge^un'; juengere-edda scan page 185 agrees)."
+
+silent:
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: parents
+    how: "No passage names the parents."
+  - topic: siblings
+    how: "No passage names a brother or a sister."
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: appearance
+    how: "No passage describes how she looks."

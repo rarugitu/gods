@@ -1,0 +1,103 @@
+god: norse/gefjon
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/gefjon --source poetic-edda --content
+      text: 7 hits (7 sure, 0 to read), all read in context.
+  - how: >-
+      She is named only in lokasenna 19–21 and its footnotes.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: lo19
+    work: lokasenna
+    passage: "19"
+    volume: poetic-edda
+    pages: [198]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Gefjun asks the two gods why they raise hate among them with bitter
+      tongues: Loki is known for his foul mockery and hates those who dwell in
+      heaven.
+    quotes:
+      - text: "Why, ye gods twain, with bitter tongues Raise hate among us here? Loki is famed for his mockery foul, And the dwellers in heaven he hates."
+        page: 198
+    names: ["Gefjun", "Loki"]
+    note: >-
+      Speaker: Gefjun, to Loki and Bragi (stanzas 12–18). The footnote: lines
+      3–4 are puzzling in the manuscript and have been freely emended.
+
+  - id: lo20
+    work: lokasenna
+    passage: "20"
+    volume: poetic-edda
+    pages: [198]
+    topics: [myth, symbols]
+    story: lokis-insults
+    says: >-
+      Loki says that a fair boy led Gefjun to evil life: he gave her a bright
+      necklace, and she laid her leg about him.
+    quotes:
+      - text: "Be silent, Gefjun! for now shall I say Who led thee to evil life ; The boy so fair gave a necklace bright, And about him thy leg was laid."
+        page: 198
+    names: ["Gefjun"]
+    note: >-
+      Speaker: Loki, to Gefjun, among his insults. The footnote: nothing is
+      known of the incident.
+
+  - id: lo21
+    work: lokasenna
+    passage: "21"
+    volume: poetic-edda
+    pages: [199]
+    topics: [myth, domains]
+    story: lokis-insults
+    says: >-
+      Othin calls Loki mad to rouse Gefjun's wrath, for she sees the fate that
+      is set for all, even as he himself does.
+    quotes:
+      - text: "Mad art thou, Loki, and little of wit, The wrath of Gefjun to rouse; For the fate that is set for all she sees, Even as I, methinks."
+        page: 199
+    names: ["Gefjun", "Loki"]
+    note: >-
+      Speaker: Othin, to Loki. The footnote thinks that the lines fit Frigg
+      better.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name or gives a by-name.
+  - topic: parents
+    how: >-
+      No hit names her father or mother.
+  - topic: siblings
+    how: >-
+      No hit names a brother or sister.
+  - topic: consorts
+    how: >-
+      No hit names a husband; the boy with the necklace (lo20) has no name.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of her birth.
+  - topic: worship
+    how: >-
+      No hit speaks of a cult; that women who die maidens serve her stands only
+      in the footnote, after Snorri (scan page 198).
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No hit describes her.

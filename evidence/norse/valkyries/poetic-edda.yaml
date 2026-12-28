@@ -1,0 +1,644 @@
+god: norse/valkyries
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/valkyries --source poetic-edda --content
+      text: 281 hits (105 sure, 176 to read), all read in context.
+  - how: >-
+      The hits include Sigrun, Svava, Kara and Sigrdrifa, whom the prose calls
+      Valkyries, and the three swan-maidens. Most of them tell of the woman's
+      love and grief (above all helgakvitha-hundingsbana-ii 14–50), not of a
+      Valkyrie, and were left out. The hits in the introductions and footnotes
+      are Bellows speaking; those in the introductions to the Sigurth poems
+      were read by the lines around them only.
+  - how: >-
+      Brynhild is no form of the map. Her Valkyrie places were found through
+      the footnotes: fafnismol 43–44, sigrdrifumol 1–5, helreith-brynhildar
+      6–10, oddrunargratr 15. Left out: gripisspo 15 and
+      sigurtharkvitha-en-skamma 38, where only a footnote sees a Valkyrie. Her
+      other places were not read.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo31
+    work: voluspo
+    passage: "31"
+    volume: poetic-edda
+    pages: [54]
+    topics: [names, domains, symbols]
+    says: >-
+      The wise-woman saw Valkyries gather on all sides, ready to ride to the
+      ranks of the gods and over the earth. Skuld bore the shield, Skogul rode
+      next, then Guth, Hild, Gondul and Geirskogul. They are Herjan's maidens.
+    quotes:
+      - text: "On all sides saw I Valkyries assemble, Ready to ride to the ranks of the gods; Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul."
+        page: 54
+      - text: "Of Herjan’s maidens the list have ye heard, Valkyries ready to ride o’er the earth."
+        page: 54
+    names: ["Valkyries", "Skuld", "Skogul", "Guth", "Hild", "Gondul", "Geirskogul", "Herjan"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      Herjan is Othin (footnote). The names differ from grimnismol 36 (gr36).
+
+  - id: gr36
+    work: grimnismol
+    passage: "36"
+    volume: poetic-edda
+    pages: [139]
+    topics: [names, domains, variant]
+    says: >-
+      Othin names those who bring him the horn, Hrist and Mist, and those who
+      bring beer to the warriors: Skeggjold and Skogul, Hild and Thruth, Hlok
+      and Herfjotur, Gol and Geironul, Randgrith, Rathgrith and Reginleif.
+    quotes:
+      - text: "Hrist and Mist bring the horn at my will, Skeggjold and Skogul; Hild and Thruth, Hlok and Herfjotur, Gol and Geironul, Randgrith and Rathgrith and Reginleif Beer to the warriors bring."
+        page: 139
+    names: ["Hrist", "Mist", "Skeggjold", "Skogul", "Hild", "Thruth", "Hlok", "Herfjotur", "Gol", "Geironul", "Randgrith", "Rathgrith", "Reginleif"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires in King
+      Geirröth's hall. The stanza does not call them Valkyries: the footnote
+      does. Thirteen names; only Skogul and Hild also stand in the list of
+      voluspo 31 (vo31).
+
+  - id: vk0
+    work: volundarkvitha
+    passage: "1"
+    volume: poetic-edda
+    pages: [296, 297]
+    topics: [myth, names, parents, consorts, symbols]
+    story: swan-maidens-of-ulfdalir
+    says: >-
+      Early one morning the brothers Slagfith, Egil and Volund found three
+      women spinning flax on a lake shore, their swan-garments beside them, for
+      they were Valkyries: Hlathguth the Swan-White and Hervor the All-Wise,
+      daughters of King Hlothver, and Olrun, daughter of Kjar from Valland. The
+      brothers took them home as wives. After seven winters the women flew away
+      to find battles and did not come back.
+    quotes:
+      - text: "for they were Valkyries. Two of them were daughters of King Hlothver, Hlathguth the Swan-White and Hervor the All-Wise, and the third was Olrun, daughter of Kjar from Valland."
+        page: 296
+      - text: "There they dwelt seven winters; but then they flew away to find"
+        page: 297
+      - text: "and came back no more."
+        page: 297
+    names: ["Valkyries", "Hlathguth the Swan-White", "Hervor the All-Wise", "Olrun", "Hlothver", "Kjar", "Slagfith", "Egil", "Volund"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands before
+      stanza 1. The footnote says that the stanzas do not call the three
+      Valkyries, and that the writer of the prose may be mistaken.
+
+  - id: vk1
+    work: volundarkvitha
+    passage: "1–5"
+    volume: poetic-edda
+    pages: [297, 298]
+    topics: [myth, consorts, symbols]
+    story: swan-maidens-of-ulfdalir
+    says: >-
+      Maids from the south flew through Myrkwood to follow their fate, rested
+      on the shore and spun flax. Egil and Volund were taken into the arms of
+      two of them; Swan-White wore swan-feathers. They stayed seven winters,
+      longed for the dark wood in the eighth and parted in the ninth.
+    quotes:
+      - text: "Maids from the south through Myrkwood flew, Fair and young, their fate to follow;"
+        page: 297
+      - text: "Swan-White second, — swan-feathers she wore,"
+        page: 298
+      - text: "The maidens yearned"
+        page: 298
+      - text: "for the murky wood,"
+        page: 298
+    names: ["Swan-White", "Hlathguth", "Hervor", "Olrun", "Egil", "Volund"]
+    note: >-
+      Narrative stanzas; they call the women maids, not Valkyries. Stanza 5
+      stands in broken half-lines in the stored text.
+
+  - id: hj6
+    work: helgakvitha-hjorvarthssonar
+    passage: "6–9"
+    volume: poetic-edda
+    pages: [318, 319]
+    topics: [myth, symbols, domains]
+    story: helgi-and-svava
+    says: >-
+      Hjorvarth's son, a silent man to whom no name had stuck, sat on a hill
+      and saw nine Valkyries riding. The fairest gave him the name Helgi, and
+      told him of a sword in Sigarsholm that is the best of all, with fame in
+      the hilt, courage in the haft and fear in the point.
+    quotes:
+      - text: "He sat on a hill, and saw nine Valkyries riding; one of them was the fairest of all."
+        page: 318
+      - text: "Late wilt thou, Helgi, have hoard of rings,"
+        page: 318
+      - text: "Swords I know lying in Sigarsholm,"
+        page: 319
+    names: ["Valkyries", "Helgi"]
+    note: >-
+      Prose and stanzas. The speaker of stanzas 6 and 8–9 is "the Valkyrie";
+      the prose after stanza 9 names her Svava (hj9).
+
+  - id: hj9
+    work: helgakvitha-hjorvarthssonar
+    passage: "9"
+    volume: poetic-edda
+    pages: [319]
+    topics: [myth, names, parents, domains]
+    story: helgi-and-svava
+    says: >-
+      Svava, daughter of King Eylimi, was a Valkyrie and rode air and sea. She
+      gave Helgi his name and often shielded him in battle afterwards.
+    quotes:
+      - text: "Eylimi was the name of a king, whose daughter was Svava; she was a Valkyrie, and rode air and sea. She gave Helgi this name, and shielded him oft thereafter in battle."
+        page: 319
+    names: ["Svava", "Valkyrie", "Eylimi", "Helgi"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands after
+      stanza 9.
+
+  - id: hj26
+    work: helgakvitha-hjorvarthssonar
+    passage: "26–28"
+    volume: poetic-edda
+    pages: [324, 325]
+    topics: [myth, appearance, symbols]
+    story: helgi-and-svava
+    says: >-
+      The giantess Hrimgerth says that a gold-decked maid came from the sea to
+      the land and held Helgi's fleet fast, so that she could not kill his men.
+      There were three times nine, and one rode first, a helmed maid, white of
+      hue. When their horses shook, dew fell from the manes into the deep dales
+      and hail on the high woods; from it men have their harvest.
+    quotes:
+      - text: "(The gold-decked maid bore magic, methinks, When the land from the sea she sought, And fast she kept your fleet;)"
+        page: 324
+      - text: "Thrice nine there were, but one rode first, A helmed maid white of hue; Their horses quivered, there came from their manes Dew in the dales so deep, (Hail on the woods so high, Thence men their harvest have,"
+        page: 325
+    names: ["helmed maid", "Hrimgerth", "Helgi"]
+    note: >-
+      Speaker: Hrimgerth, daughter of the giant Hati, to Helgi. The word
+      Valkyrie stands only in the footnotes, which take the maid for Svava.
+      Bellows doubts the lines in brackets.
+
+  - id: hj30
+    work: helgakvitha-hjorvarthssonar
+    passage: "30"
+    volume: poetic-edda
+    pages: [326]
+    topics: [myth, consorts]
+    story: helgi-and-svava
+    says: >-
+      Helgi sought the hand of Eylimi's daughter Svava; they exchanged vows and
+      loved each other greatly. She stayed at home with her father while he was
+      in the field, and was still a Valkyrie as before.
+    quotes:
+      - text: "Then Helgi and Svava exchanged vows, and greatly they loved each other."
+        page: 326
+      - text: "Svava was still a Valkyrie as before."
+        page: 326
+    names: ["Svava", "Valkyrie", "Helgi", "Eylimi"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands between
+      stanzas 30 and 31. The footnote says that in the stanzas Svava does not
+      behave like a Valkyrie.
+
+  - id: hj43
+    work: helgakvitha-hjorvarthssonar
+    passage: "43"
+    volume: poetic-edda
+    pages: [331]
+    topics: [myth, other]
+    story: helgi-and-svava
+    says: >-
+      It is said of Helgi and Svava that they were born again.
+    quotes:
+      - text: "Of Helgi and Svava it is said that they were born again."
+        page: 331
+    names: ["Helgi", "Svava"]
+    note: >-
+      From the prose of the collection, not from a stanza. It closes the lay.
+
+  - id: hh15
+    work: helgakvitha-hundingsbana-i
+    passage: "15–16"
+    volume: poetic-edda
+    pages: [337]
+    topics: [myth, appearance]
+    story: helgi-and-sigrun
+    says: >-
+      After the battle light glittered from Logafjoll and flashes leapt from
+      it. High on heaven's field they came under helms, their byrnies red with
+      blood, and sparks flew from their spears.
+    quotes:
+      - text: "Then glittered light from Logafjoll, And from the light the flashes leaped;"
+        page: 337
+      - text: "High under helms on heaven’s field ; Their byrnies all with blood were red, And from their spears the sparks flew forth."
+        page: 337
+    names: ["Logafjoll"]
+    note: >-
+      Narrative stanzas, with a line lost. The lines do not say who comes; the
+      footnote says the Valkyries, and stanzas 17–18 go on with the southern
+      maid, who springs from her horse (hh17).
+
+  - id: hh17
+    work: helgakvitha-hundingsbana-i
+    passage: "17–19"
+    volume: poetic-edda
+    pages: [338]
+    topics: [myth, parents]
+    story: helgi-and-sigrun
+    says: >-
+      Helgi asked the southern maid whether she would come home with the heroes
+      that night. Hogni's daughter sprang from her horse and said that they had
+      other tasks than drinking beer with him: her father had pledged her to
+      Granmar's son Hothbrodd, whom she scorned.
+    quotes:
+      - text: "Down from her horse sprang Hogni’s"
+        page: 338
+      - text: "and spake to the hero : “Other tasks are ours, methinks, Than drinking beer with the breaker of rings."
+        page: 338
+    names: ["Hogni's daughter", "Helgi", "Hothbrodd"]
+    note: >-
+      Narrative stanzas and Sigrun's speech to Helgi. She is named in stanza
+      31.
+
+  - id: hh31
+    work: helgakvitha-hundingsbana-i
+    passage: "30–31"
+    volume: poetic-edda
+    pages: [341, 342]
+    topics: [myth, domains]
+    story: helgi-and-sigrun
+    says: >-
+      In a storm at sea Sigrun helped Helgi's men and their voyage from above,
+      and the ship came with might out of the claws of Ron.
+    quotes:
+      - text: "But from above did Sigrun brave Aid the men and all their faring;"
+        page: 341
+      - text: "Mightily came from the claws of Ron The leader’s sea-beast off Gnipalund."
+        page: 342
+    names: ["Sigrun", "Ron"]
+    note: >-
+      Narrative stanzas. The sea-beast is the ship (footnote).
+
+  - id: hh40
+    work: helgakvitha-hundingsbana-i
+    passage: "40"
+    volume: poetic-edda
+    pages: [344]
+    topics: [other]
+    says: >-
+      Sinfjotli insults Gothmund: he was a Valkyrie, an evil witch in
+      Allfather's home, and all the warriors had to fight for her sake.
+    quotes:
+      - text: "A Valkyrie wast thou, loathly witch, Evil and base, in Allfather’s home; The warriors all must ever fight, Woman subtle, for sake of thee."
+        page: 344
+    names: ["Valkyrie", "Allfather"]
+    note: >-
+      Speaker: Sinfjotli, to Gothmund, in an exchange of insults: no statement
+      about a real Valkyrie, but it places them in the home of Allfather
+      (Othin).
+
+  - id: hh49
+    work: helgakvitha-hundingsbana-i
+    passage: "49"
+    volume: poetic-edda
+    pages: [346, 347]
+    topics: [symbols]
+    says: >-
+      As the riders went by, Mist's horse shook over dewy dales and dark
+      chasms.
+    quotes:
+      - text: "(By dewy dales and chasms dark, Mist’s horse shook where the men went by;)"
+        page: 347
+    names: ["Mist"]
+    note: >-
+      Narrative stanza. The footnote says that the Valkyrie's name is the
+      English word mist, and that the horse is the earth.
+
+  - id: hh56
+    work: helgakvitha-hundingsbana-i
+    passage: "56"
+    volume: poetic-edda
+    pages: [349]
+    topics: [myth, domains, appearance]
+    story: helgi-and-sigrun
+    says: >-
+      In Helgi's battle at Frekastein the helmed maidens came from heaven and
+      watched over the king, and Sigrun spoke to him.
+    quotes:
+      - text: "From heaven there came the maidens helmed, — The weapon-clang grew, — who watched o’er the king; Spake Sigrun fair, — the wound-givers flew,"
+        page: 349
+    names: ["maidens helmed", "Sigrun", "wound-givers"]
+    note: >-
+      Narrative stanza. The place is in stanza 55. The footnote takes the
+      wound-givers for Valkyries, with a "probably".
+
+  - id: hu4
+    work: helgakvitha-hundingsbana-ii
+    passage: "4"
+    volume: poetic-edda
+    pages: [354, 355]
+    topics: [other]
+    says: >-
+      Hagal says of the bondwoman at the mill, who is Helgi in disguise, that
+      she used to ride through clouds and fought battles like fighting men,
+      till Helgi took her captive.
+    quotes:
+      - text: "Once through clouds she was wont to ride, And battles fought like fighting men, (Till Helgi a captive held her fast ;"
+        page: 355
+    names: ["Helgi"]
+    note: >-
+      Speaker: Hagal (the stored text has "Hagai"), lying to the men who seek
+      Helgi. The word Valkyrie does not stand here.
+
+  - id: hu5
+    work: helgakvitha-hundingsbana-ii
+    passage: "5"
+    volume: poetic-edda
+    pages: [355]
+    topics: [myth, names, parents]
+    story: helgi-and-sigrun
+    says: >-
+      King Hogni's daughter Sigrun was a Valkyrie and rode air and water; she
+      was Svava reborn. She rode to Helgi's ship.
+    quotes:
+      - text: "His daughter was Sigrun; she was a Valkyrie and rode air and water; she was Svava reborn."
+        page: 355
+    names: ["Sigrun", "Valkyrie", "Svava", "Hogni"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands before
+      stanza 5.
+
+  - id: hu7
+    work: helgakvitha-hundingsbana-ii
+    passage: "7"
+    volume: poetic-edda
+    pages: [356]
+    topics: [siblings, symbols]
+    says: >-
+      Sigrun asks Helgi where he has gorged the birds of the sisters of Guth.
+    quotes:
+      - text: "Where hast thou, warrior, battle wakened, Or gorged the birds of the sisters of Guth ?"
+        page: 356
+    names: ["Guth"]
+    note: >-
+      Speaker: Sigrun, to Helgi. The footnote: Guth is a Valkyrie, and the
+      birds are kites and ravens.
+
+  - id: hu13
+    work: helgakvitha-hundingsbana-ii
+    passage: "13"
+    volume: poetic-edda
+    pages: [358]
+    topics: [myth, consorts]
+    story: helgi-and-sigrun
+    says: >-
+      Sigrun was promised to Granmar's son Hothbrodd. When she heard it she
+      rode with the Valkyries over air and sea to seek Helgi, found him weary
+      after battle, embraced and kissed him.
+    quotes:
+      - text: "But when she heard this, she rode with the Valkyries over air and sea to seek Helgi."
+        page: 358
+    names: ["Sigrun", "Valkyries", "Helgi", "Hothbrodd"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands between
+      stanzas 12 and 13.
+
+  - id: hu16
+    work: helgakvitha-hundingsbana-ii
+    passage: "16"
+    volume: poetic-edda
+    pages: [360]
+    topics: [myth, domains]
+    story: helgi-and-sigrun
+    says: >-
+      On the way to Frekastein lightning struck the ship in a storm. Helgi's
+      men saw nine Valkyries riding in the air and knew Sigrun among them; then
+      the storm abated and they came safely to land.
+    quotes:
+      - text: "They saw in the air that nine Valkyries were riding,"
+        page: 360
+      - text: "Sigrun among them. Then the storm abated, and they came safe and sound to land."
+        page: 360
+    names: ["Valkyries", "Sigrun", "Helgi"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands between
+      stanzas 16 and 17.
+
+  - id: hu50
+    work: helgakvitha-hundingsbana-ii
+    passage: "50"
+    volume: poetic-edda
+    pages: [372]
+    topics: [myth, names, parents, other]
+    story: helgi-and-sigrun
+    says: >-
+      Sigrun died early of sorrow and grief. Helgi and she are said to have
+      been born again: he as Helgi Haddingjaskati, she as Kara, daughter of
+      Halfdan, and she was a Valkyrie.
+    quotes:
+      - text: "Of Helgi and Sigrun it is said that they were born again; he became Helgi Haddingjaskati, and she Kara the daughter of Half dan, as is told in the Lay of Kara, and she was a Valkyrie."
+        page: 372
+    names: ["Sigrun", "Kara", "Valkyrie", "Helgi Haddingjaskati"]
+    note: >-
+      From the prose of the collection, not from a stanza. It closes the lay.
+      The writer himself calls the belief "old wives' folly".
+
+  - id: fa43
+    work: fafnismol
+    passage: "42–44"
+    volume: poetic-edda
+    pages: [426]
+    topics: [myth, symbols]
+    story: punishment-of-brynhild
+    says: >-
+      Birds tell Sigurth of a hall on Hindarfjoll ringed with flame. On the
+      mountain sleeps a battle-maid; Ygg struck her with the thorn because she
+      felled the fighter whom he wished to save. She rode from the fight on
+      Vingskornir.
+    quotes:
+      - text: "On the mountain sleeps a battle-maid, And about her plays the bane of the wood ; Ygg with the thorn hath smitten her thus, For she felled the fighter he fain would save."
+        page: 426
+      - text: "There mayst thou behold the maiden helmed, Who forth on Vingskornir rode from the fight;"
+        page: 426
+    names: ["battle-maid", "maiden helmed", "Ygg", "Vingskornir"]
+    note: >-
+      Speaker: a bird, to Sigurth. Ygg is Othin. The footnote: the maid is
+      Brynhild, "here clearly defined as a Valkyrie".
+
+  - id: si1
+    work: sigrdrifumol
+    passage: "1"
+    volume: poetic-edda
+    pages: [430, 431]
+    topics: [myth, appearance]
+    story: punishment-of-brynhild
+    says: >-
+      On Hindarfjoll Sigurth saw a light like fire and a tower of shields. In
+      it someone lay asleep with all the war-weapons; when he took off the helm
+      he saw that it was a woman. He cut the mail-coat from her, and she awoke.
+    quotes:
+      - text: "First he took the helm from his head, and then he saw that it was a woman. The mail-coat was as fast as if it had grown to the flesh."
+        page: 430
+      - text: "Then he took the mail-coat from her, and she awoke, and sat up and saw Sigurth,"
+        page: 431
+    names: ["Sigurth"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands before
+      stanza 1. The prose after stanza 4 names her Sigrdrifa and calls her a
+      Valkyrie (si4).
+
+  - id: si4
+    work: sigrdrifumol
+    passage: "4"
+    volume: poetic-edda
+    pages: [432, 433]
+    topics: [myth, names, domains]
+    story: punishment-of-brynhild
+    says: >-
+      The Valkyrie Sigrdrifa slew King Hjalmgunnar in battle, though Othin had
+      promised him the victory, because nobody would shield his foe Agnar.
+      Othin pricked her with the sleep-thorn for it and said that she should
+      never again win victory in battle, but be wedded. She vowed never to
+      marry a man who knew fear.
+    quotes:
+      - text: "Her name was Sigrdrifa, and she was a Valkyrie."
+        page: 432
+      - text: "Sigrdrifa slew Hjalmgunnar in the battle, and Othin"
+        page: 432
+      - text: "with the sleep-thorn in punishment for this, and said that she should never thereafter win victory in battle, but that she should be wedded."
+        page: 432
+      - text: "never marry a man who knew the meaning of fear."
+        page: 433
+    names: ["Sigrdrifa", "Valkyrie", "Othin", "Hjalmgunnar", "Agnar"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands after
+      stanza 4. The footnotes say that "sigrdrifa" ("victory-bringer") is an
+      epithet of Brynhild and was taken for a name by mistake.
+
+  - id: si5
+    work: sigrdrifumol
+    passage: "5–6"
+    volume: poetic-edda
+    pages: [433]
+    topics: [myth, domains]
+    story: punishment-of-brynhild
+    says: >-
+      The wakened Valkyrie brings Sigurth beer that holds charms, healing signs
+      and gladness-runes, and teaches him runes, first the winning-runes for
+      the hilt of his sword.
+    quotes:
+      - text: "Beer I bring thee, tree of battle, Mingled of strength and mighty fame; Charms it holds and healing signs,"
+        page: 433
+      - text: "Winning-runes learn, if thou longest to win, And the runes on thy sword-hilt write ;"
+        page: 433
+    names: ["Sigrdrifa"]
+    note: >-
+      Speaker: Sigrdrifa (so the prose before stanza 5), to Sigurth.
+
+  - id: gk18
+    work: guthrunarkvitha-i
+    passage: "18"
+    volume: poetic-edda
+    pages: [458]
+    topics: [other]
+    says: >-
+      Guthrun says that beside Sigurth she seemed higher than all of Herjan's
+      maids.
+    quotes:
+      - text: "To the leader of men I loftier seemed And higher than all of Herjan’s maids;"
+        page: 458
+    names: ["Herjan's maids"]
+    note: >-
+      Speaker: Guthrun, mourning Sigurth. Herjan's maids are the Valkyries
+      (footnote; the same phrase in voluspo 31).
+
+  - id: hb6
+    work: helreith-brynhildar
+    passage: "6–7"
+    volume: poetic-edda
+    pages: [486, 487]
+    topics: [myth, names, symbols]
+    story: punishment-of-brynhild
+    says: >-
+      Brynhild tells that all who knew her in Hlymdalir called her Hild the
+      helmed. The bold king bore away the swan-robes of the eight sisters under
+      an oak; she was twelve winters old when she gave him her oaths.
+    quotes:
+      - text: "Hild the helmed in Hlymdalir They named me of old, all they who knew me."
+        page: 486
+      - text: "The monarch bold the swan-robes bore Of the sisters eight beneath an oak;"
+        page: 486
+      - text: "Twelve winters I was, if know thou wilt, When oaths I yielded the king so young."
+        page: 487
+    names: ["Hild the helmed", "Brynhild"]
+    note: >-
+      Speaker: the dead Brynhild, to a giantess. The footnote: Hild is a
+      Valkyrie name.
+
+  - id: hb8
+    work: helreith-brynhildar
+    passage: "8–10"
+    volume: poetic-edda
+    pages: [487]
+    topics: [myth, variant]
+    story: punishment-of-brynhild
+    says: >-
+      Brynhild let old Hjalmgunnar go down to hell and gave the victory to
+      Autha's brother. Othin was angry and shut her in with shields in
+      Skatalund, bade that only a man without fear should break her sleep, and
+      let fire burn round her hall.
+    quotes:
+      - text: "Hjalmgunnar the old, go down to hell, And victory brought to Autha’s brother; For this was Othin’s anger mighty."
+        page: 487
+      - text: "He beset me with shields in Skatalund,"
+        page: 487
+      - text: "He bade that my sleep should broken be By him who fear had nowhere found."
+        page: 487
+    names: ["Othin", "Hjalmgunnar", "Autha", "Brynhild"]
+    note: >-
+      Speaker: the dead Brynhild, to a giantess. The place is Skatalund here
+      and Hindarfjoll in fafnismol 42 (fa43) and the prose of the Sigrdrifumol
+      (si1); there the vow about a man without fear is her own (si4), here it
+      is Othin's command.
+
+  - id: od15
+    work: oddrunargratr
+    passage: "15"
+    volume: poetic-edda
+    pages: [516]
+    topics: [names, domains]
+    says: >-
+      King Buthli bade Brynhild wear the helm and said that she should be a
+      wish-maid; no nobler maid would ever be born on earth.
+    quotes:
+      - text: "But Brynhild the helm he bade to wear, A wish-maid bright he said she should be;"
+        page: 516
+    names: ["Brynhild", "wish-maid"]
+    note: >-
+      Speaker: Oddrun, of her dying father (stanza 14); that he is Buthli
+      stands in the footnote, which also explains wish-maid as Valkyrie.
+
+silent:
+  - topic: children
+    how: >-
+      No Valkyrie has a child as such. helgakvitha-hundingsbana-ii, the prose
+      after stanza 27, gives Helgi and Sigrun sons without names.
+  - topic: birth
+    how: >-
+      No hit tells how a Valkyrie is born; the rebirth of Svava and Sigrun is
+      under hj43, hu5 and hu50.
+  - topic: worship
+    how: >-
+      No hit speaks of a sacrifice, a temple or a prayer to them.
+  - topic: festivals
+    how: >-
+      No hit names a feast.

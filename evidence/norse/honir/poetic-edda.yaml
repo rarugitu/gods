@@ -1,0 +1,113 @@
+god: norse/honir
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/honir --source poetic-edda --content
+      text: 10 hits (10 sure, 0 to read), all read in context.
+  - how: >-
+      Seven of the hits stand in footnotes; the other three are kept.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo18
+    work: voluspo
+    passage: "17–18"
+    volume: poetic-edda
+    pages: [48]
+    topics: [myth, domains]
+    story: first-humans
+    says: >-
+      Three mighty and gracious gods came from the home of the gods and found
+      Ask and Embla on the land, without fate and empty of might. They had no
+      soul, no sense, no heat, no motion and no goodly hue. Othin gave them
+      soul, Hönir sense, and Lothur heat and goodly hue.
+    quotes:
+      - text: "Then from the throng did three come forth, From the home of the gods,"
+        page: 48
+      - text: "Soul gave Othin,"
+        page: 48
+      - text: "sense gave Hönir,"
+        page: 48
+    names: ["Hönir", "Othin", "Lothur", "Ask", "Embla"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      The stanzas stand in broken half-lines in the stored text.
+
+  - id: vo63
+    work: voluspo
+    passage: "63"
+    volume: poetic-edda
+    pages: [65]
+    topics: [myth, domains, symbols]
+    story: ragnarok
+    says: >-
+      In the new world Hönir wins the prophetic wand.
+    quotes:
+      - text: "Then Hönir wins"
+        page: 65
+      - text: "the prophetic wand,"
+        page: 65
+    names: ["Hönir"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      The stanza stands in broken half-lines in the stored text. The footnote:
+      he now has the gift of foretelling the future.
+
+  - id: re1
+    work: reginsmol
+    passage: "1"
+    volume: poetic-edda
+    pages: [400, 401]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      Othin, Hönir and Loki came to Andvari's waterfall. Loki killed an otter
+      there with a stone; it was Otr, son of Hreithmar. At Hreithmar's house
+      that evening the gods were seized and had to fill and cover the otter
+      skin with gold as ransom for their lives.
+    quotes:
+      - text: "once Othin and Hönir and Loki had come to Andvari’s waterfall,"
+        page: 400
+      - text: "Then we seized them, and told them, as ransom for their lives, to fill the otter skin with gold,"
+        page: 401
+    names: ["Hönir", "Othin", "Loki", "Andvari", "Hreithmar", "Otr"]
+    note: >-
+      From the prose of the collection, not from a stanza. Regin, brother of
+      Otr, tells it to Sigurth. Hönir does nothing of his own here.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name or gives a by-name.
+  - topic: parents
+    how: >-
+      No hit names his father or mother.
+  - topic: siblings
+    how: >-
+      No hit calls anyone his brother.
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of his birth.
+  - topic: worship
+    how: >-
+      No hit speaks of a cult.
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No hit describes him.

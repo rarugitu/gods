@@ -1,0 +1,130 @@
+god: norse/honir
+source: prose-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/honir --source prose-edda --content text: 10 hits, all sure, all read in context"
+  - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  - id: g23
+    work: gylfe
+    passage: "23"
+    volume: prose-edda
+    pages: [92]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Honer was given by the asas to the vans as a hostage in exchange
+      for Njord, and peace was made between gods and vans.
+    quotes:
+      - text: "received in his stead as an asa-hostage the god whose name is Honer. He established peace between the gods and vans."
+        page: 92
+    names: [Honer, Njord]
+    note: "Cross-check: juengere-edda gylfaginning 23 (scan page 79) agrees except: there it is plainly Hönir who served to reconcile the two sides; Anderson's 'He' may also be Njord."
+
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [other]
+    says: >-
+      Honer is one of the twelve asas who sit as judges in the
+      high-seats at the feast in Asgard.
+    quotes:
+      - text: "the twelve asas who were appointed judges seated themselves in their high- seats. These are their names : Thor, Njord, Frey, Tyr, Heimdal, Brage, Vidar, Vale, Uller, Honer, Forsete, Loke."
+        page: 161
+    names: [Honer]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees except: the German list leaves out Bragi and so has eleven names."
+
+  - id: b2
+    work: brage
+    passage: "2"
+    volume: prose-edda
+    pages: [163]
+    topics: [myth]
+    story: theft-of-idun
+    says: >-
+      Odin, Loke and Honer travel over mountains and heaths where they
+      find nothing to eat. In a valley they take an ox from a herd,
+      but it does not get boiled, and an eagle in the oak above them
+      says that this is its doing. It wants its fill of the ox.
+    quotes:
+      - text: "three asas, Odin, Loke and Honer, went on a journey over mountains and heaths, where they could get nothing to eat."
+        page: 163
+      - text: "If you will give me my fill of the ox, then the broth will be boiled."
+        page: 163
+    names: [Odin, Loke, Honer]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees. Honer does nothing of his own in the rest of the story."
+
+  - id: p184
+    work: poetical-diction
+    passage: "p. 184–186"
+    volume: prose-edda
+    pages: [192, 193, 194]
+    topics: [myth, names]
+    story: theft-of-idun
+    says: >-
+      Thjodolf's song of the same story calls Loke three times a
+      friend of Honer. The giant in the shape of an eagle asks Honer
+      for his fill, and it falls to Honer to blow the fire.
+    quotes:
+      - text: "The friend of Honer Was not friendly to him."
+        page: 192
+      - text: "The mountain-wolf from Honer Asked for his fill From the holy table: It fell to Honer to blow the fire."
+        page: 193
+      - text: "But the hands of Honer's dear friend Stuck to the other end."
+        page: 193
+      - text: "The friend of Honer flew In the guise of a falcon"
+        page: 194
+    names: [Honer, Loke]
+    note: "Cross-check: juengere-edda skaldskaparmal 22 (scan pages 169–172, stanzas 94, 95, 98, 103) agrees except: in stanza 95 it is Odin's friend ('Rab'ngort's Ratfreund') who blows the fire, whom only a footnote names as Hönir, and the giant's request goes to 'Meilis Vater', in a footnote Odin. That the friend is Loke follows from the prose of the story."
+
+  - id: p193
+    work: poetical-diction
+    passage: "p. 193–195"
+    volume: prose-edda
+    pages: [201, 203]
+    topics: [myth]
+    story: andvaris-gold
+    says: >-
+      Odin, Honer and Loke go out to learn to know the whole world.
+      Loke kills an otter, who was Hreidmar's son; Hreidmar and his
+      sons seize and bind the asas, who must buy their lives with
+      gold.
+    quotes:
+      - text: "three asas went abroad to learn to know the whole world, Odin, Honer and Loke."
+        page: 201
+      - text: "Then the father and the sons attacked the asas, seized them and bound them"
+        page: 201
+      - text: "saying that now they had paid the otter-ransom."
+        page: 203
+    names: [Odin, Honer, Loke, Hreidmar]
+    note: "Cross-check: juengere-edda skaldskaparmal 39 (scan pages 192, 193) agrees. Honer is named only at the start."
+
+silent:
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: parents
+    how: "No passage names the parents."
+  - topic: siblings
+    how: "No passage names a brother or a sister."
+  - topic: consorts
+    how: "No passage names a wife."
+  - topic: children
+    how: "No passage names a child."
+  - topic: domains
+    how: "No passage says what he is god of."
+  - topic: symbols
+    how: "No passage gives the god an animal, a plant or an object."
+  - topic: appearance
+    how: "No passage describes how he looks."
+  - topic: birth
+    how: "No passage tells of the birth or childhood."

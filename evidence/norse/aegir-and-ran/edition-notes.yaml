@@ -1,0 +1,292 @@
+god: norse/aegir-and-ran
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Bellows (poetic-edda): the footnotes that the other Harvesters reported,
+      and every other footnote line on scan pages 41–597 with one of the main
+      names (a word search in the stored text). find.ts counts most of these
+      footnotes as text.
+  - how: >-
+      The other editors with find.ts norse/aegir-and-ran --content notes:
+      Anderson (prose-edda) 21 hits, Neckel and Niedner (juengere-edda) 7,
+      Elton and Powell (saxo) 0, Laing (heimskringla) 1, Bulfinch 0. The pages
+      that the other Harvesters reported were read; the other hits were seen
+      with their lines only. The footnotes of the juengere-edda count as text
+      and are not among these hits.
+  - how: >-
+      Left out: Elton on the nine maidens of the island-mill (saxo, p. 402),
+      because he does not say whose daughters they are, and Laing on gold as
+      the fire of the ocean (heimskringla-1, p. 206), which says what be-p152
+      says.
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan pages 15–37) and his index; the
+  footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in
+  the other volumes everything beyond the pages with a hit.
+
+passages:
+  - id: be-p132
+    work: poetic-edda
+    passage: "p. 132"
+    volume: poetic-edda
+    pages: [172]
+    topics: [names, other]
+    says: >-
+      Hlesey is the Island of the Sea-God, for Hler is Ægir. It is taken to be
+      the Danish island of Läsö in the Kattegat.
+    quotes:
+      - text: "“the Island of the Sea-God” (Hler = Ægir)"
+        page: 172
+      - text: "in the Kattegat"
+        page: 172
+    names: ["Hlesey", "Hler", "Ægir"]
+    note: >-
+      Bellows's words, a footnote. On harbarthsljoth 37. Explains the island
+      of prose-edda#b1a and juengere-edda#sk1. The note on p. 314 says the
+      same.
+
+  - id: be-p139
+    work: poetic-edda
+    passage: "p. 139"
+    volume: poetic-edda
+    pages: [179]
+    topics: [domains, names]
+    says: >-
+      Ægir is a giant who is also the god of the sea. Little is known of him
+      beyond this poem and the prose before the Lokasenna. Snorri gives his
+      home as Hlesey.
+    quotes:
+      - text: "a giant who is also the god of the sea"
+        page: 179
+    names: ["Ægir", "Hlesey"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#hy1 (hymiskvitha 1),
+      which does not say what he is. Neckel (juengere-edda p. 25) calls him
+      the sea giant.
+
+  - id: be-p140
+    work: poetic-edda
+    passage: "p. 140"
+    volume: poetic-edda
+    pages: [180]
+    topics: [myth, names]
+    story: thor-and-hymir
+    says: >-
+      The mountain-dweller and the giant who asks for the kettle are Ægir. The
+      one who looks into his eyes is Thor, son of Ygg, who is Othin.
+    quotes:
+      - text: "Mountain-dweller: the giant (Ægir)."
+        page: 180
+      - text: "Word-wielder: Thor. The giant: Ægir."
+        page: 180
+    names: ["Ægir", "Thor", "Ygg", "Othin"]
+    note: >-
+      Bellows's words, a footnote. Settles poetic-edda#hy2 (hymiskvitha 2–3),
+      where the stanzas do not name him. Left out: his guess that the kettle
+      is the sea.
+
+  - id: be-p152
+    work: poetic-edda
+    passage: "p. 152–153"
+    volume: poetic-edda
+    pages: [192, 193]
+    topics: [names, variant, symbols]
+    says: >-
+      Ægir is the sea-god. Snorri also calls him Hler. He is called Gymir only
+      here; elsewhere that is the name of the giant who is Gerth's father. His
+      hall, often thought of as under the sea, was lit with gold, and so gold
+      was called the flame of the flood.
+    quotes:
+      - text: "Snorri gives Hler as another of his names, but he is not elsewhere called Gymir"
+        page: 192
+      - text: "light his hall, which was often thought of as under the sea"
+        page: 193
+      - text: "“flame of the flood,”"
+        page: 193
+    names: ["Ægir", "Hler", "Gymir", "Gerth"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#lo0 (the prose before
+      lokasenna 1). "Not elsewhere" holds for the poems: juengere-edda#sk25b
+      and #sk60a also have Gymir for Ægir, and Anderson's vocabulary (p. 281)
+      calls Gymer another name of the ocean divinity Æger.
+
+  - id: be-p199
+    work: poetic-edda
+    passage: "p. 199"
+    volume: poetic-edda
+    pages: [239]
+    topics: [children, myth]
+    story: death-of-baldr
+    says: >-
+      By Bugge the maidens who will weep for Baldr are the daughters of the
+      sea-god Ægir, the waves. Their grief will be so wild that they toss the
+      ships up to the sky.
+    quotes:
+      - text: "Baldr are the daughters of the sea-god Ægir, the waves"
+        page: 239
+    names: ["Ægir", "Baldr"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#ba12 (baldrs-draumar
+      12). Bellows reports Bugge's opinion and calls the lines "thoroughly
+      obscure": not certain.
+
+  - id: be-p280
+    work: poetic-edda
+    passage: "p. 280"
+    volume: poetic-edda
+    pages: [322]
+    topics: [consorts, domains, symbols]
+    says: >-
+      Ron is the wife of the sea-god Ægir. She draws drowning men into the sea
+      with her net.
+    quotes:
+      - text: "wife of the sea-god Ægir"
+        page: 322
+      - text: "drowning men into the sea with her net"
+        page: 322
+    names: ["Ron", "Ægir"]
+    note: >-
+      Bellows's words, a footnote. Settles who Ron is in poetic-edda#hj18,
+      #hh31 and #re1, where the text gives only the name. The note on p. 359
+      says the same; p. 300 calls her Ægir's wife.
+
+  - id: be-p299
+    work: poetic-edda
+    passage: "p. 299"
+    volume: poetic-edda
+    pages: [341]
+    topics: [children, names]
+    says: >-
+      The sisters of Kolga and Ægir's daughters are the waves. Kolga is one of
+      the daughters of the sea-god Ægir.
+    quotes:
+      - text: "being one of the daughters of the sea-god, Ægir"
+        page: 341
+      - text: "Ægir’s daughters : the waves"
+        page: 341
+    names: ["Kolga", "Ægir"]
+    note: >-
+      Bellows's words, a footnote. Settles poetic-edda#hh29
+      (helgakvitha-hundingsbana-i 29–30). Bellows explains the name as "The
+      Gold"; so the page prints it (seen on the image). The lists of names in
+      the juengere-edda (#sk25a, #sk60c) do not have Kolga in this form.
+
+  - id: be-p323
+    work: poetic-edda
+    passage: "p. 323–324"
+    volume: poetic-edda
+    pages: [365, 366]
+    topics: [children, names]
+    says: >-
+      Uth is a daughter of the sea-god Ægir. Nothing is known of her sacred
+      stone.
+    quotes:
+      - text: "daughter of the sea-god Ægir; regarding her sacred stone we know nothing"
+        page: 366
+    names: ["Uth", "Ægir"]
+    note: >-
+      Bellows's words, a footnote. Settles who Uth is in poetic-edda#hu29
+      (helgakvitha-hundingsbana-ii 29). The name stands at the end of scan
+      page 365.
+
+  - id: an-p240
+    work: prose-edda
+    passage: "p. 240–241"
+    volume: prose-edda
+    pages: [248, 249]
+    topics: [parents, siblings, names]
+    says: >-
+      In old sagas of Iceland Fornjot had three sons: Hler, also called Æger,
+      Loge and Kare. Hler is the sea, Loge is fire and Kare is the wind. In
+      the Younger Edda, too, the sea is called the son of Fornjot and the
+      brother of the fire and of the winds. Fornjot is named among the old
+      giants.
+    quotes:
+      - text: "also called ^ger, Loge and Kare"
+        page: 248
+      - text: "Hler is the sea"
+        page: 248
+      - text: "the sea is called the son of Fornjot, and the brother of the fire and of the winds"
+        page: 249
+    names: ["Fornjot", "Hler", "Æger", "Loge", "Kare"]
+    note: >-
+      Anderson's words. Anderson retells the sagas of the finding of Norway,
+      which are not on the list of sources. It supplies the father who is
+      missing in juengere-edda#sk27 and #sk28. The stored text has "^ger" for
+      Æger.
+
+  - id: la-p229
+    work: heimskringla-1
+    passage: "p. 229"
+    volume: heimskringla-1
+    pages: [253]
+    topics: [parents, siblings, names]
+    says: >-
+      Forniot was the father of Loge, Ægir and Kara, that is of Fire, the Sea
+      and the Wind. So the skalds call fire the brother of the sea.
+    quotes:
+      - text: "Forniot was father of Loge, ^gir, and Kara ; or Fire, the Sea, and the Wind"
+        page: 253
+    names: ["Forniot", "Loge", "Ægir", "Kara"]
+    note: >-
+      Laing's words, a footnote. On a verse of Thiodolf in ynglinga-saga 17,
+      which calls fire the brother of the sea. Agrees with an-p240. The stored
+      text has "^gir"; the end of the note runs over to the next page.
+
+  - id: ni-p172
+    work: juengere-edda
+    passage: "p. 172"
+    volume: juengere-edda
+    pages: [179]
+    topics: [domains, names, children]
+    says: >-
+      Ägir is the sea-god and also the sea itself. Gymir is a sea-god. Ran is
+      the sea-goddess, and her mouth is the depth of the sea. Ägir's daughters
+      are the waves.
+    quotes:
+      - text: "der Meergott, das Meer"
+        page: 179
+      - text: "ein Meeresgott"
+        page: 179
+      - text: "Die Meergöttin. Ihr Mund"
+        page: 179
+      - text: "Die Meereswellen"
+        page: 179
+    names: ["Ägir", "Gymir", "Ran"]
+    note: >-
+      Niedner's words, footnotes to the stanzas. They explain
+      juengere-edda#sk25b and #sk25c (skaldskaparmal 25, stanzas 125–127,
+      which are Niedner's own).
+
+  - id: ni-p251
+    work: juengere-edda
+    passage: "p. 251"
+    volume: juengere-edda
+    pages: [260]
+    topics: [children, consorts, names]
+    says: >-
+      Ran is Ägir's wife, the sea-goddess. Simingnäwa, Dufa, Hrönn, Bylgja,
+      Dröfn and Bara are daughters of Ägir and Ran, and in these stanzas their
+      names also mean wave of the sea.
+    quotes:
+      - text: "Tochter Agirs und der Ran"
+        page: 260
+      - text: "bedeuten bier zugleidy appellativifch: Mleereswoge"
+        page: 260
+    names: ["Ran", "Ägir", "Simingnäwa", "Dufa", "Hrönn", "Bylgja", "Dröfn", "Bara"]
+    note: >-
+      Niedner's words, footnotes to the stanzas. Settles juengere-edda#sk60d
+      (skaldskaparmal 60, stanzas 335–339): Bara is one of the daughters.
+      Hrönn is stored "Arönn" in the footnote.
+
+silent:
+  - topic: birth
+    how: "No note read gives birth or childhood."
+  - topic: worship
+    how: "No note read gives a cult, a temple or a sacrifice."
+  - topic: festivals
+    how: "No note read gives a feast."
+  - topic: appearance
+    how: "No note read gives the looks."

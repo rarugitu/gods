@@ -1,0 +1,233 @@
+god: norse/hod
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Bellows (poetic-edda): the footnotes that the other Harvesters reported,
+      and every other footnote line on scan pages 41–597 with one of the main
+      names (a word search in the stored text). find.ts counts most of these
+      footnotes as text.
+  - how: >-
+      The other editors with find.ts norse/hod --content notes: Anderson
+      (prose-edda) 6 hits, Neckel and Niedner (juengere-edda) 0, Elton and
+      Powell (saxo) 20, Laing (heimskringla) 0, Bulfinch 1. The pages that the
+      other Harvesters reported were read; the other hits were seen with their
+      lines only. The footnotes of the juengere-edda count as text and are not
+      among these hits.
+  - how: >-
+      Left out: Rydberg's theory that Hodr and Od are confounded, and
+      Anderson's short retellings in his preface.
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan pages 15–37) and his index; the
+  footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in
+  the other volumes everything beyond the pages with a hit.
+
+passages:
+  - id: be-p15
+    work: poetic-edda
+    passage: "p. 15"
+    volume: poetic-edda
+    pages: [55]
+    topics: [siblings, appearance, myth]
+    story: death-of-baldr
+    says: >-
+      Hoth was Baldr's blind brother. Loki brought him the mistletoe and
+      guided his hand when he threw it, and Baldr was slain. Vali, whom Othin
+      begot to avenge Baldr, fought and slew Hoth the day after his birth.
+    quotes:
+      - text: "brought the mistletoe to Baldr’s blind brother, Hoth, and guided his hand in hurling the twig"
+        page: 55
+      - text: "The day after his birth he fought and slew Hoth."
+        page: 55
+    names: ["Hoth", "Baldr", "Loki", "Vali", "Othin"]
+    note: >-
+      Bellows's words, a footnote. Settles poetic-edda#vo33 and #vo34 (voluspo
+      32–34): the stanzas do not say that Hoth is blind, that he is Baldr's
+      brother, or that Loki guided him. The note retells Snorri
+      (prose-edda#g50b). "Brother" also follows from juengere-edda#sk13, son
+      of Odin.
+
+  - id: be-p25
+    work: poetic-edda
+    passage: "p. 25"
+    volume: poetic-edda
+    pages: [65]
+    topics: [siblings, myth]
+    story: ragnarok
+    says: >-
+      Baldr and his brother Hoth, who slew him without knowing it at Loki's
+      instigation, return together. Their union is a sign of the new age of
+      peace. Hropt, in whose battle-hall they live, is Othin, and the hall is
+      Valhall.
+    quotes:
+      - text: "who unwittingly slew him at Loki’s instigation"
+        page: 65
+      - text: "their union being a symbol of the new age of peace"
+        page: 65
+    names: ["Baldr", "Hoth", "Loki", "Hropt", "Othin"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#vo62 (voluspo 62). The
+      symbol is his interpretation.
+
+  - id: be-p198
+    work: poetic-edda
+    passage: "p. 198"
+    volume: poetic-edda
+    pages: [238]
+    topics: [myth, appearance]
+    story: death-of-baldr
+    says: >-
+      The blind Hoth threw the fatal mistletoe at Baldr at Loki's instigation.
+      Vali, son of Othin and Rind, was begotten to avenge Baldr and slew Hoth
+      the day after his birth.
+    quotes:
+      - text: "the blind Hoth, who, at Loki’s instigation, cast the fatal mistletoe at Baldr"
+        page: 238
+      - text: "his slaying of Hoth the day after his birth"
+        page: 238
+    names: ["Hoth", "Loki", "Baldr", "Vali", "Rind", "Othin"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#ba9 and #ba11
+      (baldrs-draumar 8–11). It also names the slayer whom hyndluljoth 30
+      (#hy30) leaves without a name.
+
+  - id: be-p228
+    work: poetic-edda
+    passage: "p. 228"
+    volume: poetic-edda
+    pages: [268]
+    topics: [other]
+    says: >-
+      Snorri counts Hoth among the twelve gods beside Othin.
+    quotes:
+      - text: "Hoth, Vithar, Vali, Ull and Forseti"
+        page: 268
+    names: ["Hoth"]
+    note: >-
+      Bellows's words, a footnote. The note names the chapters of Snorri,
+      gylfaginning 20–33. Prose-edda gylfe 28 has him as one of the asas
+      (#g28).
+
+  - id: an-p289
+    work: prose-edda
+    passage: "p. 289"
+    volume: prose-edda
+    pages: [297]
+    topics: [myth, siblings]
+    story: death-of-baldr
+    says: >-
+      Vale is Balder's brother and kills Hoder.
+    quotes:
+      - text: "Brother of Balder; kills Hoder."
+        page: 297
+    names: ["Vale", "Balder", "Hoder"]
+    note: >-
+      Anderson's words. An entry of the vocabulary. The text of Anderson's
+      book never says that Hoder was killed; juengere-edda#sk12 does, and
+      names Wali.
+
+  - id: ne-p75
+    work: juengere-edda
+    passage: "p. 75"
+    volume: juengere-edda
+    pages: [82]
+    topics: [other]
+    says: >-
+      The deed that the gods and men will long remember is the killing of
+      Baldr. The text does not name it and does not even say what kind of deed
+      it was, so painful is the thought of it.
+    quotes:
+      - text: "Diefe Tat (Baldrs Tötung) wird"
+        page: 82
+    names: ["Baldr"]
+    note: >-
+      Neckel's words. A footnote to the prose; settles what the deed is in
+      juengere-edda#gy28 and prose-edda#g28. The reason for the silence is his
+      view.
+
+  - id: po-lxi
+    work: saxo
+    passage: "p. lxi"
+    volume: saxo
+    pages: [69]
+    topics: [names, myth, consorts]
+    story: death-of-baldr
+    says: >-
+      Hother in Saxo's story is Hodr. He was the rival of Balder for the love
+      of Nanna, King Gewar's daughter, and won her. The Wood Maidens had
+      helped him to his first successes and to his magic coat, belt and
+      girdle; here Saxo's text is confused.
+    quotes:
+      - text: "rival of Hother [HoSr1] for the love of Nanna, daughter of King Gewar"
+        page: 69
+      - text: "for Hother won the lady"
+        page: 69
+      - text: "there is obvious confusion here in the text"
+        page: 69
+    names: ["Hother", "Hoðr", "Balder", "Nanna", "Gewar"]
+    note: >-
+      Powell's words, in the introduction. Carries the equation of Saxo's man
+      Hother with the god: the bracket is Powell's (stored "HoSr1", the 1 is a
+      footnote mark). It bears on every passage of the saxo file. Powell
+      retells Saxo, book 3.
+
+  - id: po-cxxii
+    work: saxo
+    passage: "p. cxxii"
+    volume: saxo
+    pages: [130]
+    topics: [names, variant]
+    says: >-
+      In Saxo's sources the story of Balder's death had been turned into a
+      story of men, but its essentials are there. Hother is Hodr, the blind.
+    quotes:
+      - text: "s death was greatly euhemerised in Saxo's sources"
+        page: 130
+      - text: "the blind, was mixed up with"
+        page: 130
+      - text: "the essentials of the story are there"
+        page: 130
+    names: ["Hother", "Hoðr", "Balder"]
+    note: >-
+      Powell's words, in the introduction. Explains why Saxo (saxo#s2p64,
+      #s3p84a, #s3p93b) disagrees with the Eddas (prose-edda#g50b). The second
+      quote follows "Hother [H6$r],". Powell also says that Hother was mixed
+      up with Odr, Freya's lover: a theory after Rydberg, not to be used.
+
+  - id: el-p91
+    work: saxo
+    passage: "p. 91"
+    volume: saxo
+    pages: [227]
+    topics: [names]
+    says: >-
+      The village in Jutland that was named after Hother is perhaps the town
+      of Horsens. But that name probably comes from Hrossanes, horse-ness.
+    quotes:
+      - text: "the author of the tale probably thought of the town in Jutland"
+        page: 227
+      - text: "is likely to be a corruption of Hrossanes"
+        page: 227
+    names: ["Hother", "Horsens"]
+    note: >-
+      Elton's words, a footnote. Elton gives the opinion of "M.", an earlier
+      editor. Explains saxo#s3p91, where the village has no name. The stored
+      text has "H orsens".
+
+silent:
+  - topic: domains
+    how: "No note read gives what they rule."
+  - topic: symbols
+    how: "No note read gives an animal, a plant or an object."
+  - topic: parents
+    how: "No note read gives a parent."
+  - topic: children
+    how: "No note read gives a child."
+  - topic: birth
+    how: "No note read gives birth or childhood."
+  - topic: worship
+    how: "No note read gives a cult, a temple or a sacrifice."
+  - topic: festivals
+    how: "No note read gives a feast."

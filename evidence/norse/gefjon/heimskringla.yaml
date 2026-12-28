@@ -1,0 +1,121 @@
+god: norse/gefjon
+source: heimskringla
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/gefjon --source heimskringla --content text: 4 hits (4 sure), all read in context. All stand in chapter 5 (scan pages 243 and 244): the margin title, the prose and the verse of Brage the Old."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. Outside chapter 5 she is not named."
+coverage: full
+unread: ""
+
+passages:
+  - id: y5a
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [myth]
+    story: gefjons-ploughing
+    says: >-
+      Odin, who lived on the island of Odinso, sent Gefion north across the
+      sound to discover new countries. She came to King Gylfe, who gave her
+      a ploughgate of land.
+    quotes:
+      - text: "Then he sent Gefion across the sound to the north, to discover new countries ; and she came to King Gylfe, who gave her a ploughgate of land."
+        page: 243
+    names: [Gefion, Gylfe]
+    note: >-
+      'He' is Odin, who "took up his abode in an island which is called
+      Odinso in Fyen". In prose-edda gylfe 1 no one sends her: she is a
+      wayfaring woman, and the land is her reward for her story-telling.
+
+  - id: y5b
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [243, 244]
+    topics: [myth, children, variant]
+    story: gefjons-ploughing
+    says: >-
+      Gefion went to Jotunheim and bore four sons to a giant. She turned
+      them into oxen, yoked them to a plough and broke the land out into the
+      ocean opposite Odinso. It was called Sealand, and she settled there.
+    quotes:
+      - text: "she went to Jotunheim, and bore four sons to a giant, and transformed them into a yoke of oxen, and yoked them to a plough, and broke out the land into the"
+        page: 243
+      - text: "ocean right opposite to Odinso, which land was called Sealand, where she afterwards settled and dwelt."
+        page: 244
+    names: [Jotunheim, Odinso, Sealand]
+    note: >-
+      'She' is Gefion, named in the sentence before. The giant has no name.
+      Disagrees with prose-edda gylfe 36, where Gefjun is a maid; prose-edda
+      gylfe 1 also gives her sons by a giant.
+
+  - id: y5c
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [consorts, variant]
+    says: >-
+      Skiold, a son of Odin, married Gefion, and they lived at Leidre.
+    quotes:
+      - text: "Skiold, a son of Odin, married her, and they dwelt at Leidre."
+        page: 244
+    names: [Skiold, Odin, Leidre]
+    note: >-
+      'Her' is Gefion (scan page 243). Disagrees with prose-edda gylfe 36,
+      where Gefjun is a maid. Laing's footnote places Leidre in Denmark.
+
+  - id: y5d
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [myth]
+    story: gefjons-ploughing
+    says: >-
+      Where the land was ploughed out there is now a lake called Laage. The
+      fiords of Laage in Sweden answer to the headlands of Sealand.
+    quotes:
+      - text: "Where the ploughed land was is a lake or sea called Laage. In the Swedish land the fiords of Laage correspond to the nesses in Sealand."
+        page: 244
+    names: [Laage, Sealand]
+
+  - id: y5e
+    work: ynglinga-saga
+    passage: "5"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [myth, symbols]
+    story: gefjons-ploughing
+    says: >-
+      Brage the Old sings that glad Gefion drove away from Gylfe to add new
+      land to Denmark. Steam rose from her oxen, which had four heads and
+      eight stars on their foreheads.
+    quotes:
+      - text: "Gefion from Gylfe drove away, To add new land to Denmark's sway"
+        page: 244
+      - text: "Blythe Gefion ploughing in the smoke That steamed up from her oxen-yoke : Four heads, eight forehead stars had they"
+        page: 244
+    names: [Gefion, Gylfe, Denmark, Brage the Old]
+    note: >-
+      Speaker: Brage the Old, a skald, in a verse that the saga quotes.
+
+silent:
+  - topic: names
+    how: "The saga was read whole. The name is not explained and no by-name is given."
+  - topic: domains
+    how: "The saga was read whole. It does not call her a goddess and gives her no domain."
+  - topic: parents
+    how: "The saga was read whole; none is named."
+  - topic: siblings
+    how: "The saga was read whole; none is named."
+  - topic: birth
+    how: "The saga was read whole; nothing is told of it."
+  - topic: worship
+    how: "The saga was read whole; no worship of her is told of."
+  - topic: festivals
+    how: "The saga was read whole; none is named."
+  - topic: appearance
+    how: "The saga was read whole. The verse calls her blythe; nothing else describes her."

@@ -1,0 +1,179 @@
+god: norse/vidar
+source: prose-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/vidar --source prose-edda --content text: 10 hits, all to read; one of them (scan page 176) is a Trojan in the Afterword to Brage's Talk, not the god, all read in context"
+  - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Kept out: 'Vidar' among the men of Troy in the Afterword to Brage's Talk (p. 168)"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  - id: g29
+    work: gylfe
+    passage: "29"
+    volume: prose-edda
+    pages: [97]
+    topics: [names, domains, symbols]
+    says: >-
+      Vidar is the silent asa. He has a very thick shoe and is the
+      strongest next after Thor. The gods have much help from him in
+      all hard tasks.
+    quotes:
+      - text: "Vidar is the name of the silent asa. He has a very thick shoe, and he is the strongest next after Thor. From him the gods have much help in all hard tasks."
+        page: 97
+    names: [Vidar]
+    note: "Cross-check: juengere-edda gylfaginning 29 (scan page 82) agrees."
+
+  - id: g56a
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [151]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      The wolf swallows Odin. At once Vidar turns on the wolf, sets
+      one foot on its lower jaw, seizes the upper jaw with one hand
+      and tears its mouth apart; so the wolf dies.
+    quotes:
+      - text: "The wolf swallows Odin, and thus causes his death ; but Vidar im- mediately turns and rushes at the wolf, placing one foot on his nether jaw."
+        page: 151
+      - text: "With one hand Vidar seizes the upper jaw of the wolf, and thus rends asunder his mouth. Thus the wolf perishes."
+        page: 151
+    names: [Vidar, Odin]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 119) agrees."
+
+  - id: g56b
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [151]
+    topics: [symbols, other]
+    says: >-
+      Material for his shoe has been gathered through all ages: the
+      strips of leather that people cut off at the toes and heels of
+      their shoes. Whoever wants to help the asas must throw these
+      strips away.
+    quotes:
+      - text: "On this foot he has the shoe for which materials have been gathering through all ages, namely, the strips of leather which men cut off for the toes and heels of shoes ; wherefore he who wishes to render assist- ance to the asas must cast these strips away."
+        page: 151
+    names: [Vidar]
+    note: "Cross-check: juengere-edda gylfaginning 51 (scan page 119) agrees."
+
+  - id: g56c
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [153]
+    topics: [myth, parents, variant]
+    story: ragnarok
+    says: >-
+      A stanza of the Vala's Prophecy quoted by the book: Odin's son
+      Vidar goes to fight the wolf, thrusts his sword to its heart and
+      avenges his father.
+    quotes:
+      - text: "Odin's son goes To fight with the wolf. And Vidar goes on his way To the wild beast.f With his hand he thrusts His sword to the heart Of the giant's child, And avenges his father."
+        page: 153
+    names: [Vidar, Odin]
+    note: "Cross-check: not possible, the German verse is excluded. Disagrees with the prose of the same paragraph (g56a), where he tears the wolf's jaws apart and no sword is named."
+
+  - id: g58a
+    work: gylfe
+    passage: "58"
+    volume: prose-edda
+    pages: [156]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      Vidar and Vale live on after the end of the world. Neither the
+      sea nor Surt's fire has harmed them, and they dwell on the
+      plains of Ida, where Asgard was before.
+    quotes:
+      - text: "Vidar and Vale live. Neither the sea nor Surt's fire has harmed them, and they dwell on the plains of Ida, where Asgard was before."
+        page: 156
+    names: [Vidar, Vale]
+    note: "Cross-check: juengere-edda gylfaginning 53 (scan page 121) agrees."
+
+  - id: g58b
+    work: gylfe
+    passage: "58"
+    volume: prose-edda
+    pages: [156]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      A stanza quoted by the book: Vidar and Vale dwell in the house
+      of the gods when Surt's fire is quenched.
+    quotes:
+      - text: "Vidar and Vale Dwell in the house of the gods, When quenched is the fire of Surt."
+        page: 156
+    names: [Vidar, Vale]
+    note: "Cross-check: not possible, the German verse is excluded."
+
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [other]
+    says: >-
+      Vidar is one of the twelve asas who sit as judges in the
+      high-seats at the feast in Asgard.
+    quotes:
+      - text: "These are their names : Thor, Njord, Frey, Tyr, Heimdal, Brage, Vidar, Vale, Uller, Honer, Forsete, Loke."
+        page: 161
+    names: [Vidar]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees except: the German list leaves out Bragi and so has eleven names."
+
+  - id: p177
+    work: poetical-diction
+    passage: "p. 177"
+    volume: prose-edda
+    pages: [185]
+    topics: [parents, myth]
+    story: thor-and-geirrod
+    says: >-
+      The giantess Grid is the mother of Vidar the Silent. Thor visits
+      her on his way to Geirrod; she tells him the truth about the
+      giant and lends him her belt of strength, steel gloves and
+      staff.
+    quotes:
+      - text: "Thor visited the giantess whose name is Grid. She was the mother of Vidar the Silent."
+        page: 185
+    names: [Vidar, Grid, Thor]
+    note: "Cross-check: juengere-edda skaldskaparmal 18 (scan page 158) agrees."
+
+  - id: p187
+    work: poetical-diction
+    passage: "p. 187"
+    volume: prose-edda
+    pages: [195]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Vidar is among the gods who go to Æger's feast.
+    quotes:
+      - text: "On this journey went Odin, Njord, Frey, Tyr, Brage, Vidar, Loke"
+        page: 195
+    names: [Vidar]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees."
+
+silent:
+  - topic: worship
+    how: "No passage names a cult, a temple or a sacrifice; the custom of throwing away strips of leather for the asas' sake is in g56b."
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: siblings
+    how: "No passage calls him anyone's brother; Vale is named beside him."
+  - topic: consorts
+    how: "No passage names a wife."
+  - topic: children
+    how: "No passage names a child."
+  - topic: birth
+    how: "No passage tells of the birth or childhood."
+  - topic: appearance
+    how: "No passage describes how he looks, apart from the thick shoe."

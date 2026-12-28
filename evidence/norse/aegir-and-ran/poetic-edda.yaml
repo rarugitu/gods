@@ -1,0 +1,279 @@
+god: norse/aegir-and-ran
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/aegir-and-ran --source poetic-edda
+      --content text: 68 hits (49 sure, 19 to read), all read in context.
+  - how: >-
+      The text prints Ron for Ran. Gymir is Ægir in one place only (lo0); the
+      other hits are the giant, Gerth's father. Left out: the many lines of the
+      Lokasenna that say only "here within Ægir's hall", and Hlesey
+      (harbarthsljoth 37, helgakvitha-hundingsbana-ii 6, oddrunargratr 28),
+      which only the footnotes link with him.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: gr45
+    work: grimnismol
+    passage: "45"
+    volume: poetic-edda
+    pages: [142]
+    topics: [myth, other]
+    story: odin-and-geirroth
+    says: >-
+      Othin's message has gone to all the gods who sit in Ægir's seats and
+      drink within Ægir's doors.
+    quotes:
+      - text: "For to all the gods has the message gone That sit in Ægir’s seats, That drink within Ægir’s doors."
+        page: 142
+    names: ["Ægir"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires in King
+      Geirröth's hall.
+
+  - id: hy1
+    work: hymiskvitha
+    passage: "1"
+    volume: poetic-edda
+    pages: [179]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      The gods feasted together and sought drink. They shook twigs and tried
+      blood, and found rich fare in Ægir's hall.
+    quotes:
+      - text: "Twigs they shook, and blood they tried: Rich fare in Ægir’s hall they found."
+        page: 179
+    names: ["Ægir"]
+    note: >-
+      Narrative stanza.
+
+  - id: hy2
+    work: hymiskvitha
+    passage: "2–3"
+    volume: poetic-edda
+    pages: [180]
+    topics: [myth, names, appearance]
+    story: thor-and-hymir
+    says: >-
+      The mountain-dweller sat merry as a boy till Ygg's son looked into his
+      eyes and ordered him to give the gods a feast. The giant sought revenge
+      for this toil: he told Sif's mate to bring the kettle in which he would
+      brew ale for them all.
+    quotes:
+      - text: "The mountain-dweller sat merry as boyhood, But soon like a blinded man he seemed ; The son of Ygg gazed in his eyes: “For the gods a feast shalt thou forthwith get.”"
+        page: 180
+      - text: "The word-wielder toil for the giant worked, And so revenge on the gods he sought ; He bade Sif’s mate the kettle bring: “Therein for ye all much ale shall I brew.”"
+        page: 180
+    names: ["mountain-dweller", "the giant", "Ygg", "Sif"]
+    note: >-
+      Narrative stanzas. Ægir is named in stanza 1; the footnotes say that the
+      mountain-dweller and giant is he. The son of Ygg, the word-wielder and
+      Sif's mate are Thor (footnotes).
+
+  - id: hy40
+    work: hymiskvitha
+    passage: "40"
+    volume: poetic-edda
+    pages: [190]
+    topics: [myth]
+    story: thor-and-hymir
+    says: >-
+      Thor brought Hymir's kettle to the council of the gods, so that they
+      could drink their ale in Ægir's hall at autumn-time.
+    quotes:
+      - text: "And the kettle he had"
+        page: 190
+      - text: "In Ægir’s hall at"
+        page: 190
+    names: ["Ægir", "Hymir"]
+    note: >-
+      Narrative stanza, in broken half-lines in the stored text. The footnote
+      calls the last two lines mostly guesswork.
+
+  - id: lo0
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192, 193]
+    topics: [myth, names, symbols, other]
+    story: lokis-insults
+    says: >-
+      Ægir, who was also called Gymir, brewed ale for the gods when he had got
+      the mighty kettle, and many gods and elves came to his feast. His two
+      serving-men were Fimafeng and Eldir. Glittering gold served in place of
+      firelight, the ale came in of itself, and the peace was great. The guests
+      praised the serving-men; Loki could not bear it and slew Fimafeng.
+    quotes:
+      - text: "Ægir, who was also called Gymir, had prepared ale for the gods, after he had got the mighty kettle,"
+        page: 191
+      - text: "Ægir had two serving-men, Fimafeng and Eldir."
+        page: 193
+      - text: "gold they had in place of firelight; the ale came in of itself; and great was the peace."
+        page: 193
+    names: ["Ægir", "Gymir", "Fimafeng", "Eldir"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands before
+      stanza 1. The footnote: he is not called Gymir elsewhere; that is the
+      name of Gerth's father in the Skirnismol.
+
+  - id: lo65
+    work: lokasenna
+    passage: "65"
+    volume: poetic-edda
+    pages: [212]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki tells Ægir that he has brewed ale but shall never again hold such
+      feasts: flames shall play over all that he has within, and his back shall
+      be burnt.
+    quotes:
+      - text: "Ale hast thou brewed, but, Ægir, now Such feasts shalt thou make no more ; O’er all that thou hast which is here within Shall play the flickering flames, (And thy back shall be burnt with fire.)"
+        page: 212
+    names: ["Ægir"]
+    note: >-
+      Speaker: Loki, to Ægir, as he leaves the hall. The footnote takes the
+      flames for the fire at the end of the world.
+
+  - id: ba12
+    work: baldrs-draumar
+    passage: "12"
+    volume: poetic-edda
+    pages: [239]
+    topics: [children, other]
+    says: >-
+      Othin asks what maidens shall weep then and toss the yards of the sails
+      to the sky.
+    quotes:
+      - text: "What maidens are they who then shall weep, And toss to the sky the yards of the sails?"
+        page: 239
+    names: ["maidens"]
+    note: >-
+      Speaker: Othin, to a dead wise-woman, who does not answer. The stanza
+      does not name the maidens: the footnote gives, after Bugge, Ægir's
+      daughters, the waves, and calls the lines "thoroughly obscure".
+
+  - id: hj18
+    work: helgakvitha-hjorvarthssonar
+    passage: "18"
+    volume: poetic-edda
+    pages: [322]
+    topics: [domains]
+    says: >-
+      Atli says that the witch Hrimgerth lay before the fjord in front of the
+      ship and would have given the ruler's men to Ron, if a spear had not
+      stuck in her flesh.
+    quotes:
+      - text: "To Ron wouldst have given the ruler’s men, If a spear had not stuck in thy flesh."
+        page: 322
+    names: ["Ron", "Hrimgerth"]
+    note: >-
+      Speaker: Atli, to the giantess Hrimgerth. The footnote: Ron, wife of the
+      sea-god Ægir, draws drowning men into the sea with her net.
+
+  - id: hh29
+    work: helgakvitha-hundingsbana-i
+    passage: "29–30"
+    volume: poetic-edda
+    pages: [341]
+    topics: [myth, children, names, domains]
+    story: helgi-and-sigrun
+    says: >-
+      When the long keels met the sisters of Kolga it sounded as if surf broke
+      cliffs. Helgi had the sails hoisted higher, though Ægir's daughters
+      sought dreadfully to sink the ships.
+    quotes:
+      - text: "So did it sound, when together the sisters Of Kolga struck with the keels full long,"
+        page: 341
+      - text: "Though dreadfully did Ægir’s daughters Seek the steeds of the sea to sink."
+        page: 341
+    names: ["Ægir", "Ægir's daughters", "Kolga"]
+    note: >-
+      Narrative stanzas. The steeds of the sea are ships. That the daughters
+      are the waves, and that Kolga is one of them, stands in the footnotes. No
+      number is given.
+
+  - id: hh31
+    work: helgakvitha-hundingsbana-i
+    passage: "31"
+    volume: poetic-edda
+    pages: [341, 342]
+    topics: [myth, domains]
+    story: helgi-and-sigrun
+    says: >-
+      With Sigrun's help from above the ship came with might out of the claws
+      of Ron.
+    quotes:
+      - text: "Mightily came from the claws of Ron The leader’s sea-beast off Gnipalund."
+        page: 342
+    names: ["Ron", "Sigrun"]
+    note: >-
+      Narrative stanza. The sea-beast is the ship (footnote).
+
+  - id: hu29
+    work: helgakvitha-hundingsbana-ii
+    passage: "29"
+    volume: poetic-edda
+    pages: [365]
+    topics: [children, other]
+    says: >-
+      Sigrun curses her brother Dag with the oaths that he swore to Helgi by
+      the bright water of Leipt and the ice-cold stone of Uth.
+    quotes:
+      - text: "By the water bright of Leipt, And the ice-cold stone of Uth."
+        page: 365
+    names: ["Uth", "Leipt"]
+    note: >-
+      Speaker: Sigrun, to Dag. That Uth is a daughter of the sea-god Ægir
+      stands in the footnote (scan pages 365–366), which knows nothing more of
+      her stone.
+
+  - id: re1
+    work: reginsmol
+    passage: "1"
+    volume: poetic-edda
+    pages: [401]
+    topics: [myth, symbols]
+    story: andvaris-gold
+    says: >-
+      Loki, sent for the gold of the ransom, went to Ron and got her net. He
+      cast it before the pike in Andvari's fall, and the pike leapt into it.
+    quotes:
+      - text: "he went to Ron and got her net, and went then to Andvari’s fall and cast the net in front of the pike, and the pike leaped into the net."
+        page: 401
+    names: ["Ron", "Loki", "Andvari"]
+    note: >-
+      From the prose of the collection, not from a stanza. Regin tells it to
+      Sigurth. The pike is the dwarf Andvari.
+
+silent:
+  - topic: parents
+    how: >-
+      No hit names the parents of Ægir or Ron.
+  - topic: siblings
+    how: >-
+      No hit names a brother or sister of either; only the daughters are
+      sisters (hh29).
+  - topic: consorts
+    how: >-
+      No stanza and no prose of the collection says that Ron is Ægir's wife:
+      that stands in the footnotes only (scan pages 322, 342, 401).
+  - topic: birth
+    how: >-
+      No hit tells of a birth.
+  - topic: worship
+    how: >-
+      No hit speaks of a cult.
+  - topic: festivals
+    how: >-
+      No hit names a feast of men for them; the feast in Ægir's hall is under
+      hy1 to lo65.

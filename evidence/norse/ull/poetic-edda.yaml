@@ -1,0 +1,103 @@
+god: norse/ull
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/ull --source poetic-edda --content text:
+      7 hits (7 sure, 0 to read), all read in context.
+  - how: >-
+      Three of the hits are the stanzas kept here; the others are footnotes.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: gr5
+    work: grimnismol
+    passage: "5"
+    volume: poetic-edda
+    pages: [128]
+    topics: [domains, symbols, other]
+    says: >-
+      Ull has set a hall for himself at the place that is called Ydalir.
+    quotes:
+      - text: "Ydalir call they the place where Ull A hall for himself hath set ;"
+        page: 128
+    names: ["Ull", "Ydalir"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires in King
+      Geirröth's hall. The meaning "Yew-Dales", the bow and "the archer among
+      the gods" stand in the footnote only.
+
+  - id: gr42
+    work: grimnismol
+    passage: "42"
+    volume: poetic-edda
+    pages: [141]
+    topics: [myth, other]
+    story: odin-and-geirroth
+    says: >-
+      Othin promises the favor of Ull and of all the gods to the one who first
+      reaches into the flames; the sons of the gods can see the house if the
+      kettle is taken away.
+    quotes:
+      - text: "His the favor of Ull and of all the gods Who first in the flames will reach ;"
+        page: 141
+    names: ["Ull"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires in King
+      Geirröth's hall. The footnote thinks that Ull is named only because his
+      name fits the rhyme.
+
+  - id: al32
+    work: atlakvitha-en-gronlenzka
+    passage: "32"
+    volume: poetic-edda
+    pages: [536]
+    topics: [symbols, worship]
+    says: >-
+      Guthrun reminds Atli of the oaths that he often swore to Gunnar by the
+      sun in the south, by Sigtyr's mountain, by the horse of the rest-bed and
+      by the ring of Ull.
+    quotes:
+      - text: "The oaths ofttimes sworn, By the sun in the south,"
+        page: 536
+      - text: "By the horse of the rest-bed,"
+        page: 536
+      - text: "and the ring of Ull."
+        page: 536
+    names: ["Ull", "Sigtyr"]
+    note: >-
+      Speaker: Guthrun, to Atli. The stanza stands in broken half-lines in the
+      stored text. The footnote: nothing is known of his ring.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name or gives a by-name.
+  - topic: parents
+    how: >-
+      That he is a son of Sif stands only in the footnote on scan page 128.
+  - topic: siblings
+    how: >-
+      No hit names a brother or sister.
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of his birth.
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No hit describes him.

@@ -1,0 +1,279 @@
+god: norse/asynjur
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Bellows (poetic-edda): the footnotes that the other Harvesters reported,
+      and every other footnote line on scan pages 41–597 with one of the main
+      names (a word search in the stored text). find.ts counts most of these
+      footnotes as text.
+  - how: >-
+      The other editors with find.ts norse/asynjur --content notes: Anderson
+      (prose-edda) 70 hits, Neckel and Niedner (juengere-edda) 15, Elton and
+      Powell (saxo) 0, Laing (heimskringla) 2, Bulfinch 0. The pages that the
+      other Harvesters reported were read; the other hits were seen with their
+      lines only. The footnotes of the juengere-edda count as text and are not
+      among these hits.
+  - how: >-
+      Left out: the number of twenty-six goddesses (prose-edda, p. 260),
+      entries of the vocabulary that repeat the text, and Laing's footnote on
+      Fulla in a later saga (heimskringla-1, scan page 381), which has no
+      address in edition-notes.
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan pages 15–37) and his index; the
+  footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in
+  the other volumes everything beyond the pages with a hit.
+
+passages:
+  - id: be-p22
+    work: poetic-edda
+    passage: "p. 22"
+    volume: poetic-edda
+    pages: [62]
+    topics: [names]
+    says: >-
+      Hlin is apparently another name for Frigg, Othin's wife. Having lost her
+      son Baldr, she must now see Othin killed by the wolf Fenrir.
+    quotes:
+      - text: "apparently another name for Frigg, Othin’s wife"
+        page: 62
+    names: ["Hlin", "Frigg", "Othin"]
+    note: >-
+      Bellows's words, a footnote. Hlin. Explains poetic-edda#vo53 (voluspo
+      53). "Apparently". Disagrees with prose-edda#g36hlin, where Hlin is a
+      goddess of her own; see an-p282.
+
+  - id: be-p89
+    work: poetic-edda
+    passage: "p. 89"
+    volume: poetic-edda
+    pages: [129]
+    topics: [names, domains]
+    says: >-
+      Sökkvabekk means the Sinking Stream. Little is known of it or of Saga,
+      who lives there. Snorri calls her a goddess of her own, though she may
+      be a form of Frigg. Her name suggests a link with history or
+      story-telling.
+    quotes:
+      - text: "“the Sinking Stream”"
+        page: 129
+      - text: "Snorri calls her a distinct goddess, and the name suggests some relation to history or story-telling"
+        page: 129
+    names: ["Saga", "Sökkvabekk", "Frigg"]
+    note: >-
+      Bellows's words, a footnote. Saga. Explains poetic-edda#gr7 (grimnismol
+      7). That she is a form of Frigg is a guess ("may be").
+
+  - id: be-p152
+    work: poetic-edda
+    passage: "p. 152"
+    volume: poetic-edda
+    pages: [192]
+    topics: [appearance, consorts, myth]
+    story: treasures-of-the-gods
+    says: >-
+      Loki cut off the hair of Sif, Thor's wife. Thor in his anger made him
+      have the dwarfs make her new hair of gold.
+    quotes:
+      - text: "Loki cut off her hair"
+        page: 192
+      - text: "a new supply of hair out of gold"
+        page: 192
+    names: ["Sif", "Thor", "Loki"]
+    note: >-
+      Bellows's words, a footnote. Sif. On the prose before lokasenna 1
+      (poetic-edda#lo0). The note retells Snorri; the source to cite is
+      juengere-edda#sk35. The note on p. 101 says that the sons of Ivaldi made
+      the hair.
+
+  - id: be-p182
+    work: poetic-edda
+    passage: "p. 182"
+    volume: poetic-edda
+    pages: [222]
+    topics: [names, domains]
+    says: >-
+      Vor is the goddess of vows, above all between men and women. Snorri
+      lists several little-known goddesses like her, all of them apparently
+      little more than names for Frigg.
+    quotes:
+      - text: "the goddess of vows, particularly between men and women"
+        page: 222
+      - text: "all of them apparently little more than names for Frigg"
+        page: 222
+    names: ["Vor", "Frigg"]
+    note: >-
+      Bellows's words, a footnote. Vor. Settles why she blesses the pair in
+      poetic-edda#th30 (thrymskvitha 30). In the prose Edda the goddess of
+      vows is Var (prose-edda#g36var), and Vor is another, the wise one
+      (#g36vor): the spelling of the poem does not keep them apart. The last
+      clause is his opinion.
+
+  - id: be-p184
+    work: poetic-edda
+    passage: "p. 184"
+    volume: poetic-edda
+    pages: [224]
+    topics: [children, parents, names]
+    says: >-
+      Thruth, Might, is the only daughter of Thor whose name is known. Her
+      mother was Sif. Thor's sons were born of a giantess.
+    quotes:
+      - text: "the only daughter of his whose name is recorded"
+        page: 224
+      - text: "Her mother was Sif, Thor’s wife, whereas the god’s sons were born of a giantess."
+        page: 224
+    names: ["Thruth", "Sif", "Thor"]
+    note: >-
+      Bellows's words, a footnote. Sif and Thruth. On alvissmol 1, where the
+      bride is not named. Agrees with juengere-edda#sk21 (mother of Thrud) and
+      an-p183.
+
+  - id: be-p198
+    work: poetic-edda
+    passage: "p. 198"
+    volume: poetic-edda
+    pages: [238]
+    topics: [children, names]
+    says: >-
+      Snorri names Rind as one of the goddesses. Othin begot her son Vali to
+      avenge Baldr's death.
+    quotes:
+      - text: "mentioned by Snorri as one of the goddesses"
+        page: 238
+      - text: "begotten by Othin for the express purpose of avenging Baldr’s death"
+        page: 238
+    names: ["Rind", "Vali", "Othin", "Baldr"]
+    note: >-
+      Bellows's words, a footnote. Rind. On baldrs-draumar 11. Agrees with
+      prose-edda#g37.
+
+  - id: be-p248
+    work: poetic-edda
+    passage: "p. 248"
+    volume: poetic-edda
+    pages: [288]
+    topics: [domains, names]
+    says: >-
+      Eir, one of Mengloth's maidens, is by Snorri the Norse goddess of
+      healing. Lyfjaberg means Hill of Healing. The names of the maidens mean
+      roughly Helper, Help-Breather, Folk-Guardian, Shining, White, Blithe,
+      Peaceful, perhaps Kindly, and Gold-Giver.
+    quotes:
+      - text: "“Hill of Healing”"
+        page: 288
+      - text: "is herself the Norse Hygeia"
+        page: 288
+      - text: "Helper, Help-Breather, Folk-Guardian, Shining, White, Blithe, Peaceful, Kindly (?), and Gold-Giver"
+        page: 288
+    names: ["Eir", "Mengloth", "Lyfjaberg"]
+    note: >-
+      Bellows's words, a footnote. Eir. Settles who she is in poetic-edda#sv54
+      (svipdagsmol 53–54), where the stanza calls her only one of the maidens.
+      Hygeia is the Greek name that Bellows uses for a goddess of health. The
+      meanings are approximate, he says; by their order Kindly (?) stands for
+      Eir.
+
+  - id: an-p183
+    work: prose-edda
+    passage: "p. 183"
+    volume: prose-edda
+    pages: [191]
+    topics: [parents]
+    says: >-
+      Thruda was a daughter of Thor and Sif.
+    quotes:
+      - text: "Thruda was a daughter of Thor and Sif."
+        page: 191
+    names: ["Thruda", "Thor", "Sif"]
+    note: >-
+      Anderson's words. Sif and Thrud. A footnote to the song where Thor is
+      called Thruda's father. Agrees with be-p184 and juengere-edda#sk21.
+
+  - id: an-p282
+    work: prose-edda
+    passage: "p. 282"
+    volume: prose-edda
+    pages: [290]
+    topics: [names]
+    says: >-
+      Hlin is one of Frigg's attendants. Frigg herself is sometimes called by
+      this name.
+    quotes:
+      - text: "One of the attendants of Frigg; Frigg herself is sometimes"
+        page: 290
+    names: ["Hlin", "Frigg"]
+    note: >-
+      Anderson's words. Hlin. An entry of the vocabulary. It settles how
+      poetic-edda#vo53, where Hlin is Frigg, and prose-edda#g36hlin, where
+      Hlin serves her, go together.
+
+  - id: an-p289
+    work: prose-edda
+    passage: "p. 286–289"
+    volume: prose-edda
+    pages: [294, 297]
+    topics: [domains, names]
+    says: >-
+      Saga is the goddess of history. Var is the goddess of betrothals and
+      marriages.
+    quotes:
+      - text: "The goddess of history."
+        page: 294
+      - text: "The goddess of betrothals and marriages."
+        page: 297
+    names: ["Saga", "Var"]
+    note: >-
+      Anderson's words. Saga and Var. Two entries of the vocabulary. The text
+      itself does not say what Saga is goddess of (prose-edda#g36saga);
+      compare be-p89. Var agrees with prose-edda#g36var.
+
+  - id: la-p245
+    work: heimskringla-1
+    passage: "p. 245"
+    volume: heimskringla-1
+    pages: [269]
+    topics: [names, festivals, worship]
+    says: >-
+      Disar was the name of the goddesses of the northern mythology. Disa is
+      supposed to have been Freya. A great sacrifice called Disa Blot was held
+      in her honour in midwinter.
+    quotes:
+      - text: "Disar was the name given to the goddesses of the northern"
+        page: 269
+      - text: "great sacrifice, called Disa Blot, was held in mid-winter"
+        page: 269
+    names: ["Disar", "Disa", "Freya", "Disa Blot"]
+    note: >-
+      Laing's words, a footnote. The goddesses as a group. On the Disa
+      sacrifice at which King Adils died (ynglinga-saga 33). Bears on the
+      disir of juengere-edda#sk31. That Disa was Freya is "supposed".
+
+  - id: ni-p182
+    work: juengere-edda
+    passage: "p. 182"
+    volume: juengere-edda
+    pages: [189]
+    topics: [variant, symbols]
+    says: >-
+      The gold band that Fulla wears on her forehead stands for gold in a
+      stanza. The footnote calls Fulla a servant of the goddess Freyja.
+    quotes:
+      - text: "Dienerin der Göttin Sreyja"
+        page: 189
+      - text: "goldene Stirnbinde"
+        page: 189
+    names: ["Fulla", "Freyja"]
+    note: >-
+      Niedner's words, footnotes to the stanzas. Fulla. Disagrees with the
+      text itself, where she serves Frigg (prose-edda#g36fulla, juengere-edda
+      gylfaginning 35, poetic-edda#gr0): the footnote is wrong or a slip, and
+      only the gold band is to be used.
+
+silent:
+  - topic: siblings
+    how: "No note read gives a brother or sister."
+  - topic: birth
+    how: "No note read gives birth or childhood."

@@ -1,0 +1,82 @@
+god: norse/ull
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/ull --source juengere-edda --content text: 16 hits, all sure, all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: gy31
+    work: gylfaginning
+    passage: "31"
+    volume: juengere-edda
+    pages: [82, 83]
+    topics: [parents, domains, worship, appearance]
+    says: >-
+      Ull, son of Sif and stepson of Thor, is unmatched as an archer
+      and skier, handsome and equipped as a warrior. People call on
+      him in single combat.
+    quotes:
+      - text: "ein Sohn der Sif, Stieffohn Thors, iſt ein fo guter Bonenfhüge und fo gefickt als Sfiläufer, daß niemand"
+        page: 82
+      - text: "Man ruft ihn an beim Zweilampf."
+        page: 83
+    names: [Ull, Sif, Thor]
+    note: "Confirms prose-edda gylfe 31."
+
+  - id: sk14
+    work: skaldskaparmal
+    passage: "14"
+    volume: juengere-edda
+    pages: [150]
+    topics: [names, parents, domains, symbols]
+    says: >-
+      Ull is paraphrased as son of Sif, stepson of Thor, the As of the
+      snowshoe, of the bow, of the hunt and of the shield.
+    quotes:
+      - text: "Man nennt ihn Sohn der Sif, Stieffohn Thors, Schneefchuh-Afen, Bogen=Afen, Jagd⸗Aſen, Schild-Afen."
+        page: 150
+    names: [Ull, Sif, Thor]
+    note: "Adds to prose-edda, which has neither the hunt nor the shield: Anderson does not translate this chapter."
+
+  - id: sk48a
+    work: skaldskaparmal
+    passage: "48"
+    volume: juengere-edda
+    pages: [219]
+    topics: [symbols]
+    says: >-
+      The shield is called Ull's ship.
+    quotes:
+      - text: "Auch heißt der Schild Ulls Schiff"
+        page: 219
+    names: [Ull]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. The text does not say why; a stanza by Thjodolf (213, scan page 222) uses the word for a shield too."
+
+  - id: sk4
+    work: skaldskaparmal
+    passage: "4"
+    volume: juengere-edda
+    pages: [143]
+    topics: [parents, names]
+    says: >-
+      Thor is paraphrased as Ull's stepfather and husband of Sif.
+    quotes:
+      - text: "Mann der Sif, Stiefvater Ulls"
+        page: 143
+    names: [Ull, Thor, Sif]
+    note: "Confirms prose-edda gylfe 31 and adds the paraphrase."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: consorts
+    how: "No passage names a wife."
+  - topic: children
+    how: "No passage names a child."

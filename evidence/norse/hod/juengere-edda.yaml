@@ -1,0 +1,103 @@
+god: norse/hod
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/hod --source juengere-edda --content text: 1 hit, read in context, all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "The recognised text writes the name with digits or letters lost ('8d', 'H5d', '558', '555', '5583', '568'), so the tool finds one hit only. The places were found by reading: scan pages 82, 111, 121, 147 and 150"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: gy28
+    work: gylfaginning
+    passage: "28"
+    volume: juengere-edda
+    pages: [82]
+    topics: [names, appearance]
+    says: >-
+      Höd is one of the Aesir, blind but strong. The gods would be
+      glad if he never had to be named, for a deed of his hand will
+      long be remembered.
+    quotes:
+      - text: "8d heißt ein Aſe. Er ift blind, aber gehörig flarf."
+        page: 82
+    names: [Höd]
+    note: "Confirms prose-edda gylfe 28."
+
+  - id: gy49
+    work: gylfaginning
+    passage: "49"
+    volume: juengere-edda
+    pages: [111]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Höd stands at the outside of the ring because he is blind. He
+      takes the mistletoe and aims at Baldr as Loki directs; Baldr
+      falls dead.
+    quotes:
+      - text: "nahm den Miftelzweig und zielte damit auf Baldr nach Lokis Unweifung. Das Geſchoß durch⸗ drang Baldr, und er fiel tot zur Erde"
+        page: 111
+    names: [Höd, Baldr, Loki]
+    note: "Confirms prose-edda gylfe 50."
+
+  - id: sk13
+    work: skaldskaparmal
+    passage: "13"
+    volume: juengere-edda
+    pages: [150]
+    topics: [names, parents, symbols]
+    says: >-
+      Höd is paraphrased as the Blind As, Baldr's killer, the shooter
+      of the mistletoe, son of Odin, dweller with Hel and enemy of
+      Wali.
+    quotes:
+      - text: "Man nennt ihn den Blinden Aſen, Baldrs Täter, den Miftelzweig:Schügen, Odins Sohn, Helbewohner, Walis Seind."
+        page: 150
+    names: [Höd, Baldr, Odin, Wali]
+    note: "Adds to prose-edda, which names no father: Anderson does not translate this chapter."
+
+  - id: sk12
+    work: skaldskaparmal
+    passage: "12"
+    volume: juengere-edda
+    pages: [150]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Wali, son of Odin and Rind, is paraphrased as the avenger of
+      Balder, the enemy of Höd and his killer.
+    quotes:
+      - text: "Rächer-Afen Balders, Seind Hoͤds und deffen Töter"
+        page: 150
+    names: [Wali, Höd, Balder]
+    note: "Adds to prose-edda, where no passage says that Höd was killed: Anderson does not translate this chapter."
+
+  - id: sk5
+    work: skaldskaparmal
+    passage: "5"
+    volume: juengere-edda
+    pages: [147]
+    topics: [names]
+    says: >-
+      Balder is paraphrased as the enemy of Höd.
+    quotes:
+      - text: "Befiger des Hringhorni und des Draupnir, Seind des 568"
+        page: 147
+    names: [Balder, Höd]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. The name is stored as '568'."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: consorts
+    how: "No passage names a wife."
+  - topic: children
+    how: "No passage names a child."

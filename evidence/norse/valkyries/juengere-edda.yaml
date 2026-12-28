@@ -1,0 +1,117 @@
+god: norse/valkyries
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/valkyries --source juengere-edda --content text: 128 hits (75 sure, 53 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "Most hits are names of valkyries (Hild, Gunn, Skögul, Göndul, Hlökk) inside the paraphrases of the skalds for battle, shield, raven and woman; that they are valkyries stands there in the footnotes only. Two such stanzas are kept, because the prose before them gives the rule"
+  - how: "Hild, King Högni's daughter (Die Dichtersprache 49, scan pages 226–228), wakes the dead of the Hjadning battle by magic; the text does not call her a valkyrie, only footnotes do"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: gy36
+    work: gylfaginning
+    passage: "36"
+    volume: juengere-edda
+    pages: [89]
+    topics: [names, domains]
+    says: >-
+      Odin sends the valkyries to every battle. They lay the death of
+      the slain on the men and decide who wins.
+    quotes:
+      - text: "Dies find die Walküren. Sie werden von Odin zu jeder Schlacht entfandt, verbängen („kieſen“) Todesreife über die Männer und entfcheiden, wer fiegt."
+        page: 89
+    names: [Walküren, Odin]
+    note: "Confirms prose-edda gylfe 37."
+
+  - id: gy36b
+    work: gylfaginning
+    passage: "36"
+    volume: juengere-edda
+    pages: [89]
+    topics: [names, domains]
+    says: >-
+      Gund, Rota and the youngest norn, Skuld by name, also ride
+      constantly to choose the slain and decide battles.
+    quotes:
+      - text: "Bund und Rota und die juͤngſte Norne, SPuld mit Ylamen, reiten ebenfalls jtändig, Wal zu Piefen und Bämpfe zu entfcheiden"
+        page: 89
+    names: [Rota, Skuld]
+    note: "Confirms prose-edda gylfe 37, but the second name is Rota, where Anderson prints 'Rosta'. The first name is stored as 'Bund', to be read Gund or Gunn."
+
+  - id: sk31
+    work: skaldskaparmal
+    passage: "31"
+    volume: juengere-edda
+    pages: [184]
+    topics: [names]
+    says: >-
+      In poetry a woman may be paraphrased by the names of all
+      goddesses, valkyries, norns and disir.
+    quotes:
+      - text: "ſchrieben mittels aller Ajinnen, Walkuͤren, Nornen, Difen."
+        page: 184
+    names: [Walküren]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk41
+    work: skaldskaparmal
+    passage: "41"
+    volume: juengere-edda
+    pages: [195]
+    topics: [names]
+    says: >-
+      The woman whom Sigurd wakes gives her name as Hild; she is
+      called Brynhild and was a valkyrie.
+    quotes:
+      - text: "fie und nannte als ihren Namen Zild; fie wird Brynhild ge⸗ nannt und war eine Walkyrje."
+        page: 195
+    names: [Hild, Brynhild, Sigurd]
+    note: "Confirms prose-edda poetical-diction p. 198; the story is told there."
+
+  - id: sk47
+    work: skaldskaparmal
+    passage: "47"
+    volume: juengere-edda
+    pages: [217, 218]
+    topics: [names, domains]
+    says: >-
+      Skalds call battle the storm of weapons, of shields, of Odin, of
+      the valkyrie or of the army kings, and also their clash and din.
+      So Hornklofi speaks of the 'din of Skögul' and Einar of the
+      'storm of Göndul'.
+    quotes:
+      - text: "wetter der Waffen, der Schilde, Odins, der Walküre, der Heerfönige, auch deren Rlirren und Tofen."
+        page: 217
+      - text: "Brünn’vögel? im Lärm Sföguls.?"
+        page: 217
+      - text: "Heißt bläh’n den ſtark weh’nden Sturm Bönduls?"
+        page: 218
+    names: [Walküre, Skögul, Göndul]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. That Skögul and Göndul are valkyries is in the footnotes; the text gives them as examples of the rule. The stanzas are Niedner's."
+
+  - id: sk48
+    work: skaldskaparmal
+    passage: "48"
+    volume: juengere-edda
+    pages: [219]
+    topics: [names, domains]
+    says: >-
+      Weapons and armour are paraphrased by means of battle, Odin, the
+      battle-maids (valkyries) and the sea kings.
+    quotes:
+      - text: "Schlacht, Odin, Walmaide (Walkuͤren), Meerfönige"
+        page: 219
+    names: [Walmaide, Walküren]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."

@@ -1,0 +1,119 @@
+god: norse/hod
+source: prose-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/hod --source prose-edda --content text: 4 hits, all sure, all read in context"
+  - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  - id: g28
+    work: gylfe
+    passage: "28"
+    volume: prose-edda
+    pages: [97]
+    topics: [names, appearance]
+    says: >-
+      Hoder is one of the asas. He is blind but exceedingly strong.
+      The gods would wish that he never had to be named, because the
+      work of his hand will long be remembered by gods and people.
+    quotes:
+      - text: "Hoder higlit one of the asas, who is blind, but exceedingly strong ; and the gods would wish that this asa never needed to be named, for the work of his hand will long be kept in memory both by gods and men."
+        page: 97
+    names: [Hoder]
+    note: "Cross-check: juengere-edda gylfaginning 28 (scan page 82) agrees. The passage does not say what the deed was."
+
+  - id: g50a
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [140]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      While the asas shoot at Balder, Hoder stands far to one side of
+      the ring because he is blind. Loke asks why he does not shoot.
+      He answers that he does not see where Balder is and has no
+      weapon.
+    quotes:
+      - text: "Hoder stood far to one side in the ring of men, because he was blind."
+        page: 140
+      - text: "Because I do not see where he is, and furthermore I have no weapons."
+        page: 140
+    names: [Hoder, Loke, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 111) agrees."
+
+  - id: g50b
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [140]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      Loke tells Hoder to honour Balder as the others do and shows him
+      where Balder stands. Hoder takes the mistletoe and shoots under
+      Loke's guidance; it pierces Balder, who falls dead.
+    quotes:
+      - text: "Do like the others and show honor to Balder; I will show you where he stands ; shoot at him with this wand."
+        page: 140
+      - text: "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground."
+        page: 140
+    names: [Hoder, Loke, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 111) agrees."
+
+  - id: g50c
+    work: gylfe
+    passage: "50"
+    volume: prose-edda
+    pages: [141]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      All the asas are of one mind toward the one who did the deed,
+      but no one can take vengeance, because they are gathered in a
+      holy place of peace.
+    quotes:
+      - text: "all were of one mind toward him who had done the deed, but being assembled in a holy peace-stead, no one could take vengeance."
+        page: 141
+    names: []
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 111) agrees. The passage does not name the doer; Hoder shot, Loke guided him."
+
+  - id: g58
+    work: gylfe
+    passage: "58"
+    volume: prose-edda
+    pages: [156]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      After the end of the world, when the earth has risen again from
+      the sea, Balder and Hoder come from Hel. They sit with the
+      others and talk of what happened long ago.
+    quotes:
+      - text: "Then come Balder and Hoder from Hel. They all sit together and talk about the things that happened aforetime"
+        page: 156
+    names: [Balder, Hoder]
+    note: "Cross-check: juengere-edda gylfaginning 53 (scan pages 121, 122) agrees."
+
+silent:
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: parents
+    how: "No passage names his father or mother; juengere-edda skaldskaparmal 13, which Anderson does not translate, calls him Odin's son."
+  - topic: siblings
+    how: "No passage calls him anyone's brother."
+  - topic: consorts
+    how: "No passage names a wife."
+  - topic: children
+    how: "No passage names a child."
+  - topic: domains
+    how: "No passage says what he is god of."
+  - topic: birth
+    how: "No passage tells of the birth or childhood."

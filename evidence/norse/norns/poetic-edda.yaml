@@ -1,0 +1,464 @@
+god: norse/norns
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/norns --source poetic-edda --content
+      text: 68 hits (57 sure, 11 to read), all read in context.
+  - how: >-
+      Besides the forms of the map, the places where they are only "maidens" or
+      "maids" were read: vafthruthnismol 48–49 and grimnismol 53. Hits left
+      out: footnotes, and Skuld as a Valkyrie (voluspo 31).
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo8
+    work: voluspo
+    passage: "8"
+    volume: poetic-edda
+    pages: [45]
+    topics: [other, parents]
+    says: >-
+      The gods played at tables in peace and had no lack of gold, till three
+      giant-maids came to them, huge of might, out of Jotunheim.
+    quotes:
+      - text: "Till thither came up giant-maids three, Huge of might, out of Jotunheim."
+        page: 45
+    names: ["giant-maids", "Jotunheim"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      The stanza does not name the Norns. Only the footnote takes the maids for
+      them, with a "perhaps", and says that something may be lost after the
+      stanza.
+
+  - id: vo19
+    work: voluspo
+    passage: "19"
+    volume: poetic-edda
+    pages: [49]
+    topics: [symbols, other]
+    says: >-
+      The ash Yggdrasil, wet with white water, from which the dews fall in the
+      dales, stands ever green by Urth's well.
+    quotes:
+      - text: "An ash I know, Yggdrasil its name, With water white is the great tree wet;"
+        page: 49
+      - text: "Green by Urth’s well does it ever grow."
+        page: 49
+    names: ["Urth", "Yggdrasil"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+
+  - id: vo20
+    work: voluspo
+    passage: "20"
+    volume: poetic-edda
+    pages: [49]
+    topics: [names, domains, symbols]
+    says: >-
+      Three maidens mighty in wisdom come from the dwelling under the tree.
+      They are named Urth, Verthandi and Skuld. They scored on wood, made laws
+      there, allotted life to the sons of men and set their fates.
+    quotes:
+      - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+        page: 49
+      - text: "Urth is one named, Verthandi the next, — On the wood they scored, — and Skuld the third."
+        page: 49
+      - text: "Laws they made there, and life allotted To the sons of men, and set their fates."
+        page: 49
+    names: ["Urth", "Verthandi", "Skuld"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      The stanza calls them maidens; the word Norns stands only in the
+      footnote. It does not say that they are sisters. The tree is Yggdrasil
+      (stanza 19).
+
+  - id: ho111
+    work: hovamol
+    passage: "111"
+    volume: poetic-edda
+    pages: [92]
+    topics: [symbols, other]
+    says: >-
+      The singer was by the wells of Urth; he saw and was silent, thought, and
+      heard the speech of Hor.
+    quotes:
+      - text: "By the wells of Urth I was, I saw and was silent, I saw and thought, And heard the speech of Hor."
+        page: 92
+    names: ["Urth", "Hor"]
+    note: >-
+      Speaker: the singer who chants "from the chanter's stool". Hor is a name
+      of Othin.
+
+  - id: va48
+    work: vafthruthnismol
+    passage: "48–49"
+    volume: poetic-edda
+    pages: [121, 122]
+    topics: [domains, parents, other]
+    says: >-
+      Asked what wise maidens shall fare over the sea, the giant answers that
+      three throngs of maidens pass over Mogthrasir's hill. They all shall
+      protect the dwellers on earth, though they come of the giants' kin.
+    quotes:
+      - text: "What maidens are they, so wise of mind, That forth o’er the sea shall fare ?"
+        page: 121
+      - text: "And three are their throngs that come ; They all shall protect the dwellers on earth, Though they come of the giants’ kin."
+        page: 122
+    names: ["maidens", "Mogthrasir"]
+    note: >-
+      Speakers: Othin, who asks, and the giant Vafthruthnir, who answers. The
+      stanzas do not name the Norns: only the footnote says "apparently Norns",
+      and that these are kindly to men.
+
+  - id: gr53
+    work: grimnismol
+    passage: "53"
+    volume: poetic-edda
+    pages: [145]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Othin tells King Geirröth that his life is ended: the maids are hostile.
+    quotes:
+      - text: "For thy life is ended at last; The maids are hostile ; now Othin behold !"
+        page: 145
+    names: ["maids"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires in King
+      Geirröth's hall. Only the footnote says that the maids are the three
+      Norns.
+
+  - id: sv7
+    work: svipdagsmol
+    passage: "7"
+    volume: poetic-edda
+    pages: [276]
+    topics: [domains]
+    says: >-
+      Groa chants a charm for her son's journey: the bolts of Urth shall be his
+      guards on every side of the road.
+    quotes:
+      - text: "The bolts of Urth shall on every side Be thy guards on the road thou goest."
+        page: 276
+    names: ["Urth"]
+    note: >-
+      Speaker: Groa, called up by her son Svipdag, to him.
+
+  - id: sv63
+    work: svipdagsmol
+    passage: "63"
+    volume: poetic-edda
+    pages: [290, 291]
+    topics: [domains]
+    says: >-
+      Svipdag says that no man shall war against the words of Urth, even though
+      her gifts are given unearned.
+    quotes:
+      - text: "With the words of Urth shall no man war, Though unearned her gifts be given."
+        page: 291
+    names: ["Urth"]
+    note: >-
+      Speaker: Svipdag, to Mengloth. The stanza opens on scan page 290, the
+      quoted lines stand on 291.
+
+  - id: hh2
+    work: helgakvitha-hundingsbana-i
+    passage: "2–4"
+    volume: poetic-edda
+    pages: [333, 334]
+    topics: [myth, domains, symbols]
+    story: birth-of-helgi
+    says: >-
+      On the night of Helgi's birth Norns came to the dwelling and shaped his
+      life: he was to be the most famed of fighters and the best of princes.
+      They wove the web of fate, wove golden threads and made them fast in the
+      moon's hall. They hid the ends east and west, and Neri's kinswoman cast a
+      chain to the north and bade it hold for ever.
+    quotes:
+      - text: "’Twas night in the dwelling, and Norns there came, Who shaped the life of the lofty one;"
+        page: 333
+      - text: "Mightily wove they the web of fate,"
+        page: 334
+      - text: "And there the golden threads they wove, And in the moon’s hall fast they made them."
+        page: 334
+      - text: "And Neri’s kinswoman northward cast A chain, and bade it firm ever to be."
+        page: 334
+    names: ["Norns", "Neri's kinswoman", "Helgi"]
+    note: >-
+      Narrative stanzas. The lofty one is Helgi (stanza 1: "Was Helgi then, the
+      hero-hearted, Borghild's son, in Bralund born"). That Neri's kinswoman is
+      one of the Norns is said in the footnote only ("evidently"). The footnote
+      calls line 2 of stanza 3 largely guesswork.
+
+  - id: hu18
+    work: helgakvitha-hundingsbana-ii
+    passage: "18"
+    volume: poetic-edda
+    pages: [361]
+    topics: [domains]
+    says: >-
+      Helgi tells Sigrun that not all her fortune is fair, and blames the Norns
+      for it: that morning her kin fell in battle by his hand.
+    quotes:
+      - text: "Maid, not fair is all thy fortune, The Norns I blame that this should be;"
+        page: 361
+    names: ["Norns", "Bragi", "Hogni"]
+    note: >-
+      Speaker: Helgi Hundingsbane, to Sigrun. The fallen are Bragi and Hogni;
+      Hogni is her father by the prose before the stanza.
+
+  - id: re2
+    work: reginsmol
+    passage: "2"
+    volume: poetic-edda
+    pages: [402]
+    topics: [myth, domains]
+    story: andvaris-gold
+    says: >-
+      The dwarf Andvari says that an evil Norn doomed him in olden days to live
+      in the water.
+    quotes:
+      - text: "An evil Norn in olden days Doomed me in waters to dwell."
+        page: 402
+    names: ["Norn", "Andvari"]
+    note: >-
+      Speaker: Andvari, caught as a pike, to Loki.
+
+  - id: fa11
+    work: fafnismol
+    passage: "11"
+    volume: poetic-edda
+    pages: [416, 417]
+    topics: [domains]
+    says: >-
+      Fafnir warns Sigurth that he will find the fate of the Norns before the
+      headland, and a fool's doom.
+    quotes:
+      - text: "The fate of the Norns before the headland"
+        page: 416
+      - text: "Thou findest, and doom of a fool;"
+        page: 417
+    names: ["Norns"]
+    note: >-
+      Speaker: the dying Fafnir, to Sigurth.
+
+  - id: fa12
+    work: fafnismol
+    passage: "12–13"
+    volume: poetic-edda
+    pages: [417]
+    topics: [domains, parents, variant]
+    says: >-
+      Sigurth asks which Norns are helpful in need and bring the babe from the
+      mother. Fafnir answers that the Norns are of many births and not of one
+      race: some are kin to gods, others to elves, and some are Dvalin's
+      daughters.
+    quotes:
+      - text: "Who are the Norns who are helpful in need, And the babe from the mother bring?"
+        page: 417
+      - text: "Of many births the Norns must be, Nor one in race they were; Some to gods, others to elves are kin, And Dvalin’s daughters some."
+        page: 417
+    names: ["Norns", "Dvalin"]
+    note: >-
+      Speakers: Sigurth and Fafnir. Disagrees with voluspo 20 (vo20), which
+      knows three maidens from under the tree, and with vafthruthnismol 49
+      (va48), where all the maidens are of the giants' kin. The footnote calls
+      Dvalin the chief of the dwarfs.
+
+  - id: fa44
+    work: fafnismol
+    passage: "44"
+    volume: poetic-edda
+    pages: [426]
+    topics: [domains]
+    says: >-
+      The victory-bringer shall not break the sleep of the helmed maiden: so
+      the Norns have set it.
+    quotes:
+      - text: "The victory-bringer her sleep shall break not, Thou heroes’ son, so the Norns have set."
+        page: 426
+    names: ["Norns"]
+    note: >-
+      Speaker: a bird, to Sigurth. The maiden is Brynhild by the footnote.
+
+  - id: si17
+    work: sigrdrifumol
+    passage: "17"
+    volume: poetic-edda
+    pages: [437]
+    topics: [symbols]
+    says: >-
+      Among the places where runes are written are the nails of Norns and the
+      night-owl's beak.
+    quotes:
+      - text: "On the nails of Norns,"
+        page: 437
+    names: ["Norns"]
+    note: >-
+      Speaker: the Valkyrie whom the prose calls Sigrdrifa, to Sigurth. The
+      stanza stands in broken half-lines in the stored text.
+
+  - id: sg7
+    work: sigurtharkvitha-en-skamma
+    passage: "7"
+    volume: poetic-edda
+    pages: [465]
+    topics: [domains]
+    says: >-
+      Brynhild, who longs for Guthrun's husband Sigurth, says that ill Norns
+      set this long desire for her.
+    quotes:
+      - text: "His wife is Guthrun, and Gunnar’s am I ; Ill Norns set for me long desire."
+        page: 465
+    names: ["Norns", "Guthrun", "Gunnar"]
+    note: >-
+      Speaker: Brynhild, alone.
+
+  - id: gu39
+    work: guthrunarkvitha-ii-en-forna
+    passage: "39"
+    volume: poetic-edda
+    pages: [504]
+    topics: [domains, other]
+    says: >-
+      Atli says that the Norns have waked him from sleep with visions of
+      terror: he dreamt that Guthrun pierced him with a poisoned blade.
+    quotes:
+      - text: "Now from sleep the Norns have waked me With visions of terror, — to thee will I tell them ;"
+        page: 504
+    names: ["Norns"]
+    note: >-
+      Speaker: Atli, to his wife Guthrun.
+
+  - id: al17
+    work: atlakvitha-en-gronlenzka
+    passage: "17"
+    volume: poetic-edda
+    pages: [530, 531]
+    topics: [other]
+    says: >-
+      Guthrun tells her brother Gunnar how much better it had been to come
+      armed, so that the sword-norns might weep for the death-pale warriors.
+    quotes:
+      - text: "(That the sword-norns might weep for the death-pale warriors,"
+        page: 531
+    names: ["sword-norns"]
+    note: >-
+      Speaker: Guthrun ("their sister", stanza 16), to Gunnar. The footnote
+      calls the line exceedingly obscure and takes the sword-norns for the
+      warrior-women of the Huns: a doubtful witness for the Norns.
+
+  - id: am25
+    work: atlamol-en-gronlenzku
+    passage: "25"
+    volume: poetic-edda
+    pages: [550, 551]
+    topics: [domains]
+    says: >-
+      Glaumvor tells Gunnar her dream of dead women who bade him come to their
+      benches, and thinks that the Norns could avail him nothing.
+    quotes:
+      - text: "They bade thee come swiftly forth to their benches, And nothing, methinks, could the Norns avail thee."
+        page: 551
+    names: ["Norns"]
+    note: >-
+      Speaker: Glaumvor, to her husband Gunnar, on her dream (stanzas 24–25).
+
+  - id: gh13
+    work: guthrunarhvot
+    passage: "13"
+    volume: poetic-edda
+    pages: [584]
+    topics: [domains]
+    says: >-
+      Guthrun went to the sea to escape the wrath of the Norns, but the waves
+      bore her undrowned to land, so that she must live longer.
+    quotes:
+      - text: "To the sea I went, my heart full sore For the Norns, whose wrath I would now escape;"
+        page: 584
+    names: ["Norns"]
+    note: >-
+      Speaker: Guthrun, lamenting her life.
+
+  - id: ha28
+    work: hamthesmol
+    passage: "28"
+    volume: poetic-edda
+    pages: [596]
+    topics: [domains]
+    says: >-
+      Hamther says that the Norns drove him to slay his brother Erp, who should
+      have been holy to him in fight.
+    quotes:
+      - text: "’twas the Norns that drove me The hero to slay who in fight should be holy."
+        page: 596
+    names: ["Norns", "Erp"]
+    note: >-
+      Speaker: Hamther; the footnote says that the manuscript does not name him
+      here.
+
+  - id: ha29
+    work: hamthesmol
+    passage: "29"
+    volume: poetic-edda
+    pages: [596, 597]
+    topics: [symbols]
+    says: >-
+      Wolves are the hounds of the Norns, greedy and reared in the grim wastes.
+    quotes:
+      - text: "In fashion of wolves it befits us not Amongst ourselves to strive,"
+        page: 596
+      - text: "Like the hounds of the Norns, that nourished were In greed mid wastes so grim."
+        page: 597
+    names: ["Norns"]
+    note: >-
+      Speaker: Hamther or his brother Sorli. The footnote has "Hounds of the
+      Norns: wolves".
+
+  - id: ha30
+    work: hamthesmol
+    passage: "30"
+    volume: poetic-edda
+    pages: [597]
+    topics: [domains]
+    says: >-
+      Nobody outlives the night when the Norns have spoken.
+    quotes:
+      - text: "None outlives the night when the Norns have spoken."
+        page: 597
+    names: ["Norns"]
+    note: >-
+      Speaker: Hamther or his brother Sorli, before both fall.
+
+silent:
+  - topic: siblings
+    how: >-
+      No stanza calls the Norns sisters.
+  - topic: consorts
+    how: >-
+      No hit gives a Norn a husband.
+  - topic: children
+    how: >-
+      No hit gives a Norn a child.
+  - topic: birth
+    how: >-
+      No hit tells of the birth of a Norn; fafnismol 13 speaks of their descent
+      only.
+  - topic: worship
+    how: >-
+      No hit speaks of a sacrifice, a temple or a prayer to them.
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No hit describes how they look; voluspo 20 calls them "mighty in wisdom",
+      the giant-maids of voluspo 8 are "huge of might".

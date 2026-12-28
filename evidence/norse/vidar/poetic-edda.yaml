@@ -1,0 +1,163 @@
+god: norse/vidar
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/vidar --source poetic-edda --content
+      text: 18 hits (18 sure, 0 to read), all read in context.
+  - how: >-
+      Left out: the footnotes, and hyndluljoth 30, where only the footnote
+      names him.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: vo54
+    work: voluspo
+    passage: "54"
+    volume: poetic-edda
+    pages: [63]
+    topics: [myth, parents]
+    story: ragnarok
+    says: >-
+      Sigfather's mighty son Vithar comes to fight the foaming wolf. He thrusts
+      his sword into the giant's son, full to the heart, and so his father is
+      avenged.
+    quotes:
+      - text: "Then comes Sigfather’s mighty son, Vithar, to fight with the foaming wolf; In the giant’s son does he thrust his sword Full to the heart: his father is avenged."
+        page: 63
+    names: ["Vithar", "Sigfather"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      Sigfather is Othin, and the giant's son is the wolf Fenrir (footnote).
+
+  - id: va51
+    work: vafthruthnismol
+    passage: "50–51"
+    volume: poetic-edda
+    pages: [122]
+    topics: [myth, other]
+    story: ragnarok
+    says: >-
+      When the fires of Surt have sunk, Vithar and Vali shall dwell in the home
+      of the gods.
+    quotes:
+      - text: "In the gods’ home Vithar and Vali shall dwell, When the fires of Surt have sunk ;"
+        page: 122
+    names: ["Vithar", "Vali", "Surt"]
+    note: >-
+      Speakers: Othin, who asks, and the giant Vafthruthnir, who answers.
+
+  - id: va53
+    work: vafthruthnismol
+    passage: "53"
+    volume: poetic-edda
+    pages: [123]
+    topics: [myth, variant]
+    story: ragnarok
+    says: >-
+      The wolf shall fell the father of men, and Vithar shall avenge it: he
+      shall tear the terrible jaws apart and so slay the wolf.
+    quotes:
+      - text: "The wolf shall fell the father of men, And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay."
+        page: 123
+    names: ["Vithar"]
+    note: >-
+      Speakers: Othin, who asks, and the giant Vafthruthnir, who answers. The
+      father of men is Othin (stanza 52). Disagrees with voluspo 54 (vo54),
+      where Vithar kills the wolf with a sword thrust to the heart.
+
+  - id: gr17
+    work: grimnismol
+    passage: "17"
+    volume: poetic-edda
+    pages: [131, 132]
+    topics: [myth, domains, other]
+    story: ragnarok
+    says: >-
+      Vithi, Vithar's land, is full of growing trees and high grass. There the
+      son leapt down from his steed when he wished to avenge his father.
+    quotes:
+      - text: "Filled with growing trees and high-standing grass Is Vithi, Vithar’s land ;"
+        page: 131
+      - text: "But there did the son from his steed leap down, When his father he fain would avenge."
+        page: 132
+    names: ["Vithar", "Vithi"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires in King
+      Geirröth's hall.
+
+  - id: lo0
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [192]
+    topics: [parents]
+    says: >-
+      Vithar, the son of Othin, was among the guests at Ægir's feast.
+    quotes:
+      - text: "and Vithar, the son of Othin."
+        page: 192
+    names: ["Vithar", "Othin"]
+    note: >-
+      From the prose of the collection, not from a stanza. It stands before
+      stanza 1.
+
+  - id: lo10
+    work: lokasenna
+    passage: "10"
+    volume: poetic-edda
+    pages: [195, 196]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Othin bids Vithar stand up and let the wolf's father find a seat at the
+      feast, lest Loki speak evil in Ægir's hall. Vithar rose and poured drink
+      for Loki.
+    quotes:
+      - text: "Stand forth then, Vithar, and let the wolf’s father Find a seat at our feast ;"
+        page: 195
+      - text: "Then Vithar arose and poured drink for Loki ;"
+        page: 196
+    names: ["Vithar", "Loki", "Ægir"]
+    note: >-
+      Speaker: Othin; the second quote is the prose after the stanza. Vithar
+      himself does not speak in the poem.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name or gives a by-name; "the silent god" stands only
+      in the footnotes (scan pages 63, 192).
+  - topic: symbols
+    how: >-
+      The stanzas give only the sword (vo54) and a steed (gr17), both in the
+      act of vengeance; the shield stands only in the footnote on scan page 63.
+  - topic: siblings
+    how: >-
+      Vali stands beside him in vafthruthnismol 51 but is not called his
+      brother.
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of his birth.
+  - topic: worship
+    how: >-
+      No hit speaks of a cult.
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No hit describes him beyond "mighty" (vo54).

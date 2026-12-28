@@ -1,0 +1,74 @@
+god: norse/honir
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/honir --source juengere-edda --content text: 12 hits (10 sure, 2 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: gy23
+    work: gylfaginning
+    passage: "23"
+    volume: juengere-edda
+    pages: [79]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      The Vanir took Hönir as a hostage from the gods in return for
+      Njörd, and Hönir served to reconcile gods and Vanir.
+    quotes:
+      - text: "nahmen als GBeifel ihrerfeits dafür den Hönir; diefer ge= reichte Böttern und Wanen zur Derföhnung!."
+        page: 79
+    names: [Hönir]
+    note: "Corrects prose-edda gylfe 23, where 'He established peace' may be said of either hostage."
+
+  - id: sk15
+    work: skaldskaparmal
+    passage: "15"
+    volume: juengere-edda
+    pages: [150]
+    topics: [names]
+    says: >-
+      Hönir is paraphrased as Odin's companion on the bench, on the
+      road or in talk, the Swift As, Longfoot and king of snakes.
+    quotes:
+      - text: "Man nennt ihn Ban: oder Weg: oder Geſpraͤchſsgenoſſen Odins, den Slinfen Afen, Langfuß und Schlangenkönig."
+        page: 150
+    names: [Hönir, Odin, Langfuß, Schlangenkönig]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. The text does not explain the names."
+
+  - id: sk22
+    work: skaldskaparmal
+    passage: "22"
+    volume: juengere-edda
+    pages: [171, 172]
+    topics: [names, myth]
+    story: theft-of-idun
+    says: >-
+      Thjodolf's Haustlöng calls Loki the friend of Hönir and, when he
+      flies off as a hawk, the one who knows Hönir's heart.
+    quotes:
+      - text: "SHönirs holden Sreundes® Hand’ am zweiten Ende"
+        page: 171
+      - text: "Boͤnirs Herzergründer,!"
+        page: 172
+    names: [Hönir]
+    note: "Confirms prose-edda poetical-diction p. 184–186 ('Honer's dear friend', 'The friend of Honer'). The stanzas (98 and 103) name Loki only through the footnotes; the prose of the story does so in its own words. Niedner's stanzas."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: parents
+    how: "No passage names the parents."
+  - topic: consorts
+    how: "No passage names a wife."
+  - topic: children
+    how: "No passage names a child."

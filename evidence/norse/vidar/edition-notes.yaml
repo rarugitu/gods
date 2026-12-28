@@ -1,0 +1,156 @@
+god: norse/vidar
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Bellows (poetic-edda): the footnotes that the other Harvesters reported,
+      and every other footnote line on scan pages 41–597 with one of the main
+      names (a word search in the stored text). find.ts counts most of these
+      footnotes as text.
+  - how: >-
+      The other editors with find.ts norse/vidar --content notes: Anderson
+      (prose-edda) 6 hits, Neckel and Niedner (juengere-edda) 1, Elton and
+      Powell (saxo) 0, Laing (heimskringla) 0, Bulfinch 0. The pages that the
+      other Harvesters reported were read; the other hits were seen with their
+      lines only. The footnotes of the juengere-edda count as text and are not
+      among these hits.
+  - how: >-
+      Left out: Neckel on the size of the wolf's jaws (p. 33).
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan pages 15–37) and his index; the
+  footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in
+  the other volumes everything beyond the pages with a hit.
+
+passages:
+  - id: be-p23
+    work: poetic-edda
+    passage: "p. 23"
+    volume: poetic-edda
+    pages: [63]
+    topics: [names, symbols, parents]
+    says: >-
+      Sigfather, Father of Victory, is Othin. His son Vithar is the silent
+      god, known above all for his great shield and for his strength, which is
+      little less than Thor's. He survives the destruction. The giant's son
+      whom he kills is Fenrir.
+    quotes:
+      - text: "His son, Vithar, is the silent god, famed chiefly for his great shield, and his strength, which is little less than Thor’s. He survives the destruction."
+        page: 63
+    names: ["Vithar", "Sigfather", "Othin", "Thor", "Fenrir"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#vo54 (voluspo 54). No
+      other evidence file gives Vithar a shield: Snorri has a thick shoe
+      (prose-edda#g29, juengere-edda#sk11). Do not state the shield as a fact.
+
+  - id: be-p91
+    work: poetic-edda
+    passage: "p. 91"
+    volume: poetic-edda
+    pages: [131]
+    topics: [other, myth]
+    story: ragnarok
+    says: >-
+      Vithi, Vithar's land, is not mentioned anywhere else. Vithar avenged his
+      father Othin by killing the wolf Fenrir.
+    quotes:
+      - text: "this land is not mentioned elsewhere"
+        page: 131
+      - text: "avenged his father, Othin, by slaying the wolf Fenrir"
+        page: 131
+    names: ["Vithi", "Vithar", "Othin", "Fenrir"]
+    note: >-
+      Bellows's words, a footnote. Settles for whom he takes revenge, and on
+      whom, in poetic-edda#gr17 (grimnismol 17).
+
+  - id: be-p228
+    work: poetic-edda
+    passage: "p. 228"
+    volume: poetic-edda
+    pages: [268]
+    topics: [other]
+    says: >-
+      Snorri counts Vithar among the twelve gods beside Othin.
+    quotes:
+      - text: "Hoth, Vithar, Vali, Ull and Forseti"
+        page: 268
+    names: ["Vithar"]
+    note: >-
+      Bellows's words, a footnote. The note names the chapters of Snorri,
+      gylfaginning 20–33.
+
+  - id: an-p283
+    work: prose-edda
+    passage: "p. 283"
+    volume: prose-edda
+    pages: [291]
+    topics: [names, other]
+    says: >-
+      Landvide is Vidar's abode.
+    quotes:
+      - text: "Vidar's abode"
+        page: 291
+    names: ["Landvide", "Vidar"]
+    note: >-
+      Anderson's words. An entry of the vocabulary; the list of the gods'
+      dwellings after Grimner's Lay (p. 259) has it too. Bellows reads the
+      same stanza as Vithi, Vithar's land (be-p91): the two editors take the
+      name differently.
+
+  - id: an-p289
+    work: prose-edda
+    passage: "p. 289"
+    volume: prose-edda
+    pages: [297]
+    topics: [parents]
+    says: >-
+      Vidar is the son of Odin and the giantess Grid.
+    quotes:
+      - text: "Son of Odin and the giantess Grid."
+        page: 297
+    names: ["Vidar", "Odin", "Grid"]
+    note: >-
+      Anderson's words. An entry of the vocabulary. It puts together what the
+      book says apart: the father in gylfe 56 and the mother in
+      poetical-diction p. 177 (prose-edda#p177).
+
+  - id: ne-p143
+    work: juengere-edda
+    passage: "p. 143"
+    volume: juengere-edda
+    pages: [150]
+    topics: [names, myth]
+    story: ragnarok
+    says: >-
+      Widar is called avenger of the gods because he takes revenge for Odin in
+      the name of all Aesir. After the end of the world Widar and Wali live in
+      the new world, on the building ground of the older gods who fell.
+    quotes:
+      - text: "wird voliftredt im Namen aller Afen"
+        page: 150
+      - text: "Widar und Wali haufen in der neuen Welt"
+        page: 150
+    names: ["Widar", "Wali", "Odin"]
+    note: >-
+      Neckel's words. Footnotes to the prose; they explain two of the names in
+      juengere-edda#sk11 (skaldskaparmal 11), "avenger of the gods" and the
+      dweller on the father's ground.
+
+silent:
+  - topic: domains
+    how: "No note read gives what they rule."
+  - topic: siblings
+    how: "No note read gives a brother or sister."
+  - topic: consorts
+    how: "No note read gives a husband, wife or lover."
+  - topic: children
+    how: "No note read gives a child."
+  - topic: birth
+    how: "No note read gives birth or childhood."
+  - topic: worship
+    how: "No note read gives a cult, a temple or a sacrifice."
+  - topic: festivals
+    how: "No note read gives a feast."
+  - topic: appearance
+    how: "No note read gives the looks."

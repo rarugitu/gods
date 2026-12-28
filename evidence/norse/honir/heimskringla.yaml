@@ -1,0 +1,97 @@
+god: norse/honir
+source: heimskringla
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/honir --source heimskringla --content text: 3 hits (3 sure), all read in context. All three stand on scan page 242, each misread in another way: \"HsBuer\", \"Hsener\", \"HaBner\" for Hæner."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. After chapter 4 he is not named again."
+coverage: full
+unread: ""
+
+passages:
+  - id: y4a
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242]
+    topics: [myth, appearance]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      When the Asaland and the Vanaland people made peace and exchanged
+      hostages, the people of Asaland sent Hæner. They thought him well
+      suited to be a chief, for he was a stout and very handsome man. With
+      him they sent Mimir, a man of great understanding.
+    quotes:
+      - text: "whom they thought well suited to be a chief"
+        page: 242
+      - text: "as he was a stout and very handsome man, and with him they sent a man of great understanding called Mimir"
+        page: 242
+    names: [Hæner, Mimir, Asaland]
+    note: >-
+      The first quote follows the words "The people of Asaland sent a man
+      called Hæner" (stored "HsBuer"). The saga speaks of men, not of gods.
+
+  - id: y4b
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      In Vanaheim Hæner was at once made a chief, and Mimir gave him good
+      counsel. When Mimir was not near him at a meeting and a hard matter
+      came up, he always gave the same answer: let others give their advice.
+    quotes:
+      - text: "he was immediately made a chief, and Mimir came to him with good counsel on all occasions."
+        page: 242
+      - text: "if Mimir was not near him, and any difficult matter was laid before him, he always answered in one way"
+        page: 242
+      - text: "Now let others give their advice"
+        page: 242
+    names: [Hæner, Mimir, Vanaheim]
+    note: >-
+      'He' is Hæner (stored "Hsener" and "HaBner"). The stored text reads
+      "Yanaheim".
+
+  - id: y4c
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242]
+    topics: [myth, variant]
+    story: mimirs-head
+    says: >-
+      Because of these answers the Vanaland people suspected that they had
+      been deceived in the exchange. They beheaded Mimir and sent his head
+      to the Asaland people.
+    quotes:
+      - text: "got a suspicion that the Asaland people had deceived them in the exchange of men. They took Mimir, therefore, and beheaded him, and sent his head to the Asaland people."
+        page: 242
+    names: [Mimir, Asaland, Vanaland]
+    note: >-
+      What became of Hæner is not told. Compare prose-edda gylfe 23, where
+      Honer is the hostage given for Njord and peace is made; it has no
+      Mimir and no deceit.
+
+silent:
+  - topic: names
+    how: "The saga was read whole. The name is not explained and no by-name is given."
+  - topic: domains
+    how: "The saga was read whole. He is a chief; nothing is called his to rule as a god."
+  - topic: symbols
+    how: "The saga was read whole; none is named."
+  - topic: parents
+    how: "The saga was read whole; none is named."
+  - topic: siblings
+    how: "The saga was read whole; none is named."
+  - topic: consorts
+    how: "The saga was read whole; none is named."
+  - topic: children
+    how: "The saga was read whole; none is named."
+  - topic: birth
+    how: "The saga was read whole; nothing is told of it."
+  - topic: worship
+    how: "The saga was read whole. He is not among the temple gods of chapter 5."
+  - topic: festivals
+    how: "The saga was read whole; none is named."
