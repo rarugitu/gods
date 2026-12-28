@@ -14,7 +14,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 25 | `herodotus` | [herodotus.yaml](herodotus.yaml) | 2026-12-25 | full | 12 | 22 | `parents`, `siblings`, `consorts`, `children`, `birth` |
 | 27 | `diodorus` | [diodorus.yaml](diodorus.yaml) | 2026-12-25 | full | 10 | 16 | `parents`, `siblings`, `birth`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 3 | 5 | – |
-| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 24 | 48 | `siblings`, `festivals` |
+| 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 25 | 51 | `siblings`, `festivals` |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | partial | 17 | 34 | `consorts`, `children`, `appearance` |
 | 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 16 | 25 | `myth`, `festivals` |
 
@@ -138,6 +138,7 @@ Silent:
 ### `parents`
 
 - `gods-of-the-egyptians#h3` `vol-2 p. 7`: The same hymn calls him the beautiful Sekhem, or power, who was made by Ptah.
+- `gods-of-the-egyptians#p1` `vol-1 p. 464`: Texts quoted by Brugsch make Amen-Ra, the king of the gods, the son of Net.
 
 Silent:
 
@@ -300,6 +301,7 @@ Silent:
 - `herodotus#c55` `2.55`: The prophetesses of Dodona tell it otherwise: two black doves flew from Thebes in Egypt. One came to Dodona; the other went to Libya and bade the… Note: Disagrees with the priests of Thebes (c54), who speak of two women. Herodotus tries to join both tales: the women were called doves because their…
 - `diodorus#p31` `1 p. 31`: Osiris is sometimes called Ammon. Note: Disagrees with printed p. 23, where Ammon is the father of Osiris. The sentence begins "They term Osiris sometimes Serapis".
 - `gods-of-the-egyptians#h3` `vol-2 p. 7`: The same hymn calls him the beautiful Sekhem, or power, who was made by Ptah. Note: Disagrees with the Papyrus of Nesi-Khensu, where he is the first divine matter and nothing existed before him (pp. 13–14).
+- `gods-of-the-egyptians#p1` `vol-1 p. 464`: Texts quoted by Brugsch make Amen-Ra, the king of the gods, the son of Net. Note: The other side: a hymn says that he was made by Ptah (h3, vol. 2 p. 7). The head of the page gives Net the name Neith.
 - `breasted#b360` `p. 360–361`: Late hymns make Amon the air that gives life: his voice is heard, but he is not seen. His name is explained from the word for 'abide'. Note: Quoted: hymns in the temple of Hibeh, fifth century B. C. Plutarch explains the name as 'hidden' (isis-and-osiris 9).
 - `breasted#b361` `p. 361`: Every god is a form of Amon: he went from temple to temple and became Atum at Heliopolis, Ptah at Memphis and Harsaphes at Heracleopolis. Note: Quoted and retold from the temple of Hibeh. In the Memphite text Ptah made all the gods (pp. 43–46).
 - `mueller#m221` `p. 221`: A late hymn makes Amen-Re' the sky, the earth, the underworld, the water and the air; Min, Atum, Khepri and Ptah-Tatunen are his forms. Note: Quoted: a hymn kept in a temple of the time of Darius I. In the teaching of Memphis Ptah is the one in all gods (p. 220).

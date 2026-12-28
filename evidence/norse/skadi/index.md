@@ -9,7 +9,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
 | 14 | `poetic-edda` | [poetic-edda.yaml](poetic-edda.yaml) | 2026-12-24 | full | 7 | 9 | `names`, `domains`, `symbols`, `siblings`, `children`, `birth`, `worship`, `festivals` |
-| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 9 | 22 | `siblings`, `children`, `birth`, `worship`, `festivals` |
+| 15 | `prose-edda` | [prose-edda.yaml](prose-edda.yaml) | 2026-12-24 | full | 10 | 23 | `siblings`, `children`, `birth`, `worship`, `festivals` |
 | 18 | `heimskringla` | [heimskringla.yaml](heimskringla.yaml) | 2026-12-24 | full | 3 | 7 | `symbols`, `parents`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-24 | partial | 6 | 10 | `names`, `domains`, `symbols`, `siblings`, `birth`, `worship`, `festivals`, `appearance` |
 | 37 | `juengere-edda` | [juengere-edda.yaml](juengere-edda.yaml) | 2026-12-24 | full | 6 | 12 | `siblings`, `children`, `birth`, `worship`, `festivals` |
@@ -174,6 +174,7 @@ Silent:
 
 - `poetic-edda#gr11` `grimnismol 11`: The sixth dwelling is Thrymheim, where Thjazi, the giant of marvelous might, lived. Now Skathi, the god's fair bride, lives in the home that her…
 - `prose-edda#g23e` `gylfe 23`: Skade often goes on skis with her bow and shoots wild beasts. She is called the ski-goddess. She lives in Thrymheim, where her father Thjasse lived.
+- `prose-edda#p187` `poetical-diction p. 187`: Skade is named among the asynjes who go with Odin and the asas to visit Æger.
 - `edition-notes#be-p168` `poetic-edda p. 168`: No other text speaks of such a relation between Skathi and Loki as he claims in the Lokasenna.
 - `edition-notes#be-p179` `poetic-edda p. 179–180`: Skathi, Njorth's wife, found it impossible to stay at Noatun, his home.
 - `juengere-edda#sk16` `skaldskaparmal 16`: Loki is called son of Farbauti and of Laufey or Nal, brother of Byleist and Helblindi, father of the Fenris wolf, of the Midgard serpent and of Hel…

@@ -8,7 +8,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 
 | Rank | Source | File | Harvested | Coverage | Passages | Quotes | Silent on |
 |---|---|---|---|---|---|---|---|
-| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-25 | partial | 54 | 190 | – |
+| 19 | `book-of-the-dead` | [book-of-the-dead.yaml](book-of-the-dead.yaml) | 2026-12-25 | partial | 56 | 194 | – |
 | 21 | `legends-of-the-gods` | [legends-of-the-gods.yaml](legends-of-the-gods.yaml) | 2026-12-25 | full | 35 | 78 | – |
 | 23 | `isis-and-osiris` | [isis-and-osiris.yaml](isis-and-osiris.yaml) | 2026-12-25 | full | 65 | 169 | – |
 | 24 | `golden-ass` | [golden-ass.yaml](golden-ass.yaml) | 2026-12-25 | full | 4 | 10 | `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `festivals`, `appearance` |
@@ -17,7 +17,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 40 | 71 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 40 | 99 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | partial | 40 | 82 | `birth` |
-| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 22 | 48 | – |
+| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 23 | 50 | – |
 
 Not read, where the coverage is partial:
 
@@ -404,6 +404,8 @@ Silent:
 - `book-of-the-dead#c175-598` `chapters 175 p. 598`: Osiris, greater than all the gods, has received the region of the dead; his son Horus sits upon the throne as his heir.
 - `book-of-the-dead#c181-617` `chapters 181 p. 617`: Horus avenges Osiris, gathers together his members and collects his bones, and Osiris is raised up and stands alive.
 - `book-of-the-dead#c183-625` `chapters 183 p. 625–626`: Thoth reconciled the two Combatants before Osiris, and each made peace with his brother. Horus is triumphant before the whole company of the gods: the…
+- `book-of-the-dead#c17-95b` `chapters 17 p. 95`: The god Amsu is explained as Horus, the avenger of his father.
+- `book-of-the-dead#c145-461` `chapters 145 p. 461`: The dead man calls himself Amsu-Heru, the avenger of his father and the heir of his father Un-nefer. He has overthrown all the enemies of his father…
 - `legends-of-the-gods#w1` `p. 75`: In the legend of the Winged Disk, Ra calls the Horus who drags the slain Enemy by the feet through his district the son of Osiris.
 - `legends-of-the-gods#h10` `p. 101`: Osiris sets his son upon the great throne of his father Keb, and he is the beloved one of his mother Nut.
 - `legends-of-the-gods#h17` `p. 105`: Isis raises up the helpless members of the one whose heart was at rest, draws from him his essence and makes from it an heir, whom she suckles where…
@@ -432,6 +434,7 @@ Silent:
 - `breasted#b28b` `p. 28`: Isis came to her dead lord as a bird, made shade with her pinions and wind with her wings, raised the weary limbs of the dead one, received his seed…
 - `breasted#b30` `p. 30`: The Pyramid Texts sing to Osiris that Horus has come to embrace him and has avenged him: he has smitten Set, laid him under Osiris, taken his eye and…
 - `mueller#m115b` `p. 115`: When Horus was conceived was told in several ways: before the death of his father; or, by others, while Osiris and Isis were still in the womb of…
+- `mueller#m139` `p. 139`: Tradition also regards Min as a son of the sun, or of Osiris and Isis, or of Shu.
 
 Silent:
 
@@ -692,6 +695,7 @@ Silent:
 - `mueller#m114` `p. 114`: Osiris roused the jealousy of his brother Seth. By the earliest tradition Seth lay in wait for him when he hunted gazelles in the desert, and slew… Note: From Müller's combined story; for the desert his endnote names the Pyramid Texts (Pyr. 972), for the coffin Plutarch. Disagrees with the drowning…
 - `mueller#m114c` `p. 114`: By other versions Seth had cut Osiris into fourteen pieces, and Isis put them together with the help of Anubis or Thout. In another, later version she… Note: From Müller's combined story. The two versions disagree with each other. The figure 78 in the first quote is an endnote mark.
 - `mueller#m115b` `p. 115`: When Horus was conceived was told in several ways: before the death of his father; or, by others, while Osiris and Isis were still in the womb of… Note: From Müller's combined story; the versions disagree with each other. Square brackets are his; 'con ceived' is a line end in the stored text.
+- `mueller#m139` `p. 139`: Tradition also regards Min as a son of the sun, or of Osiris and Isis, or of Shu. Note: Müller's words. "Him" is Min, named a few lines before. The line itself gives the other sides: the sun, or Shu, as his father.
 
 ### `other`
 
