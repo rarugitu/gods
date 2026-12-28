@@ -1,0 +1,368 @@
+god: egyptian/geb
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/geb --source
+      legends-of-the-gods --content text: 27 hits, 21 of them in the
+      legends, all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+  - how: >-
+      The book prints the name as Seb in the Creation and the
+      Destruction of Mankind and as Keb elsewhere. That Keb is the
+      Earth-god is said only in Budge's introduction (pp. xx, xxx) and
+      notes
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (c3, d5, d6, o5).
+coverage: full
+unread: ""
+
+passages:
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [parents, consorts, children, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Shu and Tefnut bring forth Seb and Nut. Seb and Nut bring forth
+      Osiris, Heru-khent-an-maati, Set, Isis and Nephthys at one birth,
+      one after the other.
+    quotes:
+      - text: "Tefnut brought forth [Seb and] Nut; and Seb and “Nut brought forth Osiris, and Heru-khent-an-maati"
+        page: 133
+      - text: "at one birth"
+        page: 133
+    names: [Shu, Tefnut, Seb, Nut, Osiris, Heru-khent-an-maati, Set, Nephthys]
+    note: >-
+      The speaker is Neb-er-tcher in the form of Khepera (p. 3). '[Seb
+      and]' is the translator's addition at the first place. The second
+      version (p. 13) makes the five the children of Shu and Tefnut and
+      leaves Seb out.
+
+  - id: d1
+    passage: "p. 15"
+    volume: legends-of-the-gods
+    pages: [141]
+    topics: [myth]
+    story: destruction-of-mankind
+    says: >-
+      Ra calls Seb to him, with his Eye, Shu, Tefnut, Nut and the
+      father-gods and mother-gods who were with him in Nu, to take
+      counsel about the men who complain of him.
+    quotes:
+      - text: "bring to me my Eye, and “Shu, and Tefnut, and Seb, and Nut"
+        page: 141
+    names: [Shu, Tefnut, Seb, Nut, Nu]
+    note: >-
+      The speaker is Ra.
+
+  - id: d2
+    passage: "p. 31"
+    volume: legends-of-the-gods
+    pages: [157]
+    topics: [domains, symbols, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Before he leaves, Ra has Thoth call Seb and tells him to make war
+      on the serpents that are in him, whose magical powers he knows.
+      Seb is to go to Nu and tell him to keep watch over the serpents in
+      earth and water.
+    quotes:
+      - text: "Let war be made against thy worms (or, “serpents) which are in thee"
+        page: 157
+      - text: "thou “knowest their magical powers"
+        page: 157
+      - text: "Do thou go to the “place where my father Nu is"
+        page: 157
+    names: [Seb, Nu]
+    note: >-
+      The speaker is Ra, 'the Majesty of this god'.
+
+  - id: d3
+    passage: "p. 33"
+    volume: legends-of-the-gods
+    pages: [159]
+    topics: [domains, myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Seb is to write for each nest of his serpents that they must do no
+      harm. Since they want a father, he shall be a father to them in
+      this land for ever.
+    quotes:
+      - text: "make a writing for each of the “nests of thy serpents which are there, saying, “*Keep ye guard [lest ye] cause injury to anything"
+        page: 159
+      - text: "thou shalt “be a father unto them in this land for ever"
+        page: 159
+    names: [Qsiris]
+    note: >-
+      The speaker is still Ra, and he speaks to Seb, who is named on p.
+      31.
+
+  - id: d4
+    passage: "p. 33"
+    volume: legends-of-the-gods
+    pages: [159]
+    topics: [children]
+    says: >-
+      Ra will hand on his words of power to Seb's son Osiris.
+    quotes:
+      - text: "I will decree them to thy son “Qsiris"
+        page: 159
+    names: [Qsiris]
+    note: >-
+      The speaker is Ra, to Seb (p. 31). The stored text prints 'Qsiris'
+      for Osiris.
+
+  - id: o1
+    passage: "p. 99"
+    volume: legends-of-the-gods
+    pages: [225]
+    topics: [domains]
+    says: >-
+      Offerings appear before Osiris by the command of Keb.
+    quotes:
+      - text: "Offerings appear before thee by the command of Keb"
+        page: 225
+    names: [Keb]
+    note: >-
+      The hymn speaks to Osiris (p. 97).
+
+  - id: o2
+    passage: "p. 101"
+    volume: legends-of-the-gods
+    pages: [227]
+    topics: [children, domains]
+    says: >-
+      Osiris sets his son upon the great throne of his father Keb. He is
+      the heir of Keb and of the sovereignty of the Two Lands.
+    quotes:
+      - text: "upon the great throne of his father ‘ Keb"
+        page: 227
+      - text: "thou art the heir of Keb and of the sovereignty of the Two Lands"
+        page: 227
+    names: [Keb, Nut]
+    note: >-
+      The hymn speaks to Osiris (p. 97).
+
+  - id: o3
+    passage: "p. 101–103"
+    volume: legends-of-the-gods
+    pages: [227, 229]
+    topics: [domains]
+    says: >-
+      Keb saw the splendid qualities of Osiris and commanded him to
+      guide the lands by his hand as long as times endure.
+    quotes:
+      - text: "(ie., Keb) hath seen thy"
+        page: 227
+      - text: "hath commanded thee to guide 11 the Jands (i.e. the world) by thy, hand"
+        page: 229
+    names: [Keb]
+    note: >-
+      The hymn speaks to Osiris. '(ie., Keb)' is the translator's
+      explanation of 'he'. The stored text prints 'Jands' for lands.
+
+  - id: o4
+    passage: "p. 105"
+    volume: legends-of-the-gods
+    pages: [231]
+    topics: [domains, children, myth]
+    story: birth-of-horus
+    says: >-
+      The hand of the child Horus becomes strong in the house of Keb. In
+      the House of Keb the divine rank and the sovereignty are given to
+      him to whom they belong by right.
+    quotes:
+      - text: "His hand is mighty (or, victorious) within the house 17 of Keb"
+        page: 231
+      - text: "in the House of Keb to bestow the divine rank and dignity upon him to whom it belongeth"
+        page: 231
+    names: [Keb, Horus, Osiris, Isis]
+    note: >-
+      The end of the hymn to Osiris.
+
+  - id: k1
+    passage: "p. 129"
+    volume: legends-of-the-gods
+    pages: [255]
+    topics: [worship]
+    says: >-
+      Keb is among the gods who dwell in the divine house of Khnemu at
+      Abu (Elephantine).
+    quotes:
+      - text: "the names of the gods who dwell “in the Divine House of Khnemu"
+        page: 255
+      - text: "Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        page: 255
+    names: [Khnemu, Shu, Keb, Nut]
+    note: >-
+      Matar's report to King Tcheser.
+
+  - id: i1
+    passage: "p. 163"
+    volume: legends-of-the-gods
+    pages: [289]
+    topics: [domains]
+    says: >-
+      Keb gave Isis his own magical spells, for driving away poison and
+      making it go back.
+    quotes:
+      - text: "unto whom the god Keb gave his own 61 magical spells for the driving away of poison"
+        page: 289
+    names: [Isis, Keb]
+    note: >-
+      61 is a line number of the Egyptian text.
+
+  - id: i2
+    passage: "p. 167"
+    volume: legends-of-the-gods
+    pages: [293]
+    topics: [children]
+    says: >-
+      Horus is the son of the sublime god who proceeded from Keb.
+    quotes:
+      - text: "the sublime god who proceeded from Keb"
+        page: 293
+    names: [Horus, Keb]
+    note: >-
+      The speaker is Isis, to Horus. The sublime god is the father of
+      Horus; the passage does not print his name.
+
+  - id: h1
+    passage: "p. 173"
+    volume: legends-of-the-gods
+    pages: [299]
+    topics: [children, variant, other]
+    says: >-
+      Thoth says to Horus that his father Keb commanded him to recite
+      his spells and that his mother Nut gave them to him.
+    quotes:
+      - text: "which thy “father Keb commanded thee [to recite], and thy “mother 111 Nut gave to thee"
+        page: 299
+    names: [Keb, Nut]
+    note: >-
+      The hymn is spoken to Horus, who a few lines before comes forth
+      from Osiris (p. 173): Keb as his father disagrees with that.
+
+  - id: h2
+    passage: "p. 177"
+    volume: legends-of-the-gods
+    pages: [303]
+    topics: [children, variant]
+    says: >-
+      Horus is called the son of Keb.
+    quotes:
+      - text: "thou art 142 Horus, the son of Keb"
+        page: 303
+    names: [Horus, Keb]
+    note: >-
+      The speaker is Thoth (p. 175). In the same spell Horus the Elder
+      is the son of Ra, and the father of Horus is Osiris.
+
+  - id: c3
+    passage: "p. 13"
+    volume: legends-of-the-gods
+    pages: [139]
+    topics: [children, variant]
+    says: >-
+      In the second version of the History of Creation Shu and Tefnut bring
+      forth Osiris, Heru-khenti-an-maa, Set, Isis and Nephthys, and these have
+      many children on the earth.
+    quotes:
+      - text: "Then Shu and Tefnut brought forth Osiris"
+        page: 139
+      - text: "Nephthys, and behold, they have produced off-"
+        page: 139
+    names: ["Shu", "Tefnut", "Osiris", "Heru-khenti-an-maa", "Set", "Isis", "Nephthys"]
+    note: >-
+      Disagrees with the first version (p. 7, c1), where Seb and Nut are the
+      parents of the five. Seb and Nut are not named on this page.
+
+  - id: d5
+    passage: "p. 23"
+    volume: legends-of-the-gods
+    pages: [149]
+    topics: [myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra says that he lives, but that his heart has become very weary of being
+      with men. He has slain some of them, but a remnant of worthless ones is
+      left.
+    quotes:
+      - text: "Ra said, “I live, but my heart hath become exceed-"
+        page: 149
+      - text: "weary? with existence with them (ie, with"
+        page: 149
+      - text: "a remnant of worthless ones"
+        page: 149
+    names: ["Ra", "Nu"]
+    note: >-
+      Seb is not named. The words open the story in which Ra leaves mankind
+      and then warns Seb of his serpents (d2).
+
+  - id: d6
+    passage: "p. 27"
+    volume: legends-of-the-gods
+    pages: [153]
+    topics: [myth]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra says that he is departing from men, and that whoever would see him
+      must come after him.
+    quotes:
+      - text: "Then said the Majesty of this god, “I am departing"
+        page: 153
+      - text: "from them (i.e., from men)"
+        page: 153
+    names: ["Ra", "Nut", "Shu"]
+    note: >-
+      Seb is not named on this page. The speech to him follows on p. 31 (d2).
+
+  - id: o5
+    passage: "p. 97"
+    volume: legends-of-the-gods
+    pages: [223]
+    topics: [other]
+    says: >-
+      The hymn begins with a greeting to Osiris, lord of eternity and king of
+      the gods.
+    quotes:
+      - text: "Homage to thee, Osiris, Lord of eternity, King of the gods"
+        page: 223
+    names: ["Osiris"]
+    note: >-
+      Seb (Keb) is not named. The line says that it is Osiris whom the hymn
+      addresses on pp. 101–103 (o2, o3).
+
+silent:
+  - topic: festivals
+    how: >-
+      No hit names a day or a feast of the god.
+  - topic: appearance
+    how: >-
+      No picture or shape of the god is described; the serpents 'which
+      are in thee' (p. 31) are the nearest.
+  - topic: siblings
+    how: >-
+      No passage calls Nut or another his sister in words.
+  - topic: birth
+    how: >-
+      That he was brought forth is said (p. 7), but no birth is told.

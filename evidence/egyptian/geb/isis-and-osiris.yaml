@@ -1,0 +1,90 @@
+god: egyptian/geb
+source: isis-and-osiris
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/geb --source isis-and-osiris:
+      10 hits, all read in context
+  - how: >-
+      The passages were found by the Greek names (Kronos); which
+      Egyptian god is meant is said by another listed book, named in the
+      notes
+  - how: >-
+      Only the chapters of Plutarch at the hits were read, not the whole
+      treatise again. Mead's notes and comments are not harvested
+  - how: >-
+      The stored text prints 'Ehea' for 'Rhea'
+coverage: full
+unread: ""
+
+passages:
+  - id: ch12a
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [300]
+    topics: [consorts, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Kronos, that is Geb, united in secret with Rhea. Helios noticed it
+      and laid a curse on her, that she should not give birth in any
+      month or year.
+    quotes:
+      - text: "when Ehea 3 secretly united with Kronos, Helios on sensing4 it imprecated her not to bring forth in month or year"
+        page: 300
+    names: [Rhea, Kronos, Helios]
+    note: >-
+      Budge says that Plutarch's Rhea is Nut and his Kronos Keb (Seb):
+      legends-of-the-gods p. 215, notes; gods-of-the-egyptians 2 p. 124.
+      The digits are the numbers of Mead's notes.
+
+  - id: ch12b
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [301]
+    topics: [children, other]
+    says: >-
+      Some say that a certain Pamyle was told by a voice to cry out the
+      birth of Osiris; therefore she nursed him, and Kronos entrusted
+      him to her.
+    quotes:
+      - text: "she nursed Osiris, Kronos entrusting him to her"
+        page: 301
+    names: [Pamyle, Osiris, Kronos]
+    note: >-
+      Budge says that Plutarch's Rhea is Nut and his Kronos Keb (Seb):
+      legends-of-the-gods p. 215, notes; gods-of-the-egyptians 2 p. 124.
+
+  - id: ch12c
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [302]
+    topics: [children, variant]
+    says: >-
+      Of the five gods born to Rhea only Typhon and Nephthys were from
+      Kronos. Osiris and Aroueris were from Helios, Isis from Hermes.
+    quotes:
+      - text: "Osiris and Aroueris were from Helios, Isis from Hermes, and Typhon and Nephthys from Kronos"
+        page: 302
+    names: [Osiris, Aroueris, Helios, Isis, Hermes, Typhon, Nephthys, Kronos]
+    note: >-
+      Disagrees with legends-of-the-gods p. 7, where Seb and Nut bring
+      forth all five. Budge says that Plutarch's Rhea is Nut and his
+      Kronos Keb (Seb): legends-of-the-gods p. 215, notes;
+      gods-of-the-egyptians 2 p. 124.
+
+silent:
+  - topic: domains
+    how: >-
+      No hit calls him god of the earth. Where Kronos is time, winter or
+      the Nile (chapters 32 and 69), nothing says that the Egyptian god
+      is meant, and in chapter 44 some take Anubis for Kronos.
+  - topic: worship
+    how: >-
+      No hit speaks of a cult of this god.
+  - topic: appearance
+    how: >-
+      No hit describes the god.
+  - topic: siblings
+    how: >-
+      No hit calls Rhea his sister.

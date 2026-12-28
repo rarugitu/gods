@@ -12,7 +12,7 @@ import {
   textSites,
 } from "./content.ts";
 import type {
-  ContentDoc,
+  ContentFile,
   ContentModel,
   LangMap,
   LocalText,
@@ -30,6 +30,7 @@ import {
   link,
   table,
 } from "./review-markdown.ts";
+import { questionsOf, quizTexts } from "./review-quiz.ts";
 import {
   GENERATED_NOTE,
   ICON,
@@ -104,7 +105,7 @@ function plainCell(
 
 function nameRows(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   base: string,
   lang: string,
   tally: Tally,
@@ -163,6 +164,33 @@ function nameRows(
         }
       }
       break;
+    case "quiz":
+      for (const { what, value, rich } of quizTexts(doc)) {
+        if (!rich) {
+          rows.push(row(what, value));
+          continue;
+        }
+        const [ours, theirs] = [value[base], value[lang]];
+        rows.push([
+          what,
+          ours === undefined
+            ? gap(languageName(model, base))
+            : sentence(context, doc, ours, base),
+          theirs === undefined
+            ? plainCell(model, value, lang, tally)
+            : sentence(context, doc, theirs, lang),
+        ]);
+        if (
+          ours !== undefined &&
+          theirs !== undefined &&
+          marksOf(ours, null).join("\n") !== marksOf(theirs, null).join("\n")
+        ) {
+          tally.notes.push(
+            `${ICON.warn} ${what}: links and marks differ between the two texts`,
+          );
+        }
+      }
+      break;
     case "image":
       break;
   }
@@ -172,7 +200,7 @@ function nameRows(
 /** The labels a page takes from the data files: shared by all pages, not part of its approval. */
 function dataLabelRows(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   base: string,
   lang: string,
 ): string[][] {
@@ -279,7 +307,7 @@ function sentenceRow(
  */
 function otherNoteLines(
   views: readonly StatementView[],
-  item: ContentDoc,
+  item: ContentFile,
   base: string,
   lang: string,
   tally: Tally,
@@ -297,6 +325,15 @@ function otherNoteLines(
         tally.notes.push(`${here}: ${flagWords(flag)}`);
       }
     });
+  }
+  if (item.fileType === "quiz") {
+    for (const question of questionsOf(item)) {
+      for (const flag of flagsFor(question.item.flags, lang, base)) {
+        const note = `Question ${code(question.ref)}: ${flagWords(flag)}`;
+        lines.push(`- ${note}`);
+        if (flag.status === "open") tally.notes.push(note);
+      }
+    }
   }
   // The record of an image prints its notes in the section of the image.
   if (item.fileType !== "image") {
@@ -447,7 +484,7 @@ function shownQuoteLines(
  */
 export function renderLanguageSheet(
   context: ReviewContext,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
   commandRoot: string,
 ): string {
@@ -458,7 +495,7 @@ export function renderLanguageSheet(
   const baseName = languageName(model, base);
   const entries = carriedEntries(context, doc);
   const image = imageOf(model, doc);
-  const docs: ContentDoc[] = [doc, ...entries];
+  const docs: ContentFile[] = [doc, ...entries];
   if (image !== undefined && image !== doc) docs.push(image);
   const tally: Tally = { gaps: 0, notes: [] };
   const header = ["", escapeMarkdown(baseName), escapeMarkdown(name)];
@@ -472,12 +509,15 @@ export function renderLanguageSheet(
   };
   const allViews: StatementView[] = [];
   /** The names, labels and sentences of one file, side by side. */
-  const textsOf = (item: ContentDoc, isMain: boolean): void => {
+  const textsOf = (item: ContentFile, isMain: boolean): void => {
     const views = statementViews(context, item, base);
     allViews.push(...views);
     const names = nameRows(context, item, base, lang, tally);
     if (isMain && item.fileType !== "image") {
-      open("sec-names", "Names and titles");
+      open(
+        "sec-names",
+        item.fileType === "quiz" ? "Questions" : "Names and titles",
+      );
     }
     if (names.length > 0) body.push(...table(header, names), "");
     if (item.fileType === "god-page" || item.fileType === "glossary") {

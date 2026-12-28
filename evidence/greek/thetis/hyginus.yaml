@@ -1,0 +1,170 @@
+god: greek/thetis
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/thetis --source hyginus
+      --content text: 9 hits, all read in context
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+  - how: >-
+      The list of the fifty daughters of Nereus and Doris in the
+      genealogies (scan page 72) does not print Thetis
+coverage: full
+unread: ""
+
+passages:
+  - id: f54a
+    work: fabulae
+    passage: "54 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth, parents]
+    story: zeus-and-thetis
+    says: >-
+      It was fated for the Nereid Thetis that her son would be
+      stronger than his father. Only Prometheus knew it. When Jupiter
+      wished to lie with her, Prometheus, for the promise of his
+      freedom, warned him not to, lest a stronger son be born and cast
+      him from his kingship.
+    quotes:
+      - text: "Thetidi Nereidi fatum fuit, qui ex ea natus esset fortiorem fore quam patrem"
+        page: 121
+      - text: "ne cum Thetide concumberet, ne sì fortior nasceretur lovem de regno deiiceret"
+        page: 121
+    names: [Thetidi, Nereidi, Prometheum, Iovis, Iovem, Thetide]
+    note: >-
+      Her father is given only by the word Nereid here; "Thetis
+      Nereis" also in fable 96.
+
+  - id: f54b
+    work: fabulae
+    passage: "54 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth, consorts]
+    story: zeus-and-thetis
+    says: >-
+      So Thetis was given in marriage to Peleus, son of Aeacus.
+    quotes:
+      - text: "datur Thetis in coniugium Peleo Aeaci filio"
+        page: 121
+    names: [Thetis, Peleo, Aeaci]
+    note: >-
+      Who gives her is not said. No struggle and no change of shape
+      are told.
+
+  - id: f92
+    work: fabulae
+    passage: "92 p. 87"
+    volume: hyginus
+    pages: [149]
+    topics: [myth, consorts]
+    story: judgement-of-paris
+    says: >-
+      When Thetis married Peleus, Jupiter is said to have called all
+      the gods to the feast except Eris, that is Discord. She came
+      later, was not let in, and threw an apple from the door into the
+      middle: the most beautiful should pick it up. Juno, Venus and
+      Minerva began to claim it.
+    quotes:
+      - text: "lovis, cum Thetis Peleo nuberet, ad epulum dicitur omnes deos convocasse excepta Eride id est Discordia"
+        page: 149
+    names: [Iovis, Thetis, Peleo, Eride, Iuno, Venus, Minerva]
+    note: ""
+
+  - id: f96
+    work: fabulae
+    passage: "96 p. 89"
+    volume: hyginus
+    pages: [151]
+    topics: [myth, children]
+    story: achilles-on-scyros
+    says: >-
+      Thetis knew that her son Achilles, whom she had from Peleus,
+      would die if he went to conquer Troy. She entrusted him to King
+      Lycomedes on the island of Scyros, who kept him among his maiden
+      daughters in women's dress and under another name. Ulysses found
+      him out by laying weapons among women's gifts and having the
+      trumpet sounded.
+    quotes:
+      - text: "si ad Troiam expugnandam isset, perìturum commendavit eum in insulam"
+        page: 151
+      - text: "habitu f[o]emineo servabat nomine mutato"
+        page: 151
+    names: [Thetis, Nereis, Achillem, Peleo, Lycomedem, Ulysses]
+    note: >-
+      "Thetis Nereis cum sciret Achillem filium suum" goes before the
+      first quote (stored "N^reis"). The girls called him Pyrrha for
+      his fair hair.
+
+  - id: f106
+    work: fabulae
+    passage: "106 p. 97"
+    volume: hyginus
+    pages: [159]
+    topics: [myth, children]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      When Achilles went out unarmed against Hector, his mother Thetis
+      obtained arms for him from Vulcan, and the Nereids brought them
+      over the sea. With these he killed Hector.
+    quotes:
+      - text: "Thetis mater a Vulcano arma ei impetravit, quae Nereides per mare attulerunt"
+        page: 159
+    names: [Achilles, Hectorem, Thetis, Vulcano, Nereides]
+    note: ""
+
+  - id: f270
+    work: fabulae
+    passage: "270 p. 145"
+    volume: hyginus
+    pages: [207]
+    topics: [children]
+    says: >-
+      In the list of the most beautiful men stands Achilles, son of
+      Peleus and Thetis.
+    quotes:
+      - text: "Achilles Pelei et Tbetidis filius"
+        page: 207
+    names: [Achilles, Pelei, Thetidis]
+    note: >-
+      Stored "Tbetidis" is Thetidis.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name; she is called "Nereid" and "daughter
+      of Nereus".
+  - topic: domains
+    how: >-
+      No hit.
+  - topic: symbols
+    how: >-
+      No hit.
+  - topic: siblings
+    how: >-
+      No hit names a sister; the Nereids carry the arms in fable 106.
+  - topic: birth
+    how: >-
+      No hit.
+  - topic: worship
+    how: >-
+      No hit.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

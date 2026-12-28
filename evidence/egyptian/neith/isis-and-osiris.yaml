@@ -1,0 +1,95 @@
+god: egyptian/neith
+source: isis-and-osiris
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/neith --source
+      isis-and-osiris: 13 hits, 5 of them in the notes, all read in
+      context
+  - how: >-
+      The passages were found by the Greek names (Athena); which
+      Egyptian god is meant is said by another listed book, named in the
+      notes
+  - how: >-
+      Only the chapters of Plutarch at the hits were read, not the whole
+      treatise again. Mead's notes and comments are not harvested
+  - how: >-
+      The stored text prints 'Ehea' for 'Rhea'
+coverage: full
+unread: ""
+
+passages:
+  - id: ch9
+    passage: "9"
+    volume: thrice-greatest-hermes-1
+    pages: [295]
+    topics: [names, domains, worship]
+    says: >-
+      The seated statue of Athena at Sais bore the inscription: 'I am
+      all that has been and is and shall be, and no mortal has ever
+      revealed my robe.' The Egyptians take her to be Isis.
+    quotes:
+      - text: "the seat 2 of Athena (that is Isis, as they think) at Sai's used to have the following inscription"
+        page: 295
+      - text: "I am all that has been and is and shall be, and no mortal has ever re-vealed 3 my robe"
+        page: 295
+    names: [Athena, Isis]
+    note: >-
+      Athena of Sais is Net, that is Neith: Budge, legends-of-the-gods
+      p. 211, note 1. The digits are the numbers of Mead's notes; 'seat'
+      is the seated statue, by his note 2.
+
+  - id: ch32
+    passage: "32"
+    volume: thrice-greatest-hermes-1
+    pages: [330]
+    topics: [worship]
+    says: >-
+      In the entrance of the temple of Athena at Sais a babe, an old
+      man, a hawk, a fish and a hippopotamus were carved. It meant: O
+      you who are being born and are dying, God hates shamelessness.
+    quotes:
+      - text: "in the entrance of the temple of Athena, there used to be chiselled up"
+        page: 330
+      - text: "are being born and are dying, God hates shamelessness"
+        page: 330
+    names: [Athena]
+    note: >-
+      Athena of Sais is Net, that is Neith: Budge, legends-of-the-gods
+      p. 211, note 1.
+
+  - id: ch62
+    passage: "62"
+    volume: thrice-greatest-hermes-1
+    pages: [365]
+    topics: [names, other]
+    says: >-
+      The Egyptians often call Isis by the name of Athena, which means
+      something like 'I have come from myself'.
+    quotes:
+      - text: "they often call Isis by the name of Athena, which expresses some such meaning as"
+        page: 365
+      - text: "come from myself"
+        page: 365
+    names: [Isis, Athena]
+    note: >-
+      Said of Isis, not of the goddess of Sais; that the two are one is
+      said in chapter 9. The stored text breaks the sentence with the
+      quotation mark. Athena of Sais is Net, that is Neith: Budge,
+      legends-of-the-gods p. 211, note 1.
+
+silent:
+  - topic: parents
+    how: >-
+      No hit names her parents.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: festivals
+    how: >-
+      No hit names a feast of the goddess.
+  - topic: appearance
+    how: >-
+      The robe of the inscription (chapter 9) is all that is said of her
+      look.

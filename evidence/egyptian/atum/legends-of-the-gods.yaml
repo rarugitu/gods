@@ -1,0 +1,193 @@
+god: egyptian/atum
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/atum --source
+      legends-of-the-gods --content text: 11 hits; Nefer-Tem (p. 175)
+      and the man Mer-Tem (p. 169) are others, all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (c1, c2).
+coverage: full
+unread: ""
+
+passages:
+  - id: r1
+    passage: "p. 47"
+    volume: legends-of-the-gods
+    pages: [173]
+    topics: [other]
+    says: >-
+      Ra, bitten by the serpent, tells the gods that he has been invoked
+      by Temu and Heru-Hekennu.
+    quotes:
+      - text: "have been invoked (or, proclaimed?) by Temu and “Heru-Hekennu"
+        page: 173
+    names: [Temu, Heru-Hekennu]
+    note: >-
+      The speaker is Ra; here Temu is a god beside him, on p. 53 a form
+      of Ra.
+
+  - id: r2
+    passage: "p. 53"
+    volume: legends-of-the-gods
+    pages: [179]
+    topics: [names, domains]
+    says: >-
+      Ra says that he is Khepera in the morning, Ra at noon and Temu in
+      the evening.
+    quotes:
+      - text: "I am Khepera in the morning, and Ra “at the time of his culmination (i.e., noon), and Temu “in the evening"
+        page: 179
+    names: [Khepera, Ra, Temu]
+
+  - id: r3
+    passage: "p. 55"
+    volume: legends-of-the-gods
+    pages: [181]
+    topics: [worship]
+    says: >-
+      The spell of Isis against poison is to be said over an image of
+      Temu and images of Heru-Hekennu, Isis and Horus.
+    quotes:
+      - text: "The above words shall be said over an image of Temu and an image of Heru-Hekennu"
+        page: 181
+    names: [Temu, Heru-Hekennu, Isis, Horus]
+
+  - id: k1
+    passage: "p. 107"
+    volume: legends-of-the-gods
+    pages: [233]
+    topics: [domains]
+    says: >-
+      A title of the King of Egypt says that his risings are established
+      in sovereignty like Tem.
+    quotes:
+      - text: "risings stablished in sovereignty like Tem"
+        page: 233
+    names: [Tem]
+    note: >-
+      From the titles of the king at the head of the legend of the
+      Princess of Bekhten.
+
+  - id: h1
+    passage: "p. 147"
+    volume: legends-of-the-gods
+    pages: [273]
+    topics: [domains]
+    says: >-
+      In a spell for a stung cat her mouth is the mouth of Tem, the lord
+      of life, the uniter of creation, who shall deliver her from every
+      poison.
+    quotes:
+      - text: "thy mouth is the mouth of “Tem, the Lord of life, the uniter (?) of creation"
+        page: 273
+    names: [Tem]
+    note: >-
+      The translator marks 'uniter' with a question mark.
+
+  - id: h2
+    passage: "p. 183"
+    volume: legends-of-the-gods
+    pages: [309]
+    topics: [names, domains]
+    says: >-
+      The word of power of Tem, the father of the gods, who is in
+      heaven, makes to live.
+    quotes:
+      - text: "The word of power of Tem, the Father “of the gods, 186 who is in heaven, maketh to live"
+        page: 309
+    names: [Tem]
+    note: >-
+      A woman comforts Isis, whose child is poisoned. 186 is a line
+      number of the Egyptian text.
+
+  - id: h3
+    passage: "p. 193–195"
+    volume: legends-of-the-gods
+    pages: [319, 321]
+    topics: [myth]
+    story: death-of-horus
+    says: >-
+      Thoth says that Tem and the Company of the gods have commanded him
+      to heal Horus for his mother Isis.
+    quotes:
+      - text: "Tem and the Company of the gods have commanded"
+        page: 319
+    names: [Thoth, Ra, Tem]
+
+  - id: c1
+    passage: "p. 3"
+    volume: legends-of-the-gods
+    pages: [129]
+    topics: [myth]
+    story: creation
+    says: >-
+      The Book of Knowing the Evolutions of Ra gives the words of the god
+      Neb-er-tcher. He came into being in the form of Khepera and was alone,
+      for he had not yet sent forth from himself Shu and Tefnut.
+    quotes:
+      - text: "words which the god Neb-er-tcher spake"
+        page: 129
+      - text: "myself the god Shu, and I had not spit out from"
+        page: 129
+      - text: "myself the goddess Tefnut"
+        page: 129
+    names: ["Neb-er-tcher", "Khepera", "Shu", "Tefnut", "Ra"]
+    note: >-
+      Neb-er-tcher speaks; Tem is not named.
+
+  - id: c2
+    passage: "p. 5"
+    volume: legends-of-the-gods
+    pages: [131]
+    topics: [myth]
+    story: creation
+    says: >-
+      The god, still alone, brings forth from himself the gods Shu and Tefnut.
+      From being one god he becomes three.
+    quotes:
+      - text: "I sent forth from myself"
+        page: 131
+      - text: "issue in the form of the gods Shu and Tefnut"
+        page: 131
+    names: ["Shu", "Tefnut", "Nu"]
+    note: >-
+      Neb-er-tcher speaks (p. 3, c1); Tem is not named.
+
+silent:
+  - topic: birth
+    how: >-
+      The translation of the creation gives the deeds told of the
+      self-made god to Neb-er-tcher in the form of Khepera (p. 3), not
+      to Tem.
+  - topic: children
+    how: >-
+      He is 'the Father of the gods' (p. 183); no child is named.
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: appearance
+    how: >-
+      An image is named (p. 55) but not described.
+  - topic: festivals
+    how: >-
+      No hit names a day or a feast of the god.

@@ -1,0 +1,781 @@
+# Carmentis. English draft, 2026-12-28. The Polish name is Karmenta (Karmenty).
+id: carmentis
+pantheon: roman
+type: god
+name:
+  en: Carmentis
+  pl: "Karmenta"
+original:
+  text: Carmentis
+  lang: la
+otherNames:
+  - text: Carmenta
+    lang: la
+    cites:
+      - source: livy
+        work: history
+        passage: 1.7.8
+        volume: livy-1
+        pages: [69]
+        quotes:
+          - text: "the divinity which men attributed to his mother Carmenta"
+  - text: Nicostrata
+    lang: la
+    cites:
+      - source: smith
+        passage: Evander
+        volume: smith-2
+        pages: [73]
+        quotes:
+          - text: "who is called Themis or Nicostrata, and in Roman tra- ditions Carmenta or Tiburtis"
+domains:
+  - domain: prophecy
+    cites:
+      - source: aeneid
+        passage: 8.339–341
+        volume: aeneid-2
+        pages: [95]
+        quotes:
+          - text: "the Nymph Car- mentis, soothtelling prophetess, who first foretold the greatness of Aeneas’ sons"
+      - source: livy
+        work: history
+        passage: 1.7.8
+        volume: livy-1
+        pages: [69]
+        quotes:
+          - text: "his mother Carmenta, whom those tribes had admired as a prophetess before the Sibyl's coming into Italy"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7baec67e74371f3d
+  - domain: childbirth
+    cites:
+      - source: fasti
+        passage: 1.619–628
+        volume: fasti-1
+        pages: [79]
+        quotes:
+          - text: "which I ween were also called after Evander’s parent (Carmentis)"
+          - text: "two festivals be held alike in honour of the Tegean mother to promote the birth of boys"
+          - text: "and girls"
+      - source: smith
+        passage: Antevorta
+        volume: smith-1
+        pages: [201]
+        quotes:
+          - text: "they were only two attributes of the one goddess Carmenta"
+          - text: "they were invoked by pregnant women, to avert the dangers of child-birth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a9edfbdfb001d75d
+    flags:
+      - note: "Is childbirth a domain of Carmentis herself? Ovid says that her two festivals are to promote the birth of boys and girls; Smith gives the help for pregnant women to Antevorta and Postvorta, whom he takes for two attributes of hers. Recommended: yes, on the word of Ovid."
+        by: drafter
+        date: 2026-12-28
+        status: resolved
+        answer: "By the recommendation of the note (standing rule of the owner, 2026-12-24)."
+  - domain: healing
+    cites:
+      - source: smith
+        passage: Camenae
+        volume: smith-1
+        pages: [607]
+        quotes:
+          - text: "The third was Carmenta or Carmentis, a prophetic and healing divinity"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bf4f1a444da9fbf6
+relatives:
+  - id: parent-ladon
+    kind: parent
+    name:
+      en: Ladon
+      pl: "Ladon"
+    ref: ladon
+    cites:
+      - source: smith
+        passage: Evander
+        volume: smith-2
+        pages: [73]
+        quotes:
+          - text: "an Arcadian nymph, a daughter of Ladon, who is called Themis or Nicostrata, and in Roman tra- ditions Carmenta or Tiburtis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dee095f0eda79460
+  - id: consort-mercury
+    kind: consort
+    name:
+      en: Mercury
+      pl: "Merkury"
+    ref: mercury
+    oneSided: The page of Mercury was approved before this page was written.
+    cites:
+      - source: aeneid
+        passage: 8.138–139
+        volume: aeneid-2
+        pages: [83]
+        quotes:
+          - text: "Your sire is Mercury, whom fair Maia conceived and bore on Cyllene’s cold peak"
+      - source: aeneid
+        passage: "8.313"
+        volume: aeneid-2
+        pages: [93]
+        quotes:
+          - text: "Then King Evander, founder of Rome’s citadel"
+      - source: aeneid
+        passage: 8.333–336
+        volume: aeneid-2
+        pages: [95]
+        quotes:
+          - text: "the dread warnings of my mother, the nymph Car- mentis"
+      - source: smith
+        passage: Camenae
+        volume: smith-1
+        pages: [607]
+        quotes:
+          - text: "The third was Carmenta or Carmentis"
+          - text: "she was the mother of Evander, the Arcadian, by Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d04708a5f0e5b1a6
+  - id: child-evander
+    kind: child
+    name:
+      en: Evander
+      pl: "Ewander"
+    ref: glossary:evander
+    otherParent: consort-mercury
+    oneSided: The page of Mercury was approved before this page was written.
+    cites:
+      - source: aeneid
+        passage: 8.333–336
+        volume: aeneid-2
+        pages: [95]
+        quotes:
+          - text: "the dread warnings of my mother, the nymph Car- mentis"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 455
+        volume: metamorphoses-2
+        pages: [465]
+        quotes:
+          - text: "Euander, son of Carmentis"
+      - source: smith
+        passage: Camenae
+        volume: smith-1
+        pages: [607]
+        quotes:
+          - text: "she was the mother of Evander, the Arcadian, by Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4600b808b0898d8e
+image: carmentis-woodcut-seville
+summary:
+  - id: s1
+    text:
+      en: Carmentis is a nymph and prophetess who becomes a goddess of the Romans.
+      pl: "Karmenta jest nimfą i wieszczką, która staje się boginią Rzymian."
+    cites:
+      - source: aeneid
+        passage: 8.337–341
+        volume: aeneid-2
+        pages: [95]
+        quotes:
+          - text: "the altar and the Carmental Gate, as the Romans call it, tribute of old to the Nymph Car- mentis, soothtelling prophetess"
+      - source: fasti
+        passage: 1.471–474
+        volume: fasti-1
+        pages: [69]
+        quotes:
+          - text: "In that land Evander was"
+          - text: "the nobler for the blood of his sacred mother (Carmentis)"
+      - source: fasti
+        passage: 1.583–586
+        volume: fasti-1
+        pages: [77]
+        quotes:
+          - text: "Nor did Evander’s mother hide the truth"
+          - text: "But the happy prophetess, even as she lived in highest favour with the gods, so now"
+          - text: "herself a goddess hath she this day in Janus’ month all to herself"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:693b35f02dd0caf7
+  - id: s2
+    text:
+      en: With her son [[glossary:evander|Evander]] she leaves Arcadia for the place where Rome will stand.
+      pl: "Razem z synem [[glossary:evander|Ewandrem]] opuszcza Arkadię i udaje się tam, gdzie stanie Rzym."
+    cites:
+      - source: fasti
+        passage: 1.471–478
+        volume: fasti-1
+        pages: [69, 71]
+        quotes:
+          - text: "In that land Evander was"
+            page: 69
+          - text: "the nobler for the blood of his sacred mother (Carmentis)"
+            page: 69
+          - text: "Too true, indeed, the mother proved when, banished with her, the youth forsook Arcadia"
+            page: 71
+      - source: fasti
+        passage: 5.91–96
+        volume: fasti-1
+        pages: [293]
+        quotes:
+          - text: "An exile from Arcadia, Evander came to the Latin fields"
+          - text: "On the spot where now stands Rome"
+          - text: "When they had come hither, ‘ Halt ye,’ said his prophetic mother"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:278a085d222dab64
+  - id: s3
+    text:
+      en: Ovid says that she takes her name from song, in Latin {{la|carmen}}.
+      pl: "Owidiusz mówi, że jej imię pochodzi od pieśni, po łacinie {{la|carmen}}."
+    cites:
+      - source: fasti
+        passage: 1.467–468
+        volume: fasti-1
+        pages: [69]
+        quotes:
+          - text: "O thou (Carmentis), who dost take thy name from song (carmen)"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:31c8cc20705f8b80
+myths:
+  - id: journey
+    title:
+      en: The journey from Arcadia
+      pl: "Podróż z Arkadii"
+    claims:
+      - id: journey-1
+        text:
+          en: In Ovid's *Fasti*, Carmentis foretells troubles for her son [[glossary:evander|Evander]] and for herself.
+          pl: "W *Fasti* Owidiusza Karmenta przepowiada nieszczęścia swojemu synowi [[glossary:evander|Ewandrowi]] i sobie samej."
+        cites:
+          - source: fasti
+            passage: 1.471–476
+            volume: fasti-1
+            pages: [69]
+            quotes:
+              - text: "In that land Evander was"
+              - text: "the nobler for the blood of his sacred mother (Carmentis)"
+              - text: "She had foretold that troubles were at hand for her son and for herself"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:30caedad1d131fd6
+      - id: journey-2
+        text:
+          en: They come true when Evander is banished and leaves Arcadia with her.
+          pl: "Przepowiednia się spełnia, gdy Ewander zostaje wygnany i razem z matką opuszcza Arkadię."
+        cites:
+          - source: fasti
+            passage: 1.471–478
+            volume: fasti-1
+            pages: [69, 71]
+            quotes:
+              - text: "In that land Evander was"
+                page: 69
+              - text: "Too true, indeed, the mother proved when, banished with her, the youth forsook Arcadia"
+                page: 71
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:280631610823f58b
+      - id: journey-3
+        text:
+          en: She tells her weeping son that an offended god, and no fault of his own, has driven him out.
+          pl: "Płaczącemu synowi Karmenta mówi, że wygnał go obrażony bóg, a nie jego własna wina."
+        cites:
+          - source: fasti
+            passage: 1.479–482
+            volume: fasti-1
+            pages: [71]
+            quotes:
+              - text: "He wept, but she, his mother, said"
+              - text: "no fault of thine has banished thee, the deed is God’s; an offended god has driven thee from the city"
+          - source: fasti
+            passage: 1.493–494
+            volume: fasti-1
+            pages: [71]
+            quotes:
+              - text: "Every land is to the brave his country, as to the fish the sea, as to the bird what- ever place stands open in the void world."
+                shown:
+                  en:
+                    text: Every land is to the brave his country, as to the fish the sea, as to the bird whatever place stands open in the void world.
+                  pl:
+                    text: Dla dzielnego każdy kraj jest ojczyzną, jak dla ryby morze, jak dla ptaka każde miejsce, które stoi otworem w pustym świecie.
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:17a35c59365ba875
+      - id: journey-4
+        text:
+          en: At her bidding he steers his ship into a river, and she sees scattered huts.
+          pl: "Na jej polecenie Ewander wprowadza statek na rzekę, a Karmenta dostrzega rozproszone chaty."
+        cites:
+          - source: fasti
+            passage: 1.499–502
+            volume: fasti-1
+            pages: [71]
+            quotes:
+              - text: "And now at sage Carmentis’ bidding he had steered his bark into a river"
+              - text: "she also spied the huts dotted about these solitudes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:13e42aab4c4fe789
+      - id: journey-5
+        text:
+          en: She greets the land and foretells that all the earth will take its laws from this spot.
+          pl: "Pozdrawia ten kraj i przepowiada, że z tego miejsca cała ziemia będzie czerpać prawa."
+        cites:
+          - source: fasti
+            passage: 1.501–516
+            volume: fasti-1
+            pages: [71, 73]
+            quotes:
+              - text: "Carmentis spied the river bank"
+                page: 71
+              - text: "leaping in her haste to land. “ All hail!” she cried"
+                page: 71
+              - text: "from this spot of earth shall all the earth take law"
+                page: 73
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:09ea942a5371ffea
+      - id: journey-6
+        text:
+          en: In a later book of the poem, the [[greek/muses|Muse]] Calliope says that Rome now stands there.
+          pl: "W jednej z dalszych ksiąg poematu [[greek/muses|Muza]] Kalliope mówi, że teraz stoi tam Rzym."
+        cites:
+          - source: fasti
+            passage: 5.91–96
+            volume: fasti-1
+            pages: [293]
+            quotes:
+              - text: "On the spot where now stands Rome, the capital of the world"
+              - text: "When they had come hither, ‘ Halt ye,’ said his prophetic mother"
+          - source: fasti
+            passage: 5.107–109
+            volume: fasti-1
+            pages: [293]
+            quotes:
+              - text: "Calliopea ended in her turn"
+              - text: "May the favour of all the Muses alike attend me"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:accf2c24dfc3c6f8
+      - id: journey-7
+        text:
+          en: In Virgil's *Aeneid*, Evander says that his mother's warnings and the word of [[apollo|Apollo]] drove him to that land.
+          pl: "W *Eneidzie* Wergiliusza Ewander mówi, że do tej krainy przygnały go przestrogi matki i słowo [[apollo|Apollina]]."
+        cites:
+          - source: aeneid
+            passage: "8.313"
+            volume: aeneid-2
+            pages: [93]
+            quotes:
+              - text: "Then King Evander, founder of Rome’s citadel"
+          - source: aeneid
+            passage: 8.333–336
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "almighty Fortune and inevitable Fate planted on this soil"
+              - text: "the dread warnings of my mother, the nymph Car- mentis, and Apollo’s divine warrant, drove me hither"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:23c1ed3d75b472c7
+      - id: journey-8
+        text:
+          en: Smith's *Dictionary* reports from Hyginus that she turned the 15 Greek letters which Evander had brought to Italy into Roman ones.
+          pl: "*Słownik* Smitha podaje za Hyginusem, że 15 greckich liter, które Ewander przywiózł do Italii, Karmenta zamieniła na rzymskie."
+        cites:
+          - source: smith
+            passage: Camenae
+            volume: smith-1
+            pages: [607]
+            quotes:
+              - text: "she changed the fifteen characters of the Greek alphabet, which Evander introduced into Latium, into Roman ones"
+          - source: hyginus
+            work: fabulae
+            passage: 277 p. 153
+            volume: hyginus
+            pages: [215]
+            quotes:
+              - text: "Euandrus profugus ex Arcadia in Italiani"
+              - text: "quas mater eius Gannenta in latinas commutavit num. XV"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5d891bc039d67393
+  - id: hercules
+    title:
+      en: The prophecy about Hercules
+      pl: "Przepowiednia o Herkulesie"
+    claims:
+      - id: hercules-1
+        text:
+          en: "In Livy's *History of Rome*, Evander greets Hercules, a son of [[jupiter|Jupiter]], with a prophecy of his mother's: Hercules will join the gods."
+          pl: "W *Dziejach Rzymu* Liwiusza Ewander wita Herkulesa, syna [[jupiter|Jowisza]], przepowiednią swojej matki: Herkules dołączy do bogów."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.7.8–10
+            volume: livy-1
+            pages: [69]
+            quotes:
+              - text: "his mother Carmenta"
+              - text: "Now this Evander"
+              - text: "Hail, Hercules, son of Jupiter !"
+              - text: "my mother, truthful interpreter of Heaven, foretold to me that you should be added to the number of the gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7b828ce4a6c00280
+      - id: hercules-2
+        text:
+          en: She also foretells an altar for him there, which the most powerful nation on earth will call the Greatest Altar.
+          pl: "Karmenta przepowiada też, że Herkules będzie tam miał ołtarz, który najpotężniejszy naród na ziemi nazwie Największym Ołtarzem."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.7.10
+            volume: livy-1
+            pages: [69]
+            quotes:
+              - text: "Hail, Hercules, son of Jupiter !"
+              - text: "that an altar should be dedicated to you here which the nation one day to be the most powerful on earth should call the Greatest Altar"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2078e8481369eff4
+      - id: hercules-3
+        text:
+          en: Hercules accepts the omen and declares that he will set up the altar.
+          pl: "Herkules przyjmuje tę wróżbę i oświadcza, że wzniesie ołtarz."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.7.11
+            volume: livy-1
+            pages: [69]
+            quotes:
+              - text: "Hercules gave him his hand, and declared that he accepted the omen, and would fulfil the prophecy by establishing and dedicating an altar"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f35b9d42ec2f6d2f
+        flags:
+          - note: "Two versions are blended. In Livy, whom the block names, Hercules accepts the omen and declares that he will fulfil the prophecy by establishing an altar; in the Fasti he sets it up without any omen, and only then does Evander's mother speak of his future. Recommended: follow Livy alone, and cite only Livy 1.7.11: Hercules accepts the omen and declares that he will set up the altar."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence follows Livy alone and cites only Livy 1.7.11, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: ino
+    title:
+      en: A new name for Ino
+      pl: "Nowe imię Ino"
+    claims:
+      - id: ino-1
+        text:
+          en: In the *Fasti*, Ino, a daughter of [[glossary:cadmus|Cadmus]], comes as a guest to the house of Carmentis.
+          pl: "W *Fasti* Ino, córka [[glossary:cadmus|Kadmosa]], przybywa w gościnę do domu Karmenty."
+        cites:
+          - source: fasti
+            passage: 6.527–530
+            volume: fasti-1
+            pages: [373]
+            quotes:
+              - text: "Ino, was on many lips. It is said that as a guest thou didst enter the home of loyal Carmentis"
+          - source: fasti
+            passage: 6.551–554
+            volume: fasti-1
+            pages: [375]
+            quotes:
+              - text: "One of thy handmaids, daughter of Cadmus, used often to submit"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e4ba87ca33cf12be
+      - id: ino-2
+        text:
+          en: When Ino asks about her fate, heavenly powers fill Carmentis, and she suddenly looks holier and taller.
+          pl: "Gdy Ino pyta o swój los, Karmentę wypełniają niebiańskie moce i nagle wieszczka wydaje się świętsza i wyższa."
+        cites:
+          - source: fasti
+            passage: 6.535–540
+            volume: fasti-1
+            pages: [373, 375]
+            quotes:
+              - text: "Ino, ‘‘ reveal to me, O prophetess, my future fate"
+                page: 373
+              - text: "the prophetess assumed her heavenly powers"
+                page: 375
+              - text: "so holier, so taller far was she than she had been but now"
+                page: 375
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ecd92914410d3c67
+      - id: ino-3
+        text:
+          en: She foretells that Ino will be a goddess of the sea and be called Matuta by the people of that land.
+          pl: "Karmenta przepowiada, że Ino będzie boginią morza, a lud tej krainy będzie ją nazywał Matutą."
+        cites:
+          - source: fasti
+            passage: 6.541–545
+            volume: fasti-1
+            pages: [375]
+            quotes:
+              - text: "Ino, thy labours are over"
+              - text: "Thou shalt be a divinity of the sea"
+              - text: "called Leucothea by the Greeks and Matuta by our people"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:883dc45be4f65c35
+      - id: ino-4
+        text:
+          en: Ino's son will have power over all harbours, under the name of Portunus.
+          pl: "Pod imieniem Portunus syn Ino będzie miał władzę nad wszystkimi portami."
+        cites:
+          - source: fasti
+            passage: 6.541–547
+            volume: fasti-1
+            pages: [375]
+            quotes:
+              - text: "Ino, thy labours are over"
+              - text: "thy son will have all authority over harbours ; he whom we name Portunus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:260a5cfad8832171
+      - id: ino-5
+        text:
+          en: Their troubles end, and both become gods.
+          pl: "Ich nieszczęścia się kończą i oboje zostają bogami."
+        cites:
+          - source: fasti
+            passage: 6.549–550
+            volume: fasti-1
+            pages: [375]
+            quotes:
+              - text: "Ino bowed assent, she gave her promise. Their troubles ceased: they changed their names: he is a god and she"
+              - text: "goddess"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5aa49db58fd3b315
+variants:
+  - id: v-flight
+    of: journey-2
+    title:
+      en: Another account of the flight
+      pl: "Inna opowieść o ucieczce"
+    claims:
+      - id: v-flight-1
+        text:
+          en: In traditions reported by Smith's *Dictionary*, she tries to persuade her son to kill his father [[mercury|Mercury]], and then flees to Italy with her son.
+          pl: "W tradycjach, które podaje *Słownik* Smitha, Karmenta próbuje nakłonić syna, by zabił swojego ojca [[mercury|Merkurego]], a potem ucieka z synem do Italii."
+        cites:
+          - source: smith
+            passage: Camenae
+            volume: smith-1
+            pages: [607]
+            quotes:
+              - text: "she was the mother of Evander, the Arcadian, by Hermes, and after having endeavoured to persuade her son to kill Hermes, she fled with him to Italy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ccead66bb85d865e
+        flags:
+          - note: "The title of the variant, “Another reason for the flight”, says more than its sentences: Smith says only that she fled after having tried to persuade her son, not that this was the reason. Recommended: the title “Another account of the flight”, with “of: journey-2”, the sentence in which Evander is banished and she leaves with him."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The title is “Another account of the flight”, and the variant stands to journey-2, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: v-flight-2
+        text:
+          en: According to Smith, her son puts her to death at the age of 110, and she then receives divine honours.
+          pl: "Według Smitha syn zabija Karmentę, gdy ma ona 110 lat, a potem otacza się ją boską czcią."
+        cites:
+          - source: smith
+            passage: Camenae
+            volume: smith-1
+            pages: [607]
+            quotes:
+              - text: "She was put to death by her son at the age of 110 years, and then obtained divine honours"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2300fad572792311
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: In the *Aeneid*, Evander shows the hero [[glossary:aeneas|Aeneas]] an altar and the Carmental Gate, an old tribute to Carmentis.
+          pl: "W *Eneidzie* Ewander pokazuje herosowi [[glossary:aeneas|Eneaszowi]] ołtarz i Bramę Karmentalną, dawny hołd dla Karmenty."
+        cites:
+          - source: aeneid
+            passage: 8.308–313
+            volume: aeneid-2
+            pages: [93]
+            quotes:
+              - text: "kept Aeneas and his son at his side as companions"
+              - text: "Then King Evander, founder of Rome’s citadel"
+          - source: aeneid
+            passage: 8.337–340
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "Scarce had he finished, when, advancing, he points out the altar and the Carmental Gate, as the Romans call it, tribute of old to the Nymph Car- mentis"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:eff1e1f35fc37629
+      - id: worship-2
+        text:
+          en: Ovid writes that leather was not allowed in her shrine, so that skins of slaughtered animals would not defile her hearths.
+          pl: "Owidiusz pisze, że do jej sanktuarium nie wolno było wnosić niczego ze skóry, aby skóry zabitych zwierząt nie skalały jej ognisk."
+        cites:
+          - source: fasti
+            passage: 1.619–630
+            volume: fasti-1
+            pages: [79, 81]
+            quotes:
+              - text: "parent (Carmentis)"
+                page: 79
+              - text: "It is not lawful to bring leather into her shrine, lest her pure hearths should be defiled by skins of slaughtered"
+                page: 79
+              - text: "beasts"
+                page: 81
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a7ba25d44bd05e16
+      - id: worship-3
+        text:
+          en: The prayers to her also named Porrima and Postverta, whom Ovid calls either her sisters or companions of her exile.
+          pl: "W modlitwach do niej wymieniano także Porrimę i Postwertę, które Owidiusz nazywa albo jej siostrami, albo towarzyszkami jej wygnania."
+        cites:
+          - source: fasti
+            passage: 1.619–620
+            volume: fasti-1
+            pages: [79]
+            quotes:
+              - text: "parent (Carmentis)"
+          - source: fasti
+            passage: 1.631–634
+            volume: fasti-1
+            pages: [81]
+            quotes:
+              - text: "attend the prayers offered to her: you shall hear names you never knew before"
+              - text: "Porrima and Postverta are placated, whether they be thy sisters, Maenalian goddess, or companions of thine exile"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:01f4daa7df876f49
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: Her festival, the Carmentalia, was kept twice in January, the month of [[janus|Janus]].
+          pl: "Jej święto, Karmentalia, obchodzono dwa razy w styczniu, miesiącu [[janus|Janusa]]."
+        cites:
+          - source: fasti
+            passage: 1.583–586
+            volume: fasti-1
+            pages: [77]
+            quotes:
+              - text: "Nor did Evander’s mother hide the truth"
+              - text: "herself a goddess hath she this day in Janus’ month all to herself"
+          - source: fasti
+            passage: 1.617–620
+            volume: fasti-1
+            pages: [79]
+            quotes:
+              - text: "When the third sun shall look back on the past Ides, the sacred rites will be repeated in honour of the Parrhasian goddess"
+              - text: "parent (Carmentis)"
+          - source: smith
+            passage: Camenae
+            volume: smith-1
+            pages: [607]
+            quotes:
+              - text: "Respecting the festival celebrated in her honour, see Diet, of Ant. s. v. Carmentalia"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b09331563148aac9
+      - id: festivals-2
+        text:
+          en: Ovid writes that married women once lost the right to ride in carriages, and so refused to bear their husbands children.
+          pl: "Owidiusz pisze, że zamężne kobiety straciły kiedyś prawo do jazdy powozami i dlatego odmówiły rodzenia mężom dzieci."
+        cites:
+          - source: fasti
+            passage: 1.619–624
+            volume: fasti-1
+            pages: [79]
+            quotes:
+              - text: "For of old Ausonian matrons drove in carriages"
+              - text: "Afterwards the honour was taken from them, and every matron vowed not to propagate the line of her ungrateful spouse by giving birth to offspring"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:217af065c1324896
+        flags:
+          - note: "Ovid goes on to say that the women ended their pregnancies (1.623–624). Name it? Recommended: no; “refused to bear their husbands children” covers what they vowed and what they did, and the page stays fit for every reader."
+            by: drafter
+            date: 2026-12-28
+            status: resolved
+            answer: "By the recommendation of the note (standing rule of the owner, 2026-12-24)."
+      - id: festivals-3
+        text:
+          en: Ovid reports that the senate gave the right back and ordered two festivals for Carmentis, to promote the birth of boys and girls.
+          pl: "Owidiusz podaje, że senat przywrócił to prawo i nakazał obchodzić dwa święta ku czci Karmenty, które miały sprzyjać narodzinom chłopców i dziewczynek."
+        cites:
+          - source: fasti
+            passage: 1.619–628
+            volume: fasti-1
+            pages: [79]
+            quotes:
+              - text: "parent (Carmentis)"
+              - text: "They say the senate reprimanded the wives for their daring cruelty, but restored the right of which they had been mulcted"
+              - text: "they ordained that now two festivals be held alike in honour of the Tegean mother to promote the birth of boys"
+              - text: "and girls"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:31035597a866432c
+notKnown: [symbols]
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:ba986373707bb229bf5c7bb9b693a4a19bf05dff14bec114cc2e6e8997da6670
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:9b975e8c1d0c86ed8a54f91796394ed25f4bc00b1a70c977754758b2b015c77e
+    of: sha256:1b8a8e6aba39d4b8219d35d495cbc893d9ae08fdbb27060c6c4605da419b4d04
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:ba986373707bb229bf5c7bb9b693a4a19bf05dff14bec114cc2e6e8997da6670
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:9b975e8c1d0c86ed8a54f91796394ed25f4bc00b1a70c977754758b2b015c77e

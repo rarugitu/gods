@@ -1,0 +1,62 @@
+god: norse/norns
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/norns --source bulfinch --content text: 5 hits, all read in context"
+  - how: "The Norse chapters 38–40 were read whole (scan pages 448–477). Bulfinch retells the Prose Edda"
+coverage: full
+unread: ""
+
+passages:
+  - id: b38-438
+    passage: "38 p. 438"
+    volume: bulfinch
+    pages: [450]
+    topics: [names, domains, myth]
+    story: creation-of-the-world
+    says: >-
+      Three Norns take care of the root of the ash Ygdrasill that reaches into
+      Asgard. They are goddesses who deal out fate: Urdur, the past, Verdandi,
+      the present, and Skuld, the future.
+    quotes:
+      - text: "The root that extends into Asgard is carefully tended by the three Norns, goddesses, who are regarded as the dispensers of fate. They are Urdur, (the past,) Verdandi, (the present,) Skuld, (the future.)"
+        page: 450
+    names: ["Norns", "Urdur", "Verdandi", "Skuld", "Ygdrasill", "Asgard"]
+    note: >-
+      By the root is a spring from which it is watered; it is not called Urd's
+      well here.
+
+  - id: b38-439
+    passage: "38 p. 439"
+    volume: bulfinch
+    pages: [451]
+    topics: [domains, symbols]
+    says: >-
+      Odin invented the runes, and it is the business of the Norns to cut the
+      runes of fate on a metal shield.
+    quotes:
+      - text: "it is the business of the Noms to engrave the runes of fate upon a metal shield"
+        page: 451
+    names: ["Odin", "Norns"]
+    note: >-
+      The stored text misreads 'Norns' as 'Noms'. Look whether the Eddas have
+      the shield.
+
+silent:
+  - topic: parents
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: siblings
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: consorts
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: children
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: birth
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: worship
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: festivals
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: appearance
+    how: "Chapters 38–40 were read whole; it is not told."

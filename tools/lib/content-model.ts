@@ -15,13 +15,15 @@ import { TEMPLATE_FIELDS } from "./content-schema.ts";
 import type {
   Citable,
   Citation,
-  ContentDoc,
+  ContentFile,
   LangMap,
   LoadedGlossaryEntry,
   LoadedGodPage,
   LoadedImage,
   LoadedPeople,
   LoadedPlainPage,
+  Judged,
+  LoadedQuiz,
   PathSegment,
   Variant,
 } from "./content-schema.ts";
@@ -166,6 +168,8 @@ export interface ContentModel {
   images: Map<string, LoadedImage>;
   /** Plain pages by id. */
   plainPages: Map<string, LoadedPlainPage>;
+  /** Quizzes by id (content-quiz.ts). */
+  quizzes: Map<string, LoadedQuiz>;
   /** Per file key: the languages in which the file holds every text. */
   docLanguages: Map<string, string[]>;
   /** References to pages and entries that do not exist yet. Not problems. */
@@ -206,6 +210,8 @@ export class ContentError extends Error {
 export const GLOSSARY_SEGMENT = "glossary";
 /** The same of the page that lists the sources (tools/lib/sources-page.ts). */
 export const SOURCES_SEGMENT = "sources";
+/** The same of the page the quizzes start from; each has its page below it. */
+export const QUIZ_SEGMENT = "quiz";
 
 /**
  * Ids the layout uses in every page (src/layouts/Base.astro). A glossary
@@ -224,6 +230,7 @@ export const OWN_ADDRESSES: ReadonlyMap<string, string> = new Map([
   [SOURCES_SEGMENT, "the page of the sources"],
   [BROWSE_SEGMENT, "the list of all gods"],
   [SEARCH_SEGMENT, "the search"],
+  [QUIZ_SEGMENT, "the quizzes"],
 ]);
 
 export const DATA_DIR = "data";
@@ -231,6 +238,7 @@ export const GODS_DIR = "gods";
 export const GLOSSARY_DIR = "glossary";
 export const IMAGES_DIR = "images";
 export const PAGES_DIR = "pages";
+export const QUIZZES_DIR = "quizzes";
 export const YAML_EXTENSION = ".yaml";
 
 export const DATA_FILES = {
@@ -273,11 +281,11 @@ export function personOf(model: ContentModel, key: string): Person | undefined {
   return Object.hasOwn(people, key) ? people[key] : undefined;
 }
 
-/** Finds a content file by key: `<pantheon>/<id>`, `glossary:<id>`, `image:<id>`, `page:<id>`, `data:sources-page`, `data:people`. */
+/** Finds a content file by key: `<pantheon>/<id>`, `glossary:<id>`, `image:<id>`, `page:<id>`, `data:sources-page`, `data:people`, `quiz:<id>`. */
 export function docByKey(
   model: ContentModel,
   key: string,
-): ContentDoc | undefined {
+): ContentFile | undefined {
   if (key.startsWith("glossary:"))
     return model.glossary.get(key.slice("glossary:".length));
   if (key.startsWith("image:"))
@@ -286,15 +294,17 @@ export function docByKey(
     return model.plainPages.get(key.slice("page:".length));
   if (key === SOURCES_PAGE_KEY) return model.sourcesPage ?? undefined;
   if (key === PEOPLE_KEY) return model.people ?? undefined;
+  if (key.startsWith("quiz:"))
+    return model.quizzes.get(key.slice("quiz:".length));
   return model.gods.get(key);
 }
 
 /**
  * Every content file of the model that is checked and approved: pages,
- * glossary entries, images, plain pages, the Sources page and the people
- * without a page.
+ * glossary entries, images, plain pages, the Sources page, the people without
+ * a page and the quizzes.
  */
-export function allDocs(model: ContentModel): ContentDoc[] {
+export function allFiles(model: ContentModel): ContentFile[] {
   return [
     ...model.gods.values(),
     ...model.glossary.values(),
@@ -302,6 +312,7 @@ export function allDocs(model: ContentModel): ContentDoc[] {
     ...model.plainPages.values(),
     ...(model.sourcesPage === null ? [] : [model.sourcesPage]),
     ...(model.people === null ? [] : [model.people]),
+    ...model.quizzes.values(),
   ];
 }
 
@@ -337,14 +348,14 @@ export function introductionOf(
 }
 
 /** The languages in which a file holds every text. */
-export function languagesOf(model: ContentModel, doc: ContentDoc): string[] {
+export function languagesOf(model: ContentModel, doc: ContentFile): string[] {
   return model.docLanguages.get(doc.key) ?? [];
 }
 
 /** The languages of the site in which a file is not written yet. */
 export function missingLanguages(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
 ): string[] {
   const complete = languagesOf(model, doc);
   return model.languages
@@ -359,10 +370,11 @@ export function missingLanguages(
  * The address of a file's page inside the site, without the site's address
  * prefix: `/<lang>/<pantheon>/<id>/` for a god or group page,
  * `/<lang>/glossary/#<id>` for a glossary entry, for the Sources page its
- * own address, and for a plain page the address of its place. Null for what has no address of its own (an image,
- * the "not found" page).
+ * own address, for a plain page the address of its place, and
+ * `/<lang>/quiz/<id>/` for a quiz. Null for what has no address of its own (an
+ * image, the people without a page, the "not found" page).
  */
-export function pathOf(doc: ContentDoc, lang: string): string | null {
+export function pathOf(doc: ContentFile, lang: string): string | null {
   switch (doc.fileType) {
     case "god-page":
       return `/${lang}/${doc.pantheon}/${doc.id}/`;
@@ -378,6 +390,8 @@ export function pathOf(doc: ContentDoc, lang: string): string | null {
     case "image":
     case "people":
       return null;
+    case "quiz":
+      return `/${lang}/${QUIZ_SEGMENT}/${doc.id}/`;
   }
 }
 
@@ -390,7 +404,7 @@ export interface ResolveOptions {
    * Whether a file may be linked to in a language it is written in. Default:
    * every file. The public build passes `publicVisibility(model)`.
    */
-  isVisible?: (doc: ContentDoc, lang: string) => boolean;
+  isVisible?: (doc: ContentFile, lang: string) => boolean;
 }
 
 export interface ResolvedLink {
@@ -406,7 +420,7 @@ export function targetDoc(
   model: ContentModel,
   target: RefTarget,
   pantheon?: string | null,
-): ContentDoc | undefined {
+): ContentFile | undefined {
   switch (target.kind) {
     case "page": {
       const home = target.pantheon ?? pantheon ?? null;
@@ -776,7 +790,7 @@ export function variantStatements(
 export type CheckState = "current" | "stale" | "none";
 
 /** Whether the verdict of a statement still belongs to its text and citations. */
-export function checkState(model: ContentModel, citable: Citable): CheckState {
+export function checkState(model: ContentModel, citable: Judged): CheckState {
   if (citable.kind === "name" || citable.item.check === undefined)
     return "none";
   return citable.item.check.fingerprint ===
@@ -845,7 +859,7 @@ export function templateStatus(
 
 /** The quotes of a file that pages in `lang` show, each with its citation. */
 export function shownQuotesOf(
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): { path: PathSegment[]; cite: Citation; text: string; ours: boolean }[] {
   const out: {

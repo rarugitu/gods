@@ -1,0 +1,227 @@
+god: egyptian/khonsu
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/khonsu --source
+      legends-of-the-gods --content text: 28 hits; the nine for 'Ptah
+      Nefer hetep' are the title and running title of the legend, in
+      which 'Ptah' is a misprint for Khensu, all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b1b, h2).
+coverage: full
+unread: ""
+
+passages:
+  - id: b0
+    passage: "p. 109–111"
+    volume: legends-of-the-gods
+    pages: [235, 237]
+    topics: [myth]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      The King of Egypt takes the eldest daughter of the Prince of
+      Bekhten as his chief wife. Later her younger sister Bent-Resht
+      falls ill, and a learned scribe sent from Egypt finds that a
+      spirit is in her which he cannot fight.
+    quotes:
+      - text: "And the maiden was beautiful, and His Majesty considered her to be the most lovely"
+        page: 235
+      - text: "he found Bent-Resht..in the condition of a. woman who is possessed by @ spirit"
+        page: 237
+    names: [Bekhten, Bent-Resht]
+    note: >-
+      The frame of the legend; Khensu is not named here.
+
+  - id: b1
+    passage: "p. 113"
+    volume: legends-of-the-gods
+    pages: [239]
+    topics: [myth, names, domains]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      The king asks Khensu in Thebes, called Nefer-Hetep, to help the
+      princess. This god is carried to Khensu called Pa-ari-sekher, the
+      great god who drives away the spirits which attack.
+    quotes:
+      - text: "Then Khensu in Thebes, [called] “ Nefer-Hetep,” was carried to Khensu, [called] “Pa-ari-sekher,” the great god who driveth away the spirits which attack"
+        page: 239
+    names: [Khensu, Nefer-Hetep, Pa-ari-sekher]
+    note: >-
+      Two forms of the god, each with an image and a temple of its own
+      (p. 119).
+
+  - id: b2
+    passage: "p. 113–115"
+    volume: legends-of-the-gods
+    pages: [239, 241]
+    topics: [myth]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      The king begs Nefer-Hetep to let the other go to Bekhten. The god
+      answers by inclining his head deeply twice, and passes his
+      protective power to Pa-ari-sekher in a fourfold measure.
+    quotes:
+      - text: "inclined his head with a deep inclination twice"
+        page: 239
+      - text: "he made [his] protective power to pass into Khensu"
+        page: 241
+      - text: "in a fourfold mea- sure"
+        page: 241
+    names: [Khensu, Nefer-Hetep, Pa-ari-sekher-em-Uast]
+
+  - id: b3
+    passage: "p. 115"
+    volume: legends-of-the-gods
+    pages: [241]
+    topics: [myth]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      Khensu travels in a great boat with five smaller boats, chariots
+      and horses, for one year and five months. He works upon the
+      princess with his magical power, and she is healed straightway.
+    quotes:
+      - text: "should set out on his journey in a great boat, [accompanied by] five smaller boats"
+        page: 241
+      - text: "a period of one year and five months"
+        page: 241
+      - text: "he worked upon the daughter of the Prince of Bekhten with his magical power"
+        page: 241
+    names: [Khensu, Pa-ari-sekher-em-Uast, Bekhten, Bent-Resht]
+
+  - id: b4
+    passage: "p. 115–117"
+    volume: legends-of-the-gods
+    pages: [241, 243]
+    topics: [myth]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      The spirit welcomes the god who drives away the spirits which
+      attack, calls itself his servant and offers to go. At its wish the
+      Prince makes a feast for the god and the spirit, and it departs in
+      peace by the command of Khensu.
+    quotes:
+      - text: "O great god, who dost drive “away the spirits which attack! Bekhten is thy city"
+        page: 241
+      - text: "[then] the. spirit departed in peace unto the place which he loved, by the command of Khensu"
+        page: 243
+    names: [Khensu, Pa-ari-sekher-em-Uast, Bekhten]
+
+  - id: b5
+    passage: "p. 117"
+    volume: legends-of-the-gods
+    pages: [243]
+    topics: [myth, appearance]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      The Prince keeps the god in Bekhten for three years and nine
+      months. Then he sees in his sleep how the god comes out of his
+      shrine in the form of a golden hawk, flies up into the sky and
+      departs to Egypt.
+    quotes:
+      - text: "three years and nine months in Bekhten"
+        page: 243
+      - text: "come forth outside his shrine (now he was in the form of a golden hawk), and he flew up into the heavens and departed to Egypt"
+        page: 243
+    names: [Bekhten]
+
+  - id: b6
+    passage: "p. 119"
+    volume: legends-of-the-gods
+    pages: [245]
+    topics: [myth, worship]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      The Prince lets the god go home with many gifts, soldiers and
+      horses. In Thebes Pa-ari-sekher lays all the gifts before Khensu
+      Nefer-Hetep and gives nothing of them to his own temple.
+    quotes:
+      - text: "he placed the offerings which the Prince of Bekhten kad given unto him, beautiful things of all kinds, before Khensu in Thebes"
+        page: 245
+      - text: "he gave nothing thereof whatsoever to his [own] temple"
+        page: 245
+    names: [Khensu, Pa-ari-sekher-em-Uast, Nefer-Hetep]
+
+  - id: h1
+    passage: "p. 149"
+    volume: legends-of-the-gods
+    pages: [275]
+    topics: [domains]
+    says: >-
+      Khensu travels over all the Two Lands by day and by night. In a
+      spell for a stung cat her leg-bones are his, and he is to lead the
+      poison to the ground.
+    quotes:
+      - text: "thy leg-bones are the leg-bones of “Khensu,’ 29 who ‘travelleth over all the Two Lands “by day and by night, and shall lead the poison to the “ground"
+        page: 275
+    names: [Khensu]
+    note: >-
+      29 is a line number of the Egyptian text. That he is the Moon
+      stands only in Budge's footnote.
+
+  - id: b1b
+    passage: "p. 113"
+    volume: legends-of-the-gods
+    pages: [239]
+    topics: [myth]
+    story: khonsu-and-the-princess-of-bekhten
+    says: >-
+      The Prince of Bekhten sends a messenger to the king a second time and
+      asks him to command that a god be brought to fight the spirit.
+    quotes:
+      - text: "And the Prince of Bekhten sent a messenger a second time"
+        page: 239
+      - text: "command that a god be brought hither"
+        page: 239
+    names: ["Bekhten"]
+    note: >-
+      The prince speaks through his messenger. It stands between b0 and b1.
+
+  - id: h2
+    passage: "p. 145"
+    volume: legends-of-the-gods
+    pages: [271]
+    topics: [other]
+    says: >-
+      A chapter is for casting a spell on the cat. Ra is called to come to his
+      daughter, whom a scorpion has stung on a lonely road.
+    quotes:
+      - text: "THE CHAPTER OF CASTING A SPELL ON THE CAT"
+        page: 271
+      - text: "A scorpion hath “stung her"
+        page: 271
+    names: ["Ra"]
+    note: >-
+      The spell from which h1 (p. 149) comes. Khensu is not named on this
+      page.
+
+silent:
+  - topic: parents
+    how: >-
+      The translation of the legend names Amen and Mut only as parents
+      of the king (p. 107), not of Khensu.
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: festivals
+    how: >-
+      The feast in Bekhten is made for the occasion; no regular festival
+      of the god is named.

@@ -1,0 +1,177 @@
+god: greek/thetis
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/thetis --source odyssey --content text: 1 hit, all read in context"
+  - how: "The one hit names her; the other places have only \"mother\" of Achilles. They were found by a search for \"mother\" beside \"Achilles\" and by reading 24.24–97 whole"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b24-35, b24-91, b24-72).
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b11-543
+    passage: "11.543–547"
+    volume: odyssey-1
+    pages: [447]
+    topics: [myth]
+    story: arms-of-achilles
+    says: >-
+      The honoured mother of Achilles set his arms as a prize. Odysseus won
+      them, and Aias stays angry with him even in death. The sons of the
+      Trojans and Pallas Athene were the judges.
+    quotes:
+      - text: "arms of Achilles, whose honoured mother had set them for a prize"
+        page: 447
+    names: ["whose honoured mother"]
+    note: "She is not named here; \"silver-footed Thetis\" sets the prizes in honour of Achilles at 24.91–92 (odyssey-2, scan page 421)."
+  - id: b24-47
+    passage: "24.47–49"
+    volume: odyssey-2
+    pages: [417]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      When Achilles is dead, his mother comes out of the sea with the immortal
+      sea-nymphs. A wondrous cry rises over the deep, and the Achaeans
+      tremble.
+    quotes:
+      - text: "And thy mother came forth from the sea with the immortal sea-nymphs"
+        page: 417
+      - text: "a wondrous cry arose over the deep"
+        page: 417
+    names: ["thy mother"]
+    note: "The ghost of Agamemnon tells it to Achilles. She is named at 24.92 (scan page 421)."
+  - id: b24-55
+    passage: "24.55–59"
+    volume: odyssey-2
+    pages: [419]
+    topics: [myth, siblings]
+    story: death-of-achilles
+    says: >-
+      Nestor holds the men back: it is the mother of Achilles who comes to
+      look on the face of her dead son. The daughters of the old man of the
+      sea stand wailing around him and clothe him in immortal raiment.
+    quotes:
+      - text: "who comes here forth from the sea with the immortal sea-nymphs to look upon the face of her dead son"
+        page: 419
+      - text: "the daughters of the old man of the sea wailing piteously, and they clothed thee about with immortal raiment"
+        page: 419
+    names: ["the daughters of the old man of the sea"]
+    note: "This passage does not say that they are her sisters."
+  - id: b24-73
+    passage: "24.73–77"
+    volume: odyssey-2
+    pages: [419]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      The mother of Achilles gives a golden urn with two handles for his
+      bones. She says that it is a gift of Dionysus and the work of famed
+      Hephaestus.
+    quotes:
+      - text: "Thy mother had given a two-handled, golden urn, and said that it was the gift of Dionysus, and the handiwork of famed Hephaestus"
+        page: 419
+    names: ["Thy mother", "Dionysus", "Hephaestus"]
+    note: "She is named at 24.92 (scan page 421)."
+  - id: b24-85
+    passage: "24.85–92"
+    volume: odyssey-2
+    pages: [421]
+    topics: [myth, names]
+    story: death-of-achilles
+    says: >-
+      The goddess, silver-footed Thetis, asks the gods for beautiful prizes
+      and sets them out for the best of the Achaeans at the funeral games of
+      Achilles.
+    quotes:
+      - text: "thy mother asked of the gods beautiful prizes, and set them in the midst of the lists for the chiefs of the Achaeans"
+        page: 421
+      - text: "such beautiful prizes did the goddess, silver-footed Thetis, set there in thy honour"
+        page: 421
+    names: ["silver-footed Thetis"]
+
+  - id: b24-35
+    passage: "24.35–49"
+    volume: odyssey-2
+    pages: [417]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      The spirit of Agamemnon tells Achilles how he was slain at Troy and
+      how the Greeks fought for his body, laid him on a bier and shed tears.
+      His mother came out of the sea with the immortal sea-nymphs. A
+      wondrous cry rose over the deep, and all the Achaeans trembled.
+    quotes:
+      - text: "Then the spirit of the son of Atreus answered him"
+        page: 417
+      - text: "godlike Achilles, that wast slain in the land of Troy"
+        page: 417
+      - text: "And thy mother came forth from the sea with the immortal sea-nymphs, when she heard the tidings, and a wondrous cry arose over the deep, and thereat trembling laid hold of all the Achaeans."
+        page: 417
+    names: [Atreus, Peleus, Achilles, Troy, Argos, Trojans, Achaeans, Zeus, Danaans]
+    note: >-
+      Agamemnon speaks. The end is also b24-47.
+
+  - id: b24-91
+    passage: "24.91–105"
+    volume: odyssey-2
+    pages: [421]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      Silver-footed Thetis set out beautiful prizes in honour of Achilles.
+      So his name is not lost even in death. After these words the spirit of
+      Agamemnon sees the spirits of the wooers come.
+    quotes:
+      - text: "silver-footed Thetis, set there in thy honour"
+        page: 421
+      - text: "the spirit of Agamemnon, son of Atreus"
+        page: 421
+    names: [Thetis, Achilles, Zeus, Aegisthus, Argeiphontes, Odysseus, Agamemnon, Atreus, Amphimedon]
+    note: >-
+      Agamemnon speaks to Achilles. The beginning is also b24-85.
+
+  - id: b24-72
+    passage: "24.72–76"
+    volume: odyssey-2
+    pages: [419]
+    topics: [myth]
+    story: death-of-achilles
+    says: >-
+      In the morning they gather the white bones of Achilles. His mother has
+      given a golden urn with two handles; she said that it was the gift of
+      Dionysus and the work of Hephaestus. In it lie his bones.
+    quotes:
+      - text: "we gathered thy white bones, Achilles"
+        page: 419
+      - text: "Thy mother had given a two-handled, golden urn, and said that it was the gift of Dionysus, and the handiwork of famed Hephaestus. In this lie thy white bones"
+        page: 419
+    names: [Achilles, Dionysus, Hephaestus, Patroclus, Menoetius]
+    note: >-
+      Agamemnon speaks. Nearly the same lines as b24-73.
+
+silent:
+  - topic: domains
+    how: "No hit says what is ruled or cared for."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

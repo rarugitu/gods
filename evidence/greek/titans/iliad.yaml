@@ -1,0 +1,316 @@
+god: greek/titans
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/titans --source iliad --content text: 30 hits, all read in context"
+  - how: "Members searched: Oceanus, Ocean, Coeus, Crius, Hyperion, Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe, Tethys. Coeus, Crius, Theia, Mnemosyne and Phoebe have no hit; Hyperion is only a name of the sun"
+  - how: "Cronos has a page of his own; his passages are in evidence/greek/cronos/iliad.yaml, and only those that name the group or another member were kept here"
+  - how: "The places where Ocean is no more than the river (1.423, 3.5, 5.6, 8.485, 14.311, 16.151, 18.240, 18.489, 19.1, 23.205) were read and not kept"
+  - how: "Scenes read whole: 8.453–483; 14.188–351; 15.76–103; 15.184–235; 18.394–409; 20.1–12; 21.184–199"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b14-231, b14-270, b14-197, b14-242).
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b7-421
+    passage: "7.421–423"
+    volume: iliad-1
+    pages: [359]
+    topics: [other]
+    says: >-
+      Oceanus: the sun rises from him in the morning and climbs the heavens.
+      His stream glides softly and flows deep.
+    quotes:
+      - text: "as he rose from softly-gliding, deep-flowing Oceanus"
+        page: 359
+    names: ["Oceanus"]
+    note: "Oceanus is the river here."
+  - id: b8-478
+    passage: "8.478–481"
+    volume: iliad-1
+    pages: [399, 401]
+    topics: [other]
+    says: >-
+      Iapetus lives with Cronos at the nethermost bounds of earth and sea.
+      They have no joy in the rays of Helios Hyperion nor in any breeze; deep
+      Tartarus is round about them.
+    quotes:
+      - text: "the nethermost bounds of earth and sea, where abide Iapetus and Cronos, and have"
+        page: 399
+      - text: "joy neither in the rays of Helios Hyperion nor in any breeze, but deep Tartarus is round about them"
+        page: 401
+    names: ["Iapetus", "Cronos", "Tartarus"]
+    note: "Zeus speaks to Hera. The passage does not use the word Titans, and does not say how the two came there."
+  - id: b8-480
+    passage: "8.480"
+    volume: iliad-1
+    pages: [401]
+    topics: [names, variant]
+    says: >-
+      Hyperion stands beside the name of Helios, as a name of the sun: "the
+      rays of Helios Hyperion".
+    quotes:
+      - text: "the rays of Helios Hyperion"
+        page: 401
+    names: ["Helios Hyperion"]
+    note: "Disagrees with Hesiod, Theogony 371–374, where Hyperion is the father of Helius. The poem has the name once more, alone: Achilles gleams \"like the bright Hyperion\" (19.398, iliad-2 scan page 377)."
+  - id: b14-200
+    passage: "14.200–204"
+    volume: iliad-2
+    pages: [91]
+    topics: [myth, children]
+    story: titanomachy
+    says: >-
+      Oceanus, from whom the gods are sprung, and mother Tethys took Hera from
+      Rhea when Zeus thrust Cronos down beneath the earth and the sea. They
+      nursed and cherished her in their halls.
+    quotes:
+      - text: "Oceanus, from whom the gods are sprung, and mother Tethys, even them that lovingly nursed and cherished me in their halls"
+        page: 91
+      - text: "when they had taken me from Rhea, what time Zeus, whose voice is borne afar, thrust Cronos down"
+        page: 91
+    names: ["Oceanus", "mother Tethys", "Rhea", "Cronos"]
+    note: "Hera tells it to Aphrodite, as a pretext for a journey; she says it again to Zeus (14.301–303). Sleep, too, says of the river Oceanus that all the gods are sprung from him (14.245–246, scan page 95)."
+  - id: b14-200a
+    passage: "14.200–201"
+    volume: iliad-2
+    pages: [91]
+    topics: [variant]
+    says: >-
+      The gods are sprung from Oceanus.
+    quotes:
+      - text: "Oceanus, from whom the gods are sprung"
+        page: 91
+    names: ["Oceanus"]
+    note: "Disagrees with Hesiod, Theogony 132–133 (hesiod-hymns, scan page 145), where Oceanus himself is a child of Earth and Heaven."
+  - id: b14-301
+    passage: "14.301–306"
+    volume: iliad-2
+    pages: [99]
+    topics: [consorts]
+    says: >-
+      Oceanus and mother Tethys live at the limits of the earth. They have
+      long kept apart from each other, from the marriage-bed and from love,
+      because anger has fallen on their hearts. Hera says that she will end
+      their strife.
+    quotes:
+      - text: "the limits of the all-nurturing earth, and Oceanus, from whom the gods are sprung, and mother Tethys"
+        page: 99
+      - text: "since now for long time’s space they hold aloof one from the other, from the marriage-"
+        page: 99
+    names: ["Oceanus", "mother Tethys"]
+    note: "Hera says it to Zeus; it is her pretext."
+  - id: b14-271
+    passage: "14.271–279"
+    volume: iliad-2
+    pages: [97]
+    topics: [myth, names]
+    story: deception-of-zeus
+    says: >-
+      Hera swears an oath to Sleep with the gods that are below with Cronos as
+      witnesses. She calls by name on all the gods below Tartarus, that are
+      called Titans.
+    quotes:
+      - text: "even the gods that are below with Cronos"
+        page: 97
+      - text: "invoked by name all the gods below Tartarus, that are called Titans"
+        page: 97
+    names: ["Titans", "Cronos", "Tartarus"]
+    note: "The only place in the poem that prints the name Titans. It does not say who or how many they are."
+  - id: b15-87
+    passage: "15.87–95"
+    volume: iliad-2
+    pages: [123]
+    topics: [myth]
+    story: plan-of-zeus
+    says: >-
+      Themis, of the fair cheeks, is the first to run to Hera when she comes
+      back troubled to Olympus, and hands her a cup. She says that Hera looks
+      distraught and that Zeus must have frightened her. Hera tells her to
+      begin the feast for the gods in the halls.
+    quotes:
+      - text: "took the cup from Themis, of the fair cheeks, for she ran first to meet her"
+        page: 123
+      - text: "Nay, do thou begin for the gods the equal feast in the halls"
+        page: 123
+    names: ["Themis", "goddess Themis"]
+  - id: b15-187
+    passage: "15.187–188"
+    volume: iliad-2
+    pages: [131]
+    topics: [children, consorts]
+    says: >-
+      Rhea bore three brothers, whom Cronos begot: Zeus, Poseidon and Hades.
+    quotes:
+      - text: "For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades"
+        page: 131
+    names: ["Rhea", "Cronos"]
+    note: "Poseidon speaks to Iris."
+  - id: b15-224
+    passage: "15.224–225"
+    volume: iliad-2
+    pages: [133]
+    topics: [other]
+    says: >-
+      There are gods in the world below with Cronos; they would have heard the
+      strife of Zeus and Poseidon.
+    quotes:
+      - text: "even the gods that are in the world below with Cronos"
+        page: 133
+    names: ["Cronos"]
+    note: "Zeus speaks to Apollo. The gods below with Cronos are not called Titans on this page; compare 14.274–279."
+  - id: b18-398
+    passage: "18.398–403"
+    volume: iliad-2
+    pages: [327, 329]
+    topics: [children]
+    says: >-
+      Oceanus is the father of Eurynome, who with Thetis saved Hephaestus. The
+      stream of Oceanus flowed, murmuring with foam, around the cave where
+      they hid him.
+    quotes:
+      - text: "Eurynome, daughter of backward-flowing Oceanus"
+        page: 327
+      - text: "round about me flowed, murmuring with foam, the stream of Oceanus"
+        page: 329
+    names: ["Oceanus", "Eurynome"]
+    note: "Hephaestus tells it to Charis, whom he has married (18.382–383)."
+  - id: b18-607
+    passage: "18.607–608"
+    volume: iliad-2
+    pages: [343]
+    topics: [other]
+    says: >-
+      On the shield of Achilles Hephaestus sets the great might of the river
+      Oceanus around the uttermost rim.
+    quotes:
+      - text: "Therein he set also the great might of the river Oceanus, around the uttermost rim"
+        page: 343
+    names: ["the river Oceanus"]
+    note: "The maker is \"the famed god of the two strong arms\" on the same page."
+  - id: b20-4
+    passage: "20.4–9"
+    volume: iliad-2
+    pages: [381]
+    topics: [myth, domains]
+    story: battle-of-the-gods
+    says: >-
+      Zeus bids Themis call the gods to the gathering, and she goes everywhere
+      and summons them to his house. Every river comes except Oceanus.
+    quotes:
+      - text: "Zeus bade Themis summon the gods to the place of gathering"
+        page: 381
+      - text: "There was no river that came not, save only Oceanus"
+        page: 381
+    names: ["Themis", "Oceanus"]
+  - id: b21-194
+    passage: "21.194–199"
+    volume: iliad-2
+    pages: [433]
+    topics: [domains]
+    says: >-
+      From the great might of deep-flowing Ocean flow all rivers, every sea,
+      all springs and deep wells. Yet even he fears the lightning and the
+      thunder of Zeus.
+    quotes:
+      - text: "from whom all rivers flow and every sea, and all the springs and deep wells"
+        page: 433
+      - text: "even he hath fear of the lightning of great Zeus, and his dread thunder"
+        page: 433
+    names: ["Ocean"]
+    note: "Achilles speaks over the dead Asteropaeus."
+
+  - id: b14-231
+    passage: "14.231"
+    volume: iliad-2
+    pages: [93]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      On Lemnos she meets Sleep, the brother of Death.
+    quotes:
+      - text: "met Sleep, the brother of Death"
+        page: 93
+    names: [Sleep, Death]
+    note: >-
+      "She" is Hera. The Titans are not named here; Sleep has her swear by
+      them (14.271–279).
+
+  - id: b14-270
+    passage: "14.270–279"
+    volume: iliad-2
+    pages: [97]
+    topics: [myth]
+    story: deception-of-zeus
+    says: >-
+      Sleep is glad and asks Hera to swear by the water of Styx, with the
+      gods who are below with Cronos as witnesses. She swears as he bids and
+      calls by name on all the gods below Tartarus who are called Titans.
+    quotes:
+      - text: "So spake she, and Sleep waxed glad, and made answer saying"
+        page: 97
+      - text: "So spake he, and the goddess, white-armed Hera, failed not to hearken, but sware as he bade, and invoked by name all the gods below Tartarus, that are called Titans."
+        page: 97
+    names: [Sleep, Styx, Cronos, Pasithea, Hera, Tartarus, Titans]
+    note: >-
+      The same place as b14-271, with the line that names the speaker.
+
+  - id: b14-197
+    passage: "14.197–201"
+    volume: iliad-2
+    pages: [91]
+    topics: [names, variant]
+    says: >-
+      Hera says that she is going to visit Oceanus, from whom the gods are
+      sprung, and mother Tethys at the limits of the earth.
+    quotes:
+      - text: "Then with crafty thought spake to her queenly Hera"
+        page: 91
+      - text: "Oceanus, from whom the gods are sprung"
+        page: 91
+      - text: "and mother Tethys"
+        page: 91
+    names: [Hera, Oceanus, Tethys, Rhea]
+    note: >-
+      Hera speaks to Aphrodite. Disagrees with hesiod#th1, where Earth and
+      Heaven are the parents of the elder gods. The end is also b14-200a.
+
+  - id: b14-242
+    passage: "14.242–246"
+    volume: iliad-2
+    pages: [95]
+    topics: [variant, other]
+    says: >-
+      Sleep answers Hera that he could lull any other of the gods to sleep,
+      even the river Oceanus, from whom they all are sprung, but not Zeus.
+    quotes:
+      - text: "Then sweet Sleep made answer to her, saying"
+        page: 95
+      - text: "river Oceanus, from whom they all are sprung"
+        page: 95
+    names: [Sleep, Hera, Cronos, Oceanus, Zeus]
+    note: >-
+      Sleep speaks. Disagrees with hesiod#th1, where Earth and Heaven are
+      the parents of the elder gods.
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

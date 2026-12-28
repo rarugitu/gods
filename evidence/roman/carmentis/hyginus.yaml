@@ -1,0 +1,74 @@
+god: roman/carmentis
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts roman/carmentis --source hyginus
+      --content text: 1 hits, all read in context (stored "Gannenta")
+  - how: >-
+      The whole volume was searched for Liber, Libera, Lares, Penates,
+      Cybele, Idaea, Carmenta, Aesculapius, Asclepius, Faunus, Flora,
+      Quirinus, Fortuna and Anna
+coverage: full
+unread: ""
+
+passages:
+  - id: f277
+    work: fabulae
+    passage: "277 p. 153"
+    volume: hyginus
+    pages: [215]
+    topics: [myth, children]
+    story: invention-of-letters
+    says: >-
+      Evander, a fugitive from Arcadia, brought the Greek letters to
+      Italy. His mother Carmenta changed them into Latin ones, fifteen
+      in number; Apollo added the rest on the lyre.
+    quotes:
+      - text: "Euandrus profugus ex Arcadia in Italiani"
+        page: 215
+      - text: "quas mater eius Gannenta in latinas commutavit num. XV"
+        page: 215
+    names: [Euandrus, Arcadia, Italiam, Carmenta, Apollo]
+    note: >-
+      Stored "Gannenta" is Carmenta: the editor's index has "Carmenta
+      153,6". Stored "Italiani" is Italiam. How the letters came to
+      Greece, by Mercury and Cadmus, is bracketed just before. The
+      editor suspects a gap at the words on Apollo.
+
+silent:
+  - topic: domains
+    how: >-
+      The one hit does not say it.
+  - topic: symbols
+    how: >-
+      The one hit does not say it.
+  - topic: parents
+    how: >-
+      The one hit does not say it.
+  - topic: siblings
+    how: >-
+      The one hit does not say it.
+  - topic: consorts
+    how: >-
+      The one hit does not say it.
+  - topic: birth
+    how: >-
+      The one hit does not say it.
+  - topic: worship
+    how: >-
+      The one hit does not say it.
+  - topic: festivals
+    how: >-
+      The one hit does not say it.
+  - topic: appearance
+    how: >-
+      The one hit does not say it.

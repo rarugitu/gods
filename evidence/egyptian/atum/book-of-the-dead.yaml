@@ -1,0 +1,919 @@
+god: egyptian/atum
+source: book-of-the-dead
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/atum --source
+      book-of-the-dead --content text: 125 hits (119 sure, 6
+      flagged), all read with at least five lines on either side,
+      or with the whole page where the sense needed it. Pages
+      without a hit were only searched, not read
+  - how: >-
+      Budge writes Tem, Temu, once Tmu and once Atem. Nefer-Tem
+      and Tem-Sep are other gods
+  - how: >-
+      Bare lists of names, repeated formulas and the second and
+      third place that says the same were left out. Budge's
+      introduction and his footnotes are not harvested here; his
+      descriptions of the vignettes are, each with a note
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (c125-362, c140t).
+coverage: full
+unread: ""
+
+passages:
+  - id: h8
+    work: other-texts
+    passage: "p. 8"
+    volume: book-of-the-dead-1
+    pages: [116]
+    topics: [names]
+    says: >-
+      Ra is hailed as lord of the gods and as Temu-Heru-khuti,
+      whom Maat directs.
+    quotes:
+      - text: "have come to thee, O Lord of the gods, Temu-"
+        page: 116
+      - text: "Heru-khuti* (Temu-Harmachis) whom Maat directeth"
+        page: 116
+    names: [Temu-Heru-khuti, Temu-Harmachis, Maat]
+    note: >-
+      The dead merchant Qenna speaks in a hymn to Ra. On the next
+      page the sun-god is called 'Heru-khuti-Temu Heru Khepera'
+      (p. 9).
+
+  - id: h12
+    work: other-texts
+    passage: "p. 12"
+    volume: book-of-the-dead-1
+    pages: [120]
+    topics: [domains, names]
+    says: >-
+      The sun-god is Ra when he rises and Temu when he sets.
+    quotes:
+      - text: "Homage to thee, O thou who art Ra when thou"
+        page: 120
+      - text: "risest (4) and Temu when thou settest"
+        page: 120
+    names: [Ra, Temu]
+    note: >-
+      The dead scribe Hu-nefer speaks. Chapter 15 p. 64–65 says
+      the same of Heru-khuti and Tem.
+
+  - id: h15
+    work: other-texts
+    passage: "p. 15"
+    volume: book-of-the-dead-1
+    pages: [123]
+    topics: [names, parents, variant]
+    says: >-
+      Tem-Harmachis rises on the horizon and renews himself as the
+      disk within his mother Hathor.
+    quotes:
+      - text: "art dowered [with all sovereignty]. O Tem Heru-khuti"
+        page: 123
+      - text: "dost renew thyself in thy season in the form of the"
+        page: 123
+      - text: "Disk within thy mother Hathor"
+        page: 123
+    names: [Tem Heru-khuti, Tem-Harmachis, Hathor]
+    note: >-
+      The royal scribe Nekht speaks in a hymn to Ra; it is the
+      joined sun-god who is addressed. Two pages on (p. 17) the
+      mother of the same god is Nut and his father Nu. Elsewhere
+      Tem has made himself (79 p. 259).
+
+  - id: h22
+    work: other-texts
+    passage: "p. 22"
+    volume: book-of-the-dead-1
+    pages: [130]
+    topics: [myth]
+    story: weighing-of-the-heart
+    says: >-
+      In the picture of the judgment Temu sits among the gods who
+      judge while a dead man's heart is weighed.
+    quotes:
+      - text: "the great god in his boat, Temu, Shu, Tefnut the lady of heaven"
+        page: 130
+    names: [Harmachis, Temu, Shu, Tefnut]
+    note: >-
+      Budge's description of the vignette in the papyrus of Ani.
+
+  - id: c3
+    work: chapters
+    passage: "3 p. 50"
+    volume: book-of-the-dead-1
+    pages: [158]
+    topics: [birth, appearance]
+    says: >-
+      Tem comes out of the Great Deep and shines with glory in the
+      form of the double Lion-god; the dead man Nu asks him to
+      speak for him.
+    quotes:
+      - text: "Hail, thou god Tem, who comest forth from the"
+        page: 158
+      - text: "Great Deep,! and who shinest with glory under the"
+        page: 158
+      - text: "form of the double Lion-god"
+        page: 158
+    names: [Tem, Lion-god]
+    note: >-
+      The dead man speaks. The '!' is the mark of a footnote.
+      Budge explains the double Lion-god as Shu and Tefnut in
+      another footnote.
+
+  - id: c7
+    work: chapters
+    passage: "7 p. 55"
+    volume: book-of-the-dead-1
+    pages: [163]
+    topics: [names, domains]
+    says: >-
+      Against a wax figure of a fiend the dead man says that he is
+      the god Tem in the foremost part of the sky, whose name is
+      hidden and whose habitation is holy for millions of years.
+    quotes:
+      - text: "Iam the god Tem, and I am in the"
+        page: 163
+      - text: "foremost part of Nu"
+        page: 163
+      - text: "whose habitation is holy for millions of years"
+        page: 163
+    names: [Tem, Nu]
+    note: >-
+      The dead man speaks as Tem. 'i.e. the sky' is Budge's
+      explanation of Nu.
+
+  - id: c15-67
+    work: chapters
+    passage: "15 p. 67"
+    volume: book-of-the-dead-1
+    pages: [175]
+    topics: [names, worship]
+    says: >-
+      Osiris is addressed as Ptah-Seker-Tem in Annu, the lord of
+      the hidden place.
+    quotes:
+      - text: "Ptah-Seker-Tem? in Annu (Heliopolis), the lord"
+        page: 175
+    names: [Osiris, Ptah-Seker-Tem, Annu]
+    note: >-
+      From a litany to Osiris. The '?' is the mark of a footnote.
+
+  - id: c15-83
+    work: chapters
+    passage: "15 p. 83"
+    volume: book-of-the-dead-1
+    pages: [191]
+    topics: [domains, names]
+    says: >-
+      Those in the underworld greet the sun-god as the one who
+      comes as Tem and comes into being as the creator of the
+      gods.
+    quotes:
+      - text: "thou who comest as Tem, and who comest into being"
+        page: 191
+      - text: "as the creator of the gods"
+        page: 191
+    names: [Tem]
+    note: >-
+      From a hymn to the setting sun.
+
+  - id: c15-84
+    work: chapters
+    passage: "15 p. 84"
+    volume: book-of-the-dead-1
+    pages: [192]
+    topics: [domains, names]
+    says: >-
+      When Ra sets, the dead shout praises to Harmachis in his
+      form of Tem.
+    quotes:
+      - text: "horizon of Amentet ; they shout praises unto Heru-"
+        page: 192
+      - text: "kkhuti (Harmachis) in his form of Tem, and they sing"
+        page: 192
+    names: [Ra, Harmachis, Tem]
+    note: >-
+      'Heru-kkhuti' is the stored reading of 'Heru-khuti'.
+
+  - id: c15-86
+    work: chapters
+    passage: "15 p. 86"
+    volume: book-of-the-dead-1
+    pages: [194]
+    topics: [names, domains]
+    says: >-
+      The setting sun is prayed to as Ra-Tem, the lord of Maat who
+      dwells in the horizon.
+    quotes:
+      - text: "Osiris, and come thou [to me], O Ra-Tem. Since"
+        page: 194
+      - text: "thou lord of Maat who dwellest in the horizon"
+        page: 194
+    names: [Ra-Tem, Osiris]
+    note: >-
+      The dead man speaks in a hymn to the setting sun.
+
+  - id: c15-87
+    work: chapters
+    passage: "15 p. 87"
+    volume: book-of-the-dead-1
+    pages: [195]
+    topics: [names, birth, domains]
+    says: >-
+      Ra in his setting is Tem-Harmachis, a self-created being,
+      the primeval matter from which all things were made.
+    quotes:
+      - text: "saith :— ‘Homage to thee, (4) O Ra [who] in thy setting art"
+        page: 195
+      - text: "Tem-Heru-khuti (Tem-Harmachis) (6) thou divine"
+        page: 195
+      - text: "thou self-created (7) being, thou primeval matter"
+        page: 195
+      - text: "from which all things were made"
+        page: 195
+    names: [Ra, Tem-Heru-khuti, Tem-Harmachis]
+    note: >-
+      The dead man speaks in a hymn to the setting sun.
+
+  - id: c17-92
+    work: chapters
+    passage: "17 p. 92"
+    volume: book-of-the-dead-1
+    pages: [200]
+    topics: [appearance]
+    says: >-
+      In a picture Tem sits within the sun-disk in the boat of the
+      setting sun.
+    quotes:
+      - text: "The god Tem, seated within the Sun-disk in the boat of"
+        page: 200
+      - text: "the setting sun"
+        page: 200
+    names: [Tem]
+    note: >-
+      Budge's description of the vignette of chapter 17.
+
+  - id: c17-93
+    work: chapters
+    passage: "17 p. 93"
+    volume: book-of-the-dead-1
+    pages: [201]
+    topics: [myth, birth, names]
+    story: creation
+    says: >-
+      The speaker says that he is Tem in rising, the only One, and
+      came into existence in Nu; he is Ra who rose in the
+      beginning.
+    quotes:
+      - text: "the god Tem in rising; I am the only One"
+        page: 201
+      - text: "came into existence in (6) Nu. Iam Ra who rose"
+        page: 201
+    names: [Tem, Nu, Ra]
+    note: >-
+      The words that open chapter 17, spoken by the dead man as
+      the god. The gloss explains only 'Ra', who rose first in
+      Suten-henen.
+
+  - id: c17-94
+    work: chapters
+    passage: "17 p. 94"
+    volume: book-of-the-dead-1
+    pages: [202]
+    topics: [names, appearance]
+    says: >-
+      A gloss names Tem the dweller in his disk, or, as others
+      say, Ra in his rising on the eastern horizon.
+    quotes:
+      - text: "It is Tem the dweller in his disk, or (as others say)"
+        page: 202
+    names: [Tem, Ra]
+    note: >-
+      From the glosses of chapter 17.
+
+  - id: c17-95
+    work: chapters
+    passage: "17 p. 95–96"
+    volume: book-of-the-dead-1
+    pages: [203, 204]
+    topics: [symbols, children, appearance]
+    says: >-
+      Horus, here called Amsu, wears on his head two plumes that
+      are explained as the two great uraei on the head of his
+      father Tem, or as Tem's two eyes.
+    quotes:
+      - text: "Amsu is Horus, the avenger (32) of his father, and"
+        page: 203
+      - text: "others say), They are the two exceeding great urael"
+        page: 204
+      - text: "which are upon the head of their father (86) Tem, or"
+        page: 204
+      - text: "His two eyes are the two plumes which"
+        page: 204
+    names: [Amsu, Horus, Isis, Nephthys, Tem]
+    note: >-
+      From the glosses of chapter 17. The text prints 'their
+      father Tem', of the uraei or of Isis and Nephthys; Renouf
+      has 'his father Tmu' (17 p. 35), of Horus. The first
+      explanation of the plumes is Isis and Nephthys.
+
+  - id: c17-97
+    work: chapters
+    passage: "17 p. 97"
+    volume: book-of-the-dead-1
+    pages: [205]
+    topics: [domains]
+    says: >-
+      Tem travels by a way of his own to Sekhet-Aaru, and passes
+      through a double door when he goes to the eastern horizon of
+      heaven.
+    quotes:
+      - text: "Tem travelleth when he goeth forth to"
+        page: 205
+      - text: "door (58) through which the god Tem passeth when he"
+        page: 205
+      - text: "goeth forth to the eastern horizon of heaven"
+        page: 205
+    names: [Tem, Sekhet-Aaru, Abtu]
+    note: >-
+      From the glosses of chapter 17.
+
+  - id: c17-98
+    work: chapters
+    passage: "17 p. 98"
+    volume: book-of-the-dead-1
+    pages: [206]
+    topics: [other]
+    says: >-
+      Hu and Sa, who sprang from the blood of Ra, accompany Tem
+      every day.
+    quotes:
+      - text: "as the gods Hu and Sa, who are in the following (63) of"
+        page: 206
+      - text: "Ra, and who accompany (64) the god Tem daily and"
+        page: 206
+    names: [Hu, Sa, Ra, Tem]
+    note: >-
+      From the glosses of chapter 17. Renouf has 'their father
+      Tmu' (17 p. 36).
+
+  - id: c17-106
+    work: chapters
+    passage: "17 p. 106"
+    volume: book-of-the-dead-1
+    pages: [214]
+    topics: [names, domains]
+    says: >-
+      Ra-Tem is called lord of the Great House and Sovereign of
+      all the gods; the dead man asks him for protection from a
+      god who feeds on the dead.
+    quotes:
+      - text: "Tem, thou lord of the Great House"
+        page: 214
+      - text: "thou Sovereign (Life, Strength and Health!) of all"
+        page: 214
+    names: [Ra-Tem]
+    note: >-
+      The dead Nebseni is the one to be saved.
+
+  - id: c17-109
+    work: chapters
+    passage: "17 p. 109"
+    volume: book-of-the-dead-1
+    pages: [217]
+    topics: [other]
+    says: >-
+      Tem has built the dead man's house, and the double Lion-god
+      has laid its foundation.
+    quotes:
+      - text: "Tem hath built thy house, and the"
+        page: 217
+      - text: "double Lion-god hath founded thy habitation"
+        page: 217
+    names: [Tem, Lion-god]
+
+  - id: c18
+    work: chapters
+    passage: "18 p. 116"
+    volume: book-of-the-dead-1
+    pages: [224]
+    topics: [worship, other]
+    says: >-
+      Tem stands first among the great sovereign princes of Annu,
+      before Shu, Tefnut, Osiris and Thoth.
+    quotes:
+      - text: "princes in Annu are Tem, Shu, Tef-"
+        page: 224
+    names: [Annu, Tem, Shu, Tefnut, Osiris, Thoth]
+    note: >-
+      Chapter 18 names the gods before whom Osiris was made to
+      triumph in each city.
+
+  - id: c19
+    work: chapters
+    passage: "19 p. 124"
+    volume: book-of-the-dead-1
+    pages: [232]
+    topics: [symbols, other]
+    says: >-
+      Tem has woven a beautiful chaplet of victory for the dead
+      man's brow.
+    quotes:
+      - text: "Thy father Tem hath woven for thee a beautiful"
+        page: 232
+      - text: "chaplet of victory [to be placed] on [thy] living brow"
+        page: 232
+    names: [Tem, Auf-ankh]
+    note: >-
+      Spoken to the dead Auf-ankh.
+
+  - id: c23
+    work: chapters
+    passage: "23 p. 133"
+    volume: book-of-the-dead-1
+    pages: [241]
+    topics: [other]
+    says: >-
+      The dead man asks that Tem may hurl the bandages of Set,
+      which bind his mouth, at those who would bind him.
+    quotes:
+      - text: "my mouth (3); and may the god Tem hurl them at"
+        page: 241
+      - text: "those who would fetter [me] with them"
+        page: 241
+    names: [Thoth, Set, Tem, Shu]
+    note: >-
+      The dead Ani speaks, in the chapter of opening the mouth.
+
+  - id: c24
+    work: chapters
+    passage: "24 p. 134"
+    volume: book-of-the-dead-1
+    pages: [242]
+    topics: [names, birth]
+    says: >-
+      The dead man says that he is Tem-Khepera, who brought
+      himself into being upon the thigh of his divine mother.
+    quotes:
+      - text: "am Tem-Khepera, who brought himself into being"
+        page: 242
+      - text: "upon the thigh of his divine mother"
+        page: 242
+    names: [Tem-Khepera]
+    note: >-
+      The dead Ani speaks. The mother is not named.
+
+  - id: c39
+    work: chapters
+    passage: "39 p. 169"
+    volume: book-of-the-dead-1
+    pages: [277]
+    topics: [myth]
+    story: war-of-apophis
+    says: >-
+      When Apep is driven back, Tem calls to the soldiers of Ra to
+      make their faces strong, for he has driven back the god
+      Nentcha.
+    quotes:
+      - text: "saith the god Tem, ‘Make strong your faces"
+        page: 277
+      - text: "soldiers of Ra, for I have driven back the god"
+        page: 277
+    names: [Tem, Ra, Nentcha, Seb, Hathor, Nut]
+
+  - id: c56
+    work: chapters
+    passage: "56 p. 199"
+    volume: book-of-the-dead-1
+    pages: [307]
+    topics: [domains]
+    says: >-
+      The dead man asks Tem for the sweet breath that is in the
+      god's nostrils.
+    quotes:
+      - text: "Hail, thou god Tem, grant thou unto me the sweet"
+        page: 307
+      - text: "breath which dwelleth in thy nostrils"
+        page: 307
+    names: [Tem, Kenken-ur]
+    note: >-
+      The dead man speaks, in the chapter of snuffing the air
+      among the waters. Chapter 54 p. 197 has nearly the same
+      words with 'Temu'.
+
+  - id: c78a
+    work: chapters
+    passage: "78 p. 252"
+    volume: book-of-the-dead-2
+    pages: [48]
+    topics: [children, myth, domains]
+    story: creation
+    says: >-
+      Tem himself created the divine Khu with whom the dead man
+      dwells; this Khu came into being from the eyelashes of his
+      eye.
+    quotes:
+      - text: "divine Khu, whom the god Tem himself hath created"
+        page: 48
+      - text: "and who hath come into being from the blossom"
+        page: 48
+      - text: "the eyelashes) of his eye; he hath made to have"
+        page: 48
+    names: [Tem]
+    note: >-
+      The dead man speaks, changed into a divine hawk. Budge
+      explains 'the blossom' as 'the eyelashes'; Renouf translates
+      'the apple of his eye' (78 p. 143).
+
+  - id: c78b
+    work: chapters
+    passage: "78 p. 258"
+    volume: book-of-the-dead-2
+    pages: [54]
+    topics: [names, domains, myth]
+    story: judgment-of-horus
+    says: >-
+      Tem, the Governor and only One of the gods, has spoken the
+      decree that millions of years serve Horus, and his word does
+      not pass away.
+    quotes:
+      - text: "The god Tem, (53)"
+        page: 54
+      - text: "the Governor and only One of the gods, hath"
+        page: 54
+      - text: "spoken [these things], and his word passeth not"
+        page: 54
+    names: [Tem, Horus]
+    note: >-
+      'These things' are the words before: the company of the gods
+      are his servants and fear him. That Horus is meant is said
+      in Renouf's version of the same lines, 'Thy son Horus is
+      seated upon thy throne' (78 p. 145).
+
+  - id: c79
+    work: chapters
+    passage: "79 p. 259"
+    volume: book-of-the-dead-2
+    pages: [55]
+    topics: [domains, birth, names]
+    says: >-
+      Tem is the maker of heaven, the creator of what is, who
+      comes out of the earth and makes the sown seed come into
+      being; he gave birth to the gods, made himself, and is the
+      lord of life.
+    quotes:
+      - text: "am the god Tem, the maker of heaven, the creator"
+        page: 55
+      - text: "of things which are, who cometh forth from the earth"
+        page: 55
+      - text: "birth to the gods; [I am] the great god who made"
+        page: 55
+      - text: "the lord of life, who maketh to flourish"
+        page: 55
+    names: [Tem]
+    note: >-
+      The dead man speaks as Tem, changed into the governor of the
+      sovereign princes.
+
+  - id: c99
+    work: chapters
+    passage: "99 p. 300"
+    volume: book-of-the-dead-2
+    pages: [96]
+    topics: [domains]
+    says: >-
+      The wind that carries the boat of the dead is named the
+      North Wind, which comes from Tem to the nostrils of
+      Khenti-Amenti.
+    quotes:
+      - text: "cometh from Tem to the nostrils of Khenti-"
+        page: 96
+      - text: "The North Wind which"
+        page: 96
+    names: [Tem, Khenti-Amenti]
+    note: >-
+      The parts of the boat and the wind ask for their names. The
+      same is said of the north wind when Isis protects Osiris
+      (151 p. 503) and when Thoth brings it to him (183 p. 625).
+
+  - id: c108
+    work: chapters
+    passage: "108 p. 316"
+    volume: book-of-the-dead-2
+    pages: [112]
+    topics: [domains, other]
+    says: >-
+      The divine souls of the West are Tem, Sebek, the lord of
+      Bakhau, and Hathor, the lady of the evening.
+    quotes:
+      - text: "back, and I know the divine Souls of the West, that"
+        page: 112
+      - text: "is to say, Tem, and Sebek, the lord of Bakhau"
+        page: 112
+    names: [Tem, Sebek, Hathor]
+    note: >-
+      The dead man speaks. In the picture of this chapter the
+      three sit together (p. 314).
+
+  - id: c116
+    work: chapters
+    passage: "116 p. 344"
+    volume: book-of-the-dead-2
+    pages: [140]
+    topics: [worship, other]
+    says: >-
+      Three gods, Thoth the Hidden One, Sa and Tem, are the souls
+      that the dead man says he knows; they are great at the
+      festival of the month and little at that of the half month.
+    quotes:
+      - text: "are great at the festival of the month, and are little"
+        page: 140
+      - text: "the Hidden One, and Sa, and Tem"
+        page: 140
+    names: [Thoth, Sa, Tem, Annu]
+    note: >-
+      The text prints 'the Souls of Annu', but the chapter is that
+      of the souls of Khemennu (Hermopolis; heading p. 343), and
+      Renouf prints 'the Powers of Hermopolis' (116 p. 192).
+
+  - id: c140a
+    work: chapters
+    passage: "140 p. 426"
+    volume: book-of-the-dead-2
+    pages: [222]
+    topics: [festivals]
+    says: >-
+      On the last day of the second month of the season pert, when
+      the Utchat is full, Tem rises on the horizon; there are
+      shouts of gladness in the shrine and homage is paid to him
+      by the decree of Tem and Harmachis.
+    quotes:
+      - text: "horizon, and the god Tem hath risen [out of] the"
+        page: 222
+      - text: "homage [is paid] unto him at the decree of Tem"
+        page: 222
+    names: [Tem, Heru-khuti, Harmachis, Utchat]
+    note: >-
+      The chapter belongs to a feast of the full Utchat. '[out
+      of]' and '[is paid]' are Budge's additions. The feast is not
+      said to be a feast of Tem.
+
+  - id: c140b
+    work: chapters
+    passage: "140 p. 428"
+    volume: book-of-the-dead-2
+    pages: [224]
+    topics: [worship, festivals]
+    says: >-
+      When the Utchat is full, four altars are lit for Ra-Tem,
+      four for the Utchat and four for the gods who have been
+      named, with bread, cakes, incense and roast meat on each.
+    quotes:
+      - text: "lighted for Ra-Tem, and four for the Utchat, and four for the"
+        page: 224
+    names: [Ra-Tem, Utchat]
+    note: >-
+      A rubric, the directions for the spell.
+
+  - id: c142
+    work: chapters
+    passage: "142 p. 437"
+    volume: book-of-the-dead-2
+    pages: [233]
+    topics: [names]
+    says: >-
+      A list of divine names has 'Tem, Bull of the body of the
+      Great Company of the gods'.
+    quotes:
+      - text: "Tem-Bull-of-the-body-of-the-"
+        page: 233
+      - text: "Great-Company-of-the-gods"
+        page: 233
+    names: [Tem]
+    note: >-
+      The list belongs to the chapter of the names of Osiris in
+      every place (p. 435).
+
+  - id: c145
+    work: chapters
+    passage: "145 p. 461"
+    volume: book-of-the-dead-2
+    pages: [257]
+    topics: [domains, worship, names]
+    says: >-
+      The dead man, as Amsu-Heru, does the worship of the god in
+      the house of his father Tem, the lord of Annu.
+    quotes:
+      - text: "worship of the god (76) in the house of his father"
+        page: 257
+      - text: "Tem, the lord of Annu"
+        page: 257
+    names: [Amsu-Heru, Un-nefer, Osiris, Tem, Annu]
+    note: >-
+      The dead Auf-ankh speaks. In the sentence before, the father
+      of Amsu-Heru is Un-nefer (Osiris).
+
+  - id: c149
+    work: chapters
+    passage: "149 p. 485"
+    volume: book-of-the-dead-2
+    pages: [281]
+    topics: [symbols]
+    says: >-
+      The dead man's head receives the Ureret crown of Tem.
+    quotes:
+      - text: "Ureret crown of Tem [upon my"
+        page: 281
+    names: [Ahi, Tem, Neheb-kau]
+    note: >-
+      The dead man speaks. It is the Ahi, the lord of hearts, who
+      sets the crown on the head.
+
+  - id: c154
+    work: chapters
+    passage: "154 p. 518"
+    volume: book-of-the-dead-2
+    pages: [314]
+    topics: [children, other, variant]
+    says: >-
+      Osiris is told that he went into the land of everlastingness
+      with his father Tem, whose body never saw corruption.
+    quotes:
+      - text: "along with thy father Tem"
+        page: 314
+      - text: "whose body never saw corruption, and who is the"
+        page: 314
+    names: [Osiris, Khepera, Tem]
+    note: >-
+      The dead man speaks to Osiris. Elsewhere the father of
+      Osiris is Seb (p. 18; 183 p. 627).
+
+  - id: c170a
+    work: chapters
+    passage: "170 p. 578"
+    volume: book-of-the-dead-3
+    pages: [66]
+    topics: [names, children]
+    says: >-
+      Tem is called the father of the gods; he has made for the
+      dead man things that last for ever.
+    quotes:
+      - text: "the god Tem, the father of the gods, hath"
+        page: 66
+    names: [Tem]
+    note: >-
+      Spoken to the dead Nefer-uben-f.
+
+  - id: c170b
+    work: chapters
+    passage: "170 p. 579"
+    volume: book-of-the-dead-3
+    pages: [67]
+    topics: [children, variant]
+    says: >-
+      The goddess Rennutet is called the heir and first-born of
+      Tem.
+    quotes:
+      - text: "of everlastingness.’ The goddess Rennutet, the heir"
+        page: 67
+      - text: "and first-born of Tem, hath set thee in order in the"
+        page: 67
+    names: [Rennutet, Tem]
+    note: >-
+      Naville translates the opposite: 'Rennut, the great one, who
+      conceived' Tmu (170 p. 346).
+
+  - id: c175a
+    work: chapters
+    passage: "175 p. 597"
+    volume: book-of-the-dead-3
+    pages: [85]
+    topics: [myth, domains]
+    story: ani-questions-tem
+    says: >-
+      The dead man asks Tmu what land he has come to, without
+      water or air, deep and black. Tem has decreed that he shall
+      see the god's face and suffer nothing, and that Horus shall
+      have the throne in the Lake of Double Fire.
+    quotes:
+      - text: "What manner [of land] is this into which I have"
+        page: 85
+      - text: "unfathomable, (11) it is black as the blackest night"
+        page: 85
+      - text: "ood Tem hath decreed that his course shall be among"
+        page: 85
+    names: [Tmu, Tem, Horus]
+    note: >-
+      The dead Ani speaks and is answered; the speakers are not
+      marked everywhere. The stored text has a spoiled g in one
+      quote.
+
+  - id: c175b
+    work: chapters
+    passage: "175 p. 598"
+    volume: book-of-the-dead-3
+    pages: [86]
+    topics: [myth, domains, variant]
+    story: ani-questions-tem
+    says: >-
+      The dead man asks the lord Tem how long he will live; the
+      answer is millions of millions of years.
+    quotes:
+      - text: "of the lord Tem. How long then have I to live? It"
+        page: 86
+      - text: "is decreed that thou shalt live for millions of millions"
+        page: 86
+    names: [Tem, Nu, Osiris, Horus]
+    note: >-
+      What follows on the page (the earth that came out of the
+      watery abyss, a change into serpents that men and gods do
+      not see) has no speaker in Budge. In Naville's text the
+      speaker will turn the earth into water again (175 p. 357).
+
+  - id: c183
+    work: chapters
+    passage: "183 p. 626"
+    volume: book-of-the-dead-3
+    pages: [114]
+    topics: [myth, other]
+    story: judgment-of-horus
+    says: >-
+      The rank that Horus receives with the throne of Seb was
+      founded by the god Temu and is written on an iron tablet.
+    quotes:
+      - text: "hath been founded by the god Temu, and which hath"
+        page: 114
+      - text: "and hath been inscribed upon an iron tablet accord-"
+        page: 114
+    names: [Horus, Seb, Temu, Ptah-Tanen]
+    note: >-
+      Spoken to Osiris.
+
+  - id: bb658
+    work: other-texts
+    passage: "p. 658"
+    volume: book-of-the-dead-3
+    pages: [146]
+    topics: [domains]
+    says: >-
+      In the Book of Breathings the dead man looks upon Ra when he
+      sets as Tem at evening.
+    quotes:
+      - text: "pon Ra when he setteth as Tem at eventide"
+        page: 146
+    names: [Ra, Tem, Amen, Ptah]
+    note: >-
+      From the Book of Breathings, printed after chapter 190.
+
+  - id: c125-362
+    work: chapters
+    passage: "125 p. 362"
+    volume: book-of-the-dead-2
+    pages: [158]
+    topics: [festivals]
+    says: >-
+      The dead man says that he has seen the Eye of Ra when it was full in
+      Annu, on the day at the end of the second month of the season Pert.
+    quotes:
+      - text: "the day when the Eye (Utchat) of Ra is full in Annu"
+        page: 158
+      - text: "at the end of the second month"
+        page: 158
+    names: ["Ra", "Annu"]
+    note: >-
+      The dead man speaks to Osiris. Tem is not named.
+
+  - id: c140t
+    work: chapters
+    passage: "140 p. 425–426"
+    volume: book-of-the-dead-2
+    pages: [221, 222]
+    topics: [festivals, other]
+    says: >-
+      This text is to be recited on the last day of the second month of the
+      season Pert, when the Eye, the Utchat, is full.
+    quotes:
+      - text: "WHICH IS TO BE RECITED ON THE LAST DAY OF THE SECOND MONTH OF THE SEASON"
+        page: 221
+      - text: "WHEN THE UTCHAT IS FULL IN THE SECOND MONTH OF THE SEASON PERT"
+        page: 222
+      - text: "His divine Kye resteth upon its seat"
+        page: 222
+    names: ["Utchat", "Pert", "Tem"]
+    note: >-
+      The title of the chapter runs over two pages. Tem is named in the text
+      that follows. "Kye" is stored for "Eye".
+
+silent:
+  - topic: siblings
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: consorts
+    how: >-
+      No hit in the text says anything of it; all hits were read.

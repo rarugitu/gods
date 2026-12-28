@@ -1,0 +1,229 @@
+god: greek/hecate
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/hecate --source homeric-hymns --content
+      text: 5 hits, all read in context, all in Hymn 2
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hm-2-20, hm-2-26, hm-2-43, hm-2-62, hm-2-434).
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "2.22–26"
+    volume: hesiod-hymns
+    pages: [347]
+    topics: [myth, parents, appearance, variant]
+    story: abduction-of-persephone
+    says: >-
+      Only tender-hearted Hecate, bright-coiffed, the daughter of Persaeus,
+      heard Persephone from her cave when she cried to her father, and so did
+      Helios.
+    quotes:
+      - text: "only tender-hearted Hecate"
+        page: 347
+      - text: "daughter of Persaeus, heard the girl from her cave"
+        page: 347
+    names: ["tender-hearted Hecate", "Persaeus", "Helios"]
+    note: >-
+      Her father is Persaeus here and Perses in Hesiod (Theogony 409–411),
+      where the mother is Asteria; the hymn names no mother. The stored text
+      has "bright-coitfed".
+
+  - id: hm2
+    passage: "2.51–61"
+    volume: hesiod-hymns
+    pages: [349]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      On the tenth dawn Hecate met Demeter with a torch in her hands and told
+      her that she had heard Persephone's voice, but had not seen who took
+      her. Then she went swiftly with Demeter, who held flaming torches, to
+      Helios.
+    quotes:
+      - text: "Hecate, with a torch in her hands, met her, and spoke to her and told her news"
+        page: 349
+      - text: "For I heard her voice, yet saw not with my eyes who it was."
+        page: 349
+    names: ["Hecate", "Demeter", "Persephone", "Helios"]
+
+  - id: hm3
+    passage: "2.438–440"
+    volume: hesiod-hymns
+    pages: [377]
+    topics: [myth, appearance, domains]
+    story: abduction-of-persephone
+    says: >-
+      When mother and daughter were together again, bright-coiffed Hecate came
+      near and often embraced the daughter of holy Demeter; from that time the
+      lady Hecate was minister and companion to Persephone.
+    quotes:
+      - text: "Then bright-coiffed Hecate came near to them"
+        page: 377
+      - text: "from that time the lady Hecate was minister and companion to Persephone"
+        page: 377
+    names: ["bright-coiffed Hecate", "lady Hecate", "Demeter", "Persephone"]
+
+  - id: hm-2-20
+    passage: "2.20–25"
+    volume: hesiod-hymns
+    pages: [347]
+    topics: [domains, myth]
+    story: abduction-of-persephone
+    says: >-
+      Carried off in the golden car, the girl cries out shrilly to her
+      father. No god or man hears her voice, but only tender-hearted Hecate,
+      the daughter of Persaeus, hears her from her cave, and Helios.
+    quotes:
+      - text: "Then she cried out shrilly with her voice"
+        page: 347
+      - text: "only tender-hearted Hecate"
+        page: 347
+      - text: "heard the girl from her cave"
+        page: 347
+    names: [Hecate, Persaeus, Cronos, Helios, Hyperion]
+    note: >-
+      "She" is Persephone. The same lines as hm1, from the cry.
+
+  - id: hm-2-26
+    passage: "2.26–42"
+    volume: hesiod-hymns
+    pages: [347]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus is sitting apart from the gods in his temple. By his leave Hades
+      carries her off on his chariot. As long as she still sees the earth,
+      the sky and the sun, she hopes to see her mother. The mountains and
+      the sea ring with her voice, and her mother hears her.
+    quotes:
+      - text: "and her queenly mother heard her."
+        page: 347
+      - text: "she, the goddess, yet beheld earth"
+        page: 347
+    names: [Cronos]
+    note: >-
+      Hecate is not named here; she had heard the cry from her cave
+      (2.24–25). "She" is Persephone, her mother is Demeter.
+
+  - id: hm-2-43
+    passage: "2.43–61"
+    volume: hesiod-hymns
+    pages: [349]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter seeks her child and nobody will tell her the truth. For nine
+      days she wanders over the earth with torches. On the tenth dawn Hecate
+      meets her with a torch in her hands and asks who has carried off
+      Persephone. Demeter does not answer but hurries on with her.
+    quotes:
+      - text: "seeking her child"
+        page: 349
+      - text: "Then for nine days queenly Deo wandered over the earth"
+        page: 349
+      - text: "But when the tenth enlightening dawn had come, Hecate, with a torch in her hands, met her"
+        page: 349
+      - text: "Queenly Demeter"
+        page: 349
+      - text: "rapt away Persephone"
+        page: 349
+      - text: "So, then, said Hecate"
+        page: 349
+      - text: "sped swiftly with her"
+        page: 349
+    names: [Deo, Hecate, Demeter, Persephone, Rhea]
+    note: >-
+      Hecate speaks. The end is also hm2.
+
+  - id: hm-2-62
+    passage: "2.62–81"
+    volume: hesiod-hymns
+    pages: [349, 351]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      They come to Helios and stand in front of his horses, and the goddess
+      asks him who has seized her child. The Son of Hyperion answers that
+      only Zeus is to blame, who gave her to Hades; and Hades seized her and
+      took her crying in his chariot down to his realm of mist and gloom.
+    quotes:
+      - text: "So they came to Helios, who is watchman of both gods and men"
+        page: 349
+      - text: "Helios, do you at least regard me"
+        page: 349
+      - text: "And the Son of Hyperion answered her"
+        page: 351
+      - text: "Queen Demeter"
+        page: 351
+      - text: "only cloud-gathering Zeus who gave her to Hades"
+        page: 351
+      - text: "And Hades seized her and took her loudly crying in his chariot down to his realm of mist and gloom"
+        page: 351
+    names: [Helios, Hyperion, Demeter, Rhea, Zeus, Hades]
+    note: >-
+      "They" are Demeter and Hecate (59–61). Hecate does not speak here.
+
+  - id: hm-2-434
+    passage: "2.434–440"
+    volume: hesiod-hymns
+    pages: [377]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Mother and daughter cheer each other with many an embrace. Then
+      bright-coiffed Hecate comes near and often embraces the daughter of
+      holy Demeter. From that time she is minister and companion to
+      Persephone.
+    quotes:
+      - text: "So did they then, with hearts at one, greatly cheer each the others soul and spirit"
+        page: 377
+      - text: "Then bright-coiffed Hecate came near to them, and often did she embrace"
+        page: 377
+      - text: "the daughter of holy Demeter"
+        page: 377
+      - text: "the lady Hecate was minister and companion to Persephone"
+        page: 377
+    names: [Hecate, Demeter, Persephone]
+    note: >-
+      The end is also hm3.
+
+silent:
+  - topic: names
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: siblings
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.

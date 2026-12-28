@@ -1,0 +1,103 @@
+god: roman/carmentis
+source: aeneid
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/carmentis --source aeneid --content text: 3 hits, all read in context; all kept"
+  - how: "Scan pages 93 and 95 (Evander's account and his walk with Aeneas) were read whole; Evander's descent at 8.51–58 and 8.126–142 does not name her"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b8-138, b8-308).
+coverage: full
+unread: ""
+
+passages:
+  - id: b8-333
+    passage: "8.333–336"
+    volume: aeneid-2
+    pages: [95]
+    topics: [children, domains, myth]
+    story: evander-comes-to-latium
+    says: >-
+      Evander tells Aeneas how he came to Italy: driven from his fatherland,
+      he was led there by almighty Fortune and inevitable Fate, by the dread
+      warnings of his mother, the nymph Carmentis, and by the word of
+      Apollo.
+    quotes:
+      - text: "the dread warnings of my mother, the nymph Car- mentis, and Apollo’s divine warrant, drove me hither"
+        page: 95
+    names: ["the nymph Carmentis", Apollo]
+    note: >-
+      Evander speaks (8.313, scan page 93).
+  - id: b8-337
+    passage: "8.337–341"
+    volume: aeneid-2
+    pages: [95]
+    topics: [worship, domains]
+    says: >-
+      Evander shows Aeneas the altar and the gate that the Romans call
+      Carmental, an old honour to the nymph Carmentis. She was a
+      soothtelling prophetess and the first to foretell the greatness of the
+      sons of Aeneas and the glory of Pallanteum.
+    quotes:
+      - text: "he points out the altar and the Carmental Gate, as the Romans call it, tribute of old to the Nymph Car- mentis, soothtelling prophetess, who first foretold the greatness of Aeneas’ sons, and the glory of Pallan- teum"
+        page: 95
+    names: ["the Nymph Carmentis", "Carmental Gate"]
+    note: >-
+      Pallanteum is Evander's town on the hills where Rome will stand
+      (8.51–54, scan pages 75 and 77).
+
+  - id: b8-138
+    passage: "8.138–139"
+    volume: aeneid-2
+    pages: [83]
+    topics: [other]
+    says: >-
+      Aeneas says to Evander that his father is Mercury, whom fair Maia bore
+      on the cold peak of Cyllene.
+    quotes:
+      - text: "Your sire is Mercury, whom fair Maia conceived and bore on Cyllene’s cold peak"
+        page: 83
+    names: ["Mercury", "Maia", "Cyllene", "Atlas"]
+    note: >-
+      Aeneas speaks. He names Evander's father; that Evander's mother is
+      Carmentis is said at 8.335–336 (b8-333). The two together make Mercury
+      the father of her son; Virgil does not say it in one place.
+
+  - id: b8-308
+    passage: "8.308–313"
+    volume: aeneid-2
+    pages: [93]
+    topics: [other]
+    says: >-
+      After the rites the old king walks back to the city, keeping Aeneas and
+      his son beside him and talking on the way. Aeneas admires all he sees
+      and asks about the men of old. Then King Evander, founder of Rome's
+      citadel, speaks.
+    quotes:
+      - text: "kept Aeneas and his son at his side as companions"
+        page: 93
+      - text: "Then King Evander, founder of Rome’s citadel"
+        page: 93
+    names: ["Aeneas", "Evander", "Rome"]
+    note: >-
+      The poet speaks. Carmentis is not named; the walk leads to her altar and
+      gate (8.337–341).
+
+silent:
+  - topic: parents
+    how: "Neither passage names her father or mother."
+  - topic: siblings
+    how: "None named."
+  - topic: consorts
+    how: "No father of Evander is named with her."
+  - topic: birth
+    how: "Nothing."
+  - topic: symbols
+    how: "Nothing but the altar and the gate."
+  - topic: festivals
+    how: "No feast is named."
+  - topic: appearance
+    how: "She is not described."

@@ -1,0 +1,412 @@
+god: greek/cronos
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/cronos --source smith: 109 sure hits and 4 to read"
+  - how: "The article CRONUS was read whole (smith-1, scan page 916), and the articles Titan (No. 1), Zeus, Rhea, Ophion, Poseidon, Eumenides and Saturnus as far as they speak of Cronos"
+  - how: "All other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (epimenides-1, eumenides-2).
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: lists
+  of his children under their own articles, philosophers surnamed Cronus, and
+  the Roman articles Janus, Saturnus and Entoria, where Cronos stands for
+  Saturn.
+
+passages:
+  - id: cronus-1
+    passage: "Cronus"
+    volume: smith-1
+    pages: [916]
+    topics: [parents, consorts, children]
+    says: >-
+      Cronus is a son of Uranus and Ge and the youngest of the Titans. He
+      married Rhea and became the father of Hestia, Demeter, Hera, Hades,
+      Poseidon and Zeus.
+    quotes:
+      - text: "a son of Uranus and Ge, and the youngest among the Titans. He was married to Rhea, by whom he became the father of Hestia, Demeter, Hera, Hades, Poseidon, and Zeus."
+        page: 916
+    names: [Uranus, Ge, Titans, Rhea, Hestia, Demeter, Hera, Hades, Poseidon, Zeus]
+    note: "\"He\" is Cronus. Refs: Hes. Theog. 137, 452, &c.; Apollod. i. 1. § 3, &c."
+
+  - id: cronus-2
+    passage: "Cronus"
+    volume: smith-1
+    pages: [916]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      At the urging of his mother he unmanned his father, who had thrown the
+      Cyclopes into Tartarus. From the blood sprang the Erinnyes.
+    quotes:
+      - text: "At the instigation of his mother, Cronus unmanned his father for having thrown the Cyclopes, who were likewise his children by Ge, into Tartarus. Out of the blood thus shed sprang up the"
+        page: 916
+    names: [Cronus, Cyclopes, Ge, Tartarus]
+    note: "The father is Uranus. Erinnyes is stored as \"Krinnyes\"."
+
+  - id: cronus-3
+    passage: "Cronus"
+    volume: smith-1
+    pages: [916]
+    topics: [domains, myth]
+    story: titanomachy
+    says: >-
+      The government of the world was taken from Uranus and given to Cronus,
+      who lost it in turn through Zeus, as Ge and Uranus had foretold him.
+    quotes:
+      - text: "the government of the world was taken from Uranus and given to Cronus, who in his turn lost it through Zeus, as was predicted to him by Ge and Uranus."
+        page: 916
+    names: [Uranus, Cronus, Zeus, Ge]
+    note: ""
+
+  - id: titan-1
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth, symbols]
+    story: castration-of-sky
+    says: >-
+      Gaea stirred the Titans up against their father and gave Cronus an
+      adamantine sickle. All but Oceanus obeyed. With the sickle Cronus
+      unmanned his father and threw the part into the sea; from the drops of
+      blood came the Erinnyes Alecto, Tisiphone and Megaera.
+    quotes:
+      - text: "persuaded the Titans to rise against their father, and gave to Cronus an adamantine sickle"
+        page: 1168
+      - text: "Cronus, with his sickle, unmanned his father"
+        page: 1168
+    names: [Gaea, Titans, Cronus, Oceanus]
+    note: "The Greek word for the sickle is noise in the stored text. Ref: Apollod. i. §§ 1-5."
+
+  - id: titan-2
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth, consorts]
+    story: castration-of-sky
+    says: >-
+      The Titans then deposed Uranus, freed their brothers from Tartarus and
+      raised Cronus to the throne. But he threw the Cyclopes back into
+      Tartarus, and married his sister Rhea.
+    quotes:
+      - text: "liberated their brothers who had been cast into Tartarus, and raised Cronus to the throne. But he again threw the Cyclopes into Tartarus"
+        page: 1168
+    names: [Cronus, Cyclopes, Rhea, Uranus]
+    note: "\"His sister\" is stored as \"bis sister\". Ovid (Met. ix. 497) calls Rhea Ops."
+
+  - id: titan-3
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Gaea and Uranus had foretold him that one of his own children would
+      dethrone him. So he swallowed them one after another at birth: Hestia,
+      Demeter, Hera, Pluto and Poseidon.
+    quotes:
+      - text: "foretold by Gaea and Uranus, that he should be dethroned by one of his own children, he, after their birth, swallowed successively his children"
+        page: 1168
+      - text: "Hestia, Demeter, Hera, Pluto and Poseidon."
+        page: 1168
+    names: [Gaea, Uranus, Hestia, Demeter, Hera, Pluto, Poseidon]
+    note: "\"He\" is Cronus. Refs: Apollod. i. §§ 1-5; Ov. Fast. iv. 179, &c."
+
+  - id: titan-4
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Rhea bore Zeus in the Dictaean cave in Crete. The Curetes struck their
+      shields with their spears so that Cronus should not hear the child, and
+      Rhea gave him a stone wrapped in cloth, which he swallowed, thinking it
+      his new-born son.
+    quotes:
+      - text: "struck their shields with their spears, that Cronus might not hear the voice of the child."
+        page: 1168
+      - text: "deceived Cronus by giving him a stone wrapped up in cloth, which he swallowed, believing it to be his newly-born son."
+        page: 1168
+    names: [Rhea, Cronus, Zeus, Curetes]
+    note: "Refs: Apollod. i. §§ 1-5; Ov. Fast. iv. 179, &c."
+
+  - id: titan-5
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      When Zeus had grown up, a daughter of Oceanus gave Cronus a potion that
+      made him bring up the stone and the children he had swallowed.
+    quotes:
+      - text: "gave to Cronus a potion which caused him to bring up the stone and the children he had swallowed."
+        page: 1168
+    names: [Cronus, Oceanus, Zeus]
+    note: "The article prints \"Thetis, the daughter of Oceanus\"; the articles Metis (smith-2, scan page 1082), Demeter (smith-1, scan page 978) and Zeus (smith-3, scan page 1334) name Metis, the last \"Ge or Metis\" (see zeus-1)."
+
+  - id: titan-6
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Zeus and his brothers and sisters fought Cronus and the ruling Titans in
+      Thessaly for ten years, the Titans holding Mount Othrys and the sons of
+      Cronus Mount Olympus. At last the Titans were overcome and hurled into a
+      hollow below Tartarus, with the Hecatoncheires as their guards.
+    quotes:
+      - text: "the Titans occupying Mount Othrys, and the sons of Cronus Mount Olympus, lasted for ten years"
+        page: 1168
+      - text: "Titans then were overcome, and hurled down"
+        page: 1168
+    names: [Zeus, Cronus, Titans, Hecatoncheires]
+    note: "Refs: Hom. Il. xiv. 279, viii. 479; Hes. Theog. 697, 851, 617, &c.; Apollod. i. 2. § 1; Paus. viii. 37. § 3."
+
+  - id: zeus-1
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [myth, variant]
+    story: titanomachy
+    says: >-
+      In another telling it is by a cunning device of Ge or Metis that Cronos
+      is made to bring up his children, and first of all the stone, which Zeus
+      later set up at Delphi.
+    quotes:
+      - text: "Cronos by a cunning device of Ge or Metis was made to bring up the children he had swallowed, and first of all the stone, which was afterwards set up by Zeus at Delphi."
+        page: 1334
+    names: [Cronos, Ge, Metis, Zeus]
+    note: "From the article's account of Hesiod. Ref: Apollod. i. 2. § 1; Hes. Theog. 617, &c."
+
+  - id: iapetus-1
+    passage: "Iapetus"
+    volume: smith-2
+    pages: [566]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      In Homer Cronus is imprisoned in Tartarus together with Iapetus.
+    quotes:
+      - text: "lapetus is imprisoned with Cronus in Tartarus"
+        page: 566
+    names: [Cronus]
+    note: "Headword and name are stored with a small l (\"lA'PETUS\", \"lapetus\"). Ref: Hom. Il. viii. 479."
+
+  - id: rhea-1
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [worship, myth]
+    story: birth-of-zeus
+    says: >-
+      At Delphi there was a stone, not very large, that was anointed with oil
+      every day and wrapped in white wool on solemn days. It was believed to
+      be the one that Cronos had swallowed in place of Zeus.
+    quotes:
+      - text: "a stone of not very large dimensions, which was every day anointed with oil, and on solemn occasions was wrapped up in white wool; and this stone was believed to have been the one which Cronos swallowed"
+        page: 661
+    names: [Cronos, Zeus]
+    note: "Ref: Paus. x. 24. § 5."
+
+  - id: rhea-2
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [appearance]
+    says: >-
+      In a temple at Plataeae Rhea was shown handing the stone covered in
+      cloth to Cronos.
+    quotes:
+      - text: "at Plataeae Rhea was represented in the act of handing the stone covered in cloth to Cronos"
+        page: 661
+    names: [Rhea, Cronos]
+    note: "Ref: Paus. ix. 2. § 5. The article says \"in a temple of Zeus at Plataeae\"; compared with no other source here."
+
+  - id: ophion-1
+    passage: "Ophion"
+    volume: smith-3
+    pages: [44]
+    topics: [myth, variant]
+    story: ophion-and-eurynome
+    says: >-
+      Before the reign of Cronos and Rhea the Titan Ophion and his wife
+      Eurynome were supreme. They were conquered and thrown into Oceanus or
+      Tartarus.
+    quotes:
+      - text: "with whom he shared the supremacy previous to the reign of Cronos and Rhea; but being conquered by the latter, he and Eurynome were thrown into Oceanus or Tartarus."
+        page: 44
+    names: [Ophion, Eurynome, Cronos, Rhea]
+    note: "Disagrees with cronus-3, where Cronus takes the rule from Uranus. Refs: Apollon. Rhod. i. 503, &c.; Tzetz. ad Lyc. 1191. By the article Rhea (smith-3, scan page 660) Cronos overpowered Ophion and Rhea threw Eurynome into Tartarus."
+
+  - id: poseidon-1
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [517]
+    topics: [myth, variant]
+    story: birth-of-poseidon
+    says: >-
+      By another account Rhea hid the new-born Poseidon among a flock of lambs
+      near Mantineia and gave Cronos a young horse to swallow, saying that she
+      had given birth to it.
+    quotes:
+      - text: "pretended to have given birth to a young horse, which she gave to Cronos to devour."
+        page: 517
+    names: [Cronos, Rhea, Poseidon]
+    note: "Disagrees with titan-3, where Poseidon is swallowed. Ref: Paus. viii. 8. § 2."
+
+  - id: philyra-1
+    passage: "Philyra"
+    volume: smith-3
+    pages: [347]
+    topics: [children]
+    says: >-
+      Cronus is the father of Cheiron by Philyra, a daughter of Oceanus.
+    quotes:
+      - text: "A daughter of Oceanus, and the mother of Cheiron by Cronus."
+        page: 347
+    names: [Philyra, Cheiron, Cronus, Oceanus]
+    note: "The headword is stored as \"PHFLYRA\". Refs: Pind. Nem. iii. 82; Apollon. Rhod. ii. 1241; the article Cheiron (smith-1, scan page 710) gives Apollod. i. 2. § 4."
+
+  - id: eumenides-1
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [variant, children]
+    says: >-
+      Epimenides called the Erinnyes daughters of Cronos and Euonyme, and
+      sisters of the Moerae.
+    quotes:
+      - text: "Epimenides called them the daughters of Cronos and Euonyme, and sisters of the Moerae"
+        page: 105
+    names: [Cronos, Euonyme, Moerae]
+    note: "Disagrees with cronus-2, where they spring from the blood of Uranus. \"Them\" are the Erinnyes. Refs: Tzetz. ad Lycoph. 406; Schol. ad Soph. Oed. Col. 42."
+
+  - id: aphrodite-1
+    passage: "Aphrodite"
+    volume: smith-1
+    pages: [246]
+    topics: [variant, children]
+    says: >-
+      Later traditions make Aphrodite a daughter of Kronos and Euonyme.
+    quotes:
+      - text: "Later traditions call her a daughter of Kronos"
+        page: 246
+    names: [Kronos]
+    note: "\"Her\" is Aphrodite; the mother is stored as \"Euonynie\". Disagrees with cronus-1. Refs: Cic. De Nat. Deor. iii. 23; Natal. Com. iv. 13."
+
+  - id: eros-1
+    passage: "Eros"
+    volume: smith-2
+    pages: [64]
+    topics: [variant, children]
+    says: >-
+      The Eros of the creation stories is also called a son of Cronos and Ge.
+    quotes:
+      - text: "he is described as a son of Cronos and Ge"
+        page: 64
+    names: [Cronos, Ge]
+    note: "\"He\" is Eros. Ref for the group of statements: Paus. ix. 27."
+
+  - id: telchines-1
+    passage: "Telchines"
+    volume: smith-3
+    pages: [1000]
+    topics: [symbols]
+    says: >-
+      The Telchines, who worked in brass and iron, made the sickle of Cronos.
+    quotes:
+      - text: "worked in brass and iron, made the sickle of Cronos"
+        page: 1000
+    names: [Cronos]
+    note: "\"They\" are the Telchines. Disagrees with titan-1, where Gaea gives the sickle and no maker is named. Refs: Diod. and Strab.; Callim. Hymn. in Del. 31."
+
+  - id: glaucus-1
+    passage: "Glaucus"
+    volume: smith-2
+    pages: [289]
+    topics: [myth]
+    story: glaucus-becomes-a-sea-god
+    says: >-
+      The fisherman Glaucus of Anthedon ate part of a divine herb that Cronos
+      had sown, and it made him immortal.
+    quotes:
+      - text: "eat a part of the divine herb which Cronos had sown, and which made Glaucus immortal."
+        page: 289
+    names: [Cronos, Glaucus]
+    note: "Refs: Athen. vii. c. 48; Claud. de Nupt. Mar. x. 158."
+
+  - id: cronides-1
+    passage: "Cronides"
+    volume: smith-1
+    pages: [915]
+    topics: [names]
+    says: >-
+      Zeus is very often called Cronides or Cronion, "son of Cronus".
+    quotes:
+      - text: "a patronymic from Cronus, and very commonly given to Zeus, the son of Cronus."
+        page: 915
+    names: [Cronus, Zeus]
+    note: "Ref: Hom. Il. i. 528, ii. 111, &c."
+
+  - id: saturnus-1
+    passage: "Saturnus"
+    volume: smith-3
+    pages: [738]
+    topics: [names, other]
+    says: >-
+      The ancients always took the Roman Saturnus for the Greek Cronos. Smith
+      finds that the two have nothing in common, except that each was thought
+      the oldest god of his country.
+    quotes:
+      - text: "the ancients themselves invariably identify Saturnus with the Greek Cronos, there is no resemblance whatever between the attributes of the two deities, except that both were regarded as the most ancient divinities in their respective countries."
+        page: 738
+    names: [Saturnus, Cronos]
+    note: "The second half is the article's own opinion. The article Cronus (smith-1, scan page 916) also says that the Romans identified their Saturnus with Cronus."
+
+  - id: epimenides-1
+    passage: "Epimenides"
+    volume: smith-2
+    pages: [51]
+    topics: [other]
+    says: >-
+      Epimenides was a poet and prophet of Crete.
+    quotes:
+      - text: "A poet and prophet of Crete"
+        page: 51
+    names: [Epimenides]
+    note: >-
+      The article begins "EPIME'NIDES". It does not speak of Cronos; the
+      page cites it for who the author of the other account was.
+
+  - id: eumenides-2
+    passage: "Eumenides"
+    volume: smith-2
+    pages: [105]
+    topics: [other, variant]
+    says: >-
+      Hesiod calls the Erinnyes daughters of Ge, who conceived them from the
+      drops of blood that fell on her from the body of Uranus.
+    quotes:
+      - text: "calls the Erinnyes the daughters of Ge"
+        page: 105
+    names: [Hesiod, Erinnyes, Ge, Uranus]
+    note: >-
+      Disagrees with eumenides-1, where Epimenides makes them daughters of
+      Cronos. Refs: Theog. 185; Apollod. i. 1. § 4.
+
+silent:
+  - topic: festivals
+    how: "The article Cronus names no festival. The hits were not all read; the articles read name none."

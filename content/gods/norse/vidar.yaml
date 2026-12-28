@@ -1,0 +1,883 @@
+# Vidar. English draft, 2026-12-28. Polish name, for the translation: Widar (Widara).
+id: vidar
+pantheon: norse
+type: god
+name:
+  en: Vidar
+  pl: Widar
+original:
+  text: Víðarr
+  lang: non
+otherNames:
+  - text: Vithar
+    lang: en
+domains:
+  - domain: strength
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "29"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Vidar is the name of the silent asa.
+          - text: he is the strongest next after Thor.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d66549858cb324a3
+symbols:
+  - id: symbol-shoe
+    name:
+      en: thick shoe
+      pl: gruby but
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "29"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Vidar is the name of the silent asa. He has a very thick shoe
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c8afa693a99a18b4
+relatives:
+  - id: parent-odin
+    kind: parent
+    name:
+      en: Odin
+      pl: Odyn
+    ref: odin
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages: [192]
+        quotes:
+          - text: and Vithar, the son of Othin
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:293bf892417f09b1
+  - id: parent-grid
+    kind: parent
+    name:
+      en: Grid
+      pl: Grid
+    ref: grid
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 177
+        volume: prose-edda
+        pages: [185]
+        quotes:
+          - text: the giantess whose name is Grid. She was the mother of Vidar the Silent.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3b6681f7e7e0eaa9
+  - id: sibling-vali
+    kind: sibling
+    name:
+      en: Vali
+      pl: Wali
+    ref: vali
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages: [192]
+        quotes:
+          - text: and Vithar, the son of Othin
+      - source: prose-edda
+        work: gylfe
+        passage: "30"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Ale, or Vale, is the son of Odin and Rind.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cb02eab3164b4b1e
+image: vidar-illustration-toronto
+
+summary:
+  - id: s1
+    text:
+      en: Vidar, called the silent god, is the son of [[odin|Odin]] and the giantess Grid.
+      pl: Widar, nazywany milczącym bogiem, jest synem [[odin|Odyna]] i olbrzymki Grid.
+    cites:
+      - source: poetic-edda
+        work: lokasenna
+        passage: "1"
+        volume: poetic-edda
+        pages: [192]
+        quotes:
+          - text: and Vithar, the son of Othin
+      - source: prose-edda
+        work: gylfe
+        passage: "29"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Vidar is the name of the silent asa.
+      - source: prose-edda
+        work: poetical-diction
+        passage: p. 177
+        volume: prose-edda
+        pages: [185]
+        quotes:
+          - text: the giantess whose name is Grid. She was the mother of Vidar the Silent.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:436d901350517604
+  - id: s2
+    text:
+      en: He is almost as strong as [[thor|Thor]].
+      pl: Jest niemal tak silny jak [[thor|Thor]].
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "29"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Vidar is the name of the silent asa.
+          - text: he is the strongest next after Thor.
+      - source: juengere-edda
+        work: gylfaginning
+        passage: "29"
+        volume: juengere-edda
+        pages: [82]
+        quotes:
+          - text: "Starfift er, faft wie Thor"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5f116548632b59ee
+  - id: s3
+    text:
+      en: At [[glossary:ragnarok|Ragnarok]], the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills Odin, and Vidar kills the wolf in revenge.
+      pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, wilk [[glossary:fenrir|Fenrir]] zabija Odyna, a Widar z zemsty zabija wilka.
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: 52–53
+        volume: poetic-edda
+        pages: [123]
+        quotes:
+          - text: What shall bring the doom of death to Othin
+          - text: "The wolf shall fell the father of men, And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay."
+      - source: prose-edda
+        work: gylfe
+        passage: 55–56
+        volume: prose-edda
+        pages: [148, 150, 151]
+        quotes:
+          - text: "RAGNAROK. 55. Then said Ganglere: What tidings are to be told of"
+            page: 148
+          - text: he advances against the Fenris-wolf.
+            page: 150
+          - text: over the earth and burns up all the world.
+            page: 151
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ffbbd519c0d1eeeb
+  - id: s4
+    text:
+      en: On one foot he wears a thick shoe, made of the pieces of leather that people cut off for the toes and heels of shoes.
+      pl: Na jednej nodze nosi gruby but, zrobiony z kawałków skóry, które ludzie odcinają przy noskach i piętach butów.
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "29"
+        volume: prose-edda
+        pages: [97]
+        quotes:
+          - text: Vidar is the name of the silent asa. He has a very thick shoe
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages: [151]
+        quotes:
+          - text: "On this foot he has the shoe for which materials have been gathering through all ages, namely, the strips of leather which men cut off for the toes and heels of shoes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:95d94692716bab71
+  - id: s5
+    text:
+      en: He lives on after the fire that burns up the world.
+      pl: Po pożarze, który spala świat, Widar żyje nadal.
+    cites:
+      - source: poetic-edda
+        work: vafthruthnismol
+        passage: "51"
+        volume: poetic-edda
+        pages: [122]
+        quotes:
+          - text: "In the gods’ home Vithar and Vali shall dwell, When the fires of Surt have sunk"
+      - source: prose-edda
+        work: gylfe
+        passage: "56"
+        volume: prose-edda
+        pages: [151]
+        quotes:
+          - text: over the earth and burns up all the world.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a6bb4c08a61d3768
+myths:
+  - id: silent-god
+    title:
+      en: The silent god and his land
+      pl: Milczący bóg i jego kraina
+    claims:
+      - id: silent-1
+        text:
+          en: The *Prose Edda* says that Vidar gives the gods much help in all hard tasks.
+          pl: "*Edda prozaiczna* podaje, że Widar bardzo pomaga bogom we wszystkich trudnych zadaniach."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "29"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Vidar is the name of the silent asa.
+              - text: From him the gods have much help in all hard tasks.
+                shown:
+                  en: {}
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 115
+            volume: edda-lelewel-1828
+            pages: [60]
+            quotes:
+              - text: Dziewiąty As, ponury Widar (zwycięzca), po Thorze najmocniejszy,
+                fromImage: true
+              - text: i bogowie wiele na'ń liczą
+                fromImage: true
+                shown:
+                  pl:
+                    text: "[I] bogowie wiele nań liczą."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5a52e10dc877d685
+      - id: silent-2
+        text:
+          en: At a feast in [[glossary:asgard|Asgard]], he sits in a high seat among the gods who are appointed judges.
+          pl: Podczas uczty w [[glossary:asgard|Asgardzie]] Widar zasiada na wysokim tronie wśród bogów wyznaczonych na sędziów.
+        cites:
+          - source: prose-edda
+            work: brage
+            passage: "1"
+            volume: prose-edda
+            pages: [161]
+            quotes:
+              - text: He made a journey to Asgard.
+              - text: "Then went the asas to their feast, and the twelve asas who were appointed judges seated themselves in their high- seats. These are their names : Thor, Njord, Frey, Tyr, Heimdal, Brage, Vidar"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:be8d15e1f3991c24
+      - id: silent-3
+        text:
+          en: One poem of the *Poetic Edda* describes his land, Vidi, which is full of growing trees and high grass.
+          pl: Jedna z pieśni *Eddy poetyckiej* opisuje jego krainę, Widi, pełną rosnących drzew i wysokiej trawy.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "17"
+            volume: poetic-edda
+            pages: [131]
+            quotes:
+              - text: "Filled with growing trees and high-standing grass Is Vithi, Vithar’s land ;"
+                shown:
+                  en:
+                    text: |-
+                      Filled with growing trees and high-standing grass
+                      Is Vithi, Vithar’s land;
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 28
+            volume: edda-lelewel-1828
+            pages: [17]
+            quotes:
+              - text: "Obrosły krzakiem, z wysoką trawą, i wierzbą Widara kraj"
+                fromImage: true
+                shown:
+                  pl:
+                    text: Obrosły krzakiem, z wysoką trawą, i wierzbą Widara kraj
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a503595de401d8dc
+      - id: silent-4
+        text:
+          en: There he leaps down from his horse, wishing to avenge his father.
+          pl: Tam Widar zeskakuje z konia, pragnąc pomścić ojca.
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "17"
+            volume: poetic-edda
+            pages: [131, 132]
+            quotes:
+              - text: Is Vithi, Vithar’s land
+                page: 131
+              - text: But there did the son from his steed leap down, When his father he fain would avenge.
+                page: 132
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 91
+            volume: poetic-edda
+            pages: [131]
+            quotes:
+              - text: "Vithar avenged his father, Othin, by slaying the wolf Fenrir."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0070d4ece48be6ed
+  - id: feast
+    title:
+      en: A seat for Loki
+      pl: Miejsce dla Lokiego
+    claims:
+      - id: feast-1
+        text:
+          en: Vidar is one of the guests at the feast of the sea god [[aegir-and-ran|Aegir]].
+          pl: Widar jest jednym z gości na uczcie [[aegir-and-ran|Aegira]], boga morza.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages: [191, 192]
+            quotes:
+              - text: Ægir, who was also called Gymir, had prepared ale for the gods
+                page: 191
+              - text: and Vithar, the son of Othin. Loki was there
+                page: 192
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 152
+            volume: poetic-edda
+            pages: [192]
+            quotes:
+              - text: "Ægir: the sea-god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:97d4359730d2751c
+      - id: feast-2
+        text:
+          en: "[[loki|Loki]] has killed a servant there and been driven out, but he comes back and asks for a seat."
+          pl: "[[loki|Loki]] zabił tam sługę i został wypędzony, ale wraca i prosi o miejsce."
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "1"
+            volume: poetic-edda
+            pages: [193]
+            quotes:
+              - text: The guests praised much the ability of Ægir’s serving-men. Loki might not endure that, and he slew Fimafeng. Then the gods shook their shields and howled at Loki and drove him away to the forest, and thereafter set to drinking again. Loki turned back
+          - source: poetic-edda
+            work: lokasenna
+            passage: 6–7
+            volume: poetic-edda
+            pages: [194, 195]
+            quotes:
+              - text: "Loki spake: 6. “Thirsty I come into this thine hall,"
+                page: 194
+              - text: At your feast a place and a seat prepare me,
+                page: 195
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5dfb804190c87d6d
+      - id: feast-3
+        text:
+          en: Odin tells Vidar to stand up and let Loki sit down, so that Loki will not speak evil in the hall.
+          pl: Odyn każe Widarowi wstać i pozwolić Lokiemu usiąść, żeby Loki nie mówił we dworze złych słów.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "10"
+            volume: poetic-edda
+            pages: [195, 196]
+            quotes:
+              - text: "Othin spake: 10. “Stand forth then, Vithar, and let the wolf’s father Find a seat at our feast ;"
+                page: 195
+              - text: Lest evil should Loki speak aloud Here within Ægir’s hall.
+                page: 196
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 156
+            volume: poetic-edda
+            pages: [196]
+            quotes:
+              - text: "father: Loki"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:18c9702562f0b193
+      - id: feast-4
+        text:
+          en: Vidar gets up and pours Loki a drink.
+          pl: Widar wstaje i nalewa Lokiemu trunku.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "10"
+            volume: poetic-edda
+            pages: [196]
+            quotes:
+              - text: Then Vithar arose and poured drink for Loki
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b5cd43f3c9535d89
+      - id: feast-5
+        text:
+          en: Loki quarrels with the gods all the same.
+          pl: Mimo to Loki kłóci się z bogami.
+        cites:
+          - source: poetic-edda
+            work: lokasenna
+            passage: "64"
+            volume: poetic-edda
+            pages: [212]
+            quotes:
+              - text: "Loki spake: 64. “I have said to the gods and the sons of the gods The things that whetted my thoughts ;"
+          - source: prose-edda
+            work: poetical-diction
+            passage: p. 188
+            volume: prose-edda
+            pages: [196]
+            quotes:
+              - text: Then Loke bandied hasty words wdth all the gods
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cded960489465767
+  - id: revenge
+    title:
+      en: Revenge for Odin
+      pl: Zemsta za Odyna
+    claims:
+      - id: revenge-1
+        text:
+          en: In the last battle, the wolf Fenrir swallows Odin.
+          pl: W ostatniej bitwie wilk Fenrir połyka Odyna.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [150, 151]
+            quotes:
+              - text: The asas and the einherjes arm themselves and speed forth to the battle-field.
+                page: 150
+              - text: he advances against the Fenris-wolf.
+                page: 150
+              - text: The wolf swallows Odin, and thus causes his death
+                page: 151
+              - text: over the earth and burns up all the world.
+                page: 151
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8d796224e161d6aa
+      - id: revenge-2
+        text:
+          en: Vidar turns on the wolf at once and sets one foot on its lower jaw.
+          pl: Widar natychmiast rzuca się na wilka i stawia jedną stopę na jego dolnej szczęce.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: "but Vidar im- mediately turns and rushes at the wolf, placing one foot on his nether jaw."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:17321252e90734c6
+      - id: revenge-3
+        text:
+          en: He grips the upper jaw with one hand and tears the wolf's jaws apart.
+          pl: Jedną ręką chwyta górną szczękę i rozdziera wilkowi paszczę.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "53"
+            volume: poetic-edda
+            pages: [123]
+            quotes:
+              - text: "And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay."
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: With one hand Vidar seizes the upper jaw of the wolf, and thus rends asunder his mouth.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c8237c55a0643df8
+      - id: revenge-4
+        text:
+          en: So the wolf dies, and Odin is avenged.
+          pl: Tak wilk ginie, a Odyn zostaje pomszczony.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: 52–53
+            volume: poetic-edda
+            pages: [123]
+            quotes:
+              - text: What shall bring the doom of death to Othin
+              - text: "The wolf shall fell the father of men, And this shall Vithar avenge ; The terrible jaws shall he tear apart, And so the wolf shall he slay."
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: Thus the wolf perishes.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ee862a33af85ee98
+  - id: shoe
+    title:
+      en: The thick shoe
+      pl: Gruby but
+    claims:
+      - id: shoe-1
+        text:
+          en: On the foot that he sets on the wolf's jaw, Vidar wears his thick shoe.
+          pl: Na stopie, którą stawia na szczęce wilka, Widar ma swój gruby but.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "29"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Vidar is the name of the silent asa. He has a very thick shoe
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: "but Vidar im- mediately turns and rushes at the wolf, placing one foot on his nether jaw. On this foot he has the shoe"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2ec7646c21829265
+      - id: shoe-2
+        text:
+          en: The material for it has been gathered through all the ages.
+          pl: Materiał na ten but zbierano przez wszystkie wieki.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: On this foot he has the shoe for which materials have been gathering through all ages
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1ce6643fd2e7ea17
+      - id: shoe-3
+        text:
+          en: It is the pieces of leather that people cut off for the toes and heels of shoes.
+          pl: Są to kawałki skóry, które ludzie odcinają przy noskach i piętach butów.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: the shoe for which materials have been gathering through all ages, namely, the strips of leather which men cut off for the toes and heels of shoes
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1a5fd061e81aa14e
+      - id: shoe-4
+        text:
+          en: Anyone who wants to help the gods must therefore throw these pieces away.
+          pl: Kto chce pomóc bogom, musi więc wyrzucać te kawałki.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: "the strips of leather which men cut off for the toes and heels of shoes ; wherefore he who wishes to render assist- ance to the asas must cast these strips away."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ea2f48c500b8cdd8
+  - id: after
+    title:
+      en: After the end of the world
+      pl: Po końcu świata
+    claims:
+      - id: after-1
+        text:
+          en: After the battle Surt, the ruler of the world of fire, burns up the whole world.
+          pl: Po bitwie Surt, władca świata ognia, spala cały świat.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "56"
+            volume: prose-edda
+            pages: [151]
+            quotes:
+              - text: Loke fights with Heimdal, and they kill each other. Thereupon Surt flings
+              - text: over the earth and burns up all the world.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 22
+            volume: poetic-edda
+            pages: [62]
+            quotes:
+              - text: "Surt: the ruler of the fire-world."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9e36f2c8a9ddf3c3
+      - id: after-2
+        text:
+          en: Neither the fire nor the sea harms Vidar and Vali, another son of Odin.
+          pl: Ani ogień, ani morze nie wyrządzają krzywdy Widarowi i Walemu, innemu synowi Odyna.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "30"
+            volume: prose-edda
+            pages: [97]
+            quotes:
+              - text: Ale, or Vale, is the son of Odin and Rind.
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: Vidar and Vale live. Neither the sea nor Surt's fire has harmed them
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6c5460eb929e272a
+      - id: after-3
+        text:
+          en: In a poem of the *Poetic Edda*, the giant Vafthrudnir tells Odin that the two will live in the home of the gods.
+          pl: W jednej z pieśni *Eddy poetyckiej* olbrzym Wafthrudnir mówi Odynowi, że Widar i Wali będą mieszkać w domu bogów.
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [109]
+            quotes:
+              - text: "And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match."
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: 50–51
+            volume: poetic-edda
+            pages: [122]
+            quotes:
+              - text: "Othin spake: 50."
+              - text: "Vafthruthnir spake: 51. “In the gods’ home Vithar and Vali shall dwell, When the fires of Surt have sunk ;"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ab2a1ea79d369f2e
+      - id: after-4
+        text:
+          en: In the *Prose Edda* they live on the plains of Ida, where Asgard was before.
+          pl: W *Eddzie prozaicznej* mieszkają oni na równinach Idy, gdzie przedtem był Asgard.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: Vidar and Vale live. Neither the sea nor Surt's fire has harmed them, and they dwell on the plains of Ida, where Asgard was before.
+                shown:
+                  en: {}
+          - source: edda-lelewel
+            work: ed-1828
+            passage: p. 131
+            volume: edda-lelewel-1828
+            pages: [68]
+            quotes:
+              - text: "Widarowi i Walemu, ni zalew, ni ogień, nie zaszkodziły, budują tedy gdzie niegdyś Asgard leżało."
+                fromImage: true
+                shown:
+                  pl:
+                    text: Widarowi i Walemu, ni zalew, ni ogień, nie zaszkodziły, budują tedy gdzie niegdyś Asgard leżało.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c6a9aafa0f946ba4
+      - id: after-5
+        text:
+          en: Thor's sons Modi and Magni come there too, with the hammer [[glossary:mjolnir|Mjolnir]].
+          pl: Przychodzą tam także synowie Thora, Modi i Magni, z młotem [[glossary:mjolnir|Mjolnirem]].
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "51"
+            volume: poetic-edda
+            pages: [122]
+            quotes:
+              - text: Mothi and Magni shall Mjollnir have
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: Thither come also the sons of Thor, Mode and Magne, and they have Mjolner.
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 82
+            volume: poetic-edda
+            pages: [122]
+            quotes:
+              - text: his famous hammer, Mjollnir
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1566070b2d8b6b49
+      - id: after-6
+        text:
+          en: Then the gods [[baldr|Baldr]] and [[hod|Hod]] come from the realm of [[hel|Hel]].
+          pl: Potem bogowie [[baldr|Baldur]] i [[hod|Hod]] przybywają z krainy [[hel|Hel]].
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: Then come Balder and Hoder from Hel.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dc888d0596d49caa
+      - id: after-7
+        text:
+          en: They all sit together and talk about what happened in earlier times.
+          pl: Wszyscy siedzą razem i rozmawiają o tym, co wydarzyło się w dawnych czasach.
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "58"
+            volume: prose-edda
+            pages: [156]
+            quotes:
+              - text: Then come Balder and Hoder from Hel. They all sit together and talk about the things that happened aforetime
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b588a2f07b992f9b
+variants:
+  - id: v-sword
+    of: revenge-3
+    title:
+      en: Killed with a sword
+      pl: Zabity mieczem
+    claims:
+      - id: v-sword-1
+        text:
+          en: In one poem of the *Poetic Edda*, Vidar kills the wolf by thrusting his sword into its heart.
+          pl: W jednej z pieśni *Eddy poetyckiej* Widar zabija wilka ciosem miecza w serce.
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "54"
+            volume: poetic-edda
+            pages: [63]
+            quotes:
+              - text: "Vithar, to fight with the foaming wolf; In the giant’s son does he thrust his sword Full to the heart: his father is avenged."
+          - source: edition-notes
+            work: poetic-edda
+            passage: p. 23
+            volume: poetic-edda
+            pages: [63]
+            quotes:
+              - text: "The giant’s son: Fenrir."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cfaa6087e207f465
+  - id: v-iron
+    of: shoe-3
+    title:
+      en: An iron shoe
+      pl: Żelazny but
+    claims:
+      - id: v-iron-1
+        text:
+          en: One chapter of the *Prose Edda* calls Vidar the owner of the iron shoe.
+          pl: Jeden z rozdziałów *Eddy prozaicznej* nazywa Widara właścicielem żelaznego buta.
+        cites:
+          - source: juengere-edda
+            work: skaldskaparmal
+            passage: "11"
+            volume: juengere-edda
+            pages: [150]
+            quotes:
+              - text: "umfchreibt man Widar? — Ihn kann man nennen den Schweigfamen Afen, Befiger des Lifenfchuhs"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f5e6afa40ce46501
+flags:
+  - note: 'The page calls Vali "another son of Odin" (after-2), but the relatives do not list him as a sibling; the pages of Hod and Baldr list him as theirs. Recommended: add the relative "sibling-vali" (kind sibling, ref vali) with Lokasenna 1 ("and Vithar, the son of Othin") and The Fooling of Gylfe 30 ("Ale, or Vale, is the son of Odin and Rind", scan page 97).'
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "sibling-vali is added (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:389d5a10a7bb5303762deba980ba2d9c5e232a00889f3e189d6e0dfe258b6363
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:3ced5dfdf640344121ffdde9dae3eeb1f6be123ee76c4168b1a955933433cc1e
+    of: sha256:b02ae37770a1821c9d153a77c8442b94d2188831d6c38110cdf4d7997b181e6b
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:389d5a10a7bb5303762deba980ba2d9c5e232a00889f3e189d6e0dfe258b6363
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:3ced5dfdf640344121ffdde9dae3eeb1f6be123ee76c4168b1a955933433cc1e

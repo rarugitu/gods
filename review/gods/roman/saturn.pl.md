@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](saturn.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/saturn`, [`content/gods/roman/saturn.yaml`](../../../content/gods/roman/saturn.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 27 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:105632a4fa54c8cebec00f7b69b5cce7ac782a9c6d8e4cfc0699cf9c7a89ca63`
+- **Fingerprint of the Polish text:** `sha256:295d2efd8a18b7b97602408314367026a3574449c9b50586e21562e6c5207d5f`
 
 ## <a id="contents"></a>Contents
 
@@ -88,7 +88,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-s1"></a>`s1` | According to Smith's <em>Dictionary</em>, the Roman god Saturn protected farming and had all plants in his care. | Według <em>Słownika</em> Smitha rzymski bóg Saturn chronił rolnictwo i miał w swojej pieczy wszystkie rośliny. |
 | <a id="st-s2"></a>`s2` | His son <ins>Jupiter</ins><sup>→ roman/jupiter</sup> drives him from the throne. | Jego syn <ins>Jowisz</ins><sup>→ roman/jupiter</sup> pozbawia go tronu. |
 | <a id="st-s3"></a>`s3` | Saturn then comes to Latium, the land where Rome was built later, and rules there in a golden age. | Potem Saturn przybywa do Lacjum, krainy, w której później zbudowano Rzym, i panuje tam w złotym wieku. |
-| <a id="st-s4"></a>`s4` | Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common. | Smith pisze, że starożytni zawsze uważali go za tego samego boga co grecki Kronos, choć obaj mają ze sobą niewiele wspólnego. |
+| <a id="st-s4"></a>`s4` | Smith writes that the ancients always took him to be the same god as the Greek <ins>Cronos</ins><sup>→ greek/cronos</sup>, though the two have little in common. | Smith pisze, że starożytni zawsze uważali go za tego samego boga co grecki <ins>Kronos</ins><sup>→ greek/cronos</sup>, choć obaj mają ze sobą niewiele wspólnego. |
 
 ### Myth: The king of Latium
 
@@ -248,7 +248,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/saturn` | `pl` | `sha256:105632a4fa54c8cebec00f7b69b5cce7ac782a9c6d8e4cfc0699cf9c7a89ca63` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/saturn` | `pl` | `sha256:295d2efd8a18b7b97602408314367026a3574449c9b50586e21562e6c5207d5f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:saturn-engraving-chicago` | `pl` | `sha256:81b1f4ca262060666cb82a13fded8ae8fbfd7b79bb5b0b1b59bfa0ac99efd3ab` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/saturn pl` prints it from the content file.

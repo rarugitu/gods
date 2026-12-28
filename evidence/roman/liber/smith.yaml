@@ -1,0 +1,147 @@
+god: roman/liber
+source: smith
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/liber --source smith --content text --count: 252 hits (3 sure, 249 to read). By the note in the name map some 200 are the Latin word for book"
+  - how: "Read whole: Liber"
+  - how: "Read in part, around the name: Damophilus, Glabrio (statues of Ceres, Liber and Libera from fines), Eleuthereus, Ammon (a tale of Liber in Egypt, in Hyginus)"
+  - how: "Looked through for Rome, Italy and Liber: the article Dionysus (volume 1, scan pages 1064 to 1067), whose stories belong to the Greek god"
+  - how: "Read and left out: the tale in Ammon, statues and paintings called Father Liber"
+coverage: partial
+unread: "Of the 249 hits to read only those that the name map gives to the god, and those of the forms Libera, Liberum and Liberalia, were looked at. The refs in the notes were copied from the articles as printed and were not looked up. No page image was looked at."
+
+passages:
+  - id: liber-1
+    passage: "Liber"
+    volume: smith-2
+    pages: [790]
+    topics: [names, other]
+    says: >-
+      Liber, or Liber pater, is often the name that the Roman poets give to
+      the Greek Bacchus or Dionysus. Cicero, however, distinguishes this Liber
+      from the Liber whom the early Italians worshipped together with Ceres
+      and Libera.
+    quotes:
+      - text: "fre- quently applied by the Roman poets to the Greek Bacchus or Dionysus"
+        page: 790
+      - text: "the Liber who was worshipped by the early Ita- lians in conjunction with Ceres and Libera"
+        page: 790
+    names: ["Liber", "Liber pater", "Bacchus", "Dionysus", "Ceres", "Libera"]
+    note: >-
+      Smith says that Cicero does so "very justly". Ref as printed: Cicero, de
+      Nat. Deor. ii. 24.
+
+  - id: liber-2
+    passage: "Liber"
+    volume: smith-2
+    pages: [790]
+    topics: [domains]
+    says: >-
+      Liber and the feminine Libera were ancient Italian divinities who
+      presided over the cultivation of the vine and the fertility of the
+      fields.
+    quotes:
+      - text: "ancient Italian divi- nities, presiding over the cultivation of the vine and fertility of the fields"
+        page: 790
+    names: ["Liber", "Libera"]
+
+  - id: liber-3
+    passage: "Liber"
+    volume: smith-2
+    pages: [790]
+    topics: [worship]
+    says: >-
+      A temple of Ceres, Liber and Libera was vowed by the dictator A.
+      Postumius in 496 B.C., near the Circus Flaminius. It was later restored
+      by Augustus and dedicated by Tiberius.
+    quotes:
+      - text: "A temple of these three divinities was vowed by the dictator, A. Postumius"
+        page: 790
+      - text: "restored by Augustus, and dedicated by Tiberius"
+        page: 790
+    names: ["Ceres", "Liber", "Libera", "Postumius"]
+    note: >-
+      The article Damophilus (volume 1, scan page 955) speaks of a temple by
+      the Circus Maximus and names Sp. Cassius as the one who dedicated it in
+      493 B.C.: the two articles disagree on the place. Refs as printed: Tac.
+      Ann. ii. 49; Dionys. vi. 17.
+
+  - id: liber-4
+    passage: "Liber"
+    volume: smith-2
+    pages: [790]
+    topics: [names]
+    says: >-
+      The most probable origin of the name Liber is liberare, to set free.
+      Seneca says that he is called so because he frees the mind from the
+      slavery of cares; others found in the name a hint at licentious drinking
+      and speaking.
+    quotes:
+      - text: "The most probable etymology of the name Liber is from liberare"
+        page: 790
+      - text: "an allusion to licentious drinking and speaking"
+        page: 790
+    names: ["Liber", "Loebasius"]
+    note: >-
+      Seneca's words stand in Latin (de Tranq. Anim. 15). Servius gives a
+      Sabine name Loebasius, which Smith takes for an old form of Liber.
+
+  - id: liber-5
+    passage: "Liber"
+    volume: smith-2
+    pages: [790, 791]
+    topics: [siblings, parents]
+    says: >-
+      Cicero calls Liber and Libera children of Ceres. The Romans identified
+      Libera with Cora or Persephone, the daughter of Demeter (Ceres).
+    quotes:
+      - text: "Libera was identified by the Romans with Cora or"
+        page: 790
+      - text: "calls Liber and Libera children of Ceres"
+        page: 791
+    names: ["Libera", "Cora", "Persephone", "Ceres", "Liber"]
+    note: >-
+      Ref as printed: Cicero, de Nat. Deor. ii. 24.
+
+  - id: liber-6
+    passage: "Liber"
+    volume: smith-2
+    pages: [791]
+    topics: [variant, consorts]
+    says: >-
+      Ovid calls Ariadne Libera.
+    quotes:
+      - text: "calls Ariadne Libera"
+        page: 791
+    names: ["Ariadne", "Libera"]
+    note: >-
+      Disagrees with liber-5, where Libera is a daughter of Ceres and the same
+      as Persephone. That Ariadne is his wife is not said here. Ref as
+      printed: Ovid, Fast. iii. 512.
+
+  - id: liber-7
+    passage: "Liber"
+    volume: smith-2
+    pages: [791]
+    topics: [festivals]
+    says: >-
+      The Romans celebrated the Liberalia every year on the 17th of March.
+    quotes:
+      - text: "The festival of the Liberalia was celebrated by the Romans every year"
+        page: 791
+    names: ["Liberalia"]
+    note: >-
+      The day is stored "I7th of March".
+
+silent:
+  - topic: symbols
+    how: "The article Liber, read whole, says nothing on it"
+  - topic: children
+    how: "The article Liber, read whole, says nothing on it"
+  - topic: birth
+    how: "The article Liber, read whole, says nothing on it"
+  - topic: myth
+    how: "The article Liber, read whole, says nothing on it"
+  - topic: appearance
+    how: "The article Liber, read whole, says nothing on it"

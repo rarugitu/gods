@@ -1,0 +1,100 @@
+god: roman/lares-and-penates
+source: livy
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/lares-and-penates --source livy --content text: 5 hits, all read in context, all kept"
+  - how: "The Latin pages of book 1 were searched for penates and lar: 1.1.9, 1.29.4, 1.47.4 and 1.48.7, the four places below"
+  - how: "Book 1 was not read through again for this page: the pages with the hits and the passages below were read, the rest was only searched"
+  - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md: book 1); it was not harvested"
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-1-9
+    work: history
+    passage: "1.1.9"
+    volume: livy-1
+    pages: [51]
+    topics: [worship, myth]
+    story: war-in-latium
+    says: >-
+      Latinus receives Aeneas as a guest in his house and there, in the
+      presence of his household gods, adds a family bond to the public
+      treaty by giving him his daughter in marriage.
+    quotes:
+      - text: "in the presence of his household gods, added a domestic treaty to the public one, by giving his daughter in marriage to Aeneas"
+        page: 51
+    names: ["household gods"]
+    note: >-
+      The facing Latin has "apud penates deos". Livy gives this as one of
+      two accounts (1.1.6–7).
+  - id: l1-29-4
+    work: history
+    passage: "1.29.4"
+    volume: livy-1
+    pages: [145]
+    topics: [worship, other]
+    says: >-
+      When the Romans destroy Alba, its people must leave in haste: they
+      carry off what they can and abandon their lares and penates and the
+      houses where they were born and brought up.
+    quotes:
+      - text: "forth they went, abandoning their lares and penates,1 and the houses where they had been born and brought up"
+        page: 145
+    names: ["lares", "penates"]
+    note: >-
+      "1" in the quote is a footnote mark: the note, on the facing page 144,
+      explains both words. The Latin has the singular "larem".
+  - id: l1-47-4
+    work: history
+    passage: "1.47.4"
+    volume: livy-1
+    pages: [205]
+    topics: [domains, other]
+    says: >-
+      Tullia urges her husband Tarquinius to seize the throne: the gods of
+      his family and his ancestors, his father's image, the palace and his
+      name make him king and call him king.
+    quotes:
+      - text: "the gods of your family and your ancestors, your father's image, the royal palace, with its throne, and the name of Tarquinius create and proclaim you king"
+        page: 205
+    names: ["the gods of your family and your ancestors"]
+    note: >-
+      Tullia speaks. The facing Latin has "di te penates patriique".
+  - id: l1-48-7
+    work: history
+    passage: "1.48.7"
+    volume: livy-1
+    pages: [211]
+    topics: [domains, myth]
+    story: tullia-and-servius
+    says: >-
+      Tullia is said to have driven her carriage over the body of her
+      father, King Servius, and to have carried his blood on it to her own
+      and her husband's penates. Their anger brought it about that the
+      reign, begun in evil, soon came to a like end.
+    quotes:
+      - text: "carried away on her vehicle some of her murdered father's blood to her own and her husband's penates, whose anger was the cause that the evil be- ginning of this reign was, at no long date, followed by a similar end"
+        page: 211
+    names: ["penates"]
+    note: >-
+      The reign is that of Tarquinius Superbus.
+
+silent:
+  - topic: symbols
+    how: "None of the four passages says anything of it."
+  - topic: parents
+    how: "None of the four passages says anything of it."
+  - topic: siblings
+    how: "None of the four passages says anything of it."
+  - topic: consorts
+    how: "None of the four passages says anything of it."
+  - topic: children
+    how: "None of the four passages says anything of it."
+  - topic: birth
+    how: "None of the four passages says anything of it."
+  - topic: festivals
+    how: "None of the four passages says anything of it."
+  - topic: appearance
+    how: "None of the four passages says anything of it."

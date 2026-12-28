@@ -1,0 +1,154 @@
+god: greek/pan
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/pan --source homeric-hymns --content
+      text: 7 hits, all read in context; Hymn 19 is his
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "19.1–7"
+    volume: hesiod-hymns
+    pages: [499]
+    topics: [parents, appearance, domains, names]
+    says: >-
+      Pan is the dear son of Hermes, with goat's feet and two horns, a lover
+      of merry noise. He wanders through wooded glades with dancing nymphs who
+      call upon him. He is the shepherd-god, long-haired and unkempt; every
+      snowy crest, the mountain peaks and rocky crests are his domain.
+    quotes:
+      - text: "tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns—a lover of merry noise"
+        page: 499
+      - text: "calling upon Pan, the shepherd-god, long-haired, unkempt"
+        page: 499
+      - text: "He has every snowy crest and the mountain peaks and rocky crests for his domain"
+        page: 499
+    names: ["Pan", "shepherd-god", "Hermes"]
+
+  - id: hm2
+    passage: "19.8–14"
+    volume: hesiod-hymns
+    pages: [499]
+    topics: [domains]
+    says: >-
+      He goes through close thickets, by soft streams and among towering
+      crags, and climbs to the highest peak that overlooks the flocks. Often
+      he runs over the high mountains and hills and kills wild beasts, a
+      keen-eyed god.
+    quotes:
+      - text: "climbs up to the highest peak that overlooks the flocks"
+        page: 499
+      - text: "on the shouldered hills he speeds along laying wild beasts, this keen-eyed god"
+        page: 499
+    names: ["keen-eyed god"]
+    note: >-
+      The stored text has "laying" where "slaying" is meant.
+
+  - id: hm3
+    passage: "19.14–19"
+    volume: hesiod-hymns
+    pages: [499]
+    topics: [symbols, domains]
+    says: >-
+      Only at evening, as he returns from the chase, he sounds his note,
+      playing sweet and low on his pipes of reed. Not even the bird that sings
+      her lament in flower-laden spring could excel him in melody.
+    quotes:
+      - text: "playing sweet and low on his pipes of reed : not even she could excel him in melody—that bird who in flower-laden spring pouring forth her lament utters honey-voiced song amid the leaves"
+        page: 499
+    names: ["pipes of reed"]
+    note: >-
+      The stored text has "roe" for "note".
+
+  - id: hm4
+    passage: "19.19–26"
+    volume: hesiod-hymns
+    pages: [499, 501]
+    topics: [appearance, domains]
+    says: >-
+      Clear-voiced nymphs sing with him by a spring of dark water, while Echo
+      wails about the mountain-top. He dances now at the side of the choirs,
+      now in the middle. On his back he wears a spotted lynx-pelt, and he
+      delights in high-pitched songs in a meadow of crocuses and hyacinths.
+    quotes:
+      - text: "while Echo wails about the mountain-top"
+        page: 501
+      - text: "On his back he wears a spotted lynx-pelt, and he delights in high-pitched songs in a soft meadow"
+        page: 501
+    names: ["the god", "Echo", "nymphs"]
+
+  - id: hm5
+    passage: "19.27–37"
+    volume: hesiod-hymns
+    pages: [501]
+    topics: [myth, parents, birth, appearance]
+    story: birth-of-pan
+    says: >-
+      The nymphs sing how Hermes came to Arcadia, where his sacred place is as
+      god of Cyllene, and tended a mortal's sheep out of desire to wed the
+      rich-tressed daughter of Dryops. She bore him a son in the house,
+      marvellous from his birth, with goat's feet and two horns, a noisy,
+      merry-laughing child.
+    quotes:
+      - text: "in the house she bare Hermes a dear son who from his birth was marvellous to look upon, with goat's feet and two horns—a noisy, merry-laughing child"
+        page: 501
+    names: ["Hermes", "daughter of Dryops", "Arcadia"]
+    note: >-
+      The mother has no name of her own in the hymn.
+
+  - id: hm6
+    passage: "19.38–47"
+    volume: hesiod-hymns
+    pages: [501, 503]
+    topics: [myth, names, birth]
+    story: birth-of-pan
+    says: >-
+      The nurse saw his uncouth face and full beard, was afraid and fled.
+      Hermes took him in his arms, wrapped him in skins of mountain hares and
+      carried him to the gods, setting him down beside Zeus. All the gods were
+      glad, Dionysus most of all, and they called the boy Pan because he
+      delighted all their hearts.
+    quotes:
+      - text: "when the nurse saw his uncouth face and full beard, she was afraid and sprang up and fled and left the child"
+        page: 501
+      - text: "carrying his son wrapped in warm skins of mountain hares"
+        page: 501
+      - text: "because he delighted all their hearts"
+        page: 503
+    names: ["Pan", "Hermes", "Zeus", "Bacchic Dionysus"]
+    note: >-
+      The stored text has "Bacchie Dionysus" and a footnote mark inside
+      "called the boy Pan? because". That the name comes from the word for
+      "all" is the editor's footnote.
+
+silent:
+  - topic: siblings
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.

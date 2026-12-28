@@ -1,0 +1,353 @@
+god: greek/thetis
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/thetis --source apollodorus
+      --content text: 45 hits, of which 16 stand in Apollodorus's own
+      text; all were read in context, the hits in Frazer's footnotes far
+      enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-1-3-1, l-1-2-4).
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.2.7"
+    volume: apollodorus-1
+    pages: [79]
+    topics: [parents, siblings]
+    says: >-
+      Thetis is one of the Nereids, the daughters of Nereus and Doris; a
+      long list of them is given, Amphitrite and Galatea among them.
+    quotes:
+      - text: "To Nereus and Doris were born the Nereids"
+        page: 79
+      - text: "Erato, Sao, Amphitrite, Eunice, Thetis, Eulimene"
+        page: 79
+    names: [Nereus, Doris, Nereids, Erato, Sao, Amphitrite, Eunice, Thetis, Eulimene, Galatea]
+
+  - id: a2
+    work: library
+    passage: "1.3.5"
+    volume: apollodorus-1
+    pages: [87]
+    topics: [myth]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      Hephaestus, cast out of heaven by Zeus, falls on Lemnos and is
+      lamed of his legs; Thetis saves him.
+    quotes:
+      - text: "and was lamed of his legs, but Thetis saved him"
+        page: 87
+    names: [Hephaestus, Lemnos, Thetis]
+
+  - id: a3
+    work: library
+    passage: "1.9.25"
+    volume: apollodorus-1
+    pages: [181]
+    topics: [domains, myth]
+    story: voyage-of-the-argo
+    says: >-
+      At the summons of Hera, Thetis with the Nereids steers the Argo
+      through Charybdis, Scylla and the Wandering Rocks.
+    quotes:
+      - text: "Thetis with the Nereids steered the ship through them at the summons of Hera"
+        page: 181
+    names: [Thetis, Nereids, Hera, Charybdis, Scylla, Wandering Rocks]
+
+  - id: a4
+    work: library
+    passage: "3.5.1"
+    volume: apollodorus-1
+    pages: [393]
+    topics: [parents, myth]
+    story: lycurgus
+    says: >-
+      When Lycurgus, king of the Edonians, expels him, Dionysus takes
+      refuge in the sea with Thetis, daughter of Nereus.
+    quotes:
+      - text: "Dionysus took refuge in the sea with Thetis, daughter of Nereus"
+        page: 393
+    names: [Dionysus, Thetis, Nereus, Lycurgus]
+
+  - id: a5
+    work: library
+    passage: "3.13.5"
+    volume: apollodorus-2
+    pages: [79]
+    topics: [myth, variant]
+    story: zeus-and-thetis
+    says: >-
+      Zeus and Poseidon have been rivals for the hand of Thetis; but
+      when Themis prophesies that the son born of Thetis will be
+      mightier than his father, they withdraw.
+    quotes:
+      - text: "for whose hand Zeus and Poseidon had been rivals; but when Themis prophesied that the son born of Thetis would be mightier than his father, they withdrew"
+        page: 79
+    names: [Zeus, Poseidon, Themis, Thetis]
+    note: >-
+      The passage goes on with two other versions of why Zeus gave her
+      up: a prophecy of Prometheus, and her own refusal for the sake of
+      Hera.
+
+  - id: a6
+    work: library
+    passage: "3.13.5"
+    volume: apollodorus-2
+    pages: [79]
+    topics: [myth, variant]
+    story: zeus-and-thetis
+    says: >-
+      Some say that when Zeus was bent on gratifying his passion for
+      her, Prometheus declared that the son she bore him would be lord
+      of heaven.
+    quotes:
+      - text: "when Zeus was bent on gratifying his passion for her, Prometheus declared that the son borne to him by her would be lord of heaven"
+        page: 79
+    names: [Zeus, Prometheus]
+    note: >-
+      'Her' is Thetis, named in the sentence before. The other versions
+      stand beside it: Themis's prophecy to Zeus and Poseidon, and
+      Thetis's own refusal.
+
+  - id: a7
+    work: library
+    passage: "3.13.5"
+    volume: apollodorus-2
+    pages: [79]
+    topics: [birth, myth, variant]
+    story: zeus-and-thetis
+    says: >-
+      Others affirm that Thetis would not consort with Zeus because she
+      had been brought up by Hera, and that Zeus in anger would marry
+      her to a mortal.
+    quotes:
+      - text: "others affirm that Thetis would not consort with Zeus because she"
+        page: 79
+      - text: "been brought up by Hera, and that Zeus in anger would marry her to a mortal"
+        page: 79
+    names: [Thetis, Zeus, Hera]
+    note: >-
+      Between the two quotes the stored text is damaged ('δὰ' for
+      'had'). The other versions in the same passage are the prophecies
+      of Themis and of Prometheus.
+
+  - id: a8
+    work: library
+    passage: "3.13.5"
+    volume: apollodorus-2
+    pages: [79]
+    topics: [consorts, appearance, myth]
+    story: peleus-and-thetis
+    says: >-
+      By the advice of Chiron Peleus seizes Thetis and holds her fast in
+      spite of her shape-shifting. She turns now into fire, now into
+      water, now into a beast; he does not let her go until she has
+      resumed her former shape.
+    quotes:
+      - text: "having advised Peleus to seize her and hold her fast in spite of her shape-shifting"
+        page: 79
+      - text: "though she turned, now into fire, now into water, and now into a beast, he did not let her go till he saw that she had resumed her former shape"
+        page: 79
+    names: [Chiron, Peleus]
+    note: >-
+      'Her' is Thetis, named earlier in the paragraph.
+
+  - id: a9
+    work: library
+    passage: "3.13.5"
+    volume: apollodorus-2
+    pages: [79, 81]
+    topics: [consorts, myth]
+    story: peleus-and-thetis
+    says: >-
+      Peleus marries her on Pelion, and there the gods celebrate the
+      marriage with feast and song. Chiron gives Peleus an ashen spear,
+      and Poseidon gives him the immortal horses Balius and Xanthus.
+    quotes:
+      - text: "he married her on Pelion"
+        page: 79
+      - text: "there the gods celebrated the marriage with feast and song"
+        page: 81
+    names: [Pelion, Chiron, Peleus, Poseidon, Balius, Xanthus]
+
+  - id: a10
+    work: library
+    passage: "3.13.6"
+    volume: apollodorus-2
+    pages: [81]
+    topics: [children, myth]
+    story: childhood-of-achilles
+    says: >-
+      When Thetis has a babe by Peleus, she wishes to make it immortal.
+      Unknown to Peleus she hides it in the fire by night to destroy the
+      mortal element it has from its father, and by day anoints it with
+      ambrosia.
+    quotes:
+      - text: "When Thetis had got a babe by Peleus, she wished to make it immortal, and unknown to Peleus she used to hide it in the fire by night"
+        page: 81
+      - text: "by day she anointed him with ambrosia"
+        page: 81
+    names: [Thetis, Peleus]
+
+  - id: a11
+    work: library
+    passage: "3.13.6"
+    volume: apollodorus-2
+    pages: [81, 83]
+    topics: [children, myth]
+    story: childhood-of-achilles
+    says: >-
+      Peleus sees the child writhing on the fire and cries out. Thetis,
+      prevented from accomplishing her purpose, forsakes her infant son
+      and departs to the Nereids. Peleus brings the child to Chiron, who
+      names him Achilles.
+    quotes:
+      - text: "seeing the child"
+        page: 81
+      - text: "writhing on the fire, he cried out; and Thetis, thus prevented from accomplishing her purpose, forsook her infant son and departed to the Nereids"
+        page: 83
+    names: [Peleus, Thetis, Nereids, Chiron, Achilles]
+
+  - id: a12
+    work: library
+    passage: "3.13.8"
+    volume: apollodorus-2
+    pages: [85]
+    topics: [domains, myth]
+    story: childhood-of-achilles
+    says: >-
+      When Achilles is nine years old, Thetis, foreseeing that he is
+      fated to perish if he goes to the war at Troy, disguises him in
+      female garb and entrusts him as a maiden to Lycomedes.
+    quotes:
+      - text: "Thetis, foreseeing that it was fated he should perish if he went to the war, disguised him in female garb and entrusted him as a maiden to Lycomedes"
+        page: 85
+    names: [Thetis, Achilles, Troy, Lycomedes]
+
+  - id: e1
+    work: epitome
+    passage: "3.26"
+    volume: apollodorus-2
+    pages: [207]
+    topics: [domains, myth]
+    story: death-of-achilles
+    says: >-
+      Thetis has forewarned Achilles not to kill Tenes, because he
+      himself will die by the hand of Apollo if he does; Achilles kills
+      him nevertheless.
+    quotes:
+      - text: "Thetis had forewarned Achilles not to kill Tenes, because he himself would die by the hand of Apollo if he slew Tenes"
+        page: 207
+    names: [Thetis, Achilles, Tenes, Apollo]
+
+  - id: e2
+    work: epitome
+    passage: "3.29"
+    volume: apollodorus-2
+    pages: [211]
+    topics: [domains, myth]
+    story: protesilaus
+    says: >-
+      Thetis charges Achilles not to be the first to land from the ships
+      at Troy, because the first to land will be the first to die.
+    quotes:
+      - text: "Thetis charged Achilles not to be the first to land from the ships, because the first to land would be the first to die"
+        page: 211
+    names: [Thetis, Achilles]
+
+  - id: e3
+    work: epitome
+    passage: "6.5"
+    volume: apollodorus-2
+    pages: [259]
+    topics: [myth]
+    story: returns-from-troy
+    says: >-
+      After the sack of Troy Thetis comes to Tenedos and persuades
+      Neoptolemus to wait two days and to offer sacrifice; he waits, and
+      the others put to sea and meet a storm at Tenos.
+    quotes:
+      - text: "Thetis came and persuaded Neoptolemus to wait two days and to offer sacrifice"
+        page: 259
+    names: [Thetis, Neoptolemus, Tenedos, Tenos]
+    note: >-
+      Neoptolemus is the son of Achilles (3.13.8, volume 2, scan page
+      87); the passage does not say so. 6.12 (scan page 263) repeats
+      that he stayed 'at the advice of Thetis'.
+
+  - id: e4
+    work: epitome
+    passage: "6.6"
+    volume: apollodorus-2
+    pages: [259]
+    topics: [myth]
+    story: returns-from-troy
+    says: >-
+      When the Locrian Ajax has perished in the sea, his body is washed
+      up and Thetis buries it in Myconos.
+    quotes:
+      - text: "Ajax fell into the sea and perished; and his body, being washed up, was buried by Thetis in Myconos"
+        page: 259
+    names: [Ajax, Thetis, Myconos]
+
+  - id: l-1-3-1
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79]
+    topics: [other]
+    says: >-
+      Zeus has the Seasons and the Fates as daughters by Themis, daughter of
+      Sky.
+    quotes:
+      - text: "By Themis, daughter of Sky"
+        page: 79
+    names: [Zeus, Hera, Themis, Sky, Seasons, Fates]
+    note: >-
+      Thetis is not named here. The page cites it for who Themis is.
+
+  - id: l-1-2-4
+    work: library
+    passage: "1.2.4"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [other]
+    says: >-
+      Cronus and Philyra have a son Chiron, a centaur of double form.
+    quotes:
+      - text: "Chiron, a centaur of double form"
+        page: 77
+    names: [Cronus, Philyra, Chiron]
+    note: >-
+      Thetis is not named here. Chiron advises Peleus how to win her in
+      3.13.5.
+
+silent:
+  - topic: names
+    how: "The name is printed without a meaning or a by-name."
+  - topic: symbols
+    how: "No passage names an animal, a plant or an object as hers."
+  - topic: worship
+    how: "No passage names a cult or a sacrifice to her."
+  - topic: festivals
+    how: "No passage names a feast of hers."

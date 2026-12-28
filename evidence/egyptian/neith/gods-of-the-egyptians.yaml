@@ -1,0 +1,402 @@
+god: egyptian/neith
+source: gods-of-the-egyptians
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/neith --source
+      gods-of-the-egyptians --count: 254 hits, notes and index among
+      them
+  - how: >-
+      Read whole: vol. 1 pp. 24, 30–34, 91–95, 102–103, 282–307, 329,
+      348–371, 422–425, 438–444, 450–465; vol. 2 pp. 17–20, 33–41,
+      47–67, 85–112, 124–125, 258, 353–358, 372–377
+  - how: >-
+      Not harvested: the queen Net-hetep, the net of the Underworld,
+      and Budge's comparison with the Virgin Mary (vol. 2 p. 220)
+coverage: partial
+unread: >-
+  The hits outside the pages read whole were seen in a list made by
+  script, a few lines around each name; the lists of names (vol. 1 pp.
+  79–86, 98–100, 177–262; vol. 2 pp. 175–185, 291–345) and Plutarch's text
+  (vol. 2 pp. 186–194) were not searched line by line.
+
+passages:
+  - id: e1
+    work: vol-1
+    passage: "p. 30"
+    volume: gods-of-the-egyptians-1
+    pages: [57]
+    topics: [worship, domains, symbols]
+    says: >-
+      The great deity of Sais was the goddess Nit, or Neith. Pictures
+      show her with two arrows and a bow; Budge calls her the goddess
+      of the chase par excellence, worshipped already in the earliest
+      dynastic period.
+    quotes:
+      - text: "was the goddess Nit or Neith"
+        page: 57
+      - text: "doubt that Nit, the goddess of Sais, was the goddess of the chase"
+        page: 57
+    names: [Nit, Neith]
+
+  - id: e2
+    work: vol-1
+    passage: "p. 32"
+    volume: gods-of-the-egyptians-1
+    pages: [59]
+    topics: [children, appearance]
+    says: >-
+      A picture of the dynastic period shows her with two crocodiles
+      sucking at her breasts, and in the text of Unas the
+      crocodile-god Sebek is called her son.
+    quotes:
+      - text: "crocodiles ^ sucking one at each breast"
+        page: 59
+      - text: "In the text of Unas (1. 627) the crocodile-god Sebek is called the son of Neith"
+        page: 59
+    names: [Neith, Nit, Sebek]
+    note: >-
+      The second quote is Budge's own footnote on the page.
+
+  - id: e3
+    work: vol-1
+    passage: "p. 93"
+    volume: gods-of-the-egyptians-1
+    pages: [120]
+    topics: [names, birth, children]
+    says: >-
+      Neith is called "the great lady, the mother-goddess, the lady of
+      heaven, and queen of the gods" and "the great lady, who gave
+      birth to Ra, who brought forth in primeval time herself, never
+      having been created".
+    quotes:
+      - text: "she is said to be \" the great lady, who gave birth to Ra, who"
+        page: 120
+    names: [Neith, Ra, Tem]
+
+  - id: e4
+    work: vol-1
+    passage: "p. 103"
+    volume: gods-of-the-egyptians-1
+    pages: [130]
+    topics: [worship, symbols]
+    says: >-
+      Neith, whose symbols were two arrows and a shield, appears to
+      have been of Libyan origin.
+    quotes:
+      - text: "symbols were two arrows and a shield, appears to have been of Libyan origin"
+        page: 130
+    names: [Neith]
+
+  - id: e5
+    work: vol-1
+    passage: "p. 252"
+    volume: gods-of-the-egyptians-1
+    pages: [279]
+    topics: [names, appearance, myth]
+    story: night-voyage-of-ra
+    says: >-
+      In the eleventh hour of the night stand four forms of Neith, who
+      guard the gate of Sais and come into being as soon as they hear
+      the voice of Ra: Neith the fecundator, Neith of the red crown,
+      Neith of the white crown and Neith the child.
+    quotes:
+      - text: "these goddesses came into being as soon as they heard the voice of Ra, and their duty was to guard the gate of Sais"
+        page: 279
+    names: [Neith, Ra]
+
+  - id: e6
+    work: vol-1
+    passage: "p. 450"
+    volume: gods-of-the-egyptians-1
+    pages: [523]
+    topics: [appearance, symbols]
+    says: >-
+      Net is a woman who wears the crown of the North and holds a
+      sceptre and the symbol of life, sometimes also a bow and two
+      arrows, her characteristic symbols. Once she is a cow with
+      eighteen stars on one side, standing in a boat.
+    quotes:
+      - text: "grasps a bow and two arrows, which are her characteristic symbols"
+        page: 523
+    names: [Net, Neith]
+
+  - id: e7
+    work: vol-1
+    passage: "p. 451"
+    volume: gods-of-the-egyptians-1
+    pages: [526]
+    topics: [names, domains]
+    says: >-
+      If her name comes from a root that means "to knit, to weave",
+      she may be the goddess of weaving, and the sign on her head a
+      shuttle. Her oldest symbols, however, were two arrows and a
+      shield, so she was at first a goddess of war or of the chase.
+    quotes:
+      - text: "those who describe Net as the goddess of weaving"
+        page: 526
+      - text: "she was originally either a goddess of war or of the chase"
+        page: 526
+    names: [Net, Neith]
+
+  - id: e8
+    work: vol-1
+    passage: "p. 451"
+    volume: gods-of-the-egyptians-1
+    pages: [526]
+    topics: [domains, names, children]
+    says: >-
+      At an early period she was a personification of the great,
+      inert, primeval watery mass out of which sprang the Sun-god Ra;
+      one picture is described as "Net, the Cow, which gave birth to
+      Ra". In late times she was regarded as nothing but a form of
+      Hathor.
+    quotes:
+      - text: "great, inert, primeval watery mass out of which sprang the Sun-god Ra"
+        page: 526
+    names: [Net, Neith, Ra, Hathor]
+
+  - id: e9
+    work: vol-1
+    passage: "p. 451–452"
+    volume: gods-of-the-egyptians-1
+    pages: [526, 527]
+    topics: [worship]
+    says: >-
+      The most ancient and famous sanctuary of Net was at Sais, the
+      capital of the fifth nome of Lower Egypt, which was also called
+      "House of Net".
+    quotes:
+      - text: "The most ancient and famous sanctuary of Net was at Sais"
+        page: 526
+    names: [Net, Het Net]
+
+  - id: e10
+    work: vol-1
+    passage: "p. 452"
+    volume: gods-of-the-egyptians-1
+    pages: [527]
+    topics: [festivals]
+    says: >-
+      Herodotus tells of the feast of lamps at Sais: as evening came
+      the people set their houses about with lamps filled with oil and
+      salt, which burned till morning. Those who could not come burned
+      lights at home, and so the custom was kept throughout Egypt.
+    quotes:
+      - text: "morning, naming the day by the feast of lampes"
+        page: 527
+      - text: "only kept at Sais, but spread and scattered throughout the"
+        page: 527
+    names: [Isis-Net, Net]
+    note: >-
+      Herodotus ii. 62, in the old English translation that Budge
+      quotes.
+
+  - id: e11
+    work: vol-1
+    passage: "p. 453"
+    volume: gods-of-the-egyptians-1
+    pages: [528]
+    topics: [festivals, worship]
+    says: >-
+      Herodotus also tells of night ceremonies at the temple of Sais
+      which the Egyptians called Mysteries. Budge takes them for
+      ceremonies in memory of the sufferings and death of Osiris, who
+      according to an old legend was buried at Sais.
+    quotes:
+      - text: "connexion with the annual commemoration of the sufferings and death of Osiris, who, according to an old legend, was buried"
+        page: 528
+    names: [Minerva, Net, Osiris]
+    note: >-
+      Herodotus ii. 170; the goddess is called Minerva in the
+      translation.
+
+  - id: e12
+    work: vol-1
+    passage: "p. 454"
+    volume: gods-of-the-egyptians-1
+    pages: [529]
+    topics: [parents, children, names]
+    says: >-
+      In the IVth Dynasty she was thought to be at once the mother and
+      the daughter of the Sun-god Ra. An early title of hers is
+      Apt-uat, "Opener of the ways".
+    quotes:
+      - text: "thought to be at once the mother and the daughter of the Sun-god Ra"
+        page: 529
+    names: [Net, Ra, Apt-uat]
+    note: >-
+      After the sarcophagus of Apa-ankh, quoted by Mallet.
+
+  - id: e13
+    work: vol-1
+    passage: "p. 455–456"
+    volume: gods-of-the-egyptians-1
+    pages: [530, 531]
+    topics: [domains]
+    says: >-
+      With Isis, Nephthys and Serqet Net shot forth flame and worked
+      protection for the god Nu. The same four goddesses helped the
+      Four Children of Horus to protect the parts of the body in the
+      Canopic jars; Net protected Tuamutef.
+    quotes:
+      - text: "as one of the four goddesses who shot forth flame"
+        page: 530
+      - text: "These same four goddesses also appear in connection with the Four Children of Horus"
+        page: 531
+    names: [Net, Isis, Nephthys, Serqet, Nu, Tuamutef, Horus]
+
+  - id: e14
+    work: vol-1
+    passage: "p. 458"
+    volume: gods-of-the-egyptians-1
+    pages: [535]
+    topics: [names, birth, children]
+    says: >-
+      Utchat-Heru, high-priest of Net at Sais, told king Cambyses that
+      Net, the mighty mother, had given birth to Ra, that she was the
+      first to give birth to anything, when nothing else had been
+      born, and that she herself had never been born.
+    quotes:
+      - text: "was the first to give birth to anything, and that she had done so when nothing else had been born"
+        page: 535
+    names: [Net, Ra, Utchat-Heru]
+
+  - id: e15
+    work: vol-1
+    passage: "p. 458"
+    volume: gods-of-the-egyptians-1
+    pages: [535]
+    topics: [names]
+    says: >-
+      Plutarch gives an inscription on a statue of Pallas, that is
+      Net: "I am everything which hath been, and which is, and which
+      shall be, and there hath never been any who hath uncovered (or
+      revealed) my veil."
+    quotes:
+      - text: "\" I am everything which hath been, and which is, and"
+        page: 535
+    names: [Pallas, Net]
+
+  - id: e16
+    work: vol-1
+    passage: "p. 459–460"
+    volume: gods-of-the-egyptians-1
+    pages: [536, 537]
+    topics: [names, worship]
+    says: >-
+      In an Egyptian prayer the dead man calls Net the great, unknown
+      one whose garment has never been unloosed, and asks her to
+      unloose it for him and to receive his soul.
+    quotes:
+      - text: "ever penetrated the cloak wherewith she is shrouded, he beseeches her to unloose it for him"
+        page: 537
+    names: [Net, Hapt]
+    note: >-
+      A prayer of Ankh-f-en-Khensu, not older than the Saite period.
+
+  - id: e17
+    work: vol-1
+    passage: "p. 461"
+    volume: gods-of-the-egyptians-1
+    pages: [538]
+    topics: [names, symbols]
+    says: >-
+      Horapollo says that the Egyptians draw a vulture and a scarab
+      for Athene, that is Net, because they believe her to be both
+      male and female.
+    quotes:
+      - text: "(i.e., Net) they draw a vulture and a scarab"
+        page: 538
+    names: [Athene, Net]
+
+  - id: e18
+    work: vol-1
+    passage: "p. 462"
+    volume: gods-of-the-egyptians-1
+    pages: [539]
+    topics: [domains, myth]
+    story: burial-of-osiris
+    says: >-
+      Net provides clothing for the dead. An ancient legend declared
+      that she arrayed Osiris in the apparel that Isis and Nephthys
+      had woven for him; therefore she presided over the chamber in
+      which the dead were embalmed and swathed in linen.
+    quotes:
+      - text: "usually she is said to provide clothing for the dead, just as the house-mother arrays her dead in linen"
+        page: 539
+      - text: "ancient legend declared that she arrayed Osiris in the apparel which had been specially woven for him by the two"
+        page: 539
+    names: [Net, Mehenit, Osiris, Isis, Nephthys]
+
+  - id: e19
+    work: vol-1
+    passage: "p. 463"
+    volume: gods-of-the-egyptians-1
+    pages: [542]
+    topics: [myth, domains, children, variant]
+    story: burial-of-osiris
+    says: >-
+      The unguents that she mixed for Osiris preserved his body from
+      destruction and made it young again. In late dynastic texts she
+      was regarded as a mother of Osiris.
+    quotes:
+      - text: "the means by which the body of the god was preserved from destruction and made young again"
+        page: 542
+    names: [Net, Osiris]
+    note: >-
+      Osiris as her son disagrees with the usual account, in which Nut
+      is his mother (vol. 2 p. 100).
+
+  - id: e20
+    work: vol-1
+    passage: "p. 463"
+    volume: gods-of-the-egyptians-1
+    pages: [542]
+    topics: [worship, consorts, children, appearance]
+    says: >-
+      In Upper Egypt Net was chiefly worshipped at Esneh, the
+      Latopolis of the Greeks, with the head of a lioness painted
+      green. Her titles there were "Father of fathers, and Mother of
+      mothers"; her husband was the ram-headed god Khnemu and her son
+      Tutu.
+    quotes:
+      - text: "represented with the head of a lioness painted green"
+        page: 542
+      - text: "Seni (Latopolis) assigned to her as husband the ram-headed god Khnemu,"
+        page: 542
+    names: [Net, Net-Menhit, Khnemu, Tutu, Menhit]
+
+  - id: e21
+    work: vol-1
+    passage: "p. 464"
+    volume: gods-of-the-egyptians-1
+    pages: [543]
+    topics: [children, variant]
+    says: >-
+      Texts quoted by Brugsch make Amen-Ra, the king of the gods, the
+      son of Net.
+    quotes:
+      - text: "is clear that Amen-Ra, the \" king of the gods,\" was the son of Net"
+        page: 543
+    names: [Net, Amen-Ra]
+    note: >-
+      At Thebes she is both mother and wife of Amen-Ra, under the name
+      of Ament (p. 465). Elsewhere her son is Ra or Sebek.
+
+  - id: e22
+    work: vol-2
+    passage: "p. 244"
+    volume: gods-of-the-egyptians-2
+    pages: [344]
+    topics: [symbols]
+    says: >-
+      In one scene Set teaches king Thothmes III. the use of the bow,
+      in connexion with the emblem of the goddess Neith.
+    quotes:
+      - text: "Thothmes III. the use of the bow in connexion with the emblem of the goddess Neith"
+        page: 344
+    names: [Neith, Set, Horus]
+
+silent: []

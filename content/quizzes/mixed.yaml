@@ -1,0 +1,567 @@
+# The quiz across mythologies. Every question needs more than one mythology:
+# a counterpart that a listed book names, a domain, a symbol or a deed.
+id: mixed
+questions:
+  - id: amun-greek-name
+    about: [egyptian/amun]
+    level: easy
+    text:
+      en: By the name of which of their own gods did the Greeks call the Egyptian Amun?
+      pl: Imieniem którego ze swoich bogów Grecy nazywali egipskiego Amona?
+    options:
+      - id: hermes
+        text: { en: Hermes, pl: Hermesa }
+      - id: apollo
+        text: { en: Apollo, pl: Apollina }
+      - id: zeus
+        right: true
+        text: { en: Zeus, pl: Zeusa }
+      - id: hephaestus
+        text: { en: Hephaestus, pl: Hefajstosa }
+    explanation:
+      en: The Greeks called Amun, the king of the Egyptian gods, [[greek/zeus|Zeus]].
+      pl: Grecy nazywali Amona, króla egipskich bogów, [[greek/zeus|Zeusem]].
+    from:
+      - page: egyptian/amun
+        statement: summary-6
+      - page: egyptian/amun
+        statement: summary-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dc0e646def390c08
+
+  - id: norse-huntress-like-artemis
+    about: [norse/skadi, greek/artemis]
+    level: easy
+    text:
+      en: Which Norse goddess hunts with a bow, like the Greek Artemis?
+      pl: Która nordycka bogini poluje z łukiem, jak grecka Artemida?
+    options:
+      - id: skadi
+        right: true
+        text: { en: Skadi, pl: Skadi }
+      - id: idun
+        text: { en: Idun, pl: Idun }
+      - id: frigg
+        text: { en: Frigg, pl: Frigg }
+      - id: freyja
+        text: { en: Freyja, pl: Freja }
+    explanation:
+      en: "[[norse/skadi|Skadi]], the ski-goddess, hunts wild animals with her bow; [[greek/artemis|Artemis]] is an archer and a huntress with golden arrows."
+      pl: "[[norse/skadi|Skadi]], bogini nart, poluje z łukiem na dzikie zwierzęta, a [[greek/artemis|Artemida]] jest łuczniczką i łowczynią o złotych strzałach."
+    from:
+      - page: norse/skadi
+        statement: s2
+      - page: greek/artemis
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4f24978d399725b7
+
+  - id: mars-besides-war
+    about: [roman/mars, greek/ares]
+    level: easy
+    text:
+      en: The Greek Ares and the Roman Mars are both gods of war. What did Mars protect as well, according to Smith's *Dictionary*?
+      pl: Grecki Ares i rzymski Mars są bogami wojny. Czym jeszcze według *Słownika* Smitha opiekował się Mars?
+    options:
+      - id: trade
+        text: { en: Trade, pl: Handlem }
+      - id: farming
+        right: true
+        text: { en: Farming, pl: Rolnictwem }
+      - id: hearth
+        text: { en: The hearth, pl: Ogniskiem domowym }
+      - id: doors
+        text: { en: Doors and gates, pl: Drzwiami i bramami }
+    explanation:
+      en: Smith writes that [[roman/mars|Mars]] also protected farming and that only Jupiter was honoured more at Rome.
+      pl: Smith pisze, że [[roman/mars|Mars]] opiekował się także rolnictwem i że tylko Jowisza czczono w Rzymie bardziej.
+    from:
+      - page: roman/mars
+        statement: s3
+      - page: roman/mars
+        statement: s1
+      - page: greek/ares
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1f240ef9ee4e82ce
+
+  - id: nine-mothers
+    about: [norse/heimdall]
+    level: easy
+    text:
+      en: Which of these gods has nine mothers, who are all sisters?
+      pl: Który z tych bogów ma dziewięć matek, a wszystkie są siostrami?
+    options:
+      - id: hermes
+        text: { en: The Greek Hermes, pl: Grecki Hermes }
+      - id: horus
+        text: { en: The Egyptian Horus, pl: Egipski Horus }
+      - id: mars
+        text: { en: The Roman Mars, pl: Rzymski Mars }
+      - id: heimdall
+        right: true
+        text: { en: The Norse Heimdall, pl: Nordycki Heimdall }
+    explanation:
+      en: Nine sisters are the mothers of [[norse/heimdall|Heimdall]], the watchman of the Norse gods.
+      pl: Matkami [[norse/heimdall|Heimdalla]], strażnika nordyckich bogów, jest dziewięć sióstr.
+    from:
+      - page: norse/heimdall
+        statement: s3
+      - page: norse/heimdall
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2f5ddd2c26efd9ca
+
+  - id: thoth-diana-domain
+    about: [egyptian/thoth, roman/diana]
+    level: easy
+    text:
+      en: Of what is the Egyptian Thoth the god and the Roman Diana the goddess?
+      pl: Czego bogiem jest egipski Thot, a boginią rzymska Diana?
+    options:
+      - id: hunting
+        text: { en: Hunting, pl: Łowów }
+      - id: moon
+        right: true
+        text: { en: The moon, pl: Księżyca }
+      - id: writing
+        text: { en: Writing, pl: Pisma }
+      - id: sea
+        text: { en: The sea, pl: Morza }
+    explanation:
+      en: "[[egyptian/thoth|Thoth]] is the god of the moon, of wisdom and of writing, and [[roman/diana|Diana]] is the goddess of hunting and the moon."
+      pl: "[[egyptian/thoth|Thot]] jest bogiem księżyca, mądrości i pisma, a [[roman/diana|Diana]] jest boginią łowów i księżyca."
+    from:
+      - page: egyptian/thoth
+        statement: summary-1
+      - page: roman/diana
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7b4d930770089ef1
+
+  - id: no-greek-god-like-him
+    about: [roman/janus]
+    level: easy
+    text:
+      en: Of which Roman god does Ovid say that Greece has no god like him?
+      pl: O którym rzymskim bogu Owidiusz mówi, że Grecja nie ma boga podobnego do niego?
+    options:
+      - id: vulcan
+        text: { en: Vulcan, pl: O Wulkanie }
+      - id: saturn
+        text: { en: Saturn, pl: O Saturnie }
+      - id: mercury
+        text: { en: Mercury, pl: O Merkurym }
+      - id: janus
+        right: true
+        text: { en: Janus, pl: O Janusie }
+    explanation:
+      en: Ovid says it of [[roman/janus|Janus]], the two-headed Roman god of beginnings, doors and gates.
+      pl: Owidiusz mówi tak o [[roman/janus|Janusie]], dwugłowym rzymskim bogu początków, drzwi i bram.
+    from:
+      - page: roman/janus
+        statement: s2
+      - page: roman/janus
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a9b6a4101d4cd9cb
+
+  - id: bird-of-odin-and-apollo
+    about: [norse/odin, roman/apollo]
+    level: medium
+    text:
+      en: Which bird is linked with both the Norse Odin and the Roman Apollo?
+      pl: Który ptak jest związany zarówno z nordyckim Odynem, jak i z rzymskim Apollinem?
+    options:
+      - id: raven
+        right: true
+        text: { en: The raven, pl: Kruk }
+      - id: owl
+        text: { en: The owl, pl: Sowa }
+      - id: dove
+        text: { en: The dove, pl: Gołąb }
+      - id: peacock
+        text: { en: The peacock, pl: Paw }
+    explanation:
+      en: Two ravens tell [[norse/odin|Odin]] all that they see and hear, and in Ovid a raven betrays Coronis, whom [[roman/apollo|Apollo]] loves.
+      pl: Dwa kruki opowiadają [[norse/odin|Odynowi]] o wszystkim, co widzą i słyszą, a u Owidiusza kruk donosi na Koronis, którą kocha [[roman/apollo|Apollo]].
+    from:
+      - page: norse/odin
+        statement: ravens
+      - page: norse/odin
+        statement: hall-7
+      - page: roman/apollo
+        statement: raven
+      - page: roman/apollo
+        statement: shared-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:066dc8e878813d94
+
+  - id: goddesses-seeking-a-husband
+    about: [egyptian/isis, norse/freyja]
+    level: medium
+    text:
+      en: Which two goddesses each go in search of the husband they have lost?
+      pl: Które dwie boginie wyruszają na poszukiwanie swoich utraconych mężów?
+    options:
+      - id: isis-demeter
+        text: { en: Isis and Demeter, pl: Izyda i Demeter }
+      - id: demeter-ceres
+        text: { en: Demeter and Ceres, pl: Demeter i Ceres }
+      - id: isis-freyja
+        right: true
+        text: { en: Isis and Freyja, pl: Izyda i Freja }
+      - id: freyja-ceres
+        text: { en: Freyja and Ceres, pl: Freja i Ceres }
+    explanation:
+      en: "[[egyptian/isis|Isis]] searches for the chest with the body of Osiris, and [[norse/freyja|Freyja]] for Od, who has gone far away; [[greek/demeter|Demeter]] and [[roman/ceres|Ceres]] look for a daughter."
+      pl: "[[egyptian/isis|Izyda]] szuka skrzyni z ciałem Ozyrysa, a [[norse/freyja|Freja]] szuka Oda, który odszedł daleko; [[greek/demeter|Demeter]] i [[roman/ceres|Ceres]] szukają córki."
+    from:
+      - page: egyptian/isis
+        statement: summary-3
+      - page: egyptian/isis
+        statement: summary-4
+      - page: norse/freyja
+        statement: s4
+      - page: norse/freyja
+        statement: od-4
+      - page: greek/demeter
+        statement: search-3
+      - page: roman/ceres
+        statement: cyane-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f909beb40e7aeb41
+
+  - id: god-and-enemy-serpent
+    about: [egyptian/ra]
+    level: medium
+    text:
+      en: In which of these pairs is the serpent the enemy of the god?
+      pl: W której z tych par wąż jest wrogiem boga?
+    options:
+      - id: thor-python
+        text: { en: Thor and Python, pl: Thor i Pyton }
+      - id: ra-apep
+        right: true
+        text: { en: Ra and Apep, pl: Ra i Apop }
+      - id: apollo-midgard-serpent
+        text: { en: Apollo and the Midgard serpent, pl: Apollo i wąż Midgardu }
+    explanation:
+      en: Apep is the enemy of the sun god [[egyptian/ra|Ra]]. The Midgard serpent fights [[norse/thor|Thor]] at the end of the world, and in Apollodorus the snake Python is killed by [[greek/apollo|Apollo]].
+      pl: Apop jest wrogiem boga słońca [[egyptian/ra|Ra]]. Wąż Midgardu walczy z [[norse/thor|Thorem]], gdy nadchodzi koniec świata, a u Apollodorosa węża Pytona zabija [[greek/apollo|Apollo]].
+    from:
+      - page: egyptian/ra
+        statement: voyage-4
+      - page: norse/thor
+        statement: s6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:54d3005764e63c3a
+
+  - id: egyptian-god-of-thunder
+    about: [egyptian/set]
+    level: medium
+    text:
+      en: Zeus and Thor are gods of thunder. Which Egyptian god let loose the storm clouds and the thunder, according to a spell of the *Book of the Dead*?
+      pl: Zeus i Thor są bogami grzmotu. Który egipski bóg według jednego z zaklęć *Księgi Umarłych* rozpętał burzowe chmury i grzmot?
+    options:
+      - id: amun
+        text: { en: Amun, pl: Amon }
+      - id: osiris
+        text: { en: Osiris, pl: Ozyrys }
+      - id: set
+        right: true
+        text: { en: Set, pl: Set }
+      - id: thoth
+        text: { en: Thoth, pl: Thot }
+    explanation:
+      en: The speaker of the spell says that he is [[egyptian/set|Set]], who let loose the storm clouds and the thunder.
+      pl: Ten, kto wypowiada zaklęcie, mówi, że jest [[egyptian/set|Setem]], który rozpętał burzowe chmury i grzmot.
+    from:
+      - page: egyptian/set
+        statement: helper-2
+      - page: egyptian/set
+        statement: summary-1
+      - page: greek/zeus
+        statement: domain:thunder
+      - page: norse/thor
+        statement: domain:thunder
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:065c5dd02ecf3033
+
+  - id: loss-of-odin-and-horus
+    about: [norse/odin, egyptian/horus]
+    level: medium
+    text:
+      en: What does the Norse Odin give for a drink from a well of wisdom, and the Egyptian Horus lose in a battle with Set?
+      pl: Co nordycki Odyn oddaje za łyk ze studni mądrości, a egipski Horus traci w walce z Setem?
+    options:
+      - id: hand
+        text: { en: A hand, pl: Rękę }
+      - id: sword
+        text: { en: A sword, pl: Miecz }
+      - id: hammer
+        text: { en: A hammer, pl: Młot }
+      - id: eye
+        right: true
+        text: { en: An eye, pl: Oko }
+    explanation:
+      en: "[[norse/odin|Odin]] gives one of his eyes at the well of Mimir. [[egyptian/horus|Horus]] loses an eye to Set, and Thoth heals it."
+      pl: "[[norse/odin|Odyn]] oddaje przy studni Mimira jedno ze swoich oczu. Set pozbawia [[egyptian/horus|Horusa]] oka, a Thot je leczy."
+    from:
+      - page: norse/odin
+        statement: wisdom-1
+      - page: egyptian/horus
+        statement: eye-5
+      - page: egyptian/horus
+        statement: eye-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9357aaa44c6c59a4
+
+  - id: demeter-comes-to-rome
+    about: [roman/ceres]
+    level: medium
+    text:
+      en: According to Smith's *Dictionary*, from where did the Romans receive the worship of the Greek Demeter, whom they named Ceres?
+      pl: Skąd według *Słownika* Smitha Rzymianie przejęli kult greckiej Demeter, której nadali imię Ceres?
+    options:
+      - id: sicily
+        right: true
+        text: { en: From Sicily, pl: Z Sycylii }
+      - id: delphi
+        text: { en: From Delphi, pl: Z Delf }
+      - id: eleusis
+        text: { en: From Eleusis, pl: Z Eleusis }
+      - id: troy
+        text: { en: From Troy, pl: Z Troi }
+    explanation:
+      en: Smith writes that the worship of [[greek/demeter|Demeter]] came to the Romans from Sicily and that they gave her the name of [[roman/ceres|Ceres]].
+      pl: Smith pisze, że Rzymianie przejęli kult [[greek/demeter|Demeter]] z Sycylii i nadali jej imię [[roman/ceres|Ceres]].
+    from:
+      - page: roman/ceres
+        statement: s4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:47b588586835af44
+
+  - id: osiris-in-herodotus
+    about: [egyptian/osiris]
+    level: hard
+    text:
+      en: Which Greek god is the Egyptian Osiris, according to Herodotus?
+      pl: Którym greckim bogiem jest według Herodota egipski Ozyrys?
+    options:
+      - id: hades
+        text: { en: Hades, pl: Hadesem }
+      - id: dionysus
+        right: true
+        text: { en: Dionysus, pl: Dionizosem }
+      - id: apollo
+        text: { en: Apollo, pl: Apollinem }
+      - id: hermes
+        text: { en: Hermes, pl: Hermesem }
+    explanation:
+      en: Herodotus gives [[greek/dionysus|Dionysus]] as the Greek name of [[egyptian/osiris|Osiris]]; Plutarch says that the Greeks call him [[greek/hades|Hades]].
+      pl: Herodot podaje, że [[egyptian/osiris|Ozyrys]] nazywa się po grecku [[greek/dionysus|Dionizos]]; Plutarch mówi, że Grecy nazywają go [[greek/hades|Hadesem]].
+    from:
+      - page: egyptian/osiris
+        statement: worship-2
+    follows:
+      source: herodotus
+      words: { en: according to Herodotus, pl: według Herodota }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1d1175fc6876d77f
+
+  - id: hathor-and-nephthys-in-greek
+    about: [egyptian/hathor, egyptian/nephthys]
+    level: hard
+    text:
+      en: The Greeks, Budge writes, identified Hathor with one of their goddesses, and Plutarch reports that people gave Nephthys the name of the same goddess. Who is she?
+      pl: Grecy, pisze Budge, utożsamiali Hathor z jedną ze swoich bogiń, a Plutarch podaje, że ludzie nadawali Neftydzie imię tej samej bogini. Która to bogini?
+    options:
+      - id: artemis
+        text: { en: Artemis, pl: Artemida }
+      - id: demeter
+        text: { en: Demeter, pl: Demeter }
+      - id: aphrodite
+        right: true
+        text: { en: Aphrodite, pl: Afrodyta }
+    explanation:
+      en: Both [[egyptian/hathor|Hathor]] and [[egyptian/nephthys|Nephthys]] are linked in this way with [[greek/aphrodite|Aphrodite]].
+      pl: Zarówno [[egyptian/hathor|Hathor]], jak i [[egyptian/nephthys|Neftydę]] łączono w ten sposób z [[greek/aphrodite|Afrodytą]].
+    from:
+      - page: egyptian/hathor
+        statement: worship-5
+      - page: egyptian/nephthys
+        statement: worship-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c0afef8725ce0da5
+
+  - id: animal-of-set-and-vesta
+    about: [egyptian/set, roman/vesta]
+    level: hard
+    text:
+      en: Which animal is linked with both the Egyptian Set and the Roman Vesta?
+      pl: Które zwierzę jest związane zarówno z egipskim Setem, jak i z rzymską Westą?
+    options:
+      - id: crocodile
+        text: { en: The crocodile, pl: Krokodyl }
+      - id: wolf
+        text: { en: The wolf, pl: Wilk }
+      - id: cat
+        text: { en: The cat, pl: Kot }
+      - id: ass
+        right: true
+        text: { en: The ass, pl: Osioł }
+    explanation:
+      en: The Egyptians stamped a tied ass, an animal thought to resemble [[egyptian/set|Set]], on cakes for certain feasts; in Ovid an ass brays at night and wakes [[roman/vesta|Vesta]].
+      pl: Na plackach przeznaczonych na pewne święta Egipcjanie wyciskali wizerunek związanego osła, zwierzęcia, które uważano za podobne do [[egyptian/set|Seta]]; u Owidiusza osioł ryczy w nocy i budzi [[roman/vesta|Westę]].
+    from:
+      - page: egyptian/set
+        statement: ass
+      - page: egyptian/set
+        statement: festivals-3
+      - page: roman/vesta
+        statement: ass
+      - page: roman/vesta
+        statement: ass-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ab3bed0d96832e82
+
+  - id: origin-of-people
+    about: [egyptian/ra, page:intro-norse]
+    level: hard
+    text:
+      en: In the *Prose Edda*, Odin and his brothers make the first people from two trees. From what do people spring in the Egyptian *Book of Knowing the Evolutions of Ra*?
+      pl: W *Eddzie prozaicznej* Odyn i jego bracia czynią pierwszych ludzi z dwóch drzew. Z czego powstają ludzie w egipskiej *Księdze poznania przemian Ra*?
+    options:
+      - id: tears
+        right: true
+        text: { en: The tears of a god, pl: Z łez boga }
+      - id: foam
+        text: { en: The foam of the sea, pl: Z morskiej piany }
+      - id: giant
+        text: { en: The body of a giant, pl: Z ciała olbrzyma }
+      - id: mud
+        text: { en: A figure of mud, pl: Z figury z błota }
+    explanation:
+      en: In the Egyptian text the creator weeps, and men and women spring from his tears. In the Norse book the man Ask and the woman Embla are made of two trees that the brothers find by the sea.
+      pl: W egipskim tekście stwórca płacze, a z jego łez powstają mężczyźni i kobiety. W nordyckiej księdze bracia znajdują nad morzem dwa drzewa i czynią z nich mężczyznę Aska i kobietę Emblę.
+    from:
+      - page: egyptian/ra
+        statement: creation-1
+      - page: egyptian/ra
+        statement: creation-6
+      - page: page:intro-norse
+        statement: begin-5
+      - page: page:intro-norse
+        statement: begin-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1cc5f86ae797b826
+
+  - id: over-the-sea
+    about: [roman/mercury, norse/loki]
+    level: hard
+    text:
+      en: What do both the Roman Mercury and the Norse Loki have that carries them over the sea?
+      pl: Rzymski Merkury i nordycki Loki mają coś, co niesie ich przez morze. Co to jest?
+    options:
+      - id: ship
+        text: { en: A folding ship, pl: Składany statek }
+      - id: shoes
+        right: true
+        text: { en: A pair of shoes, pl: Para butów }
+      - id: boar
+        text: { en: A golden boar, pl: Złoty dzik }
+      - id: horse
+        text: { en: An eight-footed horse, pl: Koń o ośmiu nogach }
+    explanation:
+      en: In the *Aeneid*, [[roman/mercury|Mercury]] ties on golden shoes that carry him over sea and land, and [[norse/loki|Loki]] has shoes for air and sea.
+      pl: W *Eneidzie* [[roman/mercury|Merkury]] przywiązuje do stóp złote sandały, które niosą go nad morzem i lądem, a [[norse/loki|Loki]] ma buty, w których można biec w powietrzu i po morzu.
+    from:
+      - page: roman/mercury
+        statement: errand-3
+      - page: norse/loki
+        statement: shoes
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1b492b72cc911ccb
+
+  - id: proserpine-in-saxo
+    about: [norse/hel, roman/ceres]
+    level: hard
+    text:
+      en: In Saxo's *Danish History*, Proserpine, whom Roman myth calls the daughter of Ceres, appears to the wounded Baldr. Which Norse goddess is she, according to the translator Elton?
+      pl: W *Gesta Danorum* Saxo Gramatyka rannemu Baldurowi ukazuje się Prozerpina, którą rzymskie mity nazywają córką Cerery. Która to nordycka bogini według tłumacza Eltona?
+    options:
+      - id: freyja
+        text: { en: Freyja, pl: Freja }
+      - id: frigg
+        text: { en: Frigg, pl: Frigg }
+      - id: hel
+        right: true
+        text: { en: Hel, pl: Hel }
+      - id: idun
+        text: { en: Idun, pl: Idun }
+    explanation:
+      en: Elton explains that Proserpine is [[norse/hel|Hel]]. In Ovid, Proserpina, the daughter of [[roman/ceres|Ceres]], is carried off by the ruler of the underworld.
+      pl: Elton wyjaśnia, że Prozerpina to [[norse/hel|Hel]]. U Owidiusza Prozerpinę, córkę [[roman/ceres|Cerery]], porywa władca świata podziemnego.
+    from:
+      - page: norse/hel
+        statement: kings-4
+      - page: norse/hel
+        statement: kings-5
+      - page: roman/ceres
+        statement: cyane-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:695fe557700dd4df
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:f77838e7ee1231ba6eb401e8971dedf32a4ba5aeb132290381cd52c2c7166259
+    of: sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:f77838e7ee1231ba6eb401e8971dedf32a4ba5aeb132290381cd52c2c7166259

@@ -1,0 +1,581 @@
+god: norse/asynjur
+source: prose-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/asynjur --source prose-edda --content text: 59 hits (51 sure, 8 to read), all read in context"
+  - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Kept: the goddesses as a group and each one without a page of her own, Sif among them. Frigg, Freyja, Idun, Skade, Hel and Gefjun have their own files"
+  - how: "Gerd's wooing by Skirner (gylfe 38) is the story of Freyr's page; the passage here keeps what it says of her"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (gy-30).
+coverage: full
+unread: ""
+
+passages:
+  - id: g14
+    work: gylfe
+    passage: "14"
+    volume: prose-edda
+    pages: [77]
+    topics: [other]
+    says: >-
+      When the asas built Asgard they made a hall for the goddesses, a
+      very beautiful house called Vingolf.
+    quotes:
+      - text: "Then they built another hall as a home for the goddesses, which also is a very beautiful mansion, and is called Vingolf"
+        page: 77
+    names: [Vingolf]
+    note: "Cross-check: juengere-edda gylfaginning 14 (scan page 68) agrees except: there the building is a 'Harg' for the goddesses; the word is left untranslated in the German text."
+
+  - id: g20
+    work: gylfe
+    passage: "20"
+    volume: prose-edda
+    pages: [88]
+    topics: [names, domains]
+    says: >-
+      The goddesses, the asynjes, are no less holy than the twelve
+      asas and no less powerful.
+    quotes:
+      - text: "No less holy are the asynjes (goddesses), nor is their power less."
+        page: 88
+    names: [asynjes]
+    note: "Cross-check: juengere-edda gylfaginning 20 (scan pages 75, 76) agrees."
+
+  - id: g36saga
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [105]
+    topics: [names, other]
+    says: >-
+      Saga is the second goddess. She dwells in Sokvabek, a large
+      dwelling.
+    quotes:
+      - text: "The second is Saga, who dwells in Sokva- bek, and this is a large dwelling."
+        page: 105
+    names: [Saga, Sokvabek]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 87) agrees."
+
+  - id: g36eir
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [105]
+    topics: [names, domains]
+    says: >-
+      Eir is the third goddess and the best physician.
+    quotes:
+      - text: "The third is Eir, who is the best leech."
+        page: 105
+    names: [Eir]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 87) agrees ('die große Ärztin')."
+
+  - id: g36fulla
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [105]
+    topics: [names, domains, appearance, symbols]
+    says: >-
+      Fulla is the fifth goddess, a maid who wears her hair loose with
+      a golden band about her head. She carries Frigg's chest, looks
+      after her shoes and knows her secrets.
+    quotes:
+      - text: "The fifth is Fulla, who is also a may, she wears her hair flowing and has a golden ribbon about her head ; she carries Frigg' s chest, takes care of her shoes and knows her secrets."
+        page: 105
+    names: [Fulla, Frigg]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 87) agrees."
+
+  - id: g36sjofn
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [names, domains]
+    says: >-
+      Sjofa (Sjofn), the seventh goddess, turns the hearts of men and
+      women to love; love is called Sjafne after her.
+    quotes:
+      - text: "seventh is Sjofa, who is fond of turning men's and women's hearts to love, and it is from her name that love is called Sjafne."
+        page: 106
+    names: [Sjofa]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan pages 87, 88) agrees except: her name is 'Sjöfn' there."
+
+  - id: g36lofn
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [names, domains, worship]
+    says: >-
+      Lofn, the eighth goddess, is kind to those who call on her. She
+      has leave from Alfather or Frigg to bring men and women
+      together, whatever stands in the way. 'Love' and what is much
+      loved are named after her.
+    quotes:
+      - text: "Lofn, who is kind and good to those who call upon her, and she has permission from Alfather or Frigg to bring together men and women, no matter what difficulties may stand in the way;"
+        page: 106
+      - text: "therefore \" love \" is so called from her name, and also that which is much loved by men."
+        page: 106
+    names: [Lofn, Alfather, Frigg]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees except: the word named after her is there 'Lof', leave or permission, and people's high praise of her, not 'love'."
+
+  - id: g36var
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [names, domains]
+    says: >-
+      Var, the ninth goddess, hears the oaths and pledges that men and
+      women give each other; such vows are called vars. She takes
+      vengeance on those who break them.
+    quotes:
+      - text: "She hears the oaths and troths that men and women plight to each other."
+        page: 106
+      - text: "she takes vengeance on those who break their promises."
+        page: 106
+    names: [Var]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees."
+
+  - id: g36vor
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [names, domains]
+    says: >-
+      Vor, the tenth goddess, is so wise and searching that nothing
+      can be hidden from her. It is a saying that a woman becomes
+      'vor' (aware) of what she learns.
+    quotes:
+      - text: "is Vor, who is so wise and searching that nothing can be concealed from her."
+        page: 106
+    names: [Vor]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees."
+
+  - id: g36syn
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [names, domains]
+    says: >-
+      Syn, the eleventh goddess, guards the door of the hall and shuts
+      it against those who are not to enter. In trials she guards the
+      suits in which someone tries to use falsehood. When someone
+      denies a thing, people say that 'syn is set against it'.
+    quotes:
+      - text: "The eleventh is Syn, who guards the door of the hall, and closes it against those who are not to enter. In trials she guards those suits in which anyone tries to make use of falsehood."
+        page: 106
+    names: [Syn]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees except: at the assembly she is there for the plea against suits that she wants to refute; falsehood is not named."
+
+  - id: g36hlin
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [names, domains]
+    says: >-
+      Hlin, the twelfth goddess, guards the people whom Frigg wants to
+      protect from danger. Hence the saying that he 'hlins' who is
+      forewarned.
+    quotes:
+      - text: "is Hlin, who guards those men whom Frigg wants to protect from any danger."
+        page: 106
+      - text: "Hence is the saying that he hlins who is forewarned."
+        page: 106
+    names: [Hlin, Frigg]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees except: the word named after her, 'hleina', means there to protect oneself."
+
+  - id: g36snotra
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106]
+    topics: [names, domains]
+    says: >-
+      Snotra, the thirteenth goddess, is wise and courtly; wise men
+      and women are called after her.
+    quotes:
+      - text: "The thirteenth is Snotra, who is wise and courtly."
+        page: 106
+    names: [Snotra]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees; there the word is for those who know how to keep measure."
+
+  - id: g36gna
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [106, 107]
+    topics: [names, domains, symbols]
+    says: >-
+      Gna, the fourteenth goddess, is sent by Frigg on errands into
+      various worlds. Her horse Hofvarpner runs through the air and
+      over the sea.
+    quotes:
+      - text: "The fourteenth is Gna, whom Frigg sends on her errands into various worlds. She rides upon a"
+        page: 106
+      - text: "horse called Hofvarpner, tliat runs through the air and over the sea."
+        page: 107
+    names: [Gna, Frigg, Hofvarpner]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 88) agrees; the horse is 'Hufwerfer' there."
+
+  - id: g36gna2
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [107]
+    topics: [other, names]
+    says: >-
+      Some vans once saw Gna ride through the air. She answered them
+      in verse that she does not fly but fares and glides on
+      Hofvarpner, whom Hamskerper begat with Gardrofa. What fares high
+      in the air is said to 'gna' after her.
+    quotes:
+      - text: "I fly not, Though I fare And glide through the air On Hofvarpner, That Hamskerper, Begat with Gardrofa.*"
+        page: 107
+    names: [Gna, Hofvarpner, Hamskerper, Gardrofa]
+    note: "Cross-check: not possible, the German verse is excluded. The prose around it (juengere-edda gylfaginning 35, scan pages 88, 89) agrees."
+
+  - id: g36sol
+    work: gylfe
+    passage: "36"
+    volume: prose-edda
+    pages: [107]
+    topics: [names]
+    says: >-
+      Sol and Bil are counted among the goddesses.
+    quotes:
+      - text: "Sol and Bil are num- bered among the goddesses, but their nature has already been described.f"
+        page: 107
+    names: [Sol, Bil]
+    note: "Cross-check: juengere-edda gylfaginning 35 (scan page 89) agrees."
+
+  - id: g37
+    work: gylfe
+    passage: "37"
+    volume: prose-edda
+    pages: [108]
+    topics: [names, children]
+    says: >-
+      Jord, the mother of Thor, and Rind, the mother of Vale, are
+      counted among the goddesses.
+    quotes:
+      - text: "Jord, the mother of Thor, and Rind, Vale's mother, are numbered among the goddesses."
+        page: 108
+    names: [Jord, Rind, Thor, Vale]
+    note: "Cross-check: juengere-edda gylfaginning 36 (scan page 89) agrees."
+
+  - id: g10
+    work: gylfe
+    passage: "10"
+    volume: prose-edda
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      Jord is the daughter of Night and her second husband Annar. Her
+      half-brothers by Night are Aud and Day.
+    quotes:
+      - text: "Afterward she was married to Annar. Jord hight their daughter."
+        page: 73
+    names: [Jord, Night, Annar]
+    note: "Cross-check: juengere-edda gylfaginning 10 (scan page 65) agrees ('Anar')."
+
+  - id: g11sol
+    work: gylfe
+    passage: "11"
+    volume: prose-edda
+    pages: [74]
+    topics: [parents, siblings, consorts, domains, symbols]
+    says: >-
+      Sun is the daughter of Mundilfare and sister of Moon, and was
+      given in marriage to Glener. The gods, angry at the pride of the
+      names, set brother and sister in the heavens and made Sun drive
+      the horses Arvak and Alsvid, which draw the car of the sun.
+    quotes:
+      - text: "he called his son Moon, and his daughter, whom he gave in marriage to a man by name Glener, he called Sun."
+        page: 74
+      - text: "set them up in heaven, and made Sun drive the horses that draw the car of the sun"
+        page: 74
+    names: [Sun, Mundilfare, Moon, Glener, Arvak, Alsvid]
+    note: "Cross-check: juengere-edda gylfaginning 11 (scan page 65) agrees. Anderson translates the name here and prints 'Sol' in gylfe 36."
+
+  - id: g11bil
+    work: gylfe
+    passage: "11"
+    volume: prose-edda
+    pages: [74]
+    topics: [parents, siblings]
+    says: >-
+      Bil and Hjuke, children of Vidfin, were taken from the earth by
+      Moon as they came from the well Byrger with a bucket and a pole.
+      They always go with Moon, as can be seen from the earth.
+    quotes:
+      - text: "He took from the earth two children, who hight Bil and Hjuke, as they were going from the well called Byrger"
+        page: 74
+      - text: "Their father's name is Vidfin. These children always accompany Moon, as can be seen from the earth."
+        page: 74
+    names: [Bil, Hjuke, Vidfin, Moon]
+    note: "Cross-check: juengere-edda gylfaginning 11 (scan page 65) agrees."
+
+  - id: g31
+    work: gylfe
+    passage: "31"
+    volume: prose-edda
+    pages: [97]
+    topics: [children, consorts]
+    says: >-
+      Sif is the mother of Uller, who is Thor's step-son.
+    quotes:
+      - text: "Uller is the name of one, who is a son of Sif, and a step-son of Thor."
+        page: 97
+    names: [Sif, Uller, Thor]
+    note: "Cross-check: juengere-edda gylfaginning 31 (scan page 82) agrees."
+
+  - id: g32
+    work: gylfe
+    passage: "32"
+    volume: prose-edda
+    pages: [97]
+    topics: [children, parents, consorts]
+    says: >-
+      Nanna, Nep's daughter, is the mother of Forsete by Balder.
+    quotes:
+      - text: "Forsete is a son of Balder and Nanna, Nep's"
+        page: 97
+    names: [Nanna, Nep, Forsete, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 32 (scan page 83) agrees."
+
+  - id: g51
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth, consorts, parents]
+    story: death-of-baldr
+    says: >-
+      When Nanna, Nep's daughter, sees her husband Balder's body
+      carried onto the ship, her heart breaks with grief and she dies.
+      She is laid on the pyre and burned.
+    quotes:
+      - text: "when his wife, Nanna, daughter of Nep, saw this, her heart was broken with grief and she died. She was borne to the funeral-pile and cast on the fire."
+        page: 142
+    names: [Nanna, Nep, Balder]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees."
+
+  - id: g52
+    work: gylfe
+    passage: "52"
+    volume: prose-edda
+    pages: [144]
+    topics: [myth, symbols]
+    story: death-of-baldr
+    says: >-
+      From Hel Nanna sends Frigg a kerchief and other gifts, and Fulla
+      a ring.
+    quotes:
+      - text: "Nanna sent Frigg a kerchief and other gifts, and to Fulla she sent a ring."
+        page: 144
+    names: [Nanna, Fulla, Frigg]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 114) agrees."
+
+  - id: g33
+    work: gylfe
+    passage: "33"
+    volume: prose-edda
+    pages: [99]
+    topics: [consorts, children]
+    says: >-
+      Sigyn is Loke's wife; their son is Nare, or Narfe.
+    quotes:
+      - text: "His wife hight Sygin, and their son, Nare, or Narfe."
+        page: 99
+    names: [Sigyn, Loke, Nare, Narfe]
+    note: "Cross-check: juengere-edda gylfaginning 33 (scan page 83) agrees. Printed 'Sygin' here, 'Sigyn' elsewhere."
+
+  - id: g54
+    work: gylfe
+    passage: "54"
+    volume: prose-edda
+    pages: [147]
+    topics: [myth]
+    story: binding-of-loki
+    says: >-
+      Sigyn stands by the bound Loke and holds a dish under the drops
+      of venom. When it is full she goes to pour it out, and meanwhile
+      the venom drips on his face.
+    quotes:
+      - text: "But Sigyn, his wife, stands by him, and holds a dish under the venom- drops. Whenever the dish becomes full, she goes and pours away the venom, and meanwhile the venom drops onto Loke's face."
+        page: 147
+    names: [Sigyn, Loke]
+    note: "Cross-check: juengere-edda gylfaginning 50 (scan page 116) agrees."
+
+  - id: g38
+    work: gylfe
+    passage: "38"
+    volume: prose-edda
+    pages: [109, 110]
+    topics: [myth, parents, appearance, consorts]
+    story: freyr-and-gerd
+    says: >-
+      Gerd, daughter of Gymer and of Orboda, who was of the race of
+      the mountain giants, is the fairest of all women. When she
+      raises her hands to open a door, sky and sea shine and all the
+      world grows bright. She promises Skirner to come after nine
+      nights to Bar-Isle and wed Frey there.
+    quotes:
+      - text: "Gymer higlit a man whose wife was Orbo- da, of the race of the mountain giants. Their daughter was Gerd, the fairest of all women."
+        page: 109
+      - text: "when she raised her hands to open the door, both the sky and the sea glistened therefrom, and she made all the world bright."
+        page: 109
+      - text: "nine nights there- after should come to Bar-Isle and there have her wedding with Frey."
+        page: 110
+    names: [Gerd, Gymer, Orboda, Frey, Skirner]
+    note: "Cross-check: juengere-edda gylfaginning 37 (scan pages 89, 90) agrees."
+
+  - id: b1
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [other]
+    says: >-
+      Eight goddesses sit with the asas at the feast in Asgard: Frigg,
+      Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla and Nanna.
+    quotes:
+      - text: "The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna."
+        page: 161
+    names: [Gerd, Sigyn, Fulla, Nanna]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees."
+
+  - id: g56
+    work: gylfe
+    passage: "56"
+    volume: prose-edda
+    pages: [153]
+    topics: [myth, names]
+    story: ragnarok
+    says: >-
+      A stanza of the Vala's Prophecy: another woe comes to Hlin when
+      Odin goes to fight the wolf.
+    quotes:
+      - text: "Then comes to Hlin Another woe, When Odin goes With the wolf to fight,"
+        page: 153
+    names: [Hlin, Odin]
+    note: "Cross-check: not possible, the German verse is excluded. In the stanza the name seems to stand for Frigg, whose beloved falls; gylfe 36 has Hlin as a goddess of her own."
+
+  - id: f9
+    work: foreword
+    passage: "9"
+    volume: prose-edda
+    pages: [52]
+    topics: [consorts, children, domains, appearance, variant]
+    says: >-
+      The Foreword, which turns the gods into people from Troy, says
+      that Tror, called Thor, found in the north a prophetess named
+      Sibyl, called Sif, and married her. No one can tell her descent.
+      She was the fairest of women, with hair like gold. Their son was
+      Loride.
+    quotes:
+      - text: "In the north region he found that prophetess who hight Sibyl, whom we call Sif, and married her. None can tell the genealogy of Sif; she was the fairest of all women, her hair was like gold."
+        page: 52
+    names: [Sif, Sibyl, Tror, Thor, Loride]
+    note: "Cross-check: not found in juengere-edda, which leaves the Foreword out. Disagrees with p. 189 of the same book: there her golden hair was made by the dwarfs after Loke had cut off her own."
+
+  - id: p170
+    work: poetical-diction
+    passage: "p. 170"
+    volume: prose-edda
+    pages: [178]
+    topics: [myth]
+    story: thor-and-hrungnir
+    says: >-
+      The drunken giant Hrungner boasts in Asgard that he will kill
+      all the gods except Freyja and Sif, whom he will take home with
+      him.
+    quotes:
+      - text: "kill all the gods except Freyja and Sif, whom he was going to take home with him."
+        page: 178
+    names: [Sif, Freyja, Hrungner]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan page 152) agrees."
+
+  - id: p187
+    work: poetical-diction
+    passage: "p. 187"
+    volume: prose-edda
+    pages: [195]
+    topics: [names, symbols]
+    says: >-
+      Gold may be called Sif's hair and Fulla's head-gear.
+    quotes:
+      - text: "^ger's fire; the needles of Glaser; Sifs hair; Fulla's head-gear; Freyja's tears;"
+        page: 195
+    names: [Sif, Fulla]
+    note: "Cross-check: juengere-edda skaldskaparmal 32 (scan page 184) agrees."
+
+  - id: p189
+    work: poetical-diction
+    passage: "p. 189"
+    volume: prose-edda
+    pages: [197]
+    topics: [myth, appearance]
+    story: treasures-of-the-gods
+    says: >-
+      Loke once cut off all of Sif's hair. Thor seized him and would
+      have broken every bone in him, had he not sworn to get the
+      swarthy elves to make Sif hair of gold that would grow like
+      other hair. Dwarfs, Ivald's sons, made it.
+    quotes:
+      - text: "Loke Laufey's son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair."
+        page: 197
+    names: [Sif, Loke, Thor, Ivald]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan page 186) agrees."
+
+  - id: p191
+    work: poetical-diction
+    passage: "p. 191"
+    volume: prose-edda
+    pages: [199]
+    topics: [myth, symbols]
+    story: treasures-of-the-gods
+    says: >-
+      Before the judges Loke gives Thor the hair for Sif and says that
+      it will grow as soon as it is placed on her head.
+    quotes:
+      - text: "to Thor the hair, which Sif was to have"
+        page: 199
+      - text: "that the hair would grow as soon as it was placed on Sif's head"
+        page: 199
+    names: [Sif, Loke, Thor]
+    note: "Cross-check: juengere-edda skaldskaparmal 35 (scan page 187) agrees."
+
+  - id: gy-30
+    work: gylfe
+    passage: "30"
+    volume: prose-edda
+    pages: [97]
+    topics: [parents, children]
+    says: >-
+      Ale, or Vale, is the son of Odin and Rind. He is daring in combat and
+      a good shot.
+    quotes:
+      - text: "Ale, or Vale, is the son of Odin and Rind."
+        page: 97
+    names: [Ale, Vale, Odin, Rind]
+    note: >-
+      Cross-check: juengere-edda gylfaginning 30 (scan page 82) agrees. Rind
+      is counted among the goddesses in gylfe 37.
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: birth
+    how: "No passage tells of the birth or childhood of one of these goddesses."

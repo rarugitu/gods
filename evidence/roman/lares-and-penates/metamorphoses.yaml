@@ -1,0 +1,90 @@
+god: roman/lares-and-penates
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/lares-and-penates --source metamorphoses --content text: 3 hits (3 sure, 0 to read), all read in context"
+  - how: "The Latin side of every opening was searched for Lares, Lar and penates. Where the Latin word only means a house or home, as it does in most places, the passage was left out"
+  - how: "The Lares are not named in the poem, and \"Penates\" stands once in the text of the translation"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b3-538
+    passage: "3.538–540"
+    volume: metamorphoses-1
+    pages: [183]
+    topics: [other]
+    says: >-
+      Pentheus reminds the elders of Thebes that they sailed far over
+      the sea and planted here their Tyre and their wandering Penates.
+    quotes:
+      - text: "planted here your Tyre, here your wandering Penates"
+        page: 183
+    names: [Penates]
+    note: >-
+      Pentheus speaks at Greek Thebes: the poet gives the Roman name to
+      the household gods of settlers from Tyre.
+  - id: b13-623
+    passage: "13.623–627"
+    volume: metamorphoses-2
+    pages: [283]
+    topics: [myth, symbols]
+    story: fall-of-troy
+    says: >-
+      Aeneas leaves fallen Troy with the sacred images on his shoulders
+      and another sacred thing, his father; of all his wealth he chooses
+      these and his son Ascanius.
+    quotes:
+      - text: "The heroic son"
+        page: 283
+      - text: "of Cytherea bore away upon his shoulders her sacred images and, another sacred thing, his father, a venerable burden"
+        page: 283
+    names: [Ascanius]
+    note: >-
+      The poet speaks. The images are those of Troy; they are not called
+      Penates here.
+  - id: b15-450
+    passage: "15.450–452"
+    volume: metamorphoses-2
+    pages: [407]
+    topics: [names, other]
+    says: >-
+      Helenus prophesied the greatness of Rome to Aeneas as he bore his
+      guardian gods with him.
+    quotes:
+      - text: "Helenus prophesied to Aeneas as he bore with him his guardian gods"
+        page: 407
+    names: [Aeneas, guardian gods]
+    note: >-
+      Pythagoras speaks at Croton. The Latin calls Aeneas "penatiger",
+      the bearer of the Penates.
+  - id: b15-861
+    passage: "15.861–865"
+    volume: metamorphoses-2
+    pages: [437]
+    topics: [worship, names]
+    says: >-
+      The poet prays for a long life for Augustus to the gods who were
+      the comrades of Aeneas and before whom fire and sword gave way, to
+      the native gods of Italy, to Quirinus, Gradivus and Vesta, who has
+      a sacred place among Caesar's household gods.
+    quotes:
+      - text: "O gods, I pray you, comrades of Aeneas, before whom both fire and sword gave way, and ye native gods of Italy"
+        page: 437
+      - text: "Vesta, who hast ever held a sacred place midst Caesar's household gods"
+        page: 437
+    names: [household gods, Vesta, Aeneas]
+    note: >-
+      The poet speaks, of Rome in his own time. The comrades of Aeneas
+      are not called Penates in the line; the household gods of Caesar
+      are (Latin "sacrata penates").
+
+silent:
+  - topic: parents
+    how: "No hit."
+  - topic: festivals
+    how: "No hit."
+  - topic: appearance
+    how: "No hit."

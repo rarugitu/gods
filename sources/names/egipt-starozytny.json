@@ -511,13 +511,188 @@
         "confirmed": 2,
         "note": "All hits were read in the full reading of the booklet."
       }
+    },
+    "egyptian/nut": {
+      "forms": [
+        {
+          "form": "Nut"
+        },
+        {
+          "form": "bogini nieba",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "initial",
+          "note": "\"Bogini nieba\", the goddess of the sky: Nut on scan pages 13, 14 (note 1) and 21; Hathor in note 3 of scan page 7 and in the notes 9 and 10 of scan page 14, where the author calls Hathor \"inna postać Nut\"."
+        },
+        {
+          "form": "boginię nieba",
+          "kind": "epithet",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "initial",
+          "note": "\"Bogini nieba\", the goddess of the sky: Nut on scan pages 13, 14 (note 1) and 21; Hathor in note 3 of scan page 7 and in the notes 9 and 10 of scan page 14, where the author calls Hathor \"inna postać Nut\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 17,
+        "confirmed": 17,
+        "note": "All hits were read, the nine of the name and the eight of \"bogini nieba\"; three of these eight are Hathor (scan pages 7 and 14), as their note says."
+      }
+    },
+    "egyptian/geb": {
+      "absent": true,
+      "searched": [
+        "Seb",
+        "Keb",
+        "Geb",
+        "Qeb"
+      ],
+      "otherWords": [],
+      "note": "All capitalised words of the booklet were gone through: he is not named. The booklet has Nut and her father Szu (scan page 13) without him."
+    },
+    "egyptian/shu": {
+      "forms": [
+        {
+          "form": "Szu",
+          "note": "\"Bóg świetlanej atmosfery\", the father of Nut (scan page 13)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read."
+      }
+    },
+    "egyptian/khnum": {
+      "absent": true,
+      "searched": [
+        "Khn",
+        "Chn",
+        "Knum",
+        "Kneph",
+        "Num"
+      ],
+      "otherWords": [],
+      "note": "All capitalised words of the booklet were gone through: he is not named."
+    },
+    "egyptian/khonsu": {
+      "absent": true,
+      "searched": [
+        "Khens",
+        "Khons",
+        "Chons",
+        "Chuns",
+        "Chens"
+      ],
+      "otherWords": [],
+      "note": "All capitalised words of the booklet were gone through: he is not named."
+    },
+    "egyptian/sobek": {
+      "absent": true,
+      "searched": [
+        "Sebek",
+        "Sebak",
+        "Sobk",
+        "Sobek",
+        "Subk",
+        "Such"
+      ],
+      "otherWords": [],
+      "note": "All capitalised words of the booklet were gone through: he is not named. The crocodile, \"pan grozy\", of the hymn to Tutmosis III (scan page 29) is an image of the king, not the god."
+    },
+    "egyptian/atum": {
+      "forms": [
+        {
+          "form": "Atum",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"Atum i Re', dwie postacie boga słońca\" (scan page 21): a god of his own whom the author calls a form of the sun god. Listed under Ra as well."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read."
+      }
+    },
+    "egyptian/neith": {
+      "absent": true,
+      "searched": [
+        "Neit",
+        "Net",
+        "Nit"
+      ],
+      "otherWords": [
+        {
+          "word": "Netrej",
+          "note": "The Horus name of Pepi II, \"Netrej-chaw\" (scan page 10)."
+        }
+      ],
+      "note": "All capitalised words of the booklet were gone through: she is not named."
+    },
+    "egyptian/min": {
+      "forms": [
+        {
+          "stem": "Min",
+          "endings": [
+            "a",
+            "owi"
+          ],
+          "note": "The god of Koptos. The booklet has him only in the decree of Pepi II and in the lines before it (scan pages 10 to 12), and tells of his temple and priests, not of the god."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 19,
+        "confirmed": 19,
+        "note": "All hits were read; scan pages 10 to 12 were read in full."
+      }
+    },
+    "egyptian/two-ladies": {
+      "absent": true,
+      "searched": [
+        "Nekh",
+        "Nech",
+        "Uat",
+        "Uad",
+        "Wad",
+        "Buto",
+        "Leto",
+        "Latona"
+      ],
+      "otherWords": [
+        {
+          "word": "Nechenu",
+          "note": "The town Nechen in a title of officials (scan page 6)."
+        },
+        {
+          "word": "Nechen",
+          "note": "The town (scan page 6)."
+        },
+        {
+          "word": "Necheb",
+          "note": "The town where the officer Ahmose was born (scan page 26)."
+        },
+        {
+          "word": "Wadi",
+          "note": "Wadi Hammamat, a valley."
+        }
+      ],
+      "note": "All capitalised words of the booklet were gone through: neither Nekhbet nor Wadjet is named. The title \"pan diademów\" is explained as the wearer of the double crown (scan page 29), without the goddesses."
     }
   },
   "probes": [
     {
       "volume": "egipt-starozytny",
       "page": 14,
-      "result": "Read in full: Thot, Harachte, Re, Hathor (three times), Hat-Hor, Horus and \"boga słońca\" are marked; the crown of Re was read although a letter clings to the name (\"Re'T\"). Nut is not in the list of gods. Nothing was missed."
+      "result": "Read in full: Thot, Harachte, Re, Hathor (three times), Hat-Hor, Horus and \"boga słońca\" are marked; the crown of Re was read although a letter clings to the name (\"Re'T\"). Nothing was missed. Nut joined the list later: her name and \"bogini nieba\" are marked."
     },
     {
       "volume": "egipt-starozytny",
@@ -528,6 +703,11 @@
       "volume": "egipt-starozytny",
       "page": 34,
       "result": "Read in full: Amon, Re, Ptah, Sutech and Set are marked; the hymn itself is to Aton, who is not in the list of gods."
+    },
+    {
+      "volume": "egipt-starozytny",
+      "page": 13,
+      "result": "Read in full for the pages of Nut and Szu: Nut (seven times), \"bogini nieba\" (three times), Szu (twice) and Set are marked. Nothing was missed."
     }
   ]
 }

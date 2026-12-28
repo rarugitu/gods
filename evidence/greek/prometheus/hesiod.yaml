@@ -1,0 +1,367 @@
+god: greek/prometheus
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/prometheus --source hesiod --content
+      text: 17 hits (9 sure, 8 to read), all read in context; one "son of
+      Iapetus" is Atlas (Theogony 746)
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-520, wd-57, wd-80, wd-90).
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "507–514"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [parents, siblings, names]
+    says: >-
+      Iapetus married Clymene, daughter of Ocean, and she bore Atlas,
+      Menoetius, clever Prometheus, full of various wiles, and scatter-brained
+      Epimetheus, who first took from Zeus the woman he had formed.
+    quotes:
+      - text: "she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus, full of various wiles, and scatter-brained Epimetheus"
+        page: 173
+    names: ["Iapetus", "Clymene", "Atlas", "Menoetius", "clever Prometheus", "Epimetheus"]
+
+  - id: th2
+    work: theogony
+    passage: "521–525"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Zeus bound ready-witted Prometheus with cruel chains, drove a shaft
+      through his middle and set on him a long-winged eagle. It ate his
+      immortal liver by day, and by night the liver grew again as much as the
+      bird had eaten.
+    quotes:
+      - text: "Prometheus he bound with inextricable bonds, cruel chains, and drove a shaft through his middle, and set on him a long-winged eagle, which used to eat"
+        page: 173
+      - text: "by night the liver grew as much again everyway as the long-winged bird devoured in the whole day"
+        page: 173
+    names: ["ready-witted Prometheus"]
+    note: >-
+      "He" is "wise Zeus" of the sentence before (520).
+
+  - id: th3
+    work: theogony
+    passage: "526–534"
+    volume: hesiod-hymns
+    pages: [173, 175]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Heracles, son of Alcmene, killed the bird and freed the son of Iapetus
+      from his affliction, not without the will of Zeus, who wished the glory
+      of Heracles to be greater. Zeus gave up the wrath he had because
+      Prometheus had matched himself in wit with him.
+    quotes:
+      - text: "That bird Heracles, the valiant son of shapely-ankled"
+        page: 173
+      - text: "delivered the son of Iapetus from the cruel plague, and released him from his affliction"
+        page: 173
+      - text: "he ceased from the wrath which he had before because Prometheus matched himself in wit with the almighty son of Cronos"
+        page: 175
+    names: ["Heracles", "son of Iapetus", "Prometheus", "Olympian Zeus", "son of Cronos"]
+    note: >-
+      Compare 613–616, which says that strong bands confined him and does not
+      speak of a release.
+
+  - id: th4
+    work: theogony
+    passage: "535–541"
+    volume: hesiod-hymns
+    pages: [175]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      When gods and mortal men were divided at Mecone, Prometheus cut up a
+      great ox and tried to deceive Zeus. Before the rest he set flesh and fat
+      inner parts, covered with an ox paunch; before Zeus he set the white
+      bones, covered with shining fat.
+    quotes:
+      - text: "even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus"
+        page: 175
+      - text: "the white bones dressed up with cunning art and covered with shining fat"
+        page: 175
+    names: ["Prometheus", "Zeus", "Mecone"]
+
+  - id: th5
+    work: theogony
+    passage: "542–557"
+    volume: hesiod-hymns
+    pages: [175]
+    topics: [myth, worship, names]
+    story: prometheus
+    says: >-
+      Zeus told the son of Iapetus that he had divided the portions unfairly.
+      Wily Prometheus, smiling, bade him choose. Zeus saw the trick, took up
+      the white fat and was angry when he saw the bones. Because of this men
+      burn white bones to the gods on fragrant altars.
+    quotes:
+      - text: "Son of Iapetus, most glorious of all lords, good sir, how unfairly you have divided the portions!"
+        page: 175
+      - text: "saw and failed not to perceive the trick"
+        page: 175
+      - text: "because of this the tribes of men upon earth burn white bones to the deathless gods upon fragrant altars"
+        page: 175
+    names: ["Son of Iapetus", "wily Prometheus", "Zeus"]
+
+  - id: th6
+    work: theogony
+    passage: "558–569"
+    volume: hesiod-hymns
+    pages: [175, 177]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      In anger Zeus would no longer give the power of fire to mortal men. But
+      the noble son of Iapetus outwitted him and stole the gleam of fire in a
+      hollow fennel stalk. Zeus was stung when he saw fire among men.
+    quotes:
+      - text: "would not give the power of"
+        page: 177
+      - text: "But the noble son of Iapetus outwitted him and stole the far-seen gleam of unwearying fire in a hollow fennel stalk."
+        page: 177
+    names: ["Son of Iapetus", "noble son of Iapetus", "Zeus"]
+    note: >-
+      Prometheus is not named in these lines; he is named at 546 (scan page
+      175).
+
+  - id: th7
+    work: theogony
+    passage: "570–589"
+    volume: hesiod-hymns
+    pages: [177, 179]
+    topics: [myth]
+    story: pandora
+    says: >-
+      As the price of fire Zeus made an evil thing for men: the Limping God
+      formed the likeness of a maiden from earth, Athene dressed and crowned
+      her, and she was brought before gods and men, who wondered at her.
+    quotes:
+      - text: "Forthwith he made an evil thing for men as the price of fire"
+        page: 177
+      - text: "wonder took hold of the deathless gods and mortal men when they saw that which was sheer guile"
+        page: 179
+    names: ["Limping God", "son of Cronos", "Athene"]
+    note: >-
+      Prometheus is not named: the woman is the answer to his theft (565–569).
+      The poem gives her no name here.
+
+  - id: th8
+    work: theogony
+    passage: "613–616"
+    volume: hesiod-hymns
+    pages: [179, 181]
+    topics: [myth, names]
+    story: prometheus
+    says: >-
+      It is not possible to deceive or go beyond the will of Zeus: not even
+      the son of Iapetus, kindly Prometheus, escaped his heavy anger; strong
+      bands confined him, although he knew many a wile.
+    quotes:
+      - text: "for not even the son of Iapetus, kindly"
+        page: 179
+      - text: "Prometheus, escaped his heavy anger"
+        page: 181
+    names: ["son of Iapetus", "kindly Prometheus", "Zeus"]
+
+  - id: wd1
+    work: works-and-days
+    passage: "42–49"
+    volume: hesiod-hymns
+    pages: [61]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      The gods keep the means of life hidden from men. Zeus hid it in the
+      anger of his heart, because Prometheus the crafty deceived him.
+    quotes:
+      - text: "But Zeus in the anger of his heart hid it, because Prometheus the crafty deceived him"
+        page: 61
+    names: ["Prometheus the crafty", "Zeus"]
+
+  - id: wd2
+    work: works-and-days
+    passage: "50–58"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Zeus hid fire, but the noble son of Iapetus stole it again for men in a
+      hollow fennel-stalk. Zeus told him that the theft would be a plague to
+      him and to men: as the price for fire he would give men an evil thing.
+    quotes:
+      - text: "He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk"
+        page: 63
+      - text: "you are glad that you have outwitted me and stolen fire"
+        page: 63
+      - text: "But I will give men as the price for fire an evil thing"
+        page: 63
+    names: ["noble son of Iapetus", "Son of Iapetus", "Zeus"]
+
+  - id: wd3
+    work: works-and-days
+    passage: "83–89"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth, siblings]
+    story: pandora
+    says: >-
+      Zeus sent the woman to Epimetheus as a gift. Epimetheus did not think of
+      what Prometheus had told him: never to take a gift from Olympian Zeus
+      but to send it back, for fear it might harm men. He took it, and
+      understood afterwards.
+    quotes:
+      - text: "And Epimetheus did not think on what Prometheus had said to him, bidding him never take a gift of Olympian Zeus, but to send it back"
+        page: 65
+    names: ["Prometheus", "Epimetheus", "Olympian Zeus"]
+    note: >-
+      These lines do not say that the two are brothers; Theogony 507–511 does.
+
+  - id: th-520
+    work: theogony
+    passage: "520–525"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Zeus assigned Atlas his lot. He bound ready-witted Prometheus with
+      cruel chains, drove a shaft through his middle and set on him a
+      long-winged eagle, which used to eat his immortal liver. By night the
+      liver grew again as much as the bird had eaten in the day.
+    quotes:
+      - text: "Prometheus he bound with inextricable bonds, cruel chains"
+        page: 173
+      - text: "set on him a long-winged eagle, which used to eat"
+        page: 173
+      - text: "his immortal liver"
+        page: 173
+    names: [Zeus, Prometheus, Atlas]
+    note: >-
+      Nearly the same lines as th2; the lines from 517 speak of Atlas.
+
+  - id: wd-57
+    work: works-and-days
+    passage: "57–71"
+    volume: hesiod-hymns
+    pages: [63]
+    topics: [myth]
+    story: pandora
+    says: >-
+      As the price for the fire Zeus will give men an evil thing in which
+      they are glad. He has Hephaestus mix earth and water and form a lovely
+      maiden. Athene is to teach her weaving, Aphrodite to give her grace,
+      and Hermes to give her a shameless mind. They obey, and the Lame God
+      moulds a modest maid out of clay.
+    quotes:
+      - text: "But I will give men as the price for fire an evil thing"
+        page: 63
+      - text: "And he bade famous Hephaestus make haste and mix earth with water"
+        page: 63
+      - text: "And they obeyed the lord Zeus the son of Cronos. Forthwith the famous Lame God moulded clay in the likeness of a modest maid"
+        page: 63
+    names: [Iapetus, Zeus, Hephaestus, Athene, Aphrodite, Hermes, Cronos, Graces, Persuasion]
+    note: >-
+      Zeus speaks at the beginning, to the son of Iapetus, Prometheus. The
+      first lines are also wd2.
+
+  - id: wd-80
+    work: works-and-days
+    passage: "80–89"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth, names]
+    story: pandora
+    says: >-
+      The woman is called Pandora, because all who dwell on Olympus gave
+      each a gift, a plague to men. Zeus sends the messenger of the gods to
+      take her to Epimetheus. Epimetheus does not think of the warning of
+      Prometheus never to take a gift from Zeus, accepts her and understands
+      only when he has the evil thing.
+    quotes:
+      - text: "Pandora.! because all they"
+        page: 65
+      - text: "to take it to Epimetheus as a gift. And Epimetheus did not think on what Prometheus had said to him"
+        page: 65
+      - text: "But he took the gift, and afterwards, when the evil thing was already his, he understood"
+        page: 65
+    names: [Pandora, Olympus, Zeus, Argus-Slayer, Epimetheus, Prometheus]
+    note: >-
+      The stored text is damaged here ("“<Pandora.!"). The lines from 83 are
+      also wd3.
+
+  - id: wd-90
+    work: works-and-days
+    passage: "90–95"
+    volume: hesiod-hymns
+    pages: [65]
+    topics: [myth]
+    story: pandora
+    says: >-
+      Before this, men lived on earth without ills, hard toil and heavy
+      sicknesses. But the woman took the great lid off the jar and scattered
+      all these among men.
+    quotes:
+      - text: "remote and free from ills and hard toil and heavy"
+        page: 65
+      - text: "But the woman took"
+        page: 65
+      - text: "off the great lid of the jar? with her hands and scattered all these and her thought caused sorrow"
+        page: 65
+      - text: "and mischief to men"
+        page: 65
+    names: [Fates]
+    note: >-
+      The woman is Pandora (80–82). The next lines tell that only Hope
+      stayed in the jar.
+
+silent:
+  - topic: domains
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      The two poems name no wife of his. (See the fragment named under
+      children.)
+  - topic: children
+    how: >-
+      The two poems name no child of his. (A fragment printed under Hesiod's
+      name, scan page 211, makes Deucalion his son by Pronoea; it has no
+      address.)
+  - topic: birth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

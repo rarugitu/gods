@@ -1,0 +1,142 @@
+---
+// One quiz. The page holds every question with its options, its answer, the
+// explanation, the source, the picture and the links, and can be read as it
+// is. public/scripts/quiz.js puts a round of ten in its place, one question
+// at a time.
+import Citation from "../Citation.astro";
+import Content from "./Content.astro";
+import Inline from "../Inline.astro";
+import { pageOfKind, viewOptions } from "../../lib/content.ts";
+import { insidePhrase } from "../../lib/i18n.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { quizName, quizView } from "../../lib/quiz-view.ts";
+import { href, languageOf } from "../../lib/site.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "quiz" }>;
+}
+
+const { page } = Astro.props;
+const words = textsFor(languageOf(page.lang));
+const { image: imageTexts, quiz: texts } = words;
+const options = viewOptions(page.lang);
+const title = texts.name.replace("{name}", () =>
+  insidePhrase(words, page.lang, quizName(page.doc, options, texts.mixed)),
+);
+const view = quizView(page.doc, options, title);
+const start = pageOfKind("quizzes", page.lang);
+---
+
+<Content
+  page={page}
+  title={title}
+  description={`${title}. ${texts.lead}`}
+  drafts={view.drafts}
+  pantheon={page.doc.pantheon}
+  class="quiz"
+>
+  <script
+    is:inline
+    type="module"
+    slot="head"
+    src={href("/scripts/quiz.js")}
+  ></script>
+  <h1>{title}</h1>
+  <div
+    class="quiz-room"
+    data-quiz
+    data-place={texts.place}
+    data-frame={texts.frame}
+    data-right={texts.right}
+    data-wrong={texts.wrong}
+    data-right-answer={texts.rightAnswer}
+    data-your-answer={texts.yourAnswer}
+    data-next={texts.next}
+    data-finish={texts.finish}
+    data-score={texts.score}
+    data-score-text={texts.scoreText}
+    data-by-level={texts.byLevel}
+    data-again={texts.again}
+    data-missed={texts.missed}
+    data-round={texts.round}
+  >
+    <p data-without>{texts.without}</p>
+    <ol class="quiz-questions">
+      {view.questions.map((question) => (
+        <li class="quiz-question" data-question data-level={question.level}>
+          <p class="quiz-level" data-level-name>
+            {texts.levels[question.level]}
+          </p>
+          <h2 id={question.id}>
+            <Inline nodes={question.text} />
+          </h2>
+          <ul class="quiz-options">
+            {question.options.map((option) => (
+              <li data-option data-solution={option.right ? "" : undefined}>
+                {option.text}
+              </li>
+            ))}
+          </ul>
+          <details>
+            <summary>{texts.answer}</summary>
+            <p class="quiz-solution">
+              {question.options.find((option) => option.right)?.text}
+            </p>
+            <div class="quiz-answer" data-answer>
+              <p>
+                <Inline nodes={question.explanation} />
+              </p>
+              {question.source.length > 0 && (
+                <p class="quiz-source">
+                  {texts.source}: <Citation segments={question.source} />
+                </p>
+              )}
+              {question.about.length > 0 && (
+                <ul class="quiz-read" data-read>
+                  {question.about.map((about) => (
+                    <li>
+                      <a href={href(about.path)}>
+                        {texts.read.replace("{name}", () => about.name)}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+            {question.about
+              .filter((about) => about.image !== null)
+              .slice(0, 1)
+              .map((about) => (
+                <figure class="quiz-art" data-art data-path={href(about.path)}>
+                  <img
+                    src={href(about.image?.src ?? "")}
+                    width={about.image?.width}
+                    height={about.image?.height}
+                    alt=""
+                    loading="lazy"
+                  />
+                  <figcaption>
+                    <span class="quiz-art-name" data-name>
+                      {about.name}
+                    </span>
+                    {about.mythology !== null && <span>{about.mythology}</span>}
+                    {about.image?.aiGenerated && (
+                      <strong class="ai-label">{imageTexts.aiGenerated}</strong>
+                    )}
+                  </figcaption>
+                </figure>
+              ))}
+          </details>
+        </li>
+      ))}
+    </ol>
+    {start !== undefined && (
+      <p class="quiz-more">
+        <a href={href(start.path)} data-other>
+          {texts.other}
+        </a>
+      </p>
+    )}
+  </div>
+</Content>

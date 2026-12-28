@@ -1,0 +1,188 @@
+god: norse/gefjon
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Bellows (poetic-edda): the footnotes that the other Harvesters reported,
+      and every other footnote line on scan pages 41–597 with one of the main
+      names (a word search in the stored text). find.ts counts most of these
+      footnotes as text.
+  - how: >-
+      The other editors with find.ts norse/gefjon --content notes: Anderson
+      (prose-edda) 8 hits, Neckel and Niedner (juengere-edda) 9, Elton and
+      Powell (saxo) 0, Laing (heimskringla) 0, Bulfinch 0. The pages that the
+      other Harvesters reported were read; the other hits were seen with their
+      lines only. The footnotes of the juengere-edda count as text and are not
+      among these hits.
+  - how: >-
+      Left out: Neckel's theories on the Öresund, on the migration of the
+      Danes and on how Snorri heard the story (pp. 18–23), and the comparison
+      with Dido.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (poetic-edda-151).
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan pages 15–37) and his index; the
+  footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in
+  the other volumes everything beyond the pages with a hit.
+
+passages:
+  - id: be-p158
+    work: poetic-edda
+    passage: "p. 158–159"
+    volume: poetic-edda
+    pages: [198, 199]
+    topics: [names, other]
+    says: >-
+      Gefjun is a goddess whom the poems name nowhere else. By Snorri the
+      women who died as maidens served her, and nothing more is known of her.
+      Nothing is known of the affair that Loki throws at her. Some have
+      thought that she is Frigg under another name, because Othin says that
+      she knows the fate of all, and that fits Frigg.
+    quotes:
+      - text: "a goddess, not elsewhere mentioned in the poems"
+        page: 198
+      - text: "Nothing is known of the incident here mentioned."
+        page: 198
+      - text: "it has been suggested that Gefjun is really Frigg"
+        page: 198
+      - text: "whereas it has no relation to anything known of Gefjun"
+        page: 199
+    names: ["Gefjun", "Frigg", "Loki", "Othin"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#lo19 to #lo21
+      (lokasenna 19–21). "Nothing more is known" passes over the ploughing
+      (prose-edda#g1a). That she is Frigg is a suggestion of scholars, not a
+      fact.
+
+  - id: an-p231
+    work: prose-edda
+    passage: "p. 231"
+    volume: prose-edda
+    pages: [239]
+    topics: [myth, other]
+    story: gefjons-ploughing
+    says: >-
+      Laage, the lake that was left where Gefjun ploughed, stands here for
+      Lake Malar in Sweden. The grassy isle is Seeland. Leidre, where she
+      lived with Skjold, is held to be the oldest royal seat in Denmark. Many
+      explain the story as the sea breaking through between Sweden and
+      Denmark.
+    quotes:
+      - text: "It here stands for Lake Malar, in Sweden."
+        page: 239
+      - text: "The grassy isle is Seeland."
+        page: 239
+      - text: "is considered the oldest royal seat in Denmark"
+        page: 239
+      - text: "the breaking through of the Baltic between Sweden and Denmark"
+        page: 239
+    names: ["Laage", "Malar", "Seeland", "Leidre"]
+    note: >-
+      Anderson's words. Footnotes to his reprint of the Ynglinga saga; they
+      settle the lake of heimskringla#y5d and the place of #y5c. The stored
+      text has "Laage" with stray marks. The last sentence is an explanation
+      of the myth, not part of it.
+
+  - id: an-p242
+    work: prose-edda
+    passage: "p. 242"
+    volume: prose-edda
+    pages: [250]
+    topics: [names, domains]
+    says: >-
+      Gefjun is usually taken for a goddess of agriculture. Where her name
+      comes from is very uncertain.
+    quotes:
+      - text: "Gefjun is usually interpreted as a goddess of agriculture"
+        page: 250
+      - text: "remains very uncertain"
+        page: 250
+    names: ["Gefjun"]
+    note: >-
+      Anderson's words. From the notes. An interpretation ("usually
+      interpreted"); no other evidence file makes her a goddess of
+      agriculture. Left out: the two derivations of the name, and the
+      comparison with Dido.
+
+  - id: la-p220
+    work: heimskringla-1
+    passage: "p. 220"
+    volume: heimskringla-1
+    pages: [244]
+    topics: [myth, other]
+    story: gefjons-ploughing
+    says: >-
+      Leidre, where Gefion lived with Skiold, is held to be the oldest royal
+      seat in Denmark. The story may be the echo of a tradition that the ocean
+      once broke into the Baltic, or that the island of Sealand rose from the
+      deep.
+    quotes:
+      - text: "is considered the oldest royal seat in Denmark"
+        page: 244
+      - text: "This fable is possibly the echo of some tradition of a convulsion"
+        page: 244
+    names: ["Leidre", "Sealand"]
+    note: >-
+      Laing's words, a footnote. Explains heimskringla#y5c and #y5e
+      (ynglinga-saga 5). The second sentence is his guess ("possibly").
+
+  - id: ne-p18
+    work: juengere-edda
+    passage: "p. 18"
+    volume: juengere-edda
+    pages: [25]
+    topics: [worship, names, domains]
+    says: >-
+      Gefjon was worshipped in heathen Denmark, probably as a goddess of the
+      dead and of fertility. The name of a village on the east coast of
+      Zealand, which means Gefjon's hill, shows it. The verse of the skald
+      Bragi describes a carving on a shield that a Danish prince had given
+      him, so the story was known in Denmark about 800.
+    quotes:
+      - text: "im heidnifchen Dänemarf verehrt worden ift"
+        page: 25
+      - text: "Oſtkuͤſte Seelands"
+        page: 25
+      - text: "befchreibt eine Bildſchnitzung auf einem Schild"
+        page: 25
+    names: ["Gefjon", "Bragi"]
+    note: >-
+      Neckel's words. In the introduction, his own prose. No other evidence
+      file has a cult of Gefjon. "Goddess of the dead and of fertility" is his
+      opinion ("wahrscheinlich", probably). The village is Gefnö, stored
+      "Gefnd". He speaks of the verse without quoting it: the German stanza
+      (p. 49) is excluded.
+
+  - id: poetic-edda-151
+    work: poetic-edda
+    passage: "p. 151"
+    volume: poetic-edda
+    pages: [191]
+    topics: [other]
+    says: >-
+      The Lokasenna consists chiefly of Loki's taunts to the assembled gods
+      and goddesses and of their attempts to answer him.
+    quotes:
+      - text: "Loki’s taunts to the assembled gods and goddesses"
+        page: 191
+    names: [Lokasenna, Loki]
+    note: >-
+      Bellows's introduction to the poem.
+
+silent:
+  - topic: symbols
+    how: "No note read gives an animal, a plant or an object."
+  - topic: parents
+    how: "No note read gives a parent."
+  - topic: siblings
+    how: "No note read gives a brother or sister."
+  - topic: birth
+    how: "No note read gives birth or childhood."
+  - topic: festivals
+    how: "No note read gives a feast."
+  - topic: appearance
+    how: "No note read gives the looks."

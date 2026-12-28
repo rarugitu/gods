@@ -1,0 +1,1092 @@
+# Faunus. English draft, 2026-12-28; not checked yet.
+# Polish name: Faun (genitive Fauna).
+id: faunus
+pantheon: roman
+type: god
+name:
+  en: Faunus
+  pl: "Faun"
+original:
+  text: Faunus
+  lang: la
+otherNames:
+  - text: Fatuus
+    lang: la
+    cites:
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [151]
+        quotes:
+          - text: "whence they bore the surnames Fatuus"
+  - text: Fatuellus
+    lang: la
+    cites:
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [151]
+        quotes:
+          - text: "or Fatuellus, Fatuella, derived from"
+domains:
+  - domain: farming
+    cites:
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [151]
+        quotes:
+          - text: "In his reign Faunus, like his two predecessors, Picus and Saturn, had promoted agri- culture"
+          - text: "had reference to him as the god of agriculture and cattle"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b9549e88003e2df7
+  - domain: prophecy
+    cites:
+      - source: aeneid
+        passage: 7.81–86
+        volume: aeneid-2
+        pages: [21]
+        quotes:
+          - text: "visits the oracle of Faunus, his prophetic sire"
+          - text: "Hence the tribes of Italy and all the Oenotrian land seek responses in days of doubt"
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [151]
+        quotes:
+          - text: "As a prophetic god, he was believed to reveal the future to man"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:76ccb190b154a9bb
+  - domain: herds
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 456
+        volume: metamorphoses-2
+        pages: [466]
+        quotes:
+          - text: "deity of flocks and fields"
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [151]
+        quotes:
+          - text: "as the god of fields and shepherds"
+          - text: "had reference to him as the god of agriculture and cattle"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6a90215ea26cf5ca
+symbols:
+  - id: wild-olive
+    name:
+      en: wild olive
+      pl: "dzika oliwka"
+    cites:
+      - source: aeneid
+        passage: 12.766–769
+        volume: aeneid-2
+        pages: [363]
+        quotes:
+          - text: "a bitter-leaved wild olive, sacred to Faunus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:460f0b432ed2f77c
+  - id: horns
+    name:
+      en: horns
+      pl: "rogi"
+    cites:
+      - source: fasti
+        passage: 2.267–268
+        volume: fasti-1
+        pages: [109]
+        quotes:
+          - text: "come the rites of two-horned Faunus"
+      - source: fasti
+        passage: 5.99–100
+        volume: fasti-1
+        pages: [293]
+        quotes:
+          - text: "first of all the rites of two-horned Faunus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7b47ea6c70d54e16
+  - id: pine
+    name:
+      en: pine
+      pl: "sosna"
+    cites:
+      - source: fasti
+        passage: "3.84"
+        volume: fasti-1
+        pages: [157]
+        quotes:
+          - text: "the Maenalian country worships Faunus, whose head is crowned with pine"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:27b5da740abdeda7
+relatives:
+  - id: parent-picus
+    kind: parent
+    name:
+      en: Picus
+      pl: "Pikus"
+    ref: picus
+    cites:
+      - source: aeneid
+        passage: 7.48–49
+        volume: aeneid-2
+        pages: [19]
+        quotes:
+          - text: "Faunus’ sire was Picus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e80ee63c820f5f04
+  - id: consort-marica
+    kind: consort
+    name:
+      en: Marica
+      pl: "Marika"
+    ref: marica
+    cites:
+      - source: aeneid
+        passage: 7.45–47
+        volume: aeneid-2
+        pages: [17, 19]
+        quotes:
+          - text: "was sprung of Faunus and the Laurentine nymph"
+            page: 17
+          - text: "Marica"
+            page: 19
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:55624d6ccae3ce64
+  - id: consort-dryope
+    kind: consort
+    name:
+      en: Dryope
+      pl: "Dryope"
+    ref: dryope
+    cites:
+      - source: aeneid
+        passage: 10.550–552
+        volume: aeneid-2
+        pages: [221]
+        quotes:
+          - text: "Tarquitus, whom the Nymph Dryope had borne to silvan Faunus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ccd14be073ac886e
+  - id: consort-symaethis
+    kind: consort
+    name:
+      en: Symaethis
+      pl: "Symajtis"
+    ref: symaethis
+    cites:
+      - source: metamorphoses
+        passage: 13.750–751
+        volume: metamorphoses-2
+        pages: [291]
+        quotes:
+          - text: "Acis was son of Faunus and the nymph Symaethis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:abbeace648523ddc
+  - id: consort-fauna
+    kind: consort
+    name:
+      en: Fauna
+      pl: "Fauna"
+    ref: fauna
+    cites:
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [151]
+        quotes:
+          - text: "FAUNUS, the son of Picus"
+          - text: "his wife Fauna or Faula was to the female"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d6f5ca89756d011b
+  - id: sibling-fauna
+    kind: sibling
+    name:
+      en: Fauna
+      pl: "Fauna"
+    ref: fauna
+    variant: v-fauna-sister
+    cites:
+      - source: smith
+        passage: Bona Dea
+        volume: smith-1
+        pages: [517]
+        quotes:
+          - text: "BONA DEA, a Roman divinity, who is de- scribed as the sister, wife, or daughter of Faunus, and was herself called Fauna"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4e6b76d37894e919
+  - id: child-fauna
+    kind: child
+    name:
+      en: Fauna
+      pl: "Fauna"
+    ref: fauna
+    otherParent: unknown
+    variant: v-fauna-daughter
+    cites:
+      - source: smith
+        passage: Bona Dea
+        volume: smith-1
+        pages: [517]
+        quotes:
+          - text: "BONA DEA, a Roman divinity, who is de- scribed as the sister, wife, or daughter of Faunus, and was herself called Fauna"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a285638079d82d2c
+  - id: child-latinus
+    kind: child
+    name:
+      en: Latinus
+      pl: "Latynus"
+    ref: latinus
+    otherParent: consort-marica
+    cites:
+      - source: aeneid
+        passage: 7.45–47
+        volume: aeneid-2
+        pages: [17, 19]
+        quotes:
+          - text: "King Latinus, now old, ruled over lands and towns in the calm of a long peace. He, we are told, was sprung of Faunus and the Laurentine nymph"
+            page: 17
+          - text: "Marica"
+            page: 19
+      - source: metamorphoses
+        passage: "14.449"
+        volume: metamorphoses-2
+        pages: [343]
+        quotes:
+          - text: "the daughter and the throne of Latinus, Faunus' son"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d07f2af4c9ec92ba
+  - id: child-tarquitus
+    kind: child
+    name:
+      en: Tarquitus
+      pl: "Tarkwitus"
+    ref: tarquitus
+    otherParent: consort-dryope
+    cites:
+      - source: aeneid
+        passage: 10.550–552
+        volume: aeneid-2
+        pages: [221]
+        quotes:
+          - text: "Tarquitus, whom the Nymph Dryope had borne to silvan Faunus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b61c4e5a4bea9473
+  - id: child-acis
+    kind: child
+    name:
+      en: Acis
+      pl: "Akis"
+    ref: acis
+    otherParent: consort-symaethis
+    cites:
+      - source: metamorphoses
+        passage: 13.750–751
+        volume: metamorphoses-2
+        pages: [291]
+        quotes:
+          - text: "Acis was son of Faunus and the nymph Symaethis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:74a72f4e6202432c
+  - id: counterpart-pan
+    kind: counterpart
+    name:
+      en: Pan
+      pl: "Pan"
+    ref: greek/pan
+    cites:
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 526
+        volume: aeneid-2
+        pages: [538]
+        quotes:
+          - text: "Faunus, son of Picus, and father of Latinus; also identified with the Greek Pan"
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [152]
+        quotes:
+          - text: "Faunus thus gradually came to be identified with the Arcadian Pan"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d61858aceb0caef3
+image: faunus-etching-rijksmuseum
+
+summary:
+  - id: s1
+    text:
+      en: According to Smith's *Dictionary*, the Roman god Faunus was a god of fields, shepherds and prophecy.
+      pl: "Według *Słownika* Smitha rzymski Faun był bogiem pól, pasterzy i proroctw."
+    cites:
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [151, 152]
+        quotes:
+          - text: "FAUNUS, the son of Picus"
+            page: 151
+          - text: "worshipped in two distinct capa- cities : first, as the god of fields and shepherds, and secondly, as an oracular and prophetic divinity"
+            page: 151
+          - text: "At Rome there was a round temple of Faunus"
+            page: 152
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:68a20f891b393c01
+  - id: s2
+    text:
+      en: In Virgil's *Aeneid*, his father is Picus, a son of [[saturn|Saturn]].
+      pl: "W *Eneidzie* Wergiliusza jego ojcem jest Pikus, syn [[saturn|Saturna]]."
+    cites:
+      - source: aeneid
+        passage: 7.48–49
+        volume: aeneid-2
+        pages: [19]
+        quotes:
+          - text: "Faunus’ sire was Picus, and he boasts thee, O Saturn, as his father"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4c10bb1203bc0010
+  - id: s3
+    text:
+      en: Ovid's *Fasti* describe him as half goat, with two horns and hard hoofs.
+      pl: "W *Fasti* Owidiusza Faun jest w połowie kozłem, z dwoma rogami i twardymi kopytami."
+    cites:
+      - source: fasti
+        passage: 4.663–664
+        volume: fasti-1
+        pages: [263]
+        quotes:
+          - text: "Faunus was come, and setting his hard hoof on the sheep’s fleeces"
+      - source: fasti
+        passage: "2.361"
+        volume: fasti-1
+        pages: [115]
+        quotes:
+          - text: "been sacrificed as usual to hoof-footed Faunus"
+      - source: fasti
+        passage: 5.99–101
+        volume: fasti-1
+        pages: [293]
+        quotes:
+          - text: "the rites of two-horned Faunus"
+          - text: "thou half-goat god, thou art worshipped by the Luperci"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ea6aa0d77e9fe764
+  - id: s4
+    text:
+      en: Smith writes that he came to be identified with the Greek god [[greek/pan|Pan]].
+      pl: "Smith pisze, że z czasem zaczęto go utożsamiać z greckim bogiem [[greek/pan|Panem]]."
+    cites:
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 526
+        volume: aeneid-2
+        pages: [538]
+        quotes:
+          - text: "also identified with the Greek Pan"
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [152]
+        quotes:
+          - text: "Faunus thus gradually came to be identified with the Arcadian Pan"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:92626ebe650f68c8
+myths:
+  - id: oracle
+    title:
+      en: The voice in the grove
+      pl: "Głos w gaju"
+    claims:
+      - id: oracle-1
+        text:
+          en: In the *Aeneid*, an omen drives King Latinus of Latium, a country in Italy, to the oracle of his father Faunus.
+          pl: "W *Eneidzie* Latynus, król Lacjum, krainy w Italii, z powodu wróżebnego znaku udaje się do wyroczni swojego ojca Fauna."
+        cites:
+          - source: aeneid
+            passage: 7.37–45
+            volume: aeneid-2
+            pages: [17]
+            quotes:
+              - text: "how stood ancient Latium"
+              - text: "King Latinus, now old, ruled over lands and towns"
+          - source: aeneid
+            passage: 7.81–82
+            volume: aeneid-2
+            pages: [21]
+            quotes:
+              - text: "But the king, troubled by the portent, visits the oracle of Faunus, his prophetic sire"
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 465
+            volume: metamorphoses-2
+            pages: [475]
+            quotes:
+              - text: "Latium, a country in Central Italy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9fec01da23e94a85
+      - id: oracle-2
+        text:
+          en: At night a voice from the deep grove warns him not to marry his daughter to a Latin.
+          pl: "W nocy głos z głębi gaju przestrzega go, by nie wydawał córki za Latyna."
+        cites:
+          - source: aeneid
+            passage: 7.92–103
+            volume: aeneid-2
+            pages: [21]
+            quotes:
+              - text: "Here then, also, King Latinus himself, seeking an answer"
+              - text: "Suddenly a voice came from the deep grove: “Seek not, O my son, to ally thy daughter in Latin wedlock"
+              - text: "This answer of his father Faunus, and the warning he gave in the silent night"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ee1a961af9da3ae4
+      - id: oracle-3
+        text:
+          en: Strangers will come to be his sons, it says, and will raise the family's name to the stars.
+          pl: "Głos mówi, że przybędą obcy, którzy zostaną synami króla i wzniosą imię jego rodu do gwiazd."
+        cites:
+          - source: aeneid
+            passage: 7.96–103
+            volume: aeneid-2
+            pages: [21]
+            quotes:
+              - text: "Strangers shall come, to be thy sons, whose blood shall exalt our name to the stars"
+                shown:
+                  en: {}
+              - text: "This answer of his father Faunus"
+          - source: eneida
+            passage: 7.99–100
+            volume: eneida
+            pages: [239]
+            quotes:
+              - text: "Obce zięcie przychodzą , ci wsławia te ziemie , Ród nasz pod gwiazdy wzniosą"
+                shown:
+                  pl:
+                    text: |-
+                      Obce zięcie przychodzą, ci wsławią te ziemie,
+                      Ród nasz pod gwiazdy wzniosą
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b0469ae3ef532c1c
+      - id: oracle-4
+        text:
+          en: When envoys of the hero [[glossary:aeneas|Aeneas]] arrive, Latinus takes him for the man whom the oracle meant.
+          pl: "Gdy przybywają posłowie herosa [[glossary:aeneas|Eneasza]], Latynus uznaje, że to właśnie Eneasza miała na myśli wyrocznia."
+        cites:
+          - source: aeneid
+            passage: 7.249–273
+            volume: aeneid-2
+            pages: [33]
+            quotes:
+              - text: "revolves in his breast the oracle of ancient Faunus. “This,” he thought, “must be he who, coming from a stranger’s home"
+              - text: "Only let Aeneas, if so he longs for us"
+              - text: "Do ye now in turn take back to the king my answer"
+              - text: "That this is he on whom fate calls, I both think"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8e4423b0c4641986
+      - id: oracle-5
+        text:
+          en: In the war that follows, the spear of Aeneas sticks fast in the root of a felled wild olive sacred to Faunus.
+          pl: "W wojnie, która potem wybucha, włócznia Eneasza grzęźnie w korzeniu ściętej dzikiej oliwki, poświęconej Faunowi."
+        cites:
+          - source: aeneid
+            passage: 12.766–779
+            volume: aeneid-2
+            pages: [363, 365]
+            quotes:
+              - text: "Haply here had stood a bitter-leaved wild olive, sacred to Faunus"
+                page: 363
+              - text: "the Teucrians, heeding naught, had shorn the sacred"
+                page: 363
+              - text: "stood the spear of Aeneas; hither its force had borne it, and was holding it fast in the tough root"
+                page: 365
+              - text: "which, in other wise, Aeneas’ sons have defiled by war"
+                page: 365
+          - source: metamorphoses
+            passage: 14.448–451
+            volume: metamorphoses-2
+            pages: [343]
+            quotes:
+              - text: "but not without a struggle. War with a fierce race is waged"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c986ac79f91f0dec
+      - id: oracle-6
+        text:
+          en: His enemy Turnus begs Faunus for pity, and Aeneas cannot pull the spear out until [[venus|Venus]] helps him.
+          pl: "Wróg Eneasza, Turnus, błaga Fauna o litość, a Eneasz nie może wyrwać włóczni, dopóki nie pomoże mu [[venus|Wenus]]."
+        cites:
+          - source: aeneid
+            passage: 12.776–787
+            volume: aeneid-2
+            pages: [365]
+            quotes:
+              - text: "Turnus, frantic with terror, cried: “ Faunus, have pity, I pray"
+              - text: "to no fruitless vow did he invoke the aid of heaven"
+              - text: "by no strength availed Aeneas to unlock the oaken bite"
+              - text: "Venus, wroth that such license is granted the bold nymph, drew nigh, and plucked the weapon from the deep root"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2f821f173f35e54c
+      - id: oracle-7
+        text:
+          en: In Ovid's *Metamorphoses*, Aeneas wins the daughter and the throne of Latinus.
+          pl: "W *Metamorfozach* Owidiusza Eneasz zdobywa córkę i tron Latynusa."
+        cites:
+          - source: metamorphoses
+            passage: 14.448–449
+            volume: metamorphoses-2
+            pages: [343]
+            quotes:
+              - text: "There did Aeneas win the daughter and the throne of Latinus, Faunus' son"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8bec493e48a830b4
+  - id: numa
+    title:
+      en: King Numa and the riddle
+      pl: "Król Numa i zagadka"
+    claims:
+      - id: numa-1
+        text:
+          en: In Ovid's *Fasti*, the harvests fail while Numa is king of Rome.
+          pl: "W *Fasti* Owidiusza zbiory zawodzą, gdy królem Rzymu jest Numa."
+        cites:
+          - source: fasti
+            passage: 4.641–648
+            volume: fasti-1
+            pages: [261]
+            quotes:
+              - text: "When Numa was king, the harvest did not answer to the labour bestowed on it"
+          - source: livy
+            work: history
+            passage: 1.18.9–10
+            volume: livy-1
+            pages: [107]
+            quotes:
+              - text: "Numa Pompilius, whose head I am touching, be king in Rome"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2410c0a9f158d271
+      - id: numa-2
+        text:
+          en: In an ancient wood he sacrifices two ewes, one to Faunus and one to Sleep, and lies down on their fleeces.
+          pl: "W prastarym lesie Numa składa w ofierze dwie owce, jedną Faunowi, a drugą Snowi, i kładzie się na ich runie."
+        cites:
+          - source: fasti
+            passage: 4.649–662
+            volume: fasti-1
+            pages: [261, 263]
+            quotes:
+              - text: "Here Numa sacrificed two ewes. The first fell in honour of Faunus, the second fell in honour of gentle Sleep"
+                page: 261
+              - text: "an ancient wood, long unprofaned by the axe"
+                page: 261
+              - text: "he laid him down on the fresh fleeces"
+                page: 263
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:726350ad32f93da5
+      - id: numa-3
+        text:
+          en: At night Faunus comes and tells him to appease Earth with two cows, yet to let one heifer give two lives.
+          pl: "W nocy przychodzi Faun i każe mu przebłagać Ziemię dwiema krowami, a jednak sprawić, by jedna jałówka oddała dwa życia."
+        cites:
+          - source: fasti
+            passage: 4.661–666
+            volume: fasti-1
+            pages: [263]
+            quotes:
+              - text: "Night drew on, and in her train brought darkling dreams. Faunus was come"
+              - text: "O King, thou must appease Earth by the death of two cows: let one heifer yield two lives in sacrifice."
+                shown:
+                  en: {}
+                  pl:
+                    text: "O królu, musisz przebłagać Ziemię śmiercią dwóch krów: niech jedna jałówka odda w ofierze dwa życia."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4d6633697d7fc6d2
+      - id: numa-4
+        text:
+          en: Numa's wife solves the riddle; the offering must be a pregnant cow.
+          pl: "Zagadkę rozwiązuje żona Numy: ofiarą musi być cielna krowa."
+        cites:
+          - source: fasti
+            passage: 4.667–670
+            volume: fasti-1
+            pages: [263]
+            quotes:
+              - text: "Numa pondered the vision"
+              - text: "His wife, the darling of the grove, extricated him from his doubts and said, ‘‘ What is demanded of thee are the inwards of a pregnant cow"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a20088aef25e5cf8
+      - id: numa-5
+        text:
+          en: The offering is made, and land and cattle bear well again.
+          pl: "Ofiara zostaje złożona, a ziemia i bydło znów są płodne."
+        cites:
+          - source: fasti
+            passage: 4.671–672
+            volume: fasti-1
+            pages: [263]
+            quotes:
+              - text: "The inwards of a pregnant cow were offered; the year proved more fruitful, and earth and cattle yielded their increase"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:72b322136577db3e
+      - id: numa-6
+        text:
+          en: Ovid also tells how Numa puts Faunus and Picus in shackles; it is told on the page of [[jupiter|Jupiter]].
+          pl: "Owidiusz opowiada też, jak Numa zakuwa Fauna i Pikusa w kajdany; można o tym przeczytać na stronie [[jupiter|Jowisza]]."
+        cites:
+          - source: fasti
+            passage: 3.291–306
+            volume: fasti-1
+            pages: [173]
+            quotes:
+              - text: "Picus and Faunus, each of them a deity native to Roman soil, will be able to teach the ritual of expiation"
+              - text: "from the chill cave Numa came forth and thrust the sleepers’ hands into tight shackles"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3079058912305fe7
+  - id: clothes
+    title:
+      en: Why Faunus dislikes clothes
+      pl: "Dlaczego Faun nie lubi ubrań"
+    claims:
+      - id: clothes-1
+        text:
+          en: In the *Fasti*, Faunus sees the hero Hercules with his mistress, a Lydian woman, and desires her.
+          pl: "W *Fasti* Faun widzi herosa Herkulesa z jego kochanką, Lidyjką, i pożąda tej kobiety."
+        cites:
+          - source: fasti
+            passage: 2.303–312
+            volume: fasti-1
+            pages: [111]
+            quotes:
+              - text: "why Faunus should particularly eschew the use of drapery a merry tale is handed down"
+              - text: "the Tirynthian youth was walking in the company of his mistress; Faunus saw them both from a high ridge"
+              - text: "Hesaw and burned"
+              - text: "it was the hands of Hercules that bore it up"
+          - source: fasti
+            passage: 2.349–356
+            volume: fasti-1
+            pages: [113]
+            quotes:
+              - text: "the Tirynthian hero thrust him away of a sudden"
+              - text: "the Lydian wench laughed also at her lover"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:56f0908d7c1b0888
+      - id: clothes-2
+        text:
+          en: In a cave she dresses the hero in her own clothes and takes his lion skin.
+          pl: "W jaskini Lidyjka ubiera herosa w swoje szaty, a sama bierze jego lwią skórę."
+        cites:
+          - source: fasti
+            passage: 2.315–326
+            volume: fasti-1
+            pages: [111, 113]
+            quotes:
+              - text: "She passed within a cave"
+                page: 111
+              - text: "she arrayed Alcides in her own garb"
+                page: 111
+              - text: "She herself took the heavy club, the lion’s skin"
+                page: 113
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:77bf0b8671d3a9f9
+      - id: clothes-3
+        text:
+          en: At midnight Faunus creeps in, hoping that both are asleep.
+          pl: "O północy Faun zakrada się do środka z nadzieją, że oboje śpią."
+        cites:
+          - source: fasti
+            passage: 2.331–334
+            volume: fasti-1
+            pages: [113]
+            quotes:
+              - text: "midnight. What durst not wanton love essay? Through the gloom came Faunus to the dewy cave"
+              - text: "he conceived a hope that their masters might be as sound asleep"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e2cfda0d2fcbe85d
+        flags:
+          - note: "The passage shows what Faunus is after, but neither consent nor force is spoken of, because he never reaches the woman. The sentence keeps to his desire (clothes-1) and to his hope that the two are asleep. Is that enough? Recommended: yes; the guide, section 6, asks for the neutral form where force is not stated."
+            by: drafter
+            date: 2026-12-28
+            status: resolved
+            answer: "Yes, the wording stays (standing rule of the owner, 2026-12-24)."
+      - id: clothes-4
+        text:
+          en: The lion skin scares him away from her bed, and the soft cloth leads him into that of Hercules.
+          pl: "Lwia skóra odstrasza go od łoża kobiety, a miękka tkanina prowadzi go do łoża Herkulesa."
+        cites:
+          - source: fasti
+            passage: 2.325–350
+            volume: fasti-1
+            pages: [113]
+            quotes:
+              - text: "She herself took the heavy club, the lion’s skin"
+              - text: "lay down apart on beds set side by side"
+              - text: "When he touched the skin, all shagged with bristles, of the tawny lion, he was terrified"
+              - text: "Next he touched the soft drapery of the neigh- bouring couch, and its deceptive touch beguiled him"
+              - text: "the Tirynthian hero thrust him away of a sudden"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:74cb3522ace53466
+      - id: clothes-5
+        text:
+          en: Hercules pushes him out of the bed, and all who see him laugh.
+          pl: "Herkules wypycha Fauna z łoża, a wszyscy, którzy go widzą, śmieją się."
+        cites:
+          - source: fasti
+            passage: 2.349–356
+            volume: fasti-1
+            pages: [113]
+            quotes:
+              - text: "the Tirynthian hero thrust him away of a sudden, and down he fell from the top of the bed"
+              - text: "Faunus groaned and scarce could lift his limbs from the hard ground. Alcides laughed, and so did all who saw him lying"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c8db736e8dc8bbd0
+      - id: clothes-6
+        text:
+          en: That is why the god tells worshippers to come naked to his rites.
+          pl: "Dlatego bóg każe czcicielom przychodzić na swoje obrzędy nago."
+        cites:
+          - source: fasti
+            passage: 2.357–358
+            volume: fasti-1
+            pages: [113, 115]
+            quotes:
+              - text: "Faunus groaned"
+                page: 113
+              - text: "betrayed by vesture, the god loves not garments which deceive the eye, and he bids his worshippers come naked to his rites"
+                page: 115
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3476fd74708d5874
+variants:
+  - id: v-fauna-sister
+    of: consort-fauna
+    title:
+      en: Fauna as his sister
+      pl: "Fauna jako jego siostra"
+    claims:
+      - id: v-fauna-sister-1
+        text:
+          en: Smith writes that the goddess Bona Dea, herself called Fauna, is also described as his sister.
+          pl: "Smith pisze, że bogini Bona Dea, sama zwana Fauną, bywa też opisywana jako siostra boga Fauna."
+        cites:
+          - source: smith
+            passage: Bona Dea
+            volume: smith-1
+            pages: [517]
+            quotes:
+              - text: "BONA DEA, a Roman divinity, who is de- scribed as the sister, wife, or daughter of Faunus, and was herself called Fauna"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ee20a7357f336ecd
+  - id: v-fauna-daughter
+    of: consort-fauna
+    title:
+      en: Fauna as his daughter
+      pl: "Fauna jako jego córka"
+    claims:
+      - id: v-fauna-daughter-1
+        text:
+          en: Smith also gives Bona Dea as his daughter.
+          pl: "Smith podaje także, że Bona Dea jest córką Fauna."
+        cites:
+          - source: smith
+            passage: Bona Dea
+            volume: smith-1
+            pages: [517]
+            quotes:
+              - text: "BONA DEA, a Roman divinity, who is de- scribed as the sister, wife, or daughter of Faunus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:55c6230e4644904a
+        flags:
+          - note: 'The sentence does not name its source: "the same article" points to an article that the page has not mentioned (guide, section 7, rule 2). Recommended: name Smith and Bona Dea here too, for example "Smith also gives Bona Dea as his daughter."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence names Smith and Bona Dea, as recommended (standing rule of the owner, 2026-12-24)."
+  - id: v-inuus
+    of: festivals-2
+    title:
+      en: Inuus as the god of the Lupercalia
+      pl: "Inuus jako bóg Luperkaliów"
+    claims:
+      - id: v-inuus-1
+        text:
+          en: Livy reports a tradition that the Lupercalia honoured [[greek/pan|Lycaean Pan]], whom the Romans later called Inuus.
+          pl: "Liwiusz przytacza tradycję, według której Luperkalia obchodzono ku czci [[greek/pan|Pana Likajskiego]], którego Rzymianie nazwali później Inuusem."
+        cites:
+          - source: livy
+            work: history
+            passage: 1.5.1–2
+            volume: livy-1
+            pages: [61]
+            quotes:
+              - text: "the merry festival of the Lupercalia"
+              - text: "is said to have established the yearly rite, derived from Arcadia"
+              - text: "that youths should run naked about in playful sport, doing honour to Lycaean Pan, whom the Romans afterwards called Inuus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e2269cdab26b59b8
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: The *Fasti* call him native to Roman soil, yet say that [[glossary:evander|Evander]] brought his rites from Arcadia.
+          pl: "*Fasti* nazywają go rodzimym bogiem rzymskiej ziemi, a jednak mówią, że jego obrzędy sprowadził z Arkadii [[glossary:evander|Ewander]]."
+        cites:
+          - source: fasti
+            passage: 3.291–292
+            volume: fasti-1
+            pages: [173]
+            quotes:
+              - text: "Picus and Faunus, each of them a deity native to Roman soil"
+          - source: fasti
+            passage: 5.91–100
+            volume: fasti-1
+            pages: [293]
+            quotes:
+              - text: "An exile from Arcadia, Evander came to the Latin fields and brought his gods on shipboard"
+              - text: "He taught the natives many sacred rites, but first of all the rites of two-horned Faunus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3ff97e1a0a99dc21
+        flags:
+          - note: "Evander and Arcadia are not explained at their first mention, and an entry for Evander now exists, which says that he comes from Arcadia in Greece. Recommended: link the name to glossary:evander."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The name is linked to the entry, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-2
+        text:
+          en: Smith's *Dictionary* names his round temple in Rome and another on the island in the Tiber.
+          pl: "*Słownik* Smitha wymienia jego okrągłą świątynię w Rzymie i drugą, na wyspie na Tybrze."
+        cites:
+          - source: smith
+            passage: Faunus
+            volume: smith-2
+            pages: [152]
+            quotes:
+              - text: "At Rome there was a round temple of Faunus, surrounded with columns, on Mount Caelius ; and another was built to him, in B. c. 196, on the island in the Tiber"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:91dd88332eb84992
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: On 13 February he received sacrifices on the island in the Tiber.
+          pl: "Na wyspie na Tybrze składano mu ofiary 13 lutego."
+        cites:
+          - source: fasti
+            passage: 2.193–194
+            volume: fasti-1
+            pages: [103]
+            quotes:
+              - text: "On the Ides the altars of rustic Faunus smoke, there"
+              - text: "where the island breaks the parted waters"
+          - source: smith
+            passage: Faunus
+            volume: smith-2
+            pages: [152]
+            quotes:
+              - text: "on the island in the Tiber, where sacrifices were offered to him on the ides of February"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b97a9b966e8dd904
+        flags:
+          - note: '"The island" is explained only in the section before this one. Recommended: "on the island in the Tiber", which the Smith passage carries.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence says “the island in the Tiber”, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: festivals-2
+        text:
+          en: At the Lupercalia, on 15 February, the priests called Luperci ran naked in his rites.
+          pl: "W Luperkalia, 15 lutego, kapłani zwani luperkami biegali nago podczas jego obrzędów."
+        cites:
+          - source: fasti
+            passage: 2.267–284
+            volume: fasti-1
+            pages: [109]
+            quotes:
+              - text: "The third morn after the Ides beholds the naked Luperci"
+              - text: "come the rites of two-horned Faunus"
+              - text: "Why then do the Luperci run ? and why do they strip themselves"
+          - source: fasti
+            passage: 2.381–382
+            volume: fasti-1
+            pages: [115]
+            quotes:
+              - text: "why that place is called the Lupercal, and what is the reason for denoting the day by such a name"
+          - source: livy
+            work: history
+            passage: 1.5.1–2
+            volume: livy-1
+            pages: [61]
+            quotes:
+              - text: "the merry festival of the Lupercalia"
+          - source: edition-notes
+            work: aeneid-2
+            passage: p. 533
+            volume: aeneid-2
+            pages: [545]
+            quotes:
+              - text: "Luperci, priests of Lupercus or Pan"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5a321969215b8be4
+      - id: festivals-5
+        text:
+          en: Ovid elsewhere gives them loin-cloths.
+          pl: "W innym miejscu u Owidiusza luperkowie noszą przepaski na biodrach."
+        cites:
+          - source: fasti
+            passage: 5.101–102
+            volume: fasti-1
+            pages: [293]
+            quotes:
+              - text: "thou half-goat god, thou art worshipped by the Luperci in their loin-cloths"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0edc7c790167ac83
+      - id: festivals-3
+        text:
+          en: Frazer, the translator of the *Fasti*, writes that women struck with goatskin strips at this feast were thought to conceive.
+          pl: "Frazer, tłumacz *Fasti*, pisze, że w czasie tego święta kobiety uderzone paskami koźlej skóry zachodziły, jak wierzono, w ciążę."
+        cites:
+          - source: edition-notes
+            work: fasti-1
+            passage: p. xi
+            volume: fasti-1
+            pages: [17]
+            quotes:
+              - text: "ceremonies of the Lupercalia, at which women were thought to conceive offspring by being struck with strips of goatskin"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:202f381f44cfaa21
+        flags:
+          - note: '"The translator Frazer" does not say what he translated. Recommended: "Frazer, the translator of the *Fasti*," as the page of Ares does for Apollodorus.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence calls Frazer the translator of the *Fasti*, as recommended (standing rule of the owner, 2026-12-24)."
+      - id: festivals-4
+        text:
+          en: According to Smith, country people feasted for him on 5 December, at the Faunalia.
+          pl: "Według Smitha 5 grudnia, w Faunalia, ludność wiejska ucztowała na cześć Fauna."
+        cites:
+          - source: smith
+            passage: Faunus
+            volume: smith-2
+            pages: [151]
+            quotes:
+              - text: "The festival of the Faunalia, which was celebrated on the 5th of December, by the country people, with great feasting and merriment, had reference to him as the god of agriculture and cattle"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0cff9046a6035d16
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:6d82e21e19d62574b9d80f1d8b436323c41edcc1f1720017636be0a212d53348
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:38dc190f5a985da25d4760e4b9aff6217e88506c608f03b1b68371bb1abba2ae
+    of: sha256:1f85810c3e1cbbc877f6e40d661690b18354924d4a36eba87d9e322edc32ce4d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:6d82e21e19d62574b9d80f1d8b436323c41edcc1f1720017636be0a212d53348
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:38dc190f5a985da25d4760e4b9aff6217e88506c608f03b1b68371bb1abba2ae

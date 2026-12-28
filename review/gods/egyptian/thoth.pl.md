@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](thoth.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/thoth`, [`content/gods/egyptian/thoth.yaml`](../../../content/gods/egyptian/thoth.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 40 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:5493c00e81ee7f969a3086f7262a805c111e89d67b530ad7b1f4bfa66ff7eed7`
+- **Fingerprint of the Polish text:** `sha256:165db2afd829eff69b76a3242265b8b893f6efffdf1899ae8002a5d87586f642`
 
 ## <a id="contents"></a>Contents
 
@@ -122,7 +122,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-five-days-1"></a>`five-days-1` | Plutarch tells how Ra learns that the sky goddess Nut has lain with the earth god Geb in secret. | Plutarch opowiada, jak Ra dowiaduje się, że bogini nieba Nut potajemnie połączyła się z bogiem ziemi Gebem. |
 | <a id="st-five-days-2"></a>`five-days-2` | He lays a curse on her: she shall not give birth in any month or in any year. | Ra rzuca na nią klątwę: Nut nie urodzi w żadnym miesiącu ani w żadnym roku. |
-| <a id="st-five-days-3"></a>`five-days-3` | Thoth, who loves Nut, plays draughts with the moon and wins the seventieth part of each of its lights. | Thot, który kocha Nut, gra z księżycem w warcaby i wygrywa siedemdziesiątą część każdego z jego świateł. |
+| <a id="st-five-days-3"></a>`five-days-3` | Thoth, who loves Nut, plays draughts with the moon and wins the seventieth part of each of the lights. | Thot, który kocha Nut, gra z księżycem w warcaby i wygrywa siedemdziesiątą część każdego ze świateł. |
 | <a id="st-five-days-4"></a>`five-days-4` | From his winnings he makes five days and adds them to the 360 days of the year. | Z wygranej tworzy pięć dni i dodaje je do 360 dni roku. |
 | <a id="st-five-days-5"></a>`five-days-5` | On these days Osiris, Horus the Elder, Set, Isis and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup> are born, one on each day. | W te dni rodzą się Ozyrys, Horus Starszy, Set, Izyda i <ins>Neftyda</ins><sup>→ egyptian/nephthys</sup>, każdego dnia jedno z nich. |
 | <a id="st-five-days-6"></a>`five-days-6` | The Egyptians, he writes, keep the five days as birthdays of the gods. | Egipcjanie, pisze Plutarch, obchodzą te pięć dni jako urodziny bogów. |
@@ -257,7 +257,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/thoth` | `pl` | `sha256:5493c00e81ee7f969a3086f7262a805c111e89d67b530ad7b1f4bfa66ff7eed7` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/thoth` | `pl` | `sha256:165db2afd829eff69b76a3242265b8b893f6efffdf1899ae8002a5d87586f642` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:thoth-statuette-met` | `pl` | `sha256:3fdb748f23c333d4d5853192f66b8e80a8d0789d85a975210bd338552a7b30a2` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/thoth pl` prints it from the content file.

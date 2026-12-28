@@ -1,0 +1,413 @@
+god: greek/thetis
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/thetis --source smith: 1 sure hit and 67 to read"
+  - how: "The article THETIS was read whole (smith-3, scan page 1115), and the articles Achilles, Peleus, Paris, Hephaestus, Argonautae, Aesacus and Medeia as far as they speak of her"
+  - how: "The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: the
+  wings of Arce, the ambrosia on the body of Patroclus, the Lacinian
+  promontory given to Juno, works of art with Thetis, and places where
+  "Thetis" is printed for Tethys or for Metis.
+
+passages:
+  - id: thetis-1
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [parents, consorts, children]
+    says: >-
+      Thetis is one of the daughters of Nereus and Doris, the wife of Peleus
+      and the mother of Achilles.
+    quotes:
+      - text: "one of the daughters of Nereus and Doris, was the wife of Peleus, by whom she became the mother of Achilles."
+        page: 1115
+    names: [Thetis, Nereus, Doris, Peleus, Achilles]
+    note: "Refs: Hom. Il. i. 538, xviii. 35, &c., 52, &c.; Hes. Theog. 244."
+
+  - id: thetis-2
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [variant, parents, consorts]
+    says: >-
+      Later writers call her a daughter of Cheiron. By another account Peleus
+      really married Philomela, daughter of Actor, and his friend Cheiron
+      spread the tale that his wife was Thetis, to make him famous.
+    quotes:
+      - text: "Later writers describe her as a daughter of Cheiron"
+        page: 1115
+      - text: "Cheiron, wishing to render Peleus celebrated, spread the report that he was married to Thetis."
+        page: 1115
+    names: [Cheiron, Philomela, Actor, Peleus, Thetis]
+    note: "Disagrees with thetis-1. Refs: Schol. ad Apollon. Rhod. i. 558, iv. 816."
+
+  - id: thetis-3
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [domains, siblings]
+    says: >-
+      As a goddess of the sea she lived with her sisters, the Nereids, in the
+      depths, with her father Nereus.
+    quotes:
+      - text: "As a marine divinity, she dwelt like her sisters, the Nereids, in the depth of the sea, with her father Nereus."
+        page: 1115
+    names: [Nereids, Nereus]
+    note: "Refs: Il. i. 358, xviii. 36, xx. 207. Catullus (64. 28) calls her Neptunine, as a granddaughter of Poseidon."
+
+  - id: thetis-4
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [myth]
+    story: lycurgus
+    says: >-
+      She took in Dionysus when he fled from Lycurgus, and in thanks he gave
+      her a golden urn.
+    quotes:
+      - text: "received Dionysus on his flight from Lycurgus, and the god, in his gratitude, presented her with a golden urn."
+        page: 1115
+    names: [Dionysus, Lycurgus]
+    note: "\"Her\" is Thetis. Refs: Il. vi. 135, Od. xxiv. 75. The article Achilles (smith-1, scan page 28) says that the ashes of Achilles and Patroclus were buried in this urn (Od. xxiv. 36, &c.)."
+
+  - id: hephaestus-1
+    passage: "Hephaestus"
+    volume: smith-2
+    pages: [398]
+    topics: [myth]
+    story: hephaestus-cast-from-heaven
+    says: >-
+      When his mother dropped Hephaestus from Olympus, Thetis and Eurynome
+      took him in. He lived with them nine years in a cave with Oceanus around
+      it, and made ornaments for them.
+    quotes:
+      - text: "the marine divinities, Thetis and Eurynome, received him, and he dwelt with them for nine years in a grotto, surrounded by Oceanus, making for them a variety of ornaments."
+        page: 398
+    names: [Thetis, Eurynome, Oceanus, Hephaestus]
+    note: "Ref: Il. xviii. 394, &c."
+
+  - id: thetis-5
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [myth, birth]
+    story: peleus-and-thetis
+    says: >-
+      Hera brought her up, and when she was grown Zeus and Hera married her to
+      Peleus against her will.
+    quotes:
+      - text: "She had been brought up by Hera"
+        page: 1115
+      - text: "Zeus and Hera gave her, against her own will, in marriage to Peleus."
+        page: 1115
+    names: [Hera, Zeus, Peleus]
+    note: "Ref: Il. xxiv. 60."
+
+  - id: thetis-6
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [myth]
+    story: promise-to-thetis
+    says: >-
+      Poseidon and Zeus are said to have wooed her. When Themis declared that
+      her son would be greater than his father, both gave up.
+    quotes:
+      - text: "to have sued for her hand"
+        page: 1115
+      - text: "when Themis declared that the son of Thetis would be more illustrious than his father, both suitors desisted."
+        page: 1115
+    names: [Poseidon, Zeus, Themis, Thetis]
+    note: "Refs: Pind. Isthm. viii. 58, 70; Ov. Met. xi. 225, 350, &c., xv. 856; Aeschyl. Prom. 767; Hygin. Fab. 54; Serv. ad Virg. Eclog. vi. 42. In the article Prometheus (smith-3, scan page 557) it is Prometheus who knows the secret."
+
+  - id: thetis-7
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [myth, variant]
+    story: peleus-and-thetis
+    says: >-
+      Others say that Thetis herself refused Zeus, because Hera had brought
+      her up, and that he took his revenge by decreeing that she should marry
+      a mortal.
+    quotes:
+      - text: "Thetis rejected the offers of Zeus, because she had been brought up by Hera"
+        page: 1115
+      - text: "to revenge himself, decreed that she should marry a mortal."
+        page: 1115
+    names: [Thetis, Zeus, Hera]
+    note: "Disagrees with thetis-6. Refs: Il. xxiv. 60; Apollon. Rhod. iv. 793."
+
+  - id: thetis-8
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [myth]
+    story: peleus-and-thetis
+    says: >-
+      Like Proteus, Thetis could take any form she liked. She used this to
+      escape from Peleus, but Cheiron had told him how to win her: he did not
+      let go until she had her own shape again.
+    quotes:
+      - text: "Thetis, like Proteus, had the power of assuming any form she pleased, and she had recourse to this means of escaping from Peleus, but the latter did not let her go, until she again assumed her proper form."
+        page: 1115
+    names: [Thetis, Proteus, Peleus, Cheiron]
+    note: "Refs: Apollod. iii. 13. § 5; Pind. Nem. iii. 60; Paus. viii. 18. § 1."
+
+  - id: thetis-9
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [myth, variant]
+    story: peleus-and-thetis
+    says: >-
+      In yet another tale the goddess came to Peleus on Mount Pelion and
+      showed him her love without saying who she was. He knew her when he saw
+      her playing with dolphins and kept away, but she gave him courage and
+      promised him a son more famous than any mortal.
+    quotes:
+      - text: "Peleus, however, who saw her playing with dolphins, recognised the goddess, and henceforth shunned her presence."
+        page: 1115
+      - text: "to present him with a son who should be more illustrious than any mortal."
+        page: 1115
+    names: [Peleus]
+    note: "Here she is the one who woos; disagrees with thetis-5 and -8. Ref: Philostr. Her. 19. 1."
+
+  - id: thetis-10
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [myth]
+    story: peleus-and-thetis
+    says: >-
+      All the gods came to the wedding.
+    quotes:
+      - text: "wedding of Peleus was honoured with the presence of all the gods."
+        page: 1115
+    names: [Peleus]
+    note: "Ref: Il. xxiv. 62. The article Peleus (smith-3, scan page 190) names the gifts: a lance from Cheiron, the immortal horses Balius and Xanthus from Poseidon."
+
+  - id: paris-1
+    passage: "Paris"
+    volume: smith-3
+    pages: [134]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      All the gods were invited to the wedding of Peleus and Thetis, but not
+      Eris. She threw a golden apple among the guests with the words "to the
+      fairest", and so began the quarrel of the goddesses.
+    quotes:
+      - text: "When Peleus and Thetis solemnized their nuptials, all the gods were invited, with the exception of Eris."
+        page: 134
+      - text: "a golden apple among the guests"
+        page: 134
+    names: [Peleus, Thetis, Eris]
+    note: "Refs: Tzetz. ad Lyc. 93; Serv. ad Aen. i. 27."
+
+  - id: achilles-1
+    passage: "Achilles"
+    volume: smith-1
+    pages: [28]
+    topics: [myth]
+    story: childhood-of-achilles
+    says: >-
+      To make her son immortal Thetis hid him at night in the fire, to burn
+      away what was mortal from his father, and rubbed him with ambrosia by
+      day. Peleus saw the child in the fire one night and cried out; Thetis
+      left her son and fled.
+    quotes:
+      - text: "concealed him by night in fire, in order to destroy the mortal parts he had inherited from his father, and by day she anointed him with ambrosia."
+        page: 28
+      - text: "Thetis left her son and fled"
+        page: 28
+    names: [Thetis, Peleus, Achilles]
+    note: "From the later traditions. Refs: Apollon. Rhod. iv. 813; Apollod. iii. 13. § 6; Stat. Achill. i. 269, &c."
+
+  - id: achilles-2
+    passage: "Achilles"
+    volume: smith-1
+    pages: [28]
+    topics: [myth, variant]
+    story: childhood-of-achilles
+    says: >-
+      By other accounts she dipped him in the Styx, which made him immortal
+      except at the ankles, by which she held him.
+    quotes:
+      - text: "Thetis endeavoured to make Achilles immortal by dipping him in the river"
+        page: 28
+      - text: "and succeeded with the exception of the ankles, by which she held him"
+        page: 28
+    names: [Thetis, Achilles]
+    note: "The article gives this beside achilles-1, and a third account with boiling water. \"Styx\" is stored as \"Stj'x\". Refs: Fulgent. Mythol. iii. 7; Stat. Achill. i. 269."
+
+  - id: peleus-1
+    passage: "Peleus"
+    volume: smith-3
+    pages: [190]
+    topics: [myth, variant, children]
+    story: childhood-of-achilles
+    says: >-
+      Homer knows only Achilles as the son of Peleus and Thetis. Later writers
+      say that she had already destroyed six children by fire, and that Peleus
+      stopped her when she tried it with the seventh, Achilles.
+    quotes:
+      - text: "Homer mentions only Achilles as the son of Peleus and Thetis, but later writers state that she had already destroyed by fire six children"
+        page: 190
+      - text: "she attempted the same with Achilles, her seventh child, she was prevented by Peleus."
+        page: 190
+    names: [Achilles, Peleus, Thetis]
+    note: "Refs: Apollon. Rhod. iv. 816; Lycoph. 178; Ptolem. Hephaest. 6."
+
+  - id: achilles-3
+    passage: "Achilles"
+    volume: smith-1
+    pages: [28]
+    topics: [myth]
+    story: achilles-on-scyros
+    says: >-
+      Because she knew that the Trojan war would be fatal to him, she dressed
+      the nine-year-old boy as a girl and hid him among the daughters of
+      Lycomedes on Scyros.
+    quotes:
+      - text: "Thetis knowing that this war would be fatal to him, disguised him as a maiden, and introduced him among the daughters of Lycomedes of Scyros"
+        page: 28
+    names: [Thetis, Lycomedes]
+    note: "Refs: Apollod.; Hygin. Fab. 96; Stat. Achill. ii. 200."
+
+  - id: thetis-11
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [myth]
+    story: plot-to-bind-zeus
+    says: >-
+      Zeus listened to her prayers for her son because she had once called
+      Briareus, or Aegaeon, to help him when the other gods threatened him.
+    quotes:
+      - text: "listened to, because at one time, when Zeus was threatened by the other gods, she induced Briareus or Aegaeon to come to his assistance."
+        page: 1115
+    names: [Zeus, Briareus, Aegaeon]
+    note: "Ref: Il. i. 396, &c."
+
+  - id: achilles-4
+    passage: "Achilles"
+    volume: smith-1
+    pages: [28]
+    topics: [myth]
+    story: promise-to-thetis
+    says: >-
+      At her plea Zeus promised that the Trojans should win until the Greeks
+      had honoured her son.
+    quotes:
+      - text: "Zeus, on the entreaty of Thetis, promised that victory should be on the side of the Trojans, until the Achaeans should have honoured her son."
+        page: 28
+    names: [Zeus, Thetis]
+    note: "Ref: Il. i. 26, to the end."
+
+  - id: achilles-5
+    passage: "Achilles"
+    volume: smith-1
+    pages: [28]
+    topics: [myth]
+    story: making-of-the-arms-of-achilles
+    says: >-
+      When Patroclus had fallen she comforted Achilles and promised him new
+      arms, made by Hephaestus.
+    quotes:
+      - text: "Thetis consoled him, and promised new arms, which were to be made by Hephaestus"
+        page: 28
+    names: [Thetis, Hephaestus, Achilles]
+    note: "Ref: Il. xviii."
+
+  - id: achilles-6
+    passage: "Achilles"
+    volume: smith-1
+    pages: [29]
+    topics: [myth]
+    story: arms-of-achilles
+    says: >-
+      After his death she promised his armour to the bravest of the Greeks,
+      and Odysseus and Ajax fell out over it.
+    quotes:
+      - text: "his armour was promised by Thetis to the bravest among the Greeks, which gave rise to a contest between the two heroes who had rescued his body."
+        page: 29
+    names: [Thetis, Ajax]
+    note: "\"His\" is Achilles'; the heroes are Odysseus and Ajax."
+
+  - id: argonautae-1
+    passage: "Argonautae"
+    volume: smith-1
+    pages: [300]
+    topics: [myth]
+    story: voyage-of-the-argo
+    says: >-
+      Thetis and the Nereids led the Argonauts between Scylla and Charybdis
+      and the whirling rocks.
+    quotes:
+      - text: "Thetis and the Nereids conducted them through Scylla and Charybdis and between the whirling rocks"
+        page: 300
+    names: [Thetis, Nereids, Scylla, Charybdis]
+    note: "\"Them\" are the Argonauts."
+
+  - id: aesacus-1
+    passage: "Aesacus"
+    volume: smith-1
+    pages: [54]
+    topics: [myth]
+    story: aesacus
+    says: >-
+      When Aesacus threw himself into the sea out of grief for Hesperia,
+      Thetis turned him into a water bird.
+    quotes:
+      - text: "in his grief threw himself into the sea and was changed by Thetis into an aquatic bird."
+        page: 54
+    names: [Thetis, Aesacus, Hesperia]
+    note: ""
+
+  - id: medeia-1
+    passage: "Medeia"
+    volume: smith-2
+    pages: [1018]
+    topics: [myth, variant]
+    story: beauty-contest-of-medea-and-thetis
+    says: >-
+      In Thessaly, one tradition says, Medeia and Thetis had a contest of
+      beauty; Idomeneus decided for Thetis.
+    quotes:
+      - text: "Medeia entered into a contest with Thetis about her beauty, which was decided by Idomeneus in favour of Thetis"
+        page: 1018
+    names: [Medeia, Thetis, Idomeneus]
+    note: "Ref: Ptolem. Heph. 5."
+
+  - id: thetis-12
+    passage: "Thetis"
+    volume: smith-3
+    pages: [1115]
+    topics: [worship]
+    says: >-
+      She had a temple, the Thetideion, between Old and New Pharsalus in
+      Thessaly, and was worshipped in Sparta and Messenia too.
+    quotes:
+      - text: "Thetis had a temple (Thetideion) between Old and New Pharsalus in Thessaly"
+        page: 1115
+      - text: "in Sparta and Messenia she was likewise worshipped."
+        page: 1115
+    names: [Thetis]
+    note: "Refs: Strab. ix. p. 431; Paus. iii. 14. § 4, 22. § 2."
+
+silent:
+  - topic: festivals
+    how: "The article Thetis names no festival."
+  - topic: appearance
+    how: "The article Thetis does not describe her in art."

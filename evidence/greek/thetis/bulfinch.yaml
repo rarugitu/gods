@@ -1,0 +1,132 @@
+god: greek/thetis
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/thetis --source bulfinch --content text: 18 hits, all read in context"
+  - how: "Left out, because they retell the Iliad: she asks Jove to favour the Trojans (27 p. 295), brings the arms from Vulcan (27 p. 301) and is sent to her son about Hector's body (27 p. 305)"
+  - how: "A line of Milton about her slippers (22 p. 239) was left out"
+coverage: full
+unread: ""
+
+passages:
+  - id: b22-238
+    passage: "22 p. 238"
+    volume: bulfinch
+    pages: [250]
+    topics: [parents, consorts, children, myth, appearance]
+    story: zeus-and-thetis
+    says: >-
+      Thetis, daughter of Nereus and Doris, was so beautiful that Jupiter
+      himself wanted to marry her. Prometheus told him that she would bear a
+      son greater than his father. Jupiter gave up and decreed that she should
+      marry a mortal. With the help of the centaur Chiron, Peleus won her, and
+      their son was Achilles.
+    quotes:
+      - text: "Thetis, the daughter of Nereus and Doris, was so beau- tiful that Jupiter himself sought her in marriage"
+        page: 250
+      - text: "Jupiter desisted from his suit and decreed that Thetis should be the wife of a mortal"
+        page: 250
+      - text: "By the aid of Chiron the Centaur, Peleus succeeded in winning the goddess for his bride, and their son was the renowned Achilles"
+        page: 250
+    names: ["Thetis", "Nereus", "Doris", "Jupiter", "Prometheus", "Chiron", "Peleus", "Achilles"]
+
+  - id: b22-237
+    passage: "22 p. 237–238"
+    volume: bulfinch
+    pages: [249, 250]
+    topics: [siblings, domains]
+    says: >-
+      Thetis was one of the Nereids, the daughters of Nereus and Doris. The
+      best known of them are Amphitrite, Thetis and Galatea.
+    quotes:
+      - text: "Nereus and Doris were the parents of the Nereids"
+        page: 249
+      - text: "Araphitrite, Thetis, the"
+        page: 249
+      - text: "mother of Achilles, and Galatea"
+        page: 250
+    names: ["Nereus", "Doris", "Nereids", "Amphitrite", "Thetis", "Galatea"]
+    note: >-
+      The stored text misreads Amphitrite as 'Araphitrite'.
+
+  - id: b27-288
+    passage: "27 p. 288"
+    volume: bulfinch
+    pages: [300]
+    topics: [myth]
+    story: judgement-of-paris
+    says: >-
+      All the gods were invited to the wedding of Peleus and Thetis except
+      Eris, Discord. In anger she threw a golden apple among the guests with
+      the words 'For the fairest'. Juno, Venus and Minerva each claimed it.
+    quotes:
+      - text: "At the nuptials of Peleus and Thetis all the gods were invited with the exception of Eris, or Dis- cord."
+        page: 300
+      - text: "threw a golden apple among the guests, with the inscription, \" For the fairest.\""
+        page: 300
+    names: ["Peleus", "Thetis", "Eris", "Juno", "Venus", "Minerva"]
+
+  - id: b27-289
+    passage: "27 p. 289"
+    volume: bulfinch
+    pages: [301]
+    topics: [domains, myth]
+    story: achilles-on-scyros
+    says: >-
+      Thetis was an immortal, a sea-nymph. She knew that her son was fated to
+      die before Troy if he went to the war, so she sent him to King Lycomedes
+      and had him hide among the king's daughters, dressed as a girl. Ulysses
+      found him out by offering arms among women's ornaments.
+    quotes:
+      - text: "was herself one of the immortals, a sea-nymph"
+        page: 301
+      - text: "induced him to conceal himself in the disguise of a maiden among the daughters of the king"
+        page: 301
+    names: ["Thetis", "Achilles", "Lycomedes", "Ulysses"]
+
+  - id: b28-309
+    passage: "28 p. 309"
+    volume: bulfinch
+    pages: [321]
+    topics: [myth]
+    story: childhood-of-achilles
+    says: >-
+      When Achilles was an infant, Thetis dipped him in the river Styx. That
+      made every part of him invulnerable except the heel by which she held
+      him. Paris's arrow, guided by Apollo, struck him there.
+    quotes:
+      - text: "Thetis his mother had dipped him when an mfant in the river Styx, which made, every part of him invulnerable except the heel by which she held him"
+        page: 321
+    names: ["Thetis", "Achilles", "Styx", "Apollo"]
+    note: >-
+      In a footnote on the page Bulfinch says that this story is not in Homer
+      and does not fit his account: an invulnerable man would need no armour
+      from heaven.
+
+  - id: b28-309b
+    passage: "28 p. 309"
+    volume: bulfinch
+    pages: [321]
+    topics: [myth]
+    story: arms-of-achilles
+    says: >-
+      After the death of Achilles Thetis told the Greeks to give his armour to
+      the hero who should be judged to deserve it most. Ajax and Ulysses
+      claimed it, and it went to Ulysses.
+    quotes:
+      - text: "Thetis directed the Greeks to be- stow her son's armor on the hero who of all the survivors should be judged most deserving of it"
+        page: 321
+    names: ["Thetis", "Ajax", "Ulysses"]
+
+silent:
+  - topic: names
+    how: "Every hit was read in context; none tells it."
+  - topic: symbols
+    how: "Every hit was read in context; none tells it."
+  - topic: birth
+    how: "Every hit was read in context; none tells it."
+  - topic: worship
+    how: "Every hit was read in context; none tells it."
+  - topic: festivals
+    how: "Every hit was read in context; none tells it."

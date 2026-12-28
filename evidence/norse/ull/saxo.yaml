@@ -1,0 +1,107 @@
+god: norse/ull
+source: saxo
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/ull --source saxo --content text: 4 hits (4 sure), all read in context. They stand on two pages (scan pages 234 and 235)."
+  - how: "Book 3 from its beginning to the death of Hother and Boe was read (scan pages 219–231 and 234–236). The other pages of the nine books were searched for words that begin Ull, Oll and Wuld, not read."
+  - how: "The hits of --content notes (Powell's Introduction and the index) belong to edition-notes."
+coverage: full
+unread: ""
+
+passages:
+  - id: s3p98a
+    passage: "3 p. 98"
+    volume: saxo
+    pages: [234]
+    topics: [myth, worship]
+    story: odins-exile
+    says: >-
+      When the gods, whose chief seat was then at Byzantium, had exiled Odin
+      for bringing shame on them, they put one Oller in his place. He was to
+      bear the signs of a king and of a god. He was appointed priest for
+      form's sake, but was given full rank, so that he would be seen as the
+      lawful heir and not as a deputy.
+    quotes:
+      - text: "they exiled him and put one"
+        page: 234
+      - text: "in his place, to bear the symbols not only of royalty but also of godhead"
+        page: 234
+      - text: "though they had appointed him priest for form's sake, they endowed him actually with full distinction, that he might be seen to be the lawful heir to the dignity"
+        page: 234
+    names: [Oller, Odin, Byzantium]
+    note: >-
+      The name stands between the first two quotes; the stored text reads
+      "Oiler", the page prints Oller. Elton adds "[Wuldor ?]"; his index
+      calls him a "pseudo-god". Saxo does not say who he was before.
+
+  - id: s3p98b
+    passage: "3 p. 98–99"
+    volume: saxo
+    pages: [234, 235]
+    topics: [names, myth]
+    story: odins-exile
+    says: >-
+      The gods also gave Oller the name of Odin, so that the famous title
+      would spare them reproach for the change. For nearly ten years he
+      presided over the assembly of the gods.
+    quotes:
+      - text: "they further gave him the name of Odin, trying by the prestige of that title to be rid of the obloquy of innovation."
+        page: 234
+      - text: "For nearly ten years"
+        page: 234
+      - text: "presidency of the divine senate"
+        page: 235
+    names: [Oller, Odin]
+    note: >-
+      'Him' is Oller, named in the sentences before and after.
+
+  - id: s3p99a
+    passage: "3 p. 99"
+    volume: saxo
+    pages: [235]
+    topics: [myth]
+    story: odins-exile
+    says: >-
+      When the gods let Odin come back, he drove Oller out of Byzantium.
+      Oller went to Sweden and tried to win back his fame there, but the
+      Danes killed him.
+    quotes:
+      - text: "was driven out from Byzantium by Odin and retired into Sweden. Here, while he was trying, as if in a new world, to repair the records of his glory, the Danes slew him."
+        page: 235
+    names: [Oller, Odin, Byzantium, Sweden]
+    note: >-
+      The quote follows the words "Thus Oller" (stored "Oiler").
+
+  - id: s3p99b
+    passage: "3 p. 99"
+    volume: saxo
+    pages: [235]
+    topics: [symbols, domains]
+    says: >-
+      It is told that Oller was so skilled a wizard that he crossed the seas
+      on a bone marked with awful spells instead of in a ship, as quickly as
+      by rowing.
+    quotes:
+      - text: "The story goes that he was such a cunning wizard that he used a certain bone, which he had marked with awful spells, wherewith to cross the seas, instead of a vessel"
+        page: 235
+    names: [Oller]
+    note: >-
+      'He' is Oller, named three lines above ("Thus Oller was driven out",
+      stored "Oiler").
+
+silent:
+  - topic: parents
+    how: "All hits were read; none is named."
+  - topic: siblings
+    how: "All hits were read; none is named."
+  - topic: consorts
+    how: "All hits were read; none is named."
+  - topic: children
+    how: "All hits were read; none is named."
+  - topic: birth
+    how: "All hits were read. He enters the story when he takes Odin's place."
+  - topic: festivals
+    how: "All hits were read; none is named."
+  - topic: appearance
+    how: "All hits were read; he is not described."

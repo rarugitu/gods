@@ -1,0 +1,232 @@
+god: norse/hod
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/hod --source poetic-edda --content text:
+      16 hits (3 sure, 13 to read), all read in context.
+  - how: >-
+      Three of the hits are the first half of "Hothbrodd", a man, cut at a line
+      end. The story of Baldr's death was taken only as far as Hoth is in it:
+      baldrs-draumar 1–7 and 12–14, lokasenna 27–28 and vafthruthnismol 54–55
+      do not name or mean him.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (bd-4, volu-57).
+coverage: full
+unread: ""
+
+passages:
+  - id: vo33
+    work: voluspo
+    passage: "32–33"
+    volume: poetic-edda
+    pages: [54, 55]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The mistletoe stood full grown in the high fields. From its branch, which
+      seemed slender and fair, came the harmful shaft that Hoth should hurl.
+      Baldr's brother was born before long, and this son of Othin fought when
+      one night old.
+    quotes:
+      - text: "From the branch which seemed so slender and fair Came a harmful shaft that Hoth should hurl; But the brother of Baldr was born ere long, And one night old fought Othin’s son."
+        page: 55
+    names: ["Hoth", "Baldr", "Othin"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      The stanza does not call Hoth blind or Baldr's brother and does not say
+      that Loki guided his hand: all three stand in the footnotes. The brother
+      who fights is Vali (baldrs-draumar 11, hyndluljoth 30).
+
+  - id: vo34
+    work: voluspo
+    passage: "34"
+    volume: poetic-edda
+    pages: [55]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The avenger did not wash his hands or comb his hair till he had brought
+      Baldr's foe to the fire.
+    quotes:
+      - text: "His hands he washed not, his hair he combed not, Till he bore to the bale-blaze Baldr’s foe."
+        page: 55
+    names: ["Baldr's foe"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      The foe is Hoth by stanza 33 and baldrs-draumar 9–11 (ba9, ba11); the
+      stanza does not name him.
+
+  - id: vo62
+    work: voluspo
+    passage: "62"
+    volume: poetic-edda
+    pages: [65]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      In the new world, where unsown fields bear ripe fruit and all ills grow
+      better, Baldr comes back, and Baldr and Hoth dwell in Hropt's
+      battle-hall.
+    quotes:
+      - text: "Baldr and Hoth dwell"
+        page: 65
+      - text: "in Hropt’s battle-hall,"
+        page: 65
+    names: ["Hoth", "Baldr", "Hropt"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      The stanza stands in broken half-lines in the stored text. Hropt is
+      Othin.
+
+  - id: ba9
+    work: baldrs-draumar
+    passage: "8–9"
+    volume: poetic-edda
+    pages: [238]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Othin asks who shall be Baldr's bane and steal the life from Othin's son.
+      The wise-woman answers that Hoth bears the far-famed branch there and
+      shall be the bane of Baldr.
+    quotes:
+      - text: "Who shall the bane of Baldr become, And steal the life from Othin’s son?"
+        page: 238
+      - text: "Hoth thither bears"
+        page: 238
+      - text: "the far-famed branch,"
+        page: 238
+    names: ["Hoth", "Baldr", "Othin"]
+    note: >-
+      Speakers: Othin, who calls himself Vegtam, and a dead wise-woman whom he
+      has wakened. Stanza 9 stands in broken half-lines in the stored text.
+
+  - id: ba11
+    work: baldrs-draumar
+    passage: "10–11"
+    volume: poetic-edda
+    pages: [238, 239]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Asked who shall take vengeance and bring Baldr's slayer to the flames,
+      the wise-woman answers that Rind bears Vali in Vestrsalir. This son of
+      Othin fights when one night old and does not wash his hands or comb his
+      hair till he brings the slayer to the flames.
+    quotes:
+      - text: "Who shall vengeance win for the evil work, Or bring to the flames the slayer of Baldr?"
+        page: 238
+      - text: "Rind bears Vali in Vestrsalir, And one night old fights Othin’s son;"
+        page: 238
+      - text: "Till the slayer of Baldr he brings to the flames."
+        page: 239
+    names: ["slayer of Baldr", "Vali", "Rind"]
+    note: >-
+      Speakers: Othin, who calls himself Vegtam, and a dead wise-woman whom he
+      has wakened. The slayer is Hoth by stanza 9.
+
+  - id: hy30
+    work: hyndluljoth
+    passage: "30"
+    volume: poetic-edda
+    pages: [267]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      When Baldr had bowed over the hill of death, Vali was swift to avenge it
+      and soon slew his brother's slayer.
+    quotes:
+      - text: "And this to avenge was Vali swift, When his brother’s slayer soon he slew."
+        page: 267
+    names: ["Vali", "Baldr", "his brother's slayer"]
+    note: >-
+      Speaker: the giantess Hyndla, to Freyja, in the part that Bellows calls a
+      fragment of "The Short Voluspo". Hoth is not named; that he is the slayer
+      stands in baldrs-draumar 9 (ba9).
+
+  - id: bd-4
+    work: baldrs-draumar
+    passage: "4"
+    volume: poetic-edda
+    pages: [236]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Othin rides to the eastern door, where he knows the grave of the
+      wise-woman, and speaks magic and mighty charms until she rises,
+      spell-bound, and speaks in death.
+    quotes:
+      - text: "Then Othin rode to the eastern door, There, he knew well, was the wise-woman’s grave ; Magic he spoke and mighty charms, Till spell-bound she rose"
+        page: 236
+    names: [Othin]
+    note: >-
+      The wise-woman later names Hoth as the slayer of Baldr. Hoth is not
+      named here.
+
+  - id: volu-57
+    work: voluspo
+    passage: "57–59"
+    volume: poetic-edda
+    pages: [64]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      The sun turns black, the earth sinks in the sea and fire leaps as high
+      as heaven. Then the wise-woman sees the earth rise again, all green,
+      from the waves.
+    quotes:
+      - text: "The sun turns black, earth sinks in the sea"
+        page: 64
+      - text: "Now do I see the earth anew Rise all green from the waves again"
+        page: 64
+    names: [Garm, Gnipahellir]
+    note: >-
+      The wise-woman (Volva) speaks. Hoth comes back in the new world in 62.
+
+silent:
+  - topic: names
+    how: >-
+      No stanza explains the name or gives a by-name beyond "Baldr's foe" and
+      "the slayer of Baldr".
+  - topic: domains
+    how: >-
+      No hit says what Hoth is god of.
+  - topic: symbols
+    how: >-
+      Only the branch and shaft of the mistletoe (vo33, ba9), as the weapon of
+      one deed.
+  - topic: parents
+    how: >-
+      No stanza names his father or mother.
+  - topic: siblings
+    how: >-
+      No stanza calls him Baldr's brother; the footnotes do (scan pages 55,
+      65).
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of his birth.
+  - topic: worship
+    how: >-
+      No hit speaks of a cult.
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No stanza describes him; "blind" stands only in the footnotes (scan pages
+      55, 201, 238).

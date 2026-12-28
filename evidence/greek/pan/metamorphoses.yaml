@@ -1,0 +1,157 @@
+god: greek/pan
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/pan --source metamorphoses --content text: 10 hits (9 sure, 1 to read), all read in context"
+  - how: "The Latin side of every opening was searched for Pan, Panes and Syrinx. The stories of Syrinx (1.689–712) and of the contest (11.146–193) were read whole"
+  - how: "8.191 compares wings of feathers to pan-pipes and says nothing of the god"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-689
+    passage: "1.689–701"
+    volume: metamorphoses-1
+    pages: [71]
+    topics: [myth, symbols, appearance]
+    story: syrinx
+    says: >-
+      On the cool slopes of Arcadia lives Syrinx, a nymph whom satyrs
+      and gods pursue and who keeps to a maiden's life like Diana. Pan,
+      his head crowned with sharp pine needles, sees her coming back
+      from Mount Lycaeus and speaks to her.
+    quotes:
+      - text: "there was one much sought by suitors. Her sister nymphs called her Syrinx"
+        page: 71
+      - text: "One day Pan saw her as she was coming back from Mount Lycaeus, his head wreathed with a crown of sharp pine-needles"
+        page: 71
+    names: [Pan, Syrinx, Lycaeus]
+    note: >-
+      Mercury tells it to Argus, and the poet ends it for him when Argus
+      falls asleep. The scene is Arcadia.
+  - id: b1-701
+    passage: "1.701–712"
+    volume: metamorphoses-1
+    pages: [71, 73]
+    topics: [myth, symbols]
+    story: syrinx
+    says: >-
+      Syrinx flees from his prayers to the river Ladon and begs her
+      sisters of the stream to change her. Pan, thinking he has caught
+      her, holds only marsh reeds. His sigh stirs a soft sound in them,
+      and he joins reeds of unequal length with wax into the pipes that
+      keep the maiden's name.
+    quotes:
+      - text: "she besought her sisters of the stream to change her form"
+        page: 73
+      - text: "when now he thought he had caught Syrinx, instead of her held naught but marsh reeds in his arms"
+        page: 73
+      - text: "the pipes, made of unequal reeds fitted together by a Joining of wax, took and kept the name of the maiden"
+        page: 73
+    names: [Pan, Syrinx, Ladon]
+    note: >-
+      Mercury tells it to Argus, and the poet ends it for him when Argus
+      falls asleep.
+  - id: b11-146
+    passage: "11.146–147"
+    volume: metamorphoses-2
+    pages: [141]
+    topics: [worship, domains]
+    says: >-
+      Midas, sick of wealth, haunts woods and fields and worships Pan,
+      who lives in mountain caves.
+    quotes:
+      - text: "worshipping Pan, who has his dwelling in the mountain caves"
+        page: 141
+    names: [Pan, Midas]
+    note: >-
+      The poet speaks. The scene is Lydia.
+  - id: b11-150
+    passage: "11.150–171"
+    volume: metamorphoses-2
+    pages: [141, 143]
+    topics: [myth, symbols, names]
+    story: midas
+    says: >-
+      On Mount Tmolus Pan, singing to the nymphs and playing on his
+      reeds, dares to slight the music of Apollo and enters an unequal
+      contest, with old Tmolus as judge. His rustic pipes charm King
+      Midas, but after Phoebus has played the lyre Tmolus bids Pan lower
+      his reeds before it.
+    quotes:
+      - text: "he dared speak slightingly of Apollo’s music in comparison with his own, and came into an ill-matched contest with Tmolus as the judge"
+        page: 141
+      - text: "Pan made music on his rustic pipes, and with his rude notes quite charmed King Midas"
+        page: 141
+      - text: "Tmolus ordered Pan to lower his reeds before the lyre"
+        page: 143
+    names: [Pan, Apollo, Tmolus, Midas, "shepherd-god"]
+    note: >-
+      The poet speaks. The scene is Lydia, near Sardis. Pan is called
+      the shepherd-god here.
+  - id: b11-172
+    passage: "11.172–193"
+    volume: metamorphoses-2
+    pages: [143]
+    topics: [myth]
+    story: midas
+    says: >-
+      Midas alone calls the judgement unjust, and Apollo gives him the
+      ears of an ass. He hides them under a purple turban. The slave who
+      cuts his hair whispers the secret into a hole in the ground, but
+      the reeds that grow there repeat it in the wind.
+    quotes:
+      - text: "it was challenged and called unjust by Midas’ voice alone"
+        page: 143
+      - text: "wore the ears of a slowmoving ass"
+        page: 143
+      - text: "stirred by the gentle breeze, they repeated his buried words and exposed the story of his master's ears"
+        page: 143
+    names: [Midas]
+    note: >-
+      The poet speaks. Pan does not act in this part.
+  - id: b14-514
+    passage: "14.514–516"
+    volume: metamorphoses-2
+    pages: [347]
+    topics: [domains, appearance]
+    says: >-
+      In Apulia half-goat Pan holds a dark cave behind waving reeds,
+      where nymphs once lived.
+    quotes:
+      - text: "The half-goat Pan now claims the place, but at one time the nymphs dwelt there"
+        page: 347
+    names: [Pan]
+    note: >-
+      Italian matter: the place lies on the way of Venulus back to
+      Turnus. The poet speaks. The story of the shepherd who mocked the
+      nymphs there and became a wild olive (14.517–526) has nothing to
+      do with Pan himself.
+  - id: b14-637
+    passage: "14.637–639"
+    volume: metamorphoses-2
+    pages: [355]
+    topics: [myth, appearance]
+    story: vertumnus-and-pomona
+    says: >-
+      The Pans, their horns crowned with pine, are among the suitors of
+      the wood-nymph Pomona, with the Satyrs and Silenus.
+    quotes:
+      - text: "the Pans, their horns encircled with wreaths of pine"
+        page: 355
+    names: [Pans]
+    note: >-
+      Italian matter: the scene is Latium, in the time of King Proca.
+      Several Pans, not the one god.
+
+silent:
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: children
+    how: "No hit."
+  - topic: birth
+    how: "No hit."
+  - topic: festivals
+    how: "No hit."

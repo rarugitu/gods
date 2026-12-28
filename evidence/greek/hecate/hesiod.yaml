@@ -1,0 +1,269 @@
+god: greek/hecate
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/hecate --source hesiod --content text:
+      4 hits, all sure, all read in context; her praise (Theogony 411–452) was
+      read whole
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-404, wd-667, th-956).
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "409–415"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [parents, domains]
+    says: >-
+      Asteria, daughter of Phoebe and wife of Perses, bore Hecate, whom Zeus
+      honoured above all. He gave her splendid gifts, a share of the earth and
+      of the unfruitful sea. She was honoured in starry heaven too, and the
+      gods honour her exceedingly.
+    quotes:
+      - text: "And she conceived and bare Hecate whom Zeus the son of Cronos honoured above all."
+        page: 165
+      - text: "to have a share of the earth and the unfruitful sea"
+        page: 165
+    names: ["Hecate", "Asteria", "Perses", "Zeus the son of Cronos"]
+    note: >-
+      "She" is Asteria (409); she is Phoebe's child by Coeus (404).
+
+  - id: th2
+    work: theogony
+    passage: "416–420"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [worship]
+    says: >-
+      To this day, whenever a man offers rich sacrifices and prays for favour
+      according to custom, he calls upon Hecate. Honour comes easily to him
+      whose prayers she receives, and she gives him wealth, for the power is
+      with her.
+    quotes:
+      - text: "whenever any one of men on earth offers rich sacrifices and prays for favour according to"
+        page: 165
+      - text: "he calls upon Hecate"
+        page: 165
+      - text: "and she bestows wealth upon him"
+        page: 165
+    names: ["Hecate"]
+
+  - id: th3
+    work: theogony
+    passage: "421–428"
+    volume: hesiod-hymns
+    pages: [165, 167]
+    topics: [domains, siblings]
+    says: >-
+      She has authority over all those who were born of Earth and Ocean and
+      received an office. Zeus took nothing away from what was her portion
+      among the former Titan gods: she keeps her privilege in earth, heaven
+      and sea. Though she is an only child she receives no less honour, for
+      Zeus honours her.
+    quotes:
+      - text: "For she has authority over all those who were born of Earth and Ocean"
+        page: 165
+      - text: "nor took anything away of all that was her portion among the former Titan gods"
+        page: 167
+      - text: "privilege both in earth, and in heaven, and in sea. Also, because she is an only child, the goddess receives not less honour"
+        page: 167
+    names: ["Titan gods", "son of Cronos", "Earth", "Ocean"]
+    note: >-
+      Hecate is "she"; named at 418 and 441. The edition prints line 427
+      before 426 (scan page 166).
+
+  - id: th4
+    work: theogony
+    passage: "429–434"
+    volume: hesiod-hymns
+    pages: [167]
+    topics: [domains]
+    says: >-
+      Whom she will she greatly helps. She sits by kings in judgement; in the
+      assembly whom she will is distinguished among the people; and when men
+      arm for battle she gives victory and glory to whom she will.
+    quotes:
+      - text: "she sits by worshipful kings in judgement, and in the assembly whom she will is distinguished among the people"
+        page: 167
+      - text: "the goddess is at hand to give victory and grant glory readily to whom she will"
+        page: 167
+    names: ["the goddess"]
+    note: >-
+      The edition prints line 434 between 429 and 430 (scan page 166, read on
+      the image).
+
+  - id: th5
+    work: theogony
+    passage: "435–439"
+    volume: hesiod-hymns
+    pages: [167]
+    topics: [domains]
+    says: >-
+      She is good when men contend at the games: he who wins by might and
+      strength wins the prize easily and brings glory to his parents. She is
+      good to stand by horsemen, whom she will.
+    quotes:
+      - text: "Good is she also when men contend at the games, for there too the goddess is with them and profits them"
+        page: 167
+      - text: "And she is good to stand by horsemen, whom she will"
+        page: 167
+    names: ["the goddess"]
+
+  - id: th6
+    work: theogony
+    passage: "440–443"
+    volume: hesiod-hymns
+    pages: [167]
+    topics: [domains, worship]
+    says: >-
+      Those who work on the sea pray to Hecate and the loud-crashing
+      Earth-Shaker. She easily gives a great catch and easily takes it away as
+      soon as it is seen, if she will.
+    quotes:
+      - text: "who pray to Hecate and the loud-crashing Earth-Shaker, easily the glorious goddess gives great catch, and easily she takes it away as soon as seen, if so she will"
+        page: 167
+    names: ["Hecate", "Earth-Shaker"]
+
+  - id: th7
+    work: theogony
+    passage: "444–447"
+    volume: hesiod-hymns
+    pages: [167]
+    topics: [domains]
+    says: >-
+      She is good in the byre with Hermes to increase the stock. She makes
+      herds of cattle and goats and flocks of sheep grow from a few, or makes
+      many to be less, as she will.
+    quotes:
+      - text: "She is good in the byre with Hermes to increase the stock."
+        page: 167
+      - text: "she increases from a few, or makes many to be less"
+        page: 167
+    names: ["Hermes"]
+
+  - id: th8
+    work: theogony
+    passage: "448–452"
+    volume: hesiod-hymns
+    pages: [167, 169]
+    topics: [domains]
+    says: >-
+      Although she is her mother's only child, she is honoured among all the
+      gods. The son of Cronos made her a nurse of the young; so from the
+      beginning she is a nurse of the young.
+    quotes:
+      - text: "albeit her mother’s only child"
+        page: 167
+      - text: "the son of Cronos made her a nurse of"
+        page: 169
+      - text: "So from the beginning"
+        page: 169
+      - text: "she is a nurse of the young, and these are her"
+        page: 169
+    names: ["son of Cronos"]
+
+  - id: th-404
+    work: theogony
+    passage: "404–412"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [parents]
+    says: >-
+      Phoebe bears Coeus dark-gowned Leto, and also Asteria, whom Perses
+      once led to his great house to be called his dear wife. Asteria
+      conceives and bears Hecate, whom Zeus honours above all.
+    quotes:
+      - text: "Phoebe came to the desired embrace of Coeus"
+        page: 165
+      - text: "brought forth dark-gowned Leto"
+        page: 165
+      - text: "Also she bare Asteria of happy name, whom Perses once led to his great house to be called his dear wife. And she conceived and bare Hecate"
+        page: 165
+    names: [Phoebe, Coeus, Leto, Asteria, Perses, Hecate, Zeus, Cronos]
+    note: >-
+      The end is also th1.
+
+  - id: wd-667
+    work: works-and-days
+    passage: "667–669"
+    volume: hesiod-hymns
+    pages: [109]
+    topics: [other]
+    says: >-
+      Poseidon the Earth-Shaker is named beside Zeus as the one who may
+      wreck a ship at sea.
+    quotes:
+      - text: "Poseidon the Earth-Shaker"
+        page: 109
+    names: [Poseidon, Zeus]
+    note: >-
+      Hecate is not named. The page cites the lines for the by-name of
+      Poseidon, whom fishermen call on together with her (Theogony 441–443).
+
+  - id: th-956
+    work: theogony
+    passage: "956–962"
+    volume: hesiod-hymns
+    pages: [207]
+    topics: [other]
+    says: >-
+      Perseis, the daughter of Ocean, bears Helios Circe and Aeetes the
+      king. Aeetes marries Idyia, daughter of Ocean, by the will of the
+      gods, and she bears him Medea.
+    quotes:
+      - text: "Circe and Aeétes the king"
+        page: 207
+      - text: "Aeétes, the son of Helios who shows light to men, took to wife fair-cheeked Idyia, daughter of Ocean"
+        page: 207
+      - text: "bare him neat-ankled Medea"
+        page: 207
+    names: [Perseis, Ocean, Helios, Circe, Aeétes, Idyia, Medea]
+    note: >-
+      Hecate is not named. The lines give Circe and Medea parents who are
+      not Hecate.
+
+silent:
+  - topic: names
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: myth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

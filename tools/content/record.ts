@@ -6,7 +6,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 import { docByKey, formatProblem, loadContent } from "../lib/content.ts";
-import type { ContentDoc, ContentModel } from "../lib/content.ts";
+import type { ContentFile, ContentModel } from "../lib/content.ts";
 import { RecordError, replaceFile, withRecord } from "../lib/content-record.ts";
 import type {
   CheckerStamp,
@@ -83,7 +83,7 @@ export function parseRecordArguments(
 export interface OpenFile {
   content: OpenContent;
   model: ContentModel;
-  doc: ContentDoc;
+  doc: ContentFile;
 }
 
 /**
@@ -134,10 +134,10 @@ export async function openFile(
  */
 export function writeRecord(
   args: RecordArguments,
-  doc: ContentDoc,
+  doc: ContentFile,
   block: RecordBlock,
   record: ChecksApproval | CheckerStamp,
-  counts: (model: ContentModel, doc: ContentDoc) => boolean,
+  counts: (model: ContentModel, doc: ContentFile) => boolean,
 ): void {
   const file = join(args.root, doc.sourceFile);
   const before = readFileSync(file, "utf8");

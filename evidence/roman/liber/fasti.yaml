@@ -1,0 +1,413 @@
+god: roman/liber
+source: fasti
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/liber --source fasti --content text: 40 hits (38 sure, 2 to read). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for the ten Roman pages of phase 3"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
+  - how: "The poet uses Liber, Bacchus and Lyaeus for one god; the names of each passage are those printed there"
+  - how: "Left out: the tale of Priapus and Lotis, for which the feast of Bacchus is only the occasion (1.405–440); the half titles of books 4 and 5, where \"LIBER\" is the word for \"book\"; the use of his name for wine or grapes"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-353
+    passage: "1.353–360"
+    volume: fasti-1
+    pages: [63]
+    topics: [worship, symbols]
+    says: >-
+      A he-goat gnawed a vine, and somebody told it that the vine would still
+      yield something to sprinkle on its horns at the altar. The words came
+      true: the foe of Bacchus is given up to him for punishment, and wine is
+      poured on its horns.
+    quotes:
+      - text: "Pray gnaw the vine, thou he-goat"
+        page: 63
+      - text: "is given up to thee for punishment"
+        page: 63
+    names: [Bacchus]
+    note: >-
+      Part of a list of the origins of animal sacrifice (1.335–456).
+  - id: b1-393
+    passage: "1.393–404"
+    volume: fasti-1
+    pages: [65]
+    topics: [festivals, domains, symbols]
+    says: >-
+      Greece used to hold a feast of ivy-berried Bacchus every third winter.
+      Gods who attend on Lyaeus came, Pans, Satyrs, nymphs of rivers and
+      wilds, and old Silenus on his ass. In a pleasant dingle Liber gave the
+      wine.
+    quotes:
+      - text: "A feast of ivy-berried Bacchus, thou wast wont to hold, O Greece, a feast which the third winter brought about"
+        page: 65
+      - text: "Liber bestowed the wine: each had brought his garland"
+        page: 65
+    names: [Bacchus, Lyaeus, Liber, Silenus, Satyrs, Pans]
+    note: >-
+      A Greek feast. The tale of Priapus and Lotis follows (1.405–440).
+  - id: b2-329
+    passage: "2.329–330"
+    volume: fasti-1
+    pages: [113]
+    topics: [worship, festivals]
+    says: >-
+      Hercules and his mistress slept apart, because next day they were to
+      keep a festival of the discoverer of the vine in purity.
+    quotes:
+      - text: "a festival in honour of the discoverer of the vine"
+        page: 113
+    names: [discoverer of the vine]
+    note: >-
+      Bacchus is not named. Part of the tale of Faunus (2.303–358).
+  - id: b3-407
+    passage: "3.407–414"
+    volume: fasti-1
+    pages: [181]
+    topics: [myth, symbols]
+    story: bacchus-and-ampelus
+    says: >-
+      The Grape-gatherer among the stars was the unshorn Ampelus, son of a
+      nymph and a satyr, whom Bacchus loved on the Ismarian hills. The god
+      gave him a vine that hung from an elm, and the vine still has its name
+      from him. Picking grapes on a branch he fell to his death, and Liber
+      carried him to the stars.
+    quotes:
+      - text: "Upon him the god bestowed a vine that trailed from an elm’s leafy boughs"
+        page: 181
+      - text: "tumbled down; Liber bore the lost youth to the stars"
+        page: 181
+    names: [Ampelus, Bacchus, Liber]
+    note: ""
+  - id: b3-459
+    passage: "3.459–468"
+    volume: fasti-1
+    pages: [183, 185]
+    topics: [myth, consorts]
+    story: ariadne-and-bacchus
+    says: >-
+      Ariadne had exchanged the faithless Theseus for Bacchus and was glad of
+      it. Meanwhile Liber conquered the Indians and came home rich from the
+      East. Among the captive girls a king's daughter pleased him all too
+      well.
+    quotes:
+      - text: "It was through the fault of Theseus that"
+        page: 183
+      - text: "Liber had conquered the straight-haired Indians and returned, loaded with treasure, from the eastern world"
+        page: 185
+      - text: "the daughter of a king, who pleased Bacchus all too well"
+        page: 185
+    names: [Ariadne, Theseus, Bacchus, Liber]
+    note: ""
+  - id: b3-469
+    passage: "3.469–498"
+    volume: fasti-1
+    pages: [185, 187]
+    topics: [myth, symbols]
+    story: ariadne-and-bacchus
+    says: >-
+      His wife wept on the shore: Theseus deserted her, and now Bacchus does
+      the same. She calls him lighter than the leaves that wreathe his brows,
+      reminds him of his oaths, and begs him not to prefer another woman to a
+      wife.
+    quotes:
+      - text: "Bacchus, thou light o’ love! lighter than the leaves that wreathe thy brows"
+        page: 185
+      - text: "keep faith, nor prefer any woman to a wife’s love"
+        page: 187
+    names: [Bacchus, Theseus, Liber]
+    note: >-
+      Ariadne speaks (named at 3.462, scan page 185).
+  - id: b3-499
+    passage: "3.499–506"
+    volume: fasti-1
+    pages: [187]
+    topics: [myth, appearance, birth]
+    story: ariadne-and-bacchus
+    says: >-
+      She says that his horns won her heart, as the horns of a bull won her
+      mother's, and that he is said to have been born in the fire and snatched
+      from it by his father's hand. He had promised her heaven.
+    quotes:
+      - text: "won my mother’s heart, thine won mine"
+        page: 187
+      - text: "they say thou wert born in the fire and wert"
+        page: 187
+    names: [Bacchus]
+    note: >-
+      Ariadne speaks. "The horns of a handsome bull" stand before the first
+      quote.
+  - id: b3-507
+    passage: "3.507–516"
+    volume: fasti-1
+    pages: [187]
+    topics: [myth, consorts, names]
+    story: ariadne-and-bacchus
+    says: >-
+      Liber had followed close behind her and heard it all. He embraced her,
+      dried her tears with kisses and took her to heaven: she shares his bed
+      and shall share his name, Libera. He changed the nine jewels of her
+      crown, which Vulcan gave to Venus and Venus to her, into nine stars.
+    quotes:
+      - text: "so shalt thou share my name, for in thy changed state thy name shall be Libera"
+        page: 187
+      - text: "that crown which Vulcan gave to Venus, and she to thee"
+        page: 187
+      - text: "changed the nine jewels of her crown into fires"
+        page: 187
+    names: [Liber, Libera, Vulcan, Venus]
+    note: ""
+  - id: b3-713
+    passage: "3.713–714"
+    volume: fasti-1
+    pages: [201]
+    topics: [festivals]
+    says: >-
+      The third day after the Ides of March is a very popular festival of
+      Bacchus.
+    quotes:
+      - text: "The third day after the Ides is a very popular celebration of Bacchus"
+        page: 201
+    names: [Bacchus]
+    note: >-
+      Counted with the Ides, the 17th; the editor's heading gives the same
+      day.
+  - id: b3-715
+    passage: "3.715–718"
+    volume: fasti-1
+    pages: [201]
+    topics: [myth, birth, parents]
+    story: birth-of-dionysus
+    says: >-
+      The poet will not tell of Semele, to whom Jupiter came with his
+      thunderbolts, nor how the boy was carried to his time in his father's
+      body.
+    quotes:
+      - text: "But I shall not tell of Semele; if Jupiter had not brought his thunderbolts with him to her"
+        page: 201
+      - text: "the function of a mother was completed in thy father’s body"
+        page: 201
+    names: [Semele, Jupiter, Bacchus]
+    note: ""
+  - id: b3-719
+    passage: "3.719–724"
+    volume: fasti-1
+    pages: [201]
+    topics: [other]
+    says: >-
+      Nor will he tell of the triumphs over the Sithonians, the Scythians and
+      the peoples of India, of the man who fell prey to his Theban mother, of
+      Lycurgus who hacked at his own knee in frenzy, or of the Tyrrhenians who
+      were turned into fish.
+    quotes:
+      - text: "the triumphs won by the god over the Sithonians and the Scythians"
+        page: 201
+      - text: "nor of Lycurgus, whom frenzy drove to hack at his own knee"
+        page: 201
+      - text: "monsters, men suddenly transformed into fish"
+        page: 201
+    names: [Lycurgus, Sithonians, Scythians, India, Tyrrhenian]
+    note: >-
+      Four tales only named in passing. The page does not name the man torn by
+      his Theban mother.
+  - id: b3-725
+    passage: "3.725–736"
+    volume: fasti-1
+    pages: [203]
+    topics: [worship, names, domains]
+    says: >-
+      Why does an old woman sell cakes to the people? Before Liber was born
+      the altars had no offerings. After conquering the Ganges and the whole
+      East he set apart first-fruits for Jupiter, cinnamon, incense and roast
+      oxen. Libations (libamina) and cakes (liba) have their names from him.
+      He loves sweet things, and they say that he discovered honey.
+    quotes:
+      - text: "Before thy birth, Liber, the altars were without offerings, and grass grew on the cold hearths"
+        page: 203
+      - text: "thou didst set apart first-fruits for great Jupiter"
+        page: 203
+      - text: "derive their name from their author, and so do cakes"
+        page: 203
+      - text: "they say that honey was discovered by Bacchus"
+        page: 203
+    names: [Liber, Bacchus, Jupiter, Ganges]
+    note: >-
+      The page prints "ébamina" and "ba" for libamina and liba; the Latin has
+      them at 3.733–734 (scan page 202).
+  - id: b3-737
+    passage: "3.737–744"
+    volume: fasti-1
+    pages: [203]
+    topics: [myth, domains]
+    story: liber-discovers-honey
+    says: >-
+      He was travelling with the satyrs from the Hebrus to Rhodope and
+      Pangaeus when the cymbals of his companions clashed. Unknown winged
+      creatures, the bees, came to the sound. Liber gathered them, shut them
+      in a hollow tree and was rewarded with honey.
+    quotes:
+      - text: "the bees follow the sounding brass. Liber collected the stragglers and shut them up in a hollow tree; and he was rewarded by the discovery of honey"
+        page: 203
+    names: [Liber, satyrs, Hebrus, Pangaeus]
+    note: ""
+  - id: b3-745
+    passage: "3.745–762"
+    volume: fasti-1
+    pages: [203, 205]
+    topics: [myth, worship]
+    story: liber-discovers-honey
+    says: >-
+      The satyrs and old Silenus looked for honeycombs everywhere. Silenus
+      found a hollow elm, kept quiet about it, stood on his ass and reached
+      in: hornets stung his bald head, he fell, and the ass kicked him.
+      Bacchus laughed and taught him to put mud on the stings. As the god
+      enjoys honey, he is given honey in hot cakes.
+    quotes:
+      - text: "Thousands of hornets gathered, and thrust their stings into his bald pate"
+        page: 203
+      - text: "Bacchus himself laughed and taught him to smear mud on his wounds"
+        page: 205
+      - text: "The father god enjoys honey"
+        page: 205
+    names: [Bacchus, Silenus, satyrs]
+    note: >-
+      Silenus is named on scan page 205 only; before that he is "the
+      bald-pated ancient".
+  - id: b3-763
+    passage: "3.763–770"
+    volume: fasti-1
+    pages: [205]
+    topics: [worship, symbols, myth]
+    story: birth-of-dionysus
+    says: >-
+      A woman kneads the cakes because Bacchus rouses bands of women with his
+      thyrsus; an old one, because that age likes wine. She wears ivy, which
+      is dearest to Bacchus: when the stepmother was searching for the boy,
+      the nymphs of Nysa hid his cradle under ivy leaves.
+    quotes:
+      - text: "Bacchus rouses bands of women by his thyrsus"
+        page: 205
+      - text: "Ivy is most dear to Bacchus"
+        page: 205
+      - text: "the nymphs of Nysa screened the cradle in ivy leaves"
+        page: 205
+    names: [Bacchus, Nysa]
+    note: >-
+      The stepmother is not named here; at 6.487 (scan page 371) it is Juno
+      who is angry.
+  - id: b3-771
+    passage: "3.771–778"
+    volume: fasti-1
+    pages: [205]
+    topics: [festivals, names, domains]
+    says: >-
+      Boys receive the gown of liberty on his day. Perhaps because he always
+      seems a boy and a youth; perhaps because he is a father, and fathers
+      commend their sons to him; or because he is Liber, and a freer life
+      begins under him.
+    quotes:
+      - text: "the gown of liberty is given to boys, fair Bacchus, on thy day"
+        page: 205
+      - text: "because thou art Liber, the gown of liberty is assumed"
+        page: 205
+    names: [Bacchus, Liber]
+    note: >-
+      Three of four reasons; the fourth is 3.779–788.
+  - id: b3-779
+    passage: "3.779–790"
+    volume: fasti-1
+    pages: [205, 207]
+    topics: [festivals, appearance]
+    says: >-
+      Or because the country people once came to the city for the games, and
+      the crowd could surround the boys. The god held on his own day the games
+      that he now shares with the torch-bearing goddess. The poet asks the
+      Father God to turn his horned head to him kindly.
+    quotes:
+      - text: "held on his own day those games which now he shares with the"
+        page: 205
+      - text: "Thou Father God, hither turn thy horned head, mild and propitious"
+        page: 207
+    names: [discoverer of the grape, Father God]
+    note: >-
+      The torch-bearing goddess is not named; the page prints "torch-bearing
+      goddess" over two pages.
+  - id: b5-167
+    passage: "5.167"
+    volume: fasti-1
+    pages: [297]
+    topics: [myth, variant]
+    story: birth-of-dionysus
+    says: >-
+      Some think that the Hyades nursed Bacchus.
+    quotes:
+      - text: "Some think that they nursed Bacchus"
+        page: 297
+    names: [Bacchus, Hyades]
+    note: >-
+      Variant: at 3.769–770 (scan page 205) the nymphs of Nysa hide the
+      cradle, and at 6.485–486 (scan page 371) Ino nurses him.
+  - id: b5-345
+    passage: "5.345–346"
+    volume: fasti-1
+    pages: [309]
+    topics: [symbols]
+    says: >-
+      Bacchus loves flowers; that he likes a wreath is shown by the stars of
+      Ariadne.
+    quotes:
+      - text: "Bacchus loves flowers; that he delights in a floral crown, you may know from Ariadne’s clustered stars"
+        page: 309
+    names: [Bacchus, Ariadne]
+    note: ""
+  - id: b6-483
+    passage: "6.483–488"
+    volume: fasti-1
+    pages: [371]
+    topics: [myth, appearance, birth, parents]
+    story: birth-of-dionysus
+    says: >-
+      The poet calls on Bacchus, whose hair is twined with grapes and ivy.
+      Semele was burned when Jupiter did as she asked. Ino, her sister, took
+      the child and nursed him with the greatest care, and Juno raged that she
+      reared the son of the rival.
+    quotes:
+      - text: "are twined with clustered grapes and ivy"
+        page: 371
+      - text: "Semele was consumed with fire: Ino received thee, young Bacchus, and zealously nursed thee with the utmost care"
+        page: 371
+      - text: "Juno swelled with rage that Ino should rear the son who had been snatched from his leman mother"
+        page: 371
+    names: [Bacchus, Semele, Ino, Juno, Jupiter]
+    note: ""
+  - id: b6-503
+    passage: "6.503–514"
+    volume: fasti-1
+    pages: [371, 373]
+    topics: [worship, myth]
+    story: ino-becomes-matuta
+    says: >-
+      By the Tiber was a grove, of Semele or of Stimula, where Ausonian
+      Maenads lived. Juno in disguise stirred up these Latian Bacchanals
+      against Ino as a spy on their rites, and the Thyads, howling and with
+      loose hair, seized her.
+    quotes:
+      - text: "the grove of Semele or the grove of"
+        page: 371
+      - text: "slily incited the Latian Bacchanals by glozing words"
+        page: 373
+      - text: "when the Thyads, with their locks streaming down their necks, filled the air with their howls"
+        page: 373
+    names: [Semele, Stimula, Maenads, Thyads, Ino]
+    note: >-
+      The god is not named in these lines; at 6.523 (scan page 373) Ino is
+      called the sister of the mother of Bacchus.
+
+silent:
+  - topic: siblings
+    how: "No line gives him a brother or a sister."
+  - topic: children
+    how: "No line names a child. At 3.775–776 (scan page 205) he is called a father, without a child being named."

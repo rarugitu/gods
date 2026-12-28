@@ -20,7 +20,7 @@ import { fileURLToPath } from "node:url";
 
 import { main, parseArguments } from "../../tools/content/check.ts";
 import {
-  allDocs,
+  allFiles,
   approvalState,
   checkFingerprint,
   checkState,
@@ -535,7 +535,7 @@ test("whatever is ready is publishable, and never the other way round", () => {
   for (const root of roots) {
     for (const mode of ["draft", "release"] as const) {
       const { model, findings } = check(root, mode);
-      for (const doc of allDocs(model)) {
+      for (const doc of allFiles(model)) {
         for (const language of readiness(model, doc, findings).languages) {
           assert.equal(
             language.publishable,

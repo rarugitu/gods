@@ -12,6 +12,11 @@
 import { z } from "zod";
 
 import type { PeopleFile } from "./content-people.ts";
+import type {
+  CheckedQuestion,
+  QuizFile,
+  QuizStatement,
+} from "./content-quiz.ts";
 import type { SourcesPage } from "./sources-page.ts";
 
 // ---------------------------------------------------------------------------
@@ -306,7 +311,7 @@ export type Variant = z.infer<typeof VariantSchema>;
 export type Section = z.infer<typeof SectionSchema>;
 
 // ---------------------------------------------------------------------------
-// The four kinds of content file
+// The kinds of content file
 
 export const GOD_PAGE_TYPES = ["god", "group"] as const;
 
@@ -573,7 +578,13 @@ export type SourceLabelsFile = z.infer<typeof SourceLabelsFileSchema>;
 // What the loader returns for each content file
 
 export type FileType =
-  "god-page" | "glossary" | "image" | "plain-page" | "sources-page" | "people";
+  | "god-page"
+  | "glossary"
+  | "image"
+  | "plain-page"
+  | "sources-page"
+  | "people"
+  | "quiz";
 
 export interface Loaded<T extends FileType> {
   fileType: T;
@@ -581,7 +592,7 @@ export interface Loaded<T extends FileType> {
    * The key of the file among all content: `<pantheon>/<id>` for a god or
    * group page, `glossary:<id>`, `image:<id>`, `page:<id>`; for the texts of
    * the Sources page, `data:sources-page`; for the people without a page,
-   * `data:people`.
+   * `data:people`; for a quiz, `quiz:<id>`.
    */
   key: string;
   /** The file, relative to the project root, with forward slashes. */
@@ -604,14 +615,21 @@ export type LoadedImage = ImageRecord &
   };
 export type LoadedPlainPage = PlainPage & Loaded<"plain-page">;
 export type LoadedPeople = PeopleFile & Loaded<"people"> & { id: string };
+export type LoadedQuiz = QuizFile &
+  Loaded<"quiz"> & {
+    /** The statements its questions rest on, by address (`statementAddress`). */
+    statements: Record<string, QuizStatement>;
+  };
 
-export type ContentDoc =
+/** Every content file: what `allFiles` lists and the tools and the site work on. */
+export type ContentFile =
   | LoadedGodPage
   | LoadedGlossaryEntry
   | LoadedImage
   | LoadedPlainPage
   | SourcesPage
-  | LoadedPeople;
+  | LoadedPeople
+  | LoadedQuiz;
 
 // ---------------------------------------------------------------------------
 // Things that carry citations
@@ -646,3 +664,6 @@ export type Citable =
       otherParentRef?: string;
     })
   | (CitableBase & { kind: "name"; item: NameForm });
+
+/** What the pre-check gives a verdict on: a statement of a page, or a question of a quiz. */
+export type Judged = Citable | CheckedQuestion;

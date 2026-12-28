@@ -143,6 +143,7 @@ function dataModel(root: string, listed: readonly Source[]): ContentModel {
     glossary: new Map(),
     images: new Map(),
     plainPages: new Map(),
+    quizzes: new Map(),
     docLanguages: new Map(),
     pending: [],
     unreadable: [],

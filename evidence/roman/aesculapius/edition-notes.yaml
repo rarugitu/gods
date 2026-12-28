@@ -1,0 +1,168 @@
+god: roman/aesculapius
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts roman/aesculapius --content notes for
+      aeneid, fasti, livy and metamorphoses, and the places the
+      harvesters of these sources and of hyginus reported; every entry
+      kept was read whole in the stored text
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (ae-p535).
+coverage: partial
+unread: >-
+  The footnotes on the text pages have no address in edition-notes and are
+  not recorded. Read there: Fairclough on Aeneid 7.773 (aeneid-2, scan
+  page 69: Aesculapius, son of Apollo) and Miller on Metamorphoses 15.624
+  (metamorphoses-2, scan page 419: Aesculapius); the index entries below
+  say the same. Frazer's dated headings (1 January, 21 June) have no
+  address either. The rest of each index was not read.
+
+passages:
+  - id: me-p434
+    work: metamorphoses-2
+    passage: "p. 434"
+    volume: metamorphoses-2
+    pages: [444]
+    topics: [names, parents, birth, worship, myth]
+    story: aesculapius-in-rome
+    says: >-
+      Aesculapius is the son of Apollo and Coronis. Apollo saved him
+      from the body of his dying mother and gave him to Chiron to
+      bring up. He gave the dead Hippolytus back his life. In a time
+      of great pestilence he was brought to Rome in the form of a
+      serpent, and afterwards worshipped there as a god.
+    quotes:
+      - text: "Aesculapius, son of Apollo and Coronis"
+        page: 444
+      - text: "given to Chiron to rear"
+        page: 444
+      - text: "restored the dead Hippolytus to life"
+        page: 444
+      - text: "in the form of a serpent and afterwards worshipped there as a god"
+        page: 444
+    names: [Aesculapius, Apollo, Coronis, Chiron, Hippolytus, Coronides, Paeonius]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They name the
+      god where the poem does not: the child of metamorphoses#b2-596
+      and #b2-633, Apollo's son of #b15-531 and the god brought to
+      Rome from #b15-622 to #b15-745.
+  - id: me-p448
+    work: metamorphoses-2
+    passage: "p. 448"
+    volume: metamorphoses-2
+    pages: [458]
+    topics: [names, parents]
+    says: >-
+      Coronides is a by-name of Aesculapius, as the son of Coronis and
+      Apollo.
+    quotes:
+      - text: "as the son of Coronis and Apollo"
+        page: 458
+    names: [Coronides, Aesculapius, Coronis, Apollo]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They settle
+      who the son of Coronis is at Metamorphoses 15.624
+      (metamorphoses#b15-622) and explain the same name in the Latin
+      of Fasti 6.746 (fasti#b6-745), a book Miller does not speak of.
+      "epithetof" is stored for "epithet of".
+  - id: me-p478
+    work: metamorphoses-2
+    passage: "p. 478"
+    volume: metamorphoses-2
+    pages: [488]
+    topics: [names]
+    says: >-
+      Paeonius means belonging to Apollo as god of healing; the word
+      was carried over to his son Aesculapius.
+    quotes:
+      - text: "belonging to Apollo as god of healing, and transferred to his son, Aescu- lapius"
+        page: 488
+    names: [Paeonius, Apollo, Aesculapius]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. The place is
+      Metamorphoses 15.535 (metamorphoses#b15-531); the index is
+      stored with "xv. 585".
+  - id: me-p454
+    work: metamorphoses-2
+    passage: "p. 454"
+    volume: metamorphoses-2
+    pages: [464]
+    topics: [worship]
+    says: >-
+      Epidaurus, a city of Argolis, is sacred to Aesculapius.
+    quotes:
+      - text: "city of Argolis, sacred to Aescu- lapius"
+        page: 464
+    names: [Epidaurus, Aesculapius]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. They name the
+      god of the temple in metamorphoses#b15-641 to #b15-665.
+  - id: ae-p541
+    work: aeneid-2
+    passage: "p. 541"
+    volume: aeneid-2
+    pages: [553]
+    topics: [names, parents]
+    says: >-
+      The one born of Phoebus is Aesculapius, son of Phoebus.
+    quotes:
+      - text: "Phoebigena, son of Phoebus, i.e. Aesculapius"
+        page: 553
+    names: [Phoebigena, Phoebus, Aesculapius]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They name the
+      healer struck down in aeneid#b7-765.
+  - id: ae-p528
+    work: aeneid-2
+    passage: "p. 528"
+    volume: aeneid-2
+    pages: [540]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      Aesculapius restored Hippolytus to life, and Diana hid him in
+      the grove of Aricia under the name of Virbius.
+    quotes:
+      - text: "Aesculapius restored him to life and Diana hid him in the grove of Aricia under the name of Virbius"
+        page: 540
+    names: [Aesculapius, Hippolytus, Diana, Virbius]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They explain
+      aeneid#b7-765, where the healer is not named.
+  - id: ae-p533
+    work: aeneid-2
+    passage: "p. 533"
+    volume: aeneid-2
+    pages: [545]
+    topics: [children]
+    says: >-
+      Machaon, a Greek physician, is the son of Aesculapius.
+    quotes:
+      - text: "Machaon, a Greek physician, son of Aesculapius"
+        page: 545
+    names: [Machaon, Aesculapius]
+    note: >-
+      Fairclough's words, in the index to his Virgil. The place is
+      Aeneid 2.263, which is not in aeneid.yaml. It bears out
+      hyginus#f97.
+
+  - id: ae-p535
+    work: aeneid-2
+    passage: "p. 535"
+    volume: aeneid-2
+    pages: [547]
+    topics: [other]
+    says: >-
+      Minos was a king of Crete; after his death he became a judge in the
+      lower world.
+    quotes:
+      - text: "Minos, a king of Crete"
+        page: 547
+    names: ["Minos", "Crete"]
+    note: >-
+      Fairclough's words, in the index to his Virgil. They explain the father
+      of Glaucus in hyginus#f49. Aesculapius is not named.

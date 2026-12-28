@@ -1,0 +1,173 @@
+god: norse/norns
+source: prose-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/norns --source prose-edda --content text: 17 hits (15 sure, 2 to read), all read in context"
+  - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (gy-2).
+coverage: full
+unread: ""
+
+passages:
+  - id: g15a
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [81, 82]
+    topics: [names, domains]
+    says: >-
+      Under the ash's third root, which is in heaven, is the most
+      sacred fountain of Urd, where the gods have their judgement
+      place. In a beautiful hall by the fountain live three maids,
+      Urd, Verdande and Skuld. They shape the lives of men and are
+      called norns.
+    quotes:
+      - text: "The third root of the ash is in heaven, and be- neath it is the most sacred fountain of Urd. Here the gods have their doomstead."
+        page: 81
+      - text: "There stands a beautiful hall near the fountain beneath the ash. Out of it come three maids, whose names are Urd, Verdande and Skuld. These maids shape the lives of men, and we call them norns."
+        page: 82
+    names: [Urd, Verdande, Skuld, norns]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan pages 70, 71) agrees."
+
+  - id: g15b
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [82]
+    topics: [parents, birth]
+    says: >-
+      There are more norns than the three: those who come to every
+      person at birth to shape that life. Some of them are of the race
+      of gods, others of the elves, others of the dwarfs.
+    quotes:
+      - text: "Thei*e are yet more norns, namely those who come to every man when he is born, to shape his life, and these are known to be of the race of gods; others, on the other hand, are of the race of elves, and yet others are of the race of dwarfs."
+        page: 82
+    names: [norns]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan page 71) agrees. The birth is that of the human child, not of the norns."
+
+  - id: g15c
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [82]
+    topics: [parents]
+    says: >-
+      A stanza quoted by the book: the norns are born far apart and
+      are not of one race; some are of the asas, some of the elves,
+      some are daughters of Dvalin.
+    quotes:
+      - text: "Far asunder, I think, The norns are born, They are not of the same race. Some are of the asas. Some are of the elves, Some are daughters of Dvalin.*"
+        page: 82
+    names: [norns, Dvalin]
+    note: "Cross-check: not possible, the German verse is excluded. From the Elder Edda (Anderson's footnote: Fafner's Lay, 13)."
+
+  - id: g15d
+    work: gylfe
+    passage: "15"
+    volume: prose-edda
+    pages: [82, 83]
+    topics: [domains]
+    says: >-
+      Ganglere remarks that the norns deal out fortunes very unevenly:
+      some people live well and are rich, some get neither wealth nor
+      praise, some live long and others briefly. Har answers that good
+      norns of good descent shape good lives, and that evil norns are
+      the cause when people are weighed down with misfortune.
+    quotes:
+      - text: "If the norns rule the fortunes of men, then they deal them out exceed- ingly unevenly. Some live a good life and are rich ; some get neither wealth nor praise."
+        page: 82
+      - text: "Good norns and of good descent shape good lives, and when some men are weighed down with misfortune, the evil norns are the cause of it."
+        page: 83
+    names: [norns]
+    note: "Cross-check: juengere-edda gylfaginning 15 (scan page 71) agrees."
+
+  - id: g16a
+    work: gylfe
+    passage: "16"
+    volume: prose-edda
+    pages: [84]
+    topics: [domains, symbols]
+    says: >-
+      The norns who dwell in the fountain of Urd take water and clay
+      from it every day and sprinkle the ash with them, so that its
+      branches do not wither or decay. The water is so holy that
+      whatever is put into the fountain becomes as white as the film
+      of an egg-shell.
+    quotes:
+      - text: "the norns, that dwell in the fountain of Urd, every day take water from the fountain and take the clay that lies around the fountain and sprinkle therewith the ash, in order that its branches may not wither or decay."
+        page: 84
+      - text: "This water is so holy that all things that are put into the fountain beco'me as white as the film of an egg-shell."
+        page: 84
+    names: [norns, Urd]
+    note: "Cross-check: juengere-edda gylfaginning 16 (scan pages 72, 73) agrees except: there the norns dwell at the fountain ('am Urdbrunnen'), not in it."
+
+  - id: g16b
+    work: gylfe
+    passage: "16"
+    volume: prose-edda
+    pages: [84]
+    topics: [symbols]
+    says: >-
+      Two birds are fed in Urd's fountain. They are called swans, and
+      all swans descend from them.
+    quotes:
+      - text: "Two birds are fed in Urd's fountain ; they are called swans, and they are the parents of the race of swans."
+        page: 84
+    names: [Urd]
+    note: "Cross-check: juengere-edda gylfaginning 16 (scan page 73) agrees. The passage gives the swans to the fountain, not to the norns themselves."
+
+  - id: g37
+    work: gylfe
+    passage: "37"
+    volume: prose-edda
+    pages: [108]
+    topics: [names, domains]
+    says: >-
+      Skuld, the youngest norn, always rides with Gud and Rosta to
+      sway battles and choose the slain.
+    quotes:
+      - text: "Gud and Rosta, and the youngest norn, Skuld, always ride to sway the battle and choose the slain."
+        page: 108
+    names: [Skuld, Gud, Rosta]
+    note: "Cross-check: juengere-edda gylfaginning 36 (scan page 89) agrees except: the second rider is 'Rota' there. The one passage of the book that puts a norn among those who choose the slain."
+
+  - id: gy-2
+    work: gylfe
+    passage: "2"
+    volume: prose-edda
+    pages: [59, 60]
+    topics: [other]
+    says: >-
+      King Gylfe, wise and skilled in the black art, travels to Asgard in
+      secret, in the likeness of an old man. The asas foresee it and deceive
+      his eyes. At the hall he says that his name is Ganglere.
+    quotes:
+      - text: "He therefore undertook a journey to Asgard. He went secret- ly, having assumed the likeness of an old man"
+        page: 59
+      - text: "Gylfe answered that his name was Ganglere"
+        page: 60
+    names: [Gylfe, Asgard, Ganglere]
+    note: >-
+      Cross-check: juengere-edda gylfaginning 2 (scan pages 56, 57) agrees
+      (prose; the stanza there is excluded). It tells who asks the questions
+      in the book; the Norns are not named.
+
+silent:
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: consorts
+    how: "No passage gives a norn a husband."
+  - topic: children
+    how: "No passage names a child of a norn."
+  - topic: appearance
+    how: "No passage describes how the norns look; the three are called 'maids'."
+  - topic: myth
+    how: "No passage tells a story in which a norn acts."

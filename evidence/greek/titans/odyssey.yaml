@@ -1,0 +1,99 @@
+god: greek/titans
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/titans --source odyssey --content text: 18 hits, all read in context"
+  - how: "The poem never uses the name Titans. Members searched: Oceanus, Ocean, Coeus, Crius, Hyperion, Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe, Tethys; only Themis, Oceanus (Ocean) and Hyperion have hits, and Hyperion is only a name of the sun"
+  - how: "The places where Oceanus is no more than the river (5.275, 10.508–511, 11.21, 11.158, 11.639, 12.1, 19.434, 20.65, 22.197, 23.244, 23.347, 24.11) were read and not kept"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-8
+    passage: "1.8"
+    volume: odyssey-1
+    pages: [27]
+    topics: [names, variant]
+    says: >-
+      Hyperion stands beside the name of Helios, as a name of the sun: "the
+      kine of Helios Hyperion".
+    quotes:
+      - text: "who devoured the kine of Helios Hyperion"
+        page: 27
+    names: ["Helios Hyperion"]
+    note: "Disagrees with Hesiod, Theogony 371–374, where Hyperion is the father of Helius. The same at 12.133, 12.176, 12.263, 12.346 and 12.374; alone, of the sun, at 1.24."
+  - id: b2-68
+    passage: "2.68–69"
+    volume: odyssey-1
+    pages: [65]
+    topics: [domains]
+    says: >-
+      Telemachus begs the assembly by Olympian Zeus and by Themis, who looses
+      and gathers the assemblies of men.
+    quotes:
+      - text: "by Themis who looses and gathers the assemblies of men"
+        page: 65
+    names: ["Themis", "Olympian Zeus"]
+  - id: b4-567
+    passage: "4.565–568"
+    volume: odyssey-1
+    pages: [173]
+    topics: [domains]
+    says: >-
+      In the Elysian plain at the bounds of the earth there is no snow, storm
+      or rain; Ocean always sends up blasts of the shrill West Wind to cool
+      the people there.
+    quotes:
+      - text: "No snow is there, nor heavy storm, nor ever rain, but ever does Ocean send up"
+        page: 173
+    names: ["Ocean"]
+    note: "Proteus foretells it to Menelaus."
+  - id: b10-138
+    passage: "10.138–139"
+    volume: odyssey-1
+    pages: [377]
+    topics: [children]
+    says: >-
+      Oceanus is the father of Perse, who bore Circe and Aeetes to Helius.
+    quotes:
+      - text: "and from Perse, their mother, whom Oceanus begot"
+        page: 377
+    names: ["Oceanus", "Perse"]
+  - id: b11-13
+    passage: "11.13–19"
+    volume: odyssey-1
+    pages: [409]
+    topics: [other]
+    says: >-
+      Deep-flowing Oceanus bounds the earth. There lies the land of the
+      Cimmerians, wrapped in mist and cloud, where the sun never shines.
+    quotes:
+      - text: "She came to deep-flowing Oceanus, that bounds the"
+        page: 409
+      - text: "wrapped in mist and cloud"
+        page: 409
+    names: ["Oceanus"]
+    note: "Oceanus is the river here."
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: myth
+    how: "No hit tells a story."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

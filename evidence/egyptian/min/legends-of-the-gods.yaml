@@ -1,0 +1,76 @@
+god: egyptian/min
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/min --source
+      legends-of-the-gods --content text: 6 hits in the text; Nes-Menu
+      and Nes-Amsu are the name of a man, all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+coverage: full
+unread: ""
+
+passages:
+  - id: w1
+    passage: "p. 65"
+    volume: legends-of-the-gods
+    pages: [191]
+    topics: [names, worship]
+    says: >-
+      The god who dwells in the city Het-Ra is Heru-Behutet-Ra-Amsu (or
+      Min).
+    quotes:
+      - text: "the god who dwelleth therein is Heru - Behutet - Ri-Amsu (or, Min)"
+        page: 191
+    names: [Heru-Behutet, Amsu, Min]
+    note: >-
+      The stored text prints 'Ri' for Ra. Min is here joined with Horus
+      of Behutet in one name.
+
+  - id: h1
+    passage: "p. 169"
+    volume: legends-of-the-gods
+    pages: [295]
+    topics: [names, worship, parents, other]
+    says: >-
+      Menu, lord of Coptos, is the child of the White Shat in
+      Heliopolis, which was bitten by a reptile. He is asked to give air
+      to the one who is under the knife, and air shall be given to him.
+    quotes:
+      - text: "Menu, the Lord of Coptos, tho child of the ‘White Shat‘* which is in Anu (Heliopolis)"
+        page: 295
+      - text: "O Menu, Lord of Coptos, give thou air unto him that is under the knife"
+        page: 295
+    names: [Menu, Coptos, Anu, Heliopolis]
+    note: >-
+      From the texts against poison in the Death of Horus. The sentence
+      begins 'Thou art Menu'.
+
+silent:
+  - topic: domains
+    how: >-
+      The two passages have nothing on it.
+  - topic: consorts
+    how: >-
+      The two passages have nothing on it.
+  - topic: appearance
+    how: >-
+      The two passages have nothing on it.
+  - topic: festivals
+    how: >-
+      The two passages have nothing on it.

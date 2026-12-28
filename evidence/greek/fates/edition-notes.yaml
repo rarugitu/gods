@@ -1,0 +1,145 @@
+god: greek/fates
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      hesiod-hymns: Evelyn-White’s introduction, the pages named in the leads
+      of the other Harvesters, and in his index of names (scan pages 655–683)
+      the entries for the figure and for those around it.
+  - how: >-
+      apollodorus-1 and apollodorus-2: Frazer’s notes and appendices on the
+      pages named in the leads; all his notes were also searched for Hecate,
+      the Furies, the Fates, Pan, Latona, Persephone, the Muses, Prometheus,
+      Dawn, the Titans, Rhea and Themis, but not for the Sun, Earth, Cronus
+      and Thetis.
+  - how: >-
+      metamorphoses-2: Miller’s index of names (scan pages 443–510), the
+      entries for the figure and for those around it.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (apollodorus-1-47, apollodorus-1-92).
+coverage: partial
+unread: >-
+  Frazer’s notes apart from the pages cited and the hits of the name search,
+  and the rest of the introductions and indexes. The notes in the Polish
+  editions. The footnotes under the text in hesiod-hymns, the Iliad, the
+  Odyssey and the Metamorphoses were read where the leads name them, but they
+  have no address in edition-notes and are not recorded; where an index says
+  the same, the index is cited. The notes of Hyginus settle only
+  readings and are left out.
+
+passages:
+  - id: fr1-50
+    work: apollodorus-1
+    passage: "p. 50"
+    volume: apollodorus-1
+    pages: [114]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      The story that the Fates deceived Typhon seems to be told nowhere else.
+    quotes:
+      - text: "This story of the deception practised by the Fates on Typhon seems to be otherwise unknown"
+        page: 114
+    names: [Fates, Typhon]
+    note: >-
+      Frazer’s note to Library 1.6.3 (apollodorus#a3), under the Greek text;
+      his own judgement.
+
+  - id: fr1-167
+    work: apollodorus-1
+    passage: "p. 166–167"
+    volume: apollodorus-1
+    pages: [232, 233]
+    topics: [myth, variant]
+    story: birth-of-heracles
+    says: >-
+      In Antoninus Liberalis it was the Fates and Ilithyia who held back the
+      birth of Hercules.
+    quotes:
+      - text: "according to whom it was the Fates and"
+        page: 233
+      - text: "who thus retarded the birth of Hercules"
+        page: 233
+    names: [Fates, Hercules]
+    note: >-
+      Frazer’s note to Library 2.4.5; Antoninus Liberalis is not on the list.
+      The stored text has “I[lithyia” for Ilithyia. Disagrees with Library
+      2.4.5, where Hera persuades the Ilithyias and the Fates have no part.
+
+  - id: fr2-68
+    work: apollodorus-2
+    passage: "p. 68"
+    volume: apollodorus-2
+    pages: [80]
+    topics: [myth, variant]
+    story: peleus-and-thetis
+    says: >-
+      Catullus describes the Fates singing at the wedding of Peleus and
+      Thetis; in Pindar it is the Muses who sing.
+    quotes:
+      - text: "Catullus describes the Fates singing on the same occasion"
+        page: 80
+    names: [Fates, Muses, Peleus, Thetis]
+    note: >-
+      Frazer’s note to Library 3.13.5, which says only that the gods
+      celebrated the marriage with feast and song. Catullus and Pindar are not
+      on the list.
+
+  - id: mi-479
+    work: metamorphoses-2
+    passage: "p. 479"
+    volume: metamorphoses-2
+    pages: [489]
+    topics: [names, domains]
+    says: >-
+      The Parcae are three sisters who decide the destiny of men, fate in the
+      form of persons. Jupiter may know and reveal their decrees, but he
+      cannot change them. They were present at the birth of Meleager.
+    quotes:
+      - text: "Parcae, three sisters, arbiters of human destiny"
+        page: 489
+      - text: "powerless to change them"
+        page: 489
+      - text: "they were present at the birth of Meleager"
+        page: 489
+    names: [Parcae, Jupiter, Meleager]
+    note: >-
+      From Miller’s index of names; the words are his. He sums up
+      metamorphoses#b5-530, #b8-451, #b15-780 and #b15-807. Settles #b8-451,
+      as far as the sisters at the birth are concerned.
+
+  - id: apollodorus-1-47
+    work: apollodorus-1
+    passage: "p. 47"
+    volume: apollodorus-1
+    pages: [111]
+    topics: [names]
+    says: >-
+      Typhon is also called Typhoeus. He is linked above all with the
+      Corycian cave in Cilicia.
+    quotes:
+      - text: "As to Typhon, or Typhoeus, as he is also called"
+        page: 111
+    names: [Typhon, Typhoeus]
+    note: >-
+      Frazer's note to Library 1.6.3, where the Fates trick Typhon. It does
+      not name them.
+
+  - id: apollodorus-1-92
+    work: apollodorus-1
+    passage: "p. 92"
+    volume: apollodorus-1
+    pages: [158]
+    topics: [other]
+    says: >-
+      A note explains that the Maiden who sent Alcestis back is Persephone.
+    quotes:
+      - text: "That is, Persephone"
+        page: 158
+    names: [Persephone]
+    note: >-
+      Frazer's note to Library 1.9.15. That it stands on the word "the
+      Maiden" was read from the page of the translation, scan page 159.

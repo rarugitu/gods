@@ -1,0 +1,455 @@
+god: egyptian/atum
+source: gods-of-the-egyptians
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/atum --source
+      gods-of-the-egyptians --count: 343 hits, notes and index among
+      them
+  - how: >-
+      Read whole: vol. 1 pp. 24, 30–34, 91–95, 102–103, 282–307, 329,
+      348–371, 422–425, 438–444, 450–465; vol. 2 pp. 17–20, 33–41,
+      47–67, 85–112, 124–125, 258, 353–358, 372–377
+  - how: >-
+      Not harvested: Nefer-Tem, another god, and the lists and hymns
+      in which Tem is only named beside Ra
+  - how: >-
+      The hits "Tern" are the name Tem misread
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (a22b, a8b).
+coverage: partial
+unread: >-
+  The hits outside the pages read whole were seen in a list made by
+  script, a few lines around each name; the lists of names (vol. 1 pp.
+  79–86, 98–100, 177–262; vol. 2 pp. 175–185, 291–345) and Plutarch's text
+  (vol. 2 pp. 186–194) were not searched line by line.
+
+passages:
+  - id: a1
+    work: vol-1
+    passage: "p. 33"
+    volume: gods-of-the-egyptians-1
+    pages: [60]
+    topics: [children]
+    says: >-
+      King Unas is declared to be the son of Tem and has made himself
+      stronger than his father.
+    quotes:
+      - text: "Unas is declared to be the son of Tem, and"
+        page: 60
+    names: [Tem, Unas]
+    note: >-
+      The Pyramid Text of Unas.
+
+  - id: a2
+    work: vol-1
+    passage: "p. 92"
+    volume: gods-of-the-egyptians-1
+    pages: [119]
+    topics: [worship, names]
+    says: >-
+      Tem was the chief local god of Heliopolis; the priests joined
+      him to Ra and addressed many of their prayers and hymns to
+      Tem-Ra or Ra-Tem.
+    quotes:
+      - text: "At Heliopolis, where the chief local god was called Tem, the priests joined their god to Ra"
+        page: 119
+    names: [Tem, Tem-Ra, Ra-Tem, Ra]
+
+  - id: a3
+    work: vol-1
+    passage: "p. 93"
+    volume: gods-of-the-egyptians-1
+    pages: [120]
+    topics: [domains, birth]
+    says: >-
+      Tem was the Father-god, the lord of heaven and the begetter of
+      the gods, and he was declared to have been self-produced.
+    quotes:
+      - text: "just as Tem was declared to have been self-produced"
+        page: 120
+    names: [Tem, Tern, Neith]
+
+  - id: a4
+    work: vol-1
+    passage: "p. 184"
+    volume: gods-of-the-egyptians-1
+    pages: [211]
+    topics: [myth]
+    story: war-of-apophis
+    says: >-
+      In the Underworld the gods under the direction of Tem form two
+      companies, whose duty is to carry out his commands for the
+      slaughter of the arch-fiend Apepi, who is first enchanted and
+      then cut in pieces.
+    quotes:
+      - text: "form two companies, whose special duty it was to carry- out the commands of this god in respect of the slaughter of the arch-fiend Apepi"
+        page: 211
+    names: [Tern, Apep, Apepi]
+
+  - id: a5
+    work: vol-1
+    passage: "p. 254"
+    volume: gods-of-the-egyptians-1
+    pages: [281]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      In the eleventh hour of the night Temu springs out of the back
+      of a winged serpent when Ra speaks to it, and disappears into
+      the serpent as soon as the words cease.
+    quotes:
+      - text: "winged serpent is Temu, who springs out of the reptile's back when Ra addresses it"
+        page: 281
+    names: [Temu, Ra]
+
+  - id: a6
+    work: vol-1
+    passage: "p. 297"
+    volume: gods-of-the-egyptians-1
+    pages: [324]
+    topics: [myth, children]
+    story: creation
+    says: >-
+      In the text of king Pepi, Tem goes to Annu and, by his own hand,
+      produces the two children Shu and Tefnut.
+    quotes:
+      - text: "hath produced the two children Shu and Tefnut"
+        page: 324
+    names: [Tern, Shu, Tefnut]
+    note: >-
+      The later papyrus of Nesi-Amsu tells the same of Khepera.
+
+  - id: a7
+    work: vol-1
+    passage: "p. 330"
+    volume: gods-of-the-egyptians-1
+    pages: [361]
+    topics: [names, symbols]
+    says: >-
+      King Usertsen I. dedicated his temple at Heliopolis to Ra and to
+      two forms of the god, Horus and Temu, who were supposed to be
+      incarnate in the Bull of Mnevis.
+    quotes:
+      - text: "who were supposed to be incarnate in the famous Bull of Mnevis"
+        page: 361
+    names: [Temu, Horus, Ra]
+
+  - id: a8
+    work: vol-1
+    passage: "p. 332"
+    volume: gods-of-the-egyptians-1
+    pages: [365]
+    topics: [worship]
+    says: >-
+      A king who visited Heliopolis sealed the sanctuary of Ra and
+      then went into the Temple of Tem, where he performed all the
+      ceremonies connected with the worship of father Tem-Khepera, the
+      prince of Annu.
+    quotes:
+      - text: "king went into the Temple of Tem, and he performed all the"
+        page: 365
+    names: [Tem, Tem-Khepera, Ra, Horus]
+    note: >-
+      Budge quotes an inscription on the king's visit.
+
+  - id: a9
+    work: vol-1
+    passage: "p. 349"
+    volume: gods-of-the-egyptians-1
+    pages: [386]
+    topics: [names, worship, domains]
+    says: >-
+      Tem, or Temu, or Atem, was originally the local god of Annu, or
+      Heliopolis. In the dynastic period he was one of the forms of Ra
+      and the personification of the setting sun.
+    quotes:
+      - text: "Tem, or Temu, or Atem, was originally the local god of the city of Annu, or Heliopolis"
+        page: 386
+      - text: "be the personification of the setting sun"
+        page: 386
+    names: [Tem, Temu, Atem, Ra]
+
+  - id: a10
+    work: vol-1
+    passage: "p. 349"
+    volume: gods-of-the-egyptians-1
+    pages: [386]
+    topics: [appearance]
+    says: >-
+      He always has human form and a human head. He usually wears the
+      crowns of the South and North and holds the emblem of life in
+      his right hand and the sceptre in his left; even in the boat of
+      Ra he is a man.
+    quotes:
+      - text: "was always represented in human form and with a human head"
+        page: 386
+    names: [Tem, Ra]
+
+  - id: a11
+    work: vol-1
+    passage: "p. 350"
+    volume: gods-of-the-egyptians-1
+    pages: [387]
+    topics: [domains]
+    says: >-
+      Tem was regarded as the father of the human race and had great
+      power to help the dead. In the Pyramid Texts he stretches out
+      his hand to Pepi I. and sets him at the head of the gods.
+    quotes:
+      - text: "regarded as the father of the human race, and as he was also divine his powers to help the dead were very great"
+        page: 387
+    names: [Tem, Temu, Pepi I., Ra]
+
+  - id: a12
+    work: vol-1
+    passage: "p. 350"
+    volume: gods-of-the-egyptians-1
+    pages: [387]
+    topics: [domains]
+    says: >-
+      The priests of Heliopolis taught that the souls of the dead
+      waited in Amentet until the Boat of the Setting Sun came. Those
+      who had served Ra and knew the words of power were admitted to
+      the boat of Tem and enjoyed his protection for ever.
+    quotes:
+      - text: "words of power, were admitted to the boat of Tem, where they enjoyed the protection and favour of the god in his various forms"
+        page: 387
+    names: [Tem, Temu, Ra]
+
+  - id: a13
+    work: vol-1
+    passage: "p. 352"
+    volume: gods-of-the-egyptians-1
+    pages: [391]
+    topics: [names, domains]
+    says: >-
+      In the Myth of Ra and Isis Ra says, "I am Khepera in the
+      morning, and Ra at noonday, and Temu in the evening".
+    quotes:
+      - text: "and Ra at noonday, and Temu in the evening,\""
+        page: 391
+    names: [Temu, Khepera, Ra, Isis]
+
+  - id: a14
+    work: vol-1
+    passage: "p. 352–353"
+    volume: gods-of-the-egyptians-1
+    pages: [391, 392]
+    topics: [birth]
+    says: >-
+      In the Book of the Dead the dead speak as Tem, the oldest of the
+      gods, who came into being in Nu as the only One. The
+      Heliopolitans made Tem the first god to exist in primeval
+      matter.
+    quotes:
+      - text: "it was Tem who was the first god to exist in primeval matter"
+        page: 392
+      - text: "identify himself with Tem as the oldest of the gods"
+        page: 391
+    names: [Tem, Nu, Ra]
+    note: >-
+      Chapter xvii.
+
+  - id: a15
+    work: vol-1
+    passage: "p. 353"
+    volume: gods-of-the-egyptians-1
+    pages: [392]
+    topics: [domains]
+    says: >-
+      The wind of evening, which refreshed mortals and gave breath to
+      the dead, was made to go forth from him.
+    quotes:
+      - text: "setting sun, and made the wind of evening, which gave refreshment to mortals and breath to the dead, to go forth from him"
+        page: 392
+    names: [Tem]
+
+  - id: a16
+    work: vol-1
+    passage: "p. 353"
+    volume: gods-of-the-egyptians-1
+    pages: [392]
+    topics: [worship, symbols, appearance]
+    says: >-
+      Tem was the great god of Pithom, whose sacred name was Pa-Atemt,
+      in the Eighth Nome of Lower Egypt; Budge holds it for tolerably
+      certain that he was worshipped there as a huge serpent.
+    quotes:
+      - text: "The inscriptions prove beyond all doubt that the great god of Pithom was Tem"
+        page: 392
+    names: [Tem, Pa-Atemt, Pithom]
+
+  - id: a17
+    work: vol-1
+    passage: "p. 354"
+    volume: gods-of-the-egyptians-1
+    pages: [393]
+    topics: [consorts]
+    says: >-
+      Tem had two female counterparts, Iusaaset and Nebt-Hetep.
+      Iusaaset, "mistress of Annu" and "Eye of Ra", is regarded as his
+      mother, wife and daughter according to the texts; as his wife
+      she is the mother of Shu and Tefnut.
+    quotes:
+      - text: "Attached to the god Tem were two female counterparts"
+        page: 393
+      - text: "mother, and wife, and daughter of Tem according to the requirements of the texts"
+        page: 393
+    names: [Tem, Iusaaset, Nebt-Hetep, Shu, Tefnut]
+
+  - id: a18
+    work: vol-2
+    passage: "p. 86"
+    volume: gods-of-the-egyptians-2
+    pages: [136]
+    topics: [children, names]
+    says: >-
+      In the text of Pepi II. the gods of the Great Company of Annu
+      are the "offspring of Tem, who made wide his heart when he gave
+      them birth" in their name of "Nine".
+    quotes:
+      - text: "they are called the \" offspring of Tern, who"
+        page: 136
+    names: [Tern, Tem, Shu, Tefnut, Seb, Nut, Osiris, Isis, Set, Nephthys]
+
+  - id: a19
+    work: vol-2
+    passage: "p. 87"
+    volume: gods-of-the-egyptians-2
+    pages: [137]
+    topics: [names, domains]
+    says: >-
+      Tem was the head of the company of the gods of Annu. His name is
+      connected with a root that means "to be complete", "to make an
+      end of": he was the sun that brought the day to an end.
+    quotes:
+      - text: "regarded as the form of the Sun-god which brought the day to an end, i.e., as the evening or night sun"
+        page: 137
+    names: [Tem]
+
+  - id: a20
+    work: vol-2
+    passage: "p. 88"
+    volume: gods-of-the-egyptians-2
+    pages: [138]
+    topics: [myth, children, consorts, variant]
+    story: creation
+    says: >-
+      The oldest legend of the origin of the gods says that Tem went
+      to Annu and produced from his own body, by masturbation, his two
+      children Shu and Tefnut. Later the Egyptians gave him a wife:
+      his shadow, or the goddess Iusaaset.
+    quotes:
+      - text: "he there produced from his own body by the irregular means of masturbation his two children"
+        page: 138
+      - text: "they therefore assumed that his shadow"
+        page: 138
+    names: [Tern, Shu, Tefnut, Iusaaset]
+    note: >-
+      The text of Pepi I. The later accounts with a wife disagree with
+      it.
+
+  - id: a21
+    work: vol-2
+    passage: "p. 141"
+    volume: gods-of-the-egyptians-2
+    pages: [221]
+    topics: [myth]
+    story: ani-questions-tem
+    says: >-
+      The dead Ani asks Tem, the head of the company of the gods of
+      Heliopolis, how long he has to live, and Tem replies, "Thou
+      shalt exist for millions of millions of years, a period of
+      millions of years".
+    quotes:
+      - text: "long have I to live?\" and he replies, \"Thou shalt exist for"
+        page: 221
+    names: [Tern, Ani]
+    note: >-
+      Vol. 1 p. 412 gives the answer to "Temu-Thoth": there Thoth is
+      addressed as Temu.
+
+  - id: a22
+    work: vol-2
+    passage: "p. 210"
+    volume: gods-of-the-egyptians-2
+    pages: [300]
+    topics: [myth, domains]
+    story: birth-of-horus
+    says: >-
+      When the child Horus was hidden in the papyrus swamps, the word
+      of power of Tem, the father of the gods, protected his life, and
+      Set could not enter that region.
+    quotes:
+      - text: "The word of power of Tern, the father of the gods, who is in"
+        page: 300
+    names: [Tern, Horus, Set, Isis]
+    note: >-
+      The Metternich Stele, in Budge's translation.
+
+  - id: a23
+    work: vol-2
+    passage: "p. 373"
+    volume: gods-of-the-egyptians-2
+    pages: [489]
+    topics: [children, symbols]
+    says: >-
+      The divine hawk was the offspring of Tem.
+    quotes:
+      - text: "from the lxxviiith Chapter, the offspring of Tern, and the symbol of"
+        page: 489
+    names: [Tern, Horus]
+    note: >-
+      Budge cites the Book of the Dead, lxxviii.
+
+  - id: a22b
+    work: vol-1
+    passage: "p. 182–184"
+    volume: gods-of-the-egyptians-1
+    pages: [209, 211]
+    topics: [myth]
+    story: war-of-apophis
+    says: >-
+      In the Third Division of the Tuat Tem stands to the left of the boat of
+      the sun, with the serpent Apep and two groups of nine gods. These gods
+      are under his direction, and their duty is to slaughter the arch-fiend
+      Apepi at his command.
+    quotes:
+      - text: "The god Tern"
+        page: 209
+      - text: "The gods who are"
+        page: 209
+      - text: "are under the direction of Tern, form two companies, whose special duty it was to carry- out the commands of this god in respect of the slaughter of the arch-fiend Apepi"
+        page: 211
+    names: ["Tern", "Apep", "Apepi"]
+    note: >-
+      Budge describes a book of the Underworld. The sentence runs from p. 182
+      over a plate to p. 184; a4 holds its end. "Tern" is stored for "Tem".
+
+  - id: a8b
+    work: vol-1
+    passage: "p. 331"
+    volume: gods-of-the-egyptians-1
+    pages: [364]
+    topics: [worship]
+    says: >-
+      When Piankhi invaded Egypt, about 750 B.C., he visited Heliopolis after
+      the capture of Memphis. He washed in the lake, made offerings to Ra,
+      entered the temple and saw his father Ra in the shrine.
+    quotes:
+      - text: "When Piankhi invaded Egypt, about B.C. 750, he visited"
+        page: 364
+      - text: "Heliopolis after the capture of Memphis"
+        page: 364
+      - text: "Stele of Piankhi"
+        page: 364
+    names: ["Piankhi", "Heliopolis", "Ra", "Tern"]
+    note: >-
+      Budge retells the inscription of the king, the Stele of Piankhi. It
+      names the king who goes into the temple of Tem in a8 (p. 332).
+
+silent: []

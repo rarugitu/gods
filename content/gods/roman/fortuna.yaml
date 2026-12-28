@@ -1,0 +1,840 @@
+# Fortuna. English draft, 2026-12-28; not checked yet.
+# Polish name for the translator: Fortuna (Fortuny). Fors Fortuna: Fors Fortuna (Fors Fortuny).
+# Servius Tullius: Serwiusz Tuliusz, as on the pages of Vulcan and Diana.
+id: fortuna
+pantheon: roman
+type: god
+name:
+  en: Fortuna
+  pl: "Fortuna"
+original:
+  text: Fortuna
+  lang: la
+otherNames:
+  - text: Fortune
+    lang: en
+    cites:
+      - source: fasti
+        passage: "6.569"
+        volume: fasti-1
+        pages: [377]
+        quotes:
+          - text: "The same day, Fortune, is thine"
+  - text: Fors Fortuna
+    lang: la
+    cites:
+      - source: fasti
+        passage: "6.773"
+        volume: fasti-1
+        pages: [391]
+        quotes:
+          - text: "the festival of Fors Fortuna"
+domains:
+  - domain: luck
+    cites:
+      - source: smith
+        passage: Fortuna
+        volume: smith-2
+        pages: [194]
+        quotes:
+          - text: "the goddess of chance or good luck, was worshipped both in Greece and Italy, and more particularly at Rome"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6ccaeb8226df5201
+  - domain: prophecy
+    cites:
+      - source: smith
+        passage: Fortuna
+        volume: smith-2
+        pages: [194, 195]
+        quotes:
+          - text: "the goddess of chance or good luck"
+            page: 194
+          - text: "at Antium and Praeneste, where her sortes or oracles were very celebrated"
+            page: 195
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:212ec39c6908edeb
+symbols:
+  - id: rudder
+    name:
+      en: rudder
+      pl: "ster"
+    cites:
+      - source: smith
+        passage: Salus
+        volume: smith-3
+        pages: [714]
+        quotes:
+          - text: "represented, like Fortuna, with a rudder, a globe at her feet"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d74af477707b9a6d
+  - id: globe
+    name:
+      en: globe
+      pl: "kula"
+    cites:
+      - source: smith
+        passage: Salus
+        volume: smith-3
+        pages: [714]
+        quotes:
+          - text: "represented, like Fortuna, with a rudder, a globe at her feet"
+      - source: smith
+        passage: Fortuna
+        volume: smith-2
+        pages: [194]
+        quotes:
+          - text: "on entering Rome she put off her wings and shoes, and threw away the globe"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ef00e9c7e5da7c3e
+  - id: horn-of-plenty
+    name:
+      en: horn of plenty
+      pl: "róg obfitości"
+    cites:
+      - source: smith
+        passage: Amaltheia
+        volume: smith-1
+        pages: [154]
+        quotes:
+          - text: "horn of plenty was frequently given as an attribute to the representations of Tyche or Fortuna"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:932190764fca1834
+relatives:
+  - id: consort-servius
+    kind: consort
+    name: { en: Servius Tullius, pl: Serwiusz Tuliusz }
+    ref: servius-tullius
+    cites:
+      - source: fasti
+        passage: 6.569–580
+        volume: fasti-1
+        pages: [377]
+        quotes:
+          - text: "The same day, Fortune, is thine"
+          - text: "It is Servius: so much is certain"
+          - text: "the goddess timidly confessed her furtive love, and blushed to think that as a celestial being she should mate with a mere man"
+      - source: smith
+        passage: Tullius
+        volume: smith-3
+        pages: [1196]
+        quotes:
+          - text: "of the goddess Fortune, with whom he was always a favourite. During his life-time she used to visit him secretly in his chamber as his spouse"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4dd39bae49969c45
+  - id: counterpart-tyche
+    kind: counterpart
+    name: { en: Tyche, pl: Tyche }
+    ref: greek/tyche
+    cites:
+      - source: smith
+        passage: Tyche
+        volume: smith-3
+        pages: [1206]
+        quotes:
+          - text: "The personification of chance or luck, the Fortuna of the Romans"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:20d2557ef404ae55
+image: fortuna-statuette-met
+
+summary:
+  - id: s1
+    text:
+      en: Fortuna is the Roman goddess of chance and good luck.
+      pl: "Fortuna to rzymska bogini przypadku i szczęścia."
+    cites:
+      - source: smith
+        passage: Fortuna
+        volume: smith-2
+        pages: [194]
+        quotes:
+          - text: "the goddess of chance or good luck, was worshipped both in Greece and Italy, and more particularly at Rome"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dbc25c5dbea41887
+  - id: s2
+    text:
+      en: According to Smith's *Dictionary*, the Romans considered her the steady goddess of good luck, success and prosperity.
+      pl: "Według *Słownika* Smitha Rzymianie uważali ją za niezmienną boginię szczęścia, powodzenia i pomyślności."
+    cites:
+      - source: smith
+        passage: Fortuna
+        volume: smith-2
+        pages: [194]
+        quotes:
+          - text: "more particularly at Rome, where she was considered as the steady goddess of good luck, success, and every kind of prosperity"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:883de56167219b9f
+  - id: s3
+    text:
+      en: Ovid, however, calls her fickle.
+      pl: "Owidiusz nazywa ją jednak niestałą."
+    cites:
+      - source: fasti
+        passage: 6.783–784
+        volume: fasti-1
+        pages: [393]
+        quotes:
+          - text: "Tullius, who instituted the neighbouring"
+          - text: "temples of the fickle goddess"
+      - source: fasti
+        passage: "6.773"
+        volume: fasti-1
+        pages: [391]
+        quotes:
+          - text: "the festival of Fors Fortuna"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:95e92ed1169e6505
+  - id: s4
+    text:
+      en: In his *Fasti* she loves Servius Tullius, a king of Rome.
+      pl: "W jego *Fasti* bogini kocha Serwiusza Tuliusza, króla Rzymu."
+    cites:
+      - source: fasti
+        passage: 6.569–576
+        volume: fasti-1
+        pages: [377]
+        quotes:
+          - text: "The same day, Fortune, is thine"
+          - text: "It is Servius: so much is certain"
+          - text: "mastering passion for the king, and he was the only man for whom she was not blind"
+      - source: smith
+        passage: Tullius
+        volume: smith-3
+        pages: [1196]
+        quotes:
+          - text: "TU'LLIUS, SE'RVIUS, the sixth king of Rome"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:867b0249351e2233
+myths:
+  - id: arrival
+    title:
+      en: Fortuna comes to Rome
+      pl: "Fortuna przybywa do Rzymu"
+    claims:
+      - id: arrival-1
+        text:
+          en: Smith's *Dictionary* retells a story from the writer Plutarch, in which Fortuna enters Rome.
+          pl: "*Słownik* Smitha powtarza opowieść pisarza Plutarcha, w której Fortuna wkracza do Rzymu."
+        cites:
+          - source: smith
+            passage: Fortuna
+            volume: smith-2
+            pages: [194]
+            quotes:
+              - text: "the story related by Plutarch"
+              - text: "on entering Rome she put off her wings and shoes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:83f9b954927ac777
+      - id: arrival-2
+        text:
+          en: She takes off her wings and shoes and throws away her globe.
+          pl: "Bogini zdejmuje skrzydła i buty i odrzuca swoją kulę."
+        cites:
+          - source: smith
+            passage: Fortuna
+            volume: smith-2
+            pages: [194]
+            quotes:
+              - text: "she put off her wings and shoes, and threw away the globe"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:96690b0e0925e28f
+      - id: arrival-3
+        text:
+          en: She means to stay among the Romans for good.
+          pl: "Zamierza pozostać wśród Rzymian na zawsze."
+        cites:
+          - source: smith
+            passage: Fortuna
+            volume: smith-2
+            pages: [194]
+            quotes:
+              - text: "threw away the globe, as she intended to take up her permanent abode among the Ptomans"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:78fa86f3ffde3050
+  - id: king
+    title:
+      en: The goddess and the king
+      pl: "Bogini i król"
+    claims:
+      - id: king-1
+        text:
+          en: In Ovid's *Fasti*, Fortuna burns with love for King Servius Tullius, the only man for whom she is not blind.
+          pl: "W *Fasti* Owidiusza Fortuna płonie miłością do króla Serwiusza Tuliusza, jedynego mężczyzny, wobec którego nie jest ślepa."
+        cites:
+          - source: fasti
+            passage: 6.569–576
+            volume: fasti-1
+            pages: [377]
+            quotes:
+              - text: "The same day, Fortune, is thine"
+              - text: "It is Servius: so much is certain"
+              - text: "mastering passion for the king, and he was the only man for whom she was not blind"
+          - source: smith
+            passage: Tullius
+            volume: smith-3
+            pages: [1196]
+            quotes:
+              - text: "TU'LLIUS, SE'RVIUS, the sixth king of Rome"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e0185f655b3def93
+      - id: king-2
+        text:
+          en: She blushes to think that a goddess should mate with a mere man.
+          pl: "Rumieni się na myśl, że bogini miałaby łączyć się ze zwykłym człowiekiem."
+        cites:
+          - source: fasti
+            passage: 6.573–574
+            volume: fasti-1
+            pages: [377]
+            quotes:
+              - text: "blushed to think that as a celestial being she should mate with a mere man"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f9425bd2870b00f5
+      - id: king-3
+        text:
+          en: She enters his house by a small window, {{la|fenestra}}, and so a gate is named Fenestella.
+          pl: "Wchodzi do domu króla przez małe okno, po łacinie {{la|fenestra}}, i dlatego pewna brama nosi nazwę Fenestella."
+        cites:
+          - source: fasti
+            passage: 6.577–578
+            volume: fasti-1
+            pages: [377]
+            quotes:
+              - text: "she was wont to enter his house by a small window (fenestra); hence the gate bears the name of Fenestella (“‘ the Little Window’’)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:41b93c22c30bee1d
+      - id: king-4
+        text:
+          en: Later she is ashamed, and hides the face of his statue in her temple under many robes.
+          pl: "Później się wstydzi i w swojej świątyni ukrywa twarz posągu króla pod wieloma szatami."
+        cites:
+          - source: fasti
+            passage: 6.570–580
+            volume: fasti-1
+            pages: [377]
+            quotes:
+              - text: "who is yonder figure that is hidden in robes thrown one upon the other? It is Servius"
+              - text: "To this day she is ashamed and hides the loved features beneath a veil, and"
+              - text: "the king’s face is covered by many a robe"
+          - source: smith
+            passage: Tullius
+            volume: smith-3
+            pages: [1196]
+            quotes:
+              - text: "after his death, his statue was placed in her temple"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fc4c05883e1862e5
+      - id: king-5
+        text:
+          en: When the temple burns, [[vulcan|Vulcan]] saves the statue, for Servius is his son.
+          pl: "Gdy świątynia płonie, [[vulcan|Wulkan]] ratuje posąg, ponieważ Serwiusz jest jego synem."
+        cites:
+          - source: fasti
+            passage: 6.625–627
+            volume: fasti-1
+            pages: [381]
+            quotes:
+              - text: "This temple was once burnt, yet the fire spared the statue: Mulciber himself rescued his son. For the father of Tullius was Vulcan"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c8e143727096d37e
+  - id: statue
+    title:
+      en: The statue that hides its face
+      pl: "Posąg, który ukrywa twarz"
+    claims:
+      - id: statue-1
+        text:
+          en: Ovid doubts why the statue is covered, and Fortuna's shame is only the first of three reasons.
+          pl: "Owidiusz nie jest pewien, dlaczego posąg jest zakryty, a wstyd Fortuny to tylko pierwszy z trzech powodów."
+        cites:
+          - source: fasti
+            passage: 6.571–585
+            volume: fasti-1
+            pages: [377]
+            quotes:
+              - text: "different causes are assigned for his concealment, and my mind, too, is haunted by a doubt"
+              - text: "Or is the truth rather that after the murder of Tullius the common folk"
+              - text: "A third reason must be expounded in my verse"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c9b4fee649498ffd
+        flags:
+          - note: 'The reader is told of three reasons, and the next sentence speaks of "the third", but nothing says that the story of the block before is the first; the second stands only among the variants. Recommended: "Ovid himself doubts why the statue is covered, and the goddess''s shame is only the first of his three reasons." The citation can stay.'
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says so, in slightly fewer words to keep the page at 500 (standing rule of the owner, 2026-12-24)."
+      - id: statue-2
+        text:
+          en: In the third, Servius's daughter Tullia urges her husband to kill him and seize the throne.
+          pl: "Według trzeciego wyjaśnienia córka Serwiusza, Tulia, nakłania męża, by zabił króla i zagarnął tron."
+        cites:
+          - source: fasti
+            passage: 6.585–601
+            volume: fasti-1
+            pages: [377, 379]
+            quotes:
+              - text: "A third reason must be expounded in my verse"
+                page: 377
+              - text: "Tullia used to incite her husband by these words"
+                page: 377
+              - text: "Kill thy wife’s father and seize the kingdom"
+                page: 379
+              - text: "his son-in-law (Tarquin) the Proud snatched the sceptre from his father-in-law. Servius himself"
+                page: 379
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a96c523de3c36199
+        flags:
+          - note: 'The citation ends at line 600, but the last words of its last quote, "Servius himself", render line 601. Recommended: 6.585–601.'
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The citation is now 6.585–601 (standing rule of the owner, 2026-12-24)."
+      - id: statue-3
+        text:
+          en: Servius is murdered, and Tullia has her coach driven over his body.
+          pl: "Serwiusz zostaje zamordowany, a Tulia każe przejechać swoim powozem po jego ciele."
+        cites:
+          - source: fasti
+            passage: 6.601–610
+            volume: fasti-1
+            pages: [379]
+            quotes:
+              - text: "Servius himself, at the foot of the Esqui- line hill, where was his palace, fell murdered"
+              - text: "When he saw her father’s corpse, the driver burst into tears and drew up"
+              - text: "Drive, I say, the reluctant wheels across his very face"
+              - text: "A sure proof of the deed is"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:275de965f766001f
+      - id: statue-4
+        text:
+          en: When she dares to touch the temple, the statue is said to put its hand to its eyes.
+          pl: "Gdy ośmiela się dotknąć świątyni, posąg podobno podnosi dłoń do oczu."
+        cites:
+          - source: fasti
+            passage: 6.611–614
+            volume: fasti-1
+            pages: [379]
+            quotes:
+              - text: "Yet after that she dared to touch the temple, her father’s monument"
+              - text: "There was a statue seated on a throne in the likeness of Tullius: it is said to have put its hand to its eyes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9c93abb6f72d7d47
+      - id: statue-5
+        text:
+          en: A voice asks that its face be hidden from the daughter, and it is covered with a robe.
+          pl: "Jakiś głos prosi, by ukryto twarz posągu przed córką, i posąg zostaje okryty szatą."
+        cites:
+          - source: fasti
+            passage: 6.615–617
+            volume: fasti-1
+            pages: [379]
+            quotes:
+              - text: "Hide my face, lest it should see the execrable visage of my own daughter"
+              - text: "The statue was covered by a robe lent for the purpose"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8c32b44c1401b8c3
+      - id: statue-6
+        text:
+          en: Fortuna, speaking from her temple, forbids anyone to move the robe.
+          pl: "Fortuna przemawia ze swojej świątyni i zabrania komukolwiek ruszać tę szatę."
+        cites:
+          - source: fasti
+            passage: 6.617–618
+            volume: fasti-1
+            pages: [379]
+            quotes:
+              - text: "Fortune forbade the garment to be moved, and thus she spoke from her own temple"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:524f25341970a846
+      - id: statue-7
+        text:
+          en: The day on which the face is laid bare, she says, will be the first day of lost modesty.
+          pl: "Dzień, w którym twarz zostanie odsłonięta, będzie, jak mówi bogini, pierwszym dniem utraconej skromności."
+        cites:
+          - source: fasti
+            passage: 6.618–620
+            volume: fasti-1
+            pages: [379]
+            quotes:
+              - text: "she spoke from her own temple"
+              - text: "That day on which the statue of Servius shall be laid bare by unmuffling his face will be the first day of modesty cast to the winds"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:99f1456d4d1a2593
+  - id: aeneid
+    title:
+      en: Fortuna in the war for Italy
+      pl: "Fortuna w wojnie o Italię"
+    claims:
+      - id: aeneid-1
+        text:
+          en: In Virgil's *Aeneid*, King [[glossary:evander|Evander]] says that almighty Fortuna and inevitable fate settled him in Italy.
+          pl: "W *Eneidzie* Wergiliusza król [[glossary:evander|Ewander]] mówi, że wszechmocna Fortuna i nieuchronne przeznaczenie osadziły go w Italii."
+        cites:
+          - source: aeneid
+            passage: "8.313"
+            volume: aeneid-2
+            pages: [93]
+            quotes:
+              - text: "Then King Evander, founder of Rome’s citadel"
+          - source: aeneid
+            passage: 8.331–335
+            volume: aeneid-2
+            pages: [95]
+            quotes:
+              - text: "we of Italy have since called our river Tiber"
+              - text: "almighty Fortune and inevitable Fate planted on this soil"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:82317bf73fdae5c3
+      - id: aeneid-2
+        text:
+          en: When [[glossary:aeneas|Aeneas]] lands, his enemy Turnus calls for an attack, saying that Fortuna helps the daring.
+          pl: "Gdy [[glossary:aeneas|Eneasz]] ląduje, jego wróg Turnus wzywa do ataku i mówi, że Fortuna pomaga odważnym."
+        cites:
+          - source: aeneid
+            passage: 10.276–287
+            volume: aeneid-2
+            pages: [203]
+            quotes:
+              - text: "Yet fearless Turnus lost not the firm hope, to seize the shore first, and drive the coming foe from land"
+              - text: "Fortune aids the daring."
+                shown:
+                  en: {}
+              - text: "Meanwhile Aeneas lands his crews"
+          - source: eneida
+            passage: "10.285"
+            volume: eneida
+            pages: [344]
+            quotes:
+              - text: "Odważnym w bitwach mężom famo fzczęście fprzyia"
+                shown:
+                  pl:
+                    text: "Odważnym w bitwach mężom samo szczęście sprzyja."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5fa185496e1f3668
+      - id: aeneid-3
+        text:
+          en: Later Turnus says that she has mocked many men, then set them on firm ground again.
+          pl: "Później Turnus mówi, że z wielu ludzi Fortuna zadrwiła, a potem znów postawiła ich na twardym gruncie."
+        cites:
+          - source: aeneid
+            passage: 11.425–427
+            volume: aeneid-2
+            pages: [275, 277]
+            quotes:
+              - text: "many a man has Fortune, fitful visitant,"
+                page: 275
+              - text: "mocked, then once more set up upon firm ground"
+                page: 277
+          - source: aeneid
+            passage: "11.441"
+            volume: aeneid-2
+            pages: [277]
+            quotes:
+              - text: "have I, Turnus, second in valour"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:366261bb2b529375
+variants:
+  - id: v-mourning
+    of: king-4
+    title:
+      en: A people in mourning
+      pl: "Lud w żałobie"
+    noRelative: The version is about why a statue is covered, not about the family.
+    claims:
+      - id: v-mourning-1
+        text:
+          en: Ovid's second reason is that the people covered the statue because the sight of it increased their grief for the murdered king.
+          pl: "Drugi powód, który podaje Owidiusz, jest taki, że lud zakrył posąg, ponieważ jego widok potęgował żal po zamordowanym królu."
+        cites:
+          - source: fasti
+            passage: 6.581–584
+            volume: fasti-1
+            pages: [377]
+            quotes:
+              - text: "Or is the truth rather that after the murder of Tullius the common folk were bewildered by the death of the gentle chief"
+              - text: "their sorrow increased with the sight of his statue, until they hid him by putting"
+              - text: "robes on him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:596dcfbebfe794ce
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: According to Smith's *Dictionary*, King Servius Tullius was said to have built her two temples, one of them on the bank of the Tiber.
+          pl: "Według *Słownika* Smitha król Serwiusz Tuliusz miał zbudować jej dwie świątynie, jedną z nich na brzegu Tybru."
+        cites:
+          - source: smith
+            passage: Fortuna
+            volume: smith-2
+            pages: [194]
+            quotes:
+              - text: "Servius Tullius, and the latter is said to have built two temples to her"
+              - text: "the other on the banks of the Tiber"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ede0c306938e9959
+      - id: worship-2
+        text:
+          en: The common people worshipped her, Ovid writes, because the founder of her temple was said to be one of them.
+          pl: "Prosty lud czcił tę boginię, pisze Owidiusz, ponieważ założyciel jej świątyni podobno sam z niego pochodził."
+        cites:
+          - source: fasti
+            passage: "6.773"
+            volume: fasti-1
+            pages: [391]
+            quotes:
+              - text: "the festival of Fors Fortuna"
+          - source: fasti
+            passage: 6.781–782
+            volume: fasti-1
+            pages: [393]
+            quotes:
+              - text: "The common folk worship this goddess because the founder of her temple is said to have been of their number"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:39f0cba54f7bcd39
+      - id: worship-3
+        text:
+          en: Her worship also suited slaves, he adds, because Servius was the son of a slave woman.
+          pl: "Jej kult był też odpowiedni dla niewolników, dodaje poeta, ponieważ Serwiusz był synem niewolnicy."
+        cites:
+          - source: fasti
+            passage: 6.783–784
+            volume: fasti-1
+            pages: [393]
+            quotes:
+              - text: "Her worship is also appropriate for slaves, because Tullius, who instituted the neighbouring"
+              - text: "temples of the fickle goddess, was born of a slave woman"
+          - source: smith
+            passage: Tullius
+            volume: smith-3
+            pages: [1196]
+            quotes:
+              - text: "TU'LLIUS, SE'RVIUS, the sixth king of Rome"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b5799b2a600ceba2
+      - id: worship-4
+        text:
+          en: Women gave incense to her as Fortuna Virilis, so that she would hide the blemishes of their bodies from men.
+          pl: "Jako Fortunie Virilis kobiety ofiarowywały jej kadzidło, by ukrywała skazy ich ciał przed mężczyznami."
+        cites:
+          - source: fasti
+            passage: 4.145–150
+            volume: fasti-1
+            pages: [227]
+            quotes:
+              - text: "why ye give incense to Virile Fortune"
+              - text: "All women strip when they enter that place"
+              - text: "Virile Fortune undertakes to conceal the blemish and to hide it from the men"
+          - source: smith
+            passage: Fortuna
+            volume: smith-2
+            pages: [195]
+            quotes:
+              - text: "tells us that Fortuna Virilis was worshipped by women"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:38a0680996cd51c8
+      - id: worship-5
+        text:
+          en: Newly married women, Smith writes, dedicated their maiden clothes and girdles in the temple of Fortuna Virginensis.
+          pl: "Świeżo poślubione kobiety, pisze Smith, ofiarowywały w świątyni Fortuny Virginensis swoje panieńskie szaty i pasy."
+        cites:
+          - source: smith
+            passage: Fortuna
+            volume: smith-2
+            pages: [194]
+            quotes:
+              - text: "Fortuna Virginensis was worshipped by newly- married women, who dedicated their maiden gar- ments and girdle in her temple"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4b3b8a37642318aa
+      - id: worship-6
+        text:
+          en: Her oracles at Antium and Praeneste, Smith adds, were famous.
+          pl: "Jej wyrocznie w Ancjum i Preneste, dodaje Smith, były sławne."
+        cites:
+          - source: smith
+            passage: Fortuna
+            volume: smith-2
+            pages: [195]
+            quotes:
+              - text: "at Antium and Praeneste, where her sortes or oracles were very celebrated"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e9f128621040a0f6
+  - kind: festivals
+    claims:
+      - id: festivals-1
+        text:
+          en: The festival of Fors Fortuna, Ovid writes, came when seven days of June were left.
+          pl: "Święto Fors Fortuny, pisze Owidiusz, przypadało, gdy do końca czerwca zostawało siedem dni."
+        cites:
+          - source: fasti
+            passage: 6.773–774
+            volume: fasti-1
+            pages: [391]
+            quotes:
+              - text: "How quickly has come round the festival of Fors Fortuna! Yet seven days and June will be over"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ccfa3513d5b89b0e
+      - id: festivals-2
+        text:
+          en: Ovid calls the Romans to her temple by the Tiber, on foot or in flower-decked boats, and bids them drink wine.
+          pl: "Owidiusz wzywa Rzymian, by pieszo lub łodziami ozdobionymi kwiatami przybyli do jej świątyni nad Tybrem, i każe im pić wino."
+        cites:
+          - source: fasti
+            passage: 6.775–782
+            volume: fasti-1
+            pages: [391, 393]
+            quotes:
+              - text: "On Tiber’s bank she"
+                page: 391
+              - text: "has her royal foundations"
+                page: 391
+              - text: "Speed some of you on foot, and some in the swift boat, and think no shame to return tipsy home from your ramble."
+                page: 391
+                shown:
+                  en: {}
+                  pl:
+                    text: "Niech jedni z was śpieszą pieszo, a inni szybką łodzią, i nie wstydźcie się wracać z tej wyprawy do domu podchmieleni."
+                    ours: true
+              - text: "Ye flower-crowned skiffs, bear bands of youthful revellers, and let them quaff deep draughts of wine"
+                page: 391
+              - text: "the founder of her temple"
+                page: 393
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:780d1c9d0ca4c5ae
+      - id: festivals-3
+        text:
+          en: Another temple of hers shared its feast day, its founder and its place with that of the goddess Matuta.
+          pl: "Inna jej świątynia miała wspólny dzień święta, założyciela i miejsce ze świątynią bogini Matuty."
+        cites:
+          - source: fasti
+            passage: 6.479–480
+            volume: fasti-1
+            pages: [371]
+            quotes:
+              - text: "there, on this day, it is said, Servius consecrated with his own sceptred hands a temple to Mother Matuta"
+          - source: fasti
+            passage: "6.569"
+            volume: fasti-1
+            pages: [377]
+            quotes:
+              - text: "The same day, Fortune, is thine, and the same founder, and the same place"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d835d9c27b08faa7
+flags:
+  - note: >-
+      Two targets of the guide for a Roman page (section 4.2) are exceeded: four story blocks instead of at most three, and nine sentences on
+      worship and festivals instead of at most six. Recommended: leave it so; each block and sentence says something of its own, and the running
+      text of 500 words keeps to the limit.
+    by: checker
+    lang: en
+    date: 2026-12-28
+    status: resolved
+    answer: "The number of blocks and sentences is accepted (standing rule of the owner, 2026-12-24)."
+  - note: "Polish names that the guide does not list: Tulia (Tulii), Ancjum (not declined, formed like Akcjum on the page of Apollo), Matuta (Matuty); Fors Fortuna is declined in its second word, and the bynames in Fortuna Virilis and Fortuna Virginensis stay Latin and are not declined (Fortunie Virilis, Fortuny Virginensis). Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-28
+    status: resolved
+    answer: "These forms, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "In line 10.285 Dmochowski renders the Fortune of the Aeneid as „szczęście”, a common noun, so the Polish quote does not name the goddess, while the sentence beside it does. Recommended: keep his line, which the page cites already; the sense is the same, and szczęście is what Fortuna gives."
+    by: translator
+    lang: pl
+    date: 2026-12-28
+    status: resolved
+    answer: "His line stays, as recommended (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:14581e6858ca95972d8bd45456f79f4226a9e1291786e7c33168a23fe4cea9ef
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:670a675a2288bdf4be83deca5d9688e594afc4429b6bfaf922a59ebd1d96c8a2
+    of: sha256:c0738c85b364b1a1320a2f1468f38e483570c044c28e2c93c181e80ddb1fbbe2
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:14581e6858ca95972d8bd45456f79f4226a9e1291786e7c33168a23fe4cea9ef
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:670a675a2288bdf4be83deca5d9688e594afc4429b6bfaf922a59ebd1d96c8a2

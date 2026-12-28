@@ -1,0 +1,475 @@
+god: egyptian/nut
+source: gods-of-the-egyptians
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/nut --source
+      gods-of-the-egyptians --count: 264 hits, notes and index among
+      them
+  - how: >-
+      Read whole: vol. 1 pp. 24, 30–34, 91–95, 102–103, 282–307, 329,
+      348–371, 422–425, 438–444, 450–465; vol. 2 pp. 17–20, 33–41,
+      47–67, 85–112, 124–125, 258, 353–358, 372–377
+  - how: >-
+      Not harvested: Budge's extracts from the Book of the Dead and
+      the Pyramid Texts that only repeat what is cited here, and the
+      comparison with the Virgin Mary (vol. 2 pp. 107–108)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (n24).
+coverage: partial
+unread: >-
+  The hits outside the pages read whole were seen in a list made by
+  script, a few lines around each name; the lists of names (vol. 1 pp.
+  79–86, 98–100, 177–262; vol. 2 pp. 175–185, 291–345) and Plutarch's text
+  (vol. 2 pp. 186–194) were not searched line by line.
+
+passages:
+  - id: n1
+    work: vol-1
+    passage: "p. 172"
+    volume: gods-of-the-egyptians-1
+    pages: [199]
+    topics: [myth]
+    story: night-voyage-of-ra
+    says: >-
+      In a picture of the Tuat, the Underworld, the goddess Nut stands
+      on the head of Osiris and holds up the disk of the sun with both
+      hands.
+    quotes:
+      - text: "On the top of his head stands the goddess Nut, who supports with both hands the disk of the sun"
+        page: 199
+    names: [Nut, Osiris]
+
+  - id: n2
+    work: vol-1
+    passage: "p. 284"
+    volume: gods-of-the-egyptians-1
+    pages: [311]
+    topics: [names, appearance]
+    says: >-
+      Nut as the female counterpart of Nu, the watery mass, was
+      regarded as the primeval mother; in later dynastic times several
+      goddesses, such as Hathor, Mut and Nit (Neith), were identified
+      with her. She is shown in human form, sometimes with the head of
+      a uraeus with a disk on it, at other times with the head of a
+      cat.
+    quotes:
+      - text: "she was regarded as the primeval mother, with whom in later dynastic times were identified several goddesses"
+        page: 311
+    names: [Nut, Nu, Hathor, Mut, Nit, Neith]
+    note: >-
+      Nut of the oldest company of gods (pp. 283–291), whom Budge
+      treats apart from the wife of Seb and later calls for all
+      practical purposes the same being (vol. 2 p. 102).
+
+  - id: n3
+    work: vol-1
+    passage: "p. 299"
+    volume: gods-of-the-egyptians-1
+    pages: [328]
+    topics: [parents, siblings, birth, myth]
+    story: creation
+    says: >-
+      At the creation Shu and Tefnut produced Seb and Nut, Osiris and
+      Isis, Set and Nephthys, and the "Blind Horus", one after the
+      other at one birth.
+    quotes:
+      - text: "the gods Shu and Tefnut produced the gods and goddesses Seb and Nut, Osiris and Isis, Set and Nephthys"
+        page: 328
+    names: [Seb, Nut, Shu, Tefnut, Osiris, Isis, Set, Nephthys, Heru-khent-an-maati]
+    note: >-
+      Budge's summary of the papyrus of Nesi-Amsu. Here Osiris, Isis,
+      Set and Nephthys are born with Nut, not of her: see vol. 2 p.
+      100.
+
+  - id: n4
+    work: vol-1
+    passage: "p. 367"
+    volume: gods-of-the-egyptians-1
+    pages: [410]
+    topics: [myth, appearance]
+    story: ra-leaves-the-earth
+    says: >-
+      Ra was weary. Nu directed the sky goddess Nut to help him and
+      told her to take Ra upon her back; so Nut took the form of a
+      cow, and Ra seated himself upon her back. From there he later
+      raised himself into the sky and made a kingdom for himself.
+    quotes:
+      - text: "thereupon Nut took the form of a cow, and Ra seated himself upon her back"
+        page: 410
+    names: [Nut, Ra, Nu]
+    note: >-
+      The text in the tomb of Seti I., retold after Brugsch.
+
+  - id: n5
+    work: vol-1
+    passage: "p. 367–369"
+    volume: gods-of-the-egyptians-1
+    pages: [410, 412]
+    topics: [myth, symbols]
+    story: ra-leaves-the-earth
+    says: >-
+      The goddess Nut quaked in all her members. Ra made supports to
+      strengthen her and ordered his son Shu to place himself beneath
+      her, to support her body and to keep her stayed upon his head.
+      In the picture thirteen stars run along the belly of the cow,
+      two boats of the Sun-god lie below, and each leg is held by two
+      gods.
+    quotes:
+      - text: "Thereupon the goddess Nut quaked in all her members"
+        page: 410
+      - text: "ordered his son Shu to place himself beneath the goddess Nut, who was trembling"
+        page: 412
+    names: [Nut, Ra, Shu]
+    note: >-
+      The text and picture in the tomb of Seti I.
+
+  - id: n6
+    work: vol-1
+    passage: "p. 435"
+    volume: gods-of-the-egyptians-1
+    pages: [500]
+    topics: [children, birth, appearance]
+    says: >-
+      Hathor was brought forth by the goddess Nut in the form of a
+      black-skinned, or blackish-red skinned, child.
+    quotes:
+      - text: "she herself was brought forth by the goddess Nut in the form"
+        page: 500
+    names: [Nut, Hathor, Khnemet-ankh]
+    note: >-
+      In vol. 2 p. 108 Budge tells the same of Isis.
+
+  - id: n7
+    work: vol-2
+    passage: "p. 100"
+    volume: gods-of-the-egyptians-2
+    pages: [160]
+    topics: [parents, siblings, consorts, children, domains]
+    says: >-
+      Nut was the daughter of Shu and Tefnut, the wife of Seb, the
+      Earth-god, and the mother of Osiris and Isis, Set and Nephthys.
+      She was the personification of the heavens and the sky, of the
+      region where the clouds formed and of every region in which the
+      sun rose and travelled.
+    quotes:
+      - text: "The goddess Nut was the daughter of Shu and Tefnut, and the wife of Seb, the Earth-god, and the mother of Osiris and Isis, and Set and Nephthys ; she was the personification of the heavens"
+        page: 160
+    names: [Nut, Shu, Tefnut, Seb, Osiris, Isis, Set, Nephthys]
+
+  - id: n8
+    work: vol-2
+    passage: "p. 100"
+    volume: gods-of-the-egyptians-2
+    pages: [160]
+    topics: [children, names]
+    says: >-
+      In the Pyramid Texts Seb is called the "Bull of Nut", and it is
+      said that Nut has brought forth her daughter Venus.
+    quotes:
+      - text: "\"Nut hath brought forth her daughter Venus,\""
+        page: 160
+    names: [Nut, Seb, Venus]
+    note: >-
+      Budge quotes the texts of Unas (line 452) and Pepi I. (line
+      242).
+
+  - id: n9
+    work: vol-2
+    passage: "p. 101–102"
+    volume: gods-of-the-egyptians-2
+    pages: [161, 162]
+    topics: [domains, variant]
+    says: >-
+      Properly Nut is the Day-sky, which rests upon the two mountains
+      of Bakhau and Manu, the Mountain of Sunrise and the Mountain of
+      Sunset. The Pyramid Texts also know a Night-sky, Naut, with a
+      male counterpart Nau; the difference was forgotten at a very
+      early period.
+    quotes:
+      - text: "the sky which rests upon the two mountains of Bakhau and Manu, that is, the Mountain of Sunrise and the Mountain of Sunset"
+        page: 161
+      - text: "the difference between the Day-sky and the Night-sky was forgotten, at least in speaking"
+        page: 162
+    names: [Nut, Naut, Nau]
+    note: >-
+      Disagrees with Budge's own general account (p. 100), where Nut
+      is the whole sky: here day and night have two goddesses.
+
+  - id: n10
+    work: vol-2
+    passage: "p. 102"
+    volume: gods-of-the-egyptians-2
+    pages: [162]
+    topics: [names, parents, consorts, variant]
+    says: >-
+      Nut the wife of Seb is for all practical purposes the same being
+      as Nut the wife of Nu, the great watery abyss. Her titles are
+      "the mighty one, the great lady, the daughter of Ra", "the lady
+      of heaven, the mistress of the gods", and "the great lady, who
+      gave birth to the gods".
+    quotes:
+      - text: "for all practical purposes the same being as Nut, the wife of Nu"
+        page: 162
+    names: [Nut, Seb, Nu, Ra]
+    note: >-
+      Disagrees with p. 100: here a title makes her the daughter of
+      Ra, not of Shu and Tefnut, and Nu is a husband beside Seb.
+
+  - id: n11
+    work: vol-2
+    passage: "p. 103"
+    volume: gods-of-the-egyptians-2
+    pages: [165]
+    topics: [worship]
+    says: >-
+      Her shrines were not very numerous: there was a Per-Nut in
+      Memphis and a Het-Nut in the Delta, and three portions of the
+      temple land in Dendera bore her name.
+    quotes:
+      - text: "goddess were not very numerous, but there was a Per- Nut,"
+        page: 165
+    names: [Nut, Per-Nut, Het-Nut]
+
+  - id: n12
+    work: vol-2
+    passage: "p. 103"
+    volume: gods-of-the-egyptians-2
+    pages: [165]
+    topics: [appearance, symbols]
+    says: >-
+      She is usually shown as a woman who bears on her head a vase of
+      water, which indicates both her name and her nature. Sometimes
+      she wears the horns and disk of Hathor and holds a papyrus
+      sceptre and the symbol of life; sometimes she stands in a
+      sycamore tree and pours water from a vase for the souls of the
+      dead.
+    quotes:
+      - text: "woman who bears upon her head a vase of water,"
+        page: 165
+      - text: "that is as a woman standing in a sycamore tree and pouring out water from a vase"
+        page: 165
+    names: [Nut, Hathor]
+
+  - id: n13
+    work: vol-2
+    passage: "p. 104"
+    volume: gods-of-the-egyptians-2
+    pages: [166]
+    topics: [appearance, symbols]
+    says: >-
+      On coffins and in many papyri she is a woman whose body is bent
+      round to form a semi-circle: she is the sky, and her legs and
+      arms are the four pillars on which the sky was supposed to rest
+      at the cardinal points.
+    quotes:
+      - text: "her legs and arms represent the four pillars on which the sky was supposed to rest and mark the position of the cardinal points"
+        page: 166
+    names: [Nut]
+
+  - id: n14
+    work: vol-2
+    passage: "p. 104"
+    volume: gods-of-the-egyptians-2
+    pages: [166]
+    topics: [myth, children, birth]
+    story: night-voyage-of-ra
+    says: >-
+      According to one myth Nut gave birth to her son the Sun-god
+      daily; passing over her body he came to her mouth, disappeared
+      into it, passed through her body and was re-born the following
+      morning. In another the sun sailed up her legs and over her back
+      in one boat until noon and in a second until sunset.
+    quotes:
+      - text: "According to one myth Nut gave birth to her son the Sun-god daily, and passing over her body he arrived at her mouth, into which he disappeared"
+        page: 166
+    names: [Nut, Ra, Atet, Matet, Sektet]
+
+  - id: n15
+    work: vol-2
+    passage: "p. 104–105"
+    volume: gods-of-the-egyptians-2
+    pages: [166, 169]
+    topics: [myth, consorts]
+    story: separation-of-sky-and-earth
+    says: >-
+      Shu lifted Nut up from the embrace of Seb, who lies on the
+      ground below. This raising up of Nut was the first act of
+      creation: it separated the earth from the waters above it and
+      set the sun between earth and sky.
+    quotes:
+      - text: "The raising up of Nut from the embrace of Seb represented, as we have before said, the first act of creation"
+        page: 169
+    names: [Nut, Seb, Shu, Ra]
+
+  - id: n16
+    work: vol-2
+    passage: "p. 106"
+    volume: gods-of-the-egyptians-2
+    pages: [170]
+    topics: [domains]
+    says: >-
+      From first to last Nut was regarded as a friend and protector of
+      the dead, who appealed to her for food, help and protection as a
+      son appeals to his mother.
+    quotes:
+      - text: "Nut was always regarded as a friend and protector of the dead, and the deceased appealed to her for food, and help, and protection just as a son appeals to his mother"
+        page: 170
+    names: [Nut, Coverer of the sky]
+    note: >-
+      Budge then quotes the texts of Teta and Pepi I.; in Teta (line
+      175) she spreads herself over the dead in her name of "Coverer
+      of the sky".
+
+  - id: n17
+    work: vol-2
+    passage: "p. 107"
+    volume: gods-of-the-egyptians-2
+    pages: [173]
+    topics: [symbols]
+    says: >-
+      The sycamore of Nut was situated at Heliopolis. At its foot the
+      Great Cat Ra slew Apep, the personification of darkness and
+      evil, and its branches became a refuge for weary souls in the
+      heat of noon, where they were refreshed with the food on which
+      the goddess herself lived.
+    quotes:
+      - text: "The sycamore of Nut was situated at Heliopolis"
+        page: 173
+      - text: "became a place of refuge for weary souls during the fiery heats of noonday in the summer time"
+        page: 173
+    names: [Nut, Ra, Apep]
+
+  - id: n18
+    work: vol-2
+    passage: "p. 108"
+    volume: gods-of-the-egyptians-2
+    pages: [174]
+    topics: [children, birth, variant]
+    says: >-
+      The priests of Dendera asserted that the home of Nut was in
+      their city and that she brought forth Isis there, a dark-skinned
+      child, on the fourth of the five added days. When she saw the
+      child she exclaimed, "Behold, I have become thy mother", and
+      this was the origin of the name Ast, or Isis.
+    quotes:
+      - text: "asserted that the home of Nut was in their city"
+        page: 174
+      - text: "behold), I have become thy mother,\" and this was the origin of the name Ast, or Isis"
+        page: 174
+    names: [Nut, Isis, Ast, Khnemet-ankhet]
+    note: >-
+      An inscription in the temple of Dendera. Disagrees on the
+      birthplace with Heliopolis as the home of Nut (p. 107) and gives
+      different birthplaces to her other children.
+
+  - id: n19
+    work: vol-2
+    passage: "p. 109"
+    volume: gods-of-the-egyptians-2
+    pages: [175]
+    topics: [children, birth]
+    says: >-
+      The children of Nut were not all born in one place nor on the
+      same day: her five children, Osiris, Horus, Set, Isis and
+      Nephthys, were born on the five days over the year, one on each.
+      The first, third and fifth of these days were unlucky.
+    quotes:
+      - text: "were born on the five epagomenal days of the year"
+        page: 175
+    names: [Nut, Osiris, Horus, Heru-ur, Set, Isis, Nephthys]
+
+  - id: n20
+    work: vol-2
+    passage: "p. 109"
+    volume: gods-of-the-egyptians-2
+    pages: [175]
+    topics: [names]
+    says: >-
+      Nut was also regarded as a form of the hippopotamus goddess
+      Apet, an identification that Budge calls very ancient, and Heqet
+      was another form of her.
+    quotes:
+      - text: "The identification of Nut with Api the hippo- potamus goddess is very ancient"
+        page: 175
+    names: [Nut, Apet, Api, Ta-ubt, Heqet, Hathor]
+
+  - id: n21
+    work: vol-2
+    passage: "p. 110"
+    volume: gods-of-the-egyptians-2
+    pages: [176]
+    topics: [domains]
+    says: >-
+      Without the favour of Nut life would be impossible for those who
+      have left this world. Her care for her son Osiris caused her to
+      be regarded as a tender and pitiful mother, and every pious
+      Egyptian prayed that she might do for him as she had done for
+      Osiris.
+    quotes:
+      - text: "to be regarded as a tender and pitiful mother, and every pious Egyptian prayed that she might do for him even as she had done for Osiris"
+        page: 176
+    names: [Nut, Osiris]
+
+  - id: n22
+    work: vol-2
+    passage: "p. 111"
+    volume: gods-of-the-egyptians-2
+    pages: [177]
+    topics: [worship, appearance]
+    says: >-
+      On the covers of coffins the Egyptians painted Nut with her
+      protecting wings stretched out over the dead and with the
+      emblems of celestial water and air in her hands. They believed
+      that the dead were safe under a picture of the goddess.
+    quotes:
+      - text: "goddess, who was represented with her protecting wings stretched out over the deceased, and with the emblems of celestial water and air in her hands"
+        page: 177
+    names: [Nut]
+
+  - id: n23
+    work: vol-2
+    passage: "p. 124"
+    volume: gods-of-the-egyptians-2
+    pages: [196]
+    topics: [myth, consorts, children]
+    story: birth-of-the-five-gods
+    says: >-
+      Plutarch's story: Osiris was the son of Rhea, the Egyptian Nut,
+      the wife of Helios, the Egyptian Ra, by Kronos, the Egyptian
+      Seb. Helios declared that she should not be delivered in any
+      month or year; Hermes, the Egyptian Thoth, won five days from
+      Selene at tables and added them to the year, and on the first of
+      them Osiris was born.
+    quotes:
+      - text: "when Helios found that his wife was with child by Seb he declared that she should not be delivered of her child in any month or in any year"
+        page: 196
+    names: [Rhea, Nut, Helios, Ra, Kronos, Seb, Hermes, Thoth, Selene, Osiris]
+    note: >-
+      Budge's summary of Plutarch; his translation of the text is on
+      pp. 186–187.
+
+  - id: n24
+    work: vol-2
+    passage: "p. 95–96"
+    volume: gods-of-the-egyptians-2
+    pages: [151, 152]
+    topics: [worship, children, myth]
+    story: creation
+    says: >-
+      The chief seat of Seb seems to have been Heliopolis. There he and his
+      female counterpart Nut produced the great Egg, out of which the Sun-god
+      sprang in the form of a phoenix.
+    quotes:
+      - text: "appears to have been at Heliopolis, where he and his female counterpart Nut produced the great Egg whereout sprang the Sun-"
+        page: 151
+      - text: "god under the form of a phoenix"
+        page: 152
+    names: ["Seb", "Nut", "Sun-god"]
+    note: >-
+      Budge's account; his footnote names Brugsch, Religion, p. 577.
+
+silent: []

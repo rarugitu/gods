@@ -1,0 +1,23 @@
+---
+// The page the quizzes start from: `/<lang>/quiz/`. The list of pages
+// (src/lib/pages.ts) decides whether it exists; the folder has the name of
+// QUIZ_SEGMENT (tools/lib/content-model.ts).
+import QuizzesPage from "../../../components/pages/QuizzesPage.astro";
+import { pagesOfKind } from "../../../lib/content.ts";
+import type { SitePage } from "../../../lib/pages.ts";
+
+export function getStaticPaths() {
+  return pagesOfKind("quizzes").map((page) => ({
+    params: { lang: page.lang },
+    props: { page },
+  }));
+}
+
+interface Props {
+  page: Extract<SitePage, { kind: "quizzes" }>;
+}
+
+const { page } = Astro.props;
+---
+
+<QuizzesPage page={page} />

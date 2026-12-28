@@ -1,0 +1,211 @@
+god: egyptian/sobek
+source: mueller
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/sobek --source mueller
+      --content text: 13 hits, all sure, all read in context
+  - how: >-
+      Read whole: printed pp. 15–60, 65–96, 112–116, 128–178, 216–228
+      and every other page with a hit; pages without a hit outside these
+      were only searched. Müller's part on Egypt only; the part on
+      Indo-China is another work
+  - how: >-
+      The endnotes (scan pp. 469–536) were searched for the name and are
+      not harvested, since they stand outside the text. Müller writes
+      Sobk
+coverage: full
+unread: ""
+
+passages:
+  - id: m15
+    passage: "p. 15"
+    volume: mythology-of-all-races-12
+    pages: [41]
+    topics: [domains]
+    says: >-
+      The crocodile Sobk lived in the water, but he did not stand for
+      water as such: he only had his home in a stretch of it.
+    quotes:
+      - text: "like the crocodile Sobk, the"
+        page: 41
+      - text: "they merely inhabited a stretch of water"
+        page: 41
+    names: [Sobk]
+    note: >-
+      Müller's words.
+
+  - id: m20
+    passage: "p. 20"
+    volume: mythology-of-all-races-12
+    pages: [46]
+    topics: [worship, other]
+    says: >-
+      Sobk was worshipped in many places, yet no myth is told of him.
+    quotes:
+      - text: "deity so widely worshipped as the crocodile Sobk, for example, does not exhibit a single mythological trait"
+        page: 46
+    names: [Sobk]
+    note: >-
+      Müller's words. But see p. 112.
+
+  - id: m112
+    passage: "p. 112"
+    volume: mythology-of-all-races-12
+    pages: [138]
+    topics: [myth, symbols]
+    story: sobek-fishes-out-the-sons-of-horus
+    says: >-
+      The four sons of Horus swim in the water, and the crocodile Sobk
+      fishes them out.
+    quotes:
+      - text: "or swim in the water, whence the crocodile Sobk fishes them out"
+        page: 138
+    names: [Sobk, Osiris]
+    note: >-
+      Müller's words. The page speaks of the four sons of Osiris or
+      Horus; the endnote gives the place.
+
+  - id: m142
+    passage: "p. 142"
+    volume: mythology-of-all-races-12
+    pages: [172]
+    topics: [parents, worship]
+    says: >-
+      Sobk, the god of the Fayum, is called the son of Neith. That is
+      why she is shown giving the breast to crocodiles.
+    quotes:
+      - text: "Sobk, was called her son (whence she is represented as giving the breast to crocodiles)"
+        page: 172
+    names: [Sobk, Neith, Fayum]
+    note: >-
+      Müller's words.
+
+  - id: m148
+    passage: "p. 148"
+    volume: mythology-of-all-races-12
+    pages: [178]
+    topics: [worship, domains]
+    says: >-
+      Sobk seems to have ruled at first over the lake and the land of
+      the Fayum, with the capital Shedet, the Greek Krokodilopolis. He
+      was also lord of places on the western edge of the Delta, and in
+      Upper Egypt he was worshipped at Ombos, Ptolemais and Her-monthis.
+    quotes:
+      - text: "have ruled over the lake"
+        page: 178
+      - text: "Shedet(i)-Krokodilopolis"
+        page: 178
+      - text: "Ptolemais, Her-monthis"
+        page: 178
+    names: [Sobk, Fayum, Shedet, Krokodilopolis, Ombos, Ptolemais, Her-monthis]
+    note: >-
+      Müller's words.
+
+  - id: m148b
+    passage: "p. 148"
+    volume: mythology-of-all-races-12
+    pages: [178]
+    topics: [names, other]
+    says: >-
+      Later, above all at Ombos, Sobk became a form of the sun-god,
+      Sobk-Re'. In other places people tried to make him one with
+      Osiris.
+    quotes:
+      - text: "form of the solar deity Sobk-Re'"
+        page: 178
+      - text: "were made to identify him with Osiris"
+        page: 178
+    names: ["Sobk-Re'", Ombos, Osiris]
+    note: >-
+      Müller's words. He guesses at the reason: crocodiles live in the
+      darkest depths of the water.
+
+  - id: m148c
+    passage: "p. 148"
+    volume: mythology-of-all-races-12
+    pages: [178]
+    topics: [consorts, worship]
+    says: >-
+      At Ombos Sobk was worshipped together with Hat-hor.
+    quotes:
+      - text: "Ombos (where he was associated with Hat-hor)"
+        page: 178
+    names: [Sobk, Hat-hor, Ombos]
+    note: >-
+      Müller's words. The page does not call her his wife.
+
+  - id: m161
+    passage: "p. 161"
+    volume: mythology-of-all-races-12
+    pages: [191]
+    topics: [worship, symbols]
+    says: >-
+      The holy crocodiles of Sobk seem to have bred in the temples.
+    quotes:
+      - text: "the crocodiles of Sobk, seem to have bred in the temples"
+        page: 191
+    names: [Sobk]
+    note: >-
+      Müller's words.
+
+  - id: m166
+    passage: "p. 166"
+    volume: mythology-of-all-races-12
+    pages: [196]
+    topics: [worship, names]
+    says: >-
+      At Arsinoe a tame crocodile of Sobk was kept, and pious visitors
+      fed it. Strabo described this and says that it was called Suchos.
+    quotes:
+      - text: "The tame crocodile of Sobk-Suchos which was honoured at Arsinoe"
+        page: 196
+      - text: "of its feeding by pious visitors"
+        page: 196
+      - text: "\"it is called Suchos,\""
+        page: 196
+    names: [Sobk, Suchos, Arsinoe]
+    note: >-
+      Müller reports Strabo; the endnote gives the place.
+
+  - id: m219
+    passage: "p. 219"
+    volume: mythology-of-all-races-12
+    pages: [253]
+    topics: [symbols]
+    says: >-
+      A commentary says that the souls of the Sobks are the crocodiles.
+    quotes:
+      - text: "the souls of the Sobks are the crocodiles"
+        page: 253
+    names: [Sobk]
+    note: >-
+      Quoted: a commentary like that of the Book of the Dead, chapter
+      17; the endnote gives the place.
+
+  - id: m223
+    passage: "p. 223"
+    volume: mythology-of-all-races-12
+    pages: [257]
+    topics: [appearance, other]
+    says: >-
+      Late pictures of a god without a name, who stands for the whole
+      world, sometimes borrow from the crocodile Sobk.
+    quotes:
+      - text: "sometimes of the crocodile Sobk"
+        page: 257
+    names: [Sobk, Horus, Min]
+    note: >-
+      Müller's words.
+
+silent:
+  - topic: festivals
+    how: >-
+      No festival is named.
+  - topic: children
+    how: >-
+      No child is named.
+  - topic: siblings
+    how: >-
+      None is named.

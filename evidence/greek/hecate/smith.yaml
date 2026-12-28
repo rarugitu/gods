@@ -1,0 +1,483 @@
+god: greek/hecate
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/hecate --source smith: 52 hits, all to read"
+  - how: "The article HECATE was read whole (smith-2, scan page 378), and Perses, Empusa, Galinthias, Brimo, Pheraea and Phosphorus; Demeter, Medeia, Iphigeneia, Alcamenes, Scylla and Circe as far as they speak of her"
+  - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (phorcus-1, scylla-1, alcamenes-2, iphigeneia-2).
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: further
+  surnames (Angelos, Chthonia), Britomartis drawn into her worship,
+  Rhea-Hecate of the Thracians, Pandora in the Orphic poems, and statues of
+  her by Myron, Naucydes, Polycleitus, Scopas and Menestratus.
+
+passages:
+  - id: hecate-1
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [parents]
+    says: >-
+      Hecate is by the most common account a daughter of Persaeus or Perses
+      and Asteria, and so is called Perseis. Homer does not mention her.
+    quotes:
+      - text: "according to the most common tradition, was a daughter of Persaeus or Perses and Asteria, whence she is called Perseis"
+        page: 378
+      - text: "Homer does not mention her."
+        page: 378
+    names: [Perses, Persaeus, Asteria, Perseis]
+    note: "Refs: Apollod. i. 2. § 4; Apollon. Rhod. iii. 478. Perses is a son of the Titan Crius and Eurybia (article Perses, smith-3, scan page 217; Hes. Theog. 377, 409, &c.)."
+
+  - id: hecate-2
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [parents, variant]
+    says: >-
+      Others make her a daughter of Zeus and Demeter, sent out by her father
+      to look for Persephone; of Zeus by Pheraea or Hera; or a daughter of
+      Leto or of Tartarus.
+    quotes:
+      - text: "of Zeus and Demeter, and state that she was sent out by her father in search of Persephone"
+        page: 378
+      - text: "either by Pheraea or by Hera"
+        page: 378
+      - text: "say that she was a daughter of Leto or Tartarus."
+        page: 378
+    names: [Zeus, Demeter, Persephone, Pheraea, Hera, Leto, Tartarus]
+    note: "Disagrees with hecate-1. Refs: Schol. ad Theocrit. ii. 12, 36; Tzetz. ad Lyc. 1175; Procl. in Plat. Cratyl. p. 112; Orph. Argon. 975."
+
+  - id: hecate-3
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [domains]
+    says: >-
+      In the oldest accounts she is a Titaness who had ruled in heaven, on
+      earth and in the sea since the time of the Titans. She gave wealth,
+      victory, wisdom, luck to sailors and hunters, and good growth to the
+      young and to the herds. She could also hold all this back from those who
+      did not deserve it.
+    quotes:
+      - text: "from the time of the Titans, ruled in heaven, on the earth, and in the sea, who bestowed on mortals wealth, victory, wisdom, good luck to sailors and hunters, and prosperity to youth and to the flocks of cattle"
+        page: 378
+      - text: "might at the same time be withheld by her, if mortals did not deserve them."
+        page: 378
+    names: [Titans]
+    note: "Smith says she \"appears to have been\" an ancient Thracian divinity. Ref: Hes. Theog. 411-452."
+
+  - id: hecate-4
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [other]
+    says: >-
+      She alone of the Titans kept her power under Zeus, and all the immortal
+      gods honoured her.
+    quotes:
+      - text: "She was the only one among the Titans who retained this power under the rule of Zeus, and she was honoured by all the immortal gods."
+        page: 378
+    names: [Titans, Zeus]
+    note: "Ref: Hes. Theog. 411-452."
+
+  - id: hecate-5
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      She helped the gods in the war with the Gigantes and killed Clytius.
+    quotes:
+      - text: "She also assisted the gods in"
+        page: 378
+      - text: "war with the Gigantes, and slew"
+        page: 378
+    names: [Gigantes, Clytius]
+    note: "The words between are damaged in the stored text, and Clytius stands there as Clvtius. Ref: Apollod. i. 6. § 2."
+
+  - id: hecate-6
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [names, other]
+    says: >-
+      Because her power reached so far she was later mixed up with other
+      goddesses: with Demeter, with Rhea (Cybele or Brimo), with Artemis as
+      huntress and guardian of the young, and as goddess of the moon with
+      Persephone.
+    quotes:
+      - text: "the queen of all nature, we find her identified with Demeter, Rhea (Cybele or Brimo)"
+        page: 378
+      - text: "as a goddess of the moon, she is regarded as the mystic Persephone."
+        page: 378
+    names: [Demeter, Rhea, Cybele, Brimo, Artemis, Persephone]
+    note: "Refs: Hom. Hymn. in Cer. 25; Paus. i. 43. § 1."
+
+  - id: hecate-7
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      In the hymn to Demeter only she, from her cave, and Helios noticed the
+      abduction of Persephone. With a torch in her hand she went with Demeter
+      to look for the girl, and when Persephone was found she stayed with her
+      as her attendant.
+    quotes:
+      - text: "the only divinity who, from her cave, observed the abduction of Persephone. With a torch in her hand, she accompanied Demeter in the search after Persephone; and when the latter was found, Hecate remained with her as her attendant and companion."
+        page: 378
+    names: [Helios, Persephone, Demeter, Hecate]
+    note: "From the Homeric hymn to Demeter."
+
+  - id: demeter-1
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter met her on the tenth day. Hecate told her that she had heard the
+      cries of Persephone but did not know who had carried her off, and both
+      hurried to Helios.
+    quotes:
+      - text: "On the tenth she met Hecate, who told her that she had heard the cries of Persephone, but did not know who had carried her off."
+        page: 978
+    names: [Hecate, Persephone, Demeter, Helios]
+    note: "From the same hymn."
+
+  - id: hecate-8
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [domains, symbols]
+    says: >-
+      So she became a goddess of the lower world. The tragic poets are the
+      first to call her that. She rules over the souls of the dead, is the
+      goddess of purifications and atonements, and Stygian dogs go with her.
+    quotes:
+      - text: "ruling over the souls of the departed; she is the goddess of purifications and expiations, and is accompanied by Stygian dogs."
+        page: 378
+    names: []
+    note: "Refs: Orph. Lith. 48; Apollon. Rhod. iii. 1211; Lycoph. 1175; Horat. Sat. i. 8. 35; Virg. Aen. vi. 257."
+
+  - id: hecate-9
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [domains]
+    says: >-
+      She was thought of as a ghostly being who sent demons and terrible
+      phantoms up from the lower world at night, taught sorcery and
+      witchcraft, and lived at crossroads, on tombs and near the blood of
+      murdered people.
+    quotes:
+      - text: "at night sent from the lower world all kinds of demons and terrible phantoms, who taught sorcery and witchcraft, who dwelt at places where two roads crossed each other, on tombs, and near the blood of murdered persons."
+        page: 378
+    names: []
+    note: "Refs: Apollon. Rhod. iii. 529, 861, iv. 829; Ov. Heroid. xii. 168, Met. xiv. 405; Virg. Aen. iv. 609."
+
+  - id: hecate-10
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [symbols]
+    says: >-
+      She herself wanders with the souls of the dead, and the whining and
+      howling of dogs announce her.
+    quotes:
+      - text: "wanders about with the souls of the dead, and her approach is announced by the whining and howling of dogs."
+        page: 378
+    names: []
+    note: "Refs as for hecate-9."
+
+  - id: empusa-1
+    passage: "Empusa"
+    volume: smith-2
+    pages: [28]
+    topics: [other]
+    says: >-
+      She sent out the ghost Empusa to frighten travellers. It could take on
+      many shapes and was thought to eat people.
+    quotes:
+      - text: "was sent out by Hecate to frighten travellers."
+        page: 28
+    names: [Hecate, Empusa]
+    note: "Refs: Aristoph. Ran. 294, Eccles. 1094."
+
+  - id: hecate-11
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [children, variant]
+    says: >-
+      By Phorcos she was the mother of Scylla.
+    quotes:
+      - text: "she became the mother of Scylla."
+        page: 378
+    names: [Scylla, Phorcos]
+    note: "The article Scylla (smith-3, scan page 774) disagrees among its sources on the parents: Phorcys or Phorbas by Hecate Crataeis, or Lamia. Ref: Apollon. Rhod. iv. 829."
+
+  - id: medeia-1
+    passage: "Medeia"
+    volume: smith-2
+    pages: [1017]
+    topics: [children, variant]
+    says: >-
+      Some made the sorceress Medeia her daughter; others say that Medeia's
+      mother was the Oceanid Idyia.
+    quotes:
+      - text: "a daughter of Aeetes by the Oceanid Idyia, or, according to others, by Hecate, the daughter of Perses"
+        page: 1017
+    names: [Aeetes, Idyia, Hecate, Perses]
+    note: "The accounts disagree on the mother. Refs: Apollod. i. 9. § 23; Hes. Theog. 961; Diod. iv. 45. The article Circe (smith-1, scan page 775) says that some called Circe too a daughter of Aeetes and Hecate."
+
+  - id: galinthias-1
+    passage: "Galinthias"
+    volume: smith-2
+    pages: [232]
+    topics: [myth]
+    story: galinthias
+    says: >-
+      Galinthias was turned into a weasel or cat because she had tricked the
+      goddesses who held back the birth of Heracles. Hecate took pity on her
+      and made her her attendant.
+    quotes:
+      - text: "took pity upon her, and made her her attendant"
+        page: 232
+    names: [Hecate, Galinthias, Heracles]
+    note: "Refs: Ov. Met. ix. 306; Anton. Lib. 29; Aelian, H. A. xii. 5."
+
+  - id: iphigeneia-1
+    passage: "Iphigeneia"
+    volume: smith-2
+    pages: [633]
+    topics: [myth, variant]
+    story: iphigenia-among-the-taurians
+    says: >-
+      By some traditions Iphigeneia did not die but was changed by Artemis
+      into Hecate.
+    quotes:
+      - text: "had not died at all, but had been changed by Artemis into Hecate"
+        page: 633
+    names: [Iphigeneia, Artemis, Hecate]
+    note: "Disagrees with the parentage in hecate-1, and with the grave of Iphigeneia at Megara. Ref: Paus. i. 43."
+
+  - id: brimo-1
+    passage: "Brimo"
+    volume: smith-1
+    pages: [522]
+    topics: [names, symbols]
+    says: >-
+      Brimo, "the angry" or "the terrifying", is a surname that she shares
+      with Persephone, Demeter and Cybele. A second explanation takes it from
+      the crackling of fire, because she was thought of with a torch.
+    quotes:
+      - text: "occurs as a surname of several divinities, such as Hecate or Persephone"
+        page: 522
+      - text: "as Hecate was conceived bearing a torch."
+        page: 522
+    names: [Brimo, Hecate, Persephone, Demeter, Cybele]
+    note: "Refs: Apollon. Rhod. iii. 861, 1211; Tzetz. ad Lycoph. 1171."
+
+  - id: pheraea-1
+    passage: "Pheraea"
+    volume: smith-3
+    pages: [269]
+    topics: [names, birth]
+    says: >-
+      She is called Pheraea as a daughter of Zeus and Pheraea, or because
+      shepherds of Pheres brought her up, or because she was worshipped at
+      Pherae.
+    quotes:
+      - text: "daughter of Zeus and Pheraea, the daughter of Aeolus, or because she had been brought up by the"
+        page: 269
+      - text: "or because she was worshipped at Pherae."
+        page: 269
+    names: [Hecate, Zeus, Pheraea, Aeolus, Pheres]
+    note: "Ref: Tzetz. ad Lyc. 1180."
+
+  - id: phosphorus-1
+    passage: "Phosphorus"
+    volume: smith-3
+    pages: [359]
+    topics: [names]
+    says: >-
+      Phosphorus, "bringer of light", is a surname that she shares with
+      Artemis and Eos.
+    quotes:
+      - text: "Phosphorus also occurs as a surname of several goddesses of light"
+        page: 359
+    names: [Phosphorus, Artemis, Eos, Hecate]
+    note: "Ref: Eurip. Helen. 569."
+
+  - id: hecate-12
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [appearance]
+    says: >-
+      She is said to look terrible, with three bodies or three heads: of a
+      horse, a dog and a lion. Works of art show her sometimes as a single
+      figure and sometimes with three heads.
+    quotes:
+      - text: "She is described as of terrible appearance, either with three bodies or three heads, the one of a horse, the second of a dog, and the third of a lion."
+        page: 378
+      - text: "represented as a single being, but sometimes also as a three-headed monster."
+        page: 378
+    names: []
+    note: "Refs: Orph. Argon. 975, &c.; Paus. ii. 28. § 8, 30. § 2."
+
+  - id: alcamenes-1
+    passage: "Alcamenes"
+    volume: smith-1
+    pages: [115]
+    topics: [appearance, worship]
+    says: >-
+      The sculptor Alcamenes made the first Hecate with three forms, on the
+      Acropolis at Athens.
+    quotes:
+      - text: "a three-formed Hecate (the first of the kind)"
+        page: 115
+    names: [Hecate, Alcamenes]
+    note: "Ref: Paus. ii. 30. § 2."
+
+  - id: hecate-13
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [worship]
+    says: >-
+      Mysteries were held for her in Samothrace and Aegina. She was worshipped
+      also at Argos, and at Athens she had a sanctuary on the Acropolis near
+      the temple of Nice.
+    quotes:
+      - text: "a mystic goddess, to whom mysteries were celebrated in Samothrace"
+        page: 378
+      - text: "a sanctuary under the name of"
+        page: 378
+      - text: "not far from the temple of Nice."
+        page: 378
+    names: [Nice]
+    note: "The Greek name of the sanctuary is damaged in the stored text. Refs: Lycoph. 77; Paus. ii. 30. § 2."
+
+  - id: hecate-14
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [worship, domains]
+    says: >-
+      Small images of her stood in great numbers at Athens in front of houses,
+      in them and at crossroads, and people seem to have asked them for
+      oracles.
+    quotes:
+      - text: "stood before or in houses, and on spots where two roads crossed each other; and it would seem that people consulted such Hecataea as oracles."
+        page: 378
+    names: [Hecataea]
+    note: "Refs: Aristoph. Vesp. 816, Lysistr. 64; Eurip. Med. 396."
+
+  - id: hecate-15
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [worship, festivals]
+    says: >-
+      At the end of every month dishes of food were put out at crossroads for
+      her and other averters of evil, and poor people ate them. Dogs, honey
+      and black female lambs were sacrificed to her.
+    quotes:
+      - text: "dishes with food were set out for her and other averters of evil at the points where two roads crossed each other; and this food was consumed by poor people."
+        page: 378
+      - text: "consisted of dogs, honey, and black female lambs."
+        page: 378
+    names: []
+    note: "Refs: Aristoph. Plut. 596; Plut. Sympos. vii. 6, Quaest. Rom. 49; Schol. ad Theocrit. ii. 12; Apollon. Rhod. iii. 1032."
+
+  - id: phorcus-1
+    passage: "Phorcus"
+    volume: smith-3
+    pages: [357]
+    topics: [children, variant]
+    says: >-
+      Phorcus is an old man ruling over the sea, "the old man of the sea" of
+      the Homeric poems. By Hecate or Cratais he is the father of Scylla.
+    quotes:
+      - text: "the old man of the sea"
+        page: 357
+      - text: "by Hecate or Cratais, he was the father of Scylla"
+        page: 357
+    names: [Phorcus, Phorcys, Hecate, Cratais, Scylla]
+    note: >-
+      The writers disagree on the mother. Refs: Schol. ad Apollon. Rhod. iv.
+      828; Eustath. ad Hom. p. 1714; Tzetz. ad Lycoph. 45.
+
+  - id: scylla-1
+    passage: "Scylla"
+    volume: smith-3
+    pages: [774]
+    topics: [children, variant]
+    says: >-
+      In Homer, Scylla, a daughter of Crataeis, is a fearful monster who
+      barks like a dog and lives in a rock between Italy and Sicily. Later
+      traditions make her a daughter of Phorcys or Phorbas by Hecate
+      Crataeis; others name still other parents.
+    quotes:
+      - text: "according to Homer, Scylla, a daughter of Crataeis, a fearful monster, barking like a dog"
+        page: 774
+      - text: "by Hecate Crataeis"
+        page: 774
+    names: [Homer, Scylla, Crataeis, Phorcys, Phorbas, Hecate Crataeis, Lamia, Triton, Poseidon, Typhon, Echidna]
+    note: >-
+      The writers disagree on both parents. Refs: Hom. Od. xii. 73; Apollon.
+      Rhod. iv. 828, with the Scholiast; Eustath. ad Hom. p. 1714; Hygin.
+      Fab. praef.
+
+  - id: alcamenes-2
+    passage: "Alcamenes"
+    volume: smith-1
+    pages: [114]
+    topics: [other]
+    says: >-
+      Alcamenes was a distinguished sculptor, a native of Athens.
+    quotes:
+      - text: "a distinguished statuary and sculptor, a native of Athens"
+        page: 114
+    names: [Alcamenes, Athens]
+    note: >-
+      The article begins on this page; alcamenes-1 is its later part. Ref:
+      Plin. H. N. xxxvi. 5. s. 4.
+
+  - id: iphigeneia-2
+    passage: "Iphigeneia"
+    volume: smith-2
+    pages: [632]
+    topics: [other]
+    says: >-
+      By the most common tradition Iphigeneia is a daughter of Agamemnon and
+      Clytaemnestra, by others of Theseus and Helena.
+    quotes:
+      - text: "a daughter of Agamemnon and Clytaemnestra"
+        page: 632
+    names: [Iphigeneia, Agamemnon, Clytaemnestra, Theseus, Helena]
+    note: >-
+      The article begins on this page; iphigeneia-1, where she becomes
+      Hecate, is its later part.
+
+silent:
+  - topic: siblings
+    how: "No article read names a brother or sister of Hecate."
+  - topic: consorts
+    how: "No article read calls anyone her husband; Phorcos is named only as the father of Scylla."

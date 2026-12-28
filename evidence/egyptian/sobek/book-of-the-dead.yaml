@@ -1,0 +1,315 @@
+god: egyptian/sobek
+source: book-of-the-dead
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/sobek --source
+      book-of-the-dead --content text: 16 hits (15 sure, 1
+      flagged), all read with at least five lines on either side,
+      or with the whole page where the sense needed it. Pages
+      without a hit were only searched, not read
+  - how: >-
+      Budge writes Sebek
+  - how: >-
+      Bare lists of names, repeated formulas and the second and
+      third place that says the same were left out. Budge's
+      introduction and his footnotes are not harvested here; his
+      descriptions of the vignettes are, each with a note
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (c153a).
+coverage: full
+unread: ""
+
+passages:
+  - id: c17
+    work: chapters
+    passage: "17 p. 100"
+    volume: book-of-the-dead-1
+    pages: [208]
+    topics: [domains, other]
+    says: >-
+      Those who do away with sins and crimes are the god Sebek and
+      his company, who dwell in the water.
+    quotes:
+      - text: "Now those who do utterly away with (93) sins and"
+        page: 208
+      - text: "are the god Sebek [and his company] who dwell"
+        page: 208
+      - text: "in the water"
+        page: 208
+    names: [Sebek, Hetep-sekhus]
+    note: >-
+      From the glosses of chapter 17. '[and his company]' is
+      Budge's addition.
+
+  - id: c71
+    work: chapters
+    passage: "71 p. 239"
+    volume: book-of-the-dead-2
+    pages: [35]
+    topics: [other]
+    says: >-
+      The god Sebek has stood up within his ground, and the
+      goddess Neith within her plantation.
+    quotes:
+      - text: "The god Sebek hath stood up within his ground"
+        page: 35
+      - text: "and the goddess Neith hath stood up within her"
+        page: 35
+    names: [Sebek, Neith]
+    note: >-
+      The dead man speaks. Nothing is said of how the two belong
+      together.
+
+  - id: c88
+    work: chapters
+    passage: "88 p. 279"
+    volume: book-of-the-dead-2
+    pages: [75]
+    topics: [symbols, variant]
+    says: >-
+      Changed into a crocodile, the dead man says that he is the
+      divine crocodile that dwells in terror and seizes its prey;
+      people bow to him in the city of Sekhem.
+    quotes:
+      - text: "the divine crocodile which dwelleth in his"
+        page: 75
+      - text: "I am the divine crocodile, and I seize [my"
+        page: 75
+      - text: "the lord to whom bowing and prostrations"
+        page: 75
+    names: []
+    note: >-
+      Budge's text does not name Sebek here. Renouf puts the name
+      in his title of the chapter and says in a note that Sebak is
+      not always named in the papyri (88 p. 157).
+
+  - id: c108v
+    work: chapters
+    passage: "108 p. 314"
+    volume: book-of-the-dead-2
+    pages: [110]
+    topics: [names, other]
+    says: >-
+      In a picture Sebek, lord of Bakhau, sits with Temu and with
+      Hathor, lady of Masheru.
+    quotes:
+      - text: "The deities Temu, Sebek, lord of Bakhau, and"
+        page: 110
+      - text: "Hathor, lady of Masheru, seated"
+        page: 110
+    names: [Temu, Sebek, Hathor, Bakhau, Masheru]
+    note: >-
+      Budge's description of the vignette in the papyrus of Nu.
+
+  - id: c108a
+    work: chapters
+    passage: "108 p. 315"
+    volume: book-of-the-dead-2
+    pages: [111]
+    topics: [names, domains, worship]
+    says: >-
+      Sebek, the lord of Bakhau, dwells to the east of the
+      mountain that holds up the sky in the eastern part of
+      heaven, and his temple is on the earth there.
+    quotes:
+      - text: "Now the Mountain of Bakhau,! whereupon this"
+        page: 111
+      - text: "Sebek, the lord of Bakhau, (4) [dwelleth] to the east"
+        page: 111
+      - text: "of the Mountain, and his temple is on the earth there"
+        page: 111
+    names: [Sebek, Bakhau]
+    note: >-
+      The '!' is the mark of a footnote: the mountain of the
+      sunrise.
+
+  - id: c108b
+    work: chapters
+    passage: "108 p. 316"
+    volume: book-of-the-dead-2
+    pages: [112]
+    topics: [domains, other]
+    says: >-
+      The divine souls of the West are Tem, Sebek, the lord of
+      Bakhau, and Hathor, the lady of the evening.
+    quotes:
+      - text: "back, and I know the divine Souls of the West, that"
+        page: 112
+      - text: "is to say, Tem, and Sebek, the lord of Bakhau"
+        page: 112
+    names: [Tem, Sebek, Hathor, Bakhau]
+    note: >-
+      The dead man speaks.
+
+  - id: c113a
+    work: chapters
+    passage: "113 p. 338"
+    volume: book-of-the-dead-2
+    pages: [134]
+    topics: [myth, domains, names]
+    story: hands-of-horus
+    says: >-
+      The mother of Horus cries out that Sebek, the lord of the
+      papyrus swamp, be brought. Sebek fishes for the hands of
+      Horus and finds them, and she makes them grow in their
+      places again.
+    quotes:
+      - text: "Sebek, the lord of the papyrus"
+        page: 134
+      - text: "shall be brought to us.’ [And Sebek] fished"
+        page: 134
+      - text: "for them and he found them, and the mother of Horus"
+        page: 134
+      - text: "made them to grow in the places to which they be-"
+        page: 134
+    names: [Ra, Isis, Sebek, Horus]
+    note: >-
+      'Them' are the hands and arms of Horus, named on p. 339.
+      '[And Sebek]' is Budge's addition.
+
+  - id: c113b
+    work: chapters
+    passage: "113 p. 339"
+    volume: book-of-the-dead-2
+    pages: [135]
+    topics: [myth, symbols]
+    story: hands-of-horus
+    says: >-
+      Sebek tells how he found the place with his fingers at the
+      edge of the water and enclosed them in his strong net. Ra
+      says that there are fish with Sebek, who has found the hands
+      and arms of Horus in the land of fish.
+    quotes:
+      - text: "passed with my fingers on the edge of the waters, and"
+        page: 135
+      - text: "T enclosed them in [my] net"
+        page: 135
+      - text: "ood Sebek, and [he] hath found the hands and arms"
+        page: 135
+      - text: "of (5) Horus for him in the land of fish"
+        page: 135
+    names: [Sebek, Ra, Horus, Remu]
+    note: >-
+      Sebek and Ra speak. '[my]' is Budge's addition; 'T' and
+      'ood' are stored readings of 'I' and 'god'.
+
+  - id: c125
+    work: chapters
+    passage: "125 p. 375"
+    volume: book-of-the-dead-2
+    pages: [171]
+    topics: [names, symbols]
+    says: >-
+      In the hall of judgment a part of the door is called 'Living
+      eye of the god Sebek, the lord of Bakhau'.
+    quotes:
+      - text: "eye of the god Sebek, the lord of Bakhau"
+        page: 171
+    names: [Sebek, Bakhau]
+    note: >-
+      The dead man must know the names of the parts of the door.
+
+  - id: c136
+    work: chapters
+    passage: "136 p. 408"
+    volume: book-of-the-dead-2
+    pages: [204]
+    topics: [other]
+    says: >-
+      In heaven with Ra, in the form of an ape, the dead man turns
+      back the paths of Nut at the staircase of the god Sebek.
+    quotes:
+      - text: "back the paths of Nut at the staircase of the god"
+        page: 204
+      - text: "Sebek"
+        page: 204
+    names: [Ra, Nut, Sebek]
+    note: >-
+      The parallel text on p. 409 has 'the god Sebaku', whom
+      Budge's index lists as another god.
+
+  - id: c153
+    work: chapters
+    passage: "153 p. 511"
+    volume: book-of-the-dead-2
+    pages: [307]
+    topics: [other]
+    says: >-
+      Escaping from the net of the underworld, the dead man asks
+      to rise up like the god Sebek.
+    quotes:
+      - text: "let me rise up like the god Sebek, and let me"
+        page: 307
+    names: [Hennu, Sebek]
+    note: >-
+      The dead man speaks.
+
+  - id: c171
+    work: chapters
+    passage: "171 p. 580"
+    volume: book-of-the-dead-3
+    pages: [68]
+    topics: [names, worship]
+    says: >-
+      The dead man's friends call on many gods, among them Sebek
+      of the two Meht and Sebek in all his manifold names in every
+      place where his ka delights.
+    quotes:
+      - text: "O Sebek of the two"
+        page: 68
+      - text: "Meht, O Sebek in all thy manifold names in thine"
+        page: 68
+      - text: "every place wherein thy Ka hath delight"
+        page: 68
+    names: [Sebek, Meht]
+    note: >-
+      A prayer for a pure garment for the dead Amen-hetep; who
+      speaks is not said. Naville has 'Sebek of Shet' (171 p.
+      347).
+
+  - id: c153a
+    work: chapters
+    passage: "153 p. 510"
+    volume: book-of-the-dead-2
+    pages: [306]
+    topics: [other]
+    says: >-
+      The chapter is for coming forth from the net. It is spoken by the Osiris
+      Nu, the overseer of the house of the overseer of the seal; he asks the
+      fishers not to take him in their net.
+    quotes:
+      - text: "The Osiris Nu, the overseer of the house of the overseer of the seal, triumphant, saith"
+        page: 306
+      - text: "take ye not me"
+        page: 306
+    names: ["Nu"]
+    note: >-
+      The dead man speaks. The address is the page's own; the book prints the
+      chapter as CLIIIa. Sebek is not named on this page.
+
+silent:
+  - topic: parents
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: siblings
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: consorts
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: children
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: birth
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: festivals
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: appearance
+    how: >-
+      No hit in the text says anything of it; all hits were read.

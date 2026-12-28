@@ -4,7 +4,7 @@
   "languages": [
     "pl"
   ],
-  "note": "Roman names throughout (Jowisz, Juno, Neptun, Minerwa or Pallas, Feb or Apollo, Dyana, Mars, Wenus, Wulkan, Merkury). The text is harder to read than the others: long s, italics in the arguments, verse numbers run into the lines. \"Pallas\" is the goddess in books 1 and 2 and a man, the son of Ewander, from book 8 on. Bachus and Pluton are named but are not among the Roman fourteen, so they are not mapped here.",
+  "note": "Roman names throughout (Jowisz, Juno, Neptun, Minerwa or Pallas, Feb or Apollo, Dyana, Mars, Wenus, Wulkan, Merkury). The text is harder to read than the others: long s, italics in the arguments, verse numbers run into the lines. \"Pallas\" is the goddess in books 1 and 2 and a man, the son of Ewander, from book 8 on. Pluton is named but has no Roman page, so he is not mapped here; Bachus stands under roman/liber.",
   "volumes": [
     {
       "id": "eneida",
@@ -562,6 +562,318 @@
         "confirmed": 11,
         "note": "All eleven hits were read. No argument names him."
       }
+    },
+    "roman/faunus": {
+      "forms": [
+        {
+          "stem": "Faun",
+          "endings": [
+            "a",
+            "us",
+            "ie"
+          ]
+        }
+      ],
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 237,
+          "how": "The argument of book 7 (p. 234) names king Latyn; his forebears stand on the first pages of the book."
+        },
+        {
+          "volume": "eneida",
+          "page": 437,
+          "how": "The last fight of book 12: the tree of the god and the prayer of Turnus."
+        }
+      ],
+      "note": "\"Fauny\" (book 8) is the class of wood spirits and is not recorded."
+    },
+    "roman/lares-and-penates": {
+      "forms": [
+        {
+          "form": "Penaty"
+        },
+        {
+          "form": "bogi domowe",
+          "kind": "epithet",
+          "note": "\"House gods\": book 2."
+        },
+        {
+          "form": "domowe bogi",
+          "kind": "epithet",
+          "note": "\"House gods\": books 2 and 9."
+        },
+        {
+          "form": "bogi domowemi",
+          "kind": "epithet",
+          "note": "\"With the house gods\": book 3."
+        },
+        {
+          "form": "oyczystym bogom",
+          "kind": "epithet",
+          "note": "\"The gods of the fathers\": book 1."
+        },
+        {
+          "form": "bogów oyczystych",
+          "kind": "epithet",
+          "note": "\"The gods of the fathers\": book 2."
+        },
+        {
+          "form": "Bogi oyczyste",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"Gods of the fathers\": book 9, the prayer of Askaniusz's men."
+        }
+      ],
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 79,
+          "how": "The dream of Eneasz in book 2: Hektor gives him the holy things of Troy."
+        },
+        {
+          "volume": "eneida",
+          "page": 96,
+          "how": "The flight from Troy, end of book 2: Anchizes carries the images."
+        }
+      ],
+      "note": "The Lares are not named: \"Lar\" (p. 234) and \"Lary\" (p. 395) are recognition errors, \"Larys\" is a warrior. In book 7 (p. 239) they are \"bogi, Troi nieodstępne\"."
+    },
+    "roman/cybele": {
+      "forms": [
+        {
+          "stem": "Cybel",
+          "endings": [
+            "e",
+            "i"
+          ]
+        },
+        {
+          "form": "Berecyntya",
+          "kind": "epithet",
+          "note": "\"The Berecynthian\": book 6."
+        },
+        {
+          "form": "Matko bogów",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"Mother of the gods\": the prayer of Eneasz, book 10."
+        },
+        {
+          "form": "bogów macierza",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"Mother of the gods\": book 9."
+        },
+        {
+          "form": "Frygiyską Macierzę",
+          "kind": "epithet",
+          "note": "\"The Phrygian Mother\": book 7."
+        },
+        {
+          "form": "Ideyskiey matki",
+          "kind": "epithet",
+          "note": "\"The Idaean mother\": book 9."
+        },
+        {
+          "form": "Matka litosna",
+          "kind": "epithet",
+          "case": "initial",
+          "note": "\"The pitying Mother\": the nymph tells Eneasz of the ships, book 10."
+        }
+      ],
+      "ocr": {
+        "Gybele": "Cybele"
+      },
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 303,
+          "how": "The famous change of the ships into nymphs, book 9."
+        },
+        {
+          "volume": "eneida",
+          "page": 342,
+          "how": "The nymphs meet Eneasz on the sea, book 10; his prayer."
+        }
+      ]
+    },
+    "roman/anna-perenna": {
+      "forms": [
+        {
+          "stem": "Ann",
+          "endings": [
+            "a",
+            "o"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Dido's sister in book 4, a mortal woman. The poem never calls her Perenna and never makes her a goddess: whether a page of Anna Perenna may use her is said by other sources."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 7,
+        "note": "All hits were read in context, not a draw. Each is Dido's sister."
+      }
+    },
+    "roman/flora": {
+      "absent": true,
+      "searched": [
+        "Flor",
+        "Chlor"
+      ],
+      "otherWords": [
+        {
+          "word": "Chloreus",
+          "note": "A priest of Cybele (book 11)."
+        },
+        {
+          "word": "Chlorusa",
+          "note": "A warrior (book 12)."
+        }
+      ],
+      "note": "Not named."
+    },
+    "roman/quirinus": {
+      "forms": [
+        {
+          "form": "Kwirynus",
+          "note": "Book 1: \"Kwirynus z bratem\"."
+        },
+        {
+          "form": "Kwirynowi",
+          "note": "Book 6: the third spoils."
+        },
+        {
+          "stem": "Kwirynaln",
+          "endings": [
+            "ą",
+            "ey"
+          ],
+          "kind": "epithet",
+          "note": "The adjective: the staff and the robe (book 7)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 4,
+        "note": "All hits were read in context, not a draw."
+      },
+      "note": "Romulus under his own name (\"Romul\") is the founder of the city and is not recorded."
+    },
+    "roman/carmentis": {
+      "forms": [
+        {
+          "form": "Karmenty"
+        },
+        {
+          "form": "Karmentską",
+          "note": "The adjective: the gate (book 8)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 282,
+          "how": "The argument of book 8 (p. 268): Eneasz goes to king Ewander, who then shows him the place of Rome."
+        }
+      ]
+    },
+    "roman/liber": {
+      "forms": [
+        {
+          "stem": "Bachus",
+          "endings": [
+            "",
+            "a",
+            "ie"
+          ],
+          "note": "The god; some hits are only wine."
+        },
+        {
+          "stem": "Bach",
+          "endings": [
+            "u",
+            "a"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god or only wine."
+        },
+        {
+          "stem": "Jach",
+          "endings": [
+            "a",
+            "em"
+          ],
+          "kind": "epithet",
+          "note": "\"Iacchus\": the frenzy of Amata, book 7."
+        }
+      ],
+      "known": [
+        {
+          "volume": "eneida",
+          "page": 250,
+          "how": "The argument of book 7 (p. 234): the Fury drives Amata, who then feigns the rites of Bachus."
+        }
+      ],
+      "note": "The name Liber is not used."
+    },
+    "roman/fortuna": {
+      "forms": [
+        {
+          "form": "fortuna",
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "initial",
+          "note": "Luck, chance, one's lot; nearly a person in book 8 (\"Wszystkowładna fortuna\"). With a capital once, at the beginning of a verse."
+        },
+        {
+          "stem": "fortun",
+          "endings": [
+            "y",
+            "ie",
+            "o"
+          ],
+          "flags": [
+            "ambiguous"
+          ],
+          "case": "initial",
+          "note": "The same; called upon once by Ewander (book 8)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 16,
+        "confirmed": 16,
+        "note": "All hits were read in context, not a draw. None speaks of a worshipped goddess."
+      },
+      "note": "No temple, feast or image of hers is mentioned."
+    },
+    "roman/aesculapius": {
+      "forms": [
+        {
+          "form": "co nowym ludzi obdarzał żywotem",
+          "kind": "epithet",
+          "flags": [
+            "unsure"
+          ],
+          "note": "Book 7, the healer of Hipolit struck down by Jowisz: \"Tego, co nowym ludzi obdarzał żywotem, / Wtrącił w Stygiyską otchłań\". The translation does not name him."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 1,
+        "confirmed": 1,
+        "note": "All hits were read in context, not a draw."
+      },
+      "note": "The name Eskulap does not occur, nor Epidaurus."
     }
   },
   "probes": [
@@ -589,6 +901,11 @@
       "volume": "eneida",
       "page": 333,
       "result": "Read in full (the council, book 10). Missed at first: \"Oycicc bogów\" (a recognition error), added to the variants. \"Jowifz\" is found by the tolerant search."
+    },
+    {
+      "volume": "eneida",
+      "page": 303,
+      "result": "Read in full for the Roman pages of phase 3 (the ships in book 9). \"Cybele\" found. Not searched: \"tak rozkazuie matka\" (Cybele again), and \"Parek\" (the Fates have no Roman page)."
     }
   ]
 }

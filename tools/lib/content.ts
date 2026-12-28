@@ -25,6 +25,7 @@ import {
   checkImage,
   checkPeople,
   checkPlainPage,
+  checkQuiz,
   checkSourcesPage,
   checkTexts,
 } from "./content-checks.ts";
@@ -38,10 +39,13 @@ import {
   IMAGES_DIR,
   OWN_ADDRESSES,
   PAGES_DIR,
+  QUIZZES_DIR,
   YAML_EXTENSION,
+  docByKey,
 } from "./content-model.ts";
 import type { ContentModel, LoadOptions, SourceInfo } from "./content-model.ts";
 import { PEOPLE_ID, PEOPLE_KEY, PeopleFileSchema } from "./content-people.ts";
+import { QuizFileSchema, findQuizStatements } from "./content-quiz.ts";
 import {
   GlossaryEntrySchema,
   GodPageSchema,
@@ -51,11 +55,12 @@ import {
   PlainPageSchema,
 } from "./content-schema.ts";
 import type {
-  ContentDoc,
+  ContentFile,
   LoadedGlossaryEntry,
   LoadedGodPage,
   LoadedImage,
   LoadedPlainPage,
+  LoadedQuiz,
 } from "./content-schema.ts";
 import {
   adder,
@@ -74,6 +79,7 @@ export * from "./content-fingerprint.ts";
 export * from "./content-inline.ts";
 export * from "./content-model.ts";
 export * from "./content-people.ts";
+export * from "./content-quiz.ts";
 export * from "./content-schema.ts";
 export * from "./content-walk.ts";
 export { formatProblem } from "./content-yaml.ts";
@@ -203,6 +209,7 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     glossary: new Map(),
     images: new Map(),
     plainPages: new Map(),
+    quizzes: new Map(),
     docLanguages: new Map(),
     pending: [],
     unreadable: [],
@@ -265,7 +272,14 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
   };
 
   for (const entry of entriesOf(join(root, contentDir))) {
-    const expected = [DATA_DIR, GODS_DIR, GLOSSARY_DIR, IMAGES_DIR, PAGES_DIR];
+    const expected = [
+      DATA_DIR,
+      GODS_DIR,
+      GLOSSARY_DIR,
+      IMAGES_DIR,
+      PAGES_DIR,
+      QUIZZES_DIR,
+    ];
     if (
       entry.directory
         ? !expected.includes(entry.name)
@@ -443,8 +457,39 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
     }
   }
 
+  // The quizzes come last: their questions rest on statements of the files
+  // above, which are put next to them here.
+  const quizzes: Pending<LoadedQuiz>[] = [];
+  for (const { nameId, file } of yamlFilesOf(
+    root,
+    `${contentDir}/${QUIZZES_DIR}`,
+    problems,
+    false,
+  )) {
+    const source = readYaml(root, file, problems, given.texts?.get(file));
+    const parsed = checkShape(QuizFileSchema, source, adder(source, problems));
+    if (parsed === undefined) {
+      model.unreadable.push(`quiz:${nameId}`);
+      continue;
+    }
+    const doc: LoadedQuiz = {
+      ...parsed,
+      fileType: "quiz",
+      defaultLanguage: model.defaultLanguage,
+      key: `quiz:${nameId}`,
+      sourceFile: file,
+      statements: findQuizStatements(
+        parsed,
+        (key) => docByKey(model, key),
+        model.relations,
+      ),
+    };
+    quizzes.push({ doc, source, nameId, folder: "" });
+    model.quizzes.set(nameId, doc);
+  }
+
   // 2. Check every file against the data files and the other files.
-  const run = <T extends ContentDoc>(
+  const run = <T extends ContentFile>(
     pending: Pending<T>,
     homePantheon: string | null,
     citationsNeeded: boolean,
@@ -503,6 +548,13 @@ export function loadContent(options: string | LoadOptions = {}): ContentModel {
         checkPeople(context, people);
       },
     );
+  }
+
+  for (const pending of quizzes) {
+    // A reference in an explanation names its pantheon, as in the glossary.
+    run(pending, null, true, (context) => {
+      checkQuiz(context, pending.doc);
+    });
   }
 
   if (sourcesPageSource !== null && model.sourcesPage !== null) {

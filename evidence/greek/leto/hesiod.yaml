@@ -1,0 +1,161 @@
+god: greek/leto
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/leto --source hesiod --content text: 4
+      hits, all sure, all read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-126, th-775).
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "404–408"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [parents, appearance]
+    says: >-
+      Phoebe came to the embrace of Coeus and brought forth dark-gowned Leto,
+      always mild, kind to men and to the gods, mild from the beginning,
+      gentlest in all Olympus.
+    quotes:
+      - text: "Phoebe came to the desired embrace of Coeus"
+        page: 165
+      - text: "dark-gowned Leto, always mild, kind to men and to the deathless gods, mild from the beginning, gentlest in all Olympus"
+        page: 165
+    names: ["dark-gowned Leto", "Phoebe", "Coeus"]
+
+  - id: th2
+    work: theogony
+    passage: "409–411"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [siblings]
+    says: >-
+      Phoebe also bore Asteria of happy name, whom Perses led to his house as
+      his wife.
+    quotes:
+      - text: "Also she bare Asteria of happy name, whom Perses once led to his great house to be called his dear wife"
+        page: 165
+    names: ["Asteria", "Perses"]
+    note: >-
+      "She" is Phoebe (404).
+
+  - id: th3
+    work: theogony
+    passage: "918–920"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children]
+    says: >-
+      Leto was joined in love with Zeus and bore Apollo and Artemis, children
+      lovely above all the sons of Heaven.
+    quotes:
+      - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis delighting in arrows, children lovely above all the sons of Heaven"
+        page: 201
+    names: ["Leto", "Zeus", "Apollo", "Artemis"]
+
+  - id: wd1
+    work: works-and-days
+    passage: "770–771"
+    volume: hesiod-hymns
+    pages: [115]
+    topics: [children, festivals]
+    says: >-
+      The first, fourth and seventh days of the month are holy; on the seventh
+      Leto bore Apollo with the blade of gold.
+    quotes:
+      - text: "on which Leto bare Apollo with the"
+        page: 115
+      - text: "blade of gold"
+        page: 115
+    names: ["Leto", "Apollo"]
+    note: >-
+      The seventh is Apollo's day; the lines give no feast of Leto.
+
+  - id: th-126
+    work: theogony
+    passage: "126–138"
+    volume: hesiod-hymns
+    pages: [143, 145]
+    topics: [other]
+    says: >-
+      Earth bears Heaven, equal to herself. By Heaven she bears the elder
+      gods, Coeus and gold-crowned Phoebe among them, and after them Cronos.
+    quotes:
+      - text: "bare starry Heaven, equal to herself"
+        page: 143
+      - text: "Heaven and bare deep-swirling Oceanus"
+        page: 145
+      - text: "Coeus"
+        page: 145
+      - text: "gold-crowned Phoebe"
+        page: 145
+    names: [Heaven, Oceanus, Coeus, Phoebe, Cronos]
+    note: >-
+      Leto is not named. Coeus and Phoebe are her parents in 404–406. "She"
+      is Earth (126, stored as "Eartb").
+
+  - id: th-775
+    work: theogony
+    passage: "775–789"
+    volume: hesiod-hymns
+    pages: [191, 193]
+    topics: [other]
+    says: >-
+      In the lower world lives Styx, the eldest daughter of Ocean, whom the
+      gods loathe. When one of the gods lies, Zeus has the great oath of the
+      gods brought in a golden jug: cold water that runs down from a high
+      rock. Under the earth a branch of Oceanus flows out of the holy
+      stream, and a tenth part of his water is hers.
+    quotes:
+      - text: "terrible Styx, eldest daughter of back- flowing"
+        page: 191
+      - text: "the great oath of the gods"
+        page: 191
+      - text: "Far under the wide-pathed earth a branch of Oceanus flows through the dark night out of the holy stream, and a tenth part of his water is allotted to her."
+        page: 193
+    names: [Styx, Ocean, Oceanus, Thaumas, Iris, Zeus, Olympus]
+    note: >-
+      Leto is not named. The lines explain the oath by Styx that she swears
+      in Homeric Hymn 3.83–88.
+
+silent:
+  - topic: names
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: domains
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Nothing on her own birth beyond her parents. That of her children is
+      under children.
+  - topic: myth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.

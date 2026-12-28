@@ -1,0 +1,288 @@
+god: greek/prometheus
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      hesiod-hymns: Evelyn-White’s introduction, the pages named in the leads
+      of the other Harvesters, and in his index of names (scan pages 655–683)
+      the entries for the figure and for those around it.
+  - how: >-
+      apollodorus-1 and apollodorus-2: Frazer’s notes and appendices on the
+      pages named in the leads; all his notes were also searched for Hecate,
+      the Furies, the Fates, Pan, Latona, Persephone, the Muses, Prometheus,
+      Dawn, the Titans, Rhea and Themis, but not for the Sun, Earth, Cronus
+      and Thetis.
+  - how: >-
+      metamorphoses-2: Miller’s index of names (scan pages 443–510), the
+      entries for the figure and for those around it.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hesiod-hymns-621).
+coverage: partial
+unread: >-
+  Frazer’s notes apart from the pages cited and the hits of the name search,
+  and the rest of the introductions and indexes. The notes in the Polish
+  editions. The footnotes under the text in hesiod-hymns, the Iliad, the
+  Odyssey and the Metamorphoses were read where the leads name them, but they
+  have no address in edition-notes and are not recorded; where an index says
+  the same, the index is cited. The notes of Hyginus settle only
+  readings and are left out.
+
+passages:
+  - id: ew-xxii
+    work: hesiod-hymns
+    passage: "p. xxii"
+    volume: hesiod-hymns
+    pages: [30]
+    topics: [consorts, children, variant]
+    says: >-
+      In the Catalogues ascribed to Hesiod, Deucalion and Pyrrha sprang from
+      Prometheus and Pronoia; they alone survived the deluge, and Hellen was
+      their son.
+    quotes:
+      - text: "and Pronoia sprang Deucalion and Pyrrha, the only survivors of the deluge"
+        page: 30
+    names: [Prometheus, Pronoia, Deucalion, Pyrrha, Hellen]
+    note: >-
+      Evelyn-White’s introduction, an analysis of the lost Catalogues; the
+      fragment itself (printed p. 155) has no address. His index has “Pronoea,
+      w. of Prometheus”. Names the mother whom apollodorus#a5 leaves out. That
+      Pyrrha too is their child disagrees with the same passage, where
+      Epimetheus and Pandora are her parents.
+
+  - id: fr1-24
+    work: apollodorus-1
+    passage: "p. 24"
+    volume: apollodorus-1
+    pages: [88]
+    topics: [myth, variant]
+    story: birth-of-athena
+    says: >-
+      By the usual account Hephaestus split the head of Zeus with an axe and
+      so delivered Athena. In Euripides it is Prometheus who does it; others
+      name Palamaon or Hermes.
+    quotes:
+      - text: "it was Hephaestus who cleft the head of Zeus with an axe"
+        page: 88
+      - text: "the delivery was effected by Prometheus"
+        page: 88
+    names: [Hephaestus, Zeus, Athena, Prometheus, Palamaon, Hermes]
+    note: >-
+      Frazer’s note to Library 1.3.6 (apollodorus#a2). Euripides (Ion) is not
+      on the list.
+
+  - id: fr1-51
+    work: apollodorus-1
+    passage: "p. 51"
+    volume: apollodorus-1
+    pages: [115]
+    topics: [domains, variant]
+    says: >-
+      In the earliest versions of the legend, in Hesiod and Aeschylus,
+      Prometheus is only the benefactor of mankind, not its creator.
+    quotes:
+      - text: "Prometheus appears only as the benefactor, not the creator, of mankind"
+        page: 115
+    names: [Prometheus]
+    note: >-
+      Frazer’s note to Library 1.7.1. Sets apollodorus#a3, metamorphoses#b1-76
+      and hyginus#f142a, where he shapes men, against hesiod.yaml. Aeschylus
+      is not on the list.
+
+  - id: fr1-52
+    work: apollodorus-1
+    passage: "p. 52"
+    volume: apollodorus-1
+    pages: [116]
+    topics: [symbols]
+    says: >-
+      The plant in which Prometheus is said to have carried the stolen fire is
+      commonly identified with the giant fennel. Its stalk is filled with a
+      white pith that burns slowly like a wick and leaves the rind unharmed.
+    quotes:
+      - text: "the stolen fire is commonly identified with the giant fennel"
+        page: 116
+      - text: "the fire keeps alight perfectly in the stalk"
+        page: 116
+    names: [Prometheus]
+    note: >-
+      Frazer’s note to Library 1.7.1. The description of the plant is that of
+      the traveller Tournefort, whom Frazer quotes. Explains the stalk of
+      fennel in apollodorus#a3 and hesiod#th6 (558–569).
+
+  - id: fr1-53
+    work: apollodorus-1
+    passage: "p. 53"
+    volume: apollodorus-1
+    pages: [117]
+    topics: [myth, variant]
+    story: prometheus
+    says: >-
+      Diodorus explains the theft of fire by saying that Prometheus invented
+      the fire-sticks, which kindle fire when they are rubbed together. Greek
+      tradition gave that invention to Hermes.
+    quotes:
+      - text: "Prometheus was the inventor of the fire-sticks"
+        page: 117
+      - text: "Greek tradition attributed the invention of fire-sticks to Hermes"
+        page: 117
+    names: [Prometheus, Hermes]
+    note: >-
+      Frazer’s note to Library 1.7.1. He retells Diodorus 5.67.2, which is
+      outside the listed volume, and points to the Hymn to Hermes 108.
+      Disagrees with the story of the theft in hesiod.yaml and
+      apollodorus.yaml.
+
+  - id: fr1-228
+    work: apollodorus-1
+    passage: "p. 228"
+    volume: apollodorus-1
+    pages: [294]
+    topics: [myth, variant]
+    story: prometheus
+    says: >-
+      Aeschylus is said to have made the suffering of Prometheus on the
+      Caucasus last thirty thousand years. Hyginus reports this in one place,
+      and elsewhere makes it thirty years.
+    quotes:
+      - text: "by Aeschylus to be thirty thousand years"
+        page: 294
+      - text: "elsewhere reduces the term of suffering to thirty years"
+        page: 294
+    names: [Prometheus]
+    note: >-
+      Frazer’s note to Library 2.5.11. The long term is from Hyginus, Astron.
+      2.15, not on the list; the short one is hyginus#f54b and #f144c.
+
+  - id: fr1-229
+    work: apollodorus-1
+    passage: "p. 229"
+    volume: apollodorus-1
+    pages: [295]
+    topics: [symbols, myth]
+    story: prometheus
+    says: >-
+      Garlands on the head and rings on the finger were thought to recall the
+      shackles of Prometheus. Zeus had sworn never to release him; so when he
+      was freed he had to wear a ring made of his iron fetters and of the rock
+      he had been chained to, and men have worn rings ever since.
+    quotes:
+      - text: "was a memorial of the shackles once worn for their sake by their great benefactor Prometheus"
+        page: 295
+      - text: "a ring made out of his iron fetters and of the rock to which he had been chained"
+        page: 295
+    names: [Prometheus, Zeus]
+    note: >-
+      Frazer’s note to Library 2.5.11. He retells Hyginus (Astronom. 2.15),
+      Servius, Pliny and Isidore, who are not on the list. Of use for the bond
+      of olive in apollodorus#a9.
+
+  - id: fr1-229b
+    work: apollodorus-1
+    passage: "p. 229"
+    volume: apollodorus-1
+    pages: [295]
+    topics: [worship]
+    says: >-
+      Prometheus appears not to have been worshipped by the Greeks. Lucian
+      says that temples of Prometheus were nowhere to be seen.
+    quotes:
+      - text: "he appears not to have been worshipped by the Greeks"
+        page: 295
+      - text: "nowhere were temples of Prometheus to be seen"
+        page: 295
+    names: [Prometheus]
+    note: >-
+      Frazer’s note to Library 2.5.11, his own judgement, resting on Lucian
+      (Prometheus 14), who is not on the list.
+
+  - id: fr2-67
+    work: apollodorus-2
+    passage: "p. 67"
+    volume: apollodorus-2
+    pages: [79]
+    topics: [myth]
+    story: zeus-and-thetis
+    says: >-
+      According to Hyginus, Zeus released Prometheus from his fetters in
+      thanks for the warning not to wed Thetis.
+    quotes:
+      - text: "Zeus released Prometheus from his fetters in gratitude for the warning which the sage had given him not to wed Thetis"
+        page: 79
+    names: [Zeus, Prometheus, Thetis]
+    note: >-
+      Frazer’s note to Library 3.13.5 (apollodorus#a11), after Hyginus, Fab.
+      54 (hyginus#f54a and #f54b) and Astronom. 2.15.
+
+  - id: fr2-327
+    work: apollodorus-2
+    passage: "p. 327"
+    volume: apollodorus-2
+    pages: [339]
+    topics: [myth, variant]
+    story: prometheus
+    says: >-
+      In Plato, Prometheus could not enter the citadel of Zeus; he stole the
+      fire of Hephaestus and the skill of Athena from the workshop where the
+      two laboured together, and gave both to men.
+    quotes:
+      - text: "it was from the workshop of Athena and Hephaestus that Prometheus abstracted the fire"
+        page: 339
+    names: [Prometheus, Athena, Hephaestus, Zeus]
+    note: >-
+      Frazer’s appendix “Myths of the Origin of Fire”. He retells Plato
+      (Protagoras), who is not on the list. Disagrees with hesiod#th6, where
+      the fire is stolen from Zeus.
+
+  - id: mi-461
+    work: metamorphoses-2
+    passage: "p. 461"
+    volume: metamorphoses-2
+    pages: [471]
+    topics: [parents, siblings]
+    says: >-
+      Iapetus, a Titan, is the father of Atlas, Prometheus and Epimetheus.
+    quotes:
+      - text: "Iapetus, a Titan, father of Atlas, Prometheus, and Epimetheus"
+        page: 471
+    names: [Iapetus, Atlas, Prometheus, Epimetheus]
+    note: >-
+      From Miller’s index of names; the words are his. Settles
+      metamorphoses#b4-632, where the poem does not say that Atlas and
+      Prometheus are brothers, and bears out the “brother” of hyginus#f142b.
+
+  - id: mi-487
+    work: metamorphoses-2
+    passage: "p. 487"
+    volume: metamorphoses-2
+    pages: [497]
+    topics: [parents, children]
+    says: >-
+      Prometheus is the son of Iapetus, shown as making man out of clay, and
+      the father of Deucalion.
+    quotes:
+      - text: "Prometheus, the son of Iapetus, represented as making man out of clay"
+        page: 497
+    names: [Prometheus, Iapetus, Deucalion]
+    note: >-
+      From Miller’s index of names; the words are his. Settles
+      metamorphoses#b1-76 and #b1-84 (1.76–88), where the maker of man is only
+      “the son of Iapetus”.
+
+  - id: hesiod-hymns-621
+    work: hesiod-hymns
+    passage: "p. 621"
+    volume: hesiod-hymns
+    pages: [677]
+    topics: [consorts]
+    says: >-
+      Pronoea is the wife of Prometheus.
+    quotes:
+      - text: "Pronoea, w. of Prometheus"
+        page: 677
+    names: [Pronoea, Prometheus]
+    note: >-
+      From Evelyn-White's index of names; the words are his. "w." stands for
+      wife.

@@ -1,0 +1,214 @@
+god: norse/aegir-and-ran
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/aegir-and-ran --source juengere-edda --content text: 91 hits (70 sure, 21 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "The nine daughters are listed twice, in Die Dichtersprache 25 (scan page 178) and 60 (scan page 260); the first list is in German apart from Hefring, the second adds some of the Norse names"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: sk1
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [124]
+    topics: [myth, names, domains]
+    story: aegirs-journey-to-asgard
+    says: >-
+      Ägir, also called Hler, lived on the island now called Hlesey
+      and was very skilled in magic. He travelled to Asgard.
+    quotes:
+      - text: "auh Hler hieß. Er wohnte auf der Inſel, die jegt Hlesey"
+        page: 124
+      - text: "heißt, und war fehr zauberfundig. Er ging auf die Reifenach Asgard."
+        page: 124
+    names: [Ägir, Hler, Hlesey]
+    note: "Confirms prose-edda brage 1. The words between the two quotes, which place the island in the Kattegat, stand in brackets."
+
+  - id: sk25a
+    work: skaldskaparmal
+    passage: "25"
+    volume: juengere-edda
+    pages: [178]
+    topics: [consorts, children, names, domains]
+    says: >-
+      The sea is paraphrased as husband of Ran and father of Ägir's
+      daughters, whose names are Himmelsberührerin, Taube, Blutighaar,
+      Hefring, Woge, Welle, Brecher, Dünung and Brandung. It is also
+      called the land of Ran and of Ägir's daughters.
+    quotes:
+      - text: "Mann der Ran, Dater der Agirstöchter — deren Kamen diefe find: Himmelsberuͤh⸗ rerin, Taube, Blutighaar, Hefring, Woge, Welle, Brecher, Dünung, Brandung"
+        page: 178
+      - text: "ferner heißt das Meer: Land der Ran, der Agirstoͤchter"
+        page: 178
+    names: [Ran, Ägir, Himmelsberührerin, Taube, Blutighaar, Hefring, Woge, Welle, Brecher, Dünung, Brandung]
+    note: "Adds to prose-edda, which has the number nine but no names: Anderson does not translate this chapter. In English the names mean she who touches the sky, dove, bloody-hair, (Hefring, untranslated), billow, wave, breaker, swell and surf."
+
+  - id: sk25b
+    work: skaldskaparmal
+    passage: "25"
+    volume: juengere-edda
+    pages: [179]
+    topics: [names, domains]
+    says: >-
+      From a stanza by Ref, in which the cold seeress of Gymir sinks
+      the ship into Ägir's jaw, the author concludes that Ägir and
+      Gymir are the same person.
+    quotes:
+      - text: "Oft in Agirs Kiefer! Einwuͤhlt Gymirs Pühle Wolwa?"
+        page: 179
+      - text: "daß Ugir und Gymir diefelbe Perſon find."
+        page: 179
+    names: [Ägir, Gymir]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. Gymir is also the name of Gerd's father (gylfaginning 37); the text does not connect the two. Niedner's stanza (126)."
+
+  - id: sk25c
+    work: skaldskaparmal
+    passage: "25"
+    volume: juengere-edda
+    pages: [179]
+    topics: [domains]
+    says: >-
+      Stanzas on the sea: Ägir's daughters tear and sweep in the wind
+      (Swein), and the ship tears its bow out of Ran's roaring mouth
+      (Ref).
+    quotes:
+      - text: "Seg’nde Töchter Agirs.?"
+        page: 179
+      - text: "Aus Ran’s,'raufch’nder, Munde"
+        page: 179
+    names: [Ägir, Ran]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. Niedner's stanzas (125 and 127)."
+
+  - id: sk27
+    work: skaldskaparmal
+    passage: "27"
+    volume: juengere-edda
+    pages: [182]
+    topics: [siblings, parents]
+    says: >-
+      The wind is paraphrased as the son of Fornjot and the brother of
+      Ägir or of fire.
+    quotes:
+      - text: "Sornjots Sohn, Bruder Agirs oder des Seuers"
+        page: 182
+    names: [Fornjot, Ägir]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. That Ägir too is Fornjot's son is not said; it only follows from the brotherhood."
+
+  - id: sk28
+    work: skaldskaparmal
+    passage: "28"
+    volume: juengere-edda
+    pages: [182]
+    topics: [siblings]
+    says: >-
+      Fire is paraphrased as the brother of the wind and of Ägir.
+    quotes:
+      - text: "Man nennt es des Windes und des Agir Bruder"
+        page: 182
+    names: [Ägir]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk33
+    work: skaldskaparmal
+    passage: "33"
+    volume: juengere-edda
+    pages: [185]
+    topics: [consorts, children, symbols]
+    says: >-
+      Ran is Ägir's wife and they have nine daughters. At Ägir's feast
+      the Aesir notice that Ran has a net with which she fishes up all
+      who drown in the sea.
+    quotes:
+      - text: "Ran beißt Agirs Srau, und fie haben neun Töchter"
+        page: 185
+      - text: "Da wurden die Afen gewahr, daß Ran ein Netz befaß, wo: mit fie alle fifchte, die im Meere ertranfen."
+        page: 185
+    names: [Ran, Ägir]
+    note: "Confirms prose-edda poetical-diction p. 188."
+
+  - id: sk60a
+    work: skaldskaparmal
+    passage: "60"
+    volume: juengere-edda
+    pages: [257]
+    topics: [names, domains]
+    says: >-
+      Ägir, Gymir and Hler are simple names for the sea. Arnor uses
+      'Ägir' so in a stanza.
+    quotes:
+      - text: "See, Ügir, Bymir, ler, Zaff, Seegang"
+        page: 257
+      - text: "Unentwegt er Agir Obfiegt’, machtvoll tob’ndem.!"
+        page: 257
+    names: [Ägir, Gymir, Hler]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. 'ler' is Hler with the first letter lost. Niedner's stanza (322)."
+
+  - id: sk60b
+    work: skaldskaparmal
+    passage: "60"
+    volume: juengere-edda
+    pages: [259, 260]
+    topics: [consorts, domains]
+    says: >-
+      Ran is said to have been Ägir's wife. A half-stanza calls the
+      sea Ran's way.
+    quotes:
+      - text: "Ügirs Stau foll Rän gewefen fein"
+        page: 259
+      - text: "Schlägt. Mond’ naht’ Ran’s Weg? da,"
+        page: 260
+    names: [Ran, Ägir]
+    note: "Confirms prose-edda poetical-diction p. 188 on the marriage and adds the paraphrase. Niedner's stanza (334)."
+
+  - id: sk60c
+    work: skaldskaparmal
+    passage: "60"
+    volume: juengere-edda
+    pages: [260]
+    topics: [children, names]
+    says: >-
+      Ägir and Ran have nine daughters: Himmelsberührerin
+      (Siminzgnäwe), Taube (Dufa), Blutighaar, Hefring, Woge, Welle
+      (Hrönn), Brecher (Bylgja), Dröfn and Brandung.
+    quotes:
+      - text: "Die Töchter Agirs und der Ran find neun an der Zahl"
+        page: 260
+      - text: "HSimmelsberührerin (Siminzgnäwe), Taube (Dufa), Blutighaar, SHefring, Woge, Welle (Hrönn), Brecher (Bylgja), Dröfn, Brandung."
+        page: 260
+    names: [Ägir, Ran, Siminzgnäwe, Dufa, Blutighaar, Hefring, Woge, Hrönn, Bylgja, Dröfn, Brandung]
+    note: "Adds to prose-edda, which has no names. Same order as chapter 25, with Dröfn where that has 'Dünung'. The first name is printed 'Siminzgnäwe' here and 'Simingnäwa' in stanza 335; the initial is probably H."
+
+  - id: sk60d
+    work: skaldskaparmal
+    passage: "60"
+    volume: juengere-edda
+    pages: [260, 261]
+    topics: [children, domains]
+    says: >-
+      Skalds use the daughters' names for the waves: Einar the
+      sky-toucher and Dufa, Valgard Hrönn, Ottar Bylgja, Orm Dröfn and
+      Thorleik Bara.
+    quotes:
+      - text: "Haff's Bebraus Simingnäwa,! Öeft’ges, ſchuf und Dufa.?"
+        page: 260
+      - text: "Steil auffteig’nde Bylgja!"
+        page: 260
+      - text: "Grau Meer, es brauft. Baraı"
+        page: 261
+    names: [Simingnäwa, Dufa, Hrönn, Bylgja, Dröfn, Bara]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. 'Bara' is the Norse form of the last name of the lists, 'Brandung': so only the order suggests it, a footnote just calls her a daughter of Ägir. Niedner's stanzas (335–339)."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: birth
+    how: "No passage tells of a birth."

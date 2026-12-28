@@ -1,0 +1,146 @@
+god: greek/furies
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/furies --source hesiod --content text:
+      2 hits, both sure, both read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      Theogony 217–222 speaks of "ruthless avenging Fates" who pursue
+      transgressions; the poem does not call them Erinyes.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-154, th-159).
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "183–187"
+    volume: hesiod-hymns
+    pages: [149]
+    topics: [parents, birth, siblings, myth]
+    story: castration-of-sky
+    says: >-
+      Earth received the bloody drops that gushed from Heaven's wound, and as
+      the seasons moved round she bore the strong Erinyes, the great Giants in
+      gleaming armour, and the Nymphs called Meliae.
+    quotes:
+      - text: "the bloody drops that gushed forth"
+        page: 149
+      - text: "she bare the strong Erinyes and the great Giants with gleaming armour"
+        page: 149
+    names: ["strong Erinyes", "Earth", "Giants", "Meliae"]
+    note: >-
+      The wound is that of Heaven, whom his son has cut (178–182).
+
+  - id: wd1
+    work: works-and-days
+    passage: "802–804"
+    volume: hesiod-hymns
+    pages: [119]
+    topics: [domains, other]
+    says: >-
+      Fifth days are unkindly and terrible. On a fifth, they say, the Erinyes
+      assisted at the birth of Horcus (Oath), whom Eris (Strife) bore to
+      trouble those who swear falsely.
+    quotes:
+      - text: "On a fifth, they say, the Erinyes assisted at the birth of Horcus (Oath)"
+        page: 119
+    names: ["Erinyes", "Horcus (Oath)", "Eris"]
+    note: >-
+      The stored text has "Eris ae!" for the gloss after the name; Strife
+      bears Oath at Theogony 226–232.
+
+  - id: th-154
+    work: theogony
+    passage: "154–159"
+    volume: hesiod-hymns
+    pages: [147]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      The children of Earth and Heaven are terrible and hated by their own
+      father from the first. He hides each in a secret place of Earth as
+      soon as it is born and rejoices in his evil doing. Earth groans
+      within.
+    quotes:
+      - text: "born of Earth and Heaven"
+        page: 147
+      - text: "And he used to hide them all away"
+        page: 147
+      - text: "in a secret place of Earth so soon as each was born"
+        page: 147
+    names: [Earth, Heaven]
+    note: >-
+      The Erinyes are not named here; the lines give the reason for the deed
+      from which they are born.
+
+  - id: th-159
+    work: theogony
+    passage: "159–187"
+    volume: hesiod-hymns
+    pages: [147, 149]
+    topics: [parents, birth, myth]
+    story: castration-of-sky
+    says: >-
+      Earth tells her sons that they should punish the outrage of their
+      father, and Cronos takes courage. When Heaven comes at night, he
+      reaches from his ambush with the long sickle and cuts off his father's
+      members. Earth receives the drops of blood and in time bears the
+      strong Erinyes.
+    quotes:
+      - text: "we should punish the vile outrage of your father"
+        page: 147
+      - text: "But great Cronos the wily took courage and answered his dear mother"
+        page: 147
+      - text: "And Heaven came, bringing on night"
+        page: 147
+      - text: "long sickle with jagged teeth, and swiftly lopped off his own father’s members"
+        page: 149
+      - text: "the bloody drops that gushed forth"
+        page: 149
+      - text: "as the seasons moved round she bare the strong Erinyes"
+        page: 149
+    names: [Cronos, Earth, Heaven, Erinyes, Giants]
+    note: >-
+      The end is also th1.
+
+silent:
+  - topic: names
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: consorts
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

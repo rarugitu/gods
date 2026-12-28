@@ -1,0 +1,344 @@
+god: roman/quirinus
+source: fasti
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/quirinus --source fasti --content text: 15 hits (15 sure, 0 to read). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for the ten Roman pages of phase 3"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
+  - how: "One hit (scan page 117) is Frazer's critical note and goes into the notes"
+  - how: "Romulus is taken in only where the lines call him Quirinus or tell how he became a god"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b3-43, b6-351, b6-797).
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-37
+    passage: "1.37–38"
+    volume: fasti-1
+    pages: [43]
+    topics: [appearance, other]
+    says: >-
+      Quirinus in his striped gown gave the simple people the laws of the
+      year.
+    quotes:
+      - text: "Quirinus in his striped gown had in view, when to the simple folk he gave his laws to regulate the year"
+        page: 43
+    names: [Quirinus, Romulus]
+    note: >-
+      He is called Romulus a few lines before (1.29). The striped gown is
+      Latin "trabea".
+  - id: b1-199
+    passage: "1.199–200"
+    volume: fasti-1
+    pages: [53]
+    topics: [parents, other]
+    says: >-
+      When Rome was new, a small hut was enough for Quirinus, son of Mars, and
+      river sedge gave him his bed.
+    quotes:
+      - text: "a small hut sufficed to lodge Quirinus, son of Mars"
+        page: 53
+    names: [Quirinus, Mars]
+    note: >-
+      Janus speaks.
+  - id: b2-475
+    passage: "2.475–480"
+    volume: fasti-1
+    pages: [123]
+    topics: [festivals, names]
+    says: >-
+      The third day is dedicated to Quirinus, who was Romulus before. He has
+      the name because the old Sabines called a spear curis, and the warlike
+      god won his place in the stars by his weapon; or because the Quirites
+      gave their name to their king; or because he joined Cures to Rome.
+    quotes:
+      - text: "Next day is vacant, but the third is dedicated to Quirinus. He who owns this name was Romulus before"
+        page: 123
+      - text: "whether because the ancient Sabines called a spear curis"
+        page: 123
+      - text: "because he united Cures to Rome"
+        page: 123
+    names: [Quirinus, Romulus, Sabines, Quirites, Cures]
+    note: >-
+      Counted from the feast of the Luperci on the third morning after the
+      Ides of February (2.267, scan page 109). The Ides are the 13th, so this
+      is the 17th; the editor's heading is damaged in the stored text
+      ("Toth").
+  - id: b2-481
+    passage: "2.481–490"
+    volume: fasti-1
+    pages: [123]
+    topics: [myth, parents]
+    story: deification-of-romulus
+    says: >-
+      Mars saw the new walls and the many wars of Romulus and asked Jupiter to
+      give the son back to his father, as he had promised to raise one to the
+      sky. Jupiter nodded, and both poles shook.
+    quotes:
+      - text: "To the sire give back the son"
+        page: 123
+      - text: "there will be one whom thou wilt exalt to the blue welkin. Let the word of Jupiter be kept"
+        page: 123
+    names: [Romulus, Remus, Jupiter]
+    note: >-
+      The father is not named: "lord of arms" (2.481).
+  - id: b2-491
+    passage: "2.491–496"
+    volume: fasti-1
+    pages: [123]
+    topics: [myth]
+    story: deification-of-romulus
+    says: >-
+      Romulus was judging his people at the She-goat's Marsh. The sun
+      vanished, rain, thunder and lightning came, the people fled, and the
+      king rose to the stars on his father's steeds.
+    quotes:
+      - text: "She-goat’s Marsh. It chanced that there, Romulus, thou wast judging thy people"
+        page: 123
+      - text: "the king upon his father’s steeds soared to the stars"
+        page: 123
+    names: [Romulus, She-goat’s Marsh]
+    note: ""
+  - id: b2-497
+    passage: "2.497–512"
+    volume: fasti-1
+    pages: [123, 125]
+    topics: [myth, appearance, worship, domains]
+    story: deification-of-romulus
+    says: >-
+      The senators were falsely accused of murder. Then Romulus, handsome and
+      taller than a man, in a goodly robe, stood in the road before Julius
+      Proculus, who was coming from Alba Longa. The Quirites are not to mourn;
+      they are to bring incense to the new Quirinus and to practise the art of
+      war. Temples were built to the god, the hill was named after him, and
+      his rites return on fixed days.
+    quotes:
+      - text: "Romulus, fair of aspect, in stature more than human, and clad in a goodly robe, stood there in the middle of the road"
+        page: 123
+      - text: "new Quirinus, and bid them cultivate the arts their fathers cultivated, the art of war"
+        page: 125
+      - text: "Temples were built to the god, and the hill also was named after him, and the rites observed by our fathers come round on fixed days"
+        page: 125
+    names: [Romulus, Quirinus, Julius Proculus, Quirites]
+    note: ""
+  - id: b2-513
+    passage: "2.513–532"
+    volume: fasti-1
+    pages: [125]
+    topics: [festivals]
+    says: >-
+      The same day is called the Feast of Fools. The Feast of Ovens is held
+      ward by ward on no fixed date; the foolish part of the people do not
+      know their own ward and hold the feast on the last possible day.
+    quotes:
+      - text: "Learn also why the same day is called the Feast of Fools"
+        page: 125
+      - text: "hold the feast on the last day to which it can be postponed"
+        page: 125
+    names: [Feast of Fools, Fornacalia]
+    note: >-
+      The same day as the feast of Quirinus (2.475, scan page 123). The oven
+      goddess Fornax is another deity.
+  - id: b2-143
+    passage: "2.143–144"
+    volume: fasti-1
+    pages: [101]
+    topics: [parents, myth]
+    story: deification-of-romulus
+    says: >-
+      His father raised Romulus to heaven, but Caesar raised his own father
+      there.
+    quotes:
+      - text: "heaven thy father raised thee: to heaven Caesar raised his sire"
+        page: 101
+    names: [Romulus, Caesar]
+    note: >-
+      The poet compares Romulus with Caesar, to the disfavour of Romulus.
+      Quirinus is not named.
+  - id: b3-41
+    passage: "3.41–42"
+    volume: fasti-1
+    pages: [155]
+    topics: [birth, siblings, myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      While Silvia told her dream, her belly swelled: Remus was growing in
+      her, and Quirinus too.
+    quotes:
+      - text: "for Remus was growing, and growing, too, was Quirinus"
+        page: 155
+    names: [Remus, Quirinus, Silvia]
+    note: ""
+  - id: b4-55
+    passage: "4.55–58"
+    volume: fasti-1
+    pages: [221]
+    topics: [parents, birth, siblings, myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      Ilia pleased Mars and bore Quirinus and his twin brother Remus. He
+      always said that his parents were Venus and Mars.
+    quotes:
+      - text: "Ilia found favour in the eyes of Mars and gave birth to thee, Quirinus, and thy twin brother Remus"
+        page: 221
+      - text: "He always averred that his parents were Venus and Mars"
+        page: 221
+    names: [Ilia, Mars, Quirinus, Remus, Venus]
+    note: >-
+      The mother is called Ilia here and Silvia at 3.45 (scan page 155). Venus
+      is an ancestor: the lines before (4.31–54) carry the line down from her.
+  - id: b4-375
+    passage: "4.375–376"
+    volume: fasti-1
+    pages: [243]
+    topics: [worship]
+    says: >-
+      The temple of Public Fortune stands on the hill of Quirinus.
+    quotes:
+      - text: "the temple of Public Fortune was dedicated on the hill of Quirinus"
+        page: 243
+    names: [Quirinus, Public Fortune]
+    note: ""
+  - id: b4-808
+    passage: "4.808"
+    volume: fasti-1
+    pages: [273]
+    topics: [other]
+    says: >-
+      The poet asks great Quirinus to help him sing his deeds, and tells the
+      founding of the city.
+    quotes:
+      - text: "Great Quirinus, help me to sing thy deeds"
+        page: 273
+    names: [Quirinus]
+    note: >-
+      The tale that follows (4.809–862) calls him Romulus.
+  - id: b4-905
+    passage: "4.905–942"
+    volume: fasti-1
+    pages: [279, 281]
+    topics: [worship, festivals]
+    says: >-
+      On a day when six days of April are left, the flamen of Quirinus, with a
+      white-robed crowd, sacrifices to Mildew (Robigo) in her grove. He prays
+      that she spare the corn, and puts wine, incense, the guts of a sheep and
+      the entrails of a dog on the hearth.
+    quotes:
+      - text: "A flamen was on his way to the grove of ancient Mildew (Robigo)"
+        page: 279
+      - text: "Thy flamen, O Quirinus"
+        page: 279
+      - text: "The incense, and wine, and sheep’s guts, and the foul entrails of a filthy dog, he put upon the hearth"
+        page: 281
+    names: [Quirinus, Mildew, Robigo]
+    note: >-
+      Only the priest is his; the sacrifice is for Mildew. The day: 4.901
+      (scan page 279); the editor's heading gives the 25th.
+  - id: b6-93
+    passage: "6.93–96"
+    volume: fasti-1
+    pages: [345]
+    topics: [other]
+    says: >-
+      Tatius and brave Quirinus joined their two kingdoms and peoples; the
+      month of June is said to have its name from this junction.
+    quotes:
+      - text: "and brave Quirinus, and their two kingdoms and peoples, had united in one"
+        page: 345
+    names: [Tatius, Quirinus]
+    note: >-
+      Concord speaks. One of three explanations of the month.
+  - id: b6-375
+    passage: "6.375–376"
+    volume: fasti-1
+    pages: [363]
+    topics: [myth, appearance, symbols]
+    story: baker-jupiter
+    says: >-
+      When the Gauls besieged the Capitol, Venus, Vesta and Quirinus, in the
+      pomp of augur's staff and striped gown, pleaded for their own Latium.
+    quotes:
+      - text: "Then Venus and Quirinus, in the pomp of augur’s staff and striped gown, and Vesta pleaded hard for their own Latium"
+        page: 363
+    names: [Quirinus, Venus, Vesta]
+    note: ""
+  - id: b6-795
+    passage: "6.795–796"
+    volume: fasti-1
+    pages: [393]
+    topics: [worship, festivals, appearance]
+    says: >-
+      When as many days of June are left as the Fates have names, a temple was
+      dedicated to Quirinus, god of the striped gown.
+    quotes:
+      - text: "a temple was dedicated to thee, Quirinus, god of the striped gown"
+        page: 393
+    names: [Quirinus, Fates]
+    note: >-
+      The editor's heading gives 29 June.
+
+  - id: b3-43
+    passage: "3.43–45"
+    volume: fasti-1
+    pages: [155]
+    topics: [parents, birth, myth]
+    story: birth-of-romulus-and-remus
+    says: >-
+      Before the year had run its course Silvia became a mother.
+    quotes:
+      - text: "Silvia became a mother"
+        page: 155
+    names: ["Silvia", "Vesta"]
+    note: >-
+      Her sons are Remus and Quirinus, named in the sentence before (3.41–42,
+      b3-41).
+
+  - id: b6-351
+    passage: "6.351–378"
+    volume: fasti-1
+    pages: [361, 363]
+    topics: [myth]
+    story: baker-jupiter
+    says: >-
+      The Gauls press hard on the Capitol and the siege has brought a famine.
+      Jupiter calls the gods together, and Mars complains of the shame of
+      Rome. Then Venus, Quirinus with the augur's staff and the striped gown,
+      and Vesta plead for their own Latium. Jupiter answers that Gaul will be
+      defeated.
+    quotes:
+      - text: "The Capitol was surrounded and hard pressed by the fierce Gauls"
+        page: 361
+      - text: "Rome lies at the foot of the Alpine foe"
+        page: 361
+      - text: "Then Venus and Quirinus, in the pomp of augur’s staff and striped gown, and Vesta pleaded hard for their own Latium"
+        page: 363
+      - text: "Gaul will be vanquished and will pay the penalty"
+        page: 363
+    names: ["Capitol", "Gauls", "Jupiter", "Mars", "Venus", "Quirinus", "Vesta", "Latium"]
+    note: >-
+      Mars speaks in 6.355–374. The wider frame of b6-375.
+
+  - id: b6-797
+    passage: "6.797"
+    volume: fasti-1
+    pages: [393]
+    topics: [festivals]
+    says: >-
+      The day after is the birthday of the Kalends of July.
+    quotes:
+      - text: "To-morrow is the birthday of the Kalends of July"
+        page: 393
+    names: ["Kalends of July"]
+    note: >-
+      It fixes the day of the temple of Quirinus (b6-795) at the end of June.
+
+silent:
+  - topic: consorts
+    how: "No line gives the god Quirinus a wife. The wife of Romulus speaks to the Sabine women as the daughter-in-law of Mars (3.206, scan page 165), without a name."
+  - topic: children
+    how: "No line names a child."

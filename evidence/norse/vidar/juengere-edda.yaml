@@ -1,0 +1,111 @@
+god: norse/vidar
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/vidar --source juengere-edda --content text: 17 hits (9 sure, 8 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "Six of the hits are the German word 'wider' (against) or a name of Odin ('Widrir'), not the god"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (gy-29).
+coverage: full
+unread: ""
+
+passages:
+  - id: gy51
+    work: gylfaginning
+    passage: "51"
+    volume: juengere-edda
+    pages: [119]
+    topics: [myth, symbols]
+    story: ragnarok
+    says: >-
+      Widar sets one foot in the wolf's lower jaw, takes the upper jaw
+      in one hand and tears its throat open. The shoe on that foot has
+      been gathered from of old from the triangles that are cut out of
+      shoe leather for toes and heels.
+    quotes:
+      - text: "erfcheint Widar und tritt mit dem einen Suß in den Unter: Piefer des Wolfes; an diefem Suß hat er einen Schuh, zu dem von jeher gefammelt worden ift, nämlich mit den Dreieden, die man für Zehen und Abfäge aus feinem Schuhleder fchnei- der"
+        page: 119
+    names: [Widar]
+    note: "Confirms prose-edda gylfe 56, the prose; the strips of leather are 'triangles' here."
+
+  - id: sk11
+    work: skaldskaparmal
+    passage: "11"
+    volume: juengere-edda
+    pages: [150]
+    topics: [names, symbols, parents, siblings, variant]
+    says: >-
+      Widar is paraphrased as the Silent As, owner of the iron shoe,
+      enemy and killer of the Fenris wolf, avenger of the gods,
+      dweller on his father's ground, son of Odin and brother of the
+      Aesir.
+    quotes:
+      - text: "den Schweigfamen Afen, Befiger des Lifenfchuhs, Seind. und Täter des Senriswolfs, Raͤcher⸗Aſen der Bötter!, Hauſer⸗ Afen auf Datergrund?, Sohn Odins, Bruder der Aſen."
+        page: 150
+    names: [Widar, Odin]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. The shoe is of iron here; it disagrees with gylfaginning 51 (prose-edda gylfe 56), where it is made of strips of leather."
+
+  - id: sk18
+    work: skaldskaparmal
+    passage: "18"
+    volume: juengere-edda
+    pages: [158]
+    topics: [parents]
+    says: >-
+      The giantess Grid is the mother of Widar the Silent.
+    quotes:
+      - text: "der Mutter Widars des Schweigfamen"
+        page: 158
+    names: [Widar, Grid]
+    note: "Confirms prose-edda poetical-diction p. 177."
+
+  - id: gy53
+    work: gylfaginning
+    passage: "53"
+    volume: juengere-edda
+    pages: [121]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      Widar and Wali are alive after the end of the world, for neither
+      the sea nor Surt's fire has harmed them; they live on the
+      Idafeld, where Asgard stood.
+    quotes:
+      - text: "Widar und Walt find am Leben, da weder die See noch Surts Lohe ihnen etwas angehabt hat, und fie wohnen auf dem Ida⸗ felde, wo früher Asgard ſtand."
+        page: 121
+    names: [Widar, Wali]
+    note: "Confirms prose-edda gylfe 58."
+
+  - id: gy-29
+    work: gylfaginning
+    passage: "29"
+    volume: juengere-edda
+    pages: [82]
+    topics: [names, domains, symbols]
+    says: >-
+      Vidar is the silent god with the thick shoe. He is almost as strong as
+      Thor, and the gods have good protection in him in every distress.
+    quotes:
+      - text: "Starfift er, faft wie Thor"
+        page: 82
+    names: [Widar, Thor]
+    note: >-
+      German text; the opening letter of the name is lost in the stored text
+      ("idar"). prose-edda gylfe 29 (scan page 97) says the same.
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: consorts
+    how: "No passage names a wife."
+  - topic: children
+    how: "No passage names a child."

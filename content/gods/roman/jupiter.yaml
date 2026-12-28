@@ -784,12 +784,12 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:89f72a4d1b49c74a
-  - id: child-bacchus
+  - id: child-liber
     kind: child
     name:
-      en: Bacchus
-      pl: Bachus
-    ref: bacchus
+      en: Liber
+      pl: Liber
+    ref: liber
     otherParent: consort-semele
     cites:
       - source: metamorphoses
@@ -808,10 +808,23 @@ relatives:
           - text: the palace of Agenor's son, the homeof Semele
           - text: sewed up in his father's thigh, there to await its full time of birth
           - text: when the cradle of Bacchus, twice born, was safe
+      - source: metamorphoses
+        passage: 3.519–520
+        volume: metamorphoses-1
+        pages:
+          - 181
+        quotes:
+          - text: "the new god shall come hither, Liber, son of Semele"
     check:
       verdict: supported
-      date: 2026-12-26
-      fingerprint: sha256:bb17c9d70588a11c
+      date: 2026-12-28
+      fingerprint: sha256:42339ae87e4ed69d
+    flags:
+      - note: "The relative is now named Liber, but the cited lines say only Bacchus. Recommended: keep the name and add a third citation, metamorphoses 3.519–520 (volume metamorphoses-1, page 181), with the quote 'the new god shall come hither, Liber, son of Semele'; the page of Liber cites it for the same relation."
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The passage 3.519–520 is added, as recommended (standing rule of the owner, 2026-12-24)."
   - id: child-proserpina
     kind: child
     name:
@@ -1827,18 +1840,18 @@ flags:
     answer: "Ops stays, and Rhea is a variant, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:6f4ed77c9ec5f9413dcf7f5fc46ecfc60fd61b21d7c15ec2b8834d734e1a8ab0
+    date: 2026-12-28
+    fingerprint: sha256:1edc295753fe4fd614a0ad1879e782313d22f83ad8e18f8d13f4eba4c3683213
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:8dc17b1c61407047f0c48bcee7b041a2928cb49bcf2eca5144ff7b6284a73ea7
-    of: sha256:e20a3d1207a85feeedfdb558f63451ca4ccc17784415780a4cd235d15fc852e6
+    date: 2026-12-28
+    fingerprint: sha256:6b11d36bb2a958e0812687dea5e790fbf449b222bcb8f325a810252291f5040a
+    of: sha256:94ac8ae787e117f70f3ee13a2e0ec8a2f5c60ecf939698abe1e97da41dd33247
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:6f4ed77c9ec5f9413dcf7f5fc46ecfc60fd61b21d7c15ec2b8834d734e1a8ab0
+    date: 2026-12-28
+    fingerprint: sha256:1edc295753fe4fd614a0ad1879e782313d22f83ad8e18f8d13f4eba4c3683213
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:8dc17b1c61407047f0c48bcee7b041a2928cb49bcf2eca5144ff7b6284a73ea7
+    date: 2026-12-28
+    fingerprint: sha256:6b11d36bb2a958e0812687dea5e790fbf449b222bcb8f325a810252291f5040a

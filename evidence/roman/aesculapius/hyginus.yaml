@@ -1,0 +1,202 @@
+god: roman/aesculapius
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts roman/aesculapius --source hyginus
+      --content text: 11 hits, all read in context (Aesculapius,
+      Asclepius)
+  - how: >-
+      The whole volume was searched for Liber, Libera, Lares, Penates,
+      Cybele, Idaea, Carmenta, Aesculapius, Asclepius, Faunus, Flora,
+      Quirinus, Fortuna and Anna
+  - how: >-
+      There is no Greek page of this god, so every passage of the book
+      is given here, though the matter is Greek
+  - how: >-
+      Not kept: a line in the list of the Argonauts that stands in the
+      small print at the foot of scan page 109 ("Asclepius, Apollinis
+      et Coronidis filius a Tricca"), and the hits in the apparatus
+coverage: full
+unread: ""
+
+passages:
+  - id: f161
+    work: fabulae
+    passage: "161 p. 15"
+    volume: hyginus
+    pages: [77]
+    topics: [parents]
+    says: >-
+      In the list of the sons of Apollo: Asclepius, by Coronis,
+      daughter of Phlegyas.
+    quotes:
+      - text: "Asclepius ex Coronide Phlegyae filia"
+        page: 77
+    names: [Apollinis, Asclepius, Coronide, Phlegyae]
+    note: ""
+
+  - id: f202
+    work: fabulae
+    passage: "202 p. 128"
+    volume: hyginus
+    pages: [190]
+    topics: [myth, birth, parents]
+    story: coronis
+    says: >-
+      Apollo had made Coronis, daughter of Phlegyas, pregnant and set
+      a raven to guard her. Ischys, son of Elatus, lay with her and
+      was killed by Jupiter's thunderbolt. Apollo struck and killed
+      Coronis, pregnant as she was; he cut Asclepius from her womb and
+      brought him up, and turned the raven from white to black.
+    quotes:
+      - text: "gravidam percussit et interfecit. cuìus ex utero exsectum Asclepium"
+        page: 190
+    names: [Apollo, Coronida, Phlegyae, Ischys, Iove, Coronidem, Asclepium]
+    note: >-
+      "educavit" (brought him up) follows the quote, broken by the
+      line number. Chiron is not mentioned.
+
+  - id: f49
+    work: fabulae
+    passage: "49 p. 57"
+    volume: hyginus
+    pages: [119]
+    topics: [myth]
+    story: death-of-asclepius
+    says: >-
+      Aesculapius, son of Apollo, is said to have given life back to
+      Glaucus, son of Minos. For this Jupiter struck him with the
+      thunderbolt. Apollo, who could not harm Jupiter, killed the
+      Cyclopes, who had made the thunderbolts, and for this he was
+      given into servitude to Admetus, king of Thessaly.
+    quotes:
+      - text: "filius Glauco Minois filio vitam reddìdisse"
+        page: 119
+      - text: "quem lupiter ob id fulmine percussit"
+        page: 119
+    names: [Aesculapius, Apollinis, Glauco, Minois, Iupiter, Apollo, Cyclopes, Admeto]
+    note: >-
+      "Sive Hippolyto" (or to Hippolytus) is bracketed as a later
+      addition. In fable 251 Glaucus is given back by Polyidus.
+
+  - id: f224
+    work: fabulae
+    passage: "224 p. 132"
+    volume: hyginus
+    pages: [194]
+    topics: [other]
+    says: >-
+      Asclepius, son of Apollo and Coronis, is in the list of those
+      who from mortals became immortal.
+    quotes:
+      - text: "Asclepius Apollìnis et"
+        page: 194
+    names: [Asclepius, Apollinis, Coronidis]
+    note: >-
+      Printed in the left column; the line goes on over into the right
+      one in the stored text. The heading stands on scan page 193.
+
+  - id: f251
+    work: fabulae
+    passage: "251 p. 139"
+    volume: hyginus
+    pages: [201]
+    topics: [myth]
+    story: death-of-asclepius
+    says: >-
+      Asclepius, son of Apollo and Coronis, is in the list of those
+      who came back from the lower world by leave of the Fates.
+    quotes:
+      - text: "Asclepius Apollinis et Goronidis"
+        page: 201
+    names: [Asclepius, Apollinis, Coronidis, Parcarum]
+    note: >-
+      Stored "Goronidis" is Coronidis. How he came back is not told.
+
+  - id: f274
+    work: fabulae
+    passage: "274 p. 150"
+    volume: hyginus
+    pages: [212]
+    topics: [domains]
+    says: >-
+      In the list of inventors: the centaur Chiron, son of Saturn,
+      founded the healing of wounds with herbs, Apollo was the first
+      to practise the healing of the eyes, and in the third place
+      Asclepius, son of Apollo, found the medicine of the sickbed
+      (clinice).
+    quotes:
+      - text: "Asclepius Apollinìs filius clinicen reperit"
+        page: 212
+    names: [Chiron, Saturni, Apollo, Asclepius, Apollinis]
+    note: >-
+      "Clinice" is a Greek word in Latin dress; "medicine of the
+      sickbed" is the harvester's rendering.
+
+  - id: f173
+    work: fabulae
+    passage: "173 p. 28"
+    volume: hyginus
+    pages: [90]
+    topics: [myth]
+    story: calydonian-boar
+    says: >-
+      Aesculapius, son of Apollo, was among those who went against the
+      Calydonian boar.
+    quotes:
+      - text: "AESCULAPIUS Apollinis"
+        page: 90
+    names: [Aesculapius, Apollinis]
+    note: >-
+      A list in columns; the line in between is badly stored.
+
+  - id: f97
+    work: fabulae
+    passage: "97 p. 90"
+    volume: hyginus
+    pages: [152]
+    topics: [children]
+    says: >-
+      In the list of those who went to Troy: Machaon, son of Asclepius
+      and Coronis, from Tricca, with twenty ships, and his brother
+      Podalirius.
+    quotes:
+      - text: "Asclepii et Coronidis filius a Tricca navibus XX"
+        page: 152
+      - text: "frater eius navibus"
+        page: 152
+    names: [Machaon, Asclepii, Coronidis, Tricca, Podalirius]
+    note: >-
+      The name Machaon is stored "BfACHAON". That Coronis is his
+      mother is the reading of the line; elsewhere she is the mother
+      of Asclepius himself (f161, f202).
+
+silent:
+  - topic: symbols
+    how: >-
+      No hit; the serpent and the staff are not mentioned.
+  - topic: siblings
+    how: >-
+      No hit calls anyone so; the other sons of Apollo stand with him
+      in fable 161.
+  - topic: consorts
+    how: >-
+      No hit.
+  - topic: worship
+    how: >-
+      No hit; the coming of the god to Rome is not told.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

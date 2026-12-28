@@ -1,0 +1,402 @@
+god: greek/helios
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/helios --source odyssey --content text: 23 hits, all read in context"
+  - how: "\"the sun\" with a small letter was searched; one place was kept (24.12)"
+  - how: "Scenes read whole: 1.1–43; 8.266–305; 10.133–139; 11.100–117; 12.127–141; 12.260–419"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b8-262, b8-296, b11-90, b12-298, b12-338, b12-403).
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-6
+    passage: "1.6–9"
+    volume: odyssey-1
+    pages: [27]
+    topics: [myth, names]
+    story: cattle-of-helios
+    says: >-
+      The comrades of Odysseus perished by their own folly: they ate the
+      cattle of Helios Hyperion, and he took from them the day of their
+      returning.
+    quotes:
+      - text: "who devoured the kine of Helios Hyperion"
+        page: 27
+      - text: "but he took from them the day of their returning"
+        page: 27
+    names: ["Helios Hyperion"]
+  - id: b1-22
+    passage: "1.22–24"
+    volume: odyssey-1
+    pages: [29]
+    topics: [names]
+    says: >-
+      The Ethiopians are divided in two: some live where Hyperion sets and
+      some where he rises.
+    quotes:
+      - text: "some where Hyperion sets and some where he rises"
+        page: 29
+    names: ["Hyperion"]
+    note: "The page does not say who Hyperion is; the lines speak of his setting and rising, and at 1.8 the name stands with that of Helios."
+  - id: b8-270
+    passage: "8.270–271"
+    volume: odyssey-1
+    pages: [301]
+    topics: [myth, domains]
+    story: ares-and-aphrodite
+    says: >-
+      Helius sees Ares and Aphrodite lying together and brings the news to
+      Hephaestus.
+    quotes:
+      - text: "even Helius, who had marked them as they lay"
+        page: 301
+      - text: "together in love"
+        page: 301
+    names: ["Helius"]
+    note: "Demodocus sings it."
+  - id: b8-302
+    passage: "8.300–302"
+    volume: odyssey-1
+    pages: [303]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      Helius keeps watch for Hephaestus and tells him when the lovers are
+      caught, and Hephaestus turns back before he reaches Lemnos.
+    quotes:
+      - text: "for Helius had kept watch for him and had brought him word"
+        page: 303
+    names: ["Helius"]
+  - id: b10-135
+    passage: "10.135–139"
+    volume: odyssey-1
+    pages: [377]
+    topics: [children, consorts, domains]
+    says: >-
+      Circe and her brother Aeetes are children of Helius, who gives light to
+      mortals, and of Perse, a daughter of Oceanus.
+    quotes:
+      - text: "own sister to Aeetes of baneful mind; and both are sprung from Helius, who gives light to mortals, and from Perse, their mother, whom Oceanus begot"
+        page: 377
+    names: ["Helius", "Perse", "Circe", "Aeetes"]
+  - id: b11-104
+    passage: "11.104–114"
+    volume: odyssey-1
+    pages: [415, 417]
+    topics: [myth, domains]
+    story: cattle-of-helios
+    says: >-
+      Teiresias warns Odysseus: on the island Thrinacia graze the cattle and
+      the flocks of Helios, who sees and hears all things. If his men leave
+      them unharmed, they may reach Ithaca; if they harm them, ship and
+      comrades are lost.
+    quotes:
+      - text: "there the kine and goodly flocks of Helios, who"
+        page: 415
+      - text: "oversees and overhears all things"
+        page: 417
+      - text: "But if thou harmest them, then I foresee ruin for thy ship and thy comrades"
+        page: 417
+    names: ["Helios"]
+  - id: b12-127
+    passage: "12.127–136"
+    volume: odyssey-1
+    pages: [463]
+    topics: [children, consorts, symbols]
+    says: >-
+      On the isle Thrinacia feed the cattle and sheep of Helios: seven herds
+      of cattle and as many flocks of sheep, fifty in each. They bear no young
+      and never die. Their shepherds are the nymphs Phaethusa and Lampetie,
+      daughters whom beautiful Neaera bore to Helios Hyperion.
+    quotes:
+      - text: "seven herds of kine and as many fair flocks of sheep, and fifty in each. These bear no young, nor do they ever die"
+        page: 463
+      - text: "fair-tressed nymphs, Phaethusa and Lampetie, whom beautiful Neaera bore to Helios Hyperion"
+        page: 463
+    names: ["Helios", "Helios Hyperion", "Phaethusa", "Lampetie", "Neaera"]
+    note: "Circe speaks."
+  - id: b12-260
+    passage: "12.260–276"
+    volume: odyssey-1
+    pages: [473, 475]
+    topics: [myth, names]
+    story: cattle-of-helios
+    says: >-
+      Odysseus hears the cattle and the sheep of Helios from the sea and
+      remembers the warnings of Teiresias and Circe. He tells his men to row
+      past the island of Helios, who gives joy to mortals.
+    quotes:
+      - text: "to shun the island of Helios, who gives joy to mortals"
+        page: 473
+      - text: "I heard the lowing of the cattle"
+        page: 473
+    names: ["Helios", "Helios Hyperion"]
+  - id: b12-320
+    passage: "12.320–326"
+    volume: odyssey-1
+    pages: [477]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      Odysseus tells his men to keep their hands off the cattle, for they
+      belong to a dread god, Helios, who sees and hears all things. For a full
+      month the wind keeps them on the island.
+    quotes:
+      - text: "for these are the cows and goodly sheep of a dread god, even of Helios, who oversees all things and overhears all things"
+        page: 477
+    names: ["Helios"]
+  - id: b12-339
+    passage: "12.339–351"
+    volume: odyssey-1
+    pages: [479]
+    topics: [myth, worship]
+    story: cattle-of-helios
+    says: >-
+      The food runs out and Odysseus falls asleep. Eurylochus persuades the
+      men to sacrifice the best cattle of Helios to the immortals. In Ithaca,
+      he says, they will build Helios Hyperion a rich temple with many goodly
+      offerings.
+    quotes:
+      - text: "let us drive off the best of the kine of Helios and offer sacrifice"
+        page: 479
+      - text: "we will straightway build a rich temple to Helios Hyperion and put therein many goodly offerings"
+        page: 479
+    names: ["Helios", "Helios Hyperion"]
+    note: "The temple is only a promise."
+  - id: b12-374
+    passage: "12.374–383"
+    volume: odyssey-1
+    pages: [481]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      Lampetie brings Helios Hyperion the news that his cattle have been
+      killed. In anger he asks Zeus and the gods for vengeance; if he gets no
+      atonement, he will go down to Hades and shine among the dead.
+    quotes:
+      - text: "came Lampetie of the long robes, bearing tidings that we had slain his kine"
+        page: 481
+      - text: "in which I ever took delight, when I went toward the starry heaven and when I turned back again to earth from heaven"
+        page: 481
+      - text: "I will go down to Hades and shine among the dead"
+        page: 481
+    names: ["Helios Hyperion", "Lampetie"]
+  - id: b12-384
+    passage: "12.384–390"
+    volume: odyssey-1
+    pages: [481, 483]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      Zeus asks Helios to go on shining for immortals and mortals and promises
+      to smash the ship of the guilty men with his thunderbolt. Odysseus heard
+      this from Calypso, who had it from Hermes.
+    quotes:
+      - text: "do thou verily shine on among the"
+        page: 481
+      - text: "I will soon smite their swift ship with my bright thunder-bolt"
+        page: 483
+    names: ["Helios"]
+  - id: b12-394
+    passage: "12.394–398"
+    volume: odyssey-1
+    pages: [483]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      The gods send signs: the hides of the slain cattle crawl, the flesh on
+      the spits bellows. The men feast on the best cattle of Helios for six
+      days.
+    quotes:
+      - text: "The hides crawled"
+        page: 483
+      - text: "both roast and raw, bellowed upon the spits, and there was a lowing as of kine"
+        page: 483
+    names: ["Helios"]
+  - id: b19-275
+    passage: "19.275–278"
+    volume: odyssey-2
+    pages: [261]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      Zeus and Helios are angry with Odysseus because his comrades killed the
+      cattle of Helios; so all the comrades perish in the sea.
+    quotes:
+      - text: "for Zeus and Helios waxed wroth against him because his comrades had slain the kine of Helios"
+        page: 261
+    names: ["Helios", "Zeus"]
+    note: "The disguised Odysseus tells it to Penelope."
+  - id: b24-11
+    passage: "24.11–14"
+    volume: odyssey-2
+    pages: [415]
+    topics: [other]
+    says: >-
+      On the way to the dead Hermes leads the spirits past the streams of
+      Oceanus, the rock Leucas, the gates of the sun and the land of dreams.
+    quotes:
+      - text: "past the gates of the sun and the land of dreams"
+        page: 415
+    names: ["the sun"]
+    note: "Printed with a small letter."
+
+  - id: b8-262
+    passage: "8.262–272"
+    volume: odyssey-1
+    pages: [301]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      The herald brings Demodocus the lyre, and the minstrel sings of the
+      love of Ares and Aphrodite. Helius had marked them as they lay
+      together and told Hephaestus, who went to his smithy with evil
+      thoughts.
+    quotes:
+      - text: "bearing the clear-toned lyre for Demodocus"
+        page: 301
+      - text: "But the minstrel struck the chords in prelude to his sweet lay and sang of the love of Ares and Aphrodite of the fair crown"
+        page: 301
+      - text: "one came to him with tidings, even Helius, who had marked them as they lay"
+        page: 301
+      - text: "And when Hephaestus heard the grievous tale"
+        page: 301
+    names: [Demodocus, Odysseus, Ares, Aphrodite, Hephaestus, Helius]
+    note: >-
+      It names the singer of the story. The middle is also b8-270.
+
+  - id: b8-296
+    passage: "8.296–302"
+    volume: odyssey-1
+    pages: [303]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      The two lie down, and the cunning bonds of Hephaestus close about
+      them, so that they cannot stir. Hephaestus comes back before he has
+      reached Lemnos, because Helius had kept watch for him and brought him
+      word.
+    quotes:
+      - text: "about them clung"
+        page: 303
+      - text: "the cunning bonds of the wise Hephaestus"
+        page: 303
+      - text: "for Helius had kept watch for him and had brought him word"
+        page: 303
+    names: [Hephaestus, Lemnos, Helius]
+    note: >-
+      The two are Ares and Aphrodite (8.267). The end is also b8-302.
+
+  - id: b11-90
+    passage: "11.90–114"
+    volume: odyssey-1
+    pages: [415, 417]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      The spirit of the Theban Teiresias comes up with a golden staff and
+      speaks to Odysseus. On the island Thrinacia he will find the kine and
+      flocks of Helios, who oversees and overhears all things. If he harms
+      them, the seer foresees ruin for his ship and his comrades.
+    quotes:
+      - text: "Then there came up the spirit of the Theban Teiresias"
+        page: 415
+      - text: "Odysseus of many devices"
+        page: 415
+      - text: "then the blameless seer spoke to me"
+        page: 415
+      - text: "there the kine and goodly flocks of Helios, who"
+        page: 415
+      - text: "But if thou harmest them, then I foresee ruin for thy ship and thy comrades"
+        page: 417
+    names: [Teiresias, Laertes, Zeus, Odysseus, Thrinacia, Helios, Ithaca]
+    note: >-
+      Odysseus tells the tale, and the seer speaks. The end is also b11-104.
+
+  - id: b12-298
+    passage: "12.298–330"
+    volume: odyssey-1
+    pages: [475, 477, 479]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      Odysseus makes his men swear that nobody will slay a cow or a sheep.
+      For a full month the South Wind blows without a break. As long as they
+      have grain and wine they keep their hands off the cattle of Helios;
+      then the food in the ship is used up and hunger pinches them.
+    quotes:
+      - text: "no man may slay either cow or sheep in the blind folly of his mind"
+        page: 475
+      - text: "they straightway swore that they would not, even as I bade them"
+        page: 477
+      - text: "for a full month the South Wind blew unceas- ingly"
+        page: 477
+      - text: "been consumed from out the ship"
+        page: 479
+    names: [Eurylochus, Circe, Scylla, Zeus, Dawn, Helios, South Wind]
+    note: >-
+      Odysseus tells the tale. The middle is also b12-320.
+
+  - id: b12-338
+    passage: "12.338–353"
+    volume: odyssey-1
+    pages: [479]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      The gods shed sweet sleep on the eyes of Odysseus. Meanwhile
+      Eurylochus gives the men evil counsel: to drive off the best of the
+      kine of Helios and to sacrifice them. The others agree and do so at
+      once.
+    quotes:
+      - text: "they shed sweet sleep upon my eye- lids. And meanwhile Eurylochus began to give evil counsel to my comrades"
+        page: 479
+      - text: "let us drive off the best of the kine of Helios and offer sacrifice"
+        page: 479
+      - text: "the rest of my com- rades gave assent"
+        page: 479
+    names: [Eurylochus, Olympus, Helios, Ithaca, Helios Hyperion]
+    note: >-
+      Odysseus tells the tale. Nearly the same lines as b12-339.
+
+  - id: b12-403
+    passage: "12.403–419"
+    volume: odyssey-1
+    pages: [483, 485]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      After they have left the island, the son of Cronos sets a black cloud
+      over the ship. Zeus thunders and hurls his bolt upon it, and the
+      comrades of Odysseus fall into the sea. The god takes from them their
+      return.
+    quotes:
+      - text: "when we had left that island"
+        page: 483
+      - text: "Zeus thundered and hurled his bolt upon the ship"
+        page: 485
+      - text: "my comrades fell from out the ship"
+        page: 485
+    names: [Cronos, Zeus]
+    note: >-
+      Odysseus tells the tale. Helios is not named here; he had asked for
+      the punishment (12.377–383).
+
+silent:
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

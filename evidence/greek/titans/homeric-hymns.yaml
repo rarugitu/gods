@@ -1,0 +1,209 @@
+god: greek/titans
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/titans --source homeric-hymns --content
+      text: 26 hits, all read in context. They are the name Titan and those of
+      Ocean (Oceanus), Coeus, Hyperion, Rhea, Themis and Mnemosyne; Crius,
+      Iapetus, Theia, Phoebe and Tethys are not in the hymns
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+  - how: >-
+      Ocean as a river (4.68, 4.185, 5.227, 31.16, and in Hymn 32, scan page
+      517) and "Ares, ally of Themis" (8.4) and "high-born Themis" in the
+      words of Anchises (Hymn 5, scan page 469) were left out as bare
+      mentions.
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "3.334–339"
+    volume: hesiod-hymns
+    pages: [405]
+    topics: [domains, children, myth]
+    story: birth-of-typhaon
+    says: >-
+      Hera calls on Earth, wide Heaven and the Titan gods, who dwell beneath
+      the earth about great Tartarus and from whom both gods and men are
+      sprung, and prays to them for a child apart from Zeus.
+    quotes:
+      - text: "you Titan gods who dwell beneath the earth about great Tartarus, and from whom are sprung both gods and men"
+        page: 405
+    names: ["Titan gods", "Earth", "wide Heaven", "Tartarus"]
+    note: >-
+      Hera speaks (3.332–333).
+
+  - id: hm2
+    passage: "2.4–8"
+    volume: hesiod-hymns
+    pages: [345]
+    topics: [children, myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter's daughter was playing with the deep-bosomed daughters of
+      Oceanus when she was carried off.
+    quotes:
+      - text: "deep-bosomed daughters of Oceanus and gathering flowers over a soft meadow"
+        page: 345
+    names: ["Oceanus"]
+    note: >-
+      Member: Ocean.
+
+  - id: hm3
+    passage: "2.441–469"
+    volume: hesiod-hymns
+    pages: [377, 379]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sent rich-haired Rhea to bring Demeter back to the gods. She rushed
+      down from Olympus to the plain of Rharus, told her daughter what Zeus
+      had promised, and urged her not to be too angry but to increase for men
+      the fruit that gives them life.
+    quotes:
+      - text: "And all-seeing Zeus sent a messenger to them, rich-haired"
+        page: 377
+      - text: "But come, my child, obey, and be not too angry unrelentingly with the dark-clouded Son of Cronos; but rather increase forthwith for men the fruit that gives them life"
+        page: 379
+    names: ["rich-haired Rhea", "bright-coiffed Rhea", "Demeter", "Zeus"]
+    note: >-
+      Member: Rhea.
+
+  - id: hm4
+    passage: "3.92–95"
+    volume: hesiod-hymns
+    pages: [387]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Rhea and Themis were among the chiefest of the goddesses who were with
+      Leto when she gave birth on Delos.
+    quotes:
+      - text: "the chiefest of the goddesses, Dione and Rhea and Ichnaea and Themis"
+        page: 387
+    names: ["Rhea", "Themis", "Dione", "Ichnaea", "Amphitrite"]
+    note: >-
+      Members: Rhea and Themis. The hymn prints Ichnaea and Themis as two.
+
+  - id: hm5
+    passage: "3.61–62"
+    volume: hesiod-hymns
+    pages: [385]
+    topics: [children]
+    says: >-
+      Leto is the most glorious daughter of great Coeus.
+    quotes:
+      - text: "Leto, most glorious daughter of great Coeus"
+        page: 385
+    names: ["great Coeus", "Leto"]
+    note: >-
+      Member: Coeus.
+
+  - id: hm6
+    passage: "3.123–125"
+    volume: hesiod-hymns
+    pages: [389]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Themis poured nectar and ambrosia for the new-born Apollo with her
+      divine hands.
+    quotes:
+      - text: "Themis duly poured nectar and ambrosia with her divine hands"
+        page: 389
+    names: ["Themis", "Apollo"]
+    note: >-
+      Member: Themis.
+
+  - id: hm7
+    passage: "4.429–430"
+    volume: hesiod-hymns
+    pages: [451]
+    topics: [children]
+    says: >-
+      Mnemosyne is the mother of the Muses; Hermes, who was of her following,
+      honoured her first among the gods in his song.
+    quotes:
+      - text: "he honoured Mnemosyne, mother of the Muses, in his song; for the son of Maia was of her following"
+        page: 451
+    names: ["Mnemosyne", "Muses"]
+    note: >-
+      Member: Mnemosyne.
+
+  - id: hm8
+    passage: "5.40–44"
+    volume: hesiod-hymns
+    pages: [465]
+    topics: [children, consorts]
+    says: >-
+      Wily Cronos and Rhea are the parents of Hera.
+    quotes:
+      - text: "most glorious is she whom wily Cronos with her mother Rhea did beget"
+        page: 465
+    names: ["Rhea", "wily Cronos", "Hera"]
+    note: >-
+      Member: Rhea. "Golden-throned Hera whom Rhea bare" stands in the Hymn to
+      Hera (12.1).
+
+  - id: hm9
+    passage: "23.1–3"
+    volume: hesiod-hymns
+    pages: [505]
+    topics: [domains]
+    says: >-
+      Zeus whispers words of wisdom to Themis as she sits leaning towards him.
+    quotes:
+      - text: "whispers words of wisdom to Themis as she sits"
+        page: 505
+    names: ["Themis", "Zeus"]
+    note: >-
+      Member: Themis.
+
+  - id: hm10
+    passage: "31.2–7"
+    volume: hesiod-hymns
+    pages: [515]
+    topics: [parents, consorts, children, siblings]
+    says: >-
+      Hyperion, the Son of Earth and starry Heaven, wedded glorious
+      Euryphaessa, his own sister, who bore him Eos, Selene and Helios.
+    quotes:
+      - text: "bare to the Son of Earth and starry Heaven. For Hyperion wedded glorious Euryphaéssa, his own sister"
+        page: 515
+    names: ["Hyperion", "Earth", "starry Heaven", "Euryphaéssa", "Eos", "Selene", "Helios"]
+    note: >-
+      Member: Hyperion. Euryphaessa is not in Hesiod's list of the children of
+      Earth and Heaven (Theogony 132–138), where Theia bears these three
+      (371–374).
+
+silent:
+  - topic: names
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      The hymns were read whole: nothing on this in them.

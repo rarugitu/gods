@@ -1,0 +1,332 @@
+god: norse/valkyries
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Bellows (poetic-edda): the footnotes that the other Harvesters reported,
+      and every other footnote line on scan pages 41–597 with one of the main
+      names (a word search in the stored text). find.ts counts most of these
+      footnotes as text.
+  - how: >-
+      The other editors with find.ts norse/valkyries --content notes: Anderson
+      (prose-edda) 62 hits, Neckel and Niedner (juengere-edda) 6, Elton and
+      Powell (saxo) 6, Laing (heimskringla) 25, Bulfinch 2. The pages that the
+      other Harvesters reported were read; the other hits were seen with their
+      lines only. The footnotes of the juengere-edda count as text and are not
+      among these hits.
+  - how: >-
+      Left out: the lay Hakonarmal and Laing's footnotes on Gondul, Skogul and
+      Hildur in the later sagas (heimskringla-1, scan pages 376, 377, 390;
+      heimskringla-2, 324; heimskringla-3, 15), which have no address in
+      edition-notes, and the tale of Kara from the Hromundar saga
+      (poetic-edda, p. 331), a book not on the list.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (poetic-edda-3).
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan pages 15–37) and his index; the
+  footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in
+  the other volumes everything beyond the pages with a hit.
+
+passages:
+  - id: be-p14
+    work: poetic-edda
+    passage: "p. 14"
+    volume: poetic-edda
+    pages: [54]
+    topics: [names, domains]
+    says: >-
+      Valkyries are the Choosers of the Slain. They bring the bravest of the
+      fallen to Valhall to strengthen the gods for their last struggle. They
+      are also called Wish-Maidens, because they fulfil Othin's wishes. Women
+      of the hero-legends, at first quite human, were later given the
+      qualities of Valkyries: Brynhild, Svava and Sigrun. Herjan is Othin, and
+      the name Hild means Warrior.
+    quotes:
+      - text: "these “Choosers of the Slain”"
+        page: 54
+      - text: "bring the bravest warriors killed in battle to Valhall, in order to re-enforce the gods for their final struggle"
+        page: 54
+      - text: "“Wish-Maidens,” as the fulfillers of Othin’s wishes"
+        page: 54
+    names: ["Valkyries", "Choosers of the Slain", "Wish-Maidens", "Hild", "Brynhild", "Svava", "Sigrun", "Herjan"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#vo31 (voluspo 31); the
+      note on p. 3 gives the same meaning of the name. Left out: the theory
+      that the idea came from the South-Germanic peoples.
+
+  - id: be-p99
+    work: poetic-edda
+    passage: "p. 99"
+    volume: poetic-edda
+    pages: [139]
+    topics: [names]
+    says: >-
+      The names in the Grimnismol are names of Valkyries. Bellows gives their
+      meanings: Hrist Shaker, Mist mist, Skeggjold Ax-Time, Skogul perhaps
+      Raging, Hild Warrior, Thruth Might, Hlok Shrieking, Herfjotur
+      Host-Fetter, Gol Screaming, Geironul Spear-Bearer, Randgrith
+      Shield-Bearer, Rathgrith perhaps Plan-Destroyer, Reginleif Gods'-Kin.
+    quotes:
+      - text: "Snorri quotes this list of the Valkyries"
+        page: 139
+      - text: "Hrist: “Shaker.”"
+        page: 139
+      - text: "Herfjotur: “Host-Fetter.” Gol: “Screaming.”"
+        page: 139
+      - text: "Geironul: “Spear-Bearer.” Randgrith: “Shield-Bearer.”"
+        page: 139
+    names: ["Hrist", "Mist", "Skeggjold", "Skogul", "Hild", "Thruth", "Hlok", "Herfjotur", "Gol", "Geironul", "Randgrith", "Rathgrith", "Reginleif"]
+    note: >-
+      Bellows's words, a footnote. Settles poetic-edda#gr36 (grimnismol 36),
+      where the stanza does not call them Valkyries. Skogul has a question
+      mark, Rathgrith is a guess of Gering's, and Bellows warns that the
+      spelling of the names, and so their meaning, varies greatly.
+
+  - id: be-p254
+    work: poetic-edda
+    passage: "p. 254–255"
+    volume: poetic-edda
+    pages: [296, 297]
+    topics: [variant, names]
+    says: >-
+      The three swan-maidens of the lay of Volund are called Valkyries only in
+      the prose. In the poem one obscure word at most could point to it.
+      Bellows suspects that the writer of the prose was mistaken. The names
+      Hlathguth, Hervor and Olrun are in no list of Valkyries.
+    quotes:
+      - text: "I suspect that the annotator"
+        page: 296
+      - text: "the poet never conceived of his swan-maidens as Valkyries at all"
+        page: 297
+      - text: "do not appear in the lists of Valkyries"
+        page: 297
+    names: ["Valkyries", "Hlathguth", "Hervor", "Olrun"]
+    note: >-
+      Bellows's words, a footnote. Disagrees with the prose of the collection,
+      poetic-edda#vk0; explains #vk1, where the stanzas say "maids". Bellows
+      adds that to take swan-maidens for Valkyries was not uncommon.
+
+  - id: be-p295
+    work: poetic-edda
+    passage: "p. 295"
+    volume: poetic-edda
+    pages: [337]
+    topics: [myth]
+    story: helgi-and-sigrun
+    says: >-
+      Something is almost certainly lost here that told more plainly of the
+      coming of the Valkyries. The lightning comes with them.
+    quotes:
+      - text: "something has been lost mentioning more specifically the coming of the Valkyries"
+        page: 337
+      - text: "The lightning which accompanies them"
+        page: 337
+    names: ["Valkyries"]
+    note: >-
+      Bellows's words, a footnote. Settles who comes in poetic-edda#hh15
+      (helgakvitha-hundingsbana-i 15–16), where the lines name nobody. Left
+      out: his theory that the Valkyries were the clouds (also p. 283).
+
+  - id: be-p296
+    work: poetic-edda
+    passage: "p. 296"
+    volume: poetic-edda
+    pages: [338]
+    topics: [names, other]
+    says: >-
+      Sigrun is called the southern maid because this kind of Valkyrie, like
+      the swan-maidens, was held to be of southern, that is German, origin.
+      The Valkyries of the Voluspo are truly Norse.
+    quotes:
+      - text: "this variety of Valkyrie, like the swan-maidens of the"
+        page: 338
+      - text: "southern (i.e., German) origin"
+        page: 338
+    names: ["Valkyrie", "Sigrun"]
+    note: >-
+      Bellows's words, a footnote. Explains the word "southern" in
+      poetic-edda#hh17 (helgakvitha-hundingsbana-i 17–19).
+
+  - id: be-p305
+    work: poetic-edda
+    passage: "p. 305"
+    volume: poetic-edda
+    pages: [347]
+    topics: [names]
+    says: >-
+      Mist, the name of a Valkyrie, is the same as the English word mist. The
+      horse on which the mist rides is the earth.
+    quotes:
+      - text: "the Valkyrie’s name is the same as the English word “mist,”"
+        page: 347
+      - text: "on which the mist rides is the earth"
+        page: 347
+    names: ["Mist"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#hh49
+      (helgakvitha-hundingsbana-i 49).
+
+  - id: be-p314
+    work: poetic-edda
+    passage: "p. 314"
+    volume: poetic-edda
+    pages: [356]
+    topics: [names, symbols]
+    says: >-
+      Guth is a Valkyrie. The birds of her sisters are kites and ravens.
+    quotes:
+      - text: "Guth: a Valkyrie"
+        page: 356
+      - text: "are the kites and ravens"
+        page: 356
+    names: ["Guth"]
+    note: >-
+      Bellows's words, a footnote. Settles poetic-edda#hu7
+      (helgakvitha-hundingsbana-ii 7). Her sisters are the other Valkyries by
+      the sense; the note does not say so in words.
+
+  - id: be-p384
+    work: poetic-edda
+    passage: "p. 384–385"
+    volume: poetic-edda
+    pages: [426, 427]
+    topics: [names, variant]
+    says: >-
+      The battle-maid asleep on the mountain is Brynhild, here clearly a
+      Valkyrie. The word sigrdrifa, victory-bringer, is only an epithet of
+      Brynhild. The compiler of the collection took it for the name of another
+      Valkyrie, and editors followed him.
+    quotes:
+      - text: "Battle-maid: Brynhild, here clearly defined as a Valkyrie."
+        page: 426
+      - text: "assumed that it was a proper name"
+        page: 426
+      - text: "“sigrdrifa” was simply an epithet for Brynhild"
+        page: 427
+    names: ["Brynhild", "Sigrdrifa"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#fa43 (fafnismol
+      42–44). Disagrees with the prose of the Sigrdrifumol, poetic-edda#si4,
+      which calls the Valkyrie Sigrdrifa.
+
+  - id: be-p416
+    work: poetic-edda
+    passage: "p. 416"
+    volume: poetic-edda
+    pages: [458]
+    topics: [names]
+    says: >-
+      Herjan is Othin, and his maids are the Valkyries.
+    quotes:
+      - text: "Herjan: Othin; his maids are the Valkyries"
+        page: 458
+    names: ["Herjan", "Othin", "Valkyries"]
+    note: >-
+      Bellows's words, a footnote. Settles poetic-edda#gk18 (guthrunarkvitha-i
+      18), and the same phrase in voluspo 31.
+
+  - id: be-p474
+    work: poetic-edda
+    passage: "p. 474"
+    volume: poetic-edda
+    pages: [516]
+    topics: [names]
+    says: >-
+      A wish-maid is a Valkyrie. They are so called because they fulfilled
+      Othin's wish when they chose the slain heroes for Valhall.
+    quotes:
+      - text: "Wish-maid: a Valkyrie"
+        page: 516
+      - text: "Othin’s wish in choosing the slain heroes for Valhall"
+        page: 516
+    names: ["Wish-maid", "Valkyrie", "Othin"]
+    note: >-
+      Bellows's words, a footnote. Settles poetic-edda#od15 (oddrunargratr
+      15). The note adds that Brynhild as a Valkyrie does not fit the version
+      of the story in the stanzas that follow.
+
+  - id: el-p258
+    work: saxo
+    passage: "p. 258"
+    volume: saxo
+    pages: [394]
+    topics: [names, domains]
+    says: >-
+      Rote, to whom Starkad speaks in his song, is Rotho, a Valkyrie of the
+      prose Edda, one of those whom Odin sent out to choose who should fall in
+      battle.
+    quotes:
+      - text: "Rotho ; a name of one of the Walkyries in the prose Edda, whom Odin sent out to choose who should fall in battle"
+        page: 394
+    names: ["Rote", "Rotho", "Walkyries", "Odin"]
+    note: >-
+      Elton's words, a footnote. Settles who Rote is in saxo#s6p258. The
+      prose-edda prints "Rosta" (gylfe 37), the juengere-edda "Rota"
+      (gylfaginning 36).
+
+  - id: ni-p210
+    work: juengere-edda
+    passage: "p. 210–211"
+    volume: juengere-edda
+    pages: [217, 218]
+    topics: [names]
+    says: >-
+      In the stanzas of the skalds Skögul, Hlökk, Gunn and Göndul are
+      Valkyries. The noise of Skögul, the snowstorm of Hlökk and the storm of
+      Göndul mean battle; the fire of Gunn means the sword.
+    quotes:
+      - text: "(der Walküre): der Kampf"
+        page: 217
+      - text: "eine Walküre. Deren Sturm"
+        page: 218
+      - text: "Seuer: das Schwert"
+        page: 218
+    names: ["Skögul", "Hlökk", "Gunn", "Göndul"]
+    note: >-
+      Niedner's words, footnotes to the stanzas. They explain
+      juengere-edda#sk47 (skaldskaparmal 47), where the text gives the
+      paraphrases without saying who the four are. The names are badly stored
+      ("Stöguls", "HlöPfs", "Gsndul"). On p. 149 a footnote likewise explains
+      the battle-disir of stanza 68 as the Valkyries.
+
+  - id: poetic-edda-3
+    work: poetic-edda
+    passage: "p. 3"
+    volume: poetic-edda
+    pages: [43]
+    topics: [names, domains]
+    says: >-
+      The Volva, called upon by Othin, speaks in the poem; she belongs to
+      the race of the giants. Othin is called Valfather, Father of the
+      Slain, because the Valkyries, the Choosers of the Slain, brought the
+      slain warriors to him at Valhall.
+    quotes:
+      - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing."
+        page: 43
+      - text: "Valkyries (“Choosers of the Slain”)"
+        page: 43
+    names: [Volva, Othin, Valfather, Valhall, Valkyries]
+    note: >-
+      Bellows's note on Voluspo 1.
+
+silent:
+  - topic: parents
+    how: "No note read gives a parent."
+  - topic: siblings
+    how: "No note read gives a brother or sister."
+  - topic: consorts
+    how: "No note read gives a husband, wife or lover."
+  - topic: children
+    how: "No note read gives a child."
+  - topic: birth
+    how: "No note read gives birth or childhood."
+  - topic: worship
+    how: "No note read gives a cult, a temple or a sacrifice."
+  - topic: festivals
+    how: "No note read gives a feast."
+  - topic: appearance
+    how: "No note read gives the looks."

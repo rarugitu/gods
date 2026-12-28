@@ -157,7 +157,10 @@
         {
           "form": "Liber",
           "kind": "epithet",
-          "note": "Scan p. 34: \"Liber is the Latin name of Bacchus\"; once more in a quotation from Macaulay (scan p. 35) and in the index."
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Scan p. 34: \"Liber is the Latin name of Bacchus\"; once more in a quotation from Macaulay (scan p. 35) and in the index. Listed under roman/liber too."
         }
       ],
       "known": [
@@ -415,7 +418,10 @@
         },
         {
           "form": "Phoebus",
-          "note": "Chapter I: \"Phoebus Apollo\". Often the sun: the father of Phaeton in chapter V is \"Phoebus\"."
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Chapter I: \"Phoebus Apollo\". Often the sun: the father of Phaeton in chapter V is \"Phoebus\". Listed under greek/helios too."
         },
         {
           "form": "Sun god",
@@ -986,6 +992,861 @@
         "Skade"
       ],
       "note": "No word of the volume begins so. In the Norse chapters (scan pp. 448 to 477) the words beginning Sk… are Skuld, Skirnir, Skrymir, Skidbladnir and \"Skalds\"; the index has no entry."
+    },
+    "greek/persephone": {
+      "forms": [
+        {
+          "form": "Proserpine",
+          "note": "The book's name for her throughout."
+        },
+        {
+          "form": "Persephone",
+          "note": "Only in the pairing of chapter I: \"Proserpine, (Persephone,)\", cut at the line end; and in the index."
+        },
+        {
+          "form": "daughter of Ceres",
+          "kind": "epithet",
+          "note": "Once (scan p. 91), Venus to Cupid: \"there is that daughter of Ceres, who threatens to follow their example\"."
+        },
+        {
+          "form": "queen of Erebus",
+          "kind": "epithet",
+          "note": "Once (scan p. 95), in Arethusa's words: \"the queen of Erebus ; the powerful bride of the monarch of the realms of the dead\"."
+        },
+        {
+          "form": "stolen bride",
+          "kind": "epithet",
+          "note": "Once (scan p. 199): Medea implores \"Pluto and his stolen bride\". Her name does not stand on the page."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 91,
+          "how": "The list of contents: chapter VII, \"Proserpine\", printed p. 78 (scan p. 90), read in full to scan p. 97."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 31,
+          "how": "Chapter I, \"Introduction\" (list of contents, printed p. 11; printed page + 12 = scan page), read in full: the chapter introduces each divinity in turn. \"She had a daughter named Proserpine, (Persephone,) who became the wife of Pluto\"."
+        }
+      ]
+    },
+    "greek/cronos": {
+      "see": "roman/saturn",
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 27,
+          "how": "Chapter I, \"Introduction\" (list of contents, printed p. 11; printed page + 12 = scan page), read in full: the chapter introduces each divinity in turn. The book pairs the names: \"Saturn (Cronos)\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 33,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 21 under \"Cronos\": \"It was attempted to identify him with the Grecian god Cronos\"."
+        }
+      ]
+    },
+    "greek/gaia": {
+      "forms": [
+        {
+          "form": "Earth",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess on scan pp. 27 (\"the children of Earth and Heaven\"), 78 and 79 (Earth's prayer in the story of Phaeton), 214 (\"the goddess of the Earth\") 215 (Antaeus) and 407 (the oracle at Delphi, stored \"Eai'th\"). Elsewhere the planet, the ground or a poet's word (scan pp. 37, 218, 243, 402), an address of the sailors (282), Isis (401), or the first word of a sentence (28)."
+        },
+        {
+          "form": "Tellus",
+          "note": "Once (scan p. 198): \"Tellus the goddess of the earth\"; and in the index."
+        },
+        {
+          "form": "Terra",
+          "note": "Once (scan p. 215): \"the son of Terra, the Earth\"; and in the index."
+        }
+      ],
+      "ocr": {
+        "Eai'th": "Earth"
+      },
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 198,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 186 under \"Tellus\": Medea's prayer."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 215,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 203 under \"Terra\": Antaeus."
+        }
+      ]
+    },
+    "greek/prometheus": {
+      "forms": [
+        {
+          "form": "Prometheus",
+          "note": "On scan pp. 64 and 219 it is the title of a poem (Lowell, Shelley). Byron calls him \"Titan\" (scan p. 44), listed under greek/titans."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 37,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 24 under \"Prometheus\": chapter II, \"Prometheus and Pandora\", opens on scan p. 36 and was read in full."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 44,
+          "how": "Chapter II, read in full: \"Prometheus has been a favorite subject with the poets\"."
+        }
+      ]
+    },
+    "greek/helios": {
+      "forms": [
+        {
+          "form": "Sun",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The god in chapter V (scan pp. 71 to 73), in the list of the children of Hyperion (27), with Dawn and Moon (25), as father of Circe in a verse (238) and as owner of the cattle on Thrinakia (341). Elsewhere the sun of a poet (47, 80, 296, 414), an Egyptian or Persian god (426 and 427; the temple of the Sun in the story of the Phoenix)."
+        },
+        {
+          "form": "Phoebus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In chapter V (scan pp. 71 to 80) Phoebus is the Sun, father of Phaeton; the same chapter calls the father Apollo in its first line. Elsewhere Apollo, or a poet's word for the sun (scan pp. 65, 111, 116)."
+        },
+        {
+          "form": "Hyperion",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Scan p. 341: \"the cattle of Hyperion, the Sun\". On scan p. 27 Hyperion is the Titan, father of the Sun."
+        },
+        {
+          "form": "Sun god",
+          "kind": "epithet",
+          "case": "initial",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Printed \"sun-god\" or \"Sun-god\". Without a name on scan pp. 25 (the winged boat) and 292 (Orion's eyes); Hyperion on p. 27; Apollo on p. 83."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 72,
+          "how": "The list of contents: chapter V, \"Phaeton\", printed p. 59 (scan p. 71), read in full: \"The palace of the Sun stood reared aloft on columns\"."
+        }
+      ]
+    },
+    "greek/thetis": {
+      "forms": [
+        {
+          "form": "Thetis"
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 250,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 238 under \"Thetis\": the section \"THETIS\" of chapter XXII."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 313,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 301 under \"Thetis\": she brings the arms from Vulcan."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 307,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 295 under \"Thetis\": she goes to Jove for her son."
+        }
+      ]
+    },
+    "greek/muses": {
+      "forms": [
+        {
+          "form": "Muses"
+        },
+        {
+          "form": "Muse",
+          "note": "Also a poet's own Muse (scan pp. 351, 381)."
+        },
+        {
+          "form": "Calliope"
+        },
+        {
+          "form": "Clio"
+        },
+        {
+          "form": "Euterpe"
+        },
+        {
+          "form": "Melpomene"
+        },
+        {
+          "form": "Terpsichore"
+        },
+        {
+          "form": "Erato"
+        },
+        {
+          "form": "Polyhymnia"
+        },
+        {
+          "form": "Urania"
+        },
+        {
+          "form": "Thalia",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Muse of comedy on scan p. 31; one of the three Graces on scan p. 32."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 31,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 19 under \"Muses\": \"The Muses were the daughters of Jupiter and Mnemosyne\", with the nine names."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 276,
+          "how": "The index gives printed p. 264 under \"Thamyris\", who challenged the Muses."
+        }
+      ]
+    },
+    "greek/leto": {
+      "forms": [
+        {
+          "form": "Latona",
+          "note": "The book's only name for her; \"Leto\" does not occur. In the story of Niobe (scan p. 168) \"the goddess\" is Latona."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 68,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 56 under \"Latona\": \"Latona and the Rustics\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 168,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 156 under \"Latona\": Niobe."
+        }
+      ]
+    },
+    "greek/eos": {
+      "forms": [
+        {
+          "form": "Aurora",
+          "note": "On scan p. 452 \"Aurora Borealis\", the northern lights. The dawn in a set phrase on scan pp. 51 and 116."
+        },
+        {
+          "form": "Dawn",
+          "note": "With a capital always the goddess or a poet's image of her (scan p. 64, Lowell)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 294,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 282 under \"Aurora\": \"Aurora and Tithonus\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 295,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 283 under \"Dawn\": \"the offspring of the Dawn\", Memnon."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 55,
+          "how": "The list of contents: chapter III, \"Cephalus and Procris\", printed p. 43."
+        }
+      ]
+    },
+    "greek/titans": {
+      "forms": [
+        {
+          "form": "Titans"
+        },
+        {
+          "form": "Titan",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "\"the Titan race\" (scan p. 373); of Prometheus (scan pp. 44, 250) and of the father of Latona, who is not named (scan p. 168)."
+        },
+        {
+          "form": "Oceanus"
+        },
+        {
+          "form": "Ocean",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Earth's brother on scan p. 79. Elsewhere the river round the earth or the sea (scan pp. 24, 25, 294, 377), or the first word of a verse."
+        },
+        {
+          "form": "Hyperion",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The Titan on scan p. 27; on scan p. 341 a name of the Sun."
+        },
+        {
+          "form": "lapetus",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Iapetus, always stored with a small l; once cut at the line end (scan pp. 27, 43, index)."
+        },
+        {
+          "form": "Ophion",
+          "note": "This book counts Ophion among the Titans (scan p. 27)."
+        },
+        {
+          "form": "Themis"
+        },
+        {
+          "form": "Mnemosyne"
+        },
+        {
+          "form": "Eurynome",
+          "note": "This book counts Eurynome among the Titans (scan p. 27)."
+        },
+        {
+          "form": "Tethys"
+        },
+        {
+          "form": "Rhea",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The wife of Saturn on scan pp. 27, 31, 209 and 257; the goddess of Phrygia who heals Bacchus on scan p. 233 is the one the book elsewhere calls Cybele."
+        },
+        {
+          "form": "Ops",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Scan p. 27: \"Rhea (Ops) his mother\"; scan p. 209, where the book calls Rhea and Ops the Greek names of Cybele."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 27,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 15 under \"Titans\": the list of names."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 249,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 237 under \"Oceanus\": \"Oceanus and Tethys were the Titans who ruled over the watery element\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 63,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 51 under \"Te'thys\": Juno's visit to Tethys and Oceanus."
+        }
+      ],
+      "note": "Saturn (Cronos), a Titan with a page of his own, is not listed again here: see greek/cronos. Prometheus, whom the book also calls one of the Titans, has his own page too. Atlas, \"one of the Titans\" (scan p. 214; also pp. 28 and 79), is not one of the twelve and is not listed. The book names no Coeus, Crius or Theia; \"Phoebe\" in it is Diana."
+    },
+    "greek/pan": {
+      "forms": [
+        {
+          "form": "Pan",
+          "note": "\"The Dead Pan\" is the title of a poem (scan p. 243). \"Pandean pipes\" (scan p. 59) is not matched."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 32,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 20 under \"Pan\": \"Pan was the god of flocks and shepherds\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 83,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 71 under \"Pan\": the contest with Apollo."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 241,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 229 under \"Pan\": \"The rural deities\"."
+        }
+      ]
+    },
+    "greek/hecate": {
+      "forms": [
+        {
+          "form": "Hecate"
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 198,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 186 under \"Hec'ate\": Medea's prayer and the footnote on the goddess."
+        }
+      ]
+    },
+    "greek/fates": {
+      "forms": [
+        {
+          "form": "Fates",
+          "note": "On scan p. 379 \"the names and fates of individuals\" has a small letter and is not matched. The Fates that forbid something (scan pp. 95, 245) are the goddesses or destiny; the book does not tell them apart."
+        },
+        {
+          "form": "Destinies",
+          "note": "Twice, in the story of Meleager (scan pp. 203 and 205)."
+        },
+        {
+          "form": "Clotho"
+        },
+        {
+          "form": "Lachesis"
+        },
+        {
+          "form": "Atropos"
+        },
+        {
+          "form": "Parcse",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Parcae, printed \"Parcæ\": only in the preface (\"decree of the Parcæ\") and in the index."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 32,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 20 under \"Fates\": \"The Fates were also three\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 203,
+          "how": "The index gives printed p. 191 under \"Meleager\"; the three Destinies stand at his birth."
+        }
+      ]
+    },
+    "greek/furies": {
+      "forms": [
+        {
+          "form": "Furies"
+        },
+        {
+          "form": "Fury",
+          "note": "One of the Furies: Tisiphone (scan p. 372), Alecto (382), one without a name (373)."
+        },
+        {
+          "form": "Erinnyes",
+          "note": "Scan p. 32 and the index."
+        },
+        {
+          "form": "Erinyes",
+          "note": "The spelling of the story of Orestes (scan p. 329)."
+        },
+        {
+          "form": "Eumenides"
+        },
+        {
+          "form": "Alecto"
+        },
+        {
+          "form": "Tisiphone"
+        },
+        {
+          "form": "Megsera",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Megaera, printed \"Megæra\" (scan p. 32). The index line is stored \"Megaj'ra\" and is not matched."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 32,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 20 under \"Furies\": the three names."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 285,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 273 under \"Furies\": the chorus in the story of Ibycus."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 329,
+          "how": "The index gives printed p. 317 under \"Erinnyes\": Orestes at Athens."
+        }
+      ]
+    },
+    "roman/faunus": {
+      "forms": [
+        {
+          "form": "Faunus",
+          "note": "The father of Acis (scan p. 297) and of Latinus (scan p. 381) as well. The plural \"Fauns\" (scan pp. 33, 122, 234) is a class of beings and is not recorded."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 33,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 21 under \"Faunus\": \"Faunus, the grandson of Saturn\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 241,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 229 under \"Faunus\": \"Sylvanus and Faunus were Latin divinities\"."
+        }
+      ]
+    },
+    "roman/lares-and-penates": {
+      "forms": [
+        {
+          "form": "Lares"
+        },
+        {
+          "form": "Lars",
+          "note": "\"The Lares, or Lars\"."
+        },
+        {
+          "form": "Penates",
+          "note": "Once more on scan p. 35, in a note on pronunciation."
+        },
+        {
+          "form": "household gods",
+          "kind": "epithet",
+          "note": "Once (scan p. 34), of the Lares."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 34,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 22 under \"Lares\": both groups are described."
+        }
+      ]
+    },
+    "roman/cybele": {
+      "forms": [
+        {
+          "form": "Cybele",
+          "note": "Once more on scan p. 35, in a note on pronunciation; \"sea-Cybele\" in lines of Byron (scan p. 210)."
+        },
+        {
+          "form": "Rhea",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Scan p. 209: \"Cybele is the Latin name of the goddess called by the Greeks Rhea and Ops\". Scan p. 233: the Rhea of Phrygia who heals Bacchus. The other places tell of the wife of Saturn and mother of Jupiter."
+        },
+        {
+          "form": "Ops",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Scan pp. 27 and 209, as a name of Rhea."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 209,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 197 under \"Cyb'e-le\": the lions of Hippomenes and Atalanta, and the description of the goddess."
+        }
+      ]
+    },
+    "roman/anna-perenna": {
+      "absent": true,
+      "searched": [
+        "Anna",
+        "Perenn"
+      ],
+      "note": "No word of the volume begins so; the index has no entry. The story of Dido (scan pp. 363 to 366) does not name her sister."
+    },
+    "roman/flora": {
+      "forms": [
+        {
+          "form": "Flora"
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 34,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 22 under \"Flora\": \"Flora, the goddess of flowers\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 253,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 241 under \"Flora\": \"Zephyrus was the lover of Flora\"."
+        }
+      ]
+    },
+    "roman/quirinus": {
+      "forms": [
+        {
+          "form": "Quirinus",
+          "note": "\"Romulus\" stands only beside it, in the same sentence."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 33,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 21 under \"Quiri'nus\": \"Quirinus was a war god\"."
+        }
+      ]
+    },
+    "roman/carmentis": {
+      "absent": true,
+      "searched": [
+        "Carment"
+      ],
+      "note": "No word of the volume begins so; the index has no entry. The visit to Evander (scan pp. 384 to 388) was read: his mother is not mentioned."
+    },
+    "roman/liber": {
+      "forms": [
+        {
+          "form": "Liber",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Scan p. 34: \"Liber is the Latin name of Bacchus\"; once more in a quotation from Macaulay (scan p. 35). Listed under greek/dionysus too, because the book makes the two one god. The stories of Bacchus are Greek and stand under that name."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 34,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 22 under \"Liber\": \"Liber is the Latin name of Bacchus\"."
+        }
+      ]
+    },
+    "roman/fortuna": {
+      "absent": true,
+      "searched": [
+        "Fortun"
+      ],
+      "otherWords": [
+        {
+          "word": "Fortune",
+          "note": "Scan p. 168, in Niobe's boast: \"I feel myself too strong for Fortune to subdue. She may take from me much\". A person, but in a Greek story, and not said to be the Roman goddess."
+        },
+        {
+          "word": "Fortunate",
+          "note": "The Fortunate Fields and Fortunate Isles, and the first word of a sentence."
+        }
+      ],
+      "note": "The chapter on the Roman divinities (scan pp. 33 to 35) was read in full: she is not among them. The index has no entry."
+    },
+    "roman/aesculapius": {
+      "forms": [
+        {
+          "form": "sculapius",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Aesculapius, printed \"Æsculapius\" and never stored so: the Æ is read as \"^\" or as letters. The Greek god of the stories and the god of the temple on the Tiber island (scan p. 409) are one to the book."
+        },
+        {
+          "form": "iEsculapius",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Aesculapius."
+        },
+        {
+          "form": "ffisculapius",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Aesculapius (scan p. 258)."
+        },
+        {
+          "form": "JEsculapius",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Aesculapius, cut at the line end (scan p. 259)."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 189,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 177 under \"Escula'pius\": Chiron and his pupil."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 409,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 397 under \"Escula'pius\": \"Oracle of Æsculapius\"."
+        }
+      ]
+    },
+    "norse/norns": {
+      "forms": [
+        {
+          "form": "Norns"
+        },
+        {
+          "form": "Urdur"
+        },
+        {
+          "form": "Verdandi"
+        },
+        {
+          "form": "Skuld",
+          "note": "Here only the Norn; the book gives no names of Valkyries."
+        }
+      ],
+      "ocr": {
+        "Noms": "Norns"
+      },
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 450,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 438 under \"Norns\": the three at the root of Ygdrasill."
+        }
+      ]
+    },
+    "norse/valkyries": {
+      "forms": [
+        {
+          "form": "Valkyrior",
+          "note": "The only form; no Valkyrie is named."
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 452,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 440 under \"Valkyr'ior\": the section \"The Valkyrior\"."
+        },
+        {
+          "volume": "bulfinch",
+          "page": 472,
+          "how": "The list of contents: chapter XL, \"The Death of Baldur\", printed p. 456; the funeral, read in full."
+        }
+      ]
+    },
+    "norse/vanir": {
+      "absent": true,
+      "searched": [
+        "Vanir",
+        "Vaner",
+        "Vanes",
+        "Vanaheim",
+        "Vanadis",
+        "Wanes",
+        "Waner"
+      ],
+      "note": "The Norse chapters (XXXVIII to XL, scan pp. 448 to 477) were read in full and the index was looked through: the Vanir are not mentioned as a group. Frey and Freya are introduced as gods among the others (scan pp. 452 and 453)."
+    },
+    "norse/hod": {
+      "forms": [
+        {
+          "form": "Hodur"
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 469,
+          "how": "The index of names (scan pp. 492 to 497; printed page + 12 = scan page) gives printed p. 457 under \"Hodur\": he throws the mistletoe."
+        }
+      ]
+    },
+    "norse/honir": {
+      "absent": true,
+      "searched": [
+        "Hoen",
+        "Honir",
+        "Hænir",
+        "Haenir"
+      ],
+      "note": "The Norse chapters (XXXVIII to XL, scan pp. 448 to 477) were read in full and the index was looked through: he is not named. In the creation of man (scan p. 450) Odin's companions are Vili and Ve."
+    },
+    "norse/aegir-and-ran": {
+      "absent": true,
+      "searched": [
+        "Aegir",
+        "Ægir",
+        "Oegir",
+        "Rana"
+      ],
+      "note": "The Norse chapters (XXXVIII to XL, scan pp. 448 to 477) were read in full and the index was looked through: neither the two nor their daughters are named."
+    },
+    "norse/vidar": {
+      "forms": [
+        {
+          "form": "Vidar"
+        }
+      ],
+      "known": [
+        {
+          "volume": "bulfinch",
+          "page": 475,
+          "how": "Chapter XL, the section \"Ragnarok, the Twilight of the Gods\", read in full: \"slain by Vidar, Odin's son\". The index has no entry."
+        }
+      ]
+    },
+    "norse/gefjon": {
+      "absent": true,
+      "searched": [
+        "Gef",
+        "Gefj"
+      ],
+      "note": "The Norse chapters (XXXVIII to XL, scan pp. 448 to 477) were read in full and the index was looked through: she is not named."
+    },
+    "norse/ull": {
+      "absent": true,
+      "searched": [
+        "Ull",
+        "Uller",
+        "Oller"
+      ],
+      "note": "The Norse chapters (XXXVIII to XL, scan pp. 448 to 477) were read in full and the index was looked through: he is not named."
+    },
+    "norse/asynjur": {
+      "absent": true,
+      "searched": [
+        "Asyn",
+        "Fulla",
+        "Saga",
+        "Hlin",
+        "Gna",
+        "Sif",
+        "Lofn",
+        "Sjof",
+        "Snotra",
+        "Syn",
+        "Eir",
+        "Vör"
+      ],
+      "otherWords": [
+        {
+          "word": "Sagas",
+          "note": "The Icelandic sagas (scan p. 477)."
+        },
+        {
+          "word": "Sisyphus",
+          "note": "The Greek figure."
+        },
+        {
+          "word": "Sisters",
+          "note": "\"The Fatal Sisters\", an ode of Gray (scan p. 452)."
+        }
+      ],
+      "note": "The Norse chapters (XXXVIII to XL, scan pp. 448 to 477) were read in full and the index was looked through: none of the listed goddesses is named. Nanna, the wife of Baldur (scan p. 472), and Siguna, the wife of Loki (scan p. 472), are named; the book does not call them Asynjur."
     }
   },
   "probes": [
@@ -1017,7 +1878,12 @@
     {
       "volume": "bulfinch",
       "page": 168,
-      "result": "Read in full (Niobe, chapter XIV). No god of the list is named on the page: Apollo and Diana are \"her two children\", \"her son and daughter\" here and are named on the next page. A passage of this kind is found only through the neighbouring pages."
+      "result": "Read in full (Niobe, chapter XIV). Of the gods only Latona, whose entry was added later, is named on the page, and she is marked ×3: Apollo and Diana are \"her two children\", \"her son and daughter\" here and are named on the next page. A passage of this kind is found only through the neighbouring pages."
+    },
+    {
+      "volume": "bulfinch",
+      "page": 198,
+      "result": "Read in full (Medea and Æson, chapter XVII, with the footnote on Hecate), for the entries added later. Every named mention is marked: Hecate ×3, Tellus, Proserpine, Diana ×2. Not searched: \"the goddess of the underworld\" and \"the goddess of the earth\" (Hecate and Tellus, both named beside the words)."
     }
   ]
 }

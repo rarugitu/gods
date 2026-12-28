@@ -11,33 +11,40 @@
 //       Prints the fingerprint an approval of that file and language stores.
 //   node tools/content/validate.ts --check-fingerprint <file key> <ref>
 //       Prints the fingerprint a verdict on that statement stores.
+//   node tools/content/validate.ts --quiz-variants <quiz key> [question id]
+//       Prints for each question the variants of its pages that no data ties
+//       to it: the checker reads whether one makes another option right.
 //
 //   --root <dir>   the project root (the folder that holds content/ and
 //                  docs/SOURCES.md) instead of the working directory
 //
 // A file key is `<pantheon>/<id>`, `glossary:<id>`, `image:<id>`,
-// `page:<id>` or `data:sources-page`. A ref is the id of a claim, symbol or relative, or
-// `domain:<id>`. The format is described in docs/CONTENT-FORMAT.md.
+// `page:<id>`, `quiz:<id>`, `data:sources-page` or `data:people`. A ref is the
+// id of a claim, symbol or relative, `domain:<id>`, or the id of a question of
+// a quiz. The format is described in docs/CONTENT-FORMAT.md.
 
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 
 import {
-  allDocs,
+  allFiles,
   approvalState,
   approverWords,
   checkFingerprint,
-  citables,
   docByKey,
   fingerprint,
   formatProblem,
+  inlineToPlain,
+  judged,
   languagesOf,
   loadContent,
   missingLanguages,
+  untiedVariants,
 } from "../lib/content.ts";
 import type { ContentModel } from "../lib/content.ts";
 import { listVolumes } from "../lib/library.ts";
 import { loadPlan, planVolumes } from "../lib/plan.ts";
+import { questionsOf, variantWords } from "../lib/review-quiz.ts";
 
 interface Arguments {
   root: string;
@@ -45,6 +52,7 @@ interface Arguments {
   status: boolean;
   fingerprint: [string, string] | null;
   checkFingerprint: [string, string] | null;
+  quizVariants: { key: string; question?: string } | null;
 }
 
 class UsageError extends Error {
@@ -54,7 +62,8 @@ class UsageError extends Error {
 const USAGE = `Usage:
   node tools/content/validate.ts [--root <dir>] [--complete] [--status]
   node tools/content/validate.ts [--root <dir>] --fingerprint <file key> <language>
-  node tools/content/validate.ts [--root <dir>] --check-fingerprint <file key> <ref>`;
+  node tools/content/validate.ts [--root <dir>] --check-fingerprint <file key> <ref>
+  node tools/content/validate.ts [--root <dir>] --quiz-variants <quiz key> [question id]`;
 
 export function parseArguments(argv: readonly string[]): Arguments {
   const parsed: Arguments = {
@@ -63,6 +72,7 @@ export function parseArguments(argv: readonly string[]): Arguments {
     status: false,
     fingerprint: null,
     checkFingerprint: null,
+    quizVariants: null,
   };
   const take = (index: number, option: string): string => {
     const value = argv[index];
@@ -98,6 +108,17 @@ export function parseArguments(argv: readonly string[]): Arguments {
         ];
         i += 2;
         break;
+      case "--quiz-variants": {
+        const key = take(i + 1, "--quiz-variants");
+        const question = argv[i + 2];
+        i += 1;
+        parsed.quizVariants = { key };
+        if (question !== undefined && !question.startsWith("--")) {
+          parsed.quizVariants.question = question;
+          i += 1;
+        }
+        break;
+      }
       default:
         throw new UsageError(`unknown argument "${argument ?? ""}"`);
     }
@@ -121,8 +142,43 @@ function knownVolumes(root: string): string[] | undefined {
   return undefined;
 }
 
+/** The variants a script cannot hold against a question, for the checker of a quiz. */
+function printQuizVariants(
+  model: ContentModel,
+  { key, question }: { key: string; question?: string },
+  out: (line: string) => void,
+  err: (line: string) => void,
+): number {
+  const quiz = docByKey(model, key);
+  if (quiz?.fileType !== "quiz") {
+    err(
+      `no quiz with the key "${key}" (there are: ${[...model.quizzes.values()].map((item) => item.key).join(", ")})`,
+    );
+    return 1;
+  }
+  const questions = questionsOf(quiz).filter(
+    ({ ref }) => question === undefined || ref === question,
+  );
+  if (questions.length === 0) {
+    err(`${key} has no question "${question ?? ""}"`);
+    return 1;
+  }
+  const lang = model.defaultLanguage;
+  for (const item of questions) {
+    out(`${item.ref}: ${inlineToPlain(item.item.text[lang] ?? "")}`);
+    const untied = untiedVariants(model, item);
+    if (untied.length === 0) out("  no other variant on its pages");
+    for (const other of untied) {
+      out(
+        `  ${other.page} ${other.variant.id} (of ${other.variant.of}): ${variantWords(other, lang)}${other.followed ? " [cites the source the question follows]" : ""}`,
+      );
+    }
+  }
+  return 0;
+}
+
 function printStatus(model: ContentModel, out: (line: string) => void): void {
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     const languages = model.languages.map((language) => {
       if (!languagesOf(model, doc).includes(language.code))
         return `${language.code}: not written`;
@@ -183,10 +239,10 @@ export function main(
       out(fingerprint(doc, second));
       return 0;
     }
-    const citable = citables(doc).find((item) => item.ref === second);
+    const citable = judged(doc).find((item) => item.ref === second);
     if (citable === undefined) {
       err(
-        `${key} has no statement "${second}" (it has: ${citables(doc)
+        `${key} has no statement "${second}" (it has: ${judged(doc)
           .map((item) => item.ref)
           .join(", ")})`,
       );
@@ -196,10 +252,14 @@ export function main(
     return 0;
   }
 
+  if (args.quizVariants !== null) {
+    return printQuizVariants(model, args.quizVariants, out, err);
+  }
+
   for (const problem of model.problems) err(formatProblem(problem));
   let failures = model.problems.length;
 
-  const incomplete = allDocs(model).filter(
+  const incomplete = allFiles(model).filter(
     (doc) => missingLanguages(model, doc).length > 0,
   );
   for (const doc of incomplete) {
@@ -222,7 +282,7 @@ export function main(
   }
   if (args.status) printStatus(model, out);
 
-  const files = allDocs(model).length;
+  const files = allFiles(model).length;
   if (failures > 0) {
     err(`content: ${failures} problem${failures === 1 ? "" : "s"}`);
     return 1;

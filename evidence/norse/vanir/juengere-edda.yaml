@@ -1,0 +1,122 @@
+god: norse/vanir
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/vanir --source juengere-edda --content text: 27 hits (26 sure, 1 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: gy23
+    work: gylfaginning
+    passage: "23"
+    volume: juengere-edda
+    pages: [79]
+    topics: [names, myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Njörd is not of the Aesir's race. He grew up in Wanenheim; the
+      Vanir gave him to the gods as a hostage and took Hönir as a
+      hostage in return, who served to reconcile gods and Vanir.
+    quotes:
+      - text: "Aſengeſchlecht ift Njoͤrd nicht. Er ift aufgewachfen in Wanen= beim, die Wanen aber vergeifelten ihn an die Bötter und nahmen als GBeifel ihrerfeits dafür den Hönir; diefer ge= reichte Böttern und Wanen zur Derföhnung!."
+        page: 79
+    names: [Njörd, Wanenheim, Wanen, Hönir]
+    note: "Corrects prose-edda gylfe 23, where it is not said that Njord is no asa and 'He established peace' is left open."
+
+  - id: sk1
+    work: skaldskaparmal
+    passage: "1"
+    volume: juengere-edda
+    pages: [127]
+    topics: [myth, birth]
+    story: mead-of-poetry
+    says: >-
+      The gods were at feud with the people called Vanir. When they
+      made peace, both sides spat into a bowl, and the gods made of it
+      a man, Kwasir, so wise that no one asks him a question he cannot
+      answer.
+    quotes:
+      - text: "daß die Götter fich verfehdet hatten mit dem Volk der fogenannten Wanen."
+        page: 127
+      - text: "ſchufen daraus einen Menfchen. Der heißt Rwafir. Er ift fo Plug, daß niemand ihm eine Srage ftellt, die er nicht beantworten Bann."
+        page: 127
+    names: [Wanen, Kwasir]
+    note: "Confirms prose-edda brage 3."
+
+  - id: sk6
+    work: skaldskaparmal
+    passage: "6"
+    volume: juengere-edda
+    pages: [147]
+    topics: [names]
+    says: >-
+      Njörd is paraphrased as god of the Vanir, kinsman of the Vanir
+      and Van.
+    quotes:
+      - text: "Wlan nennt ihn Wanen: gott, Wanenvetter, Wanen"
+        page: 147
+    names: [Njörd, Wanen]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk7
+    work: skaldskaparmal
+    passage: "7"
+    volume: juengere-edda
+    pages: [148]
+    topics: [names]
+    says: >-
+      Frey too is paraphrased as god of the Vanir, kinsman of the
+      Vanir and Van.
+    quotes:
+      - text: "Sohn, Sreyjas Bruder und ebenfalls Wanengott, Wa⸗ nenvetter, Wanen"
+        page: 148
+    names: [Frey, Wanen]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk20
+    work: skaldskaparmal
+    passage: "20"
+    volume: juengere-edda
+    pages: [168]
+    topics: [names]
+    says: >-
+      Freyja is paraphrased as goddess of the Vanir and dis of the
+      Vanir.
+    quotes:
+      - text: "man nennt fie Wanengöttin, Woanendis, die tränenfchöne Göttin"
+        page: 168
+    names: [Freyja, Wanengöttin, Wanendis]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk37
+    work: skaldskaparmal
+    passage: "37"
+    volume: juengere-edda
+    pages: [189, 190, 191]
+    topics: [children, names]
+    says: >-
+      The skald Einar paraphrases Freyja as the mother of Hnoss; in
+      his stanzas on a gilded axe Hnoss, whose name means a treasure,
+      is Hörn's child and Frey's niece, and Freyja is the bride of the
+      Vanir.
+    quotes:
+      - text: "Einar hat Sreyja auch umfchrieben als Mutter der Hnoß"
+        page: 189
+      - text: "Kleinod! ih, Hörns Punftvoll Rind,? trag’, goldöbefchlag’nes."
+        page: 190
+      - text: "Hier heißt fie Gefn und Wanenbraut."
+        page: 191
+    names: [Freyja, Hnoss, Hörn, Gefn, Wanenbraut]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. That the axe is meant by Hnoss is in the footnotes. The stanzas are Niedner's."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: parents
+    how: "No passage names an ancestor of the Vanir."

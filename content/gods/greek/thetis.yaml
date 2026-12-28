@@ -1,0 +1,1394 @@
+# Thetis.
+# Polish name for the translator: Tetyda (Tetydy). Not Tethys, the wife of
+# Ocean, who is Tetys; the old Polish printings use "Tetys" for both.
+# Other names in Polish (genitive): Nereus (Nereusa), Doris (Doris), Peleus
+# (Peleusa), Nereidy (Nereid).
+id: thetis
+pantheon: greek
+type: god
+name:
+  en: Thetis
+  pl: Tetyda
+original:
+  text: Θέτις
+  lang: grc
+otherNames:
+  - text: Neptunine
+    lang: en
+    cites:
+      - source: smith
+        passage: "Thetis"
+        volume: smith-3
+        pages: [1115]
+        quotes:
+          - text: "calls her Neptunine"
+  - text: Tetys
+    lang: pl
+domains:
+  - domain: sea
+    cites:
+      - source: iliad
+        passage: "24.83–84"
+        volume: iliad-2
+        pages: [579]
+        quotes:
+          - text: "And she found Thetis in the hollow cave, and round about her other goddesses of the sea sat in a throng"
+      - source: apollodorus
+        work: library
+        passage: "1.9.25"
+        volume: apollodorus-1
+        pages: [181]
+        quotes:
+          - text: "But Thetis with the Nereids steered the ship through them at the summons of Hera"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b81dd07da9a4a1d2
+  - domain: motherhood
+    cites:
+      - source: iliad
+        passage: "18.51–60"
+        volume: iliad-2
+        pages: [303]
+        quotes:
+          - text: "Thetis was leader in their lamenting"
+          - text: "Ah, woe is me unhappy, woe is me that bare to my sorrow the best of men"
+      - source: smith
+        passage: "Thetis"
+        volume: smith-3
+        pages: [1115]
+        quotes:
+          - text: "had become the mother of Achilles, she bestowed upon him the tenderest care and love"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1ab791a0822f7d30
+symbols:
+  - id: dolphin
+    name: { en: dolphin, pl: delfin }
+    cites:
+      - source: metamorphoses
+        passage: "11.236–237"
+        volume: metamorphoses-2
+        pages: [147]
+        quotes:
+          - text: "To this grot oftentimes, riding thy bridled dolphin, O Thetis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b717de980dd04804
+relatives:
+  - id: parent-nereus
+    kind: parent
+    name: { en: Nereus, pl: Nereus }
+    ref: nereus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "240–244"
+        volume: hesiod-hymns
+        pages: [153]
+        quotes:
+          - text: "And of Nereus and rich-haired Doris, daughter of Ocean the perfect river, were born children"
+          - text: "Amphitrite, and Eudora, and Thetis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d0572f7b8edc41df
+  - id: parent-doris
+    kind: parent
+    name: { en: Doris, pl: Doris }
+    ref: doris
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "240–244"
+        volume: hesiod-hymns
+        pages: [153]
+        quotes:
+          - text: "And of Nereus and rich-haired Doris, daughter of Ocean the perfect river, were born children"
+          - text: "Amphitrite, and Eudora, and Thetis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d5babc44489f6e96
+  - id: parent-chiron
+    kind: parent
+    name: { en: Chiron, pl: Chiron }
+    ref: chiron
+    variant: v-chiron
+    cites:
+      - source: smith
+        passage: "Thetis"
+        volume: smith-3
+        pages: [1115]
+        quotes:
+          - text: "Later writers describe her as a daughter of Cheiron"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8ebc6d62e51fc1f8
+  - id: sibling-amphitrite
+    kind: sibling
+    name: { en: Amphitrite, pl: Amfitryta }
+    ref: amphitrite
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "240–244"
+        volume: hesiod-hymns
+        pages: [153]
+        quotes:
+          - text: "And of Nereus and rich-haired Doris, daughter of Ocean the perfect river, were born children"
+          - text: "Amphitrite, and Eudora, and Thetis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:943e81e4b2674ddd
+  - id: consort-peleus
+    kind: consort
+    name: { en: Peleus, pl: Peleus }
+    ref: peleus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "1006–1007"
+        volume: hesiod-hymns
+        pages: [209]
+        quotes:
+          - text: "the silver-shod goddess Thetis was subject to Peleus and brought forth lion-hearted Achilles"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:07733dc4efb96b7d
+  - id: child-achilles
+    kind: child
+    name: { en: Achilles, pl: Achilles }
+    ref: glossary:achilles
+    otherParent: consort-peleus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "1006–1007"
+        volume: hesiod-hymns
+        pages: [209]
+        quotes:
+          - text: "the silver-shod goddess Thetis was subject to Peleus and brought forth lion-hearted Achilles"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6a5175610912c9b6
+  - id: member-nereids
+    kind: member-of
+    name: { en: Nereids, pl: Nereidy }
+    ref: nereids
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.2.7"
+        volume: apollodorus-1
+        pages: [79]
+        quotes:
+          - text: "Doris were born the Nereids"
+          - text: "Erato, Sao, Amphitrite, Eunice, Thetis, Eulimene"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bc82b533fc015033
+image: thetis-bronze-met
+
+summary:
+  - id: s1
+    text:
+      en: "Thetis is a goddess of the sea and the mother of [[glossary:achilles|Achilles]]."
+      pl: "Tetyda jest morską boginią i matką [[glossary:achilles|Achillesa]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "1006–1007"
+        volume: hesiod-hymns
+        pages: [209]
+        quotes:
+          - text: "the silver-shod goddess Thetis was subject to Peleus and brought forth lion-hearted Achilles"
+      - source: iliad
+        passage: "24.83–84"
+        volume: iliad-2
+        pages: [579]
+        quotes:
+          - text: "And she found Thetis in the hollow cave, and round about her other goddesses of the sea sat in a throng"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0fe961583ce692e2
+  - id: s2
+    text:
+      en: "She is one of the Nereids, the fifty daughters of Nereus and Doris."
+      pl: "Jest jedną z Nereid, pięćdziesięciu córek Nereusa i Doris."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "240–264"
+        volume: hesiod-hymns
+        pages: [153, 155]
+        quotes:
+          - text: "And of Nereus and rich-haired Doris, daughter of Ocean the perfect river, were born children"
+            page: 153
+          - text: "Amphitrite, and Eudora, and Thetis"
+            page: 153
+          - text: "These fifty daughters sprang from"
+            page: 155
+          - text: "blameless Nereus, skilled in excellent crafts"
+            page: 155
+      - source: apollodorus
+        work: library
+        passage: "1.2.7"
+        volume: apollodorus-1
+        pages: [79]
+        quotes:
+          - text: "Doris were born the Nereids"
+          - text: "Erato, Sao, Amphitrite, Eunice, Thetis, Eulimene"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dd605abcfe3161e1
+    flags:
+      - note: 'The sentence needs three passages, and the guide (section 3) splits such a sentence; "Nereus, the Old Man of the Sea, and Doris" can also be read as three persons. Recommended: "She is one of the Nereids, the fifty daughters of Nereus and Doris.", without the citation of Theogony 1003–1007.'
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "“The Old Man of the Sea” is dropped, and the citation of Theogony 1003–1007 with it (standing rule of the owner, 2026-12-24)."
+  - id: s3
+    text:
+      en: "In the *Iliad*, she says that [[zeus|Zeus]] subdued her to a mortal, Peleus, against her will."
+      pl: "W *Iliadzie* mówi, że [[zeus|Zeus]] wbrew jej woli oddał ją we władzę śmiertelnika, Peleusa."
+    cites:
+      - source: iliad
+        passage: "18.428–434"
+        volume: iliad-2
+        pages: [331]
+        quotes:
+          - text: "And Thetis made answer to him"
+          - text: "sorrows that Zeus, son of Cronos, hath given me"
+          - text: "Of all the daughters of the sea he subdued me alone to a mortal, even to Peleus, son of Aeacus, and I endured the bed of a mortal albeit sore against my will"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c4ead2c37781efcf
+  - id: s4
+    text:
+      en: "Her son is fated to die at [[glossary:troy|Troy]], and she weeps for him while he lives."
+      pl: "Jej synowi przeznaczona jest śmierć pod [[glossary:troy|Troją]], a ona opłakuje go jeszcze za jego życia."
+    cites:
+      - source: iliad
+        passage: "24.83–86"
+        volume: iliad-2
+        pages: [579]
+        quotes:
+          - text: "And she found Thetis in the hollow cave"
+          - text: "wailing for the fate of her peerless son, who to her sorrow was to perish in deep-soiled Troy"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:90b02cca4f1cbc80
+  - id: s5
+    text:
+      en: "For his sake she wins a promise from Zeus and new armour from [[hephaestus|Hephaestus]]."
+      pl: "Ze względu na syna uzyskuje obietnicę od Zeusa i nową zbroję od [[hephaestus|Hefajstosa]]."
+    cites:
+      - source: iliad
+        passage: "1.500–530"
+        volume: iliad-1
+        pages: [67, 69]
+        quotes:
+          - text: "do honour to my son, who is doomed to a speedy death beyond all men beside"
+            page: 67
+          - text: "Yet Thetis, even as she had clasped his knees, so held to him"
+            page: 67
+          - text: "I will bow my head to thee, that thou mayest be certain"
+            page: 69
+          - text: "The son of Cronos spake, and bowed his dark brow in assent"
+            page: 69
+      - source: iliad
+        passage: "19.3–11"
+        volume: iliad-2
+        pages: [347]
+        quotes:
+          - text: "Thetis came to the ships bearing the gifts from the god"
+          - text: "But receive thou from Hephaestus glorious armour"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a35b16865caf61e9
+
+myths:
+  - id: refuge
+    title:
+      en: A refuge in the sea
+      pl: "Schronienie w morzu"
+    claims:
+      - id: refuge-1
+        text:
+          en: "In the *Iliad*, silver-footed Thetis sits in a cave in the depths of the sea, with other sea goddesses around her."
+          pl: "W *Iliadzie* srebrnostopa Tetyda siedzi w jaskini w głębinach morza, a wokół niej inne morskie boginie."
+        cites:
+          - source: iliad
+            passage: "24.80–89"
+            volume: iliad-2
+            pages: [579]
+            quotes:
+              - text: "Down sped she to the depths"
+              - text: "And she found Thetis in the hollow cave, and round about her other goddesses of the sea sat in a throng"
+              - text: "Thetis, the silver-footed goddess"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dedfa4ac18c602d3
+      - id: refuge-2
+        text:
+          en: "The craftsman god Hephaestus says that he once fell far by the will of his mother, who wanted to hide him because he was lame."
+          pl: "Bóg rzemieślnik Hefajstos mówi, że spadł kiedyś daleko – z woli swojej matki, która chciała go ukryć, ponieważ był kulawy."
+        cites:
+          - source: iliad
+            passage: "18.391–397"
+            volume: iliad-2
+            pages: [327]
+            quotes:
+              - text: "she called to Hephaestus, the famed craftsman"
+              - text: "And the famous god of the two strong arms answered her"
+              - text: "after I had fallen afar through the will of my shameless mother, that was fain to hide me away by reason of my lameness"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cfa16f8a983ac7ef
+      - id: refuge-3
+        text:
+          en: "Thetis and Eurynome, a daughter of Ocean, took him in, and for nine years he made jewellery in their cave."
+          pl: "Przygarnęły go Tetyda i Eurynome, córka Okeanosa, a on przez dziewięć lat wyrabiał w ich jaskini biżuterię."
+        cites:
+          - source: iliad
+            passage: "18.397–403"
+            volume: iliad-2
+            pages: [327, 329]
+            quotes:
+              - text: "not Eurynome and Thetis received me into their"
+                page: 327
+              - text: "Eurynome, daughter of backward-flowing Oceanus. With them then for nine years"
+                page: 327
+              - text: "forged much cunning handiwork, brooches, and spiral arm-bands, and rosettes and necklaces"
+                page: 329
+              - text: "hollow cave"
+                page: 329
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b1b0c5d78edc47d8
+      - id: refuge-4
+        text:
+          en: "The warrior [[glossary:diomedes|Diomedes]] tells how Thetis receives [[dionysus|Dionysus]], who flees from a man, Lycurgus, into the sea."
+          pl: "Wojownik [[glossary:diomedes|Diomedes]] opowiada, jak Tetyda przyjmuje [[dionysus|Dionizosa]], który ucieka do morza przed człowiekiem, Likurgiem."
+        cites:
+          - source: iliad
+            passage: "6.122–131"
+            volume: iliad-1
+            pages: [297]
+            quotes:
+              - text: "Diomedes, good at the war-cry, was first to speak"
+              - text: "for even the son of Dryas, mighty Lycurgus, lived not long, seeing that he strove with heavenly gods"
+          - source: iliad
+            passage: "6.134–137"
+            volume: iliad-1
+            pages: [299]
+            quotes:
+              - text: "ox-goad by man-slaying Lycurgus"
+              - text: "But Dionysus fled, and plunged beneath the wave of the sea, and Thetis received him in her bosom, filled with dread, for mighty terror gat hold of him at the man"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:97b3f764d6cc9d4b
+        flags:
+          - note: 'These lines are the words of a character: the warrior Diomedes tells this in the Iliad, and the page tells it as a fact, while the page of Dionysus names him as the teller. Recommended: "The warrior Diomedes tells how Thetis receives [[dionysus|Dionysus]], who leaps into the sea in dread of a man, Lycurgus.", with the citation that names Diomedes on the page of Dionysus (lycurgus block, first sentence), and with the quote begun at "But Dionysus".'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence names Diomedes as the teller, cites Iliad 6.122–131, and the quote begins at “But Dionysus” (standing rule of the owner, 2026-12-24)."
+  - id: marriage
+    title:
+      en: Married to a mortal
+      pl: "Wydana za śmiertelnika"
+    claims:
+      - id: marriage-1
+        text:
+          en: "In the *Iliad*, [[hera|Hera]] says that she brought Thetis up and gave her to Peleus as his wife."
+          pl: "W *Iliadzie* [[hera|Hera]] mówi, że wychowała Tetydę i dała ją Peleusowi za żonę."
+        cites:
+          - source: iliad
+            passage: "24.55–61"
+            volume: iliad-2
+            pages: [577]
+            quotes:
+              - text: "Then stirred to anger spake to him white-armed Hera"
+              - text: "Achilles is the child of a goddess that I mine own self fostered and reared, and gave to a warrior to be his wife, even to Peleus"
+          - source: iliad
+            passage: "24.74–76"
+            volume: iliad-2
+            pages: [579]
+            quotes:
+              - text: "call Thetis to come unto me, that I may speak to her a word of wisdom, to the end that Achilles may accept gifts"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c670acc82cf61c8a
+      - id: marriage-2
+        text:
+          en: "In Apollodorus, Zeus and [[poseidon|Poseidon]] are rivals for her hand."
+          pl: "U Apollodorosa o jej rękę rywalizują Zeus i [[poseidon|Posejdon]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79]
+            quotes:
+              - text: "Afterwards he married Thetis, daughter of Nereus"
+              - text: "for whose hand Zeus and Poseidon had been rivals"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:61022a6cb0b2fa9b
+      - id: marriage-3
+        text:
+          en: "Then Themis, a daughter of Heaven, prophesies that the son of Thetis will be mightier than his father, and both withdraw."
+          pl: "Wtedy Temida, córka Nieba, przepowiada, że syn Tetydy będzie potężniejszy od swojego ojca, i obaj bogowie się wycofują."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.1"
+            volume: apollodorus-1
+            pages: [79]
+            quotes:
+              - text: "By Themis, daughter of Sky"
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79]
+            quotes:
+              - text: "but when Themis prophesied that the son born of Thetis would be mightier than his father, they withdrew"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:eb6e0a4434ba8970
+      - id: marriage-4
+        text:
+          en: "On the advice of the centaur Chiron, Peleus seizes her and carries her off."
+          pl: "Za radą centaura Chirona Peleus chwyta Tetydę i porywa ją."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.2.4"
+            volume: apollodorus-1
+            pages: [77]
+            quotes:
+              - text: "Chiron, a centaur of double form"
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79]
+            quotes:
+              - text: "others affirm that Thetis would not consort with Zeus"
+              - text: "having advised Peleus to seize her and hold her fast in spite of her shape-shifting, he watched his chance and carried her off"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:58c044cb43699321
+      - id: marriage-5
+        text:
+          en: "She turns into fire, water and a beast, but he does not let her go until she has her own shape again."
+          pl: "Bogini zamienia się w ogień, wodę i dzikie zwierzę, ale Peleus nie puszcza jej, dopóki nie wróci ona do własnej postaci."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79]
+            quotes:
+              - text: "having advised Peleus to seize her"
+              - text: "though she turned, now into fire, now into water, and now into a beast, he did not let her go till he saw that she had resumed her former shape"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e4283dd8d37672b6
+      - id: marriage-6
+        text:
+          en: "He marries her, and the gods celebrate the wedding with feast and song."
+          pl: "Bierze ją za żonę, a bogowie świętują wesele ucztą i śpiewem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79, 81]
+            quotes:
+              - text: "Afterwards he married Thetis, daughter of Nereus"
+                page: 79
+              - text: "And he married her on Pelion"
+                page: 79
+              - text: "there the gods celebrated the marriage with feast and song"
+                page: 81
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3a007c9ea9eb7075
+  - id: childhood
+    title:
+      en: The child in the fire
+      pl: "Dziecko w ogniu"
+    claims:
+      - id: childhood-7
+        text:
+          en: "In the *Iliad*, Thetis says that she reared her son and sent him to Troy."
+          pl: "W *Iliadzie* Tetyda mówi, że wychowała syna i posłała go pod Troję."
+        cites:
+          - source: iliad
+            passage: "18.51–60"
+            volume: iliad-2
+            pages: [303]
+            quotes:
+              - text: "Thetis was leader in their lamenting"
+              - text: "when I had reared him as a tree in a rich orchard plot, I sent him forth in the beaked ships"
+          - source: iliad
+            passage: "18.428–441"
+            volume: iliad-2
+            pages: [331]
+            quotes:
+              - text: "And Thetis made answer to him"
+              - text: "A son he gave me to bear and to rear"
+              - text: "I sent him forth in the beaked ships to Ilios to war with the Trojans"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:221505998427fa6e
+      - id: childhood-1
+        text:
+          en: "Apollodorus tells it otherwise: Thetis wants to make her child by Peleus immortal."
+          pl: "Apollodoros opowiada to inaczej: Tetyda chce uczynić nieśmiertelnym dziecko, które ma z Peleusem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.6"
+            volume: apollodorus-2
+            pages: [81]
+            quotes:
+              - text: "When Thetis had got a babe by Peleus, she wished to make it immortal"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:755bb14fdf2bc874
+        flags:
+          - note: 'The block gives only the version of Apollodorus (rank 7), in which Thetis leaves her infant son and later hides him from the war. The Iliad (rank 2) speaks to the same point and says otherwise: Thetis says there that she reared him and sent him in the ships to fight the Trojans (18.55–60, scan page 303; 18.436–441, scan page 331). The guide (section 7) gives the main version to the higher rank. Recommended: open the block with a sentence of its own, "In the *Iliad*, Thetis says that she reared Achilles and sent him with the ships to fight the Trojans.", citing 18.436–441, and let this sentence follow with "Apollodorus tells it otherwise: Thetis wants to make her child by Peleus immortal." The page stands at 900 words, the target; the few words more are found in s2 and need no further cut.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The block opens with the version of the Iliad (childhood-7), and this sentence follows with “Apollodorus tells it otherwise” (standing rule of the owner, 2026-12-24)."
+      - id: childhood-2
+        text:
+          en: "Unknown to Peleus, she hides him in the fire by night, to destroy the mortal part that he has from his father."
+          pl: "Bez wiedzy Peleusa ukrywa je nocą w ogniu, by zniszczyć śmiertelną część, którą dziecko ma po ojcu."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.6"
+            volume: apollodorus-2
+            pages: [81]
+            quotes:
+              - text: "When Thetis had got a babe by Peleus"
+              - text: "unknown to Peleus she used to hide it in the fire by night in order to destroy the mortal element which the child inherited from its father"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bc29f9789e5293b5
+      - id: childhood-3
+        text:
+          en: "Peleus sees this and cries out, so she fails, leaves her son and goes to the Nereids."
+          pl: "Peleus to widzi i krzyczy, więc Tetyda nie osiąga celu, opuszcza syna i odchodzi do Nereid."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.6"
+            volume: apollodorus-2
+            pages: [81, 83]
+            quotes:
+              - text: "But Peleus watched her, and, seeing the child"
+                page: 81
+              - text: "on the fire, he cried out; and Thetis, thus prevented from accomplishing her purpose, forsook her infant son and departed to the Nereids"
+                page: 83
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5ce8452a4432d993
+      - id: childhood-4
+        text:
+          en: "Peleus brings the boy to Chiron, who names him Achilles."
+          pl: "Peleus zanosi chłopca do Chirona, który nadaje mu imię Achilles."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.6"
+            volume: apollodorus-2
+            pages: [83]
+            quotes:
+              - text: "brought the child to Chiron, who received him"
+              - text: "and named him Achilles"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c789ca67b5939388
+      - id: childhood-5
+        text:
+          en: "When Achilles is nine, Thetis foresees that he will die if he goes to the war at Troy."
+          pl: "Gdy Achilles ma dziewięć lat, Tetyda przewiduje, że zginie on, jeśli pójdzie na wojnę pod Troję."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.8"
+            volume: apollodorus-2
+            pages: [85]
+            quotes:
+              - text: "When Achilles was nine years old, Calchas declared that Troy could not be taken without him"
+              - text: "so Thetis, foreseeing that it was fated he should perish if he went to the war"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2b6da33a23d3e04b
+      - id: childhood-6
+        text:
+          en: "She dresses him as a girl and leaves him with king Lycomedes, but [[glossary:odysseus|Odysseus]] finds him, and he goes to Troy."
+          pl: "Przebiera go za dziewczynę i zostawia u króla Likomedesa, ale [[glossary:odysseus|Odyseusz]] znajduje Achillesa i ten wyrusza pod Troję."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.8"
+            volume: apollodorus-2
+            pages: [85, 87]
+            quotes:
+              - text: "Thetis, foreseeing that it was fated he should perish if he went to the war, disguised him in female garb and entrusted him as a maiden to Lycomedes"
+                page: 85
+              - text: "seeking him at the court of Lycomedes, discovered him by the blast of a trumpet"
+                page: 87
+              - text: "And in that way Achilles went to Troy"
+                page: 87
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: "p. 495"
+            volume: metamorphoses-2
+            pages: [505]
+            quotes:
+              - text: "war, she disguises him as a girl and hides him at the court of King Lycomedes at Scyros"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:24b6115486a23bed
+  - id: promise
+    title:
+      en: The promise of Zeus
+      pl: "Obietnica Zeusa"
+    claims:
+      - id: promise-1
+        text:
+          en: "In the *Iliad*, king Agamemnon takes the captive Briseis from Achilles, who weeps by the sea and prays to his mother."
+          pl: "W *Iliadzie* król Agamemnon odbiera Achillesowi brankę Bryzeidę, a Achilles płacze nad morzem i modli się do matki."
+        cites:
+          - source: iliad
+            passage: "1.334–356"
+            volume: iliad-1
+            pages: [55]
+            quotes:
+              - text: "Agamemnon, who sent you forth for the sake of the girl, Briseis"
+              - text: "But Achilles forthwith burst into tears"
+              - text: "shore of the grey sea"
+              - text: "earnestly did he pray to his dear"
+              - text: "for he hath taken away and holdeth my prize through his own arrogant act"
+          - source: iliad
+            passage: "1.506–507"
+            volume: iliad-1
+            pages: [67]
+            quotes:
+              - text: "Agamemnon, king of men, put dishonour upon"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ef3096640c612f30
+      - id: promise-2
+        text:
+          en: "Thetis hears him in the depths, rises from the sea like a mist and sits down before him."
+          pl: "Tetyda słyszy go w głębinach, wynurza się z morza jak mgła i siada przed nim."
+        cites:
+          - source: iliad
+            passage: "1.357–360"
+            volume: iliad-1
+            pages: [57]
+            quotes:
+              - text: "his queenly mother heard him, as she sat in the depths of the sea beside the old man, her father"
+              - text: "forth from the grey sea like a mist, and sate her down before his face"
+          - source: iliad
+            passage: "1.413"
+            volume: iliad-1
+            pages: [61]
+            quotes:
+              - text: "Then Thetis made answer to him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:81ec23325797e964
+      - id: promise-3
+        text:
+          en: "Achilles reminds her that, as he has often heard her say, she alone saved Zeus when the other gods wanted to bind him."
+          pl: "Achilles przypomina matce, że – jak często od niej słyszał – ona jedna ocaliła Zeusa, gdy inni bogowie chcieli go związać."
+        cites:
+          - source: iliad
+            passage: "1.396–401"
+            volume: iliad-1
+            pages: [59]
+            quotes:
+              - text: "Full often have I heard thee glorying in the halls of my father, and declaring that thou alone"
+              - text: "didst ward off shameful ruin from the son of Cronos, lord of the dark clouds, on the day when the other"
+              - text: "to put him in bonds, even Hera and Poseidon and Pallas Athene"
+          - source: iliad
+            passage: "1.413"
+            volume: iliad-1
+            pages: [61]
+            quotes:
+              - text: "Then Thetis made answer to him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e43ce973b958cb59
+      - id: promise-4
+        text:
+          en: "She called Briareus, who has a hundred hands, to [[glossary:olympus|Olympus]], and the gods were afraid and did not bind Zeus."
+          pl: "Wezwała na [[glossary:olympus|Olimp]] Briareosa, który ma sto rąk, a bogowie się przestraszyli i nie związali Zeusa."
+        cites:
+          - source: iliad
+            passage: "1.401–406"
+            volume: iliad-1
+            pages: [59]
+            quotes:
+              - text: "didst loose him from his bonds, when thou hadst with speed called to high Olympus him of the hundred hands, whom the gods call Briareus"
+              - text: "the blessed gods were seized with fear of him, and bound not Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:57f0d6ecec512935
+      - id: promise-5
+        text:
+          en: "Now she clasps the knees of Zeus and asks him to give might to the Trojans until the Achaeans, her son's own side, honour him."
+          pl: "Teraz Tetyda obejmuje kolana Zeusa i prosi go, by dawał siłę Trojanom, dopóki Achajowie, po których stronie jest jej syn, nie okażą mu czci."
+        cites:
+          - source: iliad
+            passage: "1.503–512"
+            volume: iliad-1
+            pages: [67]
+            quotes:
+              - text: "for thus long do thou give might to the Trojans, even until the Achaeans do honour to my son"
+              - text: "Yet Thetis, even as she had clasped his knees"
+          - source: iliad
+            passage: "1.409–412"
+            volume: iliad-1
+            pages: [61]
+            quotes:
+              - text: "honoured no whit the best of the Achaeans"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b57a77899bf065bd
+      - id: promise-6
+        text:
+          en: "Zeus fears a quarrel with Hera, but he bows his head in promise."
+          pl: "Zeus obawia się kłótni z Herą, ale na znak obietnicy skłania głowę."
+        cites:
+          - source: iliad
+            passage: "1.517–530"
+            volume: iliad-1
+            pages: [69]
+            quotes:
+              - text: "Then, greatly troubled, Zeus, the cloud-gatherer spake to her"
+              - text: "thou wilt set me on to engage in strife with Hera"
+              - text: "The son of Cronos spake, and bowed his dark brow in assent"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fdaaaa6eb3461cab
+  - id: armour
+    title:
+      en: New armour for Achilles
+      pl: "Nowa zbroja dla Achillesa"
+    claims:
+      - id: armour-1
+        text:
+          en: "Later the Trojan Hector kills Patroclus, a dear comrade of Achilles, and takes the armour that Achilles lent him."
+          pl: "Później Trojanin Hektor zabija Patroklesa, drogiego towarzysza Achillesa, i zabiera zbroję, którą Patroklesowi pożyczył Achilles."
+        cites:
+          - source: iliad
+            passage: "18.79–84"
+            volume: iliad-2
+            pages: [305]
+            quotes:
+              - text: "is dead, even Patroclus, whom I honoured above all my comrades, even as mine own self"
+              - text: "his armour Hector that slew him hath stripped from him"
+          - source: iliad
+            passage: "18.451–453"
+            volume: iliad-2
+            pages: [331]
+            quotes:
+              - text: "yet clad he Patroclus in his own armour and sent him into the war"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:150f169136ee6653
+        flags:
+          - note: 'The second citation, 18.451–461, holds a line that says something else than the sentence: "Apollo slew him amid the foremost fighters and gave glory to Hector" (18.454–456). The sentence rests on 18.79–84, where Hector is the slayer, and needs the second passage only for the lent armour. Recommended: narrow it to 18.451–453, scan page 331, with its first quote alone; the sentence stays.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The second citation is narrowed to 18.451–453, scan page 331, with its first quote alone (standing rule of the owner, 2026-12-24)."
+      - id: armour-2
+        text:
+          en: "Thetis hears her son groan and laments among the Nereids."
+          pl: "Tetyda słyszy jęk syna i lamentuje wśród Nereid."
+        cites:
+          - source: iliad
+            passage: "18.35–60"
+            volume: iliad-2
+            pages: [301, 303]
+            quotes:
+              - text: "Then terribly did Achilles groan aloud, and his queenly mother heard him"
+                page: 301
+              - text: "Thetis was leader in their lamenting"
+                page: 303
+              - text: "Listen, sister Nereids"
+                page: 303
+              - text: "Ah, woe is me unhappy, woe is me that bare to my sorrow the best of men"
+                page: 303
+                shown:
+                  en: {}
+          - source: iliada
+            passage: "18.55–57"
+            volume: iliada-2
+            pages: [172]
+            quotes:
+              - text: |-
+                  iakżem nieszczęśliwa ieft matka! Nieftety!
+                  Wydałam na świat syna, wszyftkie ma zalety:
+                  Naywiększy z bohatyrów
+                shown:
+                  pl:
+                    text: |-
+                      [J]akżem nieszczęśliwa jest matka! Niestety!
+                      Wydałam na świat syna, wszystkie ma zalety:
+                      Największy z bohatyrów
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7a0db74620ba1927
+      - id: armour-3
+        text:
+          en: "She comes to him and says that his own death will follow straight after Hector's."
+          pl: "Przychodzi do syna i mówi, że zaraz po śmierci Hektora nadejdzie jego własna."
+        cites:
+          - source: iliad
+            passage: "18.70–71"
+            volume: iliad-2
+            pages: [303]
+            quotes:
+              - text: "Then to his side, as he groaned heavily, came his queenly mother"
+          - source: iliad
+            passage: "18.94–96"
+            volume: iliad-2
+            pages: [305]
+            quotes:
+              - text: "Then Thetis again spake unto him, shedding tears"
+              - text: "straightway after Hector is thine own death ready at hand"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c10fa9f16cd31882
+      - id: armour-4
+        text:
+          en: "He will fight Hector all the same, so she asks him to wait until she brings new armour in the morning."
+          pl: "Achilles mimo to będzie walczył z Hektorem, więc matka prosi go, by zaczekał, aż rano przyniesie mu nową zbroję."
+        cites:
+          - source: iliad
+            passage: "18.114–137"
+            volume: iliad-2
+            pages: [307, 309]
+            quotes:
+              - text: "I go forth that I may light on the slayer of the man I loved, even on Hector"
+                page: 307
+              - text: "But do thou not enter into the turmoil of Ares until thine eyes shall behold me again coming hither"
+                page: 309
+              - text: "For in the morning will I return at the rising of the sun, bearing fair armour from the lord Hephaestus"
+                page: 309
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:89d7b8ec103f8eae
+      - id: armour-5
+        text:
+          en: "At his knees she begs Hephaestus for it, and he promises it, for he owes her his life."
+          pl: "U kolan Hefajstosa błaga go o tę zbroję, a on ją obiecuje, ponieważ zawdzięcza Tetydzie życie."
+        cites:
+          - source: iliad
+            passage: "18.406–407"
+            volume: iliad-2
+            pages: [329]
+            quotes:
+              - text: "to pay unto fair-tressed Thetis the full price for the saving of my life"
+          - source: iliad
+            passage: "18.457–467"
+            volume: iliad-2
+            pages: [333]
+            quotes:
+              - text: "Therefore am I now come to thy knees, if so be thou wilt be minded to give my son, that is doomed to a speedy death, shield and helmet"
+              - text: "verily goodly armour shall be his"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3da5c22e7401b2c3
+      - id: armour-6
+        text:
+          en: "She springs down from Olympus with it like a falcon."
+          pl: "Niosąc zbroję, Tetyda rzuca się z Olimpu w dół jak sokół."
+        cites:
+          - source: iliad
+            passage: "18.614–617"
+            volume: iliad-2
+            pages: [345]
+            quotes:
+              - text: "had fashioned all the armour, he took and laid it before the mother of Achilles"
+              - text: "And like a falcon she sprang down from snowy Olympus, bearing the flashing armour from Hephaestus."
+                shown:
+                  en: {}
+          - source: iliada
+            passage: "18.621–622"
+            volume: iliada-2
+            pages: [194]
+            quotes:
+              - text: |-
+                  Odbiera ią z wdzięcznością, i uradowana,
+                  Jaftrzębia lotem, śpieszy z darami Wulkana.
+                shown:
+                  pl:
+                    text: |-
+                      Odbiera ją z wdzięcznością, i uradowana,
+                      Jastrzębia lotem, śpieszy z darami [Hefajstosa].
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:29e99f2e0fae4779
+      - id: armour-7
+        text:
+          en: "At dawn she sets the arms down before Achilles, and they ring aloud."
+          pl: "O świcie kładzie zbroję przed Achillesem, a ta głośno dźwięczy."
+        cites:
+          - source: iliad
+            passage: "19.1–13"
+            volume: iliad-2
+            pages: [347]
+            quotes:
+              - text: "Now Dawn the saffron-robed arose"
+              - text: "Thetis came to the ships bearing the gifts from the god"
+              - text: "the goddess set down the arms in front of Achilles, and they all rang aloud in their splendour"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:79a83d83a4c917f8
+  - id: mourning
+    title:
+      en: Hector's body and Achilles' death
+      pl: "Ciało Hektora i śmierć Achillesa"
+    claims:
+      - id: mourning-1
+        text:
+          en: "Achilles kills Hector and keeps his body by the ships, and this angers the gods."
+          pl: "Achilles zabija Hektora i zatrzymuje jego ciało przy okrętach, a to gniewa bogów."
+        cites:
+          - source: iliad
+            passage: "24.50–54"
+            volume: iliad-2
+            pages: [577]
+            quotes:
+              - text: "But this man, when he hath reft goodly Hector of life"
+          - source: iliad
+            passage: "24.113–116"
+            volume: iliad-2
+            pages: [581]
+            quotes:
+              - text: "Say unto him that the gods are angered with him"
+              - text: "he holdeth Hector at the beaked ships and gave him not back"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c7e777a6cf7e72ab
+      - id: mourning-2
+        text:
+          en: "Zeus sends for Thetis, who puts on a black veil and comes."
+          pl: "Zeus posyła po Tetydę, która wkłada czarny welon i przybywa."
+        cites:
+          - source: iliad
+            passage: "24.88–100"
+            volume: iliad-2
+            pages: [579]
+            quotes:
+              - text: "Rouse thee, O Thetis; Zeus, whose counsels are everlasting, calleth thee"
+              - text: "the fair goddess took a dark-hued veil, than which was no raiment more black, and set out to go"
+              - text: "Then she sate her down beside father Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:19cd92d8daaf5de3
+      - id: mourning-3
+        text:
+          en: "She takes his command to Achilles, who agrees to give the body back for a ransom."
+          pl: "Bogini zanosi rozkaz Zeusa Achillesowi, który zgadza się oddać ciało za okup."
+        cites:
+          - source: iliad
+            passage: "24.120–140"
+            volume: iliad-2
+            pages: [581, 583]
+            quotes:
+              - text: "So spake he, and the goddess, silver-footed Thetis, failed not to hearken"
+                page: 581
+              - text: "I am a messenger unto thee from Zeus"
+                page: 583
+              - text: "give him up, and take ransom for the dead"
+                page: 583
+              - text: "whoso bringeth ransom, let him bear away the dead"
+                page: 583
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:50472127c21f8260
+      - id: mourning-4
+        text:
+          en: "In the *Odyssey*, the spirit of Agamemnon tells how she came out of the sea with the sea-nymphs when Achilles was dead."
+          pl: "W *Odysei* duch Agamemnona opowiada, jak po śmierci Achillesa Tetyda wyszła z morza razem z morskimi nimfami."
+        cites:
+          - source: odyssey
+            passage: "24.35–49"
+            volume: odyssey-2
+            pages: [417]
+            quotes:
+              - text: "Then the spirit of the son of Atreus answered him"
+              - text: "godlike Achilles, that wast slain in the land of Troy"
+              - text: "And thy mother came forth from the sea with the immortal sea-nymphs, when she heard the tidings, and a wondrous cry arose over the deep, and thereat trembling laid hold of all the Achaeans."
+                shown:
+                  en: {}
+          - source: odyssey
+            passage: "24.91–105"
+            volume: odyssey-2
+            pages: [421]
+            quotes:
+              - text: "silver-footed Thetis, set there in thy honour"
+              - text: "the spirit of Agamemnon, son of Atreus"
+          - source: odyseja
+            passage: "24 p. 557"
+            volume: odyseja
+            pages: [570]
+            quotes:
+              - text: |-
+                  Wtem na wieść tę, twa matka wyszła z morskiej fali
+                  Z nimfami — i rozległ się jęk jej żałośliwy
+                  Po wodach, aż ze strachu struchleli Achiwy
+                shown:
+                  pl:
+                    text: |-
+                      Wtem na wieść tę, twa matka wyszła z morskiej fali
+                      Z nimfami — i rozległ się jęk jej żałośliwy
+                      Po wodach, aż ze strachu struchleli Achiwy
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e65b8e5904875f7d
+      - id: mourning-5
+        text:
+          en: "She gave a golden urn for his bones, and said that it was a gift of Dionysus and the work of Hephaestus."
+          pl: "Dała złotą urnę na kości syna i powiedziała, że to dar Dionizosa i dzieło Hefajstosa."
+        cites:
+          - source: odyssey
+            passage: "24.72–76"
+            volume: odyssey-2
+            pages: [419]
+            quotes:
+              - text: "we gathered thy white bones, Achilles"
+              - text: "Thy mother had given a two-handled, golden urn, and said that it was the gift of Dionysus, and the handiwork of famed Hephaestus. In this lie thy white bones"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5b420550c6a85952
+      - id: mourning-6
+        text:
+          en: "For the games in his honour she set out prizes that she had asked of the gods."
+          pl: "Na igrzyska ku czci Achillesa wystawiła nagrody, o które poprosiła bogów."
+        cites:
+          - source: odyssey
+            passage: "24.85–92"
+            volume: odyssey-2
+            pages: [421]
+            quotes:
+              - text: "thy mother asked of the gods beautiful prizes, and set them in the midst of the lists for the chiefs of the Achaeans"
+              - text: "such beautiful prizes did the goddess, silver-footed Thetis, set there in thy honour"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2edc45091a53b33e
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: "According to Smith's *Dictionary*, Thetis had a temple in Thessaly, the Thetideion, and was also worshipped in Sparta and Messenia."
+          pl: "Według *Słownika* Smitha Tetyda miała w Tesalii świątynię, Tetydejon, a czczono ją także w Sparcie i Mesenii."
+        cites:
+          - source: smith
+            passage: "Thetis"
+            volume: smith-3
+            pages: [1115]
+            quotes:
+              - text: "Thetis had a temple (Thetideion) between Old and New Pharsalus in Thessaly"
+              - text: "in Sparta and Messenia she was likewise worshipped."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0cca0d955f48a616
+      - id: worship-2
+        text:
+          en: "Frazer's notes on Apollodorus say that the coast of Cape Sepia in Thessaly was sacred to her and the other Nereids."
+          pl: "Przypisy Frazera do Apollodorosa podają, że wybrzeże przylądka Sepia w Tesalii było poświęcone jej i innym Nereidom."
+        cites:
+          - source: edition-notes
+            work: apollodorus-2
+            passage: "p. 68"
+            volume: apollodorus-2
+            pages: [80]
+            quotes:
+              - text: "south-eastern headland of Thessaly, which hence bore the name of Sepia"
+              - text: "The whole coast of the Cape was sacred to Thetis and the other Nereids"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c5e8786fe811550e
+      - id: worship-3
+        text:
+          en: "The Persians, they add, sacrificed to Thetis there after their fleet had been wrecked."
+          pl: "Dodają, że Persowie złożyli tam ofiarę Tetydzie, gdy ich flota się rozbiła."
+        cites:
+          - source: edition-notes
+            work: apollodorus-2
+            passage: "p. 68"
+            volume: apollodorus-2
+            pages: [80]
+            quotes:
+              - text: "after their fleet had been wrecked on the headland, the Persians sacrificed to Thetis on the spot"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7312b9502afd02e1
+
+variants:
+  - id: v-chiron
+    of: parent-nereus
+    title:
+      en: Chiron as her father
+      pl: "Chiron jako ojciec"
+    claims:
+      - id: v-chiron-1
+        text:
+          en: "Smith's *Dictionary* says that later writers describe Thetis as a daughter of Chiron."
+          pl: "*Słownik* Smitha mówi, że późniejsi pisarze przedstawiają Tetydę jako córkę Chirona."
+        cites:
+          - source: smith
+            passage: "Thetis"
+            volume: smith-3
+            pages: [1115]
+            quotes:
+              - text: "Later writers describe her as a daughter of Cheiron"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:99fc7311409fb05a
+  - id: v-refusal
+    of: marriage-3
+    title:
+      en: Why Zeus gives her up
+      pl: "Dlaczego Zeus rezygnuje z Tetydy"
+    noRelative: "Both versions keep Thetis from a union with Zeus, and Peleus stays her husband; only the reason differs."
+    claims:
+      - id: v-refusal-1
+        text:
+          en: "In Apollodorus, some say that it is [[prometheus|Prometheus]] who foretells that her son by Zeus would be lord of heaven."
+          pl: "U Apollodorosa niektórzy mówią, że to [[prometheus|Prometeusz]] przepowiada, iż syn Tetydy i Zeusa byłby panem nieba."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79]
+            quotes:
+              - text: "when Themis prophesied that the son born of Thetis would be mightier than his father"
+              - text: "But some say that when Zeus was bent on gratifying his passion for her, Prometheus declared that the son borne to him by her would be lord of heaven"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ee51415f0e8ed955
+      - id: v-refusal-2
+        text:
+          en: "Others say that Thetis refuses Zeus because Hera brought her up, and that in anger he wants to marry her to a mortal."
+          pl: "Inni mówią, że Tetyda odmawia Zeusowi, ponieważ wychowała ją Hera, a on w gniewie chce wydać ją za śmiertelnika."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.13.5"
+            volume: apollodorus-2
+            pages: [79]
+            quotes:
+              - text: "others affirm that Thetis would not consort with Zeus because she"
+              - text: "been brought up by Hera, and that Zeus in anger would marry her to a mortal"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d400abaf7265139c
+  - id: v-ovid
+    of: marriage-4
+    title:
+      en: The cave in Ovid
+      pl: "Jaskinia u Owidiusza"
+    noRelative: "Peleus is her husband in both versions; only the way he gets her differs."
+    claims:
+      - id: v-ovid-1
+        text:
+          en: "In Ovid's *Metamorphoses*, Peleus tries to rape Thetis, asleep in a cave, but lets go when she becomes a tigress."
+          pl: "W *Metamorfozach* Owidiusza Peleus próbuje zgwałcić Tetydę, śpiącą w jaskini, ale puszcza ją, gdy ta zamienia się w tygrysicę."
+        cites:
+          - source: metamorphoses
+            passage: "11.235–246"
+            volume: metamorphoses-2
+            pages: [147]
+            quotes:
+              - text: "There is a grotto in this grove"
+              - text: "O Thetis, naked wast thou wont to come. There then did Peleus seize thee as thou layest wrapped in slumber"
+              - text: "thou didst refuse, he prepared to force thy will"
+              - text: "tigress’ form: in fear of that Peleus loosed his hold on thee"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d674259ade063e58
+        flags:
+          - note: 'Wording (guide, section 6): "tries to force Thetis" is a half-spoken phrase for what the lines describe; she refuses him, and he prepares to force her will. The page of Ares says "tries to rape" of such an act. Recommended: "Peleus tries to rape Thetis when he finds her asleep in a cave".'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence says “tries to rape” (standing rule of the owner, 2026-12-24)."
+      - id: v-ovid-2
+        text:
+          en: "Then the seer Proteus tells him to bind her asleep and hold her through every change, and so he overcomes her."
+          pl: "Potem wróżbita Proteusz mówi mu, by związał ją, gdy będzie spała, i trzymał mimo każdej przemiany; w ten sposób Peleus ją pokonuje."
+        cites:
+          - source: metamorphoses
+            passage: "11.249–265"
+            volume: metamorphoses-2
+            pages: [149]
+            quotes:
+              - text: "the Carpathian seer from his deep pools rose and said to him"
+              - text: "deep sunk in sleep, bind her"
+              - text: "let her not escape thee, but hold her close, whatever she may be, until she take again the form she had at first"
+              - text: "So spoke Proteus"
+              - text: "gave herself up as Thetis"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ac52b993958fa45a
+        flags:
+          - note: 'Wording (guide, section 6): "and so he wins her" sounds like a courtship. In the lines she finds herself bound, groans that he conquers by the help of a god, and gives herself up. Recommended: "and so he overcomes her"; and in noRelative of this variant "only the way he gets her differs".'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence says “and so he overcomes her”, and noRelative says “gets her” (standing rule of the owner, 2026-12-24)."
+  - id: v-children
+    of: child-achilles
+    title:
+      en: Seven children
+      pl: "Siedmioro dzieci"
+    noRelative: "The six other children have no names in the source."
+    claims:
+      - id: v-children-1
+        text:
+          en: "Smith's *Dictionary* says that in later writers Thetis destroys six children by fire before Peleus stops her at the seventh, Achilles."
+          pl: "*Słownik* Smitha mówi, że u późniejszych pisarzy Tetyda uśmierca w ogniu sześcioro dzieci, zanim Peleus powstrzymuje ją przy siódmym, Achillesie."
+        cites:
+          - source: smith
+            passage: "Peleus"
+            volume: smith-3
+            pages: [190]
+            quotes:
+              - text: "Homer mentions only Achilles as the son of Peleus and Thetis, but later writers state that she had already destroyed by fire six children"
+              - text: "she attempted the same with Achilles, her seventh child, she was prevented by Peleus."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3d6acf5c586f62a9
+  - id: v-styx
+    of: childhood-2
+    title:
+      en: The heel of Achilles
+      pl: "Pięta Achillesa"
+    claims:
+      - id: v-styx-1
+        text:
+          en: "In Bulfinch's *Age of Fable*, Thetis dips the infant Achilles in the river Styx."
+          pl: "W *The Age of Fable* Bulfincha Tetyda zanurza niemowlę, Achillesa, w rzece Styks."
+        cites:
+          - source: bulfinch
+            passage: "28 p. 309"
+            volume: bulfinch
+            pages: [321]
+            quotes:
+              - text: "wounded Achilles in the heel"
+              - text: "For Thetis his mother had dipped him when an mfant in the river Styx"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0ee25d80e007d657
+      - id: v-styx-2
+        text:
+          en: "This makes every part of him invulnerable except the heel by which she holds him."
+          pl: "Dzięki temu nie można go zranić nigdzie poza piętą, za którą trzyma go matka."
+        cites:
+          - source: bulfinch
+            passage: "28 p. 309"
+            volume: bulfinch
+            pages: [321]
+            quotes:
+              - text: "in the river Styx, which made, every part of him invulnerable except the heel by which she held him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9346aa5057fbaa1f
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:53441419281b080df97f2d4c492df60fc31533e7b280edef10fcd7d9adffc7ad
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:b46e1dae5f3c8f66b3a5ff58c0427984b72a46f458b8357cd2f48d03aa3a9db2
+    of: sha256:f50bf5a54610ee5aa5c7867999ce2e38f40a73d202ed120cbac2549523a41a8c
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:53441419281b080df97f2d4c492df60fc31533e7b280edef10fcd7d9adffc7ad
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:b46e1dae5f3c8f66b3a5ff58c0427984b72a46f458b8357cd2f48d03aa3a9db2

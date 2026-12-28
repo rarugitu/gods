@@ -1,0 +1,1336 @@
+# Pan. English draft, 2026-12-28; not checked yet.
+# Polish name: Pan (genitive Pana; "boga Pana" in titles, as on the page of Hermes).
+id: pan
+pantheon: greek
+type: god
+name:
+  en: Pan
+  pl: Pan
+original:
+  text: Πάν
+  lang: grc
+otherNames:
+  - text: Lycaeus
+    lang: la
+    cites:
+      - source: smith
+        passage: Lycaeus
+        volume: smith-2
+        pages: [857]
+        quotes:
+          - text: "Pan also was called the Lycaean, because he was born and had a sanctuary on mount Lycaeon"
+domains:
+  - domain: herds
+    cites:
+      - source: homeric-hymns
+        passage: "19.5"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "calling upon Pan, the shepherd-god"
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "the great god of flocks and shep- herds among the Greeks"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:94783fd9b793276c
+  - domain: hunting
+    cites:
+      - source: homeric-hymns
+        passage: "19.12–15"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "wild beasts, this keen-eyed god"
+          - text: "as he returns from the chase"
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "but he was also a hunter, and hunters owed their success to him"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c7b80b6a4c017b14
+  - domain: music
+    cites:
+      - source: homeric-hymns
+        passage: "19.14–18"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "playing sweet and low on his pipes of reed : not even she could excel him in melody"
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "fond of music, and the inventor of the syrinx or shepherd's flute"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1c21cb4f7787fece
+  - domain: prophecy
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.4.1"
+        volume: apollodorus-1
+        pages: [91]
+        quotes:
+          - text: "Apollo learned the art of prophecy from Pan"
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "He was at the same time believed to be possessed of pro- phetic powers, and to have even instructed Apollo in this art"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b2cb1df0d79d60d5
+symbols:
+  - id: reed-pipes
+    name:
+      en: reed pipes
+      pl: piszczałki z trzciny
+    cites:
+      - source: homeric-hymns
+        passage: "19.14–16"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "playing sweet and low on his pipes of reed"
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "the inventor of the syrinx or shepherd's flute"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f4a1e95c1cd0e675
+  - id: horns
+    name:
+      en: horns
+      pl: rogi
+    cites:
+      - source: homeric-hymns
+        passage: "19.1–2"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:be9b5586c859e676
+  - id: pine
+    name:
+      en: pine
+      pl: sosna
+    cites:
+      - source: metamorphoses
+        passage: "1.699"
+        volume: metamorphoses-1
+        pages: [71]
+        quotes:
+          - text: "One day Pan saw her as she was coming back from Mount Lycaeus, his head wreathed with a crown of sharp pine-needles"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 479
+        volume: metamorphoses-2
+        pages: [489]
+        quotes:
+          - text: "wears a wreath of pine- needles"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:20e6e7e30a4bc9df
+    flags:
+      - note: 'The id pine is called "pine wreath" here and on the page of Faunus, but "pine" on the page of Cybele; the guide (section 7) wants one id and one name for the same thing on every page. Recommended: "pine" on all three pages.'
+        by: checker
+        date: 2026-12-28
+        status: resolved
+        answer: "The symbol is called pine on this page (standing rule of the owner, 2026-12-24)."
+  - id: lynx-pelt
+    name:
+      en: lynx pelt
+      pl: skóra rysia
+    cites:
+      - source: homeric-hymns
+        passage: "19.22–24"
+        volume: hesiod-hymns
+        pages: [501]
+        quotes:
+          - text: "On his back he wears a spotted lynx-pelt"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dc8c97a04936b91c
+  - id: fir
+    name:
+      en: fir tree
+      pl: jodła
+    cites:
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "Fir-trees were sacred to him"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:720f1449ee1d21f7
+relatives:
+  - id: parent-hermes
+    kind: parent
+    name:
+      en: Hermes
+      pl: Hermes
+    ref: hermes
+    cites:
+      - source: homeric-hymns
+        passage: "19.1–2"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:be3878f3c38c6858
+  - id: parent-daughter-of-dryops
+    kind: parent
+    name:
+      en: The daughter of Dryops
+      pl: Córka Dryopsa
+    ref: the-daughter-of-dryops
+    cites:
+      - source: homeric-hymns
+        passage: "19.32–47"
+        volume: hesiod-hymns
+        pages: [501, 503]
+        quotes:
+          - text: "daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son"
+            page: 501
+          - text: "the boy Pan"
+            page: 503
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "He is described as a son of Hermes by the daughter of Dryops"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1a09cf8dad6f679f
+  - id: parent-penelope
+    kind: parent
+    name:
+      en: Penelope
+      pl: Penelopa
+    ref: penelope
+    variant: v-penelope
+    cites:
+      - source: apollodorus
+        work: epitome
+        passage: "7.38"
+        volume: apollodorus-2
+        pages: [317]
+        quotes:
+          - text: "But some say that Penelope was seduced by An- tinous and sent away by Ulysses to her father Icarius, and that when she came to Mantinea in Arcadia she bore Pan to Hermes"
+      - source: hyginus
+        work: fabulae
+        passage: "224 p. 132"
+        volume: hyginus
+        pages: [194]
+        quotes:
+          - text: "Pan Mer curii et Penelopes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7436a32d98f8da15
+  - id: parent-zeus
+    kind: parent
+    name:
+      en: Zeus
+      pl: Zeus
+    ref: zeus
+    variant: v-zeus
+    oneSided: The page of Zeus was approved before this page was written.
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.4.1"
+        volume: apollodorus-1
+        pages: [91]
+        quotes:
+          - text: "Apollo learned the art of prophecy from Pan, theson of Zeus and Hybris"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4cbfd5171bb09fc5
+  - id: parent-hybris
+    kind: parent
+    name:
+      en: Hybris
+      pl: Hybris
+    ref: hybris
+    variant: v-zeus
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.4.1"
+        volume: apollodorus-1
+        pages: [91]
+        quotes:
+          - text: "Apollo learned the art of prophecy from Pan, theson of Zeus and Hybris"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:62cf0184e8b01532
+  - id: consort-echo
+    kind: consort
+    name:
+      en: Echo
+      pl: Echo
+    ref: echo
+    cites:
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "he fell in love with Echo, by whom or by Peitho he became the father of lynx"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:915dab8b6119e2e9
+  - id: consort-peitho
+    kind: consort
+    name:
+      en: Peitho
+      pl: Pejto
+    ref: peitho
+    variant: v-peitho
+    cites:
+      - source: smith
+        passage: Iynx
+        volume: smith-2
+        pages: [706]
+        quotes:
+          - text: "a daughter of Peitho and Pan, or of Echo"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:807540e1aa8e2307
+  - id: consort-eupheme
+    kind: consort
+    name:
+      en: Eupheme
+      pl: Eufeme
+    ref: eupheme
+    cites:
+      - source: smith
+        passage: Crotus
+        volume: smith-1
+        pages: [916]
+        quotes:
+          - text: "a son of Pan by Eupheme, the nurse of the Muses"
+      - source: hyginus
+        work: fabulae
+        passage: "224 p. 132"
+        volume: hyginus
+        pages: [194]
+        quotes:
+          - text: "Grotos Panis et Euphemes filius"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6864193bd0d55527
+  - id: child-iynx
+    kind: child
+    name:
+      en: Iynx
+      pl: Iynks
+    ref: iynx
+    otherParent: consort-echo
+    cites:
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "he fell in love with Echo, by whom or by Peitho he became the father of lynx"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:88b8e7ab0dae3cdc
+  - id: child-iynx-by-peitho
+    kind: child
+    name:
+      en: Iynx
+      pl: Iynks
+    ref: iynx
+    otherParent: consort-peitho
+    variant: v-peitho
+    cites:
+      - source: smith
+        passage: Iynx
+        volume: smith-2
+        pages: [706]
+        quotes:
+          - text: "a daughter of Peitho and Pan, or of Echo"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0ee713816bedeb60
+  - id: child-crotus
+    kind: child
+    name:
+      en: Crotus
+      pl: Krotos
+    ref: crotus
+    otherParent: consort-eupheme
+    cites:
+      - source: smith
+        passage: Crotus
+        volume: smith-1
+        pages: [916]
+        quotes:
+          - text: "a son of Pan by Eupheme, the nurse of the Muses"
+      - source: hyginus
+        work: fabulae
+        passage: "224 p. 132"
+        volume: hyginus
+        pages: [194]
+        quotes:
+          - text: "Grotos Panis et Euphemes filius"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:823927140dcc105c
+  - id: counterpart-faunus
+    kind: counterpart
+    name:
+      en: Faunus
+      pl: Faun
+    ref: roman/faunus
+    cites:
+      - source: edition-notes
+        work: aeneid-2
+        passage: p. 526
+        volume: aeneid-2
+        pages: [538]
+        quotes:
+          - text: "Faunus, son of Picus, and father of Latinus; also identified with the Greek Pan"
+      - source: smith
+        passage: Faunus
+        volume: smith-2
+        pages: [152]
+        quotes:
+          - text: "Faunus thus gradually came to be identified with the Arcadian Pan"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4cbc66a7c6919bdc
+image: pan-statuette-met
+
+summary:
+  - id: s1
+    text:
+      en: Pan is the Greek god of flocks and shepherds, with the feet of a goat and two horns.
+      pl: "Pan to grecki bóg stad i pasterzy; ma kozie nogi i dwa rogi."
+    cites:
+      - source: homeric-hymns
+        passage: "19.1–5"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns"
+          - text: "calling upon Pan, the shepherd-god"
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [118]
+        quotes:
+          - text: "the great god of flocks and shep- herds among the Greeks"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1b384646de071a25
+  - id: s2
+    text:
+      en: In the *Homeric Hymns* he is the son of [[hermes|Hermes]] and the daughter of Dryops, whom Hermes marries in Arcadia.
+      pl: "W *Hymnach homeryckich* jest synem [[hermes|Hermesa]] i córki Dryopsa, którą Hermes poślubia w Arkadii."
+    cites:
+      - source: homeric-hymns
+        passage: "19.28–36"
+        volume: hesiod-hymns
+        pages: [501]
+        quotes:
+          - text: "Hermes above the rest"
+          - text: "how he came to Arcadia, the land of many springs and mother of flocks"
+          - text: "daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son"
+      - source: homeric-hymns
+        passage: "19.1–2"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "tell me about Pan, the dear son of Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1faee2e208b3bb09
+  - id: s3
+    text:
+      en: He roams the mountains with dancing nymphs, hunts wild beasts and plays on pipes of reed.
+      pl: "Przemierza góry z tańczącymi nimfami, poluje na dzikie zwierzęta i gra na piszczałkach z trzciny."
+    cites:
+      - source: homeric-hymns
+        passage: "19.2–16"
+        volume: hesiod-hymns
+        pages: [499]
+        quotes:
+          - text: "Through wooded glades he wanders with dancing nymphs"
+          - text: "Often he courses through the glistening high mountains"
+          - text: "wild beasts, this keen-eyed god"
+          - text: "as he returns from the chase"
+          - text: "playing sweet and low on his pipes of reed"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:599d82b6fb80c8e8
+  - id: s4
+    text:
+      en: Ovid tells how he pursues the nymph Syrinx, and how he loses a musical contest with [[apollo|Apollo]].
+      pl: "Owidiusz opowiada, jak Pan ściga nimfę Syrinks i jak przegrywa zawody muzyczne z [[apollo|Apollinem]]."
+    cites:
+      - source: metamorphoses
+        passage: 1.700–706
+        volume: metamorphoses-1
+        pages: [71, 73]
+        quotes:
+          - text: "relate how the nymph, spurning his prayers, fled"
+            page: 71
+          - text: "Pan, when now he thought he had caught Syrinx, instead of her held naught but marsh reeds in his arms"
+            page: 73
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 479
+        volume: metamorphoses-2
+        pages: [489]
+        quotes:
+          - text: "pursues the nymph Syrinx"
+          - text: "chal- lenges Apollo and is defeated in a contest with pipes and lyre"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0456e72413fbf4fa
+  - id: s5
+    text:
+      en: Smith's *Dictionary* says that the Romans identified their god Inuus with him, and sometimes also [[roman/faunus|Faunus]].
+      pl: "*Słownik* Smitha mówi, że Rzymianie utożsamiali z Panem swojego boga Inuusa, a czasem także [[roman/faunus|Fauna]]."
+    cites:
+      - source: smith
+        passage: Pan
+        volume: smith-3
+        pages: [119]
+        quotes:
+          - text: "The Romans identified with Pan their own god Inuus, and sometimes also Faunus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:716638a15bc46734
+myths:
+  - id: birth
+    title:
+      en: A child with goat's feet
+      pl: Dziecko o kozich nogach
+    claims:
+      - id: birth-1
+        text:
+          en: In the *Homeric Hymns*, [[hermes|Hermes]] tends a mortal man's sheep in Arcadia, because he desires the daughter of Dryops.
+          pl: "W *Hymnach homeryckich* [[hermes|Hermes]] pasie w Arkadii owce śmiertelnego człowieka, ponieważ pragnie córki Dryopsa."
+        cites:
+          - source: homeric-hymns
+            passage: "19.28–34"
+            volume: hesiod-hymns
+            pages: [501]
+            quotes:
+              - text: "Hermes above the rest"
+              - text: "how he came to Arcadia, the land of many springs and mother of flocks"
+              - text: "though a god, he used to tend curly-fleeced sheep in the service of a mortal man, because there fell on him and waxed strong melting desire to wed the rich- tressed daughter of Dryops"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6debdf7829bf1fe5
+      - id: birth-2
+        text:
+          en: They marry, and she bears him a noisy, laughing son with goat's feet and two horns.
+          pl: "Pobierają się, a żona rodzi Hermesowi hałaśliwego, roześmianego syna z kozimi nogami i dwoma rogami."
+        cites:
+          - source: homeric-hymns
+            passage: "19.33–37"
+            volume: hesiod-hymns
+            pages: [501]
+            quotes:
+              - text: "daughter of Dryops, and there he brought about the merry marriage. And in the house she bare Hermes a dear son who from his birth was marvellous to look upon, with goat's feet and two horns—a noisy, merry-laughing child"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ae483da5522ac3eb
+      - id: birth-3
+        text:
+          en: The nurse sees the child's uncouth face and full beard, and runs away in fear.
+          pl: "Piastunka widzi dziką twarz i gęstą brodę dziecka i ucieka ze strachu."
+        cites:
+          - source: homeric-hymns
+            passage: "19.38–39"
+            volume: hesiod-hymns
+            pages: [501]
+            quotes:
+              - text: "when the nurse saw his uncouth face and full beard, she was afraid and sprang up and fled and left the child"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8257c4e1b74eca9a
+      - id: birth-4
+        text:
+          en: Hermes wraps his son in the skins of mountain hares, carries him to the gods and sets him down beside [[zeus|Zeus]].
+          pl: "Hermes owija syna w skóry górskich zajęcy, zanosi go do bogów i sadza obok [[zeus|Zeusa]]."
+        cites:
+          - source: homeric-hymns
+            passage: "19.40–44"
+            volume: hesiod-hymns
+            pages: [501]
+            quotes:
+              - text: "Then luck-bringing Hermes received him and took him in his arms"
+              - text: "he went quickly to the abodes of the deathless gods, carrying his son wrapped in warm skins of mountain hares, and set him down beside Zeus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b02d1de96fc7e414
+      - id: birth-5
+        text:
+          en: All the gods are glad, [[dionysus|Dionysus]] above all, and they call the boy Pan because he delights all their hearts.
+          pl: "Wszyscy bogowie się cieszą, a najbardziej [[dionysus|Dionizos]], i nadają chłopcu imię Pan, ponieważ raduje on serca ich wszystkich."
+        cites:
+          - source: homeric-hymns
+            passage: "19.45–47"
+            volume: hesiod-hymns
+            pages: [501, 503]
+            quotes:
+              - text: "Then all the immortals were glad in heart"
+                page: 501
+              - text: "Dionysus in especial; and they called"
+                page: 503
+              - text: "the boy Pan"
+                page: 503
+              - text: "because he delighted all their hearts"
+                page: 503
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dafd3e9d17dba793
+  - id: mountains
+    title:
+      en: Evenings in the mountains
+      pl: Wieczory w górach
+    claims:
+      - id: mountains-1
+        text:
+          en: The same hymn calls Pan the shepherd-god and gives him the snowy crests and mountain peaks as his domain.
+          pl: "Ten sam hymn nazywa Pana bogiem pasterzy i oddaje mu we władanie śnieżne grzbiety i szczyty gór."
+        cites:
+          - source: homeric-hymns
+            passage: "19.5–7"
+            volume: hesiod-hymns
+            pages: [499]
+            quotes:
+              - text: "calling upon Pan, the shepherd-god"
+              - text: "He has every snowy crest and the mountain peaks and rocky crests for his domain"
+                shown:
+                  en: {}
+                  pl:
+                    text: "Ma we władaniu każdy śnieżny grzbiet, górskie szczyty i skaliste wierzchołki"
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:20809433abe955d5
+      - id: mountains-2
+        text:
+          en: Only in the evening, when he comes back from the hunt, does he play on his pipes of reed.
+          pl: "Dopiero wieczorem, gdy wraca z łowów, gra na swoich piszczałkach z trzciny."
+        cites:
+          - source: homeric-hymns
+            passage: "19.14–16"
+            volume: hesiod-hymns
+            pages: [499]
+            quotes:
+              - text: "Only at evening as he returns from the chase"
+              - text: "playing sweet and low on his pipes of reed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:99b7d475cb0438aa
+      - id: mountains-3
+        text:
+          en: Not even the bird that laments among the leaves in spring could surpass his melody.
+          pl: "Nawet ptak, który wiosną zawodzi wśród liści, nie mógłby prześcignąć jego melodii."
+        cites:
+          - source: homeric-hymns
+            passage: "19.16–18"
+            volume: hesiod-hymns
+            pages: [499]
+            quotes:
+              - text: "not even she could excel him in melody—that bird who in flower-laden spring pouring forth her lament utters honey-voiced song amid the leaves"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:20de1c1792a46781
+      - id: mountains-4
+        text:
+          en: Nymphs sing by a spring of dark water, and he dances with them, the pelt of a lynx on his back.
+          pl: "Nimfy śpiewają u źródła o ciemnej wodzie, a Pan tańczy z nimi ze skórą rysia na plecach."
+        cites:
+          - source: homeric-hymns
+            passage: "19.19–24"
+            volume: hesiod-hymns
+            pages: [499, 501]
+            quotes:
+              - text: "the clear-voiced nymphs are with him and move"
+                page: 499
+              - text: "with nimble feet, singing by some spring of dark water"
+                page: 501
+              - text: "and the god on this side or on that of the choirs, or at times sidling into the midst, plies it nimbly with his feet. On his back he wears a spotted lynx-pelt"
+                page: 501
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cd30cbbbd3fac9c8
+  - id: syrinx
+    title:
+      en: Syrinx and other loves
+      pl: Syrinks i inne miłości
+    claims:
+      - id: syrinx-1
+        text:
+          en: Ovid's *Metamorphoses* tell of Syrinx, a nymph of Arcadia, who hunts and lives as a maiden, like [[artemis|Artemis]].
+          pl: "*Metamorfozy* Owidiusza opowiadają o Syrinks, nimfie z Arkadii, która poluje i żyje jako dziewica, tak jak [[artemis|Artemida]]."
+        cites:
+          - source: metamorphoses
+            passage: 1.689–697
+            volume: metamorphoses-1
+            pages: [71]
+            quotes:
+              - text: "On Arcadia’s cool mountain- slopes, among the wood nymphs"
+              - text: "Her sister nymphs called her Syrinx"
+              - text: "she patterned after the Delian goddess in her pursuits and above all in her life of maidenhood"
+              - text: "When girt after the manner of Diana, she would deceive the beholder"
+              - text: "were not her bow of horn"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c4e6c79ec34ea1b5
+        flags:
+          - note: 'The last quote, "were not her bow of horn", stands in line 697 of the Latin, outside the cited 1.689–696, and the bow is the plainest support for "hunts". Recommended: cite 1.689–697.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The citation is now 1.689–697 (standing rule of the owner, 2026-12-24)."
+      - id: syrinx-2
+        text:
+          en: Pan sees her and speaks to her, but she spurns his prayers and flees as far as the river Ladon.
+          pl: "Bóg Pan widzi ją i do niej przemawia, ale nimfa gardzi jego prośbami i ucieka aż nad rzekę Ladon."
+        cites:
+          - source: metamorphoses
+            passage: 1.699–702
+            volume: metamorphoses-1
+            pages: [71, 73]
+            quotes:
+              - text: "One day Pan saw her as she was coming back from Mount Lycaeus"
+                page: 71
+              - text: "and thus addressed her"
+                page: 71
+              - text: "the nymph, spurning his prayers, fled"
+                page: 71
+              - text: "until she came to Ladon's stream"
+                page: 73
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:eb2e68134876008b
+      - id: syrinx-3
+        text:
+          en: There she begs her sisters of the stream to change her form.
+          pl: "Tam błaga swoje siostry z rzeki, by odmieniły jej postać."
+        cites:
+          - source: metamorphoses
+            passage: 1.702–704
+            volume: metamorphoses-1
+            pages: [73]
+            quotes:
+              - text: "how here, when the water checked her further flight, she besought her sisters of the stream to change her form"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e84180bf6c3b5965
+      - id: syrinx-4
+        text:
+          en: Pan thinks that he has caught her, but he holds only marsh reeds in his arms.
+          pl: "Bóg myśli, że ją pochwycił, ale trzyma w ramionach tylko bagienne trzciny."
+        cites:
+          - source: metamorphoses
+            passage: 1.705–706
+            volume: metamorphoses-1
+            pages: [73]
+            quotes:
+              - text: "Pan, when now he thought he had caught Syrinx, instead of her held naught but marsh reeds in his arms"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:315f9cd749d82490
+      - id: syrinx-5
+        text:
+          en: The air stirs a low sound in the reeds, and out of them he makes the syrinx, the pipes that keep her name.
+          pl: "Powietrze wydobywa z trzcin cichy dźwięk, a bóg robi z nich syrinks, piszczałki, które zachowują imię nimfy."
+        cites:
+          - source: metamorphoses
+            passage: 1.707–712
+            volume: metamorphoses-1
+            pages: [73]
+            quotes:
+              - text: "the soft air stirring in the reeds gave forth a low and complaining sound"
+              - text: "And so the pipes, made of unequal reeds fitted together by a Joining of wax, took and kept the name of the maiden"
+                shown:
+                  en:
+                    text: "And so the pipes, made of unequal reeds fitted together by a joining of wax, took and kept the name of the maiden"
+          - source: przemiany
+            passage: 1.717–718
+            volume: przemiany-1
+            pages: [102]
+            quotes:
+              - text: "Jak nakoniec nierówne trzciny, woskiem zliwa, I taki flet dziewicy imieniem przezywa"
+                shown:
+                  pl:
+                    text: |-
+                      Jak na koniec nierówne trzciny, woskiem zliwa,
+                      I taki flet dziewicy imieniem przezywa
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 479
+            volume: metamorphoses-2
+            pages: [489]
+            quotes:
+              - text: "Pan, the god of woods and shep- herds"
+              - text: "makes the syrinx or"
+              - text: "out of these reeds"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:339fd8807a6d0744
+        flags:
+          - note: "Guide, section 8, rule 3: a story told only in Roman sources belongs on the Roman page. Ovid tells of Syrinx and of the contest with Apollo under the name Pan, not Faunus, sets the first in Arcadia, and Smith gives both in his articles on Greek figures; the page of Faunus does not tell them. Do they stay here? Recommended: yes, on this page under the Greek names, because the god of these stories has no other page."
+            by: drafter
+            date: 2026-12-28
+            status: resolved
+            answer: "Yes, both stories stay here, with Ovid named (standing rule of the owner, 2026-12-24)."
+      - id: syrinx-6
+        text:
+          en: According to Smith's *Dictionary*, Pan also loved the nymph Pitys, who was changed into a fir, his sacred tree.
+          pl: "Według *Słownika* Smitha Pan kochał też nimfę Pitys, która została zamieniona w jodłę, drzewo poświęcone temu bogu."
+        cites:
+          - source: smith
+            passage: Pan
+            volume: smith-3
+            pages: [118]
+            quotes:
+              - text: "Fir-trees were sacred to him, as the nymph Pitys, whom he loved, had been metamorphosed into that tree"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e1465871599722ac
+      - id: syrinx-7
+        text:
+          en: Smith writes, too, that he falls in love with Echo, who cannot speak before somebody else has spoken.
+          pl: "Smith pisze też, że Pan zakochuje się w Echo, która nie może mówić, dopóki ktoś inny nie odezwie się pierwszy."
+        cites:
+          - source: smith
+            passage: Pan
+            volume: smith-3
+            pages: [118]
+            quotes:
+              - text: "While roaming in his forests he fell in love with Echo"
+          - source: smith
+            passage: Echo
+            volume: smith-2
+            pages: [17]
+            quotes:
+              - text: "is neither able to speak before anybody else has spoken, nor to be silent when somebody else has spoken"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0ebaa2745490b5b2
+      - id: syrinx-8
+        text:
+          en: His daughter Iynx tries to charm [[zeus|Zeus]], and [[hera|Hera]] changes her into the bird called iynx.
+          pl: "Iynks, córka Pana, próbuje rzucić czar na [[zeus|Zeusa]], a [[hera|Hera]] zamienia ją w ptaka zwanego iynks."
+        cites:
+          - source: smith
+            passage: Pan
+            volume: smith-3
+            pages: [118]
+            quotes:
+              - text: "he fell in love with Echo, by whom or by Peitho he became the father of lynx"
+          - source: smith
+            passage: Iynx
+            volume: smith-2
+            pages: [706]
+            quotes:
+              - text: "She endeavoured to charm Zeus"
+              - text: "in consequence of which Hera metamorphosed her into the bird called lynx (iynx torquilla)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:52a1bdff785466cc
+  - id: contest
+    title:
+      en: The contest with Apollo
+      pl: Zawody z Apollinem
+    claims:
+      - id: contest-1
+        text:
+          en: In the *Metamorphoses*, King Midas hates wealth, haunts the woods and fields, and worships Pan.
+          pl: "W *Metamorfozach* król Midas nienawidzi bogactwa, przebywa w lasach i na polach i czci boga Pana."
+        cites:
+          - source: metamorphoses
+            passage: 11.146–147
+            volume: metamorphoses-2
+            pages: [141]
+            quotes:
+              - text: "But Midas, hating wealth, haunted the woods and fields, worshipping Pan"
+          - source: metamorphoses
+            passage: 11.161–163
+            volume: metamorphoses-2
+            pages: [141]
+            quotes:
+              - text: "King Midas"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a32377e27471243c
+      - id: contest-2
+        text:
+          en: On Mount Tmolus, Pan plays to the nymphs and dares to speak slightingly of the music of [[apollo|Apollo]].
+          pl: "Na górze Tmolos Pan gra nimfom i ośmiela się mówić lekceważąco o muzyce [[apollo|Apollina]]."
+        cites:
+          - source: metamorphoses
+            passage: 11.150–155
+            volume: metamorphoses-2
+            pages: [141]
+            quotes:
+              - text: "For Tmolus, looking far out upon the sea, stands stiff and high"
+              - text: "There, while Pan was sing- ing his songs to the soft nymphs and playing airy interludes upon his reeds close joined with wax, he dared speak slightingly of Apollo’s music in com- parison with his own"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e8f56164863087dd
+      - id: contest-3
+        text:
+          en: The two compete, and the old god of the mountain, also called Tmolus, is the judge.
+          pl: "Obaj stają do zawodów, a sędzią jest stary bóg tej góry, który także nazywa się Tmolos."
+        cites:
+          - source: metamorphoses
+            passage: 11.156–157
+            volume: metamorphoses-2
+            pages: [141]
+            quotes:
+              - text: "came into an ill-matched contest with Tmolus as the judge"
+              - text: "The old judge took his seat upon his own moun- tain-top"
+          - source: metamorphoses
+            passage: 11.172–173
+            volume: metamorphoses-2
+            pages: [143]
+            quotes:
+              - text: "All approved the judgment of the sacred mountain- god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6c6a78ac19fed28c
+      - id: contest-4
+        text:
+          en: Pan's rustic pipes charm Midas, but after Apollo has played the lyre, Tmolus tells Pan to lower his reeds before it.
+          pl: "Wiejskie piszczałki Pana zachwycają Midasa, ale gdy Apollo zagrał już na lirze, Tmolos mówi Panowi, by opuścił przed nią swoje trzciny."
+        cites:
+          - source: metamorphoses
+            passage: 11.161–171
+            volume: metamorphoses-2
+            pages: [141, 143]
+            quotes:
+              - text: "Pan made music on his rustic pipes, and with his rude notes quite charmed King Midas"
+                page: 141
+              - text: "venerable Tmolus turned his face to- wards Phoebus"
+                page: 141
+              - text: "Then with trained thumb he plucked the strings and, charmed by those sweet strains, Tmolus ordered Pan to lower his reeds before the lyre"
+                page: 143
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dfe4c6c24ebf882b
+      - id: contest-5
+        text:
+          en: Midas alone calls the judgment unjust, and Apollo gives him the ears of an ass.
+          pl: "Tylko Midas nazywa ten wyrok niesprawiedliwym i Apollo daje mu ośle uszy."
+        cites:
+          - source: metamorphoses
+            passage: 11.172–179
+            volume: metamorphoses-2
+            pages: [143]
+            quotes:
+              - text: "it was challenged and called unjust by Midas’ voice alone. The Delian god did not suffer ears so dull to keep their human form"
+              - text: "wore the ears of a slow- moving ass"
+          - source: smith
+            passage: Midas
+            volume: smith-2
+            pages: [1098]
+            quotes:
+              - text: "To punish him for this, Apollo changed his ears into those of an ass"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6ddf284425268553
+      - id: contest-6
+        text:
+          en: He hides them under a turban, but the slave who cuts his hair whispers the secret into a hole in the ground.
+          pl: "Midas ukrywa je pod turbanem, ale niewolnik, który strzyże mu włosy, szepcze tajemnicę do dołka w ziemi."
+        cites:
+          - source: metamorphoses
+            passage: 11.180–189
+            volume: metamorphoses-2
+            pages: [143]
+            quotes:
+              - text: "he strove to hide his temples beneath a purple turban, but the slave who was wont to trim his long hair beheld his shame"
+              - text: "dug a hole in the ground and into the hole, with low, muttered words, he whispered of his master's cars which he had seen"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:08bdf8f1122aef5d
+      - id: contest-7
+        text:
+          en: Reeds grow up there, and in the wind they repeat his words.
+          pl: "Wyrastają tam trzciny i na wietrze powtarzają słowa niewolnika."
+        cites:
+          - source: metamorphoses
+            passage: 11.190–193
+            volume: metamorphoses-2
+            pages: [143]
+            quotes:
+              - text: "whispering reeds began to spring up there"
+              - text: "stirred by the gentle breeze, they repeated his buried words and exposed the story of his master's ears"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:24c5899e19ff6644
+  - id: typhon
+    title:
+      en: The goat among the stars
+      pl: Kozioł wśród gwiazd
+    claims:
+      - id: typhon-1
+        text:
+          en: Hyginus tells that the gods, when they are in Egypt, fear the monstrous Typhon.
+          pl: "Hyginus opowiada, że bogowie, gdy przebywają w Egipcie, boją się potwornego Tyfona."
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "196 p. 125"
+            volume: hyginus
+            pages: [187]
+            quotes:
+              - text: "Dii in Aegypto cum Typhonis immanitatem metuerent"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9a81ac15d2de9d07
+      - id: typhon-2
+        text:
+          en: Pan tells them to change into wild beasts, so that they can deceive him more easily.
+          pl: "Bóg Pan mówi im, by zamienili się w dzikie zwierzęta, aby łatwiej mogli zwieść Tyfona."
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "196 p. 125"
+            volume: hyginus
+            pages: [187]
+            quotes:
+              - text: "Pan iussit eos, ut in feras bestias se converterent, quo facilius eum deciperent"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:81d1d7a62e2b18fe
+      - id: typhon-3
+        text:
+          en: Later [[zeus|Zeus]] kills Typhon with a thunderbolt.
+          pl: "Później [[zeus|Zeus]] zabija Tyfona piorunem."
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "196 p. 125"
+            volume: hyginus
+            pages: [187]
+            quotes:
+              - text: "Typhonis immanitatem"
+              - text: "quem lovis postea fulmine interfeeit"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ab884bc6062e42f8
+      - id: typhon-4
+        text:
+          en: Because his advice has saved them, the gods have Pan placed among the stars.
+          pl: "Ponieważ rada Pana ocaliła bogów, za ich sprawą zostaje on umieszczony wśród gwiazd."
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "196 p. 125–126"
+            volume: hyginus
+            pages: [187, 188]
+            quotes:
+              - text: "Pan deorum vo- luntate, quod eius monitu vim Typhonis evitarant"
+                page: 187
+              - text: "numerum relatus"
+                page: 188
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4d547f95d4fc47c5
+      - id: typhon-5
+        text:
+          en: He had changed himself into a goat, and so he is called Aegocerus there, in Latin Capricorn.
+          pl: "Sam zamienił się w kozła, dlatego nazywa się tam Aegocerus, a po łacinie Capricornus, czyli Koziorożec."
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: "196 p. 126"
+            volume: hyginus
+            pages: [188]
+            quotes:
+              - text: "et quod se in capram eo tempore converterat, inde aegoceruB est dìctus, quem nos caprìcomum dicimus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4b6f8ddb3348c4d9
+  - id: panic
+    title:
+      en: Panic and the Athenians
+      pl: Panika i Ateńczycy
+    claims:
+      - id: panic-1
+        text:
+          en: Bulfinch explains that a sudden fright without any visible cause was put down to Pan and called a Panic terror.
+          pl: "Bulfinch wyjaśnia, że nagły lęk bez widocznej przyczyny przypisywano Panowi i nazywano panicznym strachem."
+        cites:
+          - source: bulfinch
+            passage: 22 p. 229
+            volume: bulfinch
+            pages: [241]
+            quotes:
+              - text: "Hence sudden fright without any visible cause was ascribed to Pan, and called a Panic terror"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:41364349981ad80f
+      - id: panic-2
+        text:
+          en: Smith writes that in 490 BC the Athenians sent the courier Pheidippides to Sparta for help against the Persians.
+          pl: "Smith pisze, że w 490 r. p.n.e. Ateńczycy wysłali gońca Fejdippidesa do Sparty z prośbą o pomoc przeciw Persom."
+        cites:
+          - source: smith
+            passage: Pheidippides
+            volume: smith-3
+            pages: [267]
+            quotes:
+              - text: "a courier, was sent by the Athenians to Sparta in B. c. 490, to ask for aid against the Persians"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2a2f9a2fc2403f06
+      - id: panic-3
+        text:
+          en: He reported that he met Pan on the way, and that the god told him to ask the Athenians why they paid him no worship.
+          pl: "Goniec doniósł, że po drodze spotkał Pana i że bóg kazał mu zapytać Ateńczyków, dlaczego go nie czczą."
+        cites:
+          - source: smith
+            passage: Pheidippides
+            volume: smith-3
+            pages: [267]
+            quotes:
+              - text: "On the return of Pheidippides to Athens, he related that, on his way to Sparta"
+              - text: "fallen in with Pan, on Mount Parthenium, near Tegea, and that the god had bid him ask the"
+              - text: "Athenians why they paid him no worship"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dd9bc0ce4535f158
+      - id: panic-4
+        text:
+          en: In another article, Smith has Pan promise to terrify the Persians if the Athenians would worship him.
+          pl: "W innym haśle Smitha Pan obiecuje, że przerazi Persów, jeśli Ateńczycy będą go czcić."
+        cites:
+          - source: smith
+            passage: Pan
+            volume: smith-3
+            pages: [118]
+            quotes:
+              - text: "Pheidippides, the Athenian, was sent to Sparta to solicit its aid against the Persians, Pan accosted him, and promised to terrify the barbarians, if the Athenians would worship him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b78850bce05dbe3c
+      - id: panic-5
+        text:
+          en: After the battle of Marathon they gave him a temple, yearly sacrifices and a torch race.
+          pl: "Po bitwie pod Maratonem Ateńczycy dali bogu świątynię, coroczne ofiary i bieg z pochodniami."
+        cites:
+          - source: smith
+            passage: Pheidippides
+            volume: smith-3
+            pages: [267]
+            quotes:
+              - text: "a temple to Pan, after the battle of Mara- thon, and honoured him thenceforth with annual sacrifices and a torch-race"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8da1d10ef3c93de2
+      - id: panic-6
+        text:
+          en: The chief seat of his worship, Smith adds, was Arcadia.
+          pl: "Główną siedzibą kultu Pana, dodaje Smith, była Arkadia."
+        cites:
+          - source: smith
+            passage: Pan
+            volume: smith-3
+            pages: [118]
+            quotes:
+              - text: "The principal seat of his worship was Arcadia"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ce01407d5102b7fc
+variants:
+  - id: v-penelope
+    of: parent-daughter-of-dryops
+    title:
+      en: Penelope as his mother
+      pl: Penelopa jako matka boga Pana
+    claims:
+      - id: v-penelope-1
+        text:
+          en: Apollodorus reports that, as some say, Penelope, the wife of [[glossary:odysseus|Odysseus]], bore Pan to Hermes in Arcadia.
+          pl: "Apollodoros podaje, że według niektórych Penelopa, żona [[glossary:odysseus|Odyseusza]], urodziła Hermesowi Pana w Arkadii."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.6"
+            volume: apollodorus-2
+            pages: [35]
+            quotes:
+              - text: "a daughter Penelope, whom Ulysses married"
+          - source: apollodorus
+            work: epitome
+            passage: "7.38"
+            volume: apollodorus-2
+            pages: [317]
+            quotes:
+              - text: "But some say that Penelope was seduced by An- tinous and sent away by Ulysses to her father Icarius, and that when she came to Mantinea in Arcadia she bore Pan to Hermes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:743ff0bc19c8095c
+  - id: v-zeus
+    of: parent-hermes
+    title:
+      en: Pan as a son of Zeus
+      pl: Bóg Pan jako syn Zeusa
+    claims:
+      - id: v-zeus-1
+        text:
+          en: In Apollodorus's *Library*, Pan is the son of Zeus and Hybris, and Apollo learns the art of prophecy from him.
+          pl: "W *Bibliotece* Apollodorosa Pan jest synem Zeusa i Hybris, a Apollo uczy się od niego sztuki wieszczenia."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [91]
+            quotes:
+              - text: "Apollo learned the art of prophecy from Pan, theson of Zeus and Hybris"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:52c0b1b206ce2ac3
+      - id: v-zeus-2
+        text:
+          en: The translator Frazer notes that a commentator on Pindar told two Pans apart, a son of Zeus and the son of Hermes and Penelope.
+          pl: "Tłumacz Frazer odnotowuje, że pewien komentator Pindara odróżniał dwóch bogów o imieniu Pan: syna Zeusa oraz syna Hermesa i Penelopy."
+        cites:
+          - source: edition-notes
+            work: apollodorus-1
+            passage: p. 27
+            volume: apollodorus-1
+            pages: [91]
+            quotes:
+              - text: "Pan, son of Zeus and Thymbreus (Thymbris? Hybris 2), is mentioned by a Scholiast on Pindar, who distinguishes him from Pan, the son of Hermes and Penelope"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bfb4e81f8c580736
+  - id: v-peitho
+    of: child-iynx
+    title:
+      en: Peitho as the mother of Iynx
+      pl: Pejto jako matka Iynks
+    claims:
+      - id: v-peitho-1
+        text:
+          en: Smith names Peitho as the other possible mother of Iynx.
+          pl: "Smith wymienia Pejto jako drugą możliwą matkę Iynks."
+        cites:
+          - source: smith
+            passage: Iynx
+            volume: smith-2
+            pages: [706]
+            quotes:
+              - text: "a daughter of Peitho and Pan, or of Echo"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:aaacf996305e3221
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:7958f978af189ff2d3cc9aaf71c332d1c024817bef28a8fd2d46a50c1df99628
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:31c8d0b54800bcee8d591b306f5a5b72b3a8d96cef280ecad42cac86d192ee9f
+    of: sha256:20ca0b3d4abb54fe0bff1777c9d478545703399b99facd5ffa6b176cd426e679
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:7958f978af189ff2d3cc9aaf71c332d1c024817bef28a8fd2d46a50c1df99628
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:31c8d0b54800bcee8d591b306f5a5b72b3a8d96cef280ecad42cac86d192ee9f

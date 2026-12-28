@@ -566,6 +566,345 @@
           "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order (the list of contents gives the saga at printed p. 216 = scan p. 240, not its chapters): \"Of Niord's marriage\". Chapter IX: \"Niord took a wife called Skada\", and Eyvind's verse \"Queen Skada\"."
         }
       ]
+    },
+    "norse/norns": {
+      "forms": [
+        {
+          "form": "Noma",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Misread for Norna, once in a verse of Finn Halkelson in Olaf Tryggvesson's Saga and once in Laing's footnote on it (volume 1, scan p. 443): \"Norna, one of the Fates, stands here for women\" who sewed ring-mail. Not in the Ynglinga Saga."
+        },
+        {
+          "form": "Fates",
+          "kind": "epithet",
+          "tolerant": false,
+          "note": "Laing's footnote, as above. As written only: the tolerant search reads \"Fate's iron laws\" (volume 1, scan p. 260) as the word."
+        },
+        {
+          "form": "Fate goddess",
+          "kind": "epithet",
+          "flags": [
+            "unsure"
+          ],
+          "note": "The Ynglinga Saga, Thiodolf's verse on King Agne (volume 1, scan p. 258): Skialf killed him \"with the grim Fate-goddess' aid\". Laing does not say which goddess is meant."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 3,
+        "confirmed": 3,
+        "note": "The three sure hits were read. The hit to read, \"Fate-goddess\", was read too and stays unsure."
+      }
+    },
+    "norse/valkyries": {
+      "forms": [
+        {
+          "form": "valkyriars",
+          "note": "The lay on Hakon's death (Hakonarmal) in Hakon the Good's Saga: \"Go, my valkyriars, Odin said\". Like all forms here it stands outside the listed Ynglinga Saga, which names no valkyrie."
+        },
+        {
+          "form": "valkyriar",
+          "note": "In the same lay, and in Laing's footnote \"From the valkyriar or companion of Odin called Skogul\"."
+        },
+        {
+          "form": "Valkyria",
+          "note": "Laing's footnote in volume 3: \"Gondul, one of the Valkyria, who selected the slain for Odin's hall\"."
+        },
+        {
+          "form": "Gondul",
+          "note": "One of the two whom Odin sends for Hakon; also in a verse of volume 3."
+        },
+        {
+          "form": "Skogul",
+          "note": "The other of the two; also in Laing's footnote on the by-name of Skoglar Toste, a man."
+        },
+        {
+          "form": "Hildur",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In verses a name for battle: \"Hildur's wild play\", \"Hildur shouting in the din\", \"Hildur's game\"; Laing's footnote: \"the war-goddess Hildur\". He does not call her a valkyrie. In the Ynglinga Saga (volume 1, scan p. 276) Hildur is a man, Hogne's son."
+        },
+        {
+          "form": "Hilda",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "In verses of volumes 2 and 3 as Hildur: \"Hilda's iron-shirt men\", \"Hilda's game\", \"Hilda's bloody field\". In volume 1 always a woman: King Granmar's wife and Earl Rognvald's wife."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 12,
+        "confirmed": 12,
+        "note": "The twelve sure hits were read, all outside the Ynglinga Saga. The sixteen hits to read (Hildur, Hilda) were read too: nine are battle or the war-goddess in verses and footnotes, seven are people."
+      }
+    },
+    "norse/vanir": {
+      "forms": [
+        {
+          "form": "Vanaland",
+          "note": "The Ynglinga Saga calls them \"the Vanaland people\". Mostly stored as \"Yanaland\"."
+        },
+        {
+          "form": "Vanaquisl",
+          "note": "The river from which the saga explains the name of the country: \"The country of the people on the Vanaquisl was called Vanaland, or Vanaheim\"."
+        },
+        {
+          "form": "Yanaheim",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Misread for Vanaheim, both times."
+        },
+        {
+          "form": "Vanheim",
+          "note": "The same country in chapter 15."
+        },
+        {
+          "form": "Yana",
+          "flags": [
+            "ocr",
+            "ambiguous"
+          ],
+          "note": "Misread for Vana: a woman of Vanheim, the wife of King Swegder and mother of Vanland (chapter 15). Not the name of the group."
+        },
+        {
+          "form": "Quaser",
+          "note": "\"the wisest man in their community, who was called Quaser\", sent as a hostage by the Vanaland people. Kvasir; only here."
+        },
+        {
+          "form": "Hnoss",
+          "note": "Freya's daughter (chapter 13)."
+        },
+        {
+          "form": "Gerseme",
+          "note": "Freya's daughter (chapter 13)."
+        }
+      ],
+      "ocr": {
+        "Yanaland": "Vanaland",
+        "Yanaquisl": "Vanaquisl"
+      },
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 242,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order: \"Of Odin's war with the people of Vanaland\". Chapter IV."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 16,
+        "confirmed": 16,
+        "note": "The sixteen sure hits were read. The hit to read, \"Yana\", is the wife of King Swegder."
+      }
+    },
+    "norse/hod": {
+      "absent": true,
+      "searched": [
+        "Hod",
+        "Hoth",
+        "Höd"
+      ],
+      "note": "No form of the name in the three volumes. The Ynglinga Saga was read in full (volume 1, scan pp. 240 to 285); it names Baldor once and says nothing of his death."
+    },
+    "norse/honir": {
+      "forms": [
+        {
+          "form": "Hsener",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Misread for Haener: \"when Haener came to Vanaheim he was immediately made a chief\" (the Ynglinga Saga, chapter 4). The name stands three times on one page and is misread each time in another way."
+        },
+        {
+          "form": "HaBner",
+          "flags": [
+            "ocr"
+          ],
+          "note": "The same, \"But when Haener stood in the Things\"."
+        },
+        {
+          "form": "HsBuer",
+          "flags": [
+            "ocr"
+          ],
+          "note": "The same, \"a man called Haener, whom they thought well suited to be a chief\"."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 3,
+        "confirmed": 3,
+        "note": "All three hits were read; they stand on one page (scan p. 242)."
+      }
+    },
+    "norse/aegir-and-ran": {
+      "forms": [
+        {
+          "form": "JEgir",
+          "flags": [
+            "ocr"
+          ],
+          "note": "Misread for Aegir, in Laing's Memoir of Snorro (volume 1, scan p. 230): he received the gods into his hall in the depths of the ocean and lighted it with gold. Not in the text of the Ynglinga Saga."
+        },
+        {
+          "form": "gir",
+          "flags": [
+            "ocr"
+          ],
+          "tolerant": false,
+          "note": "The rest of \"^gir\", misread for Aegir, in Laing's footnote to chapter 17 of the Ynglinga Saga (volume 1, scan p. 253): \"Forniot was father of Loge, Aegir, and Kara; or Fire, the Sea, and the Wind\". Ran is not named: the word \"Ran\" stands once at the head of a verse line and is the verb (volume 2, scan p. 15)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "Both hits were read; both are Laing's words."
+      }
+    },
+    "norse/vidar": {
+      "absent": true,
+      "searched": [
+        "Vid",
+        "Vithar",
+        "Widar"
+      ],
+      "otherWords": [
+        {
+          "word": "Vidforla",
+          "note": "A by-name in the titles of two sagas (\"the far-travelled\")."
+        },
+        {
+          "word": "Vid",
+          "note": "A word of an Icelandic quotation in Laing's Memoir of Snorro (volume 1, scan p. 228)."
+        },
+        {
+          "word": "Vidfadme",
+          "note": "King Ivar Vidfadme."
+        },
+        {
+          "word": "ViDFADME",
+          "note": "King Ivar Vidfadme, in capitals."
+        },
+        {
+          "word": "Vidkunner",
+          "note": "A man, Vidkunner Jonsson."
+        },
+        {
+          "word": "Vidkun",
+          "note": "A man."
+        },
+        {
+          "word": "Vide",
+          "note": "The Latin word, \"see\"."
+        }
+      ],
+      "note": "No form of the name in the three volumes."
+    },
+    "norse/gefjon": {
+      "forms": [
+        {
+          "form": "Gefion",
+          "note": "The Ynglinga Saga, chapter 5, in the prose and in the verse of Brage the Old."
+        },
+        {
+          "form": "Gefio",
+          "flags": [
+            "ocr"
+          ],
+          "note": "The margin title of chapter 5, \"also concerning Gefion\", cut in the stored text."
+        }
+      ],
+      "known": [
+        {
+          "volume": "heimskringla-1",
+          "page": 243,
+          "how": "The margin title of the chapter, found by reading the Ynglinga Saga in order: \"Odin divides his kingdom: also concerning Gefion\". Chapter V."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 4,
+        "confirmed": 4,
+        "note": "All four hits were read, two in the prose of chapter 5 with its margin title, two in the verse."
+      }
+    },
+    "norse/ull": {
+      "absent": true,
+      "searched": [
+        "Ull",
+        "Oller",
+        "Wuld"
+      ],
+      "otherWords": [
+        {
+          "word": "Ullsa",
+          "note": "A piece of Ullsaerk, the by-name of a man, Egil Ullsaerk."
+        },
+        {
+          "word": "Ullsaerk",
+          "note": "The by-name of a man, Egil Ullsaerk."
+        },
+        {
+          "word": "Ullsserk",
+          "note": "Misread for Ullsaerk, as above."
+        },
+        {
+          "word": "Ulls",
+          "note": "A piece of Ullsaerk, as above."
+        },
+        {
+          "word": "Ullsgerk",
+          "note": "Misread for Ullsaerk, as above."
+        },
+        {
+          "word": "Ulle",
+          "note": "A man of whom a vision says \"Ulle is dead\" (volume 1, scan p. 455)."
+        },
+        {
+          "word": "Ullarager",
+          "note": "A farm."
+        },
+        {
+          "word": "Ullaraker",
+          "note": "The same farm."
+        },
+        {
+          "word": "Ullstring",
+          "note": "The by-name of a man, Sigurd Ullstring."
+        }
+      ],
+      "note": "No form of the name in the three volumes."
+    },
+    "norse/asynjur": {
+      "forms": [
+        {
+          "form": "Fulla",
+          "note": "Of the goddesses of this page only she is named, in a verse of Eyvind Skaldaspiller in Harald Greyskin's Saga (volume 1, scan p. 381), \"On the gold band of Fulla's brow\", and in Laing's footnote: \"Fulla was one of Odin's followers, who wore a gold band on the forehead\". Outside the listed Ynglinga Saga. Eir, Sjofn, Lofn, Hlin, Snotra, Gna and Sif were searched and are not named; \"Saga\" is always the word."
+        },
+        {
+          "form": "Disar",
+          "kind": "epithet",
+          "flags": [
+            "unsure"
+          ],
+          "note": "Laing's footnote to chapter 33 of the Ynglinga Saga (volume 1, scan p. 269): \"Disar was the name given to the goddesses of the northern mythology\". He does not say which goddesses."
+        }
+      ],
+      "ocr": {
+        "FuUa": "Fulla"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "The two sure hits, both Fulla, were read. The hit to read, \"Disar\", was read too and stays unsure."
+      }
     }
   },
   "probes": [
@@ -583,6 +922,11 @@
       "volume": "heimskringla-1",
       "page": 112,
       "result": "A page of Laing's Dissertation on the temple at Upsal, with Adam of Bremen's Latin. Odin, Woden, Thor and Friggia are marked. Not recorded: Adam's Latin \"Fricco\", which Laing renders \"Friggia\". \"King Ingve\" here is a Swedish king, flagged ambiguous."
+    },
+    {
+      "volume": "heimskringla-1",
+      "page": 242,
+      "result": "Read in full for the pages of phase 3 (chapters III and IV of the Ynglinga Saga). Marked: the name of the Vanaland people or their land five times and Vanaheim once, Quaser, and the three misreadings of Haener. No miss. Not recorded: Mimir, who has no page."
     }
   ]
 }

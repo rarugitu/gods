@@ -39,7 +39,7 @@ import {
 } from "../../tools/check/built-site.ts";
 import type { PublicCheckOptions } from "../../tools/check/built-site.ts";
 import { publicCheckOptions } from "../../tools/check/public-build.ts";
-import { allDocs, docByKey, loadContent } from "../../tools/lib/content.ts";
+import { allFiles, docByKey, loadContent } from "../../tools/lib/content.ts";
 import { servedBytes, servedImage } from "../../tools/lib/images.ts";
 import type { SearchEntry } from "../../tools/lib/search-index.ts";
 
@@ -277,7 +277,7 @@ test("addresses become files, and every build has its frame", () => {
 
 test("public is: approved in every language, the image too", async () => {
   assert.deepEqual(
-    allDocs(model)
+    allFiles(model)
       .filter((doc) => isPublic(model, doc))
       .map((doc) => doc.key),
     [
@@ -288,6 +288,7 @@ test("public is: approved in every language, the image too", async () => {
       "page:about",
       "page:home",
       "data:sources-page",
+      "quiz:testian",
     ],
   );
   const { pages, images, indexes } = await releasedFiles(model);
@@ -302,6 +303,8 @@ test("public is: approved in every language, the image too", async () => {
         "en/glossary/index.html",
         "en/gods/index.html",
         "en/index.html",
+        "en/quiz/index.html",
+        "en/quiz/testian/index.html",
         "en/search/index.html",
         "en/sources/index.html",
         "en/testian/index.html",
@@ -313,6 +316,8 @@ test("public is: approved in every language, the image too", async () => {
         "pl/glossary/index.html",
         "pl/gods/index.html",
         "pl/index.html",
+        "pl/quiz/index.html",
+        "pl/quiz/testian/index.html",
         "pl/search/index.html",
         "pl/sources/index.html",
         "pl/testian/index.html",
@@ -560,7 +565,7 @@ test("after the release the pages of public files pass, and a name may be plain 
   });
   const result = await checkReleased(directory, model, OPTIONS);
   assert.deepEqual(messages(result.problems), []);
-  assert.equal(result.pages, 22);
+  assert.equal(result.pages, 26);
   assert.ok(result.needles > 20);
 });
 
@@ -572,6 +577,8 @@ test("after the release a page that is not public fails, in any language", async
     "en/mockish/umbra/index.html",
     "en/method/index.html",
     "en/mockish/index.html",
+    "en/quiz/mixed/index.html",
+    "pl/quiz/mixed/index.html",
     "preview/en/index.html",
   ]) {
     const problems = messages(

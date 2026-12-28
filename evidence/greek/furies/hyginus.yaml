@@ -1,0 +1,149 @@
+god: greek/furies
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/furies --source hyginus
+      --content text: 10 hits, all read in context (Furiae, Alecto,
+      Megaera, Tisiphone)
+  - how: >-
+      Erinyes, Eumenides and Dirae were searched for on scan pages
+      71–215 and do not name them
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+  - how: >-
+      Two of the hits stand in the apparatus of scan pages 165 and 198
+coverage: full
+unread: ""
+
+passages:
+  - id: g10
+    work: genealogies
+    passage: "p. 9–10"
+    volume: hyginus
+    pages: [71, 72]
+    topics: [parents, siblings, names, variant]
+    says: >-
+      In the list of the children of Aether and Earth, after the
+      Titans: the three Furies, that is Alecto, Megaera and Tisiphone.
+    quotes:
+      - text: "tres id est Àlecto Megaera Tisiphone"
+        page: 72
+    names: [Aethere, Terra, Furiae, Alecto, Megaera, Tisiphone]
+    note: >-
+      The parents stand on scan page 71 ("Ex Aethere et Terra"); that
+      the Furies still belong to this couple follows from the layout
+      of a damaged list (page images looked at). Variant: no blood of
+      Sky is named.
+
+  - id: f73
+    work: fabulae
+    passage: "73 p. 79"
+    volume: hyginus
+    pages: [141]
+    topics: [myth]
+    story: alcmaeon-and-eriphyle
+    says: >-
+      Alcmaeon, mindful of his father Amphiaraus's command, killed his
+      mother Eriphyle, who had betrayed her husband for a golden
+      necklace. Afterwards the Furies drove him.
+    quotes:
+      - text: "suam interfecit. quem postea furiae exagitarunt"
+        page: 141
+    names: [Alcmaeon, Eriphylen, Amphiaraus, furiae]
+    note: ""
+
+  - id: f79
+    work: fabulae
+    passage: "79 p. 81"
+    volume: hyginus
+    pages: [143]
+    topics: [myth]
+    story: theseus-and-pirithous
+    says: >-
+      When Theseus and Pirithous came down to the lower world to ask
+      for Proserpina and told Pluto why, the Furies laid them out and
+      tore them for a long time, until Hercules obtained them from
+      Pluto.
+    quotes:
+      - text: "indicarent Plutoni, a furiis strati diuque lacerati sunt"
+        page: 143
+    names: [Plutoni, furiis, Hercules]
+    note: ""
+
+  - id: f119
+    work: fabulae
+    passage: "119 p. 103"
+    volume: hyginus
+    pages: [165]
+    topics: [myth]
+    story: orestes-and-the-furies
+    says: >-
+      Orestes with Pylades killed his mother Clytemnestra and
+      Aegisthus. When Tyndareus accused him, the people of Mycenae let
+      him flee for his father's sake. Afterwards his mother's Furies
+      drove him.
+    quotes:
+      - text: "quem postea furiaè matris exagitarunt"
+        page: 165
+    names: [Orestes, Clytemnestram, Aegisthum, furiae]
+    note: ""
+
+  - id: f120
+    work: fabulae
+    passage: "120 p. 103"
+    volume: hyginus
+    pages: [165]
+    topics: [myth]
+    story: iphigenia-among-the-taurians
+    says: >-
+      When the Furies drove Orestes, he went to Delphi to ask what the
+      end of his troubles would be. The answer was to go to the
+      Taurian land and bring the image of Diana from its temple to
+      Argos; then there would be an end.
+    quotes:
+      - text: "cum exagitarent Delphos sciscitatum est"
+        page: 165
+      - text: "quis tandem modus esset aerumnarum"
+        page: 165
+    names: [Orestem, furiae, Delphos, Dianae, Argos]
+    note: >-
+      "Orestem furiae" (stored "furìae") goes before the first quote.
+
+silent:
+  - topic: domains
+    how: >-
+      No hit says it in words; they drive men who killed their mother
+      (f73, f119).
+  - topic: symbols
+    how: >-
+      No hit.
+  - topic: birth
+    how: >-
+      No hit beyond the parents.
+  - topic: children
+    how: >-
+      No hit.
+  - topic: consorts
+    how: >-
+      No hit.
+  - topic: worship
+    how: >-
+      No hit.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

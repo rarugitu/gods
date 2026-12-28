@@ -1,0 +1,1250 @@
+# The Muses. English draft for the pre-check, 2026-12-28.
+# Polish name: Muzy (genitive Muz).
+# The nine in Polish (genitive): Klio (Klio), Euterpe (Euterpe), Talia (Talii),
+# Melpomena (Melpomeny), Terpsychora (Terpsychory), Erato (Erato),
+# Polihymnia (Polihymnii), Urania (Uranii), Kalliope (Kalliope).
+id: muses
+pantheon: greek
+type: group
+name:
+  en: Muses
+  pl: Muzy
+original:
+  text: Μοῦσαι
+  lang: grc
+otherNames:
+  - text: Musae
+    lang: la
+  - text: Pierides
+    lang: en
+  - text: Camenae
+    lang: la
+domains:
+  - domain: music
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "94–96"
+        volume: hesiod-hymns
+        pages: [141]
+        quotes:
+          - text: "it is through the Muses and far-shooting Apollo that there are singers and harpers upon the earth"
+      - source: homeric-hymns
+        passage: "4.450–452"
+        volume: hesiod-hymns
+        pages: [453]
+        quotes:
+          - text: "the Olympian Muses who love dances and the bright path of song—the full-toned chant and ravishing thrill of flutes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0e3f5e2cc9867929
+  - domain: poetry
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "654–662"
+        volume: hesiod-hymns
+        pages: [107]
+        quotes:
+          - text: "the Muses of Helicon, in the place where they first set me in the way of clear song"
+          - text: "for the Muses have taught me to sing in marvellous song"
+      - source: smith
+        passage: "Musae"
+        volume: smith-2
+        pages: [1138, 1139]
+        quotes:
+          - text: "The Muses"
+            page: 1138
+          - text: "presiding over the different kinds of poetry"
+            page: 1139
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ee265b324293134a
+  - domain: eloquence
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "81–93"
+        volume: hesiod-hymns
+        pages: [141]
+        quotes:
+          - text: "they pour sweet dew upon his tongue, and from his lips flow gracious words"
+          - text: "such is the holy gift of the Muses to men"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:38eb36f830759c12
+symbols:
+  - id: lyre
+    name: { en: lyre, pl: lira }
+    cites:
+      - source: smith
+        passage: "Musae"
+        volume: smith-2
+        pages: [1140]
+        quotes:
+          - text: "In the most ancient works of art we find only three Muses, and their attributes are musical in- struments, such as the flute, the lyre"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:12834b5fa2682ea3
+  - id: flute
+    name: { en: flute, pl: flet }
+    cites:
+      - source: smith
+        passage: "Musae"
+        volume: smith-2
+        pages: [1140]
+        quotes:
+          - text: "In the most ancient works of art we find only three Muses, and their attributes are musical in- struments, such as the flute, the lyre"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9821cf06c1970470
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name: { en: Zeus, pl: Zeus }
+    ref: zeus
+    oneSided: The page of Zeus was approved before this page was written.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "52–62"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "Muses, daughters of Zeus the aegis-holder"
+          - text: "Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1746649c912fbbc3
+  - id: parent-mnemosyne
+    kind: parent
+    name: { en: Mnemosyne, pl: Mnemosyne }
+    ref: mnemosyne
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "52–62"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "Muses, daughters of Zeus the aegis-holder"
+          - text: "Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4cc154895f04f612
+  - id: parent-heaven
+    kind: parent
+    name: { en: Heaven, pl: Niebo }
+    ref: heaven
+    variant: heaven-and-gaia
+    cites:
+      - source: smith
+        passage: "Musae"
+        volume: smith-2
+        pages: [1139]
+        quotes:
+          - text: "they were the daughters of Zeus and Mnemosyne"
+          - text: "some call them the daughters of Uranus and Gaea"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8628310e75a2a22b
+  - id: parent-gaia
+    kind: parent
+    name: { en: Gaia, pl: Gaja }
+    ref: gaia
+    variant: heaven-and-gaia
+    cites:
+      - source: smith
+        passage: "Musae"
+        volume: smith-2
+        pages: [1139]
+        quotes:
+          - text: "they were the daughters of Zeus and Mnemosyne"
+          - text: "some call them the daughters of Uranus and Gaea"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e8871e732efebf3b
+  - id: member-clio
+    kind: member
+    name: { en: Clio, pl: Klio }
+    ref: clio
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–78"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+          - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b2a33e847e9289f4
+  - id: member-euterpe
+    kind: member
+    name: { en: Euterpe, pl: Euterpe }
+    ref: euterpe
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–78"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+          - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e33b9d4ed62705fd
+  - id: member-thalia
+    kind: member
+    name: { en: Thalia, pl: Talia }
+    ref: thalia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–78"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+          - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:633e9fbc61714521
+  - id: member-melpomene
+    kind: member
+    name: { en: Melpomene, pl: Melpomena }
+    ref: melpomene
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–78"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+          - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4baae7740f7e4661
+  - id: member-terpsichore
+    kind: member
+    name: { en: Terpsichore, pl: Terpsychora }
+    ref: terpsichore
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–78"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+          - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9c29ff907b010d47
+  - id: member-erato
+    kind: member
+    name: { en: Erato, pl: Erato }
+    ref: erato
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–78"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+          - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:15fad657b8bad0fa
+  - id: member-polyhymnia
+    kind: member
+    name: { en: Polyhymnia, pl: Polihymnia }
+    ref: polyhymnia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–78"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+          - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4dc5dffc50c708c7
+  - id: member-urania
+    kind: member
+    name: { en: Urania, pl: Urania }
+    ref: urania
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–78"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+          - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3707e1f44b215e0c
+  - id: member-calliope
+    kind: member
+    name: { en: Calliope, pl: Kalliope }
+    ref: calliope
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "75–79"
+        volume: hesiod-hymns
+        pages: [139, 141]
+        quotes:
+          - text: "These things, then, the Muses sang who dwell on Olympus"
+            page: 139
+          - text: "nine daughters begotten by great Zeus"
+            page: 139
+          - text: "who is the chiefest of them all"
+            page: 141
+      - source: homeric-hymns
+        passage: "31.1–2"
+        volume: hesiod-hymns
+        pages: [515]
+        quotes:
+          - text: "O Muse Calliope, daughter of Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e88b2cac0bdafa9c
+image: muses-engraving-cleveland
+
+summary:
+  - id: s1
+    text:
+      en: "The Muses are nine sisters, the daughters of [[zeus|Zeus]] and Mnemosyne, or Memory."
+      pl: "Muzy to dziewięć sióstr, córek [[zeus|Zeusa]] i Mnemosyne, czyli Pamięci."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "52–62"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "Muses, daughters of Zeus the aegis-holder"
+          - text: "Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos"
+          - text: "she bare nine daughters"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:584a3b23fd006201
+  - id: s2
+    text:
+      en: "They live on [[glossary:olympus|Olympus]], and at a feast of the gods they sing while [[apollo|Apollo]] plays the lyre."
+      pl: "Mieszkają na [[glossary:olympus|Olimpie]], a podczas uczty bogów śpiewają, gdy [[apollo|Apollo]] gra na lirze."
+    cites:
+      - source: iliad
+        passage: "1.599–604"
+        volume: iliad-1
+        pages: [75]
+        quotes:
+          - text: "the blessed gods"
+          - text: "Thus the whole day long till set of sun they feasted"
+          - text: "the beauteous lyre, that Apollo held, nor yet of the Muses, that sang, replying one to the other with sweet voices"
+      - source: iliad
+        passage: "2.484"
+        volume: iliad-1
+        pages: [113]
+        quotes:
+          - text: "ye Muses that have dwellings on Olympus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f7aaa1358d8c0d94
+  - id: s3
+    text:
+      en: "Through them and Apollo there are singers and harpers on the earth."
+      pl: "Dzięki nim i Apollinowi są na ziemi śpiewacy i harfiarze."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "94–96"
+        volume: hesiod-hymns
+        pages: [141]
+        quotes:
+          - text: "it is through the Muses and far-shooting Apollo that there are singers and harpers upon the earth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4ea7441e6d30477a
+  - id: s4
+    text:
+      en: "They teach the poet Hesiod to sing while he tends his lambs."
+      pl: "Uczą śpiewu poetę Hezjoda, gdy pasie on swoje jagnięta."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "22–25"
+        volume: hesiod-hymns
+        pages: [135, 137]
+        quotes:
+          - text: "And one day they taught Hesiod glorious song while he was shepherding his lambs under holy"
+            page: 135
+          - text: "the Muses of Olympus, daughters of Zeus"
+            page: 137
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0b166ecbd81659c1
+  - id: s5
+    text:
+      en: "From the singer Thamyris, who boasts that he would beat them, they take the gift of song away."
+      pl: "Śpiewakowi Tamyrisowi, który chełpi się, że pokonałby je, odbierają dar pieśni."
+    cites:
+      - source: iliad
+        passage: "2.594–600"
+        volume: iliad-1
+        pages: [121]
+        quotes:
+          - text: "the Muses met Thamyris the Thracian and made an end of his singing"
+          - text: "he vaunted with boasting that he would conquer, were the Muses themselves to sing against him"
+          - text: "but they in their wrath maimed him, and took from him his wondrous song, and made him forget his minstrelsy"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:141a5c5f6e4fa1b8
+myths:
+  - id: birth
+    title:
+      en: The daughters of Memory
+      pl: Córki Pamięci
+    claims:
+      - id: birth-1
+        text:
+          en: "In Hesiod's *Theogony*, Zeus lies with Mnemosyne for nine nights, apart from the other gods."
+          pl: "W *Teogonii* Hezjoda Zeus przez dziewięć nocy dzieli łoże z Mnemosyne, z dala od innych bogów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "53–57"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "Them in Pieria did Mnemosyne (Memory)"
+              - text: "For nine nights did wise Zeus lie with her, entering her holy bed remote from the im- mortals"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fe61788909f26547
+      - id: birth-2
+        text:
+          en: "A year later she bears nine daughters in Pieria, a little way from the topmost peak of Olympus."
+          pl: "Rok później Mnemosyne rodzi w Pierii, niedaleko najwyższego szczytu Olimpu, dziewięć córek."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "53–62"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "Them in Pieria did Mnemosyne (Memory)"
+              - text: "when a year was passed"
+              - text: "she bare nine daughters"
+              - text: "a little way from the top- most peak of snowy Olympus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dfd7e48d06fddb81
+      - id: birth-3
+        text:
+          en: "All nine are of one mind, and their hearts are set on song."
+          pl: "Wszystkie dziewięć sióstr jest jednej myśli, a ich serca oddane są pieśni."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "60–61"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "she bare nine daughters, all of one mind, whose hearts are set upon song"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f3d403d1de3f3230
+      - id: birth-4
+        text:
+          en: "Near the peak are their homes and dancing-places, and beside them live the Graces, three other daughters of Zeus."
+          pl: "Blisko szczytu są ich domy i miejsca tańców, a obok nich mieszkają Charyty, trzy inne córki Zeusa."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "61–64"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "a little way from the top- most peak of snowy Olympus"
+              - text: "There are their bright dancing-places and beautiful homes, and beside them the Graces and Himerus (Desire) live in delight"
+          - source: hesiod
+            work: theogony
+            passage: "904–909"
+            volume: hesiod-hymns
+            pages: [201]
+            quotes:
+              - text: "wise Zeus gave the greatest honour"
+              - text: "bare him three fair-cheeked Charites (Graces)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:895640786460a58e
+      - id: birth-5
+        text:
+          en: "They go singing to their father on Olympus, and the dark earth resounds about them."
+          pl: "Muzy idą ze śpiewem do swojego ojca na Olimp, a ciemna ziemia rozbrzmiewa wokół nich."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "68–71"
+            volume: hesiod-hymns
+            pages: [139]
+            quotes:
+              - text: "Then went they to Olympus, delighting in their sweet voice"
+              - text: "the dark earth resounded about them as they chanted"
+              - text: "as they went to their father"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6703b61f6218d306
+      - id: birth-6
+        text:
+          en: "The poem also calls them the Muses of Helicon, a holy mountain where they dance around a spring."
+          pl: "Poemat nazywa je także Muzami z Helikonu, świętej góry, na której tańczą wokół źródła."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "1–4"
+            volume: hesiod-hymns
+            pages: [135]
+            quotes:
+              - text: "From the Heliconian Muses let us begin to sing, who hold the great and holy mount of Helicon, and dance on soft feet about the deep-blue spring"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:55e1767b69966533
+  - id: nine-sisters
+    title:
+      en: The nine sisters
+      pl: Dziewięć sióstr
+    claims:
+      - id: sisters-1
+        text:
+          en: "Hesiod names them Clio, Euterpe, Thalia, Melpomene, Terpsichore, Erato, Polyhymnia, Urania and Calliope."
+          pl: "Hezjod wymienia ich imiona: Klio, Euterpe, Talia, Melpomena, Terpsychora, Erato, Polihymnia, Urania i Kalliope."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "75–79"
+            volume: hesiod-hymns
+            pages: [139, 141]
+            quotes:
+              - text: "These things, then, the Muses sang who dwell on Olympus"
+                page: 139
+              - text: "nine daughters begotten by great Zeus, Cleio and Euterpe, Thaleia, Melpomene and Terpsichore, and Erato and Polyhymnia and Urania"
+                page: 139
+              - text: "and Calliope"
+                page: 141
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f6042e10aeee7d42
+      - id: sisters-2
+        text:
+          en: "Calliope is the chief of them all, and she attends on princes."
+          pl: "Kalliope jest z nich wszystkich najważniejsza i towarzyszy władcom."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "79–80"
+            volume: hesiod-hymns
+            pages: [141]
+            quotes:
+              - text: "who is the chiefest of them all, for she attends on worshipful princes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d3de9c77345d846c
+      - id: sisters-3
+        text:
+          en: "Smith's *Dictionary* lists the art of each sister and the signs that later artists gave her."
+          pl: "*Słownik* Smitha wymienia sztukę każdej z sióstr i znaki, które nadali jej późniejsi artyści."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Later artists gave to each of the nine sisters different attributes"
+              - text: "Calliope, the Muse of epic poetry, appears with a tablet and stylus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ccdca6a57d8508fa
+      - id: clio-1
+        text:
+          en: "In this list, Clio is the Muse of history and has an open roll of paper or an open chest of books."
+          pl: "Na tej liście Klio jest Muzą historii i ma rozwinięty zwój papieru albo otwartą skrzynię z książkami."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Cleio, the Muse of history, appears in a sitting attitude, with an open roll of paper, or an open chest of books"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1b6e6d1e5add991b
+      - id: clio-2
+        text:
+          en: "In one place Apollodorus makes her the mother of Hyacinth, whom Apollo loves; in another his mother is Diomede."
+          pl: "W jednym miejscu Apollodoros czyni ją matką Hiacynta, którego kocha Apollo; w innym matką Hiacynta jest Diomede."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.3"
+            volume: apollodorus-1
+            pages: [83]
+            quotes:
+              - text: "Clio fell in love with Pierus"
+              - text: "she bore him a son Hyacinth"
+              - text: "But afterwards Apollo loved Hyacinth"
+          - source: apollodorus
+            work: library
+            passage: "3.10.3"
+            volume: apollodorus-2
+            pages: [23]
+            quotes:
+              - text: "Amyclas and Diomede, daughter of Lapithus, had sons, Cynortes and Hyacinth"
+              - text: "They say that this Hyacinth was beloved of Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3b763b0752b53093
+      - id: euterpe-1
+        text:
+          en: "Smith's list gives a flute to Euterpe, the Muse of lyric poetry."
+          pl: "Lista Smitha daje flet Euterpe, Muzie poezji lirycznej."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Euterpe, the Muse of lyric poetry, with a flute"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:79660b6536edb32a
+        flags:
+          - note: 'Guide, section 4.3: "the list" may stand for the named source only while no other source comes between, and clio-2 (Apollodorus) stands before this sentence. Recommended: name the source again, "Smith''s list gives a flute to Euterpe, the Muse of lyric poetry."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The source is named again: Smith's list (standing rule of the owner, 2026-12-24)."
+      - id: thalia-1
+        text:
+          en: "Its Thalia, the Muse of comedy, has a comic mask, a shepherd's staff or a wreath of ivy."
+          pl: "Talia, na tej liście Muza komedii, ma maskę komiczną, laskę pasterską albo wieniec z bluszczu."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Thaleia, the Muse of comedy"
+              - text: "the comic mask, a shepherd's staff, or"
+              - text: "a wreath of ivy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1fee03625e6446fc
+      - id: melpomene-1
+        text:
+          en: "Its Melpomene, the Muse of tragedy, has a tragic mask, the club of [[glossary:heracles|Heracles]] or a sword."
+          pl: "Melpomena, na tej liście Muza tragedii, ma maskę tragiczną, maczugę [[glossary:heracles|Heraklesa]] albo miecz."
+        cites:
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: "p. 472"
+            volume: metamorphoses-2
+            pages: [482]
+            quotes:
+              - text: "Muse of history ; Melpomene, of tragedy"
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Melpomene, the Muse of"
+              - text: "with a tragic mask, the club of Heracles, or a sword"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fddcbec0625049f0
+      - id: melpomene-2
+        text:
+          en: "Apollodorus calls the Sirens, singers who are part bird, her daughters, but also reports that their mother was one Sterope."
+          pl: "Apollodoros nazywa jej córkami Syreny, śpiewaczki, które są po części ptakami, ale podaje też, że ich matką była niejaka Sterope."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.7.10"
+            volume: apollodorus-1
+            pages: [127]
+            quotes:
+              - text: "a daughter Sterope, who is said to have been the mother of the Sirens by Achelous"
+          - source: apollodorus
+            work: epitome
+            passage: "7.18"
+            volume: apollodorus-2
+            pages: [303]
+            quotes:
+              - text: "daughters of Achelous and Melpomene, one of the Muses. One of them played the lyre, another sang"
+              - text: "from the thighs they had the forms of birds"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:66765d5d7b209f21
+      - id: terpsichore-1
+        text:
+          en: "In Smith's list, Terpsichore is the Muse of choral dance and song, with a lyre."
+          pl: "Na liście Smitha Terpsychora jest Muzą chóralnego tańca i śpiewu i ma lirę."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Terpsi- chore, the Muse of choral dance and song, appears with the lyre"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6eccacf0151750b7
+        flags:
+          - note: '"There" reads as Apollodorus, who carries the sentence before (melpomene-2); the statement is Smith''s (guide, sections 4.3 and 5). Recommended: "In Smith''s list, Terpsichore is the Muse of choral dance and song, with a lyre."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The source is named again: In Smith's list (standing rule of the owner, 2026-12-24)."
+      - id: erato-1
+        text:
+          en: "Erato, its Muse of love poetry, sometimes has a lyre too."
+          pl: "Erato, według tej listy Muza poezji miłosnej, czasem także ma lirę."
+        cites:
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: "p. 472"
+            volume: metamorphoses-2
+            pages: [482]
+            quotes:
+              - text: "Erato,"
+              - text: "of love poetry"
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Erato, the Muse of erotic poetry and mimic imitation, some- times, also, has the lyre"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b976f69d23f9e8ce
+      - id: polyhymnia-1
+        text:
+          en: "Polyhymnia, its Muse of hymns, usually has no sign and is deep in thought."
+          pl: "Polihymnia, według tej listy Muza hymnów, zwykle nie ma żadnego znaku i jest pogrążona w myślach."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Polymnia, or Poly- hymnia, the Muse of the sublime hymn, usually appears without any attribute, in a pensive or me- ditating attitude"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:36fc689c4258a26c
+      - id: urania-1
+        text:
+          en: "Urania, its Muse of astronomy, points with a staff to a globe."
+          pl: "Urania, według tej listy Muza astronomii, wskazuje laską na globus."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Urania, the Muse of astro- nomy, with a staff pointing to a globe"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3bc899dfce60a0c1
+      - id: calliope-1
+        text:
+          en: "Calliope, its Muse of epic poetry, has a tablet and a stylus."
+          pl: "Kalliope, według tej listy Muza poezji epickiej, ma tabliczkę i rylec."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1140]
+            quotes:
+              - text: "Calliope, the Muse of epic poetry, appears with a tablet and stylus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e68af79ab2309458
+      - id: calliope-2
+        text:
+          en: "In Apollodorus she is the mother of Orpheus, whose songs move stones and trees."
+          pl: "U Apollodorosa Kalliope jest matką Orfeusza, którego pieśni poruszają kamienie i drzewa."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.2"
+            volume: apollodorus-1
+            pages: [81]
+            quotes:
+              - text: "Now Calliope bore to Oeagrus or, nominally, to Apollo"
+              - text: "another son, Orpheus"
+              - text: "who practised minstrelsy and by his songs moved stones and trees"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3f0c9f6cdde393d8
+  - id: gift-of-song
+    title:
+      en: The gift of song
+      pl: Dar pieśni
+    claims:
+      - id: gift-7
+        text:
+          en: "In the *Theogony*, the Muses teach the poet Hesiod to sing as he tends his lambs under Helicon."
+          pl: "W *Teogonii* Muzy uczą poetę Hezjoda śpiewu, gdy pasie on swoje jagnięta pod Helikonem."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "22–25"
+            volume: hesiod-hymns
+            pages: [135, 137]
+            quotes:
+              - text: "And one day they taught Hesiod glorious song while he was shepherding his lambs under holy"
+                page: 135
+              - text: "Helicon, and this word first the goddesses said"
+                page: 137
+              - text: "the Muses of Olympus, daughters of Zeus"
+                page: 137
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d2ab140f8f9b376f
+      - id: gift-1
+        text:
+          en: "They tell him that they can speak false things as though they were true, and true things too."
+          pl: "Mówią mu, że potrafią opowiadać rzeczy fałszywe tak, jakby były prawdziwe, a także rzeczy prawdziwe."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "22–28"
+            volume: hesiod-hymns
+            pages: [135, 137]
+            quotes:
+              - text: "And one day they taught Hesiod glorious song"
+                page: 135
+              - text: "the Muses of Olympus, daughters of Zeus"
+                page: 137
+              - text: "we know how to speak many false things as though they were true; but we know, when we will, to utter true things"
+                page: 137
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:912d32e4f926c16a
+      - id: gift-2
+        text:
+          en: "They give him a rod of olive and breathe a divine voice into him."
+          pl: "Wręczają mu laskę z drzewa oliwnego i swoim tchnieniem dają mu boski głos."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "22–32"
+            volume: hesiod-hymns
+            pages: [135, 137]
+            quotes:
+              - text: "And one day they taught Hesiod glorious song"
+                page: 135
+              - text: "they plucked and gave me a rod, a shoot of sturdy olive, a marvellous thing, and breathed into me a divine voice"
+                page: 137
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d911150d90577fc4
+      - id: gift-3
+        text:
+          en: "When a singer, their servant, tells of the men of old and the gods, a man in grief forgets his sorrows."
+          pl: "Gdy śpiewak, sługa Muz, opowiada o dawnych ludziach i o bogach, człowiek pogrążony w żalu zapomina o swoich troskach."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "96–103"
+            volume: hesiod-hymns
+            pages: [141]
+            quotes:
+              - text: "happy is he whom the Muses love: sweet flows speech from his mouth"
+                shown:
+                  en:
+                    text: "happy is he whom the Muses love: sweet flows speech from his mouth."
+                  pl:
+                    text: "szczęśliwy ten, kogo kochają Muzy: słodko płynie mowa z jego ust."
+                    ours: true
+              - text: "a singer, the servant of the Muses, chants the glorious deeds of men of old and the blessed gods"
+              - text: "at once he forgets his heavi- ness and remembers not his sorrows at all"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:08b8b53404f9babe
+      - id: gift-4
+        text:
+          en: "In the *Iliad*, the poet asks the Muses to name the captains who came to [[glossary:troy|Troy]]."
+          pl: "W *Iliadzie* poeta prosi Muzy, by wymieniły wodzów, którzy przybyli pod [[glossary:troy|Troję]]."
+        cites:
+          - source: iliad
+            passage: "2.484–493"
+            volume: iliad-1
+            pages: [113]
+            quotes:
+              - text: "Tell me now, ye Muses that have dwellings on Olympus—for ye are goddesses and are at hand and know all things, whereas we hear but a rumour and know not anything"
+                shown:
+                  en:
+                    text: "Tell me now, ye Muses that have dwellings on Olympus—for ye are goddesses and are at hand and know all things, whereas we hear but a rumour and know not anything"
+              - text: "who were the captains of the Danaans and their lords"
+              - text: "all them that came beneath Ilios"
+          - source: iliada
+            passage: "2.489–491"
+            volume: iliada-1
+            pages: [68, 69]
+            quotes:
+              - text: "Mówcie Muzy, niebielkie co trzymacie domy, Wy boginie, wasz umysł wszystkiego wiadomy"
+                page: 68
+                shown:
+                  pl:
+                    text: |-
+                      Mówcie Muzy, niebieskie co trzymacie domy,
+                      Wy boginie, wasz umysł wszystkiego wiadomy,
+              - text: "My nic nie wiem, nas ledwie czczy odgłos dosięże"
+                page: 69
+                shown:
+                  pl:
+                    text: "My nic nie wiem, nas ledwie czczy odgłos dosięże;"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:86dd7e048791c1fd
+      - id: gift-5
+        text:
+          en: "In the *Odyssey*, the Muse takes the sight of the singer Demodocus and gives him sweet song."
+          pl: "W *Odysei* Muza odbiera śpiewakowi Demodokosowi wzrok i obdarza go słodką pieśnią."
+        cites:
+          - source: odyssey
+            passage: "8.43–45"
+            volume: odyssey-1
+            pages: [285]
+            quotes:
+              - text: "summon hither the divine minstrel, Demodocus"
+          - source: odyssey
+            passage: "8.62–64"
+            volume: odyssey-1
+            pages: [287]
+            quotes:
+              - text: "minstrel, whom the Muse loved"
+              - text: "of his sight she deprived him, but gave him the gift of sweet song"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:39780e30a294cdb5
+      - id: gift-6
+        text:
+          en: "Among the dead, the spirit of Agamemnon, lord of many men at Troy, tells [[glossary:achilles|Achilles]] that all nine Muses led the lament for him."
+          pl: "Wśród zmarłych [[glossary:achilles|Achilles]] słyszy od ducha Agamemnona, władcy wielu ludzi pod Troją, że pieśni żałobnej po nim przewodziło wszystkie dziewięć Muz."
+        cites:
+          - source: odyssey
+            passage: "24.15–22"
+            volume: odyssey-2
+            pages: [415]
+            quotes:
+              - text: "spirit of Achilles, son of Peleus"
+              - text: "the spirit of Agamemnon, son of Atreus"
+          - source: odyssey
+            passage: "24.24–27"
+            volume: odyssey-2
+            pages: [417]
+            quotes:
+              - text: "Son of Atreus, we deemed that thou above all other heroes"
+              - text: "thou wast lord over many mighty men in the land of the Trojans"
+          - source: odyssey
+            passage: "24.35–62"
+            volume: odyssey-2
+            pages: [417, 419]
+            quotes:
+              - text: "Then the spirit of the son of Atreus answered him: “Fortunate son of Peleus, godlike Achilles"
+                page: 417
+              - text: "And the Muses, nine in all, replying to one another with sweet voices, led the dirge"
+                page: 419
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7b099f3b3b7e6cbe
+        flags:
+          - note: 'Agamemnon is named without a word on who he is (guide, section 3, "Say who someone is at first mention"), and he has no glossary entry. Recommended: "Among the dead, the spirit of Agamemnon, lord of many men at Troy, tells Achilles that all nine Muses led the lament for him.", with Odyssey 24.24-27 (odyssey-2, scan page 417) added.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "He is now called lord of many men at Troy, with Odyssey 24.24–27 added (standing rule of the owner, 2026-12-24)."
+  - id: rivals
+    title:
+      en: Rivals in song
+      pl: Rywale w śpiewie
+    claims:
+      - id: rivals-1
+        text:
+          en: "In the *Iliad*, the singer Thamyris from Thrace boasts that he would win even if the Muses themselves sang against him."
+          pl: "W *Iliadzie* śpiewak Tamyris z Tracji chełpi się, że zwyciężyłby nawet wtedy, gdyby śpiewały przeciw niemu same Muzy."
+        cites:
+          - source: iliad
+            passage: "2.594–600"
+            volume: iliad-1
+            pages: [121]
+            quotes:
+              - text: "the Muses met Thamyris the Thracian and made an end of his singing"
+              - text: "he vaunted with boasting that he would conquer, were the Muses themselves to sing against him"
+              - text: "but they in their wrath maimed him, and took from him his wondrous song, and made him forget his minstrelsy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6a6d732cf0d344ae
+      - id: rivals-2
+        text:
+          en: "In anger they maim him, take his song away and make him forget his art."
+          pl: "Rozgniewane Muzy okaleczają go, odbierają mu pieśń i sprawiają, że zapomina swojej sztuki."
+        cites:
+          - source: iliad
+            passage: "2.594–600"
+            volume: iliad-1
+            pages: [121]
+            quotes:
+              - text: "the Muses met Thamyris the Thracian and made an end of his singing"
+              - text: "he vaunted with boasting that he would conquer, were the Muses themselves to sing against him"
+              - text: "but they in their wrath maimed him, and took from him his wondrous song, and made him forget his minstrelsy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9ba1ce3fe35b9ab6
+      - id: rivals-3
+        text:
+          en: "In Apollodorus he loses a contest with them, and they take both his eyes and his art."
+          pl: "U Apollodorosa Tamyris przegrywa z Muzami zawody, a one pozbawiają go zarówno oczu, jak i sztuki."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.3.3"
+            volume: apollodorus-1
+            pages: [85]
+            quotes:
+              - text: "Thamyris, who excelled in beauty and in minstrelsy engaged in a musical contest with the Muses"
+              - text: "the Muses got the better of him and bereft him both ot his eyes and of his minstrelsy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:37bd704caa90921f
+      - id: rivals-4
+        text:
+          en: "Smith's *Dictionary* tells of the Muses' contest on Helicon with the nine daughters of Pierus, a king of Emathia."
+          pl: "*Słownik* Smitha opowiada o zawodach Muz na Helikonie z dziewięcioma córkami Pierosa, króla Ematii."
+        cites:
+          - source: smith
+            passage: "Pegasus"
+            volume: smith-3
+            pages: [178]
+            quotes:
+              - text: "Muses engaged in a contest with the nine daughters of Pierus on Mount Helicon"
+          - source: smith
+            passage: "Pierus"
+            volume: smith-3
+            pages: [378]
+            quotes:
+              - text: "king of Emathia"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6e90eb4124877b4a
+      - id: rivals-5
+        text:
+          en: "When the daughters of Pierus sing, all grows dark; when the Muses sing, sky, sea and rivers stand still to listen."
+          pl: "Gdy śpiewają córki Pierosa, wszystko ciemnieje; gdy śpiewają Muzy, niebo, morze i rzeki zatrzymują się, by słuchać."
+        cites:
+          - source: smith
+            passage: "Pegasus"
+            volume: smith-3
+            pages: [178]
+            quotes:
+              - text: "all became d;irkness when the daughters of Pierus began to sing"
+              - text: "during the song of the Muses, heaven, the sea, and all the rivers stood still to listen"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8a656afe7689247c
+      - id: rivals-6
+        text:
+          en: "Helicon rises with delight until the horse [[glossary:pegasus|Pegasus]] kicks it, and the spring Hippocrene comes from the kick."
+          pl: "Helikon unosi się z zachwytu, dopóki nie kopnie go koń [[glossary:pegasus|Pegaz]], a od tego kopnięcia powstaje źródło Hippokrene."
+        cites:
+          - source: smith
+            passage: "Pegasus"
+            volume: smith-3
+            pages: [178]
+            quotes:
+              - text: "Helicon rose heavenward with delight, until Pe- gasus, on the advice of Poseidon, stopped its rising by kicking it with his hoof"
+              - text: "from this kick there arose Hippocrene"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c19f1a10312b2dda
+      - id: rivals-7
+        text:
+          en: "The daughters of Pierus lose and are turned into birds, which are magpies in Ovid's *Metamorphoses*."
+          pl: "Córki Pierosa przegrywają i zostają zamienione w ptaki, które w *Metamorfozach* Owidiusza są srokami."
+        cites:
+          - source: metamorphoses
+            passage: "5.662–678"
+            volume: metamorphoses-1
+            pages: [305]
+            quotes:
+              - text: "the nymphs with one voice agreed that the goddesses of Helicon had won"
+              - text: "The Pierides mocked"
+              - text: "magpies, the noisy scandal of the woods"
+          - source: smith
+            passage: "Pierus"
+            volume: smith-3
+            pages: [378]
+            quotes:
+              - text: "with the Muses, and being conquered, they were metamorphosed into birds"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7f9add69406f0d5e
+      - id: rivals-8
+        text:
+          en: "A note by Frazer, the editor of Apollodorus, reports a story that the Muses also beat the Sirens and made crowns of their feathers."
+          pl: "Przypis Frazera, edytora Apollodorosa, przytacza opowieść, według której Muzy pokonały także Syreny i zrobiły sobie korony z ich piór."
+        cites:
+          - source: edition-notes
+            work: apollodorus-2
+            passage: "p. 291"
+            volume: apollodorus-2
+            pages: [303]
+            quotes:
+              - text: "It is said that they once vied with the Muses in singing, and that the Muses, being victorious, plucked off the Siren’s feathers and made crowns out of them for themselves"
+              - text: "the Sirens are commonly re- presented"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3458dc2e1ba3d86c
+variants:
+  - id: heaven-and-gaia
+    of: parent-zeus
+    title:
+      en: Heaven and Gaia as parents
+      pl: Niebo i Gaja jako rodzice
+    claims:
+      - id: v-parents-1
+        text:
+          en: "According to Smith's *Dictionary*, some call the Muses the daughters of Heaven and [[gaia|Gaia]]."
+          pl: "Według *Słownika* Smitha niektórzy nazywają Muzy córkami Nieba i [[gaia|Gai]]."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1139]
+            quotes:
+              - text: "they were the daughters of Zeus and Mnemosyne"
+              - text: "some call them the daughters of Uranus and Gaea"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2e547d9b0b938950
+  - id: three-muses
+    of: sisters-1
+    title:
+      en: Three Muses
+      pl: Trzy Muzy
+    claims:
+      - id: v-three-1
+        text:
+          en: "Smith's *Dictionary* says that three Muses were worshipped on Helicon at first: Melete (meditation), Mneme (memory) and Aoede (song)."
+          pl: "*Słownik* Smitha mówi, że początkowo czczono na Helikonie trzy Muzy: Melete (rozmyślanie), Mneme (pamięć) i Aojde (pieśń)."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1139]
+            quotes:
+              - text: "originally three were worshipped on Mount Helicon in Boeotia, namely, Melete (meditation), Mneme (memory), and Aoede (song)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9a2d1e3738c45826
+flags:
+  - note: "Guide, section 8, rule 3: a story told only in Roman sources belongs on the Roman page, and the Muses have none. The contest with the daughters of Pierus is therefore told from Smith, who follows a Greek writer, and Ovid gets one clause. Recommended: keep it so, and leave out Ovid's king Pyreneus."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "By the recommendation of the note (standing rule of the owner, 2026-12-24)."
+  - note: "Names of the nine: Hesiod's edition prints Cleio and Thaleia, but the approved pages of Apollo and Mercury have Clio and Polyhymnia. Recommended: the forms of Miller's index and Bulfinch throughout (Clio, Thalia, Polyhymnia); in Polish Klio, Euterpe, Talia, Melpomena, Terpsychora, Erato, Polihymnia, Urania, Kalliope."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "By the recommendation of the note (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:1f96f0bc3eafa76b6c9706291e87bf4662a5d01072ed35ed8feeccf3c68748c5
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:7957dddad7429b61ba0ce025d5fbbe9eae135bc6562e7092618166b64fc3adad
+    of: sha256:1c4a95b4aefc66f9cc64819477a45fbba71cf031ba6e6fd44224f6bccdfb791b
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:1f96f0bc3eafa76b6c9706291e87bf4662a5d01072ed35ed8feeccf3c68748c5
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:7957dddad7429b61ba0ce025d5fbbe9eae135bc6562e7092618166b64fc3adad

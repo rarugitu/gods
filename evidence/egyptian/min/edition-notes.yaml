@@ -1,0 +1,285 @@
+god: egyptian/min
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Taken: the notes that the other Harvesters reported, each read
+      on its page, and the notes that a search by script for the
+      god's names showed. edition-notes has no name map, so find.ts
+      finds nothing under it
+  - how: >-
+      Searched by script for the names of Khnum, Khonsu, Sobek,
+      Neith, Nekhbet, Wadjet and Min: Budge's introduction and
+      footnotes in book-of-the-dead-1, -2 and -3 and in
+      legends-of-the-gods, Mead's footnotes to Plutarch (scan pages
+      277–400 of thrice-greatest-hermes-1), Müller's endnotes (scan
+      pages 469–536 of mythology-of-all-races-12) and Macaulay's
+      notes to book II of Herodotus. For Nut, Geb, Shu and Atum only
+      the reported pages were read, and the notes on the pages of
+      doubtful passages
+  - how: >-
+      Read whole: Budge's introduction to legends-of-the-gods, pp.
+      xviii–xxiii, xxviii–xxx and lii–lxvii. In
+      book-of-the-dead-renouf only the reported pages were read
+  - how: >-
+      All evidence files of egyptian/min were read whole before this
+      file was written
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (bu-168).
+coverage: partial
+unread: >-
+  The notes of Renouf and Naville in book-of-the-dead-renouf were
+  not gone through beyond the pages that were reported; Budge's
+  introduction to the Book of the Dead was only searched for the
+  names.
+
+passages:
+  - id: mu-406
+    work: mythology-of-all-races-12
+    passage: "p. 406"
+    volume: mythology-of-all-races-12
+    pages: [514]
+    topics: [names]
+    says: >-
+      The name of Min was formerly misread as Khem, Amsi and in
+      other ways.
+    quotes:
+      - text: "The name was formerly misread Khem, Amsi, etc"
+        page: 514
+    names: [Khem, Amsi]
+    note: >-
+      Müller's endnote 56 to chapter VII, to the name Min on p. 137.
+      With Budge's index (book-of-the-dead-3 p. 669) it carries that
+      Amsu, Amsi, Khem and Min are one god.
+
+  - id: bd-669
+    work: book-of-the-dead-3
+    passage: "p. 669"
+    volume: book-of-the-dead-3
+    pages: [157]
+    topics: [names]
+    says: >-
+      The index has the entry 'Amsu, or Min', and beside it
+      Amsu-Heru.
+    quotes:
+      - text: "Amsu, or Min"
+        page: 157
+    names: [Amsu, Min, Amsu-Heru]
+    note: >-
+      Budge's index to his translation. It joins the two names for
+      all passages of book-of-the-dead that print only Amsu.
+
+  - id: bd-104
+    work: book-of-the-dead-1
+    passage: "p. 104"
+    volume: book-of-the-dead-1
+    pages: [212]
+    topics: [names, domains]
+    says: >-
+      An-a-f, 'the god who brings his arm', is a name of Amsu, the
+      god of generating power and fertility.
+    quotes:
+      - text: "A name of Amsu, the god of generating power and fertility"
+        page: 212
+    names: [Amsu]
+    note: >-
+      Budge's footnote 1 to chapter 17, to the name An-a-f. The
+      evidence file book-of-the-dead has nothing on what he rules:
+      this note says it.
+
+  - id: re-240
+    work: book-of-the-dead-renouf
+    passage: "p. 240"
+    volume: book-of-the-dead-renouf
+    pages: [368]
+    topics: [names, appearance, variant]
+    says: >-
+      The god who holds up his arm is the ithyphallic Amon, who in
+      chapter 17 is made one with Horus and also with Osiris.
+    quotes:
+      - text: "is of course the ithyphallic Amon"
+        page: 368
+    names: [Amon]
+    note: >-
+      Renouf's note 30 to chapter 125, on the same god whom Budge
+      calls Amsu (p. 104). In a footnote Renouf denies that there
+      was a god Min apart from Amon; Müller (p. 406, p. 428) and
+      Budge disagree with him.
+
+  - id: re-46
+    work: book-of-the-dead-renouf
+    passage: "p. 46"
+    volume: book-of-the-dead-renouf
+    pages: [98]
+    topics: [symbols]
+    says: >-
+      The favourite explanation of the two feathers on the god's
+      head in chapter 17 is that they are Isis and Nephthys, who
+      have risen up as two kites. Another says that they are his two
+      eyes.
+    quotes:
+      - text: "But the favourite one is \" Isis and Nephthys, who"
+        page: 98
+      - text: "have risen up as two kites"
+        page: 98
+    names: [Isis, Nephthys]
+    note: >-
+      Renouf's note 7 to chapter 17, on the feathers of Amsu, who is
+      Horus there (book-of-the-dead-renouf r17). He says that these
+      explanations stand in the later texts.
+
+  - id: me-337
+    work: thrice-greatest-hermes-1
+    passage: "p. 337"
+    volume: thrice-greatest-hermes-1
+    pages: [359]
+    topics: [names, symbols]
+    says: >-
+      To Plutarch's words that Horus is also called Min the Book of
+      the Dead is quoted: 'I am the God Amsu (or Min) in his coming
+      forth', and 'Amsu is Horus, the avenger of his father'.
+    quotes:
+      - text: "I am the God Amsu (or Min) in his coming forth"
+        page: 359
+      - text: "Amsu is Horus, the avenger of his father"
+        page: 359
+    names: [Amsu, Min, Horus]
+    note: >-
+      Mead's footnote 5 to Plutarch 56, quoting Budge's translation
+      of chapter 17. It explains isis-and-osiris ch56.
+
+  - id: bu-243
+    work: legends-of-the-gods
+    passage: "p. 243"
+    volume: legends-of-the-gods
+    pages: [369]
+    topics: [domains, appearance]
+    says: >-
+      Menu is the god of generation and is generally shown
+      ithyphallic. Plutarch seems to mix him up with Osiris.
+    quotes:
+      - text: "Osiris with Menu, the god of generation, who is generally represented in an ithyphallic form"
+        page: 369
+    names: [Menu, Osiris]
+    note: >-
+      Budge's footnote 1 to the lines before Plutarch 38, on the
+      Pamylia festivals and the statue with a triple phallus. He
+      adds that the festival of the phallus lived on in Egypt until
+      recently; he does not say that it was a feast of Menu.
+
+  - id: bd-xxxv
+    work: book-of-the-dead-1
+    passage: "p. xxxv"
+    volume: book-of-the-dead-1
+    pages: [47]
+    topics: [worship]
+    says: >-
+      King Usertsen danced before the god Amsu, or Min. Kings are
+      known to have danced before other gods too, to please them.
+    quotes:
+      - text: "Usertsen danced before the god"
+        page: 47
+    names: [Usertsen, Min]
+    note: >-
+      Budge's introduction. The stored text spoils the name that
+      follows: 'Amsn or Min'.
+
+  - id: mu-406b
+    work: mythology-of-all-races-12
+    passage: "p. 406"
+    volume: mythology-of-all-races-12
+    pages: [514]
+    topics: [festivals]
+    says: >-
+      The climbing of poles before Min was later understood partly
+      as a pilgrimage to the god's chapel on a high rock and partly
+      as a striving for wealth and honour from him. The oldest
+      pictures of the rite show nothing of this.
+    quotes:
+      - text: "grimage to the god's chapel on a high rock and partly as a symbolic striving after wealth and honour from the divinity"
+        page: 514
+    names: [Min]
+    note: >-
+      Müller's endnote 57 to chapter VII, on Fig. 135; it explains
+      mueller m138c. What the rite first meant he does not say.
+
+  - id: mu-406c
+    work: mythology-of-all-races-12
+    passage: "p. 406"
+    volume: mythology-of-all-races-12
+    pages: [514]
+    topics: [names, symbols, consorts]
+    says: >-
+      In a Pyramid Text Min is 'the beloved one'; later he is joined
+      with the goddess Qedesh-Astarte. That he was called a god of
+      the harvest was perhaps helped by his sacred trees, whose
+      picture could be taken for ears of grain.
+    quotes:
+      - text: "Hence Min is also \"the beloved one\" (Pyr. 953) and later becomes associated with Qedesh-Astarte"
+        page: 514
+      - text: "of the representation of his sacred trees as ears of grain"
+        page: 514
+    names: [Min, Qedesh-Astarte]
+    note: >-
+      Müller's endnotes 60 and 61 to chapter VII; they explain
+      mueller m139 and m156. The mistake about the trees is his
+      guess ('Perhaps').
+
+  - id: mu-410
+    work: mythology-of-all-races-12
+    passage: "p. 410"
+    volume: mythology-of-all-races-12
+    pages: [518]
+    topics: [worship, names]
+    says: >-
+      Min of Koptos is called 'master of the Troglodytes', but he is
+      not a god of that people: gods of the border lands are
+      sometimes called masters of the foreign country next to them.
+    quotes:
+      - text: "Koptos (pp. 137-39) really a Troglodyte god"
+        page: 518
+      - text: "master of the Troglodytes"
+        page: 518
+    names: [Min, Koptos]
+    note: >-
+      Müller's endnote 1 to chapter VIII; it goes with mueller
+      m138b, on the tribes of the eastern desert.
+
+  - id: mu-428
+    work: mythology-of-all-races-12
+    passage: "p. 428"
+    volume: mythology-of-all-races-12
+    pages: [536]
+    topics: [worship, names]
+    says: >-
+      The part of the hymn that greets 'Min-Amon' was first written
+      in praise of Min.
+    quotes:
+      - text: "This part of the hymn was originally in praise of Min"
+        page: 536
+    names: [Min]
+    note: >-
+      Müller's endnote 72 to chapter XIII, on the hymn to Amen-Re'
+      in the papyrus at Cairo; he names a stele in the Louvre as
+      proof. It explains mueller m236.
+
+  - id: bu-168
+    work: legends-of-the-gods
+    passage: "p. 168"
+    volume: legends-of-the-gods
+    pages: [294]
+    topics: [other]
+    says: >-
+      The Shat is perhaps an animal of the lynx class.
+    quotes:
+      - text: "Perhaps an animal of the Lynx class"
+        page: 294
+    names: []
+    note: >-
+      Budge's footnote to the "White Shat" of legends-of-the-gods, p. 169. The
+      mark of the note is stored as an asterisk.
+
+silent: []

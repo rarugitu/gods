@@ -1,0 +1,260 @@
+god: egyptian/min
+source: gods-of-the-egyptians
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/min --source
+      gods-of-the-egyptians --count: 85 hits, notes and index among
+      them
+  - how: >-
+      Read whole: vol. 1 pp. 24, 30–34, 91–95, 102–103, 282–307, 329,
+      348–371, 422–425, 438–444, 450–465; vol. 2 pp. 17–20, 33–41,
+      47–67, 85–112, 124–125, 258, 353–358, 372–377
+  - how: >-
+      Budge has no chapter on Min; he names him Amsu, or Min, or Khem,
+      in passing. Not harvested: the priest Nes-Amsu, or Nes-Min, and
+      his papyrus
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (m14).
+coverage: partial
+unread: >-
+  The hits outside the pages read whole were seen in a list made by
+  script, a few lines around each name; the lists of names (vol. 1 pp.
+  79–86, 98–100, 177–262; vol. 2 pp. 175–185, 291–345) and Plutarch's text
+  (vol. 2 pp. 186–194) were not searched line by line.
+
+passages:
+  - id: m1
+    work: vol-1
+    passage: "p. 97"
+    volume: gods-of-the-egyptians-1
+    pages: [124]
+    topics: [worship, names]
+    says: >-
+      In the list of the nomes Amsu, Min or Khem is the god of the
+      ninth nome of Upper Egypt.
+    quotes:
+      - text: "9. Amsu MiN P ^ A"
+        page: 124
+    names: [Amsu, Min, Khem]
+    note: >-
+      The line of the list is badly read; the name of the city cannot
+      be used from it. Panopolis is named on p. 470.
+
+  - id: m2
+    work: vol-1
+    passage: "p. 102"
+    volume: gods-of-the-egyptians-1
+    pages: [129]
+    topics: [worship]
+    says: >-
+      Two nomes of Upper Egypt worshipped Amsu, or Min.
+    quotes:
+      - text: "Khnemu, two worshipped Amsu (or Min or Khem ?),"
+        page: 129
+    names: [Amsu, Min, Khem]
+
+  - id: m3
+    work: vol-1
+    passage: "p. 470"
+    volume: gods-of-the-egyptians-1
+    pages: [553]
+    topics: [worship, names]
+    says: >-
+      Heru-merti, "Horus of the Two Eyes", in the city of Apu, or
+      Panopolis, was a local form of the god Amsu, or Khem, or Min, as
+      the Moon.
+    quotes:
+      - text: "this seems to show that Heru-merti was a local form of the god Amsu, or Khem, or Min, as the Moon"
+        page: 553
+    names: [Amsu, Khem, Min, Heru-merti, Horus]
+    note: >-
+      Budge's conclusion from a papyrus quoted by Lanzone.
+
+  - id: m4
+    work: vol-1
+    passage: "p. 496"
+    volume: gods-of-the-egyptians-1
+    pages: [599]
+    topics: [names]
+    says: >-
+      Horus, son of Isis, was also made to be the renewed form of the
+      gods Shu, Seb, Khensu, and Amsu, or Min.
+    quotes:
+      - text: "renewed form of the gods Shu, Seb, Khensu, and Amsu, or Min"
+        page: 599
+    names: [Amsu, Min, Horus, Shu, Seb, Khensu]
+
+  - id: m5
+    work: vol-1
+    passage: "p. 507"
+    volume: gods-of-the-egyptians-1
+    pages: [620]
+    topics: [domains]
+    says: >-
+      One form of Ptah-Seker-Asar was supposed to possess all the
+      virile power of Amsu, or Min.
+    quotes:
+      - text: "all the virile power of Amsu, or Min"
+        page: 620
+    names: [Amsu, Min, Ptah-Seker-Asar]
+
+  - id: m6
+    work: vol-2
+    passage: "p. 8"
+    volume: gods-of-the-egyptians-2
+    pages: [30]
+    topics: [names]
+    says: >-
+      A hymn calls Amen-Ra "the untiring watcher, Amsu-Amen (or
+      Min-Amen), the lord of eternity".
+    quotes:
+      - text: "the untiring watcher, 0 Amsu-Amen (or Min-Amen), the lord of"
+        page: 30
+    names: [Amsu-Amen, Min-Amen, Amen-Ra]
+
+  - id: m7
+    work: vol-2
+    passage: "p. 17"
+    volume: gods-of-the-egyptians-2
+    pages: [41]
+    topics: [domains, appearance, names]
+    says: >-
+      Amen-Ra is sometimes shown with the body of the ithyphallic god
+      Amsu, or Min, or Khem, the personification of the power of
+      generation. In this form he wears a disk and plumes, or the
+      united crowns, and has one hand and arm raised to hold a flail
+      above his shoulder; he has all the attributes of the "god of the
+      lifted hand".
+    quotes:
+      - text: "represented with the body of the ithyphallic god Amsu, or Min, or Khem, i.e., as the personification of the power of generation"
+        page: 41
+      - text: "plumes, or the united crowns of the South and North, and has one hand and arm raised"
+        page: 41
+    names: [Amsu, Min, Khem, Amen-Ra, Fa-a]
+
+  - id: m8
+    work: vol-2
+    passage: "p. 20"
+    volume: gods-of-the-egyptians-2
+    pages: [44]
+    topics: [domains, appearance]
+    says: >-
+      Amsu, or Min, the god of the reproductive powers of nature, has
+      his right arm raised.
+    quotes:
+      - text: "his right arm is raised like that of Amsu, or Min, the god of the reproductive powers of nature"
+        page: 44
+    names: [Amsu, Min, Amen]
+
+  - id: m9
+    work: vol-2
+    passage: "p. 36"
+    volume: gods-of-the-egyptians-2
+    pages: [68]
+    topics: [names]
+    says: >-
+      Khensu was readily identified with gods of reproduction, for
+      example Amsu, or Min; as the "Bull of his mother" he was
+      identified with Amsu-Ra.
+    quotes:
+      - text: "of reproduction, e.g., Amsu, or Min"
+        page: 68
+    names: [Amsu, Min, Amsu-Ra, Khensu]
+
+  - id: m10
+    work: vol-2
+    passage: "p. 139"
+    volume: gods-of-the-egyptians-2
+    pages: [219]
+    topics: [names, worship]
+    says: >-
+      At Coptos Osiris was known as Amsu-Heru-ka-nekht.
+    quotes:
+      - text: "in Coptos as Amsu-Heru-ka-nekht"
+        page: 219
+    names: [Amsu-Heru-ka-nekht, Osiris]
+    note: >-
+      After Brugsch.
+
+  - id: m11
+    work: vol-2
+    passage: "p. 258"
+    volume: gods-of-the-egyptians-2
+    pages: [362]
+    topics: [names, symbols, consorts]
+    says: >-
+      In the Book of the Dead the dead say, "I am the god Amsu (or,
+      Min) in his coming forth". The text explains that Amsu is Horus,
+      the avenger of his father, that his coming forth is his birth,
+      and that the two plumes on his head are Isis and Nephthys. Budge
+      calls both goddesses female counterparts of Amsu.
+    quotes:
+      - text: "\" I am the god Amsu (or, Min) in his coming"
+        page: 362
+      - text: "\" Amsu is Horus, the avenger of his father, and his coming"
+        page: 362
+    names: [Amsu, Min, Horus, Isis, Nephthys]
+    note: >-
+      Chapter xvii. 30; the text offers other explanations of the
+      plumes too: two uraei, or the two eyes of the god.
+
+  - id: m12
+    work: vol-2
+    passage: "p. 280"
+    volume: gods-of-the-egyptians-2
+    pages: [388]
+    topics: [other]
+    says: >-
+      A stele in the British Museum shows the goddess Qetesh, here
+      called Kent, standing on a lion between Amsu, or Min, and
+      Reshpu; with these gods she appears to form a Semitic triad.
+    quotes:
+      - text: "and Reshpu, and with these gods she appears to form a Semitic triad"
+        page: 388
+    names: [Amsu, Min, Qetesh, Kent, Reshpu]
+    note: >-
+      Budge says it is not clear which of the two gods was her husband
+      and which her son.
+
+  - id: m13
+    work: vol-2
+    passage: "p. 293"
+    volume: gods-of-the-egyptians-2
+    pages: [403]
+    topics: [festivals]
+    says: >-
+      Amsu, or Min, is one of the gods to whom the months of the
+      Egyptian year belonged.
+    quotes:
+      - text: "God Amsu"
+        page: 403
+    names: [Amsu, Min]
+    note: >-
+      A list of the gods of the months; which month is his cannot be
+      read from the stored text.
+
+  - id: m14
+    work: vol-2
+    passage: "p. 292–293"
+    volume: gods-of-the-egyptians-2
+    pages: [402, 403]
+    topics: [festivals]
+    says: >-
+      In the list of the gods and goddesses of the months of the year, Amsu,
+      or Min, is the deity of the fifth month.
+    quotes:
+      - text: "The Gods and Goddesses of the Months of the Year"
+        page: 402
+      - text: "God Amsu, or Min3"
+        page: 403
+    names: ["Amsu, or Min"]
+    note: >-
+      Budge's list. The heading stands at the foot of p. 292, the god on p.
+      293. The stored text of p. 293 has the months and the gods apart; the
+      number of the month was read on the page image (scan page 403).
+
+silent: []

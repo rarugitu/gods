@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hephaestus`, [`content/gods/greek/hephaestus.yaml`](../../../content/gods/greek/hephaestus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 64 (47 sentences, 2 domains, 5 symbols, 10 relatives)
 - **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 202; 202 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:d043acb9ca565563ef41bf40dbf084a1ef18e08e427e0bb4c37352d97e15a52d`
+- **Fingerprint of the English text and its evidence:** `sha256:cd16ed226aabd64e29955fdfd91eb6c970ac38b8508b6f2acc1f28e4b54b6995`
 
 ## <a id="contents"></a>Contents
 
@@ -37,7 +37,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 | Statement | It says | Why it is listed |
 |---|---|---|
-| [`child-erichthonius`](#st-child-erichthonius)<br>Relatives | Children: Erichthonius<sup>→ greek/erichthonius, no page yet</sup> · otherParent: `consort-earth` | **Flag, answered** (drafter, 2026-12-24): Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say. **Answer:** Yes, he stands in the main line, and the text gives the two accounts with their hedge (standing rule of the owner, 2026-12-24). |
+| [`child-erichthonius`](#st-child-erichthonius)<br>Relatives | Children: Erichthonius<sup>→ greek/erichthonius, no page yet</sup> · otherParent: `consort-gaia` | **Flag, answered** (drafter, 2026-12-24): Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say. **Answer:** Yes, he stands in the main line, and the text gives the two accounts with their hedge (standing rule of the owner, 2026-12-24). |
 | [`crafts-5`](#st-crafts-5)<br>Myth: Works for gods and mortals | Some, Apollodorus says, call Erichthonius, a king of Athens, a son of Hephaestus and Atthis, others of Hephaestus and <ins>Athena</ins><sup>→ greek/athena</sup>. | **Flag, answered** (checker, 2026-12-26): The relatives give Earth as the mother of Erichthonius, but the text names only Atthis and Athena, so a reader finds two answers and no bridge between them. Recommended: add after this sentence “In the second story, Athena refuses him, and the child comes out of the ground.” (Apollodorus, Library 3.14.6, scan pages 101 and 103). **Answer:** Added as crafts-6, with the name for “him” (standing rule of the owner, 2026-12-24) |
 
 ## <a id="sec-names"></a>Names
@@ -254,9 +254,9 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
 ✅ **Checker: supported** (2026-12-26).
 
-#### <a id="st-consort-earth"></a>`consort-earth`
+#### <a id="st-consort-gaia"></a>`consort-gaia`
 
-<strong>Unions: Earth<sup>→ greek/earth, no page yet</sup></strong>
+<strong>Unions: Gaia<sup>→ greek/gaia</sup></strong>
 
 - Apollodorus, *The Library* 3\.14.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 101](https://archive.org/details/apollodoruslibra02apol/page/n100/mode/1up) (printed 89), [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
 
@@ -280,7 +280,7 @@ Belongs to the variant [`v-father`](#var-v-father), not to the main version.
 
   ✅ Found word for word on scan page 62.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-consort-anticlia"></a>`consort-anticlia`
 
@@ -342,7 +342,7 @@ Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main versio
 
 #### <a id="st-child-erichthonius"></a>`child-erichthonius`
 
-<strong>Children: Erichthonius<sup>→ greek/erichthonius, no page yet</sup> · otherParent: `consort-earth`</strong>
+<strong>Children: Erichthonius<sup>→ greek/erichthonius, no page yet</sup> · otherParent: `consort-gaia`</strong>
 
 - Apollodorus, *The Library* 3\.14.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-2` · [scan page 101](https://archive.org/details/apollodoruslibra02apol/page/n100/mode/1up) (printed 89), [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
 
@@ -366,7 +366,7 @@ Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main versio
 
   ✅ Found word for word on scan page 62.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (drafter, 2026-12-24): Apollodorus gives the parentage as “some say … and some”, but both accounts make Hephaestus the father; they differ on the mother only, and Smith names the father without a hedge. May the son stand in the main line? Recommended: yes; the sentence crafts-5 gives the two mothers as what “some” and “others” say. **Answer:** Yes, he stands in the main line, and the text gives the two accounts with their hedge (standing rule of the owner, 2026-12-24).
 
@@ -1676,7 +1676,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hephaestus` | `en` | `sha256:d043acb9ca565563ef41bf40dbf084a1ef18e08e427e0bb4c37352d97e15a52d` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hephaestus` | `en` | `sha256:cd16ed226aabd64e29955fdfd91eb6c970ac38b8508b6f2acc1f28e4b54b6995` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:achilles` | `en` | `sha256:7133d8cd34ca5f58e972a8b1f256cc9e016e462da9fff2e946d02f669b6ead40`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hephaestus-etching-met` | `en` | `sha256:6959eca759cde75dcb7b2a71c24c47a9ca76399262e4669fa93bed2cc27bdc8d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

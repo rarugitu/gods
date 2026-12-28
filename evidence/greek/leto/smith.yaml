@@ -1,0 +1,393 @@
+god: greek/leto
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/leto --source smith: 59 sure hits and 1 to read"
+  - how: "The article LETO was read whole (smith-2, scan pages 786-787), and the articles Apollo, Niobe, Tityus, Galateia, Lyceius, Eileithyia, Buto, Chloris and Aeneas as far as they speak of her"
+  - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (artemis-1).
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: Artemis
+  and Apollo named as her children, Carneius brought up by her, statues of
+  Leto in the lives of artists, and places with the Latin name Latona.
+
+passages:
+  - id: leto-1
+    passage: "Leto"
+    volume: smith-2
+    pages: [786]
+    topics: [names, parents, siblings, children, consorts]
+    says: >-
+      Leto, in Latin Latona, is by Hesiod a daughter of the Titan Coeus and
+      Phoebe and a sister of Asteria. She is the mother of Apollo and Artemis
+      by Zeus, whose wife she was before Hera.
+    quotes:
+      - text: "a daughter of the Titan Coeus and Phoebe, a sister of Asteria, and the mother of Apollo and Artemis by Zeus, to whom she was married before Hera."
+        page: 786
+    names: [Leto, Latona, Coeus, Phoebe, Asteria, Apollo, Artemis, Zeus, Hera]
+    note: "Ref: Hes. Theog. 406, 921. Homer too names her as the mother of the two by Zeus: Il. i. 9, xiv. 327, xxi. 499, Od. xi. 318, 580."
+
+  - id: leto-2
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [variant, consorts]
+    says: >-
+      Later writers do not call her the lawful wife of Zeus but only his
+      mistress, whom Hera persecuted while she was with child.
+    quotes:
+      - text: "describe her as the lawful wife of Zeus, but merely as a concubine, who was persecuted during her pregnancy by Hera."
+        page: 787
+    names: [Zeus, Hera]
+    note: "Disagrees with leto-1. Refs: Apollod. i. 4. § 1; Callim. Hymn. in Del. 61, &c.; Schol. ad Eurip. Phoen. 232, &c.; Hygin. Fab. 140."
+
+  - id: leto-3
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [other]
+    says: >-
+      In Homer she is a friend of the Trojans in the war with the Greeks.
+    quotes:
+      - text: "mentions her as the friend of the Trojans in the war with the Greeks"
+        page: 787
+    names: [Leto]
+    note: "Refs: Il. v. 447, xx. 40, 72, xxiv. 607."
+
+  - id: leto-4
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      All the world was afraid of Hera and would not take her in. She wandered
+      until she came to Delos, then a floating island called Asteria; when she
+      touched it, it stood still on four pillars.
+    quotes:
+      - text: "being afraid of receiving her on account of Hera, she wandered about till she came to the island of Delos, which was then a floating island, and bore the name Asteria"
+        page: 787
+      - text: "when Leto touched it, it suddenly stood still upon four pillars."
+        page: 787
+    names: [Leto, Hera, Asteria]
+    note: "Refs: Callim. Hymn. in Dian. 35, 37, 191 (so printed); Pind. Fragm. 38; Strab."
+
+  - id: apollo-1
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Out of jealousy Hera drove her from land to land and from island to
+      island, so that she should find no place to give birth.
+    quotes:
+      - text: "Hera in her jealousy pursued Leto from land to land and from isle to isle, and endeavoured to prevent her finding a resting-place"
+        page: 248
+    names: [Hera, Leto]
+    note: "From the article's account of the hymns to Apollo and to Delos."
+
+  - id: apollo-2
+    passage: "Apollo"
+    volume: smith-1
+    pages: [248]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      On Delos, after nine days in labour, she bore Apollo under a palm or an
+      olive tree at the foot of Mount Cynthus. All goddesses helped her but
+      Hera and Eileithyia, and Eileithyia hurried there too as soon as she
+      heard of it.
+    quotes:
+      - text: "after nine days' labour she gave birth to Apollo under a palm or an olive tree"
+        page: 248
+      - text: "assisted by all the goddesses, except Hera and Eileithyia, but the latter too hastened to lend her aid"
+        page: 248
+    names: [Apollo, Hera, Eileithyia]
+    note: "\"She\" is Leto. Cynthus is stored as \"CjTithus\". Ref: Virg. Aen. iii. 75 for the fixed island."
+
+  - id: leto-5
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [myth, variant]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Servius tells that Zeus changed Leto into a quail, and that she came to
+      the floating island in that shape; from this it was called Ortygia.
+    quotes:
+      - text: "Zeus changed Leto into a quail"
+        page: 787
+      - text: "in this state she arrived in the"
+        page: 787
+    names: [Zeus, Leto, Ortygia]
+    note: "Disagrees with leto-4 on how she came. The Greek word for quail and the word \"floating\" are damaged in the stored text. Ref: Servius ad Aen. iii. 72."
+
+  - id: leto-6
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [myth, variant]
+    story: asteria
+    says: >-
+      Or Asteria, whom Zeus loved, became a bird and then a rock under the
+      sea. At Leto's plea the rock rose and took her in when Python was after
+      her. There she bore Apollo, who killed Python.
+    quotes:
+      - text: "at the request of Leto, it rose and received Leto, who was pursued by Python. Leto then gave birth to Apollo, who slew Python."
+        page: 787
+    names: [Leto, Python, Apollo, Asteria]
+    note: "Another account in the same place; here Python, not Hera, is after her. Disagrees with leto-4 and -5. Refs: Anton. Lib. 35; Ov. Met. vi. 370; Athen. xv. 701; Apollon. Rhod. ii. 707; Strab. xiv. p. 639."
+
+  - id: leto-7
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [myth, variant]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The tales do not agree on the place of the birth, but most name Delos.
+      One says that Artemis was born at Corissus.
+    quotes:
+      - text: "Artemis was not born in Delos, but at Corissus"
+        page: 787
+      - text: "most traditions agree in describing Delos as the place."
+        page: 787
+    names: [Artemis]
+    note: "The places disagree with one another. Refs: Steph. Byz.; Callim. Hymn. in Apoll. 59, in Del. 206, 261; Aeschyl. Eum. 9; Herod. ii. 170. The article Apollo (smith-1, scan page 248) names more: Ortygia near Ephesus, Tegyra in Boeotia, Zoster in Attica."
+
+  - id: leto-8
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      She could not nurse Apollo, and Themis gave him nectar and ambrosia.
+    quotes:
+      - text: "his mother not being able to nurse him, Themis gave him nectar and ambrosia"
+        page: 787
+    names: [Themis, Apollo]
+    note: "\"His mother\" is Leto."
+
+  - id: leto-9
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [worship]
+    says: >-
+      Through the birth Delos became so holy that nobody might be born or die
+      there. Pregnant women were taken to the island Rheneia next to it.
+    quotes:
+      - text: "it was not lawful for any human being to be born or to die on the island; and every pregnant woman was conveyed to the neighbouring island of Rheneia"
+        page: 787
+    names: []
+    note: "Ref: Strab. x. p. 486."
+
+  - id: lyceius-1
+    passage: "Lyceius"
+    volume: smith-2
+    pages: [858]
+    topics: [myth, variant, symbols]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Another tale says that she came to Delos as a she-wolf and that wolves
+      led her to the river Xanthus.
+    quotes:
+      - text: "Latona came to Delos as a she-wolf, and she was conducted by wolves to the river Xanthus"
+        page: 858
+    names: [Latona]
+    note: "Disagrees with leto-4 and -5 on how she came. The article tells it to explain a surname of Apollo."
+
+  - id: niobe-1
+    passage: "Niobe"
+    volume: smith-2
+    pages: [1218]
+    topics: [myth]
+    story: niobe
+    says: >-
+      Niobe, proud of her six sons and six daughters, thought herself better
+      than Leto, who had only two children. Apollo and Artemis killed all of
+      Niobe's children for it.
+    quotes:
+      - text: "Being proud of the number of her children, she deemed herself superior to Leto, who had given birth only to two children. Apollo and Artemis, indignant at such presumption, slew all the children of Niobe."
+        page: 1218
+    names: [Niobe, Leto, Apollo, Artemis]
+    note: "Refs: Il. xxiv. 603-617; Apollod. iii. 5. § 6; Ov. Met. vi. 155, &c.; Paus. viii. 2."
+
+  - id: niobe-2
+    passage: "Niobe"
+    volume: smith-2
+    pages: [1218]
+    topics: [myth, variant]
+    story: niobe
+    says: >-
+      Parthenius tells it differently: Niobe is a daughter of Assaon and
+      quarrels with Leto over whose children are the more beautiful.
+    quotes:
+      - text: "she entered into a dispute with Leto about the beauty of their respective children."
+        page: 1218
+    names: [Leto]
+    note: "Disagrees with niobe-1 on Niobe's father and on the cause. Ref: Parthen. Erot. 33."
+
+  - id: tityus-1
+    passage: "Tityus"
+    volume: smith-3
+    pages: [1173]
+    topics: [myth]
+    story: tityus
+    says: >-
+      Urged on by Hera, the giant Tityus attacked Leto (or Artemis) as she
+      went through Panopeus to Pytho. The arrows of Artemis or Apollo killed
+      him, or by others the lightning of Zeus. In Tartarus he lies over nine
+      acres and two vultures or snakes eat his liver.
+    quotes:
+      - text: "assault upon Leto or Artemis, when she passed through Panopaeus to Pytho, but was killed by the arrows of Artemis or Apollo"
+        page: 1173
+      - text: "outstretched on the ground, covering nine acres, and two vultures or snakes devoured his liver."
+        page: 1173
+    names: [Leto, Artemis, Apollo, Tityus, Hera, Zeus]
+    note: "Refs: Hygin. Fab. 55; Schol. ad Apollon. i. 181; Paus. iii. 18. § 9; Pind. Pyth. iv. 160; Od. xi. 576, &c."
+
+  - id: galateia-1
+    passage: "Galateia"
+    volume: smith-2
+    pages: [217]
+    topics: [myth, worship, festivals]
+    story: leto-and-the-girl-of-phaestus
+    says: >-
+      At Phaestus in Crete Galateia had brought up her daughter as a boy,
+      because her husband wanted only a son. When the secret could no longer
+      be kept she prayed in the temple of Leto, and the goddess turned the
+      girl into a youth. For this the people sacrificed to Leto Phytia and
+      kept a festival.
+    quotes:
+      - text: "took refuge with her daughter in a temple of Leto, and prayed the goddess to change the girl into a youth. Leto granted the request"
+        page: 217
+    names: [Leto, Phytia]
+    note: "\"Phytia\" is explained as \"the creator\". Ref: Anton. Lib. 17."
+
+  - id: aeneas-1
+    passage: "Aeneas"
+    volume: smith-1
+    pages: [49]
+    topics: [myth]
+    story: rescue-of-aeneas
+    says: >-
+      When Aeneas had been hurt by Diomedes, Apollo carried him to his temple,
+      where Leto and Artemis healed him.
+    quotes:
+      - text: "where he was cured by Leto and Artemis."
+        page: 49
+    names: [Leto, Artemis, Apollo]
+    note: "Ref: Il. v. 345, &c."
+
+  - id: eileithyia-1
+    passage: "Eileithyia"
+    volume: smith-2
+    pages: [20]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      In a tradition of Delos the birth goddess Eileithyia came there from the
+      Hyperboreans to help Leto.
+    quotes:
+      - text: "for the purpose of assisting Leto."
+        page: 20
+    names: [Eileithyia, Leto]
+    note: "Ref: Herod. iv. 35."
+
+  - id: buto-1
+    passage: "Buto"
+    volume: smith-1
+    pages: [537]
+    topics: [names, myth, symbols]
+    story: leto-as-shrew-mouse
+    says: >-
+      The Greeks took the Egyptian goddess Buto for Leto. Leto (Buto) is said
+      to have turned into a shrew-mouse to escape Typhon.
+    quotes:
+      - text: "the ancients, in identifying her with Leto, transferred their notions of the latter to the former"
+        page: 537
+      - text: "Leto (Buto) changed herself into a shrew-mouse in order to escape the persecution of Typhon."
+        page: 537
+    names: [Buto, Leto, Typhon]
+    note: "Ref: Anton. Lib. 28."
+
+  - id: leto-10
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [worship]
+    says: >-
+      Leto was mostly worshipped only together with her children, as at
+      Megara, at Argos, at Amphigeneia, in Lycia, near Lete in Macedonia and
+      in a grove near Calynda in Caria.
+    quotes:
+      - text: "worshipped only in conjunction with her children, as at Megara"
+        page: 787
+      - text: "in a grove near Calynda in Caria"
+        page: 787
+    names: [Leto]
+    note: "Refs: Paus. i. 44. § 2, ii. 21. § 10; Strab. viii. p. 349, xiv. pp. 665, 651; Steph. Byz."
+
+  - id: chloris-1
+    passage: "Chloris"
+    volume: smith-1
+    pages: [713]
+    topics: [worship]
+    says: >-
+      The temple of Leto at Argos was said to have been built by Chloris, a
+      daughter of Niobe who had been spared, and her brother.
+    quotes:
+      - text: "She and her brother built the temple of Leto at Argos, which contained a statue of Chloris also."
+        page: 713
+    names: [Leto, Chloris]
+    note: "Ref: Paus. ii. 21. § 10."
+
+  - id: leto-11
+    passage: "Leto"
+    volume: smith-2
+    pages: [787]
+    topics: [other]
+    says: >-
+      Smith follows the modern view that Leto is "the obscure" or "concealed"
+      one, a divinity still resting and unseen, from whom the visible god
+      comes forth in his splendour.
+    quotes:
+      - text: "not as a physical power, but as a divinity yet quiescent and invisible, from whom is issued the visible divinity with all his splendour"
+        page: 787
+    names: [Leto]
+    note: "An opinion of modern scholars, which Smith calls the most probable; not an ancient statement. The words \"the obscure\" or \"concealed\" stand just before the quote."
+
+  - id: artemis-1
+    passage: "Artemis"
+    volume: smith-1
+    pages: [393]
+    topics: [children, variant]
+    says: >-
+      According to a tradition that Pausanias found in Aeschylus, Artemis
+      was a daughter of Demeter and not of Leto. In an Egyptian story she
+      was the daughter of Dionysus and Isis, and Leto only her nurse.
+    quotes:
+      - text: "According to a tradition which Pausanias (viii. 37. § 3) found in Aeschylus, Artemis was a daughter of Demeter, and not of Leto"
+        page: 393
+      - text: "Leto was only her nurse"
+        page: 393
+    names: [Pausanias, Aeschylus, Artemis, Demeter, Leto, Dionysus]
+    note: >-
+      Disagrees with the common account, which the article gives first:
+      daughter of Zeus and Leto. Smith holds that such legends come from
+      mixing up Artemis with other divinities. Refs: Paus. viii. 37. § 3;
+      Herod. ii. 156.

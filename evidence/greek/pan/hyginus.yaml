@@ -1,0 +1,167 @@
+god: greek/pan
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/pan --source hyginus --content
+      text: 11 hits, all read in context
+  - how: >-
+      The end of fable 196 was read on scan page 188
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+coverage: full
+unread: ""
+
+passages:
+  - id: f224a
+    work: fabulae
+    passage: "224 p. 132"
+    volume: hyginus
+    pages: [194]
+    topics: [parents]
+    says: >-
+      In the list of those who from mortals became immortal stands
+      Pan, son of Mercury and Penelope.
+    quotes:
+      - text: "Pan Mer curii et Penelopes"
+        page: 194
+    names: [Pan, Mercurii, Penelopes]
+    note: >-
+      Printed in the right column. Which Penelope is not said; so Pan
+      was born a mortal.
+
+  - id: f224b
+    work: fabulae
+    passage: "224 p. 132"
+    volume: hyginus
+    pages: [194]
+    topics: [children, consorts]
+    says: >-
+      Crotus, son of Pan and Eupheme, foster brother of the Muses, was
+      set among the stars as Sagittarius.
+    quotes:
+      - text: "Grotos Panis et Euphemes filius"
+        page: 194
+    names: [Crotos, Panis, Euphemes, Musarum]
+    note: >-
+      The manuscript has Croton; Crotos is a conjecture.
+
+  - id: f196a
+    work: fabulae
+    passage: "196 p. 125"
+    volume: hyginus
+    pages: [187]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When the gods in Egypt feared the monstrous Typhon, Pan told
+      them to change into wild beasts, to deceive him more easily.
+      Jupiter afterwards killed Typhon with the thunderbolt.
+    quotes:
+      - text: "Dii in Aegypto cum Typhonis immanitatem metuerent, Pan iussit eos, ut in feras bestias se converterent, quo facilius eum deciperent"
+        page: 187
+    names: [Aegypto, Typhonis, Pan, Iovis]
+    note: ""
+
+  - id: f196b
+    work: fabulae
+    passage: "196 p. 125–126"
+    volume: hyginus
+    pages: [187, 188]
+    topics: [myth, names, symbols]
+    story: typhoeus
+    says: >-
+      By the will of the gods, because by his advice they had escaped
+      the violence of Typhon, Pan was received into the number of the
+      stars; and because at that time he had changed himself into a
+      goat, he was called Aegoceros, whom we call Capricorn.
+    quotes:
+      - text: "quod eius monitu vim Typhonis evitarant"
+        page: 187
+      - text: "quod se in capram eo tempore converterat, inde aegoceruB est dìctus, quem nos caprìcomum dicimus"
+        page: 188
+    names: [Pan, Typhonis, Aegocerus, Capricornum]
+    note: >-
+      Stored "aegoceruB" is aegocerus; "caprìcomum" is capricornum.
+
+  - id: f274
+    work: fabulae
+    passage: "274 p. 150"
+    volume: hyginus
+    pages: [212]
+    topics: [myth, symbols]
+    story: invention-of-the-pipes
+    says: >-
+      In the list of inventors: Pan was the first to find the playing
+      of the pipe (fistula).
+    quotes:
+      - text: "Pan fistulae cantum prìmus invenit"
+        page: 212
+    names: [Pan]
+    note: >-
+      How he found it is not told.
+
+  - id: f191
+    work: fabulae
+    passage: "191 p. 122"
+    volume: hyginus
+    pages: [184]
+    topics: [myth]
+    story: midas
+    says: >-
+      Midas was judge when Apollo contended with Marsyas, or with Pan
+      on the pipe.
+    quotes:
+      - text: "quo Apollo cum Marsya [vel Pane fistula]"
+        page: 184
+    names: [Midas, Apollo, Marsya, Pane]
+    note: >-
+      The words on Pan are in square brackets, a later addition for
+      the editor; the rest of the fable speaks of Marsyas.
+
+  - id: f155
+    work: fabulae
+    passage: "155 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [parents, variant]
+    says: >-
+      In the list of the sons of Jupiter: Aegipan, by a goat.
+    quotes:
+      - text: "Aegipan ex capra"
+        page: 75
+    names: [Aegipan]
+    note: >-
+      That Aegipan is Pan is not said. Variant: Pan is the son of
+      Mercury in fable 224.
+
+silent:
+  - topic: domains
+    how: >-
+      No hit says what he is god of.
+  - topic: worship
+    how: >-
+      No hit.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: siblings
+    how: >-
+      No hit.
+  - topic: birth
+    how: >-
+      No hit beyond the parents.
+  - topic: appearance
+    how: >-
+      Only the goat into which he changes himself (f196).

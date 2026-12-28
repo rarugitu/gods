@@ -1,0 +1,101 @@
+god: greek/leto
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/leto --source odyssey --content text: 3 hits, all read in context"
+  - how: "All three places were read with their whole pages"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b11-568).
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b6-105
+    passage: "6.105–109"
+    volume: odyssey-1
+    pages: [239]
+    topics: [children]
+    says: >-
+      Artemis plays with the wood-nymphs and stands above them all by a head;
+      Leto is glad at heart.
+    quotes:
+      - text: "and Leto is glad at heart"
+        page: 239
+      - text: "high above them all Artemis holds her head and brows"
+        page: 239
+    names: ["Leto", "Artemis"]
+    note: "A simile for Nausicaa. The lines do not say that Artemis is Leto's daughter."
+  - id: b11-318
+    passage: "11.317–320"
+    volume: odyssey-1
+    pages: [431]
+    topics: [children, appearance]
+    says: >-
+      The son of Zeus, whom fair-haired Leto bore, kills Otus and Ephialtes
+      before their beards grow.
+    quotes:
+      - text: "but the son of Zeus, whom fair-haired"
+        page: 431
+      - text: "bore, slew them both before the"
+        page: 431
+    names: ["fair-haired Leto"]
+    note: "The god is not named; \"the son of Zeus, whom fair-haired Leto bore\". The two are named at 11.308 on the same page."
+  - id: b11-576
+    passage: "11.576–581"
+    volume: odyssey-1
+    pages: [449]
+    topics: [myth, consorts]
+    story: tityus
+    says: >-
+      Tityos offered violence to Leto, the glorious wife of Zeus, as she went
+      toward Pytho through Panopeus with its lovely lawns. In the house of
+      Hades two vultures tear his liver for it.
+    quotes:
+      - text: "For he had offered violence to Leto, the glorious wife of Zeus, as she went toward Pytho through Panopeus with its lovely lawns"
+        page: 449
+    names: ["Leto", "the glorious wife of Zeus", "Tityos"]
+
+  - id: b11-568
+    passage: "11.568–577"
+    volume: odyssey-1
+    pages: [449]
+    topics: [myth]
+    story: tityus
+    says: >-
+      Odysseus sees in the house of Hades Minos, who gives judgment to the
+      dead, then Orion, and then Tityos, son of Gaea, who lies on the ground
+      over nine roods, while two vultures tear his liver.
+    quotes:
+      - text: "wide-gated house of Hades"
+        page: 449
+      - text: "And I saw Tityos, son of glorious Gaea, lying on the ground."
+        page: 449
+      - text: "two vultures sat, one on either side, and tore his liver"
+        page: 449
+    names: [Minos, Zeus, Hades, Orion, Tityos, Gaea]
+    note: >-
+      Odysseus tells the tale. The reason of the punishment, the violence
+      offered to Leto, is in 576–581 (b11-576).
+
+silent:
+  - topic: names
+    how: "No hit gives a by-name or explains the name."
+  - topic: domains
+    how: "No hit says what is ruled or cared for."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."

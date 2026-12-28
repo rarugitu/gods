@@ -1,0 +1,158 @@
+god: egyptian/nut
+source: isis-and-osiris
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/nut --source isis-and-osiris:
+      5 hits, 2 of them in Mead's notes, all read in context
+  - how: >-
+      The passages were found by the Greek names (Rhea); which Egyptian
+      god is meant is said by another listed book, named in the notes
+  - how: >-
+      Only the chapters of Plutarch at the hits were read, not the whole
+      treatise again. Mead's notes and comments are not harvested
+  - how: >-
+      The stored text prints 'Ehea' for 'Rhea'
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (ch41).
+coverage: full
+unread: ""
+
+passages:
+  - id: ch12a
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [300]
+    topics: [consorts, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Rhea, that is Nut, united in secret with Kronos. Helios noticed it
+      and laid a curse on her, that she should not give birth in any
+      month or year.
+    quotes:
+      - text: "when Ehea 3 secretly united with Kronos, Helios on sensing4 it imprecated her not to bring forth in month or year"
+        page: 300
+    names: [Rhea, Kronos, Helios]
+    note: >-
+      Budge says that Plutarch's Rhea is Nut and his Kronos Keb (Seb):
+      legends-of-the-gods p. 215, notes; gods-of-the-egyptians 2 p. 124.
+      The digits are the numbers of Mead's notes.
+
+  - id: ch12b
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [300, 301]
+    topics: [consorts, children, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      Hermes loved the goddess and lay with her. Playing draughts
+      against Selene he won a part of each of her lights and made five
+      days of it, which were added to the three hundred and sixty. The
+      Egyptians keep them as birthdays of the gods.
+    quotes:
+      - text: "Hermes being in love with the Goddess, came to conjunction [with her]"
+        page: 300
+      - text: "five days and in-duced them into the three hundred and sixty"
+        page: 301
+      - text: "keep as birthdays of the Gods"
+        page: 301
+    names: [Hermes, Selene]
+    note: >-
+      The goddess is Rhea, that is Nut. Budge says that Plutarch's Rhea
+      is Nut and his Kronos Keb (Seb): legends-of-the-gods p. 215,
+      notes; gods-of-the-egyptians 2 p. 124.
+
+  - id: ch12c
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [301, 302]
+    topics: [children, birth, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      On the first of the five days Osiris was born, on the second
+      Aroueris, the elder Horus, on the third Typhon, who broke out
+      through her side, on the fourth Isis, on the fifth Nephthys.
+    quotes:
+      - text: "on the first Osiris was born"
+        page: 301
+      - text: "breaking through with a blow, leapt forth through her side"
+        page: 301
+      - text: "On the fourth that Isis was born in all moist"
+        page: 301
+      - text: "On the fifth Nephthys"
+        page: 302
+    names: [Osiris, Aroueris, Apollo, Elder Horus, Typhon, Isis, Nephthys]
+    note: >-
+      The mother is Rhea (scan page 300), that is Nut. Budge says that
+      Plutarch's Rhea is Nut and his Kronos Keb (Seb):
+      legends-of-the-gods p. 215, notes; gods-of-the-egyptians 2 p. 124.
+
+  - id: ch12d
+    passage: "12"
+    volume: thrice-greatest-hermes-1
+    pages: [302]
+    topics: [children, variant]
+    says: >-
+      Osiris and Aroueris were from Helios, Isis from Hermes, Typhon and
+      Nephthys from Kronos.
+    quotes:
+      - text: "Osiris and Aroueris were from Helios, Isis from Hermes, and Typhon and Nephthys from Kronos"
+        page: 302
+    names: [Osiris, Aroueris, Helios, Isis, Hermes, Typhon, Nephthys, Kronos]
+    note: >-
+      The children of Rhea, that is Nut, have three fathers here.
+      Disagrees with legends-of-the-gods p. 7, where Seb and Nut bring
+      forth all five. Budge says that Plutarch's Rhea is Nut and his
+      Kronos Keb (Seb): legends-of-the-gods p. 215, notes;
+      gods-of-the-egyptians 2 p. 124.
+
+  - id: ch54
+    passage: "54"
+    volume: thrice-greatest-hermes-1
+    pages: [356]
+    topics: [children, variant]
+    says: >-
+      Plutarch refers to the tale that Isis and Osiris begot Apollo
+      while the gods were still in the womb of Rhea.
+    quotes:
+      - text: "the genesis of Apollo 4 from Isis and Osiris 5 that took place while the Gods were still in the womb of Ehea"
+        page: 356
+    names: [Apollo, Isis, Osiris]
+    note: >-
+      Apollo is the elder Horus, who in chapter 12 is himself a child
+      born on the second day; chapter 12 has the other tale too.
+      Plutarch explains the myth as a riddle about matter. Budge says
+      that Plutarch's Rhea is Nut and his Kronos Keb (Seb):
+      legends-of-the-gods p. 215, notes; gods-of-the-egyptians 2 p. 124.
+
+  - id: ch41
+    passage: "41"
+    volume: thrice-greatest-hermes-1
+    pages: [341]
+    topics: [names]
+    says: >-
+      The Egyptians always call Typhon Seth.
+    quotes:
+      - text: "Egyptians always call Typhon Seth,"
+        page: 341
+    names: ["Typhon", "Seth"]
+    note: >-
+      Nut is not named. The words say who the Typhon is that chapter 12 makes
+      a child of Rhea, that is of Nut.
+
+silent:
+  - topic: worship
+    how: >-
+      No hit speaks of a cult.
+  - topic: appearance
+    how: >-
+      No hit describes the goddess.
+  - topic: parents
+    how: >-
+      No hit names her parents.
+  - topic: domains
+    how: >-
+      The name Rhea is not explained as the sky.

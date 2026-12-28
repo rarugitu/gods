@@ -17,7 +17,9 @@
 // `checkFingerprint(citable, lang)` covers what the pre-check compared: one
 // statement in the language it was drafted in, with its citations and the
 // quoted passages. A verdict stores it, so that a verdict cannot outlive the
-// sentence it was given for.
+// sentence it was given for. Of a question of a quiz it covers the statements
+// the right answer rests on as well, though they are in other files: a page
+// that changes there takes the verdict with it.
 //
 // Both are sha256 over a canonical JSON text: keys in code-point order, no
 // white space, strings in Unicode form NFC.
@@ -25,14 +27,15 @@
 import { createHash } from "node:crypto";
 
 import type {
-  Citable,
   Citation,
   Claim,
-  ContentDoc,
+  ContentFile,
+  Judged,
   LangMap,
   LocalText,
   NameForm,
 } from "./content-schema.ts";
+import type { Question } from "./content-quiz.ts";
 
 /** Raised when the rules of the canonical form change. Part of every fingerprint. */
 export const FINGERPRINT_VERSION = 1;
@@ -185,7 +188,7 @@ function visibleName(name: NameForm | undefined, cover: Coverage): Json {
 }
 
 /** True when the fingerprint of `doc` in `lang` covers the evidence of its citations. */
-export function coversEvidence(doc: ContentDoc, lang: string): boolean {
+export function coversEvidence(doc: ContentFile, lang: string): boolean {
   return lang === doc.defaultLanguage;
 }
 
@@ -202,7 +205,7 @@ export function coversEvidence(doc: ContentDoc, lang: string): boolean {
  * stored words of the quotes that the translation shows.
  */
 export function visibleContent(
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
   translation?: string,
 ): Json {
@@ -343,14 +346,55 @@ export function visibleContent(
         // data, for the types of `Json`.
         view: JSON.parse(JSON.stringify(doc.views[lang] ?? null)) as Json,
       };
+    case "quiz":
+      // The statements are named, not covered: they have the approval of
+      // their page, and the verdict of the question covers them.
+      return {
+        ...head,
+        pantheon: doc.pantheon ?? null,
+        questions: doc.questions.map((question) => ({
+          id: question.id,
+          level: question.level,
+          ...questionContent(question, lang),
+        })),
+      };
   }
+}
+
+/** A question in one language, with what it is about and rests on; not its level. */
+function questionContent(
+  question: Question,
+  lang: string,
+): { [key: string]: Json } {
+  return {
+    about: question.about,
+    text: inLanguage(question.text, lang),
+    options: question.options.map((option) => ({
+      id: option.id,
+      text: inLanguage(option.text, lang),
+      right: option.right === true,
+    })),
+    explanation: inLanguage(question.explanation, lang),
+    follows:
+      question.follows === undefined
+        ? null
+        : {
+            source: question.follows.source,
+            work: question.follows.work ?? null,
+            words: inLanguage(question.follows.words, lang),
+          },
+    from: question.from.map((ref) => ({
+      page: ref.page,
+      statement: ref.statement,
+    })),
+  };
 }
 
 /**
  * The fingerprint of one file in one language: `sha256:` and the sha256, in
  * hex, of the canonical JSON of `visibleContent(doc, lang)`.
  */
-export function fingerprint(doc: ContentDoc, lang: string): string {
+export function fingerprint(doc: ContentFile, lang: string): string {
   return `${FINGERPRINT_PREFIX}${sha256Hex(canonicalJson(visibleContent(doc, lang)))}`;
 }
 
@@ -361,7 +405,7 @@ export function fingerprint(doc: ContentDoc, lang: string): string {
  * translation stores it (`of`): a sentence or such a quote that changes
  * sends the translation back to be checked, a corrected scan page does not.
  */
-export function textFingerprint(doc: ContentDoc, translation: string): string {
+export function textFingerprint(doc: ContentFile, translation: string): string {
   return `${FINGERPRINT_PREFIX}${sha256Hex(canonicalJson(visibleContent(doc, doc.defaultLanguage, translation)))}`;
 }
 
@@ -386,8 +430,13 @@ function checkedCites(cites: Citation[] | undefined, lang: string): Json {
  * What a verdict is about: the statement in `lang` (the language the page is
  * drafted in), its citations and the quoted passages. Other languages, what
  * pages show of a quote, flags and the verdict itself are left out.
+ *
+ * Of a question: the question, the options, the explanation, and every
+ * statement in `from` as a verdict on that statement would cover it, with the
+ * variants that make it a matter of versions and what each of them says. The level is no matter of true
+ * or false, and is left to the stamp.
  */
-export function checkedContent(citable: Citable, lang: string): Json {
+export function checkedContent(citable: Judged, lang: string): Json {
   const head = { fingerprint: FINGERPRINT_VERSION, kind: citable.kind, lang };
   switch (citable.kind) {
     case "claim":
@@ -438,11 +487,28 @@ export function checkedContent(citable: Citable, lang: string): Json {
         nameLang: citable.item.lang,
         cites: checkedCites(citable.item.cites, lang),
       };
+    case "question":
+      return {
+        ...head,
+        ...questionContent(citable.item, lang),
+        statements: citable.statements.map((statement) => ({
+          page: statement.page,
+          statement: statement.citable.ref,
+          versions: statement.versions.map((version) => ({
+            id: version.id,
+            statements: version.statements.map((item) => ({
+              statement: item.ref,
+              content: checkedContent(item, lang),
+            })),
+          })),
+          content: checkedContent(statement.citable, lang),
+        })),
+      };
   }
 }
 
 /** The fingerprint a verdict stores: `sha256:` and the first 16 hex digits of the sha256. */
-export function checkFingerprint(citable: Citable, lang: string): string {
+export function checkFingerprint(citable: Judged, lang: string): string {
   const hash = sha256Hex(canonicalJson(checkedContent(citable, lang)));
   return `${FINGERPRINT_PREFIX}${hash.slice(0, 16)}`;
 }

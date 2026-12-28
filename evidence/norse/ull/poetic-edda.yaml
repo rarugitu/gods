@@ -1,0 +1,304 @@
+god: norse/ull
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/ull --source poetic-edda --content text:
+      7 hits (7 sure, 0 to read), all read in context.
+  - how: >-
+      Three of the hits are the stanzas kept here; the others are footnotes.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (loka-1, grim-4, grim-6, grim-1, grim-53, dn-p448, aeg-14,
+      aeg-19, aeg-34, aeg-1).
+coverage: full
+unread: ""
+
+passages:
+  - id: gr5
+    work: grimnismol
+    passage: "5"
+    volume: poetic-edda
+    pages: [128]
+    topics: [domains, symbols, other]
+    says: >-
+      Ull has set a hall for himself at the place that is called Ydalir.
+    quotes:
+      - text: "Ydalir call they the place where Ull A hall for himself hath set ;"
+        page: 128
+    names: ["Ull", "Ydalir"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires in King
+      Geirröth's hall. The meaning "Yew-Dales", the bow and "the archer among
+      the gods" stand in the footnote only.
+
+  - id: gr42
+    work: grimnismol
+    passage: "42"
+    volume: poetic-edda
+    pages: [141]
+    topics: [myth, other]
+    story: odin-and-geirroth
+    says: >-
+      Othin promises the favor of Ull and of all the gods to the one who first
+      reaches into the flames; the sons of the gods can see the house if the
+      kettle is taken away.
+    quotes:
+      - text: "His the favor of Ull and of all the gods Who first in the flames will reach ;"
+        page: 141
+    names: ["Ull"]
+    note: >-
+      Speaker: Othin under the name Grimnir, bound between two fires in King
+      Geirröth's hall. The footnote thinks that Ull is named only because his
+      name fits the rhyme.
+
+  - id: al32
+    work: atlakvitha-en-gronlenzka
+    passage: "32"
+    volume: poetic-edda
+    pages: [536]
+    topics: [symbols, worship]
+    says: >-
+      Guthrun reminds Atli of the oaths that he often swore to Gunnar by the
+      sun in the south, by Sigtyr's mountain, by the horse of the rest-bed and
+      by the ring of Ull.
+    quotes:
+      - text: "The oaths ofttimes sworn, By the sun in the south,"
+        page: 536
+      - text: "By the horse of the rest-bed,"
+        page: 536
+      - text: "and the ring of Ull."
+        page: 536
+    names: ["Ull", "Sigtyr"]
+    note: >-
+      Speaker: Guthrun, to Atli. The stanza stands in broken half-lines in the
+      stored text. The footnote: nothing is known of his ring.
+
+  - id: loka-1
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192]
+    topics: [other]
+    says: >-
+      Ægir has brewed ale for the gods. Othin and Frigg come to the feast.
+      Thor is not there, because he is on a journey in the East, but Sif,
+      Thor's wife, is.
+    quotes:
+      - text: "Thor came not, as he was on a journey in the East. Sif,"
+        page: 191
+      - text: "Thor’s wife, was there"
+        page: 192
+    names: [Ægir, Gymir, Othin, Frigg, Thor, Sif]
+    note: >-
+      Prose before the first stanza. Ull is not named; the page cites it for
+      his mother Sif.
+
+  - id: grim-4
+    work: grimnismol
+    passage: "4"
+    volume: poetic-edda
+    pages: [128]
+    topics: [other]
+    says: >-
+      The land near the gods and the elves is holy, and Thor shall dwell in
+      Thruthheim until the gods go to destruction.
+    quotes:
+      - text: "And Thor shall ever in Thruthheim dwell"
+        page: 128
+    names: [Thor, Thruthheim]
+    note: >-
+      Othin speaks, as Grimnir. The hall of Ull comes in the next stanza
+      (gr5).
+
+  - id: grim-6
+    work: grimnismol
+    passage: "6"
+    volume: poetic-edda
+    pages: [128]
+    topics: [other]
+    says: >-
+      A third home, thatched with silver by the gods, is Valaskjolf. A god
+      made it for himself in days of old.
+    quotes:
+      - text: "A third home is there, with silver thatched"
+        page: 128
+    names: [Valaskjolf]
+    note: >-
+      Othin speaks, as Grimnir. The hall of Ull is in the stanza before
+      (gr5). The god is not named.
+
+  - id: grim-1
+    work: grimnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [126, 127]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Geirröth becomes king. Othin and Frigg make a wager about whether he
+      is a miser who tortures his guests. Frigg has him warned of a
+      magician. A man in a dark-blue mantle comes, who calls himself
+      Grimnir. The king has him tortured and set between two fires for eight
+      nights. Agnar, the king's son, gives him a full horn to drink.
+    quotes:
+      - text: "Then Geirröth was made king"
+        page: 126
+      - text: "He wore a dark-blue mantle and called himself Grimnir"
+        page: 126
+      - text: "The king had him tortured to make him speak, and set him between two fires"
+        page: 127
+    names: [Geirröth, Othin, Frigg, Fulla, Grimnir, Agnar]
+    note: >-
+      Prose before the first stanza. Ull is named in 42.
+
+  - id: grim-53
+    work: grimnismol
+    passage: "53–54"
+    volume: poetic-edda
+    pages: [145, 146]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Grimnir tells the king that his life is ended and that he now sees
+      Othin, and names his names. Geirröth gets up to take Othin from the
+      fire, stumbles and falls on his own sword. Othin vanishes, and Agnar
+      rules there for a long time.
+    quotes:
+      - text: "now Othin behold !"
+        page: 145
+      - text: "Now am I Othin, Ygg was I once"
+        page: 145
+      - text: "King Geirröth sat and had his sword on his knee"
+        page: 146
+      - text: "The king stumbled and fell forward, and the sword pierced him through, and slew him."
+        page: 146
+    names: [Othin, Ygg, Thund, Geirröth, Agnar]
+    note: >-
+      Othin speaks; the end is prose after the last stanza.
+
+  - id: dn-p448
+    work: drap-niflunga
+    passage: "p. 448"
+    volume: poetic-edda
+    pages: [490]
+    topics: [other]
+    says: >-
+      King Atli invites Gunnar and Hogni to come to him. Guthrun knows of
+      the treachery. She sends them a message in runes not to come, and as a
+      token to Hogni the ring Andvaranaut with a wolf's hair tied in it.
+    quotes:
+      - text: "King Atli invited Gunnar and Hogni to come to him"
+        page: 490
+      - text: "that they should not come"
+        page: 490
+    names: [Atli, Gunnar, Hogni, Vingi, Knefröth, Guthrun, Andvaranaut]
+    note: >-
+      Ull is not named. It tells what comes before the oath by his ring
+      (atlakvitha-en-gronlenzka 32).
+
+  - id: aeg-14
+    work: atlakvitha-en-gronlenzka
+    passage: "14–16"
+    volume: poetic-edda
+    pages: [529, 530]
+    topics: [other]
+    says: >-
+      The brothers see the halls and high watch-towers of Atli, who drinks
+      wine among his weapons while his watchmen wait for Gunnar. Their
+      sister sees them as soon as they enter the hall. She tells Gunnar that
+      he is betrayed and should flee.
+    quotes:
+      - text: "Then they saw Atli’s halls"
+        page: 529
+      - text: "This their sister saw, as soon as her brothers Had entered the hall"
+        page: 530
+      - text: "Betrayed art thou, Gunnar!"
+        page: 530
+    names: [Atli, Buthli, Gunnar, Huns]
+    note: >-
+      The sister is Guthrun. Ull is not named.
+
+  - id: aeg-19
+    work: atlakvitha-en-gronlenzka
+    passage: "19"
+    volume: poetic-edda
+    pages: [531]
+    topics: [other]
+    says: >-
+      Atli's men seize Gunnar and put him in chains.
+    quotes:
+      - text: "Then Gunnar they seized, and they set him in chains,"
+        page: 531
+    names: [Gunnar]
+    note: >-
+      Ull is not named.
+
+  - id: aeg-34
+    work: atlakvitha-en-gronlenzka
+    passage: "34"
+    volume: poetic-edda
+    pages: [536]
+    topics: [other]
+    says: >-
+      The warriors cast the living hero into the den where serpents crawl,
+      but Gunnar strikes the strings of the harp with his hand in anger.
+    quotes:
+      - text: "By the warriors’ host was the living hero Cast in the den where crawling about Within were serpents, but soon did Gunnar"
+        page: 536
+    names: [Gunnar]
+    note: >-
+      Two stanzas after the oath by the ring of Ull (32), which Atli has
+      broken. Ull is not named.
+
+  - id: aeg-1
+    work: atlakvitha-en-gronlenzka
+    passage: "1"
+    volume: poetic-edda
+    pages: [524]
+    topics: [other]
+    says: >-
+      Guthrun, the daughter of Gjuki, avenges her brothers. She kills first
+      the sons of Atli and then Atli himself, and burns the hall with all
+      his company.
+    quotes:
+      - text: "Guthrun, Gjuki’s daughter, avenged her brothers"
+        page: 524
+      - text: "She slew first Atli’s sons, and thereafter she slew Atli"
+        page: 524
+    names: [Guthrun, Gjuki, Atli]
+    note: >-
+      Prose before the first stanza. Ull is not named.
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name or gives a by-name.
+  - topic: parents
+    how: >-
+      That he is a son of Sif stands only in the footnote on scan page 128.
+  - topic: siblings
+    how: >-
+      No hit names a brother or sister.
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: children
+    how: >-
+      No hit names a child.
+  - topic: birth
+    how: >-
+      No hit tells of his birth.
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No hit describes him.

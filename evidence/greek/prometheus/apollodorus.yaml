@@ -1,0 +1,291 @@
+god: greek/prometheus
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/prometheus --source apollodorus
+      --content text: 50 hits, of which 13 stand in Apollodorus's own
+      text; all were read in context, the hits in Frazer's footnotes far
+      enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-1-2-4, l-1-2-2).
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.2.3"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [parents, siblings]
+    says: >-
+      To Iapetus and Asia are born Atlas, who has the sky on his
+      shoulders, Prometheus, Epimetheus, and Menoetius, whom Zeus struck
+      with a thunderbolt in the battle with the Titans and hurled down
+      to Tartarus.
+    quotes:
+      - text: "to Iapetus and Asia was born Atlas, who has the sky on his shoulders, and Prometheus, and Epimetheus, and Menoetius"
+        page: 77
+    names: [Iapetus, Asia, Atlas, Prometheus, Epimetheus, Menoetius, Zeus, Titans]
+
+  - id: a2
+    work: library
+    passage: "1.3.6"
+    volume: apollodorus-1
+    pages: [89]
+    topics: [myth, variant]
+    story: birth-of-athena
+    says: >-
+      When the time comes for the birth of Athena, Prometheus or, as
+      others say, Hephaestus, strikes the head of Zeus with an axe, and
+      Athena leaps up from it, fully armed, at the river Triton.
+    quotes:
+      - text: "Prometheus or, as others say, Hephaestus, smote the head of Zeus with an axe, and Athena, fully armed, leaped up from the top of his head at the river Triton"
+        page: 89
+    names: [Prometheus, Hephaestus, Zeus, Athena, Triton]
+    note: >-
+      The passage itself gives two versions of who struck the blow.
+
+  - id: a3
+    work: library
+    passage: "1.7.1"
+    volume: apollodorus-1
+    pages: [115]
+    topics: [domains, symbols, myth]
+    story: prometheus
+    says: >-
+      Prometheus moulds men out of water and earth and gives them fire,
+      which, unknown to Zeus, he has hidden in a stalk of fennel.
+    quotes:
+      - text: "Prometheus moulded men out of water and earth"
+        page: 115
+      - text: "gave them aiso fire, which, unknown to Zeus, he had hidden in a stalk of fennel"
+        page: 115
+    names: [Prometheus, Zeus]
+    note: >-
+      'aiso' is the stored text for 'also'.
+
+  - id: a4
+    work: library
+    passage: "1.7.1"
+    volume: apollodorus-1
+    pages: [115, 117]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      When Zeus learns of it, he orders Hephaestus to nail Prometheus's
+      body to Mount Caucasus, a Scythian mountain; there he is kept
+      bound for many years. Every day an eagle devours the lobes of his
+      liver, which grows by night. Hercules afterwards releases him.
+    quotes:
+      - text: "he ordered Hephaestus to nail his body to Mount Caucasus"
+        page: 117
+      - text: "Every day an eagle swooped on him and devoured the lobes of his liver, which grew by night"
+        page: 117
+      - text: "That was the penalty that Prometheus paid for the theft of fire until Hercules afterwards released him"
+        page: 117
+    names: [Zeus, Hephaestus, Caucasus, Prometheus, Hercules]
+
+  - id: a5
+    work: library
+    passage: "1.7.2"
+    volume: apollodorus-1
+    pages: [117]
+    topics: [children]
+    says: >-
+      Prometheus has a son Deucalion, who reigns in the regions about
+      Phthia and marries Pyrrha, daughter of Epimetheus and Pandora, the
+      first woman fashioned by the gods.
+    quotes:
+      - text: "Prometheus had a son Deucalion"
+        page: 117
+      - text: "married Pyrrha, the daughter of Epimetheus and Pandora, the first"
+        page: 117
+    names: [Prometheus, Deucalion, Phthia, Pyrrha, Epimetheus, Pandora]
+    note: >-
+      The mother of Deucalion is not named.
+
+  - id: a6
+    work: library
+    passage: "1.7.2"
+    volume: apollodorus-1
+    pages: [117, 119]
+    topics: [myth]
+    story: flood-of-deucalion
+    says: >-
+      When Zeus wants to destroy the men of the Bronze Age, Deucalion,
+      by the advice of Prometheus, builds a chest, stores it with
+      provisions and embarks in it with Pyrrha; so they outlive the
+      flood.
+    quotes:
+      - text: "Deucalion by the advice of Prometheus constructed a chest"
+        page: 119
+    names: [Zeus, Bronze Age, Deucalion, Prometheus, Pyrrha]
+
+  - id: a7
+    work: library
+    passage: "2.5.4"
+    volume: apollodorus-1
+    pages: [259]
+    topics: [myth]
+    story: death-of-chiron
+    says: >-
+      The centaur Chiron, wounded by an arrow of Hercules, wishes to die
+      but cannot, for he is immortal. Prometheus offers himself to Zeus
+      to be immortal in his stead, and so Chiron dies.
+    quotes:
+      - text: "to Zeus to be immortal in his stead, and so Chiron died"
+        page: 259
+    names: [Chiron, Hercules, Prometheus, Zeus]
+    note: >-
+      2.5.11 (scan pages 295 and 297) tells the same exchange from the
+      other side.
+
+  - id: a8
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [295]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      On the Caucasus Hercules shoots the eagle, offspring of Echidna
+      and Typhon, that was devouring the liver of Prometheus, and
+      releases him.
+    quotes:
+      - text: "he shot on the Caucasus the eagle, offspring of Echidna and Typhon, that was devouring the liver of Prometheus, and he released Prometheus"
+        page: 295
+    names: [Caucasus, Echidna, Typhon, Prometheus]
+    note: >-
+      'He' is Hercules, who is on his way to the apples of the
+      Hesperides.
+
+  - id: a9
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [295, 297]
+    topics: [myth]
+    story: death-of-chiron
+    says: >-
+      After the release Hercules chooses for himself the bond of olive,
+      and presents to Zeus Chiron, who, though immortal, consents to die
+      in Prometheus's stead.
+    quotes:
+      - text: "the bond of olive"
+        page: 295
+      - text: "Chiron, who, though immortal, consented to die in his stead"
+        page: 297
+    names: [Zeus, Chiron, Prometheus]
+    note: >-
+      The one who chooses the bond is Hercules by the grammar of the
+      sentence. The text does not explain the bond.
+
+  - id: a10
+    work: library
+    passage: "2.5.11"
+    volume: apollodorus-1
+    pages: [297]
+    topics: [domains, myth]
+    story: labours-of-heracles
+    says: >-
+      Prometheus tells Hercules not to go himself after the apples of
+      the Hesperides but to send Atlas, after relieving him of the
+      burden of the sphere. By his advice too Hercules tricks Atlas into
+      taking the sky back: he asks him to hold it while he puts a pad on
+      his head.
+    quotes:
+      - text: "Prometheus had told Hercules not to go"
+        page: 297
+      - text: "the apples but to send Atlas, first relieving him of the burden of the sphere"
+        page: 297
+      - text: "at the advice of Prometheus he begged Atlas to hold up the sky till he should"
+        page: 297
+    names: [Prometheus, Hercules, Atlas, Hesperides]
+    note: >-
+      Between the two quotes the stored text has the broken word
+      'him-/selfafter'.
+
+  - id: a11
+    work: library
+    passage: "3.13.5"
+    volume: apollodorus-2
+    pages: [79]
+    topics: [domains, myth, variant]
+    story: zeus-and-thetis
+    says: >-
+      Some say that when Zeus was bent on gratifying his passion for
+      Thetis, Prometheus declared that the son she would bear him would
+      be lord of heaven.
+    quotes:
+      - text: "when Zeus was bent on gratifying his passion for her, Prometheus declared that the son borne to him by her would be lord of heaven"
+        page: 79
+    names: [Zeus, Prometheus, Thetis]
+    note: >-
+      'Her' is Thetis, named three lines earlier. The sentence before
+      gives the other version: Themis prophesies that the son of Thetis
+      will be mightier than his father.
+
+  - id: l-1-2-4
+    work: library
+    passage: "1.2.4"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [other]
+    says: >-
+      Cronus and Philyra have a son Chiron, a centaur of double form.
+    quotes:
+      - text: "Chiron, a centaur of double form"
+        page: 77
+    names: [Cronus, Philyra, Chiron]
+    note: >-
+      Prometheus is not named here; Chiron takes his place in 2.5.4 and
+      2.5.11.
+
+  - id: l-1-2-2
+    work: library
+    passage: "1.2.2–3"
+    volume: apollodorus-1
+    pages: [75, 77]
+    topics: [parents, siblings]
+    says: >-
+      Ocean and Tethys have the Oceanids, Asia and Styx among them. To
+      Iapetus and Asia are born Atlas, Prometheus, Epimetheus and Menoetius.
+    quotes:
+      - text: "to Ocean and Tethys were born Oceanids, to wit, Asia, Styx"
+        page: 75
+      - text: "to Iapetus and Asia was born Atlas, who has the sky on his shoulders, and Prometheus, and Epimetheus, and Menoetius"
+        page: 77
+    names: [Ocean, Tethys, Oceanids, Asia, Styx, Iapetus, Atlas, Prometheus, Epimetheus, Menoetius]
+    note: >-
+      The end is also a1.
+
+silent:
+  - topic: names
+    how: "The name is printed without a meaning or a by-name."
+  - topic: consorts
+    how: "No passage names a wife; the mother of Deucalion is not named."
+  - topic: birth
+    how: "Only the parents are named (1.2.3)."
+  - topic: worship
+    how: "No passage names a cult, an altar or a sacrifice."
+  - topic: festivals
+    how: "No passage names a feast of his."
+  - topic: appearance
+    how: "No passage describes him."

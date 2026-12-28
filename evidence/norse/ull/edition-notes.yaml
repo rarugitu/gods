@@ -1,0 +1,200 @@
+god: norse/ull
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Bellows (poetic-edda): the footnotes that the other Harvesters reported,
+      and every other footnote line on scan pages 41–597 with one of the main
+      names (a word search in the stored text). find.ts counts most of these
+      footnotes as text.
+  - how: >-
+      The other editors with find.ts norse/ull --content notes: Anderson
+      (prose-edda) 4 hits, Neckel and Niedner (juengere-edda) 2, Elton and
+      Powell (saxo) 7, Laing (heimskringla) 0, Bulfinch 0. The pages that the
+      other Harvesters reported were read; the other hits were seen with their
+      lines only. The footnotes of the juengere-edda count as text and are not
+      among these hits.
+  - how: >-
+      Left out: two entries of Anderson (pp. 259, 288) that repeat the text.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (poetic-edda-84, poetic-edda-482).
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan pages 15–37) and his index; the
+  footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in
+  the other volumes everything beyond the pages with a hit.
+
+passages:
+  - id: be-p88
+    work: poetic-edda
+    passage: "p. 88"
+    volume: poetic-edda
+    pages: [128]
+    topics: [names, domains, symbols, parents]
+    says: >-
+      Ydalir means Yew-Dales. It is the home of Ull, the archer among the
+      gods. He is a son of Thor's wife Sif by another marriage. In the North
+      bows were made from the wood of the yew.
+    quotes:
+      - text: "the home of Ull, the archer among the gods, a son of Thor’s wife, Sif, by another marriage"
+        page: 128
+      - text: "wood of the yew-tree was used for bows in the North"
+        page: 128
+    names: ["Ull", "Ydalir", "Sif", "Thor"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#gr5 (grimnismol 5):
+      the name of the place and how it fits the archer. "By another marriage"
+      is concluded from the stepson of prose-edda#g31a; none of the evidence
+      files names the father.
+
+  - id: be-p101
+    work: poetic-edda
+    passage: "p. 101"
+    volume: poetic-edda
+    pages: [141]
+    topics: [other]
+    says: >-
+      In the promise of Othin, Ull, the archer-god, seems to be named before
+      the other gods only because his name fits the rhyme.
+    quotes:
+      - text: "He is specified here apparently for no better reason than that his name fits the initial-rhyme."
+        page: 141
+    names: ["Ull"]
+    note: >-
+      Bellows's words, a footnote. On poetic-edda#gr42 (grimnismol 42): by
+      this note the stanza does not show a special rank of Ull. "Apparently".
+
+  - id: be-p494
+    work: poetic-edda
+    passage: "p. 494"
+    volume: poetic-edda
+    pages: [536]
+    topics: [symbols, worship]
+    says: >-
+      Ull is the archer-god. Nothing is known of his ring.
+    quotes:
+      - text: "Ull: the archer-god"
+        page: 536
+      - text: "Nothing is known of ,his ring."
+        page: 536
+    names: ["Ull"]
+    note: >-
+      Bellows's words, a footnote. On poetic-edda#al32
+      (atlakvitha-en-gronlenzka 32), where Atli swore by the ring. The comma
+      before "his" is a fault of the stored text.
+
+  - id: be-p228
+    work: poetic-edda
+    passage: "p. 228"
+    volume: poetic-edda
+    pages: [268]
+    topics: [other]
+    says: >-
+      Snorri counts Ull among the twelve gods beside Othin.
+    quotes:
+      - text: "Hoth, Vithar, Vali, Ull and Forseti"
+        page: 268
+    names: ["Ull"]
+    note: >-
+      Bellows's words, a footnote. The note names the chapters of Snorri,
+      gylfaginning 20–33.
+
+  - id: po-lxii
+    work: saxo
+    passage: "p. lxii"
+    volume: saxo
+    pages: [70]
+    topics: [names, myth]
+    story: odins-exile
+    says: >-
+      Oller, who took Woden's place, is Wuldor, a high priest who assumed
+      Woden's name for ten years, until Woden came back and drove him out. The
+      Danes killed him in Sweden. The bone vessel is an old piece of true
+      tradition, though garbled. By the spells marked on it, it could cross
+      the sea as well as a ship.
+    quotes:
+      - text: "his replacement by Wuldor (Oiler), a high priest who assumed Woden's name"
+        page: 70
+      - text: "bone vessel is an old bit of genuine tradition mangled"
+        page: 70
+    names: ["Wuldor", "Oller", "Woden"]
+    note: >-
+      Powell's words, in the introduction. Retells saxo#s3p98a to #s3p99b.
+      Powell gives the name Wuldor and does not say that Oller is the Eddas'
+      Ull; nor does any other note in the volume. The stored text has "Oiler"
+      for Oller.
+
+  - id: el-p98
+    work: saxo
+    passage: "p. 98"
+    volume: saxo
+    pages: [234]
+    topics: [names, other]
+    says: >-
+      Elton asks in brackets whether Oller is Wuldor. The Byzantium where the
+      gods have their chief seat is Asgard: Saxo treats the legends as history
+      and takes Asgard for a real city.
+    quotes:
+      - text: "Oiler [Wuldor ?] in his place"
+        page: 234
+      - text: "Saxo calls Asgard Byzantium"
+        page: 234
+    names: ["Oller", "Wuldor", "Byzantium", "Asgard"]
+    note: >-
+      Elton's words. The bracket stands in the text, the rest in the footnote.
+      Settles the place of saxo#s3p98a and #s3p99a. The question mark is
+      Elton's: he is not sure of the name, and he does not mention Ull.
+
+  - id: poetic-edda-84
+    work: poetic-edda
+    passage: "p. 84"
+    volume: poetic-edda
+    pages: [124]
+    topics: [myth]
+    story: odin-and-geirroth
+    says: >-
+      Othin, under the name of Grimnir, is tortured by King Geirröth by
+      mistake. Bound between two fires, he shows his wisdom to the king's
+      little son Agnar, who was kind to him. At last he tells his true
+      names, and Geirröth falls on his sword and dies.
+    quotes:
+      - text: "Othin, concealed under the name of Grimnir"
+        page: 124
+      - text: "Othin, concealed under the name of Grimnir, is through an error tortured by King Geirröth. Bound between two blazing fires, he begins to display his wisdom"
+        page: 124
+    names: [Othin, Grimnir, Geirröth, Agnar]
+    note: >-
+      Bellows's introduction to the Grimnismol.
+
+  - id: poetic-edda-482
+    work: poetic-edda
+    passage: "p. 482"
+    volume: poetic-edda
+    pages: [524]
+    topics: [other]
+    says: >-
+      Guthrun was married to Atli at the instigation of her brothers Gunnar
+      and Hogni.
+    quotes:
+      - text: "to Atli at the instigation of her brothers, Gunnar and Hogni"
+        page: 524
+    names: [Guthrun, Atli, Gunnar, Hogni, Erp, Eitil]
+    note: >-
+      Bellows's note on the opening prose of the Atlakvitha.
+
+silent:
+  - topic: siblings
+    how: "No note read gives a brother or sister."
+  - topic: consorts
+    how: "No note read gives a husband, wife or lover."
+  - topic: children
+    how: "No note read gives a child."
+  - topic: birth
+    how: "No note read gives birth or childhood."
+  - topic: festivals
+    how: "No note read gives a feast."
+  - topic: appearance
+    how: "No note read gives the looks."

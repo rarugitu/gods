@@ -1,0 +1,433 @@
+god: greek/persephone
+source: homeric-hymns
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/persephone --source homeric-hymns
+      --content text: 12 hits, all read in context; most of Hymn 2 is about
+      her without the name
+  - how: >-
+      All 33 hymns were read whole on their English pages (hesiod-hymns, scan
+      pages 343 to 519), so places that mean the god without the name were
+      read too.
+  - how: >-
+      Lines within a page were set by the numbers in the page heads, the
+      numbers and order of the facing Greek pages and the addresses already in
+      use in the evidence files of the 14 Greek gods.
+  - how: >-
+      Hits outside the hymns (the introduction, the Epigrams, the Epic Cycle,
+      the Homerica, the notes and the index) are not harvested.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (hm-2-387, hm-2-62, hm-2-324, hm-2-357).
+coverage: full
+unread: ""
+
+passages:
+  - id: hm1
+    passage: "2.1–4"
+    volume: hesiod-hymns
+    pages: [345]
+    topics: [myth, parents, appearance, consorts]
+    story: abduction-of-persephone
+    says: >-
+      The hymn sings of rich-haired Demeter and her trim-ankled daughter, whom
+      Aidoneus carried away; all-seeing Zeus the loud-thunderer gave her to
+      him.
+    quotes:
+      - text: "of her and her trim-ankled daughter whom Aidoneus rapt away, given to him by all-seeing Zeus the loud-thunderer"
+        page: 345
+    names: ["trim-ankled daughter", "Demeter", "Aidoneus", "Zeus"]
+    note: >-
+      The hymn names Persephone for the first time at 2.56 (scan page 349).
+
+  - id: hm2
+    passage: "2.4–18"
+    volume: hesiod-hymns
+    pages: [345, 347]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Away from Demeter she was playing with the daughters of Oceanus and
+      gathering flowers over a soft meadow: roses, crocuses, violets, irises,
+      hyacinths and the narcissus, which Earth made to grow at the will of
+      Zeus as a snare for her. When she reached out for it, the earth yawned
+      in the plain of Nysa and the Host of Many sprang out upon her with his
+      immortal horses.
+    quotes:
+      - text: "which Earth made to grow at the will of Zeus and to please the Host of Many, to be a snare for the"
+        page: 345
+      - text: "girl was amazed and reached out with both hands to take the lovely toy"
+        page: 345
+      - text: "the lord, Host of Many, with his"
+        page: 347
+    names: ["daughters of Oceanus", "Earth", "Zeus", "Host of Many", "Son of Cronos"]
+    note: >-
+      Persephone is not named: "the bloom-like girl". The Host of Many is
+      Hades, "He who has many names" (2.18); Aidoneus at 2.2.
+
+  - id: hm3
+    passage: "2.19–32"
+    volume: hesiod-hymns
+    pages: [347]
+    topics: [myth, parents]
+    story: abduction-of-persephone
+    says: >-
+      He caught her up against her will on his golden car and carried her away
+      lamenting. She cried to her father, the Son of Cronos, but no god or man
+      heard her voice, only Hecate from her cave and the lord Helios. Her
+      father sat apart in his temple; by his leave his own brother's child was
+      carried off, all unwilling.
+    quotes:
+      - text: "He caught her up reluctant on his golden car and bare her away lamenting."
+        page: 347
+      - text: "bearing her away by leave of Zeus on his immortal chariot"
+        page: 347
+    names: ["Son of Cronos", "Hecate", "Helios", "Zeus"]
+
+  - id: hm4
+    passage: "2.33–39"
+    volume: hesiod-hymns
+    pages: [347]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      As long as she still saw earth, starry heaven, the sea and the rays of
+      the sun, she hoped to see her mother and the gods again. The mountains
+      and the depths of the sea rang with her immortal voice, and her queenly
+      mother heard her.
+    quotes:
+      - text: "still hoped to see her dear mother and the tribes of the eternal gods"
+        page: 347
+      - text: "the depths of the sea rang with her immortal voice"
+        page: 347
+    names: ["the goddess"]
+    note: >-
+      The edition marks a gap in the text after "for all her trouble".
+
+  - id: hm5
+    passage: "2.77–87"
+    volume: hesiod-hymns
+    pages: [351]
+    topics: [myth, consorts]
+    story: abduction-of-persephone
+    says: >-
+      Helios tells Demeter that Zeus alone is to blame, who gave her daughter
+      to Hades, her father's brother, to be his wife. Hades took her loudly
+      crying in his chariot down to his realm of mist and gloom. He is no
+      unfitting husband for her child.
+    quotes:
+      - text: "only cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife"
+        page: 351
+      - text: "took her loudly crying in his chariot down to his realm of mist and gloom"
+        page: 351
+    names: ["trim-ankled daughter", "Hades", "Aidoneus", "Zeus", "Demeter"]
+
+  - id: hm6
+    passage: "2.334–346"
+    volume: hesiod-hymns
+    pages: [369]
+    topics: [myth, consorts, names]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sent Hermes to Erebus to win over Hades and lead chaste Persephone
+      to the light, so that her mother might see her and end her anger. Hermes
+      found Hades in his house, seated upon a couch, and his shy mate with
+      him, much reluctant, because she yearned for her mother.
+    quotes:
+      - text: "lead forth chaste Persephone to the light from the misty gloom"
+        page: 369
+      - text: "his shy mate with him, much reluctant, because she yearned for her mother"
+        page: 369
+    names: ["chaste Persephone", "Hades", "Hermes"]
+
+  - id: hm7
+    passage: "2.360–369"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [domains, myth, worship]
+    story: abduction-of-persephone
+    says: >-
+      Aidoneus tells Persephone to go to her mother and to feel kindly towards
+      him, for he is no unfitting husband. While she is with him she shall
+      rule all that lives and moves and have the greatest rights among the
+      gods; those who cheat her and do not appease her power with offerings
+      and rites shall be punished for evermore.
+    quotes:
+      - text: "you shall rule all that lives and moves and shall have the greatest rights among the deathless gods"
+        page: 371
+      - text: "those who defraud you and do not appease your power with offerings, reverently performing rites and paying fit gifts, shall be punished for evermore"
+        page: 371
+    names: ["wise Persephone", "Aidoneus"]
+    note: >-
+      The speaker is Aidoneus, "ruler over the dead" (2.357–359).
+
+  - id: hm8
+    passage: "2.370–374"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      Wise Persephone sprang up for gladness. But he secretly gave her sweet
+      pomegranate seed to eat, so that she might not stay for ever with
+      Demeter.
+    quotes:
+      - text: "he on his part. secretly gave her sweet pomegranate seed to eat, taking care for himself that she might not remain continually with grave, dark-robed Demeter"
+        page: 371
+    names: ["wise Persephone", "Demeter"]
+    note: >-
+      "He" is Aidoneus (2.357). The stored text has a stray full stop after
+      "part". She tells it as force at 2.411–413.
+
+  - id: hm9
+    passage: "2.375–389"
+    volume: hesiod-hymns
+    pages: [371, 373]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      She mounted the golden chariot, and Hermes drove it over sea and
+      mountains to the temple where Demeter was staying. When Demeter saw them
+      she rushed out; Persephone left the chariot, ran to her, fell upon her
+      neck and embraced her.
+    quotes:
+      - text: "And she mounted on the chariot"
+        page: 371
+      - text: "Persephone on the other side, when she saw her mother’s sweet eyes, left the chariot and horses, and leaped down to run to her, and falling upon her neck, embraced her"
+        page: 373
+    names: ["Persephone", "Demeter", "Hermes"]
+
+  - id: hm10
+    passage: "2.393–403"
+    volume: hesiod-hymns
+    pages: [373]
+    topics: [myth, domains]
+    story: abduction-of-persephone
+    says: >-
+      Demeter asks whether she has tasted food below. If not, she will live
+      with her mother and father, honoured by all the gods. If she has, she
+      must go back beneath the earth for a third part of the seasons every
+      year, and be with her mother and the other gods for two parts. When the
+      earth blooms with the flowers of spring she will come up from the
+      darkness, a wonder for gods and men.
+    quotes:
+      - text: "if you have tasted food, you must go back again beneath the secret places of the earth, there to dwell a third part of the seasons every year"
+        page: 373
+      - text: "when the earth shall bloom with the fragrant flowers of spring"
+        page: 373
+      - text: "shalt come up once more to be a wonder for gods and mortal men"
+        page: 373
+    names: ["Hades", "Son of Cronos"]
+    note: >-
+      Demeter speaks to Persephone.
+
+  - id: hm11
+    passage: "2.405–416"
+    volume: hesiod-hymns
+    pages: [375]
+    topics: [myth, symbols]
+    story: abduction-of-persephone
+    says: >-
+      Beautiful Persephone answers her mother: when Hermes came she sprang up
+      for joy, but he secretly put sweet food, a pomegranate seed, in her
+      mouth and forced her to taste it against her will. He had carried her
+      off by the plan of her father.
+    quotes:
+      - text: "he secretly put in my mouth sweet food, a pomegranate seed, and forced me to taste against my will"
+        page: 375
+      - text: "rapt me away by the deep plan of my father the Son of Cronos"
+        page: 375
+    names: ["beautiful Persephone", "Hermes", "Son of Cronos"]
+    note: >-
+      "He" is Hades, whom she does not name here. The poet tells of the seed
+      without speaking of force (2.370–374).
+
+  - id: hm12
+    passage: "2.417–433"
+    volume: hesiod-hymns
+    pages: [375]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      She tells who was playing with her in the meadow: Leucippe, Phaeno,
+      Electra, Ianthe and many others, Styx, Urania and Galaxaura among them,
+      with Pallas who rouses battles and Artemis who delights in arrows. As
+      she plucked the narcissus the earth parted, and the Host of Many bore
+      her away in his golden chariot, all unwilling.
+    quotes:
+      - text: "Pallas who rouses battles and Artemis delighting in arrows"
+        page: 375
+      - text: "the strong lord, the Host of Many, sprang forth and in his golden chariot he bore me away, all unwilling, beneath the earth"
+        page: 375
+    names: ["Pallas", "Artemis", "Styx", "Urania", "Galaxaura", "Calypso", "Host of Many"]
+
+  - id: hm13
+    passage: "2.434–440"
+    volume: hesiod-hymns
+    pages: [377]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Mother and daughter cheered each other with many an embrace. Hecate came
+      near and often embraced the daughter of holy Demeter, and from that time
+      she was minister and companion to Persephone.
+    quotes:
+      - text: "from that time the lady Hecate was minister and companion to Persephone"
+        page: 377
+    names: ["daughter of holy Demeter", "Hecate", "Persephone"]
+
+  - id: hm14
+    passage: "2.441–447"
+    volume: hesiod-hymns
+    pages: [377]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Zeus sent Rhea to bring Demeter back to the gods and agreed that her
+      daughter should go down to darkness and gloom for the third part of the
+      circling year, but live with her mother and the other gods for the two
+      parts.
+    quotes:
+      - text: "her daughter should go down for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother and the other deathless gods"
+        page: 377
+    names: ["Zeus", "Rhea", "Demeter"]
+
+  - id: hm15
+    passage: "2.483–495"
+    volume: hesiod-hymns
+    pages: [379, 381]
+    topics: [worship, domains, appearance]
+    says: >-
+      After Demeter had taught her rites, the two went to Olympus and dwell
+      there beside Zeus, awful and reverend goddesses. Blessed is the man whom
+      they love: they send Plutus, who gives wealth, to his house. The hymn
+      ends with a prayer to Demeter and her daughter, all beauteous
+      Persephone.
+    quotes:
+      - text: "there they dwell beside Zeus who delights in thunder, awful and reverend goddesses"
+        page: 379
+      - text: "soon they do send Plutus as guest to his great house, Plutus who gives wealth to mortal men"
+        page: 379
+      - text: "your daughter all beauteous Persephone"
+        page: 381
+    names: ["all beauteous Persephone", "Zeus", "Plutus", "queen Deo"]
+    note: >-
+      "They" are Demeter and her daughter; the rites taught before (2.473–482)
+      are called Demeter's.
+
+  - id: hm16
+    passage: "13.1–2"
+    volume: hesiod-hymns
+    pages: [493]
+    topics: [parents, appearance]
+    says: >-
+      A short hymn sings of rich-haired Demeter and of her daughter lovely
+      Persephone.
+    quotes:
+      - text: "of her and of her daughter lovely Persephone"
+        page: 493
+    names: ["lovely Persephone", "Demeter"]
+
+  - id: hm-2-387
+    passage: "2.387–404"
+    volume: hesiod-hymns
+    pages: [373]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Persephone leaps from the chariot and falls on her mother's neck.
+      While Demeter still holds her, her heart fears a snare, and she asks
+      whether the girl has tasted food below. If she has, she must go back
+      beneath the earth for a third part of the seasons every year. When the
+      flowers of spring bloom she will come up again. Demeter asks how the
+      Host of Many beguiled her.
+    quotes:
+      - text: "while Demeter was still holding her dear child in her arms"
+        page: 373
+      - text: "if you have tasted food, you must go back again beneath the secret places of the earth, there to dwell a third part of the seasons every year"
+        page: 373
+      - text: "But when the earth shall bloom with the fragrant flowers of spring in every kind, then from the realm of darkness and gloom thou shalt come up once more to be a wonder for gods and mortal men."
+        page: 373
+    names: [Demeter, Persephone, Hades, Cronos, Host of Many]
+    note: >-
+      Demeter speaks to her daughter. The question is also hm10; this entry
+      has the embrace before it (387–392) and the last question (404).
+
+  - id: hm-2-62
+    passage: "2.62"
+    volume: hesiod-hymns
+    pages: [349]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      They come to Helios, who watches both gods and men.
+    quotes:
+      - text: "they came to Helios, who is watchman of both gods and men"
+        page: 349
+    names: [Helios]
+    note: >-
+      "They" are Demeter ("the daughter of rich-haired Rhea") and Hecate, in
+      the lines before (59–61, same page).
+
+  - id: hm-2-324
+    passage: "2.324–333"
+    volume: hesiod-hymns
+    pages: [369]
+    topics: [myth]
+    story: abduction-of-persephone
+    says: >-
+      Demeter's heart is not moved. Zeus sends all the gods with gifts, one
+      after the other, but nobody can persuade her. She vows not to set foot
+      on Olympus and to let no fruit spring from the ground until she sees
+      her daughter with her own eyes.
+    quotes:
+      - text: "But Demeter’s heart was not moved"
+        page: 369
+      - text: "nor let fruit spring out of the ground, until she beheld with her eyes her own fair-faced daughter"
+        page: 369
+    names: [Demeter, Olympus]
+    note: >-
+      "The father" who sends the gods is Zeus (321–323 and 334, same page).
+
+  - id: hm-2-357
+    passage: "2.357–372"
+    volume: hesiod-hymns
+    pages: [371]
+    topics: [myth, domains]
+    story: abduction-of-persephone
+    says: >-
+      Aidoneus, ruler over the dead, smiles grimly and obeys Zeus. He tells
+      Persephone to go to her mother and promises that she shall rule all
+      that lives and moves while she is with him. She springs up for
+      gladness, but he secretly gives her sweet pomegranate seed to eat.
+    quotes:
+      - text: "And Aidoneus, ruler over the dead, smiled grimly and obeyed the behest of Zeus"
+        page: 371
+      - text: "Go now, Persephone, to your dark-robed mother"
+        page: 371
+      - text: "while you are here, you shall rule all that lives and moves"
+        page: 371
+      - text: "wise Persephone was filled with joy and hastily sprang up for gladness"
+        page: 371
+      - text: "secretly gave her sweet pomegranate seed to eat"
+        page: 371
+    names: [Aidoneus, Zeus, Persephone, Demeter]
+    note: >-
+      The same scene as hm7 and hm8, from the lines that open it (357–359).
+
+silent:
+  - topic: siblings
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      The hymns were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      The hymns were read whole: nothing on this in them.

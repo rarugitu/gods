@@ -4,9 +4,9 @@
 //
 //   node tools/content/review-sheet.ts <file key>…
 //       Writes the sheets of these files. A file key is `<pantheon>/<id>`,
-//       `page:<id>`, `glossary:<id>` or `image:<id>`.
+//       `page:<id>`, `glossary:<id>`, `image:<id>` or `quiz:<id>`.
 //   node tools/content/review-sheet.ts --all
-//       Writes the sheet of every god and group page and every plain page,
+//       Writes the sheet of every god and group page, plain page and quiz,
 //       and of the glossary entries and images that no page's sheet carries.
 //
 //   --lang <code>    only this language (may be given more than once);

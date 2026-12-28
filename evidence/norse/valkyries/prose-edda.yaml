@@ -1,0 +1,183 @@
+god: norse/valkyries
+source: prose-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/valkyries --source prose-edda --content text: 30 hits (15 sure, 15 to read), all read in context"
+  - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "Hild, King Hogne's daughter (p. 218–219, scan pages 226, 227), wakes the fallen by sorcery every night of the endless Hjadning battle. The text calls her a king's daughter and nowhere a valkyrie, so she has no passage here"
+  - how: "Brynhild is kept as far as the book tells of the valkyrie and of her end; the story of the hoard belongs to other pages"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+coverage: full
+unread: ""
+
+passages:
+  - id: g37a
+    work: gylfe
+    passage: "37"
+    volume: prose-edda
+    pages: [107]
+    topics: [domains, symbols]
+    says: >-
+      Some serve in Valhal: they bring the drink, wait upon the table
+      and pass the ale-horns.
+    quotes:
+      - text: "There are still others who are to serve in Valhal, bear the drink around, wait upon the table and pass the ale-horns."
+        page: 107
+    names: [valkyries]
+    note: "Cross-check: juengere-edda gylfaginning 36 (scan page 89) agrees. The name valkyries follows on scan page 108 (g37c)."
+
+  - id: g37b
+    work: gylfe
+    passage: "37"
+    volume: prose-edda
+    pages: [107]
+    topics: [names]
+    says: >-
+      A stanza of Grimner's Lay names thirteen who bear ale to the
+      einherjes: Hrist and Mist, Skeggold and Skogul, Hild and Thrud,
+      Hlok and Herfjoter, Gol and Geirahod, Randgrid and Radgrid, and
+      Reginleif.
+    quotes:
+      - text: "Hrist and Mist I want my horn to bring to me; Skeggold and Skogul, Hild and Thrud, Hlok and Herfjoter, Gol and Geirahod, Randgrid and Radgrid, And Reginleif; These bear ale to the einherjes.t"
+        page: 107
+    names: [Hrist, Mist, Skeggold, Skogul, Hild, Thrud, Hlok, Herfjoter, Gol, Geirahod, Randgrid, Radgrid, Reginleif]
+    note: "Cross-check: not possible, the German verse is excluded. From the Elder Edda (Anderson's footnote: Grimner's Lay, 36). The speaker who wants the horn is not named on the page."
+
+  - id: g37c
+    work: gylfe
+    passage: "37"
+    volume: prose-edda
+    pages: [108]
+    topics: [names, domains]
+    says: >-
+      They are called valkyries. Odin sends them to every battle;
+      there they choose who is to be slain and rule over the victory.
+    quotes:
+      - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory."
+        page: 108
+    names: [valkyries, Odin]
+    note: "Cross-check: juengere-edda gylfaginning 36 (scan page 89) agrees."
+
+  - id: g37d
+    work: gylfe
+    passage: "37"
+    volume: prose-edda
+    pages: [108]
+    topics: [names, domains]
+    says: >-
+      Gud, Rosta and Skuld, the youngest norn, always ride to sway the
+      battle and choose the slain.
+    quotes:
+      - text: "Gud and Rosta, and the youngest norn, Skuld, always ride to sway the battle and choose the slain."
+        page: 108
+    names: [Gud, Rosta, Skuld]
+    note: "Cross-check: juengere-edda gylfaginning 36 (scan page 89) agrees except: the second name is 'Rota' there. The three are not in the stanza of names (g37b)."
+
+  - id: g51
+    work: gylfe
+    passage: "51"
+    volume: prose-edda
+    pages: [142]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The valkyries come to Balder's funeral with Odin, Frigg and
+      Odin's ravens.
+    quotes:
+      - text: "First of all came Odin, accompanied by Frigg and the valky- ries and his ravens."
+        page: 142
+    names: [valkyries, Odin, Frigg]
+    note: "Cross-check: juengere-edda gylfaginning 49 (scan page 113) agrees."
+
+  - id: p175
+    work: poetical-diction
+    passage: "p. 175"
+    volume: prose-edda
+    pages: [183]
+    topics: [myth, domains]
+    story: thor-and-hrungnir
+    says: >-
+      In Thjodolf's song on Thor's fight with Hrungner the giant's
+      shield flies under his heels: so the gods willed it and so the
+      valkyries willed it.
+    quotes:
+      - text: "Swiftly the gray shield flew 'Neath the heels of the giant. So the gods willed it, So willed it the valkyries."
+        page: 183
+    names: [valkyries, Hrungner]
+    note: "Cross-check: juengere-edda skaldskaparmal 17 (scan page 156, stanza 68) agrees except: the German stanza calls them 'Fehd'⸗Diſen' (disir of battle), which only a footnote explains as the valkyries."
+
+  - id: p198
+    work: poetical-diction
+    passage: "p. 198"
+    volume: prose-edda
+    pages: [206]
+    topics: [myth, names, appearance]
+    story: sigurd-and-fafnir
+    says: >-
+      Sigurd finds a house on the mountain and in it a woman asleep in
+      helmet and coat of mail. He cuts the mail off her with his
+      sword; she wakes and calls herself Hild. Her name was Brynhild
+      and she was a valkyrie.
+    quotes:
+      - text: "In it slept a woman clad in hel- met and coat-of-mail. He drew his sword and cut the coat-ofmail off from her."
+        page: 206
+      - text: "Then she awaked and called herself Hild. Her name was Brynhild, and she was a valkyrie."
+        page: 206
+    names: [Hild, Brynhild, Sigurd]
+    note: "Cross-check: juengere-edda skaldskaparmal 41 (scan page 195) agrees."
+
+  - id: p199
+    work: poetical-diction
+    passage: "p. 198–199"
+    volume: prose-edda
+    pages: [206, 207]
+    topics: [myth, siblings, consorts]
+    story: punishment-of-brynhild
+    says: >-
+      Brynhild, sister of Atle, Budle's son, sits on Hindfell in a
+      hall ringed by the flame called Vafurloge and has sworn to wed
+      only the man who dares to ride through it. Gunnar's horse
+      refuses, so Sigurd takes Gunnar's shape, rides through and holds
+      the wedding with her, but lays his sword between them; then she
+      goes home with Gunnar.
+    quotes:
+      - text: "went to Atle, Budle's son, to ask for his sister,"
+        page: 206
+      - text: "She sat on Hind- fell, and her hall was surrounded by the bicker- ing flame called the Vafurloge, and she had made a solemn promise not to wed any other man than him who dared to ride through the bickering flame."
+        page: 207
+      - text: "when they went to bed he drew his sword Gram from the sheath and placed it between them."
+        page: 207
+    names: [Brynhild, Sigurd, Gunnar, Atle, Budle]
+    note: "Cross-check: juengere-edda skaldskaparmal 41 (scan pages 195, 196) agrees."
+
+  - id: p201
+    work: poetical-diction
+    passage: "p. 200–201"
+    volume: prose-edda
+    pages: [208, 209]
+    topics: [myth]
+    story: punishment-of-brynhild
+    says: >-
+      In a quarrel at the river Gudrun shows Brynhild by the ring that
+      it was Sigurd who rode through the flame. Brynhild urges Gunnar
+      and Hogne to kill Sigurd. When he is dead she stabs herself with
+      the sword and is burned with him.
+    quotes:
+      - text: "Then Brynhild became silent and went home. Thereupon she egged Gunnar and Hogne to kill Sigurd"
+        page: 208
+      - text: "Then Brynhild pierced herself with the sword and was cremated with Sigurd."
+        page: 209
+    names: [Brynhild, Gudrun, Sigurd, Gunnar, Hogne]
+    note: "Cross-check: juengere-edda skaldskaparmal 41 (scan pages 196, 197) agrees."
+
+silent:
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: birth
+    how: "No passage tells of the birth of a valkyrie."
+  - topic: parents
+    how: "No passage says of what race the valkyries are; Budle is named as the father of Brynhild's brother Atle (p199)."

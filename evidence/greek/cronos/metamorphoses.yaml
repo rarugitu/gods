@@ -1,0 +1,170 @@
+god: greek/cronos
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/cronos --source metamorphoses --content text: 12 hits (12 sure, 0 to read), all read in context"
+  - how: "The Latin side of every opening was searched for Saturnus, Saturnius and Saturnia. The bare epithets of his children are left out; one clear passage is kept for each child"
+  - how: "The god has an older file under roman/saturn from the same 12 hits; here the passages are chosen for the Greek page"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b6-103).
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-89
+    passage: "1.89–112"
+    volume: metamorphoses-1
+    pages: [29, 31]
+    topics: [other]
+    says: >-
+      The first age of men is golden: without laws, judges, war or
+      ploughing the earth gives everything of herself, and spring is
+      everlasting.
+    quotes:
+      - text: "Golden was that first age, which, with no one to compel, without a law, of its own will, kept faith and did the right"
+        page: 29
+      - text: "Then spring was everlasting"
+        page: 29
+    names: []
+    note: >-
+      The poet speaks. Saturn is not named in these lines; that this age
+      falls before his banishment follows from 1.113–115.
+  - id: b1-113
+    passage: "1.113–115"
+    volume: metamorphoses-1
+    pages: [31]
+    topics: [myth]
+    story: ages-of-man
+    says: >-
+      After Saturn has been banished to the dark land of death and the
+      world is under Jove, the silver race comes, worse than gold and
+      better than brass.
+    quotes:
+      - text: "After Saturn had been banished to the dark land of death, and the world was under the sway of Jove, the silver race came in, lower in the scale than gold, but of greater worth than yellow brass"
+        page: 31
+    names: [Saturn, Jove]
+    note: >-
+      The poet speaks. The translation prints Saturn throughout; no
+      Greek name stands in the text. Who banished him is not said; no
+      war with the Titans is told here.
+  - id: b3-271
+    passage: "3.271–272"
+    volume: metamorphoses-1
+    pages: [163]
+    topics: [children]
+    says: >-
+      Juno calls herself a daughter of Saturn in an oath.
+    quotes:
+      - text: "I am no daughter of Saturn if she go not down to the Stygian pool"
+        page: 163
+    names: [Saturn]
+    note: >-
+      Juno speaks. Jove is "Saturn's son" at 1.163 (scan page 33).
+  - id: b5-420
+    passage: "5.420–421"
+    volume: metamorphoses-1
+    pages: [287]
+    topics: [children]
+    says: >-
+      Dis, who is carrying off Proserpina, is the son of Saturn.
+    quotes:
+      - text: "No longer could the son of Saturn hold his wrath"
+        page: 287
+    names: [son of Saturn]
+    note: >-
+      From the song of the Muse Calliope. That Dis is meant is plain
+      from "cried to Dis", 5.414 (same page).
+  - id: b6-126
+    passage: "6.126"
+    volume: metamorphoses-1
+    pages: [317]
+    topics: [children]
+    says: >-
+      Arachne weaves how Saturn in the shape of a horse begot the
+      centaur Chiron.
+    quotes:
+      - text: "how Saturn in a horse's shape begot the centaur, Chiron"
+        page: 317
+    names: [Saturn, Chiron]
+    note: >-
+      A picture in Arachne's web, among the crimes of the gods. The
+      mother is not named here; Chiron is the "son of Philyra" at 2.676
+      (scan page 127).
+  - id: b9-497
+    passage: "9.497–498"
+    volume: metamorphoses-2
+    pages: [49]
+    topics: [consorts, siblings]
+    says: >-
+      Saturn married Ops, his blood-kin, as Oceanus married Tethys and
+      Jove Juno.
+    quotes:
+      - text: "Saturn married Ops, blood-kin of his"
+        page: 49
+    names: [Saturn, Ops]
+    note: >-
+      Byblis speaks, looking for examples of gods who loved their
+      sisters. The translation prints Saturn throughout; no Greek name
+      stands in the text.
+  - id: b14-320
+    passage: "14.320–321"
+    volume: metamorphoses-2
+    pages: [333]
+    topics: [children]
+    says: >-
+      Picus, son of Saturn, was once king of the Ausonian country.
+    quotes:
+      - text: "Picus, the son of Saturn, was once the king of the Ausonian country"
+        page: 333
+    names: [Picus, Saturn]
+    note: >-
+      Italian matter: the scene is Latium, and one of Circe's attendants
+      tells it. It belongs to the Roman Saturn rather than to the Greek
+      god.
+  - id: b15-857
+    passage: "15.857–858"
+    volume: metamorphoses-2
+    pages: [435]
+    topics: [children]
+    says: >-
+      Saturn is less than his son Jove: the poet gives the pair as an
+      example of fathers surpassed by their sons.
+    quotes:
+      - text: "is Saturn less than Jove"
+        page: 435
+    names: [Saturn, Jove]
+    note: >-
+      The poet speaks of Julius Caesar and his son Augustus at Rome.
+
+  - id: b6-103
+    passage: "6.103–126"
+    volume: metamorphoses-1
+    pages: [315, 317]
+    topics: [myth]
+    story: philyra
+    says: >-
+      Arachne weaves gods who deceive in changed shapes, Europa and the bull
+      first. Among them is Saturn, who in the shape of a horse begot the
+      centaur Chiron.
+    quotes:
+      - text: "Arachne pictures Europa cheated by the disguise of the bull"
+        page: 315
+      - text: "how Saturn in a horse's shape begot the centaur, Chiron."
+        page: 317
+    names: [Arachne, Europa, Saturn, Chiron]
+    note: >-
+      The whole description of the web, of which b6-126 is one line.
+
+silent:
+  - topic: parents
+    how: "No hit names his father or mother; the poem does not tell of Uranus."
+  - topic: birth
+    how: "No hit; the swallowing of the children and the stone are not told."
+  - topic: symbols
+    how: "No hit names an object, an animal or a plant as his."
+  - topic: worship
+    how: "No hit tells of a cult."

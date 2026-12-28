@@ -1,0 +1,1683 @@
+# Polish name: Gaja (genitive Gai); the brief for the 44 new pages, 2026-12-28.
+id: gaia
+pantheon: greek
+type: god
+name:
+  en: Gaia
+  pl: Gaja
+original:
+  text: Γαῖα
+  lang: grc
+otherNames:
+  - text: Gaea
+    lang: en
+  - text: Ge
+    lang: en
+  - text: Earth
+    lang: en
+  - text: Gea
+    lang: pl
+  - text: Ziemia
+    lang: pl
+domains:
+  - domain: earth
+    cites:
+      - source: homeric-hymns
+        passage: "30.1–2"
+        volume: hesiod-hymns
+        pages: [513]
+        quotes:
+          - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+      - source: smith
+        passage: "Gaea"
+        volume: smith-2
+        pages: [209]
+        quotes:
+          - text: "GAEA or GE"
+          - text: "the personification of the earth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3627abe340d89cfb
+  - domain: harvest
+    cites:
+      - source: homeric-hymns
+        passage: "30.1–7"
+        volume: hesiod-hymns
+        pages: [513]
+        quotes:
+          - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+          - text: "Through you, O queen, men are blessed in their children and blessed in their harvests"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:608b6476a74074ec
+  - domain: fertility
+    cites:
+      - source: hesiod
+        work: works-and-days
+        passage: "561–563"
+        volume: hesiod-hymns
+        pages: [101]
+        quotes:
+          - text: "Earth, the mother of all, bears again her various fruit"
+      - source: homeric-hymns
+        passage: "30.1–7"
+        volume: hesiod-hymns
+        pages: [513]
+        quotes:
+          - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+          - text: "Through you, O queen, men are blessed in their children and blessed in their harvests"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d344dc83a2b662a4
+  - domain: motherhood
+    cites:
+      - source: homeric-hymns
+        passage: "30.1–2"
+        volume: hesiod-hymns
+        pages: [513]
+        quotes:
+          - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+      - source: smith
+        passage: "Gaea"
+        volume: smith-2
+        pages: [209]
+        quotes:
+          - text: "her character as the all-producing and all-nourishing mother"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:39653b8c65fa0718
+  - domain: prophecy
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "463–465"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "For he learned from Earth and starry Heaven that he was destined to be overcome by his own son"
+      - source: apollodorus
+        work: library
+        passage: "1.2.1"
+        volume: apollodorus-1
+        pages: [75]
+        quotes:
+          - text: "Earth prophesied victory"
+      - source: smith
+        passage: "Gaea"
+        volume: smith-2
+        pages: [209]
+        quotes:
+          - text: "herself also was regarded as an oracular divinity"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e93f02ec42866528
+symbols:
+  - id: key
+    name: { en: key, pl: klucz }
+    cites:
+      - source: smith
+        passage: "Gaea"
+        volume: smith-2
+        pages: [209]
+        quotes:
+          - text: "attesting the existence of statues of Ge in Greece"
+          - text: "she was represented with a key."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:25823455a8dd9ace
+relatives:
+  - id: parent-aether
+    kind: parent
+    name: { en: Aether, pl: Eter }
+    ref: aether
+    variant: v-parents
+    cites:
+      - source: hyginus
+        work: genealogies
+        passage: "p. 9"
+        volume: hyginus
+        pages: [71]
+        quotes:
+          - text: "Ex Aethere et Die Terra Caelum Mare"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f37458c4d16fc3c8
+  - id: parent-day
+    kind: parent
+    name: { en: Day, pl: Dzień }
+    ref: day
+    variant: v-parents
+    cites:
+      - source: hyginus
+        work: genealogies
+        passage: "p. 9"
+        volume: hyginus
+        pages: [71]
+        quotes:
+          - text: "Ex Aethere et Die Terra Caelum Mare"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e15aef6b90227bd2
+  - id: consort-heaven
+    kind: consort
+    name: { en: Heaven, pl: Niebo }
+    ref: heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "But afterwards she"
+            page: 145
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+      - source: homeric-hymns
+        passage: "30.1–17"
+        volume: hesiod-hymns
+        pages: [513]
+        quotes:
+          - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+          - text: "Hail, Mother of the gods, wife of starry Heaven"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ff65a5aa0a8d05c3
+  - id: consort-pontus
+    kind: consort
+    name: { en: Pontus, pl: Pontos }
+    ref: pontus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "233–239"
+        volume: hesiod-hymns
+        pages: [153]
+        quotes:
+          - text: "And Sea begat Nereus"
+          - text: "And yet again he got great Thaumas and proud Phorcys, being mated with Earth"
+      - source: apollodorus
+        work: library
+        passage: "1.2.6"
+        volume: apollodorus-1
+        pages: [77]
+        quotes:
+          - text: "to Sea (Pontus) and Earth were born Phorcus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:65a896931a5409e4
+  - id: consort-tartarus
+    kind: consort
+    name: { en: Tartarus, pl: Tartar }
+    ref: glossary:tartarus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "820–822"
+        volume: hesiod-hymns
+        pages: [195]
+        quotes:
+          - text: "huge Earth bare her youngest child Typhoeus of the love of Tartarus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4a4f0d16f95ac925
+  - id: consort-hephaestus
+    kind: consort
+    name: { en: Hephaestus, pl: Hefajstos }
+    ref: hephaestus
+    cites:
+      - source: edition-notes
+        work: apollodorus-2
+        passage: "p. 91"
+        volume: apollodorus-2
+        pages: [103]
+        quotes:
+          - text: "Erichthonius was reported to be a son of Hephaestus and Earth"
+      - source: smith
+        passage: "Erichthonius"
+        volume: smith-2
+        pages: [62]
+        quotes:
+          - text: "he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b34dd0913a337cc3
+  - id: child-heaven
+    kind: child
+    name: { en: Heaven, pl: Niebo }
+    ref: heaven
+    otherParent: unknown
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–127"
+        volume: hesiod-hymns
+        pages: [143]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ff6d39a3e6985bfd
+  - id: child-pontus
+    kind: child
+    name: { en: Pontus, pl: Pontos }
+    ref: pontus
+    otherParent: none
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–132"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "fruitless deep with his raging swell, Pontus, without sweet union of love"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:08a2db2fcd18f509
+  - id: child-ocean
+    kind: child
+    name: { en: Ocean, pl: Okeanos }
+    ref: ocean
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:55d1842b5fec9b1a
+  - id: child-coeus
+    kind: child
+    name: { en: Coeus, pl: Kojos }
+    ref: coeus
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "Coeus"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7065ea6f0fff8573
+  - id: child-crius
+    kind: child
+    name: { en: Crius, pl: Krios }
+    ref: crius
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "Grius and Hyperion"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8b7bb7005c88b41c
+  - id: child-hyperion
+    kind: child
+    name: { en: Hyperion, pl: Hyperion }
+    ref: hyperion
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "Grius and Hyperion"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ed2c2613d86f4616
+  - id: child-iapetus
+    kind: child
+    name: { en: Iapetus, pl: Japet }
+    ref: iapetus
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "Hyperion and Tapetus"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ce6766a88f0940f3
+  - id: child-theia
+    kind: child
+    name: { en: Theia, pl: Teja }
+    ref: theia
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "Theia and Rhea"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec6b3af6813f016e
+  - id: child-rhea
+    kind: child
+    name: { en: Rhea, pl: Rea }
+    ref: rhea
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "467–471"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "unceasing grief seized Rhea"
+          - text: "then she besought her own dear parents, Earth and starry Heaven"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:40d0e93d64874c36
+  - id: child-themis
+    kind: child
+    name: { en: Themis, pl: Temida }
+    ref: themis
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "Themis and Mnemosyne"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:81f5d3e56317f3d0
+  - id: child-mnemosyne
+    kind: child
+    name: { en: Mnemosyne, pl: Mnemosyne }
+    ref: mnemosyne
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "Themis and Mnemosyne"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4e495aad4a7499b1
+  - id: child-phoebe
+    kind: child
+    name: { en: Phoebe, pl: Fojbe }
+    ref: phoebe
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "gold-crowned Phoebe"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f1295e6d6d438208
+  - id: child-tethys
+    kind: child
+    name: { en: Tethys, pl: Tetys }
+    ref: tethys
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "lovely Tethys"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6747af2bb9735752
+  - id: child-cronos
+    kind: child
+    name: { en: Cronos, pl: Kronos }
+    ref: cronos
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "After them was born Cronos"
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:04b995214ef9eb95
+  - id: child-furies
+    kind: child
+    name: { en: Furies, pl: Erynie }
+    ref: furies
+    otherParent: consort-heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "176–187"
+        volume: hesiod-hymns
+        pages: [147, 149]
+        quotes:
+          - text: "And Heaven came, bringing on night"
+            page: 147
+          - text: "the bloody drops that gushed forth"
+            page: 149
+          - text: "bare the strong Erinyes and the great Giants with gleaming armour, holding long spears in their hands, and the Nymphs whom they call Meliae"
+            page: 149
+      - source: edition-notes
+        work: apollodorus-1
+        passage: "p. 5"
+        volume: apollodorus-1
+        pages: [69]
+        quotes:
+          - text: "according to whom the Furies sprang"
+          - text: "from the drops of his blood which fell on Earth and impregnated her"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8a417f141a70a225
+  - id: child-typhoeus
+    kind: child
+    name: { en: Typhoeus, pl: Tyfoeus }
+    ref: typhoeus
+    otherParent: consort-tartarus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "820–822"
+        volume: hesiod-hymns
+        pages: [195]
+        quotes:
+          - text: "huge Earth bare her youngest child Typhoeus of the love of Tartarus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e2346ebc1cca1374
+  - id: child-erichthonius
+    kind: child
+    name: { en: Erichthonius, pl: Erichtonios }
+    ref: erichthonius
+    otherParent: consort-hephaestus
+    cites:
+      - source: edition-notes
+        work: apollodorus-2
+        passage: "p. 91"
+        volume: apollodorus-2
+        pages: [103]
+        quotes:
+          - text: "Erichthonius was reported to be a son of Hephaestus and Earth"
+      - source: smith
+        passage: "Erichthonius"
+        volume: smith-2
+        pages: [62]
+        quotes:
+          - text: "he became by Ge or by Atthis, the daughter of Cranaus, the father of a son"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:96db52c55f84124d
+  - id: child-muses
+    kind: child
+    name: { en: Muses, pl: Muzy }
+    ref: muses
+    otherParent: consort-heaven
+    variant: v-muses
+    cites:
+      - source: smith
+        passage: "Musae"
+        volume: smith-2
+        pages: [1139]
+        quotes:
+          - text: "some call them the daughters of Uranus and Gaea"
+          - text: "they were the daughters of Zeus and Mnemosyne"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7b830f87a5ad0f50
+image: gaia-lekythos-cleveland
+
+summary:
+  - id: s1
+    text:
+      en: "Gaia is the goddess Earth, whom a Homeric Hymn calls the mother of all."
+      pl: "Gaja to bogini Ziemia, którą jeden z hymnów homeryckich nazywa matką wszystkiego."
+    cites:
+      - source: homeric-hymns
+        passage: "30.1–16"
+        volume: hesiod-hymns
+        pages: [513]
+        quotes:
+          - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+          - text: "O holy goddess, bountiful spirit"
+      - source: smith
+        passage: "Gaea"
+        volume: smith-2
+        pages: [209]
+        quotes:
+          - text: "GAEA or GE"
+          - text: "the personification of the earth"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3fa3456c2d8ac9c9
+  - id: s2
+    text:
+      en: "In the *Theogony*, she comes into being next after Chaos, as the foundation of all the deathless gods."
+      pl: "W *Teogonii* powstaje zaraz po Chaosie jako fundament wszystkich nieśmiertelnych bogów."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "116–123"
+        volume: hesiod-hymns
+        pages: [143]
+        quotes:
+          - text: "Verily at the first Eiiog came to be, but next wide-bosomed Earth, the ever-sure foundation of all"
+          - text: "the deathless ‘ones who hold the peaks of snowy Olympus"
+          - text: "From Chaos came forth Erebus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:03037b8493a190d2
+  - id: s3
+    text:
+      en: "She bears Heaven and then, by him, the [[titans|Titans]], of whom [[cronos|Cronos]] is the youngest."
+      pl: "Rodzi Niebo, a potem, ze związku z nim, [[titans|Tytanów]], z których najmłodszy jest [[cronos|Kronos]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "And Eartb-first bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "After them was born Cronos"
+            page: 145
+          - text: "youngest and most terrible of her children"
+            page: 145
+      - source: apollodorus
+        work: library
+        passage: "1.1.3"
+        volume: apollodorus-1
+        pages: [69]
+        quotes:
+          - text: "he begat children by Earth, to wit, the Titans as they are named: Ocean, Coeus, Hyperion, Crius, Iapetus, and, youngest of all, Cronus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:21727a5788f97768
+  - id: s4
+    text:
+      en: "She makes the sickle that Cronos uses against his father, Heaven."
+      pl: "Gaja sporządza sierp, którego Kronos używa przeciw swojemu ojcu, Niebu."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "159–175"
+        volume: hesiod-hymns
+        pages: [147]
+        quotes:
+          - text: "made the element of grey flint and shaped a great"
+          - text: "great Cronos the wily"
+          - text: "vast Earth rejoiced greatly in spirit, and set and hid him in an ambush, and put in his hands a jagged sickle"
+      - source: hesiod
+        work: theogony
+        passage: "176–182"
+        volume: hesiod-hymns
+        pages: [147, 149]
+        quotes:
+          - text: "And Heaven came, bringing on night"
+            page: 147
+          - text: "long sickle with jagged teeth, and swiftly lopped off his own father’s members"
+            page: 149
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:601f740c6cfa2845
+  - id: s5
+    text:
+      en: "After the war with the Titans, the gods press her grandson [[zeus|Zeus]] to rule over them, at her prompting."
+      pl: "Po wojnie z Tytanami bogowie, za namową Gai, nakłaniają jej wnuka [[zeus|Zeusa]], by nad nimi królował."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "468–471"
+        volume: hesiod-hymns
+        pages: [169]
+        quotes:
+          - text: "But when she was about to bear Zeus"
+          - text: "then she besought her own dear parents, Earth and starry Heaven"
+      - source: hesiod
+        work: theogony
+        passage: "881–885"
+        volume: hesiod-hymns
+        pages: [199]
+        quotes:
+          - text: "the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:68a4df33091cd74a
+
+myths:
+  - id: beginning
+    title:
+      en: "The first after Chaos"
+      pl: "Pierwsza po Chaosie"
+    claims:
+      - id: beginning-1
+        text:
+          en: "In the *Theogony*, Chaos comes to be first, and next comes Gaia, the foundation of all the deathless gods."
+          pl: "W *Teogonii* najpierw powstaje Chaos, a zaraz po nim Gaja, fundament wszystkich nieśmiertelnych bogów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "116–123"
+            volume: hesiod-hymns
+            pages: [143]
+            quotes:
+              - text: "Verily at the first Eiiog came to be, but next wide-bosomed Earth, the ever-sure foundation of all"
+              - text: "the deathless ‘ones who hold the peaks of snowy Olympus"
+              - text: "From Chaos came forth Erebus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b43d12777f5b0406
+      - id: beginning-2
+        text:
+          en: "The poem then names dim [[glossary:tartarus|Tartarus]], in the depth of the earth, and Eros, the fairest of the gods."
+          pl: "Następnie poemat wymienia mroczny [[glossary:tartarus|Tartar]] w głębi ziemi i Erosa, najpiękniejszego z bogów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "119–122"
+            volume: hesiod-hymns
+            pages: [143]
+            quotes:
+              - text: "and dim Tartarus in the depth of the"
+              - text: "and Eros (Love), fairest among. the deathless gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cb1361cf87c09446
+      - id: beginning-3
+        text:
+          en: "Gaia first bears Heaven, equal to herself, to cover her on every side."
+          pl: "Najpierw Gaja rodzi Niebo, równe jej samej, by okrywało ją ze wszystkich stron."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "126–128"
+            volume: hesiod-hymns
+            pages: [143, 145]
+            quotes:
+              - text: "And Eartb-first bare starry Heaven, equal to herself, to cover her on every"
+                page: 143
+              - text: "side, and to be an ever-sure abiding-place for the"
+                page: 145
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a931a323fe3f4bd1
+      - id: beginning-4
+        text:
+          en: "She brings forth the long hills, where nymphs live."
+          pl: "Wydaje na świat długie pasma wzgórz, gdzie mieszkają nimfy."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "126–130"
+            volume: hesiod-hymns
+            pages: [143, 145]
+            quotes:
+              - text: "And Eartb-first bare starry Heaven, equal to herself"
+                page: 143
+              - text: "And she brought forth long Hills"
+                page: 145
+              - text: "graceful haunts of the goddess-Nymphs who dwell"
+                page: 145
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3430217031881de2
+      - id: beginning-5
+        text:
+          en: "Without a union of love she also bears Pontus, the sea."
+          pl: "Bez miłosnego związku rodzi też Pontosa, czyli morze."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "126–132"
+            volume: hesiod-hymns
+            pages: [143, 145]
+            quotes:
+              - text: "And Eartb-first bare starry Heaven, equal to herself"
+                page: 143
+              - text: "fruitless deep with his raging swell, Pontus, without sweet union of love"
+                page: 145
+          - source: apollodorus
+            work: library
+            passage: "1.2.6"
+            volume: apollodorus-1
+            pages: [77]
+            quotes:
+              - text: "to Sea (Pontus) and Earth were born Phorcus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:326bd606528b7949
+  - id: heaven
+    title:
+      en: "Gaia and Heaven"
+      pl: "Gaja i Niebo"
+    claims:
+      - id: heaven-1
+        text:
+          en: "Gaia then lies with Heaven and bears him children, among them Rhea and, last of these, [[cronos|Cronos]]."
+          pl: "Potem Gaja łączy się z Niebem i rodzi mu dzieci, a wśród nich Reę i, jako ostatniego, [[cronos|Kronosa]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "126–138"
+            volume: hesiod-hymns
+            pages: [143, 145]
+            quotes:
+              - text: "And Eartb-first bare starry Heaven, equal to herself"
+                page: 143
+              - text: "But afterwards she"
+                page: 145
+              - text: "Heaven and bare deep-swirling Oceanus"
+                page: 145
+              - text: "Theia and Rhea"
+                page: 145
+              - text: "After them was born Cronos"
+                page: 145
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:88f046523647866a
+      - id: heaven-2
+        text:
+          en: "Apollodorus calls the sons of this family [[titans|Titans]] and the daughters Titanides."
+          pl: "Apollodoros nazywa synów z tego rodu [[titans|Tytanami]], a córki Tytanidami."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.1.3"
+            volume: apollodorus-1
+            pages: [69]
+            quotes:
+              - text: "he begat children by Earth, to wit, the Titans as they are named: Ocean, Coeus, Hyperion, Crius, Iapetus, and, youngest of all, Cronus; also daughters, the Titanides as they are called: Tethys, Rhea"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:71334e818dc712f6
+      - id: heaven-3
+        text:
+          en: "She also bears the [[glossary:cyclopes|Cyclopes]] and three sons with a hundred arms each."
+          pl: "Gaja rodzi też [[glossary:cyclopes|Cyklopów]] i trzech synów, którzy mają po sto rąk."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "139–152"
+            volume: hesiod-hymns
+            pages: [145]
+            quotes:
+              - text: "And again, she bare the Cyclopes"
+              - text: "And again, three other sons were born of Earth and Heaven"
+              - text: "From their shoulders sprang an hundred arms"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c9bb2a93deaa8fd3
+      - id: heaven-4
+        text:
+          en: "As soon as each of their children is born, Heaven hides it in a secret place of Gaia."
+          pl: "Każde ze wspólnych dzieci Niebo ukrywa zaraz po narodzinach w tajemnym miejscu we wnętrzu Gai."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "154–159"
+            volume: hesiod-hymns
+            pages: [147]
+            quotes:
+              - text: "born of Earth and Heaven"
+              - text: "And he used to hide them all away"
+              - text: "in a secret place of Earth so soon as each was"
+              - text: "Heaven rejoiced in his evil doing"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c05ef05230ab923c
+      - id: heaven-5
+        text:
+          en: "Groaning under the strain, Gaia makes a great sickle and asks her sons to punish their father."
+          pl: "Jęcząc pod tym ciężarem, Gaja sporządza wielki sierp i prosi synów, by ukarali ojca."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "159–166"
+            volume: hesiod-hymns
+            pages: [147]
+            quotes:
+              - text: "vast Earth groaned within, being straitened"
+              - text: "made the element of grey flint and shaped a great"
+              - text: "sickle, and told her plan to her dear sons"
+              - text: "we should punish the vile outrage of your father"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:344fda1db163caf9
+      - id: heaven-6
+        text:
+          en: "Only Cronos takes courage, and with the sickle he castrates Heaven, as the page of [[cronos|Cronos]] tells in full."
+          pl: "Tylko Kronos zdobywa się na odwagę i kastruje Niebo tym sierpem; całą opowieść można przeczytać na stronie [[cronos|Kronosa]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "167–175"
+            volume: hesiod-hymns
+            pages: [147]
+            quotes:
+              - text: "but fear seized them all, and none of them uttered a word. But great Cronos the wily took courage"
+              - text: "put in his hands a jagged sickle"
+          - source: hesiod
+            work: theogony
+            passage: "176–182"
+            volume: hesiod-hymns
+            pages: [147, 149]
+            quotes:
+              - text: "And Heaven came, bringing on night"
+                page: 147
+              - text: "long sickle with jagged teeth, and swiftly lopped off his own father’s members"
+                page: 149
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0f30abeadbfe22b3
+        flags:
+          - note: "“As his page tells in full” can be read of Heaven, who is named last and has no page. Recommended: “as the page of Cronos tells in full”, with the link there."
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "“as the page of Cronos tells in full” is written, with the link there (standing rule of the owner, 2026-12-24)."
+      - id: heaven-7
+        text:
+          en: "From the drops of blood that fall on her, Gaia later bears the [[furies|Furies]], the Giants and the nymphs called Meliae."
+          pl: "Z kropli krwi, które na nią spadają, Gaja rodzi później [[furies|Erynie]], Gigantów i nimfy zwane Meliadami."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "183–187"
+            volume: hesiod-hymns
+            pages: [149]
+            quotes:
+              - text: "the bloody drops that gushed forth"
+              - text: "as the seasons moved round she"
+              - text: "bare the strong Erinyes and the great Giants with gleaming armour, holding long spears in their hands, and the Nymphs whom they call Meliae"
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 5"
+            volume: apollodorus-1
+            pages: [69]
+            quotes:
+              - text: "according to whom the Furies sprang"
+              - text: "from the drops of his blood which fell on Earth and impregnated her"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e4a6321511b21016
+  - id: stone
+    title:
+      en: "A plan for Rhea"
+      pl: "Plan dla Rei"
+    claims:
+      - id: stone-1
+        text:
+          en: "Gaia and Heaven tell Cronos that his own son is destined to overcome him."
+          pl: "Gaja i Niebo mówią Kronosowi, że jest mu przeznaczone ulec własnemu synowi."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "459–465"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "These great Cronos swallowed"
+              - text: "For he learned from Earth and starry Heaven that he was destined to be overcome by his own son"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:80a302d179aba327
+      - id: stone-2
+        text:
+          en: "He therefore swallows the children whom Rhea bears him, each at its birth."
+          pl: "Dlatego Kronos połyka dzieci, które rodzi mu Rea, każde zaraz po narodzinach."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "453–467"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "But Rhea was subject in love to Cronos and bare"
+              - text: "These great Cronos swallowed as each came forth from the womb"
+              - text: "watched and swallowed down his children"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:468ec2fae4076e7a
+      - id: stone-3
+        text:
+          en: "Before the birth of [[zeus|Zeus]], Rhea asks her parents, Gaia and Heaven, for a plan to hide it."
+          pl: "Zanim [[zeus|Zeus]] przychodzi na świat, Rea prosi swoich rodziców, Gaję i Niebo, o plan ukrycia tych narodzin."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "467–473"
+            volume: hesiod-hymns
+            pages: [169]
+            quotes:
+              - text: "unceasing grief seized Rhea"
+              - text: "But when she was about to bear Zeus"
+              - text: "then she besought her own dear parents, Earth and starry Heaven, to devise some plan with her that the birth of her dear child might be concealed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:17568004b0af22bc
+      - id: stone-4
+        text:
+          en: "They send her to Crete, where Gaia receives the child and hides him in a remote cave."
+          pl: "Wysyłają ją na Kretę, gdzie Gaja przyjmuje dziecko i ukrywa je w odległej jaskini."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "477–484"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: "So they sent her to Lyctus, to the rich land of Crete"
+              - text: "Him did vast Earth receive from Rhea in wide Crete"
+              - text: "and took him in her arms and hid him in a remote cave"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:70ac85f2d183873f
+      - id: stone-5
+        text:
+          en: "To Cronos she gives a great stone wrapped in swaddling clothes, and he swallows it."
+          pl: "Kronosowi Gaja daje wielki kamień owinięty w powijaki, a on go połyka."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "476–487"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: "Thither came Earth"
+              - text: "but to the mightily ruling son of Heaven, the earlier king of the gods, she gave a great stone wrapped in swaddling clothes. Then he took it in his hands and thrust it down into his belly"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d3542e622b9c3f81
+      - id: stone-6
+        text:
+          en: "Years later her suggestions beguile Cronos, and he brings up his children again."
+          pl: "Po latach Kronos daje się zwieść podszeptom Gai i zwraca swoje dzieci."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "493–496"
+            volume: hesiod-hymns
+            pages: [171]
+            quotes:
+              - text: "And as the years rolled on"
+              - text: "was beguiled by the deep suggestions of Earth, and brought up again his offspring"
+              - text: "great Cronos the wily"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:41f146e7d45cad3f
+  - id: counsel
+    title:
+      en: "Counsel for Zeus"
+      pl: "Rady dla Zeusa"
+    claims:
+      - id: counsel-1
+        text:
+          en: "Zeus and the other children of Cronos fight the Titans for ten years, and neither side can win."
+          pl: "Zeus i inne dzieci Kronosa walczą z Tytanami przez dziesięć lat i żadna ze stron nie może zwyciężyć."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "624–638"
+            volume: hesiod-hymns
+            pages: [181]
+            quotes:
+              - text: "But the son of Cronos and the other deathless gods whom rich-haired Rhea bare from union with Cronos"
+              - text: "fighting continually with one another at that time for ten full years, and the hard strife had no close or end for either side"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:26a1e740a1ae5be4
+      - id: counsel-2
+        text:
+          en: "Gaia tells the gods that they will win with the help of her three sons with a hundred arms."
+          pl: "Gaja mówi bogom, że zwyciężą z pomocą jej trzech synów, którzy mają po sto rąk."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "147–152"
+            volume: hesiod-hymns
+            pages: [145]
+            quotes:
+              - text: "And again, three other sons were born of Earth and Heaven"
+              - text: "From their shoulders sprang an hundred arms"
+          - source: hesiod
+            work: theogony
+            passage: "617–628"
+            volume: hesiod-hymns
+            pages: [181]
+            quotes:
+              - text: "Obriareus and Cottus and Gyes"
+              - text: "at Earth’s advising. For she herself recounted all things to the gods fully, how that with these they would gain victory"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b5797894baddcba9
+      - id: counsel-3
+        text:
+          en: "The gods bring the three up to the light from under the earth, where Heaven had bound them."
+          pl: "Bogowie wyprowadzają wszystkich trzech na światło spod ziemi, gdzie spętało ich Niebo."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "617–626"
+            volume: hesiod-hymns
+            pages: [181]
+            quotes:
+              - text: "But when first their father was vexed in his heart"
+              - text: "with Obriareus and Cottus and Gyes, he bound them in cruel bonds"
+              - text: "he made them live beneath the wide-pathed earth"
+              - text: "brought them up again to the light"
+          - source: hesiod
+            work: theogony
+            passage: "147–149"
+            volume: hesiod-hymns
+            pages: [145]
+            quotes:
+              - text: "And again, three other sons were born of Earth and Heaven"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:aa83012545f42deb
+      - id: counsel-4
+        text:
+          en: "When the Titans have been driven from heaven, the gods, at Gaia's prompting, press Zeus to rule over them."
+          pl: "Gdy Tytani zostali już wypędzeni z nieba, bogowie, za namową Gai, nakłaniają Zeusa, by nad nimi królował."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "820"
+            volume: hesiod-hymns
+            pages: [195]
+            quotes:
+              - text: "But when Zeus had driven the Titans from heaven"
+          - source: hesiod
+            work: theogony
+            passage: "881–885"
+            volume: hesiod-hymns
+            pages: [199]
+            quotes:
+              - text: "the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cf0a932175e063ed
+      - id: counsel-5
+        text:
+          en: "She and Heaven advise him to put his wife Metis, who is about to bear [[athena|Athena]], into his own belly."
+          pl: "Gaja i Niebo radzą mu, by umieścił we własnym brzuchu swoją żonę Metydę, która ma już urodzić [[athena|Atenę]]."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "886–891"
+            volume: hesiod-hymns
+            pages: [199]
+            quotes:
+              - text: "Now Zeus, king of the gods, made; Metis his wife first"
+              - text: "But when she was about to bring forth the goddess bright-eyed Athene"
+              - text: "put her in his own belly, as Earth and starry Heaven advised"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f1d8b79b7c61301c
+      - id: counsel-6
+        text:
+          en: "This is to keep any other god from becoming king in his place."
+          pl: "Ma to sprawić, by żaden inny bóg nie został królem w miejsce Zeusa."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "891–893"
+            volume: hesiod-hymns
+            pages: [199, 201]
+            quotes:
+              - text: "and starry Heaven advised. For they advised him"
+                page: 199
+              - text: "so, to the end that no other should hold royal sway over the eternal gods in place of Zeus"
+                page: 201
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:607223ae58f8288c
+  - id: giants
+    title:
+      en: "The Giants and Typhoeus"
+      pl: "Giganci i Tyfoeus"
+    claims:
+      - id: giants-1
+        text:
+          en: "Apollodorus tells of the birth of the Giants in another way: Gaia, vexed on account of the Titans, has them by Heaven."
+          pl: "Apollodoros inaczej opowiada o narodzinach Gigantów: Gaja, rozgniewana z powodu Tytanów, rodzi ich ze związku z Niebem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.1"
+            volume: apollodorus-1
+            pages: [107]
+            quotes:
+              - text: "But Earth, vexed on account of the Titans, brought forth the giants, whom she had by Sky"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:23bc1cd3b24d3c1e
+        flags:
+          - note: "The page tells the birth of the Giants twice in the main version: from the blood of Heaven in heaven-7 (Theogony 183–187) and, vexed on account of the Titans, by Heaven here (Apollodorus). A reader finds two answers and no bridge. Recommended: keep heaven-7 as the main version and say here that Apollodorus gives them another birth, for example “Apollodorus tells of the birth of the Giants in another way: Gaia, vexed on account of the Titans, has them by Heaven.”"
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence heaven-7 is kept, and giants-1 says that Apollodorus tells their birth in another way (standing rule of the owner, 2026-12-24)."
+      - id: giants-2
+        text:
+          en: "The gods have an oracle that they can destroy the Giants only with the help of a mortal."
+          pl: "Bogowie znają wyrocznię, według której mogą zgładzić Gigantów tylko z pomocą śmiertelnika."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.1"
+            volume: apollodorus-1
+            pages: [107]
+            quotes:
+              - text: "Now the gods had an oracle that none of the giants could perish at the hand of gods, but that with the help of a mortal they would be made an end of"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:318d51ab5c4e8ce0
+      - id: giants-3
+        text:
+          en: "Gaia looks for a herb that will protect them even from a mortal, but Zeus picks it first."
+          pl: "Gaja szuka ziela, które ochroni Gigantów nawet przed śmiertelnikiem, ale Zeus zrywa je pierwszy."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.1"
+            volume: apollodorus-1
+            pages: [107, 109]
+            quotes:
+              - text: "Earth sought for a simple to prevent the giants from being destroyed even by"
+                page: 107
+              - text: "But Zeus forbade the Dawn and the Moon and the Sun to shine, and then, before anybody else could get it, he culled the simple himself"
+                page: 109
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:056da60a7f85b315
+      - id: giants-4
+        text:
+          en: "With the help of [[glossary:heracles|Heracles]], the gods overcome the Giants."
+          pl: "Z pomocą [[glossary:heracles|Heraklesa]] bogowie pokonują Gigantów."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.1–3"
+            volume: apollodorus-1
+            pages: [109, 111]
+            quotes:
+              - text: "by means of Athena summoned Hercules to his help"
+                page: 109
+              - text: "all of them Hercules shot with arrows as they were dying"
+                page: 111
+              - text: "When the gods had overcome the giants"
+                page: 111
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8bfb3cb0d3af34d7
+      - id: giants-6
+        text:
+          en: "In the *Theogony*, when Zeus has driven the Titans from heaven, Gaia has her youngest child, Typhoeus, by Tartarus."
+          pl: "W *Teogonii*, gdy Zeus wypędził już Tytanów z nieba, Gaja rodzi swoje najmłodsze dziecko, Tyfoeusa, którego ojcem jest Tartar."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "820–822"
+            volume: hesiod-hymns
+            pages: [195]
+            quotes:
+              - text: "But when Zeus had driven the Titans from heaven, huge Earth bare her youngest child Typhoeus of the love of Tartarus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9380154247f39e9e
+      - id: giants-7
+        text:
+          en: "[[zeus|Zeus]] strikes him with thunder and lightning and conquers him."
+          pl: "[[zeus|Zeus]] uderza Tyfoeusa gromem i błyskawicą i go pokonuje."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "853–858"
+            volume: hesiod-hymns
+            pages: [197]
+            quotes:
+              - text: "So when Zeus had raised up his might and seized his arms, thunder and lightning and lurid thunderbolt, he leaped from Olympus and struck him"
+              - text: "But when Zeus had conquered him and lashed him with strokes, Typhoeus was hurled down"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:661b6b7bbaa13602
+      - id: giants-5
+        text:
+          en: "In Apollodorus, Gaia, still more enraged after the fall of the Giants, bears Typhoeus, a hybrid between man and beast."
+          pl: "U Apollodorosa Gaja, jeszcze bardziej rozgniewana po klęsce Gigantów, rodzi Tyfoeusa, mieszańca człowieka i zwierzęcia."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.6.3"
+            volume: apollodorus-1
+            pages: [111]
+            quotes:
+              - text: "When the gods had overcome the giants, Earth, still more enraged, had intercourse with Tartarus and brought forth Typhon in Cilicia"
+              - text: "a hybrid between man and beast"
+          - source: edition-notes
+            work: apollodorus-1
+            passage: "p. 47"
+            volume: apollodorus-1
+            pages: [111]
+            quotes:
+              - text: "As to Typhon, or Typhoeus, as he is also called"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bb96657c6b5bbbce
+        flags:
+          - note: "The time and the reason of the birth of Typhoeus follow Apollodorus (after the fall of the Giants), though the higher-ranked Theogony puts it after the Titans are driven from heaven (820–822), and giants-7 then ends the story from the Theogony: two versions in one story, and the difference is not said. Recommended: tell it by the Theogony first (Zeus has driven the Titans from heaven, Gaia bears Typhoeus, her youngest child, to Tartarus, Zeus conquers him), then one sentence “In Apollodorus, she bears him still more enraged, after the fall of the Giants”."
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence giants-6 now tells the birth by the Theogony, giants-7 follows, and giants-5 with the version of Apollodorus stands last (standing rule of the owner, 2026-12-24)."
+  - id: mother
+    title:
+      en: "Mother of all"
+      pl: "Matka wszystkiego"
+    claims:
+      - id: mother-1
+        text:
+          en: "One of the *Homeric Hymns* calls Gaia the mother of all and the eldest of all beings."
+          pl: "Jeden z *Hymnów homeryckich* nazywa Gaję matką wszystkiego i najstarszą ze wszystkich istot."
+        cites:
+          - source: homeric-hymns
+            passage: "30.1–2"
+            volume: hesiod-hymns
+            pages: [513]
+            quotes:
+              - text: "I wit sing of well-founded Earth, mother of all, eldest of all beings."
+                shown:
+                  en:
+                    text: "I will sing of well-founded Earth, mother of all, eldest of all beings."
+                  pl:
+                    text: "Zaśpiewam o Ziemi mocno ugruntowanej, matce wszystkiego, najstarszej ze wszystkich istot."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:04be58d6a404f80f
+      - id: mother-2
+        text:
+          en: "She feeds all creatures, on the land, in the sea and in the air."
+          pl: "Gaja żywi wszystkie stworzenia na lądzie, w morzu i w powietrzu."
+        cites:
+          - source: homeric-hymns
+            passage: "30.1–4"
+            volume: hesiod-hymns
+            pages: [513]
+            quotes:
+              - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+              - text: "She feeds all creatures that are in the world, all that go upon the goodly land, and all that are in the paths of the seas, and all that fly"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d88b665f2cb7bf48
+      - id: mother-3
+        text:
+          en: "Through her, people are blessed in their children and their harvests."
+          pl: "Dzięki niej ludzie są obdarzeni dziećmi i plonami."
+        cites:
+          - source: homeric-hymns
+            passage: "30.1–6"
+            volume: hesiod-hymns
+            pages: [513]
+            quotes:
+              - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+              - text: "Through you, O queen, men are blessed in their children and blessed in their harvests"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:36db637d6a2aa0e7
+      - id: mother-4
+        text:
+          en: "It belongs to her to give mortals the means of life and to take it away."
+          pl: "Do niej należy dawać śmiertelnym środki do życia i je odbierać."
+        cites:
+          - source: homeric-hymns
+            passage: "30.1–7"
+            volume: hesiod-hymns
+            pages: [513]
+            quotes:
+              - text: "sing of well-founded Earth, mother of all, eldest of all beings."
+              - text: "Through you, O queen, men are blessed in their children and blessed in their harvests, and to you it belongs to give means of life to mortal men and to take it away"
+                shown:
+                  en: {}
+                  pl:
+                    text: "Dzięki tobie, o królowo, ludzie są obdarzeni dziećmi i obdarzeni plonami, i do ciebie należy dawać śmiertelnym środki do życia i je odbierać"
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:94c88e864a476641
+      - id: mother-5
+        text:
+          en: "In the *Iliad*, [[hera|Hera]] calls on Gaia, Heaven and the water of Styx, a river of the underworld, to witness her oath."
+          pl: "W *Iliadzie* [[hera|Hera]] wzywa na świadków swojej przysięgi Gaję, Niebo i wodę Styksu, rzeki świata podziemnego."
+        cites:
+          - source: iliad
+            passage: "15.34–38"
+            volume: iliad-2
+            pages: [119]
+            quotes:
+              - text: "queenly Hera shuddered"
+              - text: "Hereto now be Earth my witness and the broad Heaven above, and the down-flowing water of Styx, which is the greatest and most dread oath for the blessed gods"
+          - source: smith
+            passage: "Styx"
+            volume: smith-3
+            pages: [942]
+            quotes:
+              - text: "is the name of the principal river in the nether world"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8e231f2a4e619d1b
+      - id: mother-6
+        text:
+          en: "Smith's *Dictionary* says that her worship seems to have been universal among the Greeks, and names temples or altars at Athens, Sparta and other places."
+          pl: "*Słownik* Smitha podaje, że kult Gai był, jak się zdaje, powszechny wśród Greków, i wymienia świątynie lub ołtarze w Atenach, Sparcie i innych miejscach."
+        cites:
+          - source: smith
+            passage: "Gaea"
+            volume: smith-2
+            pages: [209]
+            quotes:
+              - text: "worship appears to have been universal among the Greeks, and she had temples or altars at Athens, Sparta, Delphi, Olympia, Bura, Tegea, Phlyus, and other places."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0406ba89d1354705
+      - id: mother-7
+        text:
+          en: "It adds that the oracle of [[glossary:delphi|Delphi]] was believed to have been hers at first."
+          pl: "Dodaje, że wyrocznia w [[glossary:delphi|Delfach]], jak wierzono, należała początkowo do Gai."
+        cites:
+          - source: smith
+            passage: "Gaea"
+            volume: smith-2
+            pages: [209]
+            quotes:
+              - text: "it is well known that the oracle of Delphi was believed to have at first been in her possession"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d80903c265fe442a
+
+variants:
+  - id: v-parents
+    of: beginning-1
+    title:
+      en: "A daughter of Aether and Day"
+      pl: "Córka Etera i Dnia"
+    claims:
+      - id: v-parents-1
+        text:
+          en: "In Hyginus, Gaia has parents: she, Heaven and the Sea are the children of Aether and Day, who are themselves children of Chaos."
+          pl: "U Hyginusa Gaja ma rodziców: ona, Niebo i Morze są dziećmi Etera i Dnia, którzy sami są dziećmi Chaosu."
+        cites:
+          - source: hyginus
+            work: genealogies
+            passage: "p. 9"
+            volume: hyginus
+            pages: [71]
+            quotes:
+              - text: "ex Chao et Caligine Nox Dies Erebus Aether"
+              - text: "Ex Aethere et Die Terra Caelum Mare"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3335298a28eba14b
+  - id: v-drug
+    of: stone-6
+    title:
+      en: "The drug of Metis"
+      pl: "Mikstura Metydy"
+    claims:
+      - id: v-drug-1
+        text:
+          en: "In Apollodorus, Cronos brings up the children because Metis, a daughter of Ocean, gives him a drug."
+          pl: "U Apollodorosa Kronos zwraca dzieci, ponieważ Metyda, córka Okeanosa, daje mu miksturę."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.2.1"
+            volume: apollodorus-1
+            pages: [73]
+            quotes:
+              - text: "he took Metis, daughter of Ocean, to help him, and she gave Cronus a drug to swallow, which forced him to disgorge first the stone and then the children whom he had swallowed"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3c3449761a5b7ea5
+  - id: v-muses
+    of: heaven-1
+    title:
+      en: "Mother of the Muses"
+      pl: "Matka Muz"
+    claims:
+      - id: v-muses-1
+        text:
+          en: "According to Smith's *Dictionary*, some call the [[muses|Muses]] daughters of Heaven and Gaia."
+          pl: "Według *Słownika* Smitha niektórzy nazywają [[muses|Muzy]] córkami Nieba i Gai."
+        cites:
+          - source: smith
+            passage: "Musae"
+            volume: smith-2
+            pages: [1139]
+            quotes:
+              - text: "some call them the daughters of Uranus and Gaea"
+              - text: "they were the daughters of Zeus and Mnemosyne"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0306510b9e2f4c2d
+  - id: v-giants
+    of: heaven-7
+    title:
+      en: "Sons of Tartarus"
+      pl: "Synowie Tartara"
+    claims:
+      - id: v-giants-1
+        text:
+          en: "In Hyginus, the Giants are the children of Gaia and Tartarus."
+          pl: "U Hyginusa Giganci są dziećmi Gai i Tartara."
+        cites:
+          - source: hyginus
+            work: genealogies
+            passage: "p. 10"
+            volume: hyginus
+            pages: [72]
+            quotes:
+              - text: "Ex Terra et Tartaro Gigantes"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8bd65eff475ead58
+        flags:
+          - note: "The variant is “of” giants-1, but the main version of the birth of the Giants is heaven-7, from the higher-ranked Theogony. Recommended: “of: heaven-7”."
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The variant is now “of: heaven-7” (standing rule of the owner, 2026-12-24)."
+
+flags:
+  - note: "The main line has 17 children, and the target of the guide is 12 at most. Recommended: keep them, because twelve are the one list of the Theogony, which the pages of Cronos and the Titans mirror, and the others appear in the text or on the page of Hephaestus."
+    by: checker
+    lang: en
+    date: 2026-12-28
+    status: resolved
+    answer: "The 17 children stay (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:133244e6d1a47fa4f509b1019716a64890cb1f5db19bb35b6a36ebf5908dc241
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:78f27e3969043ee4726d172bcb40a375c8577433ac504a511ae52f4128df1655
+    of: sha256:d3f93a43d36903a26e5df729067cb04bec95dacf417b5341acc57dfae41d49d3
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:133244e6d1a47fa4f509b1019716a64890cb1f5db19bb35b6a36ebf5908dc241
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:78f27e3969043ee4726d172bcb40a375c8577433ac504a511ae52f4128df1655

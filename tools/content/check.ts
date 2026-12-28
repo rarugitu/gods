@@ -43,7 +43,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 
-import { allDocs, loadContent } from "../lib/content.ts";
+import { allFiles, loadContent } from "../lib/content.ts";
 import type { ContentModel } from "../lib/content.ts";
 import {
   countFindings,
@@ -269,7 +269,7 @@ export async function main(
   if (args.today !== null) options.today = args.today;
   const findings = runContentRules(model, options);
   const count = countFindings(findings);
-  const files = allDocs(model).length;
+  const files = allFiles(model).length;
   const rows = args.status ? readinessOfAll(model, findings) : null;
 
   if (args.json) {

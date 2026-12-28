@@ -1,0 +1,62 @@
+god: norse/gefjon
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/gefjon --source juengere-edda --content text: 8 hits, all sure, all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "The stanza on scan page 56 is Genzmer's and excluded; the prose before it is Neckel's and in use"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: gy1
+    work: gylfaginning
+    passage: "1"
+    volume: juengere-edda
+    pages: [56]
+    topics: [myth, children, names]
+    story: gefjons-ploughing
+    says: >-
+      The travelling woman to whom King Gylfi promised as much
+      farmland as four oxen can plough in a day and a night was one of
+      the Aesir's race, Gefjon. Her four oxen were her own sons by a
+      giant. She fastened the land in a sound and named it Seeland;
+      the lake left behind in Sweden is the Mälar.
+    quotes:
+      - text: "Diefe Srau war aber eine aus dem Aſen⸗ geſchlecht; fie heißt Befjon."
+        page: 56
+      - text: "das waren ihre eigenen Söhne mit einem Riefen, und fpannte fie vor einen Pflug"
+        page: 56
+      - text: "madıte Befjon das Land feft, gab ihm einen Namen und nannte es Seeland."
+        page: 56
+    names: [Gefjon, Gylfi]
+    note: "Confirms prose-edda gylfe 1."
+
+  - id: gy35
+    work: gylfaginning
+    passage: "35"
+    volume: juengere-edda
+    pages: [87]
+    topics: [names, domains]
+    says: >-
+      Gefjon is the fourth goddess, a maiden whom all serve who die as
+      maidens.
+    quotes:
+      - text: "Die vierte ift Befjon, eine Jungfrau, der alle dienen, die als Jungfrauen fterben."
+        page: 87
+    names: [Gefjon]
+    note: "Confirms prose-edda gylfe 36."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: parents
+    how: "No passage names the parents."
+  - topic: siblings
+    how: "No passage names a brother or a sister."

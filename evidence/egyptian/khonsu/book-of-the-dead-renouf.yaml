@@ -1,0 +1,80 @@
+god: egyptian/khonsu
+source: book-of-the-dead-renouf
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/khonsu --source
+      book-of-the-dead-renouf --content text: 3 hits (3 sure, 0
+      flagged), all read with at least four lines on either side,
+      or with the whole page where the sense needed it. Pages
+      without a hit were only searched, not read
+  - how: >-
+      The one place in the text is chapter 153. In chapter 83 the
+      god stands only in Renouf's note on later copies
+  - how: >-
+      The same chapters stand in Budge's translation (evidence
+      file book-of-the-dead). Kept here is only what this
+      translation says and Budge's does not, says more plainly, or
+      says otherwise; the other hits were read and left out. The
+      translators' notes stand on the same pages and are not
+      harvested here
+coverage: full
+unread: ""
+
+passages:
+  - id: r153
+    passage: "153 p. 320–321"
+    volume: book-of-the-dead-renouf
+    pages: [480, 483]
+    topics: [other]
+    says: >-
+      The laws of Khonsu and Thoth are within the dead man; they
+      give warmth to the host of heaven.
+    quotes:
+      - text: "is present. Khonsu and Thoth (7) their laws are within"
+        page: 483
+      - text: "They impart warmth (8) to the heavenly host"
+        page: 483
+    names: [Khonsu, Thoth, Osiris]
+    note: >-
+      Naville's translation; the dead man speaks. Budge has only
+      'the god Khensu is with me' (153 p. 517).
+
+silent:
+  - topic: names
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: domains
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: symbols
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: parents
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: siblings
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: consorts
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: children
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: birth
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: myth
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: worship
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: festivals
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: appearance
+    how: >-
+      No hit in the text says anything of it; all hits were read.

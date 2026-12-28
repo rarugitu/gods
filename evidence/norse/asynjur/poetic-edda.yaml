@@ -1,0 +1,453 @@
+god: norse/asynjur
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/asynjur --source poetic-edda --content
+      text: 30 hits (21 sure, 9 to read), all read in context.
+  - how: >-
+      The book has no word Asynjur. Its places for "goddesses" were searched as
+      well: lokasenna 11 and 31, thrymskvitha 13, baldrs-draumar 1, hyndluljoth
+      10, sigrdrifumol 3. In harbarthsljoth, hymiskvitha and thrymskvitha Sif
+      also stands in by-names of Thor ("Sif's mate"); hy15 is kept for all of
+      them.
+  - how: >-
+      Named and kept: Saga, Fulla, Eir, Vor, Hlin, Sif. Sjofn, Lofn, Var, Syn,
+      Snotra and Gna were searched and are not named as goddesses. Saga in the
+      footnote on scan page 344 is Bellows's.
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (thry-2, thry-17, hynd-7, thry-18, hynd-32, loka-65).
+coverage: full
+unread: ""
+
+passages:
+  - id: vo53
+    work: voluspo
+    passage: "53"
+    volume: poetic-edda
+    pages: [62]
+    topics: [myth, names]
+    story: ragnarok
+    says: >-
+      Another hurt comes to Hlin when Othin goes to fight the wolf; there the
+      joy of Frigg must fall.
+    quotes:
+      - text: "Now comes to Hlin yet another hurt, When Othin fares to fight with the wolf,"
+        page: 62
+      - text: "For there must fall the joy of Frigg."
+        page: 62
+    names: ["Hlin", "Frigg", "Othin"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      Hlin. The footnote takes the name for "apparently another name for
+      Frigg".
+
+  - id: gr0
+    work: grimnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [126]
+    topics: [myth, domains]
+    story: odin-and-geirroth
+    says: >-
+      Fulla, Frigg's maidservant, was sent by her to King Geirröth. She warned
+      him of a magician who had come to his land, and gave him a sign: no dog
+      was so fierce as to leap at him.
+    quotes:
+      - text: "Fulla, to Geirröth. She bade the king beware lest a magician who was come thither to his land should bewitch him,"
+        page: 126
+    names: ["Fulla", "Frigg", "Geirröth"]
+    note: >-
+      Fulla. From the prose of the collection, not from a stanza. It stands
+      before stanza 1.
+
+  - id: gr7
+    work: grimnismol
+    passage: "7"
+    volume: poetic-edda
+    pages: [128, 129]
+    topics: [domains, symbols, other]
+    says: >-
+      The fourth dwelling is Sökkvabekk, over which cool waves murmur. There
+      Othin and Saga drink every day in gladness from cups of gold.
+    quotes:
+      - text: "Sökkvabekk is the fourth, where cool waves flow,"
+        page: 128
+      - text: "There daily do Othin and Saga drink In gladness from cups of gold."
+        page: 129
+    names: ["Saga", "Othin", "Sökkvabekk"]
+    note: >-
+      Saga. Speaker: Othin under the name Grimnir, bound between two fires in
+      King Geirröth's hall.
+
+  - id: hb48
+    work: harbarthsljoth
+    passage: "48"
+    volume: poetic-edda
+    pages: [174]
+    topics: [consorts]
+    says: >-
+      Harbarth taunts Thor: Sif has a lover at home, and it would be more
+      fitting to try his strength on him.
+    quotes:
+      - text: "Sif has a lover at home, and him shouldst thou meet ; More fitting it were on him to put forth thy strength."
+        page: 174
+    names: ["Sif"]
+    note: >-
+      Sif. Speaker: Othin under the name Harbarth, to Thor, in an exchange of
+      insults. The lover is not named; the footnote presumes Loki.
+
+  - id: hy15
+    work: hymiskvitha
+    passage: "15"
+    volume: poetic-edda
+    pages: [183]
+    topics: [consorts]
+    says: >-
+      Thor is the husband of Sif.
+    quotes:
+      - text: "The husband of Sif, ere to sleep he went, Alone two oxen of Hymir’s ate."
+        page: 183
+    names: ["husband of Sif", "Hymir"]
+    note: >-
+      Sif. Narrative stanza. Thor is named as Hlorrithi in stanza 16. The like
+      in hymiskvitha 3 and 35 and thrymskvitha 24.
+
+  - id: lo0
+    work: lokasenna
+    passage: "1"
+    volume: poetic-edda
+    pages: [191, 192]
+    topics: [consorts]
+    says: >-
+      Sif, Thor's wife, was at Ægir's feast.
+    quotes:
+      - text: "Thor came not, as he was on a journey in the East. Sif,"
+        page: 191
+      - text: "Thor’s wife, was there, and Bragi with Ithun, his wife."
+        page: 192
+    names: ["Sif", "Thor"]
+    note: >-
+      Sif. From the prose of the collection, not from a stanza. It stands
+      before stanza 1.
+
+  - id: lo11
+    work: lokasenna
+    passage: "11"
+    volume: poetic-edda
+    pages: [196]
+    topics: [other]
+    says: >-
+      Loki greets the gods, the goddesses and all the holy throng, all but
+      Bragi.
+    quotes:
+      - text: "Hail to you, gods! ye goddesses, hail! Hail to the holy throng!"
+        page: 196
+    names: ["goddesses"]
+    note: >-
+      The goddesses as a group. Speaker: Loki, in Ægir's hall.
+
+  - id: lo53
+    work: lokasenna
+    passage: "53–54"
+    volume: poetic-edda
+    pages: [208, 209]
+    topics: [myth, consorts]
+    story: lokis-insults
+    says: >-
+      Sif came forward, poured mead for Loki in a crystal cup and asked him to
+      own that she alone among the gods is blameless. Loki answered that he
+      knew one who had had her from Hlorrithi's arms.
+    quotes:
+      - text: "came forward and poured mead for Loki in a crystal cup,"
+        page: 208
+      - text: "For me at least, alone of the gods, Blameless thou knowest to be."
+        page: 208
+      - text: "But one do I know full well, methinks, Who had thee from Hlorrithi’s arms, — (Loki the crafty in lies.)"
+        page: 209
+    names: ["Sif", "Loki", "Hlorrithi"]
+    note: >-
+      Sif. Speakers: Sif and Loki. The stored text has "Si-f" in the prose
+      before stanza 53. The footnote says that the manuscript leaves her name
+      out there. Hlorrithi is Thor.
+
+  - id: th13
+    work: thrymskvitha
+    passage: "13"
+    volume: poetic-edda
+    pages: [218]
+    topics: [myth, domains]
+    story: theft-of-thors-hammer
+    says: >-
+      Gods and goddesses met in council to find how to win back Thor's hammer.
+    quotes:
+      - text: "Then were the gods together met, And the goddesses came and council held,"
+        page: 218
+    names: ["goddesses"]
+    note: >-
+      The goddesses as a group. Narrative stanza; baldrs-draumar 1 has the same
+      lines.
+
+  - id: th30
+    work: thrymskvitha
+    passage: "30"
+    volume: poetic-edda
+    pages: [221]
+    topics: [myth, domains]
+    story: theft-of-thors-hammer
+    says: >-
+      Thrym calls for the hammer to be laid on the bride's knees, so that the
+      hand of Vor may bless the pair.
+    quotes:
+      - text: "to hallow the bride;"
+        page: 221
+      - text: "That us both the hand"
+        page: 221
+      - text: "of Vor may bless."
+        page: 221
+    names: ["Vor", "Mjollnir"]
+    note: >-
+      Vor. Speaker: the giant Thrym, at his wedding with the disguised Thor.
+      The stanza stands in broken half-lines in the stored text. That she is
+      the goddess of vows stands in the footnote.
+
+  - id: ba1
+    work: baldrs-draumar
+    passage: "1"
+    volume: poetic-edda
+    pages: [235, 236]
+    topics: [myth, domains]
+    story: death-of-baldr
+    says: >-
+      Gods and goddesses met in council to learn why evil dreams had come to
+      Baldr.
+    quotes:
+      - text: "Once were the gods together met, And the goddesses came and council held,"
+        page: 235
+      - text: "Why baleful dreams to Baldr had come."
+        page: 236
+    names: ["goddesses", "Baldr"]
+    note: >-
+      The goddesses as a group. Narrative stanza.
+
+  - id: hy10
+    work: hyndluljoth
+    passage: "10"
+    volume: poetic-edda
+    pages: [261]
+    topics: [worship]
+    says: >-
+      Freyja says that Ottar made her a shrine of stones, often red with the
+      blood of beasts, and always trusted in the goddesses.
+    quotes:
+      - text: "For me a shrine"
+        page: 261
+      - text: "of stones he made,"
+        page: 261
+      - text: "In the goddesses ever"
+        page: 261
+      - text: "did Ottar trust."
+        page: 261
+    names: ["goddesses", "Ottar"]
+    note: >-
+      The goddesses as a group. Speaker: Freyja, to Hyndla. The stanza stands
+      in broken half-lines in the stored text.
+
+  - id: sv54
+    work: svipdagsmol
+    passage: "53–54"
+    volume: poetic-edda
+    pages: [288, 289]
+    topics: [names, other]
+    says: >-
+      Eir is one of the nine maidens who sit together at Mengloth's knees on
+      Lyfjaberg.
+    quotes:
+      - text: "What maidens are they that at Mengloth’s knees Are sitting so gladly together?"
+        page: 288
+      - text: "Hlif is one named, Hlifthrasa another,"
+        page: 288
+      - text: "Eir and Aurbotha."
+        page: 289
+    names: ["Eir", "Mengloth"]
+    note: >-
+      Eir. Speakers: Svipdag and Fjolsvith. The hill and its name are in
+      stanzas 51–52. The stanza does not call Eir a goddess; the footnote on
+      stanza 52 gives, after Snorri, that she is the goddess of healing.
+
+  - id: sv56
+    work: svipdagsmol
+    passage: "55–56"
+    volume: poetic-edda
+    pages: [289]
+    topics: [worship, domains]
+    says: >-
+      The maidens soon help all who give offerings on the holy altars, and
+      guard the sons of men from harm when they see danger.
+    quotes:
+      - text: "Soon aid they all who offerings give On the holy altars high ; And if danger they see for the sons of men, Then each from ill do they guard."
+        page: 289
+    names: ["maidens"]
+    note: >-
+      Eir among them. Speaker: Fjolsvith, to Svipdag. Said of all nine maidens
+      of stanza 54 (sv54).
+
+  - id: si3
+    work: sigrdrifumol
+    passage: "3"
+    volume: poetic-edda
+    pages: [432]
+    topics: [worship, domains]
+    says: >-
+      The wakened Valkyrie greets the gods, the goddesses and the generous
+      earth, and asks for wisdom, goodly speech and healing hands.
+    quotes:
+      - text: "Hail to the gods! Ye goddesses, hail, And all the generous earth ! Give to us wisdom and goodly speech, And healing hands, life-long."
+        page: 432
+    names: ["goddesses"]
+    note: >-
+      The goddesses as a group. Speaker: the woman whom the prose calls
+      Sigrdrifa, beside Sigurth.
+
+  - id: thry-2
+    work: thrymskvitha
+    passage: "2"
+    volume: poetic-edda
+    pages: [215]
+    topics: [myth]
+    story: theft-of-thors-hammer
+    says: >-
+      Thor tells Loki what no one on earth or in heaven knows yet: his
+      hammer has been stolen.
+    quotes:
+      - text: "“Harken, Loki, and heed my words, Nowhere on earth is it known to man, Nor in heaven above: our hammer is stolen.”"
+        page: 215
+    names: [Loki, Thor]
+    note: >-
+      Thor speaks; he is called the son of Jorth in the line before.
+
+  - id: thry-17
+    work: thrymskvitha
+    passage: "17"
+    volume: poetic-edda
+    pages: [218, 219]
+    topics: [myth]
+    story: theft-of-thors-hammer
+    says: >-
+      Loki, the son of Laufey, tells Thor to be silent: the giants will live
+      in Asgarth if he does not bring his hammer home.
+    quotes:
+      - text: "“Be silent, Thor, and speak not thus;"
+        page: 218
+      - text: "Else will the giants in Asgarth dwell If thy hammer is brought not home to thee.”"
+        page: 219
+    names: [Loki, Laufey, Thor, Asgarth]
+    note: >-
+      Loki speaks. Thor has just refused to put on the bridal veil (16).
+
+  - id: hynd-7
+    work: hyndluljoth
+    passage: "7–9"
+    volume: poetic-edda
+    pages: [260, 261]
+    topics: [other]
+    says: >-
+      Freyja says that Hyndla is dreaming: she rides the boar Hildisvini
+      with the golden bristles, which two dwarfs made. She wants to talk
+      with her of the families of heroes, to help the young Ottar win his
+      father's wealth.
+    quotes:
+      - text: "There shines the boar with bristles of gold"
+        page: 260
+      - text: "We must guard, for the hero young to have"
+        page: 261
+    names: [Freyja, Hildisvini, Dain, Nabbi, Ottar]
+    note: >-
+      Freyja speaks. The shrine and the trust in the goddesses are in 10
+      (hy10).
+
+  - id: thry-18
+    work: thrymskvitha
+    passage: "18"
+    volume: poetic-edda
+    pages: [219]
+    topics: [myth, symbols]
+    story: theft-of-thors-hammer
+    says: >-
+      They put the bridal veil on Thor, and then the necklace of the
+      Brisings.
+    quotes:
+      - text: "Then bound they on Thor the bridal veil,"
+        page: 219
+    names: [Thor, Brisings]
+    note: >-
+      The necklace belongs to Freyja (scan page 217).
+
+  - id: hynd-32
+    work: hyndluljoth
+    passage: "32"
+    volume: poetic-edda
+    pages: [268]
+    topics: [consorts]
+    says: >-
+      Gerth, the daughter of the giant Gymir and of Aurbotha, was the wife
+      of Freyr. The giant Thjazi was of their kin, and Skathi was his
+      daughter.
+    quotes:
+      - text: "Freyr’s wife was Gerth, the daughter of Gymir, Of the giants’ brood, and Aurbotha bore her"
+        page: 268
+    names: [Freyr, Gerth, Gymir, Aurbotha, Thjazi, Skathi]
+    note: >-
+      Hyndla speaks.
+
+  - id: loka-65
+    work: lokasenna
+    passage: "65"
+    volume: poetic-edda
+    pages: [212]
+    topics: [myth, consorts]
+    story: binding-of-loki
+    says: >-
+      The gods catch Loki in a waterfall, in the shape of a salmon, and bind
+      him with the bowels of his son. Skathi fastens a poison-snake above
+      his face. Sigyn, his wife, holds a shell under the poison; when she
+      carries it away full, the poison drops on Loki, and he struggles so
+      hard that the earth shakes.
+    quotes:
+      - text: "And after that Loki hid himself in Franang’s waterfall in the guise of a salmon, and there the gods took him. He was bound"
+        page: 212
+      - text: "Skathi took a poison-snake and fastened it up over Loki’s face, and the poison dropped thereon. Sigyn, Loki’s wife, sat there and held a shell under the poison"
+        page: 212
+    names: [Loki, Vali, Narfi, Skathi, Sigyn]
+    note: >-
+      Prose after the last stanza of the Lokasenna.
+
+silent:
+  - topic: parents
+    how: >-
+      No hit names the parents of Saga, Fulla, Eir, Vor, Hlin or Sif.
+  - topic: siblings
+    how: >-
+      No hit names a sister or brother of any of them.
+  - topic: children
+    how: >-
+      No stanza names a child of Sif; that Ull is her son and Thruth her
+      daughter stands in footnotes (scan pages 128, 224).
+  - topic: birth
+    how: >-
+      No hit tells of a birth.
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No stanza describes any of them; Sif's golden hair stands in footnotes
+      only (scan pages 141, 192).

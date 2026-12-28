@@ -1,0 +1,156 @@
+god: greek/eos
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/eos --source hesiod --content text: 10
+      hits (6 sure, 4 to read), all read in context; one is "Dawn-bringer",
+      the meaning of the star's name
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      "Dawn" with a small letter (Works and Days 574–581) is the time of day
+      and was left out.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-375).
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "371–374"
+    volume: hesiod-hymns
+    pages: [163]
+    topics: [parents, siblings, domains]
+    says: >-
+      Theia bore to Hyperion Helius (Sun), Selene (Moon) and Eos (Dawn), who
+      shines upon all on earth and upon the gods in heaven.
+    quotes:
+      - text: "Eos (Dawn) who shines upon all that are on earth and upon the deathless"
+        page: 163
+    names: ["Eos (Dawn)", "Theia", "Hyperion", "Helius", "Selene"]
+
+  - id: th2
+    work: theogony
+    passage: "378–382"
+    volume: hesiod-hymns
+    pages: [163]
+    topics: [consorts, children, names]
+    says: >-
+      Eos bore to Astraeus the strong-hearted winds: brightening Zephyrus,
+      headlong Boreas, and Notus. After these Erigeneia bore the star
+      Eosphorus (Dawn-bringer) and the gleaming stars with which heaven is
+      crowned.
+    quotes:
+      - text: "And Eos bare to Astraeus the strong-hearted winds, brightening Zephyrus, and Boreas"
+        page: 163
+      - text: "And after these Erigeneia"
+        page: 163
+      - text: "(Dawn-bringer), and the gleaming stars with which heaven is crowned"
+        page: 163
+    names: ["Eos", "Astraeus", "Zephyrus", "Boreas", "Notus", "Erigeneia", "Eosphorus"]
+    note: >-
+      That Erigeneia is Eos is said by the editor's footnote ("i.e. Eos, the
+      'Early-born'"). The stored text has "Kosphorus" for "Eosphorus".
+
+  - id: th3
+    work: theogony
+    passage: "984–985"
+    volume: hesiod-hymns
+    pages: [209]
+    topics: [consorts, children]
+    says: >-
+      Eos bore to Tithonus brazen-crested Memnon, king of the Ethiopians, and
+      the Lord Emathion.
+    quotes:
+      - text: "And Eos bare to Tithonus brazen-crested Memnon"
+        page: 209
+      - text: "king of the Ethiopians, and the Lord Emathion"
+        page: 209
+    names: ["Eos", "Tithonus", "Memnon", "Emathion"]
+
+  - id: th4
+    work: theogony
+    passage: "986–991"
+    volume: hesiod-hymns
+    pages: [209]
+    topics: [consorts, children]
+    says: >-
+      To Cephalus she bore a splendid son, strong Phaethon, a man like the
+      gods. Aphrodite seized him when he was young and made him keeper of her
+      shrine by night.
+    quotes:
+      - text: "And to Cephalus she bare a splendid son, strong"
+        page: 209
+      - text: "a man like the gods"
+        page: 209
+    names: ["Cephalus", "Phaéthon", "Aphrodite"]
+    note: >-
+      "She" is Eos (984).
+
+  - id: wd1
+    work: works-and-days
+    passage: "609–611"
+    volume: hesiod-hymns
+    pages: [105]
+    topics: [appearance, names]
+    says: >-
+      The time to cut the grapes is when Orion and Sirius have come into
+      mid-heaven and rosy-fingered Dawn sees Arcturus.
+    quotes:
+      - text: "rosy-fingered Dawn sees Arcturus"
+        page: 105
+    names: ["rosy-fingered Dawn"]
+
+  - id: th-375
+    work: theogony
+    passage: "375–380"
+    volume: hesiod-hymns
+    pages: [163]
+    topics: [consorts, children]
+    says: >-
+      Eurybia is joined in love to Crius and bears great Astraeus, and
+      Pallas and Perses. And Eos bears to Astraeus the strong-hearted winds
+      Zephyrus, Boreas and Notus.
+    quotes:
+      - text: "in love to Crius and bare great Astraeus"
+        page: 163
+      - text: "And Eos bare to Astraeus the strong-hearted winds, brightening Zephyrus, and Boreas"
+        page: 163
+      - text: "in his course, and Notus"
+        page: 163
+    names: [Eurybia, Crius, Astraeus, Pallas, Perses, Eos, Zephyrus, Boreas, Notus]
+    note: >-
+      The end is also th2.
+
+silent:
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: myth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.

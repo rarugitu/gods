@@ -1,0 +1,845 @@
+god: greek/titans
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/titans --source hesiod --content text:
+      90 hits (52 sure, 38 to read), all read in context. They are the names
+      Titans and Titan and those of Ocean (Oceanus), Coeus, Crius, Hyperion,
+      Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe and Tethys
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      The word Titan is never put to a single god in the two poems; the list
+      of the twelve children of Earth and Heaven (132–138) and the naming
+      (207–210) stand apart. This file follows the list. Cronos has a file of
+      his own.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-126, th-713, th-404, th-211, th-168, th-383, th-147, th-514,
+      th-517, th-850).
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "132–138"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [parents, siblings, names, birth]
+    says: >-
+      Earth lay with Heaven and bore deep-swirling Oceanus, Coeus, Crius,
+      Hyperion and Iapetus, Theia and Rhea, Themis and Mnemosyne, gold-crowned
+      Phoebe and lovely Tethys. After them was born Cronos the wily, the
+      youngest and most terrible of her children.
+    quotes:
+      - text: "Heaven and bare deep-swirling Oceanus"
+        page: 145
+      - text: "Themis and Mnemosyne and"
+        page: 145
+      - text: "After them was born Cronos"
+        page: 145
+    names: ["Oceanus", "Coeus", "Crius", "Hyperion", "Iapetus", "Theia", "Rhea", "Themis", "Mnemosyne", "gold-crowned Phoebe", "lovely Tethys", "Cronos the wily"]
+    note: >-
+      The stored text is damaged here ("Ce Coeus_and Grius and Hyperion and
+      Tapetus" for "Coeus and Crius and Hyperion and Iapetus"). "She" is
+      Earth, named at 126 (scan page 143). The word Titan is not used in these
+      lines: the poem gives the name at 207–210.
+
+  - id: th2
+    work: theogony
+    passage: "154–172"
+    volume: hesiod-hymns
+    pages: [147]
+    topics: [myth, parents]
+    story: castration-of-sky
+    says: >-
+      Heaven hid his children away in a secret place of Earth as soon as each
+      was born. Earth made a great sickle and asked her sons to punish their
+      father. Fear seized them all and none of them said a word, until Cronos
+      undertook the deed.
+    quotes:
+      - text: "And he used to hide them all away"
+        page: 147
+      - text: "in a secret place of Earth so soon as each was"
+        page: 147
+      - text: "but fear seized them all, and none of them uttered a word"
+        page: 147
+    names: ["Heaven", "Earth", "Cronos"]
+    note: >-
+      The sons are not called Titans in these lines. "All the children that
+      were born of Earth and Heaven" are hidden; the lines just before
+      (139–153) are about the Cyclopes and the three with a hundred arms, so
+      "these" (155) may mean those alone. Heaven calls "these sons" Titans at
+      207.
+
+  - id: th3
+    work: theogony
+    passage: "207–210"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [names, parents]
+    says: >-
+      Great Heaven used to call these sons of his Titans, which the
+      translation explains as Strainers, in reproach: he said that they
+      strained and did a fearful deed presumptuously, and that vengeance for
+      it would come afterwards.
+    quotes:
+      - text: "need to call Titans (Strainers) in reproach"
+        page: 151
+      - text: "for he said that they strained and did presumptuously a fearful deed, and that vengeance for it would come afterwards"
+        page: 151
+    names: ["Titans", "Strainers"]
+    note: >-
+      The stored text reads "great Neavemr need to call" for "great Heaven
+      used to call" (the Greek line 208 on scan page 150 names Heaven). The
+      fearful deed is the mutilation of Heaven (178–182). No line names one
+      single god a Titan.
+
+  - id: th4
+    work: theogony
+    passage: "53–62"
+    volume: hesiod-hymns
+    pages: [139]
+    topics: [children, domains, consorts]
+    says: >-
+      Mnemosyne (Memory), who reigns over the hills of Eleuther, bore the
+      Muses in Pieria to the son of Cronos. Zeus lay with her for nine nights,
+      and when a year had passed she bore nine daughters, all of one mind.
+    quotes:
+      - text: "Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos"
+        page: 139
+      - text: "she bare nine daughters"
+        page: 139
+    names: ["Mnemosyne (Memory)", "the son of Cronos", "Zeus"]
+    note: >-
+      Member: Mnemosyne. "Them" are the Muses, named in the sentence before.
+
+  - id: th5
+    work: theogony
+    passage: "337–345"
+    volume: hesiod-hymns
+    pages: [159, 161]
+    topics: [children, consorts]
+    says: >-
+      Tethys bore to Ocean the eddying rivers, among them Nilus, Alpheus,
+      Eridanus, Strymon, Meander, Ister, Achelous, Simois and divine
+      Scamander.
+    quotes:
+      - text: "And Tethys bare to Ocean eddying rivers, Nilus, and Alpheus, and deep-swirling Eridanus"
+        page: 159
+      - text: "and divine Scamander"
+        page: 161
+    names: ["Tethys", "Ocean", "Nilus", "Alpheus", "Eridanus", "Strymon", "Meander", "Ister", "Achelous", "Simois", "Scamander"]
+    note: >-
+      Members: Ocean and Tethys.
+
+  - id: th6
+    work: theogony
+    passage: "346–363"
+    volume: hesiod-hymns
+    pages: [161]
+    topics: [children]
+    says: >-
+      Tethys also bore a holy company of daughters, who with Apollo and the
+      Rivers have youths in their keeping. Forty-one are named, among them
+      Electra, Doris, Clymene, Metis, Eurynome, Calypso and Styx, who is the
+      chiefest of them all. These are the eldest daughters of Ocean and
+      Tethys.
+    quotes:
+      - text: "Also she brought forth a holy company of daughters"
+        page: 161
+      - text: "Styx who is the chiefest of them all. These are the eldest daughters that sprang from Ocean and Tethys"
+        page: 161
+    names: ["Ocean", "Tethys", "Styx", "Metis", "Clymene", "Electra", "Doris", "Eurynome", "Calypso"]
+    note: >-
+      Members: Ocean and Tethys. The number forty-one is the Harvester's count
+      of the names on the page; the poem gives no number for them.
+
+  - id: th7
+    work: theogony
+    passage: "363–370"
+    volume: hesiod-hymns
+    pages: [161, 163]
+    topics: [children]
+    says: >-
+      There are three thousand daughters of Ocean, scattered far and wide, who
+      serve the earth and the deep waters; and there are as many rivers, sons
+      of Ocean, whom queenly Tethys bore.
+    quotes:
+      - text: "For there are three thousand neat-ankled daughters of Ocean who are dispersed far and wide"
+        page: 161
+      - text: "And as many other rivers are there, babbling as they flow, sons of Ocean, whom queenly Tethys bare"
+        page: 163
+    names: ["Ocean", "queenly Tethys"]
+    note: >-
+      Members: Ocean and Tethys.
+
+  - id: th8
+    work: theogony
+    passage: "371–374"
+    volume: hesiod-hymns
+    pages: [163]
+    topics: [consorts, children]
+    says: >-
+      Theia was joined in love with Hyperion and bore great Helius (Sun),
+      clear Selene (Moon) and Eos (Dawn).
+    quotes:
+      - text: "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)"
+        page: 163
+    names: ["Theia", "Hyperion", "Helius", "Selene", "Eos"]
+    note: >-
+      Members: Theia and Hyperion.
+
+  - id: th9
+    work: theogony
+    passage: "375–377"
+    volume: hesiod-hymns
+    pages: [163]
+    topics: [consorts, children]
+    says: >-
+      Eurybia was joined in love to Crius and bore great Astraeus, Pallas, and
+      Perses, who was eminent in wisdom.
+    quotes:
+      - text: "Crius and bare great Astraeus, and Pallas, and"
+        page: 163
+    names: ["Eurybia", "Crius", "Astraeus", "Pallas", "Perses"]
+    note: >-
+      Member: Crius. Eurybia is a daughter of Sea and Earth (233–239).
+
+  - id: th10
+    work: theogony
+    passage: "389–396"
+    volume: hesiod-hymns
+    pages: [163, 165]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Zeus called all the gods to Olympus and said that whoever fought with
+      him against the Titans would keep his rights, and that whoever had no
+      office or right under Cronos would be raised to both.
+    quotes:
+      - text: "whosoever of the gods would fight with him against the Titans, he would"
+        page: 163
+      - text: "not cast him out from his rights"
+        page: 165
+      - text: "he who was without office or right under Cronos, should be raised to both office and rights as is just"
+        page: 165
+    names: ["the Olympian Lightener", "Titans", "Cronos"]
+    note: >-
+      The Olympian Lightener is Zeus: "Zeus the loud-thunderer" stands in the
+      sentence before (388).
+
+  - id: th11
+    work: theogony
+    passage: "397–398"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [children, myth]
+    story: titanomachy
+    says: >-
+      Styx was the first to come to Olympus with her children, through the wit
+      of her dear father.
+    quotes:
+      - text: "So deathless Styx came first to Olympus with her children through the wit of her dear father"
+        page: 165
+    names: ["Styx"]
+    note: >-
+      Member: Ocean. Her father is not named here; "Styx the daughter of
+      Ocean" (383, scan page 163).
+
+  - id: th12
+    work: theogony
+    passage: "404–410"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [consorts, children]
+    says: >-
+      Phoebe came to the embrace of Coeus and bore dark-gowned Leto, always
+      mild, and Asteria, whom Perses led to his house as his wife.
+    quotes:
+      - text: "Again, Phoebe came to the desired embrace of Coeus."
+        page: 165
+      - text: "brought forth dark-gowned Leto"
+        page: 165
+      - text: "Also she bare Asteria of happy name"
+        page: 165
+    names: ["Phoebe", "Coeus", "Leto", "Asteria", "Perses"]
+    note: >-
+      Members: Phoebe and Coeus.
+
+  - id: th13
+    work: theogony
+    passage: "453–458"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [consorts, children]
+    says: >-
+      Rhea was joined in love to Cronos and bore Hestia, Demeter, Hera, Hades,
+      the Earth-Shaker and Zeus.
+    quotes:
+      - text: "But Rhea was subject in love to Cronos and bare"
+        page: 169
+      - text: "and wise Zeus, father of gods and men"
+        page: 169
+    names: ["Rhea", "Cronos", "Hestia", "Demeter", "gold-shod Hera", "strong Hades", "Earth-Shaker", "wise Zeus"]
+    note: >-
+      Member: Rhea.
+
+  - id: th14
+    work: theogony
+    passage: "459–473"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Cronos swallowed his children, and unceasing grief seized Rhea. When she
+      was about to bear Zeus, she begged her own parents, Earth and Heaven, to
+      devise a plan with her, so that the birth might be hidden and Cronos
+      might pay for his father and for the children he had swallowed.
+    quotes:
+      - text: "unceasing grief seized Rhea"
+        page: 169
+      - text: "then she besought her own dear parents, Earth and starry Heaven, to devise some plan with her that the birth of her dear child might be concealed"
+        page: 169
+    names: ["Rhea", "Cronos", "Zeus", "Earth", "starry Heaven"]
+    note: >-
+      Member: Rhea.
+
+  - id: th15
+    work: theogony
+    passage: "474–484"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Her parents sent Rhea to Lyctus in Crete when she was ready to bear
+      Zeus, the youngest of her children. Earth received him from Rhea to
+      nourish and bring up, and hid him in a cave on Mount Aegeum.
+    quotes:
+      - text: "to Lyctus, to the rich land of Crete, when she was ready to bear great Zeus, the youngest of her children"
+        page: 171
+      - text: "Him did vast Earth receive from Rhea in wide Crete"
+        page: 171
+    names: ["Rhea", "Earth", "Zeus"]
+    note: >-
+      Member: Rhea. Who gives Cronos the stone (485–491) is only "she", after
+      a sentence about Earth; the lines do not say Rhea.
+
+  - id: th16
+    work: theogony
+    passage: "507–511"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [consorts, children]
+    says: >-
+      Iapetus took to wife Clymene, daughter of Ocean, and she bore him Atlas,
+      Menoetius, Prometheus and Epimetheus.
+    quotes:
+      - text: "took to wife the neat-ankled maid Clymene, daughter of Ocean"
+        page: 173
+      - text: "she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus, full of various wiles, and scatter-brained Epimetheus"
+        page: 173
+    names: ["Iapetus", "Clymene", "Ocean", "Atlas", "Menoetius", "Prometheus", "Epimetheus"]
+    note: >-
+      Member: Iapetus. The stored text reads "lapetus".
+
+  - id: th17
+    work: theogony
+    passage: "629–638"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The Titan gods and the children of Cronos had long been fighting: the
+      lordly Titans from high Othrys, and the gods whom Rhea bore to Cronos
+      from Olympus. They had fought for ten full years, and the war hung
+      evenly balanced.
+    quotes:
+      - text: "For the Titan gods and as many as sprang from Cronos had long been fighting together in stubborn war"
+        page: 181
+      - text: "Titans from high Othrys, but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus"
+        page: 181
+      - text: "for ten full years"
+        page: 181
+    names: ["Titan gods", "Titans", "Cronos", "rich-haired Rhea"]
+
+  - id: th18
+    work: theogony
+    passage: "644–653"
+    volume: hesiod-hymns
+    pages: [183]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Zeus asks the three with a hundred arms, bright children of Earth and
+      Heaven, to show their might and face the Titans in the strife, in return
+      for being brought back to the light.
+    quotes:
+      - text: "A long while now have we, who are sprung from Cronos and the Titan gods, fought with each other every day to get victory"
+        page: 183
+      - text: "show your great might and unconquerable strength, and face the Titans in bitter strife"
+        page: 183
+    names: ["Titan gods", "Titans", "Cronos", "Earth", "Heaven"]
+    note: >-
+      The speaker is "the father of men and gods" (643, scan page 181), Zeus.
+      The three are Cottus, Gyes and Briareos (or Obriareus).
+
+  - id: th19
+    work: theogony
+    passage: "666–686"
+    volume: hesiod-hymns
+    pages: [183, 185]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      All the gods, male and female, the Titan gods and those born of Cronos
+      with the hundred-armed three, stirred up battle that day. The three
+      stood against the Titans with huge rocks in their hands; the Titans
+      strengthened their ranks. The sea rang, the earth crashed, Heaven
+      groaned, Olympus reeled and the shaking reached Tartarus.
+    quotes:
+      - text: "stirred up hated battle that day, the Titan gods, and all that were born of Cronos"
+        page: 183
+      - text: "These, then, stood against the Titans in grim strife, holding huge rocks in their strong hands"
+        page: 185
+      - text: "the Titans eagerly strengthened their ranks"
+        page: 185
+    names: ["Titan gods", "Titans", "Cronos"]
+
+  - id: th20
+    work: theogony
+    passage: "687–710"
+    volume: hesiod-hymns
+    pages: [185, 187]
+    topics: [myth, names]
+    story: titanomachy
+    says: >-
+      Zeus used all his strength and hurled lightning without pause. Hot
+      vapour wrapped the earthborn Titans, and the glare of the thunder stone
+      and lightning blinded their eyes, strong as they were.
+    quotes:
+      - text: "The hot vapour lapped round"
+        page: 185
+      - text: "the earthborn Titans: flame unspeakable rose to the"
+        page: 185
+      - text: "the flashing glare of the thunder stone and lightning blinded their eyes for all that they were strong"
+        page: 187
+    names: ["Zeus", "earthborn Titans"]
+
+  - id: th21
+    work: theogony
+    passage: "713–721"
+    volume: hesiod-hymns
+    pages: [187]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Cottus, Briareos and Gyes threw three hundred rocks, one upon another,
+      and overshadowed the Titans with them. They hurled the Titans beneath
+      the earth and bound them in bitter chains, as far beneath the earth as
+      heaven is above it.
+    quotes:
+      - text: "overshadowed the Titans with their missiles, and hurled them beneath the wide-pathed earth, and bound them in bitter chains"
+        page: 187
+      - text: "as far beneath the earth as heaven is above earth"
+        page: 187
+    names: ["Cottus", "Briareos", "Gyes", "Titans"]
+
+  - id: th22
+    work: theogony
+    passage: "729–735"
+    volume: hesiod-hymns
+    pages: [189]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      By the counsel of Zeus the Titan gods are hidden under misty gloom in a
+      dank place at the ends of the earth. They may not go out: Poseidon fixed
+      gates of bronze upon it and a wall runs round it. Gyes, Cottus and
+      Obriareus live there as warders of Zeus.
+    quotes:
+      - text: "the Titan gods are hidden under misty gloom, in a dank place where are the ends of the huge earth"
+        page: 189
+      - text: "for Poseidon fixed gates of bronze upon it, and a wall runs all round it on every side"
+        page: 189
+    names: ["Titan gods", "Zeus", "Poseidon", "Gyes", "Cottus", "Obriareus"]
+
+  - id: th23
+    work: theogony
+    passage: "775–779"
+    volume: hesiod-hymns
+    pages: [191]
+    topics: [children]
+    says: >-
+      Terrible Styx, eldest daughter of back-flowing Ocean, lives apart from
+      the gods in a house vaulted with great rocks and propped up with silver
+      pillars.
+    quotes:
+      - text: "terrible Styx, eldest daughter of"
+        page: 191
+      - text: "Ocean. She lives apart from the gods in her glorious house"
+        page: 191
+    names: ["Styx", "Ocean"]
+    note: >-
+      Member: Ocean.
+
+  - id: th24
+    work: theogony
+    passage: "787–792"
+    volume: hesiod-hymns
+    pages: [193]
+    topics: [domains]
+    says: >-
+      Oceanus winds about the earth and the sea's wide back with nine
+      silver-swirling streams and then falls into the main; a tenth part of
+      his water is allotted to Styx and flows out from a rock.
+    quotes:
+      - text: "With nine silver-swirling streams he winds about the earth and the sea’s wide back, and then falls into the main"
+        page: 193
+      - text: "a tenth part of his water is allotted to her"
+        page: 193
+    names: ["Oceanus"]
+    note: >-
+      Member: Ocean. "Her" is Styx (776, scan page 191).
+
+  - id: th25
+    work: theogony
+    passage: "813–814"
+    volume: hesiod-hymns
+    pages: [195]
+    topics: [other]
+    says: >-
+      Beyond, away from all the gods, live the Titans, beyond gloomy Chaos.
+    quotes:
+      - text: "beyond, away from all the gods, live the Titans, beyond gloomy Chaos"
+        page: 195
+    names: ["Titans", "Chaos"]
+
+  - id: th26
+    work: theogony
+    passage: "850–852"
+    volume: hesiod-hymns
+    pages: [197]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When Zeus fights Typhoeus, Hades trembles, and so do the Titans under
+      Tartarus who live with Cronos.
+    quotes:
+      - text: "and the Titans under Tartarus who live with Cronos, because of the unending clamour and the fearful strife"
+        page: 197
+    names: ["Hades", "Titans", "Cronos"]
+
+  - id: th27
+    work: theogony
+    passage: "881–885"
+    volume: hesiod-hymns
+    pages: [199]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      When the gods had settled by force their struggle for honours with the
+      Titans, they pressed Zeus to reign over them, by Earth's prompting, and
+      he divided their dignities among them.
+    quotes:
+      - text: "their struggle for honours with the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting"
+        page: 199
+    names: ["Titans", "Olympian Zeus", "Earth"]
+
+  - id: th28
+    work: theogony
+    passage: "901–906"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children]
+    says: >-
+      Zeus married bright Themis second. She bore the Horae (Hours), Eunomia
+      (Order), Dike (Justice) and Eirene (Peace), and the Moerae (Fates),
+      Clotho, Lachesis and Atropos.
+    quotes:
+      - text: "Next he married bright Themis who bare the Horae (Hours), and Eunomia (Order)"
+        page: 201
+      - text: "and the Moerae (Fates) to whom wise Zeus gave the greatest honour, Clotho, and Lachesis, and Atropos"
+        page: 201
+    names: ["bright Themis", "Zeus", "Horae", "Eunomia", "Diké", "Eirene", "Moerae"]
+    note: >-
+      Member: Themis. "Next" is after Metis, "his wife first" (886). "He" is
+      Zeus, named in the sentences before and after.
+
+  - id: th29
+    work: theogony
+    passage: "915–917"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [consorts, children, appearance]
+    says: >-
+      Zeus loved Mnemosyne with the beautiful hair, and of her the nine
+      gold-crowned Muses were born.
+    quotes:
+      - text: "he loved Mnemosyne with the beautiful hair: and of her the nine gold-crowned Muses were born"
+        page: 201
+    names: ["Mnemosyne", "Muses"]
+    note: >-
+      Member: Mnemosyne.
+
+  - id: th-126
+    work: theogony
+    passage: "126–138"
+    volume: hesiod-hymns
+    pages: [143, 145]
+    topics: [parents, siblings]
+    says: >-
+      Earth first bears starry Heaven, equal to herself. Then she lies with
+      Heaven and bears Oceanus, Coeus, Crius, Hyperion, Iapetus, Theia,
+      Rhea, Themis, Mnemosyne, gold-crowned Phoebe and lovely Tethys. After
+      them comes Cronos, the youngest and most terrible of her children.
+    quotes:
+      - text: "starry Heaven, equal to herself"
+        page: 143
+      - text: "Heaven and bare deep-swirling Oceanus"
+        page: 145
+      - text: "Grius and Hyperion and Tapetus, Theia and Rhea"
+        page: 145
+      - text: "Themis and Mnemosyne"
+        page: 145
+      - text: "Phoebe"
+        page: 145
+      - text: "and lovely Tethys. After them was born Cronos"
+        page: 145
+      - text: "youngest and most terrible of her children"
+        page: 145
+    names: [Heaven, Oceanus, Coeus, Grius, Hyperion, Tapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe, Tethys, Cronos]
+    note: >-
+      "She" is Earth (126, stored as "Eartb"). "Grius" and "Tapetus" are the
+      stored text for Crius and Iapetus. The lines from 132 are also th1.
+
+  - id: th-713
+    work: theogony
+    passage: "713–731"
+    volume: hesiod-hymns
+    pages: [187, 189]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The beaten Titans are bound in bitter chains beneath the earth. A
+      bronze anvil that fell from heaven would reach the earth on the tenth
+      day, and one that fell from the earth would reach Tartarus on the
+      tenth. There they lie hidden in misty gloom by the counsel of Zeus.
+    quotes:
+      - text: "and hurled them beneath the wide-pathed earth, and bound them in bitter chains when they had conquered them"
+        page: 187
+      - text: "for so far is it from earth to Tartarus"
+        page: 187
+      - text: "There by the counsel of Zeus who drives the clouds the Titan gods are hidden under misty gloom"
+        page: 189
+      - text: "brazen anvil falling down from heaven nine nights and days would reach the earth upon the tenth"
+        page: 187
+    names: [Titans, Tartarus, Zeus]
+    note: >-
+      The beginning and the end are also th21 and th22.
+
+  - id: th-404
+    work: theogony
+    passage: "404–412"
+    volume: hesiod-hymns
+    pages: [165]
+    topics: [children, consorts]
+    says: >-
+      Phoebe comes to the embrace of Coeus and bears dark-gowned Leto and
+      Asteria. Perses leads Asteria to his house as his wife, and she bears
+      Hecate, whom Zeus honours above all.
+    quotes:
+      - text: "Again, Phoebe came to the desired embrace of Coeus"
+        page: 165
+      - text: "brought forth dark-gowned Leto"
+        page: 165
+      - text: "Also she bare Asteria of happy name, whom Perses"
+        page: 165
+      - text: "And she conceived and bare Hecate"
+        page: 165
+    names: [Phoebe, Coeus, Leto, Asteria, Perses, Hecate, Zeus, Cronos]
+    note: >-
+      The beginning is also th12.
+
+  - id: th-211
+    work: theogony
+    passage: "211–222"
+    volume: hesiod-hymns
+    pages: [151]
+    topics: [other]
+    says: >-
+      Night, though she lies with nobody, bears Doom, Death, Sleep, Blame,
+      Woe and the Hesperides. She also bears the Destinies and the ruthless
+      avenging Fates, Clotho, Lachesis and Atropos.
+    quotes:
+      - text: "And again the goddess murky Night, though she lay with none, bare"
+        page: 151
+      - text: "Also she bare the Destinies and ruthless avenging Fates, Clotho and Lachesis and Atropos"
+        page: 151
+    names: [Night, Doom, Fate, Death, Sleep, Dreams, Blame, Woe, Hesperides, Ocean, Destinies, Fates, Clotho, Lachesis, Atropos]
+    note: >-
+      No Titan is named. In 901–906 the same Fates are children of Zeus and
+      the Titaness Themis.
+
+  - id: th-168
+    work: theogony
+    passage: "168–182"
+    volume: hesiod-hymns
+    pages: [147, 149]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      Cronos takes courage and tells his mother that he will do the deed.
+      Earth hides him in an ambush. From there he stretches out his left
+      hand, takes the long sickle with jagged teeth in his right, cuts off
+      his father's members and throws them behind him.
+    quotes:
+      - text: "But great Cronos the wily took courage and answered his dear mother"
+        page: 147
+      - text: "Then the son from his ambush stretched"
+        page: 149
+      - text: "long sickle with jagged teeth, and swiftly lopped off his own father’s members"
+        page: 149
+    names: [Cronos, Earth, Heaven]
+    note: >-
+      The son is Cronos (168). The beginning is also th2.
+
+  - id: th-383
+    work: theogony
+    passage: "383–403"
+    volume: hesiod-hymns
+    pages: [163, 165]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Styx, daughter of Ocean, bears Pallas Zelus, Nike, Cratos and Bia, who
+      dwell always with Zeus. For on the day when Zeus promised that whoever
+      fought with him against the Titans would keep his rights, Styx came
+      first with her children, through the wit of her father. Zeus honoured
+      her and made her the great oath of the gods, and as he promised, so he
+      did to them all.
+    quotes:
+      - text: "And Styx the daughter of Ocean"
+        page: 163
+      - text: "but they dwell always with Zeus the loud-thunderer"
+        page: 163
+      - text: "said that whosoever of the gods would fight with him against the Titans, he would"
+        page: 163
+      - text: "not cast him out from his rights"
+        page: 165
+      - text: "Styx came first to Olympus with her children through the wit of her dear father"
+        page: 165
+      - text: "And Zeus honoured her"
+        page: 165
+      - text: "And as he promised, so he performed fully unto them all"
+        page: 165
+    names: [Styx, Ocean, Pallas, Zelus, Nike, Cratos, Bia, Zeus, Titans, Cronos, Olympus]
+    note: >-
+      The middle is also th10 and th11.
+
+  - id: th-147
+    work: theogony
+    passage: "147–152"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [siblings]
+    says: >-
+      Three more sons are born of Earth and Heaven: Cottus, Briareos and
+      Gyes. A hundred arms spring from their shoulders, and each has fifty
+      heads.
+    quotes:
+      - text: "And again, three other sons were born of Earth and Heaven"
+        page: 145
+      - text: "Cottus_and Briareos and Gyes, presumptuous children. From their shoulders sprang an hundred arms"
+        page: 145
+    names: [Earth, Heaven, Cottus, Briareos, Gyes]
+    note: >-
+      The Titans are not named here; the three are their brothers.
+
+  - id: th-514
+    work: theogony
+    passage: "514–516"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [children]
+    says: >-
+      Zeus strikes outrageous Menoetius with a lurid thunderbolt and sends
+      him down to Erebus, because of his mad presumption and pride.
+    quotes:
+      - text: "But Menoetius was outrageous, and far-seeing Zeus struck him with a lurid thunderbolt and sent him down to Erebus"
+        page: 173
+    names: [Menoetius, Zeus, Erebus]
+    note: >-
+      Menoetius is a son of Iapetus (507–511).
+
+  - id: th-517
+    work: theogony
+    passage: "517–520"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [children]
+    says: >-
+      Atlas is forced to hold up the wide heaven with his head and arms. He
+      stands at the borders of the earth, before the Hesperides. Zeus
+      assigned him this lot.
+    quotes:
+      - text: "And Atlas through hard constraint upholds the wide heaven with"
+        page: 173
+      - text: "this lot wise Zeus assigned"
+        page: 173
+    names: [Atlas, Hesperides, Zeus]
+    note: >-
+      Atlas is a son of Iapetus (507–509).
+
+  - id: th-850
+    work: theogony
+    passage: "850–858"
+    volume: hesiod-hymns
+    pages: [197]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      As Zeus fights Typhoeus, Hades trembles, and so do the Titans under
+      Tartarus who live with Cronos. Zeus burns all the heads of the monster
+      and hurls him down, a maimed wreck.
+    quotes:
+      - text: "Hades trembled where he rules over the dead below, and the Titans under Tartarus who live with Cronos, because of the unending clamour and the fearful strife. So when Zeus had raised up his might"
+        page: 197
+      - text: "heads of the monster about him"
+        page: 197
+      - text: "Typhoeus was hurled down"
+        page: 197
+    names: [Hades, Titans, Tartarus, Cronos, Zeus, Olympus, Typhoeus]
+    note: >-
+      The beginning is also th26.
+
+silent:
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: no rite or altar of the Titans or of one of
+      the members. The hills of Eleuther, over which Mnemosyne reigns (54),
+      are the only place given to one of them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.

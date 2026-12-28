@@ -1,0 +1,143 @@
+god: greek/cronos
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/cronos --source bulfinch --content text: 24 hits, all read in context. The map lists them under roman/saturn: the book's name for him is Saturn, and only four places print Cronos"
+  - how: "Chapter 1 was read whole (scan pages 23–35), chapter 2 too (36–44)"
+  - how: "Left out: the story of Saturn in Italy and the Saturnalia (1 p. 21), which are the Roman god's; Saturn in the retelling of the Aeneid (33 p. 369 and 375); Rhea as the mother of Jupiter in Crete (23 p. 245)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-15a
+    passage: "1 p. 15"
+    volume: bulfinch
+    pages: [27]
+    topics: [names, parents, consorts, children, siblings]
+    says: >-
+      Saturn (Cronos) was the father of Jupiter, and Rhea (Ops) the mother.
+      Both were Titans, the children of Earth and Heaven, which sprang from
+      Chaos.
+    quotes:
+      - text: "Saturn (Cronos) was his father, and Rhea (Ops) his mother."
+        page: 27
+      - text: "the children of Earth and Heaven, which sprang from Chaos"
+        page: 27
+    names: ["Saturn", "Cronos", "Rhea", "Ops", "Earth", "Heaven", "Chaos"]
+    note: >-
+      'His' is Jupiter's, named at the head of the sentence.
+
+  - id: b1-15b
+    passage: "1 p. 15"
+    volume: bulfinch
+    pages: [27]
+    topics: [myth]
+    story: ophion-and-eurynome
+    says: >-
+      Ophion and Eurynome ruled over Olympus until Saturn and Rhea dethroned
+      them.
+    quotes:
+      - text: "Ophion and Eurynome ruled over Olympus till they were dethroned by Saturn and Rhea."
+        page: 27
+    names: ["Ophion", "Eurynome", "Olympus", "Saturn", "Rhea"]
+    note: >-
+      Lines of Milton on the same follow (1 p. 16). Ophion and Eurynome stand
+      among the Titans in this book.
+
+  - id: b1-16a
+    passage: "1 p. 16"
+    volume: bulfinch
+    pages: [28]
+    topics: [other, variant]
+    says: >-
+      The accounts of Saturn do not agree. In one his reign was the golden age
+      of innocence and purity; in the other he is a monster who devoured his
+      own children.
+    quotes:
+      - text: "on the one hand his reign is said to have been the golden age of innocence and purity"
+        page: 28
+      - text: "he is described as a monster who devoured his own chil- dren"
+        page: 28
+    names: ["Saturn"]
+    note: >-
+      The two accounts disagree with each other. Bulfinch explains it in a
+      footnote: see b1-16c.
+
+  - id: b1-16b
+    passage: "1 p. 16"
+    volume: bulfinch
+    pages: [28]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Jupiter escaped being devoured. Grown up, he married Metis, who gave
+      Saturn a draught that made him bring up his children. Jupiter with his
+      brothers and sisters then rebelled against Saturn and the Titans,
+      defeated them, and shut some of them up in Tartarus.
+    quotes:
+      - text: "espoused Metis, (Prudence,) who administered a draught to Saturn which caused him to disgorge his children"
+        page: 28
+      - text: "van- quished them, and imprisoned some of them in Tartarus"
+        page: 28
+    names: ["Jupiter", "Metis", "Saturn", "Titans", "Tartarus"]
+
+  - id: b1-16c
+    passage: "1 p. 16"
+    volume: bulfinch
+    pages: [28]
+    topics: [names, other]
+    says: >-
+      Bulfinch's explanation: the Saturn of the Romans was taken for the Greek
+      Cronos. Cronos is Time, and as time brings an end to everything that had
+      a beginning, it may be said to devour its own offspring.
+    quotes:
+      - text: "considering the Saturn of the Ro- mans the same with the Grecian deity Cronos, (Time,)"
+        page: 28
+      - text: "may be said to devour its own offspring"
+        page: 28
+    names: ["Saturn", "Cronos"]
+    note: >-
+      A footnote of Bulfinch himself. He repeats the reading of the name as
+      Time at 35 p. 401, as an example of the allegorical theory of myths.
+
+  - id: b1-21
+    passage: "1 p. 21"
+    volume: bulfinch
+    pages: [33]
+    topics: [other]
+    says: >-
+      Saturn was an ancient Italian deity. People tried to identify him with
+      the Greek Cronos.
+    quotes:
+      - text: "Saturn was an ancient Italian deity. It was attempted to identify him with the Grecian god Cronos"
+        page: 33
+    names: ["Saturn", "Cronos"]
+    note: >-
+      The statement on the Roman counterpart.
+
+  - id: b18-197
+    passage: "18 p. 197"
+    volume: bulfinch
+    pages: [209]
+    topics: [consorts, children]
+    says: >-
+      Cybele, whom the Greeks call Rhea and Ops, was the wife of Cronos and
+      the mother of Zeus.
+    quotes:
+      - text: "She was the wife of Cronos and mother of Zeus."
+        page: 209
+    names: ["Cybele", "Rhea", "Ops", "Cronos", "Zeus"]
+    note: >-
+      'She' is Cybele, named in the sentence before. One of the few places
+      that print Cronos and Zeus.
+
+silent:
+  - topic: domains
+    how: "Every hit was read in context; none tells it."
+  - topic: symbols
+    how: "Every hit was read in context; none tells it."
+  - topic: birth
+    how: "Every hit was read in context; none tells it."
+  - topic: appearance
+    how: "Every hit was read in context; none tells it."

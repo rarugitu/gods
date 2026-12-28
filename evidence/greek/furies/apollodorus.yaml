@@ -1,0 +1,238 @@
+god: greek/furies
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/furies --source apollodorus
+      --content text: 22 hits, of which 10 stand in Apollodorus's own
+      text; all were read in context, the hits in Frazer's footnotes far
+      enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+  - how: >-
+      Tisiphone, daughter of Alcmaeon and Manto (3.7.7, volume 1, scan
+      page 453), is a mortal and was left out
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (e-6-23, e-2-16, e-6-9, l-3-5-8).
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.1.4"
+    volume: apollodorus-1
+    pages: [69]
+    topics: [parents, names, birth, myth]
+    story: castration-of-sky
+    says: >-
+      When Cronus cuts off the genitals of his father Sky and throws
+      them into the sea, the Furies are born from the drops of the
+      flowing blood: Alecto, Tisiphone and Megaera.
+    quotes:
+      - text: "from the drops of the flowing blood were born Furies, to wit, Alecto, Tisiphone, and Megaera"
+        page: 69
+    names: [Cronus, Furies, Alecto, Tisiphone, Megaera]
+    note: >-
+      'Sky' is the god; the nearest line that prints his name is on scan
+      page 67: 'Sky was the first who ruled over the whole world'. The
+      passage does not say that the drops fell on Earth or that she bore
+      them.
+
+  - id: a2
+    work: library
+    passage: "3.5.9"
+    volume: apollodorus-1
+    pages: [415, 417]
+    topics: [worship, names, myth]
+    story: oedipus
+    says: >-
+      The blinded Oedipus, driven from Thebes, comes with Antigone to
+      Colonus in Attica, where the precinct of the Eumenides is; there
+      he sits down as a suppliant and is kindly received by Theseus.
+    quotes:
+      - text: "come with Antigone to Colonus in Attica, where is the precinct of the Eumenides, he sat down there as a suppliant"
+        page: 417
+    names: [Antigone, Colonus, Attica, Eumenides, Oedipus, Theseus]
+    note: >-
+      The book nowhere says that the Eumenides are the Furies. 'He' is
+      Oedipus, named at the foot of scan page 415.
+
+  - id: a3
+    work: library
+    passage: "3.6.8"
+    volume: apollodorus-1
+    pages: [439]
+    topics: [appearance, myth]
+    story: birth-of-the-horse-arion
+    says: >-
+      Poseidon begets the horse Arion on Demeter when she consorts with
+      him in the likeness of a Fury.
+    quotes:
+      - text: "horse Poseidon begot on Demeter, when in the"
+        page: 439
+      - text: "of a Fury she consorted with him"
+        page: 439
+    names: [Arion, Poseidon, Demeter, Fury]
+    note: >-
+      The passage does not say what a Fury looks like.
+
+  - id: a4
+    work: library
+    passage: "3.7.5"
+    volume: apollodorus-1
+    pages: [447, 449]
+    topics: [domains, myth]
+    story: alcmaeon-and-eriphyle
+    says: >-
+      Alcmaeon, who has killed his mother Eriphyle in accordance with an
+      oracle of Apollo, is visited by the Fury of his mother's murder
+      and goes mad.
+    quotes:
+      - text: "was visited by the Fury of his mother’s murder, and going mad he first repaired to Oicles"
+        page: 449
+    names: [Alcmaeon, Alemaeon, Fury, Oicles, Eriphyle, Apollo]
+    note: >-
+      The stored text of scan page 449 has 'Alemaeon'; 'Alcmaeon' and
+      'his mother Eriphyle' stand on scan page 447. He is purified first
+      by Phegeus and at last by the river Achelous (same page).
+
+  - id: e1
+    work: epitome
+    passage: "6.25"
+    volume: apollodorus-2
+    pages: [283]
+    topics: [domains, myth, variant]
+    story: trial-of-orestes
+    says: >-
+      Orestes, who has killed his mother and Aegisthus, is afflicted
+      with madness and pursued by the Furies. He goes to Athens and is
+      tried in the Areopagus; he is variously said to have been brought
+      to trial by the Furies, by Tyndareus or by Erigone, and is
+      acquitted because the votes are equal.
+    quotes:
+      - text: "being afflicted with madness and pursued by the Furies, he repaired to Athens and was tried in the Areopagus"
+        page: 283
+      - text: "He is variously said to have been brought to trial by the Furies, or by Tyndareus, or by Erigone"
+        page: 283
+      - text: "the votes at his trial being equal he was acquitted"
+        page: 283
+    names: [Orestes, Furies, Athens, Areopagus, Tyndareus, Erigone, Aegisthus]
+    note: >-
+      The passage itself gives three accusers.
+
+  - id: e-6-23
+    work: epitome
+    passage: "6.23–25"
+    volume: apollodorus-2
+    pages: [281, 283]
+    topics: [myth]
+    story: trial-of-orestes
+    says: >-
+      Agamemnon is murdered by Aegisthus and Clytaemnestra. Electra smuggles
+      her brother Orestes away. When he is grown up he asks the god at
+      Delphi whether to take vengeance, and the god gives him leave. He
+      kills his mother and Aegisthus. Pursued by the Furies, he comes to
+      Athens and is tried in the Areopagus; the votes are equal, and he is
+      acquitted.
+    quotes:
+      - text: "he was murdered by Aegisthus and Clytaemnestra"
+        page: 281
+      - text: "one of Agamemnon’s daughters, smuggled away her brother Orestes"
+        page: 283
+      - text: "he repaired to Delphi and asked the god whether he should take vengeance on his father’s murderers. The god gave him leave"
+        page: 283
+      - text: "And when Orestes was grown up"
+        page: 283
+      - text: "killed both his mother and Aegisthus"
+        page: 283
+      - text: "pursued by the Furies, he repaired to Athens and was tried in the Areopagus"
+        page: 283
+      - text: "the votes at his trial being equal he was acquitted"
+        page: 283
+    names: [Agamemnon, Mycenae, Cassandra, Aegisthus, Clytaemnestra, Electra, Orestes, Strophius, Pylades, Delphi, Furies, Athens, Areopagus]
+    note: >-
+      The end is also e1.
+
+  - id: e-2-16
+    work: epitome
+    passage: "2.16"
+    volume: apollodorus-2
+    pages: [183]
+    topics: [other]
+    says: >-
+      Agamemnon reigns over the Mycenaeans and marries Clytaemnestra. They
+      have a son Orestes.
+    quotes:
+      - text: "And Agamemnon reigned over the Mycenaeans and married Clytaemnestra"
+        page: 183
+      - text: "there were born to Agamemnon a son Orestes"
+        page: 183
+    names: [Agamemnon, Mycenaeans, Clytaemnestra, Tyndareus, Tantalus, Thyestes, Orestes]
+    note: >-
+      The Furies are not named here. The lines say whose son Orestes is.
+
+  - id: e-6-9
+    work: epitome
+    passage: "6.9"
+    volume: apollodorus-2
+    pages: [261]
+    topics: [other]
+    says: >-
+      The wives of the Greeks are led to play their husbands false,
+      Clytaemnestra with Aegisthus.
+    quotes:
+      - text: "the wives of the Greeks should play their hus- bands false, Clytaemnestra with Aegisthus"
+        page: 261
+    names: [Clytaemnestra, Aegisthus, Aegialia, Cometes, Meda, Leucus]
+    note: >-
+      The Furies are not named here. The one who brings it about is
+      Nauplius, who is named on the pages before.
+
+  - id: l-3-5-8
+    work: library
+    passage: "3.5.8–9"
+    volume: apollodorus-1
+    pages: [415, 417]
+    topics: [myth]
+    story: oedipus
+    says: >-
+      Oedipus gains the kingdom and marries his mother without knowing it.
+      When the secret comes to light, Jocasta hangs herself, and he puts out
+      his eyes, curses his sons and is driven from Thebes.
+    quotes:
+      - text: "Oedipus both succeeded to the kingdom and unwittingly married his mother"
+        page: 415
+      - text: "When the secret afterwards came to light"
+        page: 415
+      - text: "was driven from Thebes, after he had put out his eyes"
+        page: 417
+    names: [Sphinx, Oedipus, Polynices, Eteocles, Ismene, Antigone, Eurygania, Jocasta, Thebes]
+    note: >-
+      The Furies are not named here; the precinct of the Eumenides follows
+      in 3.5.9 (a2).
+
+silent:
+  - topic: symbols
+    how: "No passage names an attribute of theirs."
+  - topic: siblings
+    how: "No passage names others as their brothers or sisters; Sky, whose blood they spring from, has other children (1.1.1–3)."
+  - topic: consorts
+    how: "No passage names a consort."
+  - topic: children
+    how: "No passage names a child."
+  - topic: festivals
+    how: "No passage names a feast of theirs."

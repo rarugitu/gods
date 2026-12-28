@@ -1,0 +1,105 @@
+god: greek/helios
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/helios --source bulfinch --content text: 41 hits, all read in context; all carry the flag ambiguous. The book has no god called Helios: it writes the Sun, Phoebus, Hyperion or Apollo"
+  - how: "Chapter 1 was read whole (scan pages 23–35), chapter 2 too (36–44)"
+  - how: "Chapter 5 (Phaeton) was read whole (scan pages 71–80). It retells Ovid, and only the first line, which names the father, was kept"
+  - how: "Left out: the cattle on Thrinakia (29 p. 329–330) from the Odyssey, the healing of Orion's eyes (26 p. 280), and the poets' lines about the sun"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-13
+    passage: "1 p. 13"
+    volume: bulfinch
+    pages: [25]
+    topics: [domains, myth, symbols]
+    story: boat-of-the-sun
+    says: >-
+      The Dawn, the Sun and the Moon were thought to rise out of the Ocean in
+      the east and to drive through the air, giving light to gods and men. In
+      the west the sun-god went on board a winged boat, which carried him
+      round by the north, back to the place where he rises.
+    quotes:
+      - text: "The Dawn, the Sun, and the Moon were supposed to rise out of the Ocean, on the eastern side, and to drive through the air, giving light to gods and men."
+        page: 25
+      - text: "There the sun-god embarked in a winged boat, which con- veyed him round by the northern part of the earth, back to his place of rising in the east."
+        page: 25
+    names: ["Dawn", "Sun", "Moon", "Ocean", "sun-god"]
+
+  - id: b1-15
+    passage: "1 p. 15"
+    volume: bulfinch
+    pages: [27]
+    topics: [parents, siblings, names, other]
+    says: >-
+      Hyperion was the father of the Sun, the Moon and the Dawn. Bulfinch
+      calls Hyperion the original sun-god, whose rule and splendour passed to
+      Apollo afterwards.
+    quotes:
+      - text: "Hyperion was the father of the Sun, Moon, and Dawn. He is therefore the original sun-god, and is painted with the splendor and beauty which were after- wards bestowed on Apollo."
+        page: 27
+    names: ["Hyperion", "Sun", "Moon", "Dawn", "Apollo"]
+    note: >-
+      'Sun-god' is said here of Hyperion the Titan, not of his son.
+
+  - id: b1-17
+    passage: "1 p. 17"
+    volume: bulfinch
+    pages: [29]
+    topics: [domains, variant]
+    says: >-
+      Apollo was god of the sun, as his sister Diana was goddess of the moon.
+    quotes:
+      - text: "He was god of the sun, as Diana, his sister, was the goddess of the moon."
+        page: 29
+    names: ["Apollo", "Diana"]
+    note: >-
+      'He' is Phoebus Apollo, named in the sentence before. Disagrees with
+      b1-15, where the Sun is Hyperion's son. The book does not separate the
+      two gods.
+
+  - id: b5-59
+    passage: "5 p. 59–60"
+    volume: bulfinch
+    pages: [71, 72]
+    topics: [children, consorts, names, variant]
+    says: >-
+      Phaeton was the son of Apollo and the nymph Clymene. His mother swears
+      it by the Sun and sends him to the palace of the Sun, where Phoebus sits
+      on his throne.
+    quotes:
+      - text: "Phaeton was the son of Apollo and the nymph Cly- mene."
+        page: 71
+      - text: "Phoebus, arrayed in a purple vesture, sat on a throne which glittered as with diamonds"
+        page: 72
+    names: ["Phaeton", "Apollo", "Clymene", "Sun", "Phoebus"]
+    note: >-
+      Bulfinch makes the father Apollo in one line and calls him the Sun and
+      Phoebus in the rest of the chapter. Other sources name the Sun, not
+      Apollo.
+
+  - id: b29-329
+    passage: "29 p. 329"
+    volume: bulfinch
+    pages: [341]
+    topics: [names, children, symbols]
+    says: >-
+      The cattle of Hyperion, the Sun, grazed on the island of Thrinakia. His
+      daughters Lampetia and Phaethusa kept them.
+    quotes:
+      - text: "the cattle of Hyperion, the Sun, tended by his daughters Lampetia, and Phaethusa"
+        page: 341
+    names: ["Hyperion", "Sun", "Lampetia", "Phaethusa", "Thrinakia"]
+    note: >-
+      Here Hyperion is a name of the Sun himself, against b1-15.
+
+silent:
+  - topic: birth
+    how: "Every hit was read in context; none tells it."
+  - topic: worship
+    how: "Every hit was read in context. The temple and altar of the Sun in the story of the Phoenix (36 p. 414) are in Egypt."
+  - topic: festivals
+    how: "Every hit was read in context; none tells it."

@@ -1,0 +1,82 @@
+god: greek/persephone
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/persephone --source hesiod --content
+      text: 3 hits, all sure, all read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "767–774"
+    volume: hesiod-hymns
+    pages: [191]
+    topics: [consorts, domains]
+    says: >-
+      There stand the echoing halls of strong Hades, god of the lower world,
+      and of awful Persephone. A fearful hound guards them: he fawns on those
+      who go in and devours those whom he catches going out.
+    quotes:
+      - text: "the echoing halls of the god of the lower-world, strong Hades, and of awful Persephone"
+        page: 191
+      - text: "devours whomsoever he catches going out of the gates of strong Hades and awful Persephone"
+        page: 191
+    names: ["awful Persephone", "strong Hades"]
+    note: >-
+      The lines do not say in words that she is his wife.
+
+  - id: th2
+    work: theogony
+    passage: "912–914"
+    volume: hesiod-hymns
+    pages: [201]
+    topics: [parents, myth, appearance, consorts]
+    story: abduction-of-persephone
+    says: >-
+      Zeus came to the bed of all-nourishing Demeter, and she bore white-armed
+      Persephone, whom Aidoneus carried off from her mother; but wise Zeus
+      gave her to him.
+    quotes:
+      - text: "she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him"
+        page: 201
+    names: ["white-armed Persephone", "Demeter", "Aidoneus", "wise Zeus"]
+
+silent:
+  - topic: names
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: siblings
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: children
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: birth
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.

@@ -1,0 +1,238 @@
+god: greek/muses
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/muses --source apollodorus
+      --content text: 60 hits, of which 23 stand in Apollodorus's own
+      text; Erato is there also a Nereid, a daughter of Danaus and a
+      daughter of Thespius, Thalia also one of the Graces; all were read
+      in context, the hits in Frazer's footnotes far enough to see that
+      they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+  - how: >-
+      The book gives none of the nine an art of her own; Terpsichore,
+      Urania, Erato and Polymnia are named only in the list of 1.3.1.
+      The Linus of 2.4.9 (scan page 243), 'a brother of Orpheus', is
+      told there without his mother
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-3-10-3).
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.3.1"
+    volume: apollodorus-1
+    pages: [79, 81]
+    topics: [parents, names, siblings]
+    says: >-
+      By Memory (Mnemosyne) Zeus has the Muses: first Calliope, then
+      Clio, Melpomene, Euterpe, Erato, Terpsichore, Urania, Thalia and
+      Polymnia.
+    quotes:
+      - text: "by Memory (Mnemosyne) he had the Muses, first Calliope, then Clio, Melpomene, Euterpe, Erato, Terpsichore, Urania, Thalia, and Polymnia"
+        page: 81
+    names: [Memory (Mnemosyne), Muses, Calliope, Clio, Melpomene, Euterpe, Erato, Terpsichore, Urania, Thalia, Polymnia]
+    note: >-
+      'He' is Zeus: 'Now Zeus wedded Hera' (scan page 79). The Thalia
+      two lines earlier is one of the Graces.
+
+  - id: a2
+    work: library
+    passage: "1.3.2"
+    volume: apollodorus-1
+    pages: [81]
+    topics: [consorts, children]
+    says: >-
+      Calliope bears to Oeagrus or, nominally, to Apollo a son Linus,
+      whom Hercules slew, and another son, Orpheus, who practised
+      minstrelsy and by his songs moved stones and trees.
+    quotes:
+      - text: "Calliope bore to Oeagrus or, nominally, to Apollo, a son Linus"
+        page: 81
+      - text: "another son, Orpheus"
+        page: 81
+      - text: "who practised minstrelsy and by his songs moved stones and trees"
+        page: 81
+    names: [Calliope, Oeagrus, Apollo, Linus, Hercules, Orpheus]
+
+  - id: a3
+    work: library
+    passage: "1.3.3"
+    volume: apollodorus-1
+    pages: [83]
+    topics: [consorts, children, myth, variant]
+    story: hyacinthus
+    says: >-
+      Clio has twitted Aphrodite with her love of Adonis; through the
+      wrath of the goddess she falls in love with Pierus, son of Magnes,
+      and bears him a son Hyacinth.
+    quotes:
+      - text: "Clio fell in love with Pierus, son of Magnes, in consequence of the wrath of Aphrodite, whom she had twitted with her love of Adonis"
+        page: 83
+      - text: "having met him she bore him a son Hyacinth"
+        page: 83
+    names: [Clio, Pierus, Magnes, Aphrodite, Adonis, Hyacinth]
+    note: >-
+      3.10.3 (volume 2, scan page 23) makes Hyacinth a son of Amyclas
+      and Diomede.
+
+  - id: a4
+    work: library
+    passage: "1.3.3"
+    volume: apollodorus-1
+    pages: [85]
+    topics: [domains, myth]
+    story: thamyris
+    says: >-
+      Thamyris, who excels in beauty and in minstrelsy, engages in a
+      musical contest with the Muses: if he wins he is to enjoy them
+      all, if he is vanquished he is to be bereft of what they will. The
+      Muses win and take from him his eyes and his minstrelsy.
+    quotes:
+      - text: "engaged in a musical contest with the Muses"
+        page: 85
+      - text: "the Muses got the better of him and bereft him both ot his eyes and of his minstrelsy"
+        page: 85
+    names: [Thamyris, Muses]
+    note: >-
+      'ot' is the stored text for 'of'.
+
+  - id: a5
+    work: library
+    passage: "1.3.4"
+    volume: apollodorus-1
+    pages: [85]
+    topics: [consorts, children, variant]
+    says: >-
+      Euterpe has by the river Strymon a son Rhesus, whom Diomedes slew
+      at Troy; but some say his mother was Calliope.
+    quotes:
+      - text: "Euterpe had by the river Strymon a son Rhesus, whom Diomedes slew at Troy"
+        page: 85
+      - text: "but some say his mother was Calliope"
+        page: 85
+    names: [Euterpe, Strymon, Rhesus, Diomedes, Troy, Calliope]
+    note: >-
+      The passage itself gives two mothers for Rhesus.
+
+  - id: a6
+    work: library
+    passage: "1.3.4"
+    volume: apollodorus-1
+    pages: [85]
+    topics: [consorts, children, variant]
+    says: >-
+      Thalia has by Apollo the Corybantes, and Melpomene has by Achelous
+      the Sirens.
+    quotes:
+      - text: "Thalia had by Apollo the Corybantes"
+        page: 85
+      - text: "had by Achelous the Sirens"
+        page: 85
+    names: [Thalia, Apollo, Corybantes, Melpomene, Achelous, Sirens]
+    note: >-
+      'Melpomene' is broken at the line end ('Melpo-/mene') and is cut
+      from the quote. 1.7.10 reports another mother of the Sirens,
+      Sterope.
+
+  - id: a7
+    work: library
+    passage: "1.7.10"
+    volume: apollodorus-1
+    pages: [127]
+    topics: [children, variant]
+    says: >-
+      Sterope, a daughter of Porthaon and Euryte, is said to have been
+      the mother of the Sirens by Achelous.
+    quotes:
+      - text: "a daughter Sterope, who is said to have been the mother of the Sirens by Achelous"
+        page: 127
+    names: [Porthaon, Euryte, Sterope, Sirens, Achelous]
+    note: >-
+      No Muse is named here. It disagrees with 1.3.4 and Epitome 7.18,
+      where the mother of the Sirens is the Muse Melpomene.
+
+  - id: a8
+    work: library
+    passage: "3.5.8"
+    volume: apollodorus-1
+    pages: [413]
+    topics: [domains, myth]
+    story: sphinx-at-thebes
+    says: >-
+      The Sphinx, whom Hera sends to Thebes, has learned her riddle from
+      the Muses.
+    quotes:
+      - text: "having learned a riddle from the Muses, she sat on Mount Phicium, and propounded it to the Thebans"
+        page: 413
+    names: [Muses, Phicium, Thebans, Sphinx, Hera]
+    note: >-
+      'She' is the Sphinx: 'Hera sent the Sphinx' (same page).
+
+  - id: e1
+    work: epitome
+    passage: "7.18"
+    volume: apollodorus-2
+    pages: [303]
+    topics: [consorts, children, variant]
+    says: >-
+      The Sirens Pisinoe, Aglaope and Thelxiepia are daughters of
+      Achelous and Melpomene, one of the Muses. One plays the lyre,
+      another sings and another plays the flute; from the thighs they
+      have the forms of birds.
+    quotes:
+      - text: "Thelxiepia, daughters of Achelous and Melpomene, one of the Muses"
+        page: 303
+    names: [Sirens, Pisinoe, Aglaope, Thelxiepia, Achelous, Melpomene, Muses]
+    note: >-
+      It agrees with 1.3.4; 1.7.10 (volume 1, scan page 127) reports
+      that Sterope was the mother of the Sirens.
+
+  - id: l-3-10-3
+    work: library
+    passage: "3.10.3"
+    volume: apollodorus-2
+    pages: [23]
+    topics: [other]
+    says: >-
+      Amyclas and Diomede, daughter of Lapithus, have the sons Cynortes and
+      Hyacinth. This Hyacinth, they say, was beloved of Apollo, who killed
+      him against his will.
+    quotes:
+      - text: "Amyclas and Diomede, daughter of Lapithus, had sons, Cynortes and Hyacinth"
+        page: 23
+      - text: "They say that this Hyacinth was beloved of Apollo"
+        page: 23
+    names: [Amyclas, Diomede, Lapithus, Cynortes, Hyacinth, Apollo]
+    note: >-
+      The Muses are not named. In Library 1.3.3 Hyacinth is a son of the
+      Muse Clio and Pierus; here his parents are others.
+
+silent:
+  - topic: symbols
+    how: "No passage names an attribute of the Muses or of one of them."
+  - topic: birth
+    how: "Only the parents are named (1.3.1)."
+  - topic: worship
+    how: "No passage names a cult or a sacrifice."
+  - topic: festivals
+    how: "No passage names a feast of theirs."
+  - topic: appearance
+    how: "No passage describes them."

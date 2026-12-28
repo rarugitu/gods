@@ -52,7 +52,7 @@ import {
 } from "../../tools/lib/content.ts";
 import type {
   CitationParts,
-  ContentDoc,
+  ContentFile,
   ContentModel,
   LoadedGodPage,
 } from "../../tools/lib/content.ts";
@@ -132,7 +132,7 @@ function god(model: ContentModel, key: string): LoadedGodPage {
   return page;
 }
 
-function doc(model: ContentModel, key: string): ContentDoc {
+function doc(model: ContentModel, key: string): ContentFile {
   const found = docByKey(model, key);
   assert.ok(found, `no file ${key}`);
   return found;
@@ -1892,7 +1892,7 @@ test("plain pages are checked", () => {
   ]);
 
   // The addresses of the pages the site makes itself.
-  for (const id of ["glossary", "sources", "gods", "search"]) {
+  for (const id of ["glossary", "sources", "gods", "search", "quiz"]) {
     const own = copyOfSample();
     cpSync(
       join(own, "content/pages/about.yaml"),

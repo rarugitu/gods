@@ -1,0 +1,257 @@
+god: roman/faunus
+source: aeneid
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/faunus --source aeneid --content text: 15 hits, all read in context; the kept ones are below; one is a footnote (on 12.164)"
+  - how: "Read and left out as bare mentions: 7.213 (Latinus is the seed of Faunus), 7.368 (Amata on the commands of Faunus), 6.775 (the Fort of Inuus, a town)"
+  - how: "The oracle (scan page 21) and the wild olive (scan pages 363 and 365) were read whole with the pages around them; the facing Latin was searched for Faunus in all its cases and has no place that is not named in this file"
+  - how: "Every address was set by the stored Latin of the facing page, its lines counted from the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b7-37, b7-249, b12-784).
+coverage: full
+unread: ""
+
+passages:
+  - id: b7-45
+    passage: "7.45–49"
+    volume: aeneid-2
+    pages: [17, 19]
+    topics: [parents, consorts, children]
+    says: >-
+      Latinus, the old king who has ruled Latium in long peace, is said to
+      be the son of Faunus and the Laurentine nymph Marica. The father of
+      Faunus was Picus, and Picus names Saturn as his father, the first
+      founder of the line.
+    quotes:
+      - text: "was sprung of Faunus and the Laurentine nymph"
+        page: 17
+      - text: "Marica. Faunus’ sire was Picus, and he boasts thee, O Saturn, as his father; thou art first founder of the line"
+        page: 19
+    names: [Faunus, Marica, Picus, Saturn, Latinus]
+  - id: b7-81
+    passage: "7.81–91"
+    volume: aeneid-2
+    pages: [21]
+    topics: [worship, domains]
+    says: >-
+      Faunus has an oracle in the groves beneath high Albunea, a great
+      forest with a sounding sacred spring that breathes out a deadly
+      vapour. The peoples of Italy seek answers there in doubt. The
+      priestess brings offerings and lies down at night on the fleeces of
+      slaughtered sheep; in her sleep she sees phantoms, hears voices and
+      speaks with the gods.
+    quotes:
+      - text: "visits the oracle of Faunus, his prophetic sire, and consults the groves beneath high Albunea"
+        page: 21
+      - text: "Hence the tribes of Italy and all the Oenotrian land seek responses in days of doubt"
+        page: 21
+      - text: "as she lies under the silent night on the outspread fleeces of slaughtered sheep and woos slumber, she sees many phantoms flitting in wondrous wise, hears voices manifold, holds converse with the gods"
+        page: 21
+    names: [Faunus]
+    note: >-
+      "He" who visits the oracle is King Latinus, troubled by portents
+      (7.58–80, scan page 19).
+  - id: b7-92
+    passage: "7.92–103"
+    volume: aeneid-2
+    pages: [21]
+    topics: [myth, domains, children]
+    story: oracle-of-faunus
+    says: >-
+      King Latinus himself slaughters a hundred sheep and lies down on their
+      fleeces. A voice comes from the deep grove: he must not marry his
+      daughter to a Latin; strangers will come to be his sons, whose blood
+      will raise their name to the stars and whose descendants will rule the
+      world. This is the answer of his father Faunus, given in the silent
+      night.
+    quotes:
+      - text: "Suddenly a voice came from the deep grove: “Seek not, O my son, to ally thy daughter in Latin wedlock"
+        page: 21
+      - text: "Strangers shall come, to be thy sons, whose blood shall exalt our name to the stars"
+        page: 21
+      - text: "This answer of his father Faunus, and the warning he gave in the silent night"
+        page: 21
+    names: [Faunus]
+    note: >-
+      Faunus speaks and is not seen.
+  - id: b7-254
+    passage: "7.254–258"
+    volume: aeneid-2
+    pages: [33]
+    topics: [myth]
+    story: oracle-of-faunus
+    says: >-
+      When the envoys of Aeneas come, Latinus turns over in his mind the
+      oracle of ancient Faunus and concludes that this is the stranger whom
+      the fates mean for his son-in-law.
+    quotes:
+      - text: "revolves in his breast the oracle of ancient Faunus. “This,” he thought, “must be he who, coming from a stranger’s home, is pre- destined by the fates as my son"
+        page: 33
+    names: ["ancient Faunus"]
+    note: >-
+      The Latin for "son" is "generum", son-in-law.
+  - id: b8-314
+    passage: "8.314–315"
+    volume: aeneid-2
+    pages: [93]
+    topics: [other]
+    says: >-
+      Evander tells Aeneas that in the woodlands where Rome will stand
+      native Fauns and Nymphs once dwelt, with a race of men born from tree
+      trunks and hard oak.
+    quotes:
+      - text: "In these woodlands the native Fauns and Nymphs once dwelt, and a race of men sprung from trunks of trees and hardy oak"
+        page: 93
+    names: [Fauns]
+    note: >-
+      The plural: beings of the woods, not the god Faunus. Evander speaks.
+  - id: b8-342
+    passage: "8.342–344"
+    volume: aeneid-2
+    pages: [95]
+    topics: [names, worship]
+    says: >-
+      Evander shows Aeneas the Lupercal beneath a cold rock, which after the
+      Arcadian custom bears the name of Lycaean Pan.
+    quotes:
+      - text: "beneath a chill rock, the Lupercal, bearing after Arcadian wont the name of Lycaean Pan"
+        page: 95
+    names: ["Lycaean Pan"]
+    note: >-
+      The poem does not say that Pan is Faunus. Only the translator's index
+      does (volume 2, scan page 538).
+  - id: b10-550
+    passage: "10.550–552"
+    volume: aeneid-2
+    pages: [221]
+    topics: [children, consorts]
+    says: >-
+      Tarquitus, a warrior on the side of Turnus, is the son of silvan
+      Faunus and the nymph Dryope. Aeneas kills him.
+    quotes:
+      - text: "Tarquitus, whom the Nymph Dryope had borne to silvan Faunus, crossed his fiery course"
+        page: 221
+    names: ["silvan Faunus", Dryope]
+    note: >-
+      His death: 10.552–560, same page.
+  - id: b12-766
+    passage: "12.766–771"
+    volume: aeneid-2
+    pages: [363, 365]
+    topics: [worship, symbols]
+    says: >-
+      Near the walls of Laurentum stood a wild olive with bitter leaves,
+      sacred to Faunus. Sailors saved from the waves used to fasten their
+      gifts to the god there and hang up their clothes as they had vowed.
+      The Trojans had cut the sacred trunk down to clear the ground for
+      battle.
+    quotes:
+      - text: "a bitter-leaved wild olive, sacred to Faunus, a tree revered of old by mariners, whereon, when saved from the waves, they were wont to fasten their gifts to the god of Laurentum and hang up their votive raiment"
+        page: 363
+      - text: "the Teucrians, heeding naught, had shorn the sacred"
+        page: 363
+      - text: "stem, that in clear lists they might contend"
+        page: 365
+    names: [Faunus, "the god of Laurentum"]
+  - id: b12-772
+    passage: "12.772–783"
+    volume: aeneid-2
+    pages: [365]
+    topics: [myth]
+    story: war-in-latium
+    says: >-
+      The spear of Aeneas sticks fast in the root of the felled olive.
+      Turnus begs Faunus for pity, and Earth to hold the steel fast, since
+      he has always honoured their worship, which the men of Aeneas have
+      profaned by war. The god hears him: struggle as he may, Aeneas cannot
+      pull the spear out.
+    quotes:
+      - text: "Faunus, have pity, I pray, and thou, most gracious Earth, hold fast the steel, if ever I have reverenced your worship"
+        page: 365
+      - text: "to no fruitless vow did he invoke the aid of heaven"
+        page: 365
+      - text: "by no strength availed Aeneas to unlock the oaken bite"
+        page: 365
+    names: [Faunus]
+    note: >-
+      Venus then plucks the spear from the root (12.786–787, same page).
+
+  - id: b7-37
+    passage: "7.37–45"
+    volume: aeneid-2
+    pages: [17]
+    topics: [other]
+    says: >-
+      The poet calls on Erato to help him tell who the kings were and how
+      ancient Latium stood when the foreign host first landed on Ausonia's
+      shore. King Latinus, now old, ruled over lands and towns in a long
+      peace.
+    quotes:
+      - text: "how stood ancient Latium"
+        page: 17
+      - text: "King Latinus, now old, ruled over lands and towns in the calm of a long peace"
+        page: 17
+    names: ["Erato", "Latium", "Ausonia", "Latinus"]
+    note: >-
+      The poet speaks. Faunus is named in the next lines as the father of
+      Latinus (b7-45).
+
+  - id: b7-249
+    passage: "7.249–273"
+    volume: aeneid-2
+    pages: [33]
+    topics: [myth]
+    story: oracle-of-faunus
+    says: >-
+      Latinus thinks of his daughter's marriage and of the oracle of ancient
+      Faunus: Aeneas must be the stranger whom the fates have marked out as
+      his son-in-law. He grants the Trojans' wish and asks that Aeneas come in
+      person. Oracles from his father's shrine, he says, do not let him marry
+      his daughter to a man of their own race; sons will come from foreign
+      shores and raise their name to the stars. He believes that Aeneas is the
+      man.
+    quotes:
+      - text: "revolves in his breast the oracle of ancient Faunus"
+        page: 33
+      - text: "Only let Aeneas, if so he longs for us"
+        page: 33
+      - text: "I have a daughter whom oracles from my father’s shrine and countless prodigies from heaven suffer me not to unite to a bridegroom of our race"
+        page: 33
+      - text: "That this is he on whom fate calls, I both think"
+        page: 33
+    names: ["Latinus", "Faunus", "Aeneas", "Ilioneus"]
+    note: >-
+      Latinus speaks to the Trojan envoys from "May the gods prosper our
+      intent" on. The father whose shrine he means is Faunus (7.45–49, b7-45).
+      The narrower entry b7-254 holds his thought alone.
+
+  - id: b12-784
+    passage: "12.784–787"
+    volume: aeneid-2
+    pages: [365]
+    topics: [myth]
+    story: war-in-latium
+    says: >-
+      A goddess, changed again into the charioteer Metiscus, gives Turnus his
+      sword back. Venus, angry that the bold nymph was allowed this, comes
+      near and plucks the spear of Aeneas out of the deep root.
+    quotes:
+      - text: "Venus, wroth that such license is granted the bold nymph, drew nigh, and plucked the weapon from the deep root"
+        page: 365
+    names: ["Venus", "Metiscus"]
+    note: >-
+      This ends the hold of Faunus on the spear (b12-772). "The Daunian
+      goddess", the nymph, is Juturna by the editor's footnote on the page.
+
+silent:
+  - topic: siblings
+    how: "No hit names a brother or sister."
+  - topic: birth
+    how: "No hit tells of his birth."
+  - topic: festivals
+    how: "The Lupercal is named (8.343) without a feast; no hit names a feast of Faunus."
+  - topic: appearance
+    how: "No hit describes him: at the oracle he is only a voice."

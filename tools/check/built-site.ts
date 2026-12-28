@@ -21,8 +21,9 @@ import { dirname, join } from "node:path";
 
 import {
   GLOSSARY_SEGMENT,
+  QUIZ_SEGMENT,
   SOURCES_SEGMENT,
-  allDocs,
+  allFiles,
   citeLists,
   claimLists,
   inlineToPlain,
@@ -32,7 +33,7 @@ import {
   pathOf,
   textSites,
 } from "../lib/content.ts";
-import type { ContentDoc, ContentModel, LoadedImage } from "../lib/content.ts";
+import type { ContentFile, ContentModel, LoadedImage } from "../lib/content.ts";
 import { COMPARE_SEGMENT } from "../lib/compare.ts";
 import { FAMILY_SEGMENT, tellsOfFamily } from "../lib/family.ts";
 import { servedBytes, servedImage, versionStem } from "../lib/images.ts";
@@ -77,7 +78,7 @@ export function framePages(model: ContentModel): string[] {
  * language only is not public in any (docs/PRD.md, section 7: "a page is
  * ready when both languages are approved").
  */
-export function isPublic(model: ContentModel, doc: ContentDoc): boolean {
+export function isPublic(model: ContentModel, doc: ContentFile): boolean {
   return (
     model.languages.length > 0 &&
     model.languages.every(({ code }) => isPublishable(model, doc, code))
@@ -104,7 +105,8 @@ export interface ExpectedFiles {
  * birth or a union, the glossary when it has a public entry, the
  * list of all gods when there is a public one, Compare when there are two, the search with its index when
  * there is something to find, the page of the sources when the content has its
- * texts, and the images of public pages. Nothing else.
+ * texts, the page the quizzes start from when there is a public one, and the
+ * images of public pages. Nothing else.
  * The versions of the images are made anew here, not taken from the cache of
  * the build.
  */
@@ -115,10 +117,13 @@ export async function releasedFiles(
   const shown = new Set<LoadedImage>();
   const indexes: string[] = [];
   for (const { code } of model.languages) {
-    for (const doc of allDocs(model)) {
+    for (const doc of allFiles(model)) {
       if (!isPublic(model, doc)) continue;
       const path = pathOf(doc, code);
       if (path !== null) pages.add(fileOfPath(path));
+      if (doc.fileType === "quiz") {
+        pages.add(fileOfPath(`/${code}/${QUIZ_SEGMENT}/`));
+      }
       if (doc.fileType === "god-page") {
         pages.add(fileOfPath(`/${code}/${doc.pantheon}/`));
         pages.add(fileOfPath(`/${code}/${BROWSE_SEGMENT}/`));
@@ -287,9 +292,11 @@ export interface Needle {
    * `sentence`: a claim. `quote`: the words of a quote. `label`: a name, a
    * title or a term. `image`: an alt text, a credit or the name of an image
    * file or of its versions. `internal`: a text that no page ever shows (a verdict's note, a
-   * flag, the reason of an exemption, the prompt of an AI image).
+   * flag, the reason of an exemption, the prompt of an AI image). `option`:
+   * an answer to choose from in a quiz.
    */
-  readonly kind: "sentence" | "quote" | "label" | "image" | "internal";
+  readonly kind:
+    "sentence" | "quote" | "label" | "image" | "internal" | "option";
 }
 
 /** The form in which texts are compared: Unicode NFC, runs of white space as one space. */
@@ -306,7 +313,7 @@ const SHORTEST_INTERNAL = 20;
  * Every text of a content file, in every language: what a reader would see
  * of it and what only the people who work on it see.
  */
-export function needlesOf(doc: ContentDoc): Needle[] {
+export function needlesOf(doc: ContentFile): Needle[] {
   return textsOf(doc).filter(
     ({ kind, text }) =>
       [...text].length >=
@@ -315,7 +322,7 @@ export function needlesOf(doc: ContentDoc): Needle[] {
 }
 
 /** The same, the short texts included. */
-function textsOf(doc: ContentDoc): Needle[] {
+function textsOf(doc: ContentFile): Needle[] {
   const needles: Needle[] = [];
   const add = (kind: Needle["kind"], text: string | undefined): void => {
     if (text === undefined) return;
@@ -334,11 +341,15 @@ function textsOf(doc: ContentDoc): Needle[] {
     const last = site.path[site.path.length - 1];
     // The address of a passage ("1", "stanza 2") is no text of the content.
     if (last === "passage") continue;
+    // Words copied from the question, which is looked for as a whole.
+    if (doc.fileType === "quiz" && last === "words") continue;
     const kind: Needle["kind"] = site.rich
       ? "sentence"
       : doc.fileType === "image"
         ? "image"
-        : "label";
+        : doc.fileType === "quiz"
+          ? "option"
+          : "label";
     if (site.rich && typeof site.value !== "string") {
       for (const text of Object.values(site.value)) {
         add(kind, inlineToPlain(text));
@@ -366,6 +377,15 @@ function textsOf(doc: ContentDoc): Needle[] {
       add("internal", claim.exempt);
       add("internal", claim.check?.note);
       for (const flag of claim.flags ?? []) {
+        add("internal", flag.note);
+        add("internal", flag.answer);
+      }
+    }
+  }
+  if (doc.fileType === "quiz") {
+    for (const question of doc.questions) {
+      add("internal", question.check?.note);
+      for (const flag of question.flags ?? []) {
         add("internal", flag.note);
         add("internal", flag.answer);
       }
@@ -585,7 +605,7 @@ export function withoutAllowed(
  */
 function searchedTexts(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): Set<string> {
   const texts: (string | undefined)[] = [];
@@ -645,7 +665,7 @@ function searchedTexts(
   } else if (doc.fileType === "plain-page") {
     texts.push(mythology(doc.pantheon), adjective(doc.pantheon));
     // The page of a mythology speaks of its gods when one has a page.
-    const hasGods = allDocs(model).some(
+    const hasGods = allFiles(model).some(
       (other) =>
         other.fileType === "god-page" &&
         other.pantheon === doc.pantheon &&
@@ -684,11 +704,13 @@ export function publicSearchTexts(
 ): Map<string, EntryTexts> {
   const fixed = words.map(normaliseForSearch);
   const found = new Map<string, EntryTexts>();
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     const path = pathOf(doc, lang);
     if (path === null || !isPublic(model, doc)) continue;
     if (doc.fileType === "plain-page" && doc.place === "home") continue;
     if (doc.fileType === "sources-page") continue;
+    // A question found by its words would come with its answer.
+    if (doc.fileType === "quiz") continue;
     found.set(path, {
       allowed: new Set([
         ...fixed,
@@ -835,18 +857,18 @@ export function checkOwnPages(
   model: ContentModel,
   words: readonly string[],
 ): BuiltProblem[] {
-  const docs = allDocs(model);
+  const docs = allFiles(model);
   const publicDocs = docs.filter((doc) => isPublic(model, doc));
   const hidden = docs
     .filter((doc) => !isPublic(model, doc))
     .flatMap(needlesOf)
     .filter(({ kind }) => kind === "label");
-  const shownOf = (doc: ContentDoc): string[] =>
+  const shownOf = (doc: ContentFile): string[] =>
     textsOf(doc)
       .filter(({ kind }) => kind !== "internal")
       .map(({ text }) => text);
   /** What a link to a page is called, and what a card says of a god. */
-  const namesOf = (doc: ContentDoc): string[] =>
+  const namesOf = (doc: ContentFile): string[] =>
     doc.fileType === "god-page"
       ? [...Object.values(doc.name), doc.original?.text ?? ""]
       : doc.fileType === "glossary"
@@ -876,7 +898,7 @@ export function checkOwnPages(
   const plainPages = (
     place: string,
     pantheon?: string,
-  ): readonly ContentDoc[] =>
+  ): readonly ContentFile[] =>
     publicDocs.filter(
       (doc) =>
         doc.fileType === "plain-page" &&
@@ -896,6 +918,8 @@ export function checkOwnPages(
     // Compare prints the names and the sources that pair two gods.
     set(`${COMPARE_SEGMENT}/`, godsOf());
     set(`${SEARCH_SEGMENT}/`, []);
+    // The quizzes have the names of the mythologies.
+    set(`${QUIZ_SEGMENT}/`, []);
     // Whether this page may be there at all is the business of `checkFileSet`.
     set(`${SOURCES_SEGMENT}/`, [
       ...textsWithin(model.sources),
@@ -1070,7 +1094,7 @@ export function checkComingSoon(
     images: new Map(),
     indexes: [],
   };
-  const all = allDocs(model).flatMap(needlesOf);
+  const all = allFiles(model).flatMap(needlesOf);
   const { needles, dropped } = withoutAllowed(all, options.interfaceTexts);
   return {
     problems: [
@@ -1091,8 +1115,9 @@ export function checkComingSoon(
  * sentence, quote or image text of a file that is not public. Names and
  * titles of such files are looked for only where the site itself writes them
  * (`checkOwnPages`): a public page may print the name of a god who has no
- * public page yet, as plain words. And no file still
- * says that the site is to come.
+ * public page yet, as plain words. The options of a quiz are mostly such
+ * names, and are not looked for either: its questions and its explanations
+ * give it away. And no file still says that the site is to come.
  */
 export async function checkReleased(
   directory: string,
@@ -1100,10 +1125,12 @@ export async function checkReleased(
   options: PublicCheckOptions,
 ): Promise<PublicCheckResult> {
   const expected = await releasedFiles(model);
-  const publicDocs = allDocs(model).filter((doc) => isPublic(model, doc));
-  const hidden = allDocs(model).filter((doc) => !isPublic(model, doc));
+  const publicDocs = allFiles(model).filter((doc) => isPublic(model, doc));
+  const hidden = allFiles(model).filter((doc) => !isPublic(model, doc));
   const secret = [
-    ...hidden.flatMap(needlesOf).filter((needle) => needle.kind !== "label"),
+    ...hidden
+      .flatMap(needlesOf)
+      .filter(({ kind }) => kind !== "label" && kind !== "option"),
     // What no page ever shows, of any file.
     ...publicDocs
       .flatMap(needlesOf)

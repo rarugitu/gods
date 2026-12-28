@@ -1,0 +1,518 @@
+god: greek/gaia
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/gaia --source smith: 44 sure hits and 167 to read"
+  - how: "The article GAEA was read whole (smith-2, scan pages 209-210), and the articles Titan, Zeus, Gigantes, Hera, Themis, Daphne, Orion, Poseidon and Eurysternos as far as they speak of her"
+  - how: "All other hits of Ge and Gaea were seen with about 110 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (musae-1, styx-1).
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only. Most of
+  them name her as the mother of somebody under that person's own article
+  (Achelous, Acheron, Aegaeon, Charybdis, Creusa, Enceladus, Ladon, Pontus,
+  Triptolemus and others). The word Earth without a name was not followed. The
+  part of the article Gaea on the Roman Tellus is left to the Roman side.
+
+passages:
+  - id: gaea-1
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [domains, worship]
+    says: >-
+      Gaea or Ge is the earth as a person. Already in the Homeric poems she is
+      a divine being: black sheep were sacrificed to her, and people called on
+      her when they took oaths.
+    quotes:
+      - text: "the personification of the earth. She appears in the character of a divine being as early as the Homeric poems"
+        page: 209
+      - text: "black sheep were sacrificed to her, and that she was invoked by persons taking oaths"
+        page: 209
+    names: [Gaea, Ge]
+    note: "Refs: Il. iii. 104, 278, xv. 36, xix. 259, Od. v. 124."
+
+  - id: gaea-2
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [children]
+    says: >-
+      The Homeric poems call her the mother of Erechtheus and of Tityus.
+    quotes:
+      - text: "in the Homeric poems, the mother of Erechtheus and Tithyus."
+        page: 209
+    names: [Erechtheus]
+    note: "Tityus is printed or stored as \"Tithyus\". Refs: Il. ii. 548, Od. vii. 324, xi. 576; Apollon. Rhod. i. 762, iii. 716."
+
+  - id: gaea-3
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [birth, children, consorts, myth]
+    story: creation-of-the-world
+    says: >-
+      In Hesiod she was the first being that sprang from Chaos, and gave birth
+      to Uranus and Pontus. By Uranus she became the mother of the Titans, the
+      Cyclopes Brontes, Steropes and Arges, and of Cottus, Briareus and Gyges.
+    quotes:
+      - text: "she was the first being that sprang from Chaos, and gave birth to Uranus and Pontus. By Uranus she then became the mother of a series of beings"
+        page: 209
+    names: [Chaos, Uranus, Pontus, Cyclopes, Brontes, Steropes, Arges, Cottus, Briareus, Gyges]
+    note: "The Titans are given name by name: Oceanus, Coeus, Creius, Hyperion, Iapetus, Theia, Rheia, Themis, Mnemosyne, Phoebe, Thetys (so stored) and Cronos. Ref: Hes. Theog. 117, 125, &c."
+
+  - id: gaea-4
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      Uranus hated their children, so Ge hid them in the bosom of the earth.
+      She made a large iron sickle, gave it to her sons and asked them to take
+      revenge on their father. Cronos did it and mutilated Uranus.
+    quotes:
+      - text: "hated by their father, and Ge therefore concealed them in the bosom of the earth; but she made a large iron sickle, gave it to her sons, and requested them to take vengeance upon their father. Cronos undertook the task"
+        page: 209
+    names: [Ge, Cronos, Uranus]
+    note: "From Hesiod's Theogony."
+
+  - id: gaea-5
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [children, myth]
+    story: castration-of-sky
+    says: >-
+      The drops of blood that fell from Uranus upon the earth became the seeds
+      of the Erinnyes, the Gigantes and the Melian nymphs.
+    quotes:
+      - text: "drops of blood which fell from him upon the earth (Ge), became the seeds of the Erinnyes, the Gigantes, and the Melian nymphs."
+        page: 209
+    names: [Ge, Erinnyes, Gigantes]
+    note: "\"Him\" is Uranus."
+
+  - id: gaea-6
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [children, consorts]
+    says: >-
+      Later she became by Pontus the mother of Nereus, Thaumas, Phorcys, Ceto
+      and Eurybia. Various other divinities and monsters sprang from her too.
+    quotes:
+      - text: "by Pontus, the mother of Nereus, Thaumas, Phorcys, Ceto, and Eurybia."
+        page: 209
+    names: [Pontus, Nereus, Thaumas, Phorcys, Ceto, Eurybia]
+    note: "Refs: Hes. Theog. 232, &c.; Apollod. i. 1. § 1, &c."
+
+  - id: gaea-7
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [domains, worship]
+    says: >-
+      Because the vapours that gave divine inspiration rose out of the earth,
+      she was an oracular divinity. The oracle of Delphi was believed to have
+      been hers at first, and at Olympia too she had an oracle in early times.
+    quotes:
+      - text: "herself also was regarded as an oracular divinity, and it is well known that the oracle of Delphi was believed to have at first been in her possession"
+        page: 209
+      - text: "at Olympia, too, she had an oracle in early times."
+        page: 209
+    names: [Ge]
+    note: "Refs: Aeschyl. Eum. 2; Paus. x. 5. § 3, v. 14. § 8."
+
+  - id: gaea-8
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [names, domains]
+    says: >-
+      Her surnames mostly point to her as the mother who brings forth and
+      feeds everything. For this Servius counts her among the divinities that
+      watch over marriage.
+    quotes:
+      - text: "more or less reference to her character as the all-producing and all-nourishing mother"
+        page: 209
+      - text: "classes her together with the divinities presiding over marriage."
+        page: 209
+    names: [Ge]
+    note: "The Latin words are \"mater omniparens et alma\". Ref: Servius ad Aen. iv. 166."
+
+  - id: gaea-9
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [worship]
+    says: >-
+      She seems to have been worshipped by all Greeks, with temples or altars
+      at Athens, Sparta, Delphi, Olympia, Bura, Tegea, Phlyus and other
+      places.
+    quotes:
+      - text: "worship appears to have been universal among the Greeks, and she had temples or altars at Athens, Sparta, Delphi, Olympia, Bura, Tegea, Phlyus, and other places."
+        page: 209
+    names: []
+    note: "\"She\" is Ge. Refs: Thuc. ii. 15; Paus. i. 22. § 3, 24. § 3, 31. § 2, iii. 11. § 8, 12. § 7, v. 14. § 8, vii. 25. § 8, viii. 48. § 6."
+
+  - id: gaea-10
+    passage: "Gaea"
+    volume: smith-2
+    pages: [209]
+    topics: [appearance, symbols]
+    says: >-
+      No statue of Ge has survived, but ancient writers attest some. At Patrae
+      she was shown seated, in the temple of Demeter; Athens had a statue of
+      her too. Servius says that she was shown with a key.
+    quotes:
+      - text: "attesting the existence of statues of Ge in Greece, but none have come down to us. At Patrae she was represented in a sitting attitude, in the temple of Demeter"
+        page: 209
+      - text: "she was represented with a key."
+        page: 209
+    names: [Ge, Demeter]
+    note: "That none has come down is the state of 1870. Refs: Paus. vii. 21. § 4, i. 24. § 3; Servius ad Aen. x. 252."
+
+  - id: titan-1
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      When the war had lasted ten years Gaea promised Zeus victory if he would
+      free the Cyclopes and the Hecatoncheires from Tartarus.
+    quotes:
+      - text: "Gaea promised victory to Zeus, if he would deliver the Cyclopes and Hecatoncheires from Tartarus"
+        page: 1168
+    names: [Gaea, Zeus, Cyclopes, Hecatoncheires]
+    note: "Refs: Hes. Theog. 617, &c.; Apollod. i. 2. § 1."
+
+  - id: zeus-1
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1334]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      When Rhea was about to bear Zeus she asked Uranus and Ge how the child
+      could be saved. They sent her to Lyctos in Crete and asked her to bring
+      the child up there.
+    quotes:
+      - text: "she applied to Uranus and Ge for advice as to how the child might be saved."
+        page: 1334
+      - text: "Uranus and Ge sent Rhea to Lyctos in Crete, requesting her to bring up her child there."
+        page: 1334
+    names: [Rhea, Uranus, Ge, Zeus]
+    note: "From the article's account of Hesiod (Theog. 116, &c.)."
+
+  - id: zeus-2
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [myth, children]
+    story: typhoeus
+    says: >-
+      After the Titans were shut up in Tartarus, Tartarus and Ge begot
+      Typhoeus, who began a fearful struggle with Zeus but was beaten.
+    quotes:
+      - text: "and Ge begot Typhoeus, who began a fearful struggle with Zeus, but was conquered."
+        page: 1335
+    names: [Ge, Typhoeus, Zeus]
+    note: "Tartarus is stored as \"Tartanis\". Ref: Hes. Theog. 820, &c."
+
+  - id: zeus-3
+    passage: "Zeus"
+    volume: smith-3
+    pages: [1335]
+    topics: [myth]
+    story: birth-of-athena
+    says: >-
+      Uranus and Ge advised Zeus to take the unborn child of Metis into his
+      own body, for so he would keep his rule over the world.
+    quotes:
+      - text: "Uranus and Ge, who told him that thereby he would retain the supremacy of the world."
+        page: 1335
+    names: [Uranus, Ge, Metis, Athena, Zeus]
+    note: "The child is Athena. Ref: Hes. Theog. 886, &c."
+
+  - id: gigantes-1
+    passage: "Gigantes"
+    volume: smith-2
+    pages: [281]
+    topics: [myth, children]
+    story: gigantomachy
+    says: >-
+      Angry at the fate of her first children, the Titans, Ge gave birth to
+      the Gigantes, monstrous and unconquerable giants with fearful faces and
+      the tails of dragons.
+    quotes:
+      - text: "indignant at the fate of her former children, the Titans, gave birth to the Gigantes, that is, monstrous and unconquerable giants, with fearful countenances and the tails of dragons."
+        page: 281
+    names: [Ge, Titans, Gigantes]
+    note: "Refs: Apollod. i. 6. § 1, &c.; Ov. Trist. iv. 7, 17. Hyginus makes them her sons by Tartarus (same article)."
+
+  - id: gigantes-2
+    passage: "Gigantes"
+    volume: smith-2
+    pages: [281]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      The gods could kill a giant only with a mortal's help. Ge found a herb
+      that would keep the giants safe from mortal hands too, but Zeus forbade
+      Helios and Eos to shine and took the herb himself.
+    quotes:
+      - text: "discovered a herb which would save the giants from being killed by mortal hands; but Zeus forbade Helios and Eos to shine, took himself the herb"
+        page: 281
+    names: [Ge, Zeus, Helios, Eos]
+    note: "The article gives the story after Apollodorus (i. 6. § 1, &c.)."
+
+  - id: antaeus-1
+    passage: "Antaeus"
+    volume: smith-1
+    pages: [199]
+    topics: [children]
+    says: >-
+      Antaeus, the giant wrestler of Libya, was a son of Poseidon and Ge;
+      nobody could beat him as long as he touched his mother, the earth.
+    quotes:
+      - text: "A son of Poseidon and Ge, a mighty giant and wrestler in Libya, whose strength was invincible so long as he remained in contact with"
+        page: 199
+    names: [Antaeus, Poseidon, Ge]
+    note: ""
+
+  - id: typhon-1
+    passage: "Typhon"
+    volume: smith-3
+    pages: [1208]
+    topics: [children, variant]
+    says: >-
+      Typhoeus is the youngest son of Tartarus and Gaea, or, by another
+      account, of Hera alone.
+    quotes:
+      - text: "is described as the youngest son of Tartarus and Gaea, or of Hera alone"
+        page: 1208
+    names: [Typhoeus, Tartarus, Gaea, Hera]
+    note: "The two accounts disagree with each other."
+
+  - id: python-1
+    passage: "Python"
+    volume: smith-3
+    pages: [641]
+    topics: [children, worship]
+    says: >-
+      The dragon Python, who guarded the oracle of Delphi, was a son of Gaea.
+      Apollo killed him and took over the oracle.
+    quotes:
+      - text: "the famous dragon who guarded the oracle of Delphi, is described as a son of Gaea."
+        page: 641
+    names: [Python, Gaea, Apollo]
+    note: ""
+
+  - id: tartarus-1
+    passage: "Tartarus"
+    volume: smith-3
+    pages: [992]
+    topics: [children, consorts, variant]
+    says: >-
+      By her son Tartarus Ge was the mother of the Gigantes, Typhoeus and
+      Echidna.
+    quotes:
+      - text: "by his mother Ge the father of the Gigantes, Typhoeus and Echidna"
+        page: 992
+    names: [Tartarus, Ge, Gigantes, Typhoeus, Echidna]
+    note: "Here Tartarus is her son by Aether; disagrees with gaea-5 on the Gigantes. Refs: Hygin. Praef. p. 3, &c., Fab. 152; Hes. Theog. 821."
+
+  - id: daphne-1
+    passage: "Daphne"
+    volume: smith-1
+    pages: [957]
+    topics: [myth, children]
+    story: daphne
+    says: >-
+      By some accounts Daphne was a daughter of the Arcadian river-god Ladon
+      and Ge. When Apollo had almost caught her she prayed to her mother, who
+      opened the earth and took her in, and made the evergreen laurel to
+      console Apollo.
+    quotes:
+      - text: "she prayed to her mother, Ge, who opened the earth and received her, and in order to console Apollo she created the ever-green laurel-tree"
+        page: 957
+    names: [Daphne, Ge, Ladon, Apollo]
+    note: "Refs: Paus. viii. 20. § 1; Tzetz. ad Lycoph. 6; Philostr. Vit. Apollon. i. 16. Others name Peneius or Amyclas as the father."
+
+  - id: hera-1
+    passage: "Hera"
+    volume: smith-2
+    pages: [399]
+    topics: [myth, symbols]
+    story: marriage-of-zeus-and-hera
+    says: >-
+      At the wedding of Zeus and Hera, Ge gave the bride a tree with golden
+      apples, which the Hesperides watched in the garden of Hera.
+    quotes:
+      - text: "all the gods honoured the bride with presents, and Ge presented to her a tree with golden apples"
+        page: 399
+    names: [Ge, Hera, Hesperides]
+    note: "Refs: Apollod. ii. 5. § 11; Serv. ad Aen. iv. 484."
+
+  - id: erichthonius-1
+    passage: "Erichthonius"
+    volume: smith-2
+    pages: [62]
+    topics: [myth, children, variant]
+    story: birth-of-erichthonius
+    says: >-
+      When Athena repulsed Hephaestus, he became by Ge, or by Atthis, the
+      father of Erichthonius, who was wholly or half a serpent.
+    quotes:
+      - text: "he became by Ge or by Atthis, the daughter of Cranaus, the father of a son, who had either completely or only half the form of a serpent."
+        page: 62
+    names: [Ge, Atthis, Hephaestus, Athena]
+    note: "\"He\" is Hephaestus; the accounts disagree on the mother."
+
+  - id: orion-1
+    passage: "Orion"
+    volume: smith-3
+    pages: [67]
+    topics: [myth]
+    story: orion
+    says: >-
+      By one account Orion boasted that he would clear the earth of all wild
+      beasts, and the earth sent out a scorpion that killed him.
+    quotes:
+      - text: "would clear the earth from all wild beasts; but the earth sent forth a scorpion by which he was killed."
+        page: 67
+    names: [Orion]
+    note: "The article prints \"earth\" with a small letter, not Gaea. The fourth of four accounts of his death. Ref: Ov. Fast. v. 539, &c."
+
+  - id: poseidon-1
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [worship, myth]
+    story: founding-of-delphi
+    says: >-
+      Delphi once belonged to Poseidon in common with Ge; Apollo gave him
+      Calauria in return for it.
+    quotes:
+      - text: "At one time Delphi belonged to him in common with Ge, but Apollo gave him Calauria as a compensation for it."
+        page: 518
+    names: [Ge, Apollo]
+    note: "\"Him\" is Poseidon. Refs: Paus. ii. 33. § 2, x. 5. § 3; Apollon. Rhod. iii. 1243."
+
+  - id: themis-1
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [worship, variant]
+    says: >-
+      Themis is said to have held the Delphic oracle as the successor of Ge
+      and before Apollo.
+    quotes:
+      - text: "in possession of the Delphic oracle as the successor of Ge, and previous to Apollo."
+        page: 1035
+    names: [Ge, Apollo]
+    note: "Disagrees with poseidon-1 and with python-1 on who held Delphi before Apollo. Refs: Ov. Met. i. 321, iv. 642; Apollon. Rhod. iv. 800; Serv. ad Aen. iv. 246."
+
+  - id: eurysternos-1
+    passage: "Eurysternos"
+    volume: smith-2
+    pages: [127]
+    topics: [names, worship, appearance]
+    says: >-
+      Eurysternos, "the goddess with a broad chest", is a surname of Ge. Under
+      it she had a sanctuary near Aegae in Achaia with a very old statue.
+    quotes:
+      - text: "the goddess with a broad chest, is a surname of Ge"
+        page: 127
+    names: [Ge]
+    note: "The river is stored as \"Cratliis\" (Crathis). Refs: Hes. Theog. 117; Paus. vii. 25. § 8, v. 14. § 8."
+
+  - id: pandora-1
+    passage: "Pandora"
+    volume: smith-3
+    pages: [123]
+    topics: [names]
+    says: >-
+      Pandora was also a surname of Gaea, as the giver of all.
+    quotes:
+      - text: "Pandora also occurs as a surname of Gaea (Earth), as the giver of all."
+        page: 123
+    names: [Pandora, Gaea]
+    note: "Refs: Schol. ad Aristoph. Av. 970; Philostr. Vit. Apoll. vi. 39; Hesych."
+
+  - id: anesidora-1
+    passage: "Anesidora"
+    volume: smith-1
+    pages: [195]
+    topics: [names]
+    says: >-
+      Anesidora, "the spender of gifts", is a surname of Gaea and of Demeter.
+    quotes:
+      - text: "the spender of gifts, a"
+        page: 195
+      - text: "given to Gaea and to Demeter"
+        page: 195
+    names: [Gaea, Demeter]
+    note: "\"Surname\" is stored as \"suniame\". Refs: Paus. i. 31. § 2; Hesych."
+
+  - id: chloe-1
+    passage: "Chloe"
+    volume: smith-1
+    pages: [713]
+    topics: [worship, names]
+    says: >-
+      At Athens Ge Curotrophos shared a sanctuary with Demeter Chloe.
+    quotes:
+      - text: "had a sanctuary at Athens conjointly with Ge Curotrophos."
+        page: 713
+    names: [Ge, Demeter]
+    note: "Ref: Paus. i. 22. § 3. The article does not explain Curotrophos."
+
+  - id: musae-1
+    passage: "Musae"
+    volume: smith-2
+    pages: [1139]
+    topics: [children, variant]
+    says: >-
+      The most common account makes the Muses daughters of Zeus and
+      Mnemosyne. Some call them daughters of Uranus and Gaea.
+    quotes:
+      - text: "they were the daughters of Zeus and Mnemosyne"
+        page: 1139
+      - text: "some call them the daughters of Uranus and Gaea"
+        page: 1139
+    names: [Muses, Zeus, Mnemosyne, Uranus, Gaea]
+    note: >-
+      The writers disagree on the parents. Refs for Gaea: Schol. ad Pind.
+      Nem. iii. 16; Paus. ix. 29. § 2; Diod. iv. 7; Arnob. adv. Gent. iii.
+      37.
+
+  - id: styx-1
+    passage: "Styx"
+    volume: smith-3
+    pages: [942]
+    topics: [other]
+    says: >-
+      Styx is the name of the principal river in the nether world.
+    quotes:
+      - text: "is the name of the principal river in the nether world"
+        page: 942
+    names: [Styx]
+    note: >-
+      The article begins "STYX". It does not speak of Gaea; the page cites
+      it for the river of the oath.
+
+silent:
+  - topic: festivals
+    how: "The article Gaea names no festival, nor does any other article read."

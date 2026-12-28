@@ -1,0 +1,101 @@
+god: egyptian/neith
+source: legends-of-the-gods
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/neith --source
+      legends-of-the-gods --content text: 3 hits in the legends (Net,
+      Neith twice), all read in context
+  - how: >-
+      The English translation of all the legends, printed pp. 3–197 (odd
+      pages, scan pages 129–323), was read whole, once for ten Egyptian
+      gods together. The hieroglyph pages (even pages) hold no
+      translation; their English footnotes and those on the odd pages
+      are Budge's and are not harvested here, nor are his preface and
+      introduction (scan pages 1–127)
+  - how: >-
+      From p. 198 the book is Plutarch in an older translation; it is
+      not harvested here, for the source isis-and-osiris has it
+  - how: >-
+      In speeches the book prints an opening quotation mark at the head
+      of every line; those marks and the line numbers of the Egyptian
+      text stand inside some quotes, because the stored text has them
+      there
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (c1).
+coverage: full
+unread: ""
+
+passages:
+  - id: h1
+    passage: "p. 155"
+    volume: legends-of-the-gods
+    pages: [281]
+    topics: [worship, other]
+    says: >-
+      A loud voice cries in the House of Net (Neith), a great outcry
+      from the mouth of the Cat, and the gods ask what it is.
+    quotes:
+      - text: "A voice [which] crieth loudly is in the House of “Net (Neith), a loud voice is in the Great House"
+        page: 281
+    names: [Net, Neith]
+    note: >-
+      From the texts against poison in the Death of Horus.
+
+  - id: h2
+    passage: "p. 167"
+    volume: legends-of-the-gods
+    pages: [293]
+    topics: [worship, other]
+    says: >-
+      Horus is called the nursling of the Cat who dwells in the House of
+      Neith.
+    quotes:
+      - text: "the nursling of the Cat® who dwelleth in 79 the “House of Neith"
+        page: 293
+    names: [Neith, Horus]
+    note: >-
+      The speaker is Isis, to Horus. 79 is a line number of the Egyptian
+      text. Budge explains the Cat in a footnote, which is not
+      harvested.
+
+  - id: c1
+    passage: "p. 7"
+    volume: legends-of-the-gods
+    pages: [133]
+    topics: [other]
+    says: >-
+      Seb and Nut brought forth Osiris, Heru-khent-an-maati, Set, Isis and
+      Nephthys.
+    quotes:
+      - text: "Nut brought forth Osiris"
+        page: 133
+    names: ["Seb", "Nut", "Osiris", "Isis", "Nephthys"]
+    note: >-
+      Neb-er-tcher speaks. Neith is not named: the line says whose son Osiris
+      is.
+
+silent:
+  - topic: domains
+    how: >-
+      Both passages name only her house, and say nothing more of the
+      goddess.
+  - topic: parents
+    how: >-
+      Both passages name only her house, and say nothing more of the
+      goddess.
+  - topic: children
+    how: >-
+      Both passages name only her house, and say nothing more of the
+      goddess.
+  - topic: appearance
+    how: >-
+      Both passages name only her house, and say nothing more of the
+      goddess.
+  - topic: festivals
+    how: >-
+      Both passages name only her house, and say nothing more of the
+      goddess.

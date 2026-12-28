@@ -1,0 +1,55 @@
+---
+// The page the quizzes start from: one panel for each quiz, on the wall of
+// its mythology. The whole panel leads to the quiz. Its pictures are those of
+// gods it asks about; they say nothing that a reader needs, so they are
+// silent.
+import Content from "./Content.astro";
+import { viewOptions } from "../../lib/content.ts";
+import { textsFor } from "../../lib/i18n-texts.ts";
+import type { SitePage } from "../../lib/pages.ts";
+import { quizPanels } from "../../lib/quiz-view.ts";
+import { href, languageOf } from "../../lib/site.ts";
+
+interface Props {
+  page: Extract<SitePage, { kind: "quizzes" }>;
+}
+
+const { page } = Astro.props;
+const { draft, quiz: texts } = textsFor(languageOf(page.lang));
+const panels = quizPanels(page.quizzes, viewOptions(page.lang), texts.mixed);
+/** The panels of the first screen on a desktop: the pictures below can wait. */
+const FIRST_ROW = 2;
+---
+
+<Content page={page} title={texts.title} description={texts.lead} class="wide">
+  <h1>{texts.title}</h1>
+  <p class="prose">{texts.lead}</p>
+  <section aria-labelledby="quiz_choose">
+    <h2 id="quiz_choose" class="visually-hidden">
+      {texts.choose}
+    </h2>
+    <ul class="quiz-panels">
+      {panels.map((panel, index) => (
+        <li class="quiz-panel" data-accent={panel.accent} data-quiz={panel.id}>
+          <div class="quiz-panel-art">
+            {panel.pictures.map((image) => (
+              <img
+                src={href(image.src)}
+                width={image.width}
+                height={image.height}
+                alt=""
+                loading={index < FIRST_ROW ? undefined : "lazy"}
+              />
+            ))}
+          </div>
+          <p class="quiz-panel-name">
+            <a href={href(panel.path)}>{panel.name}</a>
+            {panel.draft && " "}
+            {panel.draft && <span class="draft-mark">{draft.label}</span>}
+          </p>
+          <p>{texts.count.replace("{count}", String(panel.count))}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Content>

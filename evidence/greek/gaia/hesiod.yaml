@@ -1,0 +1,583 @@
+god: greek/gaia
+source: hesiod
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/gaia --source hesiod --content text: 36
+      hits, all to read: the form is the word "Earth" with a capital. Not the
+      goddess: Earth-Shaker (Poseidon), Zeus of the Earth, and the editor's
+      footnotes; all read in context
+  - how: >-
+      Both poems were read whole, every English page (Works and Days,
+      hesiod-hymns scan pages 59 to 121; Theogony, 135 to 211), so places that
+      mean the god without the name were read too.
+  - how: >-
+      Lines within a page were set by the numbers of the facing Greek page,
+      the order of the sentences and the addresses already in use in the
+      evidence files of the 14 Greek gods; the index itself places an address
+      on the page only.
+  - how: >-
+      Hits outside the two poems (the introduction, and the fragments and the
+      Shield of Heracles printed under Hesiod's name, scan pages 123 to 337)
+      have no address and are not harvested.
+  - how: >-
+      Places where the book prints "earth" with a small letter are the ground
+      and were left out, with one exception that the note names (Theogony
+      857–861).
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (th-453, th-176, th-116, th-617, th-886, th-853).
+coverage: full
+unread: ""
+
+passages:
+  - id: th1
+    work: theogony
+    passage: "116–122"
+    volume: hesiod-hymns
+    pages: [143]
+    topics: [birth, names, myth]
+    story: creation
+    says: >-
+      At the first Chaos came to be, and next wide-bosomed Earth, the
+      ever-sure foundation of all, and dim Tartarus in the depth of the Earth,
+      and Eros (Love).
+    quotes:
+      - text: "wide-bosomed Earth, the ever-sure foundation of all"
+        page: 143
+      - text: "and dim Tartarus in the depth of the"
+        page: 143
+    names: ["wide-bosomed Earth", "Chaos", "Tartarus", "Eros"]
+    note: >-
+      The stored text has "Eiiog" for "Chaos"; "From Chaos came forth" stands
+      a few lines on. The lines name no parent of Earth. An editor's footnote
+      calls the words "the deathless ones who hold the peaks of snowy Olympus"
+      an interpolation.
+
+  - id: th2
+    work: theogony
+    passage: "126–128"
+    volume: hesiod-hymns
+    pages: [143, 145]
+    topics: [children, myth]
+    story: creation
+    says: >-
+      Earth first bore starry Heaven, equal to herself, to cover her on every
+      side and to be a sure home for the blessed gods.
+    quotes:
+      - text: "Heaven, equal to herself, to cover her on every"
+        page: 143
+      - text: "side, and to be an ever-sure abiding-place for the"
+        page: 145
+    names: ["Earth", "starry Heaven"]
+    note: >-
+      The stored text has "And Eartb-first bare starry" for "And Earth first
+      bare starry".
+
+  - id: th3
+    work: theogony
+    passage: "129–132"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [children, myth]
+    story: creation
+    says: >-
+      She brought forth the long Hills, haunts of the Nymphs, and bore Pontus,
+      the fruitless deep with his raging swell, without union of love.
+    quotes:
+      - text: "graceful haunts of the goddess-Nymphs who dwell"
+        page: 145
+      - text: "fruitless deep with his raging swell, Pontus, without sweet union of love"
+        page: 145
+    names: ["Pontus"]
+    note: >-
+      "She" is Earth (126, scan page 143).
+
+  - id: th4
+    work: theogony
+    passage: "132–138"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [consorts, children]
+    says: >-
+      Afterwards she lay with Heaven and bore Oceanus, Coeus, Crius, Hyperion,
+      Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe and Tethys, and last
+      Cronos the wily, the youngest and most terrible of her children, who
+      hated his father.
+    quotes:
+      - text: "Heaven and bare deep-swirling Oceanus"
+        page: 145
+      - text: "youngest and most terrible of her children"
+        page: 145
+    names: ["Heaven", "Oceanus", "Rhea", "Themis", "Mnemosyne", "Phoebe", "Tethys", "Cronos"]
+    note: >-
+      "She" is Earth (126, scan page 143). The names Crius and Iapetus are
+      damaged in the stored text.
+
+  - id: th5
+    work: theogony
+    passage: "139–146"
+    volume: hesiod-hymns
+    pages: [145]
+    topics: [children]
+    says: >-
+      She bore the Cyclopes, Brontes, Steropes and Arges, who gave Zeus the
+      thunder and made the thunderbolt. They were like the gods, but had one
+      eye in the middle of the forehead.
+    quotes:
+      - text: "And again, she bare the Cyclopes, overbearing in spirit, Brontes, and Steropes and stubborn-hearted"
+        page: 145
+    names: ["Cyclopes", "Brontes", "Steropes", "Arges", "Zeus"]
+    note: >-
+      "She" is Earth.
+
+  - id: th6
+    work: theogony
+    passage: "147–153"
+    volume: hesiod-hymns
+    pages: [145, 147]
+    topics: [children]
+    says: >-
+      Three other sons were born of Earth and Heaven: Cottus, Briareos and
+      Gyes, each with a hundred arms and fifty heads.
+    quotes:
+      - text: "And again, three other sons were born of Earth and Heaven, great and doughty beyond telling"
+        page: 145
+      - text: "their shoulders sprang an hundred arms, not to be approached, and each had fifty heads"
+        page: 145
+    names: ["Earth", "Heaven", "Cottus", "Briareos", "Gyes"]
+
+  - id: th7
+    work: theogony
+    passage: "154–166"
+    volume: hesiod-hymns
+    pages: [147]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      Heaven hid his children away in a secret place of Earth as soon as each
+      was born. Vast Earth groaned within and thought of a crafty and evil
+      wile: she made grey flint, shaped a great sickle and asked her sons to
+      punish their father, who first thought of doing shameful things.
+    quotes:
+      - text: "vast Earth groaned within, being straitened, and she"
+        page: 147
+      - text: "made the element of grey flint and shaped a great sickle, and told her plan to her dear sons"
+        page: 147
+      - text: "we should punish the vile outrage of your father; for he first thought of doing shameful things"
+        page: 147
+    names: ["vast Earth", "Heaven"]
+
+  - id: th8
+    work: theogony
+    passage: "167–175"
+    volume: hesiod-hymns
+    pages: [147]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      Only Cronos took courage and promised his mother to do the deed. Vast
+      Earth rejoiced, hid him in an ambush, put a jagged sickle in his hands
+      and told him the whole plot.
+    quotes:
+      - text: "vast Earth rejoiced greatly in spirit, and set and hid him in an ambush, and put in his hands a jagged sickle"
+        page: 147
+    names: ["vast Earth", "great Cronos the wily"]
+
+  - id: th9
+    work: theogony
+    passage: "183–187"
+    volume: hesiod-hymns
+    pages: [149]
+    topics: [children, myth]
+    story: castration-of-sky
+    says: >-
+      Earth received the drops of blood that fell from Heaven's wound, and as
+      the seasons moved round she bore the strong Erinyes, the great Giants in
+      gleaming armour with long spears, and the Nymphs called Meliae.
+    quotes:
+      - text: "the bloody drops that gushed forth"
+        page: 149
+      - text: "and as the seasons moved round she bare the strong Erinyes and the great Giants with gleaming armour, holding long spears in their hands, and the Nymphs whom they call Meliae"
+        page: 149
+    names: ["Earth", "Erinyes", "Giants", "Meliae"]
+
+  - id: th10
+    work: theogony
+    passage: "233–239"
+    volume: hesiod-hymns
+    pages: [153]
+    topics: [consorts, children]
+    says: >-
+      Sea, mated with Earth, begot great Thaumas, proud Phorcys, fair-cheeked
+      Ceto and Eurybia, who has a heart of flint.
+    quotes:
+      - text: "And yet again he got great Thaumas and proud Phorcys, being mated with Earth, and fair-cheeked Ceto and Eurybia who has a heart of flint within her"
+        page: 153
+    names: ["Earth", "Sea", "Thaumas", "Phorcys", "Ceto", "Eurybia"]
+    note: >-
+      "He" is Sea, of the sentence before; the Greek name Pontus stands in the
+      English at 132. Sea is Earth's own child (131–132).
+
+  - id: th11
+    work: theogony
+    passage: "463–465"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [domains, myth]
+    story: birth-of-zeus
+    says: >-
+      Cronos learned from Earth and starry Heaven that he was destined to be
+      overcome by his own son.
+    quotes:
+      - text: "For he learned from Earth and starry Heaven that he was destined to be overcome by his own son"
+        page: 169
+    names: ["Earth", "starry Heaven"]
+    note: >-
+      "He" is great Cronos (459).
+
+  - id: th12
+    work: theogony
+    passage: "468–484"
+    volume: hesiod-hymns
+    pages: [169, 171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Rhea begged her parents, Earth and Heaven, for a plan to hide the birth
+      of Zeus. They told her what was to happen and sent her to Lyctus in
+      Crete. Earth received the child from Rhea to nourish and bring up,
+      carried him through the night to Lyctus and hid him in a cave on Mount
+      Aegeum.
+    quotes:
+      - text: "then she besought her own dear parents, Earth and starry Heaven, to devise some plan"
+        page: 169
+      - text: "Him did vast Earth receive from Rhea in wide Crete"
+        page: 171
+      - text: "and took him in her arms and hid him in a remote cave beneath the secret places of the holy earth on thick-wooded Mount Aegeum"
+        page: 171
+    names: ["vast Earth", "Earth", "starry Heaven", "Rhea", "Zeus"]
+
+  - id: th13
+    work: theogony
+    passage: "485–487"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      To the son of Heaven, the earlier king of the gods, she gave a great
+      stone wrapped in swaddling clothes, and he swallowed it.
+    quotes:
+      - text: "but to the mightily ruling son of Heaven, the earlier king of the gods, she gave a great stone wrapped in swaddling clothes"
+        page: 171
+    names: ["son of Heaven"]
+    note: >-
+      "She" follows a sentence whose subject is Earth (481–484), so the
+      English gives the deed to Earth. The king is Cronos (476, same page).
+
+  - id: th14
+    work: theogony
+    passage: "493–496"
+    volume: hesiod-hymns
+    pages: [171]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Cronos was beguiled by the deep suggestions of Earth and brought up his
+      children again.
+    quotes:
+      - text: "was beguiled by the deep suggestions of Earth, and brought up again his offspring"
+        page: 171
+    names: ["Earth", "Cronos"]
+
+  - id: th15
+    work: theogony
+    passage: "501–506"
+    volume: hesiod-hymns
+    pages: [173]
+    topics: [other]
+    says: >-
+      Zeus freed the brothers of his father, sons of Heaven, and they gave him
+      thunder, the thunderbolt and lightning; before that huge Earth had
+      hidden these.
+    quotes:
+      - text: "for before that, huge Earth had"
+        page: 173
+      - text: "hidden these"
+        page: 173
+    names: ["huge Earth", "Heaven"]
+
+  - id: th16
+    work: theogony
+    passage: "624–628"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Zeus and the other children of Rhea brought the three with a hundred
+      arms up to the light again at Earth's advising, for she told the gods
+      everything: that with these they would gain victory.
+    quotes:
+      - text: "brought them up again to the light at Earth’s advising. For she herself recounted all things to the gods fully, how that with these they would gain victory"
+        page: 181
+    names: ["Earth", "son of Cronos", "Rhea"]
+
+  - id: th17
+    work: theogony
+    passage: "820–822"
+    volume: hesiod-hymns
+    pages: [195]
+    topics: [consorts, children]
+    says: >-
+      When Zeus had driven the Titans from heaven, huge Earth bore her
+      youngest child Typhoeus of the love of Tartarus, by the aid of golden
+      Aphrodite.
+    quotes:
+      - text: "huge Earth bare her youngest child Typhoeus of the love of Tartarus, by the aid of golden Aphrodite"
+        page: 195
+    names: ["huge Earth", "Typhoeus", "Tartarus", "Aphrodite"]
+
+  - id: th18
+    work: theogony
+    passage: "857–861"
+    volume: hesiod-hymns
+    pages: [197]
+    topics: [myth]
+    story: typhoeus
+    says: >-
+      When Zeus had lashed and hurled down Typhoeus, the huge earth groaned,
+      and a great part of it was scorched and melted like tin.
+    quotes:
+      - text: "Typhoeus was hurled down, a maimed wreck, so that the huge earth groaned"
+        page: 197
+    names: ["Typhoeus", "Zeus"]
+    note: >-
+      The book prints "earth" with a small letter here: the ground, though it
+      groans as Earth does at 159. Use with care.
+
+  - id: th19
+    work: theogony
+    passage: "881–885"
+    volume: hesiod-hymns
+    pages: [199]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      After the war with the Titans the gods pressed Zeus to reign over them,
+      by Earth's prompting.
+    quotes:
+      - text: "they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting"
+        page: 199
+    names: ["Earth", "Zeus", "Titans"]
+
+  - id: th20
+    work: theogony
+    passage: "889–893"
+    volume: hesiod-hymns
+    pages: [199, 201]
+    topics: [myth, domains]
+    story: birth-of-athena
+    says: >-
+      Zeus put Metis in his own belly as Earth and starry Heaven advised, so
+      that no other should be king over the gods in his place.
+    quotes:
+      - text: "put her in his own belly, as Earth"
+        page: 199
+      - text: "and starry Heaven advised"
+        page: 199
+      - text: "to the end that no other should hold royal sway over the eternal gods in place of Zeus"
+        page: 201
+    names: ["Earth", "starry Heaven", "Zeus", "Metis"]
+
+  - id: wd1
+    work: works-and-days
+    passage: "561–563"
+    volume: hesiod-hymns
+    pages: [101]
+    topics: [names, domains]
+    says: >-
+      When nights and days are of equal length, Earth, the mother of all,
+      bears her various fruit again.
+    quotes:
+      - text: "Earth, the mother of all, bears again her various fruit"
+        page: 101
+    names: ["Earth, the mother of all"]
+
+  - id: th-453
+    work: theogony
+    passage: "453–473"
+    volume: hesiod-hymns
+    pages: [169]
+    topics: [children, myth]
+    story: birth-of-zeus
+    says: >-
+      Rhea bears Cronos Hestia, Demeter, Hera, Hades, the Earth-Shaker and
+      Zeus. Cronos swallows each as it is born, for he has learned from
+      Earth and Heaven that his own son will overcome him. Grief seizes
+      Rhea, and before Zeus is born she begs her parents, Earth and Heaven,
+      for a plan to hide the birth.
+    quotes:
+      - text: "But Rhea was subject in love to Cronos and bare"
+        page: 169
+      - text: "These great Cronos swallowed as each came forth from the womb"
+        page: 169
+      - text: "watched and swallowed down his children"
+        page: 169
+      - text: "unceasing grief seized Rhea"
+        page: 169
+      - text: "But when she was about to bear Zeus"
+        page: 169
+      - text: "then she besought her own dear parents, Earth and starry Heaven, to devise some plan with her that the birth of her dear child might be concealed"
+        page: 169
+    names: [Rhea, Cronos, Hestia, Demeter, Hera, Hades, Earth-Shaker, Zeus, Earth, Heaven]
+    note: >-
+      Parts of it are also th11 and th12.
+
+  - id: th-176
+    work: theogony
+    passage: "176–187"
+    volume: hesiod-hymns
+    pages: [147, 149]
+    topics: [children, myth]
+    story: castration-of-sky
+    says: >-
+      Heaven comes at night, longing for love, and spreads himself about
+      Earth. The son reaches from his ambush with the jagged sickle and cuts
+      off his father's members. Earth receives the drops of blood and in
+      time bears the Erinyes, the Giants and the Nymphs called Meliae.
+    quotes:
+      - text: "And Heaven came, bringing on night"
+        page: 147
+      - text: "long sickle with jagged teeth, and swiftly lopped off his own father’s members"
+        page: 149
+      - text: "the bloody drops that gushed forth"
+        page: 149
+      - text: "bare the strong Erinyes and the great Giants with gleaming armour, holding long spears in their hands, and the Nymphs whom they call Meliae"
+        page: 149
+    names: [Heaven, Earth, Erinyes, Giants, Nymphs, Meliae]
+    note: >-
+      The son is Cronos (168, scan page 147). The end is also th9.
+
+  - id: th-116
+    work: theogony
+    passage: "116–123"
+    volume: hesiod-hymns
+    pages: [143]
+    topics: [birth, other]
+    says: >-
+      At the first comes Chaos, next wide-bosomed Earth, the foundation of
+      all the gods who hold Olympus, then dim Tartarus and Eros. From Chaos
+      come forth Erebus and black Night.
+    quotes:
+      - text: "Verily at the first Eiiog came to be, but next wide-bosomed Earth, the ever-sure foundation of all"
+        page: 143
+      - text: "the deathless ‘ones who hold the peaks of snowy Olympus"
+        page: 143
+      - text: "From Chaos came forth Erebus"
+        page: 143
+    names: [Earth, Olympus, Tartarus, Eros, Chaos, Erebus, Night]
+    note: >-
+      The same lines as th1, with the line after them. "Eiiog" is the stored
+      text for Chaos in the first quote.
+
+  - id: th-617
+    work: theogony
+    passage: "617–638"
+    volume: hesiod-hymns
+    pages: [181]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Their father had bound Obriareus, Cottus and Gyes and made them live
+      under the earth, jealous of their strength and size. The children of
+      Rhea and Cronos brought them up again at Earth's advising, for she had
+      told the gods that with these three they would gain victory. The
+      Titans and the gods had been fighting for ten full years, and neither
+      side could end it.
+    quotes:
+      - text: "But when first their father was vexed in his heart"
+        page: 181
+      - text: "with Obriareus and Cottus and Gyes, he bound them in cruel bonds"
+        page: 181
+      - text: "he made them live beneath the wide-pathed earth"
+        page: 181
+      - text: "But the son of Cronos and the other deathless gods whom rich-haired Rhea bare from union with Cronos"
+        page: 181
+      - text: "brought them up again to the light"
+        page: 181
+      - text: "at Earth’s advising. For she herself recounted all things to the gods fully, how that with these they would gain victory"
+        page: 181
+      - text: "fighting continually with one another at that time for ten full years, and the hard strife had no close or end for either side"
+        page: 181
+    names: [Obriareus, Cottus, Gyes, Cronos, Rhea, Earth, Titan gods, Othrys, Olympus]
+    note: >-
+      The poem says only "their father"; 147–158 makes the three sons of
+      Earth and Heaven. The middle is also th16.
+
+  - id: th-886
+    work: theogony
+    passage: "886–891"
+    volume: hesiod-hymns
+    pages: [199]
+    topics: [myth]
+    story: birth-of-athena
+    says: >-
+      Zeus takes Metis as his first wife. When she is about to bear Athene,
+      he deceives her with cunning words and puts her in his own belly, as
+      Earth and starry Heaven advised.
+    quotes:
+      - text: "Now Zeus, king of the gods, made; Metis his wife first"
+        page: 199
+      - text: "But when she was about to bring forth the goddess bright-eyed Athene"
+        page: 199
+      - text: "put her in his own belly, as Earth and starry Heaven advised"
+        page: 199
+    names: [Zeus, Metis, Athene, Earth, Heaven]
+    note: >-
+      The end is also th20.
+
+  - id: th-853
+    work: theogony
+    passage: "853–858"
+    volume: hesiod-hymns
+    pages: [197]
+    topics: [children, myth]
+    story: typhoeus
+    says: >-
+      Zeus takes up thunder, lightning and thunderbolt, leaps from Olympus
+      and burns the monster's heads. Conquered and lashed with strokes,
+      Typhoeus is hurled down, a maimed wreck, and the earth groans.
+    quotes:
+      - text: "So when Zeus had raised up his might and seized his arms, thunder and lightning and lurid thunderbolt, he leaped from Olympus and struck him"
+        page: 197
+      - text: "But when Zeus had conquered him and lashed him with strokes, Typhoeus was hurled down"
+        page: 197
+      - text: "the huge earth groaned"
+        page: 197
+    names: [Zeus, Olympus, Typhoeus]
+    note: >-
+      The end is also th18.
+
+silent:
+  - topic: symbols
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: parents
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: siblings
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: worship
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: festivals
+    how: >-
+      Both poems were read whole: nothing on this in them.
+  - topic: appearance
+    how: >-
+      Both poems were read whole: nothing on this in them.

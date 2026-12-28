@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](people.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `data:people`, [`content/data/people.yaml`](../../content/data/people.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:783b9c89f035be279ac86d4e7624bb78466371721bbe923a97b21818b7fa803c`
+- **Fingerprint of the Polish text:** `sha256:b8a8f7016c387ceb097af0218ad00323a305f1e6c2ae3612f123fd8e12f85124`
 
 ## <a id="contents"></a>Contents
 
@@ -30,111 +30,179 @@ Nothing on this sheet is marked for attention.
 |   | English | Polish |
 |---|---|---|
 | Person `greek/abderus` | Abderus | Abderos |
+| Person `greek/aeetes` | Aeetes | Ajetes |
+| Person `greek/aether` | Aether | Eter |
 | Person `greek/aglaea` | Aglaea | Aglaja |
 | Person `greek/agraulus` | Agraulus | Agraulos |
 | Person `greek/alcippe` | Alcippe | Alkippe |
 | Person `greek/alcmene` | Alcmene | Alkmena |
+| Person `greek/alecto` | Alecto | Alekto |
 | Person `greek/amphitrite` | Amphitrite | Amfitryta |
 | Person `greek/anchises` | Anchises | Anchizes |
 | Person `greek/anticlia` | Anticlia | Antyklea |
 | Person `greek/arion` | Arion | Arion |
 | Person `greek/arsinoe` | Arsinoe | Arsinoe |
 | Person `greek/ascalaphus` | Ascalaphus | Askalafos |
+| Person `greek/asia` | Asia | Azja |
+| Person `greek/asteria` | Asteria | Asteria |
+| Relative `asteria-parent-coeus` | Coeus | Kojos |
+| Relative `asteria-parent-phoebe` | Phoebe | Fojbe |
+| Person `greek/astraeus` | Astraeus | Astrajos |
 | Person `greek/astyoche` | Astyoche | Astyoche |
 | Person `greek/atlas` | Atlas | Atlas |
 | Relative `atlas-parent-iapetus` | Iapetus | Japet |
 | Relative `atlas-parent-clymene` | Clymene | Klimene |
+| Person `greek/atropos` | Atropos | Atropos |
 | Person `greek/autolycus` | Autolycus | Autolykos |
+| Person `greek/boreas` | Boreas | Boreasz |
+| Person `greek/calliope` | Calliope | Kalliope |
+| Person `greek/cephalus` | Cephalus | Kefalos |
+| Person `greek/cephalus-son-of-hermes` | Cephalus | Kefalos |
 | Person `greek/charis` | Charis | Charis |
+| Person `greek/chiron` | Chiron | Chiron |
 | Person `greek/chione` | Chione | Chione |
 | Person `greek/chrysaor` | Chrysaor | Chrysaor |
+| Person `greek/circe` | Circe | Kirke |
 | Person `greek/cleobule` | Cleobule | Kleobule |
+| Person `greek/clio` | Clio | Klio |
+| Person `greek/clotho` | Clotho | Kloto |
 | Person `greek/clymene` | Clymene | Klimene |
 | Relative `clymene-parent-ocean` | Ocean | Okeanos |
+| Person `greek/clymene-mother-of-phaethon` | Clymene | Klimene |
 | Person `greek/coeus` | Coeus | Kojos |
-| Relative `coeus-parent-earth` | Earth | Ziemia |
 | Relative `coeus-parent-heaven` | Heaven | Niebo |
 | Person `greek/coronis` | Coronis | Koronis |
-| Person `greek/cronos` | Cronos | Kronos |
-| Relative `cronos-parent-earth` | Earth | Ziemia |
-| Relative `cronos-parent-heaven` | Heaven | Niebo |
+| Person `greek/crius` | Crius | Krios |
+| Person `greek/crotus` | Crotus | Krotos |
+| Person `greek/day` | Day | Dzień |
+| Person `greek/deucalion` | Deucalion | Deukalion |
 | Person `greek/dione` | Dione | Dione |
-| Person `greek/earth` | Earth | Ziemia |
+| Person `greek/doris` | Doris | Doris |
+| Person `greek/echo` | Echo | Echo |
 | Person `greek/eileithyia` | Eileithyia | Ejlejtyja |
+| Person `greek/emathion` | Emathion | Emation |
+| Person `greek/eosphorus` | Eosphorus | Eosforos |
 | Person `greek/ephialtes` | Ephialtes | Efialtes |
+| Person `greek/epimetheus` | Epimetheus | Epimeteusz |
+| Person `greek/erato` | Erato | Erato |
+| Person `greek/erebus` | Erebus | Ereb |
 | Person `greek/erichthonius` | Erichthonius | Erichtonios |
 | Person `greek/eros` | Eros | Eros |
 | Person `greek/eudorus` | Eudorus | Eudoros |
+| Person `greek/euonyme` | Euonyme | Euonyme |
+| Person `greek/eupheme` | Eupheme | Eufeme |
+| Person `greek/eurybia` | Eurybia | Eurybia |
 | Person `greek/eurynome` | Eurynome | Eurynome |
+| Person `greek/euryphaessa` | Euryphaessa | Euryfaessa |
 | Person `greek/euryte` | Euryte | Euryte |
+| Person `greek/euterpe` | Euterpe | Euterpe |
 | Person `greek/fear` | Fear | Strach |
 | Person `greek/halirrhothius` | Halirrhothius | Halirrotios |
 | Person `greek/harmonia` | Harmonia | Harmonia |
 | Person `greek/heaven` | Heaven | Niebo |
-| Relative `heaven-parent-earth` | Earth | Ziemia |
 | Person `greek/hebe` | Hebe | Hebe |
-| Person `greek/helios` | Helios | Helios |
+| Person `greek/heliades` | Heliades | Heliady |
+| Person `greek/hours` | Hours | Hory |
+| Person `greek/hybris` | Hybris | Hybris |
+| Person `greek/hyperion` | Hyperion | Hyperion |
 | Person `greek/ialmenus` | Ialmenus | Jalmenos |
 | Person `greek/iapetus` | Iapetus | Japet |
-| Relative `iapetus-parent-earth` | Earth | Ziemia |
 | Relative `iapetus-parent-heaven` | Heaven | Niebo |
 | Person `greek/iasion` | Iasion | Jazjon |
 | Person `greek/iphimedeia` | Iphimedeia | Ifimedeja |
-| Person `greek/leto` | Leto | Leto |
-| Relative `leto-parent-coeus` | Coeus | Kojos |
-| Relative `leto-parent-phoebe` | Phoebe | Fojbe |
+| Person `greek/iynx` | Iynx | Iynks |
+| Person `greek/lachesis` | Lachesis | Lachesis |
+| Person `greek/lampetie` | Lampetie | Lampetia |
 | Person `greek/maia` | Maia | Maja |
 | Relative `maia-parent-atlas` | Atlas | Atlas |
+| Person `greek/medea` | Medea | Medea |
+| Person `greek/megaera` | Megaera | Megajra |
+| Person `greek/melpomene` | Melpomene | Melpomena |
+| Person `greek/memnon` | Memnon | Memnon |
+| Person `greek/menoetius` | Menoetius | Menojtios |
 | Person `greek/metis` | Metis | Metyda |
 | Relative `metis-parent-ocean` | Ocean | Okeanos |
 | Relative `metis-parent-tethys` | Tethys | Tetys |
 | Person `greek/mnemosyne` | Mnemosyne | Mnemosyne |
 | Person `greek/myrtilus` | Myrtilus | Myrtilos |
 | Person `greek/nausithous` | Nausithous | Nausitoos |
+| Person `greek/neaera` | Neaera | Neajra |
 | Person `greek/neleus` | Neleus | Neleus |
+| Person `greek/nereids` | Nereids | Nereidy |
+| Person `greek/nereus` | Nereus | Nereus |
+| Person `greek/night` | Night | Noc |
+| Person `greek/notus` | Notus | Notos |
 | Person `greek/ocean` | Ocean | Okeanos |
-| Relative `ocean-parent-earth` | Earth | Ziemia |
 | Relative `ocean-parent-heaven` | Heaven | Niebo |
 | Person `greek/oenopion` | Oenopion | Ojnopion |
+| Person `greek/orion` | Orion | Orion |
 | Person `greek/otus` | Otus | Otos |
 | Person `greek/pallas` | Pallas | Pallas |
-| Person `greek/pan` | Pan | Pan |
+| Person `greek/pallas-titan` | Pallas | Pallas |
 | Person `greek/panic` | Panic | Panika |
+| Person `greek/pasiphae` | Pasiphae | Pazyfae |
+| Person `greek/peitho` | Peitho | Pejto |
+| Person `greek/peleus` | Peleus | Peleus |
 | Person `greek/pelias` | Pelias | Pelias |
 | Person `greek/penelope` | Penelope | Penelopa |
 | Person `greek/peparethus` | Peparethus | Peparetos |
 | Person `greek/periboea` | Periboea | Periboja |
 | Person `greek/periphetes` | Periphetes | Perifetes |
-| Person `greek/persephone` | Persephone | Persefona |
+| Person `greek/perseis` | Perseis | Perseis |
+| Person `greek/perses` | Perses | Perses |
+| Relative `perses-parent-crius` | Crius | Krios |
+| Relative `perses-parent-eurybia` | Eurybia | Eurybia |
+| Person `greek/phaethon` | Phaethon | Faeton |
+| Person `greek/phaethon-son-of-cephalus` | Phaethon | Faeton |
+| Person `greek/phaethusa` | Phaethusa | Faetuza |
+| Person `greek/philyra` | Philyra | Filyra |
 | Person `greek/phoebe` | Phoebe | Fojbe |
-| Relative `phoebe-parent-earth` | Earth | Ziemia |
 | Relative `phoebe-parent-heaven` | Heaven | Niebo |
+| Person `greek/phorcys` | Phorcys | Forkys |
 | Person `greek/plutus` | Plutus | Plutos |
+| Person `greek/polyhymnia` | Polyhymnia | Polihymnia |
 | Person `greek/polymele` | Polymele | Polimela |
+| Person `greek/pontus` | Pontus | Pontos |
+| Person `greek/pronoia` | Pronoia | Pronoja |
 | Person `greek/rhea` | Rhea | Rea |
-| Relative `rhea-parent-earth` | Earth | Ziemia |
 | Relative `rhea-parent-heaven` | Heaven | Niebo |
 | Person `greek/rhode` | Rhode | Rode |
+| Person `greek/scylla` | Scylla | Scylla |
+| Person `greek/selene` | Selene | Selene |
+| Person `greek/sons-of-rhode` | seven sons of Rhode | siedmiu synów Rode |
 | Person `greek/staphylus` | Staphylus | Stafylos |
+| Person `greek/stars` | the stars | gwiazdy |
+| Person `greek/styx` | Styx | Styks |
+| Person `greek/terpsichore` | Terpsichore | Terpsychora |
 | Person `greek/tethys` | Tethys | Tetys |
-| Relative `tethys-parent-earth` | Earth | Ziemia |
 | Relative `tethys-parent-heaven` | Heaven | Niebo |
+| Person `greek/thalia` | Thalia | Talia |
 | Person `greek/the-daughter-of-dryops` | The daughter of Dryops | Córka Dryopsa |
+| Person `greek/theia` | Theia | Teja |
 | Person `greek/themis` | Themis | Temida |
 | Person `greek/thoas` | Thoas | Toas |
 | Person `greek/thoosa` | Thoosa | Toosa |
+| Person `greek/tisiphone` | Tisiphone | Tyzyfone |
+| Person `greek/tithonus` | Tithonus | Tytonos |
+| Person `greek/tithonus-son-of-cephalus` | Tithonus | Tytonos |
 | Person `greek/triton` | Triton | Tryton |
 | Person `greek/tritonis` | Tritonis | Trytonis |
+| Person `greek/tyche` | Tyche | Tyche |
 | Person `greek/typhaon` | Typhaon | Tyfaon |
+| Person `greek/typhoeus` | Typhoeus | Tyfoeus |
 | Person `greek/tyro` | Tyro | Tyro |
+| Person `greek/urania` | Urania | Urania |
+| Person `greek/zephyrus` | Zephyrus | Zefir |
+| Person `roman/acis` | Acis | Akis |
 | Person `roman/adonis` | Adonis | Adonis |
-| Person `roman/aesculapius` | Aesculapius | Eskulap |
 | Person `roman/alcmena` | Alcmena | Alkmena |
 | Person `roman/amphitrite` | Amphitrite | Amfitryta |
 | Person `roman/anchises` | Anchises | Anchizes |
+| Person `roman/ariadne` | Ariadne | Ariadna |
 | Person `roman/atlas` | Atlas | Atlas |
+| Person `roman/attis` | Attis | Attis |
 | Person `roman/autolycus` | Autolycus | Autolykos |
-| Person `roman/bacchus` | Bacchus | Bachus |
+| Person `roman/belus` | Belus | Belus |
 | Person `roman/cacus` | Cacus | Kakus |
 | Person `roman/caeculus` | Caeculus | Cekulus |
 | Person `roman/calyce` | Calyce | Kalyke |
@@ -145,100 +213,153 @@ Nothing on this sheet is marked for attention.
 | Person `roman/coronis` | Coronis | Koronis |
 | Person `roman/cupid` | Cupid | Kupidyn |
 | Person `roman/cygnus` | Cygnus | Cyknus |
+| Person `roman/dido` | Dido | Dydona |
+| Person `roman/dindyme` | Dindyme | Dindyme |
 | Person `roman/dione` | Dione | Dione |
+| Person `roman/dryope` | Dryope | Dryope |
 | Person `roman/earth` | Earth | Ziemia |
 | Person `roman/erichthonius` | Erichthonius | Erichtonios |
+| Person `roman/fauna` | Fauna | Fauna |
+| Person `roman/gordius` | Gordius | Gordios |
 | Person `roman/harmonia` | Harmonia | Harmonia |
 | Person `roman/heaven` | Heaven | Niebo |
 | Person `roman/hebe` | Hebe | Hebe |
 | Person `roman/hercules` | Hercules | Herkules |
+| Person `roman/hersilia` | Hersilia | Hersylia |
+| Person `roman/ladon` | Ladon | Ladon |
+| Person `roman/lares` | Lares | Lary |
+| Person `roman/latinus` | Latinus | Latynus |
 | Person `roman/latona` | Latona | Latona |
 | Relative `latona-father` | Coeus | Kojos |
+| Person `roman/libera` | Libera | Libera |
+| Person `roman/maeon` | Maeon | Meon |
 | Person `roman/maia` | Maia | Maja |
 | Relative `maia-father` | Atlas | Atlas |
 | Relative `maia-mother` | Pleione | Plejone |
+| Person `roman/marica` | Marica | Marika |
 | Person `roman/messapus` | Messapus | Messapus |
+| Person `roman/midas` | Midas | Midas |
 | Person `roman/ocresia` | Ocresia | Okrezja |
 | Person `roman/ops` | Ops | Ops |
+| Person `roman/penates` | Penates | Penaty |
 | Person `roman/philyra` | Philyra | Filyra |
 | Person `roman/picus` | Picus | Pikus |
 | Person `roman/pleione` | Pleione | Plejone |
 | Person `roman/pluto` | Pluto | Pluton |
 | Person `roman/proserpina` | Proserpina | Prozerpina |
+| Person `roman/pygmalion` | Pygmalion | Pigmalion |
 | Person `roman/remus` | Remus | Remus |
 | Person `roman/rhea` | Rhea | Rea |
 | Person `roman/salacia` | Salacia | Salacja |
 | Person `roman/servius-tullius` | Servius Tullius | Serwiusz Tuliusz |
 | Person `roman/silvia` | Silvia | Sylwia |
+| Person `roman/symaethis` | Symaethis | Symajtis |
+| Person `roman/tarquitus` | Tarquitus | Tarkwitus |
 | Person `roman/triton` | Triton | Tryton |
 | Person `roman/venilia` | Venilia | Wenilia |
+| Person `roman/zephyr` | Zephyr | Zefir |
+| Person `norse/aegir` | Aegir | Aegir |
 | Person `norse/alvaldi` | Alvaldi | Alwaldi |
 | Person `norse/angrboda` | Angrboda | Angrboda |
+| Person `norse/athisl` | Athisl | Athisl |
 | Person `norse/bestla` | Bestla | Bestla |
 | Relative `bestla-father` | Bolthorn | Bolthorn |
+| Person `norse/bil` | Bil | Bil |
 | Person `norse/bolthorn` | Bolthorn | Bolthorn |
 | Person `norse/bur` | Bur | Bur |
 | Relative `bur-father` | Buri | Buri |
+| Person `norse/brynhild` | Brynhild | Brynhilda |
 | Person `norse/buri` | Buri | Buri |
 | Person `norse/byleist` | Byleist | Byleist |
+| Person `norse/eir` | Eir | Eir |
 | Person `norse/farbauti` | Farbauti | Farbauti |
 | Person `norse/fiolner` | Fiolner | Fiolner |
 | Person `norse/fjorgvin` | Fjorgvin | Fjorgwin |
 | Person `norse/forseti` | Forseti | Forseti |
+| Person `norse/fulla` | Fulla | Fulla |
+| Person `norse/gefjon-giant` | a giant | olbrzym |
+| Person `norse/gefjon-sons` | four sons of Gefjon | czterej synowie Gefjon |
+| Person `norse/geirskogul` | Geirskogul | Geirskogul |
 | Person `norse/gerd` | Gerd | Gerd |
 | Person `norse/gerseme` | Gerseme | Gerseme |
+| Person `norse/gna` | Gna | Gna |
+| Person `norse/gondul` | Gondul | Gondul |
 | Person `norse/grid` | Grid | Grid |
+| Person `norse/gud` | Gud | Gud |
 | Person `norse/gunnlod` | Gunnlod | Gunnlod |
 | Person `norse/helblindi` | Helblindi | Helblindi |
 | Person `norse/hermod` | Hermod | Hermod |
+| Person `norse/hild` | Hild | Hild |
+| Person `norse/hlin` | Hlin | Hlin |
 | Person `norse/hnoss` | Hnoss | Hnoss |
-| Person `norse/hod` | Hod | Hod |
+| Person `norse/hothbrodd` | Hothbrodd | Hothbrodd |
+| Person `norse/hrist` | Hrist | Hrist |
 | Person `norse/hymir` | Hymir | Hymir |
 | Person `norse/hymir-wife` | Hymir's wife | żona Hymira |
 | Person `norse/jarnsaxa` | Jarnsaxa | Jarnsaxa |
 | Person `norse/jord` | Jord | Jord |
+| Person `norse/kvasir` | Kvasir | Kwasir |
 | Person `norse/laufey` | Laufey | Laufey |
+| Person `norse/lofn` | Lofn | Lofn |
 | Person `norse/magni` | Magni | Magni |
 | Person `norse/meili` | Meili | Meili |
+| Person `norse/mist` | Mist | Mist |
 | Person `norse/modi` | Modi | Modi |
 | Person `norse/nanna` | Nanna | Nanna |
 | Person `norse/narfi` | Narfi | Narfi |
 | Person `norse/nine-sisters` | nine sisters | dziewięć sióstr |
 | Person `norse/njord-sister` | Njord's sister | siostra Njorda |
 | Person `norse/od` | Od | Od |
+| Person `norse/ran` | Ran | Ran |
 | Person `norse/rind` | Rind | Rind |
+| Person `norse/rorik` | Rorik | Rorik |
 | Person `norse/saeming` | Saeming | Saeming |
+| Person `norse/saga` | Saga | Saga |
 | Person `norse/sif` | Sif | Sif |
+| Person `norse/sigrdrifa` | Sigrdrifa | Sigrdrifa |
+| Person `norse/sigrun` | Sigrun | Sigrun |
 | Person `norse/sigyn` | Sigyn | Sigyn |
+| Person `norse/sjofn` | Sjofn | Sjofn |
+| Person `norse/skjold` | Skjold | Skjold |
+| Person `norse/skogul` | Skogul | Skogul |
+| Person `norse/skuld` | Skuld | Skuld |
+| Person `norse/snotra` | Snotra | Snotra |
+| Person `norse/sol` | Sol | Sol |
 | Person `norse/svadilfari` | Svadilfari | Swadilfari |
+| Person `norse/svava` | Svava | Swawa |
+| Person `norse/syn` | Syn | Syn |
 | Person `norse/thjazi` | Thjazi | Thjazi |
 | Relative `thjazi-father` | Alvaldi | Alwaldi |
 | Person `norse/thrud` | Thrud | Thrud |
+| Person `norse/urd` | Urd | Urd |
 | Person `norse/vali` | Vali | Wali |
 | Person `norse/vali-son-of-loki` | Vali | Wali |
+| Person `norse/var` | Var | War |
 | Person `norse/ve` | Ve | We |
-| Person `norse/vidar` | Vidar | Widar |
+| Person `norse/verdandi` | Verdandi | Werdandi |
 | Person `norse/vili` | Vili | Wili |
+| Person `norse/vor` | Vor | Wor |
 | Person `egyptian/amonet` | Amonet | Amonet |
 | Person `egyptian/anupet` | Anupet | Anupet |
+| Person `egyptian/anuket` | Anuket | Anuket |
 | Person `egyptian/ehi` | Ehi | Ehi |
-| Person `egyptian/geb` | Geb | Geb |
-| Relative `geb-shu` | Shu | Szu |
-| Relative `geb-tefnut` | Tefnut | Tefnut |
+| Person `egyptian/heqet` | Heqet | Heket |
 | Person `egyptian/horus-the-elder` | Horus the Elder | Horus Starszy |
 | Person `egyptian/imhotep` | Imhotep | Imhotep |
+| Person `egyptian/iusaaset` | Iusaaset | Iusaaset |
 | Person `egyptian/kebehet` | Kebehet | Kebehet |
-| Person `egyptian/khonsu` | Khonsu | Chonsu |
 | Person `egyptian/macedo` | Macedo | Makedon |
 | Person `egyptian/mi-hos` | Mi-hos | Mihos |
 | Person `egyptian/mut` | Mut | Mut |
 | Person `egyptian/nefertem` | Nefertem | Nefertem |
+| Person `egyptian/nekhbet` | Nekhbet | Nechbet |
 | Person `egyptian/nun` | Nun | Nun |
-| Person `egyptian/nut` | Nut | Nut |
-| Relative `nut-shu` | Shu | Szu |
-| Relative `nut-tefnut` | Tefnut | Tefnut |
-| Person `egyptian/shu` | Shu | Szu |
+| Person `egyptian/rennutet` | Rennutet | Rennutet |
+| Person `egyptian/satet` | Satet | Satet |
 | Person `egyptian/tefnut` | Tefnut | Tefnut |
+| Person `egyptian/tutu` | Tutu | Tutu |
+| Person `egyptian/usret` | Usret | Usret |
+| Person `egyptian/wadjet` | Wadjet | Wadżet |
 
 ## <a id="sec-citations"></a>Citations
 
@@ -246,13 +367,13 @@ Each citation of the page once, as the English and the Polish page print it.
 
 | English | Polish |
 |---|---|
+| Hesiod, *Theogony* 404–410, trans. Evelyn-White | Hezjod, *Teogonia* 404–410, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 507–509, trans. Evelyn-White | Hezjod, *Teogonia* 507–509, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 507–508, trans. Evelyn-White | Hezjod, *Teogonia* 507–508, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 126–138, trans. Evelyn-White | Hezjod, *Teogonia* 126–138, przeł. Evelyn-White (ang.) |
-| Hesiod, *Theogony* 126–127, trans. Evelyn-White | Hezjod, *Teogonia* 126–127, przeł. Evelyn-White (ang.) |
-| Hesiod, *Theogony* 404–408, trans. Evelyn-White | Hezjod, *Teogonia* 404–408, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 938–939, trans. Evelyn-White | Hezjod, *Teogonia* 938–939, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 337–362, trans. Evelyn-White | Hezjod, *Teogonia* 337–362, przeł. Evelyn-White (ang.) |
+| Hesiod, *Theogony* 375–377, trans. Evelyn-White | Hezjod, *Teogonia* 375–377, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 467–471, trans. Evelyn-White | Hezjod, *Teogonia* 467–471, przeł. Evelyn-White (ang.) |
 | Ovid, *Metamorphoses* 6\.185–186, trans. Miller | Owidiusz, *Metamorfozy* 6\.185–186, przeł. Miller (ang.) |
 | *Metamorphoses (Miller), vol. 2*, p. 448 | *Metamorfozy (Miller), t. 2*, s. 448 |
@@ -261,8 +382,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 6, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 6, przeł. Anderson (ang.) |
 | *Poetic Edda*, Harbarthsljoth 19, trans. Bellows | *Edda poetycka*, Harbarthsljoth 19, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 2, przeł. Anderson (ang.) |
-| *Legends of the Gods*, p. 7, trans. Budge | *Legends of the Gods*, s. 7, przeł. Budge (ang.) |
-| *The Book of the Dead (Budge), vol. 1*, p. 18 | *Księga Umarłych (Budge), t. 1*, s. 18 |
 
 ## <a id="approval"></a>Approval
 
@@ -276,7 +395,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `data:people` | `pl` | `sha256:783b9c89f035be279ac86d4e7624bb78466371721bbe923a97b21818b7fa803c` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `data:people` | `pl` | `sha256:b8a8f7016c387ceb097af0218ad00323a305f1e6c2ae3612f123fd8e12f85124` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint data:people pl` prints it from the content file.
 

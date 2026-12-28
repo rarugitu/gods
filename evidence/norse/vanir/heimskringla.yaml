@@ -1,0 +1,195 @@
+god: norse/vanir
+source: heimskringla
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/vanir --source heimskringla --content text: 17 hits (16 sure, 1 to read), all read in context. The one to read is \"Yana\", the wife of King Swegder (chapter 15)."
+  - how: "The Ynglinga Saga was read whole (heimskringla-1, scan pages 240–285), with the verses and the footnotes. It never prints \"Vanir\": they are \"the Vanaland people\", mostly stored as \"Yanaland\"."
+  - how: "Niord, Frey and Freya have pages of their own. What the saga tells of them alone (chapters 5 and 9–14) is in their files; here stands only what also speaks of their people or of a member without a page."
+coverage: full
+unread: ""
+
+passages:
+  - id: y1
+    work: ynglinga-saga
+    passage: "1"
+    volume: heimskringla-1
+    pages: [241]
+    topics: [names, other]
+    says: >-
+      The river Tanais was formerly called Tanaquisl or Vanaquisl. It falls
+      into the Black Sea. The land of the people who lived on it was called
+      Vanaland or Vanaheim.
+    quotes:
+      - text: "The country of the people on the Vanaquisl was called"
+        page: 241
+      - text: "falls into the ocean at the Black Sea."
+        page: 241
+    names: [Vanaquisl, Vanaland, Vanaheim, Tanais]
+    note: >-
+      The words after the first quote are stored as "Yanaland, or Yanaheim";
+      the page prints V. The saga makes them a people on earth, not gods.
+
+  - id: y4a
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Odin went out with a great army against the Vanaland people. They were
+      well prepared and defended their land. Each side won in turn and
+      ravaged the other's land, until both grew tired of it, made a truce
+      and exchanged hostages.
+    quotes:
+      - text: "they were well prepared, and defended their land, so that victory was changeable, and they ravaged the lands of each other, and did great damage."
+        page: 242
+      - text: "on both sides appointed a meeting for establishing peace, made a truce, and exchanged hostages."
+        page: 242
+    names: [Odin, Vanaland]
+    note: >-
+      'They' in the first quote are the Vanaland people ("Odin went out with
+      a great army against the Vanaland people", stored "Yanaland"). The
+      saga gives no cause for the war.
+
+  - id: y4b
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242]
+    topics: [myth, variant]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      As hostages the Vanaland people sent their best men, Niord the Rich
+      and his son Frey, and also Quaser, the wisest man among them. In
+      return they got Hæner and Mimir.
+    quotes:
+      - text: "people sent their best men, Niord the"
+        page: 242
+      - text: "people sent the wisest man in their community, who was called Quaser."
+        page: 242
+    names: [Niord, Frey, Quaser, Hæner, Mimir, Vanaland]
+    note: >-
+      Disagrees with prose-edda brage 3, where Kvaser is not born among the
+      vans: gods and vans spit into a jar when they make peace, and the gods
+      shape him from it. The saga does not say what became of Quaser.
+
+  - id: y4c
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [242]
+    topics: [myth]
+    story: mimirs-head
+    says: >-
+      The Vanaland people made Hæner a chief. When they saw that he could
+      not decide without Mimir, they suspected that they had been deceived
+      in the exchange, beheaded Mimir and sent his head to the Asaland
+      people.
+    quotes:
+      - text: "people got a suspicion that the Asaland people had deceived them in the exchange of men. They took Mimir, therefore, and beheaded him, and sent his head to the Asaland people."
+        page: 242
+    names: [Hæner, Mimir, Vanaland, Asaland]
+    note: >-
+      The people in the first words of the quote are the Vanaland people
+      (stored "Yanaland").
+
+  - id: y4d
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [myth, worship]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Odin made Niord and Frey priests of the sacrifices, and they became
+      deities of the Asaland people.
+    quotes:
+      - text: "Odin placed Niord and Frey as priests of the sacrifices, and they became deities of the Asaland people."
+        page: 243
+    names: [Odin, Niord, Frey, Asaland]
+    note: >-
+      Kept here because it says how members of the Vanaland people came to
+      be worshipped as gods by the other side.
+
+  - id: y4e
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [domains, worship]
+    says: >-
+      Magic was in use among the Vanaland people. Niord's daughter Freya,
+      who was priestess of the sacrifices, first taught it to the Asaland
+      people.
+    quotes:
+      - text: "daughter Freya was priestess of the sacrifices, and first taught the Asaland people the magic art, as it was in use and fashion among the Vanaland people."
+        page: 243
+    names: [Freya, Niord, Vanaland, Asaland]
+
+  - id: y4f
+    work: ynglinga-saga
+    passage: "4"
+    volume: heimskringla-1
+    pages: [243]
+    topics: [consorts, siblings, children, other]
+    says: >-
+      The law of the Vanaland people allowed marriage between brother and
+      sister, which the Asaland people forbade. While Niord lived among them
+      he was married to his own sister; their children were Frey and Freya.
+    quotes:
+      - text: "While Niord was with the Vanaland people he had taken his own sister in marriage, for that was allowed by their law; and their children were Freyn and Freya."
+        page: 243
+      - text: "But among the Asaland people it was forbidden to come together in so near relationship."
+        page: 243
+    names: [Niord, Frey, Freya, Vanaland, Asaland]
+    note: >-
+      The sister has no name; this is all that the saga says of her. The
+      stored text reads "Freyn" for Frey. On Niord's marriages compare
+      prose-edda gylfe 23–24.
+
+  - id: y13
+    work: ynglinga-saga
+    passage: "13"
+    volume: heimskringla-1
+    pages: [250]
+    topics: [parents, siblings, appearance]
+    says: >-
+      Freya's daughters by her husband Oder were Hnoss and Gerseme. They
+      were so beautiful that the most precious jewels were later called by
+      their names.
+    quotes:
+      - text: "husband was called Oder, and her daughters Hnoss and Gerseme. They were so very beautiful, that afterwards the most precious jewels were called by their names."
+        page: 250
+    names: [Freya, Oder, Hnoss, Gerseme]
+    note: >-
+      The members meant are Hnoss and Gerseme. The saga does not count them
+      among the Vanaland people in so many words. Prose-edda gylfe 36 knows
+      one daughter only, Hnos.
+
+  - id: y15
+    work: ynglinga-saga
+    passage: "15"
+    volume: heimskringla-1
+    pages: [251]
+    topics: [other]
+    says: >-
+      King Swegder of Sweden, who went in search of Godheim and Odin, had a
+      wife from Vanheim called Vana. Their son was Vanland.
+    quotes:
+      - text: "Vanheim, who was called Yana, and their son was Vanland."
+        page: 251
+    names: [Vanheim, Vana, Vanland, Swegder]
+    note: >-
+      The words before the quote are "He had got a wife in". 'He' is
+      Swegder. The stored text reads "Yana"; the page prints V. Vana is a
+      woman of that country; the saga does not call her a goddess.
+
+silent:
+  - topic: symbols
+    how: "The saga was read whole; none is given to the people as a whole."
+  - topic: birth
+    how: "The saga was read whole; nothing is told of where the people come from beyond the river that names their land."
+  - topic: festivals
+    how: "The saga was read whole; none is named for the people as a whole."

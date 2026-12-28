@@ -1,0 +1,148 @@
+god: greek/fates
+source: odyssey
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/fates --source odyssey --content text: 2 hits, all read in context"
+  - how: "\"fate\" with a small letter is the common word (about 75 places); it was searched, not kept"
+  - how: "\"spun\", \"spin\" and \"spins\" were searched; four places besides 7.197 were kept, because they name others who spin"
+  - how: "\"Clotho\", \"Lachesis\" and \"Atropos\": no hit"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two. The English of 9.76–104 is missing from the scan (printed pages 309 and 310) and was not read"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b7-10, b7-186).
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b7-196
+    passage: "7.196–198"
+    volume: odyssey-1
+    pages: [271]
+    topics: [domains, names]
+    says: >-
+      When Odysseus is home, he will suffer whatever Fate and the dread
+      Spinners spun for him with their thread at his birth, when his mother
+      bore him.
+    quotes:
+      - text: "he shall suffer whatever Fate and the dread Spinners spun with their thread"
+        page: 271
+      - text: "for him at his birth, when his mother bore him"
+        page: 271
+    names: ["Fate", "the dread Spinners"]
+    note: "Alcinous speaks; he does not know who the stranger is. The only place in the poem that names them."
+  - id: b4-207
+    passage: "4.207–208"
+    volume: odyssey-1
+    pages: [145]
+    topics: [variant]
+    says: >-
+      It is the son of Cronos who spins the thread of good fortune for a man
+      at his marriage and at his birth.
+    quotes:
+      - text: "for whom the son of Cronos spins the thread of good fortune at marriage"
+        page: 145
+    names: ["the son of Cronos"]
+    note: "Menelaus speaks. Disagrees with 7.196–198, where Fate and the Spinners spin."
+  - id: b11-139
+    passage: "11.139"
+    volume: odyssey-1
+    pages: [419]
+    topics: [variant]
+    says: >-
+      Odysseus says that the gods themselves have spun the thread of what
+      Teiresias foretells.
+    quotes:
+      - text: "the gods themselves have"
+        page: 419
+      - text: "spun the thread"
+        page: 419
+    names: ["the gods"]
+    note: "Disagrees with 7.196–198. The gods spin also at 3.208 (scan page 107) and 8.579 (scan page 325)."
+  - id: b16-64
+    passage: "16.63–64"
+    volume: odyssey-2
+    pages: [133]
+    topics: [variant]
+    says: >-
+      Eumaeus says that a god has spun for the stranger the lot of wandering
+      through many cities.
+    quotes:
+      - text: "so has a god spun for him this lot"
+        page: 133
+    names: ["a god"]
+    note: "Disagrees with 7.196–198."
+  - id: b20-195
+    passage: "20.195–196"
+    volume: odyssey-2
+    pages: [301]
+    topics: [variant]
+    says: >-
+      The gods bring misery on far-wandering men whenever they spin for them
+      the threads of trouble, even if they are kings.
+    quotes:
+      - text: "the gods bring to misery far-wandering men, whenever they spin for them the threads of trouble, even though they be kings"
+        page: 301
+    names: ["the gods"]
+    note: "Philoetius, the herdsman, speaks. Disagrees with 7.196–198."
+
+  - id: b7-10
+    passage: "7.10–11"
+    volume: odyssey-1
+    pages: [257]
+    topics: [other]
+    says: >-
+      Alcinous is king over all the Phaeacians, and the people listen to him
+      as to a god.
+    quotes:
+      - text: "Alcinous, for that he was king over all the Phaeacians"
+        page: 257
+    names: [Alcinous, Phaeacians]
+    note: >-
+      Fate is not named. The lines say who the speaker of 7.196–198 is.
+
+  - id: b7-186
+    passage: "7.186–208"
+    volume: odyssey-1
+    pages: [271]
+    topics: [domains]
+    says: >-
+      Alcinous tells the leaders of the Phaeacians that the stranger shall
+      come home without harm. Afterwards he will suffer whatever Fate and
+      the dread Spinners spun with their thread for him at his birth.
+      Odysseus answers that he is no god.
+    quotes:
+      - text: "Hearken to me, leaders and counsellors of the Phaeacians"
+        page: 271
+      - text: "thereafter he shall suffer whatever Fate and the dread Spinners spun with their thread — for him at his birth, when his mother bore him."
+        page: 271
+      - text: "Then Odysseus of many wiles answered him, and said: “ Alcinous, far from thee be that thought"
+        page: 271
+    names: [Phaeacians, Fate, Spinners, Odysseus, Alcinous]
+    note: >-
+      Alcinous speaks; Odysseus names him in his answer. The middle is also
+      b7-196.
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: myth
+    how: "No hit tells a story."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

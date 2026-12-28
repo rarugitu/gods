@@ -1,0 +1,61 @@
+god: roman/flora
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/flora --source bulfinch --content text: 3 hits, all read in context"
+  - how: "Chapter 1 was read whole (scan pages 23–35), chapter 2 too (36–44)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-22
+    passage: "1 p. 22"
+    volume: bulfinch
+    pages: [34]
+    topics: [domains]
+    says: >-
+      Flora was the goddess of flowers.
+    quotes:
+      - text: "Flora, the goddess of flowers."
+        page: 34
+    names: ["Flora"]
+    note: >-
+      Under the heading 'Roman divinities', among the gods 'peculiar to Roman
+      mythology' (1 p. 21).
+
+  - id: b22-241
+    passage: "22 p. 241"
+    volume: bulfinch
+    pages: [253]
+    topics: [consorts]
+    says: >-
+      Zephyrus, the west wind, was the lover of Flora.
+    quotes:
+      - text: "Zephyrus was the lover of Flora."
+        page: 253
+    names: ["Zephyrus", "Flora"]
+    note: >-
+      Lines of Milton follow, in which Zephyrus breathes on Flora.
+
+silent:
+  - topic: names
+    how: "Every hit was read in context; none tells it."
+  - topic: symbols
+    how: "Every hit was read in context; none tells it."
+  - topic: parents
+    how: "Every hit was read in context; none tells it."
+  - topic: siblings
+    how: "Every hit was read in context; none tells it."
+  - topic: children
+    how: "Every hit was read in context; none tells it."
+  - topic: birth
+    how: "Every hit was read in context; none tells it."
+  - topic: myth
+    how: "Every hit was read in context; none tells it."
+  - topic: worship
+    how: "Every hit was read in context; none tells it."
+  - topic: festivals
+    how: "Every hit was read in context; none tells it."
+  - topic: appearance
+    how: "Every hit was read in context; none tells it."

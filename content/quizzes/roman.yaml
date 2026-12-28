@@ -1,0 +1,1220 @@
+# Quiz questions on the Roman gods, drawn from the pages in content/gods/roman/.
+id: roman
+pantheon: roman
+questions:
+  - id: janus-two-heads
+    about: [roman/janus]
+    level: easy
+    text:
+      en: "Who is the two-headed Roman god of beginnings?"
+      pl: "Jak nazywa się dwugłowy rzymski bóg początków?"
+    options:
+      - id: mercury
+        text: { en: "Mercury", pl: "Merkury" }
+      - id: saturn
+        text: { en: "Saturn", pl: "Saturn" }
+      - id: janus
+        right: true
+        text: { en: "Janus", pl: "Janus" }
+      - id: vulcan
+        text: { en: "Vulcan", pl: "Wulkan" }
+    explanation:
+      en: "[[roman/janus|Janus]] is the god of beginnings, doors and gates, and Ovid says that Greece has no god like him."
+      pl: "[[roman/janus|Janus]] jest bogiem początków, drzwi i bram, a Owidiusz mówi, że Grecja nie ma boga podobnego do niego."
+    from:
+      - page: roman/janus
+        statement: s1
+      - page: roman/janus
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ac57a9c7c0ad1b16
+
+  - id: juno-sister-and-wife
+    about: [roman/juno]
+    level: easy
+    text:
+      en: "Which goddess is both the sister and the wife of Jupiter?"
+      pl: "Która bogini jest zarazem siostrą i żoną Jowisza?"
+    options:
+      - id: juno
+        right: true
+        text: { en: "Juno", pl: "Junona" }
+      - id: minerva
+        text: { en: "Minerva", pl: "Minerwa" }
+      - id: vesta
+        text: { en: "Vesta", pl: "Westa" }
+      - id: venus
+        text: { en: "Venus", pl: "Wenus" }
+    explanation:
+      en: "[[roman/juno|Juno]] is a daughter of [[roman/saturn|Saturn]], the queen of the gods, and both sister and wife of Jupiter."
+      pl: "[[roman/juno|Junona]] jest córką [[roman/saturn|Saturna]], królową bogów, a zarazem siostrą i żoną Jowisza."
+    from:
+      - page: roman/juno
+        statement: s1
+      - page: roman/juno
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3f63730166b75519
+
+  - id: minerva-goddess-of
+    about: [roman/minerva]
+    level: easy
+    text:
+      en: "What is Minerva the goddess of?"
+      pl: "Czego boginią jest Minerwa?"
+    options:
+      - id: hunting-moon
+        text: { en: "Hunting and the moon", pl: "Łowów i księżyca" }
+      - id: hearth-fire
+        text:
+          { en: "The hearth and its fire", pl: "Ogniska domowego i jego ognia" }
+      - id: love-beauty
+        text: { en: "Love and beauty", pl: "Miłości i piękna" }
+      - id: crafts-war
+        right: true
+        text: { en: "The crafts and war", pl: "Rzemiosł i wojny" }
+    explanation:
+      en: "[[roman/minerva|Minerva]] is a goddess of the crafts and of war, and a daughter of [[roman/jupiter|Jupiter]]."
+      pl: "[[roman/minerva|Minerwa]] jest boginią rzemiosł i wojny oraz córką [[roman/jupiter|Jowisza]]."
+    from:
+      - page: roman/minerva
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:19652e9f72356a5d
+
+  - id: neptune-symbol
+    about: [roman/neptune]
+    level: easy
+    text:
+      en: "What is the symbol of Neptune's power?"
+      pl: "Co jest symbolem potęgi Neptuna?"
+    options:
+      - id: thunderbolt
+        text: { en: "The thunderbolt", pl: "Piorun" }
+      - id: trident
+        right: true
+        text: { en: "The trident", pl: "Trójząb" }
+      - id: wand
+        text: { en: "The wand", pl: "Różdżka" }
+      - id: sickle
+        text: { en: "The sickle", pl: "Sierp" }
+    explanation:
+      en: "The [[glossary:trident|trident]] is the symbol of the power of [[roman/neptune|Neptune]], the Roman god of the sea."
+      pl: "[[glossary:trident|Trójząb]] jest symbolem potęgi [[roman/neptune|Neptuna]], rzymskiego boga morza."
+    from:
+      - page: roman/neptune
+        statement: s2
+      - page: roman/neptune
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:646909fb4fac842a
+
+  - id: vesta-hearth
+    about: [roman/vesta]
+    level: easy
+    text:
+      en: "Who is the Roman goddess of the hearth?"
+      pl: "Kto jest rzymską boginią ogniska domowego?"
+    options:
+      - id: ceres
+        text: { en: "Ceres", pl: "Ceres" }
+      - id: diana
+        text: { en: "Diana", pl: "Diana" }
+      - id: vesta
+        right: true
+        text: { en: "Vesta", pl: "Westa" }
+      - id: juno
+        text: { en: "Juno", pl: "Junona" }
+    explanation:
+      en: "[[roman/vesta|Vesta]] is the goddess of the hearth, and Ovid calls her the Guardian of Fire."
+      pl: "[[roman/vesta|Westa]] jest boginią ogniska domowego, a Owidiusz nazywa ją Strażniczką Ognia."
+    from:
+      - page: roman/vesta
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:89a2e69651d89633
+
+  - id: romulus-father
+    about: [roman/mars]
+    level: easy
+    text:
+      en: "In Ovid's *Fasti*, which god is the father of Romulus and Remus?"
+      pl: "Który bóg jest w *Fasti* Owidiusza ojcem Romulusa i Remusa?"
+    options:
+      - id: vulcan
+        text: { en: "Vulcan", pl: "Wulkan" }
+      - id: mars
+        right: true
+        text: { en: "Mars", pl: "Mars" }
+      - id: jupiter
+        text: { en: "Jupiter", pl: "Jowisz" }
+      - id: neptune
+        text: { en: "Neptune", pl: "Neptun" }
+    explanation:
+      en: "Silvia, a priestess of [[roman/vesta|Vesta]], bears the twins, and [[roman/mars|Mars]] is their father."
+      pl: "Sylwia, kapłanka [[roman/vesta|Westy]], rodzi bliźnięta, a ich ojcem jest [[roman/mars|Mars]]."
+    from:
+      - page: roman/mars
+        statement: child-romulus
+      - page: roman/mars
+        statement: child-remus
+      - page: roman/mars
+        statement: twins-1
+      - page: roman/mars
+        statement: twins-3
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d418d905ca992000
+
+  - id: mercury-task
+    about: [roman/mercury]
+    level: easy
+    text:
+      en: "What is Mercury's task among the gods?"
+      pl: "Jakie zadanie ma Merkury wśród bogów?"
+    options:
+      - id: messenger
+        right: true
+        text: { en: "He is their messenger", pl: "Jest ich posłańcem" }
+      - id: smith
+        text: { en: "He is their smith", pl: "Jest ich kowalem" }
+      - id: doorkeeper
+        text: { en: "He is their doorkeeper", pl: "Jest ich odźwiernym" }
+      - id: king
+        text: { en: "He is their king", pl: "Jest ich królem" }
+    explanation:
+      en: "[[roman/mercury|Mercury]], a son of [[roman/jupiter|Jupiter]], is the messenger of the gods, and the Roman god of trade and profit."
+      pl: "[[roman/mercury|Merkury]], syn [[roman/jupiter|Jowisza]], jest posłańcem bogów oraz rzymskim bogiem handlu i zysku."
+    from:
+      - page: roman/mercury
+        statement: s2
+      - page: roman/mercury
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e1e0aaad17199711
+
+  - id: vulcan-wife
+    about: [roman/vulcan]
+    level: easy
+    text:
+      en: "Who is the wife of Vulcan?"
+      pl: "Kto jest żoną Wulkana?"
+    options:
+      - id: ceres
+        text: { en: "Ceres", pl: "Ceres" }
+      - id: juno
+        text: { en: "Juno", pl: "Junona" }
+      - id: vesta
+        text: { en: "Vesta", pl: "Westa" }
+      - id: venus
+        right: true
+        text: { en: "Venus", pl: "Wenus" }
+    explanation:
+      en: "[[roman/vulcan|Vulcan]], the god of fire and of the smith's craft, is the husband of [[roman/venus|Venus]]."
+      pl: "[[roman/vulcan|Wulkan]], bóg ognia i rzemiosła kowalskiego, jest mężem [[roman/venus|Wenus]]."
+    from:
+      - page: roman/vulcan
+        statement: s2
+      - page: roman/vulcan
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0bb76c7538291333
+
+  - id: apollo-twin-sister
+    about: [roman/apollo, roman/diana]
+    level: easy
+    text:
+      en: "Who is the twin sister of Apollo?"
+      pl: "Kto jest siostrą bliźniaczką Apollina?"
+    options:
+      - id: proserpina
+        text: { en: "Proserpina", pl: "Prozerpina" }
+      - id: diana
+        right: true
+        text: { en: "Diana", pl: "Diana" }
+      - id: minerva
+        text: { en: "Minerva", pl: "Minerwa" }
+      - id: venus
+        text: { en: "Venus", pl: "Wenus" }
+    explanation:
+      en: "[[roman/apollo|Apollo]] and [[roman/diana|Diana]] are children of [[roman/jupiter|Jupiter]] and the goddess Latona."
+      pl: "[[roman/apollo|Apollo]] i [[roman/diana|Diana]] są dziećmi [[roman/jupiter|Jowisza]] i bogini Latony."
+    from:
+      - page: roman/apollo
+        statement: s1
+      - page: roman/diana
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:57334278a730f43b
+
+  - id: saturn-dethroned
+    about: [roman/saturn]
+    level: easy
+    text:
+      en: "Which of his sons drives Saturn from the throne?"
+      pl: "Który z synów Saturna pozbawia go tronu?"
+    options:
+      - id: neptune
+        text: { en: "Neptune", pl: "Neptun" }
+      - id: picus
+        text: { en: "Picus", pl: "Pikus" }
+      - id: jupiter
+        right: true
+        text: { en: "Jupiter", pl: "Jowisz" }
+      - id: pluto
+        text: { en: "Pluto", pl: "Pluton" }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] drives his father [[roman/saturn|Saturn]] from the throne."
+      pl: "[[roman/jupiter|Jowisz]] pozbawia tronu swojego ojca, [[roman/saturn|Saturna]]."
+    from:
+      - page: roman/saturn
+        statement: s2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:85e6789f0b25a489
+
+  - id: ceres-symbol
+    about: [roman/ceres]
+    level: easy
+    text:
+      en: "Which of these is a symbol of Ceres?"
+      pl: "Co jest jednym z symboli Cerery?"
+    options:
+      - id: grain
+        right: true
+        text: { en: "Ears of grain", pl: "Kłosy zboża" }
+      - id: laurel
+        text: { en: "The laurel", pl: "Wawrzyn" }
+      - id: myrtle
+        text: { en: "The myrtle", pl: "Mirt" }
+      - id: olive-tree
+        text: { en: "The olive tree", pl: "Drzewo oliwne" }
+    explanation:
+      en: "[[roman/ceres|Ceres]] is the Roman goddess of grain, who gives the grain its power to grow."
+      pl: "[[roman/ceres|Ceres]] jest rzymską boginią zboża, która daje zbożu siłę wzrostu."
+    from:
+      - page: roman/ceres
+        statement: grain
+      - page: roman/ceres
+        statement: s1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fe5f488ff7edef17
+
+  - id: venus-son
+    about: [roman/venus]
+    level: easy
+    text:
+      en: "Which of these heroes is a son of Venus?"
+      pl: "Który z tych herosów jest synem Wenus?"
+    options:
+      - id: achilles
+        text: { en: "Achilles", pl: "Achilles" }
+      - id: hercules
+        text: { en: "Hercules", pl: "Herkules" }
+      - id: perseus
+        text: { en: "Perseus", pl: "Perseusz" }
+      - id: aeneas
+        right: true
+        text: { en: "Aeneas", pl: "Eneasz" }
+    explanation:
+      en: "Through her son Aeneas, [[roman/venus|Venus]] is an ancestress of [[glossary:romulus|Romulus]], the founder of Rome."
+      pl: "Przez swojego syna Eneasza [[roman/venus|Wenus]] jest przodkinią [[glossary:romulus|Romulusa]], założyciela Rzymu."
+    from:
+      - page: roman/venus
+        statement: s3
+      - page: roman/venus
+        statement: child-aeneas
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8f9ac2fab7c0dc22
+
+  - id: daphne-tree
+    about: [roman/apollo]
+    level: medium
+    text:
+      en: "Which tree does Daphne become in Ovid's *Metamorphoses*?"
+      pl: "W jakie drzewo zamienia się Dafne w *Metamorfozach* Owidiusza?"
+    options:
+      - id: myrtle
+        text: { en: "A myrtle", pl: "W mirt" }
+      - id: oak
+        text: { en: "An oak", pl: "W dąb" }
+      - id: laurel
+        right: true
+        text: { en: "A laurel", pl: "W wawrzyn" }
+      - id: olive-tree
+        text: { en: "An olive tree", pl: "W drzewo oliwne" }
+    explanation:
+      en: "Daphne is changed when her strength fails; since she cannot be his wife, [[roman/apollo|Apollo]] says, she shall be his tree."
+      pl: "Dafne przemienia się, gdy opuszczają ją siły; skoro nie może być jego żoną, mówi [[roman/apollo|Apollo]], będzie jego drzewem."
+    from:
+      - page: roman/apollo
+        statement: daphne-5
+      - page: roman/apollo
+        statement: daphne-6
+    follows:
+      source: metamorphoses
+      words: { en: "in Ovid's Metamorphoses", pl: "w Metamorfozach Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ea27c33600c53933
+
+  - id: camilla-river
+    about: [roman/diana]
+    level: medium
+    text:
+      en: "In Virgil's *Aeneid*, how does Metabus get his baby daughter Camilla across a river in flood?"
+      pl: "Jak w *Eneidzie* Wergiliusza Metabus przeprawia maleńką córkę Kamillę przez wezbraną rzekę?"
+    options:
+      - id: shield
+        text:
+          {
+            en: "He floats her over, laid in his shield",
+            pl: "Kładzie ją na swojej tarczy i spławia na drugi brzeg",
+          }
+      - id: spear
+        right: true
+        text:
+          {
+            en: "He throws her over, tied to his spear",
+            pl: "Przywiązuje ją do swojej włóczni i przerzuca na drugi brzeg",
+          }
+      - id: shoulders
+        text:
+          {
+            en: "He wades over with her on his shoulders",
+            pl: "Bierze ją na ramiona i przechodzi przez rzekę w bród",
+          }
+      - id: raft
+        text:
+          {
+            en: "He takes her over on a raft of branches",
+            pl: "Sadza ją na tratwie z gałęzi i przewozi na drugi brzeg",
+          }
+    explanation:
+      en: "Metabus ties Camilla to his spear, vows her to [[roman/diana|Diana]] and throws the spear across."
+      pl: "Metabus przywiązuje Kamillę do swojej włóczni, przyrzeka ją [[roman/diana|Dianie]] i przerzuca włócznię na drugi brzeg."
+    from:
+      - page: roman/diana
+        statement: camilla-2
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid", pl: "w Eneidzie Wergiliusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aee4b312df647abe
+
+  - id: janus-hands
+    about: [roman/janus]
+    level: medium
+    text:
+      en: "What does Janus hold in his hands when he appears to the poet Ovid?"
+      pl: "Co Janus trzyma w dłoniach, gdy ukazuje się poecie Owidiuszowi?"
+    options:
+      - id: spear-shield
+        text: { en: "A spear and a shield", pl: "Włócznię i tarczę" }
+      - id: wand-purse
+        text: { en: "A wand and a purse", pl: "Różdżkę i sakiewkę" }
+      - id: sceptre-thunderbolt
+        text: { en: "A sceptre and a thunderbolt", pl: "Berło i piorun" }
+      - id: staff-key
+        right: true
+        text: { en: "A staff and a key", pl: "Laskę i klucz" }
+    explanation:
+      en: "The staff and the key are symbols of [[roman/janus|Janus]], who calls himself the porter of heaven in the *Fasti*."
+      pl: "Laska i klucz są symbolami [[roman/janus|Janusa]], który w *Fasti* nazywa siebie odźwiernym nieba."
+    from:
+      - page: roman/janus
+        statement: faces-1
+      - page: roman/janus
+        statement: key
+      - page: roman/janus
+        statement: staff
+      - page: roman/janus
+        statement: faces-5
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8751bc162548ea10
+
+  - id: jupiter-stayer
+    about: [roman/jupiter]
+    level: medium
+    text:
+      en: "What does Romulus beg of Jupiter when he vows him a temple as the Stayer?"
+      pl: "O co Romulus błaga Jowisza, gdy ślubuje mu świątynię jako Powstrzymującemu?"
+    options:
+      - id: flight
+        right: true
+        text:
+          {
+            en: "To stop his army's flight",
+            pl: "O to, by jego wojsko przestało uciekać",
+          }
+      - id: plague
+        text:
+          {
+            en: "To end a plague in Rome",
+            pl: "O to, by w Rzymie ustała zaraza",
+          }
+      - id: flood
+        text:
+          {
+            en: "To hold back the Tiber",
+            pl: "O to, by Tyber nie wystąpił z brzegów",
+          }
+      - id: storm
+        text:
+          {
+            en: "To calm a storm at sea",
+            pl: "O to, by na morzu ucichła burza",
+          }
+    explanation:
+      en: "The Sabines have put the Romans to flight; after the vow to [[roman/jupiter|Jupiter]] they stand, and the battle is renewed."
+      pl: "Sabinowie zmusili Rzymian do ucieczki; po ślubowaniu złożonym [[roman/jupiter|Jowiszowi]] Rzymianie zatrzymują się, a bitwa rozpoczyna się na nowo."
+    from:
+      - page: roman/jupiter
+        statement: stayer-2
+      - page: roman/jupiter
+        statement: stayer-1
+      - page: roman/jupiter
+        statement: stayer-3
+      - page: roman/jupiter
+        statement: stayer-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:82395243ef71f478
+
+  - id: twins-bird
+    about: [roman/mars]
+    level: medium
+    text:
+      en: "Which bird brings food to the twins Romulus and Remus?"
+      pl: "Jaki ptak przynosi pożywienie bliźniętom, Romulusowi i Remusowi?"
+    options:
+      - id: eagle
+        text: { en: "The eagle", pl: "Orzeł" }
+      - id: raven
+        text: { en: "The raven", pl: "Kruk" }
+      - id: woodpecker
+        right: true
+        text: { en: "The woodpecker", pl: "Dzięcioł" }
+      - id: dove
+        text: { en: "The dove", pl: "Gołąb" }
+    explanation:
+      en: "A she-wolf suckles the twins, and a woodpecker brings them food; both the wolf and the woodpecker are symbols of [[roman/mars|Mars]]."
+      pl: "Wilczyca karmi bliźnięta swoim mlekiem, a dzięcioł przynosi im pożywienie; zarówno wilk, jak i dzięcioł są symbolami [[roman/mars|Marsa]]."
+    from:
+      - page: roman/mars
+        statement: twins-4
+      - page: roman/mars
+        statement: woodpecker
+      - page: roman/mars
+        statement: wolf
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1e7594cc1ee4ca09
+
+  - id: mercury-mother
+    about: [roman/mercury]
+    level: medium
+    text:
+      en: "Who is the mother of Mercury?"
+      pl: "Kto jest matką Merkurego?"
+    options:
+      - id: latona
+        text: { en: "Latona", pl: "Latona" }
+      - id: dione
+        text: { en: "Dione", pl: "Dione" }
+      - id: ceres
+        text: { en: "Ceres", pl: "Ceres" }
+      - id: maia
+        right: true
+        text: { en: "Maia", pl: "Maja" }
+    explanation:
+      en: "[[roman/mercury|Mercury]] is a son of [[roman/jupiter|Jupiter]] and Maia."
+      pl: "[[roman/mercury|Merkury]] jest synem [[roman/jupiter|Jowisza]] i Mai."
+    from:
+      - page: roman/mercury
+        statement: parent-maia
+      - page: roman/mercury
+        statement: parent-jupiter
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6975126f70c6cc5d
+
+  - id: arachne-fate
+    about: [roman/minerva]
+    level: medium
+    text:
+      en: "What does Minerva turn Arachne into after their contest?"
+      pl: "W co Minerwa zamienia Arachne po ich zawodach?"
+    options:
+      - id: owl
+        text: { en: "An owl", pl: "W sowę" }
+      - id: spider
+        right: true
+        text: { en: "A spider", pl: "W pająka" }
+      - id: stone
+        text: { en: "A stone", pl: "W kamień" }
+      - id: spring
+        text: { en: "A spring", pl: "W źródło" }
+    explanation:
+      en: "Arachne has challenged [[roman/minerva|Minerva]] to a contest in weaving, and as a spider she still weaves."
+      pl: "Arachne wyzwała [[roman/minerva|Minerwę]] do zawodów w tkaniu, a jako pająk wciąż tka."
+    from:
+      - page: roman/minerva
+        statement: arachne-8
+      - page: roman/minerva
+        statement: arachne-2
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:63e746810e29a037
+
+  - id: storm-calmed
+    about: [roman/neptune]
+    level: medium
+    text:
+      en: "In Virgil's *Aeneid*, who calms the storm that scatters the ships of Aeneas?"
+      pl: "Kto w *Eneidzie* Wergiliusza ucisza burzę, która rozprasza okręty Eneasza?"
+    options:
+      - id: neptune
+        right: true
+        text: { en: "Neptune", pl: "Neptun" }
+      - id: aeolus
+        text: { en: "Aeolus", pl: "Eol" }
+      - id: jupiter
+        text: { en: "Jupiter", pl: "Jowisz" }
+      - id: venus
+        text: { en: "Venus", pl: "Wenus" }
+    explanation:
+      en: "[[roman/juno|Juno]] has Aeolus, the king of the winds, raise the storm, but [[roman/neptune|Neptune]] scolds the winds and calms the waves."
+      pl: "[[roman/juno|Junona]] nakłania Eola, króla wiatrów, by wywołał burzę, ale [[roman/neptune|Neptun]] gani wiatry i uspokaja fale."
+    from:
+      - page: roman/neptune
+        statement: storm-5
+      - page: roman/neptune
+        statement: storm-1
+      - page: roman/neptune
+        statement: storm-3
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid", pl: "w Eneidzie Wergiliusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a4ea8a9cef34723f
+
+  - id: saturn-gift-latium
+    about: [roman/saturn]
+    level: medium
+    text:
+      en: "In Virgil's *Aeneid*, what does Saturn give the wild people whom he gathers in Latium?"
+      pl: "Co w *Eneidzie* Wergiliusza Saturn daje dzikiemu ludowi, który ten bóg gromadzi w Lacjum?"
+    options:
+      - id: fire
+        text: { en: "Fire", pl: "Ogień" }
+      - id: grain
+        text: { en: "Grain", pl: "Zboże" }
+      - id: ships
+        text: { en: "Ships", pl: "Okręty" }
+      - id: laws
+        right: true
+        text: { en: "Laws", pl: "Prawa" }
+    explanation:
+      en: "The people had lived scattered over the mountains; under [[roman/saturn|Saturn]] they live in peace, and his reign is called a golden age."
+      pl: "Lud ten żył rozproszony po górach; pod rządami [[roman/saturn|Saturna]] żyje w pokoju, a panowanie tego boga jest nazywane złotym wiekiem."
+    from:
+      - page: roman/saturn
+        statement: latium-2
+      - page: roman/saturn
+        statement: latium-4
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid", pl: "w Eneidzie Wergiliusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e6b27f58b9c1ec66
+
+  - id: pygmalion-figure
+    about: [roman/venus]
+    level: medium
+    text:
+      en: "What happens to the ivory figure that Pygmalion loves?"
+      pl: "Co się dzieje z postacią z kości słoniowej, którą kocha Pigmalion?"
+    options:
+      - id: life
+        right: true
+        text: { en: "It comes to life", pl: "Budzi się do życia" }
+      - id: tree
+        text: { en: "It turns into a tree", pl: "Zamienia się w drzewo" }
+      - id: stars
+        text: { en: "It rises to the stars", pl: "Wznosi się do gwiazd" }
+      - id: flower
+        text: { en: "It becomes a flower", pl: "Staje się kwiatem" }
+    explanation:
+      en: "Pygmalion prays to [[roman/venus|Venus]] for a wife like his ivory maiden, and under his hands the ivory grows soft and comes to life."
+      pl: "Pigmalion modli się do [[roman/venus|Wenus]] o żonę podobną do swojej dziewczyny z kości słoniowej, a pod jego dłońmi kość słoniowa mięknie i ożywa."
+    from:
+      - page: roman/venus
+        statement: pygmalion-5
+      - page: roman/venus
+        statement: pygmalion-3
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6d88d0e45f56d9c2
+
+  - id: vesta-woken
+    about: [roman/vesta]
+    level: medium
+    text:
+      en: "Which animal wakes the sleeping Vesta in Ovid's *Fasti*?"
+      pl: "Jakie zwierzę budzi śpiącą Westę w *Fasti* Owidiusza?"
+    options:
+      - id: hound
+        text: { en: "A hound", pl: "Pies" }
+      - id: wolf
+        text: { en: "A wolf", pl: "Wilk" }
+      - id: ass
+        right: true
+        text: { en: "An ass", pl: "Osioł" }
+      - id: raven
+        text: { en: "A raven", pl: "Kruk" }
+    explanation:
+      en: "The ass brays, and the goddess starts up; in memory of this, Ovid says, [[roman/vesta|Vesta]] adorns the ass with necklaces of loaves."
+      pl: "Osioł ryczy, a bogini się zrywa; na pamiątkę tego zdarzenia, jak mówi Owidiusz, [[roman/vesta|Westa]] stroi osła w naszyjniki z bochenków chleba."
+    from:
+      - page: roman/vesta
+        statement: ass-4
+      - page: roman/vesta
+        statement: ass-6
+    follows:
+      source: fasti
+      words: { en: "in Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:41095918980a8ad4
+
+  - id: aeneas-shield
+    about: [roman/vulcan]
+    level: medium
+    text:
+      en: "What does Vulcan picture on the shield that he makes for Aeneas?"
+      pl: "Co Wulkan przedstawia na tarczy, którą wykuwa dla Eneasza?"
+    options:
+      - id: titans
+        text: { en: "The war with the Titans", pl: "Wojnę z Tytanami" }
+      - id: rome
+        right: true
+        text:
+          { en: "The coming triumphs of Rome", pl: "Przyszłe triumfy Rzymu" }
+      - id: troy
+        text: { en: "The fall of the city of Troy", pl: "Upadek miasta Troi" }
+      - id: hercules
+        text: { en: "The labours of Hercules", pl: "Prace Herkulesa" }
+    explanation:
+      en: "[[roman/vulcan|Vulcan]] pictures the story of Italy and the triumphs of Rome, for he knows the future; Aeneas does not know the deeds that he sees."
+      pl: "[[roman/vulcan|Wulkan]] przedstawia dzieje Italii i triumfy Rzymu, ponieważ zna przyszłość; Eneasz nie zna czynów, które widzi."
+    from:
+      - page: roman/vulcan
+        statement: arms-6
+      - page: roman/vulcan
+        statement: arms-7
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6b8714d4e53b2677
+
+  - id: sibyl-forgets
+    about: [roman/apollo]
+    level: hard
+    text:
+      en: "What does the Sibyl of Cumae forget when Apollo lets her choose a gift?"
+      pl: "Co zapomina zrobić Sybilla z Kume, gdy Apollo pozwala jej wybrać dar?"
+    options:
+      - id: number
+        text:
+          {
+            en: "To say how many years she wants",
+            pl: "Powiedzieć, ile lat chce żyć",
+          }
+      - id: temple
+        text:
+          { en: "To promise the god a temple", pl: "Obiecać bogu świątynię" }
+      - id: heaven
+        text:
+          {
+            en: "To ask for a place in heaven",
+            pl: "Poprosić o miejsce w niebie",
+          }
+      - id: youth
+        right: true
+        text:
+          { en: "To ask for lasting youth", pl: "Poprosić o trwałą młodość" }
+    explanation:
+      en: "She asks [[roman/apollo|Apollo]] for as many years as a heap of sand has grains, but age will shrink her to a tiny thing."
+      pl: "Sybilla prosi [[roman/apollo|Apollina]] o tyle lat, ile ziaren jest w kopcu piasku, ale starość skurczy ją do czegoś maleńkiego."
+    from:
+      - page: roman/apollo
+        statement: sibyl-3
+      - page: roman/apollo
+        statement: sibyl-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dd693b65b8fcb6df
+
+  - id: proserpina-year
+    about: [roman/ceres]
+    level: hard
+    text:
+      en: "In Ovid's *Metamorphoses*, how much of the year does Proserpina spend with her mother?"
+      pl: "Jaką część roku spędza z matką Prozerpina w *Metamorfozach* Owidiusza?"
+    options:
+      - id: third
+        text: { en: "A third of the year", pl: "Jedną trzecią roku" }
+      - id: half
+        right: true
+        text: { en: "Half of the year", pl: "Połowę roku" }
+      - id: two-thirds
+        text: { en: "Two thirds of the year", pl: "Dwie trzecie roku" }
+      - id: quarter
+        text: { en: "A quarter of the year", pl: "Jedną czwartą roku" }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] divides the year, and Proserpina spends half of it with [[roman/ceres|Ceres]] and half with her husband."
+      pl: "[[roman/jupiter|Jowisz]] dzieli rok, a Prozerpina spędza połowę z [[roman/ceres|Cererą]] i połowę z mężem."
+    from:
+      - page: roman/ceres
+        statement: cyane-8
+    follows:
+      source: metamorphoses
+      words: { en: "In Ovid's Metamorphoses", pl: "w Metamorfozach Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5e245c1fd65749a4
+
+  - id: sabine-heifer
+    about: [roman/diana]
+    level: hard
+    text:
+      en: "In Livy's history, how does the priest of Diana in Rome manage to sacrifice the Sabine's heifer himself?"
+      pl: "Jak w opowieści Liwiusza kapłan Diany w Rzymie doprowadza do tego, że sam składa w ofierze jałówkę Sabina?"
+    options:
+      - id: wash
+        right: true
+        text:
+          {
+            en: "He sends the Sabine to wash in the river",
+            pl: "Wysyła Sabina, by obmył się w rzece",
+          }
+      - id: buy
+        text:
+          {
+            en: "He buys the heifer from the Sabine",
+            pl: "Kupuje jałówkę od Sabina",
+          }
+      - id: swap
+        text:
+          {
+            en: "He gives the Sabine another heifer",
+            pl: "Daje Sabinowi inną jałówkę",
+          }
+      - id: refuse
+        text:
+          {
+            en: "He says that Diana refuses the Sabine",
+            pl: "Mówi Sabinowi, że Diana go odrzuca",
+          }
+    explanation:
+      en: "The priest remembers a prophecy: the state whose citizens sacrifice the heifer to [[roman/diana|Diana]] will be the seat of empire."
+      pl: "Kapłan przypomina sobie przepowiednię: siedzibą imperium będzie państwo, którego obywatele złożą jałówkę w ofierze [[roman/diana|Dianie]]."
+    from:
+      - page: roman/diana
+        statement: heifer-4
+      - page: roman/diana
+        statement: heifer-3
+      - page: roman/diana
+        statement: heifer-2
+    follows:
+      source: livy
+      work: history
+      words: { en: "In Livy's history", pl: "w opowieści Liwiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:69b5bd21522c23c8
+
+  - id: janus-sabines
+    about: [roman/janus]
+    level: hard
+    text:
+      en: "In Ovid's *Fasti*, what does Janus use to bar the way to the Sabines?"
+      pl: "Czym w *Fasti* Owidiusza Janus zagradza drogę Sabinom?"
+    options:
+      - id: fire
+        text: { en: "A wall of fire", pl: "Ścianą ognia" }
+      - id: mist
+        text: { en: "A thick mist", pl: "Gęstą mgłą" }
+      - id: water
+        right: true
+        text: { en: "Boiling water", pl: "Wrzącą wodą" }
+      - id: stones
+        text: { en: "Falling stones", pl: "Spadającymi kamieniami" }
+    explanation:
+      en: "[[roman/janus|Janus]] puts sulphur into the springs, and the boiling water bars the way; in the *Metamorphoses*, water-nymphs heat the spring instead."
+      pl: "[[roman/janus|Janus]] wsypuje siarkę do źródeł, a wrząca woda zagradza drogę; w *Metamorfozach* źródło podgrzewa nie Janus, lecz nimfy wodne."
+    from:
+      - page: roman/janus
+        statement: gate-4
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec1451d1946de72b
+
+  - id: juno-echo
+    about: [roman/juno]
+    level: hard
+    text:
+      en: "What has the nymph Echo done when Juno punishes her?"
+      pl: "Co zrobiła nimfa Echo, że Junona ją karze?"
+    options:
+      - id: weaving
+        text:
+          {
+            en: "She has claimed to weave better than Juno",
+            pl: "Twierdziła, że tka lepiej niż Junona",
+          }
+      - id: oak
+        text:
+          {
+            en: "She has cut down an oak sacred to Juno",
+            pl: "Ścięła dąb poświęcony Junonie",
+          }
+      - id: secret
+        text:
+          {
+            en: "She has revealed a secret of Juno for a gift",
+            pl: "Zdradziła tajemnicę Junony za podarunek",
+          }
+      - id: talk
+        right: true
+        text:
+          {
+            en: "She has held Juno up with long talk",
+            pl: "Zatrzymywała Junonę długą rozmową",
+          }
+    explanation:
+      en: "While Echo kept [[roman/juno|Juno]] talking, other nymphs escaped; from then on Echo can only repeat the last words that she hears."
+      pl: "Gdy Echo zagadywała [[roman/juno|Junonę]], inne nimfy uciekały; odtąd Echo może tylko powtarzać ostatnie słowa, które słyszy."
+    from:
+      - page: roman/juno
+        statement: echo-1
+      - page: roman/juno
+        statement: echo-2
+      - page: roman/juno
+        statement: echo-3
+      - page: roman/juno
+        statement: echo-4
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:07a313c3c7930712
+
+  - id: juno-yields
+    about: [roman/jupiter, roman/juno]
+    level: hard
+    text:
+      en: "In Virgil's *Aeneid*, what does Juno ask for when she gives up her fight against the Trojans?"
+      pl: "O co w *Eneidzie* Wergiliusza prosi Junona, gdy rezygnuje z walki przeciw Trojanom?"
+    options:
+      - id: carthage
+        text:
+          {
+            en: "That Carthage rule over Italy",
+            pl: "By Kartagina panowała nad Italią",
+          }
+      - id: latins
+        right: true
+        text:
+          {
+            en: "That the Latins keep their name",
+            pl: "By Latynowie zachowali swoją nazwę",
+          }
+      - id: temple
+        text:
+          {
+            en: "That Aeneas build her a temple",
+            pl: "By Eneasz zbudował jej świątynię",
+          }
+      - id: troy
+        text:
+          {
+            en: "That the Trojans go back to Troy",
+            pl: "By Trojanie wrócili do Troi",
+          }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] grants the wish of [[roman/juno|Juno]] and says that he will make both peoples Latins of one language."
+      pl: "[[roman/jupiter|Jowisz]] spełnia życzenie [[roman/juno|Junony]] i mówi, że uczyni oba ludy Latynami mówiącymi jednym językiem."
+    from:
+      - page: roman/jupiter
+        statement: empire-5
+      - page: roman/jupiter
+        statement: empire-6
+      - page: roman/juno
+        statement: trojans-7
+    follows:
+      source: aeneid
+      words: { en: "In Virgil's Aeneid", pl: "w Eneidzie Wergiliusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1db172442abb1ab7
+
+  - id: numa-onion
+    about: [roman/jupiter]
+    level: hard
+    text:
+      en: "What does King Numa offer when Jupiter tells him to cut off a head?"
+      pl: "Co ofiarowuje król Numa, gdy Jowisz każe mu uciąć głowę?"
+    options:
+      - id: fish
+        text: { en: "A fish", pl: "Rybę" }
+      - id: ram
+        text: { en: "A ram", pl: "Barana" }
+      - id: onion
+        right: true
+        text: { en: "An onion", pl: "Cebulę" }
+      - id: grain
+        text: { en: "An ear of grain", pl: "Kłos zboża" }
+    explanation:
+      en: "When [[roman/jupiter|Jupiter]] then demands a life, Numa offers that of a fish, and the god laughs and accepts."
+      pl: "Gdy [[roman/jupiter|Jowisz]] żąda potem życia, Numa ofiarowuje życie ryby, a bóg śmieje się i przystaje na to."
+    from:
+      - page: roman/jupiter
+        statement: shield-4
+      - page: roman/jupiter
+        statement: shield-5
+      - page: roman/jupiter
+        statement: shield-6
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c7ece8b9d69dc26c
+
+  - id: romulus-as-god
+    about: [roman/mars]
+    level: hard
+    text:
+      en: "What is Romulus called after he has become a god?"
+      pl: "Jakie imię nosi Romulus, odkąd stał się bogiem?"
+    options:
+      - id: quirinus
+        right: true
+        text: { en: "Quirinus", pl: "Kwirynus" }
+      - id: consus
+        text: { en: "Consus", pl: "Konsus" }
+      - id: faunus
+        text: { en: "Faunus", pl: "Faun" }
+      - id: virbius
+        text: { en: "Virbius", pl: "Wirbiusz" }
+    explanation:
+      en: "[[roman/mars|Mars]] reminds [[roman/jupiter|Jupiter]] of a promise, and Romulus rises to the stars and becomes the god Quirinus."
+      pl: "[[roman/mars|Mars]] przypomina [[roman/jupiter|Jowiszowi]] obietnicę, a Romulus wznosi się do gwiazd i staje się bogiem Kwirynusem."
+    from:
+      - page: roman/mars
+        statement: quirinus-3
+      - page: roman/mars
+        statement: quirinus-1
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec5b0015a719baee
+
+  - id: battus-promise
+    about: [roman/mercury]
+    level: hard
+    text:
+      en: "In Ovid's *Metamorphoses*, how does Mercury get old Battus to break his promise of silence?"
+      pl: "Jak w *Metamorfozach* Owidiusza Merkury skłania starego Battusa do złamania obietnicy milczenia?"
+    options:
+      - id: wand
+        text:
+          { en: "He threatens him with his wand", pl: "Grozi mu swoją różdżką" }
+      - id: reward
+        right: true
+        text:
+          {
+            en: "He offers him a cow and a bull",
+            pl: "Oferuje mu krowę i byka",
+          }
+      - id: wine
+        text: { en: "He makes him drunk at a feast", pl: "Upija go na uczcie" }
+      - id: music
+        text:
+          { en: "He charms him with his music", pl: "Urzeka go swoją muzyką" }
+    explanation:
+      en: "[[roman/mercury|Mercury]] comes back in another shape; Battus tells him where the stolen cattle are and is turned into stone."
+      pl: "[[roman/mercury|Merkury]] wraca pod inną postacią; Battus mówi mu, gdzie jest skradzione bydło, i zostaje zamieniony w kamień."
+    from:
+      - page: roman/mercury
+        statement: battus-4
+      - page: roman/mercury
+        statement: battus-5
+    follows:
+      source: metamorphoses
+      words: { en: "In Ovid's Metamorphoses", pl: "w Metamorfozach Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6f7bbc21c66cd143
+
+  - id: saturn-judge
+    about: [roman/saturn]
+    level: hard
+    text:
+      en: "In the story told by Hyginus, to whom does Saturn award the figure shaped out of mud for as long as it lives?"
+      pl: "Komu w opowieści Hyginusa Saturn przyznaje ulepioną z błota postać na czas jej życia?"
+    options:
+      - id: jupiter
+        text: { en: "Jupiter", pl: "Jowiszowi" }
+      - id: earth
+        text: { en: "The Earth", pl: "Ziemi" }
+      - id: care
+        right: true
+        text: { en: "Care", pl: "Trosce" }
+    explanation:
+      en: 'Care shaped the figure and Jupiter gave it breath; as judge, [[roman/saturn|Saturn]] also names it {{la|homo}}, "man".'
+      pl: "Troska ulepiła tę postać, a Jowisz dał jej tchnienie; jako sędzia [[roman/saturn|Saturn]] nadaje jej też nazwę {{la|homo}}, „człowiek”."
+    from:
+      - page: roman/saturn
+        statement: care-3
+      - page: roman/saturn
+        statement: care-2
+      - page: roman/saturn
+        statement: care-4
+    follows:
+      source: hyginus
+      work: fabulae
+      words: { en: "In the story told by Hyginus", pl: "w opowieści Hyginusa" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0ee5026701d3b273
+
+  - id: venus-foam
+    about: [roman/venus]
+    level: hard
+    text:
+      en: "In Ovid's *Metamorphoses*, what does Venus say that she sprang from?"
+      pl: "Z czego powstała Wenus, jak sama mówi w *Metamorfozach* Owidiusza?"
+    options:
+      - id: foam
+        right: true
+        text: { en: "The foam of the sea", pl: "Z morskiej piany" }
+      - id: head
+        text: { en: "The head of Jupiter", pl: "Z głowy Jowisza" }
+      - id: flame
+        text: { en: "The flame of a hearth", pl: "Z płomienia ogniska" }
+      - id: flower
+        text: { en: "The touch of a flower", pl: "Z dotknięcia kwiatu" }
+    explanation:
+      en: "In the *Aeneid*, [[roman/neptune|Neptune]] also says that [[roman/venus|Venus]] was born from the sea, but Aeneas calls her Dione's daughter."
+      pl: "W *Eneidzie* także [[roman/neptune|Neptun]] mówi, że [[roman/venus|Wenus]] zrodziła się z morza, ale Eneasz nazywa ją córką Dione."
+    from:
+      - page: roman/venus
+        statement: v-sea-2
+    follows:
+      source: metamorphoses
+      words: { en: "In Ovid's Metamorphoses", pl: "w Metamorfozach Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:54cbceb266b36aed
+
+  - id: capitol-siege
+    about: [roman/vesta]
+    level: hard
+    text:
+      en: "In Ovid's *Fasti*, what do the starving Romans throw down on the Gauls from the Capitol?"
+      pl: "Co w *Fasti* Owidiusza głodujący Rzymianie zrzucają z Kapitolu na Galów?"
+    options:
+      - id: gold
+        text: { en: "Their gold", pl: "Swoje złoto" }
+      - id: shields
+        text: { en: "Their shields", pl: "Swoje tarcze" }
+      - id: wine
+        text: { en: "Their wine", pl: "Swoje wino" }
+      - id: grain
+        right: true
+        text: { en: "Their grain", pl: "Swoje zboże" }
+    explanation:
+      en: "[[roman/jupiter|Jupiter]] has told [[roman/vesta|Vesta]] to make the grain seem plentiful, and the Gauls lose hope of starving out the citadel."
+      pl: "[[roman/jupiter|Jowisz]] kazał [[roman/vesta|Weście]] sprawić, by zdawało się, że zboża jest pod dostatkiem, a Galowie tracą nadzieję, że wezmą twierdzę głodem."
+    from:
+      - page: roman/vesta
+        statement: siege-5
+      - page: roman/vesta
+        statement: siege-3
+      - page: roman/vesta
+        statement: siege-6
+    follows:
+      source: fasti
+      words: { en: "In Ovid's Fasti", pl: "w Fasti Owidiusza" }
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e9f36f1b7eaa2e49
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:f32b39a2c9ed80b66b71a17464fd4b3b6434953f3341a45421cecb2724e11a16
+    of: sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:79a128fad0838a309364775100145dc96fe7fe58b953a6d6d9c52db58cbe925e
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:f32b39a2c9ed80b66b71a17464fd4b3b6434953f3341a45421cecb2724e11a16

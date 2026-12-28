@@ -1,0 +1,87 @@
+god: norse/valkyries
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/valkyries --source bulfinch --content text: 5 hits, all read in context. The book calls them Valkyrior and gives no names of single ones"
+  - how: "The Norse chapters 38–40 were read whole (scan pages 448–477). Bulfinch retells the Prose Edda"
+coverage: full
+unread: ""
+
+passages:
+  - id: b38-440a
+    passage: "38 p. 440"
+    volume: bulfinch
+    pages: [452]
+    topics: [appearance, symbols, domains]
+    says: >-
+      The Valkyrior are warlike maidens on horseback, with helmets, shields
+      and spears.
+    quotes:
+      - text: "The Valkyrior are warlike virgins, mounted upon horses and armed with helmets, shields, and spears."
+        page: 452
+    names: ["Valkyrior"]
+
+  - id: b38-440b
+    passage: "38 p. 440"
+    volume: bulfinch
+    pages: [452]
+    topics: [names, domains, myth]
+    story: valhalla
+    says: >-
+      Odin wants many heroes in Valhalla to meet the giants on the day of the
+      last battle, so he sends to every battlefield to choose those who shall
+      be slain. The Valkyrior are his messengers. Their name means 'Choosers
+      of the slain'.
+    quotes:
+      - text: "sends down to every battle-field to make choice of those who shall be slain. The Valkyrior are his mes- sengers, and their name means \" Choosers of the slain.\""
+        page: 452
+    names: ["Odin", "Valhalla", "Valkyrior"]
+
+  - id: b38-440c
+    passage: "38 p. 440"
+    volume: bulfinch
+    pages: [452]
+    topics: [other, appearance]
+    says: >-
+      When they ride out, their armour sheds a strange flickering light over
+      the northern skies. Men call it the Aurora Borealis, the Northern
+      Lights.
+    quotes:
+      - text: "their armor sheds a strange flickering light, which flashes up over the northern skies, making what men call the \"Aurora Borealis,\""
+        page: 452
+    names: ["Valkyrior", "Aurora Borealis"]
+    note: >-
+      The stored text has the quotation marks before 'Aurora' without a space.
+      Look whether the Eddas say this before it is laid to them; Bulfinch
+      names no source but calls it a superstition in a footnote.
+
+  - id: b40-460
+    passage: "40 p. 460"
+    volume: bulfinch
+    pages: [472]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      The Valkyrior came to Baldur's funeral with Odin, Frigga and Odin's
+      ravens.
+    quotes:
+      - text: "First came Odin accom- panied by Frigga, the Valkyrior, and his ravens"
+        page: 472
+    names: ["Odin", "Frigga", "Valkyrior", "Baldur"]
+
+silent:
+  - topic: parents
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: siblings
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: consorts
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: children
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: birth
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: worship
+    how: "Chapters 38–40 were read whole; it is not told."
+  - topic: festivals
+    how: "Chapters 38–40 were read whole; it is not told."

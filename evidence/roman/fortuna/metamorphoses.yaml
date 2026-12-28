@@ -1,0 +1,70 @@
+god: roman/fortuna
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/fortuna --source metamorphoses --content text: 4 hits (0 sure, 4 to read), all read in context"
+  - how: "The word with a small letter, sixteen times, means luck: these places were read as search lines only. 13.334 (scan page 263, \"should Fortune favour me\") was read and left out"
+  - how: "The Latin side was searched for Fortuna and Fors"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-140
+    passage: "2.140–141"
+    volume: metamorphoses-1
+    pages: [91]
+    topics: [domains]
+    says: >-
+      The Sun, handing his chariot to Phaethon, leaves the rest to
+      Fortune: may she help the boy and guide him better than he does
+      himself.
+    quotes:
+      - text: "I commit all else to Fortune, and may she aid thee, and guide thee better than thou dost thyself"
+        page: 91
+    names: [Fortune]
+    note: >-
+      The Sun speaks. Fortune is a power of chance here, not the goddess
+      of a Roman cult; the translation prints a capital.
+  - id: b6-195
+    passage: "6.195–197"
+    volume: metamorphoses-1
+    pages: [321]
+    topics: [domains]
+    says: >-
+      Niobe boasts that she is too great for Fortune to harm: though she
+      took much, she would leave her more.
+    quotes:
+      - text: "I am too great for Fortune to harm; though she should take many from me, still many more will she leave to me"
+        page: 321
+    names: [Fortune]
+    note: >-
+      Niobe speaks at Thebes, before she loses all her children. Fortune
+      is a power of chance here, not the goddess of a Roman cult; the
+      translation prints a capital.
+  - id: b8-72
+    passage: "8.72–73"
+    volume: metamorphoses-1
+    pages: [431]
+    topics: [domains]
+    says: >-
+      Fortune does not help the half-hearted.
+    quotes:
+      - text: "surely everyone is his own god ; Fortune resists half-hearted prayers"
+        page: 431
+    names: [Fortune]
+    note: >-
+      Scylla, daughter of the king of the besieged city, speaks to
+      herself. Fortune is a power of chance here, not the goddess of a
+      Roman cult; the translation prints a capital.
+
+silent:
+  - topic: worship
+    how: "No hit names a temple, an altar or a cult of hers."
+  - topic: symbols
+    how: "No hit."
+  - topic: parents
+    how: "No hit."
+  - topic: festivals
+    how: "No hit."

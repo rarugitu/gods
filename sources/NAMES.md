@@ -1,15 +1,17 @@
 # Name map
 
-How each of the 56 gods is named in each source. The Harvester uses it to collect every passage about a god: it searches a source for the forms that the map lists for the god, and reads what it finds.
+How each of the 100 gods and groups of the site is named in each source: the 56 of phases 1 and 1b, and the 44 of phase 3, whose pages are still to be written. The Harvester uses it to collect every passage about a god: it searches a source for the forms that the map lists for the god, and reads what it finds.
 
 The map records what a book prints, not what a god is usually called. Dmochowski's *Iliada* calls Zeus "Jowisz" on every page; Siemieński's *Odyseja* calls him "Zews" and "Kronion". A form is in the map for a source only when it was found in the stored text of that source and read in context.
 
-- Data: `sources/names/gods.json` (the 56 gods) and one file per source, `sources/names/<source-id>.json`.
+- Data: `sources/names/gods.json` (the gods and groups) and one file per source, `sources/names/<source-id>.json`.
 - Code: `tools/lib/names.ts` (reading, checking, searching), `tools/lib/names-match.ts` (the matcher), `tools/lib/names-check.ts` (statistics, verification, helpers for filling the map).
 - Commands: `tools/sources/find.ts` and `tools/sources/names.ts`.
 - Tests: `tests/unit/names.test.ts`, `tests/unit/names-match.test.ts`, fixtures in `tests/unit/fixtures/names/`.
 
 ## State today
+
+State on 2026-12-28. The 44 gods and groups of phase 3 were added to every map on that day. A group has one entry, which lists the name of the group and the names of the members who have no entry of their own; the entry's note says which members are left out. Each new entry carries its verification in the map file itself, as the others do; the tables at the end of this file are of the first filling and were not extended.
 
 State on 2026-12-25. All 34 sources that have stored text of their own are filled, one map file each: `hesiod`, `iliad`, `iliada`, `odyssey`, `odyseja`, `homeric-hymns`, `apollodorus`, `aeneid`, `eneida`, `fasti`, `metamorphoses`, `przemiany`, `livy`, `poetic-edda`, `prose-edda`, `saxo`, `heimskringla`, `smith`, `bulfinch`, `hyginus`, `juengere-edda`, and for the Egyptian gods `book-of-the-dead`, `book-of-the-dead-renouf`, `legends-of-the-gods`, `egipt-starozytny`, `isis-and-osiris`, `golden-ass`, `herodotus`, `herodot`, `diodorus`, `gods-of-the-egyptians`, `breasted`, `mueller`, `swiecicki`. `node tools/sources/names.ts verify` passes for the whole map, without `--filled`; it prints warnings where a sample was not confirmed in full or a known passage is found only by hits that need reading. (One more map, `plutarch`, was removed when the owner took the source off the list on 2026-12-24.)
 

@@ -1,0 +1,116 @@
+god: norse/norns
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/norns --source juengere-edda --content text: 23 hits (21 sure, 2 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: gy15a
+    work: gylfaginning
+    passage: "15"
+    volume: juengere-edda
+    pages: [71]
+    topics: [names, domains]
+    says: >-
+      In a beautiful hall by the fountain under the ash live three
+      girls named Urd, Werdandi and Skuld. They allot people their
+      lives and are called norns.
+    quotes:
+      - text: "aus dem kom⸗ men die drei Mädchen, deren Ylamen find Urd, Werdandi und Skuld. Diefe Mädchen befcheren den Menſchen das Le⸗ ben; wir nennen ſie Nornen."
+        page: 71
+    names: [Urd, Werdandi, Skuld, Nornen]
+    note: "Confirms prose-edda gylfe 15."
+
+  - id: gy15b
+    work: gylfaginning
+    passage: "15"
+    volume: juengere-edda
+    pages: [71]
+    topics: [domains]
+    says: >-
+      Good norns of noble descent allot a good life; whoever is struck
+      by misfortune owes it to the evil norns.
+    quotes:
+      - text: "Nornen aus vornehmem Geſchlecht beicheren gutes Leben; wen aber Unglüd heimfucht, der verdankt dag den böfen Vornen."
+        page: 71
+    names: [Nornen]
+    note: "Confirms prose-edda gylfe 15."
+
+  - id: gy16
+    work: gylfaginning
+    passage: "16"
+    volume: juengere-edda
+    pages: [72]
+    topics: [domains]
+    says: >-
+      The norns who live at the Urdbrunnen draw water from it every
+      day and pour it, with the mud that lies around the spring, over
+      the ash, so that its branches do not wither or rot.
+    quotes:
+      - text: "daß die Nornen, die am Urdbrunnen haufen, täglich Wafler aus dem Brunnen fhöpfen"
+        page: 72
+    names: [Nornen, Urdbrunnen]
+    note: "Corrects a detail of prose-edda gylfe 16, where they dwell 'in the fountain'."
+
+  - id: gy36
+    work: gylfaginning
+    passage: "36"
+    volume: juengere-edda
+    pages: [89]
+    topics: [names, domains]
+    says: >-
+      Gund, Rota and the youngest norn, Skuld by name, also ride
+      constantly to choose the slain and decide battles.
+    quotes:
+      - text: "Bund und Rota und die juͤngſte Norne, SPuld mit Ylamen, reiten ebenfalls jtändig, Wal zu Piefen und Bämpfe zu entfcheiden"
+        page: 89
+    names: [Rota, Skuld]
+    note: "Confirms prose-edda gylfe 37, which prints 'Gud' and 'Rosta'. The first name is stored as 'Bund', to be read Gund or Gunn."
+
+  - id: sk31
+    work: skaldskaparmal
+    passage: "31"
+    volume: juengere-edda
+    pages: [184]
+    topics: [names]
+    says: >-
+      In poetry a woman may be paraphrased by the names of all
+      goddesses, valkyries, norns and disir.
+    quotes:
+      - text: "ſchrieben mittels aller Ajinnen, Walkuͤren, Nornen, Difen."
+        page: 184
+    names: [Nornen]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk51
+    work: skaldskaparmal
+    passage: "51"
+    volume: juengere-edda
+    pages: [233]
+    topics: [other, symbols]
+    says: >-
+      Old poets marked Christ by the fountain of Urd and by Rome:
+      Eilif, Gudrun's son, says that he is told to sit now in the
+      south at Urd's fountain.
+    quotes:
+      - text: "Dichter haben ihn gekennzeichnet durch den Brunnen der Urd und durch Rom, fo Eil if, Gudruns Sohn"
+        page: 233
+      - text: "Man red’t, daß füdwärts? SAß’ nun am Urdarbrunn’! er."
+        page: 233
+    names: [Urd, Urdarbrunn]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. The stanza is Niedner's."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: consorts
+    how: "No passage gives a norn a husband."

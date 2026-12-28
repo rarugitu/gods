@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/diana`, [`content/gods/roman/diana.yaml`](../../../content/gods/roman/diana.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 41 (28 sentences, 3 domains, 4 symbols, 4 relatives, 2 cited name forms)
 - **Checker's verdicts:** 39 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 128; 128 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:23f7c3881aa82bceb5a6115ef527296c4e0fe1d6b08fc5470444a100ad6ed1c0`
+- **Fingerprint of the English text and its evidence:** `sha256:4c467f8e278a8f392c950f9d792418a8627586b1570c54f80555b2c81a9c3e32`
 
 ## <a id="contents"></a>Contents
 
@@ -28,7 +28,6 @@ This sheet is the record of the check of the **English** text: every statement w
 - [Festivals](#sec-section-festivals)
 - [Page template](#sec-template)
 - [Image](#sec-image)
-- [Glossary entries](#sec-glossary)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -435,7 +434,7 @@ Name forms that carry a citation:
 
 #### <a id="st-grove-3"></a>`grove-3`
 
-<strong>The healer <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>, Apollo's son, gave him back his life.</strong>
+<strong>The healer <ins>Aesculapius</ins><sup>→ roman/aesculapius</sup>, Apollo's son, gave him back his life.</strong>
 
 - Virgil, *Aeneid* 7\.765–773, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 69](https://archive.org/details/virgil0002hrus/page/n68/mode/1up) (printed 57)
 
@@ -467,7 +466,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 470.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-grove-4"></a>`grove-4`
 
@@ -825,7 +824,7 @@ Name forms that carry a citation:
 
 ### <a id="var-v-virbius"></a>Variant `v-virbius`: Who revived Virbius
 
-Differs from [`grove-3`](#st-grove-3) (Myth: Egeria and Virbius): The healer <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>, Apollo's son, gave him back his life.
+Differs from [`grove-3`](#st-grove-3) (Myth: Egeria and Virbius): The healer <ins>Aesculapius</ins><sup>→ roman/aesculapius</sup>, Apollo's son, gave him back his life.
 
 Main version: rank 8 (`aeneid`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
 
@@ -1036,14 +1035,6 @@ The image has a record and an approval of its own.
 
 <sub>[↑ contents](#contents)</sub>
 
-## <a id="sec-glossary"></a>Glossary entries
-
-Entries this page links to that are reviewed on another sheet:
-
-- [`glossary:asclepius`](../greek/apollo.en.md#g-asclepius) Asclepius: approved by the checks on 2026-12-24
-
-<sub>[↑ contents](#contents)</sub>
-
 ## <a id="approval"></a>Approval
 
 **The owner does not review each page.** By the owner's decision of 2026-12-24 a text or an image counts as approved once a separate checker has read it as it is, has found every statement supported and has stamped it, and all checks pass. An approval says who gave it: `by: checks` or `by: owner`. This sheet records nothing. It is the readable record of what was checked.
@@ -1056,7 +1047,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/diana` | `en` | `sha256:23f7c3881aa82bceb5a6115ef527296c4e0fe1d6b08fc5470444a100ad6ed1c0` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/diana` | `en` | `sha256:4c467f8e278a8f392c950f9d792418a8627586b1570c54f80555b2c81a9c3e32` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:diana-cameo-cleveland` | `en` | `sha256:12dc7e6eabc2c5d4c87a5d1256bcf4667dd66a01ac17ed91782c6d2380aea8c4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/diana en` prints it from the content file.

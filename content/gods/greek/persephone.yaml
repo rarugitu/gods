@@ -1,0 +1,1517 @@
+# Polish name: Persefona (genitive Persefony). For the translator: little box, szkatułka;
+# sceptre, berło; Styx, Styks. The Polish texts are written after the English approval.
+id: persephone
+pantheon: greek
+type: god
+name:
+  en: Persephone
+  pl: Persefona
+original:
+  text: Περσεφόνη
+  lang: grc
+otherNames:
+  - text: Kore
+    lang: en
+  - text: Core
+    lang: en
+  - text: Cora
+    lang: en
+  - text: Proserpina
+    lang: en
+  - text: Proserpine
+    lang: en
+  - text: Persephoneia
+    lang: en
+  - text: Prozerpina
+    lang: pl
+domains:
+  - domain: underworld
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 767–769
+        volume: hesiod-hymns
+        pages:
+          - 191
+        quotes:
+          - text: the echoing halls of the god of the lower-world, strong Hades, and of awful Persephone
+      - source: smith
+        passage: Persephone
+        volume: smith-3
+        pages:
+          - 216
+        quotes:
+          - text: majestic queen of the Shades, who exercises her power
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9c9ee9da46240ee2
+  - domain: dead
+    cites:
+      - source: odyssey
+        passage: 10.490–495
+        volume: odyssey-1
+        pages:
+          - 403
+        quotes:
+          - text: To him even in death Persephone has granted reason, that he alone should have understanding
+      - source: odyssey
+        passage: 11.225–227
+        volume: odyssey-1
+        pages:
+          - 425
+        quotes:
+          - text: women came, for august Persephone sent them forth
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f5b3d18b710990ef
+  - domain: mysteries
+    cites:
+      - source: smith
+        passage: Persephone
+        volume: smith-3
+        pages:
+          - 217
+        quotes:
+          - text: belonged to Demeter and Cora in common, and to her alone were dedicated the mysteries ce- lebrated at Athens in the month of Anthesterion
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:57d18e7c753d0dbf
+symbols:
+  - id: sceptre
+    name:
+      en: sceptre
+      pl: berło
+    cites:
+      - source: smith
+        passage: Persephone
+        volume: smith-3
+        pages:
+          - 217
+        quotes:
+          - text: In works of art Persephone is seen very frequently
+          - text: she appears as a mystical divinity with a sceptre and a little box
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7b7cbcf2ee87c8c3
+  - id: box
+    name:
+      en: little box
+      pl: szkatułka
+    cites:
+      - source: smith
+        passage: Persephone
+        volume: smith-3
+        pages:
+          - 217
+        quotes:
+          - text: In works of art Persephone is seen very frequently
+          - text: she appears as a mystical divinity with a sceptre and a little box
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0ca855e2740c2c7f
+relatives:
+  - id: parent-zeus
+    kind: parent
+    name:
+      en: Zeus
+      pl: Zeus
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 912–914
+        volume: hesiod-hymns
+        pages:
+          - 201
+        quotes:
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+      - source: odyssey
+        passage: 11.217–218
+        volume: odyssey-1
+        pages:
+          - 423
+        quotes:
+          - text: in no wise does Persephone, the daughter of Zeus, deceive thee
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aa2803436132e860
+  - id: parent-demeter
+    kind: parent
+    name:
+      en: Demeter
+      pl: Demeter
+    ref: demeter
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 912–914
+        volume: hesiod-hymns
+        pages:
+          - 201
+        quotes:
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:eb320231f75bb06f
+  - id: parent-styx
+    kind: parent
+    name:
+      en: Styx
+      pl: Styks
+    ref: styx
+    variant: v-styx
+    cites:
+      - source: apollodorus
+        work: library
+        passage: 1.3.1
+        volume: apollodorus-1
+        pages:
+          - 79
+          - 81
+        quotes:
+          - text: Now Zeus wedded Hera
+            page: 79
+          - text: by Styx he had Persephone
+            page: 81
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5711ef55f6945e8a
+  - id: consort-hades
+    kind: consort
+    name:
+      en: Hades
+      pl: Hades
+    ref: hades
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 912–914
+        volume: hesiod-hymns
+        pages:
+          - 201
+        quotes:
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+      - source: homeric-hymns
+        passage: 2.77–87
+        volume: hesiod-hymns
+        pages:
+          - 351
+        quotes:
+          - text: only cloud-gathering Zeus who gave her to Hades, her father’s brother, to be called his buxom wife
+          - text: Aidoneus, the Ruler of Many, is no unfitting husband
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a1001fbb9728f267
+  - id: consort-zeus
+    kind: consort
+    name:
+      en: Zeus
+      pl: Zeus
+    ref: zeus
+    variant: v-zagreus
+    oneSided: The page of Zeus was approved before this page was written.
+    cites:
+      - source: smith
+        passage: Zagreus
+        volume: smith-3
+        pages:
+          - 1321
+        quotes:
+          - text: a surname of the mystic Dionysus
+          - text: whom Zeus, in the form of a dragon, is said to have begotten by Persephojie
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:20c512777a8fc1e9
+  - id: child-dionysus
+    kind: child
+    name:
+      en: Dionysus
+      pl: Dionizos
+    ref: dionysus
+    otherParent: consort-zeus
+    variant: v-zagreus
+    cites:
+      - source: smith
+        passage: Zagreus
+        volume: smith-3
+        pages:
+          - 1321
+        quotes:
+          - text: a surname of the mystic Dionysus
+          - text: whom Zeus, in the form of a dragon, is said to have begotten by Persephojie
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a0f947955474a716
+  - id: child-furies
+    kind: child
+    name:
+      en: Furies
+      pl: Erynie
+    ref: furies
+    otherParent: consort-hades
+    variant: v-furies
+    cites:
+      - source: smith
+        passage: Hades
+        volume: smith-2
+        pages:
+          - 333
+        quotes:
+          - text: the Furies are called his daughters
+      - source: smith
+        passage: Persephone
+        volume: smith-3
+        pages:
+          - 216
+        quotes:
+          - text: majestic queen of the Shades
+          - text: the Erinnyes are said to have been daughters of her by Pluto
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ca4435c3fb8fd8c9
+image: persephone-plaque-cleveland
+
+summary:
+  - id: s1
+    text:
+      en: Persephone is the wife of [[hades|Hades]] and the queen of the lower world.
+      pl: "Persefona jest żoną [[hades|Hadesa]] i królową świata podziemnego."
+    cites:
+      - source: homeric-hymns
+        passage: 2.334–346
+        volume: hesiod-hymns
+        pages:
+          - 369
+        quotes:
+          - text: lead forth chaste Persephone to the light from the misty gloom
+          - text: he found the lord Hades in his house seated upon a couch, and his shy mate with him
+      - source: metamorphoses
+        passage: 5.504–508
+        volume: metamorphoses-1
+        pages:
+          - 293
+        quotes:
+          - text: I saw Proserpina there with these very eyes
+          - text: she was a queen, the great queen of that world of darkness, the mighty consort of the tyrant of the underworld
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bc21719042155839
+  - id: s2
+    text:
+      en: She is a daughter of [[zeus|Zeus]] and [[demeter|Demeter]].
+      pl: "Jest córką [[zeus|Zeusa]] i [[demeter|Demeter]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 912–914
+        volume: hesiod-hymns
+        pages:
+          - 201
+        quotes:
+          - text: Also he came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother; but wise Zeus gave her to him
+      - source: odyssey
+        passage: 11.217–218
+        volume: odyssey-1
+        pages:
+          - 423
+        quotes:
+          - text: in no wise does Persephone, the daughter of Zeus, deceive thee
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:218f04fd80812861
+  - id: s3
+    text:
+      en: Hades carries her off against her will while she is gathering flowers in a meadow.
+      pl: Gdy zbiera kwiaty na łące, Hades porywa ją wbrew jej woli.
+    cites:
+      - source: homeric-hymns
+        passage: 2.77–81
+        volume: hesiod-hymns
+        pages:
+          - 351
+        quotes:
+          - text: gave her to Hades
+          - text: And Hades seized her and took her loudly crying in his chariot
+      - source: homeric-hymns
+        passage: 2.405–433
+        volume: hesiod-hymns
+        pages:
+          - 375
+        quotes:
+          - text: Then beautiful Persephone answered her thus
+          - text: we were playing in a lovely meadow
+          - text: we were playing and gathering sweet flowers in our hands
+          - text: in his golden chariot he bore me away, all unwilling, beneath the earth
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5544320dcbcaf6f0
+  - id: s4
+    text:
+      en: Because she has eaten a pomegranate seed below, she must spend a third of every year with him.
+      pl: Ponieważ zjadła w podziemiach ziarno granatu, musi spędzać z Hadesem trzecią część każdego roku.
+    cites:
+      - source: homeric-hymns
+        passage: 2.393–413
+        volume: hesiod-hymns
+        pages:
+          - 373
+          - 375
+        quotes:
+          - text: if you have tasted food, you must go back again beneath the secret places of the earth, there to dwell a third part of the seasons every year
+            page: 373
+          - text: sweet food, a pomegranate seed, and forced me to taste
+            page: 375
+      - source: apollodorus
+        work: library
+        passage: 1.5.3
+        volume: apollodorus-1
+        pages:
+          - 103
+          - 105
+        quotes:
+          - text: Pluto gave her a seed of a pomegranate to eat
+            page: 103
+          - text: Not foreseeing the consequence, she swallowed it
+            page: 105
+          - text: Persephone was compelled to remain a third of every year with Pluto and the rest of the time with the gods
+            page: 105
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:61e31b9e4aceed98
+  - id: s5
+    text:
+      en: In the *Odyssey*, she sends spirits of the dead to meet the hero [[glossary:odysseus|Odysseus]].
+      pl: "W *Odysei* posyła duchy zmarłych na spotkanie z herosem [[glossary:odysseus|Odyseuszem]]."
+    cites:
+      - source: odyssey
+        passage: 11.225–229
+        volume: odyssey-1
+        pages:
+          - 425
+        quotes:
+          - text: women came, for august Persephone sent them forth
+          - text: I considered how I might question each
+      - source: odyssey
+        passage: 11.377–386
+        volume: odyssey-1
+        pages:
+          - 435
+        quotes:
+          - text: Then Odysseus of many wiles answered him
+          - text: When then holy Persephone had scattered this way and that the spirits of the women
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c04063cdc5eff97a
+myths:
+  - id: meadow
+    title:
+      en: The flower in the meadow
+      pl: Kwiat na łące
+    claims:
+      - id: meadow-1
+        text:
+          en: Persephone is playing in a meadow and gathering flowers with the daughters of Ocean.
+          pl: Persefona bawi się na łące i zbiera kwiaty razem z córkami Okeanosa.
+        cites:
+          - source: homeric-hymns
+            passage: 2.4–8
+            volume: hesiod-hymns
+            pages:
+              - 345
+            quotes:
+              - text: she was playing with the deep- bosomed daughters of Oceanus and gathering flowers over a soft meadow
+          - source: homeric-hymns
+            passage: 2.405–425
+            volume: hesiod-hymns
+            pages:
+              - 375
+            quotes:
+              - text: Then beautiful Persephone answered her thus
+              - text: we were playing in a lovely meadow
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d703b8558a3ee61e
+      - id: meadow-2
+        text:
+          en: "[[athena|Athena]] and [[artemis|Artemis]] are there too."
+          pl: "Są tam też [[athena|Atena]] i [[artemis|Artemida]]."
+        cites:
+          - source: homeric-hymns
+            passage: 2.417–425
+            volume: hesiod-hymns
+            pages:
+              - 375
+            quotes:
+              - text: "Pallas who rouses battles and Artemis delighting in arrows: we were playing and gathering sweet flowers in our hands"
+          - source: smith
+            passage: Persephone
+            volume: smith-3
+            pages:
+              - 216
+            quotes:
+              - text: carried her off while she was gathering flowers with Artemis and Athena
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5372093d1f9f1aa3
+      - id: meadow-3
+        text:
+          en: At the will of Zeus, [[gaia|Gaia]], the Earth, makes a marvellous narcissus grow there as a snare for the girl.
+          pl: "Z woli Zeusa [[gaia|Gaja]], czyli Ziemia, sprawia, że wyrasta tam cudowny narcyz, pułapka na dziewczynę."
+        cites:
+          - source: homeric-hymns
+            passage: 2.8–11
+            volume: hesiod-hymns
+            pages:
+              - 345
+            quotes:
+              - text: the narcissus, which Earth made to grow at the will of Zeus and to please the Host of Many, to be a snare for the
+              - text: girl—a marvellous, radiant flower
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:46c09304343041fc
+      - id: meadow-4
+        text:
+          en: When she reaches for it, the ground opens and Hades springs out with his immortal horses.
+          pl: Gdy Persefona po niego sięga, ziemia się rozstępuje i wyskakuje z niej Hades ze swoimi nieśmiertelnymi końmi.
+        cites:
+          - source: homeric-hymns
+            passage: 2.15–18
+            volume: hesiod-hymns
+            pages:
+              - 345
+              - 347
+            quotes:
+              - text: reached out with both hands to take the lovely toy ; but the wide-pathed earth yawned there
+                page: 345
+              - text: horses sprang out upon her—the Son of Cronos, He who has many names
+                page: 347
+          - source: homeric-hymns
+            passage: 2.79–81
+            volume: hesiod-hymns
+            pages:
+              - 351
+            quotes:
+              - text: And Hades seized her
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0bec0f77272739e2
+      - id: meadow-5
+        text:
+          en: By leave of Zeus, he carries her off against her will on his golden chariot.
+          pl: Za zgodą Zeusa uwozi ją wbrew jej woli na swoim złotym rydwanie.
+        cites:
+          - source: homeric-hymns
+            passage: 2.19–32
+            volume: hesiod-hymns
+            pages:
+              - 347
+            quotes:
+              - text: He caught her up reluctant on his golden car and bare her away lamenting
+              - text: bearing her away by leave of Zeus on his immortal chariot—his own brother's child and all unwilling
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:62faaed178b476a4
+      - id: meadow-6
+        text:
+          en: She cries out to her father, but he is sitting in his temple, apart from the gods.
+          pl: Persefona krzykiem wzywa ojca, ale on siedzi w swojej świątyni, z dala od bogów.
+        cites:
+          - source: homeric-hymns
+            passage: 2.20–29
+            volume: hesiod-hymns
+            pages:
+              - 347
+            quotes:
+              - text: calling upon her father, the Son of Cronos
+              - text: cried to her father, the Son of Cronos. But he was sitting aloof, apart from the gods, in his temple
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a3e7c0ed1071776d
+      - id: meadow-7
+        text:
+          en: "[[hecate|Hecate]], the daughter of Persaeus, hears her voice from a cave, and so does [[helios|Helios]], who watches over gods and men."
+          pl: "Jej głos słyszy z jaskini [[hecate|Hekate]], córka Persajosa, a także [[helios|Helios]], który czuwa nad bogami i ludźmi."
+        cites:
+          - source: homeric-hymns
+            passage: 2.22–27
+            volume: hesiod-hymns
+            pages:
+              - 347
+            quotes:
+              - text: only tender-hearted Hecate, bright-coitfed, the daughter of Persaeus, heard the girl from her cave
+              - text: the lord Helios, Hyperion’s bright son, as she cried to her father
+          - source: homeric-hymns
+            passage: "2.62"
+            volume: hesiod-hymns
+            pages:
+              - 349
+            quotes:
+              - text: they came to Helios, who is watchman of both gods and men
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4047b14ba1eaf23d
+        flags:
+          - note: "Hecate is named here for the first time without a word on who she is (guide, section 3). The cited lines call her the daughter of Persaeus, as the page of Demeter does. Recommended: 'Hecate, the daughter of Persaeus, hears her voice from a cave, and so does Helios, who watches over gods and men.', with a quote that holds these words."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Hecate is called the daughter of Persaeus, with a quote that holds these words (standing rule of the owner, 2026-12-24)."
+      - id: meadow-8
+        text:
+          en: As long as she can still see the earth, the sky and the sea, she hopes to see her mother again.
+          pl: Dopóki Persefona widzi jeszcze ziemię, niebo i morze, ma nadzieję, że znów zobaczy matkę.
+        cites:
+          - source: homeric-hymns
+            passage: 2.33–37
+            volume: hesiod-hymns
+            pages:
+              - 347
+            quotes:
+              - text: so long as she, the goddess, yet beheld earth and starry heaven and the strong-flowing sea
+              - text: still hoped to see her dear mother
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:213d0db6dd9c556d
+  - id: seed
+    title:
+      en: The pomegranate seed
+      pl: Ziarno granatu
+    claims:
+      - id: seed-1
+        text:
+          en: Demeter vows to let no fruit grow until she sees her daughter again.
+          pl: Demeter przysięga, że nie pozwoli rosnąć płodom ziemi, dopóki znów nie zobaczy córki.
+        cites:
+          - source: homeric-hymns
+            passage: 2.324–333
+            volume: hesiod-hymns
+            pages:
+              - 369
+            quotes:
+              - text: But Demeter’s heart was not moved
+              - text: nor let fruit spring out of the ground, until she beheld with her eyes her own fair-faced daughter
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3d9b3a64c310dd4a
+      - id: seed-2
+        text:
+          en: So Zeus sends [[hermes|Hermes]] to lead Persephone out of the gloom into the light.
+          pl: "Dlatego Zeus posyła [[hermes|Hermesa]], by wyprowadził Persefonę z mroku na światło."
+        cites:
+          - source: homeric-hymns
+            passage: 2.334–340
+            volume: hesiod-hymns
+            pages:
+              - 369
+            quotes:
+              - text: Now when all-seeing Zeus the loud-thunderer heard this, he sent
+              - text: he might lead forth chaste Persephone to the light from the misty gloom
+              - text: And Hermes obeyed
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a990e0e9dff13252
+      - id: seed-3
+        text:
+          en: Hermes finds her beside Hades, longing for her mother.
+          pl: Hermes zastaje ją u boku Hadesa, stęsknioną za matką.
+        cites:
+          - source: homeric-hymns
+            passage: 2.340–344
+            volume: hesiod-hymns
+            pages:
+              - 369
+            quotes:
+              - text: And Hermes obeyed
+              - text: he found the lord Hades in his house seated upon a couch, and his shy mate with him, much reluctant, because she yearned for her mother
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:39d9dbfdaf3ce725
+      - id: seed-4
+        text:
+          en: As he lets her go, Hades tells her that while she is with him she shall rule all that lives and moves.
+          pl: Pozwalając Persefonie odejść, Hades mówi jej, że gdy będzie przebywać u niego, będzie władać wszystkim, co żyje i się porusza.
+        cites:
+          - source: homeric-hymns
+            passage: 2.357–366
+            volume: hesiod-hymns
+            pages:
+              - 371
+            quotes:
+              - text: And Aidoneus, ruler over the dead, smiled grimly and obeyed the behest of Zeus
+              - text: Go now, Persephone, to your dark-robed mother
+              - text: while you are here, you shall rule all that lives and moves
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9ecb09f33bba0c33
+      - id: seed-5
+        text:
+          en: Those who do not appease her power with offerings, he says, shall be punished for evermore.
+          pl: Kto nie przebłaga jej potęgi ofiarami, mówi bóg, będzie karany po wieczne czasy.
+        cites:
+          - source: homeric-hymns
+            passage: 2.360–369
+            volume: hesiod-hymns
+            pages:
+              - 371
+            quotes:
+              - text: Go now, Persephone, to your dark-robed mother
+              - text: those who defraud you and do not appease your power with offerings, reverently performing rites and paying fit gifts, shall be punished for evermore
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7162cde41306a907
+      - id: seed-6
+        text:
+          en: She springs up for joy, but he secretly gives her a sweet pomegranate seed to eat.
+          pl: Persefona zrywa się z radości, ale Hades potajemnie daje jej do zjedzenia słodkie ziarno granatu.
+        cites:
+          - source: homeric-hymns
+            passage: 2.357–372
+            volume: hesiod-hymns
+            pages:
+              - 371
+            quotes:
+              - text: And Aidoneus, ruler over the dead
+              - text: wise Persephone was filled with joy and hastily sprang up for gladness
+              - text: secretly gave her sweet pomegranate seed to eat
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e03a93b7274f9b85
+      - id: seed-7
+        text:
+          en: In this way he makes sure that she will not stay with her mother for ever.
+          pl: W ten sposób sprawia, że Persefona nie zostanie z matką na zawsze.
+        cites:
+          - source: homeric-hymns
+            passage: 2.370–374
+            volume: hesiod-hymns
+            pages:
+              - 371
+            quotes:
+              - text: wise Persephone was filled with joy
+              - text: taking care for himself that she might not remain continually with grave, dark-robed Demeter
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fe66b38133a7091b
+      - id: seed-8
+        text:
+          en: Hermes drives her to Demeter’s temple, where she leaps from the chariot and embraces her mother.
+          pl: Hermes wiezie ją do świątyni Demeter, a tam Persefona zeskakuje z rydwanu i obejmuje matkę.
+        cites:
+          - source: homeric-hymns
+            passage: 2.377–389
+            volume: hesiod-hymns
+            pages:
+              - 373
+            quotes:
+              - text: And Hermes brought them to the place where rich-crowned Demeter was staying and checked them before her fragrant temple
+              - text: Persephone on the other side, when she saw her mother’s sweet eyes, left the chariot and horses, and leaped down to run to her, and falling upon her neck, embraced her
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:12760c5a3860fb6f
+  - id: year
+    title:
+      en: The divided year
+      pl: Podzielony rok
+    claims:
+      - id: year-1
+        text:
+          en: Demeter says that if her daughter has eaten below, she must go back there for a third of every year.
+          pl: Demeter mówi, że jeśli jej córka zjadła coś w podziemiach, musi tam wracać na trzecią część każdego roku.
+        cites:
+          - source: homeric-hymns
+            passage: 2.387–400
+            volume: hesiod-hymns
+            pages:
+              - 373
+            quotes:
+              - text: while Demeter was still holding her dear child in her arms
+              - text: if you have tasted food, you must go back again beneath the secret places of the earth, there to dwell a third part of the seasons every year
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:421169c620b8d667
+      - id: year-4
+        text:
+          en: When the earth blooms with the flowers of spring, she adds, her daughter will come up again.
+          pl: Dodaje, że gdy ziemia zakwitnie wiosennymi kwiatami, córka znów wyjdzie na powierzchnię.
+        cites:
+          - source: homeric-hymns
+            passage: 2.387–403
+            volume: hesiod-hymns
+            pages:
+              - 373
+            quotes:
+              - text: while Demeter was still holding her dear child in her arms
+              - text: But when the earth shall bloom with the fragrant flowers of spring in every kind, then from the realm of darkness and gloom thou shalt come up once more to be a wonder for gods and mortal men.
+                shown:
+                  en: {}
+                  pl:
+                    text: "Lecz gdy ziemia zakwitnie wszelkimi wonnymi kwiatami wiosny, wtedy z krainy ciemności i mroku znów wyjdziesz na powierzchnię, by być cudem dla bogów i śmiertelnych ludzi."
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:862bd7e31d3ffa65
+        flags:
+          - note: "The order of the source is turned round: Demeter speaks of the spring in lines 401–403, before Persephone answers (405), Hecate joins them (438–440) and Zeus agrees (441–447). Here her words come after the consent of Zeus, and Hecate after both. Recommended: the order year-1, year-4, year-2, year-5, year-3, year-6, with the pronouns made to fit."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The order is now year-1, year-4, year-2, year-5, year-3, year-6, and the pronouns are adjusted (standing rule of the owner, 2026-12-24)."
+      - id: year-2
+        text:
+          en: Persephone answers that she has tasted the seed.
+          pl: Persefona odpowiada, że skosztowała ziarna.
+        cites:
+          - source: homeric-hymns
+            passage: 2.405–413
+            volume: hesiod-hymns
+            pages:
+              - 375
+            quotes:
+              - text: Then beautiful Persephone answered her thus
+              - text: a pomegranate seed, and forced me to taste against my will
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:288a9c489b02da5f
+      - id: year-5
+        text:
+          en: From that time Hecate is her minister and companion.
+          pl: Od tego czasu Hekate jest jej służebnicą i towarzyszką.
+        cites:
+          - source: homeric-hymns
+            passage: 2.438–440
+            volume: hesiod-hymns
+            pages:
+              - 377
+            quotes:
+              - text: from that time the lady Hecate was minister and companion to Persephone
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:621226db496f6943
+      - id: year-3
+        text:
+          en: Zeus agrees that for the other two parts of the year Persephone shall live with her mother and the other gods.
+          pl: Zeus zgadza się, by przez pozostałe dwie części roku Persefona żyła z matką i innymi bogami.
+        cites:
+          - source: homeric-hymns
+            passage: 2.441–447
+            volume: hesiod-hymns
+            pages:
+              - 377
+            quotes:
+              - text: all-seeing Zeus sent a messenger to them
+              - text: agreed that her daughter should go down for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother and the other deathless gods
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6a42dc3bea227e01
+      - id: year-6
+        text:
+          en: In Smith’s *Dictionary*, this makes her a symbol of vegetation, which shoots up in spring and whose power withdraws into the earth at other seasons.
+          pl: "Według *Słownika* Smitha Persefona jest przez to symbolem roślinności, która wschodzi wiosną, a której siła w innych porach roku cofa się w głąb ziemi."
+        cites:
+          - source: smith
+            passage: Persephone
+            volume: smith-3
+            pages:
+              - 216
+            quotes:
+              - text: The story according to which Persephone spent one part of the year in the lower world, and another with the gods above, made her, even with the an- cients, the symbol of vegetation which shoots forth in spring, and the power of which withdraws into the earth at other seasons of the year
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:782f294da0b25b58
+  - id: dread
+    title:
+      en: Dread Persephone
+      pl: Groźna Persefona
+    claims:
+      - id: dread-1
+        text:
+          en: In the *Odyssey*, the goddess Circe sends Odysseus to the house of Hades and dread Persephone.
+          pl: "W *Odysei* bogini Kirke wysyła Odyseusza do domu Hadesa i groźnej Persefony."
+        cites:
+          - source: odyssey
+            passage: 10.490–504
+            volume: odyssey-1
+            pages:
+              - 403
+            quotes:
+              - text: come to the house of Hades and dread Persephone
+              - text: Q Circe, who will guide us on this journey
+              - text: the beautiful goddess straightway made answer
+              - text: Odysseus of many devices
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bc1718a63da7add9
+      - id: dread-3
+        text:
+          en: Among the dead, Circe says, Persephone has granted understanding to the blind seer Teiresias alone, while the others flit about as shadows.
+          pl: Kirke mówi, że spośród zmarłych Persefona obdarzyła rozumem tylko ślepego wróżbitę Tejrezjasza, a inni przemykają jak cienie.
+        cites:
+          - source: odyssey
+            passage: 10.490–501
+            volume: odyssey-1
+            pages:
+              - 403
+            quotes:
+              - text: Q Circe, who will guide us on this journey
+              - text: the spirit of Theban Teiresias, the blind seer
+              - text: To him even in death Persephone has granted reason, that he alone should have understanding ; but the others flit about as shadows
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:54befa3cdb75a3d1
+        flags:
+          - note: "The order of the source is turned round: Circe speaks of Teiresias in 10.492–495 and of the groves only in 10.508–510, but the groves (dread-2) stand first here. Recommended: put dread-3 before dread-2, and move 'Circe tells him' and 'she says' to fit."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "dread-3 now stands before dread-2, and the two name Circe to fit (standing rule of the owner, 2026-12-24)."
+      - id: dread-2
+        text:
+          en: The groves of Persephone, Circe adds, lie on the far shore of the stream of Ocean, with tall poplars and willows.
+          pl: Gaje Persefony, dodaje Kirke, leżą za nurtem Okeanosa, na drugim brzegu, i rosną w nich wysokie topole i wierzby.
+        cites:
+          - source: odyssey
+            passage: 10.501–510
+            volume: odyssey-1
+            pages:
+              - 403
+            quotes:
+              - text: Q Circe, who will guide us on this journey
+              - text: the beautiful goddess straightway made answer
+              - text: when in thy ship thou hast now crossed the stream of Oceanus, where is a level shore and the groves of Perse- phone—tall poplars, and willows
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6aa533fa87bd2415
+      - id: dread-4
+        text:
+          en: Persephone sends the spirits of the wives and daughters of chieftains to Odysseus.
+          pl: Persefona posyła do Odyseusza duchy żon i córek wodzów.
+        cites:
+          - source: odyssey
+            passage: 11.225–229
+            volume: odyssey-1
+            pages:
+              - 425
+            quotes:
+              - text: women came, for august Persephone sent them forth, even all those that had been the wives and the daughters of chieftains
+              - text: I considered how I might question each
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0a76827e39bf6728
+        flags:
+          - note: "The quote 'I considered how I might question each' stands in line 229 of the Greek (scan page 424), outside the cited lines 11.225–227. Recommended: cite 11.225–229, as s5 does."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Odyssey 11.225–229 is cited (standing rule of the owner, 2026-12-24)."
+      - id: dread-5
+        text:
+          en: Later she scatters them this way and that.
+          pl: Później rozprasza je na wszystkie strony.
+        cites:
+          - source: odyssey
+            passage: 11.377–386
+            volume: odyssey-1
+            pages:
+              - 435
+            quotes:
+              - text: Then Odysseus of many wiles answered him
+              - text: When then holy Persephone had scattered this way and that the spirits of the women
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4c654f33e36eb3a2
+      - id: dread-6
+        text:
+          en: When the dead throng around him, he fears that she will send out the head of a monster, the Gorgon, and he leaves.
+          pl: Gdy zmarli tłoczą się wokół Odyseusza, ogarnia go strach, że Persefona wyśle głowę potwora, Gorgony, i Odyseusz odchodzi.
+        cites:
+          - source: odyssey
+            passage: 11.632–638
+            volume: odyssey-1
+            pages:
+              - 453
+            quotes:
+              - text: ere that the myriad tribes of the dead came thronging up with a wondrous cry
+              - text: pale fear seized me, lest august Persephone might send forth upon me from out the house of Hades the head of the Gorgon, that awful monster.
+                shown:
+                  en:
+                    text: "[P]ale fear seized me, lest august Persephone might send forth upon me from out the house of Hades the head of the Gorgon, that awful monster."
+              - text: Straightway then I went to the ship
+          - source: odyseja
+            passage: 11 p. 300
+            volume: odyseja
+            pages:
+              - 313
+            quotes:
+              - text: |-
+                  Bałem się Persefony, czy ta z swych czeluści
+                  Potwornego łba Gorgi na mnie niewypuści?
+                shown:
+                  pl:
+                    text: |-
+                      Bałem się Persefony, czy ta z swych czeluści
+                      Potwornego łba Gorgi na mnie nie wypuści?
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ed36af5306f897c0
+      - id: dread-7
+        text:
+          en: In the *Iliad*, the father of the old horseman Phoenix prays that no child of Phoenix may ever sit on his knees.
+          pl: "W *Iliadzie* ojciec starego jeźdźca Fojniksa modli się, by nigdy nie usiadło mu na kolanach żadne dziecko Fojniksa."
+        cites:
+          - source: iliad
+            passage: 9.432–433
+            volume: iliad-1
+            pages:
+              - 439
+            quotes:
+              - text: spake among them the old horseman Phoenix
+          - source: iliad
+            passage: 9.447–456
+            volume: iliad-1
+            pages:
+              - 441
+            quotes:
+              - text: my father Amyntor
+              - text: invoked the dire Erinyes that never should there sit upon his knees a dear child begotten of me
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9468716f698dc25a
+      - id: dread-8
+        text:
+          en: Persephone fulfils this curse together with Hades, whom Phoenix calls “Zeus of the nether world”.
+          pl: "Persefona spełnia tę klątwę wraz z Hadesem, którego Fojniks nazywa „Zeusem świata podziemnego”."
+        cites:
+          - source: iliad
+            passage: 9.453–457
+            volume: iliad-1
+            pages:
+              - 441
+            quotes:
+              - text: the gods fulfilled his curse, even Zeus of the nether world and dread Persephone.
+                shown:
+                  en:
+                    text: "[T]he gods fulfilled his curse, even Zeus of the nether world and dread Persephone."
+          - source: iliada
+            passage: 9.466–467
+            volume: iliada-1
+            pages:
+              - 260
+            quotes:
+              - text: |-
+                  Stwierdził Pluton, (twierdziła ftraszna Prozerpina,
+                  I musiało przeklęftwo srogie (kutki sprawić.
+                shown:
+                  pl:
+                    text: |-
+                      Stwierdził [Hades], stwierdziła straszna [Persefona],
+                      I musiało przeklęstwo srogie skutki sprawić.
+          - source: smith
+            passage: Hades
+            volume: smith-2
+            pages:
+              - 332
+              - 333
+            quotes:
+              - text: Hades is a son of Cronus and Rhea
+                page: 332
+              - text: Hence he is called the infernal Zeus
+                page: 333
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b31cfa0f4f46bb76
+  - id: visitors
+    title:
+      en: Alcestis, Peirithous and Adonis
+      pl: Alkestis, Pejritoos i Adonis
+    claims:
+      - id: visitors-1
+        text:
+          en: In Apollodorus, Alcestis dies in place of her husband Admetus, but Persephone sends her up again.
+          pl: U Apollodorosa Alkestis umiera zamiast swojego męża Admeta, ale Persefona odsyła ją na górę.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.9.15
+            volume: apollodorus-1
+            pages:
+              - 159
+            quotes:
+              - text: gave them to Admetus, who brought them to Pelias and so obtained Alcestis
+              - text: Alcestis died in his stead. But the Maiden
+              - text: sent her up again
+          - source: edition-notes
+            work: apollodorus-1
+            passage: p. 92
+            volume: apollodorus-1
+            pages:
+              - 158
+            quotes:
+              - text: That is, Persephone
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0e0b189a951a8f49
+      - id: visitors-2
+        text:
+          en: Some say, he adds, that [[glossary:heracles|Heracles]] fought Hades and brought her back.
+          pl: "Niektórzy mówią, dodaje Apollodoros, że to [[glossary:heracles|Herakles]] walczył z Hadesem i sprowadził ją z powrotem."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.9.15
+            volume: apollodorus-1
+            pages:
+              - 159
+            quotes:
+              - text: Alcestis died in his stead
+              - text: as some say, Hercules fought with Hades and brought her up to him
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:da68bd74bfb43314
+      - id: visitors-3
+        text:
+          en: Theseus of Athens and his companion Peirithous agree that they will marry daughters of Zeus.
+          pl: Tezeusz z Aten i jego towarzysz Pejritoos umawiają się, że ożenią się z córkami Zeusa.
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: 1.23–24
+            volume: apollodorus-2
+            pages:
+              - 165
+            quotes:
+              - text: Having made a compact with Pirithous that they would marry daughters of Zeus, Theseus
+              - text: sent him to Athens
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:98ed6d40b93db340
+      - id: visitors-4
+        text:
+          en: They go down to the lower world to win Persephone for Peirithous, who stays bound there for ever.
+          pl: Schodzą do świata podziemnego, by zdobyć Persefonę dla Pejritoosa, który pozostaje tam skrępowany na zawsze.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 2.5.12
+            volume: apollodorus-1
+            pages:
+              - 301
+            quotes:
+              - text: him who wooed Persephone in wedlock and was therefore bound fast
+          - source: apollodorus
+            work: epitome
+            passage: 1.23–24
+            volume: apollodorus-2
+            pages:
+              - 165
+            quotes:
+              - text: in the endeavour to win Persephone as a bride for Pirithous he went down to Hades
+              - text: Theseus arrived with Pirithous in Hades
+              - text: Pirithous, therefore, remained bound for ever
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:976174a226fd34ee
+      - id: visitors-5
+        text:
+          en: Theseus is held there too, but Heracles brings him up.
+          pl: Tezeusz też jest tam uwięziony, ale Herakles wyprowadza go na górę.
+        cites:
+          - source: apollodorus
+            work: epitome
+            passage: "1.24"
+            volume: apollodorus-2
+            pages:
+              - 165
+            quotes:
+              - text: when Theseus arrived with Pirithous in Hades
+              - text: to which they grew and were held fast by coils of serpents
+              - text: Hercules brought Theseus up
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e84c2ba9eccbca23
+      - id: visitors-6
+        text:
+          en: "[[aphrodite|Aphrodite]] hides the beautiful infant Adonis in a chest and entrusts him to Persephone."
+          pl: "[[aphrodite|Afrodyta]] ukrywa w skrzyni Adonisa, piękne niemowlę, i powierza go Persefonie."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 99
+            quotes:
+              - text: Adonis, as he is called, was born, whom for the sake of his beauty, while he was still an infant, Aphrodite hid in a chest unknown to the gods and entrusted to Per- sephone
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f2cc4fb40fede58c
+      - id: visitors-7
+        text:
+          en: When Persephone sees him, she will not give him back.
+          pl: Gdy Persefona widzi Adonisa, nie chce go oddać.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 99
+            quotes:
+              - text: But when Persephone beheld him, she would not give him back
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d78d7343eaa0d00c
+      - id: visitors-8
+        text:
+          en: "Zeus divides the year: Adonis is to spend one part with Persephone, one with Aphrodite and one by himself."
+          pl: "Zeus dzieli rok: jedną część Adonis ma spędzać z Persefoną, jedną z Afrodytą, a jedną sam."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 3.14.4
+            volume: apollodorus-2
+            pages:
+              - 99
+            quotes:
+              - text: The case being tried before Zeus, the year was divided into three parts, and the god ordained that Adonis should stay by himself for one part of the year, with Persephone for one part, and with Aphrodite for the remainder
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d63284884ca08eaf
+  - id: maiden
+    title:
+      en: The worship of the Maiden
+      pl: Kult bogini Kory
+    claims:
+      - id: maiden-1
+        text:
+          en: Smith’s *Dictionary* says that Persephone was often called Core, “the maiden”.
+          pl: "*Słownik* Smitha mówi, że Persefonę często nazywano Korą, czyli „dziewczyną”."
+        cites:
+          - source: smith
+            passage: Core
+            volume: smith-1
+            pages:
+              - 870
+            quotes:
+              - text: the maiden, a name by which Persephone is often called
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:54e27d6979d1b149
+      - id: maiden-2
+        text:
+          en: She was commonly worshipped together with Demeter, it adds.
+          pl: Dodaje, że zwykle czczono ją razem z Demeter.
+        cites:
+          - source: smith
+            passage: Persephone
+            volume: smith-3
+            pages:
+              - 216
+            quotes:
+              - text: She was commonly worshipped along with Deme- ter
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d7ce98bf1b7c77b6
+      - id: maiden-3
+        text:
+          en: The mysteries of [[glossary:eleusis|Eleusis]], it says, belonged to both goddesses, but other mysteries at Athens were hers alone.
+          pl: "Podaje, że misteria w [[glossary:eleusis|Eleusis]] należały do obu bogiń, ale inne misteria w Atenach były poświęcone tylko Persefonie."
+        cites:
+          - source: smith
+            passage: Persephone
+            volume: smith-3
+            pages:
+              - 217
+            quotes:
+              - text: belonged to Demeter and Cora in common, and to her alone were dedicated the mysteries ce- lebrated at Athens in the month of Anthesterion
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9d9065db15a4df22
+      - id: maiden-4
+        text:
+          en: The *Dictionary* names temples of hers at Corinth, Megara and Sparta, and at Locri in southern Italy.
+          pl: "*Słownik* wymienia jej świątynie w Koryncie, Megarze i Sparcie oraz w Lokrach w południowej Italii."
+        cites:
+          - source: smith
+            passage: Persephone
+            volume: smith-3
+            pages:
+              - 217
+            quotes:
+              - text: Temples of Per- sephone are mentioned at Corinth, Megara, Sparta, and at Loeri in the south of Italy
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:78000d0275fb36de
+      - id: maiden-5
+        text:
+          en: It also tells of two festivals in her honour in Sicily, one at the time of sowing and one at harvest.
+          pl: Mówi też o dwóch świętach ku jej czci na Sycylii, jednym w czasie siewu, a drugim w czasie żniw.
+        cites:
+          - source: smith
+            passage: Persephone
+            volume: smith-3
+            pages:
+              - 216
+              - 217
+            quotes:
+              - text: Sicily was said to have been given to her
+                page: 216
+              - text: two festivals were celebrated in her honour in the island, the one at the time of
+                page: 216
+              - text: sowing, and the other at the time of harvest
+                page: 217
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5204cbf96ee574fa
+variants:
+  - id: v-styx
+    of: parent-demeter
+    title:
+      en: A daughter of Styx
+      pl: Styks jako matka Persefony
+    claims:
+      - id: v-styx-1
+        text:
+          en: Apollodorus says in one place that Zeus had Persephone by Styx, a daughter of Ocean.
+          pl: Apollodoros mówi w jednym miejscu, że Persefonę urodziła Zeusowi Styks, córka Okeanosa.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.2.2
+            volume: apollodorus-1
+            pages:
+              - 75
+            quotes:
+              - text: to Ocean and Tethys were born Oceanids, to wit, Asia, Styx
+          - source: apollodorus
+            work: library
+            passage: 1.3.1
+            volume: apollodorus-1
+            pages:
+              - 79
+              - 81
+            quotes:
+              - text: Now Zeus wedded Hera
+                page: 79
+              - text: by Styx he had Persephone
+                page: 81
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6e5dd6efe7e28221
+      - id: v-styx-2
+        text:
+          en: In another place he calls Demeter’s lost daughter Persephone.
+          pl: W innym miejscu nazywa Persefoną zaginioną córkę Demeter.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.5.1
+            volume: apollodorus-1
+            pages:
+              - 99
+            quotes:
+              - text: Pluto fell in love with Persephone and with the help of Zeus carried her off secretly. But Demeter went about seeking her all over the earth
+          - source: apollodorus
+            work: library
+            passage: 1.5.3
+            volume: apollodorus-1
+            pages:
+              - 103
+            quotes:
+              - text: Pluto gave her a seed of a pomegranate to eat, in order that she might not tarry long with her mother
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:abd273370226d886
+  - id: v-zagreus
+    of: consort-hades
+    title:
+      en: A son by Zeus
+      pl: Syn, którego ojcem jest Zeus
+    claims:
+      - id: v-zagreus-1
+        text:
+          en: Smith’s *Dictionary* tells of a mystic [[dionysus|Dionysus]], called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone.
+          pl: "*Słownik* Smitha mówi o mistycznym [[dionysus|Dionizosie]], zwanym Zagreusem, którego Zeus pod postacią smoka miał spłodzić z Persefoną."
+        cites:
+          - source: smith
+            passage: Zagreus
+            volume: smith-3
+            pages:
+              - 1321
+            quotes:
+              - text: a surname of the mystic Dionysus
+              - text: whom Zeus, in the form of a dragon, is said to have begotten by Persephojie
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7f6f163b1af4adbd
+  - id: v-furies
+    of: consort-hades
+    title:
+      en: Mother of the Furies
+      pl: Matka Erynii
+    claims:
+      - id: v-furies-1
+        text:
+          en: Smith’s *Dictionary* also reports that the [[furies|Furies]] are said to be daughters of Persephone and Hades.
+          pl: "*Słownik* Smitha podaje też, że [[furies|Erynie]] uchodzą za córki Persefony i Hadesa."
+        cites:
+          - source: smith
+            passage: Hades
+            volume: smith-2
+            pages:
+              - 333
+            quotes:
+              - text: the Furies are called his daughters
+          - source: smith
+            passage: Persephone
+            volume: smith-3
+            pages:
+              - 216
+            quotes:
+              - text: majestic queen of the Shades
+              - text: the Erinnyes are said to have been daughters of her by Pluto
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ae470223f9e216af
+  - id: v-half
+    of: year-3
+    title:
+      en: Half of the year
+      pl: Połowa roku
+    claims:
+      - id: v-half-1
+        text:
+          en: In Ovid’s *Metamorphoses*, Zeus divides the year into two equal parts, and Persephone spends half the months with her mother and half with her husband.
+          pl: "W *Metamorfozach* Owidiusza Zeus dzieli rok na dwie równe części i Persefona połowę miesięcy spędza z matką, a połowę z mężem."
+        cites:
+          - source: metamorphoses
+            passage: 5.564–567
+            volume: metamorphoses-1
+            pages:
+              - 297
+            quotes:
+              - text: But now Jove, holding the balance between his brother and his grieving sister, divides the revolving year into two equal parts. Now the goddess, the common divinity of two realms, spends half the months with her mother and with her husband, half
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: p. 487
+            volume: metamorphoses-2
+            pages:
+              - 497
+            quotes:
+              - text: Proserpina, daughter of Ceres and Jupiter
+              - text: she is to spend her time equally on earth and in Hades
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:70fdaf4057e79996
+  - id: v-forced
+    of: seed-6
+    title:
+      en: The seed eaten by force
+      pl: Ziarno zjedzone pod przymusem
+    claims:
+      - id: v-forced-1
+        text:
+          en: In the *Homeric Hymn to Demeter*, Hades gives Persephone the seed secretly, but she herself says that he also forced her to taste it.
+          pl: "W *Hymnie homeryckim do Demeter* Hades daje Persefonie ziarno potajemnie, ona sama jednak mówi, że także zmusił ją do skosztowania go."
+        cites:
+          - source: homeric-hymns
+            passage: 2.357–372
+            volume: hesiod-hymns
+            pages:
+              - 371
+            quotes:
+              - text: And Aidoneus, ruler over the dead
+              - text: secretly gave her sweet pomegranate seed to eat
+          - source: homeric-hymns
+            passage: 2.405–413
+            volume: hesiod-hymns
+            pages:
+              - 375
+            quotes:
+              - text: Then beautiful Persephone answered her thus
+              - text: he secretly put in my mouth sweet food, a pomegranate seed, and forced me to taste against my will
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ad83bee224e6d286
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:0de272c8dfd6746371c1ace715921a8792f0849f02e8c3c51370876f8232caf8
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:131b8197ee65cadbb6b933e89ec1cfc881966463afe504a67f8f2475276fcb01
+    of: sha256:4ba093f196cd994598c02c38422ba114f49cd2ba151aa26e5581a024442d8531
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:0de272c8dfd6746371c1ace715921a8792f0849f02e8c3c51370876f8232caf8
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:131b8197ee65cadbb6b933e89ec1cfc881966463afe504a67f8f2475276fcb01

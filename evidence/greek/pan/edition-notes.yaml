@@ -1,0 +1,128 @@
+god: greek/pan
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      hesiod-hymns: Evelyn-White’s introduction, the pages named in the leads
+      of the other Harvesters, and in his index of names (scan pages 655–683)
+      the entries for the figure and for those around it.
+  - how: >-
+      apollodorus-1 and apollodorus-2: Frazer’s notes and appendices on the
+      pages named in the leads; all his notes were also searched for Hecate,
+      the Furies, the Fates, Pan, Latona, Persephone, the Muses, Prometheus,
+      Dawn, the Titans, Rhea and Themis, but not for the Sun, Earth, Cronus
+      and Thetis.
+  - how: >-
+      metamorphoses-2: Miller’s index of names (scan pages 443–510), the
+      entries for the figure and for those around it.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (aeneid-2-526).
+coverage: partial
+unread: >-
+  Frazer’s notes apart from the pages cited and the hits of the name search,
+  and the rest of the introductions and indexes. The notes in the Polish
+  editions. The footnotes under the text in hesiod-hymns, the Iliad, the
+  Odyssey and the Metamorphoses were read where the leads name them, but they
+  have no address in edition-notes and are not recorded; where an index says
+  the same, the index is cited. The notes of Hyginus settle only
+  readings and are left out.
+
+passages:
+  - id: fr1-27
+    work: apollodorus-1
+    passage: "p. 27"
+    volume: apollodorus-1
+    pages: [91]
+    topics: [parents, variant]
+    says: >-
+      A scholiast on Pindar tells two Pans apart: one the son of Zeus and
+      Thymbreus (perhaps Thymbris or Hybris), the other the son of Hermes and
+      Penelope.
+    quotes:
+      - text: "is mentioned by a Scholiast on Pindar, who distinguishes him from Pan, the son of Hermes and Penelope"
+        page: 91
+    names: [Pan, Zeus, Hermes, Penelope]
+    note: >-
+      Frazer’s note to Library 1.4.1; the scholiast is not on the list.
+      Explains why apollodorus#a1 and #e1 give different parents: they may be
+      two gods of one name. Apollodorus himself does not say so.
+
+  - id: fr2-305
+    work: apollodorus-2
+    passage: "p. 305"
+    volume: apollodorus-2
+    pages: [317]
+    topics: [parents, birth, variant]
+    says: >-
+      That Penelope was the mother of Pan by Hermes is found in Cicero too.
+      Duris of Samos made all the suitors his fathers. Servius says that
+      Ulysses came home, found the monstrous infant in the house and fled.
+    quotes:
+      - text: "The tradition that Penelope was the mother of Pan by Hermes (Mercury) is mentioned by Cicero"
+        page: 317
+      - text: "Penelope was the mother of Pan by all the suitors"
+        page: 317
+    names: [Penelope, Pan, Hermes, Mercury, Ulysses]
+    note: >-
+      Frazer’s note to Epitome 7.38 (apollodorus#e1). Cicero, Duris and
+      Servius are not on the list. Disagrees with homeric-hymns#hm5 (19.27–37)
+      on the mother, and in Duris and Servius on the father.
+
+  - id: mi-456
+    work: metamorphoses-2
+    passage: "p. 456"
+    volume: metamorphoses-2
+    pages: [466]
+    topics: [names]
+    says: >-
+      Faunus, a woodland god of flocks and fields, is identified with the
+      Greek Pan.
+    quotes:
+      - text: "deity of flocks and fields, identified with the Greek Pan"
+        page: 466
+    names: [Faunus, Pan]
+    note: >-
+      From Miller’s index of names; the words are his. Carries the equation of
+      Faunus and Pan; the same name is also borne by an ancient king of
+      Latium.
+
+  - id: mi-479
+    work: metamorphoses-2
+    passage: "p. 479"
+    volume: metamorphoses-2
+    pages: [489]
+    topics: [domains, appearance, symbols]
+    says: >-
+      Pan is the god of woods and shepherds. He is half goat in form, lives in
+      mountain caves and wears a wreath of pine-needles. Of the reeds into
+      which Syrinx was changed he makes the syrinx, the “pipes of Pan”.
+    quotes:
+      - text: "Pan, the god of woods and shepherds"
+        page: 489
+      - text: "is himself half goat in form"
+        page: 489
+      - text: "wears a wreath of pine-needles"
+        page: 489
+    names: [Pan, Syrinx]
+    note: >-
+      From Miller’s index of names; the words are his. He sums up
+      metamorphoses#b1-689, #b1-701, #b11-146 and #b14-514.
+
+  - id: aeneid-2-526
+    work: aeneid-2
+    passage: "p. 526"
+    volume: aeneid-2
+    pages: [538]
+    topics: [names]
+    says: >-
+      Faunus, son of Picus and father of Latinus, is also identified with
+      the Greek Pan and, in the plural, with the Satyrs.
+    quotes:
+      - text: "Faunus, son of Picus, and father of Latinus; also identified with the Greek Pan"
+        page: 538
+    names: [Faunus, Picus, Latinus, Pan, Satyrs]
+    note: >-
+      From the index of names in Fairclough's Virgil; the words are his.

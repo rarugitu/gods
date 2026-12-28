@@ -1,0 +1,1209 @@
+# Polish name for the translator: Chnum (Chnuma)
+# Other Polish names: Satet, Anuket, Heket (not declined), Tutu (not declined); King Tcheser, Dżeser (Dżesera); Esna, Esna (Esny); Philae, File (File).
+id: khnum
+pantheon: egyptian
+type: god
+name:
+  en: Khnum
+  pl: Chnum
+original:
+  text: Khnemu
+  lang: egy-Latn
+otherNames:
+  - text: Khnemu
+    lang: en
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "30 p. 150"
+        volume: book-of-the-dead-1
+        pages: [258]
+        quotes:
+          - text: "the god Khnemu"
+  - text: Chnemu
+    lang: en
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: "36 p. 85"
+        volume: book-of-the-dead-renouf
+        pages: [149]
+        quotes:
+          - text: "I am Chnemu, the Lord"
+  - text: Chnum
+    lang: en
+    cites:
+      - source: book-of-the-dead-renouf
+        passage: "57 p. 110"
+        volume: book-of-the-dead-renouf
+        pages: [184]
+        quotes:
+          - text: "which Chnum"
+  - text: Khnumu
+    lang: en
+    cites:
+      - source: mueller
+        passage: "p. 50"
+        volume: mythology-of-all-races-12
+        pages: [76]
+        quotes:
+          - text: "god Khnum(u) of Elephantine"
+domains:
+  - domain: creation
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 133"
+        volume: legends-of-the-gods
+        pages: [259]
+        quotes:
+          - text: "am Khnemu,’ “who fashioned thee"
+          - text: "I am the Lord and the Creator"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 50"
+        volume: gods-of-the-egyptians-2
+        pages: [88]
+        quotes:
+          - text: 'Khnemu was the " builder" of gods and'
+          - text: "he made the gods, and fashioned the first man upon a potter's wheel"
+      - source: mueller
+        passage: "p. 51"
+        volume: mythology-of-all-races-12
+        pages: [77]
+        quotes:
+          - text: "who once had made all beings, from gods to animals, on his potter's wheel"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:287ae1dbb6c1af11
+  - domain: rivers
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 125"
+        volume: legends-of-the-gods
+        pages: [251]
+        quotes:
+          - text: "Here is the bed of Hapi (the Nile)"
+          - text: "the god Khnemu in[Abu"
+          - text: "throweth open the double door of the opening through “which the water cometh"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 50"
+        volume: gods-of-the-egyptians-2
+        pages: [88]
+        quotes:
+          - text: "Khnemu was originally a water or river-god, and that in very early times he was regarded as the god of the Nile"
+      - source: mueller
+        passage: "p. 104"
+        volume: mythology-of-all-races-12
+        pages: [130]
+        quotes:
+          - text: "Khnum, the master of the four sources of the Nile"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:65534885cec53c45
+  - domain: underworld
+    cites:
+      - source: mueller
+        passage: "p. 28"
+        volume: mythology-of-all-races-12
+        pages: [54]
+        quotes:
+          - text: "Khnum, the guardian of the waters coming from the lower world and master of Hades"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:950000c14ebe876f
+symbols:
+  - id: ram
+    name:
+      en: Ram
+      pl: baran
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 49"
+        volume: gods-of-the-egyptians-2
+        pages: [87]
+        quotes:
+          - text: "It is probable that Khnemu"
+          - text: "his symbol was the flat-horned ram"
+      - source: mueller
+        passage: "p. 135"
+        volume: mythology-of-all-races-12
+        pages: [165]
+        quotes:
+          - text: "Khnum(u)"
+          - text: "He is represented as a ram or as ram-headed"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:74f5090cba17cfd5
+  - id: potters-wheel
+    name:
+      en: Potter’s wheel
+      pl: koło garncarskie
+    cites:
+      - source: edition-notes
+        work: book-of-the-dead-1
+        passage: "p. 150"
+        volume: book-of-the-dead-1
+        pages: [258]
+        quotes:
+          - text: "Khnemu was the fellow-worker with Ptah"
+          - text: "He is depicted at Philae in the act of fashioning a man on a potter's wheel"
+      - source: edition-notes
+        work: book-of-the-dead-renouf
+        passage: "p. 176"
+        volume: book-of-the-dead-renouf
+        pages: [266]
+        quotes:
+          - text: "are being fashioned by the hand of Chnum, upon his potter's wheel"
+      - source: mueller
+        passage: "p. 51"
+        volume: mythology-of-all-races-12
+        pages: [77]
+        quotes:
+          - text: "from gods to animals, on his potter's wheel"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4bc116ba990d1a4a
+  - id: white-crown
+    name:
+      en: White Crown
+      pl: biała korona
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 49"
+        volume: gods-of-the-egyptians-2
+        pages: [87]
+        quotes:
+          - text: "Khnemu is represented on the monuments"
+          - text: "He wears the White Crown"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d4aff68e2262ccb4
+  - id: jug
+    name:
+      en: Jug above the horns
+      pl: dzban nad rogami
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 50"
+        volume: gods-of-the-egyptians-2
+        pages: [88]
+        quotes:
+          - text: "he is sometimes seen with a jug"
+          - text: "above his horns, which indicates his name. The name of Khnemu"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5b1662f73c4fb590
+relatives:
+  - id: satet
+    kind: consort
+    name:
+      en: Satet
+      pl: Satet
+    ref: satet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 50"
+        volume: gods-of-the-egyptians-2
+        pages: [88]
+        quotes:
+          - text: "with his female counterpart Satet"
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 55"
+        volume: gods-of-the-egyptians-2
+        pages: [97]
+        quotes:
+          - text: "female counterpart of Khnemu, and was worshipped with him at Elephantine"
+      - source: mueller
+        passage: "p. 20"
+        volume: mythology-of-all-races-12
+        pages: [46]
+        quotes:
+          - text: "a god might have two wives (as at Elephan tine"
+          - text: "THE TRIAD OF ELEPHANTINE: KHNUM, SATET"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:66568e22055df040
+  - id: anuket
+    kind: consort
+    name:
+      en: Anuket
+      pl: Anuket
+    ref: anuket
+    cites:
+      - source: mueller
+        passage: "p. 20"
+        volume: mythology-of-all-races-12
+        pages: [46]
+        quotes:
+          - text: "a god might have two wives (as at Elephan tine"
+          - text: "THE TRIAD OF ELEPHANTINE: KHNUM, SATET"
+          - text: "AND 'ANUQET"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:de11492250c86f1e
+  - id: heqet
+    kind: consort
+    name:
+      en: Heqet
+      pl: Heket
+    ref: heqet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 378"
+        volume: gods-of-the-egyptians-2
+        pages: [496]
+        quotes:
+          - text: "the Frog-goddess Heqet"
+          - text: "was originally the female counterpart of Khnemu"
+      - source: mueller
+        passage: "p. 50"
+        volume: mythology-of-all-races-12
+        pages: [76]
+        quotes:
+          - text: "god Khnum(u) of Elephantine and his wife, the frog- headed Heqet"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:64d08b51cd7d60d1
+  - id: neith
+    kind: consort
+    name:
+      en: Neith
+      pl: Neit
+    ref: neith
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 463"
+        volume: gods-of-the-egyptians-1
+        pages: [542]
+        quotes:
+          - text: "NET OR NEITH"
+          - text: "Seni (Latopolis) assigned to her as husband the ram-headed god Khnemu"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:38f7a49c00c58e10
+  - id: tutu
+    kind: child
+    name:
+      en: Tutu
+      pl: Tutu
+    ref: tutu
+    otherParent: neith
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 463"
+        volume: gods-of-the-egyptians-1
+        pages: [542]
+        quotes:
+          - text: "NET OR NEITH"
+          - text: "assigned to her as husband the ram-headed god Khnemu"
+          - text: "and the mother of Tutu"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:05c1f5a54f858f4f
+  - id: horus-the-elder
+    kind: child
+    name:
+      en: Horus the Elder
+      pl: Horus Starszy
+    ref: horus-the-elder
+    variant: v-heqet
+    otherParent: heqet
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 378"
+        volume: gods-of-the-egyptians-2
+        pages: [496]
+        quotes:
+          - text: "the Frog-goddess Heqet"
+          - text: "of Khnemu, by whom she became the mother of Heru-ur"
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 102"
+        volume: gods-of-the-egyptians-1
+        pages: [129]
+        quotes:
+          - text: "Horus the elder (Heru-ur)"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e4a2be6ff504f3a8
+image: khnum-amulet-met
+
+summary:
+  - id: summary-1
+    text:
+      en: "Khnum, the scholar Budge writes, is one of the oldest gods of Egypt, a man with the head of a ram."
+      pl: "Chnum, pisze uczony Budge, jest jednym z najstarszych bogów Egiptu, mężczyzną z głową barana."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 49"
+        volume: gods-of-the-egyptians-2
+        pages: [87]
+        quotes:
+          - text: "KHNEMU, the first member of the great triad of Abu, or Elephantine, is one of the oldest gods of Egypt"
+          - text: "Khnemu is represented on the monuments in the form of a ram- headed man"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1eedc9561c61b897
+  - id: summary-2
+    text:
+      en: "He is the lord of Elephantine, an island near which, by Egyptian belief, the Nile had its sources."
+      pl: "Jest panem Elefantyny, wyspy, w pobliżu której, według egipskich wierzeń, znajdowały się źródła Nilu."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-1
+        passage: "p. 107"
+        volume: gods-of-the-egyptians-1
+        pages: [134]
+        quotes:
+          - text: "the god Khnemu, the lord of the Island of Elephantine, close to which were situated, according to Egyp- tian belief, the sources of the Nile"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7578eb36b2bc7729
+  - id: summary-3
+    text:
+      en: "His priests there, Budge writes, said that he fashioned the first man on a potter’s wheel."
+      pl: "Jego tamtejsi kapłani, pisze Budge, mówili, że Chnum ulepił pierwszego człowieka na kole garncarskim."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 50"
+        volume: gods-of-the-egyptians-2
+        pages: [88]
+        quotes:
+          - text: "Khnemu was the"
+          - text: "made by his priests at Elephantine"
+          - text: "fashioned the first man upon a potter's wheel"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:31f538c760fcd92b
+  - id: summary-4
+    text:
+      en: "In an Egyptian legend he opens the door for the water of the Nile and promises a king that the river will rise."
+      pl: "W egipskiej legendzie bóg otwiera wrota wodzie Nilu i obiecuje królowi, że rzeka wzbierze."
+    cites:
+      - source: legends-of-the-gods
+        passage: "p. 125"
+        volume: legends-of-the-gods
+        pages: [251]
+        quotes:
+          - text: "the god Khnemu in[Abu"
+          - text: "throweth open the double door of the opening through “which the water cometh"
+      - source: legends-of-the-gods
+        passage: "p. 135"
+        volume: legends-of-the-gods
+        pages: [261]
+        quotes:
+          - text: "the Nile) rise for thee"
+          - text: "decree in the temple of my father Khnemu"
+          - text: "The king giveth an offering to Khnemu"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f29c708ce9048643
+  - id: summary-5
+    text:
+      en: "At Elephantine, the scholar Müller writes, he has two wives, the goddesses Satet and Anuket."
+      pl: "Na Elefantynie, pisze uczony Müller, Chnum ma dwie żony, boginie Satet i Anuket."
+    cites:
+      - source: gods-of-the-egyptians
+        work: vol-2
+        passage: "p. 50"
+        volume: gods-of-the-egyptians-2
+        pages: [88]
+        quotes:
+          - text: "with his female counterpart Satet and the local Nubian goddess Anqet"
+      - source: mueller
+        passage: "p. 20"
+        volume: mythology-of-all-races-12
+        pages: [46]
+        quotes:
+          - text: "a god might have two wives (as at Elephan tine"
+          - text: "THE TRIAD OF ELEPHANTINE: KHNUM, SATET"
+          - text: "AND 'ANUQET"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7a56f40ba50b5eb7
+myths:
+  - id: wheel
+    title:
+      en: The maker at his wheel
+      pl: "Stwórca przy kole garncarskim"
+    claims:
+      - id: wheel-1
+        text:
+          en: "The priests of Elephantine, Budge writes, said that Khnum made the first egg, from which the sun sprang."
+          pl: "Kapłani z Elefantyny, pisze Budge, mówili, że Chnum stworzył pierwsze jajo, z którego wyłoniło się słońce."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 50"
+            volume: gods-of-the-egyptians-2
+            pages: [88]
+            quotes:
+              - text: "Khnemu was the"
+              - text: "made by his priests at Elephantine"
+              - text: "made the first egg from which sprang the sun"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3fbb6377c578ff79
+      - id: wheel-2
+        text:
+          en: "He made the gods too, and he fashioned the first man on a potter’s wheel."
+          pl: "Stworzył też bogów, a na kole garncarskim ulepił pierwszego człowieka."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 50"
+            volume: gods-of-the-egyptians-2
+            pages: [88]
+            quotes:
+              - text: "Khnemu was the"
+              - text: "he made the gods, and fashioned the first man upon a potter's wheel"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:45c9b09723e041dd
+      - id: wheel-3
+        text:
+          en: "He went on building up their bodies and keeping them alive."
+          pl: "Potem wciąż budował ich ciała i podtrzymywał w nich życie."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 50"
+            volume: gods-of-the-egyptians-2
+            pages: [88]
+            quotes:
+              - text: "Khnemu was the"
+              - text: 'he continued to " build up " their bodies and maintain their life'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:99779d0488158560
+      - id: wheel-4
+        text:
+          en: "When the god [[thoth|Thoth]] commands the creation, Budge writes, Khnum shapes man and the animals, and the god [[ptah|Ptah]] builds the heavens and the earth."
+          pl: "Gdy bóg [[thoth|Thot]] wydaje rozkaz stworzenia świata, pisze Budge, Chnum kształtuje człowieka i zwierzęta, a bóg [[ptah|Ptah]] buduje niebo i ziemię."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-1
+            passage: "p. 150"
+            volume: book-of-the-dead-1
+            pages: [258]
+            quotes:
+              - text: "Khnemu was the fellow-worker with Ptah in carrying out the mandate for creation which was uttered by Thoth"
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 501"
+            volume: gods-of-the-egyptians-1
+            pages: [608]
+            quotes:
+              - text: "Ptah was the fellow-worker with Khnemu"
+              - text: "whilst the latter was engaged in fashioning man and animals, the former was employed in the construction of the heavens and the earth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:54d6f487a190acc9
+        flags:
+          - note: "Thoth and Ptah stand here for the first time, and nothing says who they are (guide, section 3). Recommended: “When the god [[thoth|Thoth]] commands the creation, Budge writes, Khnum shapes man and the animals, and the god [[ptah|Ptah]] builds the heavens and the earth.” The cited lines tell of both as creating gods."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: wheel-5
+        text:
+          en: "A hymn in the temple of Esna in Upper Egypt, he reports, says that Khnum was never born and is maker of his own being."
+          pl: "Hymn w świątyni w Esnie w Górnym Egipcie, podaje Budge, mówi, że Chnum nigdy się nie narodził i sam jest twórcą swojego istnienia."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 66"
+            volume: gods-of-the-egyptians-2
+            pages: [116]
+            quotes:
+              - text: "we have to note that Khnemu"
+              - text: "In a hymn which is inscribed on the walls of the temple of Esna"
+              - text: "who was never born, and the begetter or maker of his own being"
+          - source: mueller
+            passage: "p. 135"
+            volume: mythology-of-all-races-12
+            pages: [165]
+            quotes:
+              - text: "some other places in Upper Egypt, such as Esneh"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:01a12b5085502bde
+        flags:
+          - note: "Esna is named here for the first time, and nothing says where it is (guide, section 3). Recommended: “A hymn in the temple of Esna in Upper Egypt, he reports, says …”, with a citation of Müller, p. 135 (scan page 165): “some other places in Upper Egypt, such as Esneh”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended, without one “the”, to stay within 25 words (standing rule of the owner, 2026-12-24)."
+      - id: wheel-6
+        text:
+          en: "Another tradition, quoted by Müller, calls Khnum and his wife, the frog-headed goddess Heqet, “the first gods who were at the beginning”."
+          pl: "Inna tradycja, którą przytacza Müller, nazywa Chnuma i jego żonę, boginię Heket o głowie żaby, „pierwszymi bogami, którzy byli na początku”."
+        cites:
+          - source: mueller
+            passage: "p. 50"
+            volume: mythology-of-all-races-12
+            pages: [76]
+            quotes:
+              - text: "the tradition which makes the ram- headed god Khnum(u) of Elephantine and his wife, the frog- headed Heqet"
+              - text: "the first gods who were at the beginning, who built men and made the gods."
+          - source: mueller
+            passage: "p. 52"
+            volume: mythology-of-all-races-12
+            pages: [78]
+            quotes:
+              - text: "Khnum's later consort, Heqet, became a goddess"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f60d148ceac5ff71
+      - id: wheel-7
+        text:
+          en: "In a picture that Müller prints, Khnum forms children and Heqet gives them life."
+          pl: "Na ilustracji, którą zamieszcza Müller, Chnum kształtuje dzieci, a Heket daje im życie."
+        cites:
+          - source: mueller
+            passage: "p. 51"
+            volume: mythology-of-all-races-12
+            pages: [77]
+            quotes:
+              - text: "KHNUM FORMS CHILDREN, AND HEQET GIVES THEM LIFE"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:58dd140613f30602
+  - id: famine
+    title:
+      en: The seven years of famine
+      pl: "Siedem lat głodu"
+    claims:
+      - id: famine-1
+        text:
+          en: "In an Egyptian legend the Nile fails to reach its proper height for seven years under Tcheser, the king who built the Step Pyramid."
+          pl: "W egipskiej legendzie za panowania Dżesera, króla, który zbudował Piramidę Schodkową, Nil przez siedem lat nie osiąga właściwej wysokości."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 121"
+            volume: legends-of-the-gods
+            pages: [247]
+            quotes:
+              - text: "Nile) hath not come forth® in my-time to the [proper] “height for seven years"
+          - source: edition-notes
+            work: legends-of-the-gods
+            passage: "p. 121"
+            volume: legends-of-the-gods
+            pages: [247]
+            quotes:
+              - text: "Tcheser was a king of. the IlIrd Dynasty, and is famous as the builder of the Step Pyramid"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3498954e7ebd291d
+      - id: famine-2
+        text:
+          en: "Grain is scarce, and the king asks Matar, his governor in the South, where the Nile is born and what god presides over it."
+          pl: "Zboża jest mało, a król pyta Matara, swojego namiestnika na Południu, gdzie rodzi się Nil i jaki bóg sprawuje nad nim pieczę."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 121–123"
+            volume: legends-of-the-gods
+            pages: [247, 249]
+            quotes:
+              - text: "Matar was Ha Prince, and Erpa, and Governor of the temple-cities in the Land of the South"
+                page: 247
+              - text: "Grain is very scarce"
+                page: 247
+              - text: "Where is the place of birth of Hipi (the Nile)? “What god, or what goddess, presideth(?) over it"
+                page: 249
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e70787401be1088b
+      - id: famine-3
+        text:
+          en: "Matar tells him of the city of Elephantine, where Khnum draws the bolt and throws open the double door through which the water comes."
+          pl: "Matar opowiada mu o mieście Elefantynie, gdzie Chnum odsuwa rygiel i otwiera na oścież podwójne wrota, przez które napływa woda."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 125"
+            volume: legends-of-the-gods
+            pages: [251]
+            quotes:
+              - text: "There isa city in the middle “of the stream wherefrom Hapi maketh his appearance"
+              - text: "the god Khnemu in[Abu"
+              - text: "he openeth the bolt of the door with his hand, and he “throweth open the double door of the opening through “which the water cometh"
+          - source: legends-of-the-gods
+            passage: "p. 129"
+            volume: legends-of-the-gods
+            pages: [255]
+            quotes:
+              - text: "Abu (Elephantine)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:41e45a55f8d31a31
+      - id: famine-4
+        text:
+          en: "The king makes offerings in the temple, and Khnum stands before him and says that it was he who fashioned him."
+          pl: "Król składa ofiary w świątyni, a Chnum staje przed nim i mówi, że to on go ukształtował."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 131–133"
+            volume: legends-of-the-gods
+            pages: [257, 259]
+            quotes:
+              - text: "I entered into [the temple of Khnemu]"
+                page: 257
+              - text: "a great offering [consisting] of bread-cakes"
+                page: 257
+              - text: "And I found the God standing in front of me"
+                page: 257
+              - text: "I. am Khnemu,’ “who fashioned thee. My two hands were about thee- “and knitted together thy body"
+                page: 259
+                shown:
+                  en:
+                    text: "I am Khnemu, who fashioned thee. My two hands were about thee and knitted together thy body"
+                  pl:
+                    text: "Jestem Chnum, który cię ukształtował. Moje dwie dłonie obejmowały cię i spoiły twoje ciało"
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:61dc032d66cebc97
+      - id: famine-5
+        text:
+          en: "Yet from olden time, he complains, no one has worked the precious stones to build the god’s houses or restore the ruined ones."
+          pl: "Od dawnych czasów jednak, skarży się Chnum, nikt nie obrabiał drogich kamieni, by budować domy boga albo odnawiać te, które popadły w ruinę."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 133"
+            volume: legends-of-the-gods
+            pages: [259]
+            quotes:
+              - text: "am Khnemu"
+              - text: "from olden time, and no man hath worked them “in order to build the houses of the god, or to restore “those which haye fallen, into ruin"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:85a69d24b341a960
+      - id: famine-6
+        text:
+          en: "He promises that the Nile will rise and fail in no year, and that the storehouses of grain will no longer be empty."
+          pl: "Obiecuje, że Nil będzie wzbierał i nie zawiedzie w żadnym roku i że spichlerze ze zbożem nie będą już puste."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 135"
+            volume: legends-of-the-gods
+            pages: [261]
+            quotes:
+              - text: "the Nile) rise for thee, and [in] no year “shall [he] fail"
+              - text: "Green plants and herbs and trees. “shall bow beneath [the weight of] their produce."
+                shown:
+                  en:
+                    text: "Green plants and herbs and trees shall bow beneath [the weight of] their produce."
+                  pl:
+                    text: "Zielone rośliny i zioła, i drzewa będą się uginać pod [ciężarem] swoich plonów."
+                    ours: true
+              - text: "the “emptiness of their store-houses of grain shall come “to an end"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d2df74e1ba5c12b7
+      - id: famine-7
+        text:
+          en: "The king wakes and decrees that Khnum shall have land on both sides of the river, and a tenth of every catch."
+          pl: "Król budzi się i wydaje dekret, na mocy którego Chnum ma otrzymać ziemię po obu stronach rzeki i dziesiątą część wszystkiego, co zostanie złowione."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 135–137"
+            volume: legends-of-the-gods
+            pages: [261, 263]
+            quotes:
+              - text: "Then I woke up"
+                page: 261
+              - text: "decree in the temple of my father Khnemu"
+                page: 261
+              - text: "together with the land about the city"
+                page: 261
+              - text: "on the east side and “on the west side"
+                page: 263
+              - text: "whatsoever is taken by “the catchers of fish"
+                page: 263
+              - text: "one tenth of them shall be demanded"
+                page: 263
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c7db24fafa9222c9
+      - id: famine-8
+        text:
+          en: "The text nowhere says that the god kept his promise, but Budge assumes that he did."
+          pl: "Tekst nigdzie nie mówi, że bóg dotrzymał obietnicy, ale Budge przyjmuje, że tak było."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 54"
+            volume: gods-of-the-egyptians-2
+            pages: [94]
+            quotes:
+              - text: "When Khnemu ceased to speak"
+              - text: "It is nowhere said that the god kept his promise to Tcheser, but we may assume that he did"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5419d4eac7f8ab0f
+        flags:
+          - note: "Budge goes on in the same sentence: “but we may assume that he did”. Half of his remark makes him say that the outcome is open. Recommended: “The text nowhere says that the god kept his promise, but Budge assumes that he did.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+  - id: children
+    title:
+      en: Shaper of children and kings
+      pl: "Ten, który kształtuje dzieci i królów"
+    claims:
+      - id: children-1
+        text:
+          en: "Khnum still determines the shape of every new-born child, Müller writes, and apparently creates it, or at least its double, in heaven before its birth."
+          pl: "Chnum, pisze Müller, wciąż określa kształt każdego nowo narodzonego dziecka i, jak się zdaje, stwarza je, a przynajmniej jego sobowtóra, w niebie przed narodzinami."
+        cites:
+          - source: mueller
+            passage: "p. 51"
+            volume: mythology-of-all-races-12
+            pages: [77]
+            quotes:
+              - text: "Khnum when it sought to explain"
+              - text: "who still determined the shape of every new-born child"
+              - text: 'apparently creating it, or at least its "double," in heaven before the infant''s birth'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ef3b92fcf0821bd6
+        flags:
+          - note: "The qualifier of the source is missing (guide, section 3). Recommended: “Khnum still determines the shape of every new-born child, Müller writes, and apparently creates it, or at least its double, in heaven before its birth.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: children-2
+        text:
+          en: "In an old text that the scholar Breasted quotes, a sage laments that Khnum no longer fashions people because of the state of the land."
+          pl: "W starym tekście, który przytacza uczony Breasted, mędrzec ubolewa, że z powodu stanu kraju Chnum nie kształtuje już ludzi."
+        cites:
+          - source: breasted
+            passage: "p. 209"
+            volume: breasted
+            pages: [233]
+            quotes:
+              - text: "Thus the sage goes on with one contrast after another"
+              - text: "Khnum (creator of man) fashions not (men) by reason of the state of the land."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bbd407016626f49a
+      - id: children-3
+        text:
+          en: "In a picture at Luxor, the translator Renouf notes, he shapes a royal child and its {{egy-Latn|ka}}, the child’s exact image, on his wheel."
+          pl: "Na obrazie w Luksorze, odnotowuje tłumacz Renouf, Chnum kształtuje na swoim kole królewskie dziecko i jego {{egy-Latn|ka}}, dokładny wizerunek tego dziecka."
+        cites:
+          - source: edition-notes
+            work: book-of-the-dead-renouf
+            passage: "p. 176"
+            volume: book-of-the-dead-renouf
+            pages: [266]
+            quotes:
+              - text: "ka, his exact image"
+              - text: "both the royal infant and his ka are being fashioned by the hand of Chnum, upon his potter's wheel"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c541ee2fb5391580
+      - id: children-4
+        text:
+          en: "Khnum and four goddesses, Budge writes, bring into the world the three sons of the sun god [[ra|Ra]] and Rut-tetet, a priest’s wife."
+          pl: "Chnum i cztery boginie, pisze Budge, sprowadzają na świat trzech synów boga słońca [[ra|Ra]] i Rut-tetet, żony kapłana."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 329"
+            volume: gods-of-the-egyptians-1
+            pages: [360]
+            quotes:
+              - text: "were the sons of the god Ra by Rut-tetet, the wife of a priest"
+              - text: "these were brought into the world by the goddesses Isis, Nephthys, Meskhenet, and Heqet, and by the god Khnemu"
+              - text: "Ra, the Sun-god"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2ed2e8e97e0f7253
+      - id: children-5
+        text:
+          en: "They decree that the three boys shall rule Egypt."
+          pl: "Postanawiają, że trzej chłopcy będą władać Egiptem."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 329"
+            volume: gods-of-the-egyptians-1
+            pages: [360]
+            quotes:
+              - text: "by the god Khnemu, and it was decreed by them that the three boys should be sovereigns of Egypt"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:69046cc7f9c1f1f1
+      - id: children-6
+        text:
+          en: "In the *Tale of the Two Brothers* he makes a wife for the younger one, Bata, as told on the page of [[hathor|Hathor]]."
+          pl: "W *Opowieści o dwóch braciach* Chnum tworzy żonę dla młodszego z nich, Baty, o czym można przeczytać na stronie [[hathor|Hathor]]."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 434"
+            volume: gods-of-the-egyptians-1
+            pages: [497]
+            quotes:
+              - text: "Tale of the Two Brothers"
+              - text: "wife whom Khnemu had fashioned for the younger brother Bata"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5fb537f592693c32
+  - id: dead
+    title:
+      en: Khnum and the dead
+      pl: "Chnum i zmarli"
+    claims:
+      - id: dead-1
+        text:
+          en: "In the *Book of the Dead* a dead man calls his heart the god Khnum, who knits together and strengthens his limbs."
+          pl: "W *Księdze Umarłych* pewien zmarły nazywa swoje serce bogiem Chnumem, który spaja i wzmacnia jego kończyny."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "30 p. 150"
+            volume: book-of-the-dead-1
+            pages: [258]
+            quotes:
+              - text: "HEART OF OSIRIS, THE SCRIBE"
+              - text: "My heart, my mother"
+              - text: "the god Khnemu! who knitteth and strength- “eneth my limbs"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cd07a3dddef66845
+      - id: dead-2
+        text:
+          en: "Nu, another dead man, drives away the insect Apshait by saying that he is Khnum."
+          pl: "Inny zmarły, Nu, odpędza owada Apszait słowami, że jest Chnumem."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "36 p. 161"
+            volume: book-of-the-dead-1
+            pages: [269]
+            quotes:
+              - text: "the insect Apshait"
+              - text: "Osiris Nu, the overseer of the house"
+              - text: "Depart from me, O thou that hast lips which gnaw, “for I am Khnemu"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:902df26ca42ca50e
+      - id: dead-3
+        text:
+          en: "The same Nu says that he has a house in [[glossary:heliopolis|Heliopolis]], which the goddess Sesheta built and Khnum raised on its foundation."
+          pl: "Ten sam Nu mówi, że ma w [[glossary:heliopolis|Heliopolis]] dom, który zbudowała bogini Seszat, a Chnum wzniósł na fundamencie."
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: "57 p. 200–201"
+            volume: book-of-the-dead-1
+            pages: [308, 309]
+            quotes:
+              - text: "overseer of the seal, Nu, triumphant, saith"
+                page: 308
+              - text: "it was built for me by the (6) goddess “ Sesheta,! and the god Khnemu set it up for me"
+                page: 309
+          - source: book-of-the-dead-renouf
+            passage: "57 p. 110"
+            volume: book-of-the-dead-renouf
+            pages: [184]
+            quotes:
+              - text: "I go to rest in Heliopolis, my dwelling, which the goddess Seshait (6) built, and which Chnum raised on its foundation"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3d9f1b574377e48d
+        flags:
+          - note: "A dead man's words are told as fact (guide, section 4.6: spells are spoken by someone). Recommended: “The same Nu says that he has a house in [[glossary:heliopolis|Heliopolis]], which the goddess Sesheta built and Khnum raised on its foundation.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: dead-4
+        text:
+          en: "In the [[glossary:pyramid-texts|Pyramid Texts]], Breasted writes, a boat that can ferry the dead king across is named “Eye of Khnum”."
+          pl: "W [[glossary:pyramid-texts|Tekstach Piramid]], pisze Breasted, łódź, która może przewieźć zmarłego króla na drugą stronę, nosi nazwę „Oko Chnuma”."
+        cites:
+          - source: breasted
+            passage: "p. 107"
+            volume: breasted
+            pages: [131]
+            quotes:
+              - text: "PYRAMID TEXTS"
+              - text: 'There is also another ferryman of a boat bearing the remarkable name of "Eye of Khnum,"'
+              - text: "who may be called upon in emergency"
+              - text: "perform the same office for the king"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4557edf9c2246f82
+        flags:
+          - note: "The quote “He, (even) he will ferry over king Unis” speaks of Thoth, not of the boat “Eye of Khnum”, so it does not carry the sentence. The page does carry it. Recommended: put “perform the same office for the king” or “ferry the dead king across”, from the same page 107, in its place."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The quote “perform the same office for the king” was put in its place (standing rule of the owner, 2026-12-24)."
+      - id: dead-5
+        text:
+          en: "Müller calls him the guardian of the waters that come from the lower world, and its master."
+          pl: "Müller nazywa Chnuma strażnikiem wód, które napływają ze świata podziemnego, i panem tego świata."
+        cites:
+          - source: mueller
+            passage: "p. 28"
+            volume: mythology-of-all-races-12
+            pages: [54]
+            quotes:
+              - text: "Khnum, the guardian of the waters coming from the lower world and master of Hades"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3662f77f08755e3e
+      - id: dead-6
+        text:
+          en: "At night, he explains, the sun unites with Khnum in this dark realm, and so it is shown with a ram’s head."
+          pl: "Nocą, wyjaśnia Müller, słońce łączy się z Chnumem w tej mrocznej krainie i dlatego przedstawia się je z głową barana."
+        cites:
+          - source: mueller
+            passage: "p. 28"
+            volume: mythology-of-all-races-12
+            pages: [54]
+            quotes:
+              - text: "sun with a ram's head during his nightly journey through the lower world"
+              - text: "Its obvious explanation is identification with Khnum"
+              - text: "The sun at night-time is lost in Khnum's dark realm and unites with him"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8eadf166e7ae0817
+variants:
+  - id: v-heqet
+    of: summary-5
+    title:
+      en: Father of Horus the Elder
+      pl: "Ojciec Horusa Starszego"
+    claims:
+      - id: v-heqet-1
+        text:
+          en: "Elsewhere Budge writes that Heqet was originally his female counterpart, and that she bore him Horus the Elder."
+          pl: "W innym miejscu Budge pisze, że Heket była pierwotnie żeńskim odpowiednikiem Chnuma i że urodziła mu Horusa Starszego."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 378"
+            volume: gods-of-the-egyptians-2
+            pages: [496]
+            quotes:
+              - text: "the Frog-goddess Heqet"
+              - text: "was originally the female counterpart of Khnemu, by whom she became the mother of Heru-ur"
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 102"
+            volume: gods-of-the-egyptians-1
+            pages: [129]
+            quotes:
+              - text: "Horus the elder (Heru-ur)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8cda5be50bb5509d
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: "His worship was supreme from Thebes to the island of Philae, Budge writes, and its chief seat was Elephantine."
+          pl: "Kult Chnuma, pisze Budge, był najważniejszy na obszarze od Teb po wyspę File, a jego główną siedzibą była Elefantyna."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 50"
+            volume: gods-of-the-egyptians-2
+            pages: [88]
+            quotes:
+              - text: "his priests at Elephantine, the chief seat of his worship"
+              - text: "the worship of Khnemu was supreme extended from Thebes to Philae"
+              - text: "on Philae and the adjoining islands"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:72745be27f84f93c
+      - id: worship-2
+        text:
+          en: "Throughout the First Cataract, a rocky stretch of the Nile, Budge adds, he was worshipped with Satet and Anuket."
+          pl: "Na całym obszarze pierwszej katarakty, skalistego odcinka Nilu, dodaje Budge, czczono go razem z Satet i Anuket."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 50"
+            volume: gods-of-the-egyptians-2
+            pages: [88]
+            quotes:
+              - text: "First Cataract, throughout which, with his female counterpart Satet and the local Nubian goddess Anqet, he was worshipped from the earliest dynasties"
+          - source: mueller
+            passage: "p. 50"
+            volume: mythology-of-all-races-12
+            pages: [76]
+            quotes:
+              - text: "source of the Nile between the rocks of the First Cataract"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9cdbb64b3fb3caba
+        flags:
+          - note: "The sentence rests on Budge and Müller alone and names neither, and it takes over a dating of Budge's, “from the earliest dynasties” (guide, section 4.6: named in the sentence; datings stay out). Recommended: “Throughout the First Cataract, a rocky stretch of the Nile, Budge adds, he was worshipped with Satet and Anuket.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
+      - id: worship-3
+        text:
+          en: "The legend of the famine names [[shu|Shu]], [[geb|Geb]], [[nut|Nut]] and [[isis|Isis]] among the gods who dwelt in his temple at Elephantine."
+          pl: "Legenda o głodzie wymienia [[shu|Szu]], [[geb|Geba]], [[nut|Nut]] i [[isis|Izydę]] wśród bogów, którzy mieszkali w świątyni Chnuma na Elefantynie."
+        cites:
+          - source: legends-of-the-gods
+            passage: "p. 129"
+            volume: legends-of-the-gods
+            pages: [255]
+            quotes:
+              - text: "Abu (Elephantine)"
+              - text: "a list of the names of the gods who dwell “in the Divine House of Khnemu"
+              - text: "Shu, Keb, Nut, Osiris, Horus, Isis, and Nephthys"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:667e6f58d2b5a6b2
+      - id: worship-4
+        text:
+          en: "The people of Esna, Budge writes, made him the husband of the goddess [[neith|Neith]], who became mother of Tutu, a form of the god Shu."
+          pl: "Mieszkańcy Esny, pisze Budge, uczynili go mężem bogini [[neith|Neit]], która została matką Tutu, będącego postacią boga Szu."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-1
+            passage: "p. 463"
+            volume: gods-of-the-egyptians-1
+            pages: [542]
+            quotes:
+              - text: "NET OR NEITH"
+              - text: "Net was chiefly worshipped at Seni (Esneh)"
+              - text: "The people of Seni (Latopolis) assigned to her as husband the ram-headed god Khnemu"
+              - text: "and the mother of Tutu, a form of the god Shu"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:225785f9ace36a0e
+        flags:
+          - note: "Tutu is named without a word on who that is (guide, section 3). Recommended: “… and she became the mother of Tutu, a form of the god Shu.” The cited page says so: “the mother of Tutu, a form of the god Shu”."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Tutu is explained as recommended; the rest of the sentence was shortened to stay within 25 words (standing rule of the owner, 2026-12-24)."
+      - id: worship-5
+        text:
+          en: "Khnum and Heqet, Müller writes, were also brought to [[glossary:abydos|Abydos]], the burial place of Osiris."
+          pl: "Chnuma i Heket, pisze Müller, sprowadzono także do [[glossary:abydos|Abydos]], miejsca pochówku Ozyrysa."
+        cites:
+          - source: mueller
+            passage: "p. 50–51"
+            volume: mythology-of-all-races-12
+            pages: [76, 77]
+            quotes:
+              - text: "Khnum and Heqet were transferred to Abydos"
+                page: 76
+              - text: "burial-place of Osiris"
+                page: 77
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a418d5b92cf0ba7c
+      - id: worship-6
+        text:
+          en: "Pictures with four rams’ heads, Budge explains, show him uniting in himself the attributes of Ra, Shu, Geb and Osiris."
+          pl: "Wizerunki z czterema głowami barana, wyjaśnia Budge, pokazują, że Chnum łączy w sobie przymioty Ra, Szu, Geba i Ozyrysa."
+        cites:
+          - source: gods-of-the-egyptians
+            work: vol-2
+            passage: "p. 51"
+            volume: gods-of-the-egyptians-2
+            pages: [91]
+            quotes:
+              - text: "Khnemu united within himself the attributes of the four great gods Ra, Shu, Qeb or Seb, and Osiris"
+              - text: "represented in pictures with four rams' heads upon a human body"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5f91d29e8cc471c7
+notKnown:
+  - festivals
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:5fd9ff1d39db8dc09178a7e1cbf1cfdf6bc8ea0046fd815b4bd75c7faac76074
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:06108f47a474a479ed0fa4cf4e7da43502be175af84fd29d118a352679b7fe68
+    of: sha256:6d097783b64be5d47b2ad8f13107beee32c0893fe6fe7501a3598bf285223eaa
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:5fd9ff1d39db8dc09178a7e1cbf1cfdf6bc8ea0046fd815b4bd75c7faac76074
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:06108f47a474a479ed0fa4cf4e7da43502be175af84fd29d118a352679b7fe68

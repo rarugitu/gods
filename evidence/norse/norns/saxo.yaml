@@ -1,0 +1,178 @@
+god: norse/norns
+source: saxo
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/norns --source saxo --content text: 6 hits (1 sure, 5 to read), all read in context. The sure one is Elton's footnote (scan page 359); his words are not harvested here (rule 6). Not one line of Saxo's own text prints the name Norns."
+  - how: "Powell's Introduction (saxo p. lxiv) counts three places among the works of the Fates [Norns]: 6 p. 223, 3 p. 84 and 3 p. 93. All three were read with the pages around them. The first is the only one where Elton's footnote on the page says Norns."
+  - how: "The index entry \"Fates, Parcae\" gives printed pages 223 and 294; both were read (scan pages 359 and 430)."
+  - how: "Left out as a figure of speech: \"The fates have given Frode an offspring\" in Starkad's song (6 p. 256). The nine books were searched for maiden, destiny, fates and Skulde, not read whole. Skulde is a woman, the sister of King Rolf."
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (saxo-6-p217).
+coverage: full
+unread: ""
+
+passages:
+  - id: s6p223a
+    passage: "6 p. 223"
+    volume: saxo
+    pages: [359]
+    topics: [worship, domains]
+    says: >-
+      The ancients used to consult the oracles of the Fates about the
+      destinies of their children.
+    quotes:
+      - text: "The ancients were wont to consult the oracles of the"
+        page: 359
+      - text: "concerning the destinies of their children."
+        page: 359
+    names: [Fates]
+    note: >-
+      The word between the two quotes is Fates; the stored text has it
+      damaged ("Fa(<v>"), and Elton's index gives this page under "Fates,
+      Parcae".
+
+  - id: s6p223b
+    passage: "6 p. 223"
+    volume: saxo
+    pages: [359]
+    topics: [myth, worship, appearance]
+    story: norns-and-olaf
+    says: >-
+      King Fridleif wished to learn the fate of his son Olaf. After solemn
+      vows he went to the house of the gods, looked into the chapel and saw
+      three maidens sitting on three seats.
+    quotes:
+      - text: "Fridleif desired to search into the fate of his son Olaf ; and, after solemnly offering up his vows, he went to the house of the gods in entreaty"
+        page: 359
+      - text: "looking into the chapel, he saw three maidens"
+        page: 359
+      - text: "sitting on three seats."
+        page: 359
+    names: [Fridleif, Olaf]
+    note: >-
+      The text does not name the maidens. They follow at once on the custom
+      of asking the Fates (s6p223a), and Elton's footnote says "Norns"
+      (stored "Noras").
+
+  - id: s6p223c
+    passage: "6 p. 223"
+    volume: saxo
+    pages: [359]
+    topics: [myth, domains, siblings]
+    story: norns-and-olaf
+    says: >-
+      The first maiden was kind and gave the boy beauty and favour in the
+      eyes of men. The second gave him great generosity. The third was
+      spiteful. She scorned her sisters' harmony, wished to spoil their
+      gifts and marked the boy with meanness. So Olaf got a surname from the
+      meanness that was mixed with his bounty.
+    quotes:
+      - text: "bestowed upon the boy abundant beauty and ample store of favour in the eyes of men. The second granted him the gift of surpassing generosity."
+        page: 359
+      - text: "a woman of more mischievous temper and malignant disposition, scorning the unanimous kindness of her sisters, and likewise wishing to mar their gifts, marked the future character of the boy with the slur of niggardliness."
+        page: 359
+    names: [Olaf]
+    note: >-
+      Speaks of the three maidens of s6p223b, who have no names of their own.
+
+  - id: s7p294
+    passage: "7 p. 294"
+    volume: saxo
+    pages: [430]
+    topics: [domains]
+    says: >-
+      The dying Hildiger sings that nothing can undo what is bound by the
+      prophetic order of the fates or fixed in the course of the destinies.
+    quotes:
+      - text: "whatsoever are foreseen and fixed in the course of the destinies, no change of what is transient shall cancel these things."
+        page: 430
+    names: [fates]
+    note: >-
+      Speaker: Hildiger, to his half-brother Halfdan. The word is written
+      small and may mean destiny only; Elton's index has the page under
+      "Fates, Parcae". The words "bound by the prophetic order of the fates"
+      stand two lines above the quote.
+
+  - id: s3p84
+    passage: "3 p. 84"
+    volume: saxo
+    pages: [220]
+    topics: [domains, myth]
+    story: death-of-baldr
+    says: >-
+      Wood-maidens whom Hother met in the mist said that their guidance and
+      government above all determined the fortunes of war. They took part
+      in battles unseen and could give victory or defeat as they wished.
+    quotes:
+      - text: "They declared that it was their guidance and government that mainly determined the fortunes of war."
+        page: 220
+      - text: "they could win triumphs and inflict defeats as they would"
+        page: 220
+    names: [wood-maidens, Hother]
+    note: >-
+      Weak evidence for the Norns: neither the text nor Elton's footnotes
+      say who the wood-maidens are; only Powell's Introduction (saxo p.
+      lxiv) counts them among the Fates [Norns]. The same passage is in the
+      file of the valkyries.
+
+  - id: s3p93
+    passage: "3 p. 93"
+    volume: saxo
+    pages: [229]
+    topics: [myth]
+    story: death-of-baldr
+    says: >-
+      Three maidens prepared the food that strengthened Balder, mixing it
+      with the venom of three snakes. Hother played the lute to them. They
+      gave him a shining belt and a girdle that assured victory.
+    quotes:
+      - text: "he heard that three maidens had gone out carrying the secret feast of Balder."
+        page: 229
+      - text: "nymphs, in their gracious kindliness, bestowed on him a belt"
+        page: 229
+      - text: "a girdle which assured victory."
+        page: 229
+    names: [Balder, Hother]
+    note: >-
+      Weak evidence for the Norns, as s3p84: only Powell's Introduction
+      (saxo p. lxiv) counts them among the Fates.
+
+  - id: saxo-6-p217
+    passage: "6 p. 217"
+    volume: saxo
+    pages: [353]
+    topics: [other]
+    says: >-
+      Hiarn, beaten twice by Fridleif, goes to him with his face disguised,
+      to win his trust and kill him by treachery. The king receives him, and
+      he hides his purpose under the pretence of service.
+    quotes:
+      - text: "and went to Fridleif with his face disguised"
+        page: 353
+      - text: "He was received by the king"
+        page: 353
+    names: [Hiarn, Fridleif]
+    note: >-
+      The Norns are not named. Fridleif takes his son Olaf to the goddesses
+      of fate on p. 223.
+
+silent:
+  - topic: names
+    how: "All hits were read. No maiden has a name, and the word Norns stands in Elton's footnote only."
+  - topic: parents
+    how: "All hits were read; none is named."
+  - topic: consorts
+    how: "All hits were read; none is named."
+  - topic: children
+    how: "All hits were read; none is named."
+  - topic: birth
+    how: "All hits were read; nothing is told of it."
+  - topic: festivals
+    how: "All hits were read; none is named."
+  - topic: symbols
+    how: "All hits were read. The maidens sit on three seats; no object, animal or plant is called theirs."
+  - topic: variant
+    how: "The passages do not contradict one another. Whether the wood-maidens of book 3 are the Norns is Powell's reading, not Saxo's statement."

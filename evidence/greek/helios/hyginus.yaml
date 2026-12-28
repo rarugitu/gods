@@ -1,0 +1,379 @@
+god: greek/helios
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/helios --source hyginus
+      --content text: 36 hits, all read in context (Sol, Solis, Soli,
+      Sole, Solem)
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+  - how: >-
+      Read and not kept: the bare descent "son" or "daughter of the
+      Sun" of Aeeta, Circe and Perses in fables 3, 14, 125, 199, 244
+      and 245 (given once, g12b); the sun in the sky (fables 40, 140);
+      one more son, Thersanon, who stands in the list of the Argonauts
+      in the small print at the foot of scan page 109
+coverage: full
+unread: ""
+
+passages:
+  - id: g11
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings]
+    says: >-
+      From Hyperion and Thia: the Sun, the Moon and Aurora (Dawn).
+    quotes:
+      - text: "Ex Hyperione et Thia: Sol Luna Aurora"
+        page: 73
+    names: [Hyperione, Thia, Sol, Luna, Aurora]
+    note: ""
+
+  - id: g12a
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      From the Sun and Perse: Circe, Pasiphae, Aeeta, Perses.
+    quotes:
+      - text: "Ex Sole et Perse: Circe Pasiphae Aeeta Perses"
+        page: 74
+    names: [Sole, Perse, Circe, Pasiphae, Aeeta, Perses]
+    note: ""
+
+  - id: g12b
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [consorts, children]
+    says: >-
+      From the Sun and Clymene: Phaethon and his sisters Merope,
+      Helie, Aetherie and Dioxippe.
+    quotes:
+      - text: "Ex Sole et Clymene: Phaethon et Phaethontides Merope Helie"
+        page: 74
+    names: [Sole, Clymene, Phaethon, Phaethontides, Merope, Helie, Aetherie, Dioxippe]
+    note: ""
+
+  - id: f156
+    work: fabulae
+    passage: "156 p. 13"
+    volume: hyginus
+    pages: [75]
+    topics: [consorts, children, variant]
+    says: >-
+      The children of the Sun: Circe by Perseis, daughter of Ocean;
+      Pasiphae; by Clymene, daughter of Ocean, Phaethon, Lampetie,
+      Aegle and Phoebe.
+    quotes:
+      - text: "Circe ex Perseide Oceani filia Pasiphae, ex Clymene Oceani filia"
+        page: 75
+    names: [Solis, Circe, Perseide, Oceani, Pasiphae, Clymene, Phaethon, Lampetie, Aegle, Phoebe]
+    note: >-
+      Variant: other names of the daughters than in the genealogies
+      (g12b). The list has gaps, and the punctuation leaves open whose
+      child Pasiphae is.
+
+  - id: f183a
+    work: fabulae
+    passage: "183 p. 36"
+    volume: hyginus
+    pages: [98]
+    topics: [symbols]
+    says: >-
+      The horses of the Sun. Eous turns the sky; Aethops is as if of
+      flame and ripens the crops: these two are the trace horses, and
+      male. The mares at the yoke are Bronte, which we call thunder,
+      and Sterope, which we call lightning. The authority is Eumelus
+      of Corinth.
+    quotes:
+      - text: "Eous; per hunc coelum verti solet. Aethops quasi flammeus est, concoquit fruges"
+        page: 98
+      - text: "auctor est Eumelus Corinthius"
+        page: 98
+    names: [Solis, Eous, Aethops, Bronte, Sterope, Eumelus]
+    note: >-
+      The heading reads "names of the horses of the Sun and of the
+      Horae".
+
+  - id: f183b
+    work: fabulae
+    passage: "183 p. 36"
+    volume: hyginus
+    pages: [98]
+    topics: [symbols, variant]
+    says: >-
+      Other names of the horses: those Homer hands down, Abraxas,
+      Soter, Bel, Iao; and those of Ovid, Pyrois, Eous, Aethon and
+      Phlegon.
+    quotes:
+      - text: "item quos Ovidius Pyrois Eous Aethon"
+        page: 98
+    names: [Abraxas, Soter, Bel, Iao, Homerus, Ovidius, Pyrois, Eous, Aethon, Phlegon]
+    note: >-
+      Variant: against Eumelus (f183a). In square brackets, a later
+      addition for the editor; that Homer has such names is the book's
+      claim.
+
+  - id: f148
+    work: fabulae
+    passage: "148 p. 22"
+    volume: hyginus
+    pages: [84]
+    topics: [myth]
+    story: ares-and-aphrodite
+    says: >-
+      The Sun reported to Vulcan that Mars lay with Venus, and Vulcan
+      caught the two. For this betrayal Venus was always an enemy to
+      the children of the Sun.
+    quotes:
+      - text: "id Sol cum Vulcano nuntiasset"
+        page: 84
+      - text: "Soli autem Venus ob in di cium"
+        page: 84
+    names: [Sol, Soli, Vulcano, Venus, Martem]
+    note: >-
+      The last words are damaged: stored "fad progeniem eius semper
+      fuit inimica", with the editor's mark of corruption.
+
+  - id: f40
+    work: fabulae
+    passage: "40 p. 69"
+    volume: hyginus
+    pages: [131]
+    topics: [children, myth]
+    story: minos-and-the-bull
+    says: >-
+      Pasiphae, daughter of the Sun and wife of Minos, had not
+      sacrificed to Venus for some years; for this Venus made her love
+      a bull, and she bore the Minotaur.
+    quotes:
+      - text: "Pasiphae Solis filia uxor Minois"
+        page: 131
+    names: [Pasiphae, Solis, Minois, Veneris, Minotaurum]
+    note: >-
+      Here the cause is the neglected sacrifice, not the Sun's report
+      (f148).
+
+  - id: f152
+    work: fabulae
+    passage: "152 p. 26"
+    volume: hyginus
+    pages: [88]
+    topics: [myth, children]
+    story: phaethon
+    says: >-
+      Phaethon, son of the Sun and Clymene, secretly climbed into his
+      father's chariot, rose too high above the earth and in fear fell
+      into the river Eridanus. When Jupiter struck him with the
+      thunderbolt, everything began to burn; Jupiter sent the rivers
+      over it, and all men died but Pyrrha and Deucalion. Phaethon's
+      sisters, who had harnessed the horses without their father's
+      order, were changed into poplars.
+    quotes:
+      - text: "Phaethon Solis et Clymenes filius cum clam patris currum"
+        page: 88
+      - text: "quod equos iniussu patris iunxerant in arbores populos commutatae sunt"
+        page: 88
+    names: [Phaethon, Solis, Clymenes, Eridanum, Iuppiter, Pyrrham, Deucalionem]
+    note: >-
+      Stands without a heading after the bracketed fable of Typhon.
+
+  - id: f154
+    work: fabulae
+    passage: "154 p. 27"
+    volume: hyginus
+    pages: [89]
+    topics: [myth, children, variant]
+    story: phaethon
+    says: >-
+      Phaethon was a son of Clymenus, a son of the Sun, and of the
+      nymph Merope. When he learned from his father that the Sun was
+      his grandfather, he obtained the chariot and used it badly: he
+      drove too near the earth, everything burned, and struck by the
+      thunderbolt he fell into the river Po. The Indians turned black
+      from the heat. His sisters wept for him and became poplars.
+    quotes:
+      - text: "Phaethon Clymeni Solis filii et Meropes nymphae filius"
+        page: 89
+      - text: "cum indicio patris avum Solem cognovisset"
+        page: 89
+    names: [Phaethon, Clymeni, Solis, Meropes, Solem, Padum, Indi]
+    note: >-
+      Variant: the Sun is his grandfather; in fable 152 and in the
+      lists (g12b, f156) his father.
+
+  - id: f88
+    work: fabulae
+    passage: "88 p. 84"
+    volume: hyginus
+    pages: [146]
+    topics: [myth]
+    story: atreus-and-thyestes
+    says: >-
+      Atreus set the flesh of Thyestes' sons before him at a meal and
+      then had their arms and faces brought in; at this crime even the
+      Sun turned his chariot away.
+    quotes:
+      - text: "ob id scelus etiam Sol currum avertit"
+        page: 146
+    names: [Atreus, Thyesti, Sol]
+    note: ""
+
+  - id: f258
+    work: fabulae
+    passage: "258 p. 143"
+    volume: hyginus
+    pages: [205]
+    topics: [myth, variant]
+    story: atreus-and-thyestes
+    says: >-
+      Atreus served his brother his own son; so as not to be defiled
+      by the sight, the sun fled. The truth of it, the text adds, is
+      this: Atreus was the first at Mycenae to discover the eclipse of
+      the sun, and his brother left the city in envy.
+    quotes:
+      - text: "Atreum apud Mycenas prìmum solis eclipsin invenisse"
+        page: 205
+    names: [sol, Atreum, Mycenas]
+    note: >-
+      Variant: an explanation of the story in fable 88. In square
+      brackets, a later addition for the editor.
+
+  - id: f205
+    work: fabulae
+    passage: "205 p. 128–129"
+    volume: hyginus
+    pages: [190, 191]
+    topics: [myth]
+    story: arge
+    says: >-
+      The huntress Arge, chasing a stag, is said to have told it:
+      though you follow the course of the Sun, I shall catch you. The
+      Sun in anger turned her into a doe.
+    quotes:
+      - text: "Sol iratus in cervam eam convertit"
+        page: 191
+    names: [Arge, Solis, Sol]
+    note: >-
+      The first words of the fable stand on scan page 190.
+
+  - id: f125a
+    work: fabulae
+    passage: "125 p. 107"
+    volume: hyginus
+    pages: [169]
+    topics: [children, myth]
+    story: odysseus-and-circe
+    says: >-
+      Circe, daughter of the Sun, on the island Aenaria changed men
+      into wild beasts with a drink.
+    quotes:
+      - text: "quae potione data homines in feras bestias commutabat"
+        page: 169
+    names: [Circen, Solis, Aenariam]
+    note: >-
+      "In insulam Aenariam ad Circen Solis filiam" goes before, broken
+      over the line end.
+
+  - id: f125b
+    work: fabulae
+    passage: "125 p. 108"
+    volume: hyginus
+    pages: [170]
+    topics: [myth, symbols]
+    story: cattle-of-helios
+    says: >-
+      On the island Sicily were the sacred cattle of the Sun, which
+      Tiresias and Circe had warned Ulysses not to touch. While he
+      slept his companions took them; as they cooked, the meat lowed
+      in the pot. For this Jupiter burned the ship with his
+      thunderbolt. Ulysses came through to another island by the anger
+      of the Sun, because his cattle had been violated.
+    quotes:
+      - text: "In insulam Siciliam ad Solis pecus sacrum"
+        page: 170
+      - text: "ira Solis perlatus, quod pecus eius erat violatum"
+        page: 170
+    names: [Siciliam, Solis, Ulysses, Tiresia, Circe, Iovis]
+    note: >-
+      The place where the anger carried Ulysses is damaged in the
+      text. Stored "dabant balatus": the meat bleated.
+
+  - id: f14
+    work: fabulae
+    passage: "14 p. 46–47"
+    volume: hyginus
+    pages: [108, 109]
+    topics: [children]
+    says: >-
+      The Argonaut Augeas of Elis was a son of the Sun and of
+      Naupidame, daughter of Amphidamas.
+    quotes:
+      - text: "aygeas Solis et f Naupidames Amphidamantìs"
+        page: 108
+    names: [Augeas, Solis, Naupidames, Amphidamantis, Eleus]
+    note: >-
+      The mother's name is marked as corrupt.
+
+  - id: f223
+    work: fabulae
+    passage: "223 p. 131"
+    volume: hyginus
+    pages: [193]
+    topics: [worship]
+    says: >-
+      Among the seven wonders: at Rhodes the bronze statue of the Sun,
+      that is the Colossus, ninety feet high.
+    quotes:
+      - text: "Rhodi signum Solis aeneum, id est colossus, altus pedibus XC"
+        page: 193
+    names: [Rhodi, Solis, colossus]
+    note: ""
+
+  - id: f275
+    work: fabulae
+    passage: "275 p. 151"
+    volume: hyginus
+    pages: [213]
+    topics: [children]
+    says: >-
+      Camirus, a son of the Sun, founded the town Camira.
+    quotes:
+      - text: "Gamirus Solis filius Gamiram"
+        page: 213
+    names: [Camirus, Solis, Camiram]
+    note: >-
+      Stored "Gamirus", "Gamiram" are Camirus, Camiram.
+
+silent:
+  - topic: names
+    how: >-
+      Only the Latin Sol; no by-name and no meaning.
+  - topic: birth
+    how: >-
+      No hit beyond the parents.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit describes him; the statue at Rhodes is given by its
+      height only (f223).

@@ -1,0 +1,63 @@
+god: egyptian/two-ladies
+source: isis-and-osiris
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/two-ladies --source
+      isis-and-osiris: 2 hits, one of them in Mead's note on the name of
+      the city Buto, all read in context
+  - how: >-
+      The passages were found by the Greek names (Leto); which Egyptian
+      god is meant is said by another listed book, named in the notes
+  - how: >-
+      Only the chapters of Plutarch at the hits were read, not the whole
+      treatise again. Mead's notes and comments are not harvested
+  - how: >-
+      The stored text prints 'Ehea' for 'Rhea'
+  - how: >-
+      Of the two goddesses only Wadjet occurs; Nekhbet is not named
+coverage: full
+unread: ""
+
+passages:
+  - id: ch38
+    passage: "38"
+    volume: thrice-greatest-hermes-1
+    pages: [337]
+    topics: [myth, other]
+    story: birth-of-horus
+    says: >-
+      Horus was nursed by Leto, that is Wadjet, in the marshes round
+      Buto. Plutarch explains it by the wet earth, which feeds the
+      vapours that quench drought.
+    quotes:
+      - text: "was nursed by Leto in the marshes round Buto"
+        page: 337
+      - text: "the watery and soaked-through earth especially nourishes the exhalations"
+        page: 337
+    names: [Leto, Horus]
+    note: >-
+      Leto of Buto is the goddess Buto, that is Wadjet: smith, article
+      'Buto', which names this chapter; mueller p. 132 (Buto, Egyptian
+      Uazit). The passage speaks of Wadjet only.
+
+silent:
+  - topic: names
+    how: >-
+      The one passage has nothing on it, and Nekhbet is not named.
+  - topic: symbols
+    how: >-
+      The one passage has nothing on it, and Nekhbet is not named.
+  - topic: parents
+    how: >-
+      The one passage has nothing on it, and Nekhbet is not named.
+  - topic: consorts
+    how: >-
+      The one passage has nothing on it, and Nekhbet is not named.
+  - topic: festivals
+    how: >-
+      The one passage has nothing on it, and Nekhbet is not named.
+  - topic: appearance
+    how: >-
+      The one passage has nothing on it, and Nekhbet is not named.

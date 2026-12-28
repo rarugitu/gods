@@ -1,0 +1,90 @@
+# Evander. English draft, 2026-12-28, for roman/carmentis. The Polish name is Ewander (Ewandra).
+id: evander
+kind: person
+term:
+  en: Evander
+  pl: "Ewander"
+pantheons:
+  - roman
+claims:
+  - id: g1
+    text:
+      en: Evander is a son of [[roman/carmentis|Carmentis]] and comes to Italy from Arcadia in Greece.
+      pl: "Ewander jest synem [[roman/carmentis|Karmenty]] i przybywa do Italii z Arkadii w Grecji."
+    cites:
+      - source: aeneid
+        passage: 8.127–129
+        volume: aeneid-2
+        pages: [81]
+        quotes:
+          - text: "Noblest of the sons of Greece"
+          - text: "thou wert a Danaan chief, an Arcadian"
+      - source: aeneid
+        passage: 8.330–336
+        volume: aeneid-2
+        pages: [95]
+        quotes:
+          - text: "from whose name we of Italy have since called our river Tiber"
+          - text: "almighty Fortune and inevitable Fate planted on this soil"
+          - text: "the dread warnings of my mother, the nymph Car- mentis, and Apollo’s divine warrant, drove me hither"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8d631838781ce964
+  - id: g2
+    text:
+      en: In Virgil's *Aeneid*, he is the king who founded the citadel of Rome.
+      pl: "W *Eneidzie* Wergiliusza jest królem, który założył rzymską twierdzę."
+    cites:
+      - source: aeneid
+        passage: "8.313"
+        volume: aeneid-2
+        pages: [93]
+        quotes:
+          - text: "Then King Evander, founder of Rome’s citadel"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a959c1370ad40680
+  - id: g3
+    text:
+      en: He gladly receives the hero [[glossary:aeneas|Aeneas]], who comes to ask him for help in war.
+      pl: "Z radością przyjmuje herosa [[glossary:aeneas|Eneasza]], który przybywa prosić go o pomoc w wojnie."
+    cites:
+      - source: aeneid
+        passage: 8.115–120
+        volume: aeneid-2
+        pages: [81]
+        quotes:
+          - text: "Then father Aeneas speaks thus from the high stern"
+          - text: "We seek Evander: bear ye this message, and say that chosen captains of Dardania are come, suing for alliance in arms"
+      - source: aeneid
+        passage: 8.152–155
+        volume: aeneid-2
+        pages: [83]
+        quotes:
+          - text: "Evander had long scanned his face"
+          - text: "Bravest of the Teucrians, how gladly do I receive and recognize thee"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6f5cf346fe01bc99
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:a040d11222507d68fbc3efff081a81eedd4993a9e5a96dbf0e2e49c70522aa1d
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:f5eaed8a6e58ae6d2d3034338beeabc6406a370aeff2622a1787a08474ea41df
+    of: sha256:e564b8fe90df98fab4bfb6878af0c44958d362786ea785bdd95c9f4336769bc0
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:a040d11222507d68fbc3efff081a81eedd4993a9e5a96dbf0e2e49c70522aa1d
+    with: roman/faunus
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:f5eaed8a6e58ae6d2d3034338beeabc6406a370aeff2622a1787a08474ea41df
+    with: roman/faunus

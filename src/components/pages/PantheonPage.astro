@@ -25,6 +25,10 @@ const list = listedPages(page.pages, options);
 const tree = pagesOfKind("family").find(
   (other) => other.lang === page.lang && other.pantheon.id === page.pantheon.id,
 );
+const quiz = pagesOfKind("quiz").find(
+  (other) =>
+    other.lang === page.lang && other.doc.pantheon === page.pantheon.id,
+);
 const title = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
 ---
 
@@ -45,6 +49,11 @@ const title = page.pantheon.mythology[page.lang] ?? page.pantheon.id;
   {tree !== undefined && (
     <p class="family-link">
       <a href={href(tree.path)}>{texts.family.title}</a>
+    </p>
+  )}
+  {quiz !== undefined && (
+    <p class="family-link">
+      <a href={href(quiz.path)}>{texts.quiz.title}</a>
     </p>
   )}
   {(list.length > 0 || build.state === "draft") && (

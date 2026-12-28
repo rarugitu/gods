@@ -1,0 +1,184 @@
+god: roman/aesculapius
+source: fasti
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/aesculapius --source fasti --content text: 4 hits (4 sure, 0 to read). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for the ten Roman pages of phase 3"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b1-165, b2-47, b6-739).
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-289
+    passage: "1.289–294"
+    volume: fasti-1
+    pages: [57, 59]
+    topics: [worship, festivals, parents]
+    says: >-
+      On the first day of January the senate dedicated two temples. The island
+      between the parted waters of the river received the son whom the nymph
+      Coronis bore to Phoebus, and Jupiter has a share of the place: the
+      temples of the grandsire and the grandson stand joined together.
+    quotes:
+      - text: "On this day the senate dedicated two temples"
+        page: 57
+      - text: "received him whom the nymph Coronis bore to Phoebus"
+        page: 57
+      - text: "One place found room for both, and the temples of the mighty grandsire and the grandson are joined together"
+        page: 59
+    names: [Coronis, Phoebus, Jupiter]
+    note: >-
+      Aesculapius is not named, and the Latin of the poem never names him; the
+      son of Coronis is "Coronides" at 6.746 (scan page 389). "This day" is
+      the Calends of January, of which Janus has spoken till now (1.175, scan
+      page 51).
+  - id: b6-733
+    passage: "6.733–736"
+    volume: fasti-1
+    pages: [389]
+    topics: [myth, symbols, appearance]
+    story: death-of-asclepius
+    says: >-
+      On a night in June a young man rises over the horizon who was blasted by
+      the bolts of his grandsire. He stretches out his hands, entwined with
+      twin snakes.
+    quotes:
+      - text: "there rises above the horizon the young man blasted by the bolts of his grandsire and stretches out his hands, entwined with twin snakes"
+        page: 389
+    names: []
+    note: >-
+      He is a constellation; the page gives it no name. The tale that follows
+      shows who he is: the son of Coronis (6.746). The poem only counts on
+      from the days before; the editor's heading gives the 21st, damaged in
+      the stored text.
+  - id: b6-745
+    passage: "6.745–756"
+    volume: fasti-1
+    pages: [389]
+    topics: [myth, domains, symbols]
+    story: death-of-hippolytus
+    says: >-
+      Hippolytus was dragged to death by his horses, to Diana's anger. The son
+      of Coronis told her not to grieve: he would bring the pious youth back
+      to life unhurt by his art of healing. From an ivory casket he took the
+      herbs that had once helped the ghost of Glaucus, where one snake was
+      healed by another; he touched the breast three times and spoke healing
+      words three times. Hippolytus lifted his head. Diana hid him in her
+      wood, and he became Virbius of the Arician lake.
+    quotes:
+      - text: "said the son of Coronis, “ for I will restore the pious youth to life all unscathed, and to my leechcraft gloomy fate shall yield"
+        page: 389
+      - text: "Thrice he touched the youth’s breast, thrice he spoke healing words"
+        page: 389
+    names: [son of Coronis, Hippolytus, Diana, Dictynna, Glaucus, Virbius]
+    note: >-
+      In Latin 6.751 the healer of Glaucus is "augur", the seer.
+  - id: b6-757
+    passage: "6.757–762"
+    volume: fasti-1
+    pages: [389, 391]
+    topics: [myth, domains, parents]
+    story: death-of-asclepius
+    says: >-
+      Clymenus and Clotho were aggrieved, he that the rights of his kingdom
+      were infringed, she that a broken thread of life was spun again.
+      Jupiter, fearing the example, threw a thunderbolt at him whose art was
+      too strong. Phoebus complained; but Aesculapius is a god, and his
+      grandfather himself did for the sake of Phoebus what he forbids to
+      others.
+    quotes:
+      - text: "the Arician Lake. But Clymenus and"
+        page: 389
+      - text: "Clotho grieved, she that life’s broken thread should be respun, he that his kingdom’s rights should be infringed"
+        page: 391
+      - text: "Jupiter aimed a thunderbolt at him who knew the resources of a too potent art"
+        page: 391
+      - text: "But Aesculapius is a god"
+        page: 391
+    names: [Aesculapius, Jupiter, Phoebus, Clymenus, Clotho]
+    note: >-
+      The poet speaks to Phoebus. The name Aesculapius is the translator's
+      addition; the Latin of 6.761 has only "deus est", "he is a god".
+      Clymenus has a kingdom of the dead in the sense of the lines; the page
+      does not explain the name.
+
+  - id: b1-165
+    passage: "1.165–175"
+    volume: fasti-1
+    pages: [51]
+    topics: [festivals]
+    says: >-
+      The poet asks why the first day of the year is not free from lawsuits.
+      Janus answers that he gave the birthday of the year to business, so that
+      the whole year should not be idle. The poet asks too why he offers to
+      Janus first and why glad words are spoken on his Calends.
+    quotes:
+      - text: "Next I wondered why the first day was not exempt from lawsuits"
+        page: 51
+      - text: "the birthday of the year"
+        page: 51
+      - text: "why are glad words spoken on thy Calends"
+        page: 51
+    names: ["Janus"]
+    note: >-
+      The poet talks with Janus. Aesculapius is not named: the lines say that
+      the day of his temple (fasti#b1-289) is the first of the year, the
+      Calends of Janus.
+
+  - id: b2-47
+    passage: "2.47–51"
+    volume: fasti-1
+    pages: [93]
+    topics: [other]
+    says: >-
+      In the old order the month of Janus was the first, as it is now, and the
+      month that follows January was the last. The month of Janus came first
+      because the door comes first.
+    quotes:
+      - text: "the month that follows January"
+        page: 93
+      - text: "For the month of Janus came first because the door"
+        page: 93
+    names: ["Janus", "January", "Terminus"]
+    note: >-
+      Aesculapius is not named: the lines say that the month of Janus is
+      January.
+
+  - id: b6-739
+    passage: "6.739–745"
+    volume: fasti-1
+    pages: [389]
+    topics: [myth]
+    story: death-of-hippolytus
+    says: >-
+      Hippolytus, cursed by Theseus, was on his way to Troezen when a bull
+      parted the waters before him. The horses took fright and dragged him
+      over the crags; tangled in the reins, he gave up the ghost, to Diana's
+      great rage.
+    quotes:
+      - text: "the youth was journeying to Troezen"
+        page: 389
+      - text: "Fear seized the startled steeds; in vain their master held them back, they dragged him along the crags and flinty rocks"
+        page: 389
+      - text: "till he gave up the ghost, much to Diana’s rage"
+        page: 389
+    names: ["Phaedra", "Theseus", "Troezen", "Hippolytus", "Diana"]
+    note: >-
+      The poet speaks. The son of Coronis raises him in the next lines
+      (b6-745).
+
+silent:
+  - topic: names
+    how: "He is \"the son of Coronis\" (6.746). The name Aesculapius (6.761, scan page 391) is the translator's; the Latin has only \"deus est\", he is a god. Nothing explains the name."
+  - topic: siblings
+    how: "No line gives him a brother or a sister."
+  - topic: consorts
+    how: "No line names a wife."
+  - topic: children
+    how: "No line names a child."

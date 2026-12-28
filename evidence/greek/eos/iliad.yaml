@@ -1,0 +1,135 @@
+god: greek/eos
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/eos --source iliad --content text: 23 hits, all read in context"
+  - how: "All hits are printed \"Dawn\"; the bare notices of the time of day (\"wait for bright Dawn\") were read and not kept"
+  - how: "\"Tithonus\" was searched: two places, 11.1 and 20.237"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-477
+    passage: "1.475–477"
+    volume: iliad-1
+    pages: [65]
+    topics: [names, appearance]
+    says: >-
+      Dawn is early and rosy-fingered; when she appears, men set sail.
+    quotes:
+      - text: "and as soon as early Dawn appeared"
+        page: 65
+      - text: "then they set sail for the wide camp of the Achaeans"
+        page: 65
+    names: ["early Dawn", "rosy-fingered"]
+    note: "The by-name \"rosy-fingered\" is cut at a line end here; it is whole at 9.707 (scan page 459): \"so soon as fair, rosy-fingered Dawn appeareth\"."
+  - id: b2-48
+    passage: "2.48–49"
+    volume: iliad-1
+    pages: [81]
+    topics: [domains]
+    says: >-
+      The goddess Dawn goes up to high Olympus to announce the light to Zeus
+      and the other immortals.
+    quotes:
+      - text: "Now the goddess Dawn went up to high Olympus, to announce the light to Zeus and the other immortals"
+        page: 81
+    names: ["the goddess Dawn"]
+  - id: b8-1
+    passage: "8.1"
+    volume: iliad-1
+    pages: [365]
+    topics: [names, appearance]
+    says: >-
+      Dawn the saffron-robed spreads over the face of all the earth.
+    quotes:
+      - text: "Now Dawn the saffron-robed was spreading over the face of all the earth"
+        page: 365
+    names: ["Dawn the saffron-robed"]
+    note: "The same at 24.695 (iliad-2, scan page 625)."
+  - id: b8-564
+    passage: "8.564–565"
+    volume: iliad-1
+    pages: [407]
+    topics: [names]
+    says: >-
+      The horses of the Trojans stand by the chariots and wait for
+      fair-throned Dawn.
+    quotes:
+      - text: "stood beside the cars and waited for fair-throned Dawn"
+        page: 407
+    names: ["fair-throned Dawn"]
+  - id: b11-1
+    passage: "11.1–2"
+    volume: iliad-1
+    pages: [507]
+    topics: [consorts, domains]
+    says: >-
+      Dawn rises from her couch beside lordly Tithonus to bring light to
+      immortals and to mortal men.
+    quotes:
+      - text: "Now Dawn rose from her couch from beside lordly Tithonus, to bring light to immortals and to"
+        page: 507
+    names: ["Dawn", "Tithonus"]
+  - id: b19-1
+    passage: "19.1–2"
+    volume: iliad-2
+    pages: [347]
+    topics: [domains]
+    says: >-
+      Dawn the saffron-robed rises from the streams of Oceanus to bring light
+      to immortals and to mortal men.
+    quotes:
+      - text: "Now Dawn the saffron-robed arose from the"
+        page: 347
+      - text: "to bring light to immortals and to mortal men"
+        page: 347
+    names: ["Dawn the saffron-robed"]
+    note: "The stored text prints \"Occanus\" for Oceanus."
+  - id: b20-237
+    passage: "20.237–238"
+    volume: iliad-2
+    pages: [399]
+    topics: [other]
+    says: >-
+      Tithonus is a son of Laomedon and a brother of Priam.
+    quotes:
+      - text: "begat Tithonus and Priam and Clytius, and Hicetaon"
+        page: 399
+    names: ["Tithonus", "Priam"]
+    note: "Aeneas recites his lineage. The passage does not mention Dawn; at 11.1 she rises from beside \"lordly Tithonus\", and the poem does not say that he is this man."
+  - id: b23-226
+    passage: "23.226–228"
+    volume: iliad-2
+    pages: [521]
+    topics: [domains, appearance]
+    says: >-
+      The star of morning goes forth to herald light over the earth; after it
+      saffron-robed Dawn follows and spreads over the sea.
+    quotes:
+      - text: "the star of morning goeth forth to herald light over the face of the earth"
+        page: 521
+      - text: "star after which followeth saffron-robed Dawn"
+        page: 521
+    names: ["saffron-robed Dawn"]
+
+silent:
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: myth
+    how: "No hit tells a story."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."

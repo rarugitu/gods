@@ -10,7 +10,8 @@ import type {
   Citable,
   Citation,
   Claim,
-  ContentDoc,
+  ContentFile,
+  Judged,
   LangMap,
   LocalText,
   NameForm,
@@ -26,7 +27,7 @@ export interface ClaimList {
 }
 
 /** Every list of claims of a file, in file order. */
-export function claimLists(doc: ContentDoc): ClaimList[] {
+export function claimLists(doc: ContentFile): ClaimList[] {
   const lists: ClaimList[] = [];
   switch (doc.fileType) {
     case "god-page":
@@ -71,6 +72,7 @@ export function claimLists(doc: ContentDoc): ClaimList[] {
     case "image":
     case "sources-page":
     case "people":
+    case "quiz":
       break;
   }
   return lists;
@@ -104,9 +106,10 @@ function nameCitables(
 
 /**
  * Everything in a file that states something and can carry citations: name
- * forms, domains, symbols, relatives and claims, in file order.
+ * forms, domains, symbols, relatives and claims, in file order. A quiz has
+ * none: its questions rest on the statements of the pages (`judged`).
  */
-export function citables(doc: ContentDoc): Citable[] {
+export function citables(doc: ContentFile): Citable[] {
   const out: Citable[] = [];
   if (doc.fileType === "god-page") {
     out.push(...nameCitables(doc.original, doc.otherNames));
@@ -178,7 +181,7 @@ export interface CiteList {
 }
 
 /** Every list of citations of a file. */
-export function citeLists(doc: ContentDoc): CiteList[] {
+export function citeLists(doc: ContentFile): CiteList[] {
   const lists: CiteList[] = [];
   for (const citable of citables(doc)) {
     if (citable.item.cites !== undefined) {
@@ -211,13 +214,16 @@ export interface TextSite {
  * these are the texts as the page prints them, those of the rows too; not the
  * bare years, languages and pantheons of a row, which any page may print.
  */
-export function textSites(doc: ContentDoc): TextSite[] {
+export function textSites(doc: ContentFile): TextSite[] {
   const sites: TextSite[] = [];
   const plain = (
     path: PathSegment[],
     value: LangMap | LocalText | undefined,
   ): void => {
     if (value !== undefined) sites.push({ path, value, rich: false });
+  };
+  const rich = (path: PathSegment[], value: LangMap): void => {
+    sites.push({ path, value, rich: true });
   };
   switch (doc.fileType) {
     case "god-page":
@@ -264,14 +270,21 @@ export function textSites(doc: ContentDoc): TextSite[] {
         });
       }
       break;
+    case "quiz":
+      doc.questions.forEach((question, i) => {
+        const at = ["questions", i];
+        rich([...at, "text"], question.text);
+        plain([...at, "follows", "words"], question.follows?.words);
+        question.options.forEach((option, j) => {
+          plain([...at, "options", j, "text"], option.text);
+        });
+        rich([...at, "explanation"], question.explanation);
+      });
+      break;
   }
   for (const list of claimLists(doc)) {
     list.claims.forEach((claim, i) => {
-      sites.push({
-        path: [...list.path, i, "text"],
-        value: claim.text,
-        rich: true,
-      });
+      rich([...list.path, i, "text"], claim.text);
     });
   }
   for (const list of citeLists(doc)) {
@@ -337,14 +350,13 @@ export function localise(
 
 /**
  * The words of an item in one language: the sentence of a claim, the name of
- * a symbol or a relative, the id of a domain, a name form as written.
+ * a symbol or a relative, the id of a domain, a name form as written, the
+ * question of a quiz.
  */
-export function citableText(
-  citable: Citable,
-  lang: string,
-): string | undefined {
+export function citableText(citable: Judged, lang: string): string | undefined {
   switch (citable.kind) {
     case "claim":
+    case "question":
       return citable.item.text[lang];
     case "symbol":
     case "relative":

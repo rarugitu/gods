@@ -1,0 +1,92 @@
+god: roman/cybele
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts roman/cybele --source hyginus
+      --content text: 1 hits, all read in context
+  - how: >-
+      The mother of Midas was looked for a second time and found in
+      fable 191, stored "matris |I|deae", which the name search cannot
+      see
+  - how: >-
+      The whole volume was searched for Liber, Libera, Lares, Penates,
+      Cybele, Idaea, Carmenta, Aesculapius, Asclepius, Faunus, Flora,
+      Quirinus, Fortuna and Anna
+  - how: >-
+      Ops, the mother of Jupiter, is not called Cybele in the book:
+      evidence/greek/titans/hyginus.yaml
+coverage: full
+unread: ""
+
+passages:
+  - id: f274
+    work: fabulae
+    passage: "274 p. 149"
+    volume: hyginus
+    pages: [211]
+    topics: [children]
+    says: >-
+      King Midas, a Phrygian, son of Cybele, was the first to find
+      lead and tin.
+    quotes:
+      - text: "Midas rex Cybeles filius Phryx plumbum album et nigrum primus invenit"
+        page: 211
+    names: [Midas, Cybeles, Phryx]
+    note: >-
+      Word for word "white and black lead" (plumbum album et nigrum);
+      tin for the white is the harvester's reading.
+
+  - id: f191
+    work: fabulae
+    passage: "191 p. 122"
+    volume: hyginus
+    pages: [184]
+    topics: [children, names]
+    says: >-
+      King Midas is a son of the Idaean mother.
+    quotes:
+      - text: "Midas rex Mygdonius filius matris"
+        page: 184
+    names: [Midas, Mygdonius, matris Ideae]
+    note: >-
+      The next word is stored "|I|deae": the manuscript has "deae"
+      (the mother goddess), the I is supplied by the editor. That she
+      is Cybele follows from fable 274 (f274) only.
+
+silent:
+  - topic: domains
+    how: >-
+      Neither passage says it.
+  - topic: symbols
+    how: >-
+      Neither passage says it.
+  - topic: parents
+    how: >-
+      Neither passage says it.
+  - topic: siblings
+    how: >-
+      Neither passage says it.
+  - topic: consorts
+    how: >-
+      Neither passage says it.
+  - topic: birth
+    how: >-
+      Neither passage says it.
+  - topic: worship
+    how: >-
+      Neither passage says it.
+  - topic: festivals
+    how: >-
+      Neither passage says it.
+  - topic: appearance
+    how: >-
+      Neither passage says it.

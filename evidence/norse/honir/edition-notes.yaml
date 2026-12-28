@@ -1,0 +1,210 @@
+god: norse/honir
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Bellows (poetic-edda): the footnotes that the other Harvesters reported,
+      and every other footnote line on scan pages 41–597 with one of the main
+      names (a word search in the stored text). find.ts counts most of these
+      footnotes as text.
+  - how: >-
+      The other editors with find.ts norse/honir --content notes: Anderson
+      (prose-edda) 5 hits, Neckel and Niedner (juengere-edda) 0, Elton and
+      Powell (saxo) 0, Laing (heimskringla) 0, Bulfinch 0. The pages that the
+      other Harvesters reported were read; the other hits were seen with their
+      lines only. The footnotes of the juengere-edda count as text and are not
+      among these hits.
+  - how: >-
+      Left out: Neckel's remark that the wording on the exchange is old.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (poetic-edda-24, poetic-edda-3).
+coverage: partial
+unread: >-
+  Bellows's general introduction (scan pages 15–37) and his index; the
+  footnotes of Neckel and Niedner beyond the reported pages; Elton's index; in
+  the other volumes everything beyond the pages with a hit.
+
+passages:
+  - id: be-p8
+    work: poetic-edda
+    passage: "p. 8–9"
+    volume: poetic-edda
+    pages: [48, 49]
+    topics: [other, myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Little is known of Hönir. He sometimes appears in the poems with Othin
+      and Loki. He outlives the destruction of the world and has the gift of
+      prophecy in the new age. After their war the gods gave him to the Wanes
+      as a hostage in exchange for Njorth. Lothur, the third of the gods here,
+      is apparently an older name for Loki.
+    quotes:
+      - text: "little is known of this god"
+        page: 48
+      - text: "occasionally appears in the poems in company with Othin and Loki"
+        page: 48
+      - text: "that he survives the destruction"
+        page: 49
+      - text: "hostage to the Wanes after their war, in exchange for Njorth"
+        page: 49
+    names: ["Hönir", "Othin", "Loki", "Lothur", "Wanes", "Njorth"]
+    note: >-
+      Bellows's words, a footnote. Explains poetic-edda#vo18 (voluspo 17–18)
+      and points on to #vo63. That Lothur is Loki is his opinion
+      ("apparently"); none of the evidence files of this page says it.
+
+  - id: be-p20
+    work: poetic-edda
+    passage: "p. 20"
+    volume: poetic-edda
+    pages: [60]
+    topics: [myth]
+    story: mimirs-head
+    says: >-
+      Mimir was sent by the gods with Hönir as a hostage to the Wanes. The
+      Wanes cut off Mimir's head and sent it back.
+    quotes:
+      - text: "he was sent by the gods with Hönir as a hostage to the Wanes after their war"
+        page: 60
+    names: ["Hönir", "Mimir", "Wanes"]
+    note: >-
+      Bellows's words, a footnote. The same story as heimskringla#y4a to #y4c,
+      told on voluspo 47; he names no source. It confirms that Laing's Hæner
+      is Hönir.
+
+  - id: be-p25
+    work: poetic-edda
+    passage: "p. 25"
+    volume: poetic-edda
+    pages: [65]
+    topics: [domains, myth]
+    story: ragnarok
+    says: >-
+      That Hönir wins the prophetic wand means that he can foretell the future
+      in the new age.
+    quotes:
+      - text: "In this new age he has the gift of foretelling the future"
+        page: 65
+    names: ["Hönir"]
+    note: >-
+      Bellows's words, a footnote. Settles what the wand of poetic-edda#vo63
+      (voluspo 63) means.
+
+  - id: an-p243
+    work: prose-edda
+    passage: "p. 243"
+    volume: prose-edda
+    pages: [251]
+    topics: [myth]
+    story: first-humans
+    says: >-
+      Odin, Hoener and Loder created Ask and Embla, the first human pair. They
+      are one of several groups of three in the myths.
+    quotes:
+      - text: "Hoener and Loder in the creation of Ask and Embla"
+        page: 251
+    names: ["Odin", "Hoener", "Loder", "Ask", "Embla"]
+    note: >-
+      Anderson's words. From the notes. The prose Edda does not name the gods
+      at this point; the note agrees with poetic-edda#vo18 and shows that
+      Hoener is Hönir and Loder is Lothur. The vocabulary (p. 282) likewise
+      calls Honer one of the three creating gods.
+
+  - id: ni-p162
+    work: juengere-edda
+    passage: "p. 162–163"
+    volume: juengere-edda
+    pages: [169, 170]
+    topics: [myth, names]
+    story: theft-of-idun
+    says: >-
+      The three gods of Thjodolf's song are Odin, Loki and Hönir. Hönir's
+      friend is Loki. Odin's counsel-friend, who blows on the fire, is Hönir.
+    quotes:
+      - text: "Die drei Aſen: Odin, Loli und Hoͤnir"
+        page: 169
+      - text: "AHödnir"
+        page: 170
+    names: ["Odin", "Loki", "Hönir"]
+    note: >-
+      Niedner's words, footnotes to the stanzas. Settles the figures of
+      juengere-edda#sk22 (skaldskaparmal 22) and prose-edda#p184, where the
+      stanza does not name the one at the fire. The names are badly stored:
+      "Loli", "Koli" for Loki, "AHödnir" for Hönir.
+
+  - id: la-p218
+    work: heimskringla-1
+    passage: "p. 218"
+    volume: heimskringla-1
+    pages: [242]
+    topics: [other, myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      The men exchanged between the two peoples appear not to have been
+      hostages. They were chiefs who were to become part of the other people
+      and so keep the peace.
+    quotes:
+      - text: "These exchanges appear not to have been of hostages, but of chiefs"
+        page: 242
+    names: []
+    note: >-
+      Laing's words, a footnote. Explains heimskringla#y4a and #y4b, where
+      Hæner is sent as a hostage and is at once made a chief. His reading,
+      with "appear".
+
+  - id: poetic-edda-24
+    work: poetic-edda
+    passage: "p. 24"
+    volume: poetic-edda
+    pages: [64]
+    topics: [myth]
+    story: ragnarok
+    says: >-
+      With stanza 59 begins the description of the new world that is to rise
+      out of the wreck of the old one.
+    quotes:
+      - text: "Here begins the description of the new world which is to rise out of the wreck of the old one."
+        page: 64
+    names: [Ithavoll]
+    note: >-
+      Bellows's note on Voluspo 59.
+
+  - id: poetic-edda-3
+    work: poetic-edda
+    passage: "p. 3"
+    volume: poetic-edda
+    pages: [43]
+    topics: [other]
+    says: >-
+      The Volva, or wise-woman, whom Othin calls upon, answers him. She
+      belongs to the race of the giants and speaks unwillingly, compelled by
+      his magic.
+    quotes:
+      - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing."
+        page: 43
+    names: [Volva, Othin]
+    note: >-
+      Bellows's note on Voluspo 1. Hönir is not named.
+
+silent:
+  - topic: symbols
+    how: "No note read gives an animal, a plant or an object."
+  - topic: parents
+    how: "No note read gives a parent."
+  - topic: siblings
+    how: "No note read gives a brother or sister."
+  - topic: consorts
+    how: "No note read gives a husband, wife or lover."
+  - topic: children
+    how: "No note read gives a child."
+  - topic: birth
+    how: "No note read gives birth or childhood."
+  - topic: worship
+    how: "No note read gives a cult, a temple or a sacrifice."
+  - topic: festivals
+    how: "No note read gives a feast."
+  - topic: appearance
+    how: "No note read gives the looks."

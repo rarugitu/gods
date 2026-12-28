@@ -1,0 +1,527 @@
+god: greek/helios
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/helios --source smith: 4 sure hits and 195 to read"
+  - how: "The article HELIOS was read whole (smith-2, scan pages 389-390), and the articles Phaethon, Rhodos, Circe, Gigantes, Evenius, Heracles, Odysseus, Atreus, Poseidon and Titan as far as they speak of him"
+  - how: "The other hits were seen with about 100 letters on either side"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (rhodos-2, titan-2).
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: his
+  other children and descendants under their own articles (Acheron, Augeas,
+  the Heliades, the Charites, Phasis and others), statues of the sun, the
+  sun-god of Heliopolis, and the Latin name Sol. The Roman worship of Sol,
+  named at the end of the article, was left out.
+
+passages:
+  - id: helios-1
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [domains, parents, siblings]
+    says: >-
+      Helios is the sun, or the god of the sun: the son of Hyperion and Theia
+      and the brother of Selene and Eos.
+    quotes:
+      - text: "He is described as the son of Hyperion and Theia, and as a brother of Selene and Eos."
+        page: 389
+    names: [Hyperion, Theia, Selene, Eos]
+    note: "\"He\" is Helios. Refs: Hom. Od. xii. 176, 322, Hymn. in Min. 9, 13; Hes. Theog. 371, &c."
+
+  - id: helios-2
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [names]
+    says: >-
+      From his father he is often called Hyperionides, or simply Hyperion.
+    quotes:
+      - text: "he is frequently called Hyperionides, or Hyperion"
+        page: 389
+    names: [Hyperionides, Hyperion]
+    note: "The article takes Hyperion here for a shortened form of the patronymic. Refs: Hom. Od. xii. 176, i. 24, ii. 19, 398, Hymn. in Cer. 74; Hes. Theog. 1011."
+
+  - id: helios-3
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [parents, variant]
+    says: >-
+      The Homeric hymn on Helios makes him a son of Hyperion and Euryphaessa.
+    quotes:
+      - text: "In the Homeric hymn on Helios, he is called a son of Hyperion and Euryphaessa."
+        page: 389
+    names: [Helios, Hyperion, Euryphaessa]
+    note: "Disagrees with helios-1 on the mother."
+
+  - id: helios-4
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [domains]
+    says: >-
+      In Homer he gives light to gods and men. He rises in the east from
+      Oceanus, reaches the highest point of heaven at noon, and goes down in
+      the evening into the darkness of the west and into Oceanus.
+    quotes:
+      - text: "giving light both to gods and men: he rises in the east from Oceanus"
+        page: 389
+      - text: "he reaches the highest point at noon time, and then he descends, arriving in the evening in the darkness of the west, and in Oceanus."
+        page: 389
+    names: [Helios, Oceanus]
+    note: "He rises \"not from the river, but from some lake or bog\" formed by Oceanus. Refs: Il. vii. 422, Od. iii. 1, &c., 335, iv. 400, x. 191, xi. 18, xii. 380."
+
+  - id: helios-5
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [other]
+    says: >-
+      Later poets give him a splendid palace in the east with a throne,
+      surrounded by the divisions of time in human form, and a second palace
+      in the west. His horses feed on herbs that grow in the islands of the
+      blessed.
+    quotes:
+      - text: "magnificent palace of Helios in the east, containing a throne"
+        page: 389
+      - text: "a second palace in the west, and describe his horses as feeding upon herbs growing in the islands of the blessed."
+        page: 389
+    names: [Helios]
+    note: "Homer speaks only of the gates of Helios in the west. Refs: Ov. Met. ii. 1, &c.; Nonn. Dionys. xii. 1, &c.; Athen. vii. 296; Stat. Theb. iii. 407."
+
+  - id: helios-6
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [symbols, other]
+    says: >-
+      Homer and Hesiod do not say how he gets back to the east at night. Later
+      poets let him sail round half of the earth in a golden boat, the work of
+      Hephaestus; others in a golden bed, asleep.
+    quotes:
+      - text: "later poets make him sail in a golden boat round one-half of the earth, and thus arrive in the east at the point from which he has to rise again. This golden boat is the work of Hephaestus."
+        page: 389
+      - text: "slumbering in a golden bed."
+        page: 389
+    names: [Hephaestus]
+    note: "\"Him\" is Helios. Refs: Athen. xi. 469, 470; Apollod. ii. 5. § 10; Eustath. ad Hom. p. 1632."
+
+  - id: helios-7
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [symbols, variant]
+    says: >-
+      The Iliad and Odyssey know nothing of the horses and chariot of his
+      daily drive; they first come in the Homeric hymn on Helios.
+    quotes:
+      - text: "The horses and chariot with which Helios makes his daily career are not mentioned in the Iliad and Odyssey, but first occur in the Homeric hymn on Helios"
+        page: 389
+    names: [Helios]
+    note: "Refs: Hymn on Helios 9, 15, in Merc. 69, in Cer. 88; Ov. Met. ii. 106, &c.; Hygin. Fab. 183; Schol. ad Eurip. Phoen. 3; Pind. Ol. vii. 71."
+
+  - id: helios-8
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [domains, myth]
+    story: ares-and-aphrodite
+    says: >-
+      He is the god who sees and hears everything. So he could betray
+      Aphrodite's unfaithfulness to Hephaestus and tell Demeter who had
+      carried off her daughter.
+    quotes:
+      - text: "owing to his omniscience, he was able to betray to Hephaestus the faithlessness of Aphrodite, and to reveal to Demeter the carrying"
+        page: 389
+    names: [Hephaestus, Aphrodite, Demeter]
+    note: "\"His\" is Helios'. Refs: Od. viii. 271, Hymn. in Cer. 75, &c., in Sol. 10; Soph. Ajax, 847, &c. \"The god who sees and hears every thing\" stands a few lines above, with a stray mark in the stored text."
+
+  - id: helios-9
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [myth, variant]
+    story: cattle-of-helios
+    says: >-
+      And yet he did not know that the companions of Odysseus had robbed his
+      oxen until Lampetia told him.
+    quotes:
+      - text: "he is unaware of the fact that the companions of Odysseus robbed his oxen, until he was informed of it by Lampetia."
+        page: 389
+    names: [Odysseus, Lampetia]
+    note: "Against the all-seeing god of helios-8. Ref: Od. xii. 375."
+
+  - id: helios-10
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [other]
+    says: >-
+      Because he knows everything he came to be confused with Apollo, though
+      the two were at first quite distinct. No Greek poet ever let Apollo
+      drive the chariot of Helios; among the Romans the idea is found only
+      after Virgil.
+    quotes:
+      - text: "being confounded and identified with Apollo, though they were originally quite distinct"
+        page: 389
+      - text: "no Greek poet ever made Apollo ride in the chariot of Helios through the heavens"
+        page: 389
+    names: [Helios, Apollo]
+    note: "The reason given is the article's own opinion (\"seems to have been the cause\")."
+
+  - id: helios-11
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [symbols, children, worship]
+    says: >-
+      The island of Thrinacia, taken for Sicily, was sacred to him. There he
+      had flocks of oxen and of sheep, 350 head in each, which never grew more
+      or fewer; his daughters Phaetusa and Lampetia looked after them.
+    quotes:
+      - text: "he there had flocks of oxen and sheep, each consisting of 350 heads, which never increased or decreased, and were attended to by his daughters"
+        page: 389
+    names: [Thrinacia, Lampetia]
+    note: "\"He\" is Helios. \"Phaetusa and\" is run together in the stored text. Refs: Hom. Od. xii. 128, 261, &c.; Apollon. Rhod. iv. 965, &c."
+
+  - id: helios-12
+    passage: "Helios"
+    volume: smith-2
+    pages: [389]
+    topics: [symbols, worship]
+    says: >-
+      Later tales give him flocks in the island of Erytheia too. Sacred
+      flocks, above all of oxen, are found in most places where Helios was
+      worshipped.
+    quotes:
+      - text: "sacred flocks, especially of oxen, occur in most places where the worship of Helios was established."
+        page: 389
+    names: [Helios]
+    note: "Refs for Erytheia: Apollod. i. 6. § 1, ii. 5. § 10; Theocrit. xxv. 130."
+
+  - id: helios-13
+    passage: "Helios"
+    volume: smith-2
+    pages: [390]
+    topics: [worship]
+    says: >-
+      He was worshipped in Elis, at Apollonia, Hermione, on the acropolis of
+      Corinth, near Argos, at Troezen, Megalopolis and elsewhere, but above
+      all in the island of Rhodes.
+    quotes:
+      - text: "in the acropolis of Corinth"
+        page: 390
+      - text: "and several other places, especially in the island of Rhodes"
+        page: 390
+    names: []
+    note: "Temples are attested very early (Hom. Od. xii. 346). Refs: Paus. vi. 25. § 5, ii. 34. § 10, 4. § 7, 18. § 3, 31. § 8, viii. 9. § 2, 31. § 4; Herod. ix. 93."
+
+  - id: helios-14
+    passage: "Helios"
+    volume: smith-2
+    pages: [390]
+    topics: [appearance, worship]
+    says: >-
+      The famous Colossus of Rhodes was a statue of Helios, 70 cubits high.
+      When an earthquake had thrown it down, an oracle told the Rhodians not
+      to set it up again.
+    quotes:
+      - text: "the famous colossus of Rhodes was a representation of Helios: it was 70 cubits in height, and, being overthrown by an earthquake, the Rhodians were commanded by an oracle not to erect it again."
+        page: 390
+    names: [Helios]
+    note: "Refs: Pind. Ol. vii. 54, &c.; Strab. xiv. p. 652; Plin. H. N. xxxiv. 7, 17."
+
+  - id: helios-15
+    passage: "Helios"
+    volume: smith-2
+    pages: [390]
+    topics: [worship, symbols]
+    says: >-
+      He was offered white rams, boars, bulls, goats, lambs, above all white
+      horses, and honey. Among the animals sacred to him the cock is named
+      especially.
+    quotes:
+      - text: "sacrifices offered to Helios consisted of white rams, boars, bulls, goats, lambs, especially white horses, and honey."
+        page: 390
+      - text: "the cock is especially mentioned."
+        page: 390
+    names: [Helios]
+    note: "Refs: Hom. Il. xix. 197; Eustath. ad Hom. pp. 36, 1668; Hygin. Fab. 223; Paus. iii. 20. § 5, v. 25. § 5; Herod. i. 216; Strab. xi. 513."
+
+  - id: helios-16
+    passage: "Helios"
+    volume: smith-2
+    pages: [390]
+    topics: [appearance]
+    says: >-
+      On the base of the Zeus at Olympia he was shown getting into his
+      chariot, and elsewhere driving with four horses.
+    quotes:
+      - text: "Helios was represented on the pedestal of the Olympian Zeus, in the act of ascending his chariot"
+        page: 390
+      - text: "riding in his chariot, drawn"
+        page: 390
+    names: [Helios, Zeus]
+    note: "The four horses stand in the damaged line that follows (\"bv four horses\"). Refs: Paus. v. 11. § 3, vi. 24. § 5, viii. 9. § 2, 31. § 4; Plin. H. N. xxxiv. 3, 19."
+
+  - id: phaethon-1
+    passage: "Phaethon"
+    volume: smith-3
+    pages: [244]
+    topics: [myth, children, names]
+    story: phaethon
+    says: >-
+      Phaethon, "the shining", is a surname of Helios in Homer, but better
+      known as the name of his son by the Oceanid Clymene. The boy asked to
+      drive the chariot of the sun for a day. Too weak to hold the horses, he
+      came so near the earth that he almost set it on fire, and Zeus killed
+      him with lightning; he fell into the river Eridanus.
+    quotes:
+      - text: "epithet or surname of Helios"
+        page: 244
+      - text: "the youth being too weak to check the horses, came down with his chariot, and so near to the earth, that he almost set it on fire. Zeus, therefore, killed him with a flash of lightning"
+        page: 244
+    names: [Phaethon, Helios, Zeus, Clymene]
+    note: "Refs: Il. xi. 735, Od. v. 479; Eurip. Hippol. 737, &c.; Apollon. Rhod. iv. 598, &c.; Lucian, Dial. Deor. 25; Hygin. Fab. 152, 154; Virg. Eclog. vi. 62, Aen. x. 190; Ov. Met. i. 755, &c."
+
+  - id: phaethon-2
+    passage: "Phaethon"
+    volume: smith-3
+    pages: [244]
+    topics: [myth, children]
+    story: phaethon
+    says: >-
+      His sisters, who had yoked the horses to the chariot, were turned into
+      poplars and their tears into amber.
+    quotes:
+      - text: "who had yoked the horses to the chariot, were metamorphosed into poplars, and their tears into amber."
+        page: 244
+    names: [Phaethon]
+    note: "\"His sisters\" are the daughters of Helios."
+
+  - id: rhodos-1
+    passage: "Rhodos"
+    volume: smith-3
+    pages: [664]
+    topics: [myth, consorts, children]
+    story: helios-and-rhodes
+    says: >-
+      When the gods shared out the earth Helios was away and nobody drew a lot
+      for him. But then the island of Rhodes rose from the sea; with the
+      consent of Zeus he took it, and by the nymph of the island he had seven
+      sons.
+    quotes:
+      - text: "absent at the time; and as no one drew a lot for him, he was not to have any share in the distribution of the earth."
+        page: 664
+      - text: "the island of Rhodes rose out of the sea, and with the consent of Zeus he took possession of it, and by the nymph of the isle he then became the father of seven sons."
+        page: 664
+    names: [Rhodos, Helios, Zeus]
+    note: "Refs: Pind. Ol. vii. 100, &c.; Ov. Met. iv. 204."
+
+  - id: poseidon-1
+    passage: "Poseidon"
+    volume: smith-3
+    pages: [518]
+    topics: [worship, myth]
+    story: contests-of-poseidon
+    says: >-
+      Poseidon and Helios disputed Corinth. Poseidon was given the place and
+      the isthmus, Helios the acropolis.
+    quotes:
+      - text: "With Helios he disputed the sovereignty of Corinth, which along with the isthmus was adjudged to him, while Helios received the acropolis"
+        page: 518
+    names: [Helios]
+    note: "\"He\" is Poseidon. Ref: Paus. ii. 1. § 6. The article Aegaeon (smith-1, scan page 42) names Briareus as the judge."
+
+  - id: circe-1
+    passage: "Circe"
+    volume: smith-1
+    pages: [775]
+    topics: [children, consorts]
+    says: >-
+      Circe is a daughter of Helios by the Oceanid Perse, and a sister of
+      Aeetes.
+    quotes:
+      - text: "a daughter of Helios by the oceanid Perse, and a sister of Aeetes"
+        page: 775
+    names: [Circe, Helios, Perse, Aeetes]
+    note: "Ref: Od. x. 135. The article Aeetes (smith-1, scan page 42) calls his mother Perseis, or Persa or Antiope, and adds Pasiphae and Perses as his sister and brother."
+
+  - id: heracles-1
+    passage: "Heracles"
+    volume: smith-2
+    pages: [411]
+    topics: [myth, symbols]
+    story: labours-of-heracles
+    says: >-
+      Hot from the sun, Heracles shot at Helios, who admired his boldness so
+      much that he gave him a golden cup or boat. In it Heracles crossed the
+      ocean to Erytheia, and gave it back to Helios afterwards.
+    quotes:
+      - text: "he shot at Helios, who so much admired his boldness, that he presented him with a golden cup or boat, in which he sailed across the ocean to Erytheia."
+        page: 411
+    names: [Helios, Heracles]
+    note: "The tenth labour, the oxen of Geryones."
+
+  - id: odysseus-1
+    passage: "Odysseus"
+    volume: smith-3
+    pages: [25]
+    topics: [myth]
+    story: cattle-of-helios
+    says: >-
+      Odysseus made his companions swear not to touch the cattle of Helios in
+      Thrinacia. Held there by storms, and hungry, they killed the finest oxen
+      while he slept. After they had sailed Zeus destroyed the ship with
+      lightning, and all but Odysseus drowned.
+    quotes:
+      - text: "he came to Thrinacia, the island of Helios, who there kept his sacred herds of oxen."
+        page: 25
+      - text: "they killed the finest of the oxen while Odysseus was asleep."
+        page: 25
+    names: [Helios, Odysseus, Zeus]
+    note: "From the article's account of Od. xii."
+
+  - id: evenius-1
+    passage: "Evenius"
+    volume: smith-2
+    pages: [98]
+    topics: [worship, symbols, myth]
+    story: sacred-sheep-of-apollonia
+    says: >-
+      At Apollonia the nobles took turns to tend the sheep of Helios. When
+      wolves killed sixty of them on the watch of the seer Evenius the
+      citizens put out his eyes; then the earth bore no fruit and the sheep no
+      young until he had been given amends.
+    quotes:
+      - text: "he was tending the sheep of Helios, which the noble Apolloniatae had to do in turns, the flock was attacked by wolves, and sixty sheep were killed."
+        page: 98
+      - text: "Hereupon the earth ceased to produce fruit, and the sheep of Helios ceased to produce young."
+        page: 98
+    names: [Helios, Evenius]
+    note: "The article gives no other name of the god. Compare Herod. ix. 93, named in the article Helios for Apollonia."
+
+  - id: gigantes-1
+    passage: "Gigantes"
+    volume: smith-2
+    pages: [281]
+    topics: [myth]
+    story: gigantomachy
+    says: >-
+      In the war with the giants Zeus forbade Helios and Eos to shine until he
+      had taken the herb that would have saved the giants.
+    quotes:
+      - text: "Zeus forbade Helios and Eos to shine"
+        page: 281
+    names: [Zeus, Helios, Eos]
+    note: "Ref: Apollod. i. 6. § 1, &c."
+
+  - id: atreus-1
+    passage: "Atreus"
+    volume: smith-1
+    pages: [426]
+    topics: [myth]
+    story: atreus-and-thyestes
+    says: >-
+      When Atreus showed Thyestes the bones of his children, Helios turned his
+      face away from the sight.
+    quotes:
+      - text: "Helios turned away his face from the frightful scene."
+        page: 426
+    names: [Helios]
+    note: "Refs: Aeschyl. Agam. 1398; Soph. Aj. 1266."
+
+  - id: jason-1
+    passage: "Jason"
+    volume: smith-2
+    pages: [568]
+    topics: [myth, symbols]
+    story: medea
+    says: >-
+      Medeia fled from Corinth to Athens in a chariot drawn by winged dragons,
+      the gift of Helios.
+    quotes:
+      - text: "drawn by winged dragons, the gift of Helios"
+        page: 568
+    names: [Medeia, Helios]
+    note: "Told on scan page 568."
+
+  - id: titan-1
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [names, other]
+    says: >-
+      Titan is also a name of the children of Titans, above all of Helios and
+      Selene, the children of Hyperion and Theia, and even of the descendants
+      of Helios, such as Circe.
+    quotes:
+      - text: "especially Helios and Selene (Mene), as the children of Hyperion and Theia, and even the descendants of Helios, such as Circe."
+        page: 1168
+    names: [Helios, Selene, Hyperion, Theia, Circe]
+    note: "Refs: Serv. ad Aen. iv. 119, vi. 725; Ov. Fast. i. 617, iv. 943, Met. iii. 173, xiv. 382; Tibull. iv. 1, 50."
+
+  - id: panomphaeus-1
+    passage: "Panomphaeus"
+    volume: smith-3
+    pages: [124]
+    topics: [names]
+    says: >-
+      Helios is also called Panomphaeus, the author of all signs and omens, a
+      surname that he shares with Zeus.
+    quotes:
+      - text: "of all signs and omens, occurs as a surname of Helios"
+        page: 124
+    names: [Helios, Zeus]
+    note: "Ref: Quint. Smyrn. v. 624."
+
+  - id: rhodos-2
+    passage: "Rhodos"
+    volume: smith-3
+    pages: [664]
+    topics: [names, consorts, variant]
+    says: >-
+      Rhodos, sometimes called Rhode, was in Diodorus a daughter of Poseidon
+      and Halia, and the island of Rhodes was believed to have its name from
+      her. According to others she was a daughter of Helios and Amphitrite.
+    quotes:
+      - text: "sometimes called Rhode. The island of Rhodes was believed to have derived its name from her"
+        page: 664
+      - text: "she was a daughter of Helios and Amphitrite"
+        page: 664
+    names: [Rhodos, Diodorus, Poseidon, Halia, Rhode, Helios, Amphitrite]
+    note: >-
+      The writers disagree on her parents; in rhodos-1 she is the nymph by
+      whom Helios has seven sons. Ref: Diod. v. 55.
+
+  - id: titan-2
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [parents]
+    says: >-
+      The sons and daughters of Uranus and Ge are the Titans: Oceanus,
+      Coeus, Crius, Hyperion, Iapetus, Cronus, Theia, Rheia, Themis,
+      Mnemosyne, Phoebe and Tethys.
+    quotes:
+      - text: "These Titans are Oceanus, Coeus, Crius, Hyperion, lapetus, Cronus, Theia"
+        page: 1168
+    names: [Titans, Uranus, Ge, Oceanus, Coeus, Crius, Hyperion, Iapetus, Cronus, Theia, Rheia, Themis, Mnemosyne, Phoebe, Tethys]
+    note: >-
+      Hyperion and Theia are the parents of Helios (helios-1). The stored
+      text has "lapetus" for Iapetus. Ref: Hes. Theog. 133.
+
+silent:
+  - topic: festivals
+    how: "The article Helios names no festival."

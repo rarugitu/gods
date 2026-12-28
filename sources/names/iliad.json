@@ -866,6 +866,334 @@
         }
       ],
       "note": "No word beginning so stands in the two volumes; the index of proper names has no entry Ἑστίη (read on the page image of iliad-2 scan p. 642, where it would stand). \"hearth\" occurs only in \"hearthless\" (book 9) and in a footnote on the word for watch-fires."
+    },
+    "greek/persephone": {
+      "forms": [
+        {
+          "form": "Persephone",
+          "note": "Both times \"dread Persephone\", prayed to with Hades (book 9: the curse of Amyntor, the curse of Althaea)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 2,
+        "confirmed": 2,
+        "note": "All hits were read in context, not a draw."
+      }
+    },
+    "greek/cronos": {
+      "forms": [
+        {
+          "form": "Cronos",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Nearly always inside \"son of Cronos\" (Zeus; listed under him), a few times in \"daughter of great Cronos\" (Hera). Cronos himself: with Iapetus in Tartarus (book 8), begetter of Hera (book 4), thrust down by Zeus (book 14), \"the gods that are below with Cronos\" (books 14 and 15), father of the three brothers (book 15)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 107,
+        "confirmed": 107,
+        "note": "All 107 hits were looked at, not a draw. Every one names Cronos, but nearly all only as the father in \"son of Cronos\" (Zeus); those outside that phrase were read in context."
+      }
+    },
+    "greek/gaia": {
+      "forms": [
+        {
+          "form": "Earth",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The goddess only three times, each time as a witness of oaths: 3.104 (with Sun, a black ewe), 15.36, 19.259. Every other hit is a by-name of Poseidon (\"Shaker of Earth\", \"Enfolder of Earth\", \"Earth-Enfolder\")."
+        },
+        {
+          "form": "thou earth",
+          "kind": "epithet",
+          "note": "The oath of book 3: \"ye rivers and thou earth\", called on as witnesses after Zeus and Sun; printed with a small letter."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 44,
+        "confirmed": 4,
+        "note": "All hits were read in context, not a draw. Four call on the goddess (3.104, 3.278, 15.36, 19.259); the other forty are by-names of Poseidon."
+      }
+    },
+    "greek/prometheus": {
+      "absent": true,
+      "searched": [
+        "Prometh"
+      ],
+      "note": "No word beginning so stands in the two volumes."
+    },
+    "greek/helios": {
+      "forms": [
+        {
+          "form": "Helios",
+          "note": "Book 14: his sight is the keenest of all."
+        },
+        {
+          "form": "Helios Hyperion",
+          "note": "Book 8: \"the rays of Helios Hyperion\"."
+        },
+        {
+          "form": "Hyperion",
+          "kind": "epithet",
+          "note": "Alone once, of the sun: \"gleaming in his armour like the bright Hyperion\" (book 19); otherwise inside \"Helios Hyperion\". The poem does not call him the father of the Sun or a Titan."
+        },
+        {
+          "form": "Sun",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With a capital the god: witness of oaths and receiver of sacrifice (books 3 and 19). Flagged because the hit on iliad-2 scan p. 251 is noise of the recognition at the head of the page. The sun in the sky is printed with a small letter and not recorded."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 8,
+        "confirmed": 7,
+        "note": "All hits were read in context, not a draw. Seven are the god; one (iliad-2 scan p. 251) is noise of the recognition."
+      }
+    },
+    "greek/thetis": {
+      "forms": [
+        {
+          "form": "Thetis"
+        },
+        {
+          "form": "daughter of the old man of the sea",
+          "kind": "epithet",
+          "note": "Mostly after her name; alone in book 24 (562), where Achilles speaks of his mother. The old man of the sea is not named; her sisters are \"the daughters of Nereus\" (book 18)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 48,
+        "confirmed": 48,
+        "note": "All hits were read in context, not a draw."
+      }
+    },
+    "greek/muses": {
+      "forms": [
+        {
+          "form": "Muses",
+          "note": "Always the group; none of them has a name here. \"Thaleia\" (18.39) is a Nereid and is not recorded."
+        },
+        {
+          "form": "Muse",
+          "note": "Addressed alone in book 2 (761). The hit in the introduction (iliad-1 scan p. 25) is the translator's."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 10,
+        "confirmed": 10,
+        "note": "All hits were read in context, not a draw. One of them stands in the translator's introduction."
+      }
+    },
+    "greek/leto": {
+      "forms": [
+        {
+          "form": "Leto",
+          "note": "Also inside \"son of Leto\" (Apollo; listed under him)."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 12,
+        "confirmed": 12,
+        "note": "All hits were read in context, not a draw."
+      }
+    },
+    "greek/eos": {
+      "forms": [
+        {
+          "form": "Dawn",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With a capital the goddess, but often no more than the time of day (\"as soon as early Dawn appeared\", \"wait for bright Dawn\"), once the quarter of the sky (book 12). She acts or is described as a person in books 2, 8, 11, 19, 23 and 24. \"Eos\" is not used."
+        }
+      ],
+      "sample": {
+        "seed": 0,
+        "drawn": 23,
+        "confirmed": 12,
+        "note": "All hits were read in context, not a draw. In twelve she is a goddess or is described as a person (rosy-fingered, saffron-robed, fair-throned, risen from her couch); in eleven the word is no more than the time of day or the quarter of the sky."
+      }
+    },
+    "greek/titans": {
+      "forms": [
+        {
+          "form": "Titans",
+          "note": "The group, once (book 14)."
+        },
+        {
+          "form": "Iapetus",
+          "note": "Member; once (book 8), in Tartarus with Cronos."
+        },
+        {
+          "form": "Tethys",
+          "note": "Member; \"mother Tethys\", wife of Oceanus (book 14)."
+        },
+        {
+          "form": "Themis",
+          "note": "Member; books 15 and 20. The poem does not count her among the Titans."
+        },
+        {
+          "form": "Rhea",
+          "note": "Member; wife of Cronos and mother of the three brothers (books 14 and 15)."
+        },
+        {
+          "form": "Oceanus",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "Member; more often the river at the edge of the earth than the god."
+        },
+        {
+          "form": "Ocean",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "The same, mostly the river; the god in book 21 (195)."
+        },
+        {
+          "form": "gods that are below with Cronos",
+          "kind": "epithet",
+          "note": "Not called Titans on the spot; the oath sworn by them invokes \"all the gods below Tartarus, that are called Titans\" (book 14)."
+        },
+        {
+          "form": "gods that are in the world below with Cronos",
+          "kind": "epithet",
+          "note": "The same gods (book 15)."
+        }
+      ],
+      "ocr": {
+        "Occanus": "Oceanus"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 30,
+        "confirmed": 18,
+        "note": "All hits were read in context, not a draw. Eighteen name the group or a member as a god; in twelve Ocean or Oceanus is the river."
+      },
+      "note": "Group and members. Cronos has a page and an entry of his own and is not listed here. Hyperion is only a name of the Sun in this poem and is listed under greek/helios. Coeus, Crius, Theia, Mnemosyne and Phoebe are not named."
+    },
+    "greek/pan": {
+      "absent": true,
+      "searched": [
+        "Pan"
+      ],
+      "otherWords": [
+        {
+          "word": "Panathenaea",
+          "note": "The Athenian festival, in the introduction."
+        },
+        {
+          "word": "Panopeus",
+          "note": "A town of Phocis (books 2 and 17) and the father of Epeius (book 23)."
+        },
+        {
+          "word": "Panthous",
+          "note": "A Trojan elder, father of Euphorbus and Polydamas."
+        },
+        {
+          "word": "Pandarus",
+          "note": "The Trojan archer, son of Lycaon."
+        },
+        {
+          "word": "PandaYts",
+          "note": "Pandarus, misread (book 4)."
+        },
+        {
+          "word": "Pandocus",
+          "note": "A man slain by Aias (book 11)."
+        },
+        {
+          "word": "Pandion",
+          "note": "The man who carries the bow of Teucer (book 12)."
+        },
+        {
+          "word": "Panope",
+          "note": "A Nereid (book 18)."
+        },
+        {
+          "word": "PANNE",
+          "note": "Noise of the recognition at the head of a page."
+        },
+        {
+          "word": "Pan",
+          "note": "Half of \"Pan-darus\", cut at a line end in the index of proper names."
+        }
+      ],
+      "note": "The god is not named; every word beginning so is another name."
+    },
+    "greek/hecate": {
+      "absent": true,
+      "searched": [
+        "Hecat"
+      ],
+      "note": "No word beginning so stands in the two volumes."
+    },
+    "greek/fates": {
+      "forms": [
+        {
+          "form": "Fates",
+          "note": "Once: they have given men an enduring soul (book 24)."
+        },
+        {
+          "form": "Fate",
+          "flags": [
+            "ambiguous"
+          ],
+          "note": "With a capital a power that acts: she spins a man's lot at his birth (books 20 and 24), slays Patroclus with Apollo (book 16), blinds Agamemnon with Zeus and Erinys (book 19). In book 18 (535) \"deadly Fate\" is a figure in the battle on the shield who drags the dead, not the spinner. The hit on iliad-2 scan p. 251 is noise of the recognition."
+        },
+        {
+          "form": "overpowering late",
+          "flags": [
+            "ocr"
+          ],
+          "note": "\"a mighty god and overpowering Fate\" (book 19, 410), misread; checked on the page image of iliad-2 scan p. 377."
+        }
+      ],
+      "ocr": {
+        "Tate": "Fate"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 8,
+        "confirmed": 6,
+        "note": "All hits were read in context, not a draw. Six are the Fates or the Fate who acts; one is the figure of death on the shield (18.535), one is noise of the recognition (iliad-2 scan p. 251)."
+      },
+      "note": "No single Fate is named (Clotho, Lachesis, Atropos do not occur). \"fate\" with a small letter is the common word and is not recorded."
+    },
+    "greek/furies": {
+      "forms": [
+        {
+          "form": "Erinyes"
+        },
+        {
+          "form": "Erinys",
+          "note": "The one \"that walketh in darkness\" (books 9 and 19)."
+        },
+        {
+          "form": "Avengers",
+          "note": "Athene to Ares: the Avengers invoked of his mother (book 21)."
+        }
+      ],
+      "ocr": {
+        "Hrinys": "Erinys"
+      },
+      "sample": {
+        "seed": 0,
+        "drawn": 7,
+        "confirmed": 7,
+        "note": "All hits were read in context, not a draw."
+      },
+      "note": "No single Fury is named (Alecto, Tisiphone, Megaera do not occur). Not searched: \"ye that in the world below take vengeance on men\" (book 3), who are not named there."
     }
   },
   "probes": [
@@ -883,6 +1211,11 @@
       "volume": "iliad-2",
       "page": 385,
       "result": "Read in full (book 20, 46 to 72: the gods go to battle). Marked: Ares, \"peer of Ares\", Athene ×2, Poseidon ×3, \"Shaker of Earth\", Aidoneus, Phoebus Apollo, Enyalius, Hera, \"huntress\", Artemis, \"smiteth afar\". Missed at first: \"the father of gods and men\" (Zeus, not named on the page; only \"father of men and gods\" had been recorded); added. \"Olympians\" (all the gods) is rightly not marked."
+    },
+    {
+      "volume": "iliad-2",
+      "page": 97,
+      "result": "Read in full for the gods added in phase 3 (book 14, 259 to 285: Sleep and Hera's oath). Marked: \"gods that are below with Cronos\" (cut over a line end), Cronos, \"Titans\". Night, Sleep, Pasithea, Styx and Tartarus have no page. No miss."
     }
   ]
 }

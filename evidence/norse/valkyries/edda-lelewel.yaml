@@ -1,0 +1,63 @@
+god: norse/valkyries
+source: edda-lelewel
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      Only the passages that the page cites were read, each on the page
+      image of Polona, because the volume has no recognised text, at the
+      address the page gives. The source was not searched for the god; the
+      Polish editions supply Polish quotes only.
+coverage: partial
+unread: >-
+  Everything but the passages below.
+
+passages:
+  - id: l28-p15
+    work: ed-1828
+    passage: "p. 15"
+    volume: edda-lelewel-1828
+    pages: [10]
+    topics: [names, domains]
+    says: >-
+      The Walkyrie come, born to run to the judgements of the gods. Skulda
+      has a shield; Skogul, Onnur, Gunnur, Hildur, Gundul and Geirskogul are
+      with her. They ride through the land.
+    quotes:
+      - text: "Daléj patrzcie! Walkyrie idą, zrodzone biegać na sądy boże."
+        page: 10
+        fromImage: true
+      - text: "Skulda z tarczą, inna Skogul"
+        page: 10
+        fromImage: true
+    names: [Walkyrie, Skulda, Skogul, Onnur, Gunnur, Hildur, Gundul, Geirskogul]
+    note: >-
+      Lelewel's Polish prose for Voluspo 31, his stanza 30. Bellows has six
+      names, Lelewel seven, with Onnur.
+
+  - id: l28-p97
+    work: ed-1828
+    passage: "p. 97"
+    volume: edda-lelewel-1828
+    pages: [51]
+    topics: [myth]
+    story: punishment-of-brynhild
+    says: >-
+      The woman whom Sigurd wakes says that she slept long and that Odin was
+      the cause that she could not break off her sleep. She is Sigurdrifa, a
+      Walkyria. She struck down Hialmgunnar, to whom Odin had promised the
+      victory; for this he touched her with sleep and took from her the
+      power to give victory.
+    quotes:
+      - text: "Długom ja spała, długo snem ściśniona, długie są niedole, Odin był sprawcą, że nie mogłam zaśnięcia przerwać."
+        page: 51
+        fromImage: true
+      - text: "Zwała się ona Sigurdrifa była Walkyrią"
+        page: 51
+        fromImage: true
+      - text: "za to Odin ją snem dotknął, odjął moc udzielania zwycięstwa"
+        page: 51
+        fromImage: true
+    names: [Odin, Sigurdrifa, Walkyrią, Sigurdr, Hialmgunnar, Agnar]
+    note: >-
+      Lelewel's Polish prose for the opening of the Sigrdrifumol.

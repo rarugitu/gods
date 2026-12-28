@@ -1,0 +1,96 @@
+god: roman/carmentis
+source: livy
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/carmentis --source livy --content text: 1 hit, read in context; Evander's words about his mother on the same page were found by reading on"
+  - how: "Book 1 was not read through again for this page: the pages with the hits and the passages below were read, the rest was only searched"
+  - how: "The volume also holds book 2, which is not in the list of sources (docs/SOURCES.md: book 1); it was not harvested"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (l1-7-9).
+coverage: full
+unread: ""
+
+passages:
+  - id: l1-7-8
+    work: history
+    passage: "1.7.8"
+    volume: livy-1
+    pages: [69]
+    topics: [children, domains, names]
+    says: >-
+      Evander, an exile from the Peloponnese who governs the region, is
+      revered for his invention of letters and still more for the divinity
+      that men attributed to his mother Carmenta. Before the Sibyl came to
+      Italy those tribes admired her as a prophetess.
+    quotes:
+      - text: "the divinity which men attributed to his mother Carmenta, whom those tribes had admired as a prophetess before the Sibyl's coming into Italy"
+        page: 69
+    names: [Carmenta, Evander]
+    note: >-
+      Livy's form of the name is Carmenta.
+  - id: l1-7-10
+    work: history
+    passage: "1.7.10"
+    volume: livy-1
+    pages: [69]
+    topics: [myth, domains]
+    story: hercules-and-cacus
+    says: >-
+      Evander greets Hercules: his mother, truthful interpreter of Heaven,
+      foretold that Hercules would be added to the number of the gods and
+      that an altar would be dedicated to him here which the most powerful
+      nation on earth would one day call the Greatest Altar.
+    quotes:
+      - text: "my mother, truthful interpreter of Heaven, foretold to me that you should be added to the number of the gods, and that an altar should be dedicated to you here"
+        page: 69
+    names: ["my mother"]
+    note: >-
+      Evander speaks. His mother is Carmenta, named a few lines above
+      (1.7.8).
+
+  - id: l1-7-9
+    work: history
+    passage: "1.7.9–11"
+    volume: livy-1
+    pages: [69]
+    topics: [myth]
+    story: hercules-and-cacus
+    says: >-
+      Evander is drawn by the crowd of shepherds who accuse the stranger. He
+      asks who he is, and when he hears the name he greets him as Hercules,
+      son of Jupiter: his mother foretold that he would be added to the gods
+      and that an altar would be dedicated to him here. Hercules gives him his
+      hand, accepts the omen and says that he will fulfil the prophecy by
+      setting up the altar.
+    quotes:
+      - text: "Now this Evander was then attracted by the concourse of shepherds"
+        page: 69
+      - text: "my mother, truthful interpreter of Heaven, foretold to me that you should be added to the number of the gods"
+        page: 69
+      - text: "Hercules gave him his hand, and declared that he accepted the omen, and would fulfil the prophecy by establishing and dedicating an altar"
+        page: 69
+    names: ["Evander", "Hercules", "Jupiter"]
+    note: >-
+      The mother is Carmenta, named a few lines above on the same page
+      (l1-7-8). The wider frame of l1-7-10.
+
+silent:
+  - topic: symbols
+    how: "The page says nothing of it."
+  - topic: parents
+    how: "The page says nothing of it."
+  - topic: siblings
+    how: "The page says nothing of it."
+  - topic: consorts
+    how: "The page says nothing of it."
+  - topic: birth
+    how: "The page says nothing of it."
+  - topic: worship
+    how: "The page says nothing of it."
+  - topic: festivals
+    how: "The page says nothing of it."
+  - topic: appearance
+    how: "The page says nothing of it."

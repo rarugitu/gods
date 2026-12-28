@@ -39,7 +39,7 @@
 import { parseInline, parseTarget } from "./content-inline.ts";
 import { personOf } from "./content-model.ts";
 import type { ContentModel } from "./content-model.ts";
-import type { ContentDoc, PathSegment } from "./content-schema.ts";
+import type { ContentFile, PathSegment } from "./content-schema.ts";
 import {
   MOST_UNLIKE,
   declinedLike,
@@ -47,7 +47,7 @@ import {
   unlikeness,
 } from "./content-god-names.ts";
 import type { GodNames, NameFamily } from "./content-god-names.ts";
-import { claimLists } from "./content-walk.ts";
+import { claimLists, textSites } from "./content-walk.ts";
 import { collector } from "./content-rules-core.ts";
 import type { Finding, RuleInput } from "./content-rules-core.ts";
 import { keyOfTarget } from "./content-rules-pages.ts";
@@ -164,7 +164,7 @@ class NameBook {
       for (const relative of page.relatives ?? []) {
         const key = pageKey(relative.ref, page.pantheon);
         // The people without a page stand under one name in several
-        // mythologies (Earth, Harmonia): it is no mark of any of them.
+        // mythologies (Harmonia, for one): it is no mark of any of them.
         if (key === null || personOf(model, key) !== undefined) continue;
         add(key);
         printed.push({ key, name: relative.name });
@@ -306,11 +306,12 @@ export function holdsName(text: string, name: string): boolean {
 }
 
 /** The pantheon a file belongs to, when it belongs to exactly one. */
-function pantheonOf(doc: ContentDoc): string | null {
+function pantheonOf(doc: ContentFile): string | null {
   switch (doc.fileType) {
     case "god-page":
       return doc.pantheon;
     case "plain-page":
+    case "quiz":
       return doc.pantheon ?? null;
     case "glossary":
       return doc.pantheons?.length === 1 ? (doc.pantheons[0] ?? null) : null;
@@ -331,7 +332,7 @@ interface RunningText {
 
 /** The running text of a file: sentences, titles and the names of things, but no name list and no quote. */
 function runningTexts(
-  doc: ContentDoc,
+  doc: ContentFile,
   /** The kinds of relative whose name is that of the other mythology. */
   pairing: ReadonlySet<string>,
 ): RunningText[] {
@@ -365,6 +366,13 @@ function runningTexts(
     doc.body.forEach((block, i) => {
       plain(["body", i, "text"], block.text);
     });
+  } else if (doc.fileType === "quiz") {
+    // Not the options: a question about a pairing offers names of both.
+    for (const { path, value } of textSites(doc).filter((site) => site.rich)) {
+      for (const [lang, text] of Object.entries(value)) {
+        out.push({ path: [...path, lang], lang, text, rich: true });
+      }
+    }
   }
   for (const list of claimLists(doc)) {
     list.claims.forEach((claim, i) => {
@@ -500,6 +508,7 @@ export function nameRules(input: RuleInput): Finding[] {
     ...model.gods.values(),
     ...model.glossary.values(),
     ...model.plainPages.values(),
+    ...model.quizzes.values(),
   ]) {
     const pantheon = pantheonOf(doc);
     if (pantheon === null) continue;
@@ -522,7 +531,7 @@ export function nameRules(input: RuleInput): Finding[] {
             "name-other-pantheon",
             doc,
             site.path,
-            `"${name}" is a name of "${god.key}", a god of another pantheon than this page ("${pantheon}"): a page uses the god's own name whatever the book prints; where the other god is meant, refer to that page ([[${god.key}|${name}]])`,
+            `"${name}" is a name of "${god.key}", a god of another pantheon than this ${doc.fileType === "quiz" ? "quiz" : "page"} ("${pantheon}"): a page uses the god's own name whatever the book prints; where the other god is meant, refer to that page ([[${god.key}|${name}]])`,
           );
         }
       }

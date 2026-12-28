@@ -108,7 +108,14 @@ A Roman page carries the Roman side only (PRD, section 4). It is shorter: 200 to
 
 ### 4.3 Group page
 
-For a group of gods, and for gods too thin for a page of their own. Fields as in 4.1, plus **Members**: each member's name, original form and one to three cited sentences. Summary 3–5 sentences; 1–4 myth blocks; 300 to 700 words. Phase 1 has no group pages.
+For a group of gods, and for gods too thin for a page of their own. Fields as in 4.1, plus **Members**: each member's name and one to three cited sentences. Summary 3–5 sentences; 1–4 myth blocks; 300 to 700 words. Phase 1 has no group pages. The original form of a member's name is not a field: it stands on the member's own page, where there is one.
+
+What the first group page, the Muses, has settled (2026-12-28):
+
+- **A member** is a relative of the kind `member`, with a `ref`. The sentences about the members stand together in one myth block with a title of its own ("The nine sisters"), with ids such as `clio-1`. This block may be longer than others; it does not count among the 1–4.
+- **`symbols` and `domains`** hold only what the sources give the group as a whole. The sign of one member stands in the sentence about that member.
+- **A source of group B** that carries the whole block is named in its first sentence; the next ones may say "its" or "the list" as long as no other source comes between.
+- **Relatives of one member** (the children of Calliope) stand in the sentences only.
 
 ### 4.4 Glossary entry
 
@@ -426,7 +433,7 @@ Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 
 
 The translators of parts are in `sources.yaml` (`otherTranslators`); a citation that crosses a boundary names both.
 
-## 12. Names and spellings of the 56 gods
+## 12. Names and spellings of the gods
 
 Everything in these tables was proposed by Claude. A doubtful form is settled by the recommended option (section 17).
 
@@ -454,6 +461,20 @@ Everything in these tables was proposed by Claude. A doubtful form is settled by
 | `dionysus` | Dionysus | Dionizos (Dionizosa) | Διόνυσος (`apollodorus`) | Bacchus (`bulfinch`, `smith`); Bachus (`iliada`); Dyonizos (`odyseja`); Dionysos |
 | `hades` | Hades | Hades (Hadesa) | ᾍδης | Pluto (`apollodorus`, `bulfinch`, `metamorphoses`); Aidoneus (`hesiod`, `iliad`, `homeric-hymns`); Pluton (`iliada`, `odyseja`) |
 | `hestia` | Hestia | Hestia (Hestii) | Ἑστία (`apollodorus`) | Vesta (`bulfinch`; `hesiod` notes) |
+| `cronos` | Cronos | Kronos (Kronosa) | Κρόνος (`apollodorus`) | Cronus (`apollodorus`, `smith`); Kronos (`smith`); Saturn (`bulfinch`, `iliada`; `odyseja` glossary) |
+| `muses` | Muses | Muzy (Muz) | Μοῦσαι (`iliad`) | Musae, Pierides (`smith`); Camenae (`bulfinch`, `smith`) |
+| `gaia` | Gaia | Gaja (Gai) | Γαῖα | Gaea (`odyssey`, `smith`); Ge (`smith`); Earth (`hesiod`, `iliad`, `homeric-hymns`, `apollodorus`); Gea (`odyseja`, `przemiany` notes); Ziemia (`przemiany`) |  (original not checked on a Greek page)
+| `leto` | Leto | Leto (Leto) | Λητώ (`iliad`) | Latona (`apollodorus`, `bulfinch`, `iliada`, `metamorphoses`, `smith`) |
+| `persephone` | Persephone | Persefona (Persefony) | Περσεφόνη (`apollodorus`) | Proserpina (`metamorphoses`, `smith`); Proserpine (`bulfinch`); Kore (`apollodorus` notes); Core, Cora, Persephoneia (`smith`); Prozerpina (`iliada`, `przemiany`) |
+| `helios` | Helios | Helios (Heliosa) | Ἥλιος (`apollodorus`) | Helius (`hesiod`, `odyssey`); Hyperion (`iliad`, `odyssey`); Hyperionides (`smith`); Sol (`hyginus`, `smith`); Słońce (`iliada`, `przemiany`) |
+| `hecate` | Hecate | Hekate (Hekate, acc. Hekatę) | Ἑκάτη (`apollodorus`) | Perseis, Brimo (`smith`) |
+| `fates` | Fates | Mojry (Mojr) | Μοῖραι (`apollodorus`) | Moerae (`hesiod`, `smith`); Moirae (`smith`); Destinies (`hesiod`, `bulfinch`); Parcae (`hyginus`, `smith`); Parki (`iliada`, `przemiany`) |
+| `titans` | Titans | Tytani (Tytanów) | Τιτᾶνες (`apollodorus`) | Titanides (`apollodorus`, `smith`); Titanes (`hyginus`); Tytany (`iliada`) |
+| `furies` | Furies | Erynie (Erynii) | Ἐρινύες (`apollodorus`, `iliad`) | Erinyes (`hesiod`, `iliad`, `odyssey`); Erinnyes (`smith`, `bulfinch`); Eumenides (`apollodorus`, `metamorphoses`, `smith`, `bulfinch`); Furiae, Dirae (`smith`); Jędze (`iliada`); Erynny (`odyseja`, `przemiany`) |
+| `pan` | Pan | Pan (Pana) | Πάν (`apollodorus`) | Lycaeus (`smith`) |
+| `eos` | Eos | Eos (Eos) | Ἠώς | Dawn (`hesiod`, `iliad`, `odyssey`, `apollodorus`); Aurora (`metamorphoses`, `bulfinch`, `smith`); Erigeneia (`hesiod`); Pallantias, Pallantis (`metamorphoses`); Jutrzenka (`iliada`); Zorza (`przemiany`) |
+| `prometheus` | Prometheus | Prometeusz (Prometeusza) | Προμηθεύς | son of Iapetus (`hesiod`, `metamorphoses`); syn Japeta (`przemiany`) |
+| `thetis` | Thetis | Tetyda (Tetydy) | Θέτις (`apollodorus`) | Tetys (`iliada`, `odyseja`, `przemiany`); Tetis (`odyseja`); Neptunine (a byname: `smith`) |
 
 - Murray's *Iliad* and *Odyssey* print "Pallas" only in "Pallas Athene". In `hesiod`, "Pluto" is a daughter of Ocean, not Hades.
 - Hestia is not named in the *Iliad*, the *Odyssey* or their Polish translations (`absent` in those name maps).
@@ -491,6 +512,16 @@ Settled with the data review of 2026-12-26 (translator and language checker) by 
 | `vesta` | Vesta | Westa (Westy) | Vesta (`aeneid`, `fasti`) | – |
 | `janus` | Janus | Janus (Janusa) | Ianus (`aeneid`, `fasti`) | – |
 | `saturn` | Saturn | Saturn (Saturna) | Saturnus (`aeneid`, `fasti`) | – |
+| `flora` | Flora | Flora (Flory) | Flora (`fasti`) | Chloris (`fasti`, `smith`) |
+| `faunus` | Faunus | Faun (Fauna) | Faunus (`aeneid`, `fasti`) | Fatuus, Fatuellus (`smith`); Faunus as a Polish form (`eneida`, `przemiany`) |
+| `carmentis` | Carmentis | Karmenta (Karmenty) | Carmentis (`aeneid`, `fasti`) | Carmenta (`livy`, `hyginus`, `smith`); Karmenta (as a Polish form: `eneida`, `przemiany` notes) |
+| `anna-perenna` | Anna Perenna | Anna Perenna (Anny Perenny) | Anna Perenna (`fasti`) | Anna, Perenna (`fasti`, `smith`) |
+| `liber` | Liber | Liber (Libera) | Liber (`aeneid`, `fasti`) | Bacchus (`aeneid`, `fasti`, `metamorphoses`); Liber pater (`smith`); Lyaeus (`aeneid`, `fasti`, `metamorphoses`); Lenaeus (`metamorphoses`) |
+| `lares-and-penates` | Lares and Penates | Lary i Penaty (Larów i Penatów) | Lares et Penates | Lar (`aeneid`, `fasti`, `smith`); Lars (`bulfinch`); household gods (`aeneid`, `fasti`, `livy`, `metamorphoses`, `bulfinch`) |
+| `quirinus` | Quirinus | Kwirynus (Kwirynusa) | Quirinus (`aeneid`) | Romulus (his name as a man: `fasti`, `metamorphoses`) |
+| `cybele` | Cybele | Kybele (Kybele) | Cybele (`fasti`) | Cybebe, Magna Mater (`aeneid` notes, `smith`); Berecyntia, Dindymene (`smith`); Cybele (as a Polish form: `eneida`); Cybela (`przemiany`) |
+| `aesculapius` | Aesculapius | Eskulap (Eskulapa) | Aesculapius (`hyginus`) | Asclepius (`hyginus`, `smith`); Coronides (`metamorphoses` notes); Phoebigena (`aeneid`); Asklepjos (`przemiany`) |
+| `fortuna` | Fortuna | Fortuna (Fortuny) | Fortuna (`fasti`) | Fortune (`aeneid`, `fasti`, `metamorphoses`, `livy`); Fors Fortuna (`fasti`) |
 
 - "Pallas" in the *Aeneid*, the *Eneida* and the *Metamorphoses* is also a man of that name, and the form is flagged `ambiguous` there. "Mavors" and "Mulciber" are recorded as bynames in `aeneid` and `metamorphoses`.
 - Not named (`absent` in the name maps): Ceres, Minerva, Mercury and Saturn in Livy, book 1; Janus in Hyginus.
@@ -515,6 +546,16 @@ Old Norse forms are in normalised spelling and are not yet verified in a listed 
 | `bragi` | Bragi | Bragi (Bragiego) | Bragi | Brage (`prose-edda`); Braga (`heimskringla`) |
 | `hel` | Hel | Hel (Hel) | Hel | Hela (`bulfinch`; `saxo` notes); Hael, Haele (`heimskringla`) |
 | `skadi` | Skadi | Skadi (Skadi) | Skaði | Skathi (`poetic-edda`); Skade (`prose-edda`); Skada (`heimskringla`); Scathe (`saxo` notes) |
+| `vidar` | Vidar | Widar (Widara) | Víðarr | Vithar (`poetic-edda`); Widar (`juengere-edda`) |
+| `hod` | Hod | Hod (Hoda) | Hǫðr | Hoth (`poetic-edda`); Hoder (`prose-edda`); Hother (`saxo`); Hodur (`bulfinch`) |
+| `norns` | Norns | Norny (Norn) | Nornir | Fates (`saxo`; `poetic-edda` notes) |
+| `aegir-and-ran` | Aegir and Ran | Aegir i Ran (Aegira i Ran) | Ægir ok Rán | Æger (`prose-edda`); Hler (`prose-edda`; `poetic-edda` notes); Gymir (`poetic-edda`, `juengere-edda`); Ron (`poetic-edda`) |
+| `valkyries` | Valkyries | Walkirie (Walkirii; lower case in a sentence) | Valkyrjur | Valkyrior (`bulfinch`); Walkyries (`saxo` notes); Wish-Maidens (`poetic-edda` notes) |
+| `honir` | Honir | Honir (Honira) | Hœnir | Hönir (`poetic-edda`); Honer (`prose-edda`); Hoener (`prose-edda` notes); Hæner (`heimskringla`) |
+| `vanir` | Vanir | Wanowie (Wanów) | Vanir | Wanes (`poetic-edda`; `saxo` notes); vans (`prose-edda`); Vanaland people (`heimskringla`) |
+| `ull` | Ull | Ull (Ulla) | Ullr | Uller (`prose-edda`) |
+| `asynjur` | Asynjur | Asynie (Asyń) | Ásynjur | Asynjes (`prose-edda`); Asinnen (`juengere-edda`) |
+| `gefjon` | Gefjon | Gefjon (Gefjon) | Gefjun (normalised) | Gefjun (`poetic-edda`, `prose-edda`); Gefion (`heimskringla`) |
 
 - Each English main form is recorded in the name map of at least one listed English edition, except Skadi: Bellows prints Skathi and Anderson Skade, and only the German edition prints Skadi.
 - "Brage" in the *Heimskringla* is the skald Brage the Old, not the god. In the stored text of the German *Edda* "Frigg" is misread throughout ("Srigg").
@@ -639,6 +680,16 @@ The hieroglyphs do not write the vowels, so every reading of them is a conventio
 | `sekhmet` | Sekhmet | Sachmet (Sachmet) | Sekhet | Sechit (`book-of-the-dead-renouf`); Sokhmet (`mueller`); Sekhet (as a Polish form: `swiecicki`) |
 | `bastet` | Bastet | Bastet (Bastet) | Bast | Ubastet (`mueller`); Bastat (`swiecicki`); Bubastis (`herodotus`, `herodot`) |
 | `maat` | Maat | Maat (Maat) | Maāt | Mat (`breasted`) |
+| `nut` | Nut | Nut (Nut) | Nut (Gods of the Egyptians 2, p. 100) | Newet (`mueller` preface) |
+| `shu` | Shu | Szu (Szu) | Shu | Shou (`mueller` notes) |
+| `geb` | Geb | Geb (Geba) | Seb | Keb (`legends-of-the-gods`); Qeb (`mueller`); Gebeb (`mueller` notes); Seb (as a Polish form: `swiecicki`) |
+| `atum` | Atum | Atum (Atuma) | Tem | Temu (`legends-of-the-gods`, `book-of-the-dead`); Tem (`book-of-the-dead`); Tmu (`book-of-the-dead-renouf`); Atumu (`mueller`); Ȧtem (`gods-of-the-egyptians`) |
+| `two-ladies` | Two Ladies | Dwie Panie (Dwóch Pań) | Uatchti | Two Uraei-goddesses (`legends-of-the-gods` notes); Uatcheti goddesses (`gods-of-the-egyptians`) |
+| `khnum` | Khnum | Chnum (Chnuma) | Khnemu | Khnemu (`book-of-the-dead`, `legends-of-the-gods`, `gods-of-the-egyptians`); Chnemu, Chnum (`book-of-the-dead-renouf`); Khnumu (`mueller`) |
+| `khonsu` | Khonsu | Chonsu (Chonsu) | Khensu | Khensu (`book-of-the-dead`, `legends-of-the-gods`, `gods-of-the-egyptians`); Chonsu (`book-of-the-dead-renouf` notes); Khons (`mueller`) |
+| `sobek` | Sobek | Sobek (Sobka) | Sebek | Sebek (`book-of-the-dead`); Sebak (`book-of-the-dead-renouf`); Sobk, Suchos (`mueller`); Souchos (`gods-of-the-egyptians`); Subk (`swiecicki`) |
+| `neith` | Neith | Neit (Neit) | Net | Net, Nit (`gods-of-the-egyptians`); Neit (`breasted`; as a Polish form: `swiecicki`) |
+| `min` | Min | Min (Mina) | Menu | Amsu (`book-of-the-dead`, `gods-of-the-egyptians`); Amsi (`book-of-the-dead-renouf`); Khem (`gods-of-the-egyptians`); Menu (`legends-of-the-gods`) |
 
 - Greek and Roman names that the Greek and Latin writers use for these gods (Dionysus for Osiris, Demeter for Isis, Apollo for Horus, Hermes for Thoth, Hephaestus or Vulcan for Ptah) are not other spellings. The page tells the equation as a cited fact and links to the god (PRD, section 7).
 - "Osiris" before a person's name in the *Book of the Dead* is the dead person. "Sekhet" there also opens the names of fields. "Bubastis" in Herodotus is the goddess and her city.
@@ -827,3 +878,56 @@ Each is a rule the draft assumed, or a place where the guide and the tools diffe
 45. The general-audience test: fit to read aloud in a museum gallery with a school group in the room? *Recommended: yes.*
 46. Images: only works that the holding museum or library itself names as the god, and art of the page's own pantheon where it exists? *Recommended: yes.*
 47. AI images: the label also opens the alt text, and the record lists each attribute shown with its citation? The Polish label: „Obraz wygenerowany przez AI”, as this guide proposed, or „Ilustracja wygenerowana przez AI”, as the site prints? *Recommended: yes to the rules; „Ilustracja…”, the site's word for every image.*
+
+## 18. Quiz questions
+
+The format is in [`CONTENT-FORMAT.md`](CONTENT-FORMAT.md), section 14. The rules of this guide hold for questions, options and explanations as for any sentence. These come on top:
+
+**The question**
+
+- **It is drawn from approved pages, not from the sources and not from memory.** Find the statement first, then ask for what it says. A reader who has read the pages in `about` can answer; nobody needs to have read anything else.
+- One question asks for one thing, in one sentence if possible.
+- **No trick questions.** No play on words, no detail that only looks important, no "which of these is *not*…" with a second negative in the options, no "all of the above" or "none of the above".
+- No double negative. Prefer a question without any negative.
+- The question does not give the answer away: not by a name in it, not by grammar (gender, number, "an"), and not by a right option that is longer or more careful than the others.
+- **Where versions differ, the question names the source it follows**, in words a reader understands: "According to Hesiod, …", "In Ovid's *Metamorphoses*, …". The same words go into `follows.words`. The explanation may add in half a sentence that others tell it differently, when the page says so.
+- Ask for what is worth knowing: who a god is, what they do, how a story goes. Not for line numbers, dates of editions or the spelling of names.
+
+**The options**
+
+- Three or four, and exactly one is right.
+- **Wrong options are plausible and of the same kind as the right one:** a god among gods, an animal among animals, in the same form and of about the same length.
+- **Every wrong option is demonstrably wrong according to the pages.** It is not enough that a page does not mention it: "not mentioned" is not "false". A question for *the* father, *the* weapon that killed him or *the* place where a story happens rules the others out by its own terms, because the page gives the one answer. A question such as "Which of these is a symbol of X?" does not, so its wrong options are things a page gives to somebody else, and no page or variant gives them to X.
+- An option that is right in another version is a wrong option only where the question names the source it follows.
+- No joke options, no names nobody could take for the answer.
+- Vary the place of the right option over the file.
+
+**The explanation**
+
+- One or two sentences, shown whether the answer was right or wrong. It says why the right answer is right, and says nothing that the statements in `from` or the linked pages do not say.
+- It does not praise, blame or address the reader.
+- It may link to the page where the reader can go on.
+
+**Level.** About a third of the questions of a file for each:
+
+| Level | The answer is |
+|---|---|
+| easy | in the summary, the domains or the best known symbols of a page |
+| medium | in a main myth, a relation or a less known symbol |
+| hard | in a detail of a myth, in a variant, or found by putting two statements together |
+
+**Sensitive content.** Section 6 holds without exception, and a question is stricter: violence and sexual acts are never the point of a question, never a wrong option for colour, and never the matter of a joke.
+
+**Polish is written as Polish**, not carried over word by word (section 13). The options fit the question in case, gender and number. When a Polish ending would give the answer away, turn the sentence round. The names are those of the pages in the form the sentence needs, and `follows.words` are the words as the Polish question has them („według Hezjoda”).
+
+**Checklist for the Checker of a quiz.** For each question, with the pages in `about` and the statements in `from` open:
+
+- [ ] The right option follows from the statements in `from`, and from nothing else.
+- [ ] Every other option is wrong by the pages: name for yourself the statement, or the terms of the question, that rule it out.
+- [ ] No variant, on these pages or on another page of the site, makes another option right, unless the question names its source; `follows` names that source, and a reader understands the words.
+- [ ] You have read the list of `node tools/content/validate.ts --quiz-variants quiz:<id>`: the variants that no script ties to the question. Each leaves the right option right and the others wrong. If one does not, the question needs a source, or another wording.
+- [ ] Where `node tools/content/check.ts` warns `quiz-source-shared`, the followed book tells both versions: the wording fits one of them alone.
+- [ ] The explanation is carried by the pages.
+- [ ] No trick, no double negative, no hint in the wording; the level is about right.
+- [ ] The line on sensitive content holds.
+- [ ] Then the verdicts, and last the stamp.

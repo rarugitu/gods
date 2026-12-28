@@ -1,0 +1,225 @@
+god: norse/aegir-and-ran
+source: prose-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/aegir-and-ran --source prose-edda --content text: 30 hits, all sure, all read in context"
+  - how: "Read whole, for ten pages at once: the Foreword, The Fooling of Gylfe, its Afterword, Brage's Talk, its Afterword and the Extracts from the Poetical Diction (scan pages 41–227)"
+  - how: "Every passage kept here was compared with the same passage of juengere-edda; the result opens each note. Where Anderson's passage is a stanza that Felix Genzmer translated in the German book, the note says that the comparison is not possible"
+  - how: "The recognised text prints the name as '^ger', 'Mgei%', '^fi^er' and 'yEger'; the quotes keep these forms, `names` has the harvester's reading Æger"
+  - how: "Anderson's book speaks of 'nine daughters, as has before been written' but nowhere gives their names: the chapter that lists them is not among his extracts. The names are in juengere-edda"
+  - how: "'Æger's helmet' (p. 196, scan page 204), which Fafner wears, is kept as a variant: the German book has only a helmet of terror"
+  - how: "Anderson's own pages (preface, introduction, notes, vocabulary, index) and his footnotes are not harvested here; they belong to edition-notes"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (pd-p194).
+coverage: full
+unread: ""
+
+passages:
+  - id: b1a
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [names, domains]
+    says: >-
+      Æger, also called Hler, lived on the island called Hler's Isle
+      and was well skilled in the black art.
+    quotes:
+      - text: "A man by name Mgei% or Hler, who dwelt on the island called Hler's Isle, was well skilled in the black art."
+        page: 161
+    names: [Æger, Hler]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees; it calls him 'fehr zauberfundig' (skilled in magic). Both books call him a man here."
+
+  - id: b1b
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [161]
+    topics: [myth]
+    story: aegirs-journey-to-asgard
+    says: >-
+      Æger travels to Asgard. The asas know that he is coming, receive
+      him kindly but with many delusions of the eye. In the hall, lit
+      by bright swords, he finds all he sees very grand.
+    quotes:
+      - text: "He made a journey to Asgard. But the asas knew of his coming and gave him a friendly reception ; but they also made use of many sorts of delusions."
+        page: 161
+      - text: "^ger thought all that he saw looked very grand."
+        page: 161
+    names: [Æger]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees."
+
+  - id: b1c
+    work: brage
+    passage: "1"
+    volume: prose-edda
+    pages: [162]
+    topics: [myth]
+    story: aegirs-journey-to-asgard
+    says: >-
+      Æger sits next to Brage at the drinking, and Brage tells him
+      much of what had happened to the asas. The tales that follow are
+      told to him and answer his questions.
+    quotes:
+      - text: "Next to ^ger sat Brage, and they talked much together over their drink. Brage spoke to ^ger of many things that had happened to the asas."
+        page: 162
+    names: [Æger, Brage]
+    note: "Cross-check: juengere-edda skaldskaparmal 1 (scan page 124) agrees."
+
+  - id: p187
+    work: poetical-diction
+    passage: "p. 187"
+    volume: prose-edda
+    pages: [195]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      On leaving Asgard Æger invites Odin and all the asas to visit
+      him after three months. Odin, Njord, Frey, Tyr, Brage, Vidar and
+      Loke go, with Frigg, Freyja, Gefjun, Skade, Idun and Sif. Thor
+      is away fighting trolls.
+    quotes:
+      - text: "^ger made a visit to Asgard, but when he was ready to return home he invited Odin and all the asas to come and pay him a visit after the lapse of three months."
+        page: 195
+    names: [Æger, Odin]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan pages 184, 185) agrees."
+
+  - id: p188a
+    work: poetical-diction
+    passage: "p. 187–188"
+    volume: prose-edda
+    pages: [195, 196]
+    topics: [myth, symbols]
+    story: lokis-insults
+    says: >-
+      Æger has bright gold brought onto the floor of his hall; it
+      lights the hall like fire, as the swords do in Valhal.
+    quotes:
+      - text: "yEger let his servants bring in"
+        page: 195
+      - text: "bright gold, which shone and lighted up the whole hall like fire, just as the swords in Valhal are used instead of fire."
+        page: 196
+    names: [Æger]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees."
+
+  - id: p188b
+    work: poetical-diction
+    passage: "p. 188"
+    volume: prose-edda
+    pages: [196]
+    topics: [myth, other]
+    story: lokis-insults
+    says: >-
+      Loke quarrels with all the gods and kills Æger's servant
+      Fimafeng. The other servant is called Elder. At the feast food,
+      ale and all that was needed passed round by itself.
+    quotes:
+      - text: "Loke bandied hasty words wdth all the gods, and slew ^fi^er's thrall who was called Fimafensr. The name of his other thrall is Elder."
+        page: 196
+      - text: "At this feast all things passed around spontaneously, both food and ale and all the utensils needed for the feast- ing."
+        page: 196
+    names: [Æger, Loke, Fimafeng, Elder]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees."
+
+  - id: p188c
+    work: poetical-diction
+    passage: "p. 188"
+    volume: prose-edda
+    pages: [196]
+    topics: [consorts, children]
+    says: >-
+      Æger's wife is Ran, and they have nine daughters.
+    quotes:
+      - text: "The name of ^ger's wife is Ran, and they have nine daugh- ters"
+        page: 196
+    names: [Æger, Ran]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees. The names of the daughters are not in this book."
+
+  - id: p188d
+    work: poetical-diction
+    passage: "p. 188"
+    volume: prose-edda
+    pages: [196]
+    topics: [domains, symbols, myth]
+    story: lokis-insults
+    says: >-
+      At the feast the asas learn that Ran has a net in which she
+      catches all who perish at sea.
+    quotes:
+      - text: "Then the asas became aware that Ran had a net in which she caught all men who perish at sea."
+        page: 196
+    names: [Ran]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees."
+
+  - id: p188e
+    work: poetical-diction
+    passage: "p. 188"
+    volume: prose-edda
+    pages: [196]
+    topics: [names, domains]
+    says: >-
+      From this story gold is called the fire or brightness of Æger,
+      of Ran or of Æger's daughters, and so also the fire of the sea,
+      since Æger and Ran stand for the sea in the skalds' paraphrases.
+    quotes:
+      - text: "gold is called the fire, or light or bright- ness of ^ger, of Ran, or of ^ger's daughters"
+        page: 196
+      - text: "it is allowed to call gold the fire of the sea, or of any of the periphrases of the sea, since ^ger and Ran are found in peri- phrases of the sea"
+        page: 196
+    names: [Æger, Ran]
+    note: "Cross-check: juengere-edda skaldskaparmal 33 (scan page 185) agrees."
+
+  - id: p196
+    work: poetical-diction
+    passage: "p. 196"
+    volume: prose-edda
+    pages: [204]
+    topics: [symbols, variant]
+    says: >-
+      The helmet that Fafner took from his father Hreidmar and set on
+      his own head is called Æger's helmet; every living thing that
+      saw it was terrified.
+    quotes:
+      - text: "This was called the ^ger's helmet, and it was a terror to all living to behold it."
+        page: 204
+    names: [Æger, Fafner, Hreidmar]
+    note: "Cross-check: juengere-edda skaldskaparmal 40 (scan pages 193, 194) disagrees: there the helmet is the 'Schrederhelm', the helmet of terror, before which all that lives trembles; Aegir is not named. No other passage of the book gives Æger a helmet, so this may be Anderson's reading of the word and is no safe ground for a statement about the god."
+
+  - id: pd-p194
+    work: poetical-diction
+    passage: "p. 194"
+    volume: prose-edda
+    pages: [202]
+    topics: [myth, variant]
+    story: andvaris-gold
+    says: >-
+      Odin sends Loke to the home of the swarthy elves. Loke catches the
+      dwarf Andvare, who lives in the water as a fish, in his hands and
+      demands all his gold as a ransom for his life. The dwarf hides a small
+      ring, but Loke makes him give it up.
+    quotes:
+      - text: "he came to the dwarf whose name is Andvare, and who lived as a fish, in the water. Loke caught him in his hands"
+        page: 202
+    names: [Odin, Loke, Andvare, Hreidmar]
+    note: >-
+      Cross-check: juengere-edda skaldskaparmal 39 (scan page 192) agrees;
+      it says only that Loke seized him ("griff ihn"). Disagrees with the
+      prose of the Reginsmol, where Loki catches him with the net of Ron.
+      Ran is not named here.
+
+silent:
+  - topic: worship
+    how: "No passage names a cult, a temple, a sacrifice or a call for help."
+  - topic: festivals
+    how: "No passage names a feast held in their honour; Æger's feast is one he gives to the gods."
+  - topic: parents
+    how: "No passage names the parents of Æger or Ran."
+  - topic: siblings
+    how: "No passage names a brother or a sister; juengere-edda skaldskaparmal 27 and 28 do."
+  - topic: birth
+    how: "No passage tells of a birth."
+  - topic: appearance
+    how: "No passage describes how Æger or Ran looks."

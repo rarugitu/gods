@@ -19,9 +19,9 @@ import {
   approvalConditions,
 } from "./content-approvals.ts";
 import type { ApprovalState } from "./content-approvals.ts";
-import { allDocs, languagesOf, templateStatus } from "./content-model.ts";
+import { allFiles, languagesOf, templateStatus } from "./content-model.ts";
 import type { ContentModel } from "./content-model.ts";
-import type { Approver, ContentDoc } from "./content-schema.ts";
+import type { Approver, ContentFile } from "./content-schema.ts";
 import type { Finding } from "./content-rules-core.ts";
 import { verdictCount } from "./content-rules-pages.ts";
 import type { VerdictCount } from "./content-rules-pages.ts";
@@ -94,7 +94,7 @@ export interface Readiness {
  */
 export function readiness(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   findings: readonly Finding[] = [],
 ): Readiness {
   const image =
@@ -118,6 +118,7 @@ export function readiness(
   const preChecked =
     checksClean && verdicts.missing === 0 && verdicts.total > 0;
   const written = languagesOf(model, doc);
+  const judgedAs = doc.fileType === "quiz" ? "question" : "statement";
 
   const languages = model.languages.map((language): LanguageReadiness => {
     const lang = language.code;
@@ -141,7 +142,7 @@ export function readiness(
       blockers.push(`template parts missing: ${missingParts.join(", ")}`);
     if (verdicts.missing > 0)
       blockers.push(
-        `${verdicts.missing} statement${verdicts.missing === 1 ? "" : "s"} without a verdict`,
+        `${verdicts.missing} ${judgedAs}${verdicts.missing === 1 ? "" : "s"} without a verdict`,
       );
     if (verdicts.stale > 0)
       blockers.push(
@@ -149,7 +150,7 @@ export function readiness(
       );
     if (verdicts.notSupported > 0)
       blockers.push(
-        `${verdicts.notSupported} statement${verdicts.notSupported === 1 ? "" : "s"} not supported`,
+        `${verdicts.notSupported} ${judgedAs}${verdicts.notSupported === 1 ? "" : "s"} not supported`,
       );
     if (errors > 0)
       blockers.push(
@@ -194,7 +195,7 @@ export function readinessOfAll(
   model: ContentModel,
   findings: readonly Finding[] = [],
 ): Readiness[] {
-  return allDocs(model).map((doc) => readiness(model, doc, findings));
+  return allFiles(model).map((doc) => readiness(model, doc, findings));
 }
 
 /**

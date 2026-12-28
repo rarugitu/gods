@@ -1,0 +1,353 @@
+god: norse/vanir
+source: poetic-edda
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts norse/vanir --source poetic-edda --content
+      text: 53 hits (44 sure, 9 to read), all read in context.
+  - how: >-
+      Njorth, Freyr and Freyja have pages of their own: their places are here
+      only where the passage speaks of the Wanes as a group, or of Njorth's
+      sister. Left out: skirnismol 18, which repeats stanza 17, and Heith as a
+      child of Hrimnir (hyndluljoth 34).
+  - how: >-
+      Read whole beside the hits: the Voluspo, the Lokasenna, the Baldrs
+      Draumar, vafthruthnismol 35–55, the Grimnismol, and the greater part of
+      the two lays of Helgi Hundingsbane. The rest of the book was only
+      searched.
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (skir-19, skir-39, alvi-9, vaft-1, skir-23).
+coverage: full
+unread: ""
+
+passages:
+  - id: vo21
+    work: voluspo
+    passage: "21"
+    volume: poetic-edda
+    pages: [50]
+    topics: [myth]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      The first war in the world came when the gods struck Gollveig with spears
+      and burned her in Hor's hall. Three times she was burned and three times
+      born, and she still lives.
+    quotes:
+      - text: "The war I remember, the first in the world, When the gods with spears had smitten Gollveig, And in the hall of Hor had burned her, — Three times burned, and three times born, Oft and again, yet ever she lives."
+        page: 50
+    names: ["Gollveig", "Hor"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      Hor is Othin. The stanza does not say that Gollveig is one of the Wanes:
+      the footnote does, with "apparently". The foe is named in stanza 23
+      (vo23).
+
+  - id: vo22
+    work: voluspo
+    passage: "22"
+    volume: poetic-edda
+    pages: [50]
+    topics: [myth, names, domains]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Heith was the name of the wide-seeing witch who came to their home, wise
+      in magic. She bewitched minds that her magic moved, and was a joy to evil
+      women.
+    quotes:
+      - text: "Heith they named her who sought their home, The wide-seeing witch, in magic wise ; Minds she bewitched that were moved by her magic, To evil women a joy she was."
+        page: 50
+    names: ["Heith"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      Whether Heith is Gollveig of stanza 21 is "far from clear" (footnote).
+
+  - id: vo23
+    work: voluspo
+    passage: "23–24"
+    volume: poetic-edda
+    pages: [51]
+    topics: [myth, worship]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Othin hurled his spear over the host, and war first came into the world.
+      The wall round the gods was broken, and the warlike Wanes trod the field.
+      The gods held council whether to give tribute or whether worship should
+      belong to all alike.
+    quotes:
+      - text: "The wall that girdled the gods was broken, And the field by the warlike Wanes was trodden."
+        page: 51
+      - text: "Whether the gods should tribute give, Or to all alike should worship belong."
+        page: 51
+    names: ["Wanes", "Othin"]
+    note: >-
+      Speaker: a wise-woman (she does not name herself), to Othin (voluspo 28).
+      How the council ended is told in the footnote only.
+
+  - id: va39
+    work: vafthruthnismol
+    passage: "38–39"
+    volume: poetic-edda
+    pages: [118, 119]
+    topics: [myth, other]
+    story: war-of-the-aesir-and-vanir
+    says: >-
+      Njorth was not begotten of gods. The wise ones created him in the home of
+      the Wanes and gave him as a pledge to the gods; when the world falls he
+      shall go home to the wise Wanes.
+    quotes:
+      - text: "In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods; At the fall of the world shall he fare once more Home to the Wanes so wise."
+        page: 119
+    names: ["Wanes", "Njorth"]
+    note: >-
+      Speakers: Othin, who asks, and the giant Vafthruthnir, who answers.
+
+  - id: sk17
+    work: skirnismol
+    passage: "17"
+    volume: poetic-edda
+    pages: [153]
+    topics: [other]
+    says: >-
+      Gerth asks Skirnir whether he is of the elves, of the gods' offspring or
+      of the wise Wanes.
+    quotes:
+      - text: "Art thou of the elves or the offspring of gods, Or of the wise Wanes?"
+        page: 153
+    names: ["Wanes"]
+    note: >-
+      Speaker: the giantess Gerth, to Skirnir. The Wanes stand here as a kin
+      beside elves and gods.
+
+  - id: sk38
+    work: skirnismol
+    passage: "38"
+    volume: poetic-edda
+    pages: [159]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Gerth yields to Freyr's wooing: she had not believed that she should ever
+      love one of the Wanes so.
+    quotes:
+      - text: "Though I did not believe that I should so love Ever one of the Wanes."
+        page: 159
+    names: ["Wanes"]
+    note: >-
+      Speaker: Gerth, to Skirnir. The one she means is Freyr (skirnismol 39–40:
+      "the son of Njorth").
+
+  - id: lo34
+    work: lokasenna
+    passage: "34–35"
+    volume: poetic-edda
+    pages: [203]
+    topics: [myth]
+    story: lokis-insults
+    says: >-
+      Loki says that Njorth was sent eastward to the gods as a hostage; Njorth
+      answers that he was long away as a hostage, but had a son there whom no
+      man hates.
+    quotes:
+      - text: "Be silent, Njorth; thou wast eastward sent, To the gods as a hostage given;"
+        page: 203
+      - text: "Great was my gain, though long was I gone, To the gods as a hostage given;"
+        page: 203
+    names: ["Njorth"]
+    note: >-
+      Speakers: Loki and Njorth. The stanzas do not name the Wanes; that they
+      gave him stands in vafthruthnismol 39 (va39).
+
+  - id: lo36
+    work: lokasenna
+    passage: "36"
+    volume: poetic-edda
+    pages: [203]
+    topics: [siblings, consorts, children]
+    says: >-
+      Loki says that Njorth had his fair son by his own sister.
+    quotes:
+      - text: "With thy sister hadst thou so fair a son,"
+        page: 203
+    names: ["Njorth"]
+    note: >-
+      Speaker: Loki, to Njorth. The sister is not named. The son is Freyr
+      (stanza 37 and footnote).
+
+  - id: th14
+    work: thrymskvitha
+    passage: "14"
+    volume: poetic-edda
+    pages: [218]
+    topics: [domains]
+    says: >-
+      Heimdall knew the future well, like the Wanes.
+    quotes:
+      - text: "Then Heimdall spake, whitest of the gods, Like the Wanes he knew the future well :"
+        page: 218
+    names: ["Wanes", "Heimdall"]
+    note: >-
+      Narrative stanza. The footnote: nowhere else in the poems do the Wanes
+      know the future.
+
+  - id: av10
+    work: alvissmol
+    passage: "10–34"
+    volume: poetic-edda
+    pages: [226, 227, 229, 230, 231, 232, 233]
+    topics: [other]
+    says: >-
+      The dwarf Alvis gives the Wanes words of their own: they call the earth
+      'The Ways', heaven 'The Weaver of Winds', clouds 'Kites of the Wind', the
+      calm 'The Hush of the Winds', the sea 'The Wave', fire 'Wildfire', the
+      wood 'The Wand', grain 'Growth' and ale 'The Foaming'.
+    quotes:
+      - text: "‘The Ways’ is it called by the Wanes;"
+        page: 226
+      - text: "The Wanes ‘The Weaver of Winds’;"
+        page: 227
+      - text: "The Wanes call them ‘Kites of the Wind’;"
+        page: 229
+      - text: "The Wanes ‘The Hush of the Winds’;"
+        page: 230
+      - text: "‘The Wave’ is it called by the Wanes;"
+        page: 230
+      - text: "By the Wanes is it ‘Wildfire’ called;"
+        page: 231
+      - text: "‘The Wand’ is it called by the Wanes."
+        page: 232
+      - text: "‘Growth’ in the world of the Wanes;"
+        page: 233
+      - text: "In the world of the Wanes ‘The Foaming’;"
+        page: 233
+    names: ["Wanes"]
+    note: >-
+      Speaker: the dwarf Alvis, to Thor. The stanzas are 10, 12, 18, 22, 24,
+      26, 28, 32 and 34. The footnote to stanza 10 thinks little of the
+      mythology of these answers.
+
+  - id: si18
+    work: sigrdrifumol
+    passage: "18"
+    volume: poetic-edda
+    pages: [437]
+    topics: [other]
+    says: >-
+      Runes were shaved off, mixed with the holy mead and sent on wide ways:
+      the gods had them, the elves got them, and some went to the wise Wanes
+      and some to mortal men.
+    quotes:
+      - text: "So the gods had them, so the elves got them, And some for the Wanes so wise, And some for mortal men."
+        page: 437
+    names: ["Wanes"]
+    note: >-
+      Speaker: the Valkyrie whom the prose calls Sigrdrifa, to Sigurth.
+
+  - id: skir-19
+    work: skirnismol
+    passage: "19"
+    volume: poetic-edda
+    pages: [153]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir offers Gerth eleven apples, all of gold, if she will promise
+      to hold Freyr dearest.
+    quotes:
+      - text: "Here will I give thee, Gerth, To buy thy troth that Freyr shall be Deemed to be dearest to you."
+        page: 153
+    names: [Gerth, Freyr, Skirnir]
+    note: >-
+      Skirnir speaks. Gerth asks him in 17 whether he is one of the Wanes.
+
+  - id: skir-39
+    work: skirnismol
+    passage: "39–40"
+    volume: poetic-edda
+    pages: [159]
+    topics: [myth, children, consorts]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir asks Gerth how soon she will meet the mighty son of Njorth.
+      Gerth answers that in nine nights she will be with the son of Njorth
+      in the quiet forest Barri.
+    quotes:
+      - text: "And nine nights hence to the son of Njorth Will Gerth there grant delight."
+        page: 159
+      - text: "Barri there is, which we both know well, A forest fair and still"
+        page: 159
+    names: [Skirnir, Gerth, Njorth, Barri]
+    note: >-
+      Skirnir speaks in 39, Gerth in 40. The son of Njorth is Freyr.
+
+  - id: alvi-9
+    work: alvissmol
+    passage: "9"
+    volume: poetic-edda
+    pages: [226]
+    topics: [other]
+    says: >-
+      Thor asks Alvis, who knows everything about the fate of men, what the
+      earth is called in each of the worlds.
+    quotes:
+      - text: "What call they the earth, that lies before all"
+        page: 226
+    names: [Alvis]
+    note: >-
+      Thor speaks. The answer, with the word of the Wanes, is in 10 (av10).
+
+  - id: vaft-1
+    work: vafthruthnismol
+    passage: "1"
+    volume: poetic-edda
+    pages: [109]
+    topics: [other]
+    says: >-
+      Othin tells Frigg that he wants to visit Vafthruthnir and match
+      himself in old wisdom with the wise giant.
+    quotes:
+      - text: "And Vafthruthnir fain would find; In wisdom old with the giant wise Myself would I seek to match."
+        page: 109
+    names: [Othin, Frigg, Vafthruthnir]
+    note: >-
+      Othin speaks. The Wanes are not named; Vafthruthnir speaks of them in
+      the answers later in the poem.
+
+  - id: skir-23
+    work: skirnismol
+    passage: "23"
+    volume: poetic-edda
+    pages: [154]
+    topics: [myth]
+    story: freyr-and-gerd
+    says: >-
+      Skirnir shows Gerth his keen, bright sword and threatens to cut off
+      her head if she does not do what he wants.
+    quotes:
+      - text: "Skirnir spake: 23. “Seest thou, maiden, this keen, bright sword That I hold here in my hand?"
+        page: 154
+      - text: "If thou wilt not do my will."
+        page: 154
+    names: [Skirnir, Gerth]
+    note: >-
+      Skirnir speaks, as the messenger of Freyr.
+
+silent:
+  - topic: symbols
+    how: >-
+      No hit gives the Wanes as a group an animal, a plant or an object.
+  - topic: parents
+    how: >-
+      No hit says from whom the Wanes come.
+  - topic: birth
+    how: >-
+      Only Njorth's making is told (va39).
+  - topic: festivals
+    how: >-
+      No hit names a feast.
+  - topic: appearance
+    how: >-
+      No hit describes how the Wanes look; they are "warlike" (vo23) and "wise"
+      (va39, sk17, si18).

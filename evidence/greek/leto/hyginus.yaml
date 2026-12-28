@@ -1,0 +1,221 @@
+god: greek/leto
+source: hyginus
+harvested: 2026-12-28
+
+# Latin in Schmidt's edition, with no listed translation: `says` is the
+# harvester's own English summary and keeps the names Hyginus has (Jupiter,
+# Juno, Saturn, Mercury, Hercules). `names` gives the printed forms with the
+# recognition errors undone; except on scan pages 71 and 72, whose images were
+# looked at, they were not compared with the page images. Quotes are as stored
+# ("lovis", "love", "luno" are Iovis, Iove, Iuno). The critical apparatus at
+# the foot of the pages is the editor's and was not harvested.
+search:
+  - how: >-
+      node tools/sources/find.ts greek/leto --source hyginus --content
+      text: 15 hits, all read in context (Latona)
+  - how: >-
+      The genealogies (scan pages 71–74) and the fables of scan pages
+      75–98 were read whole; elsewhere the fable of each hit was read.
+      Of the other pages only those with a hit or a searched word were
+      read
+coverage: full
+unread: ""
+
+passages:
+  - id: g11
+    work: genealogies
+    passage: "p. 11"
+    volume: hyginus
+    pages: [73]
+    topics: [parents, siblings, variant]
+    says: >-
+      From Polus and Phoebe: Latona and Asterie.
+    quotes:
+      - text: "Ex Polo et Phoebe: Latona Asterie"
+        page: 73
+    names: [Polo, Phoebe, Latona, Asterie]
+    note: >-
+      Variant: the father is called Polus. A third, corrupt name
+      follows ("faphirape").
+
+  - id: g12
+    work: genealogies
+    passage: "p. 12"
+    volume: hyginus
+    pages: [74]
+    topics: [children, consorts]
+    says: >-
+      From Jupiter and Latona, Apollo and Diana.
+    quotes:
+      - text: "ex love et Latona Apollo et Diana"
+        page: 74
+    names: [Iove, Latona, Apollo, Diana]
+    note: ""
+
+  - id: f140a
+    work: fabulae
+    passage: "140 p. 17–18"
+    volume: hyginus
+    pages: [79, 80]
+    topics: [myth, parents]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The dragon Python was fated to die by a child of Latona. Jupiter
+      lay with Latona, daughter of Polus. When Juno learned of it, she
+      brought about that Latona should give birth where the sun did
+      not reach. When Python saw that she was pregnant by Jupiter, he
+      pursued her to kill her.
+    quotes:
+      - text: "hoc cum luno resciit, facit ut Latona ibi parerei"
+        page: 79
+      - text: "Latonam ex love gravidam esse, persegui coepìt ut eam interficeret"
+        page: 80
+    names: [Python, Iovis, Latona, Poli, Iuno, Latonam]
+    note: >-
+      "Poli filia" stands at the head of the last line of the fable on
+      scan page 79.
+
+  - id: f140b
+    work: fabulae
+    passage: "140 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      By Jupiter's order the wind Aquilo carried Latona off and
+      brought her to Neptune. He protected her, but so as not to undo
+      what Juno had done he took her to the island Ortygia and covered
+      it with waves. Python did not find her and went back to
+      Parnassus.
+    quotes:
+      - text: "iussu ventus Aquilo sublatam ad Neptunum pertulit"
+        page: 80
+      - text: "quam insulam fluctibus cooperuit"
+        page: 80
+    names: [Latonam, Iovis, Aquilo, Neptunum, Iunonis, Ortygiam, Python]
+    note: ""
+
+  - id: f140c
+    work: fabulae
+    passage: "140 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [myth, children]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Neptune raised the island again; later it was called Delos.
+      There Latona, holding an olive tree, bore Apollo and Diana, to
+      whom Vulcan gave arrows.
+    quotes:
+      - text: "ibi Latona oleam tenens parit ÀpoUinem et Dianam, quibus Vulcanus sagittas dedit donum"
+        page: 80
+    names: [Latona, Apollinem, Dianam, Vulcanus, Delos]
+    note: ""
+
+  - id: f140d
+    work: fabulae
+    passage: "140 p. 18"
+    volume: hyginus
+    pages: [80]
+    topics: [myth]
+    story: apollo-and-the-dragon
+    says: >-
+      On the fourth day after his birth Apollo avenged his mother: he
+      went to Parnassus and killed Python with his arrows.
+    quotes:
+      - text: "Apollo matris poenas executus est"
+        page: 80
+    names: [Apollo, Parnassum, Pythonem]
+    note: >-
+      "His mother" is Latona, named in the sentence before.
+
+  - id: f53
+    work: fabulae
+    passage: "53 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth, children, variant]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      The island Ortygia had risen from the sea where Asterie, changed
+      into a quail, was thrown. It floated. Latona was later carried
+      to it by the wind Aquilo at Jupiter's order, when Python was
+      pursuing her, and there, holding an olive tree, she bore Apollo
+      and Diana. The island was then called Delos.
+    quotes:
+      - text: "ibique oleam tenens Latona peperit Apollinem et Dianam"
+        page: 121
+      - text: "Haec mobilis fuit"
+        page: 121
+    names: [Ortygia, Latona, Aquilone, Iovis, Python, Apollinem, Dianam, Delos]
+    note: >-
+      Variant: here the island floats and Neptune has no part (against
+      f140b). Asterie is her sister in the genealogies (g11); the
+      fable does not say so.
+
+  - id: f9
+    work: fabulae
+    passage: "9 p. 42"
+    volume: hyginus
+    pages: [104]
+    topics: [myth]
+    story: niobe
+    says: >-
+      Niobe set her seven sons and seven daughters above Latona's and
+      spoke haughtily against Apollo and Diana, boasting that she
+      surpassed Latona in the number of her children. For this Apollo
+      killed her sons with arrows as they hunted, and Diana killed the
+      daughters in the palace, all but Chloris. Niobe wept herself to
+      stone on Mount Sipylus.
+    quotes:
+      - text: "Quem partum Niobe Latonae anteposuit"
+        page: 104
+      - text: "et se numero filiorum Latonam superare, ob id Apollo filios eius"
+        page: 104
+    names: [Niobe, Latonae, Latonam, Apollo, Diana, Chloridem, Sipylo]
+    note: ""
+
+  - id: f55
+    work: fabulae
+    passage: "55 p. 59"
+    volume: hyginus
+    pages: [121]
+    topics: [myth]
+    story: tityus
+    says: >-
+      Because Latona had lain with Jupiter, Juno ordered Tityus, a son
+      of Earth of monstrous size, to do her violence. When he tried,
+      Jupiter killed him with the thunderbolt. In the lower world he
+      lies stretched over nine acres, and a serpent eats his liver,
+      which grows again with the moon.
+    quotes:
+      - text: "Latona quod cum love concubuerat"
+        page: 121
+      - text: "ut Latonae vim afferret qui cum conatus esset a love fulmine est interfectus"
+        page: 121
+    names: [Latona, Iove, Iuno, Tityo, Terrae, Latonae]
+    note: ""
+
+silent:
+  - topic: names
+    how: >-
+      No hit explains the name.
+  - topic: domains
+    how: >-
+      No hit.
+  - topic: symbols
+    how: >-
+      No hit; at the birth she holds an olive tree (f140c).
+  - topic: birth
+    how: >-
+      No hit beyond the parents.
+  - topic: worship
+    how: >-
+      No hit; the temples of Delos are not mentioned.
+  - topic: festivals
+    how: >-
+      No hit.
+  - topic: appearance
+    how: >-
+      No hit.

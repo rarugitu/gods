@@ -1,0 +1,213 @@
+god: norse/asynjur
+source: juengere-edda
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts norse/asynjur --source juengere-edda --content text: 119 hits (77 sure, 42 to read), all read in context"
+  - how: "This file holds only what confirms, corrects or adds to prose-edda, the same work in English, whose file has the full account; a topic without a passage here is not silent for that reason"
+  - how: "Read whole, for ten pages at once: Gylfis Betörung and Die Dichtersprache (scan pages 56–262); the word lists after them and the Strophenverzeichnis (from scan page 282) by their hits. The Strophenverzeichnis has no address and cannot be cited"
+  - how: "Many hits are names of goddesses used by the skalds for a woman or a valkyrie ('goddess of ale'); they say nothing of the goddess and are passed over"
+  - how: "The recognised Fraktur has many errors (long s as 'f', F as 'S', K as 'B', 'R' or 'P', G as 'B'). Quotes keep them as stored; the forms in `names` are the harvester's reading"
+  - how: "Excluded, never quoted or used: the stanzas translated by Felix Genzmer. The footnotes are Neckel's and Niedner's words, not the author's"
+coverage: full
+unread: ""
+
+passages:
+  - id: gy35lofn
+    work: gylfaginning
+    passage: "35"
+    volume: juengere-edda
+    pages: [88]
+    topics: [names, domains, worship, variant]
+    says: >-
+      Lofn, the eighth goddess, is so gracious to those who call on
+      her that she obtains from Allvater or Frigg leave for man and
+      woman to come together, even where it was forbidden or refused
+      before. Such leave is called 'Lof' after her, and people's high
+      praise of her comes from it too.
+    quotes:
+      - text: "Verkehr von Mann und Stau, audy wenn diefer vorher für verboten oder verweigert galt; dies heißt dann nach ihrem Ylamen „Lof“ (Erlaubnis), und auch daß die Menfchen fie hoch loben, kommt daher."
+        page: 88
+    names: [Lofn, Allvater, Frigg]
+    note: "Disagrees with prose-edda gylfe 36, where the word named after her is 'love', not leave."
+
+  - id: gy35syn
+    work: gylfaginning
+    passage: "35"
+    volume: juengere-edda
+    pages: [88]
+    topics: [names, domains, variant]
+    says: >-
+      Syn, the eleventh goddess, watches the doors of the hall and
+      shuts them against those who are to be refused. At the assembly
+      she is there for the plea against suits she wants to refute.
+      Whoever refuses something is said to raise 'Syn', refusal.
+    quotes:
+      - text: "Auf dem Ding ift fie da für die Einrede! gegen Rlagen, die fie entkraͤften will."
+        page: 88
+    names: [Syn]
+    note: "Disagrees with prose-edda gylfe 36, where she guards suits in which someone tries to use falsehood."
+
+  - id: gy35hlin
+    work: gylfaginning
+    passage: "35"
+    volume: juengere-edda
+    pages: [88]
+    topics: [names, domains, variant]
+    says: >-
+      Hlin, the twelfth goddess, is set to guard the people whom Frigg
+      wants to protect from a danger; hence the expression 'hleina'
+      for protecting oneself.
+    quotes:
+      - text: "Obhut beftellt über Menfchen, die Srigg gegen eine Gefahr fhügen will; daher der Ausdruck hleina? für „fi ſchuͤtzen“."
+        page: 88
+    names: [Hlin, Frigg]
+    note: "Disagrees with prose-edda gylfe 36 only on the word: there 'he hlins who is forewarned'."
+
+  - id: gy35eir
+    work: gylfaginning
+    passage: "35"
+    volume: juengere-edda
+    pages: [87]
+    topics: [names, domains]
+    says: >-
+      Saga, the second goddess, lives in Sturzbach (Sökkvabekk), a
+      large homestead; Eir, the third, is the great physician.
+    quotes:
+      - text: "Die zweite ift Saga, fie wohnt in Sturz bach (Soͤkkvabekk), und auch das ift ein großes Gehoͤft. — Die dritte ift Eir, die große Ärztin"
+        page: 87
+    names: [Saga, Eir, Sökkvabekk]
+    note: "Confirms prose-edda gylfe 36."
+
+  - id: gy14
+    work: gylfaginning
+    passage: "14"
+    volume: juengere-edda
+    pages: [68]
+    topics: [other]
+    says: >-
+      The gods built for the goddesses a 'Harg', a very beautiful
+      house, which people call Wingolf.
+    quotes:
+      - text: "einen Harg für die Böttinnen, das war ein fehr ſchoͤnes Haus, und die Leute nennen es Wingolf."
+        page: 68
+    names: [Wingolf]
+    note: "Confirms prose-edda gylfe 14, with the word 'Harg' where Anderson has 'hall'. The text does not explain the word."
+
+  - id: sk19
+    work: skaldskaparmal
+    passage: "19"
+    volume: juengere-edda
+    pages: [168]
+    topics: [names, other]
+    says: >-
+      Frigg is paraphrased as rival of Jörd and Rind, mother-in-law of
+      Nanna and mistress of Fulla.
+    quotes:
+      - text: "Nebenbuhlerin der Jörd, der Rind, der Gunnloͤd, der Grid, VNannas Schwieger⸗ mutter, Rönigin der Afen und Afinnen, Herrin der Sulla"
+        page: 168
+    names: [Frigg, Jörd, Rind, Nanna, Fulla]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk20
+    work: skaldskaparmal
+    passage: "20"
+    volume: juengere-edda
+    pages: [168]
+    topics: [names]
+    says: >-
+      Any goddess may be paraphrased by naming another goddess and
+      adding a possession, deed or kinship of her own.
+    quotes:
+      - text: "alle Afinnen fo umfchreiben, daß man den Namen einer andern Afın wählt und Befig, Tat oder Der- wandtfchaft einerandern hinzufügt"
+        page: 168
+    names: [Asinnen]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk21
+    work: skaldskaparmal
+    passage: "21"
+    volume: juengere-edda
+    pages: [168]
+    topics: [names, consorts, children, appearance]
+    says: >-
+      Sif is paraphrased as Thor's wife, Ull's mother, the goddess
+      with the beautiful hair, rival of Jarnsaxa and mother of Thrud.
+    quotes:
+      - text: "Man nennt fie Thors Srau, Uls Mutter, die haarfchöne Böttin, Nebenbuhlerin der Jarnfara, Mutter der Thrud."
+        page: 168
+    names: [Sif, Thor, Ull, Jarnsaxa, Thrud]
+    note: "Adds to prose-edda, which names her daughter only in a footnote: Anderson does not translate this chapter. 'Jarnfara' is stored for Jarnsaxa."
+
+  - id: sk24
+    work: skaldskaparmal
+    passage: "24"
+    volume: juengere-edda
+    pages: [176]
+    topics: [names, parents, siblings, consorts, children]
+    says: >-
+      The earth, Jörd, is paraphrased as the flesh of Ymir, mother of
+      Thor, daughter of Onar, bride of Odin, rival of Frigg, Rind and
+      Gunnlöd, mother-in-law of Sif, daughter of the Night, sister of
+      Aud and of Dag.
+    quotes:
+      - text: "Nmirs Sleifh oder Mutter Thors, Tochter Onars, Braut Ddins, Nebenbuhlerin der Srigg, der Rind, der Gunn⸗ 188, Schwiegermutter der Sif"
+        page: 176
+      - text: "Tochter der Nacht, Schwefter des Aud und des Dag."
+        page: 176
+    names: [Jörd, Ymir, Thor, Onar, Odin, Sif, Aud, Dag]
+    note: "Adds to prose-edda: Anderson does not translate this chapter. Her father is 'Anar' in gylfaginning 10 of the same book."
+
+  - id: sk12
+    work: skaldskaparmal
+    passage: "12"
+    volume: juengere-edda
+    pages: [150]
+    topics: [children, consorts]
+    says: >-
+      Wali is the son of Odin and Rind and the stepson of Frigg.
+    quotes:
+      - text: "Odins und der Rind, der Srigg Stieffohn"
+        page: 150
+    names: [Wali, Odin, Rind, Frigg]
+    note: "Confirms prose-edda gylfe 37 and names the father beside her."
+
+  - id: sk31
+    work: skaldskaparmal
+    passage: "31"
+    volume: juengere-edda
+    pages: [184]
+    topics: [names]
+    says: >-
+      In poetry a woman may be paraphrased by the names of all
+      goddesses, valkyries, norns and disir.
+    quotes:
+      - text: "ſchrieben mittels aller Ajinnen, Walkuͤren, Nornen, Difen."
+        page: 184
+    names: [Asinnen]
+    note: "Adds to prose-edda: Anderson does not translate this chapter."
+
+  - id: sk35
+    work: skaldskaparmal
+    passage: "35"
+    volume: juengere-edda
+    pages: [186, 187]
+    topics: [myth, appearance]
+    story: treasures-of-the-gods
+    says: >-
+      Out of malice Loki cut off all of Sif's hair and had to have the
+      black elves make her hair of gold that grew like other hair. It
+      was firmly grown as soon as it came onto her head.
+    quotes:
+      - text: "Sohn, hatte in boshafter Abficht es erreicht, der Sif au ihr Haar abzufchneiden"
+        page: 186
+      - text: "Saar war feftgewachfen, fobald es auf Sifs Haupt Fam"
+        page: 187
+    names: [Sif, Loki]
+    note: "Confirms prose-edda poetical-diction p. 189 and p. 191."
+
+silent:
+  - topic: festivals
+    how: "No passage names a feast held in their honour or a date."
+  - topic: birth
+    how: "No passage tells of the birth or childhood of one of these goddesses."

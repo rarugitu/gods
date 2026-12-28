@@ -1,0 +1,106 @@
+god: greek/prometheus
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/prometheus --source metamorphoses --content text: 2 hits (1 sure, 1 to read), all read in context"
+  - how: "The Latin side of every opening was searched for Prometheus, Promethides, Iapetus and Iapetionides; the English pages for Caucasus, Pandora and stolen fire: no hit tells of the theft of fire, Pandora, the punishment or the rescue. The creation of man (1.76–88) and the flood were read whole"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-76
+    passage: "1.76–86"
+    volume: metamorphoses-1
+    pages: [29]
+    topics: [myth, names]
+    story: first-humans
+    says: >-
+      The origin of man is given in two ways: either the god who made
+      the rest of the world made man of his own divine substance, or the
+      son of Iapetus mixed the new earth, which still kept something of
+      the sky, with running water and moulded it into the form of the
+      gods.
+    quotes:
+      - text: "whether the new earth, but lately drawn away from heavenly ether, retained still some elements of its kindred sky"
+        page: 29
+      - text: "that earth which the son of Iapetus mixed with fresh, running water, and moulded into the form of the all-controlling gods"
+        page: 29
+    names: [son of Iapetus]
+    note: >-
+      The poet speaks and leaves the choice open. The name Prometheus
+      does not stand here; the son of Iapetus who moulds man is he,
+      compare 1.363–364 and 1.390 (scan page 49).
+  - id: b1-84
+    passage: "1.84–88"
+    volume: metamorphoses-1
+    pages: [29]
+    topics: [myth]
+    story: first-humans
+    says: >-
+      While the other animals look down at the earth, man was given an
+      uplifted face and told to stand upright and turn his eyes to
+      heaven.
+    quotes:
+      - text: "though all other animals are prone, and fix their gaze upon the earth, he gave to man an uplifted face and bade him stand erect and turn his eyes to heaven"
+        page: 29
+    names: []
+    note: >-
+      "He" is the maker of the lines before: the god or the son of
+      Iapetus, as the reader chooses.
+  - id: b1-363
+    passage: "1.363–364"
+    volume: metamorphoses-1
+    pages: [49]
+    topics: [myth, domains]
+    story: first-humans
+    says: >-
+      Deucalion wishes that by his father's arts he could restore the
+      nations and breathe life into moulded clay, as his father did.
+    quotes:
+      - text: "would that by my father's arts I might restore the nations, and breathe, as did he, the breath of life into the moulded clay"
+        page: 49
+    names: []
+    note: >-
+      Deucalion speaks after the flood. His father is Prometheus (1.390,
+      same page).
+  - id: b1-390
+    passage: "1.390–391"
+    volume: metamorphoses-1
+    pages: [49]
+    topics: [children]
+    says: >-
+      Deucalion is the son of Prometheus and Pyrrha the daughter of
+      Epimetheus.
+    quotes:
+      - text: "At last Prometheus’ son"
+        page: 49
+      - text: "comforts the daughter of Epimetheus with reassuring words"
+        page: 49
+    names: [Prometheus, Epimetheus]
+    note: >-
+      The poet does not say that Prometheus and Epimetheus are brothers.
+  - id: b4-632
+    passage: "4.632"
+    volume: metamorphoses-1
+    pages: [243]
+    topics: [siblings]
+    says: >-
+      Atlas, king at the edge of the world, is of the stock of Iapetus.
+    quotes:
+      - text: "was Atlas, of the stock of Iapetus"
+        page: 243
+    names: [Iapetus]
+    note: >-
+      Prometheus is not named here. He too is the son of Iapetus (1.82,
+      scan page 29), but the poem does not say in words that the two are
+      brothers.
+
+silent:
+  - topic: worship
+    how: "No hit."
+  - topic: symbols
+    how: "No hit; the fire is not named with him."
+  - topic: consorts
+    how: "No hit names a wife."

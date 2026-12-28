@@ -1,0 +1,75 @@
+# Invented test quiz about the invented gods of the sample. A draft: no
+# checker has judged its questions yet.
+id: testian
+pantheon: testian
+questions:
+  - id: q-staff
+    about: [testian/testus]
+    level: easy
+    text:
+      en: What does Testus carry in his hand?
+      pl: Co Testus trzyma w dłoni?
+    options:
+      - id: lamp
+        text: { en: A silver lamp, pl: Srebrną lampę }
+      - id: staff
+        right: true
+        text: { en: A checkered staff, pl: Laskę w kratę }
+      - id: spark
+        text: { en: A green spark, pl: Zieloną iskrę }
+    explanation:
+      en: "[[testian/testus|Testus]] is known by his checkered staff."
+      pl: "[[testian/testus|Testusa]] poznaje się po lasce w kratę."
+    from:
+      - page: testian/testus
+        statement: staff
+
+  - id: q-keeper
+    about: [testian/testus]
+    level: hard
+    text:
+      en: Who keeps the lamp of trials in *The Trials* of Testor?
+      pl: Kto strzeże lampy prób w *Próbach* Testora?
+    options:
+      - id: testus
+        right: true
+        text: { en: Testus, pl: Testus }
+      - id: testia
+        text: { en: Testia, pl: Testia }
+      - id: protos
+        text: { en: Protos, pl: Protos }
+      - id: nulla
+        text: { en: Nulla, pl: Nulla }
+    explanation:
+      en: Testor makes Testus the keeper of the lamp; a later handbook names [[testian/testia|Testia]] instead.
+      pl: U Testora lampy strzeże Testus; późniejsze opracowanie wymienia zamiast niego [[testian/testia|Testię]].
+    from:
+      - page: testian/testus
+        statement: s1
+    follows:
+      source: testament
+      work: trials
+      words: { en: in The Trials of Testor, pl: w Próbach Testora }
+
+  - id: q-mountain
+    about: [glossary:mock-mountain]
+    level: medium
+    text:
+      en: What does Testus keep on the Mock Mountain?
+      pl: Czego Testus strzeże na Górze Atrap?
+    options:
+      - id: trials
+        text: { en: The book of trials, pl: Księgi prób }
+      - id: staff
+        text: { en: The checkered staff, pl: Laski w kratę }
+      - id: lamp
+        right: true
+        text: { en: The lamp of trials, pl: Lampy prób }
+    explanation:
+      en: The mountain is the place of the lamp of trials.
+      pl: Góra jest miejscem lampy prób.
+    from:
+      - page: glossary:mock-mountain
+        statement: g1
+      - page: testian/testus
+        statement: domain:lamps

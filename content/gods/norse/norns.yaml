@@ -1,0 +1,1175 @@
+# The Norns. English draft for the pre-check, 2026-12-28.
+# Polish name for the translator: Norny (Norn). The members: Urd (Urd),
+# Werdandi (Werdandi), Skuld (Skuld), not declined, like Idun and Skadi.
+id: norns
+pantheon: norse
+type: group
+name:
+  en: Norns
+  pl: Norny
+original:
+  text: Nornir
+  lang: non
+otherNames:
+  - text: Fates
+    lang: en
+domains:
+  - domain: childbirth
+    cites:
+      - source: poetic-edda
+        work: fafnismol
+        passage: "12"
+        volume: poetic-edda
+        pages: [417]
+        quotes:
+          - text: "Who are the Norns who are helpful in need, And the babe from the mother bring?"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bb44b0dc49490cf0
+  - domain: wisdom
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "20"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 9"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "The maidens : the three Norns"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2f0db93e79565a8d
+  - domain: laws
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "20"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+          - text: "Laws they made there, and life allotted To the sons of men, and set their fates."
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 9"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "The maidens : the three Norns"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:42c4b794888565f2
+  - domain: fate
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "20"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+          - text: "Laws they made there, and life allotted To the sons of men, and set their fates."
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages: [82]
+        quotes:
+          - text: "Out of it come three maids, whose names are Urd, Verdande and Skuld. These maids shape the lives of men, and we call them norns."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a4d5cd8919114767
+symbols:
+  - id: symbol-well
+    name:
+      en: Urd's well
+      pl: studnia Urd
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "19"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "Green by Urth’s well does it ever grow."
+      - source: prose-edda
+        work: gylfe
+        passage: "16"
+        volume: prose-edda
+        pages: [84]
+        quotes:
+          - text: "the norns, that dwell in the fountain of Urd"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2f55d17d03af9b72
+  - id: symbol-runes
+    name:
+      en: runes
+      pl: runy
+    ref: glossary:runes
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 9"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "The maidens : the three Norns"
+          - text: "the magic signs (runes) controlling the destinies of men were cut on pieces of wood."
+      - source: bulfinch
+        passage: "38 p. 439"
+        volume: bulfinch
+        pages: [451]
+        quotes:
+          - text: "it is the business of the Noms to engrave the runes of fate upon a metal shield"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0774245a9978ad5d
+relatives:
+  - id: member-urd
+    kind: member
+    name:
+      en: Urd
+      pl: Urd
+    ref: urd
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "20"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+          - text: "Urth is one named, Verthandi the next, — On the wood they scored, — and Skuld the third."
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages: [82]
+        quotes:
+          - text: "Out of it come three maids, whose names are Urd, Verdande and Skuld. These maids shape the lives of men, and we call them norns."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:05a2fe45b9a76629
+  - id: member-verdandi
+    kind: member
+    name:
+      en: Verdandi
+      pl: Werdandi
+    ref: verdandi
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "20"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+          - text: "Urth is one named, Verthandi the next, — On the wood they scored, — and Skuld the third."
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages: [82]
+        quotes:
+          - text: "Out of it come three maids, whose names are Urd, Verdande and Skuld. These maids shape the lives of men, and we call them norns."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5cf9eb852f5f418a
+  - id: member-skuld
+    kind: member
+    name:
+      en: Skuld
+      pl: Skuld
+    ref: skuld
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "20"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+          - text: "Urth is one named, Verthandi the next, — On the wood they scored, — and Skuld the third."
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages: [82]
+        quotes:
+          - text: "Out of it come three maids, whose names are Urd, Verdande and Skuld. These maids shape the lives of men, and we call them norns."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e01df45073dc8366
+image: norns-illustration-toronto
+
+summary:
+  - id: s1
+    text:
+      en: "The Norns are the maidens who shape the lives of people and set their fates."
+      pl: "Norny to panny, które kształtują życie ludzi i wyznaczają ich los."
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "20"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+          - text: "Laws they made there, and life allotted To the sons of men, and set their fates."
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages: [82]
+        quotes:
+          - text: "Out of it come three maids, whose names are Urd, Verdande and Skuld. These maids shape the lives of men, and we call them norns."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a502af448d95de34
+  - id: s2
+    text:
+      en: "Three of them, Urd, Verdandi and Skuld, come from a hall under the ash [[glossary:yggdrasil|Yggdrasil]]."
+      pl: "Trzy z nich, Urd, Werdandi i Skuld, przychodzą z dworu pod jesionem [[glossary:yggdrasil|Yggdrasil]]."
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "19–20"
+        volume: poetic-edda
+        pages: [49]
+        quotes:
+          - text: "An ash I know, Yggdrasil its name,"
+          - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+          - text: "Urth is one named, Verthandi the next, — On the wood they scored, — and Skuld the third."
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages: [82]
+        quotes:
+          - text: "There stands a beautiful hall near the fountain beneath the ash. Out of it come three maids, whose names are Urd, Verdande and Skuld. These maids shape the lives of men, and we call them norns."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0d2f97f85dc6492c
+  - id: s3
+    text:
+      en: "Every day the Norns sprinkle the tree with water from Urd's well, so that its branches do not wither."
+      pl: "Codziennie Norny skrapiają drzewo wodą ze studni Urd, aby jego gałęzie nie usychały."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "16"
+        volume: prose-edda
+        pages: [84]
+        quotes:
+          - text: "the norns, that dwell in the fountain of Urd, every day take water from the fountain and take the clay that lies around the fountain and sprinkle therewith the ash, in order that its branches may not wither or decay."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:744222c2b7b4efc6
+  - id: s4
+    text:
+      en: "Other Norns come to every child at birth: good ones shape good lives, and evil ones bring misfortune."
+      pl: "Inne Norny przychodzą do każdego dziecka przy narodzinach: dobre kształtują dobre życie, a złe przynoszą nieszczęście."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "15"
+        volume: prose-edda
+        pages: [82, 83]
+        quotes:
+          - text: "namely those who come to every man when he is born, to shape his life"
+            page: 82
+          - text: "Good norns and of good descent shape good lives, and when some men are weighed down with misfortune, the evil norns are the cause of it."
+            page: 83
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:892b4956abaa94bd
+  - id: s5
+    text:
+      en: "In the *Poetic Edda*, Norns come when the hero Helgi is born, and they weave the web of fate."
+      pl: "W *Eddzie poetyckiej* Norny przychodzą, gdy rodzi się bohater Helgi, i tkają tkaninę losu."
+    cites:
+      - source: poetic-edda
+        work: helgakvitha-hundingsbana-i
+        passage: "1–3"
+        volume: poetic-edda
+        pages: [333, 334]
+        quotes:
+          - text: "Was Helgi then, the hero-hearted, Borghild’s son, in Bralund born."
+            page: 333
+          - text: "’Twas night in the dwelling, and Norns there came, Who shaped the life of the lofty one;"
+            page: 333
+          - text: "Mightily wove they the web of fate,"
+            page: 334
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0079318afdac4dd5
+myths:
+  - id: three-norns
+    title:
+      en: The three Norns
+      pl: Trzy Norny
+    claims:
+      - id: members-1
+        text:
+          en: "In the *Poetic Edda*, a wise-woman tells [[odin|Odin]] of three maidens who are mighty in wisdom: Urd, Verdandi and Skuld."
+          pl: "W *Eddzie poetyckiej* wieszczka opowiada [[odin|Odynowi]] o trzech pannach wielkiej mądrości: Urd, Werdandi i Skuld."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "20"
+            volume: poetic-edda
+            pages: [49]
+            quotes:
+              - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree; Urth is one named, Verthandi the next, — On the wood they scored, — and Skuld the third."
+                shown:
+                  en:
+                    text: |-
+                      Thence come the maidens mighty in wisdom,
+                      Three from the dwelling down ’neath the tree;
+                      Urth is one named, Verthandi the next,—
+                      On the wood they scored,—and Skuld the third.
+          - source: edda-lelewel
+            work: ed-1828
+            passage: "p. 14"
+            volume: edda-lelewel-1828
+            pages: [10]
+            quotes:
+              - text: "Trzy dziewice wystąpiły, wiele wiedzące, z owéj studni z pod drzewa; przeszłość (Urd) zowie się jedna, druga teraźniéjszość (Verdanda), szybka jest na łyżwie trzecia, przyszłość (Skulda)"
+                fromImage: true
+                shown:
+                  pl:
+                    text: "Trzy dziewice wystąpiły, wiele wiedzące, z owej studni spod drzewa; przeszłość (Urd) zowie się jedna, druga teraźniejszość (Werdandi), szybka jest na łyżwie trzecia, przyszłość (Skuld)."
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c12b535c0aa5b9f7
+      - id: members-2
+        text:
+          en: "Bellows, the translator of the *Poetic Edda*, calls them the three great Norns and explains their names as “Past”, “Present” and “Future”."
+          pl: "Bellows, tłumacz *Eddy poetyckiej*, nazywa je trzema wielkimi Nornami i objaśnia ich imiona jako „przeszłość”, „teraźniejszość” i „przyszłość”."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 9"
+            volume: poetic-edda
+            pages: [49]
+            quotes:
+              - text: "one of the three great Norns"
+              - text: "The maidens : the three Norns"
+              - text: "Urth, Verthandi and Skuld: “Past,” “Present” and “Future.”"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c1beccf07a28ff1c
+      - id: urd-1
+        text:
+          en: "The well by which the ash Yggdrasil stands ever green bears the name of Urd."
+          pl: "Studnia, przy której stoi wiecznie zielony jesion Yggdrasil, nosi imię Urd."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "19"
+            volume: poetic-edda
+            pages: [49]
+            quotes:
+              - text: "An ash I know, Yggdrasil its name,"
+              - text: "Green by Urth’s well does it ever grow."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5b0e816045209c36
+      - id: verdandi-1
+        text:
+          en: "A note in Anderson's *Prose Edda* traces the name Verdandi to a verb that can mean to become or to grow."
+          pl: "Przypis w *Eddzie prozaicznej* w przekładzie Andersona wywodzi imię Werdandi od czasownika, który może znaczyć „stawać się” albo „rosnąć”."
+        cites:
+          - source: edition-notes
+            work: prose-edda
+            passage: "p. 254"
+            volume: prose-edda
+            pages: [262]
+            quotes:
+              - text: "Verdandi, usually translated as the Present, has an even deeper meaning. Her name is not to be derived from vera (to be), but from verda"
+              - text: '"to become," or to " grow,"'
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:48a454ab97c9d020
+      - id: skuld-1
+        text:
+          en: "The *Prose Edda* calls Skuld the youngest Norn."
+          pl: "*Edda prozaiczna* nazywa Skuld najmłodszą Norną."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages: [108]
+            quotes:
+              - text: "the youngest norn, Skuld"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c59a4859fdc6f62e
+      - id: skuld-2
+        text:
+          en: "She always rides out with two others to decide battles and to choose who is to be slain."
+          pl: "Skuld zawsze wyrusza konno z dwiema towarzyszkami, by rozstrzygać bitwy i wybierać, kto ma zginąć."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages: [108]
+            quotes:
+              - text: "Gud and Rosta, and the youngest norn, Skuld, always ride to sway the battle and choose the slain."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:194b82ddfd4900cf
+      - id: skuld-3
+        text:
+          en: "The *Poetic Edda* names a Skuld who carries a shield among the [[valkyries|Valkyries]]."
+          pl: "*Edda poetycka* wymienia wśród [[valkyries|walkirii]] pewną Skuld, która niesie tarczę."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "31"
+            volume: poetic-edda
+            pages: [54]
+            quotes:
+              - text: "On all sides saw I Valkyries assemble,"
+              - text: "Skuld bore the shield"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:41d7dd697b9be42e
+  - id: well
+    title:
+      en: The well under the ash
+      pl: Studnia pod jesionem
+    claims:
+      - id: well-1
+        text:
+          en: "The *Prose Edda* says that one root of Yggdrasil is in heaven, and that Urd's well lies beneath it."
+          pl: "*Edda prozaiczna* mówi, że jeden z korzeni jesionu Yggdrasil jest w niebie i że pod tym korzeniem leży studnia Urd."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages: [80, 81]
+            quotes:
+              - text: "by the ash Ygdrasil."
+                page: 80
+              - text: "The third root of the ash is in heaven, and be- neath it is the most sacred fountain of Urd."
+                page: 81
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:23bb20ffd8346028
+      - id: well-2
+        text:
+          en: "The gods have their place of judgement by this most sacred well."
+          pl: "Przy tej najświętszej studni bogowie mają swoje miejsce sądów."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages: [81]
+            quotes:
+              - text: "the most sacred fountain of Urd. Here the gods have their doomstead."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9f9e8edc583aa8fc
+      - id: well-3
+        text:
+          en: "The three Norns come out of a beautiful hall near it."
+          pl: "Trzy Norny wychodzą z pięknego dworu w pobliżu studni."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages: [82]
+            quotes:
+              - text: "There stands a beautiful hall near the fountain beneath the ash. Out of it come three maids, whose names are Urd, Verdande and Skuld. These maids shape the lives of men, and we call them norns."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2da5ab2310357a2a
+      - id: well-4
+        text:
+          en: "In the words of the wise-woman, they cut marks in wood and make laws."
+          pl: "Jak mówi wieszczka, Norny ryją znaki w drewnie i ustanawiają prawa."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "20"
+            volume: poetic-edda
+            pages: [49]
+            quotes:
+              - text: "Thence come the maidens mighty in wisdom, Three from the dwelling down ’neath the tree;"
+              - text: "On the wood they scored,"
+              - text: "Laws they made there"
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 9"
+            volume: poetic-edda
+            pages: [49]
+            quotes:
+              - text: "The maidens : the three Norns"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b5f87a1fddbe4081
+      - id: well-5
+        text:
+          en: "Bellows explains the marks on the wood as [[glossary:runes|runes]], magic signs that control people's destinies."
+          pl: "Bellows objaśnia znaki na drewnie jako [[glossary:runes|runy]], magiczne znaki, które rządzą losami ludzi."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 9"
+            volume: poetic-edda
+            pages: [49]
+            quotes:
+              - text: "the magic signs (runes) controlling the destinies of men were cut on pieces of wood."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3cc1e430000c529c
+      - id: well-6
+        text:
+          en: "Every day the Norns sprinkle the tree with water from the well and with the clay that lies around it."
+          pl: "Codziennie Norny skrapiają drzewo wodą ze studni i gliną, która leży wokół niej."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "16"
+            volume: prose-edda
+            pages: [84]
+            quotes:
+              - text: "the norns, that dwell in the fountain of Urd, every day take water from the fountain and take the clay that lies around the fountain and sprinkle therewith the ash, in order that its branches may not wither or decay."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:12a2e7548471a3f1
+      - id: well-7
+        text:
+          en: "They do this so that its branches may not wither or decay."
+          pl: "Robią to po to, by gałęzie drzewa nie uschły ani nie zbutwiały."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "16"
+            volume: prose-edda
+            pages: [84]
+            quotes:
+              - text: "the norns, that dwell in the fountain of Urd, every day take water from the fountain and take the clay that lies around the fountain and sprinkle therewith the ash, in order that its branches may not wither or decay."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9f32cb94b0c1413e
+  - id: good-and-evil
+    title:
+      en: Good and evil Norns
+      pl: Dobre i złe Norny
+    claims:
+      - id: good-1
+        text:
+          en: "The *Prose Edda* tells of more Norns, who come to everyone at birth to shape that life."
+          pl: "*Edda prozaiczna* opowiada o jeszcze innych Nornach, które przychodzą do każdego człowieka przy narodzinach, by kształtować jego życie."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages: [82]
+            quotes:
+              - text: "yet more norns, namely those who come to every man when he is born, to shape his life"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:88d031f1bc37ebab
+      - id: good-2
+        text:
+          en: "Some are of the race of the gods, others of the elves and others of the dwarfs."
+          pl: "Jedne pochodzą z rodu bogów, inne z rodu elfów, a jeszcze inne z rodu karłów."
+        cites:
+          - source: poetic-edda
+            work: fafnismol
+            passage: "13"
+            volume: poetic-edda
+            pages: [417]
+            quotes:
+              - text: "Of many births the Norns must be, Nor one in race they were; Some to gods, others to elves are kin, And Dvalin’s daughters some."
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages: [82]
+            quotes:
+              - text: "these are known to be of the race of gods; others, on the other hand, are of the race of elves, and yet others are of the race of dwarfs."
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 375"
+            volume: poetic-edda
+            pages: [417]
+            quotes:
+              - text: "Dvalin: chief of the dwarfs"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3ba8d04acdca5e4c
+      - id: good-3
+        text:
+          en: "In the *Poetic Edda*, Sigurd speaks of Norns who help in need and bring the child from its mother."
+          pl: "W *Eddzie poetyckiej* Sigurd mówi o Nornach, które pomagają w potrzebie i wydobywają dziecko z łona matki."
+        cites:
+          - source: poetic-edda
+            work: fafnismol
+            passage: "12"
+            volume: poetic-edda
+            pages: [417]
+            quotes:
+              - text: "Sigurth spake : 12."
+              - text: "Who are the Norns who are helpful in need, And the babe from the mother bring?"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:36b97ff6d7d004a4
+      - id: good-4
+        text:
+          en: "In the *Prose Edda*, King Gylfi, who visits the gods in disguise, remarks that the Norns deal out fortunes very unevenly."
+          pl: "W *Eddzie prozaicznej* król Gylfi, który w przebraniu odwiedza bogów, zauważa, że Norny rozdzielają losy bardzo nierówno."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "2"
+            volume: prose-edda
+            pages: [59, 60]
+            quotes:
+              - text: "He therefore undertook a journey to Asgard. He went secret- ly, having assumed the likeness of an old man"
+                page: 59
+              - text: "Gylfe answered that his name was Ganglere"
+                page: 60
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages: [82]
+            quotes:
+              - text: "Then said Ganglere: If the norns rule the fortunes of men, then they deal them out exceed- ingly unevenly."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e249c951eed21943
+      - id: good-5
+        text:
+          en: "The answer is that good Norns shape good lives, and that evil Norns are the cause of misfortune."
+          pl: "W odpowiedzi słyszy, że dobre Norny kształtują dobre życie, a złe Norny są przyczyną nieszczęść."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "15"
+            volume: prose-edda
+            pages: [83]
+            quotes:
+              - text: "Good norns and of good descent shape good lives, and when some men are weighed down with misfortune, the evil norns are the cause of it."
+                shown:
+                  en: {}
+          - source: edda-lelewel
+            work: ed-1828
+            passage: "p. 111"
+            volume: edda-lelewel-1828
+            pages: [58]
+            quotes:
+              - text: "Są dobre Norny i złe Norny, które szafują szczęściem i nieszczęściem"
+                fromImage: true
+                shown:
+                  pl:
+                    text: "Są dobre Norny i złe Norny, które szafują szczęściem i nieszczęściem."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:295553b50a22ae67
+      - id: good-6
+        text:
+          en: "In the *Poetic Edda*, the dwarf Andvari says that an evil Norn doomed him to live in the water."
+          pl: "W *Eddzie poetyckiej* karzeł Andwari mówi, że zła Norna skazała go na życie w wodzie."
+        cites:
+          - source: poetic-edda
+            work: reginsmol
+            passage: "1–2"
+            volume: poetic-edda
+            pages: [400, 402]
+            quotes:
+              - text: "Andvari was a dwarf"
+                page: 400
+              - text: "“Andvari am I, and Oin my father,"
+                page: 402
+              - text: "An evil Norn in olden days Doomed me in waters to dwell."
+                page: 402
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:35eeb4e61f0a4d4f
+  - id: helgi
+    title:
+      en: The fate of Helgi
+      pl: Los Helgiego
+    claims:
+      - id: helgi-1
+        text:
+          en: "In a poem of the *Poetic Edda*, Norns come by night to the house where the hero Helgi is born."
+          pl: "W jednej z pieśni *Eddy poetyckiej* Norny przychodzą nocą do domu, w którym rodzi się bohater Helgi."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-i
+            passage: "1–2"
+            volume: poetic-edda
+            pages: [333]
+            quotes:
+              - text: "Was Helgi then, the hero-hearted, Borghild’s son, in Bralund born."
+              - text: "’Twas night in the dwelling, and Norns there came, Who shaped the life of the lofty one;"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:15c4a6ff310be8f1
+      - id: helgi-2
+        text:
+          en: "They say that he shall be the most famous of fighters and the best of princes."
+          pl: "Mówią, że będzie najsławniejszym z wojowników i najlepszym z książąt."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-i
+            passage: "2"
+            volume: poetic-edda
+            pages: [333]
+            quotes:
+              - text: "’Twas night in the dwelling, and Norns there came, Who shaped the life of the lofty one;"
+              - text: "They bade him most famed of fighters all And best of princes ever to be."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9254591fd7a20560
+      - id: helgi-3
+        text:
+          en: "They weave the web of fate and fasten its golden threads in the hall of the moon."
+          pl: "Tkają tkaninę losu i umocowują jej złote nici we dworze księżyca."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-i
+            passage: "3"
+            volume: poetic-edda
+            pages: [334]
+            quotes:
+              - text: "Mightily wove they the web of fate, While Bralund’s towns were trembling all; And there the golden threads they wove, And in the moon’s hall fast they made them."
+                shown:
+                  en:
+                    text: |-
+                      Mightily wove they the web of fate,
+                      While Bralund’s towns were trembling all;
+                      And there the golden threads they wove,
+                      And in the moon’s hall fast they made them.
+                  pl:
+                    text: |-
+                      Potężnie tkały tkaninę losu,
+                      A wszystkie grody Bralundu drżały;
+                      I tkały tam złote nici,
+                      I umocowały je we dworze księżyca.
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b157bc83e87998cc
+      - id: helgi-4
+        text:
+          en: "They hide the ends in the east and the west; Helgi is to have his land in the middle."
+          pl: "Końce nici ukrywają na wschodzie i na zachodzie; pośrodku Helgi ma mieć swoją ziemię."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-i
+            passage: "4"
+            volume: poetic-edda
+            pages: [334]
+            quotes:
+              - text: "East and west the ends they hid, In the middle the hero should have his land ;"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d61fd527ef101bd9
+      - id: helgi-5
+        text:
+          en: "At the age of 15, Helgi kills Hunding, who has long ruled over lands and people."
+          pl: "W wieku 15 lat Helgi zabija Hundinga, który od dawna władał ziemiami i ludźmi."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-i
+            passage: "8–10"
+            volume: poetic-edda
+            pages: [335, 336]
+            quotes:
+              - text: "Helgi he named him"
+                page: 335
+              - text: "When fifteen winters Hunding he slew, Who long had ruled"
+                page: 336
+              - text: "o’er lands and men."
+                page: 336
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2f5449ad495afbe6
+      - id: helgi-6
+        text:
+          en: "In another poem, Sigrun loves Helgi, and he kills her father Hogni in battle."
+          pl: "W innej pieśni Sigrun kocha Helgiego, a on zabija w bitwie jej ojca, Hogniego."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "14"
+            volume: poetic-edda
+            pages: [359]
+            quotes:
+              - text: "From her heart the daughter of Hogni spake, Dear was Helgi, she said, to her;"
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "17–18"
+            volume: poetic-edda
+            pages: [361]
+            quotes:
+              - text: "there were Hogni, Sigrun’s father,"
+              - text: "There was a great battle"
+              - text: "Then she sought out Helgi, and was full of joy. He said : 18."
+              - text: "This morn there fell at Frekastein"
+              - text: "Bragi and Hogni beneath my hand."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6dac7077cc6dc594
+        flags:
+          - note: 'The sentence makes three statements (Helgi kills Hogni, Sigrun loves Helgi, he blames the Norns), and "who loves him" can be read of Hogni. The guide asks for one statement a sentence (section 3). Recommendation: two sentences, first that Sigrun loves Helgi and that he kills her father Hogni in battle, then that he blames the Norns for her bad fortune.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Split in two: helgi-6 says that Sigrun loves Helgi and that he kills her father Hogni in battle, helgi-7 that he blames the Norns for her bad fortune (standing rule of the owner, 2026-12-24)."
+      - id: helgi-7
+        text:
+          en: "He blames the Norns for her bad fortune."
+          pl: "Helgi obwinia Norny o zły los Sigrun."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "17–18"
+            volume: poetic-edda
+            pages: [361]
+            quotes:
+              - text: "Sigrun went among the dead"
+              - text: "Then she sought out Helgi, and was full of joy. He said : 18. “Maid, not fair is all thy fortune, The Norns I blame that this should be;"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1f4c295b26dddd78
+  - id: olaf
+    title:
+      en: Three gifts for Olaf
+      pl: Trzy dary dla Olafa
+    claims:
+      - id: olaf-1
+        text:
+          en: "In Saxo's *Danish History*, the ancients asked oracles about the destinies of their children."
+          pl: "W *Gesta Danorum* Saxo Gramatyka dawni ludzie pytali wyrocznie o losy swoich dzieci."
+        cites:
+          - source: saxo
+            passage: "6 p. 223"
+            volume: saxo
+            pages: [359]
+            quotes:
+              - text: "The ancients were wont to consult the oracles of the"
+              - text: "concerning the destinies of their children."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b62bd58841277283
+        flags:
+          - note: '"The Fates" is the main name of the Greek group, which has a page of its own; on a Norse page it stands in running text only because Elton prints it (guide, section 8). Recommendation: leave the name out, "the ancients asked oracles about the destinies of their children"; olaf-3 then says that the three maidens are Norns.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: 'The name is left out: "the ancients asked oracles about the destinies of their children" (standing rule of the owner, 2026-12-24).'
+      - id: olaf-2
+        text:
+          en: "King Fridleif goes to the house of the gods to learn the fate of his son Olaf."
+          pl: "Król Fridleif idzie do domu bogów, by poznać los swojego syna Olafa."
+        cites:
+          - source: saxo
+            passage: "6 p. 217"
+            volume: saxo
+            pages: [353]
+            quotes:
+              - text: "and went to Fridleif with his face disguised"
+              - text: "He was received by the king"
+          - source: saxo
+            passage: "6 p. 223"
+            volume: saxo
+            pages: [359]
+            quotes:
+              - text: "Fridleif desired to search into the fate of his son Olaf ; and, after solemnly offering up his vows, he went to the house of the gods in entreaty"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:067190d541f6e667
+      - id: olaf-3
+        text:
+          en: "There he sees three maidens on three seats; Elton, the translator, explains that they are Norns."
+          pl: "Widzi tam trzy panny na trzech siedzeniach; Elton, tłumacz Saxo Gramatyka, wyjaśnia, że to Norny."
+        cites:
+          - source: saxo
+            passage: "6 p. 223"
+            volume: saxo
+            pages: [359]
+            quotes:
+              - text: "looking into the chapel, he saw three maidens"
+              - text: "sitting on three seats."
+          - source: edition-notes
+            work: saxo
+            passage: "p. 223"
+            volume: saxo
+            pages: [359]
+            quotes:
+              - text: "Three maidens] Noras."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e2c1d5c571eafa2f
+      - id: olaf-4
+        text:
+          en: "The first gives the boy beauty and favour in the eyes of others."
+          pl: "Pierwsza obdarza chłopca urodą i przychylnością innych."
+        cites:
+          - source: saxo
+            passage: "6 p. 223"
+            volume: saxo
+            pages: [359]
+            quotes:
+              - text: "The first of them was of a benignant temper, and bestowed upon the boy abundant beauty and ample store of favour in the eyes of men."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6195eceaf8814817
+      - id: olaf-5
+        text:
+          en: "The second gives him great generosity."
+          pl: "Druga daje mu wielką hojność."
+        cites:
+          - source: saxo
+            passage: "6 p. 223"
+            volume: saxo
+            pages: [359]
+            quotes:
+              - text: "The second granted him the gift of surpassing generosity."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dcbbc27cb94730d0
+      - id: olaf-6
+        text:
+          en: "The third wants to spoil her sisters' gifts and marks him with meanness."
+          pl: "Trzecia chce zepsuć dary sióstr i naznacza chłopca skąpstwem."
+        cites:
+          - source: saxo
+            passage: "6 p. 223"
+            volume: saxo
+            pages: [359]
+            quotes:
+              - text: "a woman of more mischievous temper and malignant disposition, scorning the unanimous kindness of her sisters, and likewise wishing to mar their gifts, marked the future character of the boy with the slur of niggardliness."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6038a1dd561b1e38
+      - id: olaf-7
+        text:
+          en: "So Olaf gets a surname from the meanness that is mixed with his bounty."
+          pl: "Dlatego Olaf otrzymuje przydomek od skąpstwa, które miesza się z jego szczodrością."
+        cites:
+          - source: saxo
+            passage: "6 p. 223"
+            volume: saxo
+            pages: [359]
+            quotes:
+              - text: "Olaf got his surname from the meanness which was mingled with his bounty."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fb8c22718c356dd4
+variants:
+  - id: v-giants
+    of: good-2
+    title:
+      en: "Maidens of the giants' kin"
+      pl: "Panny z rodu olbrzymów"
+    claims:
+      - id: v-giants-1
+        text:
+          en: "In the *Poetic Edda*, the giant Vafthrudnir tells Odin of three throngs of maidens of the giants' kin who will protect the people on earth."
+          pl: "W *Eddzie poetyckiej* olbrzym Wafthrudnir mówi Odynowi o trzech gromadach panien z rodu olbrzymów, które będą chronić ludzi na ziemi."
+        cites:
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "1"
+            volume: poetic-edda
+            pages: [109]
+            quotes:
+              - text: "And Vafthruthnir fain would find; In wisdom old with the giant wise"
+          - source: poetic-edda
+            work: vafthruthnismol
+            passage: "48–49"
+            volume: poetic-edda
+            pages: [121, 122]
+            quotes:
+              - text: "Othin spake: 48."
+                page: 121
+              - text: "Vafthruthnir spake : 49. “O’er Mogthrasir’s hill shall the maidens pass, And three are their throngs that come ; They all shall protect the dwellers on earth, Though they come of the giants’ kin."
+                page: 122
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:566bc64900a2d1a3
+      - id: v-giants-2
+        text:
+          en: "According to Bellows, they are apparently Norns."
+          pl: "Według Bellowsa są to, jak się zdaje, Norny."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 82"
+            volume: poetic-edda
+            pages: [122]
+            quotes:
+              - text: "The maidens: apparently Norns"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b8a026e2e5c0f52b
+  - id: v-giant-maids
+    of: s2
+    title:
+      en: "Three maids from the land of the giants"
+      pl: "Trzy panny z krainy olbrzymów"
+    claims:
+      - id: v-giant-maids-1
+        text:
+          en: "The wise-woman also tells of three mighty giant-maids who come to the gods out of Jotunheim, the land of the giants."
+          pl: "Wieszczka opowiada też o trzech potężnych pannach z rodu olbrzymów, które przybywają do bogów z Jotunheimu, krainy olbrzymów."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "8"
+            volume: poetic-edda
+            pages: [45]
+            quotes:
+              - text: "In their dwellings at peace they played at tables, Of gold no lack did the gods then know,"
+              - text: "Till thither came up giant-maids three, Huge of might, out of Jotunheim."
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing."
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 179"
+            volume: poetic-edda
+            pages: [219]
+            quotes:
+              - text: "Jotunheim: the world of the giants."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:83404ec830bb24a1
+      - id: v-giant-maids-2
+        text:
+          en: "Bellows writes that they are perhaps the three great Norns."
+          pl: "Bellows pisze, że są to być może trzy wielkie Norny."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 5"
+            volume: poetic-edda
+            pages: [45]
+            quotes:
+              - text: "Giant-maids : perhaps the three great Norns"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:885a56569f4aebb9
+  - id: v-shield
+    of: well-4
+    title:
+      en: "Runes on a shield"
+      pl: "Runy na tarczy"
+    claims:
+      - id: v-shield-1
+        text:
+          en: "Bulfinch writes that the Norns engrave the runes of fate on a metal shield."
+          pl: "Bulfinch pisze, że Norny ryją runy losu na metalowej tarczy."
+        cites:
+          - source: bulfinch
+            passage: "38 p. 439"
+            volume: bulfinch
+            pages: [451]
+            quotes:
+              - text: "it is the business of the Noms to engrave the runes of fate upon a metal shield"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2d49220cc7ad609d
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:660cc2aceeedcdd5791fcd291423f93f0c4363bcb8558dc9ab09a48c3e70a492
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:26beb19e0134f505d3da9f9b7efc0c84d1a6b67b1e388501b06505699a8ca351
+    of: sha256:df8ab5480ad231014aea8884d0f1cb507edbffa88c5c311764fceafe108e4331
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:660cc2aceeedcdd5791fcd291423f93f0c4363bcb8558dc9ab09a48c3e70a492
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:26beb19e0134f505d3da9f9b7efc0c84d1a6b67b1e388501b06505699a8ca351

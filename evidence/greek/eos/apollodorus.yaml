@@ -1,0 +1,226 @@
+god: greek/eos
+source: apollodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts greek/eos --source apollodorus
+      --content text: 21 hits, of which 9 stand in Apollodorus's own
+      text; all were read in context, the hits in Frazer's footnotes far
+      enough to see that they are his
+  - how: >-
+      Apollodorus's own English text (the upper part of the odd scan
+      pages: apollodorus-1, 67–469; apollodorus-2, 15–319) was read
+      whole, once, for all the new pages of phase 3 together, with
+      Frazer's footnotes cut off; his notes, introduction, appendix and
+      index are not harvested here
+  - how: >-
+      Sections were placed from the range in the head of each English
+      page, by the order of the story and by the addresses of the files
+      harvested earlier; the numbers in the Greek margin were read on
+      the images of six pages (apollodorus-1, 68, 76, 98, 126;
+      apollodorus-2, 54, 298)
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (l-3-15-1, l-3-12-3).
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    work: library
+    passage: "1.2.2"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [parents, siblings]
+    says: >-
+      To Hyperion and Thia are born Dawn, Sun and Moon.
+    quotes:
+      - text: "to Hyperion and Thia were born Dawn, Sun, and Moon"
+        page: 77
+    names: [Hyperion, Thia, Dawn, Sun, Moon]
+
+  - id: a2
+    work: library
+    passage: "1.2.4"
+    volume: apollodorus-1
+    pages: [77]
+    topics: [consorts, children]
+    says: >-
+      To Dawn and Astraeus are born winds and stars.
+    quotes:
+      - text: "to Dawn and Astraeus were born winds and stars"
+        page: 77
+    names: [Dawn, Astraeus]
+    note: >-
+      Astraeus is a son of Crius and Eurybia (1.2.2, same page).
+
+  - id: a3
+    work: library
+    passage: "1.4.4"
+    volume: apollodorus-1
+    pages: [97]
+    topics: [consorts, myth]
+    story: orion
+    says: >-
+      Dawn falls in love with Orion, carries him off and brings him to
+      Delos; for Aphrodite causes her to be perpetually in love, because
+      she had bedded with Ares.
+    quotes:
+      - text: "Dawn fell in love with Orion and carried him off and brought him to Delos; for Aphrodite caused Dawn to be perpetually in love, because she had bedded with Ares"
+        page: 97
+    names: [Dawn, Orion, Delos, Aphrodite, Ares]
+
+  - id: a4
+    work: library
+    passage: "1.6.1"
+    volume: apollodorus-1
+    pages: [109]
+    topics: [domains, myth]
+    story: gigantomachy
+    says: >-
+      Zeus forbids the Dawn, the Moon and the Sun to shine while he
+      culls the simple with which Earth wanted to save the giants.
+    quotes:
+      - text: "Zeus forbade the Dawn and the Moon and the Sun to shine"
+        page: 109
+    names: [Zeus, Dawn, Moon, Sun]
+
+  - id: a5
+    work: library
+    passage: "1.9.4"
+    volume: apollodorus-1
+    pages: [145]
+    topics: [consorts, myth, variant]
+    story: cephalus-and-procris
+    says: >-
+      Dawn falls in love with Cephalus, son of Deion and Diomede and
+      husband of Procris, and carries him off.
+    quotes:
+      - text: "Cephalus, who married Procris"
+        page: 145
+      - text: "afterwards Dawn fell in love with him and carried him off"
+        page: 145
+    names: [Cephalus, Procris, Dawn, Deion, Diomede]
+    note: >-
+      3.14.3 (volume 2, scan page 95) tells the same of a Cephalus who
+      is a son of Hermes and Herse.
+
+  - id: a6
+    work: library
+    passage: "3.12.4"
+    volume: apollodorus-2
+    pages: [55]
+    topics: [consorts, children, myth, variant]
+    story: tithonus
+    says: >-
+      The Dawn snatches away Tithonus, a son of Laomedon, for love, and
+      brings him to Ethiopia, where she bears him two sons, Emathion and
+      Memnon.
+    quotes:
+      - text: "the Dawn snatched away Tithonus for love and brought him to Ethiopia, and there consorting with him she bore two sons, Emathion and Memnon"
+        page: 55
+    names: [Dawn, Tithonus, Ethiopia, Emathion, Memnon]
+    note: >-
+      3.14.3 (scan page 95) makes a Tithonus the son of Dawn and
+      Cephalus. Hercules slays 'Emathion, son of Tithonus' in passing by
+      Arabia (2.5.11, volume 1, scan page 295).
+
+  - id: a7
+    work: library
+    passage: "3.14.3"
+    volume: apollodorus-2
+    pages: [95]
+    topics: [consorts, children, myth, variant]
+    story: cephalus-and-procris
+    says: >-
+      Dawn loves Cephalus, a son of Hermes and Herse, carries him off
+      and in Syria bears him a son Tithonus, who had a son Phaethon.
+    quotes:
+      - text: "Herse had by Hermes a son Cephalus, whom Dawn loved and carried off"
+        page: 95
+      - text: "consorting with him in Syria bore ason Tithonus, who had a son Phaethon"
+        page: 95
+    names: [Herse, Hermes, Cephalus, Dawn, Syria, Tithonus, Phaethon]
+    note: >-
+      It disagrees with 1.9.4 on the parents of Cephalus, and with
+      3.12.4 on Tithonus, who is there a son of Laomedon and her lover.
+      'ason' is the stored text for 'a son'. No Procris is named here.
+
+  - id: e1
+    work: epitome
+    passage: "5.3"
+    volume: apollodorus-2
+    pages: [225]
+    topics: [children, myth]
+    story: memnon
+    says: >-
+      Memnon, the son of Tithonus and the Dawn, comes to Troy with a
+      great force of Ethiopians against the Greeks, slays many of them,
+      Antilochus among them, and is slain by Achilles.
+    quotes:
+      - text: "Memnon, the son of Tithonus and the Dawn, came with a great force of Ethiopians to Troy against the Greeks"
+        page: 225
+      - text: "he was himself slain by Achilles"
+        page: 225
+    names: [Memnon, Tithonus, Dawn, Ethiopians, Troy, Antilochus, Achilles]
+
+  - id: l-3-15-1
+    work: library
+    passage: "3.15.1"
+    volume: apollodorus-2
+    pages: [117]
+    topics: [myth]
+    story: cephalus-and-procris
+    says: >-
+      Procris is reconciled with Cephalus and goes hunting with him. While
+      she follows game in a thicket, he throws a dart, not knowing that she
+      is there, and kills her. He is tried in the Areopagus and condemned to
+      perpetual banishment.
+    quotes:
+      - text: "Cephalus, not knowing she was there, threw a dart, hit and killed Procris"
+        page: 117
+      - text: "was condemned to perpetual banishment"
+        page: 117
+    names: [Cephalus, Procris, Areopagus, Orithyia]
+    note: >-
+      Dawn is not named here. This Cephalus is the son of Deion (scan page
+      115), as in 1.9.4 (a5).
+
+  - id: l-3-12-3
+    work: library
+    passage: "3.12.3–4"
+    volume: apollodorus-2
+    pages: [55]
+    topics: [consorts, children, myth, variant]
+    story: tithonus
+    says: >-
+      Laomedon has five sons, Tithonus the first of them named. The Dawn
+      snatches Tithonus away for love and brings him to Ethiopia, where she
+      bears him Emathion and Memnon.
+    quotes:
+      - text: "begat Laomedon"
+        page: 55
+      - text: "he begat five sons, Tithonus"
+        page: 55
+      - text: "the Dawn snatched away Tithonus for love"
+        page: 55
+    names: [Laomedon, Strymo, Scamander, Tithonus, Dawn, Ethiopia, Emathion, Memnon]
+    note: >-
+      Disagrees with 3.14.3, where a Tithonus is the son of Dawn and
+      Cephalus (a7). The end is also a6.
+
+silent:
+  - topic: names
+    how: "The translation prints only 'Dawn'; no passage explains the name or gives a by-name."
+  - topic: symbols
+    how: "No passage names an attribute of hers."
+  - topic: birth
+    how: "Only the parents are named (1.2.2)."
+  - topic: worship
+    how: "No passage names a cult or a sacrifice."
+  - topic: festivals
+    how: "No passage names a feast of hers."
+  - topic: appearance
+    how: "No passage describes her."

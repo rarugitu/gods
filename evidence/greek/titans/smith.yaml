@@ -1,0 +1,660 @@
+god: greek/titans
+source: smith
+harvested: 2026-12-28
+
+# The address of a passage is the headword of its article, so all passages of
+# one article share an address. The articles kept here are signed "L. S."
+# (Leonhard Schmitz) unless a note says otherwise. `note` gives the ancient
+# authors the article names, read from the stored text with its plain
+# recognition errors put right; they were not compared with the page image
+# unless a note says so.
+search:
+  - how: "node tools/sources/find.ts greek/titans --source smith: 132 sure hits and 386 to read (most of them the words Theia, Phoebe, Themis, Ocean and Iapetus used of other persons and things)"
+  - how: "The article TITAN was read whole (smith-3, scan page 1168), and so were Oceanus, Tethys, Hyperion, Theia, Phoebe, Crius, Iapetus, Mnemosyne, Themis and Dione; Rhea (scan pages 660-661) as far as it speaks of the Greek goddess; Atlas, Aegaeon, Leto, Zagreus, Menoetius, Deucalion, Demeter and Pelops for what they say of a Titan"
+  - how: "No headword Coeus was found in the stored text; what is said of him stands under Leto and Phoebe. The other hits were seen with about 100 letters on either side"
+coverage: partial
+unread: >-
+  The hits outside the articles named were seen in a line or two only: among
+  them the many daughters of Oceanus and Tethys, the daughters of Themis,
+  helpers and foes of the Titans (Arce, Acheron, Campe, Styx and Nice), Aega,
+  and the books on the Titanomachia. The part of the article Rhea on Cybele in
+  Asia and at Rome is left to the page of Cybele. Cronus has a file of his
+  own.
+
+passages:
+  - id: titan-1
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [names, parents]
+    says: >-
+      The Titans are the sons and daughters of Uranus and Ge. The name mostly
+      stands in the plural. They are Oceanus, Coeus, Crius, Hyperion, Iapetus,
+      Cronus, Theia, Rheia, Themis, Mnemosyne, Phoebe and Tethys; Apollodorus
+      adds Dione.
+    quotes:
+      - text: "name of the sons and daughters of Uranus and Ge"
+        page: 1168
+      - text: "These Titans are Oceanus, Coeus, Crius, Hyperion,"
+        page: 1168
+      - text: "Theia, Rheia, Themis, Mnemosyne, Phoebe, and Tethys, to whom Apollodorus"
+        page: 1168
+    names: [Titans, Uranus, Ge, Oceanus, Coeus, Crius, Hyperion, Theia, Rheia, Themis, Mnemosyne, Phoebe, Tethys, Dione]
+    note: "On the whole group. Iapetus is stored as \"lapetus\". Refs: Hes. Theog. 133, &c.; Apollod. i. 1. § 3."
+
+  - id: titan-2
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [names, variant]
+    says: >-
+      Other lists differ: some writers add Phorcys and Demeter, Stephanus of
+      Byzantium has Adanus, Ostasus, Andes and Olymbrus among the names, and
+      Pausanias speaks of a Titan Anytus, who brought up the Arcadian
+      Despoena.
+    quotes:
+      - text: "writers also add Phorcys and Demeter."
+        page: 1168
+      - text: "a Titan Anytus, who was believed to have brought up the Arcadian Despoena."
+        page: 1168
+    names: [Phorcys, Demeter, Anytus, Despoena]
+    note: "On the group. Disagrees with titan-1 on who belongs to it. Refs: Clemens, Homil. vi. 2; Steph. Byz.; Paus. viii. 37. § 3."
+
+  - id: titan-3
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      Uranus threw his sons the Hecatoncheires and the Cyclopes into Tartarus.
+      Gaea, angry, urged the Titans to rise against their father, and all did
+      but Oceanus. Cronus unmanned him with a sickle.
+    quotes:
+      - text: "persuaded the Titans to rise against their father, and gave to Cronus an adamantine sickle"
+        page: 1168
+      - text: "They did as their mother bade them, with the exception of Oceanus."
+        page: 1168
+    names: [Titans, Cronus, Oceanus, Uranus, Gaea]
+    note: "On the group, and on Oceanus, the only one who kept out. Ref: Apollod. i. §§ 1-5."
+
+  - id: titan-4
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth]
+    story: castration-of-sky
+    says: >-
+      The Titans then deposed Uranus, freed their brothers from Tartarus and
+      put Cronus on the throne.
+    quotes:
+      - text: "deposed Uranus, liberated their brothers who had been cast into Tartarus, and raised Cronus to the throne."
+        page: 1168
+    names: [Titans, Uranus, Cronus, Tartarus]
+    note: "On the group."
+
+  - id: titan-5
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Zeus and his brothers and sisters fought Cronus and the ruling Titans in
+      Thessaly. For ten years the Titans held Mount Othrys and the sons of
+      Cronus Mount Olympus.
+    quotes:
+      - text: "which was carried on in Thessaly, the Titans occupying Mount Othrys, and the sons of Cronus Mount Olympus, lasted for ten years"
+        page: 1168
+    names: [Titans, Cronus, Zeus]
+    note: "On the group: the Titanomachia. Refs: Apollod. i. 2. § 1; Hes. Theog. 617, &c."
+
+  - id: titan-6
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Zeus freed the Cyclopes, who gave him thunder and lightning, Pluto a
+      helmet and Poseidon a trident. The Titans were beaten and hurled into a
+      hollow below Tartarus, and the Hecatoncheires were set to guard them.
+    quotes:
+      - text: "furnished him with thunder and lightning"
+        page: 1168
+      - text: "Titans then were overcome, and hurled down"
+        page: 1168
+      - text: "the Hecatoncheires were set to guard them."
+        page: 1168
+    names: [Titans, Zeus, Cyclopes, Pluto, Poseidon, Hecatoncheires]
+    note: "On the group. Refs: Il. xiv. 279, viii. 479; Hes. Theog. 697, 851; Paus. viii. 37. § 3."
+
+  - id: aegaeon-1
+    passage: "Aegaeon"
+    volume: smith-1
+    pages: [42]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      The hundred-armed giants won the victory for Zeus by hurling three
+      hundred rocks at the Titans at once.
+    quotes:
+      - text: "The hundred-armed giants conquered the Titans by hurling at them three hundred rocks at once, and secured the victory to Zeus"
+        page: 42
+    names: [Titans, Zeus, Hecatoncheires]
+    note: "On the group. Refs: Hes. Theog. 617, &c., 815, &c."
+
+  - id: titan-7
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [other]
+    says: >-
+      Ancient writers sometimes confuse the war of the Titans with that of the
+      Gigantes.
+    quotes:
+      - text: "the fight of the Titans is sometimes confounded by ancient writers with the fight of the Gigantes."
+        page: 1168
+    names: [Titans, Gigantes]
+    note: "On the group."
+
+  - id: atlas-1
+    passage: "Atlas"
+    volume: smith-1
+    pages: [424]
+    topics: [myth]
+    story: titanomachy
+    says: >-
+      Atlas led the Titans in the war with Zeus. When they had lost he was
+      condemned to bear heaven on his head and hands.
+    quotes:
+      - text: "Atlas is described as the leader of the Titans in their contest with Zeus, and, being conquered, he was condemned to the labour of bearing heaven on his head and hands."
+        page: 424
+    names: [Atlas, Titans, Zeus]
+    note: "On Atlas, son of Iapetus and not one of the twelve, and on the group. Refs: Hesiod; Hygin. Fab. 150."
+
+  - id: titan-8
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [names]
+    says: >-
+      The name Titan is also given to their descendants, such as Prometheus,
+      Hecate, Latona and Pyrrha, above all Helios and Selene.
+    quotes:
+      - text: "who were descended from the Titans, such as Prometheus, Hecate"
+        page: 1168
+    names: [Titans, Prometheus, Hecate, Latona, Pyrrha, Helios, Selene]
+    note: "On the name. Refs: Hes. Theog. 424; Serv. ad Aen. iv. 511; Ov. Met. vi. 346, i. 395."
+
+  - id: titan-9
+    passage: "Titan"
+    volume: smith-3
+    pages: [1168]
+    topics: [other, variant]
+    says: >-
+      Titans is also the name of a race of men from whom all mankind comes.
+      They are said to have been the first people of Cnosos in Crete, hostile
+      to Zeus, until Pan drove them off with the fearful sound of his
+      shell-trumpet.
+    quotes:
+      - text: "the ancient city of Cnosos in Crete is said to have originally been inhabited by Titans"
+        page: 1168
+      - text: "Pan with the fearful sounds of his shell-trumpet."
+        page: 1168
+    names: [Titans, Pan, Zeus]
+    note: "On the name used for men; disagrees with titan-1, where they are gods. Refs: Hom. Hymn. in Apoll. 336; Diod. iii. 57, v. 66; Orph. Hymn. 36, 2."
+
+  - id: zagreus-1
+    passage: "Zagreus"
+    volume: smith-3
+    pages: [1321]
+    topics: [myth]
+    story: zagreus
+    says: >-
+      The Titans tore Zagreus, the son of Zeus and Persephone, to pieces,
+      though he fought bravely and took on many shapes. Athena brought his
+      heart to Zeus.
+    quotes:
+      - text: "He was torn to pieces by the Titans, though he defended himself bravely, and assumed various forms; and Athena carried his heart to Zeus."
+        page: 1321
+    names: [Titans, Athena, Zeus, Zagreus]
+    note: "On the group. Ref: Tzetz. ad Lycoph. 355. In the article Dionysus (smith-1, scan page 1066) they cut him up and throw him into a cauldron, and Rhea or Demeter makes him whole (Paus. viii. 37. § 3; Diod. iii. 62)."
+
+  - id: oceanus-1
+    passage: "Oceanus"
+    volume: smith-3
+    pages: [14]
+    topics: [domains, parents, children, consorts]
+    says: >-
+      Oceanus is the god of the river that was thought to flow round the whole
+      earth. In Hesiod he is a son of Uranus and Gaea, the eldest of the
+      Titans and the husband of Tethys, and the father of 3000 rivers and as
+      many Oceanides.
+    quotes:
+      - text: "the god of the river Oceanus, by which, according to the most ancient notions of the Greeks, the whole earth was surrounded."
+        page: 14
+      - text: "a son of Uranus and Gaea, the eldest of the Titans, and the husband of Tethys, by whom he begot 3000 rivers, and as many Oceanides"
+        page: 14
+    names: [Oceanus, Uranus, Gaea, Titans, Tethys, Oceanides]
+    note: "On Oceanus. Refs: Hes. Theog. 133, 337, &c., 349, &c."
+
+  - id: oceanus-2
+    passage: "Oceanus"
+    volume: smith-3
+    pages: [14]
+    topics: [myth, children]
+    story: childhood-of-hera
+    says: >-
+      In Homer Oceanus is a mighty god who gives way only to Zeus. He has a
+      palace somewhere in the west. There he and Tethys brought up Hera, who
+      was sent to them while Zeus was fighting the Titans.
+    quotes:
+      - text: "he appears as a mighty god, who yields to none save Zeus."
+        page: 14
+      - text: "Tethys brought up Hera, who was conveyed to them at the time when Zeus was engaged in the struggle with the Titans."
+        page: 14
+    names: [Oceanus, Zeus, Tethys, Hera, Titans]
+    note: "On Oceanus and Tethys. Homer names three daughters: Thetis, Eurynome and Perse (so printed). Refs: Il. xiv. 245, 302, &c., xx. 7, xxi. 195, xviii. 398, Od. x. 139."
+
+  - id: tethys-1
+    passage: "Tethys"
+    volume: smith-3
+    pages: [1025]
+    topics: [parents, consorts, children]
+    says: >-
+      Tethys is a daughter of Uranus and Gaea and the wife of Oceanus. She was
+      thought to be the mother of the Oceanides and of the many river gods. It
+      was Rhea who brought Hera to her.
+    quotes:
+      - text: "by whom she was conceived to be the mother of the Oceanides and the numerous river-gods. She also educated Hera, who was brought to her by Rhea."
+        page: 1025
+    names: [Uranus, Gaea, Oceanus, Oceanides, Hera, Rhea]
+    note: "On Tethys. Refs: Hes. Theog. 136, 337; Apollod. i. 1. § 3; Plat. Tim. p. 40; Ov. Fast. v. 81; Virg. Georg. i. 31."
+
+  - id: hyperion-1
+    passage: "Hyperion"
+    volume: smith-2
+    pages: [554]
+    topics: [parents, consorts, children, names]
+    says: >-
+      Hyperion is a son of Uranus and Ge. By his sister Theia, or Euryphaessa,
+      he is the father of Helios, Selene and Eos. Homer uses the name for
+      Helios himself, as the son of Hyperion.
+    quotes:
+      - text: "married to his sister Theia, or Euryphaessa, by whom he became the father of Helios, Selene, and Eos."
+        page: 554
+      - text: "uses the name in a patronymic sense applied to Helios"
+        page: 554
+    names: [Uranus, Ge, Theia, Euryphaessa, Helios, Selene, Eos]
+    note: "On Hyperion. Refs: Hes. Theog. 134, 371, &c., 1011; Apollod. i. 1. § 3, 2. § 2; Od. i. 8, xii. 132, Il. viii. 480."
+
+  - id: theia-1
+    passage: "Theia"
+    volume: smith-3
+    pages: [1035]
+    topics: [parents, consorts, children, domains]
+    says: >-
+      Theia, a daughter of Uranus and Ge, is by Hyperion the mother of Helios,
+      Eos and Selene, and so was regarded as the deity from whom all light
+      comes.
+    quotes:
+      - text: "one of the female Titans, became by Hyperion the mother of Helios, Eos, and Selene, that is, she was regarded as the deity from which all light proceeded."
+        page: 1035
+    names: [Theia, Uranus, Ge, Hyperion, Helios, Eos, Selene]
+    note: "On Theia. Refs: Hes. Theog. 135, 371; Pind. Isthm. v. 1; Apollod. i. 1. § 3, 2. § 2; Catull. 66. 44."
+
+  - id: leto-1
+    passage: "Leto"
+    volume: smith-2
+    pages: [786]
+    topics: [children, consorts]
+    says: >-
+      Coeus is by Phoebe the father of Leto and of Asteria.
+    quotes:
+      - text: "a daughter of the Titan Coeus and Phoebe, a sister of Asteria"
+        page: 786
+    names: [Coeus, Phoebe, Asteria, Leto]
+    note: "On Coeus, of whom the articles read say nothing else. Ref: Hes. Theog. 406, 921."
+
+  - id: phoebe-1
+    passage: "Phoebe"
+    volume: smith-3
+    pages: [355]
+    topics: [parents, consorts, children, worship]
+    says: >-
+      Phoebe, a daughter of Uranus and Ge, is by Coeus the mother of Asteria
+      and Leto. In Aeschylus she held the oracle of Delphi after Themis and
+      before Apollo.
+    quotes:
+      - text: "became by Coeus the mother of Asteria and Leto."
+        page: 355
+      - text: "she was in possession of the Delphic oracle after Themis, and prior to Apollo."
+        page: 355
+    names: [Phoebe, Uranus, Ge, Coeus, Asteria, Leto, Themis, Apollo]
+    note: "On Phoebe. Refs: Hes. Theog. 136, 404, &c.; Apollod. i. 1. § 3, 2. § 2; Aeschyl. Eum. 6."
+
+  - id: crius-1
+    passage: "Crius"
+    volume: smith-1
+    pages: [913]
+    topics: [parents, children]
+    says: >-
+      Crius, also Creius, is a son of Uranus and Ge and the father of
+      Astraeus, Pallas and Perses.
+    quotes:
+      - text: "a son of Uranus and Ge, and one of the Titans, who was the father of Astraeus, Pallas, and Perses"
+        page: 913
+    names: [Crius, Uranus, Ge, Titans, Astraeus, Pallas, Perses]
+    note: "On Crius. The mother is Eurybia, daughter of Pontus and Ge (article Eurybia, smith-2, scan page 122). Refs: Hes. Theog. 375; Apollod. i. 1. § 3, 2. § 2."
+
+  - id: iapetus-1
+    passage: "Iapetus"
+    volume: smith-2
+    pages: [566]
+    topics: [parents, consorts, children, variant]
+    says: >-
+      Iapetus married Asia, daughter of his brother Oceanus, and became the
+      father of Atlas, Prometheus, Epimetheus and Menoetius. Others call his
+      wife Clymene, or Tethys, Asopis or Libya.
+    quotes:
+      - text: "he married Asia, the daughter of his brother Oceanus, and became by her the father of Atlas, Prometheus, Epimetheus, and Menoetius"
+        page: 566
+      - text: "who was likewise a daughter of Oceanus, and others again Tethys, Asopis, or Libya"
+        page: 566
+    names: [Asia, Oceanus, Atlas, Prometheus, Epimetheus, Menoetius, Clymene, Tethys, Asopis, Libya]
+    note: "On Iapetus, stored as \"lapetus\". The accounts disagree on the wife. Refs: Apollod. i. 1. § 3, 2. § 3; Hes. Theog. 507, &c.; Tzetz. ad Lycoph. 1277; Virg. Georg. i. 279."
+
+  - id: iapetus-2
+    passage: "Iapetus"
+    volume: smith-2
+    pages: [566]
+    topics: [myth, other]
+    story: titanomachy
+    says: >-
+      In Homer Iapetus lies in Tartarus together with Cronus. As the father of
+      Prometheus he was held by the Greeks to be the ancestor of mankind.
+    quotes:
+      - text: "is imprisoned with Cronus in Tartarus"
+        page: 566
+      - text: "Being the father of Prometheus, he was regarded by the Greeks as the ancestor of the human race."
+        page: 566
+    names: [Cronus, Prometheus, Tartarus]
+    note: "On Iapetus. Silius Italicus has him buried under the island Inarime. Refs: Il. viii. 479; Sil. Ital. xii. 148, &c."
+
+  - id: menoetius-1
+    passage: "Menoetius"
+    volume: smith-2
+    pages: [1057]
+    topics: [myth, children]
+    story: titanomachy
+    says: >-
+      Menoetius, son of Iapetus, was struck down by the lightning of Zeus in
+      the war of the Titans and thrown into Tartarus.
+    quotes:
+      - text: "was killed by Zeus with a flash of lightning, in the fight of the Titans, and thrown into Tartarus."
+        page: 1057
+    names: [Titans, Zeus, Atlas, Prometheus, Epimetheus]
+    note: "On a son of Iapetus. Ref: Hes. Theog. 507, &c."
+
+  - id: mnemosyne-1
+    passage: "Mnemosyne"
+    volume: smith-2
+    pages: [1120]
+    topics: [names, parents, consorts, children, worship]
+    says: >-
+      Mnemosyne, "memory", is a daughter of Uranus and by Zeus the mother of
+      the Muses. There was a statue of her at Athens, and near the oracle of
+      Trophonius she had a holy spring and a throne.
+    quotes:
+      - text: "a daughter of Uranus, and one of the Titanides, became by Zeus the mother of the Muses."
+        page: 1120
+      - text: "near the oracle of Trophonius she had a sacred well and a throne."
+        page: 1120
+    names: [Uranus, Titanides, Zeus, Muses, Trophonius]
+    note: "On Mnemosyne. Refs: Hom. Hymn. in Merc. 429; Hes. Theog. 54, 915; Diod. v. 67; Paus. i. 2. § 4, ix. 39. § 4, &c."
+
+  - id: themis-1
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [parents, consorts, children, variant]
+    says: >-
+      Themis is a daughter of Uranus, or by others of Helios, and of Ge. Zeus
+      married her, and she bore him the Horae and the Moerae.
+    quotes:
+      - text: "was married to Zeus, by whom she became the mother of the Horae, Eunomia, Dice"
+        page: 1035
+      - text: "and the Moerae."
+        page: 1035
+    names: [Uranus, Helios, Ge, Zeus, Horae, Eunomia, Dice, Moerae]
+    note: "On Themis. Helios as father disagrees with titan-1. Eirene is stored as \"Kirene\". Refs: Hes. Theog. 135, 901, &c.; Tzetz. ad Lycoph. 129; Apollod. i. 3. § 1."
+
+  - id: themis-2
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [domains]
+    says: >-
+      In Homer Themis is the order that law, custom and fairness have set up.
+      She presides over the assemblies of men, and at the command of Zeus
+      calls the gods together.
+    quotes:
+      - text: "Themis is the personification of the order of things established by law, custom, and equity, whence she is described as reigning in the assemblies of men"
+        page: 1035
+      - text: "the assembly of the gods."
+        page: 1035
+    names: [Themis, Zeus]
+    note: "On Themis. She lives on Olympus and is friendly with Hera. Refs: Od. ii. 68, &c., Il. xx. 4, xv. 87, &c."
+
+  - id: themis-3
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [domains, worship]
+    says: >-
+      She is also an old goddess of prophecy, said to have held the oracle of
+      Delphi after Ge and before Apollo.
+    quotes:
+      - text: "an ancient prophetic divinity, and is said to have been in possession of the Delphic oracle as the successor of Ge, and previous to Apollo."
+        page: 1035
+    names: [Ge, Apollo]
+    note: "On Themis. In Aeschylus Phoebe comes between Themis and Apollo (phoebe-1). Refs: Ov. Met. i. 321, iv. 642; Apollon. Rhod. iv. 800; Apollod. i. 4. § 1; Paus. x. 5. § 3; Aeschyl. Eum."
+
+  - id: themis-4
+    passage: "Themis"
+    volume: smith-3
+    pages: [1035]
+    topics: [worship, appearance, symbols]
+    says: >-
+      Themis was worshipped at Thebes, Olympia, Athens, Tanagra and Troezen.
+      At Thebes she shared a sanctuary with the Moerae and Zeus. Coins often
+      show her looking like Athena, with a horn of plenty and a pair of
+      scales.
+    quotes:
+      - text: "of Themis was established at Thebes, Olympia, Athens"
+        page: 1035
+      - text: "represented on coins resembling the figure of Athena with a cornucopia and a pair of scales."
+        page: 1035
+    names: [Themis, Moerae, Athena]
+    note: "On Themis. Refs: Paus. ix. 25. § 4, v. 14. § 8, 17. § 1, i. 22. § 1, ix. 22. § 1, ii. 31. § 8; Gellius, xiv. 4."
+
+  - id: deucalion-1
+    passage: "Deucalion"
+    volume: smith-1
+    pages: [1013]
+    topics: [myth]
+    story: flood-of-deucalion
+    says: >-
+      After the flood Deucalion and Pyrrha prayed at the sanctuary of Themis
+      for mankind to come back. She told them to cover their heads and throw
+      the bones of their mother behind them: the stones of the earth, which
+      became men and women.
+    quotes:
+      - text: "The goddess bade them cover their heads and throw the bones of their mother behind them in walking from the temple."
+        page: 1013
+    names: [Themis, Deucalion, Pyrrha]
+    note: "On Themis; \"the goddess\" is she. Refs: Apollod. i. 7. § 2; Ov. Met. i. 260, &c."
+
+  - id: rhea-1
+    passage: "Rhea"
+    volume: smith-3
+    pages: [660]
+    topics: [domains, other]
+    says: >-
+      Of Rhea Smith holds it certain only that she, like Demeter, was a
+      goddess of the earth. The meaning of her name was disputed: some took it
+      for another word for "earth", others for "I flow".
+    quotes:
+      - text: "Rhea, like Demeter, was a goddess of the earth."
+        page: 660
+    names: [Rhea, Demeter]
+    note: "On Rhea. Smith's judgement (\"thus much seems undeniable\"). Ref: Plat. Cratyl. p. 401, &c."
+
+  - id: rhea-2
+    passage: "Rhea"
+    volume: smith-3
+    pages: [660]
+    topics: [parents, consorts, children]
+    says: >-
+      Rhea is a daughter of Uranus and Ge, and by Cronos the mother of Hestia,
+      Demeter, Hera, Hades, Poseidon and Zeus.
+    quotes:
+      - text: "She became by Cronos the mother of Hestia, Demeter, Hera, Aides, Poseidon, and Zeus."
+        page: 660
+    names: [Rhea, Uranus, Ge, Cronos, Hestia, Demeter, Hera, Aides, Poseidon, Zeus]
+    note: "On Rhea. Refs: Hes. Theog. 133; Apollod. i. 1. § 3."
+
+  - id: rhea-3
+    passage: "Rhea"
+    volume: smith-3
+    pages: [660]
+    topics: [myth]
+    story: birth-of-zeus
+    says: >-
+      Cronos swallowed her children. Before the birth of Zeus she went, on the
+      advice of her parents, to Lyctus in Crete, and gave Cronos a stone
+      wrapped up like a baby in place of the child.
+    quotes:
+      - text: "she, by the advice of her parents, went to Lyctus in Crete. When Zeus was born she gave to Cronos a stone wrapped up like an infant, and the god swallowed it"
+        page: 660
+    names: [Zeus, Cronos, Rhea]
+    note: "On Rhea. Refs: Hes. Theog. 446, &c.; Apollod. i. 1. § 5, &c.; Diod. v. 70. The article Titan (scan page 1168) adds the cave of Dicte and the Curetes, who struck their shields so that Cronus should not hear the child."
+
+  - id: rhea-4
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [myth, variant]
+    story: birth-of-zeus
+    says: >-
+      Many places in Greece said that Rhea had borne Zeus there: Thebes,
+      Chaeroneia in Boeotia, Mount Lycaon in Arcadia, and others.
+    quotes:
+      - text: "Some expressly stated that he was"
+        page: 661
+      - text: "Rhea gave birth at Chaeroneia in Boeotia"
+        page: 661
+      - text: "The Arcadians also related that Zeus was born in their country"
+        page: 661
+    names: [Rhea, Zeus]
+    note: "On Rhea. The local tales disagree with rhea-3, where he is born in Crete. Refs: Paus. ix. 41. § 3, viii. 36. § 2, 41. § 2; Tzetz. ad Lyc. 1194."
+
+  - id: rhea-5
+    passage: "Rhea"
+    volume: smith-3
+    pages: [660]
+    topics: [other, worship]
+    says: >-
+      The Greeks who settled in Asia took the great goddess of that land for
+      Rhea, and in Phrygia she became one with Cybele. So the worship of the
+      Cretan Rhea was mixed up with that of the Phrygian mother of the gods.
+    quotes:
+      - text: "the Greeks who afterwards settled in Asia identified the Asiatic goddess with Rhea"
+        page: 660
+      - text: "the worship of the Cretan Rhea was confounded with that of the Phrygian mother of the gods"
+        page: 660
+    names: [Rhea, Cybele]
+    note: "On Rhea. Ref: Strab. x. p. 471; Hom. Hymn. 13, 31."
+
+  - id: rhea-6
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [worship, symbols]
+    says: >-
+      Crete was the oldest seat of her worship. At Athens she had a temple in
+      the precinct of the Olympieium. In Greece the oak was sacred to her; the
+      lion belonged to the mother of the gods.
+    quotes:
+      - text: "At Athens there was a temple of Rhea"
+        page: 661
+      - text: "In Greece the oak was sacred to Rhea"
+        page: 661
+    names: [Rhea]
+    note: "On Rhea. Refs: Diod. v. 66; Paus. i. 18. § 7; Schol. ad Apollon. Rhod. i. 1124; Ov. Met. x. 682."
+
+  - id: rhea-7
+    passage: "Rhea"
+    volume: smith-3
+    pages: [661]
+    topics: [appearance]
+    says: >-
+      She is mostly shown seated on a throne with a crown like a city wall,
+      from which a veil hangs down, with lions crouching to the right and
+      left, sometimes in a chariot drawn by lions.
+    quotes:
+      - text: "generally seated on a throne, adorned with the mural crown, from which a veil hangs down. Lions usually appear crouching on the right and left of her throne"
+        page: 661
+    names: [Rhea]
+    note: "On Rhea. The finest image of her was made by Pheidias. The type is shared with Cybele."
+
+  - id: demeter-1
+    passage: "Demeter"
+    volume: smith-1
+    pages: [978]
+    topics: [myth]
+    story: demeter-at-eleusis
+    says: >-
+      Zeus sent Rhea to her daughter Demeter at Eleusis. Rhea came down to the
+      Rharian plain and won her over, and Demeter let the fruits of the fields
+      grow again.
+    quotes:
+      - text: "descended to the Rharian plain near Eleusis, and conciliated Demeter, who now again allowed the fruits of the fields to grow."
+        page: 978
+    names: [Rhea, Demeter, Zeus]
+    note: "On Rhea. From the account of the Homeric hymn to Demeter."
+
+  - id: pelops-1
+    passage: "Pelops"
+    volume: smith-3
+    pages: [193]
+    topics: [myth, variant]
+    story: pelops
+    says: >-
+      By some accounts it was Rhea who brought the boy Pelops back to life.
+    quotes:
+      - text: "according to some, Rhea restored Pelops"
+        page: 193
+    names: [Rhea, Pelops]
+    note: "On Rhea. Disagrees with the usual tale in the same article, in which others restore him."
+
+  - id: dione-1
+    passage: "Dione"
+    volume: smith-1
+    pages: [1050]
+    topics: [parents, consorts, children]
+    says: >-
+      Dione is a Titaness, a daughter of Oceanus and Tethys or, by others, of
+      Uranus and Ge. By Zeus she is the mother of Aphrodite.
+    quotes:
+      - text: "a female Titan, a daughter of Oceanus"
+        page: 1050
+      - text: "She was beloved by Zeus, by whom she became the mother of Aphrodite."
+        page: 1050
+    names: [Oceanus, Uranus, Ge, Zeus, Aphrodite]
+    note: "On Dione, whom only Apollodorus counts with the Titans (titan-1). Refs: Hes. Theog. 353; Hygin. Fab. Praef.; Apollod. i. 1. § 3, 3. § 1; Il. v. 370, &c."
+
+silent:
+  - topic: festivals
+    how: "No article read names a festival of a Titan; the Megalesia belong to the Roman Cybele."

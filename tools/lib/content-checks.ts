@@ -17,6 +17,7 @@ import {
   RESERVED_IDS,
   SOURCES_SEGMENT,
   YAML_EXTENSION,
+  docByKey,
   personOf,
   templateFieldFilled,
   templateFieldNames,
@@ -33,7 +34,7 @@ import type {
   Approval,
   Check,
   Citation,
-  ContentDoc,
+  ContentFile,
   Flag,
   GlossaryApproval,
   LoadedGlossaryEntry,
@@ -41,9 +42,17 @@ import type {
   LoadedImage,
   LoadedPeople,
   LoadedPlainPage,
+  LoadedQuiz,
   PathSegment,
   RelativeEntry,
 } from "./content-schema.ts";
+import {
+  QUIZ_OPTIONS,
+  carriesQuizStatements,
+  quizStatementsOf,
+  statementAddress,
+} from "./content-quiz.ts";
+import type { Question } from "./content-quiz.ts";
 import type { SourcesPage } from "./sources-page.ts";
 import { translatorsOf } from "./content-translators.ts";
 import {
@@ -78,7 +87,7 @@ export interface Lookup {
 export interface FileContext {
   model: ContentModel;
   lookup: Lookup;
-  doc: ContentDoc;
+  doc: ContentFile;
   source: YamlSource;
   add: AddProblem;
   /** The pantheon a short reference `[[id|words]]` belongs to; null when the file has none. */
@@ -1003,6 +1012,218 @@ export function checkPlainPage(
     }
   });
   checkFlags(context, ["flags"], page.flags);
+}
+
+/**
+ * The form in which two options of a question are compared: letter case,
+ * runs of spaces and a full stop at the end make no other answer.
+ */
+function sameAnswer(text: string): string {
+  return text
+    .normalize("NFC")
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .replace(/[.!?…]+$/, "")
+    .trim();
+}
+
+/** The options of a question: how many, their ids and words, and one right answer. */
+function checkOptions(
+  context: FileContext,
+  question: Question,
+  path: readonly PathSegment[],
+): void {
+  const { add } = context;
+  const { options } = question;
+  const at = [...path, "options"];
+  if (
+    options.length < QUIZ_OPTIONS.least ||
+    options.length > QUIZ_OPTIONS.most
+  ) {
+    add(
+      "rule",
+      at,
+      `the question "${question.id}" has ${options.length} option${options.length === 1 ? "" : "s"}; it needs ${QUIZ_OPTIONS.least} or ${QUIZ_OPTIONS.most}`,
+    );
+  }
+  const right = options.filter((option) => option.right === true);
+  if (right.length !== 1) {
+    add(
+      "rule",
+      at,
+      `the question "${question.id}" has ${right.length === 0 ? "no right option" : `${right.length} right options (${listOf(right.map((option) => option.id))})`}; exactly one carries "right: true"`,
+    );
+  }
+  const ids = new Set<string>();
+  const words = new Map<string, string>();
+  options.forEach((option, i) => {
+    if (ids.has(option.id)) {
+      add(
+        "id",
+        [...at, i, "id"],
+        `the option "${option.id}" stands twice in the question "${question.id}"`,
+      );
+    }
+    ids.add(option.id);
+    for (const [code, text] of Object.entries(option.text)) {
+      const key = `${code}\n${sameAnswer(text)}`;
+      const earlier = words.get(key);
+      if (earlier === undefined) words.set(key, option.id);
+      else {
+        add(
+          "rule",
+          [...at, i, "text", code],
+          `the options "${earlier}" and "${option.id}" are the same answer in "${code}": "${text}"`,
+        );
+      }
+    }
+  });
+}
+
+/** The files a question is about, and the statements its right answer rests on. */
+function checkQuizRefs(
+  context: FileContext,
+  quiz: LoadedQuiz,
+  question: Question,
+  path: readonly PathSegment[],
+): void {
+  const { add, model } = context;
+  /** The file a key names, when a quiz may lead to it; anything else is reported. */
+  const fileOf = (
+    key: string,
+    at: readonly PathSegment[],
+  ): ContentFile | null => {
+    const doc = docByKey(model, key);
+    if (doc !== undefined && carriesQuizStatements(doc)) return doc;
+    // A file that failed the shape check was reported already.
+    if (!model.unreadable.includes(key)) {
+      add(
+        "reference",
+        at,
+        doc === undefined
+          ? `no content file with the key "${key}"`
+          : `"${key}" is no page a question can rest on: expected a god or group page ("<pantheon>/<id>"), a glossary entry ("glossary:<id>") or an introduction ("page:<id>")`,
+      );
+    }
+    return null;
+  };
+
+  const seen = new Set<string>();
+  question.from.forEach((ref, i) => {
+    const at = [...path, "from", i];
+    if (seen.has(statementAddress(ref))) {
+      add("rule", at, `"${statementAddress(ref)}" is listed twice`);
+    }
+    seen.add(statementAddress(ref));
+    const doc = fileOf(ref.page, [...at, "page"]);
+    if (doc === null) return;
+    const statements = quizStatementsOf(doc).map((citable) => citable.ref);
+    if (!statements.includes(ref.statement)) {
+      add(
+        "reference",
+        [...at, "statement"],
+        `"${ref.page}" has no cited statement "${ref.statement}" (it has: ${listOf(statements)})`,
+      );
+    }
+  });
+
+  question.about.forEach((key, i) => {
+    const at = [...path, "about", i];
+    if (question.about.indexOf(key) !== i) {
+      add("rule", at, `"${key}" is listed twice`);
+      return;
+    }
+    const doc = fileOf(key, at);
+    if (doc === null) return;
+    if (!question.from.some((ref) => ref.page === key)) {
+      add(
+        "rule",
+        at,
+        `the question is about "${key}", but rests on no statement of it: the answer is found on every page a question is about`,
+      );
+    }
+    const { pantheon } = quiz;
+    if (pantheon === undefined) return;
+    const fits =
+      doc.fileType === "glossary"
+        ? (doc.pantheons ?? []).includes(pantheon)
+        : "pantheon" in doc && doc.pantheon === pantheon;
+    if (!fits) {
+      add(
+        "rule",
+        at,
+        `"${key}" does not belong to "${pantheon}", the pantheon of this quiz: a question across mythologies stands in a quiz without "pantheon"`,
+      );
+    }
+  });
+}
+
+/**
+ * A quiz: its questions, each with its options, its references and, where it
+ * names the source it follows, the words that name it. Whether a question
+ * has to name one is for the content check (content-rules-quiz.ts).
+ */
+export function checkQuiz(context: FileContext, quiz: LoadedQuiz): void {
+  const { add, lookup } = context;
+  if (quiz.pantheon === undefined) {
+    if (lookup.pantheonIds.includes(quiz.id)) {
+      add(
+        "rule",
+        ["id"],
+        `"${quiz.id}" is a pantheon: its quiz states "pantheon: ${quiz.id}", and a quiz across mythologies has another id`,
+      );
+    }
+  } else if (!lookup.pantheonIds.includes(quiz.pantheon)) {
+    add(
+      "reference",
+      ["pantheon"],
+      `unknown pantheon "${quiz.pantheon}" (known: ${listOf(lookup.pantheonIds)})`,
+    );
+  } else if (quiz.id !== quiz.pantheon) {
+    add(
+      "id",
+      ["id"],
+      `the quiz of the pantheon "${quiz.pantheon}" has the id "${quiz.id}"; it has the id of its pantheon, so that there is one for each`,
+    );
+  }
+
+  const ids = new Map<string, number>();
+  quiz.questions.forEach((question, i) => {
+    const path = ["questions", i];
+    const earlier = ids.get(question.id);
+    if (earlier === undefined) ids.set(question.id, i);
+    else {
+      add(
+        "id",
+        [...path, "id"],
+        `the id "${question.id}" is already used at questions[${earlier}]; ids are unique in a file`,
+      );
+    }
+    checkOptions(context, question, path);
+    checkQuizRefs(context, quiz, question, path);
+    for (const [code, text] of Object.entries(question.text)) {
+      const { nodes } = parseInline(text);
+      if (nodes.some((node) => node.type === "ref")) {
+        add(
+          "inline",
+          [...path, "text", code],
+          "a question holds no reference, which could lead to the answer: put it into the explanation",
+        );
+      }
+      const words = question.follows?.words[code];
+      const plain = nodes.map((node) => node.text).join("");
+      if (words !== undefined && !plain.includes(words)) {
+        add(
+          "rule",
+          [...path, "follows", "words", code],
+          `the question does not hold the words "${words}", which are to name the source it follows; copy them from the question, letter for letter`,
+        );
+      }
+    }
+    checkVerdict(context, [...path, "check"], question.check);
+    checkFlags(context, [...path, "flags"], question.flags);
+  });
+  checkFlags(context, ["flags"], quiz.flags);
 }
 
 /** The flags of the Sources page; its texts were checked when it was read. */

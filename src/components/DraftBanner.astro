@@ -33,6 +33,7 @@ const lines = drafts.flatMap((notice) =>
       {lines.map((line) => (
         <li data-draft-state={line.item.state} data-draft-lang={line.item.lang}>
           {line.title}
+          {line.item.through === undefined ? "" : ` – ${line.item.through}`}
           {line.item.image ? ` (${texts.draft.image})` : ""}
           {", "}
           <span lang={line.language.code}>{line.language.name}</span>

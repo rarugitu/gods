@@ -1,0 +1,106 @@
+god: egyptian/min
+source: book-of-the-dead-renouf
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/min --source
+      book-of-the-dead-renouf --content text: 12 hits (9 sure, 3
+      flagged), all read with at least four lines on either side,
+      or with the whole page where the sense needed it. Pages
+      without a hit were only searched, not read
+  - how: >-
+      Renouf writes Amsu, Naville once Amsi
+  - how: >-
+      The same chapters stand in Budge's translation (evidence
+      file book-of-the-dead). Kept here is only what this
+      translation says and Budge's does not, says more plainly, or
+      says otherwise; the other hits were read and left out. The
+      translators' notes stand on the same pages and are not
+      harvested here
+coverage: full
+unread: ""
+
+passages:
+  - id: r17
+    passage: "17 p. 35"
+    volume: book-of-the-dead-renouf
+    pages: [75]
+    topics: [names, symbols, parents]
+    says: >-
+      The speaker is Amsu in his manifestations, with two feathers
+      on his head; the gloss says that he is Horus, the avenger of
+      his father, and that the feathers are the uraei on the
+      forehead of his father Tmu.
+    quotes:
+      - text: "I am Amsu in his manifestations ; there have been given to me"
+        page: 75
+      - text: "the Two Feathers upon my head"
+        page: 75
+      - text: "his father Tmu"
+        page: 75
+    names: [Amsu, Horus, Tmu]
+    note: >-
+      'Amsu' is Renouf's reading of the name; the text itself
+      makes him Horus. In Budge the father is not Horus's but
+      'their father Tem' (17 p. 96).
+
+  - id: r149
+    passage: "149 p. 302"
+    volume: book-of-the-dead-renouf
+    pages: [454]
+    topics: [names]
+    says: >-
+      The dead man calls himself lord among the gods and 'Amsi the
+      builder'.
+    quotes:
+      - text: "I am lord among the gods, I am Amsi the builder"
+        page: 454
+    names: [Amsi]
+    note: >-
+      Naville's translation. Budge ends the same section with the
+      address 'O Amsu-qet' (149 p. 485).
+
+  - id: r170
+    passage: "170 p. 346"
+    volume: book-of-the-dead-renouf
+    pages: [512]
+    topics: [worship]
+    says: >-
+      Amsu of Koptos raises the dead man, and the gods of the
+      shrine adore him.
+    quotes:
+      - text: "thou art raised by Amsu of Koptos ; thou art adored"
+        page: 512
+      - text: "by the gods of the shrine"
+        page: 512
+    names: [Amsu, Koptos]
+    note: >-
+      Naville's translation. Budge has the place as Qebti (170 p.
+      578).
+
+silent:
+  - topic: domains
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: siblings
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: consorts
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: children
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: birth
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: myth
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: festivals
+    how: >-
+      No hit in the text says anything of it; all hits were read.
+  - topic: appearance
+    how: >-
+      No hit in the text says anything of it; all hits were read.

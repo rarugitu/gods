@@ -1,0 +1,55 @@
+god: greek/leto
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/leto --source bulfinch --content text: 14 hits, all read in context. The book calls her Latona"
+  - how: "Chapter 1 was read whole (scan pages 23–35), chapter 2 too (36–44)"
+  - how: "Left out, because they retell Ovid: the Lycian peasants turned into frogs (4 p. 56–58), and Niobe, with the yearly feast of Latona at Thebes (14 p. 155–158)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-17
+    passage: "1 p. 17"
+    volume: bulfinch
+    pages: [29]
+    topics: [children, consorts, names]
+    says: >-
+      Apollo was the son of Jupiter and Latona and the brother of Diana.
+    quotes:
+      - text: "was the son of Jupiter and Latona, and brother of Diana, (Artemis.)"
+        page: 29
+    names: ["Apollo", "Jupiter", "Latona", "Diana", "Artemis"]
+    note: >-
+      The subject is 'Phoebus Apollo', in the line above.
+
+  - id: b4-58
+    passage: "4 p. 58"
+    volume: bulfinch
+    pages: [70]
+    topics: [myth]
+    story: birth-of-apollo-and-artemis
+    says: >-
+      Fleeing from Juno's anger, Latona begged all the islands of the Aegean
+      for a place to rest. They feared Juno too much. Only Delos agreed. It
+      was a floating island then; when Latona came, Jupiter fastened it to the
+      bottom of the sea with adamantine chains.
+    quotes:
+      - text: "besought all the islands of the ^gean to afford her a place of rest, but all feared too much the potent queen of heaven to assist her rival"
+        page: 70
+      - text: "Delos alone consented to become the birthplace of the future deities. Delos was then a floating island ; but when Latona arrived there, Jupiter fastened it with adamantine chains to the bottom of the sea"
+        page: 70
+    names: ["Latona", "Juno", "Delos", "Jupiter", "Apollo", "Diana"]
+
+silent:
+  - topic: domains
+    how: "Every hit was read in context; none tells it."
+  - topic: symbols
+    how: "Every hit was read in context; none tells it."
+  - topic: siblings
+    how: "Every hit was read in context; none tells it."
+  - topic: birth
+    how: "Every hit was read in context; none tells it."
+  - topic: appearance
+    how: "Every hit was read in context; none tells it."

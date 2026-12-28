@@ -1,0 +1,113 @@
+god: greek/persephone
+source: iliad
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/persephone --source iliad --content text: 2 hits, all read in context"
+  - how: "Both scenes were read with their whole pages: 9.439–465, 9.549–572"
+  - how: "The pages of each passage are sure, from the ranges in the page heads. The lines inside a page were set by the Greek of the facing page where it is readable, and else by the place of the English on the page; they can be off by a line or two"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page
+      gives (b9-432, b9-447).
+# full: every hit was read in context; pages without a hit were only searched.
+coverage: full
+unread: ""
+
+passages:
+  - id: b9-453
+    passage: "9.453–457"
+    volume: iliad-1
+    pages: [441]
+    topics: [myth, names]
+    story: curse-of-phoenix
+    says: >-
+      Amyntor curses his son Phoenix, calling on the dire Erinyes that no
+      child of his should ever sit on his knees. The gods fulfil the curse:
+      Zeus of the nether world and dread Persephone.
+    quotes:
+      - text: "cursed: me mightily, and invoked the dire Erinyes"
+        page: 441
+      - text: "and the gods fulfilled his curse, even Zeus of the nether world and dread Persephone"
+        page: 441
+    names: ["dread Persephone", "Zeus of the nether world"]
+    note: "Phoenix tells it to Achilles. The page does not say who \"Zeus of the nether world\" is; elsewhere in the poem the lord of the dead is Hades (15.188)."
+  - id: b9-566
+    passage: "9.566–572"
+    volume: iliad-1
+    pages: [449, 451]
+    topics: [myth]
+    story: calydonian-boar
+    says: >-
+      Althaea, grieving for her slain brother, prays to the gods for the death
+      of her son Meleager: kneeling in tears she beats the earth with her
+      hands and calls on Hades and dread Persephone. The Erinys that walks in
+      darkness hears her from Erebus.
+    quotes:
+      - text: "instantly beat with her hands upon the all-nurturing earth, calling upon Hades and dread Persephone, the while she knelt"
+        page: 449
+      - text: "and the Erinys that walketh in darkness heard her from Erebus"
+        page: 449
+    names: ["dread Persephone", "Hades", "Erinys"]
+    note: "Phoenix tells it. \"She\" is Althaea, the \"dear mother\" of Meleager, named at 9.555 on the same page."
+
+  - id: b9-432
+    passage: "9.432–433"
+    volume: iliad-1
+    pages: [439]
+    topics: [other]
+    says: >-
+      The old horseman Phoenix speaks up, in tears, for he fears for the
+      ships of the Achaeans.
+    quotes:
+      - text: "spake among them the old horseman Phoenix"
+        page: 439
+    names: [Phoenix, Achaeans]
+    note: >-
+      Persephone is not named. The lines say who tells the story of the
+      curse (9.447–457).
+
+  - id: b9-447
+    passage: "9.447–457"
+    volume: iliad-1
+    pages: [441]
+    topics: [myth]
+    story: curse-of-phoenix
+    says: >-
+      Phoenix tells that he left Hellas because of the strife with his
+      father Amyntor over a concubine. Amyntor called on the Erinyes that no
+      child of his should ever sit on his knees, and Zeus of the nether
+      world and dread Persephone fulfilled the curse.
+    quotes:
+      - text: "my father Amyntor"
+        page: 441
+      - text: "invoked the dire Erinyes that never should there sit upon his knees a dear child begotten of me"
+        page: 441
+      - text: "the gods fulfilled his curse, even Zeus of the nether world and dread Persephone."
+        page: 441
+    names: [Amyntor, Ormenus, Erinyes, Zeus, Persephone, Hellas]
+    note: >-
+      Phoenix speaks (9.432, scan page 439). The same story as b9-453, from
+      its beginning.
+
+silent:
+  - topic: domains
+    how: "No hit says what is ruled or cared for."
+  - topic: symbols
+    how: "No hit names an animal, a plant or an object as belonging here."
+  - topic: parents
+    how: "No hit names a father or a mother."
+  - topic: siblings
+    how: "No hit names a brother or a sister."
+  - topic: consorts
+    how: "No hit names a husband, a wife or a lover."
+  - topic: children
+    how: "No hit names a child."
+  - topic: birth
+    how: "No hit tells of a birth or a childhood."
+  - topic: worship
+    how: "No hit names a cult, a temple, a sacrifice or a prayer."
+  - topic: festivals
+    how: "No hit names a festival."
+  - topic: appearance
+    how: "No hit describes a look."

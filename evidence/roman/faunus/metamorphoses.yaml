@@ -1,0 +1,101 @@
+god: roman/faunus
+source: metamorphoses
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/faunus --source metamorphoses --content text: 5 hits (3 sure, 2 to read), all read in context"
+  - how: "The Latin side of every opening was searched for Faunus, Faunigena, fauni, Silvanus and Lupercus"
+  - how: "The book gives him no story: he is named only as a father and in a guess about an altar"
+  - how: "Pages without a hit were searched only, not read for this file. The editor's footnotes and index were not harvested (rule 6)"
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-192
+    passage: "1.192–195"
+    volume: metamorphoses-1
+    pages: [35]
+    topics: [other]
+    says: >-
+      Jove names nymphs, fauns, satyrs and sylvan deities of the
+      mountains among the lesser powers that he has under him, whom the
+      gods do not yet think worthy of heaven.
+    quotes:
+      - text: "I have demigods, rustic divinities, nymphs, fauns and satyrs, and sylvan deities upon the mountain-slopes"
+        page: 35
+    names: [fauns]
+    note: >-
+      Jove speaks in the council of the gods. Fauns in the plural, not
+      the god Faunus.
+  - id: b6-329
+    passage: "6.329–331"
+    volume: metamorphoses-1
+    pages: [331]
+    topics: [worship]
+    says: >-
+      A traveller in Lycia, seeing an old altar in a lake, asks if it
+      belongs to the Naiads, to Faunus or to some god of the place. The
+      guide answers that no mountain deity lives in it.
+    quotes:
+      - text: "whether this was an altar to the Naiads, or Faunus, or some deity of the place, and he replied"
+        page: 331
+      - text: "no mountain deity dwells in this altar"
+        page: 331
+    names: [Faunus, Naiads]
+    note: >-
+      A man of Thebes tells it. The scene is Lycia, not Italy, and the
+      altar is that of Latona: the line shows only that an altar in such
+      a place could be thought his.
+  - id: b6-392
+    passage: "6.392–395"
+    volume: metamorphoses-1
+    pages: [335]
+    topics: [other]
+    says: >-
+      The country people, the fauns, the satyrs and the nymphs weep for
+      Marsyas.
+    quotes:
+      - text: "The country people, the sylvan deities, fauns and his brother satyrs"
+        page: 335
+    names: [fauns]
+    note: >-
+      The poet speaks. The scene is Phrygia. Fauns in the plural, not
+      the god.
+  - id: b13-750
+    passage: "13.750–752"
+    volume: metamorphoses-2
+    pages: [291]
+    topics: [children, consorts]
+    says: >-
+      Acis, whom Galatea loved, was the son of Faunus and the nymph
+      Symaethis.
+    quotes:
+      - text: "Acis was son of Faunus and the nymph Symaethis, great joy to his father and his mother"
+        page: 291
+    names: [Acis, Faunus, Symaethis]
+    note: >-
+      Galatea speaks, to Scylla. The scene is Sicily.
+  - id: b14-448
+    passage: "14.448–451"
+    volume: metamorphoses-2
+    pages: [343]
+    topics: [children]
+    says: >-
+      In Latium Aeneas wins the daughter and the throne of Latinus, son
+      of Faunus, though not without war against Turnus.
+    quotes:
+      - text: "There did Aeneas win the daughter and the throne of Latinus, Faunus' son; but not without a struggle"
+        page: 343
+    names: [Latinus, "Faunus'"]
+    note: >-
+      The poet speaks. Italian matter.
+
+silent:
+  - topic: parents
+    how: "No hit; the poem tells of Picus and Circe (14.320–396), but does not call Faunus his son."
+  - topic: domains
+    how: "No hit says what he is god of."
+  - topic: appearance
+    how: "No hit."
+  - topic: festivals
+    how: "No hit names the Lupercalia or the Faunalia."

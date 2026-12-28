@@ -1,0 +1,428 @@
+god: egyptian/geb
+source: gods-of-the-egyptians
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/geb --source
+      gods-of-the-egyptians --count: 221 hits, notes and index among
+      them
+  - how: >-
+      Read whole: vol. 1 pp. 24, 30–34, 91–95, 102–103, 282–307, 329,
+      348–371, 422–425, 438–444, 450–465; vol. 2 pp. 17–20, 33–41,
+      47–67, 85–112, 124–125, 258, 353–358, 372–377
+  - how: >-
+      Not harvested: extracts from the Book of the Dead that only name
+      Seb (vol. 2 p. 95), and hymns where he appears in a formula
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (g23).
+coverage: partial
+unread: >-
+  The hits outside the pages read whole were seen in a list made by
+  script, a few lines around each name; the lists of names (vol. 1 pp.
+  79–86, 98–100, 177–262; vol. 2 pp. 175–185, 291–345) and Plutarch's text
+  (vol. 2 pp. 186–194) were not searched line by line.
+
+passages:
+  - id: g1
+    work: vol-1
+    passage: "p. 36"
+    volume: gods-of-the-egyptians-1
+    pages: [63]
+    topics: [symbols, myth]
+    story: creation
+    says: >-
+      Seb, the great earth-god, was represented by the mythological
+      goose which was supposed to have laid the great cosmic egg.
+    quotes:
+      - text: "Seb, the great earth-god who was represented by the mythological goose which was supposed to have laid the great cosmic egg"
+        page: 63
+    names: [Seb]
+
+  - id: g2
+    work: vol-1
+    passage: "p. 369"
+    volume: gods-of-the-egyptians-1
+    pages: [412]
+    topics: [myth, domains]
+    story: ra-leaves-the-earth
+    says: >-
+      Before Ra withdrew to heaven he had Seb called and told him that
+      strife had arisen by reason of the snakes in his territory. Seb
+      was to find out their plans and to keep watch on the serpents in
+      the earth, and to warn his father Nu to be careful of what was
+      on the earth and in the water.
+    quotes:
+      - text: "Ra expects Seb to keep watch on the serpents in the earth"
+        page: 412
+    names: [Seb, Sab, Keb, Ra, Thoth, Nu]
+    note: >-
+      The text in the tomb of Seti I. Here Nu is called the father of
+      Seb; elsewhere it is Shu (vol. 2 p. 94).
+
+  - id: g3
+    work: vol-1
+    passage: "p. 489"
+    volume: gods-of-the-egyptians-1
+    pages: [586]
+    topics: [domains]
+    says: >-
+      When Horus had overcome Set, the throne of the god Seb was
+      adjudged to him.
+    quotes:
+      - text: "the god Seb hath been adjudged unto him, along with the rank"
+        page: 586
+    names: [Seb, Horus, Osiris]
+    note: >-
+      Budge quotes the words of the official Hunefer to Osiris.
+
+  - id: g4
+    work: vol-2
+    passage: "p. 51"
+    volume: gods-of-the-egyptians-2
+    pages: [91]
+    topics: [names, appearance]
+    says: >-
+      Khnemu had four rams' heads; the third was the head of Seb and
+      stood for the Khnemu of Het-urt. According to Brugsch the four
+      heads, of Ra, Shu, Seb and Osiris, symbolize fire, air, earth
+      and water.
+    quotes:
+      - text: "the third was the head of Seb, and symbolized Khnemu of Het-urt"
+        page: 91
+    names: [Seb, Qeb, Khnemu, Ra, Shu, Osiris]
+
+  - id: g5
+    work: vol-2
+    passage: "p. 94"
+    volume: gods-of-the-egyptians-2
+    pages: [148]
+    topics: [names, parents, siblings, consorts, children]
+    says: >-
+      Seb was the son of Shu and Tefnut, the brother and husband of
+      Nut, and the father of Osiris and Isis, Set and Nephthys, and
+      some say of one of the Horus gods. According to Brugsch his name
+      should be read Geb or Keb, which Budge thinks was the correct
+      form in very early times.
+    quotes:
+      - text: "Seb was the son of Shu and Tefnut,"
+        page: 148
+      - text: "husband of Nut, and the father of Osiris and Isis, Set and Nephthys, and some say of one of the Horus gods"
+        page: 148
+    names: [Seb, Geb, Keb, Gebb, Kebb, Shu, Tefnut, Nut, Osiris, Isis, Set, Nephthys]
+
+  - id: g6
+    work: vol-2
+    passage: "p. 94"
+    volume: gods-of-the-egyptians-2
+    pages: [148]
+    topics: [appearance, symbols]
+    says: >-
+      He is usually shown as a man who bears on his head the white
+      crown, or the crown of the North with the Atef crown added, or a
+      goose. The goose was sacred to him because he was believed to
+      have made his way through the air in its form.
+    quotes:
+      - text: "This bird was sacred to him because he was believed to have made his way through the air in its form"
+        page: 148
+    names: [Seb]
+
+  - id: g7
+    work: vol-2
+    passage: "p. 94"
+    volume: gods-of-the-egyptians-2
+    pages: [148]
+    topics: [domains]
+    says: >-
+      Seb was the god of the earth; the earth formed his body and was
+      called the "house of Seb". Trees, plants, herbs and grain sprang
+      up from its surface, and as god of the earth beneath he had
+      authority over the tombs where the dead were laid.
+    quotes:
+      - text: "god of the earth, and the earth formed his body and was called the \" house of Seb,\""
+        page: 148
+      - text: "god of the earth beneath the surface of the ground he had authority over the tombs wherein the dead were laid"
+        page: 148
+    names: [Seb]
+
+  - id: g8
+    work: vol-2
+    passage: "p. 95"
+    volume: gods-of-the-egyptians-2
+    pages: [151]
+    topics: [names, domains]
+    says: >-
+      He is often styled the hereditary, tribal chief of the gods
+      (erpat). In the Book of the Dead he is one of the gods who watch
+      the weighing of the heart. The righteous who had the words of
+      power could escape from the earth, but the wicked were held fast
+      by Seb.
+    quotes:
+      - text: "hereditary, tribal chief of the gods"
+        page: 151
+      - text: "wherein their bodies were laid, but the wicked were held fast by Seb"
+        page: 151
+    names: [Seb]
+
+  - id: g9
+    work: vol-2
+    passage: "p. 95"
+    volume: gods-of-the-egyptians-2
+    pages: [151]
+    topics: [worship]
+    says: >-
+      No special city or district was set apart for Seb, but a portion
+      of the temple estates in Apollinopolis Magna was called the "Aat
+      of Seb", and a name of Dendera was "the home of the children of
+      Seb". His chief seat appears to have been at Heliopolis.
+    quotes:
+      - text: "there was no special city or district set apart for the god Seb, but a portion of the temple estates in Apollinopolis Magna was called the \" Aat of Seb,\""
+        page: 151
+    names: [Seb, Aat of Seb]
+
+  - id: g10
+    work: vol-2
+    passage: "p. 95–96"
+    volume: gods-of-the-egyptians-2
+    pages: [151, 152]
+    topics: [myth, names, symbols]
+    story: creation
+    says: >-
+      At Heliopolis Seb and his female counterpart Nut produced the
+      great Egg out of which the Sun-god sprang under the form of a
+      phoenix. Because of his connexion with this Egg Seb is sometimes
+      called the "Great Cackler", Kenken-ur.
+    quotes:
+      - text: "god under the form of a phoenix"
+        page: 152
+      - text: "this Egg Seb is sometimes called the \" Great Cackler,\" Kenken-ur"
+        page: 152
+    names: [Seb, Nut, Great Cackler, Kenken-ur]
+
+  - id: g11
+    work: vol-2
+    passage: "p. 97–98"
+    volume: gods-of-the-egyptians-2
+    pages: [155, 156]
+    topics: [myth, appearance]
+    story: separation-of-sky-and-earth
+    says: >-
+      In pictures of the first act of creation Seb lies upon the
+      ground with one hand stretched out upon it and the other
+      extended towards heaven. By his side stands Shu and holds up the
+      starry body of Nut, whom he lifted from the embrace of Seb when
+      he put himself between them, and so formed the earth and the
+      sky.
+    quotes:
+      - text: "the other extended towards heaven, which position seems to be"
+        page: 155
+      - text: "embrace of Seb by Shu when he insinuated himself between their bodies and so formed the earth and the sky"
+        page: 156
+    names: [Seb, Shu, Nut]
+
+  - id: g12
+    work: vol-2
+    passage: "p. 98"
+    volume: gods-of-the-egyptians-2
+    pages: [156]
+    topics: [domains]
+    says: >-
+      The kings of Egypt boasted that they had received the heirship
+      of Seb when they sat upon their thrones; his throne represented
+      the sovereignty both of heaven and of earth.
+    quotes:
+      - text: "Seb was the hereditary tribal chief of the gods, and his throne represented the sovereignty both of heaven and of earth"
+        page: 156
+    names: [Seb]
+
+  - id: g13
+    work: vol-2
+    passage: "p. 98"
+    volume: gods-of-the-egyptians-2
+    pages: [156]
+    topics: [domains]
+    says: >-
+      When Seb set himself in motion, his movements produced thunder
+      in heaven and quaking upon earth. He is also described as one of
+      the porters of heaven's gate, who draws back the bolts so that
+      the light of Ra may stream upon the world.
+    quotes:
+      - text: "his movements produced thunder in heaven and quaking upon earth"
+        page: 156
+    names: [Seb, Ra]
+
+  - id: g14
+    work: vol-2
+    passage: "p. 98"
+    volume: gods-of-the-egyptians-2
+    pages: [156]
+    topics: [names, parents, variant]
+    says: >-
+      As a creative god Seb was identified with Tem and so, as Brugsch
+      pointed out, became the "father of his father". Some attributes
+      of Nut were assigned to him, and he is called lord of the watery
+      abyss.
+    quotes:
+      - text: "to him, for he is sometimes called the lord of the watery abyss"
+        page: 156
+    names: [Seb, Tem, Nut]
+    note: >-
+      Disagrees with p. 94, where he is the son of Shu: here he stands
+      before his own father.
+
+  - id: g15
+    work: vol-2
+    passage: "p. 99"
+    volume: gods-of-the-egyptians-2
+    pages: [159]
+    topics: [domains]
+    says: >-
+      Though he was god of the earth, Seb also acted as a guide to the
+      dead in heaven and gave them meat and drink; the dead prayed for
+      the same help that he had given to Osiris his son.
+    quotes:
+      - text: "Though he was god of the earth Seb also acted as a guide to the deceased in heaven, and he provided him with meat and drink"
+        page: 159
+    names: [Seb, Osiris]
+
+  - id: g16
+    work: vol-2
+    passage: "p. 99"
+    volume: gods-of-the-egyptians-2
+    pages: [159]
+    topics: [myth, children]
+    story: osiris-shuts-in-his-parents
+    says: >-
+      Two passages of the Book of the Dead allude to a myth that is
+      otherwise unknown: Osiris shut in his father Seb together with
+      his mother Nut on the day of the great slaughter.
+    quotes:
+      - text: "am Osiris, who shut in his father Seb together with his mother"
+        page: 159
+    names: [Seb, Osiris, Nut]
+    note: >-
+      Chapters xxxi. 3 (Saite) and lxix. 7 (Theban). Brugsch's
+      comparison with Kronos and Uranus (p. 100) is a theory and is
+      left out.
+
+  - id: g17
+    work: vol-2
+    passage: "p. 105"
+    volume: gods-of-the-egyptians-2
+    pages: [169]
+    topics: [appearance, symbols]
+    says: >-
+      In one picture of the raising of the sky Seb has a serpent's
+      head; in another the goose, his symbol, stands near his feet
+      with its beak open in the act of cackling.
+    quotes:
+      - text: "instance Seb has a serpent's head, and in another the goose, which is his symbol, is seen standing near his feet with its beak open"
+        page: 169
+    names: [Seb]
+
+  - id: g18
+    work: vol-2
+    passage: "p. 124"
+    volume: gods-of-the-egyptians-2
+    pages: [196]
+    topics: [myth, consorts, children, names]
+    story: birth-of-the-five-gods
+    says: >-
+      In Plutarch's story Kronos is the Egyptian Seb. By him Rhea, the
+      Egyptian Nut, the wife of Helios, the Egyptian Ra, was with
+      child, and Osiris was born of her.
+    quotes:
+      - text: "Egyptian Nut, the wife of Helios, the Egyptian Ra, by Kronos, the Egyptian Seb"
+        page: 196
+    names: [Kronos, Seb, Rhea, Nut, Helios, Ra, Osiris]
+    note: >-
+      Budge's summary of Plutarch.
+
+  - id: g19
+    work: vol-2
+    passage: "p. 151"
+    volume: gods-of-the-egyptians-2
+    pages: [235]
+    topics: [myth]
+    story: judgment-of-horus
+    says: >-
+      In a hymn to Osiris, Horus receives the rank of his father and
+      comes forth crowned by the command of Seb; he receives the
+      sceptre of the two lands and the White Crown.
+    quotes:
+      - text: "come forth crowned 19. by the command of Seb"
+        page: 235
+    names: [Seb, Horus, Osiris]
+    note: >-
+      A hymn to Osiris translated by Budge.
+
+  - id: g20
+    work: vol-2
+    passage: "p. 207"
+    volume: gods-of-the-egyptians-2
+    pages: [295]
+    topics: [myth]
+    story: isis-and-the-scorpions
+    says: >-
+      Isis learnt from Seb how to drive out poison, and so she could
+      heal the child whom a scorpion had stung.
+    quotes:
+      - text: "she learnt her method of procedure from Seb, who had taught her how to drive out poison"
+        page: 295
+    names: [Seb, Isis]
+    note: >-
+      The Metternich Stele, retold by Budge.
+
+  - id: g21
+    work: vol-2
+    passage: "p. 288"
+    volume: gods-of-the-egyptians-2
+    pages: [398]
+    topics: [worship]
+    says: >-
+      At Dabod in Nubia Seb, Nut and Merul formed the local triad.
+    quotes:
+      - text: "also he was the third member of the local triad, which consisted of Seb, Nut, and Merul"
+        page: 398
+    names: [Seb, Nut, Merul]
+
+  - id: g22
+    work: vol-2
+    passage: "p. 297"
+    volume: gods-of-the-egyptians-2
+    pages: [407]
+    topics: [children]
+    says: >-
+      Saa, the god of the intelligence, is said to have been begotten
+      by Seb.
+    quotes:
+      - text: "is said to have been begotten by Seb, and to have been brought forth by"
+        page: 407
+    names: [Seb, Saa]
+    note: >-
+      Budge quotes Chapter clxxiv. of the Book of the Dead.
+
+  - id: g23
+    work: vol-2
+    passage: "p. 109"
+    volume: gods-of-the-egyptians-2
+    pages: [175]
+    topics: [children, myth]
+    story: birth-of-the-five-gods
+    says: >-
+      The five children of Nut, Osiris, Horus, Set, Isis and Nephthys, were
+      born on the five extra days of the year, one on each: Osiris on the
+      first, Heru-ur on the second, Set on the third, Isis on the fourth,
+      Nephthys on the fifth.
+    quotes:
+      - text: "her five children, i.e., Osiris, Horus, Set, Isis, and Nephthys, were born on the five epagomenal days of the year"
+        page: 175
+      - text: "Heru-ur"
+        page: 175
+    names: ["Nut", "Osiris", "Heru-ur", "Set", "Isis", "Nephthys"]
+    note: >-
+      Budge's words, about Nut; Seb is not named as the father on this page.
+
+silent: []

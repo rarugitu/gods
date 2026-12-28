@@ -6,7 +6,8 @@
 //   released      a file that is READY: approved in every language of the
 //                 site, each approval matching the text as it is now and, if
 //                 the checks gave it, its conditions holding; for a
-//                 god or group page, its image approved in every language too
+//                 god or group page, its image approved in every language
+//                 too, and for a quiz every file its questions lead to
 //   draft         a file in every language it is written in
 //
 // "Ready" is the loader's `isPublishable` asked of every language. The PRD
@@ -19,13 +20,16 @@
 // content model, tested in tests/unit/site-visibility.test.ts.
 
 import {
-  allDocs,
+  allFiles,
   approvalState,
+  carriesQuizStatements,
   languagesOf,
   approvalConditions,
+  docByKey,
+  filesOfQuiz,
 } from "../../tools/lib/content.ts";
 import type {
-  ContentDoc,
+  ContentFile,
   ContentModel,
   LoadedGodPage,
   LoadedImage,
@@ -38,7 +42,7 @@ export type LanguageState = "approved" | "stale" | "unapproved" | "unwritten";
 /** `unwritten`: the file does not hold every text in the language. */
 export function languageState(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
   lang: string,
 ): LanguageState {
   if (!languagesOf(model, doc).includes(lang)) return "unwritten";
@@ -49,10 +53,12 @@ export function languageState(
 
 /** One thing that keeps a file off the public site. */
 export interface Shortfall {
-  /** The key of the file that falls short: the file itself or its image. */
+  /** The key of what falls short: the file itself, its image, or a file that a quiz leads to. */
   readonly key: string;
   /** True when it is the image of the page that falls short. */
   readonly image: boolean;
+  /** Of a quiz: the key of the file it leads to that falls short, itself or by its image. */
+  readonly through?: string;
   readonly lang: string;
   readonly state: Exclude<LanguageState, "approved">;
 }
@@ -60,7 +66,7 @@ export interface Shortfall {
 /** The image a god or group page shows, when its record exists. */
 export function imageOf(
   model: ContentModel,
-  doc: ContentDoc,
+  doc: ContentFile,
 ): LoadedImage | undefined {
   return doc.fileType === "god-page" && doc.image !== undefined
     ? model.images.get(doc.image)
@@ -69,9 +75,10 @@ export function imageOf(
 
 /**
  * Everything that keeps a file off the public site, language by language:
- * its own text, then the image it shows. Empty when the file is ready.
+ * its own text, then the image it shows, or the files a quiz leads to. Empty
+ * when the file is ready.
  */
-export function shortfalls(model: ContentModel, doc: ContentDoc): Shortfall[] {
+export function shortfalls(model: ContentModel, doc: ContentFile): Shortfall[] {
   const out: Shortfall[] = [];
   const image = imageOf(model, doc);
   for (const [item, isImage] of [
@@ -86,11 +93,20 @@ export function shortfalls(model: ContentModel, doc: ContentDoc): Shortfall[] {
       }
     }
   }
+  if (doc.fileType === "quiz") {
+    for (const key of filesOfQuiz(doc)) {
+      const file = docByKey(model, key);
+      if (file === undefined || file.fileType === "quiz") continue;
+      out.push(
+        ...shortfalls(model, file).map((item) => ({ ...item, through: key })),
+      );
+    }
+  }
   return out;
 }
 
 /** True when a file may be on the public site: nothing falls short. */
-export function isReady(model: ContentModel, doc: ContentDoc): boolean {
+export function isReady(model: ContentModel, doc: ContentFile): boolean {
   // A page that names an image without a record is a format problem, which
   // stops the build; it is never ready.
   if (
@@ -100,10 +116,39 @@ export function isReady(model: ContentModel, doc: ContentDoc): boolean {
   ) {
     return false;
   }
+  // The same of a quiz that leads to what no question can rest on.
+  if (
+    doc.fileType === "quiz" &&
+    filesOfQuiz(doc).some((key) => {
+      const file = docByKey(model, key);
+      return file === undefined || !carriesQuizStatements(file);
+    })
+  ) {
+    return false;
+  }
   return shortfalls(model, doc).length === 0;
 }
 
-export type Visibility = (doc: ContentDoc, lang: string) => boolean;
+export type Visibility = (doc: ContentFile, lang: string) => boolean;
+
+const readyByModel = new WeakMap<ContentModel, ReadonlySet<string>>();
+
+/**
+ * The keys of the files that may be on the public site. Worked out once for a
+ * model, which nothing changes after it is loaded: every page of a build asks,
+ * and a quiz is ready only when every file it leads to is.
+ */
+function readyFiles(model: ContentModel): ReadonlySet<string> {
+  const known = readyByModel.get(model);
+  if (known !== undefined) return known;
+  const ready = new Set(
+    allFiles(model)
+      .filter((doc) => isReady(model, doc))
+      .map((doc) => doc.key),
+  );
+  readyByModel.set(model, ready);
+  return ready;
+}
 
 /** The one rule for what a build shows and links to. */
 export function visibility(model: ContentModel, state: SiteState): Visibility {
@@ -111,11 +156,7 @@ export function visibility(model: ContentModel, state: SiteState): Visibility {
     case "coming-soon":
       return () => false;
     case "released": {
-      const ready = new Set(
-        allDocs(model)
-          .filter((doc) => isReady(model, doc))
-          .map((doc) => doc.key),
-      );
+      const ready = readyFiles(model);
       return (doc, lang) =>
         ready.has(doc.key) && languagesOf(model, doc).includes(lang);
     }
@@ -134,7 +175,7 @@ export interface StaleApproval {
 /** Every approval that no longer matches its text, in file order. */
 export function staleApprovals(model: ContentModel): StaleApproval[] {
   const out: StaleApproval[] = [];
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     for (const lang of Object.keys(doc.approvals ?? {})) {
       if (approvalState(model, doc, lang) === "stale") {
         out.push({ key: doc.key, sourceFile: doc.sourceFile, lang });
@@ -153,7 +194,7 @@ export interface UnmetApproval extends StaleApproval {
 /** Every approval by the checks that does not hold, in file order. */
 export function unmetApprovals(model: ContentModel): UnmetApproval[] {
   const out: UnmetApproval[] = [];
-  for (const doc of allDocs(model)) {
+  for (const doc of allFiles(model)) {
     for (const lang of Object.keys(doc.approvals ?? {})) {
       if (approvalState(model, doc, lang) === "unmet") {
         out.push({

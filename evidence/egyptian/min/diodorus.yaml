@@ -1,0 +1,93 @@
+god: egyptian/min
+source: diodorus
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts egyptian/min --source diodorus: 4 hits,
+      all read in context
+  - how: >-
+      The passages were found by the name Pan; which Egyptian god is
+      meant is said by another listed book, named in the notes
+  - how: >-
+      The pages at the hits were read in context, not book I as a whole
+      again. Booth's footnotes are not harvested
+  - how: >-
+      On printed p. 31 Pan is one of many names given to Osiris; the
+      passage says nothing of Min and is not harvested
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (a1b).
+coverage: full
+unread: ""
+
+passages:
+  - id: a1
+    passage: "1 p. 21"
+    volume: diodorus-1
+    pages: [24]
+    topics: [worship]
+    says: >-
+      Pan is among the old gods who built cities in Egypt.
+    quotes:
+      - text: "many cities built by the antient gods, as by Jupiter^ Sol, Mercury, Apollo, Pan, Elithia, and many others"
+        page: 24
+    names: [Jupiter, Sol, Mercury, Apollo, Pan, Elithia]
+    note: >-
+      Pan of Chemmis is Min: mueller pp. 138 and 139 (Chemmis a chief
+      place of Min; the Greeks took him for Pan).
+
+  - id: a2
+    passage: "1 p. 24"
+    volume: diodorus-1
+    pages: [27]
+    topics: [worship, names, myth]
+    story: reign-of-osiris
+    says: >-
+      Pan went with Osiris on his journey through the world. The
+      Egyptians honour him greatly: his statues stand in every temple,
+      and a city in the Thebaid is called after him Chemmin, 'Pan's
+      city'.
+    quotes:
+      - text: "Pan*, whom the Egyptians have in great veneration"
+        page: 27
+      - text: "they not only set up images and statues in every temple, but built a city in Thebides after his name, called by the inhabitants Chemmin, which by interpretation is Pan's city"
+        page: 27
+    names: [Pan, Osiris, Chemmin]
+    note: >-
+      Pan of Chemmis is Min: mueller pp. 138 and 139 (Chemmis a chief
+      place of Min; the Greeks took him for Pan).
+
+  - id: a1b
+    passage: "1 p. 23–24"
+    volume: diodorus-1
+    pages: [26, 27]
+    topics: [myth]
+    story: reign-of-osiris
+    says: >-
+      Osiris, a prince of public spirit who longed for glory, raises a great
+      army to go through all the inhabited world and teach men to plant vines
+      and to sow wheat and barley.
+    quotes:
+      - text: "Osiris being a prince of a public spirit"
+        page: 26
+      - text: "to teach men how to plant vinesi and to sow wheat and barley"
+        page: 27
+    names: ["Osiris"]
+    note: >-
+      "vinesi" is stored for "vines,". The part of Pan follows on p. 24 (a2).
+
+silent:
+  - topic: parents
+    how: >-
+      No hit names his parents.
+  - topic: consorts
+    how: >-
+      No hit names a wife.
+  - topic: appearance
+    how: >-
+      No hit describes the statues.
+  - topic: festivals
+    how: >-
+      No hit names a feast.

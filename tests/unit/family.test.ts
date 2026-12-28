@@ -14,6 +14,7 @@ import { familyView, placeIds } from "../../src/lib/family-view.ts";
 import type { PlaceView } from "../../src/lib/family-view.ts";
 import { loadInterfaceTexts } from "../../src/lib/i18n.ts";
 import { sitePages } from "../../src/lib/pages.ts";
+import { refKey } from "../../tools/lib/content-rules-relations.ts";
 import { loadContent } from "../../tools/lib/content.ts";
 import type {
   Citation,
@@ -55,6 +56,7 @@ interface Entry {
   id?: string;
   otherParent?: string;
   variant?: string;
+  oneSided?: string;
   cites?: Citation[];
 }
 
@@ -409,6 +411,28 @@ test("a couple without a child is in the tree", () => {
   );
 });
 
+test("a god beside someone with a place keeps the unions with those who have none", () => {
+  const tree = viewFrom({
+    a: [
+      { kind: "child", to: "k", otherParent: "unknown" },
+      { kind: "consort", to: "b" },
+    ],
+    k: [{ kind: "parent", to: "a" }],
+    b: [
+      { kind: "consort", to: "a" },
+      { kind: "consort", to: "z" },
+    ],
+  });
+  const all = tree.roots.map((root) => [
+    root.person.name,
+    root.unions.map(({ person }) => person.name).sort(),
+  ]);
+  assert.deepEqual(all, [
+    ["a", ["b"]],
+    ["b", ["a", "z"]],
+  ]);
+});
+
 test("with one of two parents cut, nothing is said of a second", () => {
   const tree = viewFrom({
     a: [
@@ -420,6 +444,213 @@ test("with one of two parents cut, nothing is said of a second", () => {
   });
   assert.deepEqual(tree.roots.map(line), ["z (-: a (-: b (-: c (-: cut a))))"]);
   assert.deepEqual(tree.circles[0]?.names, [["a", "b", "c", "a"]]);
+});
+
+test("a mother whom the child's own page does not name is of another version", () => {
+  const pages: Record<string, Entry[]> = {
+    a: [
+      { kind: "consort", to: "b" },
+      { kind: "consort", to: "c" },
+      { kind: "child", to: "d", otherParent: "consort-b" },
+    ],
+    // Read before the page of the child, and after it.
+    b: [
+      { kind: "consort", to: "a" },
+      { kind: "child", to: "d", otherParent: "consort-a" },
+    ],
+    d: [
+      { kind: "parent", to: "a" },
+      { kind: "parent", to: "b" },
+      { kind: "child", to: "e", otherParent: "unknown" },
+    ],
+    c: [
+      { kind: "consort", to: "a" },
+      { kind: "child", to: "d", otherParent: "consort-a", cites: [low] },
+    ],
+    e: [{ kind: "parent", to: "d" }],
+  };
+  for (const all of [
+    pages,
+    Object.fromEntries(Object.entries(pages).reverse()),
+  ]) {
+    assert.deepEqual(birthsOf(familyFrom(all)).sort(), [
+      "a+b > d",
+      "a+c > d ~",
+      "d unknown > e",
+    ]);
+    const version = familyFrom(all).births.find(
+      (birth) => birth.version !== null,
+    );
+    assert.deepEqual(version?.version, { page: "testian/c", id: "child-d" });
+    // The child has one place, with the family below it.
+    const names: string[] = [];
+    const walk = (place: PlaceView): void => {
+      names.push(place.person.name);
+      for (const { children } of place.branches)
+        for (const { place: below } of children)
+          if (below !== null) walk(below);
+    };
+    viewFrom(all).roots.forEach(walk);
+    assert.equal(names.filter((name) => name === "d").length, 1);
+    assert.equal(names.filter((name) => name === "e").length, 1);
+  }
+});
+
+const oneSided = "The page of the child was approved before.";
+
+/** Every order in which the pages can be read. */
+function orders<T>(items: readonly T[]): T[][] {
+  return items.length < 2
+    ? [[...items]]
+    : items.flatMap((item, index) =>
+        orders(items.filter((_, at) => at !== index)).map((rest) => [
+          item,
+          ...rest,
+        ]),
+      );
+}
+function inEveryOrder(all: Record<string, Entry[]>, births: string[]): void {
+  for (const entries of orders(Object.entries(all))) {
+    const names = entries.map(([id]) => id).join(" ");
+    const pages = Object.fromEntries(entries);
+    assert.deepEqual(birthsOf(familyFrom(pages)).sort(), births, names);
+  }
+}
+
+test("a one-sided relation is another version without the child's page too", () => {
+  inEveryOrder(
+    {
+      a: [
+        { kind: "consort", to: "b" },
+        { kind: "child", to: "d", otherParent: "consort-b" },
+      ],
+      c: [
+        { kind: "consort", to: "a" },
+        { kind: "child", to: "d", otherParent: "consort-a", oneSided },
+      ],
+    },
+    ["a+b > d", "a+c > d ~"],
+  );
+});
+
+test("a one-sided relation adds no parent to those the child's page names", () => {
+  inEveryOrder(
+    {
+      a: [{ kind: "child", to: "d", otherParent: "unknown" }],
+      c: [
+        { kind: "consort", to: "a" },
+        { kind: "child", to: "d", otherParent: "consort-a", oneSided },
+      ],
+      d: [{ kind: "parent", to: "a" }],
+    },
+    ["a unknown > d", "a+c > d ~"],
+  );
+});
+
+test("one main version, whichever page is read first", () => {
+  inEveryOrder(
+    {
+      a: [
+        { kind: "consort", to: "b" },
+        { kind: "child", to: "d", otherParent: "consort-b" },
+      ],
+      c: [
+        { kind: "consort", to: "a" },
+        { kind: "child", to: "d", otherParent: "consort-a", oneSided },
+      ],
+      d: [{ kind: "parent", to: "a" }],
+    },
+    ["a+b > d", "a+c > d ~"],
+  );
+});
+
+test("another version told by a variant and by a one-sided relation is one", () => {
+  inEveryOrder(
+    {
+      a: [
+        { kind: "consort", to: "b" },
+        { kind: "consort", to: "c" },
+        { kind: "child", to: "d", otherParent: "consort-c", variant: "v" },
+      ],
+      c: [
+        { kind: "consort", to: "a" },
+        { kind: "child", to: "d", otherParent: "consort-a", oneSided },
+      ],
+      d: [
+        { kind: "parent", to: "a" },
+        { kind: "parent", to: "b" },
+      ],
+    },
+    ["a+b > d", "a+c > d ~"],
+  );
+});
+
+test("a one-sided relation is not one with a birth from one parent alone", () => {
+  const all: Record<string, Entry[]> = {
+    c: [
+      { kind: "consort", to: "a" },
+      {
+        id: "alone",
+        kind: "child",
+        to: "d",
+        otherParent: "none",
+        variant: "v",
+        cites: [low],
+      },
+      { kind: "child", to: "d", otherParent: "consort-a", oneSided },
+    ],
+    a: [{ kind: "consort", to: "c" }],
+    d: [
+      { kind: "parent", to: "a" },
+      { kind: "parent", to: "b" },
+    ],
+  };
+  inEveryOrder(all, ["a+b > d", "a+c > d ~", "c none > d ~"]);
+  const sources = (parents: number) =>
+    familyFrom(all)
+      .births.find(
+        (birth) => birth.version !== null && birth.parents.length === parents,
+      )
+      ?.cites.map((cite) => cite.source);
+  assert.deepEqual(sources(1), [low.source]);
+  assert.deepEqual(sources(2), [high.source]);
+});
+
+test("the page of another counts before the list of people", () => {
+  const person = {
+    name: { en: "d", pl: "d" },
+    relatives: [
+      {
+        id: "q",
+        kind: "parent",
+        name: { en: "q", pl: "q" },
+        ref: "testian/q",
+        cites: [high],
+      },
+    ],
+  };
+  const people = {
+    ...model.people,
+    people: { "testian/d": person },
+  } as unknown as ContentModel["people"];
+  const family = familyOf(
+    { ...model, people },
+    "testian",
+    pagesWith({ a: [{ kind: "child", to: "d", otherParent: "unknown" }] }),
+  );
+  assert.deepEqual(birthsOf(family), ["a unknown > d", "q > d ~"]);
+});
+
+test("a parent stays in the main version where the child's page names none", () => {
+  assert.deepEqual(
+    birthsOf(
+      familyFrom({
+        a: [{ kind: "child", to: "d", otherParent: "unknown" }],
+        d: [],
+      }),
+    ),
+    ["a unknown > d"],
+  );
 });
 
 test("the trees of the site show every relation of its pages, in its version", () => {
@@ -482,12 +713,63 @@ test("the trees of the site show every relation of its pages, in its version", (
     );
     assert.deepEqual([...words].sort(), [...links].sort(), pantheon);
 
+    // A circle that is cut is one: every step of it is a birth of the main
+    // version on some page, and it ends where it began.
+    const steps = new Set(
+      [
+        ...pages.map(({ key, name, relatives }) => ({ key, name, relatives })),
+        ...Object.entries(site.people?.people ?? {})
+          .filter(([key]) => key.startsWith(`${pantheon}/`))
+          .map(([key, { name, relatives }]) => ({ key, name, relatives })),
+      ].flatMap(({ name, relatives }) =>
+        (relatives ?? [])
+          .filter((entry) => !("variant" in entry) || !entry.variant)
+          .flatMap((entry) => {
+            const [self, other] = [name["en"] ?? "", entry.name["en"] ?? ""];
+            if (entry.kind === child.id) return [`${self} > ${other}`];
+            return entry.kind === child.inverse ? [`${other} > ${self}`] : [];
+          }),
+      ),
+    );
+    const cutLinks = new Set<string>();
+    for (const { names, line: item } of tree.circles) {
+      assert.equal(names.length, item.parents.length, pantheon);
+      names.forEach((circle, index) => {
+        assert.ok(circle.length > 2, circle.join(" > "));
+        assert.equal(circle[0], circle.at(-1), circle.join(" > "));
+        circle.slice(1).forEach((name, at) => {
+          const step = `${circle[at] ?? ""} > ${name}`;
+          assert.ok(steps.has(step), `${circle.join(" > ")}: ${step}`);
+        });
+        assert.equal(circle.at(-2), item.parents[index]);
+        assert.equal(circle.at(-1), item.children[0]?.name);
+        cutLinks.add(circle.slice(-2).join(" > "));
+      });
+    }
+
     let told = 0;
     for (const page of pages) {
       const self = page.name["en"] ?? "";
       for (const entry of page.relatives ?? []) {
         const other = entry.name["en"] ?? "";
-        const status = entry.variant === undefined ? "" : " ~";
+        // The page of a child settles its parents in the main version: what
+        // another page says against that is another version.
+        const settled =
+          entry.kind === child.id
+            ? (
+                site.gods.get(refKey(entry.ref, pantheon) ?? "")?.relatives ??
+                []
+              ).filter(
+                (item) =>
+                  item.kind === child.inverse && item.variant === undefined,
+              )
+            : [];
+        const status =
+          entry.variant === undefined &&
+          (settled.length === 0 ||
+            settled.some((item) => refKey(item.ref, pantheon) === page.key))
+            ? ""
+            : " ~";
         const link =
           entry.kind === child.id
             ? `${self} > ${other}`
@@ -496,7 +778,12 @@ test("the trees of the site show every relation of its pages, in its version", (
               : null;
         if (link !== null) {
           told += 1;
-          assert.ok(words.has(link + status), `${page.key}: ${link}${status}`);
+          // A link that would close a circle is cut, and told in words.
+          const cut = status === "" && cutLinks.has(link) ? " cut" : "";
+          assert.ok(
+            words.has(link + status + cut),
+            `${page.key}: ${link}${status}`,
+          );
         } else if (entry.kind === child.otherParent) {
           told += 1;
           const pair = [self, other].sort().join(" + ");

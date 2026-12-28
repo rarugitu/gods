@@ -1,0 +1,241 @@
+god: roman/fortuna
+source: fasti
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts roman/fortuna --source fasti --content text: 12 hits (12 sure, 0 to read). Every hit was read in context"
+  - how: "All six books were read whole in the English (the 178 odd scan pages 41–395), once for the ten Roman pages of phase 3"
+  - how: "Every address was set by the Latin of the facing page, its lines counted from the first line that the page index gives; the Latin was searched for the god's names too"
+  - how: "The page heads, the headings with the dates and the critical notes are the editor's; no statement rests on them, and a note says where a date is only his. The poem stops at the end of June"
+  - how: "Left out: fortune with a small letter for mere luck; the \"Praenestine goddess\" (6.62), whom the line does not name"
+  - how: >-
+      Supplement of 2026-12-28: passages that the page cites and that this
+      file did not hold, read in the stored text at the address the page gives
+      (b6-479).
+coverage: full
+unread: ""
+
+passages:
+  - id: b1-209
+    passage: "1.209–210"
+    volume: fasti-1
+    pages: [53]
+    topics: [domains]
+    says: >-
+      Since the Fortune of this place raised her head and Rome touched the
+      topmost gods, riches and the lust for wealth have grown.
+    quotes:
+      - text: "ever since the Fortune of this place has raised her head on high"
+        page: 53
+    names: [Fortune]
+    note: >-
+      Janus speaks, on the greed of the present.
+  - id: b4-145
+    passage: "4.145–150"
+    volume: fasti-1
+    pages: [227]
+    topics: [worship, names, domains]
+    says: >-
+      Women give incense to Virile Fortune at the place wet with warm water.
+      All undress there, and every blemish of the body is seen; for a little
+      incense Virile Fortune hides it from the men.
+    quotes:
+      - text: "why ye give incense to Virile Fortune in the place which reeks of warm water"
+        page: 227
+      - text: "Virile Fortune undertakes to conceal the blemish and to hide it from the men"
+        page: 227
+    names: [Virile Fortune]
+    note: >-
+      On the day of the Latin mothers and brides (4.133, scan page 225): the
+      first of April by the editor's heading. The rest of the rite is for
+      Venus.
+  - id: b4-373
+    passage: "4.373–376"
+    volume: fasti-1
+    pages: [241, 243]
+    topics: [festivals, worship, names]
+    says: >-
+      At the next dawn after the festival of the Idaean Mother, the temple of
+      Public Fortune was dedicated on the hill of Quirinus.
+    quotes:
+      - text: "When the next Dawn shall have shone in the sky"
+        page: 241
+      - text: "the temple of Public Fortune was dedicated on the hill of Quirinus"
+        page: 243
+    names: [Public Fortune, Quirinus]
+    note: >-
+      The editor's heading gives the Nones, 5 April (scan page 241).
+  - id: b5-729
+    passage: "5.729–730"
+    volume: fasti-1
+    pages: [335]
+    topics: [festivals, worship, names]
+    says: >-
+      A temple was dedicated to the Public Fortune of the powerful people.
+    quotes:
+      - text: "thou Public Fortune of the powerful people, to whom a temple was dedicated next day"
+        page: 335
+    names: [Public Fortune]
+    note: >-
+      The editor's heading gives 25 May. This is another dedication day than
+      that of 4.373–376 (scan page 243).
+  - id: b6-569
+    passage: "6.569–580"
+    volume: fasti-1
+    pages: [377]
+    topics: [myth, consorts, festivals, worship, names]
+    story: fortuna-and-servius-tullius
+    says: >-
+      Fortune has the same day, founder and place as Matuta. A figure hidden
+      under robes is Servius. The first reason: the goddess burned for the
+      king, the only man for whom she was not blind, and used to enter his
+      house at night by a small window, from which the gate is called
+      Fenestella. She is ashamed now and covers his face with a veil and many
+      a robe.
+    quotes:
+      - text: "The same day, Fortune, is thine, and the same founder, and the same place"
+        page: 377
+      - text: "mastering passion for the king, and he was the only man for whom she was not blind"
+        page: 377
+      - text: "the gate bears the name of Fenestella"
+        page: 377
+    names: [Fortune, Servius, Fenestella]
+    note: >-
+      The day is the Matralia (6.475, scan page 369; the editor's heading: 11
+      June). The founder is Servius (6.479–480), the place the open space near
+      the great Circus with the statue of an ox (6.477–478).
+  - id: b6-581
+    passage: "6.581–584"
+    volume: fasti-1
+    pages: [377]
+    topics: [variant, worship]
+    says: >-
+      The second reason for the covered statue: after the murder of Tullius
+      the common people grieved without measure, and more when they saw his
+      statue, until they hid it with robes.
+    quotes:
+      - text: "there were no bounds to their grief, and their sorrow increased with the sight of his statue"
+        page: 377
+    names: [Tullius]
+    note: >-
+      Variant: against 6.571–580 (same page) and 6.585–620 (scan pages 377 and
+      379).
+  - id: b6-585
+    passage: "6.585–620"
+    volume: fasti-1
+    pages: [377, 379]
+    topics: [myth, variant, worship]
+    story: fortuna-and-servius-tullius
+    says: >-
+      The third reason: Tullia drove her husband to kill her father Servius,
+      and then drove her coach over his face. When she dared to touch his
+      temple, the statue of Tullius put its hand to its eyes, and a voice
+      asked that his face be hidden from his daughter. It was covered with a
+      robe. Fortune forbade it to be moved: the day on which the statue is
+      unmuffled will be the first day of lost modesty.
+    quotes:
+      - text: "Tullia used to incite her husband by these words"
+        page: 377
+      - text: "There was a statue seated on a throne in the likeness of Tullius"
+        page: 379
+      - text: "Fortune forbade the garment to be moved, and thus she spoke from her own temple"
+        page: 379
+    names: [Fortune, Tullia, Tullius, Servius, Tarquin]
+    note: >-
+      Variant: against 6.571–580 and 6.581–584 (scan page 377).
+  - id: b6-621
+    passage: "6.621–624"
+    volume: fasti-1
+    pages: [379, 381]
+    topics: [worship]
+    says: >-
+      Matrons must not touch the forbidden garments; it is enough to pray in
+      solemn tones. The seventh king of the city is always to keep his head
+      covered.
+    quotes:
+      - text: "Ye matrons, refrain from touching the forbidden garments; enough it is to utter prayers in solemn tones"
+        page: 379
+      - text: "drapery"
+        page: 381
+    names: [Servius Tullius]
+    note: >-
+      He is counted here as the seventh king (Latin "septimus"). The last
+      quote is the end of the sentence.
+  - id: b6-625
+    passage: "6.625–636"
+    volume: fasti-1
+    pages: [381]
+    topics: [myth, worship]
+    story: birth-of-servius-tullius
+    says: >-
+      The temple once burned, but the fire spared the statue: Mulciber saved
+      his son. Servius was the son of Vulcan and the captive Ocresia, who
+      conceived him at the hearth.
+    quotes:
+      - text: "This temple was once burnt, yet the fire spared the statue: Mulciber himself rescued his son"
+        page: 381
+    names: [Mulciber, Vulcan, Tullius, Ocresia, Tanaquil]
+    note: ""
+  - id: b6-771
+    passage: "6.771–780"
+    volume: fasti-1
+    pages: [391]
+    topics: [festivals, worship, names]
+    says: >-
+      Seven days before the end of June comes the festival of Fors Fortuna.
+      The people celebrate the goddess Fors on the bank of the Tiber, where
+      she has her royal foundations; they go on foot or in swift boats, drink
+      on garlanded skiffs and come home tipsy without shame.
+    quotes:
+      - text: "How quickly has come round the festival of Fors Fortuna! Yet seven days and June will be over"
+        page: 391
+      - text: "Speed some of you on foot, and some in the swift boat, and think no shame to return tipsy home from your ramble"
+        page: 391
+    names: [Fors Fortuna, Fors, Tiber, Quirites]
+    note: >-
+      The editor's heading gives 24 June. The Latin has "munera regis", gifts
+      of the king (6.776), for "her royal foundations".
+  - id: b6-781
+    passage: "6.781–784"
+    volume: fasti-1
+    pages: [393]
+    topics: [worship, domains]
+    says: >-
+      The common people worship her because the founder of her temple is said
+      to have been one of them and to have risen to the crown. She suits
+      slaves too, because Tullius, who founded the neighbouring temples of the
+      fickle goddess, was born of a slave woman.
+    quotes:
+      - text: "The common folk worship this goddess because the founder of her temple is said to have been of their number"
+        page: 393
+      - text: "Tullius, who instituted the neighbouring"
+        page: 393
+    names: [Tullius]
+    note: >-
+      The goddess is Fors Fortuna (6.773–775, scan page 391). After the second
+      quote stands "temples of the fickle goddess, was born of a slave woman",
+      with a line number before it.
+
+  - id: b6-479
+    passage: "6.479–480"
+    volume: fasti-1
+    pages: [371]
+    topics: [other]
+    says: >-
+      On this day, it is said, Servius consecrated a temple to Mother Matuta
+      with his own sceptred hands.
+    quotes:
+      - text: "there, on this day, it is said, Servius consecrated with his own sceptred hands a temple to Mother Matuta"
+        page: 371
+    names: ["Servius", "Mother Matuta"]
+    note: >-
+      Fortuna is not named here. At 6.569 the poet gives her the same day, the
+      same founder and the same place (b6-569).
+
+silent:
+  - topic: parents
+    how: "No line names a father or a mother."
+  - topic: birth
+    how: "Nothing is told of her birth."
+  - topic: children
+    how: "No line names a child."

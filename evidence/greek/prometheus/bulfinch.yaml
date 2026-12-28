@@ -1,0 +1,200 @@
+god: greek/prometheus
+source: bulfinch
+harvested: 2026-12-28
+
+search:
+  - how: "node tools/sources/find.ts greek/prometheus --source bulfinch --content text: 14 hits, all read in context. Two are the titles of poems"
+  - how: "Chapter 1 was read whole (scan pages 23–35), chapter 2 too (36–44)"
+  - how: "Left out: the lines of Byron, Milton and Lowell about him (2 p. 31–32, 4 p. 52), and the prayer of Deucalion, who calls him his ancestor and wishes he had his power to make men (2 p. 30), which is Ovid's"
+coverage: full
+unread: ""
+
+passages:
+  - id: b2-25a
+    passage: "2 p. 25"
+    volume: bulfinch
+    pages: [37]
+    topics: [myth, domains]
+    story: first-humans
+    says: >-
+      Prometheus took earth in which some heavenly seeds may still have lain,
+      kneaded it with water and made man in the image of the gods. He gave him
+      an upright stature, so that he lifts his face to heaven while the other
+      animals look at the ground.
+    quotes:
+      - text: "took some of this earth, and kneading it up with water, made man in the image of the gods"
+        page: 37
+      - text: "He gave him an upright stature"
+        page: 37
+    names: ["Prometheus"]
+
+  - id: b2-25b
+    passage: "2 p. 25"
+    volume: bulfinch
+    pages: [37]
+    topics: [siblings, domains, myth]
+    story: first-humans
+    says: >-
+      Prometheus was one of the Titans, a gigantic race that lived on the
+      earth before man. He and his brother Epimetheus had the task of making
+      man and of giving him and all animals the faculties they need to
+      survive. Epimetheus was to do it, Prometheus to look over the work.
+    quotes:
+      - text: "Prometheus was one of the Titans, a gigantic race, who inhabited the earth before the creation of man."
+        page: 37
+      - text: "To him and his brother Epimetheus was committed the office of making man, and providing him and all other animals with the faculties necessary for their preservation."
+        page: 37
+    names: ["Prometheus", "Titans", "Epimetheus"]
+    note: >-
+      Who gave them the task is not said.
+
+  - id: b2-26a
+    passage: "2 p. 26"
+    volume: bulfinch
+    pages: [38]
+    topics: [myth]
+    story: prometheus
+    says: >-
+      Epimetheus had used up all his gifts on the animals and had nothing left
+      for man. He turned to Prometheus, who with the help of Minerva went up
+      to heaven, lit his torch at the chariot of the sun and brought fire down
+      to man. With it man could make weapons and tools, warm his house, and
+      bring in the arts and money.
+    quotes:
+      - text: "had been so prod- igal of his resources that he had nothing left to bestow upon him"
+        page: 38
+      - text: "with the aid of Minerva, went up to heaven, and lighted his torch at the chariot of the sun, and brought down fire to man"
+        page: 38
+    names: ["Epimetheus", "Prometheus", "Minerva"]
+    note: >-
+      Minerva's help and the chariot of the sun: compare the other sources on
+      the theft, where the fire is had otherwise.
+
+  - id: b2-26b
+    passage: "2 p. 26–27"
+    volume: bulfinch
+    pages: [38, 39]
+    topics: [myth]
+    story: pandora
+    says: >-
+      Jupiter made Pandora, the first woman, and sent her to Prometheus and
+      his brother to punish them for stealing fire, and to punish man for
+      taking it. Epimetheus accepted her, though his brother had warned him to
+      beware of Jupiter and his gifts. She opened a jar in his house and let
+      out the plagues of body and mind; only hope stayed inside.
+    quotes:
+      - text: "sent her to Prometheus and his brother, to punish them for their presumption in steal- ing fire from heaven; and man, for accepting the gift"
+        page: 38
+      - text: "Epimetheus, who gladly accepted her, though cautioned by his brother to beware of Jupiter and his gifts"
+        page: 38
+      - text: "one thing only excepted, which lay at the bottom, and that was hope"
+        page: 39
+    names: ["Jupiter", "Prometheus", "Pandora", "Epimetheus"]
+    note: >-
+      In this telling the jar held harmful things that Epimetheus had not
+      needed when he fitted man out.
+
+  - id: b2-27
+    passage: "2 p. 27"
+    volume: bulfinch
+    pages: [39]
+    topics: [myth, variant]
+    story: pandora
+    says: >-
+      In another story Jupiter sent Pandora in good faith, to bless man. She
+      had a box with her marriage presents, into which every god had put a
+      blessing. She opened it carelessly and the blessings escaped, all but
+      hope.
+    quotes:
+      - text: "Pandora was sent in good faith, by Jupiter, to bless man"
+        page: 39
+      - text: "She opened the box incau- tiously, and the blessings all escaped, hope only excepted."
+        page: 39
+    names: ["Pandora", "Jupiter"]
+    note: >-
+      Disagrees with b2-26b: a box of blessings, not a jar of plagues.
+      Bulfinch finds this story 'more probable'. Prometheus is not named in
+      it.
+
+  - id: b2-31
+    passage: "2 p. 31"
+    volume: bulfinch
+    pages: [43]
+    topics: [parents, siblings]
+    says: >-
+      Prometheus and Epimetheus were sons of Iapetus.
+    quotes:
+      - text: "Prometheus and Epimetheus were sons of lapetus"
+        page: 43
+    names: ["Prometheus", "Epimetheus", "Iapetus"]
+    note: >-
+      The stored text has 'lapetus' with a small l.
+
+  - id: b2-32a
+    passage: "2 p. 32"
+    volume: bulfinch
+    pages: [44]
+    topics: [domains, other]
+    says: >-
+      Prometheus is represented as the friend of mankind. He stepped in for
+      men when Jove was angry with them, and taught them civilization and the
+      arts.
+    quotes:
+      - text: "He is represented as the friend of mankind, who inter- posed in their behalf when Jove was incensed against them, and who taught them civilization and the arts."
+        page: 44
+    names: ["Prometheus", "Jove"]
+
+  - id: b2-32b
+    passage: "2 p. 32"
+    volume: bulfinch
+    pages: [44]
+    topics: [myth, other]
+    story: prometheus
+    says: >-
+      Jupiter had him chained to a rock on Mount Caucasus, where a vulture fed
+      on his liver, which grew again as fast as it was eaten. He could have
+      ended it: he knew a secret on which the safety of Jove's throne
+      depended. He would not give in, and so he became the symbol of suffering
+      borne without guilt and of a will that resists oppression.
+    quotes:
+      - text: "Jupiter had him chained to a rock on Mount Cau- casus, where a vulture prejed on his liver"
+        page: 44
+      - text: "he possessed a secret which involved the stability of Jove's throne"
+        page: 44
+      - text: "the symbol of magnani- mous endurance of unmerited suffering, and strength of will resisting oppression"
+        page: 44
+    names: ["Jupiter", "Mount Caucasus", "Jove"]
+    note: >-
+      'Him' is Prometheus, named at the top of the page. The secret is not
+      told here: see b22-238.
+
+  - id: b22-238
+    passage: "22 p. 238"
+    volume: bulfinch
+    pages: [250]
+    topics: [myth]
+    story: zeus-and-thetis
+    says: >-
+      Jupiter himself wanted to marry Thetis. Prometheus the Titan told him
+      that she would bear a son greater than his father, and he gave up his
+      suit.
+    quotes:
+      - text: "having learned from Prometheus the Titan, that Thetis should bear a son who should be greater than his father, Jupiter desisted from his suit"
+        page: 250
+    names: ["Prometheus", "Thetis", "Jupiter"]
+
+silent:
+  - topic: names
+    how: "Every hit was read in context; none tells it."
+  - topic: symbols
+    how: "Every hit was read in context; none tells it."
+  - topic: consorts
+    how: "Every hit was read in context; none tells it."
+  - topic: birth
+    how: "Every hit was read in context; none tells it."
+  - topic: worship
+    how: "Every hit was read in context; none tells it."
+  - topic: festivals
+    how: "Every hit was read in context; none tells it."
+  - topic: appearance
+    how: "Every hit was read in context; none tells it."

@@ -1,0 +1,1386 @@
+# The Valkyries. English draft for the pre-check, 2026-12-28.
+# Polish name for the translator: Walkirie (Walkirii); in a sentence lower case, walkirie.
+# The members in Polish (genitive): Skuld, Skogul, Gud, Hild, Gondul, Geirskogul,
+# Hrist, Mist, Sigrun (not declined), Swawa (Swawy), Sigrdrifa (Sigrdrify),
+# Brynhilda (Brynhildy).
+id: valkyries
+pantheon: norse
+type: group
+name:
+  en: Valkyries
+  pl: Walkirie
+original:
+  text: Valkyrjur
+  lang: non
+otherNames:
+  - text: Valkyrior
+    lang: en
+  - text: Walkyries
+    lang: en
+  - text: Wish-Maidens
+    lang: en
+domains:
+  - domain: war
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages: [108]
+        quotes:
+          - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fc999b366dab5985
+  - domain: dead
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages: [108]
+        quotes:
+          - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory."
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 14"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "31. Valkyries : these “Choosers of the Slain”"
+          - text: "bring the bravest warriors killed in battle to Valhall, in order to re-enforce the gods for their final struggle"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0fc29e00c95ab866
+symbols:
+  - id: horse
+    name:
+      en: horse
+      pl: koń
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "Valkyries ready to ride o’er the earth."
+      - source: bulfinch
+        passage: "38 p. 440"
+        volume: bulfinch
+        pages: [452]
+        quotes:
+          - text: "The Valkyrior are warlike virgins, mounted upon horses and armed with helmets, shields, and spears."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6a583f5398c5970e
+  - id: helmet
+    name:
+      en: helmet
+      pl: hełm
+    cites:
+      - source: poetic-edda
+        work: helgakvitha-hundingsbana-i
+        passage: "56"
+        volume: poetic-edda
+        pages: [349]
+        quotes:
+          - text: "From heaven there came the maidens helmed,"
+      - source: bulfinch
+        passage: "38 p. 440"
+        volume: bulfinch
+        pages: [452]
+        quotes:
+          - text: "The Valkyrior are warlike virgins, mounted upon horses and armed with helmets, shields, and spears."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4999d057661db5cf
+  - id: shield
+    name:
+      en: shield
+      pl: tarcza
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "On all sides saw I Valkyries assemble,"
+          - text: "Skuld bore the shield,"
+      - source: bulfinch
+        passage: "38 p. 440"
+        volume: bulfinch
+        pages: [452]
+        quotes:
+          - text: "The Valkyrior are warlike virgins, mounted upon horses and armed with helmets, shields, and spears."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2700a54ed9c293ee
+  - id: spear
+    name:
+      en: spear
+      pl: włócznia
+    cites:
+      - source: poetic-edda
+        work: helgakvitha-hundingsbana-i
+        passage: "15–16"
+        volume: poetic-edda
+        pages: [337]
+        quotes:
+          - text: "And from their spears the sparks flew forth."
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 295"
+        volume: poetic-edda
+        pages: [337]
+        quotes:
+          - text: "something has been lost mentioning more specifically the coming of the Valkyries"
+      - source: bulfinch
+        passage: "38 p. 440"
+        volume: bulfinch
+        pages: [452]
+        quotes:
+          - text: "The Valkyrior are warlike virgins, mounted upon horses and armed with helmets, shields, and spears."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6fce5b2696f82f30
+relatives:
+  - id: member-skuld
+    kind: member
+    name:
+      en: Skuld
+      pl: Skuld
+    ref: skuld
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "On all sides saw I Valkyries assemble,"
+          - text: "Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a5baa79bc8f24a4b
+  - id: member-skogul
+    kind: member
+    name:
+      en: Skogul
+      pl: Skogul
+    ref: skogul
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "On all sides saw I Valkyries assemble,"
+          - text: "Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:03b8108e00d4e11d
+  - id: member-gud
+    kind: member
+    name:
+      en: Gud
+      pl: Gud
+    ref: gud
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "On all sides saw I Valkyries assemble,"
+          - text: "Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ce4733b8fc2fd444
+  - id: member-hild
+    kind: member
+    name:
+      en: Hild
+      pl: Hild
+    ref: hild
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "On all sides saw I Valkyries assemble,"
+          - text: "Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5de9f03d726c0cb4
+  - id: member-gondul
+    kind: member
+    name:
+      en: Gondul
+      pl: Gondul
+    ref: gondul
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "On all sides saw I Valkyries assemble,"
+          - text: "Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:cbc3bbb9c48bee01
+  - id: member-geirskogul
+    kind: member
+    name:
+      en: Geirskogul
+      pl: Geirskogul
+    ref: geirskogul
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "On all sides saw I Valkyries assemble,"
+          - text: "Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5e5e6c3e77200cf6
+  - id: member-hrist
+    kind: member
+    name:
+      en: Hrist
+      pl: Hrist
+    ref: hrist
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "36"
+        volume: poetic-edda
+        pages: [139]
+        quotes:
+          - text: "Hrist and Mist bring the horn at my will,"
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 99"
+        volume: poetic-edda
+        pages: [139]
+        quotes:
+          - text: "Snorri quotes this list of the Valkyries"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bc38796ed077fba7
+  - id: member-mist
+    kind: member
+    name:
+      en: Mist
+      pl: Mist
+    ref: mist
+    cites:
+      - source: poetic-edda
+        work: grimnismol
+        passage: "36"
+        volume: poetic-edda
+        pages: [139]
+        quotes:
+          - text: "Hrist and Mist bring the horn at my will,"
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 99"
+        volume: poetic-edda
+        pages: [139]
+        quotes:
+          - text: "Snorri quotes this list of the Valkyries"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:aa8d9527cb656091
+  - id: member-svava
+    kind: member
+    name:
+      en: Svava
+      pl: Swawa
+    ref: svava
+    cites:
+      - source: poetic-edda
+        work: helgakvitha-hjorvarthssonar
+        passage: "9"
+        volume: poetic-edda
+        pages: [319]
+        quotes:
+          - text: "Eylimi was the name of a king, whose daughter was Svava; she was a Valkyrie, and rode air and sea."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1e073a6c2acd4716
+  - id: member-sigrun
+    kind: member
+    name:
+      en: Sigrun
+      pl: Sigrun
+    ref: sigrun
+    cites:
+      - source: poetic-edda
+        work: helgakvitha-hundingsbana-ii
+        passage: "5"
+        volume: poetic-edda
+        pages: [355]
+        quotes:
+          - text: "Hogni was the name of a king. His daughter was Sigrun; she was a Valkyrie and rode air and water; she was Svava reborn."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:9008c04db3e42585
+  - id: member-sigrdrifa
+    kind: member
+    name:
+      en: Sigrdrifa
+      pl: Sigrdrifa
+    ref: sigrdrifa
+    cites:
+      - source: poetic-edda
+        work: sigrdrifumol
+        passage: "4"
+        volume: poetic-edda
+        pages: [432]
+        quotes:
+          - text: "Her name was Sigrdrifa, and she was a Valkyrie."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8be870a837843307
+  - id: member-brynhild
+    kind: member
+    name:
+      en: Brynhild
+      pl: Brynhilda
+    ref: brynhild
+    variant: brynhild
+    cites:
+      - source: prose-edda
+        work: poetical-diction
+        passage: "p. 198"
+        volume: prose-edda
+        pages: [206]
+        quotes:
+          - text: "Her name was Brynhild, and she was a valkyrie."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:366f82502ce7b42b
+image: valkyries-illustration-toronto
+
+summary:
+  - id: s1
+    text:
+      en: "The Valkyries are the maidens of [[odin|Odin]], ready to ride over the earth."
+      pl: "Walkirie to panny [[odin|Odyna]], gotowe konno przemierzać ziemię."
+    cites:
+      - source: poetic-edda
+        work: voluspo
+        passage: "31"
+        volume: poetic-edda
+        pages: [54]
+        quotes:
+          - text: "Of Herjan’s maidens the list have ye heard, Valkyries ready to ride o’er the earth."
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 416"
+        volume: poetic-edda
+        pages: [458]
+        quotes:
+          - text: "Herjan: Othin; his maids are the Valkyries"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dc0d2465a6485d6c
+  - id: s2
+    text:
+      en: "He sends them to every battle, where they choose who is to be killed and decide the victory."
+      pl: "Odyn posyła je na każdą bitwę, a one wybierają tam, kto ma zginąć, i rozstrzygają o zwycięstwie."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages: [108]
+        quotes:
+          - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:6371a96bb59c287f
+  - id: s3
+    text:
+      en: "In [[glossary:valhalla|Valhalla]] they carry the drink round."
+      pl: "W [[glossary:valhalla|Walhalli]] roznoszą napoje."
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "37"
+        volume: prose-edda
+        pages: [107, 108]
+        quotes:
+          - text: "There are still others who are to serve in Valhal, bear the drink around, wait upon the table and pass the ale-horns."
+            page: 107
+          - text: "These are called valkyries."
+            page: 108
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ef05d22d0639e7ee
+  - id: s4
+    text:
+      en: "The Valkyrie Svava gives the hero Helgi his name and often shields him in battle."
+      pl: "Walkiria Swawa nadaje imię bohaterowi Helgiemu i często osłania go w bitwie."
+    cites:
+      - source: poetic-edda
+        work: helgakvitha-hjorvarthssonar
+        passage: "6–9"
+        volume: poetic-edda
+        pages: [318, 319]
+        quotes:
+          - text: "Though, hero, hard thy heart may cry."
+            page: 318
+          - text: "Eylimi was the name of a king, whose daughter was Svava; she was a Valkyrie, and rode air and sea."
+            page: 319
+          - text: "She gave Helgi this name, and shielded him oft thereafter in battle."
+            page: 319
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a6c0edd744a1af5e
+  - id: s5
+    text:
+      en: "Another, Sigrdrifa, kills a king to whom Odin promised victory, and he puts her to sleep as a punishment."
+      pl: "Inna walkiria, Sigrdrifa, zabija króla, któremu Odyn obiecał zwycięstwo, a bóg za karę pogrąża ją we śnie."
+    cites:
+      - source: poetic-edda
+        work: sigrdrifumol
+        passage: "4"
+        volume: poetic-edda
+        pages: [432]
+        quotes:
+          - text: "Her name was Sigrdrifa, and she was a Valkyrie."
+          - text: "She said that two kings fought in battle"
+          - text: "one was called Hjalmgunnar, an old man but a mighty warrior, and Othin had promised him the victory"
+          - text: "Sigrdrifa slew Hjalmgunnar in the battle, and Othin"
+          - text: "with the sleep-thorn in punishment for this"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3d07a1f4141218aa
+myths:
+  - id: choosers
+    title:
+      en: "Choosers of the slain"
+      pl: "Wybierające poległych"
+    claims:
+      - id: choosers-1
+        text:
+          en: "In the *Poetic Edda*, a wise-woman tells Odin how she saw Valkyries gather on all sides."
+          pl: "W *Eddzie poetyckiej* wieszczka opowiada Odynowi, jak widziała walkirie zbierające się ze wszystkich stron."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "31"
+            volume: poetic-edda
+            pages: [54]
+            quotes:
+              - text: "On all sides saw I Valkyries assemble, Ready to ride to the ranks of the gods;"
+                shown:
+                  en:
+                    text: |-
+                      On all sides saw I Valkyries assemble,
+                      Ready to ride to the ranks of the gods;
+          - source: edda-lelewel
+            work: ed-1828
+            passage: "p. 15"
+            volume: edda-lelewel-1828
+            pages: [10]
+            quotes:
+              - text: "Daléj patrzcie! Walkyrie idą, zrodzone biegać na sądy boże."
+                fromImage: true
+                shown:
+                  pl:
+                    text: "Dalej patrzcie! Walkirie idą, zrodzone biegać na sądy boże."
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d116154e831a77d0
+      - id: choosers-2
+        text:
+          en: "The *Prose Edda* says that Odin sends them to all battles, and that they choose who is to be killed."
+          pl: "*Edda prozaiczna* mówi, że Odyn posyła je na wszystkie bitwy i że wybierają one, kto ma zginąć."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages: [108]
+            quotes:
+              - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:be8412f07bbf3aa5
+      - id: choosers-3
+        text:
+          en: "Bellows, the translator of the *Poetic Edda*, explains their name as “Choosers of the Slain”."
+          pl: "Bellows, tłumacz *Eddy poetyckiej*, objaśnia ich nazwę jako „wybierające poległych”."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "Valkyries (“Choosers of the Slain”)"
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 14"
+            volume: poetic-edda
+            pages: [54]
+            quotes:
+              - text: "31. Valkyries : these “Choosers of the Slain”"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:099420062f51bc6e
+      - id: choosers-4
+        text:
+          en: "He writes that they bring the bravest of the fallen to Valhalla, to strengthen the gods for their final struggle."
+          pl: "Pisze, że przyprowadzają one do Walhalli najdzielniejszych z poległych, by wzmocnić bogów przed ostateczną walką."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 14"
+            volume: poetic-edda
+            pages: [54]
+            quotes:
+              - text: "31. Valkyries : these “Choosers of the Slain”"
+              - text: "bring the bravest warriors killed in battle to Valhall, in order to re-enforce the gods for their final struggle"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:15d32771aad60dbe
+      - id: choosers-5
+        text:
+          en: "There they wait at table and pass the ale-horns."
+          pl: "Walkirie usługują tam przy stole i podają rogi z piwem."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages: [107, 108]
+            quotes:
+              - text: "There are still others who are to serve in Valhal, bear the drink around, wait upon the table and pass the ale-horns."
+                page: 107
+              - text: "These are called valkyries."
+                page: 108
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ffe187a91022e087
+      - id: choosers-6
+        text:
+          en: "At the funeral of [[baldr|Baldr]], the Valkyries come with Odin and [[frigg|Frigg]]."
+          pl: "Na pogrzeb [[baldr|Baldura]] walkirie przybywają z Odynem i [[frigg|Frigg]]."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "51"
+            volume: prose-edda
+            pages: [142]
+            quotes:
+              - text: "Balder's corpse was borne out on the ship"
+              - text: "this faneral-pile was attended by many kinds of folk. First of all came Odin, accompanied by Frigg and the valky- ries and his ravens."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c546b641b8b17cf9
+      - id: choosers-7
+        text:
+          en: "Bulfinch writes that, as they ride out, their armour sheds a flickering light over the northern skies, which people call the Northern Lights."
+          pl: "Bulfinch pisze, że gdy walkirie wyruszają konno, od ich zbroi pada na północne niebo migotliwe światło, które ludzie nazywają zorzą polarną."
+        cites:
+          - source: bulfinch
+            passage: "38 p. 440"
+            volume: bulfinch
+            pages: [452]
+            quotes:
+              - text: "When they ride forth on their errand, their armor sheds a strange flickering light, which flashes up over the northern skies"
+              - text: "Northern Lights."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bec328a2d3c2e9e5
+  - id: names
+    title:
+      en: "The names of the Valkyries"
+      pl: "Imiona walkirii"
+    claims:
+      - id: names-1
+        text:
+          en: "The wise-woman of the *Poetic Edda* names Skuld, Skogul, Gud, Hild, Gondul and Geirskogul."
+          pl: "Wieszczka z *Eddy poetyckiej* wymienia Skuld, Skogul, Gud, Hild, Gondul i Geirskogul."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "31"
+            volume: poetic-edda
+            pages: [54]
+            quotes:
+              - text: "On all sides saw I Valkyries assemble,"
+              - text: "Skuld bore the shield, and Skogul rode next, Guth, Hild, Gondul, and Geirskogul."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f2bfc281eb035976
+      - id: skuld-1
+        text:
+          en: "Skuld bears the shield, and Skogul rides next."
+          pl: "Skuld niesie tarczę, a jako następna jedzie Skogul."
+        cites:
+          - source: poetic-edda
+            work: voluspo
+            passage: "31"
+            volume: poetic-edda
+            pages: [54]
+            quotes:
+              - text: "Skuld bore the shield, and Skogul rode next,"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dbc6539b2d8ae374
+      - id: skuld-2
+        text:
+          en: "The *Prose Edda* says that Skuld is the youngest of the [[norns|Norns]] and always rides to choose the slain."
+          pl: "*Edda prozaiczna* mówi, że Skuld jest najmłodszą z [[norns|Norn]] i zawsze wyrusza konno, by wybierać poległych."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages: [108]
+            quotes:
+              - text: "Gud and Rosta, and the youngest norn, Skuld, always ride to sway the battle and choose the slain."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f459b3e8798ca90f
+      - id: hrist-1
+        text:
+          en: "In another poem of the *Poetic Edda*, Odin says that Hrist and Mist bring him the horn."
+          pl: "W innej pieśni *Eddy poetyckiej* Odyn mówi, że Hrist i Mist przynoszą mu róg."
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "36"
+            volume: poetic-edda
+            pages: [139]
+            quotes:
+              - text: "Hrist and Mist bring the horn at my will,"
+          - source: poetic-edda
+            work: grimnismol
+            passage: "54"
+            volume: poetic-edda
+            pages: [145]
+            quotes:
+              - text: "Now am I Othin, Ygg was I once,"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1910c7c4c2594e04
+        flags:
+          - note: "“In another poem” follows a sentence about the *Prose Edda*, so the reader cannot tell which book the poem is in. Recommended: “In another poem of the *Poetic Edda*, Odin says that Hrist and Mist bring him the horn.”"
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The sentence now says “In another poem of the *Poetic Edda*” (standing rule of the owner, 2026-12-24)."
+      - id: names-2
+        text:
+          en: "Eleven bring beer to the warriors: Skogul, Hild, Skeggjold, Thrud, Hlok, Herfjotur, Gol, Geironul, Randgrid, Radgrid and Reginleif."
+          pl: "Jedenaście kobiet przynosi wojownikom piwo: Skogul, Hild, Skeggjold, Thrud, Hlok, Herfjotur, Gol, Geironul, Randgrid, Radgrid i Reginleif."
+        cites:
+          - source: poetic-edda
+            work: grimnismol
+            passage: "36"
+            volume: poetic-edda
+            pages: [139]
+            quotes:
+              - text: "Skeggjold and Skogul; Hild and Thruth, Hlok and Herfjotur, Gol and Geironul, Randgrith and Rathgrith and Reginleif Beer to the warriors bring."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:54cf554771f0eb76
+      - id: names-3
+        text:
+          en: "The *Prose Edda* quotes this stanza and says that these women are called Valkyries."
+          pl: "*Edda prozaiczna* przytacza tę strofę i mówi, że te kobiety nazywane są walkiriami."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "37"
+            volume: prose-edda
+            pages: [107, 108]
+            quotes:
+              - text: "Thus they are named in Grimner's Lay: Hrist and Mist I want my horn to bring to me;"
+                page: 107
+              - text: "These are called valkyries."
+                page: 108
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e5044361dd1fc14d
+      - id: names-4
+        text:
+          en: "Bellows explains Hild as “Warrior” and Hrist as “Shaker”, and says that Mist is the same as the English word “mist”."
+          pl: "Bellows objaśnia imię Hild jako „wojowniczka”, a Hrist jako „potrząsająca”, i mówi, że imię Mist jest takie samo jak angielskie słowo „{{en|mist}}”, czyli „mgła”."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 99"
+            volume: poetic-edda
+            pages: [139]
+            quotes:
+              - text: "Hrist: “Shaker.”"
+              - text: "Hild: “Warrior.”"
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 305"
+            volume: poetic-edda
+            pages: [347]
+            quotes:
+              - text: "the Valkyrie’s name is the same as the English word “mist,”"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0ca0bd78a1e60754
+  - id: helgi
+    title:
+      en: "Svava, Sigrun and Helgi"
+      pl: "Swawa, Sigrun i Helgi"
+    claims:
+      - id: svava-1
+        text:
+          en: "Svava, the daughter of King Eylimi, is a Valkyrie and rides through the air and over the sea."
+          pl: "Swawa, córka króla Eylimiego, jest walkirią i jeździ konno w powietrzu i po morzu."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hjorvarthssonar
+            passage: "9"
+            volume: poetic-edda
+            pages: [319]
+            quotes:
+              - text: "Eylimi was the name of a king, whose daughter was Svava; she was a Valkyrie, and rode air and sea."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:831a0400d9e54c86
+      - id: svava-2
+        text:
+          en: "She gives the name Helgi to the silent son of King Hjorvard, to whom no name has stuck."
+          pl: "Król Hjorward ma milczącego syna, do którego nie przylgnęło żadne imię, a Swawa nadaje mu imię Helgi."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hjorvarthssonar
+            passage: "6–9"
+            volume: poetic-edda
+            pages: [318, 319]
+            quotes:
+              - text: "King Hjorvarth took Sigrlin"
+                page: 318
+              - text: "Hjorvarth and Sigrlin had a son, mighty and of noble stature ; he was a silent man, and no name stuck fast to him."
+                page: 318
+              - text: "Eylimi was the name of a king, whose daughter was Svava; she was a Valkyrie, and rode air and sea."
+                page: 319
+              - text: "She gave Helgi this name"
+                page: 319
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9d3c06e34269af34
+      - id: svava-3
+        text:
+          en: "Afterwards she often shields him in battle."
+          pl: "Potem walkiria często osłania go w bitwie."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hjorvarthssonar
+            passage: "9"
+            volume: poetic-edda
+            pages: [319]
+            quotes:
+              - text: "Eylimi was the name of a king, whose daughter was Svava; she was a Valkyrie, and rode air and sea."
+              - text: "She gave Helgi this name, and shielded him oft thereafter in battle."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1f9480afa9ef112e
+      - id: svava-4
+        text:
+          en: "They exchange vows and love each other greatly."
+          pl: "Oboje składają sobie przysięgi i bardzo się kochają."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hjorvarthssonar
+            passage: "30"
+            volume: poetic-edda
+            pages: [326]
+            quotes:
+              - text: "Then Helgi and Svava exchanged vows, and greatly they loved each other."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:87531893a9acdc41
+      - id: svava-5
+        text:
+          en: "In a great battle Helgi gets a mortal wound."
+          pl: "W wielkiej bitwie Helgi zostaje śmiertelnie ranny."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hjorvarthssonar
+            passage: "35"
+            volume: poetic-edda
+            pages: [329]
+            quotes:
+              - text: "There was a great battle, and there Helgi got a mor- tal wound."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c80d5a2cbb95e6d5
+      - id: sigrun-1
+        text:
+          en: "The *Poetic Edda* says that Svava was born again as Sigrun, King Hogni's daughter, who is a Valkyrie too."
+          pl: "*Edda poetycka* mówi, że Swawa narodziła się ponownie jako Sigrun, córka króla Hogniego, która także jest walkirią."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "5"
+            volume: poetic-edda
+            pages: [355]
+            quotes:
+              - text: "Hogni was the name of a king. His daughter was Sigrun; she was a Valkyrie and rode air and water; she was Svava reborn."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a3670ef91bbb01e6
+      - id: sigrun-2
+        text:
+          en: "Sigrun loves another Helgi, the son of Sigmund."
+          pl: "Sigrun kocha innego Helgiego, syna Sigmunda."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "14"
+            volume: poetic-edda
+            pages: [359]
+            quotes:
+              - text: "From her heart the daughter of Hogni spake, Dear was Helgi, she said, to her;"
+              - text: "Long with all my heart I loved Sigmund’s son ere ever I saw him."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c8687cf58ef14a78
+      - id: sigrun-3
+        text:
+          en: "She is promised to another man, but rides with the Valkyries over air and sea to seek Helgi."
+          pl: "Obiecano ją innemu mężczyźnie, ale Sigrun jedzie z walkiriami w powietrzu i po morzu szukać Helgiego."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "13"
+            volume: poetic-edda
+            pages: [358]
+            quotes:
+              - text: "he won the promise of having Sigrun, Hogni’s daughter, for his wife. But when she heard this, she rode with the Valkyries over air and sea to seek Helgi."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fa441a6b13eb1531
+      - id: sigrun-4
+        text:
+          en: "When lightning strikes his ship, nine Valkyries ride in the air, Sigrun among them, and the storm abates."
+          pl: "Gdy w statek Helgiego uderza piorun, w powietrzu jedzie konno dziewięć walkirii, a wśród nich Sigrun, i burza cichnie."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "16"
+            volume: poetic-edda
+            pages: [360]
+            quotes:
+              - text: "Helgi then assembled a great sea-host"
+              - text: "On the sea he met a perilous storm;"
+              - text: "the bolts struck the ship. They saw in the air that nine Valkyries were riding,"
+              - text: "Sigrun among them. Then the storm abated, and they came safe and sound to land."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9016d97f28d393fb
+      - id: sigrun-5
+        text:
+          en: "The man to whom she was promised falls in battle."
+          pl: "Mężczyzna, któremu obiecano Sigrun, ginie w bitwie."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "13"
+            volume: poetic-edda
+            pages: [358]
+            quotes:
+              - text: "Hoth- brodd was in a kings’ meeting, and he won the promise of having Sigrun, Hogni’s daughter, for his wife."
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "17"
+            volume: poetic-edda
+            pages: [361]
+            quotes:
+              - text: "There was a great battle, and all Granmar’s sons were slain"
+              - text: "Sigrun went among the dead and found Hoth- brodd at the coming of death."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:15ac0386e8d11e4c
+        flags:
+          - note: "The sentence makes two statements (the man falls; Helgi marries Sigrun) and needs three passages; the guide asks to split such a sentence (section 3). The next sentence also speaks of vengeance for the father, but the page never says that Helgi killed him. Recommended: two sentences, and between them one that says that Helgi kills Hogni, Sigrun’s father, in the same battle (Helgakvitha Hundingsbana II 18, scan page 361)."
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Split: sigrun-5 says that the man falls in battle, the new sigrun-8 that Helgi kills her father Hogni in the same battle, the new sigrun-9 that Helgi marries Sigrun (standing rule of the owner, 2026-12-24)."
+      - id: sigrun-8
+        text:
+          en: "In the same battle, Helgi kills her father Hogni."
+          pl: "W tej samej bitwie Helgi zabija jej ojca, Hogniego."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "17–18"
+            volume: poetic-edda
+            pages: [361]
+            quotes:
+              - text: "there were Hogni, Sigrun’s father,"
+              - text: "There was a great battle, and all Granmar’s sons were slain"
+              - text: "Then she sought out Helgi, and was full of joy. He said : 18."
+              - text: "This morn there fell at Frekastein"
+              - text: "Bragi and Hogni beneath my hand."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a084a65bee6fb5ef
+      - id: sigrun-9
+        text:
+          en: "Helgi marries Sigrun."
+          pl: "Helgi żeni się z Sigrun."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "28"
+            volume: poetic-edda
+            pages: [365]
+            quotes:
+              - text: "Helgi took Sigrun to wife, and they had sons."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dea4589a5433bb3b
+      - id: sigrun-6
+        text:
+          en: "To avenge his father, her brother Dag kills Helgi with a spear that Odin gave him."
+          pl: "Aby pomścić ojca, brat Sigrun, Dag, zabija Helgiego włócznią otrzymaną od Odyna."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "28"
+            volume: poetic-edda
+            pages: [365]
+            quotes:
+              - text: "Dag, the son of Hogni, offered sacrifice to Othin to be avenged for his father’s death ; Othin gave Dag his spear."
+              - text: "Then Helgi fell, and Dag rode to Sevafjoll and told Sigrun the tidings:"
+              - text: "Sad am I, sister, sorrow to tell thee,"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:30c95c962c1336e0
+      - id: sigrun-7
+        text:
+          en: "Sigrun dies early, of sorrow and grief."
+          pl: "Sigrun wcześnie umiera ze smutku i żalu."
+        cites:
+          - source: poetic-edda
+            work: helgakvitha-hundingsbana-ii
+            passage: "50"
+            volume: poetic-edda
+            pages: [372]
+            quotes:
+              - text: "Sigrun was early dead of sorrow and grief."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:10af5ae0595f80f3
+  - id: sleeper
+    title:
+      en: "The sleeping Valkyrie"
+      pl: "Śpiąca walkiria"
+    claims:
+      - id: sleeper-1
+        text:
+          en: "Two kings fight, and Odin has promised victory to one of them, the old warrior Hjalmgunnar."
+          pl: "Walczą ze sobą dwaj królowie, a Odyn obiecał zwycięstwo jednemu z nich, staremu wojownikowi Hjalmgunnarowi."
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: "4"
+            volume: poetic-edda
+            pages: [432]
+            quotes:
+              - text: "She said that two kings fought in battle"
+              - text: "one was called Hjalmgunnar, an old man but a mighty warrior, and Othin had promised him the victory"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:74d86db6ebf4e8a4
+      - id: sleeper-2
+        text:
+          en: "The Valkyrie Sigrdrifa kills Hjalmgunnar in the battle."
+          pl: "Walkiria Sigrdrifa zabija Hjalmgunnara w tej bitwie."
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: "4"
+            volume: poetic-edda
+            pages: [432]
+            quotes:
+              - text: "Her name was Sigrdrifa, and she was a Valkyrie."
+              - text: "Sigrdrifa slew Hjalmgunnar in the battle"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d0739905a02aed45
+      - id: sleeper-3
+        text:
+          en: "As a punishment, Odin pricks her with the sleep-thorn."
+          pl: "Za karę Odyn kłuje ją cierniem snu."
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: "4"
+            volume: poetic-edda
+            pages: [432]
+            quotes:
+              - text: "Long did I sleep, my slumber was long, And long are the griefs of life ; Othin decreed that I could not break The heavy spells of sleep."
+                shown:
+                  en:
+                    text: |-
+                      Long did I sleep, my slumber was long,
+                      And long are the griefs of life;
+                      Othin decreed that I could not break
+                      The heavy spells of sleep.
+              - text: "Sigrdrifa slew Hjalmgunnar in the battle, and Othin"
+              - text: "with the sleep-thorn in punishment for this"
+          - source: edda-lelewel
+            work: ed-1828
+            passage: "p. 97"
+            volume: edda-lelewel-1828
+            pages: [51]
+            quotes:
+              - text: "Długom ja spała, długo snem ściśniona, długie są niedole, Odin był sprawcą, że nie mogłam zaśnięcia przerwać."
+                fromImage: true
+                shown:
+                  pl:
+                    text: "Długom ja spała, długo snem ściśniona, długie są niedole, Odyn był sprawcą, że nie mogłam zaśnięcia przerwać."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e645e5f8c177bf3d
+      - id: sleeper-4
+        text:
+          en: "He says that she shall never again win victory in battle, but shall be married."
+          pl: "Mówi, że Sigrdrifa nigdy już nie odniesie zwycięstwa w bitwie, lecz zostanie wydana za mąż."
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: "4"
+            volume: poetic-edda
+            pages: [432]
+            quotes:
+              - text: "Sigrdrifa slew Hjalmgunnar in the battle, and Othin"
+              - text: "and said that she should never thereafter win victory in battle, but that she should be wedded."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9fe735e6e4daa0e5
+      - id: sleeper-5
+        text:
+          en: "She answers that she has vowed never to marry a man who knows fear."
+          pl: "Sigrdrifa odpowiada, że ślubowała nigdy nie wyjść za mężczyznę, który zna strach."
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: "4"
+            volume: poetic-edda
+            pages: [432, 433]
+            quotes:
+              - text: "And I said to him that I had made a vow in my turn, that I would"
+                page: 432
+              - text: "never marry a man who knew the meaning of fear."
+                page: 433
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ca7a3746937ff8a0
+      - id: sleeper-6
+        text:
+          en: "On a mountain, the warrior Sigurd finds her asleep in helmet and mail-coat inside a tower of shields."
+          pl: "Na pewnej górze wojownik Sigurd znajduje ją śpiącą w hełmie i kolczudze wewnątrz wieży z tarcz."
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: "1"
+            volume: poetic-edda
+            pages: [430, 431]
+            quotes:
+              - text: "Sigurth rode up on Hindarfjoll"
+                page: 430
+              - text: "Sigurth went into the shield-tower, and saw that a man lay there sleeping with all his war-weapons. First he took the helm from his head, and then he saw that it was a woman. The mail-coat was as fast as if it had grown to the flesh."
+                page: 430
+              - text: "Sigmund’s son, with Sigurth’s sword, That late with flesh hath fed the ravens."
+                page: 431
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:04c75f81058856a4
+      - id: sleeper-7
+        text:
+          en: "He cuts the mail-coat from her, and she wakes."
+          pl: "Sigurd rozcina na niej kolczugę, a walkiria się budzi."
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: "1"
+            volume: poetic-edda
+            pages: [430, 431]
+            quotes:
+              - text: "Then he cut the mail-coat from the"
+                page: 430
+              - text: "Then he took the mail-coat from her, and she awoke, and sat up and saw Sigurth,"
+                page: 431
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a2c4b93dc607de71
+      - id: sleeper-8
+        text:
+          en: "She teaches him [[glossary:runes|runes]], among them runes of victory for the hilt of his sword."
+          pl: "Sigrdrifa uczy go [[glossary:runes|run]], a wśród nich run zwycięstwa na rękojeść jego miecza."
+        cites:
+          - source: poetic-edda
+            work: sigrdrifumol
+            passage: "5–6"
+            volume: poetic-edda
+            pages: [433]
+            quotes:
+              - text: "Sigurth answered and asked her to teach him wisdom"
+              - text: "Sigrdrifa said:"
+              - text: "Winning-runes learn, if thou longest to win, And the runes on thy sword-hilt write ;"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:44ffaecb6ffee90b
+      - id: sleeper-9
+        text:
+          en: "According to Bellows, Sigrdrifa, “victory-bringer”, is not a name but an epithet of Brynhild."
+          pl: "Według Bellowsa Sigrdrifa, czyli „przynosząca zwycięstwo”, to nie imię, lecz przydomek Brynhildy."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 384–385"
+            volume: poetic-edda
+            pages: [426, 427]
+            quotes:
+              - text: "Victory-bringer : the word thus translated is in the original “sigrdrifa.” The compiler of the collection, not being familiar with this word, assumed that it was a proper name"
+                page: 426
+              - text: "“sigrdrifa” was simply an epithet for Brynhild"
+                page: 427
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:896b907d75078e7f
+  - id: swans
+    title:
+      en: "The swan-maidens"
+      pl: "Łabędzie panny"
+    claims:
+      - id: swans-1
+        text:
+          en: "Three brothers find three women spinning flax by a lake, with their swan-garments beside them."
+          pl: "Trzej bracia znajdują nad jeziorem trzy kobiety, które przędą len, a obok nich leżą ich łabędzie szaty."
+        cites:
+          - source: poetic-edda
+            work: volundarkvitha
+            passage: "1"
+            volume: poetic-edda
+            pages: [296]
+            quotes:
+              - text: "There were three brothers, sons of a king of the Finns:"
+              - text: "Early one morning they found on the shore of the lake three women, who were spinning flax. Near them were their swan- garments, for they were Valkyries."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:737927441c872d00
+      - id: swans-2
+        text:
+          en: "The prose of the *Poetic Edda* calls the women Valkyries, but Bellows suspects that its writer was mistaken."
+          pl: "Tekst prozą w *Eddzie poetyckiej* nazywa te kobiety walkiriami, ale Bellows podejrzewa, że jego autor się mylił."
+        cites:
+          - source: poetic-edda
+            work: volundarkvitha
+            passage: "1"
+            volume: poetic-edda
+            pages: [296]
+            quotes:
+              - text: "three women, who were spinning flax. Near them were their swan- garments, for they were Valkyries."
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 254"
+            volume: poetic-edda
+            pages: [296]
+            quotes:
+              - text: "I suspect that the annotator, anxious to give the Saxon legend as much northern local color as possible, was mistaken in his mythology"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8e0a7bd79efe7896
+      - id: swans-3
+        text:
+          en: "The brothers take them home, and they stay for seven winters."
+          pl: "Bracia zabierają je do swojego domu, a kobiety zostają tam przez siedem zim."
+        cites:
+          - source: poetic-edda
+            work: volundarkvitha
+            passage: "1"
+            volume: poetic-edda
+            pages: [296, 297]
+            quotes:
+              - text: "These did they bring"
+                page: 296
+              - text: "home to their hall with them."
+                page: 297
+              - text: "There they dwelt seven winters;"
+                page: 297
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d066c175e51dba8f
+      - id: swans-4
+        text:
+          en: "Then the women fly away to find battles and never return."
+          pl: "Potem kobiety odlatują szukać bitew i nigdy nie wracają."
+        cites:
+          - source: poetic-edda
+            work: volundarkvitha
+            passage: "1"
+            volume: poetic-edda
+            pages: [297]
+            quotes:
+              - text: "There they dwelt seven winters; but then they flew away to find"
+              - text: "and came back no more."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bd8bfa6c9d09f027
+variants:
+  - id: brynhild
+    of: member-sigrdrifa
+    title:
+      en: Brynhild as the sleeping Valkyrie
+      pl: Brynhilda jako śpiąca walkiria
+    claims:
+      - id: v-brynhild-1
+        text:
+          en: "In another poem of the *Poetic Edda*, it is Brynhild who says that she let Hjalmgunnar die, and that Odin was angry."
+          pl: "W innej pieśni *Eddy poetyckiej* to Brynhilda mówi, że pozwoliła Hjalmgunnarowi umrzeć i że Odyn był rozgniewany."
+        cites:
+          - source: poetic-edda
+            work: helreith-brynhildar
+            passage: "5–8"
+            volume: poetic-edda
+            pages: [486, 487]
+            quotes:
+              - text: "Brynhild spake:"
+                page: 486
+              - text: "Hjalmgunnar the old, go down to hell, And victory brought to Autha’s brother; For this was Othin’s anger mighty."
+                page: 487
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0dde8c5366491e1e
+      - id: v-brynhild-2
+        text:
+          en: "In the *Prose Edda*, too, the Valkyrie whom Sigurd wakes is Brynhild."
+          pl: "Także w *Eddzie prozaicznej* walkiria, którą budzi Sigurd, to Brynhilda."
+        cites:
+          - source: prose-edda
+            work: poetical-diction
+            passage: "p. 198"
+            volume: prose-edda
+            pages: [206]
+            quotes:
+              - text: "Then Sigurd rode on until he found a house on the mountain. In it slept a woman"
+              - text: "Then she awaked and called herself Hild. Her name was Brynhild, and she was a valkyrie."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8ecda157a75d7a0c
+flags:
+  - note: "Targets exceeded: the block on Svava and Sigrun has 12 sentences and the block on the sleeping Valkyrie 9, where the guide has 3 to 8 (sections 4.1 and 4.3). The page as a whole, 654 words, is within 300 to 700. Recommended: accept, because these blocks also hold the sentences about three members."
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "The lengths of the two blocks are accepted, because they also hold the sentences about three members (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:dffdd727e33c13c8da15e1f6e41819ec82555de0e6fc6e8832e42b7e3db1058b
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:abd1d8c7d97ba4292e712e08244404ebdae165122e26ee1a5bbc6a0c8187780c
+    of: sha256:f1c5788ee221531f0a066fc3f7a63c61ddebaeb9ae0991c2164a89c788e34e2d
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:dffdd727e33c13c8da15e1f6e41819ec82555de0e6fc6e8832e42b7e3db1058b
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:abd1d8c7d97ba4292e712e08244404ebdae165122e26ee1a5bbc6a0c8187780c

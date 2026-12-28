@@ -1,0 +1,1255 @@
+# Polish name: Leto (genitive Leto, not declined).
+id: leto
+pantheon: greek
+type: god
+name:
+  en: Leto
+  pl: Leto
+original:
+  text: Λητώ
+  lang: grc
+otherNames:
+  - text: Latona
+    lang: la
+domains:
+  - domain: motherhood
+    cites:
+      - source: homeric-hymns
+        passage: "3.14–16"
+        volume: hesiod-hymns
+        pages: [381]
+        quotes:
+          - text: "Rejoice, blessed Leto, for you bare glorious chil- dren, the lord Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a1a1a4ff224fe725
+relatives:
+  - id: parent-coeus
+    kind: parent
+    name: { en: Coeus, pl: Kojos }
+    ref: coeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "404–408"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "Phoebe came to the desired embrace of Coeus"
+          - text: "brought forth dark-gowned Leto"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b4577575865c122e
+  - id: parent-phoebe
+    kind: parent
+    name: { en: Phoebe, pl: Fojbe }
+    ref: phoebe
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "404–408"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "Phoebe came to the desired embrace of Coeus"
+          - text: "brought forth dark-gowned Leto"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:61785f188985f4cb
+  - id: sibling-asteria
+    kind: sibling
+    name: { en: Asteria, pl: Asteria }
+    ref: asteria
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "404–410"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "Phoebe came to the desired embrace of Coeus"
+          - text: "brought forth dark-gowned Leto"
+          - text: "Also she bare Asteria of happy name"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ed7da5f5eb9429df
+  - id: consort-zeus
+    kind: consort
+    name: { en: Zeus, pl: Zeus }
+    ref: zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:20ba41cdffa86037
+  - id: child-apollo
+    kind: child
+    name: { en: Apollo, pl: Apollo }
+    ref: apollo
+    otherParent: consort-zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3ad9b73ff7800e9b
+  - id: child-artemis
+    kind: child
+    name: { en: Artemis, pl: Artemida }
+    ref: artemis
+    otherParent: consort-zeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:b77c1ba1fa6b1b66
+  - id: counterpart-latona
+    kind: counterpart
+    name: { en: Latona, pl: Latona }
+    ref: roman/latona
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: "p. 466"
+        volume: metamorphoses-2
+        pages: [476]
+        quotes:
+          - text: "Leto, the Greek form of Latona"
+      - source: smith
+        passage: "Leto"
+        volume: smith-2
+        pages: [786]
+        quotes:
+          - text: "in Latin Latona"
+          - text: "a daughter of the Titan Coeus and Phoebe"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:87c41b17262b07cd
+image: leto-engraving-rijksmuseum
+
+summary:
+  - id: s1
+    text:
+      en: "The goddess Leto is the mother of [[apollo|Apollo]] and [[artemis|Artemis]], whose father is [[zeus|Zeus]]."
+      pl: "Bogini Leto jest matką [[apollo|Apollina]] i [[artemis|Artemidy]], których ojcem jest [[zeus|Zeus]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "918–920"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "And Leto was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis"
+      - source: homeric-hymns
+        passage: "3.79–84"
+        volume: hesiod-hymns
+        pages: [387]
+        quotes:
+          - text: "sware a great oath, goddess"
+          - text: "And Leto sware the great oath of the gods"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:81db39a1ff4ba037
+  - id: s2
+    text:
+      en: "Her parents, Coeus and Phoebe, are children of Heaven and [[gaia|Gaia]], the earth."
+      pl: "Jej rodzice, Kojos i Fojbe, są dziećmi Nieba i [[gaia|Gai]], czyli ziemi."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "126–138"
+        volume: hesiod-hymns
+        pages: [143, 145]
+        quotes:
+          - text: "bare starry Heaven, equal to herself"
+            page: 143
+          - text: "Heaven and bare deep-swirling Oceanus"
+            page: 145
+          - text: "Coeus"
+            page: 145
+          - text: "gold-crowned Phoebe"
+            page: 145
+      - source: hesiod
+        work: theogony
+        passage: "404–408"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "Phoebe came to the desired embrace of Coeus"
+          - text: "brought forth dark-gowned Leto"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7b3d1eed19132439
+  - id: s3
+    text:
+      en: "In the *Theogony*, she is kind to people and gods, and the gentlest in all [[glossary:olympus|Olympus]]."
+      pl: "W *Teogonii* Leto jest życzliwa dla ludzi i bogów oraz najłagodniejsza na całym [[glossary:olympus|Olimpie]]."
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "406–408"
+        volume: hesiod-hymns
+        pages: [165]
+        quotes:
+          - text: "dark-gowned Leto, always mild, kind to men and to the deathless gods, mild from the beginning, gentlest in all Olympus."
+            shown:
+              en:
+                text: "[D]ark-gowned Leto, always mild, kind to men and to the deathless gods, mild from the beginning, gentlest in all Olympus."
+              pl:
+                text: "Leto w ciemnej szacie, zawsze łagodna, życzliwa ludziom i nieśmiertelnym bogom, łagodna od początku, najłagodniejsza na całym Olimpie."
+                ours: true
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fd64b0dda8f817a5
+  - id: s4
+    text:
+      en: "The *Odyssey* calls her the glorious wife of Zeus."
+      pl: "*Odyseja* nazywa ją sławną żoną Zeusa."
+    cites:
+      - source: odyssey
+        passage: "11.580–581"
+        volume: odyssey-1
+        pages: [449]
+        quotes:
+          - text: "Leto, the glorious wife of Zeus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bcdbd13ff155c983
+  - id: s5
+    text:
+      en: "In the *Homeric Hymns*, she wanders far before the island of [[glossary:delos|Delos]] agrees to be the birthplace of Apollo."
+      pl: "W *Hymnach homeryckich* Leto wędruje daleko, zanim wyspa [[glossary:delos|Delos]] zgodzi się zostać miejscem narodzin Apollina."
+    cites:
+      - source: homeric-hymns
+        passage: "3.44–66"
+        volume: hesiod-hymns
+        pages: [383, 385]
+        quotes:
+          - text: "so far roamed Leto in travail with the god who shoots afar, to see if any land would be willing to make a dwelling for her son"
+            page: 383
+          - text: "if you would be willing to be the abode of my son Phoebus Apollo"
+            page: 385
+          - text: "Leto, most glorious daughter of great Coeus, joyfully would I receive your child"
+            page: 385
+      - source: homeric-hymns
+        passage: "3.89–90"
+        volume: hesiod-hymns
+        pages: [387]
+        quotes:
+          - text: "Now when Leto had sworn and ended her oath, Delos was very glad at the birth of the far-shooting lord."
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:683ffb860d5642cf
+
+myths:
+  - id: search
+    title:
+      en: A home for her son
+      pl: Dom dla syna
+    claims:
+      - id: search-1
+        text:
+          en: "In the *Homeric Hymns*, Leto, soon to bear Apollo, roams far over lands and islands."
+          pl: "W *Hymnach homeryckich* Leto, która wkrótce ma urodzić Apollina, wędruje daleko przez lądy i wyspy."
+        cites:
+          - source: homeric-hymns
+            passage: "3.30–52"
+            volume: hesiod-hymns
+            pages: [383, 385]
+            quotes:
+              - text: "Among those who are in Crete, and in the township of Athens, and in the isle of Aegina"
+                page: 383
+              - text: "so far roamed Leto in travail with the god who shoots afar"
+                page: 383
+              - text: "my son Phoebus Apollo"
+                page: 385
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f125335985769d14
+      - id: search-2
+        text:
+          en: "She is looking for a land that will be a home for her son, but all are afraid, and none dares to receive him."
+          pl: "Szuka krainy, która będzie domem dla jej syna, ale wszystkie się boją i żadna nie ma odwagi go przyjąć."
+        cites:
+          - source: homeric-hymns
+            passage: "3.45–50"
+            volume: hesiod-hymns
+            pages: [383, 385]
+            quotes:
+              - text: "so far roamed Leto in travail with the god who shoots afar, to see if any land would be willing to make a dwelling for her son. But they greatly trembled and feared, and none, not even the richest of them, dared receive"
+                page: 383
+              - text: "until queenly Leto set foot on Delos"
+                page: 385
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:294e4643e24097c3
+      - id: search-3
+        text:
+          en: "Then she comes to Delos and asks the island to take him and make him a rich temple."
+          pl: "Wtedy Leto przybywa na Delos i prosi wyspę, by przyjęła jej syna i wzniosła mu bogatą świątynię."
+        cites:
+          - source: homeric-hymns
+            passage: "3.49–52"
+            volume: hesiod-hymns
+            pages: [385]
+            quotes:
+              - text: "until queenly Leto set foot on Delos"
+              - text: "if you would be willing to be the abode of my son Phoebus Apollo and make him a rich temple"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f634d0905a6f2413
+      - id: search-4
+        text:
+          en: "The soil there is poor, she says, but because of the temple all people will gather on Delos with offerings."
+          pl: "Mówi, że ziemia jest tam uboga, ale dzięki świątyni wszyscy ludzie będą gromadzić się na Delos z ofiarami."
+        cites:
+          - source: homeric-hymns
+            passage: "3.53–61"
+            volume: hesiod-hymns
+            pages: [385]
+            quotes:
+              - text: "But if you have the temple of far- shooting Apollo, all men will bring you hecatombs and gather here"
+              - text: "for truly your own soil is not rich"
+              - text: "So spake Leto. And Delos rejoiced and answered"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a834f0995a8e1dc0
+      - id: search-5
+        text:
+          en: "Delos rejoices, but fears that the god will scorn the island for its rocky soil and thrust it down into the sea."
+          pl: "Delos jest uradowana, ale boi się, że bóg wzgardzi wyspą z powodu jej skalistej ziemi i wepchnie ją w głąb morza."
+        cites:
+          - source: homeric-hymns
+            passage: "3.61–76"
+            volume: hesiod-hymns
+            pages: [385]
+            quotes:
+              - text: "And Delos rejoiced and answered"
+              - text: "They say that Apollo will be one that is very haughty"
+              - text: "he will scorn this island"
+              - text: "and overturn me and thrust me down with his feet in the depths of the sea"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5e39446ed3bbdb2c
+      - id: search-6
+        text:
+          en: "It asks Leto to swear that he will build his first temple there."
+          pl: "Prosi Leto, by przysięgła, że bóg właśnie tam zbuduje swoją pierwszą świątynię."
+        cites:
+          - source: homeric-hymns
+            passage: "3.79–83"
+            volume: hesiod-hymns
+            pages: [387]
+            quotes:
+              - text: "you will but dare to sware a great oath, goddess, that"
+              - text: "here first he will build a glorious temple to be an oracle for men"
+              - text: "So said Delos. And Leto sware the great oath of the gods"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:c56ec65041d7d562
+      - id: search-7
+        text:
+          en: "Leto swears by Earth, Heaven and the water of Styx, a stream under the earth; this is the strongest oath of the gods."
+          pl: "Leto przysięga na Ziemię, Niebo i wodę Styksu, strumienia pod ziemią; to najmocniejsza przysięga bogów."
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "775–789"
+            volume: hesiod-hymns
+            pages: [191, 193]
+            quotes:
+              - text: "terrible Styx, eldest daughter of back- flowing"
+                page: 191
+              - text: "the great oath of the gods"
+                page: 191
+              - text: "Far under the wide-pathed earth a branch of Oceanus flows through the dark night out of the holy stream, and a tenth part of his water is allotted to her."
+                page: 193
+          - source: homeric-hymns
+            passage: "3.83–86"
+            volume: hesiod-hymns
+            pages: [387]
+            quotes:
+              - text: "So said Delos. And Leto sware the great oath of the gods"
+              - text: "and wide Heaven above, and dropping water of Styx (this is the strongest and most awful oath for the blessed gods)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:88e950b6ec938a2d
+      - id: search-8
+        text:
+          en: "Apollo, she promises, will have his altar on Delos and honour the island above all."
+          pl: "Obiecuje, że Apollo będzie miał na Delos swój ołtarz i będzie czcił tę wyspę ponad wszystko."
+        cites:
+          - source: homeric-hymns
+            passage: "3.83–88"
+            volume: hesiod-hymns
+            pages: [387]
+            quotes:
+              - text: "So said Delos. And Leto sware the great oath of the gods"
+              - text: "surely Phoebus shall have here his fragrant altar"
+              - text: "and precinct, and you he shall honour above all."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a2fe709988fdb3af
+  - id: birth
+    title:
+      en: The birth of Apollo
+      pl: Narodziny Apollina
+    claims:
+      - id: birth-1
+        text:
+          en: "In the same hymn, Leto is in labour for nine days and nine nights."
+          pl: "W tym samym hymnie Leto przez dziewięć dni i dziewięć nocy ma bóle porodowe."
+        cites:
+          - source: homeric-hymns
+            passage: "3.91–92"
+            volume: hesiod-hymns
+            pages: [387]
+            quotes:
+              - text: "But Leto was racked nine days and nine nights with pangs beyond wont."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:92a0fde078cf79a8
+      - id: birth-2
+        text:
+          en: "Rhea, Themis and other goddesses are with her, but not [[hera|Hera]]."
+          pl: "Są przy niej Rea, Temida i inne boginie, ale nie ma [[hera|Hery]]."
+        cites:
+          - source: homeric-hymns
+            passage: "3.92–96"
+            volume: hesiod-hymns
+            pages: [387]
+            quotes:
+              - text: "But Leto was racked nine days"
+              - text: "the chiefest of the goddesses, Dione and Rhea and Ichnaea and Themis"
+              - text: "and the other deathless goddesses save white-armed Hera"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8321e9f544a21dd2
+      - id: birth-3
+        text:
+          en: "Hera, envious because Leto will bear a strong son, keeps Eileithyia, the goddess of childbirth, on Olympus."
+          pl: "Hera, zazdrosna o to, że Leto urodzi silnego syna, zatrzymuje na Olimpie Ejlejtyję, boginię porodów."
+        cites:
+          - source: homeric-hymns
+            passage: "3.97–101"
+            volume: hesiod-hymns
+            pages: [387]
+            quotes:
+              - text: "Only Eilithyia, goddess of sore travail"
+              - text: "for she sat on the top of Olympus beneath golden clouds by white-armed Hera’s contriving, who kept her close through envy, because Leto with the lovely tresses was soon to bear a son faultless and strong."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bffc40e45d3425bc
+      - id: birth-4
+        text:
+          en: "The goddesses send swift Iris to her with the promise of a great necklace, and Eileithyia comes to Delos."
+          pl: "Boginie posyłają do Ejlejtyi szybką Iris z obietnicą wielkiego naszyjnika, a bogini porodów przybywa na Delos."
+        cites:
+          - source: homeric-hymns
+            passage: "3.102–116"
+            volume: hesiod-hymns
+            pages: [387, 389]
+            quotes:
+              - text: "But the goddesses sent out Iris from the well-set isle"
+                page: 387
+              - text: "strung with golden threads, nine cubits long"
+                page: 387
+              - text: "When swift Iris, fleet of foot as the wind"
+                page: 387
+              - text: "called Eilithyia out from the hall to the door"
+                page: 389
+              - text: "the goddess of sore travail set foot on Delos"
+                page: 389
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:df101c1417662ee6
+      - id: birth-5
+        text:
+          en: "Leto throws her arms around a palm tree and kneels on the meadow, and the child leaps into the light."
+          pl: "Leto obejmuje ramionami palmę i klęka na łące, a dziecko wyskakuje na światło."
+        cites:
+          - source: homeric-hymns
+            passage: "3.115–119"
+            volume: hesiod-hymns
+            pages: [389]
+            quotes:
+              - text: "the pains of birth seized Leto, and she longed to bring forth; so she cast"
+              - text: "her arms about a palm tree and kneeled on the soft meadow while the earth laughed for joy beneath. Then the child leaped forth to the light"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d1ace3edaec57337
+      - id: birth-6
+        text:
+          en: "She is glad that she has borne a strong son and an archer."
+          pl: "Bogini cieszy się, że urodziła silnego syna i łucznika."
+        cites:
+          - source: homeric-hymns
+            passage: "3.123–126"
+            volume: hesiod-hymns
+            pages: [389]
+            quotes:
+              - text: "Leto was glad because she had borne a strong son and an archer"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f85da9f32ededc72
+      - id: birth-7
+        text:
+          en: "The hymn names another place, Ortygia, where Leto bears Artemis."
+          pl: "Artemidę, jak podaje hymn, Leto rodzi w innym miejscu: w Ortygii."
+        cites:
+          - source: homeric-hymns
+            passage: "3.14–18"
+            volume: hesiod-hymns
+            pages: [381]
+            quotes:
+              - text: "Rejoice, blessed Leto"
+              - text: "the lord Apollo and Artemis who delights in arrows; her in Ortygia, and him in rocky Delos"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9356639f4069f194
+      - id: birth-8
+        text:
+          en: "Of [[roman/latona|Latona]], her Roman counterpart, Ovid tells that she turns peasants in Lycia into frogs because they will not let her drink."
+          pl: "O [[roman/latona|Latonie]], jej rzymskiej odpowiedniczce, Owidiusz opowiada, że w Licji zamienia ona chłopów w żaby, ponieważ nie pozwalają jej się napić."
+        cites:
+          - source: metamorphoses
+            passage: "6.339–381"
+            volume: metamorphoses-1
+            pages: [331, 333, 335]
+            quotes:
+              - text: "having reached the borders of Lycia, home of the Chimaera, when the hot sun beat fiercely upon the fields, the goddess"
+                page: 331
+              - text: "Latona came to the water's edge and kneeled on the ground to quench her thirst with a cooling draught. But the rustic rabble would not let her drink."
+                page: 333
+              - text: "It fell out as the goddess prayed."
+                page: 335
+              - text: "as new-made frogs they leap in the muddy"
+                page: 335
+          - source: edition-notes
+            work: metamorphoses-2
+            passage: "p. 466"
+            volume: metamorphoses-2
+            pages: [476]
+            quotes:
+              - text: "Leto, the Greek form of Latona"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ff84b8268f5bda3c
+  - id: mother
+    title:
+      en: The mother of Apollo
+      pl: Matka Apollina
+    claims:
+      - id: mother-1
+        text:
+          en: "In the *Homeric Hymns*, the gods tremble and spring from their seats when Apollo comes into the house of Zeus, bending his bow."
+          pl: "W *Hymnach homeryckich* bogowie drżą i zrywają się z miejsc, gdy Apollo wchodzi do domu Zeusa, napinając łuk."
+        cites:
+          - source: homeric-hymns
+            passage: "3.1–4"
+            volume: hesiod-hymns
+            pages: [381]
+            quotes:
+              - text: "remember and not be unmindful of Apollo who shoots afar. As he goes through the house of Zeus, the gods tremble before him and all spring up from their seats when he draws near, as he bends his bright bow."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:97c4ee560ec63bfb
+      - id: mother-2
+        text:
+          en: "Only Leto stays beside Zeus; then she unstrings the bow and closes the quiver."
+          pl: "Tylko Leto zostaje przy Zeusie; potem zdejmuje cięciwę z łuku i zamyka kołczan."
+        cites:
+          - source: homeric-hymns
+            passage: "3.5–6"
+            volume: hesiod-hymns
+            pages: [381]
+            quotes:
+              - text: "But Leto alone stays by the side of Zeus who delights in thunder; and then she unstrings his bow, and closes his quiver"
+                shown:
+                  en: {}
+                  pl:
+                    text: "Lecz tylko Leto pozostaje u boku Zeusa, który raduje się gromem; a potem zdejmuje cięciwę z łuku i zamyka kołczan"
+                    ours: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b1376eb323562cc0
+      - id: mother-3
+        text:
+          en: "She hangs up his weapons on a golden peg, leads him to a seat and rejoices in her mighty son."
+          pl: "Wiesza broń Apollina na złotym kołku, prowadzi go na miejsce i raduje się swoim potężnym synem."
+        cites:
+          - source: homeric-hymns
+            passage: "3.7–13"
+            volume: hesiod-hymns
+            pages: [381]
+            quotes:
+              - text: "takes his archery from his strong shoulders in her hands and hangs them on a golden peg"
+              - text: "Then she leads him to a seat and makes him sit"
+              - text: "queenly Leto rejoices because she bare a mighty son and an archer."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1e7b017d5ecdf6db
+      - id: mother-4
+        text:
+          en: "In Apollodorus, Apollo kills the [[glossary:cyclopes|Cyclopes]], and Zeus would hurl him into [[glossary:tartarus|Tartarus]] for it."
+          pl: "U Apollodorosa Apollo zabija [[glossary:cyclopes|Cyklopów]] i Zeus chce go za to wtrącić do [[glossary:tartarus|Tartaru]]."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.4"
+            volume: apollodorus-2
+            pages: [31]
+            quotes:
+              - text: "Apollo slew the Cyclopes who had fashioned the thunderbolt for Zeus"
+              - text: "But Zeus would have hurled him to Tartarus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:22790ad94a17e39f
+      - id: mother-5
+        text:
+          en: "Leto pleads for him, and Zeus orders him to serve a man as a slave for a year instead."
+          pl: "Leto wstawia się za synem i Zeus każe mu zamiast tego przez rok służyć człowiekowi jako niewolnik."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.10.4"
+            volume: apollodorus-2
+            pages: [31, 33]
+            quotes:
+              - text: "But Zeus would have hurled him to Tartarus"
+                page: 31
+              - text: "at the intercession of Latona he ordered him to serve as a thrall to a man for a year"
+                page: 33
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5b9e6f704c4e43d3
+  - id: niobe
+    title:
+      en: The boast of Niobe
+      pl: Przechwałka Niobe
+    claims:
+      - id: niobe-1
+        text:
+          en: "In the *Iliad*, [[glossary:achilles|Achilles]] tells of Niobe, the mother of six sons and six daughters."
+          pl: "W *Iliadzie* [[glossary:achilles|Achilles]] opowiada o Niobe, matce sześciu synów i sześciu córek."
+        cites:
+          - source: iliad
+            passage: "24.596–604"
+            volume: iliad-2
+            pages: [617]
+            quotes:
+              - text: "So spake goodly Achilles"
+              - text: "and he spake unto Priam"
+              - text: "fair-haired Niobe bethought her of meat, albeit twelve children perished in her halls, six daughters and six lusty sons"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:da72ea874826a9e0
+      - id: niobe-2
+        text:
+          en: "She compares herself with Leto, saying that the goddess has borne only two children, but she herself many."
+          pl: "Niobe porównuje się z Leto, mówiąc, że bogini urodziła tylko dwoje dzieci, podczas gdy ona sama ma ich wiele."
+        cites:
+          - source: iliad
+            passage: "24.606–608"
+            volume: iliad-2
+            pages: [617]
+            quotes:
+              - text: "for that Niobe had matched her with fair-cheeked Leto, saying that the goddess had borne but twain, while herself was mother to many"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f348dd8af38cac9b
+      - id: niobe-4
+        text:
+          en: "Achilles says that Apollo kills the sons with his silver bow and Artemis the daughters."
+          pl: "Achilles mówi, że synów zabija ze swojego srebrnego łuku Apollo, a córki Artemida."
+        cites:
+          - source: iliad
+            passage: "24.596–609"
+            volume: iliad-2
+            pages: [617]
+            quotes:
+              - text: "So spake goodly Achilles"
+              - text: "The sons Apollo slew with shafts from his silver bow, being wroth against Niobe, and the daughters the archer Artemis"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a2d75f2f230d7cfd
+      - id: niobe-3
+        text:
+          en: "In Apollodorus, Niobe calls herself more blessed with children than Leto, and Leto, stung by this, rouses Artemis and Apollo against Niobe's children."
+          pl: "U Apollodorosa Niobe mówi o sobie, że jest hojniej obdarzona dziećmi niż Leto, a Leto, urażona tym, podburza Artemidę i Apollina przeciwko dzieciom Niobe."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.6"
+            volume: apollodorus-1
+            pages: [409]
+            quotes:
+              - text: "Niobe said that she was more blessed with children than Latona. Stung by the taunt, Latona incited Artemis and Apollo against them, and Artemis shot down the females in the house, and Apollo killed all the males"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ffaca21be2ebce25
+        flags:
+          - note: 'The block changes between two books at every step (Iliad, Apollodorus, Iliad, Apollodorus), so it reads as one story made of two versions (guide, section 7, rule 6). "The taunt" here also points back to the words of the Iliad about two children and many; in Apollodorus Niobe says that she is "more blessed with children than Latona". Recommended: tell the Iliad to its end first (niobe-1, niobe-2, niobe-4), then Apollodorus (niobe-3, niobe-5), and let niobe-3 say what Niobe says there: "In Apollodorus, Niobe says that she is more blessed with children than Leto, and Leto, stung by this, rouses Artemis and Apollo against them."'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "The Iliad is told to its end first (niobe-1, niobe-2, niobe-4), then Apollodorus (niobe-3, niobe-5), and niobe-3 gives what Niobe says there (standing rule of the owner, 2026-12-24)."
+      - id: niobe-5
+        text:
+          en: "In Apollodorus, Niobe prays to Zeus and is turned into a stone, from which tears flow night and day."
+          pl: "U Apollodorosa Niobe modli się do Zeusa i zostaje zamieniona w kamień, z którego dniem i nocą płyną łzy."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.6"
+            volume: apollodorus-1
+            pages: [409]
+            quotes:
+              - text: "But Niobe her- self quitted Thebes"
+              - text: "on praying to Zeus, she was transformed into a stone, and tears flow night and day from the stone"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2998b17c2bcda672
+  - id: tityos
+    title:
+      en: The attack of Tityos
+      pl: Napaść Tityosa
+    claims:
+      - id: tityos-1
+        text:
+          en: "In the *Odyssey*, Tityos, a son of Gaia, lies in the house of [[hades|Hades]]."
+          pl: "W *Odysei* Tityos, syn Gai, leży w domu [[hades|Hadesa]]."
+        cites:
+          - source: odyssey
+            passage: "11.568–577"
+            volume: odyssey-1
+            pages: [449]
+            quotes:
+              - text: "wide-gated house of Hades"
+              - text: "And I saw Tityos, son of glorious Gaea, lying on the ground."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:848c14df7440bceb
+      - id: tityos-2
+        text:
+          en: "Two vultures tear at his liver, because he attacked Leto on her way to [[glossary:delphi|Pytho]]."
+          pl: "Dwa sępy szarpią mu wątrobę, ponieważ napadł na Leto, gdy szła do [[glossary:delphi|Pyto]]."
+        cites:
+          - source: odyssey
+            passage: "11.576–581"
+            volume: odyssey-1
+            pages: [449]
+            quotes:
+              - text: "and two vultures sat, one on either side, and tore his liver"
+              - text: "had offered violence to Leto, the glorious wife of Zeus, as she went toward Pytho"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1e7ce9dcec2a1e53
+      - id: tityos-3
+        text:
+          en: "Apollodorus tells that Tityos sees her when she comes to [[glossary:delphi|Delphi]], is overcome by lust and pulls her to him."
+          pl: "Apollodoros opowiada, że Tityos widzi boginię, gdy ta przybywa do [[glossary:delphi|Delf]], i ogarnięty żądzą przyciąga ją do siebie."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [93]
+            quotes:
+              - text: "When Latona came to Delphi, Tityus beheld her, and overpowered by lust drew her to him."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f80b4a8856c1877e
+      - id: tityos-4
+        text:
+          en: "She calls her children to help her, and they shoot him down with their arrows."
+          pl: "Leto wzywa na pomoc swoje dzieci, a one powalają go strzałami."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [93]
+            quotes:
+              - text: "When Latona came to Delphi, Tityus beheld her"
+              - text: "But she called her children to her aid, and they shot him down with their arrows."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:940952e0ec654049
+  - id: troy
+    title:
+      en: On the side of Troy
+      pl: Po stronie Troi
+    claims:
+      - id: troy-2
+        text:
+          en: "In the *Iliad*, [[glossary:diomedes|Diomedes]], the son of Tydeus, wounds [[glossary:aeneas|Aeneas]] with a stone."
+          pl: "W *Iliadzie* [[glossary:diomedes|Diomedes]], syn Tydeusa, rani [[glossary:aeneas|Eneasza]] kamieniem."
+        cites:
+          - source: iliad
+            passage: "5.302–306"
+            volume: iliad-1
+            pages: [243]
+            quotes:
+              - text: "But the son of Tydeus grasped in his hand a stone"
+              - text: "Therewith he smote"
+              - text: "Aeneas on the hip"
+          - source: iliad
+            passage: "5.432–440"
+            volume: iliad-1
+            pages: [253]
+            quotes:
+              - text: "Diomedes, good at the war-cry, leapt upon Aeneas"
+              - text: "Bethink thee, son of Tydeus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:933be74d59d1bc8c
+      - id: troy-3
+        text:
+          en: "Apollo sets Aeneas down where his temple stands, and there Leto and Artemis heal him."
+          pl: "Apollo składa Eneasza tam, gdzie ma swoją świątynię, i tam uzdrawiają go Leto i Artemida."
+        cites:
+          - source: iliad
+            passage: "5.445–448"
+            volume: iliad-1
+            pages: [253]
+            quotes:
+              - text: "Aeneas then did Apollo set apart from the throng in sacred Pergamus where was his temple builded. There Leto and the archer Artemis healed him in the great sanctuary"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:00f2716b5799dd4a
+      - id: troy-1
+        text:
+          en: "Later, Leto is among the gods who help the people of [[glossary:troy|Troy]] against the Achaeans."
+          pl: "Później Leto jest wśród bogów, którzy pomagają mieszkańcom [[glossary:troy|Troi]] przeciwko Achajom."
+        cites:
+          - source: iliad
+            passage: "20.23–40"
+            volume: iliad-2
+            pages: [383]
+            quotes:
+              - text: "go forth till ye be come among the Trojans and Achaeans, and bear aid to this side or that"
+              - text: "the Trojans went Ares, of the flashing helm, and with him Phoebus, of the unshorn locks, and Artemis, the archer, and Leto and Xanthus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1de476248580c629
+        flags:
+          - note: 'Order: the block opens with book 20, goes back to book 5 (troy-2, troy-3) and returns to book 20 (troy-4), without a word about it. The reader takes the wounding of Aeneas for something that happens after the gods have gone into the battle. Recommended: put troy-2 and troy-3 first, open them with "In the *Iliad*", and let troy-1 follow with "Later" before troy-4.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "troy-2 and troy-3 stand first, opened with “In the *Iliad*”, and troy-1 follows with “Later” (standing rule of the owner, 2026-12-24)."
+      - id: troy-4
+        text:
+          en: "When the gods fight one another, [[hermes|Hermes]] stands against Leto."
+          pl: "Gdy bogowie walczą ze sobą, naprzeciw Leto staje [[hermes|Hermes]]."
+        cites:
+          - source: iliad
+            passage: "20.66–73"
+            volume: iliad-2
+            pages: [385, 387]
+            quotes:
+              - text: "so great was the din that arose when the gods clashed in strife"
+                page: 385
+              - text: "against Leto stood forth the"
+                page: 385
+              - text: "strong helper, Hermes"
+                page: 387
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:35056ff3c6bce152
+      - id: troy-5
+        text:
+          en: "He will not fight a wife of Zeus, he says, and she may boast among the gods that she has beaten him."
+          pl: "Mówi, że nie będzie walczył z żoną Zeusa i że Leto może się chwalić wśród bogów, że go pokonała."
+        cites:
+          - source: iliad
+            passage: "20.72–73"
+            volume: iliad-2
+            pages: [385, 387]
+            quotes:
+              - text: "against Leto stood forth the"
+                page: 385
+              - text: "strong helper, Hermes"
+                page: 387
+          - source: iliad
+            passage: "21.497–501"
+            volume: iliad-2
+            pages: [455]
+            quotes:
+              - text: "But unto Leto spake the messenger"
+              - text: "a hard thing were it to bandy blows with the wives of Zeus, the cloud- gatherer; nay, with a right ready heart boast thou among the immortal gods that thou didst vanquish me with thy great might."
+                shown:
+                  en:
+                    text: "[A] hard thing were it to bandy blows with the wives of Zeus, the cloud-gatherer; nay, with a right ready heart boast thou among the immortal gods that thou didst vanquish me with thy great might."
+          - source: iliada
+            passage: "21.509–512"
+            volume: iliada-2
+            pages: [259]
+            quotes:
+              - text: |-
+                  Ja nie chcę walczyć z tobą, lękam się tych reki,
+                  Które Jowisza swerni zwyciężyły wdzięki.
+                  Pódź, głoś w niebie, żeś bogów pokonała posła,
+                  Ześ nademną wygraną bez boiu odniosła.
+                shown:
+                  pl:
+                    text: |-
+                      Ja nie chcę walczyć z tobą, lękam się tych ręki,
+                      Które [Zeusa] swemi zwyciężyły wdzięki.
+                      Pódź, głoś w niebie, żeś bogów pokonała posła,
+                      Żeś nade mną wygraną bez boju odniosła.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:086f111a1a0b4370
+      - id: troy-6
+        text:
+          en: "Hera has beaten Artemis with her own bow, and Leto gathers up her daughter's bow and scattered arrows."
+          pl: "Hera pokonała Artemidę jej własnym łukiem, a Leto zbiera łuk i rozrzucone strzały córki."
+        cites:
+          - source: iliad
+            passage: "21.489–513"
+            volume: iliad-2
+            pages: [455]
+            quotes:
+              - text: "with these self-same weapons, smiling the while, she beat her about the ears"
+              - text: "even so fled Artemis weeping, and left her bow and arrows where they lay"
+              - text: "Leto gathered up the curved bow and the arrows that had fallen hither and thither amid the whirl of dust. She then, when she had taken her daughter's bow and arrows, went back"
+              - text: "Thy wife it was that buffeted me, father, even white-armed Hera"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:be734b2adc3263a1
+
+sections:
+  - kind: worship
+    claims:
+      - id: worship-1
+        text:
+          en: "In the *Homeric Hymns*, the girls of Delos praise Apollo first, and also Leto and Artemis."
+          pl: "W *Hymnach homeryckich* dziewczęta z Delos wychwalają najpierw Apollina, a także Leto i Artemidę."
+        cites:
+          - source: homeric-hymns
+            passage: "3.156–161"
+            volume: hesiod-hymns
+            pages: [391]
+            quotes:
+              - text: "girls of Delos, hand-maidens of the Far-shooter"
+              - text: "when they have praised Apollo first, and also Leto and Artemis who delights in arrows"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f4d0b3f68638996a
+      - id: worship-2
+        text:
+          en: "According to Smith's *Dictionary*, Leto was generally worshipped only together with her children, as at Megara and Argos."
+          pl: "Według *Słownika* Smitha Leto czczono na ogół tylko razem z jej dziećmi, na przykład w Megarze i Argos."
+        cites:
+          - source: smith
+            passage: "Leto"
+            volume: smith-2
+            pages: [787]
+            quotes:
+              - text: "Leto was generally worshipped only in conjunction with her children, as at Megara"
+              - text: "at Argos"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ffc54ecce4bc8bda
+      - id: worship-3
+        text:
+          en: "It also tells of Galateia of Phaestus in Crete: wanting a son, her husband orders her to kill the child if it is a girl."
+          pl: "*Słownik* opowiada też o Galatei z Fajstos na Krecie: jej mąż, który pragnie syna, każe jej zabić dziecko, jeśli będzie to dziewczynka."
+        cites:
+          - source: smith
+            passage: "Galateia"
+            volume: smith-2
+            pages: [217]
+            quotes:
+              - text: "at Phaestus in Crete. Her husband, desirous of having a son, ordered her, if she should give birth to a daughter, to kill the infant. Galateia gave birth"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:8bd2637f6f5d0636
+      - id: worship-4
+        text:
+          en: "She has a daughter and brings her up disguised as a boy."
+          pl: "Galateja rodzi córkę i wychowuje ją przebraną za chłopca."
+        cites:
+          - source: smith
+            passage: "Galateia"
+            volume: smith-2
+            pages: [217]
+            quotes:
+              - text: "Galateia gave birth to a daugh- ter, but, unable to comply with the cruel command"
+              - text: "to bring up the child in the disguise of a boy"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:003f167eef90b65c
+      - id: worship-5
+        text:
+          en: "In fear of her husband, she prays in a temple of Leto, and the goddess turns the girl into a young man."
+          pl: "Ze strachu przed mężem modli się w świątyni Leto, a bogini zamienia dziewczynę w młodzieńca."
+        cites:
+          - source: smith
+            passage: "Galateia"
+            volume: smith-2
+            pages: [217]
+            quotes:
+              - text: "Galateia, dreading the discovery of the secret and the anger of her hus- band, took refuge with her daughter in a temple of Leto, and prayed the goddess to change the girl into a youth. Leto granted the request"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:2f91e82f41649f59
+      - id: worship-6
+        text:
+          en: "For this, the people of Phaestus sacrificed to Leto Phytia, “the creator”, and kept a festival."
+          pl: "Dlatego mieszkańcy Fajstos składali ofiary Leto Fytii, „stwórczyni”, i obchodzili święto."
+        cites:
+          - source: smith
+            passage: "Galateia"
+            volume: smith-2
+            pages: [217]
+            quotes:
+              - text: "hence the Phaestians"
+              - text: "sacrifices to Leto Phytia"
+              - text: "the creator), and celebrated a festival"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:ed51793bce5c6edb
+
+variants:
+  - id: v-wife
+    of: s4
+    title:
+      en: Wife or concubine of Zeus
+      pl: Żona albo nałożnica Zeusa
+    noRelative: "Both versions join Leto with Zeus, as consort-zeus records; only her standing differs."
+    claims:
+      - id: v-wife-1
+        text:
+          en: "Smith's *Dictionary* says that later writers do not describe Leto as the lawful wife of Zeus, but only as a concubine."
+          pl: "*Słownik* Smitha mówi, że późniejsi pisarze nie przedstawiają Leto jako prawowitej żony Zeusa, lecz tylko jako nałożnicę."
+        cites:
+          - source: smith
+            passage: "Leto"
+            volume: smith-2
+            pages: [787]
+            quotes:
+              - text: "who paid so dearly for her conduct towards Leto."
+              - text: "for they do not describe her as the lawful wife of Zeus, but merely as a concubine"
+              - text: "later writers these elements of her story"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cb2eef6d7c9f9300
+  - id: v-demeter
+    of: child-artemis
+    title:
+      en: Demeter as the mother of Artemis
+      pl: Demeter jako matka Artemidy
+    noRelative: "The version takes Artemis away from Leto and adds nobody to her; the page of Artemis records Demeter as the mother."
+    claims:
+      - id: v-demeter-1
+        text:
+          en: "Smith's *Dictionary* reports a tradition, found in Aeschylus, that Artemis is a daughter of [[demeter|Demeter]] and not of Leto."
+          pl: "*Słownik* Smitha podaje tradycję, znaną z Ajschylosa, według której Artemida jest córką [[demeter|Demeter]], a nie Leto."
+        cites:
+          - source: smith
+            passage: "Artemis"
+            volume: smith-1
+            pages: [393]
+            quotes:
+              - text: "According to a tradition which Pausanias (viii. 37. § 3) found in Aeschylus, Artemis was a daughter of Demeter, and not of Leto"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:35e8c077d094ef06
+  - id: v-birth
+    of: birth-7
+    title:
+      en: Both children born on Delos
+      pl: Oboje dzieci rodzi się na Delos
+    claims:
+      - id: v-birth-1
+        text:
+          en: "In Apollodorus, Hera hunts Leto over the whole earth until she comes to Delos."
+          pl: "U Apollodorosa Hera ściga Leto po całej ziemi, aż ta przybywa na Delos."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [89]
+            quotes:
+              - text: "But Latona for her intrigue with Zeus was hunted by Hera over the whole earth, till she came to Delos"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:70d26d0f11308f94
+      - id: v-birth-2
+        text:
+          en: "There she bears Artemis first, and Artemis then helps her to give birth to Apollo."
+          pl: "Tam Leto rodzi najpierw Artemidę, a Artemida pomaga jej potem urodzić Apollina."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [89]
+            quotes:
+              - text: "But Latona for her intrigue with Zeus"
+              - text: "brought forth first Artemis, by the help of whose midwifery she afterwards gave birth to Apollo"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3b47072bedda528f
+  - id: v-niobe
+    of: niobe-1
+    title:
+      en: The number of Niobe's children
+      pl: Liczba dzieci Niobe
+    claims:
+      - id: v-niobe-1
+        text:
+          en: "In Apollodorus, Niobe has seven sons and seven daughters."
+          pl: "U Apollodorosa Niobe ma siedmiu synów i siedem córek."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "3.5.6"
+            volume: apollodorus-1
+            pages: [407]
+            quotes:
+              - text: "Amphion married Niobe"
+              - text: "who bore seven sons"
+              - text: "and the same number of daughters"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a8f7083b4e675b5e
+  - id: v-tityos
+    of: tityos-1
+    title:
+      en: The parents of Tityos
+      pl: Rodzice Tityosa
+    claims:
+      - id: v-tityos-1
+        text:
+          en: "In Apollodorus, Tityos is a son of Zeus and Elare, the daughter of Orchomenus."
+          pl: "U Apollodorosa Tityos jest synem Zeusa i Elary, córki Orchomenosa."
+        cites:
+          - source: apollodorus
+            work: library
+            passage: "1.4.1"
+            volume: apollodorus-1
+            pages: [91]
+            quotes:
+              - text: "Tityus, who was a son of Zeus and Elare, daughter of Orchomenus"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:644632a1f2c43a62
+
+notKnown: [symbols]
+
+flags:
+  - note: "Domains and symbols. No harvested source says what Leto is goddess of. The palm and the olive stand at the birth on Delos only, and no source calls them her sign; the she-wolf and the shrew-mouse (Smith, Lyceius and Buto) are shapes in one tale each. Is “Not known from the sources” right for both? Recommended: yes, by the guide's section 7: a thing used in one story is no symbol."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "Yes (standing rule of the owner, 2026-12-24)."
+  - note: "How strong is the attack of Tityos (tityos-2, tityos-3)? The Odyssey prints “offered violence to”, Apollodorus “overpowered by lust drew her to him”, and neither says that he did more. Recommended: keep “attacked” and “is overcome by lust and pulls her to him”, which name the force and add nothing."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "The wording stays (standing rule of the owner, 2026-12-24)."
+  - note: 'Domains. The page prints "Not known from the sources", but the data has the domain "motherhood" ("the god as a mother, and as an example of one"), and the page itself shows Leto as a mother throughout; a hymn greets her for it: "Rejoice, blessed Leto, for you bare glorious children" (homeric-hymns 3.14–16, hesiod-hymns, scan page 381). The answered flag of the Drafter asked only what she is called goddess of, which is more than a domain needs. Recommended: add the domain "motherhood" with that citation and take "domains" out of notKnown; leave "healing" out, because the healing of Aeneas is one deed, and the page of Artemis, who shares it, does not list it.'
+    by: checker
+    date: 2026-12-28
+    status: resolved
+    answer: "The domain motherhood is added with Homeric Hymns 3.14–16 and domains is taken out of notKnown; healing stays out (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:15970c324617744366a1f535ea153d6fc99a9991f8df5f800b3bbc82964d44f3
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:72c46d8c35e20353592194c01a8f0b954ba9b0b713abae5400857cd85433c544
+    of: sha256:60fcf346562934dbc2b84cc8b8302d91a4895875646a62db0fce704502a61ce9
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:15970c324617744366a1f535ea153d6fc99a9991f8df5f800b3bbc82964d44f3
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:72c46d8c35e20353592194c01a8f0b954ba9b0b713abae5400857cd85433c544

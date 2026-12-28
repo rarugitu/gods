@@ -1,0 +1,63 @@
+god: roman/carmentis
+source: edition-notes
+harvested: 2026-12-28
+
+search:
+  - how: >-
+      node tools/sources/find.ts roman/carmentis --content notes for
+      aeneid, fasti, livy and metamorphoses, and the places the
+      harvesters of these sources and of hyginus reported; every entry
+      kept was read whole in the stored text
+  - how: >-
+      The index of names of Hyginus: the entry Carmenta
+coverage: partial
+unread: >-
+  The footnotes on the text pages have no address in edition-notes and are
+  not recorded. Read there: Foster on Livy 1.7.8 (livy-1, scan page 68:
+  Evander was said to have invented the Roman alphabet); Frazer on Fasti
+  2.201 (fasti-1, scan page 103: the right-hand arch of the Carmental
+  Gate). Frazer's page head "The Carmentalia" and his dated headings (11
+  and 15 January) have no address either. Fairclough's index (aeneid-2 p.
+  519) says only "mother of Evander", as the poem does; his entry adds
+  nothing and was left out. The rest of each index was not read.
+
+passages:
+  - id: hy-p157
+    work: hyginus
+    passage: "p. 157"
+    volume: hyginus
+    pages: [219]
+    topics: [names]
+    says: >-
+      The editor's index of names has the form Carmenta for page 153,
+      line 6.
+    quotes:
+      - text: "Carmenta 153,6"
+        page: 219
+    names: [Carmenta]
+    note: >-
+      Schmidt's index of names. Page 153, line 6 is fable 277, where
+      the stored text has "Gannenta" (hyginus#f277): the name there is
+      Carmenta.
+  - id: me-p455
+    work: metamorphoses-2
+    passage: "p. 455"
+    volume: metamorphoses-2
+    pages: [465]
+    topics: [children]
+    says: >-
+      Evander is the son of Carmentis. He left Pallantium in Arcadia
+      before the Trojan war and founded the city of Pallanteum in
+      Latium.
+    quotes:
+      - text: "Euander, son of Carmentis"
+        page: 465
+      - text: "before the Trojan war"
+        page: 465
+      - text: "founded the city of Pallanteum in Latium"
+        page: 465
+    names: [Euander, Carmentis, Pallanteum]
+    note: >-
+      Miller's words, in the index to his Metamorphoses. The poem does
+      not name Carmentis; she stands only in this entry. It bears out
+      aeneid#b8-333 and fasti#b1-469.
