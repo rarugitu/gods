@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/saturn`, [`content/gods/roman/saturn.yaml`](../../../content/gods/roman/saturn.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 47 (27 sentences, 2 domains, 2 symbols, 15 relatives, 1 cited name form)
 - **Checker's verdicts:** 46 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 4 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 122; 122 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:4778d444331d7a690f8064382695e35e548d92b4e6cb77a1baa10bdd0644dfe9`
+- **Fingerprint of the English text and its evidence:** `sha256:2f039c4986b9bb2ffd92018ae8cfe4695c1855beb36c272bd2da5b403e132a56`
 
 ## <a id="contents"></a>Contents
 
@@ -43,7 +43,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`care-2`](#st-care-2)<br>Myth: Care and the name of man | Then Care, Jupiter and the Earth quarrel over whose name it should bear, and they make Saturn their judge. | Rests only on **our own translation** of the source |
 | [`care-3`](#st-care-3)<br>Myth: Care and the name of man | Saturn decides that Care shall own it as long as it lives. | Rests only on **our own translation** of the source |
 | [`care-4`](#st-care-4)<br>Myth: Care and the name of man | Its name shall be <em>homo</em><sup>la</sup>, "man", because it seems to be made of <em>humus</em><sup>la</sup>, "earth". | Rests only on **our own translation** of the source |
-| [`s4`](#st-s4)<br>Summary | Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common. | **Flag, answered** (checker, 2026-12-24): Smith's sentence goes on that there is no resemblance between the attributes of the two gods, except that both were held to be the most ancient; the half quoted here gives the reader the opposite idea. Recommended: Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common. **Answer:** The sentence is completed as recommended (standing rule of the owner, 2026-12-24). |
+| [`s4`](#st-s4)<br>Summary | Smith writes that the ancients always took him to be the same god as the Greek <ins>Cronos</ins><sup>→ greek/cronos</sup>, though the two have little in common. | **Flag, answered** (checker, 2026-12-24): Smith's sentence goes on that there is no resemblance between the attributes of the two gods, except that both were held to be the most ancient; the half quoted here gives the reader the opposite idea. Recommended: Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common. **Answer:** The sentence is completed as recommended (standing rule of the owner, 2026-12-24). |
 | [`latium-1`](#st-latium-1)<br>Myth: The king of Latium | In Virgil's <em>Aeneid</em>, King Evander, who founded the citadel of Rome, tells the hero <ins>Aeneas</ins><sup>→ glossary:aeneas</sup> how Saturn fled from the weapons of <ins>Jupiter</ins><sup>→ roman/jupiter</sup>. | **Flag, answered** (checker, 2026-12-24): Evander is not explained. Recommended: King Evander, who founded the citadel of Rome, tells the hero Aeneas ... (Aeneid 8.313, already cited). **Answer:** Evander is explained as recommended (standing rule of the owner, 2026-12-24). |
 | [`bull-3`](#st-bull-3)<br>Myth: The bull and the kite | The bull has been killed and its entrails are almost on the fire when Jupiter orders the birds to snatch them away. | **Flag, answered** (drafter, 2026-12-24): The passage names the one who kills the bull: Briareus. The page of Zeus tells that he fights for Zeus, and Ovid does not explain why he stands against Jupiter here. Name him, or tell the deed without the name? Recommended: without the name, since an unexplained name would puzzle the reader. **Answer:** Without the name (standing rule of the owner, 2026-12-24). |
 | [`v-saturnalia-1`](#st-v-saturnalia-1)<br>Variant: The Saturnalia founded in 497 BC | The article on Augurinus in Smith's <em>Dictionary</em> says that the Saturnalia were founded in 497 BC, when Saturn's temple was dedicated. | **Flag, answered** (checker, 2026-12-24): A variant is read by itself, and "another article" and "his temple" point to nothing there. Recommended: The article on Augurinus in Smith's \*Dictionary\* says that the Saturnalia were founded in 497 BC, when Saturn's temple was dedicated. **Answer:** The sentence is replaced as recommended (standing rule of the owner, 2026-12-24). |
@@ -429,7 +429,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
 #### <a id="st-counterpart-cronos"></a>`counterpart-cronos`
 
-<strong>Counterparts: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
+<strong>Counterparts: Cronos<sup>→ greek/cronos</sup></strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
@@ -509,7 +509,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
 #### <a id="st-s4"></a>`s4`
 
-<strong>Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common.</strong>
+<strong>Smith writes that the ancients always took him to be the same god as the Greek <ins>Cronos</ins><sup>→ greek/cronos</sup>, though the two have little in common.</strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
@@ -521,7 +521,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
   ✅ Found word for word on scan page 738.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): Smith's sentence goes on that there is no resemblance between the attributes of the two gods, except that both were held to be the most ancient; the half quoted here gives the reader the opposite idea. Recommended: Smith writes that the ancients always took him to be the same god as the Greek Cronos, though the two have little in common. **Answer:** The sentence is completed as recommended (standing rule of the owner, 2026-12-24).
 
@@ -1109,7 +1109,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/saturn` | `en` | `sha256:4778d444331d7a690f8064382695e35e548d92b4e6cb77a1baa10bdd0644dfe9` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/saturn` | `en` | `sha256:2f039c4986b9bb2ffd92018ae8cfe4695c1855beb36c272bd2da5b403e132a56` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:saturn-engraving-chicago` | `en` | `sha256:ec34f9505296fc53bb56c2355ace390fd60265ac056f4b30ae53fae457d55f50` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/saturn en` prints it from the content file.

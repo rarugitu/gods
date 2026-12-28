@@ -11,8 +11,8 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Checker's verdicts:** 50 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 116; 116 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:c85ad97f86d39dc91c9ec4d0787e09073475508a833bf5e307dd572c89a4e773`
+- **Quoted passages:** 117; 117 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:6d82e21e19d62574b9d80f1d8b436323c41edcc1f1720017636be0a212d53348`
 
 ## <a id="contents"></a>Contents
 
@@ -882,7 +882,7 @@ Relatives that belong to this variant: [`child-fauna`](#st-child-fauna).
 
 ### <a id="var-v-inuus"></a>Variant `v-inuus`: Inuus as the god of the Lupercalia
 
-Differs from [`festivals-2`](#st-festivals-2) (Festivals): At the Lupercalia, on 15 February, the Luperci ran naked in his rites.
+Differs from [`festivals-2`](#st-festivals-2) (Festivals): At the Lupercalia, on 15 February, the priests called Luperci ran naked in his rites.
 
 Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main version has the higher-ranked source.
 
@@ -976,7 +976,7 @@ Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main ve
 
 #### <a id="st-festivals-2"></a>`festivals-2`
 
-<strong>At the Lupercalia, on 15 February, the Luperci ran naked in his rites.</strong>
+<strong>At the Lupercalia, on 15 February, the priests called Luperci ran naked in his rites.</strong>
 
 - Ovid, *Fasti* 2\.267–284, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 109](https://archive.org/details/fastiofovid0001jame/page/n108/mode/1up) (printed 71)
 
@@ -1003,6 +1003,12 @@ Main version: rank 10 (`fasti`). This variant: rank 13 (`livy`). ✅ The main ve
   > the merry festival of the Lupercalia
 
   ✅ Found word for word on scan page 61.
+
+- *Virgil (Fairclough), vol. 2*, p. 533<br>source `edition-notes` · rank 28 · group B · volume `aeneid-2` · [scan page 545](https://archive.org/details/virgil0002hrus/page/n544/mode/1up) (printed 533)
+
+  > Luperci, priests of Lupercus or Pan
+
+  ✅ Found word for word on scan page 545.
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1096,7 +1102,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-evander"></a>Evander (`glossary:evander`)
 
 - **File:** [`content/glossary/evander.yaml`](../../../content/glossary/evander.yaml) · Person · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Evander
 
 #### <a id="g-evander--g1"></a>`g1`
@@ -1185,7 +1191,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/faunus` | `en` | `sha256:c85ad97f86d39dc91c9ec4d0787e09073475508a833bf5e307dd572c89a4e773` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `roman/faunus` | `en` | `sha256:6d82e21e19d62574b9d80f1d8b436323c41edcc1f1720017636be0a212d53348` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:evander` | `en` | `sha256:a040d11222507d68fbc3efff081a81eedd4993a9e5a96dbf0e2e49c70522aa1d`<br>recorded with `with: roman/faunus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:faunus-etching-rijksmuseum` | `en` | `sha256:b5937219794405cdb7c98234b9c3abc143c73370a084858c0438b5b9b397d104` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 

@@ -5,6 +5,7 @@ pantheon: greek
 type: god
 name:
   en: Prometheus
+  pl: Prometeusz
 original:
   text: Προμηθεύς
   lang: grc
@@ -109,7 +110,7 @@ domains:
       fingerprint: sha256:37274821f9bf9cce
 symbols:
   - id: ring
-    name: { en: ring }
+    name: { en: ring, pl: pierścień }
     cites:
       - source: edition-notes
         work: apollodorus-1
@@ -126,7 +127,7 @@ symbols:
 relatives:
   - id: parent-iapetus
     kind: parent
-    name: { en: Iapetus }
+    name: { en: Iapetus, pl: Japet }
     ref: iapetus
     cites:
       - source: hesiod
@@ -143,7 +144,7 @@ relatives:
       fingerprint: sha256:ac857520e560d493
   - id: parent-clymene
     kind: parent
-    name: { en: Clymene }
+    name: { en: Clymene, pl: Klimene }
     ref: clymene
     cites:
       - source: hesiod
@@ -160,7 +161,7 @@ relatives:
       fingerprint: sha256:cd2941d8212230f5
   - id: parent-asia
     kind: parent
-    name: { en: Asia }
+    name: { en: Asia, pl: Azja }
     ref: asia
     variant: v-asia
     cites:
@@ -177,7 +178,7 @@ relatives:
       fingerprint: sha256:6dbee4d6eb171505
   - id: sibling-atlas
     kind: sibling
-    name: { en: Atlas }
+    name: { en: Atlas, pl: Atlas }
     ref: atlas
     cites:
       - source: hesiod
@@ -200,7 +201,7 @@ relatives:
       fingerprint: sha256:95b54833a3d911d5
   - id: sibling-menoetius
     kind: sibling
-    name: { en: Menoetius }
+    name: { en: Menoetius, pl: Menojtios }
     ref: menoetius
     cites:
       - source: hesiod
@@ -223,7 +224,7 @@ relatives:
       fingerprint: sha256:aeef5872993ba794
   - id: sibling-epimetheus
     kind: sibling
-    name: { en: Epimetheus }
+    name: { en: Epimetheus, pl: Epimeteusz }
     ref: epimetheus
     cites:
       - source: hesiod
@@ -246,7 +247,7 @@ relatives:
       fingerprint: sha256:a73830c313a9a06f
   - id: consort-pronoia
     kind: consort
-    name: { en: Pronoia }
+    name: { en: Pronoia, pl: Pronoja }
     ref: pronoia
     cites:
       - source: edition-notes
@@ -269,7 +270,7 @@ relatives:
       fingerprint: sha256:7c3de31163c8018e
   - id: child-deucalion
     kind: child
-    name: { en: Deucalion }
+    name: { en: Deucalion, pl: Deukalion }
     ref: deucalion
     otherParent: consort-pronoia
     cites:
@@ -291,10 +292,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:2d5154200742c8ed
+image: prometheus-painting-rijksmuseum
+
 summary:
   - id: s1
     text:
       en: "Prometheus is a son of the [[titans|Titan]] Iapetus and of Clymene, a daughter of Ocean."
+      pl: "Prometeusz jest synem [[titans|Tytana]] Japeta i Klimene, córki Okeanosa."
     cites:
       - source: hesiod
         work: theogony
@@ -317,6 +321,7 @@ summary:
   - id: s2
     text:
       en: "He steals fire for mortal men after [[zeus|Zeus]] has refused it to them."
+      pl: "Wykrada ogień dla śmiertelnych ludzi, po tym jak [[zeus|Zeus]] im go odmówił."
     cites:
       - source: hesiod
         work: theogony
@@ -341,13 +346,13 @@ summary:
           - text: "stole again for men from Zeus the counsellor in a hollow fennel-stalk"
             page: 63
     check:
-      verdict: partly
-      note: "The cited lines do not say for whom he steals it. Theogony 558–569: Zeus would not give fire to mortal men, “but the noble son of Iapetus outwitted him and stole” it, and Zeus then sees it amongst men; “for mortal men” is only implied. Works and Days 47–52 says it: he “stole again for men from Zeus”."
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:f363180d6324def0
+      fingerprint: sha256:8725d1e727708462
   - id: s3
     text:
       en: "Zeus binds him in chains and sets on him an eagle that eats his liver."
+      pl: "Zeus zakuwa go w łańcuchy i zsyła na niego orła, który zjada mu wątrobę."
     cites:
       - source: hesiod
         work: theogony
@@ -366,6 +371,7 @@ summary:
   - id: s4
     text:
       en: "[[glossary:heracles|Heracles]], a son of Zeus, kills the bird and sets him free."
+      pl: "[[glossary:heracles|Herakles]], syn Zeusa, zabija ptaka i uwalnia Prometeusza."
     cites:
       - source: hesiod
         work: theogony
@@ -390,6 +396,7 @@ summary:
   - id: s5
     text:
       en: "In Apollodorus, it is also Prometheus who moulds men out of water and earth."
+      pl: "U Apollodorosa to także Prometeusz lepi ludzi z wody i ziemi."
     cites:
       - source: apollodorus
         work: library
@@ -406,10 +413,12 @@ myths:
   - id: ox
     title:
       en: "The ox at Mecone"
+      pl: Wół w Mekone
     claims:
       - id: ox-1
         text:
           en: "When the gods and mortal men are divided at a place called Mecone, Prometheus cuts up a great ox to trick Zeus."
+          pl: "Gdy w miejscu zwanym Mekone bogowie i śmiertelni ludzie zostają rozdzieleni, Prometeusz dzieli na części wielkiego wołu, chcąc oszukać Zeusa."
         cites:
           - source: hesiod
             work: theogony
@@ -425,6 +434,7 @@ myths:
       - id: ox-2
         text:
           en: "Before the others he sets the meat and the fat inner parts, covered with the paunch of the ox."
+          pl: "Przed innymi kładzie mięso i tłuste wnętrzności, przykryte żołądkiem wołu."
         cites:
           - source: hesiod
             work: theogony
@@ -441,6 +451,7 @@ myths:
       - id: ox-3
         text:
           en: "Before Zeus he sets the white bones, covered with shining fat."
+          pl: "Przed Zeusem kładzie białe kości przykryte lśniącym tłuszczem."
         cites:
           - source: hesiod
             work: theogony
@@ -457,6 +468,7 @@ myths:
       - id: ox-4
         text:
           en: "Zeus sees the trick, yet he takes up the fat, and he is angry when he sees the bones."
+          pl: "Zeus dostrzega podstęp, a jednak podnosi tłuszcz i wpada w gniew, gdy widzi kości."
         cites:
           - source: hesiod
             work: theogony
@@ -473,6 +485,7 @@ myths:
       - id: ox-5
         text:
           en: "Because of this, Hesiod says, men burn white bones to the gods upon altars."
+          pl: "Dlatego, mówi Hezjod, ludzie palą bogom na ołtarzach białe kości."
         cites:
           - source: hesiod
             work: theogony
@@ -488,10 +501,12 @@ myths:
   - id: theft
     title:
       en: "The theft of fire"
+      pl: Kradzież ognia
     claims:
       - id: theft-1
         text:
           en: "Zeus does not forget the trick, and he will not give fire to mortal men."
+          pl: "Zeus nie zapomina o podstępie i nie chce dać ognia śmiertelnym ludziom."
         cites:
           - source: hesiod
             work: theogony
@@ -509,6 +524,7 @@ myths:
       - id: theft-2
         text:
           en: "Prometheus steals it for them in a hollow fennel stalk, and Zeus does not see it."
+          pl: "Prometeusz wykrada go dla nich w pustej łodydze kopru włoskiego, a Zeus tego nie widzi."
         cites:
           - source: hesiod
             work: theogony
@@ -519,6 +535,9 @@ myths:
               - text: "But the noble son of Iapetus outwitted him and stole the far-seen gleam of unwearying fire in a hollow fennel stalk."
                 shown:
                   en: {}
+                  pl:
+                    text: "Lecz szlachetny syn Japeta przechytrzył go i wykradł widoczny z daleka blask niestrudzonego ognia w pustej łodydze kopru włoskiego."
+                    ours: true
           - source: hesiod
             work: works-and-days
             passage: "47–52"
@@ -536,6 +555,7 @@ myths:
       - id: theft-3
         text:
           en: "When Zeus sees fire among men, he makes an evil thing for them as its price."
+          pl: "Gdy Zeus widzi u ludzi ogień, przygotowuje im zło jako zapłatę za niego."
         cites:
           - source: hesiod
             work: theogony
@@ -551,6 +571,7 @@ myths:
       - id: theft-4
         text:
           en: "This is Pandora, a maiden whom [[hephaestus|Hephaestus]] moulds out of clay at his command."
+          pl: "Jest nim Pandora, dziewczyna, którą na rozkaz Zeusa lepi z gliny [[hephaestus|Hefajstos]]."
         cites:
           - source: hesiod
             work: works-and-days
@@ -575,6 +596,7 @@ myths:
       - id: theft-5
         text:
           en: "Prometheus has told his brother Epimetheus never to take a gift from Zeus, but to send it back."
+          pl: "Prometeusz powiedział swojemu bratu Epimeteuszowi, by nigdy nie przyjmował daru od Zeusa, lecz go odsyłał."
         cites:
           - source: hesiod
             work: theogony
@@ -597,6 +619,7 @@ myths:
       - id: theft-6
         text:
           en: "Epimetheus does not think of this when Pandora is sent to him, and he understands only after he has taken her."
+          pl: "Epimeteusz nie myśli o tym, gdy Pandora zostaje mu przysłana, i rozumie to dopiero wtedy, gdy już ją przyjął."
         cites:
           - source: hesiod
             work: works-and-days
@@ -614,6 +637,7 @@ myths:
       - id: theft-7
         text:
           en: "She takes the lid off a great jar and scatters ills among men, as the page of [[zeus|Zeus]] tells."
+          pl: "Pandora zdejmuje pokrywę z wielkiego dzbana i rozsiewa wśród ludzi nieszczęścia; można o tym przeczytać na stronie [[zeus|Zeusa]]."
         cites:
           - source: hesiod
             work: works-and-days
@@ -632,10 +656,12 @@ myths:
   - id: eagle
     title:
       en: "The eagle and the release"
+      pl: Orzeł i uwolnienie
     claims:
       - id: eagle-1
         text:
           en: "Zeus binds Prometheus himself in cruel chains and sets a long-winged eagle on him."
+          pl: "Samego Prometeusza Zeus zakuwa w okrutne łańcuchy i zsyła na niego długoskrzydłego orła."
         cites:
           - source: hesiod
             work: theogony
@@ -653,6 +679,7 @@ myths:
       - id: eagle-2
         text:
           en: "By night his liver grows again by as much as the bird has eaten in the day."
+          pl: "Nocą wątroba odrasta Prometeuszowi o tyle, ile ptak zjadł za dnia."
         cites:
           - source: hesiod
             work: theogony
@@ -669,6 +696,7 @@ myths:
       - id: eagle-3
         text:
           en: "In Apollodorus, Zeus orders Hephaestus to nail him to Mount Caucasus, where he is kept bound for many years."
+          pl: "U Apollodorosa Zeus każe Hefajstosowi przybić Prometeusza do góry Kaukaz, gdzie przez wiele lat pozostaje on skuty."
         cites:
           - source: apollodorus
             work: library
@@ -685,6 +713,7 @@ myths:
       - id: eagle-4
         text:
           en: "Heracles kills the eagle and releases Prometheus."
+          pl: "Herakles zabija orła i uwalnia Prometeusza."
         cites:
           - source: hesiod
             work: theogony
@@ -705,7 +734,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:cd0515aec33ece3b
+          fingerprint: sha256:f5df3649813e11bb
         flags:
           - note: "The Theogony citation is too narrow for its first quote. “Prometheus he bound with inextricable bonds” is line 521 (counted on the Greek page, scan page 172), and the citation begins at 523. Recommended: cite 521–528, as eagle-2 begins at 521."
             by: checker
@@ -715,6 +744,7 @@ myths:
       - id: eagle-5
         text:
           en: "Zeus allows it, so that the glory of his son may be greater than before."
+          pl: "Zeus na to pozwala, by sława jego syna była większa niż dotąd."
         cites:
           - source: hesiod
             work: theogony
@@ -733,6 +763,7 @@ myths:
       - id: eagle-6
         text:
           en: "He gives up the anger that he has felt because Prometheus matched himself in wit with him."
+          pl: "Wyzbywa się gniewu, który czuł dlatego, że Prometeusz mierzył się z nim sprytem."
         cites:
           - source: hesiod
             work: theogony
@@ -751,6 +782,7 @@ myths:
       - id: eagle-7
         text:
           en: "According to Frazer, the translator of Apollodorus, the freed Prometheus must wear a ring made of his iron fetters and of the rock."
+          pl: "Według Frazera, tłumacza Apollodorosa, uwolniony Prometeusz musi nosić pierścień, który zrobiono z jego żelaznych kajdan i ze skały."
         cites:
           - source: edition-notes
             work: apollodorus-1
@@ -762,7 +794,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:d4e6c0a75f973214
+          fingerprint: sha256:61a38e57d84160ec
         flags:
           - note: "Frazer is named here for the first time without a word of who he is; “the translator of Apollodorus” stands only in worship-1, two blocks later (guide, section 3, first mention). Recommended: “According to Frazer, the translator of Apollodorus, the freed Prometheus must wear a ring …” here, and only “Frazer writes that …” in worship-1."
             by: checker
@@ -772,10 +804,12 @@ myths:
   - id: men
     title:
       en: "Maker and helper of men"
+      pl: Twórca i pomocnik ludzi
     claims:
       - id: men-1
         text:
           en: "In Apollodorus, Prometheus moulds men out of water and earth, and he also gives them fire."
+          pl: "U Apollodorosa Prometeusz lepi ludzi z wody i ziemi, a także daje im ogień."
         cites:
           - source: apollodorus
             work: library
@@ -791,6 +825,7 @@ myths:
       - id: men-2
         text:
           en: "In the plays of Aeschylus, Smith's *Dictionary* says, Prometheus teaches them building, writing, sailing, medicine and work in metal."
+          pl: "W sztukach Ajschylosa, mówi *Słownik* Smitha, Prometeusz uczy ludzi budowania, pisma, żeglugi, sztuki leczenia i obróbki metali."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -806,6 +841,7 @@ myths:
       - id: men-3
         text:
           en: "There he also saves them when Zeus wants to destroy mankind and put a new race in its place."
+          pl: "W tych sztukach także ich ocala, gdy Zeus chce zgładzić ludzkość i na jej miejsce wprowadzić nowy ród."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -822,6 +858,7 @@ myths:
       - id: men-4
         text:
           en: "Apollodorus names a son of Prometheus, Deucalion, who marries Pyrrha, the daughter of Epimetheus and Pandora."
+          pl: "Apollodoros wymienia syna Prometeusza, Deukaliona, który żeni się z Pyrrą, córką Epimeteusza i Pandory."
         cites:
           - source: apollodorus
             work: library
@@ -838,6 +875,7 @@ myths:
       - id: men-5
         text:
           en: "Evelyn-White's introduction to Hesiod names Pronoia as Deucalion's mother."
+          pl: "Wstęp Evelyn-White’a do Hezjoda podaje, że matką Deukaliona jest Pronoja."
         cites:
           - source: edition-notes
             work: hesiod-hymns
@@ -853,6 +891,7 @@ myths:
       - id: men-6
         text:
           en: "When Zeus wants to destroy the men of the Bronze Age, Deucalion builds a chest on the advice of Prometheus."
+          pl: "Gdy Zeus chce zgładzić ludzi wieku brązowego, Deukalion za radą Prometeusza buduje skrzynię."
         cites:
           - source: apollodorus
             work: library
@@ -871,6 +910,7 @@ myths:
       - id: men-7
         text:
           en: "Zeus floods most of Greece with rain, and Deucalion floats with Pyrrha for nine days and nights until it ends and he lands."
+          pl: "Zeus zalewa deszczem większą część Grecji, a Deukalion przez dziewięć dni i nocy unosi się z Pyrrą na wodzie, aż deszcz ustaje i Deukalion dobija do lądu."
         cites:
           - source: apollodorus
             work: library
@@ -884,7 +924,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:83a21d2a17de559e
+          fingerprint: sha256:20a30d29e1304269
         flags:
           - note: "The flood is never told. The reader hears of a chest, of the sea and of “the rain”, but not that Zeus floods the land, so men-6 and men-7 do not hang together. The cited passage has it: Zeus “by pouring heavy rain from heaven flooded the greater part of Greece”. Recommended: “Zeus floods most of Greece with rain, and Deucalion floats with Pyrrha for nine days and nights until it ends and he lands.”, with that line as a further quote."
             by: checker
@@ -894,10 +934,12 @@ myths:
   - id: help
     title:
       en: "Heracles, Chiron and Thetis"
+      pl: "Herakles, Chiron i Tetyda"
     claims:
       - id: help-1
         text:
           en: "In Apollodorus, Heracles has to fetch golden apples, and Prometheus tells him not to go himself but to send Atlas."
+          pl: "U Apollodorosa Herakles ma przynieść złote jabłka, a Prometeusz mówi mu, by nie szedł po nie sam, lecz posłał Atlasa."
         cites:
           - source: apollodorus
             work: library
@@ -918,6 +960,7 @@ myths:
       - id: help-2
         text:
           en: "Atlas, a brother of Prometheus, has the sky on his shoulders, and Heracles takes it from him."
+          pl: "Atlas, brat Prometeusza, dźwiga na barkach niebo, a Herakles przejmuje je od niego."
         cites:
           - source: apollodorus
             work: library
@@ -941,6 +984,7 @@ myths:
       - id: help-3
         text:
           en: "Atlas brings three apples, but he does not want to take back the sky."
+          pl: "Atlas przynosi trzy jabłka, ale nie chce wziąć nieba z powrotem."
         cites:
           - source: apollodorus
             work: library
@@ -957,6 +1001,7 @@ myths:
       - id: help-4
         text:
           en: "On the advice of Prometheus, Heracles asks Atlas to hold it while he puts a pad on his head, and leaves with the apples."
+          pl: "Za radą Prometeusza Herakles prosi Atlasa, by potrzymał niebo, gdy on będzie kładł sobie na głowę podkładkę, po czym odchodzi z jabłkami."
         cites:
           - source: apollodorus
             work: library
@@ -970,7 +1015,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:152b1f64f695cd8b
+          fingerprint: sha256:d598d82c5e8c2c15
         flags:
           - note: "After “On the advice of Prometheus, Heracles asks him” the word “him” reads as Prometheus; the passage says that he begged Atlas. Recommended: “Heracles asks Atlas to hold it while he puts a pad on his head, …”."
             by: checker
@@ -980,6 +1025,7 @@ myths:
       - id: help-5
         text:
           en: "The centaur Chiron, hurt by an arrow of Heracles, wants to die but cannot, because he is immortal."
+          pl: "Centaur Chiron, zraniony strzałą Heraklesa, chce umrzeć, ale nie może, ponieważ jest nieśmiertelny."
         cites:
           - source: apollodorus
             work: library
@@ -1004,6 +1050,7 @@ myths:
       - id: help-6
         text:
           en: "Prometheus offers himself to Zeus to be immortal in his place, and so Chiron dies."
+          pl: "Prometeusz proponuje Zeusowi, że sam będzie nieśmiertelny zamiast Chirona, i dzięki temu centaur umiera."
         cites:
           - source: apollodorus
             work: library
@@ -1019,6 +1066,7 @@ myths:
       - id: help-7
         text:
           en: "Some say, Apollodorus adds, that when Zeus desires [[thetis|Thetis]], Prometheus foretells that her son by him would be lord of heaven."
+          pl: "Niektórzy mówią, dodaje Apollodoros, że gdy Zeus pożąda [[thetis|Tetydy]], Prometeusz przepowiada, że syn, którego by mu urodziła, zostałby panem nieba."
         cites:
           - source: apollodorus
             work: library
@@ -1035,6 +1083,7 @@ myths:
       - id: help-8
         text:
           en: "Thetis becomes the wife of a mortal, Peleus."
+          pl: "Tetyda zostaje żoną śmiertelnika, Peleusa."
         cites:
           - source: iliad
             passage: "18.428–437"
@@ -1058,10 +1107,12 @@ myths:
   - id: name-and-worship
     title:
       en: "Name, birth of Athena and worship"
+      pl: "Imię, narodziny Ateny i kult"
     claims:
       - id: name-1
         text:
           en: "Smith's *Dictionary* explains the name Prometheus as “forethought” and that of his brother Epimetheus as “afterthought”."
+          pl: "*Słownik* Smitha objaśnia imię Prometeusz jako „namysł zawczasu”, a imię jego brata, Epimeteusz, jako „namysł poniewczasie”."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -1077,6 +1128,7 @@ myths:
       - id: name-2
         text:
           en: "It says that he is sometimes called a Titan, but is only the son of one."
+          pl: "Mówi, że Prometeusza nazywa się czasem Tytanem, ale jest on tylko synem Tytana."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -1091,6 +1143,7 @@ myths:
       - id: name-3
         text:
           en: "In Aeschylus, it adds, he belongs to the Titans himself, and yet he helps Zeus against them."
+          pl: "U Ajschylosa, dodaje *Słownik*, Prometeusz sam należy do Tytanów, a jednak pomaga Zeusowi przeciwko nim."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -1106,6 +1159,7 @@ myths:
       - id: athena-1
         text:
           en: "In Apollodorus, Prometheus or, as others say, Hephaestus strikes the head of Zeus with an axe when [[athena|Athena]] is born from it."
+          pl: "U Apollodorosa Prometeusz albo, jak mówią inni, Hefajstos uderza toporem w głowę Zeusa, gdy rodzi się z niej [[athena|Atena]]."
         cites:
           - source: apollodorus
             work: library
@@ -1121,6 +1175,7 @@ myths:
       - id: worship-1
         text:
           en: "Frazer writes that Prometheus appears not to have been worshipped by the Greeks."
+          pl: "Frazer pisze, że Grecy, jak się zdaje, nie czcili Prometeusza."
         cites:
           - source: edition-notes
             work: apollodorus-1
@@ -1133,10 +1188,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:98ade077e4b35e8a
+          fingerprint: sha256:dd2f663f40dbbb2a
       - id: worship-2
         text:
           en: "Smith's *Dictionary*, however, says that he had a sanctuary in the Academy at Athens, where a torch-race in his honour began."
+          pl: "*Słownik* Smitha mówi jednak, że miał on sanktuarium w Akademii w Atenach, gdzie zaczynał się bieg z pochodniami ku jego czci."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -1153,10 +1209,12 @@ variants:
     of: parent-clymene
     title:
       en: "Asia as the mother"
+      pl: Azja jako matka
     claims:
       - id: v-asia-1
         text:
           en: "In Apollodorus, the mother of Prometheus and his brothers is Asia, another daughter of Ocean."
+          pl: "U Apollodorosa matką Prometeusza i jego braci jest Azja, inna z córek Okeanosa."
         cites:
           - source: apollodorus
             work: library
@@ -1176,10 +1234,12 @@ variants:
     of: men-1
     title:
       en: "Two answers in Ovid"
+      pl: Dwie odpowiedzi u Owidiusza
     claims:
       - id: v-ovid-1
         text:
           en: "In the *Metamorphoses*, Ovid leaves open whether a god made man or the son of Iapetus moulded him from earth and water."
+          pl: "W *Metamorfozach* Owidiusz nie rozstrzyga, czy człowieka stworzył bóg, czy ulepił go z ziemi i wody syn Japeta."
         cites:
           - source: metamorphoses
             passage: "1.78–83"
@@ -1202,6 +1262,7 @@ variants:
       - id: v-ovid-2
         text:
           en: "Man is told to stand upright and look to heaven, while all other animals look down at the earth."
+          pl: "Człowiek dostaje nakaz, by stał prosto i patrzył w niebo, podczas gdy wszystkie inne zwierzęta patrzą w dół, na ziemię."
         cites:
           - source: metamorphoses
             passage: "1.84–86"
@@ -1218,6 +1279,12 @@ variants:
             pages: [60]
             quotes:
               - text: "A gdy każde ze zwierząt wzrok w ziemię spuszczało, Postawę człowiekowi nadaje wspaniałą, I w niebo patrzeć każe, i do gwiazd sklepienia"
+                shown:
+                  pl:
+                    text: |-
+                      A gdy każde ze zwierząt wzrok w ziemię spuszczało,
+                      Postawę człowiekowi nadaje wspaniałą,
+                      I w niebo patrzeć każe [...]
               - text: "Pozwala mu wyniosłe obracać wejrzenia."
         check:
           verdict: supported
@@ -1227,10 +1294,12 @@ variants:
     of: theft-2
     title:
       en: "Fire from the sun"
+      pl: Ogień od słońca
     claims:
       - id: v-torch-1
         text:
           en: "Smith's *Dictionary* also tells that he goes up to heaven with Athena's help and secretly lights his torch at the chariot of [[helios|Helios]]."
+          pl: "*Słownik* Smitha opowiada też, że Prometeusz z pomocą Ateny dostaje się do nieba i potajemnie zapala swoją pochodnię od rydwanu [[helios|Heliosa]]."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -1247,10 +1316,12 @@ variants:
     of: eagle-1
     title:
       en: "Hurled into Tartarus"
+      pl: Strącony do Tartaru
     claims:
       - id: v-tartarus-1
         text:
           en: "In Aeschylus, Smith's *Dictionary* says, the chained Prometheus knows that a certain woman will bear Zeus a son who dethrones him."
+          pl: "U Ajschylosa, mówi *Słownik* Smitha, skuty Prometeusz wie, że pewna kobieta urodzi Zeusowi syna, który pozbawi ojca tronu."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -1267,6 +1338,7 @@ variants:
       - id: v-tartarus-2
         text:
           en: "He refuses to reveal more, and Zeus hurls him, with the rock he is chained to, into [[glossary:tartarus|Tartarus]]; the eagle comes only after his return."
+          pl: "Nie chce wyjawić nic więcej i Zeus strąca go, razem ze skałą, do której jest przykuty, do [[glossary:tartarus|Tartaru]]; orzeł pojawia się dopiero po powrocie Prometeusza."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -1279,7 +1351,7 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:4a211dc27b733fff
+          fingerprint: sha256:9001c6104a5308c2
         flags:
           - note: "“With his rock” speaks of a rock that this variant has not named, and the story stops in Tartarus, though the same article goes on: he “returned to the upper world”, fastened to Mount Caucasus and tormented by the eagle. That return is also what sets the variant against eagle-1. Recommended: “He refuses to reveal more, and Zeus hurls him, with the rock he is chained to, into Tartarus; the eagle comes only after his return.”, with the quote “After the lapse of a long time, Prometheus returned to the upper world” and the words on the eagle."
             by: checker
@@ -1290,10 +1362,12 @@ variants:
     of: eagle-4
     title:
       en: "Freed for a secret"
+      pl: Uwolniony za tajemnicę
     claims:
       - id: v-secret-1
         text:
           en: "According to others, Smith's *Dictionary* reports, Zeus himself frees Prometheus, who at last reveals that a son by Thetis would take his rule."
+          pl: "Według innych, podaje *Słownik* Smitha, uwalnia Prometeusza sam Zeus, a Prometeusz w końcu wyjawia, że syn Zeusa i Tetydy odebrałby ojcu władzę."
         cites:
           - source: smith
             passage: "Prometheus"
@@ -1317,3 +1391,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "The heading is now “Name, birth of Athena and worship” (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:d1ab7071814735eaefd0d396c9aea6eca969122a533d582ffd535200280c31eb
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:6013dc91f0424b9a8e5851227ef06b558159ce48a6ae1f81272a412c6526ae7b
+    of: sha256:61d64b3d4d7fc749359ec83d19cc58c3afacff7d8197858ae31087561c072446
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:d1ab7071814735eaefd0d396c9aea6eca969122a533d582ffd535200280c31eb
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:6013dc91f0424b9a8e5851227ef06b558159ce48a6ae1f81272a412c6526ae7b

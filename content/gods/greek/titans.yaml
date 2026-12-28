@@ -8,6 +8,7 @@ pantheon: greek
 type: group
 name:
   en: Titans
+  pl: "Tytani"
 original:
   text: Τιτᾶνες
   lang: grc
@@ -42,11 +43,11 @@ domains:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:aabab7762569e0d7
+      fingerprint: sha256:a5cabd553077cb54
 relatives:
   - id: parent-gaia
     kind: parent
-    name: { en: Gaia }
+    name: { en: Gaia, pl: "Gaja" }
     ref: gaia
     oneSided: The page of Gaia records the Titans one by one among her children, not the group.
     cites:
@@ -75,7 +76,7 @@ relatives:
       fingerprint: sha256:48f04111a2933544
   - id: parent-heaven
     kind: parent
-    name: { en: Heaven }
+    name: { en: Heaven, pl: "Niebo" }
     ref: heaven
     cites:
       - source: hesiod
@@ -109,10 +110,10 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:56373d8b63cf1f73
+      fingerprint: sha256:61c997b205ca8e0e
   - id: member-ocean
     kind: member
-    name: { en: Ocean }
+    name: { en: Ocean, pl: "Okeanos" }
     ref: ocean
     cites:
       - source: hesiod
@@ -135,7 +136,7 @@ relatives:
       fingerprint: sha256:d952a8d74e15fe1a
   - id: member-coeus
     kind: member
-    name: { en: Coeus }
+    name: { en: Coeus, pl: "Kojos" }
     ref: coeus
     cites:
       - source: hesiod
@@ -159,7 +160,7 @@ relatives:
       fingerprint: sha256:a9d65b1cdea656a3
   - id: member-crius
     kind: member
-    name: { en: Crius }
+    name: { en: Crius, pl: "Krios" }
     ref: crius
     cites:
       - source: hesiod
@@ -183,7 +184,7 @@ relatives:
       fingerprint: sha256:2427e634fd01839f
   - id: member-hyperion
     kind: member
-    name: { en: Hyperion }
+    name: { en: Hyperion, pl: "Hyperion" }
     ref: hyperion
     cites:
       - source: hesiod
@@ -207,7 +208,7 @@ relatives:
       fingerprint: sha256:df88882ff304fd6c
   - id: member-iapetus
     kind: member
-    name: { en: Iapetus }
+    name: { en: Iapetus, pl: "Japet" }
     ref: iapetus
     cites:
       - source: hesiod
@@ -231,7 +232,7 @@ relatives:
       fingerprint: sha256:1160f0ae29730a3b
   - id: member-theia
     kind: member
-    name: { en: Theia }
+    name: { en: Theia, pl: "Teja" }
     ref: theia
     cites:
       - source: hesiod
@@ -255,7 +256,7 @@ relatives:
       fingerprint: sha256:b470aa9152df0568
   - id: member-rhea
     kind: member
-    name: { en: Rhea }
+    name: { en: Rhea, pl: "Rea" }
     ref: rhea
     cites:
       - source: hesiod
@@ -279,7 +280,7 @@ relatives:
       fingerprint: sha256:6646a4d6da048bae
   - id: member-themis
     kind: member
-    name: { en: Themis }
+    name: { en: Themis, pl: "Temida" }
     ref: themis
     cites:
       - source: hesiod
@@ -303,7 +304,7 @@ relatives:
       fingerprint: sha256:a1663dad915bb320
   - id: member-mnemosyne
     kind: member
-    name: { en: Mnemosyne }
+    name: { en: Mnemosyne, pl: "Mnemosyne" }
     ref: mnemosyne
     cites:
       - source: hesiod
@@ -327,7 +328,7 @@ relatives:
       fingerprint: sha256:fcdf847ee506716f
   - id: member-phoebe
     kind: member
-    name: { en: Phoebe }
+    name: { en: Phoebe, pl: "Fojbe" }
     ref: phoebe
     cites:
       - source: hesiod
@@ -351,7 +352,7 @@ relatives:
       fingerprint: sha256:ecab652640d7e097
   - id: member-tethys
     kind: member
-    name: { en: Tethys }
+    name: { en: Tethys, pl: "Tetys" }
     ref: tethys
     cites:
       - source: hesiod
@@ -375,7 +376,7 @@ relatives:
       fingerprint: sha256:006871b0fbc47c66
   - id: member-cronos
     kind: member
-    name: { en: Cronos }
+    name: { en: Cronos, pl: "Kronos" }
     ref: cronos
     cites:
       - source: hesiod
@@ -399,7 +400,7 @@ relatives:
       fingerprint: sha256:0a902b4bd82b32bd
   - id: member-dione
     kind: member
-    name: { en: Dione }
+    name: { en: Dione, pl: "Dione" }
     ref: dione
     variant: v-dione
     cites:
@@ -420,10 +421,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:37c963046d72d19a
+image: titans-print-rijksmuseum
+
 summary:
   - id: s1
     text:
       en: "The Titans are children of [[gaia|Gaia]], the Earth, and of Heaven, and [[cronos|Cronos]] is the youngest of them."
+      pl: "Tytani to dzieci [[gaia|Gai]], czyli Ziemi, i Nieba, a najmłodszy z nich jest [[cronos|Kronos]]."
     cites:
       - source: hesiod
         work: theogony
@@ -448,6 +452,7 @@ summary:
   - id: s2
     text:
       en: "Apollodorus tells that they dethrone their father and give the rule to Cronos."
+      pl: "Apollodoros opowiada, że Tytani pozbawiają swojego ojca tronu i oddają władzę Kronosowi."
     cites:
       - source: apollodorus
         work: library
@@ -464,10 +469,11 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:ebdd000ff5f56606
+      fingerprint: sha256:a4c3167905aa7e4f
   - id: s3
     text:
       en: "From high Othrys they fight for ten full years against the gods born of Cronos and Rhea."
+      pl: "Z wysokiego Otrysu przez dziesięć pełnych lat walczą z bogami zrodzonymi z Kronosa i Rei."
     cites:
       - source: hesiod
         work: theogony
@@ -485,6 +491,7 @@ summary:
   - id: s4
     text:
       en: "They are defeated, and by the counsel of [[zeus|Zeus]] they are hidden in [[glossary:tartarus|Tartarus]]."
+      pl: "Ponoszą klęskę i zgodnie z zamysłem [[zeus|Zeusa]] zostają ukryci w [[glossary:tartarus|Tartarze]]."
     cites:
       - source: hesiod
         work: theogony
@@ -505,6 +512,7 @@ summary:
   - id: s5
     text:
       en: "Two of the daughters bear children to Zeus: Themis the Hours, and Mnemosyne the [[muses|Muses]]."
+      pl: "Dwie z córek Nieba i Gai rodzą Zeusowi dzieci: Temida Hory, a Mnemosyne [[muses|Muzy]]."
     cites:
       - source: hesiod
         work: theogony
@@ -538,10 +546,12 @@ myths:
   - id: twelve
     title:
       en: "The twelve Titans"
+      pl: "Dwunastu Tytanów"
     claims:
       - id: twelve-1
         text:
           en: "In the *Theogony*, Gaia bears to Heaven Ocean, Coeus, Crius, Hyperion, Iapetus, Theia, Rhea, Themis, Mnemosyne, Phoebe and Tethys, and after them Cronos."
+          pl: "W *Teogonii* Gaja rodzi Niebu Okeanosa, Kojosa, Kriosa, Hyperiona, Japeta, Teję, Reę, Temidę, Mnemosyne, Fojbe i Tetys, a po nich Kronosa."
         cites:
           - source: hesiod
             work: theogony
@@ -568,6 +578,7 @@ myths:
       - id: twelve-2
         text:
           en: "Smith's *Dictionary* lists the same twelve as the Titans."
+          pl: "*Słownik* Smitha wymienia jako Tytanów tę samą dwunastkę."
         cites:
           - source: smith
             passage: "Titan"
@@ -583,6 +594,7 @@ myths:
       - id: ocean-1
         text:
           en: "Ocean is a river that winds about the earth and the wide back of the sea with nine silver streams."
+          pl: "Okeanos to rzeka, która dziewięcioma srebrnymi strumieniami wije się wokół ziemi i szerokiego grzbietu morza."
         cites:
           - source: hesiod
             work: theogony
@@ -599,6 +611,7 @@ myths:
       - id: ocean-2
         text:
           en: "Tethys bears him three thousand daughters and as many rivers."
+          pl: "Tetys rodzi mu trzy tysiące córek i tyle samo rzek."
         cites:
           - source: hesiod
             work: theogony
@@ -619,6 +632,7 @@ myths:
       - id: hyperion-1
         text:
           en: "To Hyperion Theia bears [[helios|Helios]], the sun, Selene, the moon, and [[eos|Eos]], the dawn."
+          pl: "Hyperionowi Teja rodzi [[helios|Heliosa]], czyli słońce, Selene, czyli księżyc, i [[eos|Eos]], czyli świt."
         cites:
           - source: hesiod
             work: theogony
@@ -634,6 +648,7 @@ myths:
       - id: coeus-1
         text:
           en: "To Coeus Phoebe bears [[leto|Leto]] and Asteria, who becomes the mother of [[hecate|Hecate]]."
+          pl: "Kojosowi Fojbe rodzi [[leto|Leto]] i Asterię, która zostaje matką [[hecate|Hekate]]."
         cites:
           - source: hesiod
             work: theogony
@@ -652,6 +667,7 @@ myths:
       - id: crius-1
         text:
           en: "Crius has three sons, Astraeus, Pallas and Perses, by Eurybia, a daughter of Pontus, the sea."
+          pl: "Z Eurybią, córką Pontosa, czyli morza, Krios ma trzech synów: Astrajosa, Pallasa i Persesa."
         cites:
           - source: hesiod
             work: theogony
@@ -668,13 +684,13 @@ myths:
             quotes:
               - text: "to Crius and Eurybia, daughter of Sea (Pontus), were born Astraeus, Pallas, and Perses"
         check:
-          verdict: partly
-          note: "“Sea god” is not in the cited lines. Apollodorus 1.2.2 says only “Eurybia, daughter of Sea (Pontus)”, and Theogony 375–377 does not name her father. The rest is carried."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:baf6633a72d8329e
+          fingerprint: sha256:89d6298dcc344208
       - id: iapetus-1
         text:
           en: "Iapetus marries Clymene, a daughter of Ocean, who bears him Atlas, Menoetius, [[prometheus|Prometheus]] and Epimetheus."
+          pl: "Japet poślubia Klimene, córkę Okeanosa, która rodzi mu Atlasa, Menojtiosa, [[prometheus|Prometeusza]] i Epimeteusza."
         cites:
           - source: hesiod
             work: theogony
@@ -691,6 +707,7 @@ myths:
       - id: rhea-1
         text:
           en: "Rhea is the wife of Cronos and the mother of Zeus, as the page of [[cronos|Cronos]] tells."
+          pl: "Rea jest żoną Kronosa i matką Zeusa, o czym opowiada strona [[cronos|Kronosa]]."
         cites:
           - source: hesiod
             work: theogony
@@ -711,7 +728,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:58c46206428034a9
+          fingerprint: sha256:0760e87cc9a8b2fd
         flags:
           - note: "The quote “committed the sovereignty to Cronus” stands in Library 1.1.4; section 1.1.5 begins with the next sentence (Greek page, scan 70). Recommended: cite 1.1.4–5 here."
             by: checker
@@ -721,6 +738,7 @@ myths:
       - id: themis-1
         text:
           en: "Themis marries Zeus and bears the Hours and the [[fates|Fates]], though elsewhere the *Theogony* calls the Fates children of Night."
+          pl: "Temida poślubia Zeusa i rodzi Hory oraz [[fates|Mojry]], choć w innym miejscu *Teogonia* nazywa Mojry dziećmi Nocy."
         cites:
           - source: hesiod
             work: theogony
@@ -741,7 +759,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:70608340d91fd6aa
+          fingerprint: sha256:49a4e396ebbaad78
         flags:
           - note: "No poem is named in this sentence or in those just before it (the last is Smith’s Dictionary), so “the same poem” is not clear; and “whom” can be read of the Hours too, while Theogony 211–222 names only the Fates. Recommended: “Themis marries Zeus and bears the Hours and the Fates, though elsewhere the *Theogony* calls the Fates children of Night.”"
             by: checker
@@ -751,6 +769,7 @@ myths:
       - id: themis-3
         text:
           en: "She gives oracles at [[glossary:delphi|Delphi]] before [[apollo|Apollo]] takes the oracle over."
+          pl: "Temida wygłasza przepowiednie w [[glossary:delphi|Delfach]], zanim tamtejszą wyrocznię przejmie [[apollo|Apollo]]."
         cites:
           - source: apollodorus
             work: library
@@ -768,6 +787,7 @@ myths:
       - id: mnemosyne-1
         text:
           en: "Mnemosyne, or Memory, bears Zeus the nine Muses."
+          pl: "Mnemosyne, czyli Pamięć, rodzi Zeusowi dziewięć Muz."
         cites:
           - source: hesiod
             work: theogony
@@ -781,7 +801,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:15c19badad80ee3d
+          fingerprint: sha256:bb728ddd2067f28f
         flags:
           - note: "The meaning of a name is stated without its source (guide, section 5, rule 2); “(Memory)” is the English translator’s addition. Recommended: the wording of the page of the Muses, “Mnemosyne, or Memory, bears Zeus the nine Muses.”"
             by: checker
@@ -791,10 +811,12 @@ myths:
   - id: revolt
     title:
       en: "The sons of Heaven"
+      pl: "Synowie Nieba"
     claims:
       - id: revolt-1
         text:
           en: "When Gaia asks her sons to punish Heaven, who hides his children away inside her, fear seizes them all."
+          pl: "Gdy Gaja prosi synów, by ukarali Niebo, które ukrywa swoje dzieci w jej wnętrzu, wszystkich ogarnia strach."
         cites:
           - source: hesiod
             work: theogony
@@ -815,6 +837,7 @@ myths:
       - id: revolt-2
         text:
           en: "Then Cronos takes courage and castrates his father with a sickle, as [[cronos|his page]] tells."
+          pl: "Potem Kronos zdobywa się na odwagę i kastruje ojca sierpem, o czym opowiada [[cronos|jego strona]]."
         cites:
           - source: hesiod
             work: theogony
@@ -835,6 +858,7 @@ myths:
       - id: revolt-3
         text:
           en: "Heaven calls his sons Titans in reproach, a name that the English translation explains as “Strainers”."
+          pl: "Niebo z wyrzutem nazywa swoich synów Tytanami, a angielski przekład objaśnia tę nazwę jako „Wytężający się”."
         cites:
           - source: hesiod
             work: theogony
@@ -850,6 +874,7 @@ myths:
       - id: revolt-4
         text:
           en: "He says that they strained and did a fearful deed."
+          pl: "Niebo mówi, że się wytężyli i dopuścili strasznego czynu."
         cites:
           - source: hesiod
             work: theogony
@@ -865,6 +890,7 @@ myths:
       - id: revolt-5
         text:
           en: "In Apollodorus, the Titans dethrone their father and commit the rule to Cronos."
+          pl: "U Apollodorosa Tytani pozbawiają ojca tronu i powierzają władzę Kronosowi."
         cites:
           - source: apollodorus
             work: library
@@ -881,14 +907,16 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:baa70302f150572f
+          fingerprint: sha256:97c5baec398dbde3
   - id: war
     title:
       en: "The war from Othrys"
+      pl: "Wojna toczona z Otrysu"
     claims:
       - id: war-1
         text:
           en: "The Titans fight from Othrys, a mountain in Thessaly, against the gods on [[glossary:olympus|Olympus]], the children of Cronos and Rhea."
+          pl: "Tytani walczą z Otrysu, góry w Tesalii, przeciw bogom na [[glossary:olympus|Olimpie]], dzieciom Kronosa i Rei."
         cites:
           - source: hesiod
             work: theogony
@@ -911,6 +939,7 @@ myths:
       - id: war-2
         text:
           en: "The war lasts for ten full years and hangs evenly balanced."
+          pl: "Wojna trwa dziesięć pełnych lat, a jej szale pozostają w równowadze."
         cites:
           - source: hesiod
             work: theogony
@@ -926,6 +955,7 @@ myths:
       - id: war-3
         text:
           en: "Zeus promises that every god who fights with him against the Titans will keep his rights."
+          pl: "Zeus obiecuje, że każdy bóg, który u jego boku będzie walczył z Tytanami, zachowa swoje prawa."
         cites:
           - source: hesiod
             work: theogony
@@ -950,6 +980,7 @@ myths:
       - id: war-4
         text:
           en: "Styx, a daughter of Ocean, is the first to come to Olympus, through the wit of her father."
+          pl: "Styks, córka Okeanosa, przybywa na Olimp pierwsza, dzięki przemyślności swojego ojca."
         cites:
           - source: hesiod
             work: theogony
@@ -968,6 +999,7 @@ myths:
       - id: war-5
         text:
           en: "In the end Cottus, Briareos and Gyes, three sons of Gaia and Heaven with a hundred arms each, stand against the Titans."
+          pl: "W końcu przeciw Tytanom stają Kottos, Briareos i Gyes, trzej synowie Gai i Nieba, którzy mają po sto rąk."
         cites:
           - source: hesiod
             work: theogony
@@ -996,6 +1028,7 @@ myths:
       - id: war-6
         text:
           en: "The Titans eagerly strengthen their ranks, and the quaking of the battle reaches Tartarus."
+          pl: "Tytani ochoczo umacniają swoje szeregi, a wstrząsy bitwy docierają do Tartaru."
         cites:
           - source: hesiod
             work: theogony
@@ -1012,6 +1045,7 @@ myths:
       - id: war-7
         text:
           en: "When Zeus hurls his lightning, hot vapour wraps them, and the glare blinds their eyes, strong as they are."
+          pl: "Gdy Zeus ciska błyskawice, Tytanów spowija gorący opar, a blask oślepia ich, choć są silni."
         cites:
           - source: hesiod
             work: theogony
@@ -1036,6 +1070,7 @@ myths:
       - id: war-8
         text:
           en: "The three launch three hundred rocks, hurl the Titans beneath the earth and bind them in chains."
+          pl: "Trzej bracia ciskają trzysta głazów, strącają Tytanów pod ziemię i zakuwają ich w łańcuchy."
         cites:
           - source: hesiod
             work: theogony
@@ -1060,6 +1095,7 @@ myths:
       - id: war-9
         text:
           en: "Zeus strikes down Menoetius, a son of Iapetus, with a thunderbolt, which Apollodorus places in this battle."
+          pl: "Zeus powala piorunem Menojtiosa, syna Japeta, co według Apollodorosa dzieje się w tej bitwie."
         cites:
           - source: hesiod
             work: theogony
@@ -1079,7 +1115,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:0a065b87909ff547
+          fingerprint: sha256:1a9e9ffbe3fcb7e0
         flags:
           - note: "Hesiod ranks higher and tells of the same thunderbolt (Theogony 514–516): Zeus sends Menoetius down to Erebus for his presumption and pride, and no battle is named. The sentence gives the version of Apollodorus alone. Recommended: cite Theogony 514–516 first and write what both carry, “Zeus strikes down Menoetius, a son of Iapetus, with a thunderbolt, which Apollodorus places in this battle.”"
             by: checker
@@ -1089,6 +1125,7 @@ myths:
       - id: war-10
         text:
           en: "Smith's *Dictionary* reports that Atlas, the brother of Menoetius, leads the Titans and is condemned after the defeat to bear heaven."
+          pl: "*Słownik* Smitha podaje, że Atlas, brat Menojtiosa, przewodzi Tytanom i po klęsce zostaje skazany na dźwiganie nieba."
         cites:
           - source: hesiod
             work: theogony
@@ -1114,14 +1151,16 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:6143dad8f7653229
+          fingerprint: sha256:9e80351da18c34d6
   - id: prison
     title:
       en: "Under misty gloom"
+      pl: "W mglistym mroku"
     claims:
       - id: prison-1
         text:
           en: "Their prison lies as far beneath the earth as heaven is above it."
+          pl: "Więzienie Tytanów leży tak głęboko pod ziemią, jak wysoko nad nią jest niebo."
         cites:
           - source: hesiod
             work: theogony
@@ -1138,6 +1177,7 @@ myths:
       - id: prison-2
         text:
           en: "There they are hidden in a dank place, under misty gloom."
+          pl: "Tytani są tam ukryci w wilgotnym miejscu, w mglistym mroku."
         cites:
           - source: hesiod
             work: theogony
@@ -1146,7 +1186,15 @@ myths:
             pages: [189]
             quotes:
               - text: "There by the counsel of Zeus who drives the clouds the Titan gods are hidden under misty gloom, in a dank place where are the ends of the huge earth."
-                shown: { en: {} }
+                shown:
+                  {
+                    en: {},
+                    pl:
+                      {
+                        text: "Tam, zgodnie z zamysłem Zeusa, który gna chmury, bogowie Tytani są ukryci w mglistym mroku, w wilgotnym miejscu, gdzie są krańce ogromnej ziemi.",
+                        ours: true,
+                      },
+                  }
         check:
           verdict: supported
           date: 2026-12-28
@@ -1154,6 +1202,7 @@ myths:
       - id: prison-3
         text:
           en: "They cannot go out, for [[poseidon|Poseidon]] has fixed gates of bronze there, and a wall runs round it."
+          pl: "Nie mogą wyjść, bo [[poseidon|Posejdon]] założył tam spiżowe bramy, a wokół biegnie mur."
         cites:
           - source: hesiod
             work: theogony
@@ -1170,6 +1219,7 @@ myths:
       - id: prison-4
         text:
           en: "The three with a hundred arms are their guards."
+          pl: "Strzegą ich trzej bracia, którzy mają po sto rąk."
         cites:
           - source: hesiod
             work: theogony
@@ -1192,6 +1242,7 @@ myths:
       - id: prison-5
         text:
           en: "The Titans, who live there with Cronos, tremble at the strife when Zeus fights the monster Typhoeus."
+          pl: "Tytani, którzy żyją tam z Kronosem, drżą, gdy Zeus toczy walkę z potworem Tyfoeusem."
         cites:
           - source: hesiod
             work: theogony
@@ -1209,6 +1260,7 @@ myths:
       - id: prison-6
         text:
           en: "In the *Iliad*, Hera swears an oath to Sleep, the brother of Death, and calls on them all by name."
+          pl: "W *Iliadzie* Hera składa przysięgę Snowi, bratu Śmierci, i wzywa po imieniu wszystkich Tytanów."
         cites:
           - source: iliad
             passage: "14.231"
@@ -1230,18 +1282,22 @@ myths:
             pages: [56]
             quotes:
               - text: "Łatwo się Juno fkiania do it go życzenia , Zaraz, bogi pitkiclne, Tytany wymienia,"
+                shown:
+                  pl:
+                    text: "Łatwo się [Hera] skłania do jego życzenia,\nZaraz, bogi piekielne, Tytany wymienia,"
         check:
-          verdict: partly
-          note: "“The god Sleep” is not in the cited lines: Iliad 14.270–279 calls Hera a goddess and the Titans gods, but gives Sleep his name only. The rest is carried."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:41a7b85cad65b6d1
+          fingerprint: sha256:2d5603443f909f3b
   - id: zagreus
     title:
       en: "The killing of Zagreus"
+      pl: "Zabójstwo Zagreusa"
     claims:
       - id: zagreus-1
         text:
           en: "Smith's *Dictionary* tells that the Titans tear to pieces Zagreus, the mystic [[dionysus|Dionysus]]."
+          pl: "*Słownik* Smitha podaje, że Tytani rozszarpują Zagreusa, mistycznego [[dionysus|Dionizosa]]."
         cites:
           - source: smith
             passage: "Zagreus"
@@ -1257,6 +1313,7 @@ myths:
       - id: zagreus-2
         text:
           en: "He is said to be a son of Zeus and [[persephone|Persephone]]."
+          pl: "Zagreus jest podobno synem Zeusa i [[persephone|Persefony]]."
         cites:
           - source: smith
             passage: "Zagreus"
@@ -1265,13 +1322,13 @@ myths:
             quotes:
               - text: "whom Zeus, in the form of a dragon, is said to have begotten by Persephojie"
         check:
-          verdict: partly
-          note: "Stated more strongly than the source: Smith writes that Zeus “is said to have begotten” Zagreus by Persephone. The hedge is missing."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:538ac1a6e107c7b1
+          fingerprint: sha256:731185a3ad40719c
       - id: zagreus-3
         text:
           en: "He defends himself bravely and takes on various forms."
+          pl: "Broni się dzielnie i przybiera różne postacie."
         cites:
           - source: smith
             passage: "Zagreus"
@@ -1286,6 +1343,7 @@ myths:
       - id: zagreus-4
         text:
           en: "[[athena|Athena]] carries his heart to Zeus."
+          pl: "[[athena|Atena]] zanosi jego serce Zeusowi."
         cites:
           - source: smith
             passage: "Zagreus"
@@ -1302,10 +1360,12 @@ variants:
     of: twelve-1
     title:
       en: "Dione among the Titans"
+      pl: "Dione wśród Tytanów"
     claims:
       - id: v-dione-1
         text:
           en: "Apollodorus also counts Dione among the daughters, whom he calls Titanides."
+          pl: "Apollodoros zalicza do córek, które nazywa Tytanidami, także Dione."
         cites:
           - source: apollodorus
             work: library
@@ -1322,10 +1382,12 @@ variants:
     of: twelve-1
     title:
       en: "Ocean as the origin"
+      pl: "Okeanos jako początek"
     claims:
       - id: v-origin-1
         text:
           en: "In the *Iliad*, Hera and Sleep say that the gods are sprung from Ocean."
+          pl: "W *Iliadzie* Hera i Sen mówią, że bogowie pochodzą od Okeanosa."
         cites:
           - source: iliad
             passage: "14.197–201"
@@ -1349,10 +1411,12 @@ variants:
     of: hyperion-1
     title:
       en: "Euryphaessa as the wife"
+      pl: "Euryfaessa jako żona"
     claims:
       - id: v-euryphaessa-1
         text:
           en: "In a *Homeric Hymn*, Hyperion weds his sister Euryphaessa, and she bears Eos, Selene and Helios."
+          pl: "W jednym z *Hymnów homeryckich* Hyperion poślubia swoją siostrę Euryfaessę, a ona rodzi Eos, Selene i Heliosa."
         cites:
           - source: homeric-hymns
             passage: "31.2–7"
@@ -1369,10 +1433,12 @@ variants:
     of: iapetus-1
     title:
       en: "Asia as the mother"
+      pl: "Azja jako matka"
     claims:
       - id: v-asia-1
         text:
           en: "In Apollodorus, the mother of the four sons of Iapetus is Asia, another daughter of Ocean."
+          pl: "U Apollodorosa matką czterech synów Japeta jest Azja, inna z córek Okeanosa."
         cites:
           - source: apollodorus
             work: library
@@ -1398,10 +1464,12 @@ variants:
     of: revolt-2
     title:
       en: "All but Ocean attack"
+      pl: "Atakują wszyscy oprócz Okeanosa"
     claims:
       - id: v-attack-1
         text:
           en: "In Apollodorus, all the Titans but Ocean attack their father."
+          pl: "U Apollodorosa wszyscy Tytani oprócz Okeanosa atakują swojego ojca."
         cites:
           - source: apollodorus
             work: library
@@ -1427,3 +1495,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "Library 1.1.4 is cited in all three (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:634e4177ba9ccbd71d4eb258be88ed0f0633c252e645e24b9fd71131511818f4
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:310e6e2b8a5e22bcc67bc607442f80fb46925b577def43f6c4d96417f8ce9b5b
+    of: sha256:d6f564a0d4b233eddf680f90add23925c31dc97308e38afaab5f9bbf82deb801
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:634e4177ba9ccbd71d4eb258be88ed0f0633c252e645e24b9fd71131511818f4
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:310e6e2b8a5e22bcc67bc607442f80fb46925b577def43f6c4d96417f8ce9b5b

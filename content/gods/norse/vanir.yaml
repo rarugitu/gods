@@ -6,6 +6,7 @@ pantheon: norse
 type: group
 name:
   en: Vanir
+  pl: "Wanowie"
 original:
   text: Vanir
   lang: non
@@ -53,6 +54,7 @@ relatives:
     kind: member
     name:
       en: Njord
+      pl: "Njord"
     ref: njord
     oneSided: The page of Njord was approved before this page was written.
     cites:
@@ -79,6 +81,7 @@ relatives:
     kind: member
     name:
       en: Freyr
+      pl: "Frejr"
     ref: freyr
     oneSided: The page of Freyr was approved before this page was written.
     cites:
@@ -112,6 +115,7 @@ relatives:
     kind: member
     name:
       en: Freyja
+      pl: "Freja"
     ref: freyja
     oneSided: The page of Freyja was approved before this page was written.
     cites:
@@ -138,6 +142,7 @@ relatives:
     kind: member
     name:
       en: Kvasir
+      pl: "Kwasir"
     ref: kvasir
     variant: v-kvasir
     cites:
@@ -154,10 +159,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:912418e06ca26c59
+image: vanir-illustration-newyork
+
 summary:
   - id: s1
     text:
       en: "The Vanir are a people who fight the gods in the first war in the world."
+      pl: "Wanowie to lud, który walczy z bogami w pierwszej wojnie na świecie."
     cites:
       - source: poetic-edda
         work: voluspo
@@ -185,6 +193,7 @@ summary:
   - id: s2
     text:
       en: "When peace is made, they give [[njord|Njord]] to the gods, the [[glossary:aesir-and-vanir|Aesir]], as a hostage."
+      pl: "Gdy zostaje zawarty pokój, Wanowie oddają bogom, czyli [[glossary:aesir-and-vanir|Asom]], jako zakładnika [[njord|Njorda]]."
     cites:
       - source: poetic-edda
         work: vafthruthnismol
@@ -205,13 +214,13 @@ summary:
           - text: "gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer."
           - text: "He established peace between the gods and vans."
     check:
-      verdict: partly
-      note: '"The other gods" is not carried: it says that the Vanir are gods too. The cited lines set "the gods" against "the vans" and never call the Vanir gods; stanza 38 even says of Njord that "of gods he was never begot". The rest is carried: the hostage, the peace, and the Aesir by "asa-hostage".'
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:acad891d1e0d7738
+      fingerprint: sha256:e8bd1028447bbfef
   - id: s3
     text:
       en: "Bellows, the translator of the *Poetic Edda*, counts the Vanir as divinities and names Njord and his children [[freyr|Freyr]] and [[freyja|Freyja]] as chief among them."
+      pl: "Bellows, tłumacz *Eddy poetyckiej*, zalicza Wanów do bóstw i wymienia Njorda i jego dzieci, [[freyr|Frejra]] i [[freyja|Freję]], jako najważniejszych wśród nich."
     cites:
       - source: edition-notes
         work: poetic-edda
@@ -226,10 +235,11 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:52e8f71e8cc981e6
+      fingerprint: sha256:f1f5a437e31f34c3
   - id: s4
     text:
       en: "In the poems of that book the Vanir are called wise, and they know the future well."
+      pl: "W pieśniach tej księgi Wanowie nazywani są mądrymi i dobrze znają przyszłość."
     cites:
       - source: poetic-edda
         work: skirnismol
@@ -252,6 +262,7 @@ summary:
   - id: s5
     text:
       en: "The *Heimskringla*, a chronicle of kings, tells of their country on a river, their war with [[odin|Odin]] and their magic."
+      pl: "*Heimskringla*, kronika królów, opowiada o kraju Wanów nad rzeką, o ich wojnie z [[odin|Odynem]] i o ich magii."
     cites:
       - source: heimskringla
         work: ynglinga-saga
@@ -281,10 +292,12 @@ myths:
   - id: first-war
     title:
       en: The first war
+      pl: "Pierwsza wojna"
     claims:
       - id: war-1
         text:
           en: "In the *Poetic Edda*, a wise-woman tells Odin that she remembers the first war in the world."
+          pl: "W *Eddzie poetyckiej* wieszczka mówi Odynowi, że pamięta pierwszą wojnę na świecie."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -307,6 +320,7 @@ myths:
       - id: war-2
         text:
           en: "It comes when the gods have struck one Gollveig with spears and burned her in Odin's hall."
+          pl: "Wojna wybucha po tym, jak bogowie ugodzili włóczniami pewną Gollweig i spalili ją we dworze Odyna."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -330,6 +344,7 @@ myths:
       - id: war-3
         text:
           en: "Three times she is burned and three times born, and she still lives."
+          pl: "Gollweig trzy razy zostaje spalona i trzy razy się rodzi, i wciąż żyje."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -346,6 +361,7 @@ myths:
       - id: war-4
         text:
           en: "Bellows thinks that she was the first of the Vanir to come among the gods, and that this treatment caused the war."
+          pl: "Bellows uważa, że Gollweig jako pierwsza z Wanów przybyła do bogów i że to, jak ją potraktowano, wywołało wojnę."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -362,6 +378,7 @@ myths:
       - id: war-5
         text:
           en: "Odin hurls his spear on the host, and war comes into the world for the first time."
+          pl: "Odyn ciska swoją włócznią w wojsko, a na świat po raz pierwszy przychodzi wojna."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -377,6 +394,7 @@ myths:
       - id: war-6
         text:
           en: "The wall around the gods is broken, and the warlike Vanir tread the field."
+          pl: "Mur wokół bogów zostaje przełamany, a wojowniczy Wanowie depczą pole."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -398,6 +416,9 @@ myths:
             quotes:
               - text: "Zburzony był, popsuty i połamane ściany ogrodu Asów przez wojska Wanów"
                 fromImage: true
+                shown:
+                  pl:
+                    text: Zburzony był, popsuty i połamane ściany ogrodu Asów przez wojska Wanów.
         check:
           verdict: supported
           date: 2026-12-28
@@ -405,6 +426,7 @@ myths:
       - id: war-7
         text:
           en: "The gods hold a council on whether to pay tribute, or whether worship should belong to all alike."
+          pl: "Bogowie naradzają się, czy płacić daninę, czy też wszyscy jednakowo powinni odbierać cześć."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -420,6 +442,7 @@ myths:
       - id: war-8
         text:
           en: "Bellows explains that the Vanir had won, and that in the end they were given equal rights of worship."
+          pl: "Bellows wyjaśnia, że Wanowie zwyciężyli i że w końcu przyznano im równe prawo do czci."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -435,10 +458,12 @@ myths:
   - id: peace
     title:
       en: The peace
+      pl: "Pokój"
     claims:
       - id: peace-1
         text:
           en: "In the *Prose Edda*, the gods and the Vanir meet to make peace, and both spit into a jar."
+          pl: "W *Eddzie prozaicznej* bogowie i Wanowie spotykają się, by zawrzeć pokój, i obie strony plują do dzbana."
         cites:
           - source: prose-edda
             work: brage
@@ -454,6 +479,7 @@ myths:
       - id: peace-2
         text:
           en: "The gods do not want this sign of peace to be lost, and they shape it into a man, Kvasir."
+          pl: "Bogowie nie chcą, by ten znak pokoju przepadł, i tworzą z niego człowieka, Kwasira."
         cites:
           - source: prose-edda
             work: brage
@@ -469,6 +495,7 @@ myths:
       - id: peace-3
         text:
           en: "He can answer every question, and he travels about the world to teach people wisdom."
+          pl: "Kwasir potrafi odpowiedzieć na każde pytanie i wędruje po świecie, by uczyć ludzi mądrości."
         cites:
           - source: prose-edda
             work: brage
@@ -484,6 +511,7 @@ myths:
       - id: peace-4
         text:
           en: "Two dwarfs kill him and mix his blood with honey into a mead that makes whoever drinks it a poet."
+          pl: "Dwa karły zabijają Kwasira, a z jego krwi i z miodu pszczelego sporządzają miód pitny, który czyni poetą każdego, kto się go napije."
         cites:
           - source: prose-edda
             work: brage
@@ -498,7 +526,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:b2c736a4db7a8d94
+          fingerprint: sha256:905bd663a1df07d7
         flags:
           - note: 'The two translations of the Prose Edda differ (guide, section 2, rule 7). Anderson: whoever drinks the mead "becomes a skald and sage". Neckel: "Skalde oder Gelehrter", a poet or a scholar (juengere-edda, scan pages 127-128). The page of Odin has only "a poet", which both carry. Recommended: "Two dwarfs kill him and mix his blood with honey into a mead that makes whoever drinks it a poet."'
             by: checker
@@ -508,6 +536,7 @@ myths:
       - id: peace-5
         text:
           en: "The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir."
+          pl: "Wanowie oddają bogom jako zakładnika Njorda, który wychował się w Wanaheimie, siedzibie Wanów."
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -533,6 +562,7 @@ myths:
       - id: peace-6
         text:
           en: "In return they receive the god [[honir|Honir]], and there is peace between the two sides."
+          pl: "W zamian otrzymują boga [[honir|Honira]], a między obiema stronami panuje pokój."
         cites:
           - source: prose-edda
             work: gylfe
@@ -551,10 +581,12 @@ myths:
   - id: river
     title:
       en: The country on the river
+      pl: "Kraj nad rzeką"
     claims:
       - id: river-1
         text:
           en: "In the *Heimskringla*, the country of the Vanir is called Vanaheim and lies on a river that flows into the Black Sea."
+          pl: "W *Heimskringli* kraj Wanów nazywa się Wanaheim i leży nad rzeką, która wpada do Morza Czarnego."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -570,6 +602,7 @@ myths:
       - id: river-2
         text:
           en: "Odin leads a great army against them, but they are well prepared and defend their land."
+          pl: "Odyn prowadzi przeciw Wanom wielkie wojsko, ale oni są dobrze przygotowani i bronią swojej ziemi."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -585,6 +618,7 @@ myths:
       - id: river-3
         text:
           en: "Each side ravages the land of the other, until both tire of it, make a truce and exchange hostages."
+          pl: "Każda ze stron pustoszy ziemie drugiej, aż w końcu obie mają tego dość, zawierają rozejm i wymieniają się zakładnikami."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -601,6 +635,7 @@ myths:
       - id: river-4
         text:
           en: "The Vanir send their best men, Njord and his son Freyr."
+          pl: "Wanowie wysyłają swoich najlepszych ludzi, Njorda i jego syna Frejra."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -616,6 +651,7 @@ myths:
       - id: river-5
         text:
           en: "Odin's people send Honir, a handsome man, and [[glossary:mimir|Mimir]], a man of great understanding."
+          pl: "Lud Odyna wysyła Honira, przystojnego mężczyznę, i [[glossary:mimir|Mimira]], człowieka wielkiego rozumu."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -633,6 +669,7 @@ myths:
       - id: river-6
         text:
           en: "Honir is made a chief, but when Mimir is not near, he leaves every difficult matter to the advice of others."
+          pl: "Honir zostaje wodzem, ale gdy w pobliżu nie ma Mimira, w każdej trudnej sprawie zdaje się na radę innych."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -646,6 +683,9 @@ myths:
                 shown:
                   en:
                     text: "Now let others give their advice"
+                  pl:
+                    text: Niech teraz inni udzielą swojej rady
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -653,6 +693,7 @@ myths:
       - id: river-7
         text:
           en: "The Vanir suspect that they have been deceived, so they behead Mimir and send his head to Odin's people."
+          pl: "Wanowie podejrzewają, że zostali oszukani, więc ścinają Mimira i posyłają jego głowę ludowi Odyna."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -669,6 +710,7 @@ myths:
       - id: river-8
         text:
           en: "Odin sings incantations over the head, which give it the power to speak, and it tells him many secrets."
+          pl: "Odyn śpiewa nad głową Mimira zaklęcia, które dają jej moc mówienia, a ona wyjawia mu wiele tajemnic."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -689,10 +731,12 @@ myths:
   - id: ways
     title:
       en: The ways of the Vanir
+      pl: "Obyczaje Wanów"
     claims:
       - id: ways-1
         text:
           en: "In the *Heimskringla*, the law of the Vanir allows Njord to marry his own sister."
+          pl: "W *Heimskringli* prawo Wanów pozwala Njordowi ożenić się z własną siostrą."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -708,6 +752,7 @@ myths:
       - id: ways-2
         text:
           en: "Among Odin's people such a marriage is forbidden."
+          pl: "Wśród ludu Odyna takie małżeństwo jest zakazane."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -728,6 +773,7 @@ myths:
       - id: ways-3
         text:
           en: "Freyja is the first to teach them the magic that the Vanir use."
+          pl: "Freja jako pierwsza uczy ten lud magii, którą posługują się Wanowie."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -743,6 +789,7 @@ myths:
       - id: ways-4
         text:
           en: "In the *Poetic Edda*, the god [[heimdall|Heimdall]] knows the future well, like the Vanir."
+          pl: "W *Eddzie poetyckiej* bóg [[heimdall|Heimdall]], podobnie jak Wanowie, dobrze zna przyszłość."
         cites:
           - source: poetic-edda
             work: thrymskvitha
@@ -758,6 +805,7 @@ myths:
       - id: ways-5
         text:
           en: "The dwarf Alvis tells [[thor|Thor]] that the Vanir call the earth “The Ways” and the clouds “Kites of the Wind”."
+          pl: "Karzeł Alwis mówi [[thor|Thorowi]], że Wanowie nazywają ziemię „Drogami”, a chmury „Latawcami Wiatru”."
         cites:
           - source: poetic-edda
             work: alvissmol
@@ -783,10 +831,12 @@ myths:
   - id: members
     title:
       en: Njord, Freyr and Freyja
+      pl: "Njord, Frejr i Freja"
     claims:
       - id: members-1
         text:
           en: "According to Bellows, the three chief Vanir, Njord and his children, all became conspicuous among the gods."
+          pl: "Według Bellowsa troje najważniejszych Wanów, czyli Njord i jego dzieci, zajęło wśród bogów poczesne miejsce."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -802,6 +852,7 @@ myths:
       - id: njord-1
         text:
           en: "Njord rules the course of the wind and calms the sea and fire."
+          pl: "Njord kieruje biegiem wiatru oraz uspokaja morze i ogień."
         cites:
           - source: prose-edda
             work: gylfe
@@ -818,6 +869,7 @@ myths:
       - id: njord-2
         text:
           en: "In the *Poetic Edda*, the giant Vafthrudnir says that wise ones created him in the home of the Vanir."
+          pl: "W *Eddzie poetyckiej* olbrzym Wafthrudnir mówi, że Njorda stworzyli mędrcy w siedzibie Wanów."
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -841,6 +893,7 @@ myths:
       - id: njord-3
         text:
           en: "When the world falls, the giant says, Njord will go home to the Vanir."
+          pl: "Gdy świat upadnie, mówi olbrzym, Njord wróci do domu, do Wanów."
         cites:
           - source: poetic-edda
             work: vafthruthnismol
@@ -857,6 +910,7 @@ myths:
       - id: freyr-1
         text:
           en: "Freyr rules over rain, sunshine and the fruits of the earth."
+          pl: "Frejr włada deszczem, blaskiem słońca i płodami ziemi."
         cites:
           - source: prose-edda
             work: gylfe
@@ -872,6 +926,7 @@ myths:
       - id: freyr-2
         text:
           en: "Gerd, whom he woos, gives in to threats; she then says that she had not believed she would love one of the Vanir."
+          pl: "Gerd, o której rękę stara się Frejr, ulega groźbom; mówi potem, że nie wierzyła, by miała pokochać kogoś z Wanów."
         cites:
           - source: poetic-edda
             work: skirnismol
@@ -899,7 +954,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:75fc0e4ded3bb979
+          fingerprint: sha256:b28ba3562c585320
         flags:
           - note: 'Softened (guide, section 6): force is not named. Gerd refuses the gifts and says that she will not be "moved by might" (Skirnismol 24); she gives in only after Skirnir, sent by Freyr, has threatened her with the sword (23) and cursed her (26-37). With "woos" and "agrees" alone, her words read as a free change of heart. Recommended: "Gerd, whom he woos, gives in to threats; she then says that she had not believed she would love one of the Vanir.", with Skirnismol 23 or 26 (scan pages 154, 155) as a further passage.'
             by: checker
@@ -909,6 +964,7 @@ myths:
       - id: freyja-1
         text:
           en: "The *Prose Edda* calls Freyja the most famous of the goddesses."
+          pl: "*Edda prozaiczna* nazywa Freję najsławniejszą z bogiń."
         cites:
           - source: prose-edda
             work: gylfe
@@ -924,6 +980,7 @@ myths:
       - id: freyja-2
         text:
           en: "In that book her names include Vanadis and “goddess of the Vanir”."
+          pl: "W tej księdze wśród jej imion są Wanadis i „bogini Wanów”."
         cites:
           - source: prose-edda
             work: gylfe
@@ -950,10 +1007,12 @@ variants:
     of: peace-2
     title:
       en: Kvasir among the Vanir
+      pl: "Kwasir wśród Wanów"
     claims:
       - id: v-kvasir-1
         text:
           en: "In the *Heimskringla*, Kvasir is the wisest man of the Vanir, whom they send to Odin's people when peace is made."
+          pl: "W *Heimskringli* Kwasir jest najmądrzejszym z Wanów, a ci wysyłają go do ludu Odyna, gdy zostaje zawarty pokój."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -970,3 +1029,20 @@ variants:
           fingerprint: sha256:cba6f44bf3d45d65
 notKnown:
   - symbols
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:47dd5ab6af472f20f8458f6539bd5aee9e6c0e1a431ca60d23c0ca0c660a0f45
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:b0e63f665c93a8a075f49d76e3c065d25df4d14938e47c4fce2cf7ebb9707e86
+    of: sha256:1181417c862204f0daa54e8d73607f9ac6aade6def96d54ed643904b43fdc458
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:47dd5ab6af472f20f8458f6539bd5aee9e6c0e1a431ca60d23c0ca0c660a0f45
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:b0e63f665c93a8a075f49d76e3c065d25df4d14938e47c4fce2cf7ebb9707e86

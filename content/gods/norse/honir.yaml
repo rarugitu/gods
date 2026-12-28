@@ -9,6 +9,7 @@ pantheon: norse
 type: god
 name:
   en: Honir
+  pl: "Honir"
 original:
   text: Hœnir
   lang: non
@@ -65,10 +66,13 @@ domains:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:846be89eb0a6e020
+image: honir-illustration-harvard
+
 summary:
   - id: s1
     text:
       en: "Honir is one of the three gods who give life to the first man and woman; his gift is sense."
+      pl: "Honir jest jednym z trzech bogów, którzy dają życie pierwszemu mężczyźnie i pierwszej kobiecie; jego darem jest rozum."
     cites:
       - source: poetic-edda
         work: voluspo
@@ -95,6 +99,7 @@ summary:
   - id: s2
     text:
       en: "He goes on journeys with the gods [[odin|Odin]] and [[loki|Loki]]."
+      pl: "Wyrusza w podróże z bogami [[odin|Odynem]] i [[loki|Lokim]]."
     cites:
       - source: poetic-edda
         work: reginsmol
@@ -113,10 +118,11 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:92bbe7f77b38553c
+      fingerprint: sha256:e34a702d03a7614a
   - id: s3
     text:
       en: "After a war between the gods and another people, the [[vanir|Vanir]], he is given to the Vanir in exchange for [[njord|Njord]]."
+      pl: "Po wojnie bogów z innym ludem, [[vanir|Wanami]], Honir zostaje oddany Wanom w zamian za [[njord|Njorda]]."
     cites:
       - source: prose-edda
         work: gylfe
@@ -147,6 +153,7 @@ summary:
   - id: s4
     text:
       en: "When the earth rises anew after [[glossary:ragnarok|the end of the world]], he wins a prophetic wand."
+      pl: "Gdy po [[glossary:ragnarok|końcu świata]] ziemia wynurza się na nowo, Honir zdobywa proroczą różdżkę."
     cites:
       - source: poetic-edda
         work: voluspo
@@ -178,6 +185,7 @@ summary:
   - id: s5
     text:
       en: "Bellows, the translator of the *Poetic Edda*, writes that little is known of this god."
+      pl: "Bellows, tłumacz *Eddy poetyckiej*, pisze, że niewiele wiadomo o tym bogu."
     cites:
       - source: edition-notes
         work: poetic-edda
@@ -194,10 +202,12 @@ myths:
   - id: companion
     title:
       en: Companion of Odin
+      pl: "Towarzysz Odyna"
     claims:
       - id: companion-1
         text:
-          en: "At a feast in [[glossary:asgard|Asgard]], Honir sits in a high seat among the twelve gods who are appointed judges."
+          en: "At a feast in [[glossary:asgard|Asgard]], Honir sits in a high seat among the 12 gods who are appointed judges."
+          pl: "Podczas uczty w [[glossary:asgard|Asgardzie]] Honir zasiada na wysokim tronie wśród 12 bogów wyznaczonych na sędziów."
         cites:
           - source: prose-edda
             work: brage
@@ -212,10 +222,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:e85161837d74e598
+          fingerprint: sha256:46e83daf42ef9965
       - id: companion-2
         text:
           en: "In the German translation of the *Prose Edda*, he is called Odin's companion on the bench, on the road or in talk."
+          pl: "W niemieckim przekładzie *Eddy prozaicznej* Honir nazywany jest towarzyszem Odyna na ławie, w drodze lub w rozmowie."
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -232,6 +243,7 @@ myths:
       - id: companion-3
         text:
           en: "Its other names for him are “the Swift God”, “Longfoot” and “King of Snakes”."
+          pl: "Inne jego określenia w tym przekładzie to „Szybki Bóg”, „Długostopy” i „Król Węży”."
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -247,7 +259,8 @@ myths:
           fingerprint: sha256:c2f52dcf784499cc
       - id: companion-4
         text:
-          en: "A song by Thjodolf of Hvin, quoted in the *Prose Edda*, calls Loki the dear friend of Honir."
+          en: "A song by Thiodolf of Hvin, quoted in the *Prose Edda*, calls Loki the dear friend of Honir."
+          pl: "Pieśń Thiodolfa z Hwin, przytoczona w *Eddzie prozaicznej*, nazywa Lokiego drogim przyjacielem Honira."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -269,14 +282,16 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:d9da2b23470dda7a
+          fingerprint: sha256:43db1c56b0f9bbab
   - id: first-people
     title:
       en: The first man and woman
+      pl: "Pierwszy mężczyzna i pierwsza kobieta"
     claims:
       - id: people-1
         text:
           en: "In the *Poetic Edda*, a wise-woman tells Odin how three mighty and gracious gods come from the home of the gods."
+          pl: "W *Eddzie poetyckiej* wieszczka opowiada Odynowi, jak z siedziby bogów przychodzą trzej potężni i łaskawi bogowie."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -299,6 +314,7 @@ myths:
       - id: people-2
         text:
           en: "On the land they find the first man and woman, Ask and Embla, who have no fate and no strength."
+          pl: "Na lądzie znajdują pierwszego mężczyznę i pierwszą kobietę, Aska i Emblę, którzy nie mają ani losu, ani siły."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -323,6 +339,7 @@ myths:
       - id: people-3
         text:
           en: "The two have neither soul nor sense, neither heat nor motion, and no good colour."
+          pl: "Oboje nie mają ani duszy, ani rozumu, ani ciepła, ani ruchu, ani dobrej barwy."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -340,6 +357,7 @@ myths:
       - id: people-4
         text:
           en: "Odin gives them soul, and Honir gives them sense."
+          pl: "Odyn daje im duszę, a Honir daje im rozum."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -357,6 +375,7 @@ myths:
       - id: people-5
         text:
           en: "The third god, Lothur, gives them heat and a good colour."
+          pl: "Trzeci bóg, Lothur, daje im ciepło i dobrą barwę."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -375,6 +394,7 @@ myths:
       - id: people-6
         text:
           en: "According to Bellows, Lothur is apparently an older name for Loki."
+          pl: "Według Bellowsa Lothur to, jak się zdaje, starsze imię Lokiego."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -390,10 +410,12 @@ myths:
   - id: journeys
     title:
       en: Journeys with Odin and Loki
+      pl: "Podróże z Odynem i Lokim"
     claims:
       - id: journeys-1
         text:
           en: "In the *Prose Edda*, Honir, Odin and Loki travel over mountains and heaths where food is scarce."
+          pl: "W *Eddzie prozaicznej* Honir, Odyn i Loki wędrują przez góry i wrzosowiska, gdzie trudno o jedzenie."
         cites:
           - source: prose-edda
             work: brage
@@ -405,7 +427,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:17c42c607002d9b7
+          fingerprint: sha256:028246db937d0581
         flags:
           - note: 'Cross-check with the German Prose Edda (Dichtersprache 1, scan page 124): there the three "wenig zu essen hatten", had little to eat; Anderson says that they "could get nothing to eat". Where the two disagree, Anderson''s reading is not used (guide, section 2, rule 7). Recommended: "In the *Prose Edda*, Honir, Odin and Loki travel over mountains and heaths where food is scarce."'
             by: checker
@@ -415,6 +437,7 @@ myths:
       - id: journeys-2
         text:
           en: "When they cook an ox, an eagle keeps it from getting done until they agree to give him his fill of it."
+          pl: "Gdy przyrządzają wołu, orzeł sprawia, że mięso nie daje się ugotować, dopóki bogowie nie zgodzą się, by ptak najadł się nim do syta."
         cites:
           - source: prose-edda
             work: brage
@@ -429,7 +452,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:f976349d96216c73
+          fingerprint: sha256:c03df237a9f83aa1
         flags:
           - note: 'Cross-check with the German Prose Edda (Dichtersprache 1, scan pages 124 and 125): there the ox is cooked between hot stones ("Seydir"), not boiled; the page of Idun says "cook". The sentence also leaves out that the gods agree, so that Loki seems to strike the eagle for asking. Recommended: "When they cook an ox, an eagle keeps it from getting done until they agree to give him his fill of it.", with the quote "They agreed to this." added.'
             by: checker
@@ -439,6 +462,7 @@ myths:
       - id: journeys-3
         text:
           en: "Loki strikes the eagle, is dragged away, and gets free by promising to bring the goddess [[idun|Idun]] and her apples out of Asgard."
+          pl: "Loki uderza orła, ten wlecze go za sobą, a Loki odzyskuje wolność dzięki temu, że obiecuje wyprowadzić z Asgardu boginię [[idun|Idun]] razem z jej jabłkami."
         cites:
           - source: prose-edda
             work: brage
@@ -464,10 +488,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:650a48f9624910df
+          fingerprint: sha256:b40927c8c314e695
       - id: journeys-4
         text:
-          en: "Thjodolf's song tells the same story, and in it the task of blowing the fire falls to Honir."
+          en: "Thiodolf's song tells the same story, and in it the task of blowing the fire falls to Honir."
+          pl: "Pieśń Thiodolfa opowiada tę samą historię, a zadanie rozdmuchiwania ognia przypada w niej Honirowi."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -486,10 +511,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:c760320c02749f4d
+          fingerprint: sha256:38b49b2c07cc5075
       - id: journeys-5
         text:
           en: "In the *Poetic Edda*, the same three gods come to a waterfall, where Loki kills an otter with a stone."
+          pl: "W *Eddzie poetyckiej* ci sami trzej bogowie przychodzą nad wodospad, gdzie Loki zabija kamieniem wydrę."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -512,6 +538,7 @@ myths:
       - id: journeys-6
         text:
           en: "The otter is Otr, a son of Hreidmar, and that evening Hreidmar's family seizes the gods."
+          pl: "Tą wydrą jest Otr, syn Hreidmara, i jeszcze tego samego wieczoru rodzina Hreidmara chwyta bogów."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -532,6 +559,7 @@ myths:
       - id: journeys-7
         text:
           en: "To save their lives, they must fill the otter's skin with gold and cover it with gold as well."
+          pl: "Aby ocalić życie, bogowie muszą wypełnić skórę wydry złotem i złotem ją też pokryć."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -547,6 +575,7 @@ myths:
       - id: journeys-8
         text:
           en: "Loki gets the gold from the dwarf Andvari, and the gods pay the ransom to Hreidmar."
+          pl: "Loki zdobywa złoto od karła Andwariego, a bogowie płacą okup Hreidmarowi."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -577,10 +606,12 @@ myths:
   - id: hostage
     title:
       en: In exchange for Njord
+      pl: "W zamian za Njorda"
     claims:
       - id: hostage-1
         text:
           en: "In the *Prose Edda*, the gods fight a war with the Vanir and then meet them to make peace."
+          pl: "W *Eddzie prozaicznej* bogowie toczą wojnę z Wanami, a potem spotykają się z nimi, by zawrzeć pokój."
         cites:
           - source: prose-edda
             work: brage
@@ -596,6 +627,7 @@ myths:
       - id: hostage-2
         text:
           en: "The Vanir give the gods Njord as a hostage."
+          pl: "Wanowie oddają bogom Njorda jako zakładnika."
         cites:
           - source: prose-edda
             work: gylfe
@@ -612,6 +644,7 @@ myths:
       - id: hostage-3
         text:
           en: "In return they receive Honir, and there is peace between the two sides."
+          pl: "W zamian otrzymują Honira, a między obiema stronami panuje pokój."
         cites:
           - source: prose-edda
             work: gylfe
@@ -628,10 +661,12 @@ myths:
   - id: chief
     title:
       en: A chief among the Vanir
+      pl: "Wódz wśród Wanów"
     claims:
       - id: chief-1
         text:
           en: "In the *Heimskringla*, a chronicle of kings, Honir is a man whom Odin's people send to the Vanir after a war."
+          pl: "W *Heimskringli*, kronice królów, Honir jest człowiekiem, którego lud Odyna wysyła po wojnie do Wanów."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -659,6 +694,7 @@ myths:
       - id: chief-2
         text:
           en: "They think him well suited to be a chief, because he is stout and very handsome."
+          pl: "Lud Odyna uważa, że Honir dobrze nadaje się na wodza, bo jest postawny i bardzo przystojny."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -675,6 +711,7 @@ myths:
       - id: chief-3
         text:
           en: "With him they send [[glossary:mimir|Mimir]], a man of great understanding."
+          pl: "Razem z Honirem lud ten wysyła [[glossary:mimir|Mimira]], człowieka wielkiego rozumu."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -691,6 +728,7 @@ myths:
       - id: chief-4
         text:
           en: "In Vanaheim, the land of the Vanir, Honir is made a chief at once, and Mimir always gives him good counsel."
+          pl: "W Wanaheimie, kraju Wanów, Honir od razu zostaje wodzem, a Mimir zawsze służy mu dobrą radą."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -713,6 +751,7 @@ myths:
       - id: chief-5
         text:
           en: "But when Mimir is not near, Honir leaves every difficult matter to the advice of others."
+          pl: "Gdy jednak w pobliżu nie ma Mimira, Honir w każdej trudnej sprawie zdaje się na radę innych."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -724,6 +763,9 @@ myths:
               - text: "Now let others give their advice"
                 shown:
                   en: {}
+                  pl:
+                    text: Niech teraz inni udzielą swojej rady
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -731,6 +773,7 @@ myths:
       - id: chief-6
         text:
           en: "The Vanir therefore suspect that Odin's people have deceived them in the exchange."
+          pl: "Wanowie podejrzewają więc, że lud Odyna oszukał ich przy wymianie."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -747,6 +790,7 @@ myths:
       - id: chief-7
         text:
           en: "They behead Mimir and send his head back."
+          pl: "Ścinają Mimira i odsyłają jego głowę."
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -762,6 +806,7 @@ myths:
       - id: chief-8
         text:
           en: "Laing, the translator, notes that the men exchanged appear to have been not hostages but chiefs, sent to preserve peace."
+          pl: "Laing, tłumacz *Heimskringli*, odnotowuje, że ludzie, których obie strony sobie przekazały, byli, jak się zdaje, nie zakładnikami, lecz wodzami wysłanymi po to, by zachować pokój."
         cites:
           - source: edition-notes
             work: heimskringla-1
@@ -777,10 +822,12 @@ myths:
   - id: new-world
     title:
       en: The wand in the new world
+      pl: "Różdżka w nowym świecie"
     claims:
       - id: new-world-1
         text:
           en: "The wise-woman of the *Poetic Edda* also sees the earth sink into the sea and rise again, all green."
+          pl: "Wieszczka z *Eddy poetyckiej* widzi też, jak ziemia pogrąża się w morzu i znów się z niego wynurza, cała zielona."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -804,6 +851,7 @@ myths:
       - id: new-world-2
         text:
           en: "The gods meet there and call the mighty past to mind."
+          pl: "Bogowie spotykają się tam i przywołują w pamięci wielką przeszłość."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -822,6 +870,7 @@ myths:
       - id: new-world-3
         text:
           en: "[[baldr|Baldr]], whom his brother [[hod|Hod]] had killed unwittingly, comes back, and the two live in Odin's hall."
+          pl: "Powraca [[baldr|Baldur]], którego jego brat [[hod|Hod]] nieświadomie zabił, i obaj mieszkają we dworze Odyna."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -843,10 +892,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:4581462c5eb43000
+          fingerprint: sha256:687deba749856614
       - id: new-world-4
         text:
           en: "Then Honir wins the prophetic wand."
+          pl: "Wtedy Honir zdobywa proroczą różdżkę."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -863,6 +913,7 @@ myths:
       - id: new-world-5
         text:
           en: "Bellows explains that in this new age Honir has the gift of foretelling the future."
+          pl: "Bellows wyjaśnia, że w tej nowej epoce Honir ma dar przepowiadania przyszłości."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -879,11 +930,13 @@ variants:
   - id: v-bor
     of: people-4
     title:
-      en: The sons of Bor
+      en: The sons of Bur
+      pl: "Synowie Bura"
     claims:
       - id: v-bor-1
         text:
-          en: "In the *Prose Edda*, the sons of Bor, Odin and his brothers Vili and Ve, make the first people out of two trees."
+          en: "In the *Prose Edda*, the sons of Bur, Odin and his brothers Vili and Ve, make the first people out of two trees."
+          pl: "W *Eddzie prozaicznej* synowie Bura, czyli Odyn i jego bracia Wili i We, tworzą pierwszych ludzi z dwóch drzew."
         cites:
           - source: prose-edda
             work: gylfe
@@ -903,10 +956,11 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:2b493e02cd840fcd
+          fingerprint: sha256:127849136f7aa2e9
       - id: v-bor-2
         text:
           en: "There it is the second of the three who gives them reason and the power of motion."
+          pl: "Tam rozum i zdolność ruchu daje ludziom drugi z trzech braci."
         cites:
           - source: prose-edda
             work: gylfe
@@ -934,3 +988,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "All three sentences are changed as recommended, with the citation and the words added (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:879f8df403b60ae8a1b3858bfb6bf14befeb498f9aa61483713dfe533468ba9e
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:3ec6e9a0c70ca1329fc2ce98c44c422dab83b152f60338158158730f952c4ad5
+    of: sha256:019d4ea5843791e301438e08d3aae729ffee3e6e7647b171bf6f9a4dcf447b35
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:879f8df403b60ae8a1b3858bfb6bf14befeb498f9aa61483713dfe533468ba9e
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:3ec6e9a0c70ca1329fc2ce98c44c422dab83b152f60338158158730f952c4ad5

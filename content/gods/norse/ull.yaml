@@ -4,6 +4,7 @@ pantheon: norse
 type: god
 name:
   en: Ull
+  pl: Ull
 original:
   text: Ullr
   lang: non
@@ -69,6 +70,7 @@ symbols:
   - id: bow
     name:
       en: bow
+      pl: łuk
     cites:
       - source: prose-edda
         work: gylfe
@@ -91,6 +93,7 @@ symbols:
   - id: skis
     name:
       en: skis
+      pl: narty
     cites:
       - source: prose-edda
         work: gylfe
@@ -107,6 +110,7 @@ symbols:
   - id: shield
     name:
       en: shield
+      pl: tarcza
     cites:
       - source: juengere-edda
         work: skaldskaparmal
@@ -122,6 +126,7 @@ symbols:
   - id: ring
     name:
       en: ring
+      pl: pierścień
     cites:
       - source: poetic-edda
         work: atlakvitha-en-gronlenzka
@@ -139,6 +144,7 @@ relatives:
     kind: parent
     name:
       en: Sif
+      pl: Sif
     ref: sif
     cites:
       - source: prose-edda
@@ -152,10 +158,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:cf163a39d9c2624b
+image: ull-illustration-california
+
 summary:
   - id: s1
     text:
       en: Ull is the archer among the Norse gods.
+      pl: Ull jest łucznikiem wśród nordyckich bogów.
     cites:
       - source: prose-edda
         work: gylfe
@@ -178,6 +187,7 @@ summary:
   - id: s2
     text:
       en: He is a son of Sif and a stepson of [[thor|Thor]].
+      pl: Jest synem Sif i pasierbem [[thor|Thora]].
     cites:
       - source: prose-edda
         work: gylfe
@@ -193,6 +203,7 @@ summary:
   - id: s3
     text:
       en: No one can compete with him in archery or on skis.
+      pl: Nikt nie może się z nim mierzyć w strzelaniu z łuku ani w jeździe na nartach.
     cites:
       - source: prose-edda
         work: gylfe
@@ -209,6 +220,7 @@ summary:
   - id: s4
     text:
       en: The *Prose Edda* says that people should call on him in single combat.
+      pl: "*Edda prozaiczna* mówi, że w pojedynku należy go wzywać."
     cites:
       - source: prose-edda
         work: gylfe
@@ -231,6 +243,7 @@ summary:
   - id: s5
     text:
       en: In the *Poetic Edda* he has a hall at Ydalir.
+      pl: W *Eddzie poetyckiej* Ull ma dwór w Ydalir.
     cites:
       - source: poetic-edda
         work: grimnismol
@@ -242,7 +255,7 @@ summary:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:f393018a59b23ff9
+      fingerprint: sha256:2c5752de2354f8aa
     flags:
       - note: "The sentence joins two statements, the hall and the ring, and speaks of one oath, while stanza 32 and ring-3 have oaths, often sworn. Recommended: split it in two, and write that oaths are sworn by his ring."
         by: checker
@@ -252,6 +265,7 @@ summary:
   - id: s6
     text:
       en: In another poem of the same book, oaths are sworn by his ring.
+      pl: W innej pieśni z tej samej księgi składa się przysięgi na jego pierścień.
     cites:
       - source: poetic-edda
         work: atlakvitha-en-gronlenzka
@@ -261,14 +275,20 @@ summary:
         quotes:
           - text: The oaths ofttimes sworn, By the sun in the south,
           - text: and the ring of Ull.
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:407a86e112c5ec45
 myths:
   - id: archer
     title:
       en: The archer on skis
+      pl: Łucznik na nartach
     claims:
       - id: archer-1
         text:
           en: The *Prose Edda* says that Ull is such a good archer and so fast on skis that no one can compete with him.
+          pl: "*Edda prozaiczna* mówi, że Ull jest tak dobrym łucznikiem i tak szybko jeździ na nartach, że nikt nie może się z nim mierzyć."
         cites:
           - source: prose-edda
             work: gylfe
@@ -284,6 +304,7 @@ myths:
       - id: archer-2
         text:
           en: He has a handsome face and every quality of a warrior.
+          pl: Ma piękną twarz i wszystkie zalety wojownika.
         cites:
           - source: prose-edda
             work: gylfe
@@ -303,6 +324,9 @@ myths:
             quotes:
               - text: Ullur syn Syffy czyli Sifii pasierb Thora, urody pięknéj, wszystkie rycerskie posiada zalety
                 fromImage: true
+                shown:
+                  pl:
+                    text: "[Ull] syn [Sif] [...] pasierb Thora, urody pięknej, wszystkie rycerskie posiada zalety."
         check:
           verdict: supported
           date: 2026-12-28
@@ -310,6 +334,7 @@ myths:
       - id: archer-5
         text:
           en: In single combat, people should call on him.
+          pl: W pojedynku należy go wzywać.
         cites:
           - source: prose-edda
             work: gylfe
@@ -319,9 +344,14 @@ myths:
             quotes:
               - text: Uller is the name of one, who is a son of Sif, and a step-son of Thor.
               - text: Men should invoke him in single combat.
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7c3e2c5eaa84a710
       - id: archer-3
         text:
           en: The same book, in its part on the language of poetry, calls him the god of the ski, the bow, the hunt and the shield.
+          pl: Ta sama księga w części o języku poezji nazywa go bogiem nart, łuku, łowów i tarczy.
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -337,6 +367,7 @@ myths:
       - id: archer-4
         text:
           en: It adds that a shield is also called the ship of Ull.
+          pl: Dodaje, że tarczę nazywa się też statkiem Ulla.
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -352,10 +383,12 @@ myths:
   - id: family
     title:
       en: Among the gods
+      pl: Wśród bogów
     claims:
       - id: family-1
         text:
           en: Ull's mother, the goddess Sif, is the wife of Thor.
+          pl: Matka Ulla, bogini Sif, jest żoną Thora.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -381,6 +414,7 @@ myths:
       - id: family-2
         text:
           en: According to Bellows, the translator of the *Poetic Edda*, Ull is her son by another marriage.
+          pl: Według Bellowsa, tłumacza *Eddy poetyckiej*, Ull jest synem Sif z innego małżeństwa.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -396,6 +430,7 @@ myths:
       - id: family-3
         text:
           en: At a feast in [[glossary:asgard|Asgard]], he sits in a high seat among the gods who are appointed judges.
+          pl: Na uczcie w [[glossary:asgard|Asgardzie]] Ull zasiada na wysokim tronie wśród bogów wyznaczonych na sędziów.
         cites:
           - source: prose-edda
             work: brage
@@ -412,10 +447,12 @@ myths:
   - id: hall
     title:
       en: The hall at Ydalir
+      pl: Dwór w Ydalir
     claims:
       - id: hall-1
         text:
           en: In a poem of the *Poetic Edda*, [[odin|Odin]], who calls himself Grimnir, describes the homes of several gods.
+          pl: W jednej z pieśni *Eddy poetyckiej* [[odin|Odyn]], który występuje pod imieniem Grimnir, opisuje siedziby kilku bogów.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -440,6 +477,7 @@ myths:
       - id: hall-2
         text:
           en: Ydalir, he says, is the place where Ull has made a hall for himself.
+          pl: Mówi, że Ydalir to miejsce, w którym Ull zbudował sobie dwór.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -461,6 +499,9 @@ myths:
             quotes:
               - text: Ydalir (deszczu dolina) zwie się, gdzie Uller zbudował mieszkanie.
                 fromImage: true
+                shown:
+                  pl:
+                    text: Ydalir [...] zwie się, gdzie [Ull] zbudował mieszkanie.
         check:
           verdict: supported
           date: 2026-12-28
@@ -468,6 +509,7 @@ myths:
       - id: hall-3
         text:
           en: Bellows explains the name Ydalir as "Yew-Dales".
+          pl: Bellows objaśnia nazwę Ydalir jako „Doliny Cisów”.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -483,6 +525,7 @@ myths:
       - id: hall-4
         text:
           en: He adds that people in the North used the wood of the yew tree for bows.
+          pl: Dodaje, że na Północy wyrabiano łuki z drewna cisu.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -498,10 +541,12 @@ myths:
   - id: favour
     title:
       en: The favour of Ull
+      pl: Przychylność Ulla
     claims:
       - id: favour-1
         text:
           en: Odin says all this as a prisoner, for King Geirrod has set him between two fires.
+          pl: Odyn mówi to wszystko jako więzień, bo król Geirrod umieścił go między dwoma ogniami.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -525,10 +570,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:51e047d130a55c99
+          fingerprint: sha256:bfeff42af9b0df06
       - id: favour-2
         text:
           en: He promises the favour of Ull and of all the gods to whoever first reaches into the flames.
+          pl: Obiecuje przychylność Ulla i wszystkich bogów temu, kto pierwszy sięgnie w płomienie.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -548,7 +594,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:2bff197d3b14e3d1
+          fingerprint: sha256:cc80c7836703ff90
         flags:
           - note: "The quote from the note on p. 101 fails the quote check (quote-not-found): it is copied with the word situation divided at the end of a line. The words are right. Recommended: end the quote before that word, or start it at the words bound as he is between two fires."
             by: checker
@@ -558,6 +604,7 @@ myths:
       - id: favour-3
         text:
           en: If the kettle were moved aside, he says, the sons of the gods could see the house.
+          pl: Mówi, że gdyby odsunięto kocioł, synowie bogów mogliby zobaczyć dom.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -573,6 +620,7 @@ myths:
       - id: favour-4
         text:
           en: Bellows explains that the kettle hung under the smoke hole in the roof and blocked the view from above.
+          pl: Bellows wyjaśnia, że kocioł wisiał pod otworem dymnym w dachu i zasłaniał widok z góry.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -588,6 +636,7 @@ myths:
       - id: favour-5
         text:
           en: He thinks that Ull is named here apparently only because his name fits the initial rhyme.
+          pl: Uważa, że Ulla wymieniono tu, jak się zdaje, tylko dlatego, że jego imię pasuje do rymu pierwszych głosek.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -597,13 +646,13 @@ myths:
             quotes:
               - text: On Ull, the archer-god, cf. stanza 5 and note. He is specified here apparently for no better reason than that his name fits the initial-rhyme.
         check:
-          verdict: partly
-          note: "Bellows writes that the name fits the initial-rhyme, which is the rhyme of first sounds. The sentence says only the rhyme, which a reader takes for a rhyme at the ends of the lines. The rest is carried."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:c503ebfd5f22e7e2
+          fingerprint: sha256:096bb6dc82429d07
       - id: favour-6
         text:
           en: When Odin says who he is, the king stumbles, falls on his own sword and dies.
+          pl: Gdy Odyn mówi, kim jest, król potyka się, pada na własny miecz i ginie.
         cites:
           - source: poetic-edda
             work: grimnismol
@@ -620,13 +669,13 @@ myths:
               - text: The king stumbled and fell forward, and the sword pierced him through, and slew him.
                 page: 146
         check:
-          verdict: partly
-          note: "The king means to free Odin; the sword slips from his hand, and he stumbles and falls on it. The sentence leaves out that he stumbles, and to fall on his own sword then reads as a suicide, which the passage does not tell."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:3bb532c61f61d7c9
+          fingerprint: sha256:07e578046f9d54ad
       - id: favour-7
         text:
           en: The whole story is told on the page of [[frigg|Frigg]].
+          pl: Na stronie [[frigg|Frigg]] można przeczytać całą tę historię.
         exempt: Navigation. The story is cited there.
         check:
           verdict: supported
@@ -635,10 +684,12 @@ myths:
   - id: ring-of-ull
     title:
       en: The ring of Ull
+      pl: Pierścień Ulla
     claims:
       - id: ring-1
         text:
           en: The *Poetic Edda* tells how King Atli invites Gunnar, the brother of his wife Gudrun, to come to him.
+          pl: "*Edda poetycka* opowiada, jak król Atli zaprasza do siebie Gunnara, brata swojej żony Gudrun."
         cites:
           - source: poetic-edda
             work: drap-niflunga
@@ -661,6 +712,7 @@ myths:
       - id: ring-2
         text:
           en: Gunnar goes to Atli's hall, and there he is seized and put in chains.
+          pl: Gunnar przybywa do dworu Atlego i tam zostaje pojmany i zakuty w łańcuchy.
         cites:
           - source: poetic-edda
             work: atlakvitha-en-gronlenzka
@@ -682,13 +734,13 @@ myths:
             quotes:
               - text: Then Gunnar they seized, and they set him in chains,
         check:
-          verdict: partly
-          note: "Stanza 19 says that they seize Gunnar and set him in chains, but not where. That he has come to Atli stands only in stanzas 14 to 16 (scan page 530), which are not cited; ring-1 has the invitation alone."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:8f9d830ab54fadc0
+          fingerprint: sha256:16437530a0601c7d
       - id: ring-3
         text:
           en: Gudrun tells Atli that he shall fare as he has kept the oaths that he often swore to Gunnar.
+          pl: Gudrun mówi Atlemu, że powiedzie mu się tak, jak dotrzymał przysiąg, które często składał Gunnarowi.
         cites:
           - source: poetic-edda
             work: atlakvitha-en-gronlenzka
@@ -706,6 +758,7 @@ myths:
       - id: ring-4
         text:
           en: He swore them by the sun, by a mountain of Odin and by the ring of Ull, among other things.
+          pl: Atli składał je między innymi na słońce, na górę Odyna i na pierścień Ulla.
         cites:
           - source: poetic-edda
             work: atlakvitha-en-gronlenzka
@@ -729,6 +782,7 @@ myths:
       - id: ring-5
         text:
           en: Bellows notes that nothing is known of this ring.
+          pl: Bellows odnotowuje, że o tym pierścieniu nic nie wiadomo.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -744,6 +798,7 @@ myths:
       - id: ring-6
         text:
           en: Gunnar is thrown alive into a den of snakes.
+          pl: Gunnar zostaje żywcem wrzucony do jamy pełnej węży.
         cites:
           - source: poetic-edda
             work: atlakvitha-en-gronlenzka
@@ -759,6 +814,7 @@ myths:
       - id: ring-7
         text:
           en: Later Gudrun kills Atli to avenge her brothers.
+          pl: Później Gudrun zabija Atlego, by pomścić swoich braci.
         cites:
           - source: poetic-edda
             work: atlakvitha-en-gronlenzka
@@ -795,3 +851,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "The symbols are skis, bow, shield and ring, and the myth block is ring-of-ull (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:7ca54db1a45be0c021fdfed8b868b4130719ecd3843bee3fbe48f06beb65d9de
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:9c190fdecfbeb7a927659e99b50c367b29045e9c353f792cea8c1112100a97ea
+    of: sha256:6877be1359e5ebe236b993690c1bb4d4b7e3a135f083adc9e1b220e14c92202b
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:7ca54db1a45be0c021fdfed8b868b4130719ecd3843bee3fbe48f06beb65d9de
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:9c190fdecfbeb7a927659e99b50c367b29045e9c353f792cea8c1112100a97ea

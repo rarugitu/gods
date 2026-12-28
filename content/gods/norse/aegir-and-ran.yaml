@@ -6,6 +6,7 @@ pantheon: norse
 type: group
 name:
   en: Aegir and Ran
+  pl: "Aegir i Ran"
 original:
   text: Ægir ok Rán
   lang: non
@@ -50,6 +51,7 @@ symbols:
   - id: symbol-gold
     name:
       en: gold
+      pl: "złoto"
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -67,6 +69,7 @@ relatives:
     kind: member
     name:
       en: Aegir
+      pl: "Aegir"
     ref: aegir
     cites:
       - source: prose-edda
@@ -85,6 +88,7 @@ relatives:
     kind: member
     name:
       en: Ran
+      pl: "Ran"
     ref: ran
     cites:
       - source: prose-edda
@@ -99,10 +103,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:f41f922868df7576
+image: aegir-and-ran-illustration-california
+
 summary:
   - id: s1
     text:
       en: "Aegir and his wife Ran are the god and goddess of the sea."
+      pl: "Aegir i jego żona Ran to bóg i bogini morza."
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -138,6 +145,7 @@ summary:
   - id: s2
     text:
       en: "They have nine daughters; in the *Poetic Edda*, Aegir's daughters try to sink ships."
+      pl: "Mają dziewięć córek; w *Eddzie poetyckiej* córki Aegira próbują zatopić statki."
     cites:
       - source: poetic-edda
         work: helgakvitha-hundingsbana-i
@@ -160,6 +168,7 @@ summary:
   - id: s3
     text:
       en: "Aegir gives the gods a feast in a hall lit by gold, and there [[loki|Loki]] kills one of his servants."
+      pl: "Aegir urządza bogom ucztę we dworze oświetlonym złotem, a [[loki|Loki]] zabija tam jednego ze sług gospodarza."
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -184,13 +193,13 @@ summary:
           - text: "on the liall floor bright gold, which shone and lighted up the whole hall like fire"
             page: 196
     check:
-      verdict: partly
-      note: 'The cited lines do not name a hall: they say that glittering gold served in place of firelight at the feast. The hall stands in stanza 3 (same scan page, "In shall I go into Ægir’s hall") and in the Prose Edda, p. 187–188 (the gold "lighted up the whole hall like fire"), and a summary sentence stands alone. The feast, the gold and the killing are carried.'
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:caed754f61c24b12
+      fingerprint: sha256:3d0055e9d7932e2a
   - id: s4
     text:
       en: "Ran has a net in which she catches everyone who dies at sea."
+      pl: "Ran ma sieć, w którą chwyta każdego, kto ginie na morzu."
     cites:
       - source: prose-edda
         work: poetical-diction
@@ -207,10 +216,12 @@ myths:
   - id: members
     title:
       en: The couple and their daughters
+      pl: "Małżonkowie i ich córki"
     claims:
       - id: aegir-1
         text:
           en: "Bellows, the translator of the *Poetic Edda*, calls Aegir a giant who is also the god of the sea."
+          pl: "Bellows, tłumacz *Eddy poetyckiej*, nazywa Aegira olbrzymem, który jest zarazem bogiem morza."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -226,6 +237,7 @@ myths:
       - id: aegir-2
         text:
           en: "The *Prose Edda* introduces him as a man, also called Hler, who lives on an island and is well skilled in magic."
+          pl: "*Edda prozaiczna* przedstawia go jako człowieka, zwanego też Hlerem, który mieszka na wyspie i jest bardzo biegły w czarach."
         cites:
           - source: prose-edda
             work: brage
@@ -241,6 +253,7 @@ myths:
       - id: aegir-3
         text:
           en: "He visits the gods in [[glossary:asgard|Asgard]], where [[bragi|Bragi]] tells him many stories of what has happened to them."
+          pl: "Aegir odwiedza bogów w [[glossary:asgard|Asgardzie]], gdzie [[bragi|Bragi]] opowiada mu wiele historii o tym, co się im przydarzyło."
         cites:
           - source: prose-edda
             work: brage
@@ -261,6 +274,7 @@ myths:
       - id: aegir-4
         text:
           en: "Anderson, who translated the *Prose Edda*, reports sagas in which Aegir is a son of Fornjot; he explains Aegir's two brothers as fire and wind."
+          pl: "Anderson, tłumacz *Eddy prozaicznej*, przywołuje sagi, w których Aegir jest synem Fornjota; sam objaśnia dwóch braci Aegira jako ogień i wiatr."
         cites:
           - source: edition-notes
             work: prose-edda
@@ -274,13 +288,13 @@ myths:
               - text: "Loge is fire"
               - text: "Kare is the wind."
         check:
-          verdict: partly
-          note: "The sentence gives to the sagas what comes from elsewhere. The sagas as Anderson retells them name Fornjot and his three sons Hler (also called Ægir), Loge and Kare; that Loge is fire and Kare the wind is Anderson’s own footnote, and that Fornjot is named among the giants he takes from the Younger Edda (p. 241), not from the sagas."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:82331ba888726601
+          fingerprint: sha256:c5a2587d69ea02dc
       - id: ran-1
         text:
           en: "Aegir's wife is Ran, and they have nine daughters."
+          pl: "Żoną Aegira jest Ran, z którą ma on dziewięć córek."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -296,6 +310,7 @@ myths:
       - id: ran-4
         text:
           en: "Anderson's vocabulary to the *Prose Edda* calls Ran the goddess of the sea."
+          pl: "Słowniczek Andersona do *Eddy prozaicznej* nazywa Ran boginią morza."
         cites:
           - source: edition-notes
             work: prose-edda
@@ -304,9 +319,14 @@ myths:
             pages: [294]
             quotes:
               - text: "Ran. The goddess of the sea; wife of Mger."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6b7c50120baa59bd
       - id: ran-2
         text:
           en: "At a feast in Aegir's hall, the gods learn that Ran has a net in which she catches all who perish at sea."
+          pl: "Podczas uczty we dworze Aegira bogowie dowiadują się, że Ran ma sieć, w którą chwyta wszystkich, którzy giną na morzu."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -325,6 +345,9 @@ myths:
                 shown:
                   en:
                     text: "Then the asas became aware that Ran had a net in which she caught all men who perish at sea."
+                  pl:
+                    text: Wtedy Asowie spostrzegli, że Ran ma sieć, w którą chwyta wszystkich ludzi, którzy giną na morzu.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -332,6 +355,7 @@ myths:
       - id: ran-3
         text:
           en: "In the *Poetic Edda*, a man named Atli tells a giantess that a spear kept her from giving a ruler's men to Ran."
+          pl: "W *Eddzie poetyckiej* mężczyzna imieniem Atli mówi olbrzymce, że włócznia nie pozwoliła jej oddać bogini Ran ludzi pewnego władcy."
         cites:
           - source: poetic-edda
             work: helgakvitha-hjorvarthssonar
@@ -345,7 +369,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:594834292976288f
+          fingerprint: sha256:fbb7bd149586c781
         flags:
           - note: '"The ruler’s men" points to a ruler nobody has introduced, and the block "Helgi’s ships in the waves" then tells of "the ruler Helgi", who is another man in another poem. Recommended: "a ruler’s men".'
             by: checker
@@ -355,6 +379,7 @@ myths:
       - id: daughters-1
         text:
           en: "The German translation of the *Prose Edda* lists the daughters' names, among them Dufa, “dove”, Hronn, “wave”, and Bylgja, “breaker”."
+          pl: "Niemiecki przekład *Eddy prozaicznej* wymienia imiona córek; są wśród nich Dufa, „gołębica”, Hronn, „fala”, i Bylgja, „grzywacz”."
         cites:
           - source: juengere-edda
             work: skaldskaparmal
@@ -371,6 +396,7 @@ myths:
       - id: daughters-2
         text:
           en: "Bellows explains Aegir's daughters as the waves and says that Kolga is one of them."
+          pl: "Bellows objaśnia córki Aegira jako fale i mówi, że jedną z nich jest Kolga."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -387,10 +413,12 @@ myths:
   - id: kettle
     title:
       en: The kettle for the ale
+      pl: "Kocioł na piwo"
     claims:
       - id: kettle-1
         text:
           en: "The gods want something to drink at a feast, and magic shows them that there is plenty in Aegir's hall."
+          pl: "Podczas uczty bogowie chcą się czegoś napić, a czary pokazują im, że we dworze Aegira napojów jest pod dostatkiem."
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -413,6 +441,7 @@ myths:
       - id: kettle-2
         text:
           en: "[[thor|Thor]] looks into Aegir's eyes and orders him to give the gods a feast."
+          pl: "[[thor|Thor]] patrzy Aegirowi w oczy i każe mu urządzić bogom ucztę."
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -436,6 +465,7 @@ myths:
       - id: kettle-3
         text:
           en: "In revenge for this trouble, Aegir tells Thor to bring a kettle in which he can brew ale for them all."
+          pl: "Z zemsty za ten kłopot Aegir każe Thorowi przynieść kocioł, by móc w nim uwarzyć piwo dla wszystkich bogów."
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -458,6 +488,7 @@ myths:
       - id: kettle-4
         text:
           en: "Thor gets one from the giant Hymir and brings it to the council of the gods."
+          pl: "Thor zdobywa kocioł od olbrzyma Hymira i przynosi go na naradę bogów."
         cites:
           - source: poetic-edda
             work: hymiskvitha
@@ -488,10 +519,12 @@ myths:
   - id: feast
     title:
       en: The feast in Aegir's hall
+      pl: "Uczta we dworze Aegira"
     claims:
       - id: feast-1
         text:
           en: "When Aegir has the kettle he brews ale, and many gods and elves come to his feast."
+          pl: "Gdy Aegir ma już kocioł, warzy piwo, a na jego ucztę przybywa wielu bogów i elfów."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -510,6 +543,7 @@ myths:
       - id: feast-2
         text:
           en: "Glittering gold lights the hall in place of fire, and the ale comes in of itself."
+          pl: "Zamiast ognia dwór oświetla lśniące złoto, a piwo wnosi się samo."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -525,6 +559,7 @@ myths:
       - id: feast-3
         text:
           en: "The guests praise Aegir's two servants, Fimafeng and Eldir; Loki cannot bear this and kills Fimafeng."
+          pl: "Goście chwalą dwóch sług Aegira, Fimafenga i Eldira; Loki nie może tego znieść i zabija Fimafenga."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -541,6 +576,7 @@ myths:
       - id: feast-4
         text:
           en: "The gods drive Loki away, but he comes back."
+          pl: "Bogowie przepędzają Lokiego, ale on wraca."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -556,6 +592,7 @@ myths:
       - id: feast-5
         text:
           en: "Then he quarrels with all the gods; the page of [[loki|Loki]] tells more of this."
+          pl: "Potem Loki kłóci się ze wszystkimi bogami; więcej można o tym przeczytać na stronie [[loki|Lokiego]]."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -578,6 +615,7 @@ myths:
       - id: feast-6
         text:
           en: "Before he leaves, Loki tells Aegir that he will never hold such a feast again, and that flames will play over all he has there."
+          pl: "Przed odejściem Loki mówi Aegirowi, że ten nigdy więcej nie urządzi takiej uczty i że płomienie będą igrać nad wszystkim, co tam ma."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -602,6 +640,9 @@ myths:
             quotes:
               - text: "Sprawiłeś bankiet Egerze, lecz nie godzi się więcéj, uczt sprawiać tobie. Twe dostatki, co tu je masz, zniszczy ogień, i spali na twym karku."
                 fromImage: true
+                shown:
+                  pl:
+                    text: Sprawiłeś bankiet Aegirze, lecz nie godzi się więcej, uczt sprawiać tobie. Twe dostatki, co tu je masz, zniszczy ogień, i spali na twym karku.
         check:
           verdict: supported
           date: 2026-12-28
@@ -615,6 +656,7 @@ myths:
       - id: feast-7
         text:
           en: "With this feast the *Prose Edda* explains why gold is called the fire of Aegir, of Ran or of Aegir's daughters."
+          pl: "Tą ucztą *Edda prozaiczna* wyjaśnia, dlaczego złoto nazywa się ogniem Aegira, ogniem Ran lub ogniem córek Aegira."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -635,10 +677,12 @@ myths:
   - id: net
     title:
       en: Loki gets Ran's net
+      pl: "Loki zdobywa sieć Ran"
     claims:
       - id: net-1
         text:
           en: "Loki kills Otr, a son of Hreidmar, who, in the shape of an otter, is eating a salmon."
+          pl: "Loki zabija syna Hreidmara, Otra, który pod postacią wydry je właśnie łososia."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -650,13 +694,13 @@ myths:
               - text: "“Otr was the name of a brother of ours,” said Regin, “who often went into the fall in the shape of an otter; he had caught a salmon, and sat on the high bank eating it with his eyes shut."
               - text: "Loki threw a stone at him and killed him ;"
         check:
-          verdict: partly
-          note: 'Otr is not fishing when he is killed: "he had caught a salmon, and sat on the high bank eating it with his eyes shut. Loki threw a stone at him and killed him". The rest is carried.'
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:31acd252f7c22b50
+          fingerprint: sha256:b8396530c29cb6e2
       - id: net-2
         text:
           en: "Hreidmar's family seizes Loki, [[odin|Odin]] and [[honir|Honir]], who must fill and cover the otter's skin with gold to save their lives."
+          pl: "Rodzina Hreidmara chwyta Lokiego, [[odin|Odyna]] i [[honir|Honira]], którzy, aby ocalić życie, muszą wypełnić skórę wydry złotem i złotem ją pokryć."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -675,6 +719,7 @@ myths:
       - id: net-3
         text:
           en: "Loki is sent for the gold; he goes to Ran and gets her net."
+          pl: "Loki zostaje posłany po złoto; idzie do Ran i zdobywa jej sieć."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -703,6 +748,7 @@ myths:
       - id: net-4
         text:
           en: "He casts it before the dwarf Andvari, who lives in a waterfall in the shape of a pike, and the pike leaps in."
+          pl: "Loki zarzuca sieć przed karłem Andwarim, który pod postacią szczupaka żyje w wodospadzie, a szczupak do niej wskakuje."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -721,6 +767,7 @@ myths:
       - id: net-5
         text:
           en: "Andvari has to bring out all his gold, and with it the gods pay the ransom."
+          pl: "Andwari musi wydobyć całe swoje złoto, a bogowie płacą nim okup."
         cites:
           - source: poetic-edda
             work: reginsmol
@@ -741,10 +788,12 @@ myths:
   - id: helgi
     title:
       en: Helgi's ships in the waves
+      pl: "Statki Helgiego wśród fal"
     claims:
       - id: helgi-1
         text:
           en: "In a poem of the *Poetic Edda*, the ruler Helgi puts to sea with a fleet full of warriors."
+          pl: "W jednej z pieśni *Eddy poetyckiej* władca Helgi wyrusza na morze z flotą pełną wojowników."
         cites:
           - source: poetic-edda
             work: helgakvitha-hundingsbana-i
@@ -761,6 +810,7 @@ myths:
       - id: helgi-2
         text:
           en: "The waves strike the keels with a sound like cliffs breaking in the surf."
+          pl: "Fale uderzają o kile z takim odgłosem, jakby w przyboju pękały skały."
         cites:
           - source: poetic-edda
             work: helgakvitha-hundingsbana-i
@@ -783,6 +833,7 @@ myths:
       - id: helgi-3
         text:
           en: "Helgi has the sails hoisted higher, though Aegir's daughters try to sink the ships."
+          pl: "Helgi każe wyżej wciągnąć żagle, choć córki Aegira próbują zatopić statki."
         cites:
           - source: poetic-edda
             work: helgakvitha-hundingsbana-i
@@ -798,6 +849,13 @@ myths:
                       Nor did the ships’-folk shun the waves,
                       Though dreadfully did Ægir’s daughters
                       Seek the steeds of the sea to sink.
+                  pl:
+                    text: |-
+                      Helgi kazał wyżej wciągnąć żagle,
+                      A ludzie na statkach nie stronili od fal,
+                      Choć straszliwie córki Aegira
+                      Usiłowały zatopić rumaki morza.
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -805,6 +863,7 @@ myths:
       - id: helgi-4
         text:
           en: "Sigrun, one of the [[valkyries|Valkyries]], helps the men from above."
+          pl: "Sigrun, jedna z [[valkyries|walkirii]], z wysoka pomaga wojownikom."
         cites:
           - source: poetic-edda
             work: helgakvitha-hundingsbana-i
@@ -827,6 +886,7 @@ myths:
       - id: helgi-5
         text:
           en: "So Helgi's ship escapes from the claws of Ran."
+          pl: "Tak statek Helgiego wymyka się ze szponów Ran."
         cites:
           - source: poetic-edda
             work: helgakvitha-hundingsbana-i
@@ -855,10 +915,12 @@ variants:
     of: kettle-2
     title:
       en: Aegir invites the gods
+      pl: "Aegir zaprasza bogów"
     claims:
       - id: v-invitation-1
         text:
           en: "In the *Prose Edda*, Aegir himself invites Odin and all the gods, at the end of his visit to Asgard."
+          pl: "W *Eddzie prozaicznej* to sam Aegir zaprasza Odyna i wszystkich bogów, pod koniec swojej wizyty w Asgardzie."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -875,10 +937,12 @@ variants:
     of: net-4
     title:
       en: Without a net
+      pl: "Bez sieci"
     claims:
       - id: v-hands-1
         text:
           en: "In the *Prose Edda*, Loki catches Andvari with his hands."
+          pl: "W *Eddzie prozaicznej* Loki chwyta Andwariego rękami."
         cites:
           - source: prose-edda
             work: poetical-diction
@@ -897,3 +961,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "The one domain and the four sentences on Aegir stay (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:36348f53cd19951cafaad44e21a906b2949b498b8289944b534d6486123673d5
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:85b5c7fcfa6b4a5d539270a5683e183e7c41b5146613554151ef4ddb8627f860
+    of: sha256:6c8a94a5271194a81440933865f5ee913852e971f3bc2cdd0ff51dd23fd63527
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:36348f53cd19951cafaad44e21a906b2949b498b8289944b534d6486123673d5
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:85b5c7fcfa6b4a5d539270a5683e183e7c41b5146613554151ef4ddb8627f860

@@ -1,11 +1,11 @@
-# Polish name: Eos (genitive Eos). The page is in English only until it is
-# translated. For the translator: Tithonus, Tytonos; Memnon, Memnon; Cephalus,
+# Polish name: Eos (genitive Eos). Other names in Polish: Tithonus, Tytonos; Memnon, Memnon; Cephalus,
 # Kefalos; Procris, Prokris; saffron robe, szafranowa szata.
 id: eos
 pantheon: greek
 type: god
 name:
   en: Eos
+  pl: Eos
 original:
   text: Ἠώς
   lang: grc
@@ -54,6 +54,7 @@ symbols:
   - id: saffron-robe
     name:
       en: saffron robe
+      pl: szafranowa szata
     cites:
       - source: iliad
         passage: "8.1"
@@ -80,6 +81,7 @@ symbols:
   - id: chariot
     name:
       en: chariot
+      pl: rydwan
     cites:
       - source: metamorphoses
         passage: "3.149–150"
@@ -100,6 +102,7 @@ symbols:
   - id: horses
     name:
       en: horses
+      pl: konie
     cites:
       - source: odyssey
         passage: "23.241–246"
@@ -122,6 +125,7 @@ relatives:
     kind: parent
     name:
       en: Hyperion
+      pl: Hyperion
     ref: hyperion
     cites:
       - source: hesiod
@@ -145,6 +149,7 @@ relatives:
     kind: parent
     name:
       en: Theia
+      pl: Teja
     ref: theia
     cites:
       - source: hesiod
@@ -162,6 +167,7 @@ relatives:
     kind: parent
     name:
       en: Euryphaessa
+      pl: Euryfaessa
     ref: euryphaessa
     variant: v-euryphaessa
     cites:
@@ -179,6 +185,7 @@ relatives:
     kind: parent
     name:
       en: Pallas
+      pl: Pallas
     ref: pallas-titan
     variant: v-pallas
     cites:
@@ -205,6 +212,7 @@ relatives:
     kind: sibling
     name:
       en: Helios
+      pl: Helios
     ref: helios
     cites:
       - source: hesiod
@@ -229,6 +237,7 @@ relatives:
     kind: sibling
     name:
       en: Selene
+      pl: Selene
     ref: selene
     cites:
       - source: hesiod
@@ -253,6 +262,7 @@ relatives:
     kind: consort
     name:
       en: Astraeus
+      pl: Astrajos
     ref: astraeus
     cites:
       - source: hesiod
@@ -277,6 +287,7 @@ relatives:
     kind: consort
     name:
       en: Tithonus
+      pl: Tytonos
     ref: tithonus
     cites:
       - source: hesiod
@@ -308,6 +319,7 @@ relatives:
     kind: consort
     name:
       en: Cephalus
+      pl: Kefalos
     ref: cephalus
     cites:
       - source: hesiod
@@ -334,6 +346,7 @@ relatives:
     kind: consort
     name:
       en: Cephalus
+      pl: Kefalos
     ref: cephalus-son-of-hermes
     variant: v-tithonus
     cites:
@@ -345,10 +358,15 @@ relatives:
         quotes:
           - text: "Herse had by Hermes a son Cephalus, whom Dawn loved and carried off"
           - text: "consorting with him in Syria bore ason Tithonus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:de81869ecf69fd82
   - id: consort-orion
     kind: consort
     name:
       en: Orion
+      pl: Orion
     ref: orion
     cites:
       - source: odyssey
@@ -373,6 +391,7 @@ relatives:
     kind: consort
     name:
       en: Ares
+      pl: Ares
     ref: ares
     oneSided: The page of Ares was approved before this page was written.
     cites:
@@ -391,6 +410,7 @@ relatives:
     kind: child
     name:
       en: Zephyrus
+      pl: Zefir
     ref: zephyrus
     otherParent: consort-astraeus
     cites:
@@ -409,6 +429,7 @@ relatives:
     kind: child
     name:
       en: Boreas
+      pl: Boreasz
     ref: boreas
     otherParent: consort-astraeus
     cites:
@@ -427,6 +448,7 @@ relatives:
     kind: child
     name:
       en: Notus
+      pl: Notos
     ref: notus
     otherParent: consort-astraeus
     cites:
@@ -446,6 +468,7 @@ relatives:
     kind: child
     name:
       en: Eosphorus
+      pl: Eosforos
     ref: eosphorus
     otherParent: consort-astraeus
     cites:
@@ -474,11 +497,12 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:e70f69514c2ebb81
+      fingerprint: sha256:a67338826ed856b2
   - id: child-stars
     kind: child
     name:
       en: the stars
+      pl: gwiazdy
     ref: stars
     otherParent: consort-astraeus
     cites:
@@ -513,6 +537,7 @@ relatives:
     kind: child
     name:
       en: Memnon
+      pl: Memnon
     ref: memnon
     otherParent: consort-tithonus
     cites:
@@ -539,6 +564,7 @@ relatives:
     kind: child
     name:
       en: Emathion
+      pl: Emation
     ref: emathion
     otherParent: consort-tithonus
     cites:
@@ -565,6 +591,7 @@ relatives:
     kind: child
     name:
       en: Phaethon
+      pl: Faeton
     ref: phaethon-son-of-cephalus
     otherParent: consort-cephalus
     cites:
@@ -584,6 +611,7 @@ relatives:
     kind: child
     name:
       en: Tithonus
+      pl: Tytonos
     ref: tithonus-son-of-cephalus
     otherParent: consort-cephalus-son-of-hermes
     variant: v-tithonus
@@ -597,20 +625,22 @@ relatives:
           - text: "Herse had by Hermes a son Cephalus, whom Dawn loved and carried off"
           - text: "consorting with him in Syria bore ason Tithonus, who had a son Phaethon"
     check:
-      verdict: partly
-      note: "The father is not carried: otherParent leads to the Cephalus whose citations make him the husband of Procris, who in Apollodorus is a son of Deion (Library 1.9.4). The Cephalus of 3.14.3 is a son of Hermes and Herse, and the lines say nothing of Procris. The son Tithonus and his mother are carried."
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:f0c59f1388c6cb8a
+      fingerprint: sha256:78f93ec483446730
     flags:
       - note: 'Two men named Cephalus are treated as one. Apollodorus has a son of Deion, the husband of Procris (Library 1.9.4 and 3.15.1), and a son of Hermes and Herse, the father of Tithonus (3.14.3); Frazer''s index and Smith''s Dictionary, s.v. Cephalus, list them apart. The page keeps the two named Tithonus apart for the same reason. Recommended: enter the son of Hermes and Herse as a person of his own in people.yaml, with "distinct", make him a consort under the variant v-tithonus and the other parent of this Tithonus, and let v-tithonus-1 say "Cephalus, a son of Hermes".'
         by: checker
         date: 2026-12-28
         status: resolved
         answer: "The son of Hermes and Herse is a person of his own, a consort under v-tithonus and the other parent of this Tithonus; v-tithonus-1 names him as a son of Hermes (standing rule of the owner, 2026-12-24)."
+image: eos-mirror-cleveland
+
 summary:
   - id: s1
     text:
       en: "Eos is the goddess of the dawn, who shines upon all on earth and upon the gods in heaven."
+      pl: "Eos to bogini świtu, która świeci wszystkim na ziemi i bogom w niebie."
     cites:
       - source: hesiod
         work: theogony
@@ -632,6 +662,7 @@ summary:
   - id: s2
     text:
       en: "She is a daughter of the [[titans|Titans]] Hyperion and Theia and a sister of [[helios|Helios]], the sun, and Selene, the moon."
+      pl: "Jest córką [[titans|Tytanów]] Hyperiona i Tei oraz siostrą [[helios|Heliosa]], czyli słońca, i Selene, czyli księżyca."
     cites:
       - source: hesiod
         work: theogony
@@ -653,6 +684,7 @@ summary:
   - id: s3
     text:
       en: "By Astraeus she is the mother of the winds and the stars."
+      pl: "Jest matką wiatrów i gwiazd, których ojcem jest Astrajos."
     cites:
       - source: hesiod
         work: theogony
@@ -677,6 +709,7 @@ summary:
   - id: s4
     text:
       en: "She carries off Tithonus and wins eternal life for him from [[zeus|Zeus]], but does not think of asking for youth."
+      pl: "Porywa Tytonosa i uzyskuje dla niego od [[zeus|Zeusa]] życie wieczne, ale nie myśli o tym, by poprosić o młodość."
     cites:
       - source: homeric-hymns
         passage: "5.218–224"
@@ -693,6 +726,7 @@ summary:
   - id: s5
     text:
       en: "[[glossary:achilles|Achilles]] kills their son Memnon at [[glossary:troy|Troy]], and in Ovid’s *Metamorphoses* her tears for him are the dew."
+      pl: "[[glossary:achilles|Achilles]] zabija pod [[glossary:troy|Troją]] Memnona, syna Eos i Tytonosa, a w *Metamorfozach* Owidiusza łzy, które bogini po nim wylewa, są rosą."
     cites:
       - source: apollodorus
         work: epitome
@@ -722,10 +756,12 @@ myths:
   - id: light
     title:
       en: "The bringer of light"
+      pl: "Niosąca światło"
     claims:
       - id: light-1
         text:
           en: "In the *Iliad*, Eos goes up to high [[glossary:olympus|Olympus]] to announce the light to Zeus and the other immortals."
+          pl: "W *Iliadzie* Eos wstępuje na wysoki [[glossary:olympus|Olimp]], by oznajmić światło Zeusowi i innym nieśmiertelnym."
         cites:
           - source: iliad
             passage: "2.48–49"
@@ -740,6 +776,7 @@ myths:
       - id: light-2
         text:
           en: "In her saffron robe she spreads over the face of all the earth."
+          pl: "W szafranowej szacie rozpościera się nad całym obliczem ziemi."
         cites:
           - source: iliad
             passage: "8.1"
@@ -754,6 +791,7 @@ myths:
       - id: light-3
         text:
           en: "The *Odyssey* calls her rosy-fingered and golden-throned."
+          pl: "*Odyseja* nazywa ją różanopalcą i mówi, że zasiada ona na złotym tronie."
         cites:
           - source: odyssey
             passage: "2.1"
@@ -774,6 +812,7 @@ myths:
       - id: light-4
         text:
           en: "Her dwelling and her dancing-lawns lie on the island of Aeaea, where the sun rises."
+          pl: "Jej dom i łąki, na których tańczy, leżą na wyspie Ajaja, tam gdzie wschodzi słońce."
         cites:
           - source: odyssey
             passage: "12.3–4"
@@ -788,6 +827,7 @@ myths:
       - id: light-5
         text:
           en: "Two swift young horses, Lampus and Phaethon, bear her and bring light to people."
+          pl: "Wiozą ją dwa szybkie młode konie, Lampos i Faeton, które przynoszą ludziom światło."
         cites:
           - source: odyssey
             passage: "23.241–246"
@@ -802,6 +842,7 @@ myths:
       - id: light-6
         text:
           en: "On the night when [[glossary:odysseus|Odysseus]] and his wife weep in each other’s arms, [[athena|Athena]] holds Eos back at the streams of Ocean."
+          pl: "Tej nocy, gdy [[glossary:odysseus|Odyseusz]] i jego żona płaczą, trzymając się w objęciach, [[athena|Atena]] zatrzymuje Eos nad nurtami Okeanosa."
         cites:
           - source: odyssey
             passage: "23.231–246"
@@ -819,6 +860,7 @@ myths:
       - id: light-7
         text:
           en: "When Odysseus has had his fill of love and sleep, Athena rouses her to bring light to people."
+          pl: "Gdy Odyseusz nasycił się już miłością i snem, Atena budzi Eos, by przyniosła ludziom światło."
         cites:
           - source: odyssey
             passage: "23.344–348"
@@ -834,10 +876,12 @@ myths:
   - id: children
     title:
       en: "Winds, stars and sons"
+      pl: "Wiatry, gwiazdy i synowie"
     claims:
       - id: children-1
         text:
           en: "To Astraeus, a son of the [[titans|Titan]] Crius, Eos bears the winds Zephyrus, Boreas and Notus."
+          pl: "Astrajosowi, synowi [[titans|Tytana]] Kriosa, Eos rodzi wiatry: Zefira, Boreasza i Notosa."
         cites:
           - source: hesiod
             work: theogony
@@ -861,6 +905,7 @@ myths:
       - id: children-2
         text:
           en: "After them she bears the star Eosphorus, the “Dawn-bringer”, and the gleaming stars that crown heaven."
+          pl: "Po nich rodzi gwiazdę o imieniu Eosforos, „Niosący świt”, i lśniące gwiazdy, które wieńczą niebo."
         cites:
           - source: hesiod
             work: theogony
@@ -885,6 +930,7 @@ myths:
       - id: children-3
         text:
           en: "To Tithonus she bears Memnon, the king of the Ethiopians, and Emathion."
+          pl: "Tytonosowi rodzi Memnona, króla Etiopów, i Emationa."
         cites:
           - source: hesiod
             work: theogony
@@ -901,6 +947,7 @@ myths:
       - id: children-4
         text:
           en: "To Cephalus she bears Phaethon, a man like the gods."
+          pl: "Kefalosowi rodzi Faetona, człowieka podobnego do bogów."
         cites:
           - source: hesiod
             work: theogony
@@ -917,6 +964,7 @@ myths:
       - id: children-5
         text:
           en: "[[aphrodite|Aphrodite]] seizes Phaethon when he is still a boy and makes him a keeper of her shrine by night."
+          pl: "[[aphrodite|Afrodyta]] porywa Faetona, gdy jest on jeszcze chłopcem, i czyni go nocnym strażnikiem swojej świątyni."
         cites:
           - source: hesiod
             work: theogony
@@ -927,17 +975,18 @@ myths:
               - text: "And to Cephalus she bare a splendid son, strong Phaéthon, a man like the gods, whom, when he was a young boy"
               - text: "laughter-loving Aphrodite seized. and caught up and made a keeper of her shrine by night"
         check:
-          verdict: partly
-          note: '"the keeper of her shrine" is not carried: the passage says "a keeper of her shrine by night", not that he was the only one. The rest is carried.'
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:fdb3d7755823fb1d
+          fingerprint: sha256:bae28883a80fbe2b
   - id: tithonus
     title:
       en: "Tithonus grows old"
+      pl: "Tytonos się starzeje"
     claims:
       - id: tithonus-1
         text:
           en: "In the *Iliad*, Eos rises from her bed beside Tithonus to bring light to gods and mortals."
+          pl: "W *Iliadzie* Eos wstaje z łoża, od boku Tytonosa, by przynieść światło bogom i śmiertelnym."
         cites:
           - source: iliad
             passage: "11.1–2"
@@ -954,6 +1003,11 @@ myths:
             pages: [298]
             quotes:
               - text: "Jutrzenka z łoża Tytona się budzi, Niosąc żądane światło dla bogów i ludzi"
+                shown:
+                  pl:
+                    text: |-
+                      Jutrzenka z łoża Tytona się budzi,
+                      Niosąc żądane światło dla bogów i ludzi
         check:
           verdict: supported
           date: 2026-12-28
@@ -961,6 +1015,7 @@ myths:
       - id: tithonus-2
         text:
           en: "In a *Homeric Hymn*, Aphrodite tells the mortal Anchises how Eos carried off Tithonus, a man of his race."
+          pl: "W jednym z *Hymnów homeryckich* Afrodyta opowiada śmiertelnikowi Anchizesowi, jak Eos porwała Tytonosa, mężczyznę z jego rodu."
         cites:
           - source: homeric-hymns
             passage: "5.191–219"
@@ -978,6 +1033,7 @@ myths:
       - id: tithonus-3
         text:
           en: "Eos asks Zeus to let Tithonus live for ever, and Zeus grants it."
+          pl: "Eos prosi Zeusa, by Tytonos mógł żyć wiecznie, a Zeus spełnia tę prośbę."
         cites:
           - source: homeric-hymns
             passage: "5.218–222"
@@ -993,6 +1049,7 @@ myths:
       - id: tithonus-4
         text:
           en: "She does not think of asking for youth as well."
+          pl: "Bogini nie myśli o tym, by poprosić także o młodość."
         cites:
           - source: homeric-hymns
             passage: "5.223–224"
@@ -1002,6 +1059,9 @@ myths:
               - text: "Too simple was queenly Eos: she thought not in her heart to ask youth for him and to strip him of the slough of deadly age."
                 shown:
                   en: {}
+                  pl:
+                    text: "Zbyt prostoduszna była królewska Eos: nie pomyślała w sercu, by prosić dla niego o młodość i zedrzeć z niego powłokę zgubnej starości."
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -1009,6 +1069,7 @@ myths:
       - id: tithonus-5
         text:
           en: "While he is young, they live together by the streams of Ocean, at the ends of the earth."
+          pl: "Dopóki Tytonos jest młody, żyją razem nad nurtami Okeanosa, na krańcach ziemi."
         cites:
           - source: homeric-hymns
             passage: "5.225–227"
@@ -1026,6 +1087,7 @@ myths:
       - id: tithonus-6
         text:
           en: "When his first grey hairs come, she keeps away from his bed, but she still feeds and clothes him."
+          pl: "Gdy pojawiają się u niego pierwsze siwe włosy, Eos stroni od jego łoża, ale nadal go żywi i odziewa."
         cites:
           - source: homeric-hymns
             passage: "5.228–232"
@@ -1041,6 +1103,7 @@ myths:
       - id: tithonus-7
         text:
           en: "When he can no longer move, she lays him in a room and closes the doors, and there he babbles endlessly."
+          pl: "Gdy Tytonos nie może się już poruszać, Eos kładzie go w komnacie i zamyka drzwi, a on bełkocze tam bez końca."
         cites:
           - source: homeric-hymns
             passage: "5.233–238"
@@ -1056,10 +1119,12 @@ myths:
   - id: orion
     title:
       en: "Orion and Cleitus"
+      pl: "Orion i Klejtos"
     claims:
       - id: orion-1
         text:
           en: "In the *Odyssey*, the goddess Calypso complains that the gods begrudged Eos the mortal Orion."
+          pl: "W *Odysei* bogini Kalipso skarży się, że bogowie zazdrościli Eos śmiertelnika Oriona."
         cites:
           - source: odyssey
             passage: "5.116–124"
@@ -1076,6 +1141,7 @@ myths:
       - id: orion-2
         text:
           en: "In the end, she says, [[artemis|Artemis]] killed him in Ortygia with her gentle arrows."
+          pl: "W końcu, jak mówi Kalipso, [[artemis|Artemida]] zabiła go w Ortygii swoimi łagodnymi strzałami."
         cites:
           - source: odyssey
             passage: "5.121–124"
@@ -1091,6 +1157,7 @@ myths:
       - id: orion-3
         text:
           en: "According to Apollodorus, Aphrodite keeps Eos always in love, because Eos has shared a bed with [[ares|Ares]]."
+          pl: "Według Apollodorosa Afrodyta sprawia, że Eos jest wciąż zakochana, ponieważ Eos dzieliła łoże z [[ares|Aresem]]."
         cites:
           - source: apollodorus
             work: library
@@ -1102,7 +1169,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:19123fd1d514d3f3
+          fingerprint: sha256:b9b4cb2bf7feed12
         flags:
           - note: '"because she has shared a bed with Ares" can be read of Aphrodite, who is the subject of the sentence. Recommended: "because Eos has shared a bed with Ares".'
             by: checker
@@ -1112,6 +1179,7 @@ myths:
       - id: orion-4
         text:
           en: "In the *Odyssey*, Eos also carries off a man named Cleitus for his beauty, to live among the immortals."
+          pl: "W *Odysei* Eos porywa też, ze względu na urodę, mężczyznę imieniem Klejtos, by żył wśród nieśmiertelnych."
         cites:
           - source: odyssey
             passage: "15.249–251"
@@ -1126,10 +1194,12 @@ myths:
   - id: cephalus
     title:
       en: "Cephalus and Procris"
+      pl: "Kefalos i Prokris"
     claims:
       - id: cephalus-1
         text:
           en: "Eos falls in love with Cephalus, the husband of Procris, and carries him off."
+          pl: "Eos zakochuje się w Kefalosie, mężu Prokris, i porywa go."
         cites:
           - source: apollodorus
             work: library
@@ -1146,6 +1216,7 @@ myths:
       - id: cephalus-2
         text:
           en: "In Ovid’s *Metamorphoses*, Cephalus says that she carried him off against his will, and that he kept talking of his wife."
+          pl: "W *Metamorfozach* Owidiusza Kefalos opowiada, że bogini porwała go wbrew jego woli, a on wciąż mówił o swojej żonie."
         cites:
           - source: metamorphoses
             passage: "7.687–710"
@@ -1157,13 +1228,13 @@ myths:
               - text: "golden goddess of the dawn, having put the shades to flight, beheld me and carried me away, against my will"
               - text: "I kept talking of my wedding"
         check:
-          verdict: partly
-          note: 'The citation is too narrow. "My wife was Procris" stands at 7.694 (the Latin page numbers it so), before the cited 7.700–710, and nothing in the cited lines says that the speaker is Cephalus: his name stands at 7.687 ("Cephalus told what the youth asked"). That she carried him off against his will and that he kept talking of his marriage with Procris is carried.'
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:80443051031584f8
+          fingerprint: sha256:d8401ee176deab39
       - id: cephalus-3
         text:
           en: "Angry, Eos sends him back, and warns that he will one day wish he had never had Procris."
+          pl: "Rozgniewana Eos odsyła go i ostrzega, że pewnego dnia pożałuje, iż kiedykolwiek miał Prokris."
         cites:
           - source: metamorphoses
             passage: "7.711–713"
@@ -1180,6 +1251,7 @@ myths:
       - id: cephalus-4
         text:
           en: "She changes his form, so that he can test his wife’s faithfulness without being recognised."
+          pl: "Zmienia jego postać, by mógł nierozpoznany wystawić na próbę wierność żony."
         cites:
           - source: metamorphoses
             passage: "7.719–726"
@@ -1195,6 +1267,7 @@ myths:
       - id: cephalus-5
         text:
           en: "Later, on a hunt, he throws his javelin at a rustling in the leaves and kills Procris by mistake."
+          pl: "Później, na polowaniu, Kefalos rzuca oszczepem tam, gdzie coś szeleści w liściach, i przez pomyłkę zabija Prokris."
         cites:
           - source: apollodorus
             work: library
@@ -1215,14 +1288,16 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:aff39385c4ed8c08
+          fingerprint: sha256:34de8c95a293041d
   - id: memnon
     title:
       en: "The tears for Memnon"
+      pl: "Łzy po Memnonie"
     claims:
       - id: memnon-1
         text:
           en: "Memnon, the son of Tithonus and Eos, comes to Troy with a great force of Ethiopians to fight the Greeks."
+          pl: "Memnon, syn Tytonosa i Eos, przybywa pod Troję z wielkim wojskiem Etiopów, by walczyć z Grekami."
         cites:
           - source: apollodorus
             work: epitome
@@ -1238,6 +1313,7 @@ myths:
       - id: memnon-2
         text:
           en: "He kills many of them, and then Achilles kills him."
+          pl: "Zabija wielu z nich, a potem jego samego zabija Achilles."
         cites:
           - source: apollodorus
             work: epitome
@@ -1254,6 +1330,7 @@ myths:
       - id: memnon-3
         text:
           en: "In Ovid’s *Metamorphoses*, the red of the morning sky grows dull when Eos sees her son dead."
+          pl: "W *Metamorfozach* Owidiusza czerwień porannego nieba przygasa, gdy Eos widzi, że jej syn nie żyje."
         cites:
           - source: metamorphoses
             passage: "13.576–582"
@@ -1271,6 +1348,7 @@ myths:
       - id: memnon-4
         text:
           en: "She throws herself at the knees of Zeus and begs for some honour for Memnon."
+          pl: "Bogini rzuca się Zeusowi do kolan i błaga o jakiś zaszczyt dla Memnona."
         cites:
           - source: metamorphoses
             passage: "13.583–599"
@@ -1287,6 +1365,7 @@ myths:
       - id: memnon-5
         text:
           en: "She calls herself the least of all in heaven, with only a few temples in the whole world."
+          pl: "Mówi, że jest najmniej znacząca ze wszystkich w niebie i ma tylko nieliczne świątynie na całym świecie."
         cites:
           - source: metamorphoses
             passage: "13.587–594"
@@ -1302,6 +1381,7 @@ myths:
       - id: memnon-6
         text:
           en: "Zeus nods, and birds rise from the ashes of Memnon’s pyre."
+          pl: "Zeus skinieniem głowy wyraża zgodę, a z popiołów stosu pogrzebowego Memnona wzlatują ptaki."
         cites:
           - source: metamorphoses
             passage: "13.600–609"
@@ -1318,6 +1398,7 @@ myths:
       - id: memnon-7
         text:
           en: "They are called Memnonides after him, and every year they fight each other and die in his honour."
+          pl: "Od jego imienia nazywają się Memnonidami, a co roku walczą ze sobą i giną na jego cześć."
         cites:
           - source: metamorphoses
             passage: "13.611–619"
@@ -1333,6 +1414,7 @@ myths:
       - id: memnon-8
         text:
           en: "To this day Eos weeps for her son, and her tears fall as dew over the whole world."
+          pl: "Do dziś Eos opłakuje syna, a jej łzy opadają jako rosa na cały świat."
         cites:
           - source: metamorphoses
             passage: "13.576–580"
@@ -1356,6 +1438,11 @@ myths:
             pages: [180]
             quotes:
               - text: "Jeszcze dziś pomna syna, jeszcze za nim tkliwa; Dotychczas w kroplach roszy łzy swoje rospływa."
+                shown:
+                  pl:
+                    text: |-
+                      Jeszcze dziś pomna syna, jeszcze za nim tkliwa;
+                      Dotychczas w kroplach roszy łzy swoje rozpływa.
         check:
           verdict: supported
           date: 2026-12-28
@@ -1365,10 +1452,12 @@ variants:
     of: parent-theia
     title:
       en: "Euryphaessa as the mother"
+      pl: "Euryfaessa jako matka"
     claims:
       - id: v-euryphaessa-1
         text:
           en: "In the *Homeric Hymns*, the mother of Eos, Selene and Helios is Euryphaessa, the sister and wife of Hyperion."
+          pl: "W *Hymnach homeryckich* matką Eos, Selene i Heliosa jest Euryfaessa, siostra i żona Hyperiona."
         cites:
           - source: homeric-hymns
             passage: "31.4–7"
@@ -1385,10 +1474,12 @@ variants:
     of: parent-hyperion
     title:
       en: "Pallas as the father"
+      pl: "Pallas jako ojciec"
     claims:
       - id: v-pallas-1
         text:
           en: "Ovid calls her Pallantis; according to Miller’s index to the *Metamorphoses*, she has the name as a daughter of the Titan Pallas."
+          pl: "Owidiusz nazywa boginię Pallantis; według indeksu do wydania *Metamorfoz* w opracowaniu Millera nosi ona to imię jako córka Tytana Pallasa."
         cites:
           - source: metamorphoses
             passage: "9.421–422"
@@ -1412,10 +1503,12 @@ variants:
     of: child-phaethon
     title:
       en: "Tithonus as the son"
+      pl: "Tytonos jako syn"
     claims:
       - id: v-tithonus-1
         text:
           en: "In one passage of Apollodorus, her son by Cephalus, a son of [[hermes|Hermes]], is Tithonus, who in his turn is the father of Phaethon."
+          pl: "W jednym miejscu u Apollodorosa synem Eos i Kefalosa, syna [[hermes|Hermesa]], jest Tytonos, który z kolei jest ojcem Faetona."
         cites:
           - source: apollodorus
             work: library
@@ -1428,10 +1521,11 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:d1cf4cea64dbd04f
+          fingerprint: sha256:57906e219eba910a
       - id: v-tithonus-2
         text:
           en: "In another, the Tithonus whom she carries off is a son of Laomedon, the king of Troy."
+          pl: "W innym miejscu Tytonos, którego porywa Eos, jest synem Laomedonta, króla Troi."
         cites:
           - source: apollodorus
             work: library
@@ -1456,10 +1550,12 @@ variants:
     of: tithonus-7
     title:
       en: "Tithonus becomes an insect"
+      pl: "Tytonos zamienia się w owada"
     claims:
       - id: v-grasshopper-1
         text:
           en: "In Smith’s *Dictionary*, Eos locks up the dried-out body of Tithonus or turns it into a cricket."
+          pl: "W *Słowniku* Smitha Eos zamyka wyschnięte ciało Tytonosa albo zamienia je w świerszcza."
         cites:
           - source: smith
             passage: "Eos"
@@ -1475,6 +1571,7 @@ variants:
       - id: v-grasshopper-2
         text:
           en: "In Bulfinch’s *Age of Fable*, she turns him into a grasshopper in the end."
+          pl: "W *The Age of Fable* Bulfincha bogini zamienia w końcu Tytonosa w konika polnego."
         cites:
           - source: bulfinch
             passage: "26 p. 282"
@@ -1504,3 +1601,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "They stay here with Ovid named, as the story of Phaethon on the page of Helios (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:645056124b83f87003156a6d1e61ac718b15e6c5c3df6245bc01ac1e1205956b
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:ff1f05d6107ee87b9e900a2babfec43f262ec78311a97e22bb2ad8ff3683f9c0
+    of: sha256:b4c3194d942aafe447d5c0b6fbd41a7fb567c79fb578917bc53cb985ce65ac9f
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:645056124b83f87003156a6d1e61ac718b15e6c5c3df6245bc01ac1e1205956b
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:ff1f05d6107ee87b9e900a2babfec43f262ec78311a97e22bb2ad8ff3683f9c0

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](vesta.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/vesta`, [`content/gods/roman/vesta.yaml`](../../../content/gods/roman/vesta.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 32 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:978ea3238367fa772438107428a0dec1ad4c5d70c9b52446b2b4cc671fe430a5`
+- **Fingerprint of the Polish text:** `sha256:394440783371880c1bb6e2f6fbf0960a0a4f527cc7a302f99a80017762c5c869`
 
 ## <a id="contents"></a>Contents
 
@@ -94,7 +94,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-siege-1"></a>`siege-1` | In Ovid's <em>Fasti</em>, the Gauls, enemies from the Alps, besiege the Capitol, a hill in Rome, and the Romans on it starve. | W <em>Fasti</em> Owidiusza Galowie, wrogowie z Alp, oblegają Kapitol, wzgórze w Rzymie, a przebywający na nim Rzymianie głodują. |
-| <a id="st-siege-2"></a>`siege-2` | Vesta, <ins>Venus</ins><sup>→ roman/venus</sup> and the god <ins>Quirinus</ins><sup>→ glossary:romulus</sup> plead with <ins>Jupiter</ins><sup>→ roman/jupiter</sup> for Latium, their own land. | Westa, <ins>Wenus</ins><sup>→ roman/venus</sup> i bóg <ins>Kwirynus</ins><sup>→ glossary:romulus</sup> wstawiają się u <ins>Jowisza</ins><sup>→ roman/jupiter</sup> za Lacjum, swoją własną krainą. |
+| <a id="st-siege-2"></a>`siege-2` | Vesta, <ins>Venus</ins><sup>→ roman/venus</sup> and the god <ins>Quirinus</ins><sup>→ roman/quirinus</sup> plead with <ins>Jupiter</ins><sup>→ roman/jupiter</sup> for Latium, their own land. | Westa, <ins>Wenus</ins><sup>→ roman/venus</sup> i bóg <ins>Kwirynus</ins><sup>→ roman/quirinus</sup> wstawiają się u <ins>Jowisza</ins><sup>→ roman/jupiter</sup> za Lacjum, swoją własną krainą. |
 | <a id="st-siege-3"></a>`siege-3` | Jupiter tells Vesta to make the missing grain seem plentiful, and she agrees. | Jowisz każe Weście sprawić, by zdawało się, że brakującego zboża jest pod dostatkiem, a ona się zgadza. |
 | <a id="st-siege-4"></a>`siege-4` | At midnight he orders the Roman leaders to throw down on the enemy the last thing they would wish to give up. | O północy Jowisz nakazuje rzymskim dowódcom zrzucić na nieprzyjaciół to, z czym najmniej chcieliby się rozstać. |
 | <a id="st-siege-5"></a>`siege-5` | They throw down their grain, and it clatters on the helmets of the Gauls. | Zrzucają swoje zboże, a ono z łoskotem spada na hełmy Galów. |
@@ -255,7 +255,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/vesta` | `pl` | `sha256:978ea3238367fa772438107428a0dec1ad4c5d70c9b52446b2b4cc671fe430a5` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/vesta` | `pl` | `sha256:394440783371880c1bb6e2f6fbf0960a0a4f527cc7a302f99a80017762c5c869` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:palladium` | `pl` | `sha256:63e14255dd196e84e981e09905d021c9ea10433ce0e0fa685df4cda13e974a5c`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:vestal-virgins` | `pl` | `sha256:aaeeaf60112e372491c9a0944b634f5f24ea60af285dd1ad9615ba8e3d30e463`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:vesta-engraving-rijksmuseum` | `pl` | `sha256:ecb7d127bf71a94723c1800a25dd845e28c7def2742a477fe6f8cf154c080540` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

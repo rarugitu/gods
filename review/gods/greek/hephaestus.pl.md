@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hephaestus.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hephaestus`, [`content/gods/greek/hephaestus.yaml`](../../../content/gods/greek/hephaestus.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 50 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:d234d4058a7a57eace1634a9a90e04c90d6d8a13b271bfc755f5d84133827fb9`
+- **Fingerprint of the Polish text:** `sha256:8376a3dbb2c4c997744543d683f06edaf6d68abf846d22caa9f00d56a2957f2c`
 
 ## <a id="contents"></a>Contents
 
@@ -42,7 +42,7 @@ Nothing on this sheet is marked for attention.
 | Relative `parent-hera` | Hera | Hera |
 | Relative `parent-zeus` | Zeus | Zeus |
 | Relative `consort-aglaea` | Aglaea | Aglaja |
-| Relative `consort-earth` | Earth | Ziemia |
+| Relative `consort-gaia` | Gaia | Gaja |
 | Relative `consort-anticlia` | Anticlia | Antyklea |
 | Relative `consort-charis` | Charis | Charis |
 | Relative `consort-aphrodite` | Aphrodite | Afrodyta |
@@ -345,7 +345,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hephaestus` | `pl` | `sha256:d234d4058a7a57eace1634a9a90e04c90d6d8a13b271bfc755f5d84133827fb9` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hephaestus` | `pl` | `sha256:8376a3dbb2c4c997744543d683f06edaf6d68abf846d22caa9f00d56a2957f2c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:achilles` | `pl` | `sha256:2ee13bf792ccf9bd09104254fd58cb6c32ccfeeacecfc028fb0a00729c49e57e`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hephaestus-etching-met` | `pl` | `sha256:bdd117d7fc56b3d62063bcac209138c5bdfdaef3ebd78cd9229c91ece9ac5e26` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

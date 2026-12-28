@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](diana.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/diana`, [`content/gods/roman/diana.yaml`](../../../content/gods/roman/diana.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:866c18207864b385cdb30aa5781b5fba0ba861d8b351857eaf6f0b3313b83e23`
+- **Fingerprint of the Polish text:** `sha256:4c8312c0f6f36b97f45f0b8e89fdf04584e0e4204ad0ce6ba4d8c6167415fe96`
 
 ## <a id="contents"></a>Contents
 
@@ -85,7 +85,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-grove-1"></a>`grove-1` | In Ovid's <em>Metamorphoses</em>, the nymph Egeria flees to the woods of Aricia when her husband, King Numa of Rome, dies. | W <em>Metamorfozach</em> Owidiusza nimfa Egeria ucieka do lasów Arycji, gdy umiera jej mąż Numa, król Rzymu. |
 | <a id="st-grove-2"></a>`grove-2` | To comfort her, the hero Hippolytus tells how his frightened horses once dragged him to his death. | By ją pocieszyć, heros Hipolit opowiada, jak kiedyś zginął, wleczony przez własne spłoszone konie. |
-| <a id="st-grove-3"></a>`grove-3` | The healer <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>, Apollo's son, gave him back his life. | Życie przywrócił mu uzdrowiciel <ins>Eskulap</ins><sup>→ glossary:asclepius</sup>, syn Apollina. |
+| <a id="st-grove-3"></a>`grove-3` | The healer <ins>Aesculapius</ins><sup>→ roman/aesculapius</sup>, Apollo's son, gave him back his life. | Życie przywrócił mu uzdrowiciel <ins>Eskulap</ins><sup>→ roman/aesculapius</sup>, syn Apollina. |
 | <a id="st-grove-4"></a>`grove-4` | Diana hid him in a cloud, made him look older and brought him to this grove. | Diana ukryła Hipolita w chmurze, nadała mu starszy wygląd i przeniosła go do tego gaju. |
 | <a id="st-grove-5"></a>`grove-5` | She named him Virbius, and he now lives there as one of the lesser gods and her follower. | Nazwała go Wirbiuszem, a on mieszka tam teraz jako jeden z pomniejszych bogów i należy do jej orszaku. |
 | <a id="st-grove-6"></a>`grove-6` | Egeria still weeps until Diana, in pity, turns her body into a cool spring. | Egeria wciąż płacze, aż Diana z litości zamienia ciało nimfy w chłodne źródło. |
@@ -238,7 +238,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/diana` | `pl` | `sha256:866c18207864b385cdb30aa5781b5fba0ba861d8b351857eaf6f0b3313b83e23` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/diana` | `pl` | `sha256:4c8312c0f6f36b97f45f0b8e89fdf04584e0e4204ad0ce6ba4d8c6167415fe96` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:diana-cameo-cleveland` | `pl` | `sha256:e1671147c80629292fc603e6f2c5c72260ab595c28eb2e850eb1d1ed400d887d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/diana pl` prints it from the content file.

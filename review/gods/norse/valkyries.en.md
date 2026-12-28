@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/valkyries`, [`content/gods/norse/valkyries.yaml`](../../../content/gods/norse/valkyries.yaml) · group page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 66 (48 sentences, 2 domains, 4 symbols, 12 relatives)
 - **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 138; 136 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:04774d97085bae518ceb6e8c741d0ad9802c6d10c4e50afcc39af9b60f625d0b`
+- **Fingerprint of the English text and its evidence:** `sha256:dffdd727e33c13c8da15e1f6e41819ec82555de0e6fc6e8832e42b7e3db1058b`
 
 ## <a id="contents"></a>Contents
 
@@ -485,6 +485,8 @@ Belongs to the variant [`brynhild`](#var-brynhild), not to the main version.
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 - *The Poetic Edda (Bellows)*, p. 3<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 43](https://archive.org/details/poeticedda00edda/page/n42/mode/1up) (printed 3)
 
   > In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing.
@@ -715,7 +717,7 @@ Belongs to the variant [`brynhild`](#var-brynhild), not to the main version.
 
 #### <a id="st-svava-2"></a>`svava-2`
 
-<strong>She gives the name Helgi to the silent son of King Hjorvarth, to whom no name has stuck.</strong>
+<strong>She gives the name Helgi to the silent son of King Hjorvard, to whom no name has stuck.</strong>
 
 - *Poetic Edda*, Helgakvitha Hjorvarthssonar 6–9, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 318](https://archive.org/details/poeticedda00edda/page/n317/mode/1up) (printed 276), [scan page 319](https://archive.org/details/poeticedda00edda/page/n318/mode/1up) (printed 277)
 
@@ -1003,6 +1005,8 @@ Belongs to the variant [`brynhild`](#var-brynhild), not to the main version.
   > Długom ja spała, długo snem ściśniona, długie są niedole, Odin był sprawcą, że nie mogłam zaśnięcia przerwać.
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1296,7 +1300,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/valkyries` | `en` | `sha256:04774d97085bae518ceb6e8c741d0ad9802c6d10c4e50afcc39af9b60f625d0b` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/valkyries` | `en` | `sha256:dffdd727e33c13c8da15e1f6e41819ec82555de0e6fc6e8832e42b7e3db1058b` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:valkyries-illustration-toronto` | `en` | `sha256:08fd1bee2251f4abc70926d009ec653b8a18f98fb6b2b7676b11856d6588d899` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/valkyries en` prints it from the content file.

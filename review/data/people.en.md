@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `data:people`, [`content/data/people.yaml`](../../content/data/people.yaml) · the people without a page
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 33 (33 relatives)
-- **Checker's verdicts:** 33 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 22 (22 relatives)
+- **Checker's verdicts:** 22 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 76; 76 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:2953c119b09c9ad934bb752b9583b5e8b3e2b45e7251a7de0f452792df81bdde`
+- **Quoted passages:** 47; 47 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:a048faa99f91c0627eea62e96d3351c9f2dfb0fd9f3ff4277dbcc6947f550b16`
 
 ## <a id="contents"></a>Contents
 
@@ -31,16 +31,55 @@ Nothing on this sheet is marked for attention.
 ## <a id="sec-people-greek"></a>People: Greek
 
 - `greek/abderus` Abderus
+- `greek/aeetes` Aeetes
+- `greek/aether` Aether
 - `greek/aglaea` Aglaea
 - `greek/agraulus` Agraulus
 - `greek/alcippe` Alcippe
 - `greek/alcmene` Alcmene
+- `greek/alecto` Alecto
 - `greek/amphitrite` Amphitrite
 - `greek/anchises` Anchises
 - `greek/anticlia` Anticlia
 - `greek/arion` Arion
 - `greek/arsinoe` Arsinoe
 - `greek/ascalaphus` Ascalaphus
+- `greek/asia` Asia
+- `greek/asteria` Asteria
+
+#### <a id="st-asteria-parent-coeus"></a>`asteria-parent-coeus`
+
+<strong>Parents: Coeus<sup>→ greek/coeus, no page yet</sup></strong>
+
+- Hesiod, *Theogony* 404–410, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 165](https://archive.org/details/hesiodhomerichym00hesi_0/page/n164/mode/1up) (printed 109)
+
+  > Phoebe came to the desired embrace of Coeus
+
+  ✅ Found word for word on scan page 165.
+
+  > Also she bare Asteria of happy name
+
+  ✅ Found word for word on scan page 165.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="st-asteria-parent-phoebe"></a>`asteria-parent-phoebe`
+
+<strong>Parents: Phoebe<sup>→ greek/phoebe, no page yet</sup></strong>
+
+- Hesiod, *Theogony* 404–410, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 165](https://archive.org/details/hesiodhomerichym00hesi_0/page/n164/mode/1up) (printed 109)
+
+  > Phoebe came to the desired embrace of Coeus
+
+  ✅ Found word for word on scan page 165.
+
+  > Also she bare Asteria of happy name
+
+  ✅ Found word for word on scan page 165.
+
+✅ **Checker: supported** (2026-12-28).
+
+- `greek/astraeus` Astraeus
 - `greek/astyoche` Astyoche
 - `greek/atlas` Atlas
 
@@ -76,12 +115,21 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `greek/atropos` Atropos
 - `greek/autolycus` Autolycus
+- `greek/boreas` Boreas
+- `greek/calliope` Calliope
+- `greek/cephalus` Cephalus: The husband of Procris, a son of Deion; not Cephalus, the son of Hermes and Herse
+- `greek/cephalus-son-of-hermes` Cephalus: The son of Hermes and Herse, by whom Eos has a son Tithonus in one passage of Apollodorus; not Cephalus, the son of Deion and husband of Procris
 - `greek/charis` Charis
+- `greek/chiron` Chiron
 - `greek/chione` Chione
 - `greek/chrysaor` Chrysaor
+- `greek/circe` Circe
 - `greek/cleobule` Cleobule
-- `greek/clymene` Clymene
+- `greek/clio` Clio
+- `greek/clotho` Clotho
+- `greek/clymene` Clymene: The daughter of Ocean, wife of Iapetus and mother of Atlas; not the mother of Phaethon
 
 #### <a id="st-clymene-parent-ocean"></a>`clymene-parent-ocean`
 
@@ -95,27 +143,8 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `greek/clymene-mother-of-phaethon` Clymene: The mother of Phaethon by Helios; Smith's Dictionary lists her apart from Clymene, the wife of Iapetus and mother of Atlas
 - `greek/coeus` Coeus
-
-#### <a id="st-coeus-parent-earth"></a>`coeus-parent-earth`
-
-<strong>Parents: Earth<sup>→ greek/earth, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 126–138, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 143](https://archive.org/details/hesiodhomerichym00hesi_0/page/n142/mode/1up) (printed 87), [scan page 145](https://archive.org/details/hesiodhomerichym00hesi_0/page/n144/mode/1up) (printed 89)
-
-  > bare starry Heaven, equal to herself
-
-  ✅ Found word for word on scan page 143.
-
-  > Heaven and bare deep-swirling Oceanus
-
-  ✅ Found word for word on scan page 145.
-
-  > Coeus
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-coeus-parent-heaven"></a>`coeus-parent-heaven`
 
@@ -138,98 +167,41 @@ Nothing on this sheet is marked for attention.
 ✅ **Checker: supported** (2026-12-26).
 
 - `greek/coronis` Coronis
-- `greek/cronos` Cronos
-
-#### <a id="st-cronos-parent-earth"></a>`cronos-parent-earth`
-
-<strong>Parents: Earth<sup>→ greek/earth, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 126–138, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 143](https://archive.org/details/hesiodhomerichym00hesi_0/page/n142/mode/1up) (printed 87), [scan page 145](https://archive.org/details/hesiodhomerichym00hesi_0/page/n144/mode/1up) (printed 89)
-
-  > bare starry Heaven, equal to herself
-
-  ✅ Found word for word on scan page 143.
-
-  > Heaven and bare deep-swirling Oceanus
-
-  ✅ Found word for word on scan page 145.
-
-  > After them was born Cronos
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-26).
-
-#### <a id="st-cronos-parent-heaven"></a>`cronos-parent-heaven`
-
-<strong>Parents: Heaven<sup>→ greek/heaven, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 126–138, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 143](https://archive.org/details/hesiodhomerichym00hesi_0/page/n142/mode/1up) (printed 87), [scan page 145](https://archive.org/details/hesiodhomerichym00hesi_0/page/n144/mode/1up) (printed 89)
-
-  > bare starry Heaven, equal to herself
-
-  ✅ Found word for word on scan page 143.
-
-  > Heaven and bare deep-swirling Oceanus
-
-  ✅ Found word for word on scan page 145.
-
-  > After them was born Cronos
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-26).
-
+- `greek/crius` Crius
+- `greek/crotus` Crotus
+- `greek/day` Day
+- `greek/deucalion` Deucalion
 - `greek/dione` Dione
-- `greek/earth` Earth
+- `greek/doris` Doris
+- `greek/echo` Echo
 - `greek/eileithyia` Eileithyia
+- `greek/emathion` Emathion
+- `greek/eosphorus` Eosphorus
 - `greek/ephialtes` Ephialtes
+- `greek/epimetheus` Epimetheus
+- `greek/erato` Erato
+- `greek/erebus` Erebus
 - `greek/erichthonius` Erichthonius
 - `greek/eros` Eros
 - `greek/eudorus` Eudorus
+- `greek/euonyme` Euonyme
+- `greek/eupheme` Eupheme
+- `greek/eurybia` Eurybia
 - `greek/eurynome` Eurynome
+- `greek/euryphaessa` Euryphaessa
 - `greek/euryte` Euryte
+- `greek/euterpe` Euterpe
 - `greek/fear` Fear
 - `greek/halirrhothius` Halirrhothius
 - `greek/harmonia` Harmonia
 - `greek/heaven` Heaven
-
-#### <a id="st-heaven-parent-earth"></a>`heaven-parent-earth`
-
-<strong>Parents: Earth<sup>→ greek/earth, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 126–127, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 143](https://archive.org/details/hesiodhomerichym00hesi_0/page/n142/mode/1up) (printed 87)
-
-  > bare starry Heaven, equal to herself
-
-  ✅ Found word for word on scan page 143.
-
-✅ **Checker: supported** (2026-12-26).
-
 - `greek/hebe` Hebe
-- `greek/helios` Helios
+- `greek/heliades` Heliades (group)
+- `greek/hours` Hours (group)
+- `greek/hybris` Hybris
+- `greek/hyperion` Hyperion
 - `greek/ialmenus` Ialmenus
 - `greek/iapetus` Iapetus
-
-#### <a id="st-iapetus-parent-earth"></a>`iapetus-parent-earth`
-
-<strong>Parents: Earth<sup>→ greek/earth, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 126–138, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 143](https://archive.org/details/hesiodhomerichym00hesi_0/page/n142/mode/1up) (printed 87), [scan page 145](https://archive.org/details/hesiodhomerichym00hesi_0/page/n144/mode/1up) (printed 89)
-
-  > bare starry Heaven, equal to herself
-
-  ✅ Found word for word on scan page 143.
-
-  > Heaven and bare deep-swirling Oceanus
-
-  ✅ Found word for word on scan page 145.
-
-  > Hyperion and Tapetus
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-iapetus-parent-heaven"></a>`iapetus-parent-heaven`
 
@@ -253,40 +225,9 @@ Nothing on this sheet is marked for attention.
 
 - `greek/iasion` Iasion
 - `greek/iphimedeia` Iphimedeia
-- `greek/leto` Leto
-
-#### <a id="st-leto-parent-coeus"></a>`leto-parent-coeus`
-
-<strong>Parents: Coeus<sup>→ greek/coeus, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 404–408, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 165](https://archive.org/details/hesiodhomerichym00hesi_0/page/n164/mode/1up) (printed 109)
-
-  > Phoebe came to the desired embrace of Coeus
-
-  ✅ Found word for word on scan page 165.
-
-  > brought forth dark-gowned Leto
-
-  ✅ Found word for word on scan page 165.
-
-✅ **Checker: supported** (2026-12-26).
-
-#### <a id="st-leto-parent-phoebe"></a>`leto-parent-phoebe`
-
-<strong>Parents: Phoebe<sup>→ greek/phoebe, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 404–408, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 165](https://archive.org/details/hesiodhomerichym00hesi_0/page/n164/mode/1up) (printed 109)
-
-  > Phoebe came to the desired embrace of Coeus
-
-  ✅ Found word for word on scan page 165.
-
-  > brought forth dark-gowned Leto
-
-  ✅ Found word for word on scan page 165.
-
-✅ **Checker: supported** (2026-12-26).
-
+- `greek/iynx` Iynx
+- `greek/lachesis` Lachesis
+- `greek/lampetie` Lampetie
 - `greek/maia` Maia
 
 #### <a id="st-maia-parent-atlas"></a>`maia-parent-atlas`
@@ -301,6 +242,11 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `greek/medea` Medea
+- `greek/megaera` Megaera
+- `greek/melpomene` Melpomene
+- `greek/memnon` Memnon
+- `greek/menoetius` Menoetius
 - `greek/metis` Metis
 
 #### <a id="st-metis-parent-ocean"></a>`metis-parent-ocean`
@@ -346,24 +292,13 @@ Nothing on this sheet is marked for attention.
 - `greek/mnemosyne` Mnemosyne
 - `greek/myrtilus` Myrtilus
 - `greek/nausithous` Nausithous
+- `greek/neaera` Neaera
 - `greek/neleus` Neleus
+- `greek/nereids` Nereids (group)
+- `greek/nereus` Nereus
+- `greek/night` Night
+- `greek/notus` Notus
 - `greek/ocean` Ocean
-
-#### <a id="st-ocean-parent-earth"></a>`ocean-parent-earth`
-
-<strong>Parents: Earth<sup>→ greek/earth, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 126–138, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 143](https://archive.org/details/hesiodhomerichym00hesi_0/page/n142/mode/1up) (printed 87), [scan page 145](https://archive.org/details/hesiodhomerichym00hesi_0/page/n144/mode/1up) (printed 89)
-
-  > bare starry Heaven, equal to herself
-
-  ✅ Found word for word on scan page 143.
-
-  > Heaven and bare deep-swirling Oceanus
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-ocean-parent-heaven"></a>`ocean-parent-heaven`
 
@@ -382,37 +317,59 @@ Nothing on this sheet is marked for attention.
 ✅ **Checker: supported** (2026-12-26).
 
 - `greek/oenopion` Oenopion
+- `greek/orion` Orion
 - `greek/otus` Otus
 - `greek/pallas` Pallas: The winged giant whom one tradition makes the father of Athena; not Athena herself, whose byname is Pallas
-- `greek/pan` Pan
+- `greek/pallas-titan` Pallas: The Titan whom Miller's index to the Metamorphoses makes the father of Eos; not the winged giant, the father of Athena in one tradition
 - `greek/panic` Panic
+- `greek/pasiphae` Pasiphae
+- `greek/peitho` Peitho
+- `greek/peleus` Peleus
 - `greek/pelias` Pelias
 - `greek/penelope` Penelope
 - `greek/peparethus` Peparethus
 - `greek/periboea` Periboea
 - `greek/periphetes` Periphetes
-- `greek/persephone` Persephone
+- `greek/perseis` Perseis
+- `greek/perses` Perses
+
+#### <a id="st-perses-parent-crius"></a>`perses-parent-crius`
+
+<strong>Parents: Crius<sup>→ greek/crius, no page yet</sup></strong>
+
+- Hesiod, *Theogony* 375–377, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 163](https://archive.org/details/hesiodhomerichym00hesi_0/page/n162/mode/1up) (printed 107)
+
+  > And Eurybia, bright goddess
+
+  ✅ Found word for word on scan page 163.
+
+  > in love to Crius and bare great Astraeus, and Pallas, and Perses
+
+  ✅ Found word for word on scan page 163.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="st-perses-parent-eurybia"></a>`perses-parent-eurybia`
+
+<strong>Parents: Eurybia<sup>→ greek/eurybia, no page yet</sup></strong>
+
+- Hesiod, *Theogony* 375–377, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 163](https://archive.org/details/hesiodhomerichym00hesi_0/page/n162/mode/1up) (printed 107)
+
+  > And Eurybia, bright goddess
+
+  ✅ Found word for word on scan page 163.
+
+  > in love to Crius and bare great Astraeus, and Pallas, and Perses
+
+  ✅ Found word for word on scan page 163.
+
+✅ **Checker: supported** (2026-12-28).
+
+- `greek/phaethon` Phaethon: The son of Helios and Clymene, who drives his father's chariot; not Phaethon, the son of Eos and Cephalus
+- `greek/phaethon-son-of-cephalus` Phaethon: The son of Eos and Cephalus in the Theogony, keeper of Aphrodite's shrine; not Phaethon, the son of Helios and Clymene, who drives his father's chariot
+- `greek/phaethusa` Phaethusa
+- `greek/philyra` Philyra
 - `greek/phoebe` Phoebe
-
-#### <a id="st-phoebe-parent-earth"></a>`phoebe-parent-earth`
-
-<strong>Parents: Earth<sup>→ greek/earth, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 126–138, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 143](https://archive.org/details/hesiodhomerichym00hesi_0/page/n142/mode/1up) (printed 87), [scan page 145](https://archive.org/details/hesiodhomerichym00hesi_0/page/n144/mode/1up) (printed 89)
-
-  > bare starry Heaven, equal to herself
-
-  ✅ Found word for word on scan page 143.
-
-  > Heaven and bare deep-swirling Oceanus
-
-  ✅ Found word for word on scan page 145.
-
-  > gold-crowned Phoebe
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-phoebe-parent-heaven"></a>`phoebe-parent-heaven`
 
@@ -434,25 +391,13 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `greek/phorcys` Phorcys
 - `greek/plutus` Plutus
+- `greek/polyhymnia` Polyhymnia
 - `greek/polymele` Polymele
+- `greek/pontus` Pontus
+- `greek/pronoia` Pronoia
 - `greek/rhea` Rhea
-
-#### <a id="st-rhea-parent-earth"></a>`rhea-parent-earth`
-
-<strong>Parents: Earth<sup>→ greek/earth, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 467–471, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
-
-  > unceasing grief seized Rhea
-
-  ✅ Found word for word on scan page 169.
-
-  > then she besought her own dear parents, Earth and starry Heaven
-
-  ✅ Found word for word on scan page 169.
-
-✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-rhea-parent-heaven"></a>`rhea-parent-heaven`
 
@@ -471,28 +416,14 @@ Nothing on this sheet is marked for attention.
 ✅ **Checker: supported** (2026-12-26).
 
 - `greek/rhode` Rhode
+- `greek/scylla` Scylla
+- `greek/selene` Selene
+- `greek/sons-of-rhode` seven sons of Rhode (group)
 - `greek/staphylus` Staphylus
+- `greek/stars` the stars (group)
+- `greek/styx` Styx
+- `greek/terpsichore` Terpsichore
 - `greek/tethys` Tethys
-
-#### <a id="st-tethys-parent-earth"></a>`tethys-parent-earth`
-
-<strong>Parents: Earth<sup>→ greek/earth, no page yet</sup></strong>
-
-- Hesiod, *Theogony* 126–138, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 143](https://archive.org/details/hesiodhomerichym00hesi_0/page/n142/mode/1up) (printed 87), [scan page 145](https://archive.org/details/hesiodhomerichym00hesi_0/page/n144/mode/1up) (printed 89)
-
-  > bare starry Heaven, equal to herself
-
-  ✅ Found word for word on scan page 143.
-
-  > Heaven and bare deep-swirling Oceanus
-
-  ✅ Found word for word on scan page 145.
-
-  > lovely Tethys
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-26).
 
 #### <a id="st-tethys-parent-heaven"></a>`tethys-parent-heaven`
 
@@ -514,26 +445,37 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `greek/thalia` Thalia
 - `greek/the-daughter-of-dryops` The daughter of Dryops (unnamed)
+- `greek/theia` Theia
 - `greek/themis` Themis
 - `greek/thoas` Thoas
 - `greek/thoosa` Thoosa
+- `greek/tisiphone` Tisiphone
+- `greek/tithonus` Tithonus: The son of Laomedon, whom Eos loves; not the Tithonus whom Apollodorus once makes the son of Eos and Cephalus
+- `greek/tithonus-son-of-cephalus` Tithonus: The son of Eos and Cephalus in one passage of Apollodorus; not Tithonus, the son of Laomedon, whom Eos loves
 - `greek/triton` Triton
 - `greek/tritonis` Tritonis
+- `greek/tyche` Tyche
 - `greek/typhaon` Typhaon: Borne by Hera without Zeus in a Homeric Hymn; not Typhoeus, the son of Earth and Tartarus in the Theogony
+- `greek/typhoeus` Typhoeus
 - `greek/tyro` Tyro
+- `greek/urania` Urania
+- `greek/zephyrus` Zephyrus
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-people-roman"></a>People: Roman
 
+- `roman/acis` Acis
 - `roman/adonis` Adonis
-- `roman/aesculapius` Aesculapius
 - `roman/alcmena` Alcmena
 - `roman/amphitrite` Amphitrite
 - `roman/anchises` Anchises
+- `roman/ariadne` Ariadne
 - `roman/atlas` Atlas
+- `roman/attis` Attis
 - `roman/autolycus` Autolycus
-- `roman/bacchus` Bacchus
+- `roman/belus` Belus
 - `roman/cacus` Cacus
 - `roman/caeculus` Caeculus
 - `roman/calyce` Calyce
@@ -544,13 +486,22 @@ Nothing on this sheet is marked for attention.
 - `roman/coronis` Coronis
 - `roman/cupid` Cupid
 - `roman/cygnus` Cygnus
+- `roman/dido` Dido
+- `roman/dindyme` Dindyme
 - `roman/dione` Dione
+- `roman/dryope` Dryope
 - `roman/earth` Earth
 - `roman/erichthonius` Erichthonius
+- `roman/fauna` Fauna
+- `roman/gordius` Gordius
 - `roman/harmonia` Harmonia
 - `roman/heaven` Heaven
 - `roman/hebe` Hebe
 - `roman/hercules` Hercules
+- `roman/hersilia` Hersilia
+- `roman/ladon` Ladon
+- `roman/lares` Lares (group)
+- `roman/latinus` Latinus
 - `roman/latona` Latona
 
 #### <a id="st-latona-father"></a>`latona-father`
@@ -571,6 +522,8 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `roman/libera` Libera
+- `roman/maeon` Maeon
 - `roman/maia` Maia
 
 #### <a id="st-maia-father"></a>`maia-father`
@@ -597,27 +550,36 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `roman/marica` Marica
 - `roman/messapus` Messapus
+- `roman/midas` Midas
 - `roman/ocresia` Ocresia
 - `roman/ops` Ops
+- `roman/penates` Penates (group)
 - `roman/philyra` Philyra
 - `roman/picus` Picus
 - `roman/pleione` Pleione
 - `roman/pluto` Pluto
 - `roman/proserpina` Proserpina
+- `roman/pygmalion` Pygmalion
 - `roman/remus` Remus
 - `roman/rhea` Rhea
 - `roman/salacia` Salacia
 - `roman/servius-tullius` Servius Tullius
 - `roman/silvia` Silvia
+- `roman/symaethis` Symaethis
+- `roman/tarquitus` Tarquitus
 - `roman/triton` Triton
 - `roman/venilia` Venilia
+- `roman/zephyr` Zephyr
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-people-norse"></a>People: Norse
 
+- `norse/aegir` Aegir
 - `norse/alvaldi` Alvaldi
 - `norse/angrboda` Angrboda
+- `norse/athisl` Athisl
 - `norse/bestla` Bestla
 
 #### <a id="st-bestla-father"></a>`bestla-father`
@@ -638,6 +600,7 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `norse/bil` Bil
 - `norse/bolthorn` Bolthorn
 - `norse/bur` Bur
 
@@ -657,38 +620,66 @@ Nothing on this sheet is marked for attention.
 
 ✅ **Checker: supported** (2026-12-26).
 
+- `norse/brynhild` Brynhild
 - `norse/buri` Buri
 - `norse/byleist` Byleist
+- `norse/eir` Eir
 - `norse/farbauti` Farbauti
 - `norse/fiolner` Fiolner
 - `norse/fjorgvin` Fjorgvin
 - `norse/forseti` Forseti
+- `norse/fulla` Fulla
+- `norse/gefjon-giant` a giant (unnamed): The giant by whom Gefjon has four sons; the sources do not name him
+- `norse/gefjon-sons` four sons of Gefjon (group)
+- `norse/geirskogul` Geirskogul
 - `norse/gerd` Gerd
 - `norse/gerseme` Gerseme
+- `norse/gna` Gna
+- `norse/gondul` Gondul
 - `norse/grid` Grid
+- `norse/gud` Gud
 - `norse/gunnlod` Gunnlod
 - `norse/helblindi` Helblindi
 - `norse/hermod` Hermod
+- `norse/hild` Hild
+- `norse/hlin` Hlin
 - `norse/hnoss` Hnoss
-- `norse/hod` Hod
+- `norse/hothbrodd` Hothbrodd
+- `norse/hrist` Hrist
 - `norse/hymir` Hymir
 - `norse/hymir-wife` Hymir's wife (unnamed)
 - `norse/jarnsaxa` Jarnsaxa
 - `norse/jord` Jord
+- `norse/kvasir` Kvasir
 - `norse/laufey` Laufey
+- `norse/lofn` Lofn
 - `norse/magni` Magni
 - `norse/meili` Meili
+- `norse/mist` Mist
 - `norse/modi` Modi
 - `norse/nanna` Nanna
 - `norse/narfi` Narfi
 - `norse/nine-sisters` nine sisters (group)
 - `norse/njord-sister` Njord's sister (unnamed)
 - `norse/od` Od
+- `norse/ran` Ran
 - `norse/rind` Rind
+- `norse/rorik` Rorik
 - `norse/saeming` Saeming
+- `norse/saga` Saga
 - `norse/sif` Sif
+- `norse/sigrdrifa` Sigrdrifa
+- `norse/sigrun` Sigrun
 - `norse/sigyn` Sigyn
+- `norse/sjofn` Sjofn
+- `norse/skjold` Skjold
+- `norse/skogul` Skogul
+- `norse/skuld` Skuld
+- `norse/snotra` Snotra
+- `norse/sol` Sol
 - `norse/svadilfari` Svadilfari
+- `norse/svava` Svava
+- `norse/syn` Syn
 - `norse/thjazi` Thjazi
 
 #### <a id="st-thjazi-father"></a>`thjazi-father`
@@ -714,109 +705,39 @@ Nothing on this sheet is marked for attention.
 ✅ **Checker: supported** (2026-12-26).
 
 - `norse/thrud` Thrud
+- `norse/urd` Urd
 - `norse/vali` Vali: The son of Odin and Rind, who avenges Baldr; not the son of Loki.
 - `norse/vali-son-of-loki` Vali: The son of Loki; not the son of Odin and Rind, who avenges Baldr.
+- `norse/var` Var
 - `norse/ve` Ve
-- `norse/vidar` Vidar
+- `norse/verdandi` Verdandi
 - `norse/vili` Vili
+- `norse/vor` Vor
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-people-egyptian"></a>People: Egyptian
 
 - `egyptian/amonet` Amonet
 - `egyptian/anupet` Anupet
+- `egyptian/anuket` Anuket
 - `egyptian/ehi` Ehi
-- `egyptian/geb` Geb
-
-#### <a id="st-geb-shu"></a>`geb-shu`
-
-<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
-
-- *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
-
-  > Shu and
-
-  ✅ Found word for word on scan page 133.
-
-  > Tefnut brought forth \[Seb and\] Nut
-
-  ✅ Found word for word on scan page 133.
-
-- *The Book of the Dead (Budge), vol. 1*, p. 18<br>source `edition-notes` · rank 28 · group B · volume `book-of-the-dead-1` · [scan page 126](https://archive.org/details/bookofdeadenglis0001unse/page/n125/mode/1up) (printed 18)
-
-  > He was the son of Shu and Tefnut, husband of Nut
-
-  ✅ Found word for word on scan page 126.
-
-✅ **Checker: supported** (2026-12-26).
-
-#### <a id="st-geb-tefnut"></a>`geb-tefnut`
-
-<strong>Parents: Tefnut<sup>→ egyptian/tefnut, no page yet</sup></strong>
-
-- *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
-
-  > Shu and
-
-  ✅ Found word for word on scan page 133.
-
-  > Tefnut brought forth \[Seb and\] Nut
-
-  ✅ Found word for word on scan page 133.
-
-- *The Book of the Dead (Budge), vol. 1*, p. 18<br>source `edition-notes` · rank 28 · group B · volume `book-of-the-dead-1` · [scan page 126](https://archive.org/details/bookofdeadenglis0001unse/page/n125/mode/1up) (printed 18)
-
-  > He was the son of Shu and Tefnut, husband of Nut
-
-  ✅ Found word for word on scan page 126.
-
-✅ **Checker: supported** (2026-12-26).
-
+- `egyptian/heqet` Heqet
 - `egyptian/horus-the-elder` Horus the Elder
 - `egyptian/imhotep` Imhotep
+- `egyptian/iusaaset` Iusaaset
 - `egyptian/kebehet` Kebehet
-- `egyptian/khonsu` Khonsu
 - `egyptian/macedo` Macedo
 - `egyptian/mi-hos` Mi-hos
 - `egyptian/mut` Mut
 - `egyptian/nefertem` Nefertem
+- `egyptian/nekhbet` Nekhbet
 - `egyptian/nun` Nun
-- `egyptian/nut` Nut
-
-#### <a id="st-nut-shu"></a>`nut-shu`
-
-<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
-
-- *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
-
-  > Shu and
-
-  ✅ Found word for word on scan page 133.
-
-  > Tefnut brought forth \[Seb and\] Nut
-
-  ✅ Found word for word on scan page 133.
-
-✅ **Checker: supported** (2026-12-26).
-
-#### <a id="st-nut-tefnut"></a>`nut-tefnut`
-
-<strong>Parents: Tefnut<sup>→ egyptian/tefnut, no page yet</sup></strong>
-
-- *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
-
-  > Shu and
-
-  ✅ Found word for word on scan page 133.
-
-  > Tefnut brought forth \[Seb and\] Nut
-
-  ✅ Found word for word on scan page 133.
-
-✅ **Checker: supported** (2026-12-26).
-
-- `egyptian/shu` Shu
+- `egyptian/rennutet` Rennutet
+- `egyptian/satet` Satet
 - `egyptian/tefnut` Tefnut
+- `egyptian/tutu` Tutu
+- `egyptian/usret` Usret
+- `egyptian/wadjet` Wadjet
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="approval"></a>Approval
@@ -831,7 +752,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `data:people` | `en` | `sha256:2953c119b09c9ad934bb752b9583b5e8b3e2b45e7251a7de0f452792df81bdde` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `data:people` | `en` | `sha256:a048faa99f91c0627eea62e96d3351c9f2dfb0fd9f3ff4277dbcc6947f550b16` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint data:people en` prints it from the content file.
 

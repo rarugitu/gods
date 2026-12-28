@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/apollo`, [`content/gods/roman/apollo.yaml`](../../../content/gods/roman/apollo.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 44 (29 sentences, 4 domains, 4 symbols, 6 relatives, 1 cited name form)
 - **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 117; 117 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:316ffeb3f01870cb6f6bcafc0f14edc36fb9285a1d6c0691b75a658af535525c`
+- **Fingerprint of the English text and its evidence:** `sha256:699dc830ddcfd0161f92b0015969651511298d2f834bea4c38a0e962fd7cfe39`
 
 ## <a id="contents"></a>Contents
 
@@ -311,7 +311,7 @@ Name forms that carry a citation:
 
 #### <a id="st-child-aesculapius"></a>`child-aesculapius`
 
-<strong>Children: Aesculapius<sup>→ roman/aesculapius, no page yet</sup> · otherParent: `consort-coronis`</strong>
+<strong>Children: Aesculapius<sup>→ roman/aesculapius</sup> · otherParent: `consort-coronis`</strong>
 
 - Ovid, *Metamorphoses* 15\.638–639, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 421](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n420/mode/1up) (printed 411)
 
@@ -703,7 +703,7 @@ Name forms that carry a citation:
 
 #### <a id="st-aesculapius-3"></a>`aesculapius-3`
 
-<strong>So they send a ship to Epidaurus in Greece, the home of his son <ins>Aesculapius</ins><sup>→ glossary:asclepius</sup>.</strong>
+<strong>So they send a ship to Epidaurus in Greece, the home of his son <ins>Aesculapius</ins><sup>→ roman/aesculapius</sup>.</strong>
 
 - Ovid, *Metamorphoses* 15\.641–645, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-2` · [scan page 421](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n420/mode/1up) (printed 411)
 
@@ -727,7 +727,7 @@ Name forms that carry a citation:
 
   ✅ Found word for word on scan page 444.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-aesculapius-4"></a>`aesculapius-4`
 
@@ -1014,7 +1014,6 @@ Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
 - [`glossary:delphi`](../greek/apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
-- [`glossary:asclepius`](../greek/apollo.en.md#g-asclepius) Asclepius: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1030,7 +1029,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/apollo` | `en` | `sha256:316ffeb3f01870cb6f6bcafc0f14edc36fb9285a1d6c0691b75a658af535525c` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/apollo` | `en` | `sha256:699dc830ddcfd0161f92b0015969651511298d2f834bea4c38a0e962fd7cfe39` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:apollo-relief-cleveland` | `en` | `sha256:cf8496332cb3ffe6a0ec9e08b843baa133f897559aea6b7d92f7b9f64a4e0963` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/apollo en` prints it from the content file.

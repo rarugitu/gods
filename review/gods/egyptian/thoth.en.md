@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/thoth`, [`content/gods/egyptian/thoth.yaml`](../../../content/gods/egyptian/thoth.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 56 (40 sentences, 5 domains, 4 symbols, 5 relatives, 2 cited name forms)
 - **Checker's verdicts:** 54 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 183; 183 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:2bf81d79b1727c5fbce96f8504c464ecb0cd4630ba8ec180751626a62877b771`
+- **Fingerprint of the English text and its evidence:** `sha256:4edf4ce4096a5abfadd1ad58f929e7d37a03923898064da92937b6f0472feeb0`
 
 ## <a id="contents"></a>Contents
 
@@ -275,7 +275,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Unions: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+<strong>Unions: Nut<sup>→ egyptian/nut</sup></strong>
 
 Belongs to the variant [`v-isis`](#var-v-isis), not to the main version.
 
@@ -1079,7 +1079,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 #### <a id="st-five-days-3"></a>`five-days-3`
 
-<strong>Thoth, who loves Nut, plays draughts with the moon and wins the seventieth part of each of its lights.</strong>
+<strong>Thoth, who loves Nut, plays draughts with the moon and wins the seventieth part of each of the lights.</strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278), [scan page 301](https://archive.org/details/thricegreatesthe01hermuoft/page/n300/mode/1up) (printed 279)
 
@@ -1115,7 +1115,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 340.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-five-days-4"></a>`five-days-4`
 
@@ -1470,7 +1470,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/thoth` | `en` | `sha256:2bf81d79b1727c5fbce96f8504c464ecb0cd4630ba8ec180751626a62877b771` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/thoth` | `en` | `sha256:4edf4ce4096a5abfadd1ad58f929e7d37a03923898064da92937b6f0472feeb0` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:thoth-statuette-met` | `en` | `sha256:a6428ffa8f29e099db2d91f2655e28dba3804501f9ccf28fadb25836bc06e92d` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/thoth en` prints it from the content file.

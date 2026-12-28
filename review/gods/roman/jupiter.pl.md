@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](jupiter.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/jupiter`, [`content/gods/roman/jupiter.yaml`](../../../content/gods/roman/jupiter.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 34 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 6 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:8dc17b1c61407047f0c48bcee7b041a2928cb49bcf2eca5144ff7b6284a73ea7`
+- **Fingerprint of the Polish text:** `sha256:6b11d36bb2a958e0812687dea5e790fbf449b222bcb8f325a810252291f5040a`
 
 ## <a id="contents"></a>Contents
 
@@ -59,7 +59,7 @@ Nothing on this sheet is marked for attention.
 | Relative `child-apollo` | Apollo | Apollo |
 | Relative `child-diana` | Diana | Diana |
 | Relative `child-vulcan` | Vulcan | Wulkan |
-| Relative `child-bacchus` | Bacchus | Bachus |
+| Relative `child-liber` | Liber | Liber |
 | Relative `child-proserpina` | Proserpina | Prozerpina |
 | Relative `child-hercules` | Hercules | Herkules |
 | Relative `counterpart-zeus` | Zeus | Zeus |
@@ -214,6 +214,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Minerva | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Minerva |
 | Ovid, *Metamorphoses* 1\.517, trans. Miller | Owidiusz, *Metamorfozy* 1\.517, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 3\.308–317, trans. Miller | Owidiusz, *Metamorfozy* 3\.308–317, przeł. Miller (ang.) |
+| Ovid, *Metamorphoses* 3\.519–520, trans. Miller | Owidiusz, *Metamorfozy* 3\.519–520, przeł. Miller (ang.) |
 | Ovid, *Metamorphoses* 5\.523–530, trans. Miller | Owidiusz, *Metamorfozy* 5\.523–530, przeł. Miller (ang.) |
 | Virgil, *Aeneid* 8\.301, trans. Fairclough | Wergiliusz, *Eneida* 8\.301, przeł. Fairclough (ang.) |
 | Livy, *History of Rome* 1\.7.10, trans. Foster | Liwiusz, *Dzieje Rzymu* 1\.7.10, przeł. Foster (ang.) |
@@ -309,7 +310,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/jupiter` | `pl` | `sha256:8dc17b1c61407047f0c48bcee7b041a2928cb49bcf2eca5144ff7b6284a73ea7` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/jupiter` | `pl` | `sha256:6b11d36bb2a958e0812687dea5e790fbf449b222bcb8f325a810252291f5040a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:jupiter-statuette-met` | `pl` | `sha256:02c17738f228313d92246b57ce0715859c4609bf7a31ca4ce91ec98bdb041ef4` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter pl` prints it from the content file.

@@ -4,6 +4,7 @@ pantheon: norse
 type: god
 name:
   en: Gefjon
+  pl: Gefjon
 original:
   text: Gefjun
   lang: non
@@ -49,6 +50,7 @@ relatives:
     kind: consort
     name:
       en: a giant
+      pl: olbrzym
     ref: gefjon-giant
     cites:
       - source: prose-edda
@@ -67,6 +69,7 @@ relatives:
     kind: consort
     name:
       en: Skjold
+      pl: Skjold
     ref: skjold
     variant: v-skjold
     cites:
@@ -88,6 +91,7 @@ relatives:
     kind: child
     name:
       en: four sons of Gefjon
+      pl: czterej synowie Gefjon
     ref: gefjon-sons
     otherParent: consort-giant
     cites:
@@ -103,10 +107,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:c904dc723ee76fad
+image: gefjon-illustration-toronto
+
 summary:
   - id: s1
     text:
       en: "Gefjon is a Norse goddess, and women who die as maidens become her handmaids."
+      pl: Gefjon jest nordycką boginią, a kobiety, które umierają jako dziewice, zostają jej służebnymi.
     cites:
       - source: prose-edda
         work: gylfe
@@ -123,6 +130,7 @@ summary:
   - id: s2
     text:
       en: "The *Prose Edda* tells how she ploughs a piece of land out of Sweden with four oxen."
+      pl: "*Edda prozaiczna* opowiada, jak Gefjon czterema wołami wyoruje ze Szwecji kawał ziemi."
     cites:
       - source: prose-edda
         work: gylfe
@@ -141,6 +149,7 @@ summary:
   - id: s3
     text:
       en: "The land becomes the Danish island of Seeland."
+      pl: Ziemia ta staje się duńską wyspą Zelandią.
     cites:
       - source: prose-edda
         work: gylfe
@@ -170,6 +179,7 @@ summary:
   - id: s4
     text:
       en: "The oxen are her own sons by a giant."
+      pl: Woły to własni synowie Gefjon, których ma z olbrzymem.
     cites:
       - source: prose-edda
         work: gylfe
@@ -186,6 +196,7 @@ summary:
   - id: s5
     text:
       en: "In the *Poetic Edda*, [[loki|Loki]] insults her, and [[odin|Odin]] says that it is mad of him to rouse her anger."
+      pl: W *Eddzie poetyckiej* [[loki|Loki]] obraża Gefjon, a [[odin|Odyn]] mówi, że Loki jest szalony, skoro budzi jej gniew.
     cites:
       - source: poetic-edda
         work: lokasenna
@@ -198,10 +209,9 @@ summary:
           - text: "Othin spake: 21. “Mad art thou, Loki, and little of wit, The wrath of Gefjun to rouse;"
             page: 199
     check:
-      verdict: partly
-      note: 'The deed is there, the sentence can be read wrongly. Stanza 21 says that Loki is mad because he rouses the wrath of Gefjon; "calls him mad to rouse her anger" also reads as if Odin meant to rouse it.'
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:4ed2839980d73385
+      fingerprint: sha256:d24e37bf6d45e70d
     flags:
       - note: 'The sentence can be read as if Odin wanted to rouse her anger. Recommended: "In the *Poetic Edda*, Loki insults her, and Odin says that it is mad of him to rouse her anger." (links as now).'
         by: checker
@@ -212,10 +222,12 @@ myths:
   - id: gift
     title:
       en: King Gylfi's gift
+      pl: Dar króla Gylfiego
     claims:
       - id: gift-1
         text:
           en: "In the *Prose Edda*, Gylfi, a king in Sweden, wants to reward a travelling woman who has entertained him."
+          pl: W *Eddzie prozaicznej* Gylfi, król w Szwecji, chce wynagrodzić wędrującą kobietę, która umiliła mu czas.
         cites:
           - source: prose-edda
             work: gylfe
@@ -227,7 +239,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:8247212c4513b94a
+          fingerprint: sha256:a9abd8a955145fda
         flags:
           - note: 'Guide, section 2, rule 7: "by her story-telling" stands only in Anderson. The German Edda (Gylfis Betörung 1) has "als Lohn für ihre Unterhaltung", for her entertainment, without stories. Recommended: leave the stories out: "... wants to reward a travelling woman who has entertained him."'
             by: checker
@@ -237,6 +249,7 @@ myths:
       - id: gift-2
         text:
           en: "He gives her as much ploughland in his kingdom as four oxen can plough in a day and a night."
+          pl: Daje jej w swoim królestwie tyle ornej ziemi, ile cztery woły zdołają zaorać przez dzień i noc.
         cites:
           - source: prose-edda
             work: gylfe
@@ -253,6 +266,7 @@ myths:
       - id: gift-3
         text:
           en: "The woman is Gefjon, who is of the race of the [[glossary:aesir-and-vanir|Aesir]]."
+          pl: Tą kobietą jest Gefjon, która pochodzi z rodu [[glossary:aesir-and-vanir|Asów]].
         cites:
           - source: prose-edda
             work: gylfe
@@ -268,6 +282,7 @@ myths:
       - id: gift-4
         text:
           en: "She fetches four oxen from Jotunheim in the north, the home of the giants."
+          pl: Sprowadza ona cztery woły z Jotunheimu na północy, siedziby olbrzymów.
         cites:
           - source: prose-edda
             work: gylfe
@@ -291,6 +306,7 @@ myths:
       - id: gift-5
         text:
           en: "They are her own sons by a giant, and she sets them before the plough."
+          pl: Są to jej własni synowie, których ma z olbrzymem, a bogini zaprzęga ich do pługa.
         cites:
           - source: prose-edda
             work: gylfe
@@ -307,10 +323,12 @@ myths:
   - id: island
     title:
       en: The island of Seeland
+      pl: Wyspa Zelandia
     claims:
       - id: island-1
         text:
           en: "The plough cuts so deep that it tears up the land."
+          pl: Pług wchodzi tak głęboko, że wyrywa ziemię.
         cites:
           - source: prose-edda
             work: gylfe
@@ -322,7 +340,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:561f03a8818ed017
+          fingerprint: sha256:b6fcf3a9fc4708bd
         flags:
           - note: 'Guide, section 2, rule 7: the translations disagree. Anderson has "so hard and deep", the German Edda (Gylfis Betörung 1) "so breit und tief", so broad and deep. Recommended: keep what both have: "The plough cuts so deep that it tears up the land."'
             by: checker
@@ -332,6 +350,7 @@ myths:
       - id: island-2
         text:
           en: "The oxen draw the land westward into the sea and come to a stop in a sound."
+          pl: Woły ciągną tę ziemię na zachód, w morze, i zatrzymują się w cieśninie.
         cites:
           - source: prose-edda
             work: gylfe
@@ -354,6 +373,7 @@ myths:
       - id: island-3
         text:
           en: "There Gefjon makes the land fast and names it Seeland."
+          pl: Tam Gefjon umocowuje ziemię i nadaje jej nazwę Zelandia.
         cites:
           - source: prose-edda
             work: gylfe
@@ -376,6 +396,7 @@ myths:
       - id: island-4
         text:
           en: "In the place that the land has left there is now a lake, Lake Malar in Sweden."
+          pl: "W miejscu, które pozostało po tej ziemi, znajduje się teraz jezioro Melar w Szwecji."
         cites:
           - source: prose-edda
             work: gylfe
@@ -398,6 +419,7 @@ myths:
       - id: island-5
         text:
           en: "The bays of the lake match the headlands of Seeland."
+          pl: Zatoki jeziora odpowiadają przylądkom Zelandii.
         cites:
           - source: prose-edda
             work: gylfe
@@ -416,6 +438,7 @@ myths:
       - id: island-6
         text:
           en: "The *Prose Edda* quotes the poet Bragi the Old, who says that Gefjon is glad as she draws the land away from Gylfi."
+          pl: "*Edda prozaiczna* przytacza słowa poety Bragiego Starego, który mówi, że Gefjon jest radosna, gdy odciąga ziemię od Gylfiego."
         cites:
           - source: prose-edda
             work: gylfe
@@ -432,10 +455,17 @@ myths:
                       Drew from Gylfe
                       The excellent land,
                       Denmark's increase
+                  pl:
+                    text: |-
+                      Radosna Gefjon
+                      Odciągnęła od Gylfiego
+                      Wyborną ziemię,
+                      Przyrost Danii
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:aeb28d2bf52cdef4
+          fingerprint: sha256:7dc49d546a684aa8
         flags:
           - note: 'Two points of style. A myth is told in the present tense (guide, section 5), and "The book" has no name before it in this block. Recommended: "The *Prose Edda* quotes the poet Bragi the Old, who says that Gefjon is glad as she draws the land away from Gylfi."'
             by: checker
@@ -445,6 +475,7 @@ myths:
       - id: island-7
         text:
           en: "In his verses the oxen have four heads and eight eyes, and steam rises as they run."
+          pl: W wierszach Bragiego woły mają cztery głowy i ośmioro oczu, a gdy biegną, unosi się para.
         cites:
           - source: prose-edda
             work: gylfe
@@ -467,10 +498,12 @@ myths:
   - id: maidens
     title:
       en: The fourth of the goddesses
+      pl: Czwarta z bogiń
     claims:
       - id: maidens-1
         text:
           en: "The *Prose Edda* counts Gefjon as the fourth of the goddesses."
+          pl: "*Edda prozaiczna* wymienia Gefjon jako czwartą z bogiń."
         cites:
           - source: prose-edda
             work: gylfe
@@ -487,6 +520,7 @@ myths:
       - id: maidens-2
         text:
           en: "It calls her a maiden here, although it gives her four sons in the story of the plough."
+          pl: Nazywa ją tu dziewicą, choć w opowieści o orce daje jej czterech synów.
         cites:
           - source: prose-edda
             work: gylfe
@@ -510,6 +544,7 @@ myths:
       - id: maidens-3
         text:
           en: "Those who die as maidens become her handmaids."
+          pl: Te, które umierają jako dziewice, zostają jej służebnymi.
         cites:
           - source: prose-edda
             work: gylfe
@@ -525,6 +560,7 @@ myths:
       - id: maidens-4
         text:
           en: "She is among the goddesses at the feast that the gods hold when [[aegir-and-ran|Aegir]] visits [[glossary:asgard|Asgard]]."
+          pl: Gefjon jest wśród bogiń na uczcie, którą bogowie wydają, gdy [[aegir-and-ran|Aegir]] odwiedza [[glossary:asgard|Asgard]].
         cites:
           - source: prose-edda
             work: brage
@@ -549,10 +585,12 @@ myths:
   - id: insult
     title:
       en: Loki's insult
+      pl: Obelga Lokiego
     claims:
       - id: insult-1
         text:
           en: "In a poem of the *Poetic Edda*, there is a feast in the hall of Aegir, where Loki insults the gods and goddesses."
+          pl: W jednej z pieśni *Eddy poetyckiej* we dworze Aegira odbywa się uczta, na której Loki obraża bogów i boginie.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -574,7 +612,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:28e39860d366c5cb
+          fingerprint: sha256:2c6af5e9b8c73872
         flags:
           - note: 'The second quote ("In shall I go into Ægir''s hall") is stanza 3, but the citation says Lokasenna 1. Recommended: passage "1–3", pages as now.'
             by: checker
@@ -584,6 +622,7 @@ myths:
       - id: insult-2
         text:
           en: "While he quarrels with [[bragi|Bragi]], Gefjon asks the two gods why they stir up hatred with bitter words."
+          pl: Gdy Loki kłóci się z [[bragi|Bragim]], Gefjon pyta obu bogów, dlaczego gorzkimi słowami wzniecają nienawiść.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -601,6 +640,7 @@ myths:
       - id: insult-3
         text:
           en: "Loki tells her to be silent and says that she lay with a handsome boy who gave her a bright necklace."
+          pl: Loki każe jej milczeć i mówi, że spała z urodziwym młodzieńcem, który dał jej lśniący naszyjnik.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -616,6 +656,7 @@ myths:
       - id: insult-4
         text:
           en: "Bellows, the translator of the poem, notes that nothing is known of this event."
+          pl: Bellows, tłumacz tej pieśni, odnotowuje, że o tym wydarzeniu nic nie wiadomo.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -631,6 +672,7 @@ myths:
       - id: insult-5
         text:
           en: "Odin says that it is mad of Loki to rouse the anger of Gefjon."
+          pl: Odyn mówi, że Loki jest szalony, skoro budzi gniew Gefjon.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -655,11 +697,13 @@ myths:
             quotes:
               - text: "Szalony'ś Loku i bez rozsądku, gdy gniéw Gefiony obudzasz: losy żyjących jéj są wiadome, równie jak mnie."
                 fromImage: true
+                shown:
+                  pl:
+                    text: "Szalonyś [Loki] i bez rozsądku, gdy gniew [Gefjon] obudzasz: losy żyjących jej są wiadome, równie jak mnie."
         check:
-          verdict: partly
-          note: 'Two faults. The relative clause "who sees the fate of all" stands as a fact of the page, but it is Odin''s speech, and he adds "methinks". And "calls Loki mad to rouse the anger of Gefjon" also reads as if Odin meant to rouse it; stanza 21 says that it is mad of Loki to rouse it.'
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:1c71be6ddd9e7372
+          fingerprint: sha256:048cf704800e1ea8
         flags:
           - note: 'A speech told as fact, and an unclear "to rouse". Recommended, as two sentences: "Odin says that it is mad of Loki to rouse the anger of Gefjon." and "He thinks that she sees the fate of all, as he does himself.", the second with a new id and the same citations.'
             by: checker
@@ -669,6 +713,7 @@ myths:
       - id: insult-9
         text:
           en: "He thinks that she sees the fate of all, as he does himself."
+          pl: Uważa, że Gefjon widzi los wszystkich, tak jak on sam.
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -686,9 +731,14 @@ myths:
             quotes:
               - text: "Szalony'ś Loku i bez rozsądku, gdy gniéw Gefiony obudzasz: losy żyjących jéj są wiadome, równie jak mnie."
                 fromImage: true
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:bc5fc1bcaa0bb934
       - id: insult-6
         text:
           en: "Bellows finds that these words fit [[frigg|Frigg]] and nothing that is known of Gefjon."
+          pl: Zdaniem Bellowsa słowa te pasują do [[frigg|Frigg]], a nie pasują do niczego, co wiadomo o Gefjon.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -707,6 +757,7 @@ myths:
       - id: insult-7
         text:
           en: "He mentions a suggestion that Gefjon is really Frigg under another name."
+          pl: Bellows wspomina o przypuszczeniu, że Gefjon to w rzeczywistości Frigg pod innym imieniem.
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -722,12 +773,12 @@ myths:
       - id: insult-8
         text:
           en: "The page of [[loki|Loki]] tells more of this quarrel."
+          pl: Na stronie [[loki|Lokiego]] można przeczytać więcej o tej kłótni.
         exempt: Navigation. The story is cited there.
         check:
-          verdict: partly
-          note: 'Compared with the page of Loki: it does not tell "the whole quarrel". It has Odin, Frigg, Baldr and Thor, but neither the quarrel with Bragi nor the words with Gefjon.'
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:7c4f93f93a852ed5
+          fingerprint: sha256:adb60a6a022b3079
         flags:
           - note: 'The page of Loki does not tell the whole quarrel. Recommended: "The page of Loki tells more of this quarrel." (link as now), like the sentence on the page of Aegir and Ran.'
             by: checker
@@ -737,10 +788,12 @@ myths:
   - id: denmark
     title:
       en: Gefjon in Denmark
+      pl: Gefjon w Danii
     claims:
       - id: denmark-1
         text:
           en: "Anderson, the translator of the *Prose Edda*, writes that Gefjon is usually explained as a goddess of farming."
+          pl: Anderson, tłumacz *Eddy prozaicznej*, pisze, że Gefjon jest zwykle objaśniana jako bogini rolnictwa.
         cites:
           - source: edition-notes
             work: prose-edda
@@ -756,6 +809,7 @@ myths:
       - id: denmark-2
         text:
           en: "Neckel, who translated the book into German, writes that she was worshipped in pagan Denmark."
+          pl: Neckel, który przełożył tę księgę na niemiecki, pisze, że Gefjon czczono w pogańskiej Danii.
         cites:
           - source: edition-notes
             work: juengere-edda
@@ -771,6 +825,7 @@ myths:
       - id: denmark-3
         text:
           en: "He thinks that she was probably a goddess of the dead and of fertility."
+          pl: Uważa, że była ona prawdopodobnie boginią zmarłych i płodności.
         cites:
           - source: edition-notes
             work: juengere-edda
@@ -786,6 +841,7 @@ myths:
       - id: denmark-4
         text:
           en: 'His proof is Gefnö, a village on the east coast of Seeland, whose name he explains as "Gefjon''s hill".'
+          pl: Dowodem jest dla niego Gefnö, wieś na wschodnim wybrzeżu Zelandii, której nazwę objaśnia jako „wzgórze Gefjon”.
         cites:
           - source: edition-notes
             work: juengere-edda
@@ -801,6 +857,7 @@ myths:
       - id: denmark-5
         text:
           en: "He adds that the verses of Bragi the Old describe a carving on a shield, a gift to the poet from a Danish prince."
+          pl: Dodaje, że wiersze Bragiego Starego opisują rzeźbę na tarczy, którą poeta dostał w darze od duńskiego księcia.
         cites:
           - source: edition-notes
             work: juengere-edda
@@ -816,6 +873,7 @@ myths:
       - id: denmark-6
         text:
           en: "From this he concludes that the story was known in Denmark around AD 800."
+          pl: Wnioskuje z tego, że około 800 roku n.e. opowieść tę znano w Danii.
         cites:
           - source: edition-notes
             work: juengere-edda
@@ -833,10 +891,12 @@ variants:
     of: gift
     title:
       en: Sent out by Odin
+      pl: Wysłana przez Odyna
     claims:
       - id: v-sent-1
         text:
           en: "In the *Heimskringla*, a chronicle of kings, Odin sends Gefjon north across the sound to discover new countries, and Gylfi gives her land."
+          pl: W *Heimskringli*, kronice królów, Odyn wysyła Gefjon przez cieśninę na północ, by odkrywała nowe kraje, a Gylfi daje jej ziemię.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -849,10 +909,11 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:2af1da552d1ce3dc
+          fingerprint: sha256:3bb73921c9437dea
       - id: v-sent-2
         text:
           en: "She then goes to Jotunheim, bears four sons to a giant and turns them into oxen."
+          pl: Potem Gefjon udaje się do Jotunheimu, rodzi olbrzymowi czterech synów i zamienia ich w woły.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -870,10 +931,12 @@ variants:
     of: maidens-2
     title:
       en: The wife of Skjold
+      pl: Żona Skjolda
     claims:
       - id: v-skjold-1
         text:
           en: "In the *Heimskringla*, Gefjon settles on Seeland and marries Skjold, a son of Odin."
+          pl: W *Heimskringli* Gefjon osiada na Zelandii i wychodzi za Skjolda, syna Odyna.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -892,6 +955,7 @@ variants:
       - id: v-skjold-2
         text:
           en: "They live at Leidre, which, as Laing, the translator, notes, is considered the oldest royal seat in Denmark."
+          pl: Mieszkają w Leidre, które, jak odnotowuje tłumacz Laing, uchodzi za najstarszą siedzibę królewską w Danii.
         cites:
           - source: heimskringla
             work: ynglinga-saga
@@ -929,3 +993,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "Yes, the wording stays (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:459177eb15307b63317ae70ef5e87db648496695cbea35a87fa49722e5a8c63c
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:60a53d0222a0280d89612dfba7484029bf562b94a4e0abac38a487bbb7872706
+    of: sha256:ca024413897cfae62df04a32a9c18a029773394810948ca543632ac3e37a52ec
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:459177eb15307b63317ae70ef5e87db648496695cbea35a87fa49722e5a8c63c
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:60a53d0222a0280d89612dfba7484029bf562b94a4e0abac38a487bbb7872706

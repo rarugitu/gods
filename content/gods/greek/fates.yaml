@@ -7,6 +7,7 @@ pantheon: greek
 type: group
 name:
   en: Fates
+  pl: Mojry
 original:
   text: Μοῖραι
   lang: grc
@@ -61,7 +62,7 @@ domains:
       fingerprint: sha256:dcb5719738f73dce
 symbols:
   - id: thread
-    name: { en: thread }
+    name: { en: thread, pl: nić }
     cites:
       - source: iliad
         passage: "20.127–128"
@@ -87,7 +88,7 @@ symbols:
       date: 2026-12-28
       fingerprint: sha256:b2ba2f82837df283
   - id: shears
-    name: { en: shears }
+    name: { en: shears, pl: nożyce }
     cites:
       - source: bulfinch
         passage: "1 p. 20"
@@ -101,7 +102,7 @@ symbols:
       date: 2026-12-28
       fingerprint: sha256:22f5cadf5ddc9df2
   - id: sceptre
-    name: { en: sceptre }
+    name: { en: sceptre, pl: berło }
     cites:
       - source: smith
         passage: "Moira"
@@ -117,7 +118,7 @@ symbols:
 relatives:
   - id: parent-zeus
     kind: parent
-    name: { en: Zeus }
+    name: { en: Zeus, pl: Zeus }
     ref: zeus
     oneSided: The page of Zeus was approved before this page was written.
     cites:
@@ -144,7 +145,7 @@ relatives:
       fingerprint: sha256:f915acf0bd9544eb
   - id: parent-themis
     kind: parent
-    name: { en: Themis }
+    name: { en: Themis, pl: Temida }
     ref: themis
     cites:
       - source: hesiod
@@ -168,7 +169,7 @@ relatives:
       fingerprint: sha256:6ce620c3fe6a4f97
   - id: parent-night
     kind: parent
-    name: { en: Night }
+    name: { en: Night, pl: Noc }
     ref: night
     variant: daughters-of-night
     cites:
@@ -186,7 +187,7 @@ relatives:
       fingerprint: sha256:df84f5308a341de4
   - id: parent-erebus
     kind: parent
-    name: { en: Erebus }
+    name: { en: Erebus, pl: Ereb }
     ref: erebus
     variant: night-and-erebus
     cites:
@@ -211,7 +212,7 @@ relatives:
       fingerprint: sha256:c504956b361e127b
   - id: parent-night-with-erebus
     kind: parent
-    name: { en: Night }
+    name: { en: Night, pl: Noc }
     ref: night
     variant: night-and-erebus
     cites:
@@ -236,7 +237,7 @@ relatives:
       fingerprint: sha256:0d6ddd649b63bda8
   - id: sibling-hours
     kind: sibling
-    name: { en: Hours }
+    name: { en: Hours, pl: Hory }
     ref: hours
     cites:
       - source: hesiod
@@ -253,7 +254,7 @@ relatives:
       fingerprint: sha256:05d8af35f5d06336
   - id: sibling-furies
     kind: sibling
-    name: { en: Furies }
+    name: { en: Furies, pl: Erynie }
     ref: furies
     variant: sisters-of-furies
     cites:
@@ -275,7 +276,7 @@ relatives:
       fingerprint: sha256:20d187b1b0a11099
   - id: member-clotho
     kind: member
-    name: { en: Clotho }
+    name: { en: Clotho, pl: Kloto }
     ref: clotho
     cites:
       - source: hesiod
@@ -291,7 +292,7 @@ relatives:
       fingerprint: sha256:de72b436e360a307
   - id: member-lachesis
     kind: member
-    name: { en: Lachesis }
+    name: { en: Lachesis, pl: Lachesis }
     ref: lachesis
     cites:
       - source: hesiod
@@ -307,7 +308,7 @@ relatives:
       fingerprint: sha256:4feadf4c32d5f1ee
   - id: member-atropos
     kind: member
-    name: { en: Atropos }
+    name: { en: Atropos, pl: Atropos }
     ref: atropos
     cites:
       - source: hesiod
@@ -321,10 +322,13 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:8e61f029ca035cac
+image: fates-engraving-met
+
 summary:
   - id: s1
     text:
       en: "The Fates are three sisters, Clotho, Lachesis and Atropos, the daughters of [[zeus|Zeus]] and Themis."
+      pl: "Mojry to trzy siostry, Kloto, Lachesis i Atropos, córki [[zeus|Zeusa]] i Temidy."
     cites:
       - source: hesiod
         work: theogony
@@ -342,6 +346,7 @@ summary:
   - id: s2
     text:
       en: "They give mortals both good and evil."
+      pl: "Dają śmiertelnym zarówno dobro, jak i zło."
     cites:
       - source: hesiod
         work: theogony
@@ -357,6 +362,7 @@ summary:
   - id: s3
     text:
       en: "In the *Iliad*, [[hera|Hera]] says that Fate spun the lot of the hero [[glossary:achilles|Achilles]] with her thread at his birth."
+      pl: "W *Iliadzie* [[hera|Hera]] mówi, że przy narodzinach herosa [[glossary:achilles|Achillesa]] Przeznaczenie uprzędło swoją nicią jego los."
     cites:
       - source: iliad
         passage: "20.112–114"
@@ -375,13 +381,13 @@ summary:
           - text: "he suffer whatever Fate spun for him with her thread at his birth, when his mother bare him"
             page: 391
     check:
-      verdict: partly
-      note: "The words are Hera's, in a speech to the gods (20.112-128), and she says that Achilles shall suffer whatever Fate spun for him. The sentence tells it as a fact of the Iliad and does not say that Hera speaks."
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:b10b4efd020a1f1d
+      fingerprint: sha256:69aeda04c8805af1
   - id: s4
     text:
       en: "It is said, writes Apollodorus, that the Fates declare that the child Meleager will die when a burning piece of wood has burnt out."
+      pl: "Podobno, pisze Apollodoros, Mojry ogłaszają, że mały Meleager umrze, gdy dopali się płonący kawałek drewna."
     cites:
       - source: apollodorus
         work: library
@@ -391,10 +397,9 @@ summary:
         quotes:
           - text: "It issaid that, when he was seven days old, the Fates came and declared that Meleager should die when the brand burning on the hearth was burnt out"
     check:
-      verdict: partly
-      note: 'The passage gives this as hearsay: "It is said that, when he was seven days old, the Fates came and declared". The sentence tells it as plain fact, in greater strength, and names no source.'
+      verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:63526b8b74ceedb5
+      fingerprint: sha256:9037536c2c35551b
     flags:
       - note: "“Brand” for a burning piece of wood is an old word, which many readers know only as a trade name; it is not explained here nor in the block “The brand of Meleager”. Recommended: at the first mention in the summary and in the block, write “a burning piece of wood, a brand”, or only “a burning piece of wood”."
         by: checker
@@ -404,6 +409,7 @@ summary:
   - id: s5
     text:
       en: "When the gods fight the Giants, the Fates kill two of them with clubs of bronze."
+      pl: "Gdy bogowie walczą z Gigantami, Mojry zabijają dwóch z nich maczugami z brązu."
     cites:
       - source: apollodorus
         work: library
@@ -421,10 +427,12 @@ myths:
   - id: three-sisters
     title:
       en: The three sisters
+      pl: Trzy siostry
     claims:
       - id: sisters-1
         text:
           en: "Hesiod's *Theogony* names Clotho, Lachesis and Atropos, and says that Zeus gave them the greatest honour."
+          pl: "*Teogonia* Hezjoda wymienia Kloto, Lachesis i Atropos i mówi, że Zeus obdarzył je największą czcią."
         cites:
           - source: hesiod
             work: theogony
@@ -436,6 +444,9 @@ myths:
                 shown:
                   en:
                     text: "the Moerae (Fates) to whom wise Zeus gave the greatest honour, Clotho, and Lachesis, and Atropos who give mortal men evil and good to have."
+                  pl:
+                    text: "Mojry, którym mądry Zeus dał największą cześć, Kloto, Lachesis i Atropos, które dają śmiertelnym ludziom w udziale zło i dobro."
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -443,6 +454,7 @@ myths:
       - id: sisters-2
         text:
           en: "Smith's *Dictionary* explains the three and lists the signs that works of art give them."
+          pl: "*Słownik* Smitha objaśnia, kim są trzy siostry, i wymienia znaki, z którymi przedstawiają je dzieła sztuki."
         cites:
           - source: smith
             passage: "Moira"
@@ -460,6 +472,7 @@ myths:
       - id: clotho-1
         text:
           en: "In this account, Clotho is the Fate who spins."
+          pl: "W tym ujęciu Kloto jest Mojrą, która przędzie."
         cites:
           - source: smith
             passage: "Moira"
@@ -474,6 +487,7 @@ myths:
       - id: clotho-2
         text:
           en: "Artists give her a spindle or a roll, the book of fate."
+          pl: "Artyści dają jej wrzeciono albo zwój, czyli księgę losu."
         cites:
           - source: smith
             passage: "Moira"
@@ -488,6 +502,7 @@ myths:
       - id: lachesis-1
         text:
           en: "Lachesis is the one who assigns each person a fate."
+          pl: "Lachesis to ta, która każdemu człowiekowi przydziela los."
         cites:
           - source: smith
             passage: "Moira"
@@ -502,6 +517,7 @@ myths:
       - id: lachesis-2
         text:
           en: "In art she points with a staff to the horoscope on a globe."
+          pl: "W sztuce wskazuje laską horoskop na globusie."
         cites:
           - source: smith
             passage: "Moira"
@@ -517,6 +533,7 @@ myths:
       - id: atropos-1
         text:
           en: "Atropos is the fate that cannot be avoided."
+          pl: "Atropos to los, którego nie można uniknąć."
         cites:
           - source: smith
             passage: "Moira"
@@ -531,6 +548,7 @@ myths:
       - id: atropos-2
         text:
           en: "In art she has a pair of scales, a sundial or a cutting instrument."
+          pl: "W sztuce ma wagę, zegar słoneczny albo narzędzie do cięcia."
         cites:
           - source: smith
             passage: "Moira"
@@ -546,6 +564,7 @@ myths:
       - id: sisters-3
         text:
           en: "Poets, the *Dictionary* adds, sometimes describe the three as old and ugly, but artists show them as grave maidens."
+          pl: "Poeci, dodaje *Słownik*, czasem opisują trzy siostry jako stare i brzydkie, ale artyści przedstawiają je jako poważne dziewczęta."
         cites:
           - source: smith
             passage: "Moira"
@@ -565,6 +584,7 @@ myths:
       - id: sisters-4
         text:
           en: "At [[glossary:delphi|Delphi]], it says, they were only two, as goddesses of birth and of death."
+          pl: "Podaje też, że w [[glossary:delphi|Delfach]] były tylko dwie, jako boginie narodzin i śmierci."
         cites:
           - source: smith
             passage: "Moira"
@@ -579,10 +599,12 @@ myths:
   - id: thread-of-life
     title:
       en: The thread of life
+      pl: Nić życia
     claims:
       - id: thread-1
         text:
           en: "In the *Iliad*, [[hera|Hera]] says that Achilles will suffer whatever Fate spun for him with her thread at his birth."
+          pl: "W *Iliadzie* [[hera|Hera]] mówi, że Achilles wycierpi wszystko, co przy narodzinach uprzędło mu swoją nicią Przeznaczenie."
         cites:
           - source: iliad
             passage: "20.112–114"
@@ -607,6 +629,7 @@ myths:
       - id: thread-2
         text:
           en: "In the *Odyssey*, their king Alcinous tells the [[glossary:phaeacians|Phaeacians]] that Fate and the dread Spinners did the same for his guest, [[glossary:odysseus|Odysseus]]."
+          pl: "W *Odysei* król Alkinoos mówi swoim [[glossary:phaeacians|Feakom]], że Przeznaczenie i groźne Prządki tak samo uprzędły los jego gościowi, [[glossary:odysseus|Odyseuszowi]]."
         cites:
           - source: odyssey
             passage: "7.10–11"
@@ -631,10 +654,17 @@ myths:
             pages: [206]
             quotes:
               - text: "niech się tam rozlicza Z wyrokami przeznaczeń, jakie tajemnicza Nić mu snuje przez twarde prządki uprzędzona, Kiedy na świat dziecięciem wyszedł z matki łona."
+                shown:
+                  pl:
+                    text: |-
+                      niech się tam rozlicza
+                      Z wyrokami przeznaczeń, jakie tajemnicza
+                      Nić mu snuje przez twarde prządki uprzędzona,
+                      Kiedy na świat dziecięciem wyszedł z matki łona.
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:a2bb3bbe08be745d
+          fingerprint: sha256:f9325313a1485105
         flags:
           - note: "Alcinous is not explained at his first mention (guide, section 3), and the glossary entry for the Phaeacians does not name him. Recommended: “their king Alcinous tells the Phaeacians”, with Odyssey 7.10–11 (“he was king over all the Phaeacians”) in place of one of the present citations."
             by: checker
@@ -644,6 +674,7 @@ myths:
       - id: thread-3
         text:
           en: "Others in the two poems say that it is the gods who spin the thread for mortals."
+          pl: "Inni w obu poematach mówią, że to bogowie przędą nić śmiertelnym."
         cites:
           - source: iliad
             passage: "24.525–526"
@@ -664,6 +695,7 @@ myths:
       - id: thread-4
         text:
           en: "Bulfinch writes that the three Fates have shears and cut the thread when they please."
+          pl: "Bulfinch pisze, że trzy Mojry mają nożyce i przecinają nić, kiedy im się podoba."
         cites:
           - source: bulfinch
             passage: "1 p. 20"
@@ -679,6 +711,7 @@ myths:
       - id: thread-5
         text:
           en: "In Homer, according to Smith's *Dictionary*, Zeus can save even those whom their fate is about to seize."
+          pl: "U Homera, według *Słownika* Smitha, Zeus może ocalić nawet tych, których los już ma pochwycić."
         cites:
           - source: smith
             passage: "Moira"
@@ -695,10 +728,12 @@ myths:
   - id: giants-and-typhoeus
     title:
       en: The Giants and Typhoeus
+      pl: Giganci i Tyfoeus
     claims:
       - id: giants-1
         text:
           en: "In Apollodorus, the Fates fight with bronze clubs when the gods do battle with the Giants, the sons of [[gaia|Gaia]]."
+          pl: "U Apollodorosa Mojry walczą maczugami z brązu, gdy bogowie toczą bitwę z Gigantami, synami [[gaia|Gai]]."
         cites:
           - source: apollodorus
             work: library
@@ -718,7 +753,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:ffc035aaa459b061
+          fingerprint: sha256:d9311cd09aa63a30
         flags:
           - note: "The Giants are not explained at their first mention, and they have no glossary entry. Recommended: say who they are in this block, “the Giants, sons of Gaia”, with Apollodorus 1.6.1 (scan page 107)."
             by: checker
@@ -728,6 +763,7 @@ myths:
       - id: giants-2
         text:
           en: "They kill two of them, Agrius and Thoas."
+          pl: "Zabijają dwóch Gigantów, Agriosa i Toasa."
         cites:
           - source: apollodorus
             work: library
@@ -743,6 +779,7 @@ myths:
       - id: giants-3
         text:
           en: "Later Zeus pursues Typhoeus, a hybrid of man and beast, to a mountain called Nysa."
+          pl: "Później Zeus ściga Tyfoeusa, mieszańca człowieka i zwierzęcia, aż na górę zwaną Nysą."
         cites:
           - source: apollodorus
             work: library
@@ -768,6 +805,7 @@ myths:
       - id: giants-4
         text:
           en: "There the Fates deceive him, and he eats of the “ephemeral fruits”, believing that they will make him stronger."
+          pl: "Tam Mojry zwodzą Tyfoeusa, a on kosztuje „efemerycznych owoców”, wierząc, że dadzą mu więcej sił."
         cites:
           - source: apollodorus
             work: library
@@ -783,6 +821,7 @@ myths:
       - id: giants-5
         text:
           en: "Zeus pursues him again and at last throws Mount Etna on him."
+          pl: "Zeus znów ściga Tyfoeusa i w końcu zrzuca na niego górę Etnę."
         cites:
           - source: apollodorus
             work: library
@@ -799,10 +838,12 @@ myths:
   - id: meleager
     title:
       en: Meleager and the burning wood
+      pl: Meleager i płonące drewno
     claims:
       - id: meleager-1
         text:
           en: "Apollodorus reports a story that the Fates come when Meleager, the son of Althaea, is seven days old."
+          pl: "Apollodoros przytacza opowieść, według której Mojry przychodzą, gdy Meleager, syn Altei, ma siedem dni."
         cites:
           - source: apollodorus
             work: library
@@ -813,13 +854,13 @@ myths:
               - text: "Althaea had also a son Melea- ger"
               - text: "It issaid that, when he was seven days old, the Fates came"
         check:
-          verdict: partly
-          note: 'Apollodorus gives this as hearsay: "It is said that, when he was seven days old, the Fates came". The sentence names Apollodorus but leaves out that he only reports what is said.'
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:cba3ad15e5db102f
+          fingerprint: sha256:fd6e897d1e4fb9d6
       - id: meleager-2
         text:
           en: "They declare that he will die when a piece of wood burning on the hearth is burnt out."
+          pl: "Ogłaszają, że umrze on, gdy dopali się kawałek drewna, który płonie w palenisku."
         cites:
           - source: apollodorus
             work: library
@@ -831,10 +872,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:2dc70f04fea77cfa
+          fingerprint: sha256:99f7e0288ac46a04
       - id: meleager-3
         text:
           en: "Althaea snatches up the burning wood and puts it in a chest."
+          pl: "Altea chwyta płonące drewno i wkłada je do skrzyni."
         cites:
           - source: apollodorus
             work: library
@@ -846,10 +888,11 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:904ef8a14aba054b
+          fingerprint: sha256:ee17c64e568d5647
       - id: meleager-4
         text:
           en: "Grown up, Meleager kills a boar sent by [[artemis|Artemis]] and gives its skin to the huntress Atalanta."
+          pl: "Dorosły Meleager zabija dzika zesłanego przez [[artemis|Artemidę]] i oddaje jego skórę łowczyni Atalancie."
         cites:
           - source: apollodorus
             work: library
@@ -870,6 +913,7 @@ myths:
       - id: meleager-5
         text:
           en: "His mother's brothers take the skin from Atalanta, and he kills them."
+          pl: "Bracia jego matki odbierają skórę Atalancie, a Meleager ich zabija."
         cites:
           - source: apollodorus
             work: library
@@ -883,7 +927,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:5879d8a483aa324c
+          fingerprint: sha256:e6f1ec71dc1c9b59
         flags:
           - note: "After “His mother's brothers”, the words “from her” can be read as from his mother. Recommended: “take the skin from Atalanta”."
             by: checker
@@ -893,6 +937,7 @@ myths:
       - id: meleager-6
         text:
           en: "In her grief Althaea sets light to the wood, and Meleager dies at once."
+          pl: "Pogrążona w żalu Altea podpala drewno i Meleager natychmiast umiera."
         cites:
           - source: apollodorus
             work: library
@@ -904,14 +949,16 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:2e0e7e2b3d6f67f2
+          fingerprint: sha256:f3e909457af44373
   - id: favour-and-trick
     title:
       en: A favour and a trick
+      pl: Łaska i podstęp
     claims:
       - id: favour-1
         text:
           en: "In Apollodorus, the Fates grant [[apollo|Apollo]] a favour: Admetus, the king of Pherae, may escape death if someone chooses to die for him."
+          pl: "U Apollodorosa Mojry wyświadczają [[apollo|Apollinowi]] łaskę: Admet, król Feraj, będzie mógł uniknąć śmierci, jeśli ktoś zdecyduje się za niego umrzeć."
         cites:
           - source: apollodorus
             work: library
@@ -930,7 +977,7 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:2d673de0b77c141f
+          fingerprint: sha256:fdc8f136bac361be
         flags:
           - note: "Admetus is not explained at his first mention. Recommended: “Admetus, the king of Pherae”, as on the page of Apollo, with Apollodorus 1.9.14–15 (scan page 157: “Admetus reigned over Pherae”)."
             by: checker
@@ -940,6 +987,7 @@ myths:
       - id: favour-2
         text:
           en: "When the day comes, his father and mother refuse, and his wife Alcestis dies in his place."
+          pl: "Gdy nadchodzi ten dzień, ojciec i matka Admeta odmawiają, a zamiast niego umiera jego żona Alkestis."
         cites:
           - source: apollodorus
             work: library
@@ -957,6 +1005,7 @@ myths:
       - id: favour-3
         text:
           en: "[[persephone|Persephone]] sends her back or, as some say, [[glossary:heracles|Heracles]] fights [[hades|Hades]] and brings her up."
+          pl: "[[persephone|Persefona]] odsyła ją na górę albo, jak mówią niektórzy, [[glossary:heracles|Herakles]] walczy z [[hades|Hadesem]] i sprowadza ją z powrotem."
         cites:
           - source: apollodorus
             work: library
@@ -980,6 +1029,7 @@ myths:
       - id: trick-1
         text:
           en: "Smith's *Dictionary* tells how the Fates and Eileithyia, the goddess of childbirth, try at Hera's request to hold back the birth of Heracles."
+          pl: "*Słownik* Smitha opowiada, jak Mojry i Ejlejtyja, bogini porodów, próbują na prośbę Hery powstrzymać narodziny Heraklesa."
         cites:
           - source: homeric-hymns
             passage: "3.97–101"
@@ -1000,6 +1050,7 @@ myths:
       - id: trick-2
         text:
           en: "Galinthias, a friend of his mother Alcmene, rushes in with the false news that a son is born."
+          pl: "Galintias, przyjaciółka jego matki Alkmeny, wpada z fałszywą wiadomością, że urodził się syn."
         cites:
           - source: smith
             passage: "Galinthias"
@@ -1015,6 +1066,7 @@ myths:
       - id: trick-3
         text:
           en: "In surprise the goddesses drop their arms, the spell breaks, and Heracles is born."
+          pl: "Zaskoczone boginie opuszczają ręce, czar pryska i Herakles przychodzi na świat."
         cites:
           - source: smith
             passage: "Galinthias"
@@ -1029,6 +1081,7 @@ myths:
       - id: trick-4
         text:
           en: "In revenge they turn Galinthias into a weasel or a cat."
+          pl: "Z zemsty Mojry i Ejlejtyja zamieniają Galintias w łasicę albo w kota."
         cites:
           - source: smith
             passage: "Galinthias"
@@ -1043,6 +1096,7 @@ myths:
       - id: trick-5
         text:
           en: "[[hecate|Hecate]] takes pity on her and makes her her attendant."
+          pl: "[[hecate|Hekate]] lituje się nad nią i czyni ją swoją służebnicą."
         cites:
           - source: smith
             passage: "Galinthias"
@@ -1059,10 +1113,12 @@ variants:
     of: parent-zeus
     title:
       en: Daughters of Night
+      pl: Córki Nocy
     claims:
       - id: v-night-1
         text:
           en: "Earlier in the same *Theogony*, Night bears the Fates though she “lay with none”."
+          pl: "Wcześniej w tej samej *Teogonii* Noc rodzi Mojry, choć „z nikim nie dzieliła łoża”."
         cites:
           - source: hesiod
             work: theogony
@@ -1088,10 +1144,12 @@ variants:
     of: parent-zeus
     title:
       en: Daughters of Night and Erebus
+      pl: Córki Nocy i Ereba
     claims:
       - id: v-erebus-1
         text:
           en: "In Hyginus, the parents of the Fates are Night and Erebus, who both come from Chaos in Hesiod."
+          pl: "U Hyginusa rodzicami Mojr są Noc i Ereb, którzy według Hezjoda oboje pochodzą z Chaosu."
         cites:
           - source: hesiod
             work: theogony
@@ -1118,15 +1176,17 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:27d3e1ff5e602b9e
+          fingerprint: sha256:6f47aeb409e18211
   - id: zeus-submits
     of: thread-5
     title:
       en: Zeus under the Fates
+      pl: Zeus poddany Mojrom
     claims:
       - id: v-zeus-1
         text:
           en: "In other authors, says Smith's *Dictionary*, Zeus himself must submit to the Fates."
+          pl: "U innych autorów, mówi *Słownik* Smitha, sam Zeus musi się poddać Mojrom."
         cites:
           - source: smith
             passage: "Moira"
@@ -1143,10 +1203,12 @@ variants:
     of: meleager
     title:
       en: Three sayings about Meleager
+      pl: Trzy wypowiedzi o Meleagrze
     claims:
       - id: v-meleager-1
         text:
           en: "In Hyginus, when Meleager is born, the Fates suddenly appear in the palace."
+          pl: "U Hyginusa, gdy rodzi się Meleager, w pałacu nagle pojawiają się Mojry."
         cites:
           - source: hyginus
             work: fabulae
@@ -1158,10 +1220,11 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:78257e99b82beb93
+          fingerprint: sha256:98dfdcc3bbcdecc8
       - id: v-meleager-2
         text:
           en: "Clotho says that he will be noble and Lachesis that he will be brave, but Atropos ties his life to a burning piece of wood."
+          pl: "Kloto mówi, że będzie szlachetny, a Lachesis, że będzie dzielny, ale Atropos wiąże jego życie z płonącym kawałkiem drewna."
         cites:
           - source: hyginus
             work: fabulae
@@ -1176,15 +1239,17 @@ variants:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:17eff7027aab2d85
+          fingerprint: sha256:4ec1a718d571ad3f
   - id: sisters-of-furies
     of: parent-zeus
     title:
       en: Sisters of the Furies
+      pl: Siostry Erynii
     claims:
       - id: v-furies-1
         text:
           en: "Smith's *Dictionary* reports that the Fates are sometimes called the sisters of the [[furies|Furies]]."
+          pl: "*Słownik* Smitha podaje, że Mojry nazywa się czasem siostrami [[furies|Erynii]]."
         cites:
           - source: smith
             passage: "Moira"
@@ -1214,3 +1279,20 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "Yes, only the birth from Night is told (standing rule of the owner, 2026-12-24)."
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:441ab3a5ea5e902258e483637fe9522bd8ad2653703ace34a5ebb40ffa533b47
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:48bd9620f956e985787e05810f762e4746325a70710cd5153017e644e63a8c2a
+    of: sha256:0534dd123fbd405fadb4aa7dc467647779372dfbfd53c1927ec766b79d70c562
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:441ab3a5ea5e902258e483637fe9522bd8ad2653703ace34a5ebb40ffa533b47
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:48bd9620f956e985787e05810f762e4746325a70710cd5153017e644e63a8c2a

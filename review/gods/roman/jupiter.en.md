@@ -5,18 +5,18 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/jupiter`, [`content/gods/roman/jupiter.yaml`](../../../content/gods/roman/jupiter.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 70 (34 sentences, 5 domains, 5 symbols, 25 relatives, 1 cited name form)
 - **Checker's verdicts:** 69 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 14 answered
+- **Flags:** 0 open · 15 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 198; 198 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:6f4ed77c9ec5f9413dcf7f5fc46ecfc60fd61b21d7c15ec2b8834d734e1a8ab0`
+- **Quoted passages:** 199; 199 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:1edc295753fe4fd614a0ad1879e782313d22f83ad8e18f8d13f4eba4c3683213`
 
 ## <a id="contents"></a>Contents
 
-- [Needs attention](#attention) (7)
+- [Needs attention](#attention) (8)
 - [Names](#sec-names)
 - [Domains](#sec-domains)
 - [Symbols](#sec-symbols)
@@ -35,11 +35,12 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ## <a id="attention"></a>Needs attention
 
-7 statements to look at, the most serious first. Each links to its entry below.
+8 statements to look at, the most serious first. Each links to its entry below.
 
 | Statement | It says | Why it is listed |
 |---|---|---|
 | [`parent-ops`](#st-parent-ops)<br>Relatives | Parents: Ops<sup>→ roman/ops, no page yet</sup> | **Flag, answered** (checker, 2026-12-24): The two passages name different mothers. Ovid (Fasti 4.201–203, the higher-ranked source) calls her Rhea; only Smith says “Jupiter and his mother Ops, the wife of Saturn”. The same article of Smith says that the worship of the mother of the gods brought to Rome was “quite foreign” and “either maintained itself as distinct from the worship of Ops, or became united with it”. Elsewhere Ovid names Ops as the mother of Juno, Ceres and Vesta by Saturn (Fasti 6.285–286). Is Ops the name to show, and should the passage about Rhea stand under it? (Checker, second check: closed because the next flag asks the same question about the passages cited now.)<br>**Flag, answered** (drafter, 2026-12-24): The passage that calls the mother Rhea (Fasti 4.201–203) no longer stands here; the sentence shared-1 still cites it. The index of the Metamorphoses, cited instead, disagrees with itself: Ops on p. 490, but “the son of Saturn and Rhea” on p. 464. Is Ops the name to show? Recommended: yes, because Smith names her as the mother in Roman worship. (Checker adds: Ovid is the higher-ranked source, and by the guide, section 7, rule 1, the main version follows the highest rank. Against that, Ovid himself names Ops as the mother of Juno, Ceres and Vesta by Saturn, Fasti 6.285–286.) **Answer:** Ops is the name to show (owner, 2026-12-24). |
+| [`child-liber`](#st-child-liber)<br>Relatives | Children: Liber<sup>→ roman/liber</sup> · otherParent: `consort-semele` | **Flag, answered** (checker, 2026-12-28): The relative is now named Liber, but the cited lines say only Bacchus. Recommended: keep the name and add a third citation, metamorphoses 3.519–520 (volume metamorphoses-1, page 181), with the quote 'the new god shall come hither, Liber, son of Semele'; the page of Liber cites it for the same relation. **Answer:** The passage 3.519–520 is added, as recommended (standing rule of the owner, 2026-12-24). |
 | [`shield-4`](#st-shield-4)<br>Myth: Numa and the shield from heaven | The god tells the king to cut off a head, and Numa offers an onion. | **Flag, answered** (checker, 2026-12-24): The story leaves out what the king asks for. In Fasti 3.333–336 Numa begs the god for a sure way to atone for thunderbolts, and the god answers in riddles; in 3.341 he adds “A man’s”, and Numa offers hair. Without the request, the reader cannot tell why Jupiter speaks of cutting off a head, or that the onion and the fish are offered in place of a human life. |
 | [`shared-2`](#st-shared-2)<br>Myth: Shared myths | Ovid tells how Saturn, dethroned by Jupiter, stirs up the <ins>Titans</ins><sup>→ glossary:titans</sup>; their war is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Is this only a shared myth? The war is told in the Theogony, but Ovid goes on with a story of his own (Fasti 3.799–808): Briareus is about to burn the entrails of a bull and so conquer the gods, and at Jupiter’s command a kite snatches them away and is set among the stars. The page of Zeus does not tell this, and there Briareos fights on the side of Zeus. Guide, section 8, rules 2 and 3: a different version belongs on the page of Zeus as a variant, a story found only in Roman sources on this page. Is the one line enough? **Answer:** The one sentence is enough (owner, 2026-12-24). |
 | [`shared-3`](#st-shared-3)<br>Myth: Shared myths | Ovid writes that <ins>Minerva</ins><sup>→ roman/minerva</sup> is said to have leaped from the head of her father, Jupiter; it is told on the page of <ins>Zeus</ins><sup>→ greek/zeus</sup>. | **Flag, answered** (checker, 2026-12-24): Guide, section 5, rule 4 (“the source itself reports hearsay: keep the hedge and name the source”): Ovid says that Minerva “is said to have leaped forth”, and says it in a question about the meaning of her name Capta. “Ovid tells how” makes a plain story of it. |
@@ -705,9 +706,9 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
 ✅ **Checker: supported** (2026-12-26).
 
-#### <a id="st-child-bacchus"></a>`child-bacchus`
+#### <a id="st-child-liber"></a>`child-liber`
 
-<strong>Children: Bacchus<sup>→ roman/bacchus, no page yet</sup> · otherParent: `consort-semele`</strong>
+<strong>Children: Liber<sup>→ roman/liber</sup> · otherParent: `consort-semele`</strong>
 
 - Ovid, *Metamorphoses* 3\.260–261, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 163](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n162/mode/1up) (printed 143)
 
@@ -729,7 +730,15 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
   ✅ Found word for word on scan page 167.
 
-✅ **Checker: supported** (2026-12-26).
+- Ovid, *Metamorphoses* 3\.519–520, trans. Miller<br>source `metamorphoses` · rank 11 · group A · volume `metamorphoses-1` · [scan page 181](https://archive.org/details/ovidmetamorphose0000fran_c8d7/page/n180/mode/1up) (printed 161)
+
+  > the new god shall come hither, Liber, son of Semele
+
+  ✅ Found word for word on scan page 181.
+
+✅ **Checker: supported** (2026-12-28).
+
+**Flag, answered** (checker, 2026-12-28): The relative is now named Liber, but the cited lines say only Bacchus. Recommended: keep the name and add a third citation, metamorphoses 3.519–520 (volume metamorphoses-1, page 181), with the quote 'the new god shall come hither, Liber, son of Semele'; the page of Liber cites it for the same relation. **Answer:** The passage 3.519–520 is added, as recommended (standing rule of the owner, 2026-12-24).
 
 #### <a id="st-child-proserpina"></a>`child-proserpina`
 
@@ -1647,7 +1656,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/jupiter` | `en` | `sha256:6f4ed77c9ec5f9413dcf7f5fc46ecfc60fd61b21d7c15ec2b8834d734e1a8ab0` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/jupiter` | `en` | `sha256:1edc295753fe4fd614a0ad1879e782313d22f83ad8e18f8d13f4eba4c3683213` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:jupiter-statuette-met` | `en` | `sha256:bb89d3b7567f0e36d3723bb4d9c2f3a306ed1f1c2107c8a9e2e1cac1741f41fd` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/jupiter en` prints it from the content file.
