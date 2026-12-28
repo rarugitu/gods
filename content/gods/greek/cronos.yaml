@@ -1,0 +1,1643 @@
+# Cronos. Polish: Kronos (genitive Kronosa).
+# English draft for the pre-check, 2026-12-28.
+id: cronos
+pantheon: greek
+type: god
+name:
+  en: Cronos
+original:
+  text: Κρόνος
+  lang: grc
+otherNames:
+  - text: Cronus
+    lang: en
+  - text: Kronos
+    lang: en
+  - text: Saturn
+    lang: en
+  - text: Saturn
+    lang: pl
+domains:
+  - domain: kingship
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 475–486
+        volume: hesiod-hymns
+        pages:
+          - 171
+        quotes:
+          - text: her all that was destined to happen touching Cronos
+          - text: the king and his stout-hearted son
+          - text: ruling son of Heaven, the earlier king of the gods
+      - source: hesiod
+        work: works-and-days
+        passage: 109–111
+        volume: hesiod-hymns
+        pages:
+          - 67
+        quotes:
+          - text: lived in the time of Cronos when he was reigning in
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:23259379f9e0e4c6
+symbols:
+  - id: sickle
+    name:
+      en: sickle
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 168–182
+        volume: hesiod-hymns
+        pages:
+          - 147
+          - 149
+        quotes:
+          - text: But great Cronos the wily took courage and answered his dear mother
+            page: 147
+          - text: put in his hands a jagged sickle
+            page: 147
+          - text: long sickle with jagged teeth
+            page: 149
+      - source: apollodorus
+        work: library
+        passage: 1.1.4
+        volume: apollodorus-1
+        pages:
+          - 69
+        quotes:
+          - text: gave Cronus an adamantine sickle
+      - source: smith
+        passage: Telchines
+        volume: smith-3
+        pages:
+          - 1000
+        quotes:
+          - text: worked in brass and iron, made the sickle of Cronos and the trident of Poseidon
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:11f276d671eaee8e
+relatives:
+  - id: parent-gaia
+    kind: parent
+    name:
+      en: Gaia
+    ref: gaia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 126–138
+        volume: hesiod-hymns
+        pages:
+          - 143
+          - 145
+        quotes:
+          - text: bare starry Heaven, equal to herself
+            page: 143
+          - text: Heaven and bare deep-swirling Oceanus
+            page: 145
+          - text: After them was born Cronos
+            page: 145
+          - text: youngest and most terrible of her children
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7c9ea596f1852eb5
+  - id: parent-heaven
+    kind: parent
+    name:
+      en: Heaven
+    ref: heaven
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 126–138
+        volume: hesiod-hymns
+        pages:
+          - 143
+          - 145
+        quotes:
+          - text: bare starry Heaven, equal to herself
+            page: 143
+          - text: Heaven and bare deep-swirling Oceanus
+            page: 145
+          - text: After them was born Cronos
+            page: 145
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7737608c95efd377
+  - id: sibling-ocean
+    kind: sibling
+    name:
+      en: Ocean
+    ref: ocean
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:d9306d374d32613e
+  - id: sibling-coeus
+    kind: sibling
+    name:
+      en: Coeus
+    ref: coeus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Coeus
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:eeb3af25153cf9fb
+  - id: sibling-crius
+    kind: sibling
+    name:
+      en: Crius
+    ref: crius
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Grius and Hyperion and Tapetus
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8752654ff4fb59e7
+  - id: sibling-hyperion
+    kind: sibling
+    name:
+      en: Hyperion
+    ref: hyperion
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Hyperion and Tapetus
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:608e6fdf5c8d3495
+  - id: sibling-iapetus
+    kind: sibling
+    name:
+      en: Iapetus
+    ref: iapetus
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Hyperion and Tapetus
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:dff17027af54a1a8
+  - id: sibling-theia
+    kind: sibling
+    name:
+      en: Theia
+    ref: theia
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Theia and Rhea
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4c92025f0acf8260
+  - id: sibling-rhea
+    kind: sibling
+    name:
+      en: Rhea
+    ref: rhea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Theia and Rhea
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:1dbb3fa3f2f97183
+  - id: sibling-themis
+    kind: sibling
+    name:
+      en: Themis
+    ref: themis
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Themis and Mnemosyne
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a3906d45ccb6e0ca
+  - id: sibling-mnemosyne
+    kind: sibling
+    name:
+      en: Mnemosyne
+    ref: mnemosyne
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Themis and Mnemosyne
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:48fa333e01126347
+  - id: sibling-phoebe
+    kind: sibling
+    name:
+      en: Phoebe
+    ref: phoebe
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: Phoebe
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2fcb1424d8ee262a
+  - id: sibling-tethys
+    kind: sibling
+    name:
+      en: Tethys
+    ref: tethys
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: and lovely Tethys
+          - text: After them was born Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:41d02ef38868f40b
+  - id: consort-rhea
+    kind: consort
+    name:
+      en: Rhea
+    ref: rhea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 453–458
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+      - source: apollodorus
+        work: library
+        passage: 1.1.5
+        volume: apollodorus-1
+        pages:
+          - 71
+        quotes:
+          - text: committed the sovereignty to Cronus
+          - text: wedded his sister Rhea
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2d495f017752566f
+  - id: consort-philyra
+    kind: consort
+    name:
+      en: Philyra
+    ref: philyra
+    cites:
+      - source: apollodorus
+        work: library
+        passage: 1.2.4
+        volume: apollodorus-1
+        pages:
+          - 77
+        quotes:
+          - text: to Cronus and Philyra was born Chiron, a centaur of double form
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3dcd5dba8b9b9309
+  - id: consort-euonyme
+    kind: consort
+    name:
+      en: Euonyme
+    ref: euonyme
+    variant: v-epimenides
+    cites:
+      - source: smith
+        passage: Eumenides
+        volume: smith-2
+        pages:
+          - 105
+        quotes:
+          - text: calls the Erinnyes the daughters of Ge
+          - text: Epimenides called them the daughters of Cronos and Euonyme, and sisters of the Moerae
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:2f3257535ce7c59b
+  - id: child-hestia
+    kind: child
+    name:
+      en: Hestia
+    ref: hestia
+    otherParent: consort-rhea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 453–458
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: splendid children, Hestia
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:44b7d6c882b97bbb
+  - id: child-demeter
+    kind: child
+    name:
+      en: Demeter
+    ref: demeter
+    otherParent: consort-rhea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 453–458
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: splendid children, Hestia
+          - text: Demeter, and gold-shod
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:5215a2555b68837d
+  - id: child-hera
+    kind: child
+    name:
+      en: Hera
+    ref: hera
+    otherParent: consort-rhea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 453–458
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart
+      - source: iliad
+        passage: 4.57–61
+        volume: iliad-1
+        pages:
+          - 183
+        quotes:
+          - text: Cronos begat me as the most honoured of his daughters
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:8dfdbaae59f97423
+  - id: child-hades
+    kind: child
+    name:
+      en: Hades
+    ref: hades
+    otherParent: consort-rhea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 453–458
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:250c33c0cf75f82a
+  - id: child-poseidon
+    kind: child
+    name:
+      en: Poseidon
+    ref: poseidon
+    otherParent: consort-rhea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 453–458
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker
+      - source: hesiod
+        work: works-and-days
+        passage: 667–669
+        volume: hesiod-hymns
+        pages:
+          - 109
+        quotes:
+          - text: Poseidon the Earth-Shaker be set upon it, or Zeus
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c911cc96522c31ec
+  - id: child-zeus
+    kind: child
+    name:
+      en: Zeus
+    ref: zeus
+    otherParent: consort-rhea
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 453–458
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: and wise Zeus, father of gods and men, by whose thunder the wide earth is shaken
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:f729be2c6bf07566
+  - id: child-chiron
+    kind: child
+    name:
+      en: Chiron
+    ref: chiron
+    otherParent: consort-philyra
+    cites:
+      - source: apollodorus
+        work: library
+        passage: 1.2.4
+        volume: apollodorus-1
+        pages:
+          - 77
+        quotes:
+          - text: to Cronus and Philyra was born Chiron, a centaur of double form
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:72bbd22b96eede65
+  - id: child-furies
+    kind: child
+    name:
+      en: Furies
+    ref: furies
+    variant: v-epimenides
+    otherParent: consort-euonyme
+    cites:
+      - source: smith
+        passage: Eumenides
+        volume: smith-2
+        pages:
+          - 105
+        quotes:
+          - text: calls the Erinnyes the daughters of Ge
+          - text: Epimenides called them the daughters of Cronos and Euonyme, and sisters of the Moerae
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:bffefb430a00351e
+  - id: member-titans
+    kind: member-of
+    name:
+      en: Titans
+    ref: titans
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 207–210
+        volume: hesiod-hymns
+        pages:
+          - 151
+        quotes:
+          - text: But these sons whom he begot himself great
+          - text: need to call Titans (Strainers) in reproach
+      - source: apollodorus
+        work: library
+        passage: 1.1.3
+        volume: apollodorus-1
+        pages:
+          - 69
+        quotes:
+          - text: "the Titans as they are named: Ocean, Coeus, Hyperion, Crius, Iapetus, and, youngest of all, Cronus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:91ecf0dfafcd7207
+  - id: counterpart-saturn
+    kind: counterpart
+    name:
+      en: Saturn
+    ref: roman/saturn
+    cites:
+      - source: smith
+        passage: Saturnus
+        volume: smith-3
+        pages:
+          - 738
+        quotes:
+          - text: the ancients themselves invariably identify Saturnus with the Greek Cronos
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ec072e39aaf03177
+image: cronos-relief-rijksmuseum
+
+summary:
+  - id: s1
+    text:
+      en: Cronos is the youngest of the [[titans|Titans]], who are children of [[gaia|Gaia]], the Earth, and of Heaven.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 132–138
+        volume: hesiod-hymns
+        pages:
+          - 145
+        quotes:
+          - text: Heaven and bare deep-swirling Oceanus
+          - text: After them was born Cronos
+          - text: youngest and most terrible of her children
+      - source: apollodorus
+        work: library
+        passage: 1.1.3
+        volume: apollodorus-1
+        pages:
+          - 69
+        quotes:
+          - text: "he begat children by Earth, to wit, the Titans as they are named: Ocean, Coeus, Hyperion, Crius, Iapetus, and, youngest of all, Cronus"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3a6dfd108279353d
+  - id: s2
+    text:
+      en: He attacks his father with a sickle, and he is king of the gods before [[zeus|Zeus]].
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 168–182
+        volume: hesiod-hymns
+        pages:
+          - 147
+          - 149
+        quotes:
+          - text: But great Cronos the wily took courage and answered his dear mother
+            page: 147
+          - text: long sickle with jagged teeth, and swiftly lopped off his own father’s members
+            page: 149
+      - source: hesiod
+        work: theogony
+        passage: 475–491
+        volume: hesiod-hymns
+        pages:
+          - 171
+        quotes:
+          - text: her all that was destined to happen touching Cronos
+          - text: the king and his stout-hearted son
+          - text: ruling son of Heaven, the earlier king of the gods
+          - text: from his honours, himself to reign over the deathless
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fe3992b0c3ebaa40
+  - id: s3
+    text:
+      en: His wife is his sister Rhea, who bears him [[hestia|Hestia]], [[demeter|Demeter]], [[hera|Hera]], [[hades|Hades]], [[poseidon|Poseidon]] and Zeus.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 453–458
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: But Rhea was subject in love to Cronos and bare
+          - text: splendid children, Hestia
+          - text: Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker
+          - text: and wise Zeus, father of gods and men
+      - source: apollodorus
+        work: library
+        passage: 1.1.5–6
+        volume: apollodorus-1
+        pages:
+          - 71
+        quotes:
+          - text: committed the sovereignty to Cronus
+          - text: wedded his sister Rhea
+          - text: His first-born Hestia he swallowed, then Demeter and Hera, and after them Pluto and Poseidon
+          - text: Rhea repaired to Crete, when she was big with Zeus
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fb882e022680a8bd
+  - id: s4
+    text:
+      en: Because he has learned that his own son will overcome him, he swallows his children at birth.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 459–467
+        volume: hesiod-hymns
+        pages:
+          - 169
+        quotes:
+          - text: These great Cronos swallowed as each came forth from the womb to his
+          - text: For he learned from Earth and starry Heaven that he was destined to be overcome by his own son
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:e4ef8472660fb452
+  - id: s5
+    text:
+      en: Zeus escapes, because Cronos is given a stone to swallow in his place, and later overcomes him.
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: 475–498
+        volume: hesiod-hymns
+        pages:
+          - 171
+        quotes:
+          - text: her all that was destined to happen touching Cronos
+          - text: she gave a great stone wrapped in swaddling clothes
+          - text: in place of the stone his son was left behind
+          - text: vanquished by the arts and might of his own son
+          - text: And Zeus set it fast in the wide-pathed earth
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:3f69709755b49e84
+myths:
+  - id: fall
+    title:
+      en: The fall of Heaven
+    claims:
+      - id: fall-1
+        text:
+          en: Heaven hides his children by [[gaia|Gaia]] in a secret place within her as soon as each is born.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 154–160
+            volume: hesiod-hymns
+            pages:
+              - 147
+            quotes:
+              - text: born of Earth and Heaven, these were the most
+              - text: in a secret place of Earth so soon as each was
+              - text: vast Earth groaned within, being straitened
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:869fa77045d2eae5
+      - id: fall-2
+        text:
+          en: Gaia shapes a great sickle of grey flint and asks her sons to punish their father.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 159–166
+            volume: hesiod-hymns
+            pages:
+              - 147
+            quotes:
+              - text: vast Earth groaned within
+              - text: made the element of grey flint and shaped a great
+              - text: sickle, and told her plan to her dear sons
+              - text: we should punish the vile outrage of your father
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:aafffda38092c1c8
+      - id: fall-3
+        text:
+          en: Fear seizes them all, but then Cronos takes courage and tells his mother that he will do the deed.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 167–172
+            volume: hesiod-hymns
+            pages:
+              - 147
+            quotes:
+              - text: fear seized them all, and none of them uttered a word
+              - text: But great Cronos the wily took courage and answered his dear mother
+              - text: Mother, I will undertake to do this deed, for I reverence not our father of evil name, for he first thought of doing shameful things.
+                shown:
+                  en: {}
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:43743f332bf1ca9c
+      - id: fall-4
+        text:
+          en: She hides him in an ambush, puts the sickle in his hands and reveals the whole plot to him.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 168–175
+            volume: hesiod-hymns
+            pages:
+              - 147
+            quotes:
+              - text: But great Cronos the wily took courage and answered his dear mother
+              - text: and vast Earth rejoiced greatly in
+              - text: set and hid him in an ambush, and put in his hands a jagged sickle, and revealed to him the whole plot
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e8bc306e91c95354
+      - id: fall-5
+        text:
+          en: When Heaven comes at night and lies about Gaia, Cronos reaches out from the ambush and castrates him with the sickle.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 168–182
+            volume: hesiod-hymns
+            pages:
+              - 147
+              - 149
+            quotes:
+              - text: But great Cronos the wily took courage and answered his dear mother
+                page: 147
+              - text: And Heaven came, bringing on night and longing for love, and he lay about Earth
+                page: 147
+              - text: Then the son from his ambush stretched
+                page: 149
+              - text: long sickle with jagged teeth, and swiftly lopped off his own father’s members
+                page: 149
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:62c56c0be498c376
+      - id: fall-6
+        text:
+          en: From the blood Gaia later bears the [[furies|Furies]], the Giants and the nymphs called Meliae.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 183–187
+            volume: hesiod-hymns
+            pages:
+              - 149
+            quotes:
+              - text: as the seasons moved round she bare the strong Erinyes and the great Giants with gleaming armour
+              - text: and the Nymphs whom they call Meliae
+          - source: apollodorus
+            work: library
+            passage: 1.1.4
+            volume: apollodorus-1
+            pages:
+              - 69
+            quotes:
+              - text: from the drops of the flowing blood were born Furies
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1fce4ae785d178c4
+      - id: fall-7
+        text:
+          en: Cronos throws what he has cut off into the sea, and in the foam around it [[aphrodite|Aphrodite]] grows.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 168–198
+            volume: hesiod-hymns
+            pages:
+              - 147
+              - 149
+            quotes:
+              - text: But great Cronos the wily took courage and answered his dear mother
+                page: 147
+              - text: so soon as he had cut off the members with flint and cast them from the land into the surging sea
+                page: 149
+              - text: a white foam spread around them from the immortal flesh, and in it there grew
+                page: 149
+              - text: gods and men call Aphrodite
+                page: 149
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a1c0004a75949488
+      - id: fall-8
+        text:
+          en: Heaven calls his sons Titans in reproach and says that vengeance for the deed will come afterwards.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 207–210
+            volume: hesiod-hymns
+            pages:
+              - 151
+            quotes:
+              - text: But these sons whom he begot himself great
+              - text: need to call Titans (Strainers) in reproach
+              - text: a fearful deed, and that vengeance for it would come afterwards
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9eb41800365ef4a7
+  - id: reign
+    title:
+      en: The reign of Cronos
+    claims:
+      - id: reign-1
+        text:
+          en: In Apollodorus, the Titans dethrone Heaven, bring their brothers up from [[glossary:tartarus|Tartarus]] and give the rule to Cronos.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.1.4–5
+            volume: apollodorus-1
+            pages:
+              - 69
+              - 71
+            quotes:
+              - text: But them Sky bound and cast into Tartarus
+                page: 69
+              - text: persuaded the Titans to attack their father
+                page: 69
+              - text: having dethroned their father, they brought up their
+                page: 69
+              - text: brethren who had been hurled down to Tartarus, and committed the sovereignty to Cronus
+                page: 71
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:996cc3a7935454ea
+      - id: reign-2
+        text:
+          en: He binds these brothers, the [[glossary:cyclopes|Cyclopes]] among them, and shuts them up in Tartarus again.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.1.2–5
+            volume: apollodorus-1
+            pages:
+              - 67
+              - 69
+              - 71
+            quotes:
+              - text: Earth bore him the Cyclopes
+                page: 67
+              - text: But them Sky bound and cast into Tartarus
+                page: 69
+              - text: committed the sovereignty to Cronus
+                page: 71
+              - text: he again bound and shut them up in Tartarus
+                page: 71
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:83fc1b954baaa338
+      - id: reign-3
+        text:
+          en: In *Works and Days*, Hesiod tells that the first people, a golden race, live while Cronos reigns in heaven.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: 109–129
+            volume: hesiod-hymns
+            pages:
+              - 67
+            quotes:
+              - text: First of all the deathless gods who dwell on
+              - text: race of mortal men who
+              - text: lived in the time of Cronos when he was reigning in
+              - text: golden race neither in
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:45ee1bf1daf4ec7a
+      - id: reign-4
+        text:
+          en: They live like gods, free from toil, grief and old age.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: 112–114
+            volume: hesiod-hymns
+            pages:
+              - 67
+            quotes:
+              - text: And they lived like gods without sorrow of heart, remote and free from toil and _ grief
+                shown:
+                  en:
+                    text: And they lived like gods without sorrow of heart, remote and free from toil and grief
+              - text: miserable age rested not on them
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7f4085ed6efb8d11
+      - id: reign-5
+        text:
+          en: The earth bears them plenty of fruit of its own accord.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: 117–118
+            volume: hesiod-hymns
+            pages:
+              - 67
+            quotes:
+              - text: the fruitful earth unforced bare them fruit abundantly and without stint
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:1cd08924ca710829
+      - id: reign-6
+        text:
+          en: When they die, it is as if sleep overcomes them.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: "116"
+            volume: hesiod-hymns
+            pages:
+              - 67
+            quotes:
+              - text: When they died, it was as though they were overcome with sleep
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fa33b0324274e76c
+      - id: reign-7
+        text:
+          en: Afterwards they roam the earth as kindly spirits and guard mortals.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: 121–125
+            volume: hesiod-hymns
+            pages:
+              - 67
+            quotes:
+              - text: after the earth had covered this generation
+              - text: they are called pure spirits dwelling on the earth
+              - text: mortal men; for they
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:cf60d8a45f639248
+  - id: children
+    title:
+      en: The swallowed children
+    claims:
+      - id: children-1
+        text:
+          en: Cronos learns from his parents that his own son is destined to overcome him.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 459–465
+            volume: hesiod-hymns
+            pages:
+              - 169
+            quotes:
+              - text: These great Cronos
+              - text: For he learned from Earth and starry Heaven that he was destined to be overcome by his own son
+          - source: hesiod
+            work: theogony
+            passage: 126–138
+            volume: hesiod-hymns
+            pages:
+              - 143
+              - 145
+            quotes:
+              - text: bare starry Heaven, equal to herself
+                page: 143
+              - text: Heaven and bare deep-swirling Oceanus
+                page: 145
+              - text: After them was born Cronos
+                page: 145
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a082eca6a926e9c9
+      - id: children-2
+        text:
+          en: So that no other god of his family shall be king, he keeps watch and swallows each child of Rhea at birth.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 453–467
+            volume: hesiod-hymns
+            pages:
+              - 169
+            quotes:
+              - text: But Rhea was subject in love to Cronos and bare
+              - text: These great Cronos swallowed as each came forth from the womb to his
+              - text: proud sons of Heaven should hold the kingly office
+              - text: he kept no blind outlook, but watched and swallowed down his children
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:56a1df2daf5c8cce
+      - id: children-3
+        text:
+          en: When Rhea is about to bear [[zeus|Zeus]], she asks her parents, Gaia and Heaven, to help her hide the birth.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 467–472
+            volume: hesiod-hymns
+            pages:
+              - 169
+            quotes:
+              - text: unceasing grief seized Rhea
+              - text: But when she was about to bear Zeus, the father of gods and men, then she besought her own dear
+              - text: parents, Earth and starry Heaven, to devise some plan
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f0d50a350f6c98c1
+      - id: children-4
+        text:
+          en: She also wants Cronos to pay for what he did to his father and to the children.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 467–474
+            volume: hesiod-hymns
+            pages:
+              - 169
+              - 171
+            quotes:
+              - text: unceasing grief seized Rhea
+                page: 169
+              - text: and that retribution might overtake great, crafty Cronos for his own father and also for the
+                page: 169
+              - text: children whom he had swallowed down
+                page: 171
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:b261ad40f9448e1e
+      - id: children-5
+        text:
+          en: Gaia hides the child in Crete and gives Cronos a great stone in swaddling clothes, which he swallows instead.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 475–491
+            volume: hesiod-hymns
+            pages:
+              - 171
+            quotes:
+              - text: her all that was destined to happen touching Cronos
+              - text: Him did vast Earth receive from Rhea in wide Crete
+              - text: she gave a great stone wrapped in swaddling clothes
+              - text: Then he took it in his hands and thrust it down into his belly
+              - text: in place of the stone his son was left behind
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:66f8730483757c75
+      - id: children-6
+        text:
+          en: Years later, beguiled by Gaia and vanquished by Zeus, Cronos brings his children up again, and the stone comes first.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 493–500
+            volume: hesiod-hymns
+            pages:
+              - 171
+            quotes:
+              - text: great Cronos the wily
+              - text: suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last
+              - text: And Zeus set it fast in the wide-pathed earth
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:808ef63fa2919804
+      - id: children-7
+        text:
+          en: Zeus sets the stone at Pytho, under Mount Parnassus, as a sign for mortals.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 497–500
+            volume: hesiod-hymns
+            pages:
+              - 171
+            quotes:
+              - text: he vomited up first the stone
+              - text: And Zeus set it fast in the wide-pathed earth at goodly Pytho under the glens of Parnassus, to be a sign thenceforth and a marvel to mortal men
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9c90a63073e261ef
+      - id: children-8
+        text:
+          en: According to Frazer's notes on Apollodorus, the stone was shown at [[glossary:delphi|Delphi]] until the 2nd century AD, and oil was poured on it daily.
+        cites:
+          - source: edition-notes
+            work: apollodorus-1
+            passage: p. 8
+            volume: apollodorus-1
+            pages:
+              - 72
+            quotes:
+              - text: The very stone which Cronus swallowed and afterwards spewed out was shown at Delphi down to the second century of our era; oil was daily poured on it
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f9d434f1572c5285
+  - id: defeat
+    title:
+      en: Defeat and release
+    claims:
+      - id: defeat-1
+        text:
+          en: For ten full years the Titans fight the gods whom Rhea has borne to Cronos.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 629–638
+            volume: hesiod-hymns
+            pages:
+              - 181
+            quotes:
+              - text: For the Titan gods and as many as sprang from Cronos had long been fighting together
+              - text: whom rich-haired Rhea bare in union with Cronos, from Olympus
+              - text: that time for ten full years
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7d0f89be95333ff3
+      - id: defeat-2
+        text:
+          en: Apollodorus says that Zeus wages this war against Cronos too.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.2.1
+            volume: apollodorus-1
+            pages:
+              - 73
+            quotes:
+              - text: with their aid Zeus waged the war against Cronus and the Titans
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:23a4eecb47879742
+      - id: defeat-3
+        text:
+          en: The Titans are defeated, and by the counsel of Zeus they are hidden in Tartarus.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 713–731
+            volume: hesiod-hymns
+            pages:
+              - 187
+              - 189
+            quotes:
+              - text: overshadowed the Titans with their missiles, and hurled them beneath the wide-pathed earth
+                page: 187
+              - text: for so far is it from earth to Tartarus
+                page: 187
+              - text: There by the counsel of Zeus who drives the clouds the Titan gods are hidden under misty gloom
+                page: 189
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e1c13c4fab5a715b
+      - id: defeat-8
+        text:
+          en: Hesiod says that the Titans under Tartarus live with Cronos.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 850–852
+            volume: hesiod-hymns
+            pages:
+              - 197
+            quotes:
+              - text: and the Titans under Tartarus who live with Cronos
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:78cfc78c31e7d0bd
+      - id: defeat-4
+        text:
+          en: In the *Iliad*, Hera says that Zeus thrust Cronos down to live beneath the earth and the sea.
+        cites:
+          - source: iliad
+            passage: 14.197–204
+            volume: iliad-2
+            pages:
+              - 91
+            quotes:
+              - text: Then with crafty thought spake to her queenly Hera
+              - text: Zeus, whose voice is borne afar, thrust Cronos down to dwell beneath earth and the unresting sea
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:a2aaf597b16054f5
+      - id: defeat-5
+        text:
+          en: Zeus says there that Cronos and his brother Iapetus have joy of neither sun nor breeze, with deep Tartarus around them.
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: 132–138
+            volume: hesiod-hymns
+            pages:
+              - 145
+            quotes:
+              - text: Heaven and bare deep-swirling Oceanus
+              - text: Hyperion and Tapetus
+              - text: After them was born Cronos
+          - source: iliad
+            passage: 8.470–481
+            volume: iliad-1
+            pages:
+              - 399
+              - 401
+            quotes:
+              - text: Then in answer spake to her Zeus
+                page: 399
+              - text: the nethermost bounds of earth and sea, where abide Iapetus and Cronos, and have
+                page: 399
+              - text: joy neither in the rays of Helios Hyperion nor in any breeze, but deep Tartarus is round about them
+                page: 401
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e99a2910bfb1cb1a
+      - id: defeat-6
+        text:
+          en: In *Works and Days*, Zeus releases Cronos from his bonds.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: 167–169a
+            volume: hesiod-hymns
+            pages:
+              - 71
+            quotes:
+              - text: But to the others father Zeus
+              - text: and Cronos rules
+              - text: over them ; for the father of men and gods released
+              - text: him from his bonds
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:29accce63daf72c7
+      - id: defeat-7
+        text:
+          en: He then rules over heroes who live happily in the islands of the blessed, on the shore of Ocean at the ends of the earth.
+        cites:
+          - source: hesiod
+            work: works-and-days
+            passage: 167–173
+            volume: hesiod-hymns
+            pages:
+              - 71
+            quotes:
+              - text: made them dwell at the ends
+              - text: islands of the blessed along the shore of deep
+              - text: happy heroes for whom the grain-giving
+              - text: and Cronos rules
+              - text: over them
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:7fd2e10dec5994d7
+  - id: chiron
+    title:
+      en: The father of Chiron
+    claims:
+      - id: chiron-1
+        text:
+          en: The centaur Chiron, half man and half horse, is a son of Cronos and Philyra.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.2.4
+            volume: apollodorus-1
+            pages:
+              - 77
+            quotes:
+              - text: to Cronus and Philyra was born Chiron, a centaur of double form
+          - source: edition-notes
+            work: apollodorus-1
+            passage: p. 13
+            volume: apollodorus-1
+            pages:
+              - 77
+            quotes:
+              - text: Chiron was born a centaur, half-man, half-horse
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:3c599d04880e7aa1
+      - id: chiron-2
+        text:
+          en: In Ovid's *Metamorphoses*, the weaver Arachne pictures in her web how Cronos begets him in the shape of a horse.
+        cites:
+          - source: metamorphoses
+            passage: 6.103–126
+            volume: metamorphoses-1
+            pages:
+              - 315
+              - 317
+            quotes:
+              - text: Arachne pictures Europa cheated by the disguise of the bull
+                page: 315
+              - text: how Saturn in a horse's shape begot the centaur, Chiron. The edge of the web
+                page: 317
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4fc79e82d6ffec4f
+      - id: chiron-3
+        text:
+          en: Hyginus says that this happens in Thrace, while Cronos is searching the earth for Zeus.
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: 138 p. 16
+            volume: hyginus
+            pages:
+              - 78
+            quotes:
+              - text: ISaturnus lovem cum qaaereret per terras, in Thracia cum Phi-
+              - text: Oceani filia in equum conversus concubuit
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:fd1f33066fb0eeaa
+      - id: chiron-4
+        text:
+          en: In Hyginus, Philyra, a daughter of Ocean, sees that she has borne a being never seen before and asks Zeus to change her.
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: 138 p. 16
+            volume: hyginus
+            pages:
+              - 78
+            quotes:
+              - text: Oceani filia in equum conversus concubuit
+              - text: postquam invisitatam speciem se peperìsse vidit, petit ab
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d598b33c9d4e67a1
+        flags:
+          - note: "This sentence and the next (chiron-5) rest on Hyginus alone, a source of group C, and do not name him (guide, section 5, “When the sentence must name its source”, point 3). Recommendation: name him here, for example “In Hyginus, Philyra, a daughter of Ocean, …”, and join or attribute chiron-5 in the same way."
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "Hyginus is named in chiron-4 and chiron-5, and the being is “never seen before” (standing rule of the owner, 2026-12-24)."
+      - id: chiron-5
+        text:
+          en: Hyginus says that she becomes a linden tree.
+        cites:
+          - source: hyginus
+            work: fabulae
+            passage: 138 p. 16
+            volume: hyginus
+            pages:
+              - 78
+            quotes:
+              - text: postquam invisitatam speciem se peperìsse vidit
+              - text: philyram hoc est tiliam commutata est
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:6a4a4f325f847adf
+variants:
+  - id: v-epimenides
+    of: fall-6
+    title:
+      en: The Furies as his daughters
+    claims:
+      - id: v-epimenides-1
+        text:
+          en: "According to Smith's *Dictionary*, Epimenides, a poet of Crete, calls the [[furies|Furies]] daughters of Cronos and Euonyme."
+        cites:
+          - source: smith
+            passage: Eumenides
+            volume: smith-2
+            pages:
+              - 105
+            quotes:
+              - text: calls the Erinnyes the daughters of Ge
+              - text: Epimenides called them the daughters of Cronos and Euonyme, and sisters of the Moerae
+          - source: smith
+            passage: Epimenides
+            volume: smith-2
+            pages:
+              - 51
+            quotes:
+              - text: A poet and prophet of Crete
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:e09e0da87f55bd13
+  - id: v-attack
+    of: fall-5
+    title:
+      en: The Titans attack together
+    claims:
+      - id: v-attack-1
+        text:
+          en: In Apollodorus, all the Titans but Ocean attack their father, and Cronos uses a sickle of adamant.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.1.4
+            volume: apollodorus-1
+            pages:
+              - 69
+            quotes:
+              - text: persuaded the Titans to attack their father and gave Cronus an adamantine sickle. And they, all but Ocean, attacked him, and Cronus cut off his father’s
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:f0c193820e654e4f
+        flags:
+          - note: "The title “All the Titans attack” says more than the sentence and the passage, which leave Ocean out. Recommendation: “The Titans attack together”."
+            by: checker
+            lang: en
+            date: 2026-12-28
+            status: resolved
+            answer: "The title is now “The Titans attack together” (standing rule of the owner, 2026-12-24)."
+  - id: v-ophion
+    of: reign-1
+    title:
+      en: The rule of Ophion
+    claims:
+      - id: v-ophion-1
+        text:
+          en: Smith's *Dictionary* also reports that the Titan Ophion and his wife rule before Cronos and Rhea, who overcome them.
+        cites:
+          - source: smith
+            passage: Ophion
+            volume: smith-3
+            pages:
+              - 44
+            quotes:
+              - text: a Titan, was married to
+              - text: with whom he shared the supremacy previous to the reign of Cronos and Rhea ; but being conquered by the latter
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:783ec12b9e99ee3e
+  - id: v-foal
+    of: children-2
+    title:
+      en: A foal for Poseidon
+    claims:
+      - id: v-foal-1
+        text:
+          en: Frazer's notes on Apollodorus and Smith's *Dictionary* report that Rhea gives Cronos a foal to devour in place of the newborn [[poseidon|Poseidon]].
+        cites:
+          - source: edition-notes
+            work: apollodorus-1
+            passage: p. 9
+            volume: apollodorus-1
+            pages:
+              - 73
+            quotes:
+              - text: on the birth of Zeus’s elder brother Poseidon, his mother Rhea saved the baby in like manner by giving his father Cronus a foal to swallow
+          - source: smith
+            passage: Poseidon
+            volume: smith-3
+            pages:
+              - 517
+            quotes:
+              - text: he was concealed by Rhea, after his birth, among a flock of lambs, and his mother pretended to have given birth to a young horse, which she gave to Cronos to devour
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9fc3fd50c2d3bf8e
+  - id: v-drug
+    of: children-6
+    title:
+      en: The drug of Metis
+    claims:
+      - id: v-drug-1
+        text:
+          en: In Apollodorus, Metis, a daughter of Ocean, gives Cronos a drug that makes him bring up the stone and the children.
+        cites:
+          - source: apollodorus
+            work: library
+            passage: 1.2.1
+            volume: apollodorus-1
+            pages:
+              - 73
+            quotes:
+              - text: But when Zeus was full-grown, he took Metis, daughter of Ocean, to help him, and she gave Cronus a drug to swallow, which forced him to disgorge first the stone and then the children
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:54f97c9df10b585f
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:911515b9bda9a5a01691258fffbfa13e458eaf923959adf59b9b1cf8085fea26
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:911515b9bda9a5a01691258fffbfa13e458eaf923959adf59b9b1cf8085fea26

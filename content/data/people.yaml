@@ -8,6 +8,10 @@
 people:
   greek/abderus:
     name: { en: "Abderus", pl: "Abderos" }
+  greek/aeetes:
+    name: { en: "Aeetes", pl: "Ajetes" }
+  greek/aether:
+    name: { en: "Aether", pl: "Eter" }
   greek/aglaea:
     name: { en: "Aglaea", pl: "Aglaja" }
   greek/agraulus:
@@ -16,6 +20,8 @@ people:
     name: { en: "Alcippe", pl: "Alkippe" }
   greek/alcmene:
     name: { en: "Alcmene", pl: "Alkmena" }
+  greek/alecto:
+    name: { en: "Alecto", pl: "Alekto" }
   greek/amphitrite:
     name: { en: "Amphitrite", pl: "Amfitryta" }
   greek/anchises:
@@ -28,6 +34,39 @@ people:
     name: { en: "Arsinoe", pl: "Arsinoe" }
   greek/ascalaphus:
     name: { en: "Ascalaphus", pl: "Askalafos" }
+  greek/asia:
+    name: { en: "Asia", pl: "Azja" }
+  greek/asteria:
+    name: { en: "Asteria", pl: "Asteria" }
+    relatives:
+      - id: asteria-parent-coeus
+        kind: parent
+        name: { en: "Coeus", pl: "Kojos" }
+        ref: greek/coeus
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "404–410"
+            volume: hesiod-hymns
+            pages: [165]
+            quotes:
+              - text: "Phoebe came to the desired embrace of Coeus"
+              - text: "Also she bare Asteria of happy name"
+      - id: asteria-parent-phoebe
+        kind: parent
+        name: { en: "Phoebe", pl: "Fojbe" }
+        ref: greek/phoebe
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "404–410"
+            volume: hesiod-hymns
+            pages: [165]
+            quotes:
+              - text: "Phoebe came to the desired embrace of Coeus"
+              - text: "Also she bare Asteria of happy name"
+  greek/astraeus:
+    name: { en: "Astraeus", pl: "Astrajos" }
   greek/astyoche:
     name: { en: "Astyoche", pl: "Astyoche" }
   greek/atlas:
@@ -67,18 +106,39 @@ people:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:5f121c9fea1ceb7a
+  greek/atropos:
+    name: { en: "Atropos", pl: "Atropos" }
   greek/autolycus:
     name: { en: "Autolycus", pl: "Autolykos" }
+  greek/boreas:
+    name: { en: "Boreas", pl: "Boreasz" }
+  greek/calliope:
+    name: { en: "Calliope", pl: "Kalliope" }
+  greek/cephalus:
+    name: { en: "Cephalus", pl: "Kefalos" }
+    distinct: "The husband of Procris, a son of Deion; not Cephalus, the son of Hermes and Herse"
+  greek/cephalus-son-of-hermes:
+    name: { en: "Cephalus", pl: "Kefalos" }
+    distinct: "The son of Hermes and Herse, by whom Eos has a son Tithonus in one passage of Apollodorus; not Cephalus, the son of Deion and husband of Procris"
   greek/charis:
     name: { en: "Charis", pl: "Charis" }
+  greek/chiron:
+    name: { en: "Chiron", pl: "Chiron" }
   greek/chione:
     name: { en: "Chione", pl: "Chione" }
   greek/chrysaor:
     name: { en: "Chrysaor", pl: "Chrysaor" }
+  greek/circe:
+    name: { en: "Circe", pl: "Kirke" }
   greek/cleobule:
     name: { en: "Cleobule", pl: "Kleobule" }
+  greek/clio:
+    name: { en: "Clio", pl: "Klio" }
+  greek/clotho:
+    name: { en: "Clotho", pl: "Kloto" }
   greek/clymene:
     name: { en: "Clymene", pl: "Klimene" }
+    distinct: "The daughter of Ocean, wife of Iapetus and mother of Atlas; not the mother of Phaethon"
     relatives:
       - id: clymene-parent-ocean
         kind: parent
@@ -96,30 +156,12 @@ people:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:62e3e06f14129ed6
+  greek/clymene-mother-of-phaethon:
+    name: { en: "Clymene", pl: "Klimene" }
+    distinct: "The mother of Phaethon by Helios; Smith's Dictionary lists her apart from Clymene, the wife of Iapetus and mother of Atlas"
   greek/coeus:
     name: { en: "Coeus", pl: "Kojos" }
     relatives:
-      - id: coeus-parent-earth
-        kind: parent
-        name: { en: "Earth", pl: "Ziemia" }
-        ref: greek/earth
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "126–138"
-            volume: hesiod-hymns
-            pages: [143, 145]
-            quotes:
-              - text: "bare starry Heaven, equal to herself"
-                page: 143
-              - text: "Heaven and bare deep-swirling Oceanus"
-                page: 145
-              - text: "Coeus"
-                page: 145
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:d93dc7df3f76b31f
       - id: coeus-parent-heaven
         kind: parent
         name: { en: "Heaven", pl: "Niebo" }
@@ -143,69 +185,56 @@ people:
           fingerprint: sha256:cfe7c325cb70dc50
   greek/coronis:
     name: { en: "Coronis", pl: "Koronis" }
-  greek/cronos:
-    name: { en: "Cronos", pl: "Kronos" }
-    relatives:
-      - id: cronos-parent-earth
-        kind: parent
-        name: { en: "Earth", pl: "Ziemia" }
-        ref: greek/earth
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "126–138"
-            volume: hesiod-hymns
-            pages: [143, 145]
-            quotes:
-              - text: "bare starry Heaven, equal to herself"
-                page: 143
-              - text: "Heaven and bare deep-swirling Oceanus"
-                page: 145
-              - text: "After them was born Cronos"
-                page: 145
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:6365cb994d9012ba
-      - id: cronos-parent-heaven
-        kind: parent
-        name: { en: "Heaven", pl: "Niebo" }
-        ref: greek/heaven
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "126–138"
-            volume: hesiod-hymns
-            pages: [143, 145]
-            quotes:
-              - text: "bare starry Heaven, equal to herself"
-                page: 143
-              - text: "Heaven and bare deep-swirling Oceanus"
-                page: 145
-              - text: "After them was born Cronos"
-                page: 145
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:1abee7b2de9da694
+  greek/crius:
+    name: { en: "Crius", pl: "Krios" }
+  greek/crotus:
+    name: { en: "Crotus", pl: "Krotos" }
+  greek/day:
+    name: { en: "Day", pl: "Dzień" }
+  greek/deucalion:
+    name: { en: "Deucalion", pl: "Deukalion" }
   greek/dione:
     name: { en: "Dione", pl: "Dione" }
+  greek/doris:
+    name: { en: "Doris", pl: "Doris" }
   greek/earth:
     name: { en: "Earth", pl: "Ziemia" }
+  greek/echo:
+    name: { en: "Echo", pl: "Echo" }
   greek/eileithyia:
     name: { en: "Eileithyia", pl: "Ejlejtyja" }
+  greek/emathion:
+    name: { en: "Emathion", pl: "Emation" }
+  greek/eosphorus:
+    name: { en: "Eosphorus", pl: "Eosforos" }
   greek/ephialtes:
     name: { en: "Ephialtes", pl: "Efialtes" }
+  greek/epimetheus:
+    name: { en: "Epimetheus", pl: "Epimeteusz" }
+  greek/erato:
+    name: { en: "Erato", pl: "Erato" }
+  greek/erebus:
+    name: { en: "Erebus", pl: "Ereb" }
   greek/erichthonius:
     name: { en: "Erichthonius", pl: "Erichtonios" }
   greek/eros:
     name: { en: "Eros", pl: "Eros" }
   greek/eudorus:
     name: { en: "Eudorus", pl: "Eudoros" }
+  greek/euonyme:
+    name: { en: "Euonyme", pl: "Euonyme" }
+  greek/eupheme:
+    name: { en: "Eupheme", pl: "Eufeme" }
+  greek/eurybia:
+    name: { en: "Eurybia", pl: "Eurybia" }
   greek/eurynome:
     name: { en: "Eurynome", pl: "Eurynome" }
+  greek/euryphaessa:
+    name: { en: "Euryphaessa", pl: "Euryfaessa" }
   greek/euryte:
     name: { en: "Euryte", pl: "Euryte" }
+  greek/euterpe:
+    name: { en: "Euterpe", pl: "Euterpe" }
   greek/fear:
     name: { en: "Fear", pl: "Strach" }
   greek/halirrhothius:
@@ -214,53 +243,23 @@ people:
     name: { en: "Harmonia", pl: "Harmonia" }
   greek/heaven:
     name: { en: "Heaven", pl: "Niebo" }
-    relatives:
-      - id: heaven-parent-earth
-        kind: parent
-        name: { en: "Earth", pl: "Ziemia" }
-        ref: greek/earth
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "126–127"
-            volume: hesiod-hymns
-            pages: [143]
-            quotes:
-              - text: "bare starry Heaven, equal to herself"
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:c0ff021133003ea8
   greek/hebe:
     name: { en: "Hebe", pl: "Hebe" }
-  greek/helios:
-    name: { en: "Helios", pl: "Helios" }
+  greek/heliades:
+    name: { en: "Heliades", pl: "Heliady" }
+    is: group
+  greek/hours:
+    name: { en: "Hours", pl: "Hory" }
+    is: group
+  greek/hybris:
+    name: { en: "Hybris", pl: "Hybris" }
+  greek/hyperion:
+    name: { en: "Hyperion", pl: "Hyperion" }
   greek/ialmenus:
     name: { en: "Ialmenus", pl: "Jalmenos" }
   greek/iapetus:
     name: { en: "Iapetus", pl: "Japet" }
     relatives:
-      - id: iapetus-parent-earth
-        kind: parent
-        name: { en: "Earth", pl: "Ziemia" }
-        ref: greek/earth
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "126–138"
-            volume: hesiod-hymns
-            pages: [143, 145]
-            quotes:
-              - text: "bare starry Heaven, equal to herself"
-                page: 143
-              - text: "Heaven and bare deep-swirling Oceanus"
-                page: 145
-              - text: "Hyperion and Tapetus"
-                page: 145
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:02ef7804d96837d3
       - id: iapetus-parent-heaven
         kind: parent
         name: { en: "Heaven", pl: "Niebo" }
@@ -286,43 +285,12 @@ people:
     name: { en: "Iasion", pl: "Jazjon" }
   greek/iphimedeia:
     name: { en: "Iphimedeia", pl: "Ifimedeja" }
-  greek/leto:
-    name: { en: "Leto", pl: "Leto" }
-    relatives:
-      - id: leto-parent-coeus
-        kind: parent
-        name: { en: "Coeus", pl: "Kojos" }
-        ref: greek/coeus
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "404–408"
-            volume: hesiod-hymns
-            pages: [165]
-            quotes:
-              - text: "Phoebe came to the desired embrace of Coeus"
-              - text: "brought forth dark-gowned Leto"
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:3fd12cd14fce7fba
-      - id: leto-parent-phoebe
-        kind: parent
-        name: { en: "Phoebe", pl: "Fojbe" }
-        ref: greek/phoebe
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "404–408"
-            volume: hesiod-hymns
-            pages: [165]
-            quotes:
-              - text: "Phoebe came to the desired embrace of Coeus"
-              - text: "brought forth dark-gowned Leto"
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:d434f6025d6ca47a
+  greek/iynx:
+    name: { en: "Iynx", pl: "Iynks" }
+  greek/lachesis:
+    name: { en: "Lachesis", pl: "Lachesis" }
+  greek/lampetie:
+    name: { en: "Lampetie", pl: "Lampetia" }
   greek/maia:
     name: { en: "Maia", pl: "Maja" }
     relatives:
@@ -342,6 +310,16 @@ people:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:cf5927b344feeabf
+  greek/medea:
+    name: { en: "Medea", pl: "Medea" }
+  greek/megaera:
+    name: { en: "Megaera", pl: "Megajra" }
+  greek/melpomene:
+    name: { en: "Melpomene", pl: "Melpomena" }
+  greek/memnon:
+    name: { en: "Memnon", pl: "Memnon" }
+  greek/menoetius:
+    name: { en: "Menoetius", pl: "Menojtios" }
   greek/metis:
     name: { en: "Metis", pl: "Metyda" }
     relatives:
@@ -393,30 +371,22 @@ people:
     name: { en: "Myrtilus", pl: "Myrtilos" }
   greek/nausithous:
     name: { en: "Nausithous", pl: "Nausitoos" }
+  greek/neaera:
+    name: { en: "Neaera", pl: "Neajra" }
   greek/neleus:
     name: { en: "Neleus", pl: "Neleus" }
+  greek/nereids:
+    name: { en: "Nereids", pl: "Nereidy" }
+    is: group
+  greek/nereus:
+    name: { en: "Nereus", pl: "Nereus" }
+  greek/night:
+    name: { en: "Night", pl: "Noc" }
+  greek/notus:
+    name: { en: "Notus", pl: "Notos" }
   greek/ocean:
     name: { en: "Ocean", pl: "Okeanos" }
     relatives:
-      - id: ocean-parent-earth
-        kind: parent
-        name: { en: "Earth", pl: "Ziemia" }
-        ref: greek/earth
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "126–138"
-            volume: hesiod-hymns
-            pages: [143, 145]
-            quotes:
-              - text: "bare starry Heaven, equal to herself"
-                page: 143
-              - text: "Heaven and bare deep-swirling Oceanus"
-                page: 145
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:d4080548fdd6c7a7
       - id: ocean-parent-heaven
         kind: parent
         name: { en: "Heaven", pl: "Niebo" }
@@ -438,15 +408,24 @@ people:
           fingerprint: sha256:89182a5a7268f82f
   greek/oenopion:
     name: { en: "Oenopion", pl: "Ojnopion" }
+  greek/orion:
+    name: { en: "Orion", pl: "Orion" }
   greek/otus:
     name: { en: "Otus", pl: "Otos" }
   greek/pallas:
     name: { en: "Pallas", pl: "Pallas" }
     distinct: "The winged giant whom one tradition makes the father of Athena; not Athena herself, whose byname is Pallas"
-  greek/pan:
-    name: { en: "Pan", pl: "Pan" }
+  greek/pallas-titan:
+    name: { en: "Pallas", pl: "Pallas" }
+    distinct: "The Titan whom Miller's index to the Metamorphoses makes the father of Eos; not the winged giant, the father of Athena in one tradition"
   greek/panic:
     name: { en: "Panic", pl: "Panika" }
+  greek/pasiphae:
+    name: { en: "Pasiphae", pl: "Pazyfae" }
+  greek/peitho:
+    name: { en: "Peitho", pl: "Pejto" }
+  greek/peleus:
+    name: { en: "Peleus", pl: "Peleus" }
   greek/pelias:
     name: { en: "Pelias", pl: "Pelias" }
   greek/penelope:
@@ -457,32 +436,50 @@ people:
     name: { en: "Periboea", pl: "Periboja" }
   greek/periphetes:
     name: { en: "Periphetes", pl: "Perifetes" }
-  greek/persephone:
-    name: { en: "Persephone", pl: "Persefona" }
-  greek/phoebe:
-    name: { en: "Phoebe", pl: "Fojbe" }
+  greek/perseis:
+    name: { en: "Perseis", pl: "Perseis" }
+  greek/perses:
+    name: { en: "Perses", pl: "Perses" }
     relatives:
-      - id: phoebe-parent-earth
+      - id: perses-parent-crius
         kind: parent
-        name: { en: "Earth", pl: "Ziemia" }
-        ref: greek/earth
+        name: { en: "Crius", pl: "Krios" }
+        ref: greek/crius
         cites:
           - source: hesiod
             work: theogony
-            passage: "126–138"
+            passage: "375–377"
             volume: hesiod-hymns
-            pages: [143, 145]
+            pages: [163]
             quotes:
-              - text: "bare starry Heaven, equal to herself"
-                page: 143
-              - text: "Heaven and bare deep-swirling Oceanus"
-                page: 145
-              - text: "gold-crowned Phoebe"
-                page: 145
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:5a56950017cc7aa3
+              - text: "And Eurybia, bright goddess"
+              - text: "in love to Crius and bare great Astraeus, and Pallas, and Perses"
+      - id: perses-parent-eurybia
+        kind: parent
+        name: { en: "Eurybia", pl: "Eurybia" }
+        ref: greek/eurybia
+        cites:
+          - source: hesiod
+            work: theogony
+            passage: "375–377"
+            volume: hesiod-hymns
+            pages: [163]
+            quotes:
+              - text: "And Eurybia, bright goddess"
+              - text: "in love to Crius and bare great Astraeus, and Pallas, and Perses"
+  greek/phaethon:
+    name: { en: "Phaethon", pl: "Faeton" }
+    distinct: "The son of Helios and Clymene, who drives his father's chariot; not Phaethon, the son of Eos and Cephalus"
+  greek/phaethon-son-of-cephalus:
+    name: { en: "Phaethon", pl: "Faeton" }
+    distinct: "The son of Eos and Cephalus in the Theogony, keeper of Aphrodite's shrine; not Phaethon, the son of Helios and Clymene, who drives his father's chariot"
+  greek/phaethusa:
+    name: { en: "Phaethusa", pl: "Faetuza" }
+  greek/philyra:
+    name: { en: "Philyra", pl: "Filyra" }
+  greek/phoebe:
+    name: { en: "Phoebe", pl: "Fojbe" }
+    relatives:
       - id: phoebe-parent-heaven
         kind: parent
         name: { en: "Heaven", pl: "Niebo" }
@@ -504,30 +501,21 @@ people:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:dda9034c3851d5e7
+  greek/phorcys:
+    name: { en: "Phorcys", pl: "Forkys" }
   greek/plutus:
     name: { en: "Plutus", pl: "Plutos" }
+  greek/polyhymnia:
+    name: { en: "Polyhymnia", pl: "Polihymnia" }
   greek/polymele:
     name: { en: "Polymele", pl: "Polimela" }
+  greek/pontus:
+    name: { en: "Pontus", pl: "Pontos" }
+  greek/pronoia:
+    name: { en: "Pronoia", pl: "Pronoja" }
   greek/rhea:
     name: { en: "Rhea", pl: "Rea" }
     relatives:
-      - id: rhea-parent-earth
-        kind: parent
-        name: { en: "Earth", pl: "Ziemia" }
-        ref: greek/earth
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "467–471"
-            volume: hesiod-hymns
-            pages: [169]
-            quotes:
-              - text: "unceasing grief seized Rhea"
-              - text: "then she besought her own dear parents, Earth and starry Heaven"
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:13a9d9fe1ae0cc37
       - id: rhea-parent-heaven
         kind: parent
         name: { en: "Heaven", pl: "Niebo" }
@@ -547,32 +535,25 @@ people:
           fingerprint: sha256:5721e79e3602114a
   greek/rhode:
     name: { en: "Rhode", pl: "Rode" }
+  greek/scylla:
+    name: { en: "Scylla", pl: "Scylla" }
+  greek/selene:
+    name: { en: "Selene", pl: "Selene" }
+  greek/sons-of-rhode:
+    name: { en: "seven sons of Rhode", pl: "siedmiu synów Rode" }
+    is: group
   greek/staphylus:
     name: { en: "Staphylus", pl: "Stafylos" }
+  greek/stars:
+    name: { en: "the stars", pl: "gwiazdy" }
+    is: group
+  greek/styx:
+    name: { en: "Styx", pl: "Styks" }
+  greek/terpsichore:
+    name: { en: "Terpsichore", pl: "Terpsychora" }
   greek/tethys:
     name: { en: "Tethys", pl: "Tetys" }
     relatives:
-      - id: tethys-parent-earth
-        kind: parent
-        name: { en: "Earth", pl: "Ziemia" }
-        ref: greek/earth
-        cites:
-          - source: hesiod
-            work: theogony
-            passage: "126–138"
-            volume: hesiod-hymns
-            pages: [143, 145]
-            quotes:
-              - text: "bare starry Heaven, equal to herself"
-                page: 143
-              - text: "Heaven and bare deep-swirling Oceanus"
-                page: 145
-              - text: "lovely Tethys"
-                page: 145
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:17ee25b12b9e9d3b
       - id: tethys-parent-heaven
         kind: parent
         name: { en: "Heaven", pl: "Niebo" }
@@ -594,40 +575,66 @@ people:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:159dacfa5003d3b9
+  greek/thalia:
+    name: { en: "Thalia", pl: "Talia" }
   greek/the-daughter-of-dryops:
     name: { en: "The daughter of Dryops", pl: "Córka Dryopsa" }
     is: unnamed
+  greek/theia:
+    name: { en: "Theia", pl: "Teja" }
   greek/themis:
     name: { en: "Themis", pl: "Temida" }
   greek/thoas:
     name: { en: "Thoas", pl: "Toas" }
   greek/thoosa:
     name: { en: "Thoosa", pl: "Toosa" }
+  greek/tisiphone:
+    name: { en: "Tisiphone", pl: "Tyzyfone" }
+  greek/tithonus:
+    name: { en: "Tithonus", pl: "Tytonos" }
+    distinct: "The son of Laomedon, whom Eos loves; not the Tithonus whom Apollodorus once makes the son of Eos and Cephalus"
+  greek/tithonus-son-of-cephalus:
+    name: { en: "Tithonus", pl: "Tytonos" }
+    distinct: "The son of Eos and Cephalus in one passage of Apollodorus; not Tithonus, the son of Laomedon, whom Eos loves"
   greek/triton:
     name: { en: "Triton", pl: "Tryton" }
   greek/tritonis:
     name: { en: "Tritonis", pl: "Trytonis" }
+  greek/tyche:
+    name: { en: "Tyche", pl: "Tyche" }
   greek/typhaon:
     name: { en: "Typhaon", pl: "Tyfaon" }
     distinct: "Borne by Hera without Zeus in a Homeric Hymn; not Typhoeus, the son of Earth and Tartarus in the Theogony"
+  greek/typhoeus:
+    name: { en: "Typhoeus", pl: "Tyfoeus" }
   greek/tyro:
     name: { en: "Tyro", pl: "Tyro" }
+  greek/urania:
+    name: { en: "Urania", pl: "Urania" }
+  greek/zephyrus:
+    name: { en: "Zephyrus", pl: "Zefir" }
+  roman/acis:
+    name: { en: "Acis", pl: "Akis" }
   roman/adonis:
     name: { en: "Adonis", pl: "Adonis" }
-  roman/aesculapius:
-    name: { en: "Aesculapius", pl: "Eskulap" }
   roman/alcmena:
     name: { en: "Alcmena", pl: "Alkmena" }
   roman/amphitrite:
     name: { en: "Amphitrite", pl: "Amfitryta" }
   roman/anchises:
     name: { en: "Anchises", pl: "Anchizes" }
+  roman/ariadne:
+    name: { en: "Ariadne", pl: "Ariadna" }
   roman/atlas:
     name: { en: "Atlas", pl: "Atlas" }
+  roman/attis:
+    name: { en: "Attis", pl: "Attis" }
   roman/autolycus:
     name: { en: "Autolycus", pl: "Autolykos" }
   roman/bacchus:
     name: { en: "Bacchus", pl: "Bachus" }
+  roman/belus:
+    name: { en: "Belus", pl: "Belus" }
   roman/cacus:
     name: { en: "Cacus", pl: "Kakus" }
   roman/caeculus:
@@ -648,12 +655,22 @@ people:
     name: { en: "Cupid", pl: "Kupidyn" }
   roman/cygnus:
     name: { en: "Cygnus", pl: "Cyknus" }
+  roman/dido:
+    name: { en: "Dido", pl: "Dydona" }
+  roman/dindyme:
+    name: { en: "Dindyme", pl: "Dindyme" }
   roman/dione:
     name: { en: "Dione", pl: "Dione" }
+  roman/dryope:
+    name: { en: "Dryope", pl: "Dryope" }
   roman/earth:
     name: { en: "Earth", pl: "Ziemia" }
   roman/erichthonius:
     name: { en: "Erichthonius", pl: "Erichtonios" }
+  roman/fauna:
+    name: { en: "Fauna", pl: "Fauna" }
+  roman/gordius:
+    name: { en: "Gordius", pl: "Gordios" }
   roman/harmonia:
     name: { en: "Harmonia", pl: "Harmonia" }
   roman/heaven:
@@ -662,6 +679,15 @@ people:
     name: { en: "Hebe", pl: "Hebe" }
   roman/hercules:
     name: { en: "Hercules", pl: "Herkules" }
+  roman/hersilia:
+    name: { en: "Hersilia", pl: "Hersylia" }
+  roman/ladon:
+    name: { en: "Ladon", pl: "Ladon" }
+  roman/lares:
+    name: { en: "Lares", pl: "Lary" }
+    is: group
+  roman/latinus:
+    name: { en: "Latinus", pl: "Latynus" }
   roman/latona:
     name: { en: "Latona", pl: "Latona" }
     relatives:
@@ -687,6 +713,10 @@ people:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:213ea0f5588f904e
+  roman/libera:
+    name: { en: "Libera", pl: "Libera" }
+  roman/maeon:
+    name: { en: "Maeon", pl: "Meon" }
   roman/maia:
     name: { en: "Maia", pl: "Maja" }
     relatives:
@@ -720,12 +750,19 @@ people:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:898a32499639c950
+  roman/marica:
+    name: { en: "Marica", pl: "Marika" }
   roman/messapus:
     name: { en: "Messapus", pl: "Messapus" }
+  roman/midas:
+    name: { en: "Midas", pl: "Midas" }
   roman/ocresia:
     name: { en: "Ocresia", pl: "Okrezja" }
   roman/ops:
     name: { en: "Ops", pl: "Ops" }
+  roman/penates:
+    name: { en: "Penates", pl: "Penaty" }
+    is: group
   roman/philyra:
     name: { en: "Philyra", pl: "Filyra" }
   roman/picus:
@@ -736,6 +773,8 @@ people:
     name: { en: "Pluto", pl: "Pluton" }
   roman/proserpina:
     name: { en: "Proserpina", pl: "Prozerpina" }
+  roman/pygmalion:
+    name: { en: "Pygmalion", pl: "Pigmalion" }
   roman/remus:
     name: { en: "Remus", pl: "Remus" }
   roman/rhea:
@@ -746,14 +785,24 @@ people:
     name: { en: "Servius Tullius", pl: "Serwiusz Tuliusz" }
   roman/silvia:
     name: { en: "Silvia", pl: "Sylwia" }
+  roman/symaethis:
+    name: { en: "Symaethis", pl: "Symajtis" }
+  roman/tarquitus:
+    name: { en: "Tarquitus", pl: "Tarkwitus" }
   roman/triton:
     name: { en: "Triton", pl: "Tryton" }
   roman/venilia:
     name: { en: "Venilia", pl: "Wenilia" }
+  roman/zephyr:
+    name: { en: "Zephyr", pl: "Zefir" }
+  norse/aegir:
+    name: { en: "Aegir", pl: "Aegir" }
   norse/alvaldi:
     name: { en: "Alvaldi", pl: "Alwaldi" }
   norse/angrboda:
     name: { en: "Angrboda", pl: "Angrboda" }
+  norse/athisl:
+    name: { en: "Athisl", pl: "Athisl" }
   norse/bestla:
     name: { en: "Bestla", pl: "Bestla" }
     relatives:
@@ -802,6 +851,8 @@ people:
           verdict: supported
           date: 2026-12-26
           fingerprint: sha256:a10ae4d88703c6a6
+  norse/brynhild:
+    name: { en: "Brynhild", pl: "Brynhilda" }
   norse/buri:
     name: { en: "Buri", pl: "Buri" }
   norse/byleist:
@@ -814,22 +865,39 @@ people:
     name: { en: "Fjorgvin", pl: "Fjorgwin" }
   norse/forseti:
     name: { en: "Forseti", pl: "Forseti" }
+  norse/gefjon-giant:
+    name: { en: "a giant", pl: "olbrzym" }
+    is: unnamed
+    distinct: "The giant by whom Gefjon has four sons; the sources do not name him"
+  norse/gefjon-sons:
+    name: { en: "four sons of Gefjon", pl: "czterej synowie Gefjon" }
+    is: group
+  norse/geirskogul:
+    name: { en: "Geirskogul", pl: "Geirskogul" }
   norse/gerd:
     name: { en: "Gerd", pl: "Gerd" }
   norse/gerseme:
     name: { en: "Gerseme", pl: "Gerseme" }
+  norse/gondul:
+    name: { en: "Gondul", pl: "Gondul" }
   norse/grid:
     name: { en: "Grid", pl: "Grid" }
+  norse/gud:
+    name: { en: "Gud", pl: "Gud" }
   norse/gunnlod:
     name: { en: "Gunnlod", pl: "Gunnlod" }
   norse/helblindi:
     name: { en: "Helblindi", pl: "Helblindi" }
   norse/hermod:
     name: { en: "Hermod", pl: "Hermod" }
+  norse/hild:
+    name: { en: "Hild", pl: "Hild" }
   norse/hnoss:
     name: { en: "Hnoss", pl: "Hnoss" }
-  norse/hod:
-    name: { en: "Hod", pl: "Hod" }
+  norse/hothbrodd:
+    name: { en: "Hothbrodd", pl: "Hothbrodd" }
+  norse/hrist:
+    name: { en: "Hrist", pl: "Hrist" }
   norse/hymir:
     name: { en: "Hymir", pl: "Hymir" }
   norse/hymir-wife:
@@ -839,12 +907,16 @@ people:
     name: { en: "Jarnsaxa", pl: "Jarnsaxa" }
   norse/jord:
     name: { en: "Jord", pl: "Jord" }
+  norse/kvasir:
+    name: { en: "Kvasir", pl: "Kwasir" }
   norse/laufey:
     name: { en: "Laufey", pl: "Laufey" }
   norse/magni:
     name: { en: "Magni", pl: "Magni" }
   norse/meili:
     name: { en: "Meili", pl: "Meili" }
+  norse/mist:
+    name: { en: "Mist", pl: "Mist" }
   norse/modi:
     name: { en: "Modi", pl: "Modi" }
   norse/nanna:
@@ -859,16 +931,32 @@ people:
     is: unnamed
   norse/od:
     name: { en: "Od", pl: "Od" }
+  norse/ran:
+    name: { en: "Ran", pl: "Ran" }
   norse/rind:
     name: { en: "Rind", pl: "Rind" }
+  norse/rorik:
+    name: { en: "Rorik", pl: "Rorik" }
   norse/saeming:
     name: { en: "Saeming", pl: "Saeming" }
   norse/sif:
     name: { en: "Sif", pl: "Sif" }
+  norse/sigrdrifa:
+    name: { en: "Sigrdrifa", pl: "Sigrdrifa" }
+  norse/sigrun:
+    name: { en: "Sigrun", pl: "Sigrun" }
   norse/sigyn:
     name: { en: "Sigyn", pl: "Sigyn" }
+  norse/skjold:
+    name: { en: "Skjold", pl: "Skjold" }
+  norse/skogul:
+    name: { en: "Skogul", pl: "Skogul" }
+  norse/skuld:
+    name: { en: "Skuld", pl: "Skuld" }
   norse/svadilfari:
     name: { en: "Svadilfari", pl: "Swadilfari" }
+  norse/svava:
+    name: { en: "Svava", pl: "Swawa" }
   norse/thjazi:
     name: { en: "Thjazi", pl: "Thjazi" }
     relatives:
@@ -898,6 +986,8 @@ people:
           fingerprint: sha256:ee4de5ed0e7a0238
   norse/thrud:
     name: { en: "Thrud", pl: "Thrud" }
+  norse/urd:
+    name: { en: "Urd", pl: "Urd" }
   norse/vali:
     name: { en: "Vali", pl: "Wali" }
     distinct: The son of Odin and Rind, who avenges Baldr; not the son of Loki.
@@ -906,77 +996,28 @@ people:
     distinct: The son of Loki; not the son of Odin and Rind, who avenges Baldr.
   norse/ve:
     name: { en: "Ve", pl: "We" }
-  norse/vidar:
-    name: { en: "Vidar", pl: "Widar" }
+  norse/verdandi:
+    name: { en: "Verdandi", pl: "Werdandi" }
   norse/vili:
     name: { en: "Vili", pl: "Wili" }
   egyptian/amonet:
     name: { en: "Amonet", pl: "Amonet" }
   egyptian/anupet:
     name: { en: "Anupet", pl: "Anupet" }
+  egyptian/anuket:
+    name: { en: "Anuket", pl: "Anuket" }
   egyptian/ehi:
     name: { en: "Ehi", pl: "Ehi" }
-  egyptian/geb:
-    name: { en: "Geb", pl: "Geb" }
-    relatives:
-      - id: geb-shu
-        kind: parent
-        name: { en: "Shu", pl: "Szu" }
-        ref: egyptian/shu
-        cites:
-          - source: legends-of-the-gods
-            passage: p. 7
-            volume: legends-of-the-gods
-            pages:
-              - 133
-            quotes:
-              - text: Shu and
-              - text: Tefnut brought forth [Seb and] Nut
-          - source: edition-notes
-            work: book-of-the-dead-1
-            passage: p. 18
-            volume: book-of-the-dead-1
-            pages:
-              - 126
-            quotes:
-              - text: He was the son of Shu and Tefnut, husband of Nut
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:fa82b0ac2ae1c251
-      - id: geb-tefnut
-        kind: parent
-        name: { en: "Tefnut", pl: "Tefnut" }
-        ref: egyptian/tefnut
-        cites:
-          - source: legends-of-the-gods
-            passage: p. 7
-            volume: legends-of-the-gods
-            pages:
-              - 133
-            quotes:
-              - text: Shu and
-              - text: Tefnut brought forth [Seb and] Nut
-          - source: edition-notes
-            work: book-of-the-dead-1
-            passage: p. 18
-            volume: book-of-the-dead-1
-            pages:
-              - 126
-            quotes:
-              - text: He was the son of Shu and Tefnut, husband of Nut
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:51b557dff14f3f20
+  egyptian/heqet:
+    name: { en: "Heqet", pl: "Heket" }
   egyptian/horus-the-elder:
     name: { en: "Horus the Elder", pl: "Horus Starszy" }
   egyptian/imhotep:
     name: { en: "Imhotep", pl: "Imhotep" }
+  egyptian/iusaaset:
+    name: { en: "Iusaaset", pl: "Iusaaset" }
   egyptian/kebehet:
     name: { en: "Kebehet", pl: "Kebehet" }
-  egyptian/khonsu:
-    name: { en: "Khonsu", pl: "Chonsu" }
   egyptian/macedo:
     name: { en: "Macedo", pl: "Makedon" }
   egyptian/mi-hos:
@@ -985,49 +1026,22 @@ people:
     name: { en: "Mut", pl: "Mut" }
   egyptian/nefertem:
     name: { en: "Nefertem", pl: "Nefertem" }
+  egyptian/nekhbet:
+    name: { en: "Nekhbet", pl: "Nechbet" }
   egyptian/nun:
     name: { en: "Nun", pl: "Nun" }
-  egyptian/nut:
-    name: { en: "Nut", pl: "Nut" }
-    relatives:
-      - id: nut-shu
-        kind: parent
-        name: { en: "Shu", pl: "Szu" }
-        ref: egyptian/shu
-        cites:
-          - source: legends-of-the-gods
-            passage: p. 7
-            volume: legends-of-the-gods
-            pages:
-              - 133
-            quotes:
-              - text: Shu and
-              - text: Tefnut brought forth [Seb and] Nut
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:34b559244be66f99
-      - id: nut-tefnut
-        kind: parent
-        name: { en: "Tefnut", pl: "Tefnut" }
-        ref: egyptian/tefnut
-        cites:
-          - source: legends-of-the-gods
-            passage: p. 7
-            volume: legends-of-the-gods
-            pages:
-              - 133
-            quotes:
-              - text: Shu and
-              - text: Tefnut brought forth [Seb and] Nut
-        check:
-          verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:aa95b10bfd557829
-  egyptian/shu:
-    name: { en: "Shu", pl: "Szu" }
+  egyptian/rennutet:
+    name: { en: "Rennutet", pl: "Rennutet" }
+  egyptian/satet:
+    name: { en: "Satet", pl: "Satet" }
   egyptian/tefnut:
     name: { en: "Tefnut", pl: "Tefnut" }
+  egyptian/tutu:
+    name: { en: "Tutu", pl: "Tutu" }
+  egyptian/usret:
+    name: { en: "Usret", pl: "Usret" }
+  egyptian/wadjet:
+    name: { en: "Wadjet", pl: "Wadżet" }
 checked:
   en:
     date: 2026-12-26

@@ -110,6 +110,13 @@ A Roman page carries the Roman side only (PRD, section 4). It is shorter: 200 to
 
 For a group of gods, and for gods too thin for a page of their own. Fields as in 4.1, plus **Members**: each member's name, original form and one to three cited sentences. Summary 3–5 sentences; 1–4 myth blocks; 300 to 700 words. Phase 1 has no group pages.
 
+What the first group page, the Muses, has settled (2026-12-28):
+
+- **A member** is a relative of the kind `member`, with a `ref`. The sentences about the members stand together in one myth block with a title of its own ("The nine sisters"), with ids such as `clio-1`. This block may be longer than others; it does not count among the 1–4.
+- **`symbols` and `domains`** hold only what the sources give the group as a whole. The sign of one member stands in the sentence about that member.
+- **A source of group B** that carries the whole block is named in its first sentence; the next ones may say "its" or "the list" as long as no other source comes between.
+- **Relatives of one member** (the children of Calliope) stand in the sentences only.
+
 ### 4.4 Glossary entry
 
 - **What earns an entry:** a giant, monster, hero, mortal, place or object that a page names and that has no page of its own, when the reader needs it to follow the sentence or it appears on two or more pages. *(test assumed)*
@@ -426,7 +433,7 @@ Other addresses of the same schemes: `works-and-days 42–58` (row 1); `epitome 
 
 The translators of parts are in `sources.yaml` (`otherTranslators`); a citation that crosses a boundary names both.
 
-## 12. Names and spellings of the 56 gods
+## 12. Names and spellings of the gods
 
 Everything in these tables was proposed by Claude. A doubtful form is settled by the recommended option (section 17).
 
@@ -454,6 +461,20 @@ Everything in these tables was proposed by Claude. A doubtful form is settled by
 | `dionysus` | Dionysus | Dionizos (Dionizosa) | Διόνυσος (`apollodorus`) | Bacchus (`bulfinch`, `smith`); Bachus (`iliada`); Dyonizos (`odyseja`); Dionysos |
 | `hades` | Hades | Hades (Hadesa) | ᾍδης | Pluto (`apollodorus`, `bulfinch`, `metamorphoses`); Aidoneus (`hesiod`, `iliad`, `homeric-hymns`); Pluton (`iliada`, `odyseja`) |
 | `hestia` | Hestia | Hestia (Hestii) | Ἑστία (`apollodorus`) | Vesta (`bulfinch`; `hesiod` notes) |
+| `cronos` | Cronos | Kronos (Kronosa) | Κρόνος (`apollodorus`) | Cronus (`apollodorus`, `smith`); Kronos (`smith`); Saturn (`bulfinch`, `iliada`; `odyseja` glossary) |
+| `muses` | Muses | Muzy (Muz) | Μοῦσαι (`iliad`) | Musae, Pierides (`smith`); Camenae (`bulfinch`, `smith`) |
+| `gaia` | Gaia | Gaja (Gai) | Γαῖα | Gaea (`odyssey`, `smith`); Ge (`smith`); Earth (`hesiod`, `iliad`, `homeric-hymns`, `apollodorus`); Gea (`odyseja`, `przemiany` notes); Ziemia (`przemiany`) |  (original not checked on a Greek page)
+| `leto` | Leto | Leto (Leto) | Λητώ (`iliad`) | Latona (`apollodorus`, `bulfinch`, `iliada`, `metamorphoses`, `smith`) |
+| `persephone` | Persephone | Persefona (Persefony) | Περσεφόνη (`apollodorus`) | Proserpina (`metamorphoses`, `smith`); Proserpine (`bulfinch`); Kore (`apollodorus` notes); Core, Cora, Persephoneia (`smith`); Prozerpina (`iliada`, `przemiany`) |
+| `helios` | Helios | Helios (Heliosa) | Ἥλιος (`apollodorus`) | Helius (`hesiod`, `odyssey`); Hyperion (`iliad`, `odyssey`); Hyperionides (`smith`); Sol (`hyginus`, `smith`); Słońce (`iliada`, `przemiany`) |
+| `hecate` | Hecate | Hekate (Hekate, acc. Hekatę) | Ἑκάτη (`apollodorus`) | Perseis, Brimo (`smith`) |
+| `fates` | Fates | Mojry (Mojr) | Μοῖραι (`apollodorus`) | Moerae (`hesiod`, `smith`); Moirae (`smith`); Destinies (`hesiod`, `bulfinch`); Parcae (`hyginus`, `smith`); Parki (`iliada`, `przemiany`) |
+| `titans` | Titans | Tytani (Tytanów) | Τιτᾶνες (`apollodorus`) | Titanides (`apollodorus`, `smith`); Titanes (`hyginus`); Tytany (`iliada`) |
+| `furies` | Furies | Erynie (Erynii) | Ἐρινύες (`apollodorus`, `iliad`) | Erinyes (`hesiod`, `iliad`, `odyssey`); Erinnyes (`smith`, `bulfinch`); Eumenides (`apollodorus`, `metamorphoses`, `smith`, `bulfinch`); Furiae, Dirae (`smith`); Jędze (`iliada`); Erynny (`odyseja`, `przemiany`) |
+| `pan` | Pan | Pan (Pana) | Πάν (`apollodorus`) | Lycaeus (`smith`) |
+| `eos` | Eos | Eos (Eos) | Ἠώς | Dawn (`hesiod`, `iliad`, `odyssey`, `apollodorus`); Aurora (`metamorphoses`, `bulfinch`, `smith`); Erigeneia (`hesiod`); Pallantias, Pallantis (`metamorphoses`); Jutrzenka (`iliada`); Zorza (`przemiany`) |
+| `prometheus` | Prometheus | Prometeusz (Prometeusza) | Προμηθεύς | son of Iapetus (`hesiod`, `metamorphoses`); syn Japeta (`przemiany`) |
+| `thetis` | Thetis | Tetyda (Tetydy) | Θέτις (`apollodorus`) | Tetys (`iliada`, `odyseja`, `przemiany`); Tetis (`odyseja`); Neptunine (a byname: `smith`) |
 
 - Murray's *Iliad* and *Odyssey* print "Pallas" only in "Pallas Athene". In `hesiod`, "Pluto" is a daughter of Ocean, not Hades.
 - Hestia is not named in the *Iliad*, the *Odyssey* or their Polish translations (`absent` in those name maps).
@@ -491,6 +512,16 @@ Settled with the data review of 2026-12-26 (translator and language checker) by 
 | `vesta` | Vesta | Westa (Westy) | Vesta (`aeneid`, `fasti`) | – |
 | `janus` | Janus | Janus (Janusa) | Ianus (`aeneid`, `fasti`) | – |
 | `saturn` | Saturn | Saturn (Saturna) | Saturnus (`aeneid`, `fasti`) | – |
+| `flora` | Flora | Flora (Flory) | Flora (`fasti`) | Chloris (`fasti`, `smith`) |
+| `faunus` | Faunus | Faun (Fauna) | Faunus (`aeneid`, `fasti`) | Fatuus, Fatuellus (`smith`); Faunus as a Polish form (`eneida`, `przemiany`) |
+| `carmentis` | Carmentis | Karmenta (Karmenty) | Carmentis (`aeneid`, `fasti`) | Carmenta (`livy`, `hyginus`, `smith`); Karmenta (as a Polish form: `eneida`, `przemiany` notes) |
+| `anna-perenna` | Anna Perenna | Anna Perenna (Anny Perenny) | Anna Perenna (`fasti`) | Anna, Perenna (`fasti`, `smith`) |
+| `liber` | Liber | Liber (Libera) | Liber (`aeneid`, `fasti`) | Bacchus (`aeneid`, `fasti`, `metamorphoses`); Liber pater (`smith`); Lyaeus (`aeneid`, `fasti`, `metamorphoses`); Lenaeus (`metamorphoses`) |
+| `lares-and-penates` | Lares and Penates | Lary i Penaty (Larów i Penatów) | Lares et Penates | Lar (`aeneid`, `fasti`, `smith`); Lars (`bulfinch`); household gods (`aeneid`, `fasti`, `livy`, `metamorphoses`, `bulfinch`) |
+| `quirinus` | Quirinus | Kwirynus (Kwirynusa) | Quirinus (`aeneid`) | Romulus (his name as a man: `fasti`, `metamorphoses`) |
+| `cybele` | Cybele | Kybele (Kybele) | Cybele (`fasti`) | Cybebe, Magna Mater (`aeneid` notes, `smith`); Berecyntia, Dindymene (`smith`); Cybele (as a Polish form: `eneida`); Cybela (`przemiany`) |
+| `aesculapius` | Aesculapius | Eskulap (Eskulapa) | Aesculapius (`hyginus`) | Asclepius (`hyginus`, `smith`); Coronides (`metamorphoses` notes); Phoebigena (`aeneid`); Asklepjos (`przemiany`) |
+| `fortuna` | Fortuna | Fortuna (Fortuny) | Fortuna (`fasti`) | Fortune (`aeneid`, `fasti`, `metamorphoses`, `livy`); Fors Fortuna (`fasti`) |
 
 - "Pallas" in the *Aeneid*, the *Eneida* and the *Metamorphoses* is also a man of that name, and the form is flagged `ambiguous` there. "Mavors" and "Mulciber" are recorded as bynames in `aeneid` and `metamorphoses`.
 - Not named (`absent` in the name maps): Ceres, Minerva, Mercury and Saturn in Livy, book 1; Janus in Hyginus.
@@ -515,6 +546,15 @@ Old Norse forms are in normalised spelling and are not yet verified in a listed 
 | `bragi` | Bragi | Bragi (Bragiego) | Bragi | Brage (`prose-edda`); Braga (`heimskringla`) |
 | `hel` | Hel | Hel (Hel) | Hel | Hela (`bulfinch`; `saxo` notes); Hael, Haele (`heimskringla`) |
 | `skadi` | Skadi | Skadi (Skadi) | Skaði | Skathi (`poetic-edda`); Skade (`prose-edda`); Skada (`heimskringla`); Scathe (`saxo` notes) |
+| `vidar` | Vidar | Widar (Widara) | Víðarr | Vithar (`poetic-edda`); Widar (`juengere-edda`) |
+| `hod` | Hod | Hod (Hoda) | Hǫðr | Hoth (`poetic-edda`); Hoder (`prose-edda`); Hother (`saxo`); Hodur (`bulfinch`) |
+| `norns` | Norns | Norny (Norn) | Nornir | Fates (`saxo`; `poetic-edda` notes) |
+| `aegir-and-ran` | Aegir and Ran | Aegir i Ran (Aegira i Ran) | Ægir ok Rán | Æger (`prose-edda`); Hler (`prose-edda`; `poetic-edda` notes); Gymir (`poetic-edda`, `juengere-edda`); Ron (`poetic-edda`) |
+| `valkyries` | Valkyries | Walkirie (Walkirii; lower case in a sentence) | Valkyrjur | Valkyrior (`bulfinch`); Walkyries (`saxo` notes); Wish-Maidens (`poetic-edda` notes) |
+| `honir` | Honir | Honir (Honira) | Hœnir | Hönir (`poetic-edda`); Honer (`prose-edda`); Hoener (`prose-edda` notes); Hæner (`heimskringla`) |
+| `vanir` | Vanir | Wanowie (Wanów) | Vanir | Wanes (`poetic-edda`; `saxo` notes); vans (`prose-edda`); Vanaland people (`heimskringla`) |
+| `ull` | Ull | Ull (Ulla) | Ullr | Uller (`prose-edda`) |
+| `gefjon` | Gefjon | Gefjon (Gefjon) | Gefjun (normalised) | Gefjun (`poetic-edda`, `prose-edda`); Gefion (`heimskringla`) |
 
 - Each English main form is recorded in the name map of at least one listed English edition, except Skadi: Bellows prints Skathi and Anderson Skade, and only the German edition prints Skadi.
 - "Brage" in the *Heimskringla* is the skald Brage the Old, not the god. In the stored text of the German *Edda* "Frigg" is misread throughout ("Srigg").
@@ -639,6 +679,16 @@ The hieroglyphs do not write the vowels, so every reading of them is a conventio
 | `sekhmet` | Sekhmet | Sachmet (Sachmet) | Sekhet | Sechit (`book-of-the-dead-renouf`); Sokhmet (`mueller`); Sekhet (as a Polish form: `swiecicki`) |
 | `bastet` | Bastet | Bastet (Bastet) | Bast | Ubastet (`mueller`); Bastat (`swiecicki`); Bubastis (`herodotus`, `herodot`) |
 | `maat` | Maat | Maat (Maat) | Maāt | Mat (`breasted`) |
+| `nut` | Nut | Nut (Nut) | Nut (Gods of the Egyptians 2, p. 100) | Newet (`mueller` preface) |
+| `shu` | Shu | Szu (Szu) | Shu | Shou (`mueller` notes) |
+| `geb` | Geb | Geb (Geba) | Seb | Keb (`legends-of-the-gods`); Qeb (`mueller`); Gebeb (`mueller` notes); Seb (as a Polish form: `swiecicki`) |
+| `atum` | Atum | Atum (Atuma) | Tem | Temu (`legends-of-the-gods`, `book-of-the-dead`); Tem (`book-of-the-dead`); Tmu (`book-of-the-dead-renouf`); Atumu (`mueller`); Ȧtem (`gods-of-the-egyptians`) |
+| `two-ladies` | Two Ladies | Dwie Panie (Dwóch Pań) | Uatchti | Two Uraei-goddesses (`legends-of-the-gods` notes); Uatcheti goddesses (`gods-of-the-egyptians`) |
+| `khnum` | Khnum | Chnum (Chnuma) | Khnemu | Khnemu (`book-of-the-dead`, `legends-of-the-gods`, `gods-of-the-egyptians`); Chnemu, Chnum (`book-of-the-dead-renouf`); Khnumu (`mueller`) |
+| `khonsu` | Khonsu | Chonsu (Chonsu) | Khensu | Khensu (`book-of-the-dead`, `legends-of-the-gods`, `gods-of-the-egyptians`); Chonsu (`book-of-the-dead-renouf` notes); Khons (`mueller`) |
+| `sobek` | Sobek | Sobek (Sobka) | Sebek | Sebek (`book-of-the-dead`); Sebak (`book-of-the-dead-renouf`); Sobk, Suchos (`mueller`); Souchos (`gods-of-the-egyptians`); Subk (`swiecicki`) |
+| `neith` | Neith | Neit (Neit) | Net | Net, Nit (`gods-of-the-egyptians`); Neit (`breasted`; as a Polish form: `swiecicki`) |
+| `min` | Min | Min (Mina) | Menu | Amsu (`book-of-the-dead`, `gods-of-the-egyptians`); Amsi (`book-of-the-dead-renouf`); Khem (`gods-of-the-egyptians`); Menu (`legends-of-the-gods`) |
 
 - Greek and Roman names that the Greek and Latin writers use for these gods (Dionysus for Osiris, Demeter for Isis, Apollo for Horus, Hermes for Thoth, Hephaestus or Vulcan for Ptah) are not other spellings. The page tells the equation as a cited fact and links to the god (PRD, section 7).
 - "Osiris" before a person's name in the *Book of the Dead* is the dead person. "Sekhet" there also opens the names of fields. "Bubastis" in Herodotus is the goddess and her city.
