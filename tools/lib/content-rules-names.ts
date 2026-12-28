@@ -164,7 +164,7 @@ class NameBook {
       for (const relative of page.relatives ?? []) {
         const key = pageKey(relative.ref, page.pantheon);
         // The people without a page stand under one name in several
-        // mythologies (Earth, Harmonia): it is no mark of any of them.
+        // mythologies (Harmonia, for one): it is no mark of any of them.
         if (key === null || personOf(model, key) !== undefined) continue;
         add(key);
         printed.push({ key, name: relative.name });

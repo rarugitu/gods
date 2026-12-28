@@ -112,6 +112,8 @@ What the tree says is worked out in `tools/lib/family.ts` and laid out in `src/l
 
 - **One birth is one thing**, whichever pages tell it; its note has the citations of all of them, the highest-ranked source first.
 - **A child stands under the parent** who has parents in the tree; of two, the one with a page; then the one with more children.
+- **The page of a child settles its parents.** What another page says against it (`oneSided`), as Cybele's page does of Jupiter, is drawn as another version. Where the child has no page, the pages of others come before the list of people, and a `oneSided` relation comes last.
+- **Every god with a page is in the tree:** under a parent, over a child, or beside those who have a place. Where someone beside them has none, the god has a place of their own, so that no union is lost.
 - **What a page does not say, the tree does not say.** "Second parent not named" stands only where the data says so (`otherParent: unknown`); a version that names one parent is printed with that one alone.
 - **Another version names every passage** that tells it, and a union or siblings of another version say so in words.
 - **A circle is cut** at the link on the lowest-ranked source, and between equal sources at the one with the fewest passages. In the Egyptian tree Nut is the mother of Ra and descends from him: the link to her parents, Shu and Tefnut, is dotted, and the page says why.

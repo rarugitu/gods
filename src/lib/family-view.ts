@@ -206,10 +206,14 @@ export function familyView(
       .filter((names) => names.includes(key))
       .flat()
       .filter((name) => name !== key);
-  // A god with a page is in the tree: beside someone who has a place, or in
-  // a place of their own.
+  // A god with a page is in the tree: beside others who all have a place, or
+  // else in a place of their own.
   for (const key of byKey.keys()) {
-    if (placed.has(key) || beside(key).some((name) => placed.has(name)))
+    const near = beside(key);
+    if (
+      placed.has(key) ||
+      (near.length > 0 && near.every((name) => placed.has(name)))
+    )
       continue;
     roots.push(key);
     placed.add(key);

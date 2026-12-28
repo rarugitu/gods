@@ -35,7 +35,7 @@ export interface FamilyPerson {
 
 /** A version of the family that is not the main one. */
 export interface FamilyVersion {
-  /** The page that tells it, and the id of the variant there. */
+  /** The page that tells it, and the id of the variant or the relative there. */
   readonly page: string;
   readonly id: string;
 }
@@ -99,7 +99,21 @@ interface OpenBirth {
   edges: Edge[];
   second: SecondParent;
   version: FamilyVersion | null;
+  /** The page or the person of the list that tells it, and the relative there. */
+  readonly told: FamilyVersion;
+  readonly standing: Standing;
+  /** Its place among all births, in the order of the pages. */
+  order: number;
 }
+
+/**
+ * Whose word on the parents of a child counts first in the main version: the
+ * child's own page, then the pages of others, then the list of people, and
+ * last a page whose relation the page of the child does not record
+ * (`oneSided`).
+ */
+const STANDINGS = ["own", "other", "list", "oneSided"] as const;
+type Standing = (typeof STANDINGS)[number];
 
 const has = (birth: OpenBirth, parent: string): boolean =>
   birth.edges.some((edge) => edge.parent === parent);
@@ -136,12 +150,26 @@ export function byRank(
     .map(({ cite }) => cite);
 }
 
-function addBirth(births: OpenBirth[], birth: OpenBirth): void {
+/** True when the two name the same parents and do not differ on a second one. */
+function equalParents(a: OpenBirth, b: OpenBirth): boolean {
+  return (
+    a.edges.length === b.edges.length &&
+    a.edges.every((edge) => has(b, edge.parent)) &&
+    (a.second === null || b.second === null || a.second === b.second)
+  );
+}
+
+/** Joins a birth to the one that tells of the same parents, or adds it. */
+function addBirth(
+  births: OpenBirth[],
+  birth: OpenBirth,
+  match = sameParents,
+): void {
   const same = births.find(
     (other) =>
       other.child === birth.child &&
       (other.version === null) === (birth.version === null) &&
-      sameParents(other, birth),
+      match(other, birth),
   );
   if (same === undefined) {
     births.push(birth);
@@ -153,6 +181,39 @@ function addBirth(births: OpenBirth[], birth: OpenBirth): void {
     else known.cites.push(...edge.cites);
   }
   same.second = same.edges.length === 1 ? (same.second ?? birth.second) : null;
+  same.order = Math.min(same.order, birth.order);
+}
+
+/**
+ * One birth for each child in the main version. Of equal standing, the first
+ * read is it. What contradicts it is another version, told by the page it
+ * stands on; so is a parent whom only a `oneSided` relation adds to it. Such
+ * a version is one with a variant only where both name the same parents:
+ * "born of her alone" is not "born of the two".
+ */
+function settle(told: readonly OpenBirth[]): OpenBirth[] {
+  const births: OpenBirth[] = [];
+  const variants = told.filter((birth) => birth.version !== null);
+  const contradicting: OpenBirth[] = [];
+  const main = new Map<string, OpenBirth>();
+  const contradicts = (birth: OpenBirth, known: OpenBirth): boolean =>
+    !sameParents(known, birth) ||
+    (birth.standing === "oneSided" && !has(known, birth.told.page));
+  for (const standing of STANDINGS) {
+    for (const birth of told) {
+      if (birth.version !== null || birth.standing !== standing) continue;
+      const known = main.get(birth.child);
+      if (known === undefined) main.set(birth.child, birth);
+      else if (contradicts(birth, known)) {
+        contradicting.push({ ...birth, version: birth.told });
+        continue;
+      }
+      addBirth(births, birth);
+    }
+  }
+  for (const birth of variants) addBirth(births, birth);
+  for (const birth of contradicting) addBirth(births, birth, equalParents);
+  return births.sort((a, b) => a.order - b.order);
 }
 
 /** The way from one person down to another in the main version; null when there is none. */
@@ -240,7 +301,7 @@ export function familyOf(
     (kind) => kind.otherParent !== undefined,
   );
   const people = new Map<string, FamilyPerson>();
-  const births: OpenBirth[] = [];
+  const told: OpenBirth[] = [];
   const unions: { pair: [string, string]; union: Union }[] = [];
   const siblings: SiblingPair[] = [];
   if (childKind === undefined)
@@ -255,7 +316,7 @@ export function familyOf(
   const read = (
     self: string,
     entries: readonly RelativeEntry[],
-    tellsVersions: boolean,
+    isPage: boolean,
   ): void => {
     const keyOf = (entry: RelativeEntry): string | null => {
       const key = refKey(entry.ref, pantheon);
@@ -267,7 +328,7 @@ export function familyOf(
       return key;
     };
     const version = (entry: RelativeEntry): FamilyVersion | null =>
-      tellsVersions && entry.variant !== undefined
+      isPage && entry.variant !== undefined
         ? { page: self, id: entry.variant }
         : null;
 
@@ -281,11 +342,15 @@ export function familyOf(
         edges: [],
         second: null,
         version: version(entry),
+        told: { page: self, id: entry.id },
+        standing: isPage ? "own" : "list",
+        order: 0,
       };
       own.set(entry.variant, birth);
       birth.edges.push({ parent, cites: [...(entry.cites ?? [])] });
     }
-    for (const birth of own.values()) addBirth(births, birth);
+    for (const birth of own.values())
+      told.push({ ...birth, order: told.length });
 
     for (const entry of entries) {
       const other = keyOf(entry);
@@ -296,7 +361,7 @@ export function familyOf(
           (item) => item.id === entry.otherParent,
         );
         const partner = partnerEntry === undefined ? null : keyOf(partnerEntry);
-        addBirth(births, {
+        told.push({
           child: other,
           edges: [
             { parent: self, cites },
@@ -309,10 +374,17 @@ export function familyOf(
               ? entry.otherParent
               : null,
           version: version(entry),
+          told: { page: self, id: entry.id },
+          standing: !isPage
+            ? "list"
+            : entry.oneSided === undefined
+              ? "other"
+              : "oneSided",
+          order: told.length,
         });
       } else if (entry.kind === unionKind || equalKinds.includes(entry.kind)) {
         const list = entry.kind === unionKind ? unions : null;
-        const told = version(entry);
+        const inVersion = version(entry);
         if (list !== null) {
           const known = list.find(({ pair }) =>
             pair.every((key) => key === self || key === other),
@@ -320,12 +392,12 @@ export function familyOf(
           if (known === undefined) {
             list.push({
               pair: [self, other],
-              union: { partners: [self, other], version: told, cites },
+              union: { partners: [self, other], version: inVersion, cites },
             });
           } else {
             known.union = {
               partners: known.union.partners,
-              version: told === null ? null : known.union.version,
+              version: inVersion === null ? null : known.union.version,
               cites: [...known.union.cites, ...cites],
             };
           }
@@ -336,11 +408,11 @@ export function familyOf(
         );
         const before = siblings[known];
         if (before === undefined) {
-          siblings.push({ pair: [self, other], version: told, cites });
+          siblings.push({ pair: [self, other], version: inVersion, cites });
         } else {
           siblings[known] = {
             pair: before.pair,
-            version: told === null ? null : before.version,
+            version: inVersion === null ? null : before.version,
             cites: [...before.cites, ...cites],
           };
         }
@@ -366,6 +438,7 @@ export function familyOf(
     }
   }
 
+  const births = settle(told);
   const cuts = cutCircles(model, births);
   const parentsOf = (key: string): Set<string> =>
     new Set(
