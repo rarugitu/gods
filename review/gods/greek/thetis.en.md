@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/thetis`, [`content/gods/greek/thetis.yaml`](../../../content/gods/greek/thetis.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 63 (52 sentences, 2 domains, 1 symbol, 7 relatives, 1 cited name form)
 - **Checker's verdicts:** 62 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 172; 172 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:53441419281b080df97f2d4c492df60fc31533e7b280edef10fcd7d9adffc7ad`
+- **Fingerprint of the English text and its evidence:** `sha256:a1c0c93cc600377dbe702eaee4d7902b38cd2345217cba7a6e501789a0ed9abd`
 
 ## <a id="contents"></a>Contents
 
@@ -792,7 +792,7 @@ Belongs to the variant [`v-chiron`](#var-v-chiron), not to the main version.
 
 #### <a id="st-promise-4"></a>`promise-4`
 
-<strong>She called Briareus, who has a hundred hands, to <ins>Olympus</ins><sup>→ glossary:olympus</sup>, and the gods were afraid and did not bind Zeus.</strong>
+<strong>She called Briareos, who has a hundred hands, to <ins>Olympus</ins><sup>→ glossary:olympus</sup>, and the gods were afraid and did not bind Zeus.</strong>
 
 - Homer, *Iliad* 1\.401–406, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 59](https://archive.org/details/iliadmurray01homeuoft/page/n58/mode/1up) (printed 33)
 
@@ -906,6 +906,8 @@ Belongs to the variant [`v-chiron`](#var-v-chiron), not to the main version.
 
   ✅ Found word for word on scan page 172.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-armour-3"></a>`armour-3`
@@ -994,6 +996,8 @@ Belongs to the variant [`v-chiron`](#var-v-chiron), not to the main version.
   > Jaftrzębia lotem, śpieszy z darami Wulkana.
 
   ✅ Found word for word on scan page 194.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1122,6 +1126,8 @@ Belongs to the variant [`v-chiron`](#var-v-chiron), not to the main version.
   > Po wodach, aż ze strachu struchleli Achiwy
 
   ✅ Found word for word on scan page 570.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1415,7 +1421,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:thetis-bronze-met`, [`content/images/thetis-bronze-met.yaml`](../../../content/images/thetis-bronze-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/thetis-bronze-met.jpg" alt="Bronze group: a half-naked woman sits in a shell among pieces of armour, head in hand; a man with a fish's tail carries the shell. Thetis Transporting Arms for Achilles." width="360">
 
@@ -1438,7 +1444,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:diomedes`](aphrodite.en.md#g-diomedes) Diomedes: approved by the checks on 2026-12-24
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
@@ -1458,7 +1464,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/thetis` | `en` | `sha256:53441419281b080df97f2d4c492df60fc31533e7b280edef10fcd7d9adffc7ad` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `greek/thetis` | `en` | `sha256:a1c0c93cc600377dbe702eaee4d7902b38cd2345217cba7a6e501789a0ed9abd` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:thetis-bronze-met` | `en` | `sha256:c7d857f0601f26d5de8b7f737cb7353ed4b887fcd280af40ca9d06da3f0f5146` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/thetis en` prints it from the content file.

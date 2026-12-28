@@ -309,6 +309,28 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:25465dee5d76a3ad
+  - id: counterpart-liber
+    kind: counterpart
+    name: { en: Liber, pl: Liber }
+    ref: roman/liber
+    cites:
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 467
+        volume: metamorphoses-2
+        pages: [477]
+        quotes:
+          - text: "Liber, an old Italian god who pre- sided over planting and fructi- fication; afterwards identified with the Greek Bacchus"
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [790]
+        quotes:
+          - text: "the Greek Bacchus or Dionysus, who was accordingly regarded as identical with the Italian Liber"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:fc27e4040898906f
 
 image: dionysus-statuette-met
 summary:
@@ -744,8 +766,8 @@ myths:
           fingerprint: sha256:c2a152afc362cb5d
       - id: lycurgus-3
         text:
-          en: Dionysus himself fled in dread into the sea, where the sea goddess Thetis received him.
-          pl: "Sam Dionizos uciekł w trwodze do morza, gdzie przyjęła go morska bogini Tetyda."
+          en: Dionysus himself fled in dread into the sea, where the sea goddess [[thetis|Thetis]] received him.
+          pl: "Sam Dionizos uciekł w trwodze do morza, gdzie przyjęła go morska bogini [[thetis|Tetyda]]."
         cites:
           - source: iliad
             passage: "6.135–137"
@@ -773,8 +795,8 @@ myths:
               - text: "sam Bacchus wybladły, Tetys drżącego na"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:b4e2a517da51b976
+          date: 2026-12-28
+          fingerprint: sha256:49584d4d34b953ab
       - id: lycurgus-4
         text:
           en: The gods grew angry, Diomedes says, and Zeus made Lycurgus blind, and he did not live long.
@@ -1064,8 +1086,8 @@ variants:
     claims:
       - id: v-zagreus-1
         text:
-          en: Smith's *Dictionary* tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone.
-          pl: "*Słownik* Smitha mówi o mistycznym Dionizosie, zwanym Zagreusem, którego Zeus pod postacią smoka miał spłodzić z Persefoną."
+          en: Smith's *Dictionary* tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with [[persephone|Persephone]].
+          pl: "*Słownik* Smitha mówi o mistycznym Dionizosie, zwanym Zagreusem, którego Zeus pod postacią smoka miał spłodzić z [[persephone|Persefoną]]."
         cites:
           - source: smith
             passage: Zagreus
@@ -1076,12 +1098,12 @@ variants:
               - text: "whom Zeus, in the form of a dragon, is said to have begotten by Persephojie"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:5f3452c72afc7c3c
+          date: 2026-12-28
+          fingerprint: sha256:aa02cc0ee0d6542c
       - id: v-zagreus-2
         text:
-          en: The [[glossary:titans|Titans]] tear Zagreus to pieces, and [[athena|Athena]] carries his heart to Zeus.
-          pl: "[[glossary:titans|Tytani]] rozszarpują Zagreusa, a [[athena|Atena]] zanosi jego serce Zeusowi."
+          en: The [[titans|Titans]] tear Zagreus to pieces, and [[athena|Athena]] carries his heart to Zeus.
+          pl: "[[titans|Tytani]] rozszarpują Zagreusa, a [[athena|Atena]] zanosi jego serce Zeusowi."
         cites:
           - source: smith
             passage: Zagreus
@@ -1092,8 +1114,8 @@ variants:
               - text: "Athena carried his heart to Zeus"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:c5cb7bfce9658f6c
+          date: 2026-12-28
+          fingerprint: sha256:b8ded421fa93ce84
   - id: v-birthplace
     of: birth
     title:
@@ -1266,18 +1288,18 @@ flags:
     answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:7085d3bcbd7e3159c8fd9fb1e2f4ec92da67f3e85e21db74459f22511149d60b
+    date: 2026-12-28
+    fingerprint: sha256:5e0f8aeb16528fe1253eb4c5fdc00490c0f055d1893fa98ac5b45d133da24c94
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:b786a38768a165440ffcf5ab68163d9ecdb5e380675b60b39c4c8f6c2230685a
-    of: sha256:06932df2519997e1db32495d2d8d3b3e89bfb4a63acd567140165a68a7b78f47
+    date: 2026-12-28
+    fingerprint: sha256:923a0c2d77c995548a1b67f70936ca100821f54e37448a66981f9575c213f164
+    of: sha256:c1468b7944bbfb076136099e885e7052a684af2bed39411588a7949fdf3a368f
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:7085d3bcbd7e3159c8fd9fb1e2f4ec92da67f3e85e21db74459f22511149d60b
+    date: 2026-12-28
+    fingerprint: sha256:5e0f8aeb16528fe1253eb4c5fdc00490c0f055d1893fa98ac5b45d133da24c94
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:b786a38768a165440ffcf5ab68163d9ecdb5e380675b60b39c4c8f6c2230685a
+    date: 2026-12-28
+    fingerprint: sha256:923a0c2d77c995548a1b67f70936ca100821f54e37448a66981f9575c213f164

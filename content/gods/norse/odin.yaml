@@ -861,8 +861,8 @@ summary:
       fingerprint: sha256:5f92baa081d0f03d
   - id: s5
     text:
-      en: At [[glossary:ragnarok|Ragnarok]], the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills him, and his son Vidar avenges him.
-      pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, zabija go wilk [[glossary:fenrir|Fenrir]], a syn Widar mści jego śmierć.
+      en: At [[glossary:ragnarok|Ragnarok]], the end of the world, the wolf [[glossary:fenrir|Fenrir]] kills him, and his son [[vidar|Vidar]] avenges him.
+      pl: W czasie [[glossary:ragnarok|Ragnarok]], końca świata, zabija go wilk [[glossary:fenrir|Fenrir]], a syn [[vidar|Widar]] mści jego śmierć.
     cites:
       - source: poetic-edda
         work: vafthruthnismol
@@ -905,8 +905,8 @@ summary:
             page: 151
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:0a83ab5db4be0b63
+      date: 2026-12-28
+      fingerprint: sha256:be161153ba97bc74
 myths:
   - id: world
     title:
@@ -1580,8 +1580,8 @@ myths:
           fingerprint: sha256:d05f8381ff11fdf9
       - id: hall-3
         text:
-          en: He sends the [[glossary:valkyries|Valkyries]] to every battle, where they choose who is to die.
-          pl: Na każdą bitwę posyła [[glossary:valkyries|walkirie]], a one wybierają tam, kto ma zginąć.
+          en: He sends the [[valkyries|Valkyries]] to every battle, where they choose who is to die.
+          pl: Na każdą bitwę posyła [[valkyries|walkirie]], a one wybierają tam, kto ma zginąć.
         cites:
           - source: prose-edda
             work: gylfe
@@ -1593,8 +1593,8 @@ myths:
               - text: These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory.
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:649a28ef07571dc8
+          date: 2026-12-28
+          fingerprint: sha256:685657358d3e95fc
       - id: hall-4
         text:
           en: The heroes in his hall fight each other every day, and then all are healed.
@@ -1790,8 +1790,8 @@ myths:
           fingerprint: sha256:edd8142a46dd537b
       - id: baldr-3
         text:
-          en: She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him.
-          pl: Wieszczka mówi mu, że Baldura zabije niewidomy bóg Hod, a pomści go syn Odyna, Wali.
+          en: She tells him that the blind god [[hod|Hod]] will kill Baldr, and that Odin's son Vali will avenge him.
+          pl: Wieszczka mówi mu, że Baldura zabije niewidomy bóg [[hod|Hod]], a pomści go syn Odyna, Wali.
         cites:
           - source: poetic-edda
             work: baldrs-draumar
@@ -1821,8 +1821,8 @@ myths:
               - text: Hoder higlit one of the asas, who is blind
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:612effd753506f4e
+          date: 2026-12-28
+          fingerprint: sha256:80742f9f5f652cf7
         flags:
           - note: 'First mention (guide, section 3): Hod is named here without saying who he is. The page explains it one sentence later ("the blind god Hod").'
             by: checker
@@ -2297,8 +2297,8 @@ variants:
           fingerprint: sha256:cdae03431d9ed9ae
       - id: v-avenger-2
         text:
-          en: He wins, but dies of his wounds the next day.
-          pl: Zwycięża, ale następnego dnia umiera od ran.
+          en: He wins, but dies of his wounds.
+          pl: Zwycięża, ale umiera od ran.
         cites:
           - source: saxo
             passage: 3 p. 100
@@ -2310,8 +2310,8 @@ variants:
               - text: to perish next day of the pain of his wounds.
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:a35a18c8035925d1
+          date: 2026-12-28
+          fingerprint: sha256:599d42711099e4af
   - id: v-death
     of: end-5
     title:
@@ -2369,18 +2369,18 @@ flags:
     answer: "„Edytor” (przypisy edytora), here and in the entry on the runes; it replaces „wydawca” in the flag above, and the rest of that flag stands. Men's names are declined (Hoda, Wilego, Walego, Widara, Mimira, Fenrira, Sindriego), except We and Boe; women's names that end in a consonant are not (Frigg, Jord, Rind, Gunnlod, Thok), and those in -a are (Bestli, Embli, Angrbody). Ragnarok, Hlidskjalf and Gungnir stay as they are. An undeclined name does not stand directly before another name or before a verb that could belong to it (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:f1e11cfb7170a7642a8e4830f023789cd2e2b445efae3fec2a132e0a11d57035
+    date: 2026-12-28
+    fingerprint: sha256:e4318378b0b380b9873c2d1d5e0557517e8895698bcf8ac149978c3ef99b71c1
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:1be6dfafdd5748e1fb43a733b5e5af1a56e73b6a485e176b7229b47f00a19b16
-    of: sha256:c9d21f9d96be7f4c3cc57bb88a44aaae7f950235a02690d96fac784b0c41cbbf
+    date: 2026-12-28
+    fingerprint: sha256:62e4f72497180c69a365d94aac68757204f663a459e587626ea4df6879d5b556
+    of: sha256:7bd1c15aaa9bfbfd872c693d423536c4b222096cd0f986ee9ca51b27ef05eca5
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:f1e11cfb7170a7642a8e4830f023789cd2e2b445efae3fec2a132e0a11d57035
+    date: 2026-12-28
+    fingerprint: sha256:e4318378b0b380b9873c2d1d5e0557517e8895698bcf8ac149978c3ef99b71c1
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:1be6dfafdd5748e1fb43a733b5e5af1a56e73b6a485e176b7229b47f00a19b16
+    date: 2026-12-28
+    fingerprint: sha256:62e4f72497180c69a365d94aac68757204f663a459e587626ea4df6879d5b556

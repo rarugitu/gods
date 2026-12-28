@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/heimdall`, [`content/gods/norse/heimdall.yaml`](../../../content/gods/norse/heimdall.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 49 (43 sentences, 1 domain, 3 symbols, 2 relatives)
 - **Checker's verdicts:** 49 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 3 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 124; 122 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:25588855baf1786f3f4018d5119f4df508290a1894b83bf74328762573fb0c9d`
+- **Fingerprint of the English text and its evidence:** `sha256:ed4b185db5335fd6950a92ffbbc3deec9dcc7d007d495e25681c9aeb23db2905`
 
 ## <a id="contents"></a>Contents
 
@@ -645,7 +645,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-enemies-4"></a>`enemies-4`
 
-<strong>When Loki insults the gods in the hall of the sea god Aegir, Heimdall calls him drunk and asks why he does not stop.</strong>
+<strong>When Loki insults the gods in the hall of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, Heimdall calls him drunk and asks why he does not stop.</strong>
 
 - *Poetic Edda*, Lokasenna 46–47, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 206](https://archive.org/details/poeticedda00edda/page/n205/mode/1up) (printed 166)
 
@@ -669,7 +669,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-enemies-5"></a>`enemies-5`
 
@@ -1260,7 +1260,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/heimdall` | `en` | `sha256:25588855baf1786f3f4018d5119f4df508290a1894b83bf74328762573fb0c9d` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/heimdall` | `en` | `sha256:ed4b185db5335fd6950a92ffbbc3deec9dcc7d007d495e25681c9aeb23db2905` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:bifrost` | `en` | `sha256:3ef618d09f89d99ddadc6eff5860b724c452119e8214acc3d36e0521877332fa`<br>recorded with `with: norse/heimdall` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:gjallarhorn` | `en` | `sha256:db9493ec628d184beed2ce3e7b8e59e5be9db546d78a86a18e2e525bd12c9ff2`<br>recorded with `with: norse/heimdall` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:heimdall-illustration-toronto` | `en` | `sha256:8dadd93a436626f19f6e935485e7783fe49e846278b71d60dd313e749f0848f9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

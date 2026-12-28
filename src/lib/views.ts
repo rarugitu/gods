@@ -59,12 +59,19 @@ export interface CitationSegment {
   readonly title: boolean;
   /** The language of the words, when it is not the one of the page. */
   readonly lang?: string;
+  /**
+   * The words `text` begins with that are in `lang`, when the rest of it is in
+   * the language of the page: "The Gods of the Egyptians" of "…, t. 1".
+   */
+  readonly words?: string;
 }
 
 /** The languages of the names in a citation that are not in the page's own. */
 export interface TitleLanguages {
   readonly title?: string;
   readonly work?: string;
+  /** The first words of the work, when they alone are in its language. */
+  readonly workWords?: string;
 }
 
 /**
@@ -75,6 +82,8 @@ export interface TitleLanguages {
  * - A title has the language that the page of the sources marks it with.
  * - A name of a work that the data gives in the same words for every language
  *   of the site was not translated: it is in the language of the book.
+ * - A name that is such a title with a volume or a translator after it ("The
+ *   Gods of the Egyptians, t. 1") has the language in the words of the title.
  *
  * What neither rule knows stays unmarked.
  */
@@ -85,8 +94,9 @@ export function titleLanguages(
 ): TitleLanguages {
   const page = model.sourcesPage;
   if (page === null) return {};
-  const marked = page.views[lang]?.groups
-    .flatMap((group) => group.sources)
+  const sources =
+    page.views[lang]?.groups.flatMap((group) => group.sources) ?? [];
+  const marked = sources
     .find((source) => source.id === parts.source)
     ?.work.find((piece) => piece.title && piece.text === parts.title)?.lang;
   const names = Object.values(
@@ -101,6 +111,30 @@ export function titleLanguages(
   const own = untranslated
     ? page.languages[written?.language ?? ""]?.tag
     : undefined;
+  // The introduction of one book can be cited under the name of another
+  // source, so the titles of all are looked at.
+  const { work } = parts;
+  const begins =
+    own !== undefined || work === undefined
+      ? undefined
+      : sources
+          .flatMap((source) => source.work)
+          .find(
+            ({ title, text, lang: tag }) =>
+              title &&
+              tag !== undefined &&
+              tag !== lang &&
+              (work === text ||
+                work.startsWith(`${text}, `) ||
+                work.startsWith(`${text} (`)),
+          );
+  if (begins?.lang !== undefined) {
+    return {
+      ...(marked === undefined || marked === lang ? {} : { title: marked }),
+      work: begins.lang,
+      ...(begins.text === work ? {} : { workWords: begins.text }),
+    };
+  }
   return {
     ...(marked === undefined || marked === lang ? {} : { title: marked }),
     ...(own === undefined || own === lang ? {} : { work: own }),
@@ -121,17 +155,15 @@ export function citationSegments(
 ): CitationSegment[] {
   const line = formatCitation(parts, words, remark);
   const titles = citationTitles(parts)
-    .map((title, index) => ({
-      ...title,
-      lang:
-        index === 0 && parts.title !== undefined
-          ? languages.title
-          : languages.work,
-    }))
+    .map((title, index) =>
+      index === 0 && parts.title !== undefined
+        ? { ...title, lang: languages.title, words: undefined }
+        : { ...title, lang: languages.work, words: languages.workWords },
+    )
     .filter((title) => title.marked || title.lang !== undefined);
   const segments: CitationSegment[] = [];
   let rest = line;
-  for (const { text: title, marked: isTitle, lang } of titles) {
+  for (const { text: title, marked: isTitle, lang, words: own } of titles) {
     const marked = isTitle ? `*${title}*` : title;
     const at = rest.indexOf(marked);
     if (at < 0) {
@@ -144,6 +176,7 @@ export function citationSegments(
       text: title,
       title: isTitle,
       ...(lang === undefined ? {} : { lang }),
+      ...(own === undefined ? {} : { words: own }),
     });
     rest = rest.slice(at + marked.length);
   }

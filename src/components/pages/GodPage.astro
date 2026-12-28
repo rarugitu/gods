@@ -2,7 +2,8 @@
 // A god page or a group page: every part of the page template in order,
 // each statement with the mark of its source note. The order here is the
 // order of reading; the styles place the parts (docs/DESIGN.md). Compare
-// copies those with `data-part` (public/scripts/compare.js).
+// copies those with `data-part` (public/scripts/compare.js): each kind of
+// relation is one, and "relatives" stands for them all where none is known.
 import Claims from "../Claims.astro";
 import Content from "./Content.astro";
 import Figure from "../Figure.astro";
@@ -149,7 +150,7 @@ function namesByLanguage(names: readonly NameView[]): NameView[][] {
     {shown(view.relatives) && (
       <section class="god-relatives" aria-labelledby="part_relatives">
         <h2 id="part_relatives">{texts.page.relatives}</h2>
-        <Part state={view.relatives.state} language={language}>
+        <Part state={view.relatives.state} language={language} part="relatives">
           {view.relatives.state === "filled" && (
             <dl class="facts">
               {view.relatives.value.map((group) => (

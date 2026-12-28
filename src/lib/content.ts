@@ -4,7 +4,7 @@
 import type { LoadedGodPage } from "../../tools/lib/content.ts";
 import { servedImage } from "../../tools/lib/images.ts";
 import type { ServedImage } from "../../tools/lib/images.ts";
-import { familyView, placeId, placeIds } from "./family-view.ts";
+import { familyView, placeId, relatedIds } from "./family-view.ts";
 import { textsFor } from "./i18n-texts.ts";
 import { pageAt, sitePages, versionsOf } from "./pages.ts";
 import type { SitePage } from "./pages.ts";
@@ -77,8 +77,9 @@ const familyPlaces = new Map<string, ReadonlySet<string>>();
 
 /**
  * Where the family tree of its pantheon shows a god: the path of the tree
- * with the place in it. Null when this build has no such tree, or when the
- * god is named in it beside someone else only, and has no place.
+ * with the place in it. Null when this build has no such tree, when the god
+ * is named in it beside someone else only, or when it has no relation of the
+ * god to show.
  */
 export function familyPlaceOf(doc: LoadedGodPage, lang: string): string | null {
   const tree = pagesOfKind("family").find(
@@ -89,7 +90,7 @@ export function familyPlaceOf(doc: LoadedGodPage, lang: string): string | null {
   const places =
     known ??
     new Set(
-      placeIds(
+      relatedIds(
         familyView(tree.pantheon.id, tree.pages, viewOptions(lang)).roots,
       ),
     );

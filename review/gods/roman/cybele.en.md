@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/cybele`, [`content/gods/roman/cybele.yaml`](../../../content/gods/roman/cybele.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 58 (37 sentences, 4 domains, 5 symbols, 8 relatives, 4 cited name forms)
 - **Checker's verdicts:** 54 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -288,7 +288,7 @@ Name forms that carry a citation:
 
 <strong>Unions: Saturn<sup>→ roman/saturn</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Saturn was approved before this page was written. It names Ops as his wife, and Rhea in a variant.
+The page of the relative does not record this. Reason given: Ovid, who ranks above Smith and Bulfinch, names Ops as the wife of Saturn, so the page of Saturn has Ops, and Rhea in a variant.
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Saturnus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 738](https://archive.org/details/dictionaryofgree03smituoft/page/n737/mode/1up) (printed 726)
 
@@ -362,7 +362,7 @@ Belongs to the variant [`v-mortal`](#var-v-mortal), not to the main version.
 
 <strong>Children: Jupiter<sup>→ roman/jupiter</sup> · otherParent: `consort-saturn`</strong>
 
-The page of the relative does not record this. Reason given: The page of Jupiter was approved before this page was written. It names Ops as his mother, after Ovid, and Rhea in a variant.
+The page of the relative does not record this. Reason given: The sources cited on the page of Jupiter give him another mother: Ops, and in one passage of Ovid Rhea.
 
 - Virgil, *Aeneid* 9\.80–84, trans. Fairclough<br>source `aeneid` · rank 8 · group A · volume `aeneid-2` · [scan page 129](https://archive.org/details/virgil0002hrus/page/n128/mode/1up) (printed 117), [scan page 131](https://archive.org/details/virgil0002hrus/page/n130/mode/1up) (printed 119)
 
@@ -1262,9 +1262,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:cybele-statuette-met`, [`content/images/cybele-statuette-met.yaml`](../../../content/images/cybele-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/cybele-statuette-met.jpg" alt="Bronze statuette of Cybele on a cart drawn by lions: veiled, in a crown like a city wall, she sits holding a round drum and a dish." width="360">
+<img src="../../../content/images/cybele-statuette-met.jpg" alt="Bronze statuette of Cybele on a cart drawn by lions: veiled, in a crown like a city wall, holding drum and dish; plain grey blocks form the cart's body." width="360">
 
 | Field | Value |
 |---|---|
@@ -1275,7 +1275,7 @@ The image has a record and an approval of its own.
 | Institution | Metropolitan Museum of Art, New York |
 | Licence | CC0 1.0 (`cc0`), [licence text](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Credit | Metropolitan Museum of Art, New York, Gift of Henry G. Marquand, 1897, 97.22.24 |
-| Alt text | Bronze statuette of Cybele on a cart drawn by lions: veiled, in a crown like a city wall, she sits holding a round drum and a dish. |
+| Alt text | Bronze statuette of Cybele on a cart drawn by lions: veiled, in a crown like a city wall, holding drum and dish; plain grey blocks form the cart's body. |
 | AI-generated | no |
 | Image file | [`cybele-statuette-met.jpg`](../../../content/images/cybele-statuette-met.jpg), sha256 `971113ea258b110a2249e9dda30f7fad1f2f80fbb17c084f18eb4738805a55fd` |
 
@@ -1302,7 +1302,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `roman/cybele` | `en` | `sha256:c1abba5ef7ce20f5d2da8e9fffefb01fc209fa9bdeb5def8628cc5927132a486` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:cybele-statuette-met` | `en` | `sha256:2ed3430e2ad0da158c2e3a38239baf152e9a63e946dd67b3e440f60c8e949272` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:cybele-statuette-met` | `en` | `sha256:d6e9725ae028c4509ddbad3f90a217b14b869faf49803e1044621bdb05f7dca4` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/cybele en` prints it from the content file.
 

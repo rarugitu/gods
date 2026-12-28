@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hecate`, [`content/gods/greek/hecate.yaml`](../../../content/gods/greek/hecate.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 67 (50 sentences, 5 domains, 2 symbols, 8 relatives, 2 cited name forms)
 - **Checker's verdicts:** 65 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -237,7 +237,7 @@ Name forms that carry a citation:
 
 Belongs to the variant [`v-demeter`](#var-v-demeter), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Zeus was approved before this page was written.
+The page of the relative does not record this. Reason given: The page of Zeus has five variants already, the most that the guide allows.
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hecate<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 378](https://archive.org/details/dictionaryofgree02smituoft/page/n377/mode/1up) (printed 364)
 
@@ -252,8 +252,6 @@ The page of the relative does not record this. Reason given: The page of Zeus wa
 <strong>Parents: Demeter<sup>→ greek/demeter</sup></strong>
 
 Belongs to the variant [`v-demeter`](#var-v-demeter), not to the main version.
-
-The page of the relative does not record this. Reason given: The page of Demeter was approved before this page was written.
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hecate<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 378](https://archive.org/details/dictionaryofgree02smituoft/page/n377/mode/1up) (printed 364)
 
@@ -739,7 +737,7 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
   ✅ Found word for word on scan page 349.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
   > So, then, said Hecate
 
@@ -1073,6 +1071,8 @@ Belongs to the variant [`v-children`](#var-v-children), not to the main version.
 
   ✅ Found word for word on scan page 92.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-medea-7"></a>`medea-7`
@@ -1369,9 +1369,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:hecate-plate-toronto`, [`content/images/hecate-plate-toronto.yaml`](../../../content/images/hecate-plate-toronto.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/hecate-plate-toronto.jpg" alt="Book plate of a marble relief: a robed woman, seen from behind, with a second face beside her own, raises a torch beside a snake's coils. Hekate on Pergamene frieze." width="360">
+<img src="../../../content/images/hecate-plate-toronto.jpg" alt="Book plate of a marble relief: a woman, seen from behind, with a second face and second right arm, holds torch and shield near a snake. Hekate on Pergamene frieze." width="360">
 
 | Field | Value |
 |---|---|
@@ -1382,7 +1382,7 @@ The image has a record and an approval of its own.
 | Institution | Robarts Library, University of Toronto |
 | Licence | Public domain (`public-domain`) |
 | Credit | Robarts – University of Toronto, via the Internet Archive |
-| Alt text | Book plate of a marble relief: a robed woman, seen from behind, with a second face beside her own, raises a torch beside a snake's coils. Hekate on Pergamene frieze. |
+| Alt text | Book plate of a marble relief: a woman, seen from behind, with a second face and second right arm, holds torch and shield near a snake. Hekate on Pergamene frieze. |
 | AI-generated | no |
 | Image file | [`hecate-plate-toronto.jpg`](../../../content/images/hecate-plate-toronto.jpg), sha256 `1fab3c8251923366a66b9aa8081dba1c5931885ac78ce6cc481f3047f064a332` |
 
@@ -1415,7 +1415,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/hecate` | `en` | `sha256:03a479bc817f36b4585fb22efc7ecb9c59e6c8c088d7665506180d7b086e5823` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:hecate-plate-toronto` | `en` | `sha256:c3e5f6a72947192849e7d77f09ea44df3f3d9f9440b7f0e17cd6ba8e8d937487` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:hecate-plate-toronto` | `en` | `sha256:6c8fe7f195c6814d1ff2e479d6d3357de2179fff08cf407c901dbdfe646d997e` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hecate en` prints it from the content file.
 

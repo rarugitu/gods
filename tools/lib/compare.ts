@@ -12,8 +12,7 @@ import { refKey } from "./content-rules-relations.ts";
 import type { Citation, LoadedGodPage } from "./content-schema.ts";
 import { byRank } from "./family.ts";
 
-/** The address of Compare, after the language: `/en/compare/`. */
-export const COMPARE_SEGMENT = "compare";
+export { COMPARE_SEGMENT } from "./content-model.ts";
 
 export interface Pairing {
   /** The two pages, in the order of the list they come from. */

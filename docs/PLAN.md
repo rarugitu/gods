@@ -1,6 +1,6 @@
 # Build plan: Numina, built by AI agents
 
-Status: 2026-12-25. Phase 1 is built (M0 to M6) and has the owner's final yes (decision 10 in section 12); section 6 shows each task's status. Phase 1b, the Egyptian gods, is done and public too. Open: task D1 on 1 January 2027
+Status: 2026-12-28. Phases 1, 1b, 2 and 3 are public: 100 gods and groups, family trees, Compare and five quizzes. The findings of the audit P2.4 are settled. Open: task P3.7 (questions for the 44 new pages, audit); task D1 on 1 January 2027
 
 This plan says how AI coding agents build the site described in [`PRD.md`](PRD.md), and what the owner does along the way. Phases 1 and 1b are planned in detail; phases 2 and 3 are outlined. The plan contains no code.
 
@@ -233,11 +233,20 @@ Decision 13 in section 12. P2.1 comes first because the trees and the comparison
 | P2.1 | **Plan and data check.** The review of the data of the 56 pages (2026-12-25): settle its questions D1 to D11, extend the format (people without a page, the other parent, reasons for one-sided relations, a definition for each domain), add its six checks, correct its findings on the pages | Every finding of the review is corrected or answered with a reason; the new rules find nothing; every changed file is approved by the checks in both languages | L | done |
 | P2.2 | **Family trees.** One per pantheon, from the relations of both pages. The main line follows the highest-ranked source; other versions are dashed links with their source; a text version. A second relation between two gods is a link of its own. A circle (Egyptian: Ra, Nut and Shu) is cut where the lower-ranked link closes it, and the page says so; the legend says that an Egyptian text quoted in a modern book has that book's rank | The owner picks one of two designs, shown at phone and desktop width; browser and accessibility tests pass in both languages | L | done |
 | P2.3 | **Compare.** Two or three gods side by side with their cited facts. Pairings are suggested only where a listed source makes them, from both sides of a recorded counterpart, with the passage that makes the pairing; for other gods free choice. Domains are compared as lists by id, symbols never by raw id or name; an empty field has a designed cell; the row of unions and marriages is headed "Unions" | Browser and accessibility tests pass in both languages | M | done |
-| P2.4 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | todo |
+| P2.4 | **Audit and release.** As task 6.1, for the new pages | No open finding; the owner's final yes; public with the merge | M | done |
 
 ### Phase 3: growth and quizzes
 
 Decision 14 in section 12. Task P2.4 is left to an independent audit. Phase 3 was to wait for it; the owner released the 100 pages and the quizzes before it (decision 15), so the audit now reads the site with them.
+
+**The audit P2.4** was made by an agent from outside this work on 2026-12-28 and handed over by the owner. Its findings are settled:
+
+- **Family trees:** two versions that one page tells apart are two in the tree (the Fates of Night alone, and of Night and Erebus).
+- **Older pages and the new gods:** the first mention of a god who has a page now links to it, relations stand on both pages wherever the limit of five variants leaves room, and the entries on the Titans and the Valkyries have given way to their pages.
+- **Accessibility:** family trees, Compare, the quizzes and the group pages are reviewed by hand (`ACCESSIBILITY.md`); five faults were found and mended.
+- **Checks:** `npm run check` now also compares the review sheets with the content, and the release gate has a family tree with an unapproved list of people.
+- **Pictures:** the 44 of phase 3 were looked at beside their descriptions; one credit and ten descriptions are more exact.
+- **Links that leave the site:** 137 of 144 answer. Six pages of the museum SMK and the licence page of Creative Commons let no script in: to be opened by hand.
 
 | ID | Task | Done when | Size | Status |
 |---|---|---|---|---|
@@ -259,11 +268,12 @@ The new pages (groups in italics):
 Notes on the material, 2026-12-28 (3,200 passages in 319 files, 20 to 187 for a page):
 
 - **Thinnest:** Honir, Gefjon, Ull, Anna Perenna, Flora. No note read says that Saxo's Oller is Ull, so his story does not belong on Ull's page; if the page stays too thin, Sif takes its place (her passages stand in `evidence/norse/asynjur`).
-- **Min** has worship, a festival and a description, but no story of his own: the page says so.
+- **Min** has worship, a festival and a description, but no story of his own. No listed source says so in words, so his page does not either; it tells of his journey with Osiris.
 - **Khonsu:** Müller's note 21 (p. 404) takes back the symbol in `khonsu/mueller.yaml` `m132`: it is not used.
 - **Quirinus is Romulus** by Ovid and by the editors' indexes, never by Livy's own words.
 - **Partly read:** the scattered hits in Smith and in Budge's *Gods of the Egyptians*, and the editors' notes. Their silence alone never makes a field "not known".
-- **For the audit P2.4:** `greek/dionysus` has no evidence file from the *Metamorphoses* (Semele, Pentheus, the sailors, the daughters of Minyas).
+- **Open, for P3.7:** `greek/dionysus` has no evidence file from the *Metamorphoses* (Semele, Pentheus, the sailors, the daughters of Minyas). The daughters of Minyas are on no page, though Smith tells of them.
+- **Open, for P3.7:** the check names about 120 words that a page shows other than the recognised text has them, most in old Polish prints. The chain asks the checker of a page to compare each with the page image; the audit of P2.4 did not compare them again.
 
 Settled by the recommended option, for the pages to come: a figure whom a glossary entry covers well stays there and is in the reserve. The pages of the Titans and the Valkyries replace their glossary entries, and the links move. `greek/earth` of `people.yaml` becomes the page `greek/gaia`. Stories only Ovid tells about a Greek god without a Roman page (Syrinx, Phaethon, the Lycian peasants) stand on the Greek page, with Ovid named in the sentence.
 
@@ -373,3 +383,4 @@ Decided on 2026-12-23, unless the row gives another date.
 | 13 | Phase 2 begins with the data (2026-12-26) | The owner had the data of the 56 pages reviewed and said: "read it, and act on it". The recommended answers to its questions D1 to D11 are taken; they stand in `CONTENT-FORMAT.md` (section 6), in `CONTENT-GUIDE.md` (section 7) and in the tasks P2.2 and P2.3 |
 | 14 | Phase 3 begins (2026-12-28) | "source the 100 gods/groups materials and prepare the quizzes. use many subagents to make work parallel". The limit of three agents at once (decision 3) does not hold for this task; no two agents write in one file. P2.4 is left "for independen audit" |
 | 15 | The 100 pages and the quizzes go public (2026-12-28) | "if all is fine then do PR. from my side looks ok and is ready to be public". Said after the owner had seen the preview; P2.4 is still open, and the questions for the 44 new pages follow in P3.7. The limit for the search index is 240 kB |
+| 16 | A paragraph on the nine worlds in the Norse introduction (2026-12-28) | "add it after all audit fixes are in place". The page may be longer than 600 words for it |

@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 32 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:394440783371880c1bb6e2f6fbf0960a0a4f527cc7a302f99a80017762c5c869`
+- **Fingerprint of the Polish text:** `sha256:cb04b7431cb4fb019bd06bf54e88156af38d15263936796f944e5702c08251d5`
 
 ## <a id="contents"></a>Contents
 
@@ -82,7 +82,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-ass-1"></a>`ass-1` | Ovid tells how Cybele, a goddess with a crown of towers, invites the gods to a feast. | Owidiusz opowiada, jak Kybele, bogini w koronie z wież, zaprasza bogów na ucztę. |
+| <a id="st-ass-1"></a>`ass-1` | Ovid tells how <ins>Cybele</ins><sup>→ roman/cybele</sup>, a goddess with a crown of towers, invites the gods to a feast. | Owidiusz opowiada, jak <ins>Kybele</ins><sup>→ roman/cybele</sup>, bogini w koronie z wież, zaprasza bogów na ucztę. |
 | <a id="st-ass-2"></a>`ass-2` | That night Vesta lies down to rest, with her head on a piece of turf. | Tej nocy Westa kładzie się na spoczynek z głową na kępie darni. |
 | <a id="st-ass-3"></a>`ass-3` | Priapus, the guardian of gardens, desires her and steals up to her on tiptoe. | Priap, strażnik ogrodów, pożąda jej i skrada się do niej na palcach. |
 | <a id="st-ass-4"></a>`ass-4` | Then an ass brays, and the goddess starts up in fright. | Wtedy osioł ryczy, a bogini zrywa się przestraszona. |
@@ -255,7 +255,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/vesta` | `pl` | `sha256:394440783371880c1bb6e2f6fbf0960a0a4f527cc7a302f99a80017762c5c869` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `roman/vesta` | `pl` | `sha256:cb04b7431cb4fb019bd06bf54e88156af38d15263936796f944e5702c08251d5` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:palladium` | `pl` | `sha256:63e14255dd196e84e981e09905d021c9ea10433ce0e0fa685df4cda13e974a5c`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:vestal-virgins` | `pl` | `sha256:aaeeaf60112e372491c9a0944b634f5f24ea60af285dd1ad9615ba8e3d30e463`<br>recorded with `with: roman/vesta` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:vesta-engraving-rijksmuseum` | `pl` | `sha256:ecb7d127bf71a94723c1800a25dd845e28c7def2742a477fe6f8cf154c080540` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

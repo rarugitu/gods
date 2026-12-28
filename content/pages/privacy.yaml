@@ -52,13 +52,13 @@ body:
           fingerprint: sha256:567567a3a904ac92
       - id: b2
         text:
-          en: Search and filters run in the browser too, with files that come from the site itself.
-          pl: Wyszukiwarka i filtry także działają w przeglądarce, na plikach pochodzących z samego serwisu.
+          en: Search, filters, Compare and the quizzes run in the browser too, with files that come from the site itself.
+          pl: Wyszukiwarka, filtry, porównywanie bogów i quizy także działają w przeglądarce, na plikach pochodzących z samego serwisu.
         check:
           verdict: supported
-          note: "public/scripts/browse.js, search.js and search-match.js; the only file fetched is the index of the site itself."
-          date: 2026-12-24
-          fingerprint: sha256:63fed508d3ef3601
+          note: "public/scripts/browse.js, search.js, compare.js, quiz.js and quiz-round.js: they fetch the index and the pages of the site itself, nothing else; the quiz fetches no data."
+          date: 2026-12-28
+          fingerprint: sha256:b6ba1e3b37548b39
         flags:
           - note: >-
               Search and filters are being built while this is written. Should the note also say that the
@@ -70,13 +70,13 @@ body:
             answer: Left out; the sentence says only where search and filters run. (standing rule of the owner, 2026-12-24)
       - id: b3
         text:
-          en: The scripts store nothing, but the words of a search and the chosen filters stand in the address, which the browser's history may keep.
-          pl: Skrypty niczego nie zapisują, ale szukane słowa i wybrane filtry stają się częścią adresu, który może pozostać w historii przeglądarki.
+          en: The scripts store nothing, but the words of a search, the chosen filters and the gods chosen in Compare stand in the address, which the browser's history may keep.
+          pl: Skrypty niczego nie zapisują, ale szukane słowa, wybrane filtry i bogowie wybrani do porównania stają się częścią adresu, który może pozostać w historii przeglądarki.
         check:
           verdict: supported
-          note: "No use of storage or cookies in public/scripts/; address.js writes the search and the filters behind the # of the address, with pushState or replaceState. Tried in a browser."
-          date: 2026-12-24
-          fingerprint: sha256:6f9f695836d1024a
+          note: "No use of storage or cookies in public/scripts/; browse.js, search.js and compare.js write the filters, the words and the chosen gods behind the # of the address through address.js (pushState, replaceState); quiz.js keeps its answers in memory only."
+          date: 2026-12-28
+          fingerprint: sha256:00776a0975eb96d4
   - type: heading
     text:
       en: The host
@@ -172,18 +172,18 @@ body:
           fingerprint: sha256:b0a145f1a749c805
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:124457a2f04b5b831c3a8fd0516a5521230fd8b518e77a2a80c84ba253665524
+    date: 2026-12-28
+    fingerprint: sha256:f9f76e2e2022ab73714de46f1c4b0cb217a8b433bcf8c64f70dd09bd05840a46
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:9aa3eb2d6471194f4bef50a47229b77d53503098af358cdccab169ae3a9bb52f
-    of: sha256:124457a2f04b5b831c3a8fd0516a5521230fd8b518e77a2a80c84ba253665524
+    date: 2026-12-28
+    fingerprint: sha256:438b84e3113091482baf108d99947360dda8b337f8d8a68fcb7470f192e6dfa6
+    of: sha256:f9f76e2e2022ab73714de46f1c4b0cb217a8b433bcf8c64f70dd09bd05840a46
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:124457a2f04b5b831c3a8fd0516a5521230fd8b518e77a2a80c84ba253665524
+    date: 2026-12-28
+    fingerprint: sha256:f9f76e2e2022ab73714de46f1c4b0cb217a8b433bcf8c64f70dd09bd05840a46
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:9aa3eb2d6471194f4bef50a47229b77d53503098af358cdccab169ae3a9bb52f
+    date: 2026-12-28
+    fingerprint: sha256:438b84e3113091482baf108d99947360dda8b337f8d8a68fcb7470f192e6dfa6

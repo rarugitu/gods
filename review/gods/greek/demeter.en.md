@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/demeter`, [`content/gods/greek/demeter.yaml`](../../../content/gods/greek/demeter.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 71 (48 sentences, 5 domains, 4 symbols, 14 relatives)
-- **Checker's verdicts:** 71 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 73 (49 sentences, 5 domains, 4 symbols, 15 relatives)
+- **Checker's verdicts:** 73 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 1 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 176; 176 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:ea3c9f1b7f45628b029e4f4cdbb1832712fb036fdfe5fc1a2a09ed0188f5c519`
+- **Quoted passages:** 178; 178 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:7e4a47332f09a561790bc929553cafda2e003a39bd5ebffed6437193fdc4b28f`
 
 ## <a id="contents"></a>Contents
 
@@ -208,7 +208,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
+<strong>Parents: Cronos<sup>→ greek/cronos</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -402,7 +402,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-child-persephone"></a>`child-persephone`
 
-<strong>Children: Persephone<sup>→ greek/persephone, no page yet</sup> · otherParent: `consort-zeus`</strong>
+<strong>Children: Persephone<sup>→ greek/persephone</sup> · otherParent: `consort-zeus`</strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -435,6 +435,20 @@ This sheet is the record of the check of the **English** text: every statement w
   ✅ Found word for word on scan page 439.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-hecate"></a>`child-hecate`
+
+<strong>Children: Hecate<sup>→ greek/hecate</sup> · otherParent: `consort-zeus`</strong>
+
+Belongs to the variant [`v-hecate`](#var-v-hecate), not to the main version.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hecate<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 378](https://archive.org/details/dictionaryofgree02smituoft/page/n377/mode/1up) (printed 364)
+
+  > Others describe her as a daughter of Zeus and Demeter
+
+  ✅ Found word for word on scan page 378.
+
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-counterpart-ceres"></a>`counterpart-ceres`
 
@@ -476,7 +490,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s2"></a>`s2`
 
-<strong>She is a daughter of Cronos and Rhea and a sister of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
+<strong>She is a daughter of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and a sister of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -492,11 +506,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s3"></a>`s3`
 
-<strong>By Zeus she has a daughter, Persephone, whom <ins>Hades</ins><sup>→ greek/hades</sup>, a brother of Zeus and Demeter, carries off.</strong>
+<strong>By Zeus she has a daughter, <ins>Persephone</ins><sup>→ greek/persephone</sup>, whom <ins>Hades</ins><sup>→ greek/hades</sup>, a brother of Zeus and Demeter, carries off.</strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -518,7 +532,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 351.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s4"></a>`s4`
 
@@ -670,7 +684,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-search-5"></a>`search-5`
 
-<strong>On the tenth day she meets Hecate, the daughter of Persaeus, who heard Persephone’s voice but did not see who took her.</strong>
+<strong>On the tenth day she meets <ins>Hecate</ins><sup>→ greek/hecate</sup>, the daughter of Persaeus, who heard Persephone’s voice but did not see who took her.</strong>
 
 - *Homeric Hymns* 2\.24–25, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 347](https://archive.org/details/hesiodhomerichym00hesi_0/page/n346/mode/1up) (printed 291)
 
@@ -688,11 +702,11 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 349.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-search-6"></a>`search-6`
 
-<strong>Together they go to Helios, who looks down with his beams over all the earth and sea.</strong>
+<strong>Together they go to <ins>Helios</ins><sup>→ greek/helios</sup>, who looks down with his beams over all the earth and sea.</strong>
 
 - *Homeric Hymns* 2\.59–71, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 349](https://archive.org/details/hesiodhomerichym00hesi_0/page/n348/mode/1up) (printed 293)
 
@@ -708,7 +722,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 349.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-search-7"></a>`search-7`
 
@@ -1336,7 +1350,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 ### <a id="var-v-styx"></a>Variant `v-styx`: Another mother of Persephone
 
-Differs from [`child-persephone`](#st-child-persephone) (Relatives): Children: Persephone<sup>→ greek/persephone, no page yet</sup> · otherParent: `consort-zeus`
+Differs from [`child-persephone`](#st-child-persephone) (Relatives): Children: Persephone<sup>→ greek/persephone</sup> · otherParent: `consort-zeus`
 
 Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The main version has the higher-ranked source.
 
@@ -1367,6 +1381,26 @@ No relative carries this variant. Reason given: The version takes Persephone awa
   ✅ Found word for word on scan page 103.
 
 ✅ **Checker: supported** (2026-12-24).
+
+### <a id="var-v-hecate"></a>Variant `v-hecate`: Hecate as her daughter
+
+Differs from [`search-5`](#st-search-5) (Myth: The search for Persephone): On the tenth day she meets <ins>Hecate</ins><sup>→ greek/hecate</sup>, the daughter of Persaeus, who heard Persephone’s voice but did not see who took her.
+
+Main version: rank 6 (`homeric-hymns`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`child-hecate`](#st-child-hecate).
+
+#### <a id="st-v-hecate-1"></a>`v-hecate-1`
+
+<strong>According to Smith’s <em>Dictionary</em>, others make Hecate a daughter of Zeus and Demeter, sent out by her father to look for Persephone.</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hecate<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 378](https://archive.org/details/dictionaryofgree02smituoft/page/n377/mode/1up) (printed 364)
+
+  > Others describe her as a daughter of Zeus and Demeter, and state that she was sent out by her father in search of Persephone
+
+  ✅ Found word for word on scan page 378.
+
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="var-v-iasion"></a>Variant `v-iasion`: Iasion as an attacker
 
@@ -1557,7 +1591,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/demeter` | `en` | `sha256:ea3c9f1b7f45628b029e4f4cdbb1832712fb036fdfe5fc1a2a09ed0188f5c519` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/demeter` | `en` | `sha256:7e4a47332f09a561790bc929553cafda2e003a39bd5ebffed6437193fdc4b28f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:eleusis` | `en` | `sha256:e06502c9864bf825b9f79934255a7da556870359e15737e76b600de495d402c5`<br>recorded with `with: greek/demeter` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:demeter-figurine-cleveland` | `en` | `sha256:b9672656f6353b71d1372d7f4e5ce742080315fa0a1cf7dc8cae9fdeb5cca826` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

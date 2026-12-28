@@ -280,6 +280,29 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:d9b716879ff7f708
+  - id: child-furies
+    kind: child
+    name: { en: Furies, pl: Erynie }
+    ref: furies
+    variant: v-furies
+    otherParent: consort-persephone
+    cites:
+      - source: smith
+        passage: "Hades"
+        volume: smith-2
+        pages: [333]
+        quotes:
+          - text: "the Furies are called his daughters"
+      - source: smith
+        passage: "Persephone"
+        volume: smith-3
+        pages: [216]
+        quotes:
+          - text: "the Erinnyes are said to have been daughters of her by Pluto"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:679e3e61716a7aa0
 image: hades-woodcut-chicago
 
 summary:
@@ -307,8 +330,8 @@ summary:
       fingerprint: sha256:8e0c7335675cb09e
   - id: s2
     text:
-      en: "He is a son of Cronos and Rhea and a brother of [[zeus|Zeus]] and [[poseidon|Poseidon]]."
-      pl: "Jest synem Kronosa i Rei oraz bratem [[zeus|Zeusa]] i [[poseidon|Posejdona]]."
+      en: "He is a son of [[cronos|Cronos]] and Rhea and a brother of [[zeus|Zeus]] and [[poseidon|Poseidon]]."
+      pl: "Jest synem [[cronos|Kronosa]] i Rei oraz bratem [[zeus|Zeusa]] i [[poseidon|Posejdona]]."
     cites:
       - source: hesiod
         work: theogony
@@ -328,8 +351,8 @@ summary:
           - text: Then answered her again Poseidon, the Shaker of Earth
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:d443875a7888980c
+      date: 2026-12-28
+      fingerprint: sha256:9f11c073824bde7e
   - id: s3
     text:
       en: A fearful hound guards his house and lets nobody out again.
@@ -349,8 +372,8 @@ summary:
       fingerprint: sha256:82668cefa77badd3
   - id: s4
     text:
-      en: "He carries off Persephone, the daughter of Zeus and [[demeter|Demeter]], and she becomes his wife."
-      pl: "Porywa Persefonę, córkę Zeusa i [[demeter|Demeter]], a ona zostaje jego żoną."
+      en: "He carries off [[persephone|Persephone]], the daughter of Zeus and [[demeter|Demeter]], and she becomes his wife."
+      pl: "Porywa [[persephone|Persefonę]], córkę Zeusa i [[demeter|Demeter]], a ona zostaje jego żoną."
     cites:
       - source: hesiod
         work: theogony
@@ -369,8 +392,8 @@ summary:
           - text: Aidoneus, the Ruler of Many, is no unfitting husband
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:88ffc2ba7c8d283c
+      date: 2026-12-28
+      fingerprint: sha256:7e068d213d95599f
   - id: s5
     text:
       en: She spends a third of every year with him below and the rest of it with the other gods.
@@ -455,8 +478,8 @@ myths:
           fingerprint: sha256:4a7deecbc192f34f
       - id: share-4
         text:
-          en: "The gods whom Rhea bore to Cronos then make war on the [[glossary:titans|Titans]] for ten full years."
-          pl: "Bogowie, których Rea urodziła Kronosowi, toczą potem wojnę z [[glossary:titans|Tytanami]] przez dziesięć pełnych lat."
+          en: "The gods whom Rhea bore to Cronos then make war on the [[titans|Titans]] for ten full years."
+          pl: "Bogowie, których Rea urodziła Kronosowi, toczą potem wojnę z [[titans|Tytanami]] przez dziesięć pełnych lat."
         cites:
           - source: hesiod
             work: theogony
@@ -468,8 +491,8 @@ myths:
               - text: were fighting continually with one another at that time for ten full years
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:5cca932ec4fbd451
+          date: 2026-12-28
+          fingerprint: sha256:3779d3c53399e043
       - id: share-5
         text:
           en: "In Apollodorus, the [[glossary:cyclopes|Cyclopes]] arm Hades with a helmet, Zeus with the thunderbolt and Poseidon with a [[glossary:trident|trident]]."
@@ -511,8 +534,8 @@ myths:
             answer: "Yes: Hesiod gives the main version and the lots are a variant, as on the page of Zeus (standing rule of the owner, 2026-12-24)."
       - id: share-7
         text:
-          en: "In the *Homeric Hymn to Demeter*, Helios, who watches over gods and men, says that Hades received a third share at the first division."
-          pl: "W *Hymnie homeryckim do Demeter* Helios, który czuwa nad bogami i ludźmi, mówi, że przy pierwszym podziale Hades otrzymał trzecią część."
+          en: "In the *Homeric Hymn to Demeter*, [[helios|Helios]], who watches over gods and men, says that Hades received a third share at the first division."
+          pl: "W *Hymnie homeryckim do Demeter* [[helios|Helios]], który czuwa nad bogami i ludźmi, mówi, że przy pierwszym podziale Hades otrzymał trzecią część."
         cites:
           - source: homeric-hymns
             passage: "2.62–87"
@@ -529,8 +552,8 @@ myths:
                 page: 351
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:9b2450e0fdc36302
+          date: 2026-12-28
+          fingerprint: sha256:c494c20285b74241
         flags:
           - note: "The citation is too narrow for its first quote, which stands in line 62. Recommended: cite the hymn 2.62–87."
             by: checker
@@ -731,8 +754,8 @@ myths:
             answer: "Theogony 912–914 is cited first and the hymn 2.77–79 second; the hymn 2.54–57 is dropped (standing rule of the owner, 2026-12-24)."
       - id: taking-2
         text:
-          en: "By the will of Zeus and to please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus."
-          pl: "Z woli Zeusa i chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz."
+          en: "By the will of Zeus and to please Hades, [[gaia|Earth]] makes a marvellous flower grow as a snare for the girl, a narcissus."
+          pl: "Z woli Zeusa i chcąc dogodzić Hadesowi, [[gaia|Ziemia]] sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz."
         cites:
           - source: homeric-hymns
             passage: "2.2–11"
@@ -751,8 +774,8 @@ myths:
               - text: Aidoneus, the Ruler of Many, is no unfitting husband
         check:
           verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:d270287765ec6534
+          date: 2026-12-28
+          fingerprint: sha256:998375c1b2b8c82c
       - id: taking-3
         text:
           en: "When she reaches for it, the ground opens and the god springs out with his immortal horses."
@@ -1277,6 +1300,33 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:ba6563b2db49515a
+  - id: v-furies
+    of: consort-persephone
+    title:
+      en: Father of the Furies
+      pl: Ojciec Erynii
+    claims:
+      - id: v-furies-1
+        text:
+          en: "Smith’s *Dictionary* reports that the [[furies|Furies]] are said to be daughters of Hades and Persephone."
+          pl: "*Słownik* Smitha podaje, że [[furies|Erynie]] uchodzą za córki Hadesa i Persefony."
+        cites:
+          - source: smith
+            passage: "Hades"
+            volume: smith-2
+            pages: [333]
+            quotes:
+              - text: "the Furies are called his daughters"
+          - source: smith
+            passage: "Persephone"
+            volume: smith-3
+            pages: [216]
+            quotes:
+              - text: "the Erinnyes are said to have been daughters of her by Pluto"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5409a2a7d4e4caeb
   - id: v-forced
     of: seed-3
     title:
@@ -1348,18 +1398,18 @@ flags:
     answer: "The recommended wordings stay. Later Greek pages follow this (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:10652ccbdb175e2c0837d4ae07b1996e01d5d7285315824c3650e6ad5040d8cc
+    date: 2026-12-28
+    fingerprint: sha256:245bb0f0ca9376895684357e1db1c0f96626acd7783f5e08db1d66f0fe5c80d0
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:75d98ca30ae1894dac4640bb58e6421b2eaee77a65f8b484a9a238f5cd459749
-    of: sha256:4e3a140bccbc14e3179725352468b1c706425584fa4a75c8ca8ebb1d064d21ec
+    date: 2026-12-28
+    fingerprint: sha256:ed230b460d186702d1872d92f047574ce3f1db15ede64fe5a4012f8e4400a573
+    of: sha256:da51009fc00259598f0e054b6c199d80f41022c67de7e0752830d6c08708c640
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:10652ccbdb175e2c0837d4ae07b1996e01d5d7285315824c3650e6ad5040d8cc
+    date: 2026-12-28
+    fingerprint: sha256:245bb0f0ca9376895684357e1db1c0f96626acd7783f5e08db1d66f0fe5c80d0
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:75d98ca30ae1894dac4640bb58e6421b2eaee77a65f8b484a9a238f5cd459749
+    date: 2026-12-28
+    fingerprint: sha256:ed230b460d186702d1872d92f047574ce3f1db15ede64fe5a4012f8e4400a573

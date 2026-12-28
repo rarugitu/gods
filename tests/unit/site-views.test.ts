@@ -753,6 +753,12 @@ test("a title in another language than the page carries that language", () => {
   assert.deepEqual(languages("smith", undefined, "en"), {});
   assert.deepEqual(languages("eneida", undefined, "en"), { title: "pl" });
   assert.deepEqual(languages("eneida", undefined, "pl"), {});
+  // With a volume after it, the title alone is in that language.
+  assert.deepEqual(languages("gods-of-the-egyptians", "vol-1", "pl"), {
+    work: "en",
+    workWords: "The Gods of the Egyptians",
+  });
+  assert.deepEqual(languages("gods-of-the-egyptians", "vol-1", "en"), {});
   // A translated title is in the language of the page, and so is what no data
   // says anything about.
   assert.deepEqual(languages("hesiod", "theogony", "pl"), {});

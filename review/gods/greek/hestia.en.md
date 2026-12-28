@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hestia`, [`content/gods/greek/hestia.yaml`](../../../content/gods/greek/hestia.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 36 (26 sentences, 2 domains, 8 relatives)
 - **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 79; 79 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:f22d85359ed16c3e5f33f17d98b32e1cf4a606ab45f128d01d23f5caa4a8dbc7`
+- **Fingerprint of the English text and its evidence:** `sha256:68145499bf6672e8f11b966d4c16840bc2933ac54b0aff77d547cc5b79655655`
 
 ## <a id="contents"></a>Contents
 
@@ -86,7 +86,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
+<strong>Parents: Cronos<sup>→ greek/cronos</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -246,7 +246,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s1"></a>`s1`
 
-<strong>Hestia is a daughter of Cronos and Rhea and a sister of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
+<strong>Hestia is a daughter of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and a sister of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -262,7 +262,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s2"></a>`s2`
 
@@ -763,7 +763,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hestia` | `en` | `sha256:f22d85359ed16c3e5f33f17d98b32e1cf4a606ab45f128d01d23f5caa4a8dbc7` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hestia` | `en` | `sha256:68145499bf6672e8f11b966d4c16840bc2933ac54b0aff77d547cc5b79655655` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hestia-engraving-rijksmuseum` | `en` | `sha256:bd4ced5f035af148166b9899a079a8f7bca088fdee4818fb382f99d7023cb16d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hestia en` prints it from the content file.

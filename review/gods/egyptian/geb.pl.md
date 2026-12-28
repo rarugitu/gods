@@ -258,7 +258,7 @@ Shown on the Polish page:
 - **Record:** `image:geb-engraving-getty`, [`content/images/geb-engraving-getty.yaml`](../../../content/images/geb-engraving-getty.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/geb-engraving-getty.jpg" alt="Rysunek liniowy w książce: pięć stojących postaci egipskich, pierwsza z gęsią na głowie, trzecia z głową zwierzęcia. Seb, Ozyrys-Apis, Serapis." width="360">
+<img src="../../../content/images/geb-engraving-getty.jpg" alt="Rysunek liniowy w książce: pięć stojących postaci egipskich, dwie pierwsze podpisane Seb, jedna z gęsią na głowie; trzecia ma głowę zwierzęcia. Seb, Ozyrys-Apis, Serapis." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -267,7 +267,7 @@ Shown on the Polish page:
 | Date | 1841 | 1841 |
 | Institution | Getty Research Institute | Getty Research Institute |
 | Credit | Getty Research Institute, via the Internet Archive | Getty Research Institute, via the Internet Archive |
-| Alt text | Line drawing in a book: five standing Egyptian figures, the first with a goose on his head, the third with an animal's head. Seb, Osiris-Apis, Sarapis. | Rysunek liniowy w książce: pięć stojących postaci egipskich, pierwsza z gęsią na głowie, trzecia z głową zwierzęcia. Seb, Ozyrys-Apis, Serapis. |
+| Alt text | Line drawing in a book: five standing Egyptian figures, the first two labelled Seb, one with a goose on his head; the third has an animal's head. Seb, Osiris-Apis, Sarapis. | Rysunek liniowy w książce: pięć stojących postaci egipskich, dwie pierwsze podpisane Seb, jedna z gęsią na głowie; trzecia ma głowę zwierzęcia. Seb, Ozyrys-Apis, Serapis. |
 
 ## <a id="approval"></a>Approval
 
@@ -282,7 +282,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `egyptian/geb` | `pl` | `sha256:e8a25ae45ccc8d38382ef8b9f26cea53710734abd45ab00e6cbd49b2a1a73a21` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:geb-engraving-getty` | `pl` | `sha256:4c19c1db27da9d369d37bc7b010906837fdeb9cc57a5ac6d88d59b5e00ec4612` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:geb-engraving-getty` | `pl` | `sha256:4d15b66c9202f560879112b14480cb1e820ef7af59876a37f2b0abe41fbe9299` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/geb pl` prints it from the content file.
 

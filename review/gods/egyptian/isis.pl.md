@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](isis.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/isis`, [`content/gods/egyptian/isis.yaml`](../../../content/gods/egyptian/isis.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 60 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:11108f90e5911a39898de7000f167a4ee58f8e9a204bbb15ef47659425986608`
+- **Fingerprint of the Polish text:** `sha256:a312fe84e7f477fd5d0ab5237b97e918c5a544b93ea6d3d218743d06e5cdb020`
 
 ## <a id="contents"></a>Contents
 
@@ -51,6 +51,7 @@ Nothing on this sheet is marked for attention.
 | Relative `osiris-consort` | Osiris | Ozyrys |
 | Relative `horus-consort` | Horus | Horus |
 | Relative `horus` | Horus | Horus |
+| Relative `min` | Min | Min |
 | Relative `four-sons` | Four sons of Horus | Czterej synowie Horusa |
 | Relative `demeter` | Demeter | Demeter |
 | Relative `ceres` | Ceres | Ceres |
@@ -91,7 +92,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-summary-1"></a>`summary-1` | Isis is a goddess and a great mistress of spells, whose words destroy diseases. | Izyda jest boginią i wielką panią zaklęć, której słowa niszczą choroby. |
-| <a id="st-summary-2"></a>`summary-2` | She is the daughter of the earth god Geb and the sky goddess Nut. | Jest córką boga ziemi Geba i bogini nieba Nut. |
+| <a id="st-summary-2"></a>`summary-2` | She is the daughter of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>. | Jest córką boga ziemi <ins>Geba</ins><sup>→ egyptian/geb</sup> i bogini nieba <ins>Nut</ins><sup>→ egyptian/nut</sup>. |
 | <a id="st-summary-3"></a>`summary-3` | <ins>Osiris</ins><sup>→ egyptian/osiris</sup> is both her brother and her husband, and <ins>Horus</ins><sup>→ egyptian/horus</sup> is their son. | <ins>Ozyrys</ins><sup>→ egyptian/osiris</sup> jest zarazem jej bratem i mężem, a <ins>Horus</ins><sup>→ egyptian/horus</sup> jest ich synem. |
 | <a id="st-summary-4"></a>`summary-4` | Plutarch, a Greek writer, tells how she searches for the chest that holds the body of Osiris and finds it in <ins>Byblos</ins><sup>→ glossary:byblos</sup>. | Grecki pisarz Plutarch opowiada, jak Izyda szuka skrzyni z ciałem Ozyrysa i znajduje ją w <ins>Byblos</ins><sup>→ glossary:byblos</sup>. |
 | <a id="st-summary-5"></a>`summary-5` | An Egyptian legend tells how she learns the hidden name of the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>. | Egipska legenda opowiada, jak bogini poznaje ukryte imię boga słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>. |
@@ -161,7 +162,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-shu-1"></a>`v-shu-1` | Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other Shu and Tefnut. | Z dwóch wersji egipskiej opowieści o stworzeniu świata jedna czyni jej rodzicami Geba i Nut, a druga Szu i Tefnut. |
+| <a id="st-v-shu-1"></a>`v-shu-1` | Of the two versions of an Egyptian creation story, one makes Geb and Nut her parents, the other <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut. | Z dwóch wersji egipskiej opowieści o stworzeniu świata jedna czyni jej rodzicami Geba i Nut, a druga <ins>Szu</ins><sup>→ egyptian/shu</sup> i Tefnut. |
 
 ### Variant: Daughter of Thoth
 
@@ -179,7 +180,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-titans-1"></a>`v-titans-1` | Diodorus, a Greek writer, says that the <ins>Titans</ins><sup>→ glossary:titans</sup> kill Horus and that Isis raises him with a medicine she has found. | Grecki pisarz Diodor mówi, że <ins>Tytani</ins><sup>→ glossary:titans</sup> zabijają Horusa, a Izyda wskrzesza go lekiem, który odkryła. |
+| <a id="st-v-titans-1"></a>`v-titans-1` | Diodorus, a Greek writer, says that the <ins>Titans</ins><sup>→ greek/titans</sup> kill Horus and that Isis raises him with a medicine she has found. | Grecki pisarz Diodor mówi, że <ins>Tytani</ins><sup>→ greek/titans</sup> zabijają Horusa, a Izyda wskrzesza go lekiem, który odkryła. |
 
 ### Variant: A cow’s head
 
@@ -241,6 +242,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Book of the Dead*, ch. 112, p. 337, trans. Budge | *Księga Umarłych*, rozdz. 112, s. 337, przeł. Budge (ang.) |
 | *The Book of the Dead, texts outside the chapters*, p. 29, trans. Budge | *Księga Umarłych, teksty spoza rozdziałów*, s. 29, przeł. Budge (ang.) |
 | *Legends of the Gods*, p. 105, trans. Budge | *Legends of the Gods*, s. 105, przeł. Budge (ang.) |
+| Müller, *Egyptian Mythology*, p. 139 | Müller, *Egyptian Mythology*, s. 139 |
 | Herodotus, *History* 2\.59, trans. Macaulay | Herodot, *Dzieje* 2\.59, przeł. Macaulay (ang.) |
 | Apuleius, *The Golden Ass* 11\.5, trans. Adlington | Apulejusz, *Złoty osioł* 11\.5, przeł. Adlington (ang.) |
 | *Legends of the Gods*, p. 163, trans. Budge | *Legends of the Gods*, s. 163, przeł. Budge (ang.) |
@@ -376,7 +378,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/isis` | `pl` | `sha256:11108f90e5911a39898de7000f167a4ee58f8e9a204bbb15ef47659425986608` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/isis` | `pl` | `sha256:a312fe84e7f477fd5d0ab5237b97e918c5a544b93ea6d3d218743d06e5cdb020` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:sistrum` | `pl` | `sha256:49dd5b0ded60e5a1aaa12a15d45d214494ab78349fa513e779812640c5802955`<br>recorded with `with: egyptian/isis` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:isis-statue-met` | `pl` | `sha256:590bd4ba4d06f967025a475f24039a01329d11595ff72c07b30dee047a5767d9` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

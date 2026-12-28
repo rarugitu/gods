@@ -54,6 +54,7 @@ export default defineConfig(
         history: "readonly",
         location: "readonly",
         navigator: "readonly",
+        performance: "readonly",
         window: "readonly",
         URLSearchParams: "readonly",
         clearTimeout: "readonly",

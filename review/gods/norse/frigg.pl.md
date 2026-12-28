@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](frigg.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/frigg`, [`content/gods/norse/frigg.yaml`](../../../content/gods/norse/frigg.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 38 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:b7b5e959e503c242f3216735415a772e32bead0fedd18e9078c3cf66a6414303`
+- **Fingerprint of the Polish text:** `sha256:849077f657fa5c05a7b1025ff0e036cfc46d38c1e3a99d004249905c5ac2e183`
 
 ## <a id="contents"></a>Contents
 
@@ -39,6 +39,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `consort-vili` | Vili | Wili |
 | Relative `consort-ve` | Ve | We |
 | Relative `child-baldr` | Baldr | Baldur |
+| Relative `group-asynjur` | Asynjur | Asynie |
 | Title of the myth `household` | Frigg and her household | Frigg i jej domownicy |
 | Title of the myth `mother` | The mother of Baldr | Matka Baldura |
 | Title of the myth `wager` | The wager over King Geirrod | Zakład w sprawie króla Geirroda |
@@ -56,6 +57,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
+| Heading over relatives of kind `member-of` | Member of | Należy do |
 
 Notes of the language check on names, labels and the file:
 
@@ -94,7 +96,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-mother-1"></a>`mother-1` | When Baldr dreams of danger, Frigg makes fire, water, metals, stones, trees and animals swear not to hurt him. | Gdy Baldurowi śni się niebezpieczeństwo, Frigg każe ogniowi, wodzie, metalom, kamieniom, drzewom i zwierzętom przysiąc, że nie zrobią mu krzywdy. |
 | <a id="st-mother-2"></a>`mother-2` | <ins>Loki</ins><sup>→ norse/loki</sup>, in the shape of a woman, asks her whether all things have sworn. | <ins>Loki</ins><sup>→ norse/loki</sup> pod postacią kobiety pyta Frigg, czy wszystko złożyło przysięgę. |
 | <a id="st-mother-3"></a>`mother-3` | Frigg answers that the mistletoe seemed to her too young. | Frigg odpowiada, że jemiołę uznała za zbyt młodą. |
-| <a id="st-mother-4"></a>`mother-4` | Loki gives it to the blind god Hod and guides him, and Hod kills Baldr with it. | Loki daje jemiołę niewidomemu bogu Hodowi i kieruje nim, a Hod zabija nią Baldura. |
+| <a id="st-mother-4"></a>`mother-4` | Loki gives it to the blind god <ins>Hod</ins><sup>→ norse/hod</sup> and guides him, and Hod kills Baldr with it. | Loki daje jemiołę niewidomemu bogu <ins>Hodowi</ins><sup>→ norse/hod</sup> i kieruje nim, a Hod zabija nią Baldura. |
 | <a id="st-mother-5"></a>`mother-5` | At her request Hermod, Baldr's brother, rides to <ins>Hel</ins><sup>→ norse/hel</sup>, the goddess of the dead, but he cannot bring Baldr back. | Hermod, brat Baldura, jedzie na prośbę Frigg do <ins>Hel</ins><sup>→ norse/hel</sup>, bogini zmarłych, ale nie może sprowadzić Baldura z powrotem. |
 | <a id="st-mother-6"></a>`mother-6` | In the <em>Poetic Edda</em>, Loki tells Frigg at a feast that he is to blame for Baldr's absence. | W <em>Eddzie poetyckiej</em> Loki mówi Frigg na uczcie, że to on jest winien nieobecności Baldura. |
 | <a id="st-mother-7"></a>`mother-7` | At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills Odin, whom the <em>Poetic Edda</em> calls the joy of Frigg. | W czasie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, końca świata, wilk <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> zabija Odyna, którego <em>Edda poetycka</em> nazywa radością Frigg. |
@@ -221,7 +223,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/frigg` | `pl` | `sha256:b7b5e959e503c242f3216735415a772e32bead0fedd18e9078c3cf66a6414303` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/frigg` | `pl` | `sha256:849077f657fa5c05a7b1025ff0e036cfc46d38c1e3a99d004249905c5ac2e183` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:frigg-engraving-smk` | `pl` | `sha256:3804ac42ed41daea913f3a8267e452a601e45e0856d944fc7854c0d52ec3851d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/frigg pl` prints it from the content file.

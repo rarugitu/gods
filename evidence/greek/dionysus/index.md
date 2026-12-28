@@ -13,16 +13,18 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 4 | `odyssey` | [odyssey.yaml](odyssey.yaml) | 2026-12-24 | full | 2 | 3 | `names`, `domains`, `symbols`, `parents`, `siblings`, `consorts`, `children`, `birth`, `worship`, `festivals`, `appearance` |
 | 6 | `homeric-hymns` | [homeric-hymns.yaml](homeric-hymns.yaml) | 2026-12-24 | full | 16 | 32 | `siblings`, `consorts`, `children`, `festivals` |
 | 7 | `apollodorus` | [apollodorus.yaml](apollodorus.yaml) | 2026-12-24 | full | 27 | 48 | `names`, `siblings`, `festivals`, `appearance`, `other` |
-| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 53 | 94 | `siblings` |
+| 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-28 | partial | 1 | 1 | – |
+| 29 | `smith` | [smith.yaml](smith.yaml) | 2026-12-24 | partial | 54 | 96 | `siblings` |
 | 36 | `hyginus` | [hyginus.yaml](hyginus.yaml) | 2026-12-24 | full | 22 | 47 | `siblings`, `appearance` |
 
 Not read, where the coverage is partial:
 
-- `smith`: Most of the hits in articles on heroes, places, artists and writers were seen only as a line in the search; Liber and the worship of Bacchus at Rome belong to the Roman pages and were not harvested. Many by-names have articles that are not in the index of passages, so they cannot be cited and were left out: Acratophorus, Acroreites, Aegobolus, Agrionius, Amphietes, Brisaeus, Bromius, Dendrites, Eubuleus, Iacchus, Intonsus, Isodaetes, Lampter, Laphystius, Lyaeus, Lysius, Melanaegis, Melpomenus, Mesateus, Methymnaeus, Nysaeus, Omadius, Psilas, Taurocephalus, Thyoneus. So have Pentheus, Hyades and Coresus.
+- `edition-notes`: The rest of that index, and every note to the other volumes.
+- `smith`: Most of the hits in articles on heroes, places, artists and writers were seen only as a line in the search; Liber and the worship of Bacchus at Rome belong to the Roman pages and were not harvested, except that the two gods were regarded as one (liber-1). Many by-names have articles that are not in the index of passages, so they cannot be cited and were left out: Acratophorus, Acroreites, Aegobolus, Agrionius, Amphietes, Brisaeus, Bromius, Dendrites, Eubuleus, Iacchus, Intonsus, Isodaetes, Lampter, Laphystius, Lyaeus, Lysius, Melanaegis, Melpomenus, Mesateus, Methymnaeus, Nysaeus, Omadius, Psilas, Taurocephalus, Thyoneus. So have Pentheus, Hyades and Coresus.
 
-No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `metamorphoses`, `przemiany`, `edition-notes`, `bulfinch`, `originals`.
+No evidence file here yet, of the sources that cover this pantheon: `iliada`, `odyseja`, `metamorphoses`, `przemiany`, `bulfinch`, `originals`.
 
-Every source above is silent on: `siblings`.
+No topic is one that every source above is silent on.
 
 ## By topic
 
@@ -38,6 +40,7 @@ Every source above is silent on: `siblings`.
 - `homeric-hymns#hy13` `19.45–47`: When Hermes shows his newborn son to the gods, all are glad, and Bacchic Dionysus most of all; they call the boy Pan.
 - `homeric-hymns#hy14` `26.1–6`: Ivy-crowned Dionysus, the loud-crying god, is the son of Zeus and Semele. The Nymphs receive him from his father and bring him up in the dells of…
 - `homeric-hymns#hy16` `26.11–13`: The hymn greets Dionysus as god of abundant clusters and asks that the singers may come again rejoicing to this season for many a year.
+- `edition-notes#me-p467-liber` `metamorphoses-2 p. 467`: Liber is an old Italian god who presided over planting and fructification; later he was identified with the Greek Bacchus.
 - `smith#dionysus-1` `Dionysus`: Dionysus is the youthful, beautiful, but effeminate god of wine. Greeks and Romans also call him Bacchus, the noisy or riotous god; this was at first…
 - `smith#aesymnetes` `Aesymnetes`: At Aroe in Achaia he was worshipped as Aesymnetes, the Lord or Ruler. An old image of him in a chest, a work of Hephaestus that Zeus had given to…
 - `smith#antheus` `Antheus`: Antheus, the blooming, is a by-name of Dionysus.
@@ -51,6 +54,7 @@ Every source above is silent on: `siblings`.
 - `smith#limnaea` `Limnaea`: Limnaea, Limnetes and Limnegenes, living in or born from a lake or marsh, are by-names of several gods with temples near a lake, among them Dionysus…
 - `smith#sabazius` `Sabazius`: Sabazius is a Phrygian god, usually a son of Rhea or Cybele. Later he was identified with the mystic Dionysus, who is therefore sometimes called…
 - `smith#zagreus` `Zagreus`: Zagreus is a by-name of the mystic Dionysus. Zeus, in the form of a dragon, is said to have begotten him by Persephone before Pluto carried her off.…
+- `smith#liber-1` `Liber`: The Roman poets often give the name Liber, or Liber pater, to the Greek Bacchus or Dionysus, who was therefore regarded as identical with the Italian…
 - `hyginus#f167` `fabulae 167 p. 20`: Liber, the son of Jupiter and Proserpina, was torn apart by the Titans. Jupiter crushed his heart and gave it to Semele in a drink, and she became…
 - `hyginus#f179` `fabulae 179 p. 35`: Juno, in the shape of the nurse Beroe, persuaded Semele, daughter of Cadmus and Harmonia, to ask Jupiter to come to her as he came to Juno. He came…
 

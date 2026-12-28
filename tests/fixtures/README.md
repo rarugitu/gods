@@ -5,6 +5,7 @@ Test input for the checks and browser tests of the site (`tools/check/release-sw
 - `site-content/` is a small project root (`content/`, `docs/SOURCES.md`, `sources/library/`), grown from `tests/unit/fixtures/content/sample/`. It passes `node tools/content/validate.ts --root tests/fixtures/site-content`, and no approval in it is stale. The site is built from it with `NUMINA_CONTENT_ROOT`.
 - `site-content-stale/` is laid over a copy of `site-content/` by the check. It holds one page whose English sentence was changed after its approval. It is `site-content/`'s page with that one sentence changed: the English approval is stale on purpose, and so is the verdict on that sentence; the Polish approval still matches.
 - `site-content-intro-only/` is laid over a copy of `site-content/` by the check. It holds an approved introduction to the Mockish pantheon, none of whose pages is public: the released build then has a page for that pantheon which shows the introduction and no empty list.
+- `site-content-family/` is laid over a copy of `site-content/` by the check. It holds a kind of union, so that the pages tell of a family and there is a family tree, and a list of people that nobody has approved: the released tree must hold no word of it, the draft tree shows it with the banner.
 
 What each file is there to prove:
 

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](amun.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/amun`, [`content/gods/egyptian/amun.yaml`](../../../content/gods/egyptian/amun.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 37 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 38 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 1
-- **Fingerprint of the Polish text:** `sha256:a25a1fa19fa1e0e74f87b2767cf82e306bfaf3ade704566db63b86e9b4e0ec94`
+- **Fingerprint of the Polish text:** `sha256:86fd05659d0a60bc9f96d20faa9d602c5a69a3ac9a5ddfa8a0ac14a6aecd3bf4`
 
 ## <a id="contents"></a>Contents
 
@@ -41,11 +41,13 @@ Nothing on this sheet is marked for attention.
 | Relative `khonsu` | Khonsu | Chonsu |
 | Relative `zeus` | Zeus | Zeus |
 | Relative `ptah` | Ptah | Ptah |
+| Relative `neith` | Neith | Neit |
 | Title of the myth `hidden` | The god whom no one knows | Bóg, którego nikt nie zna |
 | Title of the myth `word` | Maker of the world | Stwórca świata |
 | Title of the myth `painter` | Help for the poor and sick | Pomoc dla ubogich i chorych |
 | Title of the myth `fleece` | The ram’s fleece | Runo barana |
 | Title of the variant `v-ptah` | Made by Ptah | Stworzony przez Ptaha |
+| Title of the variant `v-neith` | Son of Neith | Syn Neit |
 
 The same in every language: Ȧmen (`egy-Latn`, Ancient Egyptian); Amen (`en`, English); Amon (`en`, English); Ammon (`en`, English); Ammun (`pl`, Polski).
 
@@ -73,7 +75,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-summary-1"></a>`summary-1` | Amun is the hidden god of Thebes, a city that became the capital of Egypt, and the king of the gods. | Amon jest królem bogów i ukrytym bogiem Teb, miasta, które stało się stolicą Egiptu. |
 | <a id="st-summary-2"></a>`summary-2` | As Amun-Ra, joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>, he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings. | Pod imieniem Amon-Ra, połączony z bogiem słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>, jest w egipskim papirusie wysławiany jako stwórca nieba, ziemi i ludzi. |
 | <a id="st-summary-4"></a>`summary-4` | In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice. | W modlitwach, które przełożył uczony Breasted, ludzie proszą Amona o pomoc przeciw chorobie i niesprawiedliwości. |
-| <a id="st-summary-5"></a>`summary-5` | The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god. | Jego żoną, pisze uczony Budge, jest bogini Mut, a ich synem Chonsu, którego Tebańczycy uważali za boga księżyca. |
+| <a id="st-summary-5"></a>`summary-5` | The goddess Mut is his wife, the scholar Budge writes, and their son is <ins>Khonsu</ins><sup>→ egyptian/khonsu</sup>, whom the Thebans took for the moon god. | Jego żoną, pisze uczony Budge, jest bogini Mut, a ich synem <ins>Chonsu</ins><sup>→ egyptian/khonsu</sup>, którego Tebańczycy uważali za boga księżyca. |
 | <a id="st-summary-6"></a>`summary-6` | The Greeks called him <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Grecy nazywali Amona <ins>Zeusem</ins><sup>→ greek/zeus</sup>. |
 
 ### Myth: The god whom no one knows
@@ -124,6 +126,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-v-ptah-1"></a>`v-ptah-1` | In a hymn that the scholar Budge translates, Amun-Ra is himself made by <ins>Ptah</ins><sup>→ egyptian/ptah</sup>. | W hymnie, który przełożył uczony Budge, sam Amon-Ra zostaje stworzony przez <ins>Ptaha</ins><sup>→ egyptian/ptah</sup>. |
 
+### Variant: Son of Neith
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-neith-1"></a>`v-neith-1` | In texts quoted by the scholar Brugsch, Budge writes, Amun-Ra, the king of the gods, is the son of the goddess <ins>Neith</ins><sup>→ egyptian/neith</sup>. | W tekstach, które przytacza uczony Brugsch, pisze Budge, Amon-Ra, król bogów, jest synem bogini <ins>Neit</ins><sup>→ egyptian/neith</sup>. |
+
 ### Worship
 
 |   | English | Polish |
@@ -170,6 +178,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 33 | Budge, *The Gods of the Egyptians, t. 2*, s. 33 |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 6 | Budge, *The Gods of the Egyptians, t. 2*, s. 6 |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 7 | Budge, *The Gods of the Egyptians, t. 2*, s. 7 |
+| Budge, *The Gods of the Egyptians, vol. 1*, p. 464 | Budge, *The Gods of the Egyptians, t. 1*, s. 464 |
 | Müller, *Egyptian Mythology*, p. 19 | Müller, *Egyptian Mythology*, s. 19 |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 5 | Budge, *The Gods of the Egyptians, t. 2*, s. 5 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 350 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 350 |
@@ -233,7 +242,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/amun` | `pl` | `sha256:a25a1fa19fa1e0e74f87b2767cf82e306bfaf3ade704566db63b86e9b4e0ec94` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/amun` | `pl` | `sha256:86fd05659d0a60bc9f96d20faa9d602c5a69a3ac9a5ddfa8a0ac14a6aecd3bf4` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:amun-statuette-met` | `pl` | `sha256:4fc77f6900435d9bdbc05ac2e3d33b3da437b8a18ef9b17b204aa8900db90966` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/amun pl` prints it from the content file.

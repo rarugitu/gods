@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/ares`, [`content/gods/greek/ares.yaml`](../../../content/gods/greek/ares.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 62 (43 sentences, 2 domains, 3 symbols, 14 relatives)
-- **Checker's verdicts:** 62 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 63 (43 sentences, 2 domains, 3 symbols, 15 relatives)
+- **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 148; 148 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:533859bb2e65ff6fb4bad2c35e61a9f3cd01d836e1e1563208cfc64b5a04cfe6`
+- **Quoted passages:** 149; 149 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:909b3f89e55c78d5019ef56d28b7f9239793d5463209a8b4b2065281488f9103`
 
 ## <a id="contents"></a>Contents
 
@@ -286,6 +286,18 @@ This sheet is the record of the check of the **English** text: every statement w
   ✅ Found word for word on scan page 93.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-consort-eos"></a>`consort-eos`
+
+<strong>Unions: Eos<sup>→ greek/eos</sup></strong>
+
+- Apollodorus, *The Library* 1\.4.4, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 97](https://archive.org/details/apollodoruslibra01apol/page/n96/mode/1up) (printed 33)
+
+  > Dawn fell in love with Orion and carried him off and brought him to Delos; for Aphrodite caused Dawn to be perpetually in love, because she had bedded with Ares
+
+  ✅ Found word for word on scan page 97.
+
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-child-panic"></a>`child-panic`
 
@@ -1315,7 +1327,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/ares` | `en` | `sha256:533859bb2e65ff6fb4bad2c35e61a9f3cd01d836e1e1563208cfc64b5a04cfe6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/ares` | `en` | `sha256:909b3f89e55c78d5019ef56d28b7f9239793d5463209a8b4b2065281488f9103` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:ares-drawing-chicago` | `en` | `sha256:e04eda61dc6943760aacfe7e3920d07c491ab3907a3321ee79385f5ef55aa481` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/ares en` prints it from the content file.

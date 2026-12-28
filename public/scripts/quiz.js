@@ -19,6 +19,8 @@ import { byLevel, drawRound, shuffled } from "./quiz-round.js";
 
 const PLACE_ID = "quiz_place";
 const LETTERS = "ABCD";
+/** Within this time after a change a tap was meant for what stood there before. */
+const UNSEEN = 500;
 
 const root = document.querySelector("[data-quiz]");
 if (root !== null) start(root);
@@ -65,17 +67,26 @@ function start(root) {
   const levelName = (question) =>
     question.element.querySelector("[data-level-name]").textContent.trim();
 
+  /**
+   * When what stands under the pointer was last changed, all of it: on the
+   * clock of the events, so a tap made while a slow device was drawing is
+   * older.
+   */
+  let changed = 0;
+
   /** Shows a part of the round in the place of the one before. */
   const show = (section, heading, moves) => {
     root.replaceChildren(section);
     root.dataset.ready = "";
-    if (!moves) return;
-    heading.focus({ preventScroll: true });
-    window.scrollTo({ top: 0 });
-    // Large text and a small window: the header would fill it.
-    if (heading.getBoundingClientRect().bottom > window.innerHeight) {
-      section.scrollIntoView();
+    if (moves) {
+      heading.focus({ preventScroll: true });
+      window.scrollTo({ top: 0 });
+      // Large text and a small window: the header would fill it.
+      if (heading.getBoundingClientRect().bottom > window.innerHeight) {
+        section.scrollIntoView();
+      }
     }
+    changed = performance.now();
   };
 
   /** One mark for each question; the words are in the verdict and the result. */
@@ -219,6 +230,7 @@ function start(root) {
       const box = answer.getBoundingClientRect();
       const below = box.bottom + 16 - window.innerHeight;
       if (below > 0) window.scrollBy({ top: Math.min(below, box.top - 16) });
+      changed = performance.now();
     };
 
     show(section, heading, moves);
@@ -338,11 +350,23 @@ function start(root) {
     return;
   }
   // Every click changes what is under the pointer, so the second click of a
-  // double click would hit something the reader has not seen.
+  // double click would hit something the reader has not seen. A browser counts
+  // the clicks of a mouse; Safari on a phone may give two single taps, so taps
+  // are kept apart by time.
+  let tapped = false;
+  root.addEventListener(
+    "pointerdown",
+    (event) => {
+      tapped = event.pointerType !== "mouse";
+    },
+    { capture: true },
+  );
   root.addEventListener(
     "click",
     (event) => {
-      if (event.detail < 2) return;
+      const unseen =
+        tapped && event.detail > 0 && event.timeStamp - changed < UNSEEN;
+      if (event.detail < 2 && !unseen) return;
       event.preventDefault();
       event.stopPropagation();
     },

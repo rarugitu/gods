@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](freyr.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/freyr`, [`content/gods/norse/freyr.yaml`](../../../content/gods/norse/freyr.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 54 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:d9cac60a7898353b25e59b085f54536b235957e51cfc320fb0f103289d1807a6`
+- **Fingerprint of the Polish text:** `sha256:8223a079ea64ef8ea63ad00d056ec6f6e11bc5558c086fa1e2bed784e9eacb32`
 
 ## <a id="contents"></a>Contents
 
@@ -42,6 +42,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `sibling-freyja` | Freyja | Freja |
 | Relative `consort-gerd` | Gerd | Gerd |
 | Relative `child-fiolner` | Fiolner | Fiolner |
+| Relative `group-vanir` | Vanir | Wanowie |
 | Title of the myth `kin` | The son of Njord | Syn Njorda |
 | Title of the myth `gerd` | Freyr and Gerd | Frejr i Gerd |
 | Title of the myth `errand` | Skirnir's errand | Wyprawa Skirnira |
@@ -66,6 +67,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
+| Heading over relatives of kind `member-of` | Member of | Należy do |
 | Heading of the section `worship` | Worship | Kult |
 
 Notes of the language check on names, labels and the file:
@@ -90,7 +92,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-kin-1"></a>`kin-1` | Freyr, the son of Njord, belongs to the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>. | Frejr, syn Njorda, należy do <ins>Wanów</ins><sup>→ glossary:aesir-and-vanir</sup>. |
+| <a id="st-kin-1"></a>`kin-1` | Freyr, the son of Njord, belongs to the <ins>Vanir</ins><sup>→ norse/vanir</sup>. | Frejr, syn Njorda, należy do <ins>Wanów</ins><sup>→ norse/vanir</sup>. |
 | <a id="st-kin-loki"></a>`kin-loki` | In the <em>Poetic Edda</em>, <ins>Loki</ins><sup>→ norse/loki</sup> says that <ins>Njord</ins><sup>→ norse/njord</sup> had Freyr with his own sister. | W <em>Eddzie poetyckiej</em> <ins>Loki</ins><sup>→ norse/loki</sup> mówi, że Frejr jest synem <ins>Njorda</ins><sup>→ norse/njord</sup> i jego własnej siostry. |
 | <a id="st-v-noatun-1"></a>`v-noatun-1` | In the <em>Prose Edda</em>, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage. | W <em>Eddzie prozaicznej</em> Frejr i Freja przychodzą na świat w Noatun, gdy ich ojciec Njord jest już u bogów jako zakładnik. |
 | <a id="st-kin-4"></a>`kin-4` | In ancient times the gods give Freyr a "tooth-gift": Alfheim, the home of the elves. | W pradawnych czasach bogowie dają Frejrowi „dar za ząb”: Alfheim, siedzibę elfów. |
@@ -202,9 +204,11 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Poetic Edda (Bellows)*, p. 163 | *Edda poetycka (Bellows)*, s. 163 |
 | *The Poetic Edda (Bellows)*, p. 22 | *Edda poetycka (Bellows)*, s. 22 |
 | *Poetic Edda*, Hyndluljoth 32, trans. Bellows | *Edda poetycka*, Hyndluljoth 32, przeł. Bellows (ang.) |
+| *Poetic Edda*, Skirnismol 19, trans. Bellows | *Edda poetycka*, Skirnismol 19, przeł. Bellows (ang.) |
+| *Poetic Edda*, Skirnismol 38–40, trans. Bellows | *Edda poetycka*, Skirnismol 38–40, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 10 | *Edda poetycka (Bellows)*, s. 10 |
 | *Poetic Edda*, Lokasenna 42, trans. Bellows | *Edda poetycka*, Lokasenna 42, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 55–56, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 55–56, przeł. Anderson (ang.) |
-| *Poetic Edda*, Skirnismol 38–40, trans. Bellows | *Edda poetycka*, Skirnismol 38–40, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23–24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23–24, przeł. Anderson (ang.) |
 | *Poetic Edda*, Grimnismol 5, trans. Bellows | *Edda poetycka*, Grimnismol 5, przeł. Bellows (ang.) |
 | *The Poetic Edda (Bellows)*, p. 88 | *Edda poetycka (Bellows)*, s. 88 |
@@ -313,7 +317,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/freyr` | `pl` | `sha256:d9cac60a7898353b25e59b085f54536b235957e51cfc320fb0f103289d1807a6` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/freyr` | `pl` | `sha256:8223a079ea64ef8ea63ad00d056ec6f6e11bc5558c086fa1e2bed784e9eacb32` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:skidbladnir` | `pl` | `sha256:936c8cdb6b280b203fa6a950b75feea73c4462088fc06e1b1837f9b9536efcbe`<br>recorded with `with: norse/freyr` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyr-engraving-smk` | `pl` | `sha256:335276417328f8e9b798054984cbecc83bd648de3788f71b70d0c6e692641d43` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/apollo`, [`content/gods/greek/apollo.yaml`](../../../content/gods/greek/apollo.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 67 (52 sentences, 4 domains, 4 symbols, 7 relatives)
 - **Checker's verdicts:** 67 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 168; 168 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:d5dc53cc86b942eccc8df8b88b70b29ba9d17dccea189ee916a3b649f17c05c8`
+- **Fingerprint of the English text and its evidence:** `sha256:6fae67ce778d60ae85ce4f97bfb73f3573d0c75b27f8f436cc7ad1060edb0ef8`
 
 ## <a id="contents"></a>Contents
 
@@ -197,7 +197,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-leto"></a>`parent-leto`
 
-<strong>Parents: Leto<sup>→ greek/leto, no page yet</sup></strong>
+<strong>Parents: Leto<sup>→ greek/leto</sup></strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -275,7 +275,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
 #### <a id="st-s1"></a>`s1`
 
-<strong>Apollo is a son of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess Leto and the brother of <ins>Artemis</ins><sup>→ greek/artemis</sup>.</strong>
+<strong>Apollo is a son of <ins>Zeus</ins><sup>→ greek/zeus</sup> and the goddess <ins>Leto</ins><sup>→ greek/leto</sup> and the brother of <ins>Artemis</ins><sup>→ greek/artemis</sup>.</strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -297,11 +297,11 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   ✅ Found word for word on scan page 387.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s2"></a>`s2`
 
-<strong>The <em>Theogony</em> says that there are singers and harpers on earth through him and the Muses, the daughters of Zeus.</strong>
+<strong>The <em>Theogony</em> says that there are singers and harpers on earth through him and the <ins>Muses</ins><sup>→ greek/muses</sup>, the daughters of Zeus.</strong>
 
 - Hesiod, *Theogony* 94–97, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 141](https://archive.org/details/hesiodhomerichym00hesi_0/page/n140/mode/1up) (printed 85)
 
@@ -315,7 +315,7 @@ Belongs to the variant [`v-mother`](#var-v-mother), not to the main version.
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s3"></a>`s3`
 
@@ -1309,7 +1309,7 @@ Main version: rank 6 (`homeric-hymns`). This variant: rank 7 (`apollodorus`). �
 
 #### <a id="st-v-python-1"></a>`v-python-1`
 
-<strong>In Apollodorus, Apollo learns prophecy from Pan, a son of Zeus, and comes to Delphi, where Themis gives the oracles.</strong>
+<strong>In Apollodorus, Apollo learns prophecy from <ins>Pan</ins><sup>→ greek/pan</sup>, a son of Zeus, and comes to Delphi, where Themis gives the oracles.</strong>
 
 - Apollodorus, *The Library* 1\.4.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 91](https://archive.org/details/apollodoruslibra01apol/page/n90/mode/1up) (printed 27)
 
@@ -1321,7 +1321,7 @@ Main version: rank 6 (`homeric-hymns`). This variant: rank 7 (`apollodorus`). �
 
   ✅ Found word for word on scan page 91.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-v-python-2"></a>`v-python-2`
 
@@ -1474,12 +1474,12 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-delos"></a>Delos (`glossary:delos`)
 
 - **File:** [`content/glossary/delos.yaml`](../../../content/glossary/delos.yaml) · Place · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Delos
 
 #### <a id="g-delos--g1"></a>`g1`
 
-<strong>Delos is a rocky island on which the goddess Leto bears <ins>Apollo</ins><sup>→ greek/apollo</sup>, the son of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
+<strong>Delos is a rocky island on which the goddess <ins>Leto</ins><sup>→ greek/leto</sup> bears <ins>Apollo</ins><sup>→ greek/apollo</sup>, the son of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
 
 - *Homeric Hymns* 3\.1–29, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 381](https://archive.org/details/hesiodhomerichym00hesi_0/page/n380/mode/1up) (printed 325), [scan page 383](https://archive.org/details/hesiodhomerichym00hesi_0/page/n382/mode/1up) (printed 327)
 
@@ -1509,7 +1509,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 387.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="g-delos--g2"></a>`g2`
 
@@ -1608,10 +1608,10 @@ Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
-- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
+- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-28
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1641,9 +1641,9 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/apollo` | `en` | `sha256:d5dc53cc86b942eccc8df8b88b70b29ba9d17dccea189ee916a3b649f17c05c8` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/apollo` | `en` | `sha256:6fae67ce778d60ae85ce4f97bfb73f3573d0c75b27f8f436cc7ad1060edb0ef8` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:asclepius` | `en` | `sha256:1cfa584bcdba457eab884c8c108433dbd85f5c636be501461e6ddaa47ae13260`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:delos` | `en` | `sha256:f68debcfb1c231600e7a3576a40bbb486f59b7630d5b6bf2087564eb9e3a6efe`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `glossary:delos` | `en` | `sha256:7552ea18e64a34cd22c761832874ccf4699a6dad6daaae992ea966aaa9a3a5bb`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:delphi` | `en` | `sha256:fb5bb449d511b8ece997eea9866b5aab7278b2c7c99b8fd89fa887517487b631`<br>recorded with `with: greek/apollo` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:apollo-fragment-cleveland` | `en` | `sha256:df91268995175d37bea8085ca19f6268ac10ab6ba4e60c2927eae97bd431d691` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

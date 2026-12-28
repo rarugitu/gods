@@ -15,7 +15,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 7 | 8 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 19 | 40 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | full | 9 | 15 | `parents`, `consorts`, `appearance` |
-| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 14 | 24 | `parents`, `festivals` |
+| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 15 | 26 | `parents`, `festivals` |
 
 Not read, where the coverage is partial:
 
@@ -169,6 +169,7 @@ Silent:
 - `gods-of-the-egyptians#c3` `vol-1 p. 522`: Another son of Ptah, I-em-hetep, was also held to be the third of the triad of Memphis. His name means he who comes in peace. He was a god of learning…
 - `mueller#m145f` `p. 145`: Sokhmet is his wife and Nefer-tem his son.
 - `mueller#m140` `p. 140`: Nefer-tem is grouped at Memphis with Ptah and Sekhmet as their son; as the child of Ubastet he belongs also to Heliopolis.
+- `mueller#m220c` `p. 220`: Ptah, the local god of Memphis, existed in eight forms. The oldest were Ptah-Nuu, the father of Atum, and Ptah-Nekhbet, his mother.
 
 Silent:
 
@@ -279,6 +280,7 @@ Silent:
 - `breasted#b361` `p. 361`: Late priests of Amon said that Amon became Ptah at Memphis, Atum at Heliopolis and Harsaphes at Heracleopolis. Note: Breasted on texts of the temple of Hibeh (fifth century B. C.). It belongs to the praise of Amon; in the Memphite text Ptah comes first.
 - `mueller#m145e` `p. 145`: As creator he is called Ptah-Tatunen, after a local god Tatunen. He was made one with the deep water, the Nile, the sun and the air. Note: Müller's words.
 - `mueller#m220` `p. 220`: In the teaching of Memphis Ptah was the oldest of all gods. All the others are his children and his forms; he is the heart and tongue of the nine… Note: Müller on the stone of about 720 B. C. that Breasted translates (breasted 43–47).
+- `mueller#m220c` `p. 220`: Ptah, the local god of Memphis, existed in eight forms. The oldest were Ptah-Nuu, the father of Atum, and Ptah-Nekhbet, his mother. Note: Müller retells the Memphite text, cut in stone about 720 B. C. The other side: Atum or Re' at the head of the gods (p. 216).
 
 ### `other`
 

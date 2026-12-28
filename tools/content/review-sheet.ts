@@ -188,6 +188,7 @@ export function main(
   // The commands a sheet prints name the root the way this run was given it.
   const commandRoot = args.root === null ? "" : ` --root ${args.root}`;
   let stale = 0;
+  let leftOver = 0;
   let written = 0;
   for (const sheet of plan.sheets) {
     const text = renderSheet(context, sheet.doc, sheet.lang, commandRoot);
@@ -229,7 +230,7 @@ export function main(
         .split(sep)
         .join("/");
       if (args.check) {
-        stale += 1;
+        leftOver += 1;
         err(`left over    ${shown}: no file of the content gives this sheet`);
       } else {
         out(
@@ -249,8 +250,13 @@ export function main(
       err(
         `review sheets: ${stale} not up to date; run the tool without --check`,
       );
-      return 1;
     }
+    if (leftOver > 0) {
+      err(
+        `review sheets: ${leftOver} left over; the tool removes none, delete them by hand`,
+      );
+    }
+    if (stale + leftOver > 0) return 1;
     out(`review sheets: ${plan.sheets.length} up to date`);
     return unseen.length > 0 ? 1 : 0;
   }

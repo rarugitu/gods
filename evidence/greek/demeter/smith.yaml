@@ -12,6 +12,8 @@ search:
   - how: "The article DEMETER was read whole (smith-1, scan pages 977–979), and PERSEPHONE (smith-3, scan pages 216–217)"
   - how: "The stored text of all three volumes was searched for the words surname, epithet or by-name near the name Demeter; the short articles found so were read whole: Achaea, Anesidora, Antaea, Azesia, Calligeneia, Carpophori, Chamyne, Chloe, Chthonia, Cidaria, Despoena, Eleusina, Hercyna, Mycalessia, Mysia, Panachaea, Pelasga, Rharias, Sito, Telphusa, Thesmia"
   - how: "The other hits were searched for words of worship, art, symbols, marriage and festivals and seen with about 130 letters on either side; of the articles found so Arion, Ascalabus, Ascalaphus, Baubo, Celeus, Demophon, Erysichthon, Hecate, Iacchus, Iambe, Iasion, Mecon, Mintha, Onatas, Oncus, Pelops and Triptolemus were read as far as they speak of Demeter"
+  - how: >-
+      Supplement of 2026-12-28 (audit P2.4): passages that the page now cites and that this file did not hold, read in the stored text at the address the page gives (hecate-2).
 coverage: partial
 unread: >-
   The hits outside the articles named under `search` were not read in full
@@ -744,6 +746,20 @@ passages:
         page: 378
     names: [Hecate, Demeter, Persephone]
     note: "Others call Hecate herself a daughter of Zeus and Demeter (Schol. ad Theocrit. ii. 12)."
+
+  - id: hecate-2
+    passage: "Hecate"
+    volume: smith-2
+    pages: [378]
+    topics: [children, variant]
+    says: >-
+      Others describe Hecate as a daughter of Zeus and Demeter, and state that
+      her father sent her out in search of Persephone.
+    quotes:
+      - text: "Others describe her as a daughter of Zeus and Demeter, and state that she was sent out by her father in search of Persephone"
+        page: 378
+    names: [Hecate, Zeus, Demeter, Persephone]
+    note: "Disagrees with the same article, by which the most common account makes her a daughter of Persaeus or Perses and Asteria. Ref: Schol. ad Theocrit. ii. 12."
 
   - id: celeus-1
     passage: "Celeus"

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/atum`, [`content/gods/egyptian/atum.yaml`](../../../content/gods/egyptian/atum.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Statements:** 55 (40 sentences, 4 domains, 2 symbols, 5 relatives, 4 cited name forms)
+- **Statements:** 55 (41 sentences, 4 domains, 2 symbols, 4 relatives, 4 cited name forms)
 - **Checker's verdicts:** 51 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
-- **Flags:** 0 open · 5 answered
+- **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 131; 131 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:508aa6fa2679c64d7c17e336da63d36a187e75725f5e6dc53cf2170d8f2b1270`
+- **Quoted passages:** 133; 133 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:30a5184f51c827e554f91cb452deb21a03dc6b995bf71b1033003140f6778e5c`
 
 ## <a id="contents"></a>Contents
 
@@ -222,8 +222,6 @@ Name forms that carry a citation:
 
 Belongs to the variant [`v-memphis`](#var-v-memphis), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Ptah was approved before this page was written.
-
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 45<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 69](https://archive.org/details/developmentofrel00brea/page/n68/mode/1up) (printed 45)
 
   > fashioned all gods, even Atum and his ennead
@@ -255,22 +253,6 @@ Belongs to the variant [`v-wife`](#var-v-wife), not to the main version.
   > Iusaaset was his wife
 
   ✅ Found word for word on scan page 138.
-
-✅ **Checker: supported** (2026-12-28).
-
-#### <a id="st-rennutet"></a>`rennutet`
-
-<strong>Children: Rennutet<sup>→ egyptian/rennutet, no page yet</sup> · otherParent: `unknown`</strong>
-
-- *The Book of the Dead*, ch. 170, p. 579, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 67](https://archive.org/details/bookofdeadenglis0003unse/page/n66/mode/1up) (printed 579)
-
-  > The goddess Rennutet, the heir
-
-  ✅ Found word for word on scan page 67.
-
-  > and first-born of Tem
-
-  ✅ Found word for word on scan page 67.
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -514,7 +496,7 @@ Belongs to the variant [`v-atum`](#var-v-atum), not to the main version.
 
   ✅ Found word for word on scan page 55.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>I</strong> am the god Tem, the maker of heaven, the creator of things which are
 
@@ -844,6 +826,32 @@ Belongs to the variant [`v-atum`](#var-v-atum), not to the main version.
 
 ✅ **Checker: supported** (2026-12-28).
 
+#### <a id="st-questions-8"></a>`questions-8`
+
+<strong>In another chapter of the <em>Book of the Dead</em>, Budge’s translation makes the goddess Rennutet the first-born of Atum, while in Naville’s she conceived him.</strong>
+
+- *The Book of the Dead*, ch. 170, p. 579, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-3` · [scan page 67](https://archive.org/details/bookofdeadenglis0003unse/page/n66/mode/1up) (printed 579)
+
+  > The goddess Rennutet, the heir
+
+  ✅ Found word for word on scan page 67.
+
+  > and first-born of Tem
+
+  ✅ Found word for word on scan page 67.
+
+- *The Egyptian Book of the Dead*, ch. 170, p. 346, trans. Naville<br>source `book-of-the-dead-renouf` · rank 20 · group A · volume `book-of-the-dead-renouf` · [scan page 512](https://archive.org/details/egyptianbookofde00reno/page/n497/mode/1up) (printed 346)
+
+  > Thou hast been raised by Rennut, the great one, who conceived
+
+  ✅ Found word for word on scan page 512.
+
+  > Tnm in the presence of the circle of the gods of Nut
+
+  ✅ Found word for word on scan page 512.
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-variants"></a>Variants
@@ -1070,7 +1078,7 @@ Relatives that belong to this variant: [`ptah`](#st-ptah).
 
   ✅ Found word for word on scan page 378.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
   > My petitions are heard, even my daily prayers
 
@@ -1160,7 +1168,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:atum-stela-met`, [`content/images/atum-stela-met.yaml`](../../../content/images/atum-stela-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/atum-stela-met.jpg" alt="Painted wooden stela: two gods sit back to back, one falcon-headed, one in a tall white and red crown, each adored by a man. Irtihareru adoring Re-Harakhty and Atum." width="360">
 
@@ -1183,8 +1191,8 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
-- [`glossary:ennead`](osiris.en.md#g-ennead) Ennead: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
+- [`glossary:ennead`](osiris.en.md#g-ennead) Ennead: approved by the checks on 2026-12-28
 - [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
 - [`glossary:apep`](set.en.md#g-apep) Apep: approved by the checks on 2026-12-25
 
@@ -1193,6 +1201,8 @@ Entries this page links to that are reviewed on another sheet:
 ## <a id="sec-flags"></a>Flags on the file as a whole
 
 - **Flag, answered** (checker, 2026-12-28): The highest-ranked source gives Atum a child whom the page does not name: “The goddess Rennutet, the heir and first-born of Tem” (book-of-the-dead, chapters 170 p. 579, volume book-of-the-dead-3, scan page 67). Recommended: add Rennutet as a child of the main version, with “otherParent: unknown”, and to people.yaml; in a sentence, the dead man’s spell is named as the source. **Answer:** Rennutet is added as a child of the main version with “otherParent: unknown” and to people.yaml (standing rule of the owner, 2026-12-24).
+
+- **Flag, answered** (drafter, 2026-12-28): The child Rennutet (audit P2.4). Budge’s “first-born of Tem” (170 p. 579) is contradicted by Naville’s translation of the same line, where Rennut conceived him (book-of-the-dead-renouf, 170 p. 346); docs/SOURCES.md asks for the comparison, and a difference between two translations is no variant (guide, section 7). Recommended: take the relative out, and name both translators in a sentence. **Answer:** The relative rennutet is taken out, and questions-8 names both translators (standing rule of the owner, 2026-12-24).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1208,7 +1218,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/atum` | `en` | `sha256:508aa6fa2679c64d7c17e336da63d36a187e75725f5e6dc53cf2170d8f2b1270` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `egyptian/atum` | `en` | `sha256:30a5184f51c827e554f91cb452deb21a03dc6b995bf71b1033003140f6778e5c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:atum-stela-met` | `en` | `sha256:a61c66ea15d397eef171408350270409417977b8f91622a30ee9e76a3b327849` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/atum en` prints it from the content file.

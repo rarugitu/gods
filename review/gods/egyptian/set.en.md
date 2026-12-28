@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/set`, [`content/gods/egyptian/set.yaml`](../../../content/gods/egyptian/set.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 67 (46 sentences, 3 domains, 5 symbols, 11 relatives, 2 cited name forms)
 - **Checker's verdicts:** 65 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 9 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 204; 204 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:28823f8b81aa23311da66b51cd7a8001717eb7228b68500ecdf8c657b81240fa`
+- **Fingerprint of the English text and its evidence:** `sha256:555be8dbbdb46ef5e5def7e25c6af2212f79b32c8085ccb35633a3ec6226090c`
 
 ## <a id="contents"></a>Contents
 
@@ -42,7 +42,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`plot-1`](#st-plot-1)<br>Myth: The plot against Osiris | Plutarch tells that Set tricks Osiris into lying down in a chest; others shut the lid, and Set’s friends let it go into the sea. | **Flag, answered** (checker, 2026-12-25): The page never says that the chest is shut on Osiris or that he dies in it, yet plot-2 speaks of “the body” and v-nedyt gives another way of his death. Recommended: “Plutarch tells that Set tricks Osiris into lying down in a chest; others shut the lid, and Set’s friends let it go into the sea.” Add the quote “dashed on the lid” (chapter 13, scan page 304). **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`plot-3`](#st-plot-3)<br>Myth: The plot against Osiris | On the Metternich Stele, an Egyptian stone covered with spells, <ins>Isis</ins><sup>→ egyptian/isis</sup> says she has left the dwelling, or prison, where her brother Set put her. | **Flag, answered** (checker, 2026-12-25): “The house where her brother Set put her” hides what Budge prints: “dwelling (or, prison)”. Recommended: “… Isis says that she has left the dwelling, or prison, where her brother Set put her.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`war-3`](#st-war-3)<br>Myth: The war with Horus | A hymn to Osiris in the same book says that the god <ins>Thoth</ins><sup>→ egyptian/thoth</sup> has reconciled the two fighters. | **Flag, answered** (checker, 2026-12-25): Thoth comes in without a word on who he is (guide, section 3), and the stored quotes of chapter 183 leave out the words that name the two fighters. Recommended: “the god Thoth” in the sentence (the cited line says so), and a further evidence quote from scan page 113: “he hath made the two Combatants to be”. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`v-shu-1`](#st-v-shu-1)<br>Variant: Son of Shu and Tefnut | A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents. | **Flag, answered** (checker, 2026-12-25): “The same creation story” and “in the first” point to a story that the page has not mentioned. Recommended, as on the page of Osiris: “A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`v-shu-1`](#st-v-shu-1)<br>Variant: Son of Shu and Tefnut | A story of the creation survives in two versions: in one <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut are the grandparents of Set, in the other his parents. | **Flag, answered** (checker, 2026-12-25): “The same creation story” and “in the first” point to a story that the page has not mentioned. Recommended, as on the page of Osiris: “A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`v-nedyt-1`](#st-v-nedyt-1)<br>Variant: Struck down at Nedyt | In the old <ins>Pyramid Texts</ins><sup>→ glossary:pyramid-texts</sup>, the scholar Breasted writes, Set fells his brother to the earth at a place called Nedyt. | **Flag, answered** (checker, 2026-12-25): The stored quote stops before the word that matters, the name of the place. Recommended: add the evidence quote “Nedyt” from the same page (p. 25, scan page 49); the sentence stays. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-3`](#st-worship-3)<br>Worship | According to Budge his worship was widespread in early times, but later the Egyptians began to detest him. | **Flag, answered** (checker, 2026-12-25): “About 1700 BC” is Budge’s dating, and the guide keeps his datings out (section 4.6). Recommended: “According to Budge his worship was widespread in early times, but later the Egyptians began to detest him.” Leave out the quote with the date. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-4`](#st-worship-4)<br>Worship | The Hyksos occupied northern Egypt, Budge writes, and their king Apepa made Set the greatest god of his lands. | **Flag, answered** (checker, 2026-12-25): That the Hyksos are the reason for the change is a theory of Budge’s, and the guide keeps his theories out (section 4.6). Recommended: “The Hyksos occupied northern Egypt, Budge writes, and their king Apepa made Set the greatest god of his lands.” The two cited quotes carry it. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
@@ -244,7 +244,7 @@ Name forms that carry a citation:
 
 #### <a id="st-geb"></a>`geb`
 
-<strong>Parents: Geb<sup>→ egyptian/geb, no page yet</sup></strong>
+<strong>Parents: Geb<sup>→ egyptian/geb</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -264,7 +264,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+<strong>Parents: Nut<sup>→ egyptian/nut</sup></strong>
 
 - *The Book of the Dead*, ch. 86, p. 276, trans. Budge<br>source `book-of-the-dead` · rank 19 · group A · volume `book-of-the-dead-2` · [scan page 72](https://archive.org/details/bookofdeadenglis0002unse/page/n71/mode/1up) (printed 276)
 
@@ -276,7 +276,7 @@ Name forms that carry a citation:
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
+<strong>Parents: Shu<sup>→ egyptian/shu</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -474,7 +474,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 #### <a id="st-summary-2"></a>`summary-2`
 
-<strong>He is a son of the earth god Geb and the sky goddess Nut.</strong>
+<strong>He is a son of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.</strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -496,7 +496,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
   ✅ Found word for word on scan page 50.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-summary-3"></a>`summary-3`
 
@@ -1180,7 +1180,7 @@ Belongs to the variant [`v-anubis`](#var-v-anubis), not to the main version.
 
 ### <a id="var-v-shu"></a>Variant `v-shu`: Son of Shu and Tefnut
 
-Differs from [`summary-2`](#st-summary-2) (Summary): He is a son of the earth god Geb and the sky goddess Nut.
+Differs from [`summary-2`](#st-summary-2) (Summary): He is a son of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.
 
 Main version: rank 21 (`legends-of-the-gods`). This variant: rank 21 (`legends-of-the-gods`). Both rest on the same source.
 
@@ -1188,7 +1188,7 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
 #### <a id="st-v-shu-1"></a>`v-shu-1`
 
-<strong>A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents.</strong>
+<strong>A story of the creation survives in two versions: in one <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut are the grandparents of Set, in the other his parents.</strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -1218,13 +1218,13 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-25): “The same creation story” and “in the first” point to a story that the page has not mentioned. Recommended, as on the page of Osiris: “A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Set, in the other his parents.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
 ### <a id="var-v-horus"></a>Variant `v-horus`: Brother of Horus
 
-Differs from [`nut`](#st-nut) (Relatives): Parents: Nut<sup>→ egyptian/nut, no page yet</sup>
+Differs from [`nut`](#st-nut) (Relatives): Parents: Nut<sup>→ egyptian/nut</sup>
 
 Main version: rank 19 (`book-of-the-dead`). This variant: rank 19 (`book-of-the-dead`). Both rest on the same source.
 
@@ -1700,7 +1700,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/set` | `en` | `sha256:28823f8b81aa23311da66b51cd7a8001717eb7228b68500ecdf8c657b81240fa` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/set` | `en` | `sha256:555be8dbbdb46ef5e5def7e25c6af2212f79b32c8085ccb35633a3ec6226090c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:apep` | `en` | `sha256:024958634a8e37c5d8246272820acf996d197c75e0b27d45a8a283b61bf9b9eb`<br>recorded with `with: egyptian/set` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:set-amulet-chicago` | `en` | `sha256:6fd6425c1c9bdbf49e724b20c87ba309c8bdcd97f9d3b75e87e1cec366bb27dd` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

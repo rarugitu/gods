@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/vidar`, [`content/gods/norse/vidar.yaml`](../../../content/gods/norse/vidar.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 36 (31 sentences, 1 domain, 1 symbol, 3 relatives)
 - **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -787,7 +787,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:vidar-illustration-toronto`, [`content/images/vidar-illustration-toronto.yaml`](../../../content/images/vidar-illustration-toronto.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/vidar-illustration-toronto.jpg" alt="Book illustration: a bearded man in a tunic, a long knife at his belt, bends to tie the shoe on his foot, which rests on a boulder. Vidar." width="360">
 

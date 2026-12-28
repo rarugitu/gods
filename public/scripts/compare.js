@@ -15,8 +15,10 @@
 //   [data-comparison]      the comparison, with its words in `data-`
 //     [data-title]         the names
 //     [data-pairings]      which sources pair these gods, or that none does
-//     [data-heads]         the gods: picture, name, mythology
+//     [data-heads]         the list of the gods: picture, name, mythology
 //     [data-row=<part>]    a row; [data-cells] in it takes a cell for each god
+//       data-whole         the part of a page that says, for this row too,
+//                          that nothing is known
 //       data-pairs         on the row of those a god is paired with
 //     [data-notes]         the source notes
 //   [data-pair]            a pairing that a source makes: "<value> <value>"
@@ -30,6 +32,8 @@ import { bindShortWords } from "./search-match.js";
 
 /** Two changes of one choice within this time are one step for Back. */
 const ONE_STEP = 1000;
+/** How long "loading" stands at least before the same failure is said again. */
+const HEARD = 500;
 
 const form = document.querySelector("form[data-compare]");
 if (form !== null) start(form);
@@ -131,8 +135,12 @@ function start(form) {
     return made;
   };
 
+  const partOf = (god, name) => god.root.querySelector(`[data-part="${name}"]`);
+
   const headOf = (god) => {
-    const head = element("div", "compare-head");
+    // An item of a list: two gods of one name are told apart by what stands
+    // in the item with the link.
+    const head = element("li", "compare-head");
     head.dataset.accent = god.accent;
     const art = element("div", "god-card-art");
     const image = god.root.querySelector(".god .image img");
@@ -154,6 +162,11 @@ function start(form) {
     );
     if (original !== null)
       head.append(element("p", "compare-original", copy(god, original)));
+    // Not known: the words of the page, with the name of the part.
+    const unknown = partOf(god, "original");
+    if (original === null && unknown?.querySelector(".not-known")) {
+      head.append(element("div", "compare-original", copy(god, unknown)));
+    }
     return head;
   };
 
@@ -185,9 +198,7 @@ function start(form) {
   };
 
   const fillRow = (row, gods) => {
-    const parts = gods.map((god) =>
-      god.root.querySelector(`[data-part="${row.dataset.row}"]`),
-    );
+    const parts = gods.map((god) => partOf(god, row.dataset.row));
     row.hidden = parts.every((part) => part === null);
     row.querySelector(".compare-common")?.remove();
     const cells = row.querySelector("[data-cells]");
@@ -202,10 +213,12 @@ function start(form) {
         element("p", "compare-name", god.label),
       );
       cell.dataset.accent = god.accent;
-      if (parts[index] === null) {
-        const known =
-          row.dataset.pairs !== undefined &&
-          gods.some((other) => other !== god && pairOf(god, other));
+      const known =
+        row.dataset.pairs !== undefined &&
+        gods.some((other) => other !== god && pairOf(god, other));
+      const part =
+        parts[index] ?? (known ? null : partOf(god, row.dataset.whole));
+      if (part === null) {
         cell.append(
           element(
             "p",
@@ -214,7 +227,7 @@ function start(form) {
           ),
         );
       } else {
-        const made = copy(god, parts[index]);
+        const made = copy(god, part);
         for (const item of made.querySelectorAll("[data-id]")) {
           item.classList.toggle("compare-shared", ids.has(item.dataset.id));
         }
@@ -292,6 +305,16 @@ function start(form) {
     return title.textContent;
   };
 
+  /**
+   * Hides the comparison or the button. What is hidden loses the focus: true
+   * when it had it, so that the reader is given another place.
+   */
+  const hide = (part) => {
+    const held = part.contains(document.activeElement);
+    part.hidden = true;
+    return held;
+  };
+
   let turn = 0;
   /** True when a link was followed: the reader goes on at the comparison. */
   let followed = false;
@@ -311,14 +334,20 @@ function start(form) {
     }
     const goThere = followed;
     followed = false;
-    retry.hidden = true;
     if (keys.length < 2) {
-      comparison.hidden = true;
+      const held = [hide(retry), hide(comparison)].includes(true);
+      if (held) choices[0].focus();
       document.title = pageTitle;
       say(status.dataset.choose);
       return;
     }
-    // Said only when the pages do not come at once.
+    // Said only when the pages do not come at once, or after a failure: words
+    // that do not change are not read out again.
+    const again = !retry.hidden;
+    if (again) say(status.dataset.loading);
+    const heard = new Promise((resolve) => {
+      setTimeout(resolve, again ? HEARD : 0);
+    });
     const slow = setTimeout(() => {
       if (own === turn) say(status.dataset.loading);
     }, 300);
@@ -326,11 +355,13 @@ function start(form) {
     try {
       pages = await Promise.all(keys.map(load));
     } catch {
+      await heard;
       if (own !== turn) return;
-      comparison.hidden = true;
+      const held = hide(comparison);
       document.title = pageTitle;
       say(status.dataset.failed);
       retry.hidden = false;
+      if (held) retry.querySelector("button").focus();
       return;
     } finally {
       clearTimeout(slow);
@@ -338,10 +369,13 @@ function start(form) {
     // Someone else was chosen in the meantime.
     if (own !== turn) return;
     const names = fillIn(pages);
+    // The button stays while the pages load, so the reader may have come to
+    // it, or left it, since.
+    const atRetry = hide(retry);
     comparison.hidden = false;
     document.title = `${names} – ${pageTitle}`;
     say(fill(status.dataset.shown, { names }), true);
-    if (goThere) title.focus();
+    if (goThere || atRetry) title.focus();
   };
 
   const readChoices = () => {
@@ -384,8 +418,9 @@ function start(form) {
     choices[0]?.focus();
   });
   retry.querySelector("button").addEventListener("click", () => {
-    // The button goes away with the failure.
-    followed = true;
+    // Safari gives a clicked button no focus. With it, the reader goes on at
+    // the comparison, unless they have left the button before the pages come.
+    retry.querySelector("button").focus();
     void show();
   });
   form.addEventListener("submit", (event) => event.preventDefault());

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hades`, [`content/gods/greek/hades.yaml`](../../../content/gods/greek/hades.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 64 (50 sentences, 3 domains, 3 symbols, 8 relatives)
-- **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 66 (51 sentences, 3 domains, 3 symbols, 9 relatives)
+- **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 5 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 161; 161 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:10652ccbdb175e2c0837d4ae07b1996e01d5d7285315824c3650e6ad5040d8cc`
+- **Quoted passages:** 165; 165 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:245bb0f0ca9376895684357e1db1c0f96626acd7783f5e08db1d66f0fe5c80d0`
 
 ## <a id="contents"></a>Contents
 
@@ -37,11 +37,11 @@ This sheet is the record of the check of the **English** text: every statement w
 | Statement | It says | Why it is listed |
 |---|---|---|
 | [`share-6`](#st-share-6)<br>Myth: The sons of Cronos | When the war with the Titans is settled, Zeus divides their honours among the gods. | **Flag, answered** (drafter, 2026-12-24): How did Hades come by the lower world? Hesiod, the highest-ranked source, has Zeus divide the honours himself (Theogony 881–885) and does not say what Hades receives; the Iliad and Apollodorus tell of lots. The finished page of Zeus gives Hesiod as the main version and the lots as a variant. Do the same here, although the lots are the better-known story? Recommended: yes, so that the pages agree and rank decides (guide, section 7). **Answer:** Yes: Hesiod gives the main version and the lots are a variant, as on the page of Zeus (standing rule of the owner, 2026-12-24). |
-| [`share-7`](#st-share-7)<br>Myth: The sons of Cronos | In the <em>Homeric Hymn to Demeter</em>, Helios, who watches over gods and men, says that Hades received a third share at the first division. | **Flag, answered** (checker, 2026-12-24): The citation is too narrow for its first quote, which stands in line 62. Recommended: cite the hymn 2.62–87. **Answer:** The hymn is cited as 2.62–87 (standing rule of the owner, 2026-12-24). |
+| [`share-7`](#st-share-7)<br>Myth: The sons of Cronos | In the <em>Homeric Hymn to Demeter</em>, <ins>Helios</ins><sup>→ greek/helios</sup>, who watches over gods and men, says that Hades received a third share at the first division. | **Flag, answered** (checker, 2026-12-24): The citation is too narrow for its first quote, which stands in line 62. Recommended: cite the hymn 2.62–87. **Answer:** The hymn is cited as 2.62–87 (standing rule of the owner, 2026-12-24). |
 | [`taking-1`](#st-taking-1)<br>Myth: The taking of Persephone | Zeus gives his daughter Persephone to Hades as a wife. | **Flag, answered** (checker, 2026-12-24): A higher-ranked passage says all that is missing here: Theogony 912–914, already cited at s4, gives Persephone as the child of Zeus and Demeter and says that Zeus gave her to Hades. Recommended: cite Theogony 912–914 first and the hymn 2.77–79 second, and drop the hymn 2.54–57. **Answer:** Theogony 912–914 is cited first and the hymn 2.77–79 second; the hymn 2.54–57 is dropped (standing rule of the owner, 2026-12-24). |
 | [`seed-5`](#st-seed-5)<br>Myth: The pomegranate seed | Then he harnesses his horses to the golden chariot, and Hermes drives her up. | **Flag, answered** (checker, 2026-12-24): The citation is too narrow for its second quote: “And Hermes brought them to the place where rich-crowned Demeter was staying” is line 384 of the hymn (read on the Greek page, scan page 372), and the address ends at 383. The lines cited call the driver “the strong Slayer of Argus”, whom the scene names as Hermes at taking-5. Recommended: cite the hymn 2.374–385. **Answer:** The hymn is cited as 2.374–385 (standing rule of the owner, 2026-12-24). |
 | [`v-forced-1`](#st-v-forced-1)<br>Variant: The seed eaten by force | In the <em>Homeric Hymn to Demeter</em>, Hades gives Persephone the seed secretly, but she herself says that he forced her to taste it. | **Flag, answered** (checker, 2026-12-24): “Tells it so” points to a sentence that does not stand beside it in the list of variants, so a reader cannot tell what “so” means; and the title “The seed taken by force” says that the seed was taken, while the passage says that she was forced to taste it. Recommended: title “The seed eaten by force”, and the sentence “In the \*Homeric Hymn to Demeter\*, Hades gives Persephone the seed secretly, but she herself says that he forced her to taste it.” **Answer:** The title and the sentence are changed as recommended (standing rule of the owner, 2026-12-24). |
-| [`g1`](#g-cyclopes--g1)<br>Glossary entry: Cyclopes | In the <em>Theogony</em>, the Cyclopes are three children of Earth and Heaven, with a single eye in the middle of the forehead. | **Flag, answered** (checker, 2026-12-24): The citation is too narrow for its last quote. Recommended: cite Theogony 132–149. **Answer:** Theogony is cited as 132–149 (standing rule of the owner, 2026-12-24). |
+| [`g1`](#g-cyclopes--g1)<br>Glossary entry: Cyclopes | In the <em>Theogony</em>, the Cyclopes are three children of <ins>Earth</ins><sup>→ greek/gaia</sup> and Heaven, with a single eye in the middle of the forehead. | **Flag, answered** (checker, 2026-12-24): The citation is too narrow for its last quote. Recommended: cite Theogony 132–149. **Answer:** Theogony is cited as 132–149 (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
 
@@ -171,7 +171,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
+<strong>Parents: Cronos<sup>→ greek/cronos</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -305,7 +305,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-persephone"></a>`consort-persephone`
 
-<strong>Unions: Persephone<sup>→ greek/persephone, no page yet</sup></strong>
+<strong>Unions: Persephone<sup>→ greek/persephone</sup></strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -324,6 +324,26 @@ This sheet is the record of the check of the **English** text: every statement w
   ✅ Found word for word on scan page 351.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-furies"></a>`child-furies`
+
+<strong>Children: Furies<sup>→ greek/furies</sup> · otherParent: `consort-persephone`</strong>
+
+Belongs to the variant [`v-furies`](#var-v-furies), not to the main version.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+
+  > the Furies are called his daughters
+
+  ✅ Found word for word on scan page 333.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Persephone<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 216](https://archive.org/details/dictionaryofgree03smituoft/page/n215/mode/1up) (printed 204)
+
+  > the Erinnyes are said to have been daughters of her by Pluto
+
+  ✅ Found word for word on scan page 216.
+
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -349,7 +369,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s2"></a>`s2`
 
-<strong>He is a son of Cronos and Rhea and a brother of <ins>Zeus</ins><sup>→ greek/zeus</sup> and <ins>Poseidon</ins><sup>→ greek/poseidon</sup>.</strong>
+<strong>He is a son of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and a brother of <ins>Zeus</ins><sup>→ greek/zeus</sup> and <ins>Poseidon</ins><sup>→ greek/poseidon</sup>.</strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -375,7 +395,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 131.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s3"></a>`s3`
 
@@ -395,7 +415,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s4"></a>`s4`
 
-<strong>He carries off Persephone, the daughter of Zeus and <ins>Demeter</ins><sup>→ greek/demeter</sup>, and she becomes his wife.</strong>
+<strong>He carries off <ins>Persephone</ins><sup>→ greek/persephone</sup>, the daughter of Zeus and <ins>Demeter</ins><sup>→ greek/demeter</sup>, and she becomes his wife.</strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -417,7 +437,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 351.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s5"></a>`s5`
 
@@ -501,7 +521,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-share-4"></a>`share-4`
 
-<strong>The gods whom Rhea bore to Cronos then make war on the <ins>Titans</ins><sup>→ glossary:titans</sup> for ten full years.</strong>
+<strong>The gods whom Rhea bore to Cronos then make war on the <ins>Titans</ins><sup>→ greek/titans</sup> for ten full years.</strong>
 
 - Hesiod, *Theogony* 629–636, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 181](https://archive.org/details/hesiodhomerichym00hesi_0/page/n180/mode/1up) (printed 125)
 
@@ -513,7 +533,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 181.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-share-5"></a>`share-5`
 
@@ -547,7 +567,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-share-7"></a>`share-7`
 
-<strong>In the <em>Homeric Hymn to Demeter</em>, Helios, who watches over gods and men, says that Hades received a third share at the first division.</strong>
+<strong>In the <em>Homeric Hymn to Demeter</em>, <ins>Helios</ins><sup>→ greek/helios</sup>, who watches over gods and men, says that Hades received a third share at the first division.</strong>
 
 - *Homeric Hymns* 2\.62–87, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 349](https://archive.org/details/hesiodhomerichym00hesi_0/page/n348/mode/1up) (printed 293), [scan page 351](https://archive.org/details/hesiodhomerichym00hesi_0/page/n350/mode/1up) (printed 295)
 
@@ -567,7 +587,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 351.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): The citation is too narrow for its first quote, which stands in line 62. Recommended: cite the hymn 2.62–87. **Answer:** The hymn is cited as 2.62–87 (standing rule of the owner, 2026-12-24).
 
@@ -752,7 +772,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-taking-2"></a>`taking-2`
 
-<strong>By the will of Zeus and to please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus.</strong>
+<strong>By the will of Zeus and to please Hades, <ins>Earth</ins><sup>→ greek/gaia</sup> makes a marvellous flower grow as a snare for the girl, a narcissus.</strong>
 
 - *Homeric Hymns* 2\.2–11, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 345](https://archive.org/details/hesiodhomerichym00hesi_0/page/n344/mode/1up) (printed 289)
 
@@ -778,7 +798,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 351.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-taking-3"></a>`taking-3`
 
@@ -1262,6 +1282,32 @@ Main version: rank 1 (`hesiod`). This variant: rank 2 (`iliad`). ✅ The main ve
 
 ✅ **Checker: supported** (2026-12-24).
 
+### <a id="var-v-furies"></a>Variant `v-furies`: Father of the Furies
+
+Differs from [`consort-persephone`](#st-consort-persephone) (Relatives): Unions: Persephone<sup>→ greek/persephone</sup>
+
+Main version: rank 1 (`hesiod`). This variant: rank 29 (`smith`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`child-furies`](#st-child-furies).
+
+#### <a id="st-v-furies-1"></a>`v-furies-1`
+
+<strong>Smith’s <em>Dictionary</em> reports that the <ins>Furies</ins><sup>→ greek/furies</sup> are said to be daughters of Hades and Persephone.</strong>
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
+
+  > the Furies are called his daughters
+
+  ✅ Found word for word on scan page 333.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Persephone<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 216](https://archive.org/details/dictionaryofgree03smituoft/page/n215/mode/1up) (printed 204)
+
+  > the Erinnyes are said to have been daughters of her by Pluto
+
+  ✅ Found word for word on scan page 216.
+
+✅ **Checker: supported** (2026-12-28).
+
 ### <a id="var-v-forced"></a>Variant `v-forced`: The seed eaten by force
 
 Differs from [`seed-3`](#st-seed-3) (Myth: The pomegranate seed): She springs up for joy, but he secretly gives her a sweet pomegranate seed to eat.
@@ -1426,12 +1472,12 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-cyclopes"></a>Cyclopes (`glossary:cyclopes`)
 
 - **File:** [`content/glossary/cyclopes.yaml`](../../../content/glossary/cyclopes.yaml) · Being · Greek, Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Cyclopes
 
 #### <a id="g-cyclopes--g1"></a>`g1`
 
-<strong>In the <em>Theogony</em>, the Cyclopes are three children of Earth and Heaven, with a single eye in the middle of the forehead.</strong>
+<strong>In the <em>Theogony</em>, the Cyclopes are three children of <ins>Earth</ins><sup>→ greek/gaia</sup> and Heaven, with a single eye in the middle of the forehead.</strong>
 
 - Hesiod, *Theogony* 132–149, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 145](https://archive.org/details/hesiodhomerichym00hesi_0/page/n144/mode/1up) (printed 89)
 
@@ -1451,7 +1497,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 145.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): The citation is too narrow for its last quote. Recommended: cite Theogony 132–149. **Answer:** Theogony is cited as 132–149 (standing rule of the owner, 2026-12-24).
 
@@ -1491,7 +1537,6 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 - [`glossary:trident`](poseidon.en.md#g-trident) trident: approved by the checks on 2026-12-26
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
@@ -1510,9 +1555,9 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hades` | `en` | `sha256:10652ccbdb175e2c0837d4ae07b1996e01d5d7285315824c3650e6ad5040d8cc` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hades` | `en` | `sha256:245bb0f0ca9376895684357e1db1c0f96626acd7783f5e08db1d66f0fe5c80d0` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:cerberus` | `en` | `sha256:dc8e3277bc3a3ac81888da57c7f5bd42306822812af10098c4387817591bf44f`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:cyclopes` | `en` | `sha256:f28846def4751690c1197a450fb4c57b38b3f668e94d232097095306c8db2b34`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:cyclopes` | `en` | `sha256:4aed4b3c10a8b480a6c0e7d2875a235b32fa2a3ed76ad7ef47cf94c8a1fad8cc`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hades-woodcut-chicago` | `en` | `sha256:66cfde8f7f9ebd93348ecdecd2922932e44431fedb063f935bd0402d84dba884` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hades en` prints it from the content file.

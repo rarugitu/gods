@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/athena`, [`content/gods/greek/athena.yaml`](../../../content/gods/greek/athena.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 70 (55 sentences, 4 domains, 5 symbols, 6 relatives)
 - **Checker's verdicts:** 70 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 190; 190 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e1d03576cdc86a0d02a0b1d6ad641b2ac451747c6a66ce91c10f3bd50a43e133`
+- **Fingerprint of the English text and its evidence:** `sha256:6f38a23286be692a9ca80ec546b20a17aa4404959d57f160abe5e6a3319eb3f2`
 
 ## <a id="contents"></a>Contents
 
@@ -505,7 +505,7 @@ Belongs to the variant [`v-poseidon`](#var-v-poseidon), not to the main version.
 
 #### <a id="st-birth-3"></a>`birth-3`
 
-<strong>Earth and Heaven advise him to do so, so that no other shall be king of the gods in his place.</strong>
+<strong><ins>Earth</ins><sup>→ greek/gaia</sup> and Heaven advise him to do so, so that no other shall be king of the gods in his place.</strong>
 
 - Hesiod, *Theogony* 889–893, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 199](https://archive.org/details/hesiodhomerichym00hesi_0/page/n198/mode/1up) (printed 143), [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -517,7 +517,7 @@ Belongs to the variant [`v-poseidon`](#var-v-poseidon), not to the main version.
 
   ✅ Found word for word on scan page 201.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-birth-4"></a>`birth-4`
 
@@ -1417,7 +1417,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The m
 
 #### <a id="st-v-axe-1"></a>`v-axe-1`
 
-<strong>In Apollodorus, Prometheus, who gives men fire, or, as others say, <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> strikes the head of Zeus with an axe.</strong>
+<strong>In Apollodorus, <ins>Prometheus</ins><sup>→ greek/prometheus</sup>, who gives men fire, or, as others say, <ins>Hephaestus</ins><sup>→ greek/hephaestus</sup> strikes the head of Zeus with an axe.</strong>
 
 - Apollodorus, *The Library* 1\.3.6, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 89](https://archive.org/details/apollodoruslibra01apol/page/n88/mode/1up) (printed 25)
 
@@ -1431,7 +1431,7 @@ Main version: rank 1 (`hesiod`). This variant: rank 7 (`apollodorus`). ✅ The m
 
   ✅ Found word for word on scan page 115.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-v-axe-2"></a>`v-axe-2`
 
@@ -1681,7 +1681,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/athena` | `en` | `sha256:e1d03576cdc86a0d02a0b1d6ad641b2ac451747c6a66ce91c10f3bd50a43e133` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/athena` | `en` | `sha256:6f38a23286be692a9ca80ec546b20a17aa4404959d57f160abe5e6a3319eb3f2` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:perseus` | `en` | `sha256:1c0143e7b46a82976f8967044d77cb491edf585e525a67ec25b4f607d0c5e307`<br>recorded with `with: greek/athena` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:athena-lekythos-cleveland` | `en` | `sha256:63339cea74dd97f57a99ef8875d1527a2bc8c8cc1b2dc570ef5367636e8cae00` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

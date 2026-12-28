@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/mars`, [`content/gods/roman/mars.yaml`](../../../content/gods/roman/mars.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 43 (25 sentences, 2 domains, 6 symbols, 10 relatives)
 - **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 136; 136 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:0b3e4cc0591fc3f83aaeb46189e390e41faa2243ecb6bba812e3653ea332db32`
+- **Fingerprint of the English text and its evidence:** `sha256:7bc62e308f055a37aac95d879ac370cdc088d4df4af9df04057ef515e78d0248`
 
 ## <a id="contents"></a>Contents
 
@@ -509,7 +509,7 @@ The page of the relative does not record this. Reason given: The page of Jupiter
 
 #### <a id="st-birth-1"></a>`birth-1`
 
-<strong>In Ovid's <em>Fasti</em>, the flower goddess Flora tells how <ins>Juno</ins><sup>→ roman/juno</sup> wants to become a mother without a husband.</strong>
+<strong>In Ovid's <em>Fasti</em>, the flower goddess <ins>Flora</ins><sup>→ roman/flora</sup> tells how <ins>Juno</ins><sup>→ roman/juno</sup> wants to become a mother without a husband.</strong>
 
 - Ovid, *Fasti* 5\.195, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 299](https://archive.org/details/fastiofovid0001jame/page/n298/mode/1up) (printed 261)
 
@@ -531,7 +531,7 @@ The page of the relative does not record this. Reason given: The page of Jupiter
 
   ✅ Found word for word on scan page 303.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-birth-2"></a>`birth-2`
 
@@ -787,7 +787,7 @@ The page of the relative does not record this. Reason given: The page of Jupiter
 
 #### <a id="st-quirinus-3"></a>`quirinus-3`
 
-<strong>With his father's horses Romulus rises to the stars and becomes the god Quirinus.</strong>
+<strong>With his father's horses Romulus rises to the stars and becomes the god <ins>Quirinus</ins><sup>→ roman/quirinus</sup>.</strong>
 
 - Ovid, *Fasti* 2\.475–496, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 123](https://archive.org/details/fastiofovid0001jame/page/n122/mode/1up) (printed 85)
 
@@ -799,7 +799,7 @@ The page of the relative does not record this. Reason given: The page of Jupiter
 
   ✅ Found word for word on scan page 123.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="myth-shared"></a>Shared myths (`shared`)
 
@@ -1141,7 +1141,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-romulus"></a>Romulus (`glossary:romulus`)
 
 - **File:** [`content/glossary/romulus.yaml`](../../../content/glossary/romulus.yaml) · Person · Roman
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Romulus
 
 #### <a id="g-romulus--g1"></a>`g1`
@@ -1202,7 +1202,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-romulus--g3"></a>`g3`
 
-<strong>In the end he is taken up among the gods and is called Quirinus.</strong>
+<strong>In the end he is taken up among the gods and is called <ins>Quirinus</ins><sup>→ roman/quirinus</sup>.</strong>
 
 - Ovid, *Fasti* 2\.475–496, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 123](https://archive.org/details/fastiofovid0001jame/page/n122/mode/1up) (printed 85)
 
@@ -1218,7 +1218,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 123.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 Entries this page links to that are reviewed on another sheet:
 
@@ -1238,8 +1238,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mars` | `en` | `sha256:0b3e4cc0591fc3f83aaeb46189e390e41faa2243ecb6bba812e3653ea332db32` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:romulus` | `en` | `sha256:3c59a0282bc4daff96b70232033db582e3678f053c7fc360e62c51243bdf430c`<br>recorded with `with: roman/mars` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/mars` | `en` | `sha256:7bc62e308f055a37aac95d879ac370cdc088d4df4af9df04057ef515e78d0248` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:romulus` | `en` | `sha256:0b89e428d72b26e1ef910e378a467b29defdb72a1f2779a5076470d03d85cd0f`<br>recorded with `with: roman/mars` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:mars-relief-cleveland` | `en` | `sha256:816a804b6b11011d282a77bfedcc1335b847e2cfff06c74fa435c8b59534afc2` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/mars en` prints it from the content file.

@@ -527,6 +527,41 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:2369b65979fa65b4
+  - id: min
+    kind: child
+    name:
+      en: Min
+      pl: Min
+    ref: min
+    otherParent: isis-consort
+    cites:
+      - source: book-of-the-dead
+        work: chapters
+        passage: "17 p. 95"
+        volume: book-of-the-dead-1
+        pages: [203]
+        quotes:
+          - text: "Amsu is Horus, the avenger (32) of his father"
+      - source: book-of-the-dead
+        work: chapters
+        passage: "145 p. 461"
+        volume: book-of-the-dead-2
+        pages: [257]
+        quotes:
+          - text: "I am Amsu-Heru"
+          - text: "the heir of his father"
+          - text: "overthrown all the enemies of my father Osiris"
+      - source: mueller
+        passage: "p. 139"
+        volume: mythology-of-all-races-12
+        pages: [169]
+        quotes:
+          - text: "regards him as son of the sun (or of Osiris and Isis"
+          - text: 'whence "Min, fair of face,"'
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:48d1706dc49028c3
   - id: anubis
     kind: child
     name:
@@ -663,8 +698,8 @@ summary:
         answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
   - id: summary-2
     text:
-      en: He is the first-born son of the earth god Geb and the sky goddess Nut.
-      pl: Jest pierworodnym synem boga ziemi Geba i bogini nieba Nut.
+      en: He is the first-born son of the earth god [[egyptian/geb|Geb]] and the sky goddess [[egyptian/nut|Nut]].
+      pl: Jest pierworodnym synem boga ziemi [[egyptian/geb|Geba]] i bogini nieba [[egyptian/nut|Nut]].
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -685,8 +720,8 @@ summary:
           - text: Nut, the Sky-goddess, and Keb, the Earth- god
     check:
       verdict: supported
-      date: 2026-12-25
-      fingerprint: sha256:7861492f772a72d4
+      date: 2026-12-28
+      fingerprint: sha256:20dc88e5614920a7
   - id: summary-3
     text:
       en: "[[egyptian/isis|Isis]] is both his sister and his wife, and [[egyptian/horus|Horus]] is their son."
@@ -1568,8 +1603,8 @@ variants:
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: v-ra-2
         text:
-          en: Plutarch too makes him a son of the sun god, whom he calls Helios.
-          pl: Także Plutarch czyni Ozyrysa synem boga słońca, którego nazywa Heliosem.
+          en: Plutarch too makes him a son of the sun god, whom he calls [[greek/helios|Helios]].
+          pl: Także Plutarch czyni Ozyrysa synem boga słońca, którego nazywa [[greek/helios|Heliosem]].
         cites:
           - source: isis-and-osiris
             passage: "12"
@@ -1589,8 +1624,8 @@ variants:
               - text: Le, Ra, o7 Rie
         check:
           verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:e65712f4b0bd82b6
+          date: 2026-12-28
+          fingerprint: sha256:cbe2cb8f76730e27
   - id: v-shu
     of: summary-2
     title:
@@ -1599,8 +1634,8 @@ variants:
     claims:
       - id: v-shu-1
         text:
-          en: "A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Osiris, in the other his parents."
-          pl: "Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej Szu i Tefnut są dziadkami Ozyrysa, w drugiej jego rodzicami."
+          en: "A story of the creation survives in two versions: in one [[egyptian/shu|Shu]] and Tefnut are the grandparents of Osiris, in the other his parents."
+          pl: "Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej [[egyptian/shu|Szu]] i Tefnut są dziadkami Ozyrysa, w drugiej jego rodzicami."
         cites:
           - source: legends-of-the-gods
             passage: p. 7
@@ -1620,8 +1655,8 @@ variants:
               - text: Then Shu and Tefnut brought forth Osiris
         check:
           verdict: supported
-          date: 2026-12-25
-          fingerprint: sha256:444b0f01aa3903fc
+          date: 2026-12-28
+          fingerprint: sha256:6b525990b847c3c5
   - id: v-elder
     of: horus-the-elder
     title:
@@ -1924,18 +1959,18 @@ flags:
     answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:ddba62c2efa3acabcc2bb307ec079cfcaee8fd5df30db6afb721758e3007d43f
+    date: 2026-12-28
+    fingerprint: sha256:f42216bc64538ff92800ce34620fee2c1b210adaef9bac3eeee77fc8043fac12
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:8935c9c861e41ff5df7db2725b10e874d1b8c6acea10a31e4b06e31471e90482
-    of: sha256:37fe2eb14b4ebf76a7ff3602f84e61ae32674a1454f6c2f0828d92866cbb09f2
+    date: 2026-12-28
+    fingerprint: sha256:ce94154c712186f48660fa87e6e5301a87d6a8533bb049bdb82447fe7c3b85fa
+    of: sha256:14bd8c631bdc6002c539d302b6c1f4a0872cc0208556a7d890757e847ac5f2a1
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:ddba62c2efa3acabcc2bb307ec079cfcaee8fd5df30db6afb721758e3007d43f
+    date: 2026-12-28
+    fingerprint: sha256:f42216bc64538ff92800ce34620fee2c1b210adaef9bac3eeee77fc8043fac12
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:8935c9c861e41ff5df7db2725b10e874d1b8c6acea10a31e4b06e31471e90482
+    date: 2026-12-28
+    fingerprint: sha256:ce94154c712186f48660fa87e6e5301a87d6a8533bb049bdb82447fe7c3b85fa

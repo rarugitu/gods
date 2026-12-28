@@ -104,6 +104,8 @@ interface OpenBirth {
   readonly standing: Standing;
   /** Its place among all births, in the order of the pages. */
   order: number;
+  /** Every version that is told here, after others have joined it. */
+  readonly versions: FamilyVersion[];
 }
 
 /**
@@ -159,18 +161,35 @@ function equalParents(a: OpenBirth, b: OpenBirth): boolean {
   );
 }
 
-/** Joins a birth to the one that tells of the same parents, or adds it. */
+/**
+ * True when one page tells the two as different versions: "Night alone" and
+ * "Night with Erebus" stay two, though the one names nobody the other does not.
+ * Of two that name the same parents this does not count: they are one birth.
+ */
+function toldApart(a: OpenBirth, b: OpenBirth): boolean {
+  return a.versions.some((one) =>
+    b.versions.some((two) => one.page === two.page && one.id !== two.id),
+  );
+}
+
+/**
+ * Joins a birth to the one that tells of the same parents, or adds it. The
+ * one with exactly these parents goes before one that names more or fewer.
+ */
 function addBirth(
   births: OpenBirth[],
   birth: OpenBirth,
   match = sameParents,
 ): void {
-  const same = births.find(
+  const fitting = births.filter(
     (other) =>
       other.child === birth.child &&
       (other.version === null) === (birth.version === null) &&
-      match(other, birth),
+      match(other, birth) &&
+      (equalParents(other, birth) || !toldApart(other, birth)),
   );
+  const same =
+    fitting.find((other) => equalParents(other, birth)) ?? fitting[0];
   if (same === undefined) {
     births.push(birth);
     return;
@@ -182,6 +201,7 @@ function addBirth(
   }
   same.second = same.edges.length === 1 ? (same.second ?? birth.second) : null;
   same.order = Math.min(same.order, birth.order);
+  same.versions.push(...birth.versions);
 }
 
 /**
@@ -205,13 +225,24 @@ function settle(told: readonly OpenBirth[]): OpenBirth[] {
       const known = main.get(birth.child);
       if (known === undefined) main.set(birth.child, birth);
       else if (contradicts(birth, known)) {
-        contradicting.push({ ...birth, version: birth.told });
+        contradicting.push({
+          ...birth,
+          version: birth.told,
+          versions: [birth.told],
+        });
         continue;
       }
       addBirth(births, birth);
     }
   }
-  for (const birth of variants) addBirth(births, birth);
+  // The page of the child first: it says which versions there are. Then those
+  // with both parents: one parent alone must not take the place of the two.
+  variants.sort((a, b) => b.edges.length - a.edges.length);
+  for (const standing of STANDINGS) {
+    for (const birth of variants) {
+      if (birth.standing === standing) addBirth(births, birth);
+    }
+  }
   for (const birth of contradicting) addBirth(births, birth, equalParents);
   return births.sort((a, b) => a.order - b.order);
 }
@@ -345,12 +376,18 @@ export function familyOf(
         told: { page: self, id: entry.id },
         standing: isPage ? "own" : "list",
         order: 0,
+        versions: [],
       };
       own.set(entry.variant, birth);
       birth.edges.push({ parent, cites: [...(entry.cites ?? [])] });
     }
-    for (const birth of own.values())
-      told.push({ ...birth, order: told.length });
+    for (const birth of own.values()) {
+      told.push({
+        ...birth,
+        order: told.length,
+        versions: birth.version === null ? [] : [birth.version],
+      });
+    }
 
     for (const entry of entries) {
       const other = keyOf(entry);
@@ -361,6 +398,7 @@ export function familyOf(
           (item) => item.id === entry.otherParent,
         );
         const partner = partnerEntry === undefined ? null : keyOf(partnerEntry);
+        const inVersion = version(entry);
         told.push({
           child: other,
           edges: [
@@ -373,7 +411,7 @@ export function familyOf(
             entry.otherParent === "none" || entry.otherParent === "unknown"
               ? entry.otherParent
               : null,
-          version: version(entry),
+          version: inVersion,
           told: { page: self, id: entry.id },
           standing: !isPage
             ? "list"
@@ -381,6 +419,7 @@ export function familyOf(
               ? "other"
               : "oneSided",
           order: told.length,
+          versions: inVersion === null ? [] : [inVersion],
         });
       } else if (entry.kind === unionKind || equalKinds.includes(entry.kind)) {
         const list = entry.kind === unionKind ? unions : null;
@@ -439,13 +478,17 @@ export function familyOf(
   }
 
   const births = settle(told);
+  // Read before a circle is cut: a link that is not drawn still says that two
+  // siblings have a parent in common.
+  const parents = new Map<string, Set<string>>();
+  for (const { child, edges } of births) {
+    const known = parents.get(child) ?? new Set<string>();
+    parents.set(child, known);
+    for (const { parent } of edges) known.add(parent);
+  }
+  const parentsOf = (key: string): ReadonlySet<string> =>
+    parents.get(key) ?? new Set();
   const cuts = cutCircles(model, births);
-  const parentsOf = (key: string): Set<string> =>
-    new Set(
-      births
-        .filter((birth) => birth.child === key)
-        .flatMap((birth) => birth.edges.map((edge) => edge.parent)),
-    );
   const order = (birth: Birth): number => (birth.version === null ? 0 : 1);
   return {
     people,

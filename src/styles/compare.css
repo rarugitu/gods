@@ -35,13 +35,16 @@
   gap: var(--space-3);
 }
 
-.compare-heads {
+.page .compare-heads {
   grid-auto-columns: minmax(0, 1fr);
   grid-auto-flow: column;
   grid-template-columns: none;
+  padding: 0;
+  list-style: none;
 }
 
-.compare-head {
+.page .compare-head {
+  margin: 0;
   border-top: 3px solid var(--accent);
 }
 
@@ -196,7 +199,7 @@
     grid-column: 2;
   }
 
-  .compare-heads {
+  .page .compare-heads {
     padding-left: calc(13rem + var(--space-4));
   }
 
@@ -207,18 +210,54 @@
 
 @media print {
   .page .comparison,
-  .pairing-groups {
+  .page .compare-row,
+  .page .comparison .notes,
+  .page.compare .pairings,
+  .pairing-groups,
+  .page .pairing-groups section {
     display: block;
   }
 
+  /* The gods stay side by side, as the cells of a table: they go on over a
+     page break where the areas of a grid may not. */
+  .comparison .compare-row > .compare-cells {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .compare-cell {
+    display: table-cell;
+    padding-right: var(--space-4);
+  }
+
+  .page .pairing-groups ul {
+    display: block;
+    columns: 2;
+    column-gap: var(--space-5);
+  }
+
+  .compare-heads,
   .compare-row,
   .pairing-groups li {
     break-inside: avoid;
   }
 
   .comparison > * + *,
-  .pairing-groups > * + * {
+  .pairings > * + *,
+  .pairing-groups > * + *,
+  .pairing-groups section > * + * {
     margin-top: var(--space-3);
+  }
+
+  .page .compare-heads {
+    margin-top: var(--space-3);
+  }
+
+  .compare-row > * + *,
+  .compare-cell > * + *,
+  .page .pairing-groups li + li {
+    margin-top: var(--space-1);
   }
 
   .compare-status {

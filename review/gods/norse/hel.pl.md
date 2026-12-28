@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hel.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/hel`, [`content/gods/norse/hel.yaml`](../../../content/gods/norse/hel.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 38 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:0f75e94fe5136546166631a520f8a24a9b7bd379568bdb83ce7ca05716847b95`
+- **Fingerprint of the Polish text:** `sha256:38cc7dcb4481c59fc45a502e3170d86f7a2cb73165a4f5197d1b703a507e9ec5`
 
 ## <a id="contents"></a>Contents
 
@@ -121,7 +121,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-end-1"></a>`end-1` | In the <em>Poetic Edda</em>, a rust-red cock crows beneath the earth, at the bars of the realm of Hel. | W <em>Eddzie poetyckiej</em> rdzawoczerwony kogut pieje pod ziemią, przy kratach krainy Hel. |
 | <a id="st-end-2"></a>`end-2` | At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, all the friends of Hel come to the battlefield with Loki. | W czasie <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, końca świata, wszyscy przyjaciele Hel przybywają na pole bitwy razem z Lokim. |
-| <a id="st-end-3"></a>`end-3` | Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him. | Później ziemia znów wynurza się z morza, a Baldur wraca z krainy Hel razem z Hodem, niewidomym bogiem, który go zabił. |
+| <a id="st-end-3"></a>`end-3` | Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with <ins>Hod</ins><sup>→ norse/hod</sup>, the blind god who killed him. | Później ziemia znów wynurza się z morza, a Baldur wraca z krainy Hel razem z <ins>Hodem</ins><sup>→ norse/hod</sup>, niewidomym bogiem, który go zabił. |
 
 ### Myth: In the Heimskringla and in Saxo
 
@@ -132,7 +132,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-kings-3"></a>`kings-3` | Of King Eystein, who is knocked overboard at sea, Thiodolf says that grim Hel seizes his soul. | O królu Eysteinie, który na morzu zostaje strącony za burtę, Thiodolf mówi, że jego duszę chwyta posępna Hel. |
 | <a id="st-kings-4"></a>`kings-4` | In Saxo's <em>Danish History</em>, Proserpine appears to the wounded Baldr in a vision and promises him her embrace. | W <em>Gesta Danorum</em> Saxo Gramatyka rannemu Baldurowi ukazuje się w wizji Prozerpina i obiecuje, że weźmie go w objęcia. |
 | <a id="st-kings-5"></a>`kings-5` | Elton, the translator of Saxo, explains that Proserpine is Hel. | Elton, tłumacz Saxo Gramatyka, wyjaśnia, że Prozerpina to Hel. |
-| <a id="st-kings-6"></a>`kings-6` | Three days later Baldr dies of his wound. | Trzy dni później Baldur umiera od rany. |
+| <a id="st-kings-6"></a>`kings-6` | Baldr dies of his wound. | Baldur umiera od rany. |
 
 ### Variant: Who comes to Hel
 
@@ -233,7 +233,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/hel` | `pl` | `sha256:0f75e94fe5136546166631a520f8a24a9b7bd379568bdb83ce7ca05716847b95` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/hel` | `pl` | `sha256:38cc7dcb4481c59fc45a502e3170d86f7a2cb73165a4f5197d1b703a507e9ec5` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hel-illustration-toronto` | `pl` | `sha256:c7ec6fecfa0a5fa18e2c90b545936bdacba1174498f526ac6e39a3901dd56582` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/hel pl` prints it from the content file.

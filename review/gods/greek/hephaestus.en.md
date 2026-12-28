@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hephaestus`, [`content/gods/greek/hephaestus.yaml`](../../../content/gods/greek/hephaestus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 64 (47 sentences, 2 domains, 5 symbols, 10 relatives)
 - **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 202; 202 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:cd16ed226aabd64e29955fdfd91eb6c970ac38b8508b6f2acc1f28e4b54b6995`
+- **Fingerprint of the English text and its evidence:** `sha256:e3ab73f773ad61c2829af9ebd7f8b24ab233fa6a243f392c0a8c401583de0d39`
 
 ## <a id="contents"></a>Contents
 
@@ -534,7 +534,7 @@ Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main versio
 
 #### <a id="st-birth-3"></a>`birth-3`
 
-<strong>The goddess Thetis, one of the daughters of the sea, and Eurynome, a daughter of Ocean, took him in, he says.</strong>
+<strong>The goddess <ins>Thetis</ins><sup>→ greek/thetis</sup>, one of the daughters of the sea, and Eurynome, a daughter of Ocean, took him in, he says.</strong>
 
 - Homer, *Iliad* 18\.391–399, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 327](https://archive.org/details/in.ernet.dli.2015.57762/page/n327/mode/1up) (printed 317)
 
@@ -564,7 +564,7 @@ Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main versio
 
   ✅ Found word for word on scan page 331.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-birth-4"></a>`birth-4`
 
@@ -1078,7 +1078,7 @@ Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main versio
 
 #### <a id="st-net-2"></a>`net-2`
 
-<strong>Helius, the god of the sun, has seen them and brings Hephaestus the news.</strong>
+<strong><ins>Helios</ins><sup>→ greek/helios</sup>, the god of the sun, has seen them and brings Hephaestus the news.</strong>
 
 - Homer, *Odyssey* 8\.270–272, trans. Murray<br>source `odyssey` · rank 4 · group A · volume `odyssey-1` · [scan page 301](https://archive.org/details/odyssey01home/page/n298/mode/1up) (printed 277)
 
@@ -1096,7 +1096,7 @@ Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main versio
 
   ✅ Found word for word on scan page 389.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-net-3"></a>`net-3`
 
@@ -1322,7 +1322,7 @@ Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main versio
 
 #### <a id="st-crafts-4"></a>`crafts-4`
 
-<strong>In Apollodorus, Zeus also orders him to nail Prometheus, who has given men fire, to Mount Caucasus.</strong>
+<strong>In Apollodorus, Zeus also orders him to nail <ins>Prometheus</ins><sup>→ greek/prometheus</sup>, who has given men fire, to Mount Caucasus.</strong>
 
 - Apollodorus, *The Library* 1\.7.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 115](https://archive.org/details/apollodoruslibra01apol/page/n114/mode/1up) (printed 51), [scan page 117](https://archive.org/details/apollodoruslibra01apol/page/n116/mode/1up) (printed 53)
 
@@ -1338,7 +1338,7 @@ Belongs to the variant [`v-aphrodite`](#var-v-aphrodite), not to the main versio
 
   ✅ Found word for word on scan page 117.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-crafts-5"></a>`crafts-5`
 
@@ -1564,12 +1564,12 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-achilles"></a>Achilles (`glossary:achilles`)
 
 - **File:** [`content/glossary/achilles.yaml`](../../../content/glossary/achilles.yaml) · Person · Greek, Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Achilles
 
 #### <a id="g-achilles--g1"></a>`g1`
 
-<strong>Achilles is the son of Peleus, a mortal, and the sea goddess Thetis.</strong>
+<strong>Achilles is the son of Peleus, a mortal, and the sea goddess <ins>Thetis</ins><sup>→ greek/thetis</sup>.</strong>
 
 - Homer, *Iliad* 1\.1–2, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 29](https://archive.org/details/iliadmurray01homeuoft/page/n28/mode/1up) (printed 3)
 
@@ -1591,7 +1591,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 331.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="g-achilles--g2"></a>`g2`
 
@@ -1676,8 +1676,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hephaestus` | `en` | `sha256:cd16ed226aabd64e29955fdfd91eb6c970ac38b8508b6f2acc1f28e4b54b6995` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `glossary:achilles` | `en` | `sha256:7133d8cd34ca5f58e972a8b1f256cc9e016e462da9fff2e946d02f669b6ead40`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hephaestus` | `en` | `sha256:e3ab73f773ad61c2829af9ebd7f8b24ab233fa6a243f392c0a8c401583de0d39` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:achilles` | `en` | `sha256:584b501a108492d1ae6beabeb0bb7f6e483fcd71de800a5babcf5bc61a9ed5fb`<br>recorded with `with: greek/hephaestus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hephaestus-etching-met` | `en` | `sha256:6959eca759cde75dcb7b2a71c24c47a9ca76399262e4669fa93bed2cc27bdc8d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hephaestus en` prints it from the content file.

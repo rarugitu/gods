@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/asynjur`, [`content/gods/norse/asynjur.yaml`](../../../content/gods/norse/asynjur.yaml) · group page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 74 (50 sentences, 24 relatives)
 - **Checker's verdicts:** 74 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -52,8 +52,6 @@ This sheet is the record of the check of the **English** text: every statement w
 #### <a id="st-member-frigg"></a>`member-frigg`
 
 <strong>Members: Frigg<sup>→ norse/frigg</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Frigg was approved before this page was written.
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 105](https://archive.org/details/youngereddaalsoc00snoruoft/page/n104/mode/1up) (printed 97)
 
@@ -103,8 +101,6 @@ The page of the relative does not record this. Reason given: The page of Frigg w
 
 <strong>Members: Gefjon<sup>→ norse/gefjon</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Gefjon was written before this page.
-
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 105](https://archive.org/details/youngereddaalsoc00snoruoft/page/n104/mode/1up) (printed 97)
 
   > Whicli are the goddesses ?
@@ -136,8 +132,6 @@ The page of the relative does not record this. Reason given: The page of Gefjon 
 #### <a id="st-member-freyja"></a>`member-freyja`
 
 <strong>Members: Freyja<sup>→ norse/freyja</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Freyja was approved before this page was written.
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 105](https://archive.org/details/youngereddaalsoc00snoruoft/page/n104/mode/1up) (printed 97)
 
@@ -337,8 +331,6 @@ The page of the relative does not record this. Reason given: The page of Freyja 
 
 <strong>Members: Idun<sup>→ norse/idun</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Idun was approved before this page was written.
-
 - Snorri Sturluson, *Prose Edda*, Brage's Talk 1, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 161](https://archive.org/details/youngereddaalsoc00snoruoft/page/n160/mode/1up) (printed 153)
 
   > The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna.
@@ -386,8 +378,6 @@ The page of the relative does not record this. Reason given: The page of Idun wa
 #### <a id="st-member-skadi"></a>`member-skadi`
 
 <strong>Members: Skadi<sup>→ norse/skadi</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Skadi was approved before this page was written.
 
 - Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 187, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 195](https://archive.org/details/youngereddaalsoc00snoruoft/page/n194/mode/1up) (printed 187)
 
@@ -570,6 +560,8 @@ The page of the relative does not record this. Reason given: The page of Skadi w
   > Dwónastu Asóm cześć boską wyrządzać należy, a niemniejszego znaczenia są boginie.
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -755,6 +747,8 @@ The page of the relative does not record this. Reason given: The page of Skadi w
   > Tu Odin i Saga piją codzień raźno ze złotych naczyń
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 - *The Poetic Edda (Bellows)*, p. 84<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 124](https://archive.org/details/poeticedda00edda/page/n123/mode/1up) (printed 84)
 
@@ -1412,9 +1406,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:asynjur-illustration-newyork`, [`content/images/asynjur-illustration-newyork.yaml`](../../../content/images/asynjur-illustration-newyork.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/asynjur-illustration-newyork.jpg" alt="Book illustration above German text: a woman on a throne, two women beside her, points at a third with winged headdress and spear. Frigg and Her Handmaids." width="360">
+<img src="../../../content/images/asynjur-illustration-newyork.jpg" alt="Book illustration above German text: a woman on a throne, two women beside her, reaches a hand towards a third with winged headdress and spear. Frigg and Her Handmaids." width="360">
 
 | Field | Value |
 |---|---|
@@ -1425,7 +1419,7 @@ The image has a record and an approval of its own.
 | Institution | New York Public Library |
 | Licence | Public domain (`public-domain`) |
 | Credit | New York Public Library, via the Internet Archive |
-| Alt text | Book illustration above German text: a woman on a throne, two women beside her, points at a third with winged headdress and spear. Frigg and Her Handmaids. |
+| Alt text | Book illustration above German text: a woman on a throne, two women beside her, reaches a hand towards a third with winged headdress and spear. Frigg and Her Handmaids. |
 | AI-generated | no |
 | Image file | [`asynjur-illustration-newyork.jpg`](../../../content/images/asynjur-illustration-newyork.jpg), sha256 `90a07cbb1155e7502d459bc2ad2ad392903921c596aeabf9b3f5c38decb50cfb` |
 
@@ -1436,7 +1430,7 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:asgard`](odin.en.md#g-asgard) Asgard: approved by the checks on 2026-12-24
-- [`glossary:aesir-and-vanir`](freyja.en.md#g-aesir-and-vanir) Aesir and Vanir: approved by the checks on 2026-12-24
+- [`glossary:aesir-and-vanir`](vanir.en.md#g-aesir-and-vanir) Aesir and Vanir: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1459,7 +1453,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `norse/asynjur` | `en` | `sha256:10dc45ed7297eee2d2a2d550586b0518087fda8dfddeee36b5be885c42353e54` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:asynjur-illustration-newyork` | `en` | `sha256:ee7a33b20f14686f26e289d88be7a195ef4a0bcef5cc75b7cc3741d4bfb80700` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:asynjur-illustration-newyork` | `en` | `sha256:487de6b94a628f1a93e29b33ca6a9cb3b0b227a806c745fa7835c327d1e1401d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/asynjur en` prints it from the content file.
 

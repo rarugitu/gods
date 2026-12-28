@@ -173,6 +173,7 @@ test("the repository's list of steps is valid and holds every kind of check", ()
     "passages",
     "content",
     "evidence",
+    "sheets",
     "build",
     "links",
     "outside-requests",
@@ -220,6 +221,10 @@ test("the repository's list of steps is valid and holds every kind of check", ()
   // The evidence is checked after the content, and as it is in the repository.
   assert.equal(commandOf("evidence"), "node tools/evidence/check.ts");
   assert.equal(names.indexOf("evidence"), names.indexOf("content") + 1);
+  assert.equal(
+    commandOf("sheets"),
+    "node tools/content/review-sheet.ts --all --check",
+  );
   // The checks of the built site come after the build and depend on it.
   for (const name of ["links", "outside-requests", "public-build", "browser"]) {
     const step = STEPS.find((item) => item.name === name);

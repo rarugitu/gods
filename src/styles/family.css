@@ -148,14 +148,24 @@
   padding-block: 0.125rem;
 }
 
+/* Beside the space that a copy of the text needs too. */
 .tree-child > .tree-name .tree-source {
-  margin-left: 0.35rem;
+  margin-left: 0.125rem;
 }
 
 @container (min-width: 70rem) {
   .tree .tree-place {
     display: flex;
     align-items: flex-start;
+  }
+
+  /* Deep in the tree the columns before give way, not the words of the last. */
+  .tree .tree-place > * {
+    min-width: min-content;
+  }
+
+  .tree-source {
+    overflow-wrap: break-word;
   }
 
   .tree-person {

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/furies`, [`content/gods/greek/furies.yaml`](../../../content/gods/greek/furies.yaml) · group page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 64 (47 sentences, 2 domains, 4 symbols, 11 relatives)
 - **Checker's verdicts:** 64 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -291,8 +291,6 @@ Belongs to the variant [`v-night`](#var-v-night), not to the main version.
 <strong>Parents: Hades<sup>→ greek/hades</sup></strong>
 
 Belongs to the variant [`v-hades`](#var-v-hades), not to the main version.
-
-The page of the relative does not record this. Reason given: The page of Hades was approved before this page was written.
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
@@ -735,6 +733,8 @@ Belongs to the variant [`v-epimenides`](#var-v-epimenides), not to the main vers
 
   ✅ Found word for word on scan page 207.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-28): “Earth” and “Sun” are the goddess and the god whom the site calls Gaia and Helios (this page has “Gaia bears them”, and the page of Helios lets Agamemnon call on Helios): a reader takes them for two others. Recommended: "In the \*Iliad\*, King Agamemnon calls on \[\[zeus\|Zeus\]\], Gaia, \[\[helios\|Helios\]\] and the Furies to witness his oath." **Answer:** The sentence now names Gaia and Helios, with a link to Helios (standing rule of the owner, 2026-12-24).
@@ -862,6 +862,8 @@ Belongs to the variant [`v-epimenides`](#var-v-epimenides), not to the main vers
   > Twarde Jędze z Erebu słyszały te śluby.
 
   ✅ Found word for word on scan page 264.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1355,7 +1357,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:furies-etching-rijksmuseum`, [`content/images/furies-etching-rijksmuseum.yaml`](../../../content/images/furies-etching-rijksmuseum.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/furies-etching-rijksmuseum.jpg" alt="Etching: two women with snakes for hair and a three-headed dog face a crowned woman on a cloud, with a peacock. Juno and the Furies at the gate of Hades." width="360">
 
@@ -1379,7 +1381,7 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:medusa`](poseidon.en.md#g-medusa) Medusa: approved by the checks on 2026-12-24
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 - [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>

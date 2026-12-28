@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/thor`, [`content/gods/norse/thor.yaml`](../../../content/gods/norse/thor.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 66 (49 sentences, 3 domains, 5 symbols, 9 relatives)
 - **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 3 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 199; 197 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:9fd0b553f55d96e90797b248115012a5f9f99094dcaf17f3c26f65d278821351`
+- **Fingerprint of the English text and its evidence:** `sha256:d131477d8d4dd0a10845d90fa355daa748e830406096665029cb1549f40a5c43`
 
 ## <a id="contents"></a>Contents
 
@@ -702,7 +702,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-kettle-1"></a>`kettle-1`
 
-<strong>The giant Aegir has to give the gods a feast, and he asks Thor to bring a kettle for the ale.</strong>
+<strong>The giant <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup> has to give the gods a feast, and he asks Thor to bring a kettle for the ale.</strong>
 
 - *Poetic Edda*, Hymiskvitha 1–3, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 179](https://archive.org/details/poeticedda00edda/page/n178/mode/1up) (printed 139), [scan page 180](https://archive.org/details/poeticedda00edda/page/n179/mode/1up) (printed 140)
 
@@ -724,7 +724,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 180.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-kettle-2"></a>`kettle-2`
 
@@ -1587,7 +1587,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/thor` | `en` | `sha256:9fd0b553f55d96e90797b248115012a5f9f99094dcaf17f3c26f65d278821351` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/thor` | `en` | `sha256:d131477d8d4dd0a10845d90fa355daa748e830406096665029cb1549f40a5c43` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:thor-engraving-smk` | `en` | `sha256:54c4b9da9f4e1140dda57a26206c29e0762f0b24ad55e2aff5e4779d28e0535f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/thor en` prints it from the content file.

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/idun`, [`content/gods/norse/idun.yaml`](../../../content/gods/norse/idun.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 41 (38 sentences, 1 domain, 1 symbol, 1 relative)
-- **Checker's verdicts:** 41 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 42 (38 sentences, 1 domain, 1 symbol, 2 relatives)
+- **Checker's verdicts:** 42 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 1 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 93; 92 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:a784b6f01f63c83553a78d2599ab5aa9880778016cc5ef792d8b6427898ab444`
+- **Quoted passages:** 94; 93 found word for word on the cited scan page, ⚠️ **1 not**
+- **Fingerprint of the English text and its evidence:** `sha256:4f0372bb6d067f97ce71cc46c01312335ae2b07ac3d391f50c3c7a17e2783323`
 
 ## <a id="contents"></a>Contents
 
@@ -122,6 +122,18 @@ This sheet is the record of the check of the **English** text: every statement w
   ✅ Found word for word on scan page 95.
 
 ✅ **Checker: supported** (2026-12-24).
+
+#### <a id="st-group-asynjur"></a>`group-asynjur`
+
+<strong>Member of: Asynjur<sup>→ norse/asynjur</sup></strong>
+
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 1, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 161](https://archive.org/details/youngereddaalsoc00snoruoft/page/n160/mode/1up) (printed 153)
+
+  > The asynjes (goddesses) also were with them: Frigg, Freyja, Gefjun, Idun, Gerd, Sigyn, Fulla, Nanna.
+
+  ✅ Found word for word on scan page 161.
+
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -341,7 +353,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-eagle-1"></a>`eagle-1`
 
-<strong>On a journey, the gods <ins>Odin</ins><sup>→ norse/odin</sup>, <ins>Loki</ins><sup>→ norse/loki</sup> and Honir want to cook an ox, but the meat will not get done.</strong>
+<strong>On a journey, the gods <ins>Odin</ins><sup>→ norse/odin</sup>, <ins>Loki</ins><sup>→ norse/loki</sup> and <ins>Honir</ins><sup>→ norse/honir</sup> want to cook an ox, but the meat will not get done.</strong>
 
 - Snorri Sturluson, *Prose Edda*, Brage's Talk 2, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 163](https://archive.org/details/youngereddaalsoc00snoruoft/page/n162/mode/1up) (printed 155)
 
@@ -357,7 +369,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 163.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-eagle-2"></a>`eagle-2`
 
@@ -667,7 +679,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-quarrel-1"></a>`quarrel-1`
 
-<strong>Idun and Bragi are among the guests at the feast of the sea god Aegir, where Loki insults the gods.</strong>
+<strong>Idun and Bragi are among the guests at the feast of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, where Loki insults the gods.</strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
@@ -689,7 +701,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 192.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-quarrel-2"></a>`quarrel-2`
 
@@ -894,7 +906,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/idun` | `en` | `sha256:a784b6f01f63c83553a78d2599ab5aa9880778016cc5ef792d8b6427898ab444` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/idun` | `en` | `sha256:4f0372bb6d067f97ce71cc46c01312335ae2b07ac3d391f50c3c7a17e2783323` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:idun-illustration-california` | `en` | `sha256:db959d4a6e594373091f9af0d399a26366f060fbce4d3d90c84392c1ad3abd71` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/idun en` prints it from the content file.

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hermes.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hermes`, [`content/gods/greek/hermes.yaml`](../../../content/gods/greek/hermes.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 59 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:40e945078f11957f31d4e0f438d492f07de104dd9ec5f88022b386a670b6ca94`
+- **Fingerprint of the Polish text:** `sha256:3e403679167800e955b26a9088bcf941b7590a0b7599ecd1edd00d5b2a21d658`
 
 ## <a id="contents"></a>Contents
 
@@ -143,7 +143,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-pan-2"></a>`pan-2` | He does so out of desire for a bride whom the hymn names only as the daughter of Dryops. | Robi to, ponieważ pragnie pojąć za żonę kobietę, którą hymn nazywa jedynie córką Dryopsa. |
 | <a id="st-pan-3"></a>`pan-3` | She bears him a son with goat's feet, two horns and a full beard, and the nurse runs away in fear. | Rodzi mu ona syna z kozimi nogami, dwoma rogami i gęstą brodą, a piastunka ucieka ze strachu. |
 | <a id="st-pan-4"></a>`pan-4` | Hermes is glad of the child, wraps him in the skins of hares and shows him to the gods. | Hermes cieszy się z dziecka, owija je w zajęcze skóry i pokazuje bogom. |
-| <a id="st-pan-5"></a>`pan-5` | They call the boy Pan, because he delights the hearts of them all. | Nadają chłopcu imię Pan, ponieważ raduje on serca ich wszystkich. |
+| <a id="st-pan-5"></a>`pan-5` | They call the boy <ins>Pan</ins><sup>→ greek/pan</sup>, because he delights the hearts of them all. | Nadają chłopcu imię <ins>Pan</ins><sup>→ greek/pan</sup>, ponieważ raduje on serca ich wszystkich. |
 
 ### Myth: Sent by Zeus
 
@@ -386,7 +386,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hermes` | `pl` | `sha256:40e945078f11957f31d4e0f438d492f07de104dd9ec5f88022b386a670b6ca94` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hermes` | `pl` | `sha256:3e403679167800e955b26a9088bcf941b7590a0b7599ecd1edd00d5b2a21d658` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:argus` | `pl` | `sha256:d8cc0fe886599a861347e4bbb2501b6f3abe723c5b529f7b66bd2c806b3d4b18`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:golden-wand` | `pl` | `sha256:6dcc7b77b27bb65c0ef79c84a4d50d337be1c892c8151a4580ccc1fa45cfa0c9`<br>recorded with `with: greek/hermes` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:hermes-ring-met` | `pl` | `sha256:24febc9eabd283b6b524ba77cc7e0c6e0983bc5d7d016d8238fb27c2fb51bcba` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

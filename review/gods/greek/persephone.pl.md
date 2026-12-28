@@ -89,7 +89,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-meadow-4"></a>`meadow-4` | When she reaches for it, the ground opens and Hades springs out with his immortal horses. | Gdy Persefona po niego sięga, ziemia się rozstępuje i wyskakuje z niej Hades ze swoimi nieśmiertelnymi końmi. |
 | <a id="st-meadow-5"></a>`meadow-5` | By leave of Zeus, he carries her off against her will on his golden chariot. | Za zgodą Zeusa uwozi ją wbrew jej woli na swoim złotym rydwanie. |
 | <a id="st-meadow-6"></a>`meadow-6` | She cries out to her father, but he is sitting in his temple, apart from the gods. | Persefona krzykiem wzywa ojca, ale on siedzi w swojej świątyni, z dala od bogów. |
-| <a id="st-meadow-7"></a>`meadow-7` | <ins>Hecate</ins><sup>→ greek/hecate</sup>, the daughter of Persaeus, hears her voice from a cave, and so does <ins>Helios</ins><sup>→ greek/helios</sup>, who watches over gods and men. | Jej głos słyszy z jaskini Hekate<sup>→ greek/hecate, not in Polish yet</sup>, córka Persajosa, a także Helios<sup>→ greek/helios, not in Polish yet</sup>, który czuwa nad bogami i ludźmi. |
+| <a id="st-meadow-7"></a>`meadow-7` | <ins>Hecate</ins><sup>→ greek/hecate</sup>, the daughter of Persaeus, hears her voice from a cave, and so does <ins>Helios</ins><sup>→ greek/helios</sup>, who watches over gods and men. | Jej głos słyszy z jaskini <ins>Hekate</ins><sup>→ greek/hecate</sup>, córka Persajosa, a także <ins>Helios</ins><sup>→ greek/helios</sup>, który czuwa nad bogami i ludźmi. |
 | <a id="st-meadow-8"></a>`meadow-8` | As long as she can still see the earth, the sky and the sea, she hopes to see her mother again. | Dopóki Persefona widzi jeszcze ziemię, niebo i morze, ma nadzieję, że znów zobaczy matkę. |
 
 ### Myth: The pomegranate seed
@@ -169,7 +169,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-furies-1"></a>`v-furies-1` | Smith’s <em>Dictionary</em> also reports that the <ins>Furies</ins><sup>→ greek/furies</sup> are said to be daughters of Persephone and Hades. | <em>Słownik</em> Smitha podaje też, że Erynie<sup>→ greek/furies, not in Polish yet</sup> uchodzą za córki Persefony i Hadesa. |
+| <a id="st-v-furies-1"></a>`v-furies-1` | Smith’s <em>Dictionary</em> also reports that the <ins>Furies</ins><sup>→ greek/furies</sup> are said to be daughters of Persephone and Hades. | <em>Słownik</em> Smitha podaje też, że <ins>Erynie</ins><sup>→ greek/furies</sup> uchodzą za córki Persefony i Hadesa. |
 
 ### Variant: Half of the year
 

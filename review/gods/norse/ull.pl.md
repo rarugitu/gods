@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 32 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:9c190fdecfbeb7a927659e99b50c367b29045e9c353f792cea8c1112100a97ea`
+- **Fingerprint of the Polish text:** `sha256:b5388d1fea50d18941163ecd83f15b98f9da34142a929b76fd45d0a48b103154`
 
 ## <a id="contents"></a>Contents
 
@@ -37,7 +37,6 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Symbol `bow` | bow | łuk |
 | Symbol `skis` | skis | narty |
 | Symbol `shield` | shield | tarcza |
-| Symbol `ring` | ring | pierścień |
 | Relative `parent-sif` | Sif | Sif |
 | Title of the myth `archer` | The archer on skis | Łucznik na nartach |
 | Title of the myth `family` | Among the gods | Wśród bogów |
@@ -129,9 +128,9 @@ Each citation of the page once, as the English and the Polish page print it.
 |---|---|
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 31, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 31, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 14 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 14 (przekład własny) |
-| *Poetic Edda*, Atlakvitha en Grönlenzka 32, trans. Bellows | *Edda poetycka*, Atlakvitha en Grönlenzka 32, przeł. Bellows (ang.) |
 | *The Poetic Edda (Bellows)*, p. 88 | *Edda poetycka (Bellows)*, s. 88 |
 | *Poetic Edda*, Grimnismol 5, trans. Bellows | *Edda poetycka*, Grimnismol 5, przeł. Bellows (ang.) |
+| *Poetic Edda*, Atlakvitha en Grönlenzka 32, trans. Bellows | *Edda poetycka*, Atlakvitha en Grönlenzka 32, przeł. Bellows (ang.) |
 | *Edda (1828)*, p. 115, trans. Lelewel (Polish) | *Edda (1828)*, s. 115, przeł. Lelewel |
 | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 48 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 48 (przekład własny) |
 | *Poetic Edda*, Lokasenna 1, trans. Bellows | *Edda poetycka*, Lokasenna 1, przeł. Bellows (ang.) |
@@ -210,7 +209,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/ull` | `pl` | `sha256:9c190fdecfbeb7a927659e99b50c367b29045e9c353f792cea8c1112100a97ea` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/ull` | `pl` | `sha256:b5388d1fea50d18941163ecd83f15b98f9da34142a929b76fd45d0a48b103154` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:ull-illustration-california` | `pl` | `sha256:1fa3a81c7f795482c074cb9e31e9a16c799e0b7745ecd546f84bdbb322ae2f8b` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/ull pl` prints it from the content file.

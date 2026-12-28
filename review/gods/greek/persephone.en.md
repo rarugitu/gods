@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/persephone`, [`content/gods/greek/persephone.yaml`](../../../content/gods/greek/persephone.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 66 (54 sentences, 3 domains, 2 symbols, 7 relatives)
 - **Checker's verdicts:** 66 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -215,7 +215,7 @@ Belongs to the variant [`v-styx`](#var-v-styx), not to the main version.
 
 Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Zeus was approved before this page was written.
+The page of the relative does not record this. Reason given: The page of Zeus has five variants already, the most that the guide allows.
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
@@ -739,7 +739,7 @@ Belongs to the variant [`v-furies`](#var-v-furies), not to the main version.
 
   ✅ Found word for word on scan page 373.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -932,6 +932,8 @@ Belongs to the variant [`v-furies`](#var-v-furies), not to the main version.
 
   ✅ Found word for word on scan page 313.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-dread-7"></a>`dread-7`
@@ -976,6 +978,8 @@ Belongs to the variant [`v-furies`](#var-v-furies), not to the main version.
   > I musiało przeklęftwo srogie (kutki sprawić.
 
   ✅ Found word for word on scan page 260.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Hades<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 332](https://archive.org/details/dictionaryofgree02smituoft/page/n331/mode/1up) (printed 318), [scan page 333](https://archive.org/details/dictionaryofgree02smituoft/page/n332/mode/1up) (printed 319)
 
@@ -1391,7 +1395,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:persephone-plaque-cleveland`, [`content/images/persephone-plaque-cleveland.yaml`](../../../content/images/persephone-plaque-cleveland.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/persephone-plaque-cleveland.jpg" alt="Broken terracotta relief: a veiled woman beside a column lifts a cloth over a carved bed; a rooster stands below. Votive Plaque (Pinax) with Persephone Making her Bridal Bed." width="360">
 

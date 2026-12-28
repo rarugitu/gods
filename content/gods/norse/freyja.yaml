@@ -299,6 +299,52 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:ef3616ee8b2cf835
+  - id: group-asynjur
+    kind: member-of
+    name:
+      en: Asynjur
+      pl: Asynie
+    ref: asynjur
+    cites:
+      - source: prose-edda
+        work: gylfe
+        passage: "36"
+        volume: prose-edda
+        pages:
+          - 105
+        quotes:
+          - text: Whicli are the goddesses ?
+          - text: The sixth is Freyja
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:843f6dff1f4716b4
+  - id: group-vanir
+    kind: member-of
+    name:
+      en: Vanir
+      pl: Wanowie
+    ref: vanir
+    cites:
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 10"
+        volume: poetic-edda
+        pages: [50]
+        quotes:
+          - text: "Chief among the Wanes were Njorth and his children, Freyr and Freyja"
+      - source: juengere-edda
+        work: skaldskaparmal
+        passage: "20"
+        volume: juengere-edda
+        pages: [168]
+        quotes:
+          - text: "ie umfchreibt man Freyja?"
+          - text: "man nennt fie Wanengöttin,"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ac8701e8806a1c29
 image: freyja-engraving-smk
 
 summary:
@@ -416,8 +462,8 @@ myths:
     claims:
       - id: kin-1
         text:
-          en: Bellows, the translator of the *Poetic Edda*, names Njord and his children Freyr and Freyja as chief among the [[glossary:aesir-and-vanir|Vanir]].
-          pl: Bellows, tłumacz *Eddy poetyckiej*, wymienia Njorda i jego dzieci, Frejra i Freję, jako najważniejszych wśród [[glossary:aesir-and-vanir|Wanów]].
+          en: Bellows, the translator of the *Poetic Edda*, names Njord and his children Freyr and Freyja as chief among the [[vanir|Vanir]].
+          pl: Bellows, tłumacz *Eddy poetyckiej*, wymienia Njorda i jego dzieci, Frejra i Freję, jako najważniejszych wśród [[vanir|Wanów]].
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -429,8 +475,8 @@ myths:
               - text: Chief among the Wanes were Njorth and his children, Freyr and Freyja
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:c45761f1627e8745
+          date: 2026-12-28
+          fingerprint: sha256:606e450f1e598dee
         flags:
           - note: 'The editor is not named, and "as the chief of the Vanir" does not fit three persons. Recommended: "Bellows, the translator of the *Poetic Edda*, names Njord and his children Freyr and Freyja as chief among the [[glossary:aesir-and-vanir|Vanir]]."'
             by: checker
@@ -1359,18 +1405,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:dad0a31acf77765dc9fee54e78ba0a6aa73b7fcc01e5b94efec5014e9188a4a3
+    date: 2026-12-28
+    fingerprint: sha256:baec1962160af6622823907917f9be1c587e1873d8d8b58a31592a9c52707345
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:1b11ac7893615b1c7fc3dde5b87f44540fe452409804e7a25b69da382cf329c0
-    of: sha256:3921beac12fb1e8bd3b904dc6d98538e992600e3021cfb4151dcb2af01f452b3
+    date: 2026-12-28
+    fingerprint: sha256:11324ee65776ad313c8531b36256e6228817f32717e8e66999a997e74ef346c8
+    of: sha256:1518122d6992df3ee142c8ceb2774e5b7f1b36b536e6ba735014de5ff42e362b
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:dad0a31acf77765dc9fee54e78ba0a6aa73b7fcc01e5b94efec5014e9188a4a3
+    date: 2026-12-28
+    fingerprint: sha256:baec1962160af6622823907917f9be1c587e1873d8d8b58a31592a9c52707345
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:1b11ac7893615b1c7fc3dde5b87f44540fe452409804e7a25b69da382cf329c0
+    date: 2026-12-28
+    fingerprint: sha256:11324ee65776ad313c8531b36256e6228817f32717e8e66999a997e74ef346c8

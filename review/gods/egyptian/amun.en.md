@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/amun`, [`content/gods/egyptian/amun.yaml`](../../../content/gods/egyptian/amun.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 53 (37 sentences, 4 domains, 3 symbols, 5 relatives, 4 cited name forms)
-- **Checker's verdicts:** 49 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 55 (38 sentences, 4 domains, 3 symbols, 6 relatives, 4 cited name forms)
+- **Checker's verdicts:** 51 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 145; 145 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:8c406f4b6239fdc64dfebaec017333f985891cd7ca15a9ccbe1c3b5228803e30`
+- **Quoted passages:** 151; 151 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:46ef03bfa9bc11f9206bb9e83d2619c087558cdebc4daed55768fb513e92ac67`
 
 ## <a id="contents"></a>Contents
 
@@ -40,7 +40,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`ram`](#st-ram)<br>Symbols | Symbol: Ram | **Flag, answered** (checker, 2026-12-25): Herodotus (row 25) says it too and ranks above Budge. Recommended: add as the first citation herodotus 2.42 (herodotus-1, scan page 149), quote “The Thebans then do not sacrifice rams but hold them sacred for”. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`summary-2`](#st-summary-2)<br>Summary | As Amun-Ra, joined with the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>, he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings. | **Flag, answered** (checker, 2026-12-25): Rests only on Budge and Breasted and names neither (guide, sections 4.6 and 5), and the summary has six sentences (target 3 to 5). Recommended: join it with summary-3: “As Amun-Ra, joined with the sun god \[\[egyptian/ra\|Ra\]\], he is praised in an Egyptian papyrus as the maker of heaven, earth and human beings.” Citations in this order: book-of-the-dead pp. 645, 646 and 647, then gods-of-the-egyptians vol-2 p. 5. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`summary-4`](#st-summary-4)<br>Summary | In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice. | **Flag, answered** (checker, 2026-12-25): Rests on Breasted alone and does not name him (guide, section 4.6). Recommended: “In prayers that the scholar Breasted translates, people ask him for help against sickness and injustice.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`summary-5`](#st-summary-5)<br>Summary | The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god. | **Flag, answered** (checker, 2026-12-25): Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`summary-5`](#st-summary-5)<br>Summary | The goddess Mut is his wife, the scholar Budge writes, and their son is <ins>Khonsu</ins><sup>→ egyptian/khonsu</sup>, whom the Thebans took for the moon god. | **Flag, answered** (checker, 2026-12-25): Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-2`](#st-worship-2)<br>Worship | Mut and Khonsu were associated with him, the scholar Müller writes, while an earlier wife, Amonet, was almost forgotten. | **Flag, answered** (checker, 2026-12-25): Müller is named here for the first time without a word on who he is. Recommended: “Mut and Khonsu were associated with him, the scholar Müller writes, while an earlier wife, Amonet, was almost forgotten.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`worship-3`](#st-worship-3)<br>Worship | King Akhenaten, Breasted writes, wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes. | **Flag, answered** (checker, 2026-12-25): Rests on Breasted alone and does not name him (guide, section 4.6). Recommended: “King Ikhnaton, Breasted writes, wanted the sun god Aton to be the only god, and had Amun’s name removed from the great monuments of Thebes.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 
@@ -296,7 +296,7 @@ Name forms that carry a citation:
 
 #### <a id="st-khonsu"></a>`khonsu`
 
-<strong>Children: Khonsu<sup>→ egyptian/khonsu, no page yet</sup> · otherParent: `mut`</strong>
+<strong>Children: Khonsu<sup>→ egyptian/khonsu</sup> · otherParent: `mut`</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 2*, p. 33<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-2` · [scan page 63](https://archive.org/details/godsofegyptianso02budg/page/n62/mode/1up) (printed 33)
 
@@ -361,6 +361,28 @@ Belongs to the variant [`v-ptah`](#var-v-ptah), not to the main version.
   ✅ Found word for word on scan page 29.
 
 ✅ **Checker: supported** (2026-12-25).
+
+#### <a id="st-neith"></a>`neith`
+
+<strong>Parents: Neith<sup>→ egyptian/neith</sup></strong>
+
+Belongs to the variant [`v-neith`](#var-v-neith), not to the main version.
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 464<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 543](https://archive.org/details/cu31924092320500/page/n543/mode/1up) (printed 464)
+
+  > NET OR NEITH
+
+  ✅ Found word for word on scan page 543.
+
+  > From certain passages in the texts quoted by Dr. Brugsch
+
+  ✅ Found word for word on scan page 543.
+
+  > is clear that Amen-Ra, the " king of the gods," was the son of Net
+
+  ✅ Found word for word on scan page 543.
+
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -466,7 +488,7 @@ Belongs to the variant [`v-ptah`](#var-v-ptah), not to the main version.
 
 #### <a id="st-summary-5"></a>`summary-5`
 
-<strong>The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.</strong>
+<strong>The goddess Mut is his wife, the scholar Budge writes, and their son is <ins>Khonsu</ins><sup>→ egyptian/khonsu</sup>, whom the Thebans took for the moon god.</strong>
 
 - Budge, *The Gods of the Egyptians, vol. 1*, p. 88<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 115](https://archive.org/details/cu31924092320500/page/n115/mode/1up) (printed 88)
 
@@ -500,7 +522,7 @@ Belongs to the variant [`v-ptah`](#var-v-ptah), not to the main version.
 
   ✅ Found word for word on scan page 170.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-25): Rests only on Budge and Müller, the son on Budge alone, and names neither (guide, sections 4.6 and 5). Recommended: “The goddess Mut is his wife, the scholar Budge writes, and their son is Khonsu, whom the Thebans took for the moon god.” **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
@@ -1024,6 +1046,34 @@ Relatives that belong to this variant: [`ptah`](#st-ptah).
 
 ✅ **Checker: supported** (2026-12-25).
 
+### <a id="var-v-neith"></a>Variant `v-neith`: Son of Neith
+
+Differs from [`word-2`](#st-word-2) (Myth: Maker of the world): He makes heaven and earth by his will, and at the beginning no one exists but him.
+
+Main version: rank 19 (`book-of-the-dead`). This variant: rank 31 (`gods-of-the-egyptians`). ✅ The main version has the higher-ranked source.
+
+Relatives that belong to this variant: [`neith`](#st-neith).
+
+#### <a id="st-v-neith-1"></a>`v-neith-1`
+
+<strong>In texts quoted by the scholar Brugsch, Budge writes, Amun-Ra, the king of the gods, is the son of the goddess <ins>Neith</ins><sup>→ egyptian/neith</sup>.</strong>
+
+- Budge, *The Gods of the Egyptians, vol. 1*, p. 464<br>source `gods-of-the-egyptians` · rank 31 · group B · volume `gods-of-the-egyptians-1` · [scan page 543](https://archive.org/details/cu31924092320500/page/n543/mode/1up) (printed 464)
+
+  > NET OR NEITH
+
+  ✅ Found word for word on scan page 543.
+
+  > From certain passages in the texts quoted by Dr. Brugsch
+
+  ✅ Found word for word on scan page 543.
+
+  > is clear that Amen-Ra, the " king of the gods," was the son of Net
+
+  ✅ Found word for word on scan page 543.
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-section-worship"></a>Worship
@@ -1253,7 +1303,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/amun` | `en` | `sha256:8c406f4b6239fdc64dfebaec017333f985891cd7ca15a9ccbe1c3b5228803e30` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/amun` | `en` | `sha256:46ef03bfa9bc11f9206bb9e83d2619c087558cdebc4daed55768fb513e92ac67` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:amun-statuette-met` | `en` | `sha256:86aaa1b86821f3479f95369cab3358616dd85c8009b1c27cda7af2d0faa000d8` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/amun en` prints it from the content file.

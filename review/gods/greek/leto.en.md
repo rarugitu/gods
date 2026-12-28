@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/leto`, [`content/gods/greek/leto.yaml`](../../../content/gods/greek/leto.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 61 (53 sentences, 1 domain, 7 relatives)
 - **Checker's verdicts:** 61 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -246,7 +246,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 165.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>\[D\]ark-gowned</strong> Leto, always mild, kind to men and to the deathless gods, mild from the beginning, gentlest in all Olympus.
 
@@ -638,7 +638,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 381.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -955,6 +955,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 259.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-troy-6"></a>`troy-6`
@@ -1231,9 +1233,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:leto-engraving-rijksmuseum`, [`content/images/leto-engraving-rijksmuseum.yaml`](../../../content/images/leto-engraving-rijksmuseum.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/leto-engraving-rijksmuseum.jpg" alt="Engraving: a woman sits on a rock under a tree, nursing one child and holding another; a bearded man floats on a cloud above. Latona with Diana and Apollo." width="360">
+<img src="../../../content/images/leto-engraving-rijksmuseum.jpg" alt="Engraving: a woman sits on a rock by a tree, nursing one child, holding another; above, on a cloud, a bearded man with an eagle. Latona with Diana and Apollo." width="360">
 
 | Field | Value |
 |---|---|
@@ -1244,7 +1246,7 @@ The image has a record and an approval of its own.
 | Institution | Rijksmuseum, Amsterdam |
 | Licence | Public domain (`public-domain`) |
 | Credit | Rijksmuseum, Amsterdam, RP-P-OB-36.166 |
-| Alt text | Engraving: a woman sits on a rock under a tree, nursing one child and holding another; a bearded man floats on a cloud above. Latona with Diana and Apollo. |
+| Alt text | Engraving: a woman sits on a rock by a tree, nursing one child, holding another; above, on a cloud, a bearded man with an eagle. Latona with Diana and Apollo. |
 | AI-generated | no |
 | Image file | [`leto-engraving-rijksmuseum.jpg`](../../../content/images/leto-engraving-rijksmuseum.jpg), sha256 `9d6e6f0ce8c1ad051b7b2ceb262ea388c0a34e5a47a37e87d568f593fd247810` |
 
@@ -1255,10 +1257,10 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
-- [`glossary:delos`](apollo.en.md#g-delos) Delos: approved by the checks on 2026-12-24
-- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:delos`](apollo.en.md#g-delos) Delos: approved by the checks on 2026-12-28
+- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-28
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 - [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
 - [`glossary:diomedes`](aphrodite.en.md#g-diomedes) Diomedes: approved by the checks on 2026-12-24
 - [`glossary:aeneas`](aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
@@ -1289,7 +1291,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/leto` | `en` | `sha256:15970c324617744366a1f535ea153d6fc99a9991f8df5f800b3bbc82964d44f3` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:leto-engraving-rijksmuseum` | `en` | `sha256:18124abe8f6d4e2152e3b6e7151966b2fa7059ec835e01f7fc85d2dce7a71f73` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:leto-engraving-rijksmuseum` | `en` | `sha256:117e5563396ab3e1b3a682980f7ab41547bef084222c14aa484cc1934ac53d44` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/leto en` prints it from the content file.
 

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/quirinus`, [`content/gods/roman/quirinus.yaml`](../../../content/gods/roman/quirinus.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 40 (31 sentences, 2 domains, 2 symbols, 4 relatives, 1 cited name form)
 - **Checker's verdicts:** 39 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -160,7 +160,7 @@ Name forms that carry a citation:
 
 <strong>Parents: Mars<sup>→ roman/mars</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Mars was approved before this page was written. It records the same son under his name as a man, Romulus.
+The page of the relative does not record this. Reason given: The page of Mars records the same son under his name as a man, Romulus.
 
 - Ovid, *Fasti* 1\.199–200, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 53](https://archive.org/details/fastiofovid0001jame/page/n52/mode/1up) (printed 15)
 
@@ -426,7 +426,7 @@ The page of the relative does not record this. Reason given: The page of Mars wa
 
   ✅ Found word for word on scan page 125.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -457,6 +457,8 @@ The page of the relative does not record this. Reason given: The page of Mars wa
   > W tym postać świetną, godną boskiego wezgłowia Przybrał Romul, i szaty, i Kwiryna miano.
 
   ✅ Found word for word on scan page 280.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -872,7 +874,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:quirinus-denarius-chicago`, [`content/images/quirinus-denarius-chicago.yaml`](../../../content/images/quirinus-denarius-chicago.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/quirinus-denarius-chicago.jpg" alt="Silver coin, both sides: a wreathed head with a long beard, in profile; a seated woman with a sceptre and ears of wheat. Denarius (Coin) Depicting the God Quirinus." width="360">
 
@@ -895,7 +897,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
+- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 

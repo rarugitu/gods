@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 40 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:60a53d0222a0280d89612dfba7484029bf562b94a4e0abac38a487bbb7872706`
+- **Fingerprint of the Polish text:** `sha256:d6de78ff2a78ad7dd1cdc085d020d9cd582ded5bd0e536587933df655e97db74`
 
 ## <a id="contents"></a>Contents
 
@@ -36,6 +36,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `consort-giant` | a giant | olbrzym |
 | Relative `consort-skjold` | Skjold | Skjold |
 | Relative `child-sons` | four sons of Gefjon | czterej synowie Gefjon |
+| Relative `group-asynjur` | Asynjur | Asynie |
 | Title of the myth `gift` | King Gylfi's gift | Dar króla Gylfiego |
 | Title of the myth `island` | The island of Seeland | Wyspa Zelandia |
 | Title of the myth `maidens` | The fourth of the goddesses | Czwarta z bogiń |
@@ -54,6 +55,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Domain `dead` | The dead | Zmarli |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
+| Heading over relatives of kind `member-of` | Member of | Należy do |
 
 ## <a id="sec-sentences"></a>Sentences
 
@@ -226,7 +228,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/gefjon` | `pl` | `sha256:60a53d0222a0280d89612dfba7484029bf562b94a4e0abac38a487bbb7872706` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/gefjon` | `pl` | `sha256:d6de78ff2a78ad7dd1cdc085d020d9cd582ded5bd0e536587933df655e97db74` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:gefjon-illustration-toronto` | `pl` | `sha256:cbf9a0e12ffa112fb0cc7178fb9d1a617db094ee71025f91dff53694c89279de` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/gefjon pl` prints it from the content file.

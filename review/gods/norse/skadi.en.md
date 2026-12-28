@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/skadi`, [`content/gods/norse/skadi.yaml`](../../../content/gods/norse/skadi.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 36 (28 sentences, 2 domains, 2 symbols, 4 relatives)
-- **Checker's verdicts:** 36 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 37 (28 sentences, 2 domains, 2 symbols, 5 relatives)
+- **Checker's verdicts:** 37 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 74; 74 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:bbe03a00c9e8d7196a4274b6297688c11c8f3d4fe99c2fb45b64ead4d64217cb`
+- **Quoted passages:** 75; 75 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:596d6b2f27addbf94cd8fb5c8f63bdd1ffd592af6bb6da4208393f5f8f85c021`
 
 ## <a id="contents"></a>Contents
 
@@ -184,6 +184,18 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
   ✅ Found word for word on scan page 247.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-group-asynjur"></a>`group-asynjur`
+
+<strong>Member of: Asynjur<sup>→ norse/asynjur</sup></strong>
+
+- Snorri Sturluson, *Prose Edda*, Extracts from the Poetical Diction, p. 187, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 195](https://archive.org/details/youngereddaalsoc00snoruoft/page/n194/mode/1up) (printed 187)
+
+  > also the asynjes, Frigg, Freyja, Ge^un, Skade, Idun, Sif.
+
+  ✅ Found word for word on scan page 195.
+
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -549,7 +561,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
 #### <a id="st-loki-1"></a>`loki-1`
 
-<strong>Skadi and Njord are among the guests at the feast of the sea god Aegir, where <ins>Loki</ins><sup>→ norse/loki</sup> insults the gods.</strong>
+<strong>Skadi and Njord are among the guests at the feast of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, where <ins>Loki</ins><sup>→ norse/loki</sup> insults the gods.</strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
@@ -571,7 +583,7 @@ Belongs to the variant [`v-odin`](#var-v-odin), not to the main version.
 
   ✅ Found word for word on scan page 192.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-loki-2"></a>`loki-2`
 
@@ -780,7 +792,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/skadi` | `en` | `sha256:bbe03a00c9e8d7196a4274b6297688c11c8f3d4fe99c2fb45b64ead4d64217cb` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/skadi` | `en` | `sha256:596d6b2f27addbf94cd8fb5c8f63bdd1ffd592af6bb6da4208393f5f8f85c021` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:skadi-illustration-california` | `en` | `sha256:23481e8cf5b3b040b29180d9fef51c7d9e92baff5fe4151cd88cf0bfb68703d1` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/skadi en` prints it from the content file.

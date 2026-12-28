@@ -91,7 +91,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-s1"></a>`s1` | Cronos is the youngest of the <ins>Titans</ins><sup>→ greek/titans</sup>, who are children of <ins>Gaia</ins><sup>→ greek/gaia</sup>, the Earth, and of Heaven. | Kronos jest najmłodszym z Tytanów<sup>→ greek/titans, not in Polish yet</sup>, dzieci <ins>Gai</ins><sup>→ greek/gaia</sup>, czyli Ziemi, i Nieba. |
+| <a id="st-s1"></a>`s1` | Cronos is the youngest of the <ins>Titans</ins><sup>→ greek/titans</sup>, who are children of <ins>Gaia</ins><sup>→ greek/gaia</sup>, the Earth, and of Heaven. | Kronos jest najmłodszym z <ins>Tytanów</ins><sup>→ greek/titans</sup>, dzieci <ins>Gai</ins><sup>→ greek/gaia</sup>, czyli Ziemi, i Nieba. |
 | <a id="st-s2"></a>`s2` | He attacks his father with a sickle, and he is king of the gods before <ins>Zeus</ins><sup>→ greek/zeus</sup>. | Atakuje sierpem swojego ojca, a przed <ins>Zeusem</ins><sup>→ greek/zeus</sup> to on jest królem bogów. |
 | <a id="st-s3"></a>`s3` | His wife is his sister Rhea, who bears him <ins>Hestia</ins><sup>→ greek/hestia</sup>, <ins>Demeter</ins><sup>→ greek/demeter</sup>, <ins>Hera</ins><sup>→ greek/hera</sup>, <ins>Hades</ins><sup>→ greek/hades</sup>, <ins>Poseidon</ins><sup>→ greek/poseidon</sup> and Zeus. | Za żonę ma swoją siostrę Reę, która rodzi mu <ins>Hestię</ins><sup>→ greek/hestia</sup>, <ins>Demeter</ins><sup>→ greek/demeter</sup>, <ins>Herę</ins><sup>→ greek/hera</sup>, <ins>Hadesa</ins><sup>→ greek/hades</sup>, <ins>Posejdona</ins><sup>→ greek/poseidon</sup> i Zeusa. |
 | <a id="st-s4"></a>`s4` | Because he has learned that his own son will overcome him, he swallows his children at birth. | Ponieważ dowiedział się, że pokona go własny syn, połyka swoje dzieci zaraz po ich narodzinach. |
@@ -106,7 +106,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-fall-3"></a>`fall-3` | Fear seizes them all, but then Cronos takes courage and tells his mother that he will do the deed. | Wszystkich ogarnia strach, ale potem Kronos zdobywa się na odwagę i mówi matce, że dokona tego czynu. |
 | <a id="st-fall-4"></a>`fall-4` | She hides him in an ambush, puts the sickle in his hands and reveals the whole plot to him. | Gaja ukrywa go w zasadzce, wkłada mu w ręce sierp i wyjawia cały plan. |
 | <a id="st-fall-5"></a>`fall-5` | When Heaven comes at night and lies about Gaia, Cronos reaches out from the ambush and castrates him with the sickle. | Gdy Niebo przychodzi nocą i rozpościera się wokół Gai, Kronos wyciąga rękę z zasadzki i kastruje ojca sierpem. |
-| <a id="st-fall-6"></a>`fall-6` | From the blood Gaia later bears the <ins>Furies</ins><sup>→ greek/furies</sup>, the Giants and the nymphs called Meliae. | Z krwi Nieba Gaja rodzi później Erynie<sup>→ greek/furies, not in Polish yet</sup>, Gigantów i nimfy zwane Meliadami. |
+| <a id="st-fall-6"></a>`fall-6` | From the blood Gaia later bears the <ins>Furies</ins><sup>→ greek/furies</sup>, the Giants and the nymphs called Meliae. | Z krwi Nieba Gaja rodzi później <ins>Erynie</ins><sup>→ greek/furies</sup>, Gigantów i nimfy zwane Meliadami. |
 | <a id="st-fall-7"></a>`fall-7` | Cronos throws what he has cut off into the sea, and in the foam around it <ins>Aphrodite</ins><sup>→ greek/aphrodite</sup> grows. | To, co odciął, Kronos wrzuca do morza, a w pianie, która zbiera się wokół, wyrasta <ins>Afrodyta</ins><sup>→ greek/aphrodite</sup>. |
 | <a id="st-fall-8"></a>`fall-8` | Heaven calls his sons Titans in reproach and says that vengeance for the deed will come afterwards. | Niebo z wyrzutem nazywa swoich synów Tytanami i mówi, że później nadejdzie zemsta za ten czyn. |
 
@@ -162,7 +162,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-epimenides-1"></a>`v-epimenides-1` | According to Smith's <em>Dictionary</em>, Epimenides, a poet of Crete, calls the <ins>Furies</ins><sup>→ greek/furies</sup> daughters of Cronos and Euonyme. | Według <em>Słownika</em> Smitha Epimenides, poeta z Krety, nazywa Erynie<sup>→ greek/furies, not in Polish yet</sup> córkami Kronosa i Euonyme. |
+| <a id="st-v-epimenides-1"></a>`v-epimenides-1` | According to Smith's <em>Dictionary</em>, Epimenides, a poet of Crete, calls the <ins>Furies</ins><sup>→ greek/furies</sup> daughters of Cronos and Euonyme. | Według <em>Słownika</em> Smitha Epimenides, poeta z Krety, nazywa <ins>Erynie</ins><sup>→ greek/furies</sup> córkami Kronosa i Euonyme. |
 
 ### Variant: The Titans attack together
 
@@ -285,7 +285,7 @@ Shown on the Polish page:
 - **Record:** `image:cronos-relief-rijksmuseum`, [`content/images/cronos-relief-rijksmuseum.yaml`](../../../content/images/cronos-relief-rijksmuseum.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/cronos-relief-rijksmuseum.jpg" alt="Relief z terakoty: brodaty mężczyzna z chustą na głowie trzyma sierp i podnosi do ust dziecko; za nim kłosy zboża. Saturn, model wysokiego reliefu." width="360">
+<img src="../../../content/images/cronos-relief-rijksmuseum.jpg" alt="Relief z terakoty: brodaty mężczyzna z chustą na głowie trzyma sierp i podnosi do ust dziecko; za nim kłosy zboża, niżej głowa mężczyzny. Saturn, model wysokiego reliefu." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -294,7 +294,7 @@ Shown on the Polish page:
 | Date | about 1652–1653 | ok. 1652–1653 |
 | Institution | Rijksmuseum, Amsterdam | Rijksmuseum, Amsterdam |
 | Credit | Rijksmuseum, Amsterdam, on loan from the City of Amsterdam, BK-AM-51-14 | Rijksmuseum, Amsterdam, on loan from the City of Amsterdam, BK-AM-51-14 |
-| Alt text | Terracotta relief: a bearded man with a cloth around his head holds a sickle and lifts a child to his mouth, grain behind him. Saturn, Model for a High Relief. | Relief z terakoty: brodaty mężczyzna z chustą na głowie trzyma sierp i podnosi do ust dziecko; za nim kłosy zboża. Saturn, model wysokiego reliefu. |
+| Alt text | Terracotta relief: a bearded man in a headcloth holds a sickle and lifts a child to his mouth; behind, grain; below, a man's head. Saturn, Model for a High Relief. | Relief z terakoty: brodaty mężczyzna z chustą na głowie trzyma sierp i podnosi do ust dziecko; za nim kłosy zboża, niżej głowa mężczyzny. Saturn, model wysokiego reliefu. |
 
 ## <a id="approval"></a>Approval
 
@@ -309,7 +309,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/cronos` | `pl` | `sha256:b3c95cb0a61153df109fc5dc2460e7e682aa27f2e644a7cf046cd0d0f87f898c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:cronos-relief-rijksmuseum` | `pl` | `sha256:cd46c050423d7944d1ca992e0b47523368e87cc7ca9c59842b535e02d1b04af7` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:cronos-relief-rijksmuseum` | `pl` | `sha256:9db3739ed6e44e9cdb0826be85739ea83e19319c79de5cfab95aec61e59bb569` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/cronos pl` prints it from the content file.
 

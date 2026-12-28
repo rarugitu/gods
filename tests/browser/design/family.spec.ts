@@ -25,6 +25,44 @@ for (const { code } of languages) {
       }
     });
 
+    test(`${path} has room for whole names from left to right`, async ({
+      page,
+    }) => {
+      // The narrowest window of this layout, one between, and the widest page.
+      for (const width of [1168, 1200, 1280]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto(path);
+        await page.evaluate(() => document.fonts.ready);
+        const faults = await page.locator(".tree").evaluate((tree) => {
+          const edge = tree.getBoundingClientRect().right + 1;
+          const names = tree.querySelectorAll(
+            ".tree-name a, .tree-name .god, .tree-names span, .tree-caption",
+          );
+          return [...names].flatMap((name) => {
+            const out = name.getBoundingClientRect().right > edge;
+            const text = document.createTreeWalker(name, NodeFilter.SHOW_TEXT);
+            let cut = false;
+            for (let node = text.nextNode(); node; node = text.nextNode()) {
+              for (const word of (node.textContent ?? "").matchAll(/\S+/g)) {
+                const range = document.createRange();
+                range.setStart(node, word.index);
+                range.setEnd(node, word.index + word[0].length);
+                // A word with a hyphen may go on in the next line.
+                if (range.getClientRects().length > 1 && !/-/.test(word[0]))
+                  cut = true;
+              }
+            }
+            return out || cut ? [name.textContent?.trim() ?? ""] : [];
+          });
+        });
+        expect(faults, `at ${width} px`).toEqual([]);
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth),
+          `at ${width} px`,
+        ).toBeLessThanOrEqual(width);
+      }
+    });
+
     for (const width of [390, 1280]) {
       test(`${path} has no WCAG A or AA violation at ${width} px`, async ({
         page,
@@ -105,6 +143,67 @@ test("a union of another version says so, and titles keep their language", async
   await expect(
     page.locator(".tree cite", { hasText: "Die jüngere Edda" }).first(),
   ).toHaveAttribute("lang", "de");
+});
+
+test("a name that is copied with its remark is parted from it", async ({
+  page,
+}) => {
+  for (const [path, remark] of [
+    ["en/greek/family-tree/", ".tree-other"],
+    ["en/egyptian/family-tree/", ".tree-cut"],
+  ] as const) {
+    await page.goto(path);
+    const copied = await page
+      .locator(`${remark} > .tree-name`)
+      .evaluateAll((lines) =>
+        lines.map((line) => {
+          const name = line.firstElementChild?.textContent?.trim() ?? "";
+          getSelection()?.selectAllChildren(line);
+          return { name, text: getSelection()?.toString() ?? "" };
+        }),
+      );
+    expect(copied.length).toBeGreaterThan(0);
+    for (const { name, text } of copied) {
+      expect(text.slice(0, name.length + 1)).toMatch(/\s$/);
+    }
+  }
+});
+
+test("only a god with a relation in the tree has the link to it", async ({
+  page,
+}) => {
+  const link = page.getByRole("link", { name: "See in the family tree" });
+  // Honir stands in the tree as a name alone.
+  await page.goto("en/norse/family-tree/");
+  await expect(page.locator("#person_honir")).toHaveText("Honir");
+  await page.goto("en/norse/honir/");
+  await expect(
+    page.getByRole("link", { name: "Compare with other gods" }),
+  ).toBeVisible();
+  await expect(link).toHaveCount(0);
+  // Every god with a place in the tree has the link, unless alone there.
+  for (const pantheon of PANTHEONS) {
+    await page.goto(`en/${pantheon}/family-tree/`);
+    const places = await page.locator(".tree-place").evaluateAll((all) =>
+      all.flatMap((place) => {
+        const name = place.querySelector(
+          ":scope > .tree-person > .tree-name a.god",
+        );
+        const alone =
+          place.parentElement?.closest(".tree-place") === null &&
+          place.querySelector(".tree-branches, .tree-remark") === null &&
+          document.querySelector(`.tree a[href="#${place.id}"]`) === null;
+        return name === null
+          ? []
+          : [{ id: place.id, page: name.getAttribute("href") ?? "", alone }];
+      }),
+    );
+    expect(places.length).toBeGreaterThan(5);
+    for (const { id, page: address, alone } of places) {
+      const html = await (await page.request.get(address)).text();
+      expect(html.includes(`family-tree/#${id}"`), address).toBe(!alone);
+    }
+  }
 });
 
 test("the pages of a mythology and of a god lead to the tree", async ({

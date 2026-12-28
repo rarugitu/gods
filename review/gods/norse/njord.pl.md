@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](njord.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/njord`, [`content/gods/norse/njord.yaml`](../../../content/gods/norse/njord.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 31 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:3e372545f62906acdf1ca4eb7550832c2a5f7ab8f76f15a7b109239ebecbbcef`
+- **Fingerprint of the Polish text:** `sha256:e81c94fbe72598f1067c5a99718e91828d3cba0a1ad26e6e0e0f2c081bd6c763`
 
 ## <a id="contents"></a>Contents
 
@@ -37,6 +37,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `consort-skadi` | Skadi | Skadi |
 | Relative `child-freyr` | Freyr | Frejr |
 | Relative `child-freyja` | Freyja | Freja |
+| Relative `group-vanir` | Vanir | Wanowie |
 | Title of the myth `hostage` | The war and the hostages | Wojna i zakładnicy |
 | Title of the myth `noatun` | The lord of Noatun | Pan na Noatun |
 | Title of the myth `children` | The father of Freyr and Freyja | Ojciec Frejra i Frei |
@@ -55,6 +56,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Domain `wealth` | Wealth | Bogactwo |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
+| Heading over relatives of kind `member-of` | Member of | Należy do |
 
 Notes of the language check on names, labels and the file:
 
@@ -69,7 +71,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Njord is the god who rules the course of the wind and calms the fury of the sea. | Njord to bóg, który kieruje biegiem wiatru i uspokaja wzburzone morze. |
-| <a id="st-s2"></a>`s2` | He comes from the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>, who give him to the other gods as a hostage. | Wywodzi się z <ins>Wanów</ins><sup>→ glossary:aesir-and-vanir</sup>, którzy oddają go innym bogom jako zakładnika. |
+| <a id="st-s2"></a>`s2` | He comes from the <ins>Vanir</ins><sup>→ norse/vanir</sup>, who give him to the other gods as a hostage. | Wywodzi się z <ins>Wanów</ins><sup>→ norse/vanir</sup>, którzy oddają go innym bogom jako zakładnika. |
 | <a id="st-s3"></a>`s3` | He is the father of <ins>Freyr</ins><sup>→ norse/freyr</sup> and <ins>Freyja</ins><sup>→ norse/freyja</sup>. | Jest ojcem <ins>Frejra</ins><sup>→ norse/freyr</sup> i <ins>Frei</ins><sup>→ norse/freyja</sup>. |
 | <a id="st-s4"></a>`s4` | He prefers to live near the sea, but his wife <ins>Skadi</ins><sup>→ norse/skadi</sup> goes back to her father's home in the mountains. | Njord woli mieszkać nad morzem, ale jego żona <ins>Skadi</ins><sup>→ norse/skadi</sup> wraca w góry, do domu swojego ojca. |
 | <a id="st-s5"></a>`s5` | The <em>Heimskringla</em> tells of him as a ruler of the Swedes after the death of <ins>Odin</ins><sup>→ norse/odin</sup>. | <em>Heimskringla</em> opowiada o nim jako o władcy Szwedów po śmierci <ins>Odyna</ins><sup>→ norse/odin</sup>. |
@@ -83,7 +85,7 @@ Notes of the language check on names, labels and the file:
 | <a id="st-war-3"></a>`war-3` | In the <em>Prose Edda</em>, the two sides make peace, and both spit into a jar as a sign of it. | W <em>Eddzie prozaicznej</em> obie strony zawierają pokój i na znak tego plują do dzbana. |
 | <a id="st-war-4"></a>`war-4` | From this the gods shape Kvasir, a man so wise that he can answer every question. | Z tej śliny bogowie tworzą Kwasira, człowieka tak mądrego, że potrafi odpowiedzieć na każde pytanie. |
 | <a id="st-war-5"></a>`war-5` | The Vanir give the gods a hostage: Njord, who has grown up in Vanaheim, the home of the Vanir. | Wanowie oddają bogom jako zakładnika Njorda, który wychował się w Wanaheimie, siedzibie Wanów. |
-| <a id="st-war-6"></a>`war-6` | In return the Vanir receive the god Honir. | W zamian Wanowie otrzymują boga Honira. |
+| <a id="st-war-6"></a>`war-6` | In return the Vanir receive the god <ins>Honir</ins><sup>→ norse/honir</sup>. | W zamian Wanowie otrzymują boga <ins>Honira</ins><sup>→ norse/honir</sup>. |
 | <a id="st-war-7"></a>`war-7` | In the <em>Poetic Edda</em>, the giant Vafthrudnir says that Njord will go home to the Vanir when the world ends. | W <em>Eddzie poetyckiej</em> olbrzym Wafthrudnir mówi, że gdy nadejdzie koniec świata, Njord wróci do domu, do Wanów. |
 
 ### Myth: The lord of Noatun
@@ -102,7 +104,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-kin-1"></a>`kin-1` | When <ins>Loki</ins><sup>→ norse/loki</sup> insults <ins>Freyja</ins><sup>→ norse/freyja</sup> in the hall of the sea god Aegir, her father Njord defends her. | Gdy <ins>Loki</ins><sup>→ norse/loki</sup> obraża <ins>Freję</ins><sup>→ norse/freyja</sup> we dworze Aegira, boga morza, w jej obronie staje ojciec, Njord. |
+| <a id="st-kin-1"></a>`kin-1` | When <ins>Loki</ins><sup>→ norse/loki</sup> insults <ins>Freyja</ins><sup>→ norse/freyja</sup> in the hall of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, her father Njord defends her. | Gdy <ins>Loki</ins><sup>→ norse/loki</sup> obraża <ins>Freję</ins><sup>→ norse/freyja</sup> we dworze <ins>Aegira</ins><sup>→ norse/aegir-and-ran</sup>, boga morza, w jej obronie staje ojciec, Njord. |
 | <a id="st-kin-2"></a>`kin-2` | He says that he has a son whom no one hates and who is the foremost of the gods. | Njord mówi, że ma syna, do którego nikt nie żywi nienawiści i który jest pierwszy wśród bogów. |
 | <a id="st-kin-loki"></a>`kin-loki` | In the <em>Poetic Edda</em>, <ins>Loki</ins><sup>→ norse/loki</sup> says that Njord had <ins>Freyr</ins><sup>→ norse/freyr</sup> with his own sister. | W <em>Eddzie poetyckiej</em> <ins>Loki</ins><sup>→ norse/loki</sup> mówi, że <ins>Frejr</ins><sup>→ norse/freyr</sup> jest synem Njorda i jego własnej siostry. |
 | <a id="st-v-noatun-1"></a>`v-noatun-1` | In the <em>Prose Edda</em>, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage. | W <em>Eddzie prozaicznej</em> Frejr i Freja przychodzą na świat w Noatun, gdy ich ojciec Njord jest już u bogów jako zakładnik. |
@@ -145,6 +147,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 24, przeł. Anderson (ang.) |
 | *Poetic Edda*, Thrymskvitha 22, trans. Bellows | *Edda poetycka*, Thrymskvitha 22, przeł. Bellows (ang.) |
 | *Poetic Edda*, Vafthruthnismol 38–39, trans. Bellows | *Edda poetycka*, Vafthruthnismol 38–39, przeł. Bellows (ang.) |
+| *The Poetic Edda (Bellows)*, p. 10 | *Edda poetycka (Bellows)*, s. 10 |
 | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 10–11, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 10–11, przeł. Laing (ang.) |
 | *Poetic Edda*, Voluspo 21–23, trans. Bellows | *Edda poetycka*, Voluspo 21–23, przeł. Bellows (ang.) |
 | *Poetic Edda*, Voluspo 23–24, trans. Bellows | *Edda poetycka*, Voluspo 23–24, przeł. Bellows (ang.) |
@@ -220,7 +223,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/njord` | `pl` | `sha256:3e372545f62906acdf1ca4eb7550832c2a5f7ab8f76f15a7b109239ebecbbcef` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/njord` | `pl` | `sha256:e81c94fbe72598f1067c5a99718e91828d3cba0a1ad26e6e0e0f2c081bd6c763` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:njord-illustration-california` | `pl` | `sha256:cc2db522bbfbef1bb04f4cfd01c4b61e518e9d16fe9fa6c074f78254ae7e81c9` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/njord pl` prints it from the content file.

@@ -258,7 +258,7 @@ Shown on the English page and not on the Polish page: a quote on [`ships-5`](#st
 - **Record:** `image:cybele-statuette-met`, [`content/images/cybele-statuette-met.yaml`](../../../content/images/cybele-statuette-met.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/cybele-statuette-met.jpg" alt="Brązowa statuetka Kybele na wozie ciągniętym przez lwy: bogini w welonie i koronie w kształcie murów miejskich siedzi, trzymając okrągły bęben i czarę." width="360">
+<img src="../../../content/images/cybele-statuette-met.jpg" alt="Brązowa statuetka Kybele na wozie ciągniętym przez lwy: bogini w welonie i koronie w kształcie murów miejskich trzyma bęben i czarę; skrzynię wozu tworzą gładkie szare bloki." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -267,7 +267,7 @@ Shown on the English page and not on the Polish page: a quote on [`ships-5`](#st
 | Date | 2nd half of 2nd century AD | 2\. połowa II w. n.e. |
 | Institution | Metropolitan Museum of Art, New York | Metropolitan Museum of Art, Nowy Jork |
 | Credit | Metropolitan Museum of Art, New York, Gift of Henry G. Marquand, 1897, 97.22.24 | Metropolitan Museum of Art, New York, Gift of Henry G. Marquand, 1897, 97.22.24 |
-| Alt text | Bronze statuette of Cybele on a cart drawn by lions: veiled, in a crown like a city wall, she sits holding a round drum and a dish. | Brązowa statuetka Kybele na wozie ciągniętym przez lwy: bogini w welonie i koronie w kształcie murów miejskich siedzi, trzymając okrągły bęben i czarę. |
+| Alt text | Bronze statuette of Cybele on a cart drawn by lions: veiled, in a crown like a city wall, holding drum and dish; plain grey blocks form the cart's body. | Brązowa statuetka Kybele na wozie ciągniętym przez lwy: bogini w welonie i koronie w kształcie murów miejskich trzyma bęben i czarę; skrzynię wozu tworzą gładkie szare bloki. |
 
 ## <a id="approval"></a>Approval
 
@@ -282,7 +282,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `roman/cybele` | `pl` | `sha256:39375dde93a9f7149108960e13dd2792a17f15b4dad489f1d3076900757d4847` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:cybele-statuette-met` | `pl` | `sha256:978c2ac7d6843d77e52cf4f64a3db17e3f6ccdd05227bbdb9375a6b4b729ce84` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:cybele-statuette-met` | `pl` | `sha256:7625ab0fe6ff62d0e046dea79b0c0331449a4e4a765dfefc4fbd03361f0226ee` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/cybele pl` prints it from the content file.
 

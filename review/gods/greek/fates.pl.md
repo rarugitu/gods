@@ -246,7 +246,7 @@ Shown on the English page and not on the Polish page: a quote on [`thread-2`](#s
 - **Record:** `image:fates-engraving-met`, [`content/images/fates-engraving-met.yaml`](../../../content/images/fates-engraving-met.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/fates-engraving-met.jpg" alt="Miedzioryt: trzy siedzące kobiety z kądzielą, wrzecionem i motowidłem; najstarsza trzyma nić przy ustach. Trzy Mojry, Kloto, Lachesis i Atropos." width="360">
+<img src="../../../content/images/fates-engraving-met.jpg" alt="Miedzioryt: trzy siedzące kobiety z kądzielą, wrzecionem i motowidłem; najstarsza trzyma nić w ustach. Trzy Mojry, Kloto, Lachesis i Atropos." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -255,7 +255,7 @@ Shown on the English page and not on the Polish page: a quote on [`thread-2`](#s
 | Date | 1558–59 | 1558–59 |
 | Institution | Metropolitan Museum of Art, New York | Metropolitan Museum of Art, Nowy Jork |
 | Credit | Metropolitan Museum of Art, New York, Purchase, Joseph Pulitzer Bequest, 1917, 17.50.16-125 | Metropolitan Museum of Art, New York, Purchase, Joseph Pulitzer Bequest, 1917, 17.50.16-125 |
-| Alt text | Engraving: three seated women with distaff, spindle and reel; the oldest draws a thread to her mouth. The Three Fates Clotho, Lachesis, and Atropos. | Miedzioryt: trzy siedzące kobiety z kądzielą, wrzecionem i motowidłem; najstarsza trzyma nić przy ustach. Trzy Mojry, Kloto, Lachesis i Atropos. |
+| Alt text | Engraving: three seated women with distaff, spindle and reel; the oldest holds a thread between her lips. The Three Fates Clotho, Lachesis, and Atropos. | Miedzioryt: trzy siedzące kobiety z kądzielą, wrzecionem i motowidłem; najstarsza trzyma nić w ustach. Trzy Mojry, Kloto, Lachesis i Atropos. |
 
 ## <a id="approval"></a>Approval
 
@@ -270,7 +270,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/fates` | `pl` | `sha256:48bd9620f956e985787e05810f762e4746325a70710cd5153017e644e63a8c2a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:fates-engraving-met` | `pl` | `sha256:1c232b8ebfcc938fa447c3b63722a6f375134b3c6645b180fb7db42274216556` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:fates-engraving-met` | `pl` | `sha256:8ff23c87d8f96292f4df4994babfbad4211918de45bedafe0d08c8cc8e8b7472` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/fates pl` prints it from the content file.
 

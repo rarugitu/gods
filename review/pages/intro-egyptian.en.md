@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `page:intro-egyptian`, [`content/pages/intro-egyptian.yaml`](../../content/pages/intro-egyptian.yaml) · plain page · about mythology
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 39 (39 sentences)
 - **Checker's verdicts:** 39 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 140; 140 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:4d46cf8b38b902e3f22ec500f601530eeef8eb451900cd53ea561419fdd40382`
+- **Fingerprint of the English text and its evidence:** `sha256:a7437bec59eb6b2d096c17bc2a6222570f53d1793fbdd19921b40446251690f4`
 
 ## <a id="contents"></a>Contents
 
@@ -90,7 +90,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-begin-3"></a>`begin-3`
 
-<strong>Without help he brings the god Shu and the goddess Tefnut into being.</strong>
+<strong>Without help he brings the god <ins>Shu</ins><sup>→ egyptian/shu</sup> and the goddess Tefnut into being.</strong>
 
 - *Legends of the Gods*, p. 3, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 129](https://archive.org/details/india.history.resource.91924/page/n129/mode/1up)
 
@@ -116,7 +116,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 131.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-begin-4"></a>`begin-4`
 
@@ -146,7 +146,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-begin-5"></a>`begin-5`
 
-<strong>The children of Shu and Tefnut are the earth god Geb and the sky goddess Nut.</strong>
+<strong>The children of Shu and Tefnut are the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>.</strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -164,7 +164,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 50.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-begin-6"></a>`begin-6`
 
@@ -774,7 +774,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-cities-3"></a>`cities-3`
 
-<strong>At <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, according to Breasted, the old god Atum stood at the head of nine gods, an <ins>ennead</ins><sup>→ glossary:ennead</sup>.</strong>
+<strong>At <ins>Heliopolis</ins><sup>→ glossary:heliopolis</sup>, according to Breasted, the old god <ins>Atum</ins><sup>→ egyptian/atum</sup> stood at the head of nine gods, an <ins>ennead</ins><sup>→ glossary:ennead</sup>.</strong>
 
 - Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 42<br>source `breasted` · rank 32 · group B · volume `breasted` · [scan page 66](https://archive.org/details/developmentofrel00brea/page/n65/mode/1up) (printed 42)
 
@@ -790,7 +790,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 66.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-cities-4"></a>`cities-4`
 
@@ -1006,8 +1006,8 @@ Entries this page links to that are reviewed on another sheet:
 - [`glossary:pyramid-texts`](../gods/egyptian/ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
 - [`glossary:eye-of-horus`](../gods/egyptian/horus.en.md#g-eye-of-horus) Eye of Horus: approved by the checks on 2026-12-25
 - [`glossary:weighing-of-the-heart`](../gods/egyptian/horus.en.md#g-weighing-of-the-heart) Weighing of the heart: approved by the checks on 2026-12-25
-- [`glossary:heliopolis`](../gods/egyptian/ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
-- [`glossary:ennead`](../gods/egyptian/osiris.en.md#g-ennead) Ennead: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](../gods/egyptian/ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
+- [`glossary:ennead`](../gods/egyptian/osiris.en.md#g-ennead) Ennead: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1029,7 +1029,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `page:intro-egyptian` | `en` | `sha256:4d46cf8b38b902e3f22ec500f601530eeef8eb451900cd53ea561419fdd40382` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `page:intro-egyptian` | `en` | `sha256:a7437bec59eb6b2d096c17bc2a6222570f53d1793fbdd19921b40446251690f4` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint page:intro-egyptian en` prints it from the content file.
 

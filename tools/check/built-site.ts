@@ -395,6 +395,20 @@ function textsOf(doc: ContentFile): Needle[] {
     add("internal", flag.note);
     add("internal", flag.answer);
   }
+  // The reasons given to the checks, for what a page leaves out.
+  if (doc.fileType === "god-page") {
+    for (const relative of doc.relatives ?? []) {
+      add("internal", relative.oneSided);
+    }
+    for (const variant of doc.variants ?? []) {
+      add("internal", variant.noRelative);
+    }
+  }
+  if (doc.fileType === "people") {
+    for (const person of Object.values(doc.people)) {
+      add("internal", person.distinct);
+    }
+  }
   if (doc.fileType === "image") {
     add("image", doc.file);
     // The address of any version of it, whatever its width.

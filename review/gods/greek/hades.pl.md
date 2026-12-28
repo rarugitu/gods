@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](hades.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hades`, [`content/gods/greek/hades.yaml`](../../../content/gods/greek/hades.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 56 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 57 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 1 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:75d98ca30ae1894dac4640bb58e6421b2eaee77a65f8b484a9a238f5cd459749`
+- **Fingerprint of the Polish text:** `sha256:ed230b460d186702d1872d92f047574ce3f1db15ede64fe5a4012f8e4400a573`
 
 ## <a id="contents"></a>Contents
 
@@ -45,6 +45,7 @@ Nothing on this sheet is marked for attention.
 | Relative `sibling-poseidon` | Poseidon | Posejdon |
 | Relative `sibling-zeus` | Zeus | Zeus |
 | Relative `consort-persephone` | Persephone | Persefona |
+| Relative `child-furies` | Furies | Erynie |
 | Title of the myth `share` | The sons of Cronos | Synowie Kronosa |
 | Title of the myth `house` | The house below the earth | Dom pod ziemią |
 | Title of the myth `taking` | The taking of Persephone | Porwanie Persefony |
@@ -52,6 +53,7 @@ Nothing on this sheet is marked for attention.
 | Title of the myth `visitors` | Visitors to the lower world | Goście w świecie podziemnym |
 | Title of the myth `dreaded` | The dreaded god | Bóg budzący lęk |
 | Title of the variant `v-lots` | The casting of lots | Ciągnięcie losów |
+| Title of the variant `v-furies` | Father of the Furies | Ojciec Erynii |
 | Title of the variant `v-forced` | The seed eaten by force | Ziarno zjedzone pod przymusem |
 | Title of the variant `v-half` | Half of the year | Połowa roku |
 
@@ -67,6 +69,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Heading over relatives of kind `parent` | Parents | Rodzice |
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
 | Heading over relatives of kind `consort` | Unions | Związki |
+| Heading over relatives of kind `child` | Children | Dzieci |
 
 Notes of the language check on names, labels and the file:
 
@@ -79,9 +82,9 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Hades is the god of the lower world and the lord of the dead. | Hades jest bogiem świata podziemnego i panem zmarłych. |
-| <a id="st-s2"></a>`s2` | He is a son of Cronos and Rhea and a brother of <ins>Zeus</ins><sup>→ greek/zeus</sup> and <ins>Poseidon</ins><sup>→ greek/poseidon</sup>. | Jest synem Kronosa i Rei oraz bratem <ins>Zeusa</ins><sup>→ greek/zeus</sup> i <ins>Posejdona</ins><sup>→ greek/poseidon</sup>. |
+| <a id="st-s2"></a>`s2` | He is a son of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and a brother of <ins>Zeus</ins><sup>→ greek/zeus</sup> and <ins>Poseidon</ins><sup>→ greek/poseidon</sup>. | Jest synem <ins>Kronosa</ins><sup>→ greek/cronos</sup> i Rei oraz bratem <ins>Zeusa</ins><sup>→ greek/zeus</sup> i <ins>Posejdona</ins><sup>→ greek/poseidon</sup>. |
 | <a id="st-s3"></a>`s3` | A fearful hound guards his house and lets nobody out again. | Jego domu strzeże straszny pies, który nikogo nie wypuszcza z powrotem. |
-| <a id="st-s4"></a>`s4` | He carries off Persephone, the daughter of Zeus and <ins>Demeter</ins><sup>→ greek/demeter</sup>, and she becomes his wife. | Porywa Persefonę, córkę Zeusa i <ins>Demeter</ins><sup>→ greek/demeter</sup>, a ona zostaje jego żoną. |
+| <a id="st-s4"></a>`s4` | He carries off <ins>Persephone</ins><sup>→ greek/persephone</sup>, the daughter of Zeus and <ins>Demeter</ins><sup>→ greek/demeter</sup>, and she becomes his wife. | Porywa <ins>Persefonę</ins><sup>→ greek/persephone</sup>, córkę Zeusa i <ins>Demeter</ins><sup>→ greek/demeter</sup>, a ona zostaje jego żoną. |
 | <a id="st-s5"></a>`s5` | She spends a third of every year with him below and the rest of it with the other gods. | Trzecią część każdego roku spędza ona z nim w podziemiach, a resztę z innymi bogami. |
 
 ### Myth: The sons of Cronos
@@ -91,10 +94,10 @@ Notes of the language check on names, labels and the file:
 | <a id="st-share-1"></a>`share-1` | Hades is one of the children whom Cronos swallows as soon as they are born. | Hades jest jednym z dzieci, które Kronos połyka zaraz po narodzinach. |
 | <a id="st-share-2"></a>`share-2` | Cronos has learned that a son of his own is destined to overcome him. | Kronos dowiedział się, że jest mu przeznaczone ulec własnemu synowi. |
 | <a id="st-share-3"></a>`share-3` | Years later Cronos, vanquished by his son <ins>Zeus</ins><sup>→ greek/zeus</sup>, brings his children up again. | Po latach Kronos, pokonany przez swojego syna <ins>Zeusa</ins><sup>→ greek/zeus</sup>, zwraca połknięte dzieci. |
-| <a id="st-share-4"></a>`share-4` | The gods whom Rhea bore to Cronos then make war on the <ins>Titans</ins><sup>→ glossary:titans</sup> for ten full years. | Bogowie, których Rea urodziła Kronosowi, toczą potem wojnę z <ins>Tytanami</ins><sup>→ glossary:titans</sup> przez dziesięć pełnych lat. |
+| <a id="st-share-4"></a>`share-4` | The gods whom Rhea bore to Cronos then make war on the <ins>Titans</ins><sup>→ greek/titans</sup> for ten full years. | Bogowie, których Rea urodziła Kronosowi, toczą potem wojnę z <ins>Tytanami</ins><sup>→ greek/titans</sup> przez dziesięć pełnych lat. |
 | <a id="st-share-5"></a>`share-5` | In Apollodorus, the <ins>Cyclopes</ins><sup>→ glossary:cyclopes</sup> arm Hades with a helmet, Zeus with the thunderbolt and Poseidon with a <ins>trident</ins><sup>→ glossary:trident</sup>. | U Apollodorosa <ins>Cyklopi</ins><sup>→ glossary:cyclopes</sup> uzbrajają Hadesa w hełm, Zeusa w piorun, a Posejdona w <ins>trójząb</ins><sup>→ glossary:trident</sup>. |
 | <a id="st-share-6"></a>`share-6` | When the war with the Titans is settled, Zeus divides their honours among the gods. | Gdy wojna z Tytanami jest rozstrzygnięta, Zeus rozdziela między bogów zaszczyty. |
-| <a id="st-share-7"></a>`share-7` | In the <em>Homeric Hymn to Demeter</em>, Helios, who watches over gods and men, says that Hades received a third share at the first division. | W <em>Hymnie homeryckim do Demeter</em> Helios, który czuwa nad bogami i ludźmi, mówi, że przy pierwszym podziale Hades otrzymał trzecią część. |
+| <a id="st-share-7"></a>`share-7` | In the <em>Homeric Hymn to Demeter</em>, <ins>Helios</ins><sup>→ greek/helios</sup>, who watches over gods and men, says that Hades received a third share at the first division. | W <em>Hymnie homeryckim do Demeter</em> <ins>Helios</ins><sup>→ greek/helios</sup>, który czuwa nad bogami i ludźmi, mówi, że przy pierwszym podziale Hades otrzymał trzecią część. |
 
 ### Myth: The house below the earth
 
@@ -113,7 +116,7 @@ Notes of the language check on names, labels and the file:
 |   | English | Polish |
 |---|---|---|
 | <a id="st-taking-1"></a>`taking-1` | Zeus gives his daughter Persephone to Hades as a wife. | Zeus daje Hadesowi za żonę swoją córkę Persefonę. |
-| <a id="st-taking-2"></a>`taking-2` | By the will of Zeus and to please Hades, Earth makes a marvellous flower grow as a snare for the girl, a narcissus. | Z woli Zeusa i chcąc dogodzić Hadesowi, Ziemia sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz. |
+| <a id="st-taking-2"></a>`taking-2` | By the will of Zeus and to please Hades, <ins>Earth</ins><sup>→ greek/gaia</sup> makes a marvellous flower grow as a snare for the girl, a narcissus. | Z woli Zeusa i chcąc dogodzić Hadesowi, <ins>Ziemia</ins><sup>→ greek/gaia</sup> sprawia, że jako pułapka na dziewczynę wyrasta cudowny kwiat, narcyz. |
 | <a id="st-taking-3"></a>`taking-3` | When she reaches for it, the ground opens and the god springs out with his immortal horses. | Gdy Persefona po niego sięga, ziemia się rozstępuje i wyskakuje z niej bóg ze swoimi nieśmiertelnymi końmi. |
 | <a id="st-taking-4"></a>`taking-4` | He takes her on his golden chariot against her will, while she cries out to her father. | Zabiera ją na swój złoty rydwan wbrew jej woli, a ona krzykiem wzywa ojca. |
 | <a id="st-taking-5"></a>`taking-5` | Demeter, in her anger, keeps the seed hidden from men, and Zeus sends <ins>Hermes</ins><sup>→ greek/hermes</sup> to bring Persephone back. | Rozgniewana Demeter ukrywa przed ludźmi ziarno, a Zeus posyła <ins>Hermesa</ins><sup>→ greek/hermes</sup>, by sprowadził Persefonę z powrotem. |
@@ -162,6 +165,12 @@ Notes of the language check on names, labels and the file:
 | <a id="st-v-lots-1"></a>`v-lots-1` | In the <em>Iliad</em>, Poseidon says that the three brothers cast lots and that the murky darkness fell to Hades. | W <em>Iliadzie</em> Posejdon mówi, że trzej bracia ciągnęli losy i że Hadesowi przypadł gęsty mrok. |
 | <a id="st-v-lots-2"></a>`v-lots-2` | Apollodorus also tells of the lots. | O ciągnięciu losów opowiada także Apollodoros. |
 
+### Variant: Father of the Furies
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-furies-1"></a>`v-furies-1` | Smith’s <em>Dictionary</em> reports that the <ins>Furies</ins><sup>→ greek/furies</sup> are said to be daughters of Hades and Persephone. | <em>Słownik</em> Smitha podaje, że <ins>Erynie</ins><sup>→ greek/furies</sup> uchodzą za córki Hadesa i Persefony. |
+
 ### Variant: The seed eaten by force
 
 |   | English | Polish |
@@ -191,6 +200,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Homer, *Iliad* 15\.184–205, trans. Murray | Homer, *Iliada* 15\.184–205, przeł. Murray (ang.) |
 | Hesiod, *Theogony* 912–914, trans. Evelyn-White | Hezjod, *Teogonia* 912–914, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 2\.77–87, trans. Evelyn-White | *Hymny homeryckie* 2\.77–87, przeł. Evelyn-White (ang.) |
+| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Persephone | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Persephone |
 | Hesiod, *Theogony* 767–774, trans. Evelyn-White | Hezjod, *Teogonia* 767–774, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 2\.445–447, trans. Evelyn-White | *Hymny homeryckie* 2\.445–447, przeł. Evelyn-White (ang.) |
 | Apollodorus, *The Library* 1\.5.3, trans. Frazer | Apollodoros, *Biblioteka* 1\.5.3, przeł. Frazer (ang.) |
@@ -233,7 +243,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | Homer, *Iliad* 5\.395–402, trans. Murray | Homer, *Iliada* 5\.395–402, przeł. Murray (ang.) |
 | *Homeric Hymns* 2\.357–373, trans. Evelyn-White | *Hymny homeryckie* 2\.357–373, przeł. Evelyn-White (ang.) |
 | *Homeric Hymns* 2\.390–413, trans. Evelyn-White | *Hymny homeryckie* 2\.390–413, przeł. Evelyn-White (ang.) |
-| Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Persephone | Smith, *Dictionary of Greek and Roman Biography and Mythology*, hasło Persephone |
 | Hesiod, *Theogony* 295–312, trans. Evelyn-White | Hezjod, *Teogonia* 295–312, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 132–149, trans. Evelyn-White | Hezjod, *Teogonia* 132–149, przeł. Evelyn-White (ang.) |
 | Hesiod, *Theogony* 139–141, trans. Evelyn-White | Hezjod, *Teogonia* 139–141, przeł. Evelyn-White (ang.) |
@@ -306,7 +315,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-cyclopes"></a>Cyclopes (`glossary:cyclopes`)
 
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 |   | English | Polish |
 |---|---|---|
@@ -314,7 +323,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 |   | English | Polish |
 |---|---|---|
-| <a id="g-cyclopes--g1"></a>`g1` | In the <em>Theogony</em>, the Cyclopes are three children of Earth and Heaven, with a single eye in the middle of the forehead. | W <em>Teogonii</em> Cyklopi to troje dzieci Ziemi i Nieba, z jednym okiem pośrodku czoła. |
+| <a id="g-cyclopes--g1"></a>`g1` | In the <em>Theogony</em>, the Cyclopes are three children of <ins>Earth</ins><sup>→ greek/gaia</sup> and Heaven, with a single eye in the middle of the forehead. | W <em>Teogonii</em> Cyklopi to troje dzieci <ins>Ziemi</ins><sup>→ greek/gaia</sup> i Nieba, z jednym okiem pośrodku czoła. |
 | <a id="g-cyclopes--g2"></a>`g2` | They give <ins>Zeus</ins><sup>→ greek/zeus</sup> the thunder and make the thunderbolt. | Dają <ins>Zeusowi</ins><sup>→ greek/zeus</sup> grom i sporządzają piorun. |
 | <a id="g-cyclopes--g4"></a>`g4` | In the <em>Odyssey</em>, the Cyclopes are an overweening and lawless folk who live in caves on the mountains. | W <em>Odysei</em> Cyklopi to butny i nieznający praw lud, który mieszka w jaskiniach w górach. |
 
@@ -330,9 +339,9 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hades` | `pl` | `sha256:75d98ca30ae1894dac4640bb58e6421b2eaee77a65f8b484a9a238f5cd459749` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hades` | `pl` | `sha256:ed230b460d186702d1872d92f047574ce3f1db15ede64fe5a4012f8e4400a573` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:cerberus` | `pl` | `sha256:10fc708b7b440e471a8af4de7c3725ff4ab36107885979e4a794545627c0430b`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:cyclopes` | `pl` | `sha256:271ff916d664024f4f5f96ed54939f5335a8d9acdbf9dea4c4b6f327c339f9eb`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:cyclopes` | `pl` | `sha256:a09c6e83d2c2495dae4692aea2787dfc3d8284c7b52d09200dcabcc503be56ef`<br>recorded with `with: greek/hades` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hades-woodcut-chicago` | `pl` | `sha256:0e9c79b54ce24a8a4a38369638338205c7088e5bec32a6c3c329e789fd3cbad7` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hades pl` prints it from the content file.

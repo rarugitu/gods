@@ -1,0 +1,21 @@
+# Invented test data: people without a page. Nobody has approved this list, so
+# no word of it may stand on the public site. Nulla is named by the approved
+# page of Testus; that she has a father is told here alone.
+people:
+  testian/nulla:
+    name: { en: Nulla, pl: Nulla }
+    distinct: An invented reason that no page of the site may print.
+    relatives:
+      - id: parent-elder
+        kind: parent
+        name: { en: The Unseen Elder, pl: Niewidziany Starzec }
+        ref: testian/elder
+        cites:
+          - source: handbook
+            passage: { en: entry "Testus", pl: hasło „Testus” }
+            volume: handbook-1
+            pages: [0]
+            quotes:
+              - text: Others make Nulla his mother.
+  testian/elder:
+    name: { en: The Unseen Elder, pl: Niewidziany Starzec }

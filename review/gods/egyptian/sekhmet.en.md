@@ -1042,7 +1042,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
 - [`glossary:apep`](set.en.md#g-apep) Apep: approved by the checks on 2026-12-25
 
 <sub>[↑ contents](#contents)</sub>

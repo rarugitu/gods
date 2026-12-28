@@ -7,6 +7,8 @@ search:
   - how: "The Latin and English pages without a hit were searched by word (Mercuri-, Maia, Cylleni-, Atlas, messenger): nothing more on him; scan page 461, where the dream goes on, was read whole"
   - how: "Looked for and not found: any line that connects him with trade, merchants, thieves or roads"
   - how: "Every address was set by the stored Latin of the facing page, its lines counted and compared with the margin numbers"
+  - how: >-
+      Supplement of 2026-12-28 (audit P2.4): passages that the page now cites and that this file did not hold, read in the stored text at the address the page gives (b8-308 and b8-333). Neither names Mercury: they say who Evander is, whose father b8-138 names, and who his mother is.
 coverage: full
 unread: ""
 
@@ -169,6 +171,41 @@ passages:
       (8.337–361, scan pages 95 and 97). "Your" is plural in the Latin
       ("vobis"). The Trojans descend from Atlas through Electra
       (8.134–137, scan pages 81 and 83).
+
+  - id: b8-308
+    passage: "8.308–313"
+    volume: aeneid-2
+    pages: [93]
+    topics: [other]
+    says: >-
+      After the rites the old king walks back to the city with Aeneas and his
+      son at his side. Aeneas admires what he sees and asks about the men of
+      old. Then King Evander, the founder of Rome's citadel, speaks.
+    quotes:
+      - text: "Then King Evander, founder of Rome’s citadel"
+        page: 93
+    names: [Evander, Aeneas, Rome]
+    note: >-
+      Does not name Mercury. It names the speaker of b8-333; Aeneas has told
+      this king that his father is Mercury (b8-138).
+
+  - id: b8-333
+    passage: "8.333–336"
+    volume: aeneid-2
+    pages: [95]
+    topics: [other]
+    says: >-
+      Evander tells Aeneas that Fortune and Fate, the dread warnings of his
+      mother, the nymph Carmentis, and the word of Apollo brought him to this
+      land, an outcast from his own.
+    quotes:
+      - text: "the dread warnings of my mother, the nymph Car- mentis, and Apollo’s divine warrant, drove me hither"
+        page: 95
+    names: [the nymph Carmentis, Apollo, Fortune, Fate]
+    note: >-
+      Evander speaks (b8-308). Does not name Mercury: that he is Evander's
+      father is said at 8.138 (b8-138). Only the two together make Carmentis
+      the mother of a son of Mercury; Virgil does not say it in one place.
 
 silent:
   - topic: worship

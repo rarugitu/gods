@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](osiris.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/osiris`, [`content/gods/egyptian/osiris.yaml`](../../../content/gods/egyptian/osiris.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 68 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:8935c9c861e41ff5df7db2725b10e874d1b8c6acea10a31e4b06e31471e90482`
+- **Fingerprint of the Polish text:** `sha256:ce94154c712186f48660fa87e6e5301a87d6a8533bb049bdb82447fe7c3b85fa`
 
 ## <a id="contents"></a>Contents
 
@@ -50,6 +50,7 @@ Nothing on this sheet is marked for attention.
 | Relative `isis-consort` | Isis | Izyda |
 | Relative `nephthys-consort` | Nephthys | Neftyda |
 | Relative `horus` | Horus | Horus |
+| Relative `min` | Min | Min |
 | Relative `anubis` | Anubis | Anubis |
 | Relative `horus-the-elder-child` | Horus the Elder | Horus Starszy |
 | Relative `dionysus` | Dionysus | Dionizos |
@@ -91,7 +92,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-summary-1"></a>`summary-1` | Osiris is the king of the dead, who are judged in his presence. | Ozyrys jest królem zmarłych, których sądzi się w jego obecności. |
-| <a id="st-summary-2"></a>`summary-2` | He is the first-born son of the earth god Geb and the sky goddess Nut. | Jest pierworodnym synem boga ziemi Geba i bogini nieba Nut. |
+| <a id="st-summary-2"></a>`summary-2` | He is the first-born son of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>. | Jest pierworodnym synem boga ziemi <ins>Geba</ins><sup>→ egyptian/geb</sup> i bogini nieba <ins>Nut</ins><sup>→ egyptian/nut</sup>. |
 | <a id="st-summary-3"></a>`summary-3` | <ins>Isis</ins><sup>→ egyptian/isis</sup> is both his sister and his wife, and <ins>Horus</ins><sup>→ egyptian/horus</sup> is their son. | <ins>Izyda</ins><sup>→ egyptian/isis</sup> jest zarazem jego siostrą i żoną, a <ins>Horus</ins><sup>→ egyptian/horus</sup> jest ich synem. |
 | <a id="st-summary-4"></a>`summary-4` | Plutarch, a Greek writer, tells how <ins>Set</ins><sup>→ egyptian/set</sup>, the god’s brother, traps him in a chest and later tears his body into 14 pieces. | Grecki pisarz Plutarch opowiada, jak <ins>Set</ins><sup>→ egyptian/set</sup>, brat Ozyrysa, podstępem zamyka go w skrzyni, a później rozrywa jego ciało na 14 części. |
 | <a id="st-summary-5"></a>`summary-5` | In the <em>Book of the Dead</em> he is raised up and stands alive for ever. | W <em>Księdze Umarłych</em> zostaje podniesiony i stoi żywy na wieki. |
@@ -161,13 +162,13 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-ra-1"></a>`v-ra-1` | In two spells of the <em>Book of the Dead</em> his father is the sun god <ins>Ra</ins><sup>→ egyptian/ra</sup>, not Geb. | W dwóch zaklęciach <em>Księgi Umarłych</em> jego ojcem jest bóg słońca <ins>Ra</ins><sup>→ egyptian/ra</sup>, a nie Geb. |
-| <a id="st-v-ra-2"></a>`v-ra-2` | Plutarch too makes him a son of the sun god, whom he calls Helios. | Także Plutarch czyni Ozyrysa synem boga słońca, którego nazywa Heliosem. |
+| <a id="st-v-ra-2"></a>`v-ra-2` | Plutarch too makes him a son of the sun god, whom he calls <ins>Helios</ins><sup>→ greek/helios</sup>. | Także Plutarch czyni Ozyrysa synem boga słońca, którego nazywa <ins>Heliosem</ins><sup>→ greek/helios</sup>. |
 
 ### Variant: Son of Shu and Tefnut
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-v-shu-1"></a>`v-shu-1` | A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Osiris, in the other his parents. | Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej Szu i Tefnut są dziadkami Ozyrysa, w drugiej jego rodzicami. |
+| <a id="st-v-shu-1"></a>`v-shu-1` | A story of the creation survives in two versions: in one <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut are the grandparents of Osiris, in the other his parents. | Opowieść o stworzeniu świata zachowała się w dwóch wersjach: w jednej <ins>Szu</ins><sup>→ egyptian/shu</sup> i Tefnut są dziadkami Ozyrysa, w drugiej jego rodzicami. |
 
 ### Variant: Father of Horus the Elder
 
@@ -238,6 +239,9 @@ Each citation of the page once, as the English and the Polish page print it.
 | Diodorus, *Historical Library*, book 1, p. 27, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 27, przeł. Booth (ang.) |
 | Plutarch, *On Isis and Osiris* 14, trans. Mead | Plutarch, *O Izydzie i Ozyrysie* 14, przeł. Mead (ang.) |
 | *Legends of the Gods*, p. 105, trans. Budge | *Legends of the Gods*, s. 105, przeł. Budge (ang.) |
+| *The Book of the Dead*, ch. 17, p. 95, trans. Budge | *Księga Umarłych*, rozdz. 17, s. 95, przeł. Budge (ang.) |
+| *The Book of the Dead*, ch. 145, p. 461, trans. Budge | *Księga Umarłych*, rozdz. 145, s. 461, przeł. Budge (ang.) |
+| Müller, *Egyptian Mythology*, p. 139 | Müller, *Egyptian Mythology*, s. 139 |
 | Diodorus, *Historical Library*, book 1, p. 24, trans. Booth | Diodor, *Biblioteka historyczna*, ks. 1, s. 24, przeł. Booth (ang.) |
 | Herodotus, *History* 2\.144, trans. Macaulay | Herodot, *Dzieje* 2\.144, przeł. Macaulay (ang.) |
 | *The Book of the Dead*, ch. 125, p. 360, trans. Budge | *Księga Umarłych*, rozdz. 125, s. 360, przeł. Budge (ang.) |
@@ -385,7 +389,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-ennead"></a>Ennead (`glossary:ennead`)
 
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 |   | English | Polish |
 |---|---|---|
@@ -394,7 +398,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |   | English | Polish |
 |---|---|---|
 | <a id="g-ennead--g1"></a>`g1` | An ennead is a group of nine gods; the priests of the city of Heliopolis, Budge writes, believed in three such companies of gods. | Enneada to grupa dziewięciu bogów; kapłani miasta Heliopolis, pisze Budge, wierzyli w trzy takie zgromadzenia bogów. |
-| <a id="g-ennead--g2"></a>`g2` | One old list names Atum, Shu, Tefnut, Geb, Nut, <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup>, <ins>Set</ins><sup>→ egyptian/set</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Pewien stary spis wymienia Atuma, Szu, Tefnut, Geba, Nut, <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup>, <ins>Izydę</ins><sup>→ egyptian/isis</sup>, <ins>Seta</ins><sup>→ egyptian/set</sup> i <ins>Neftydę</ins><sup>→ egyptian/nephthys</sup>. |
+| <a id="g-ennead--g2"></a>`g2` | One old list names <ins>Atum</ins><sup>→ egyptian/atum</sup>, <ins>Shu</ins><sup>→ egyptian/shu</sup>, Tefnut, <ins>Geb</ins><sup>→ egyptian/geb</sup>, <ins>Nut</ins><sup>→ egyptian/nut</sup>, <ins>Osiris</ins><sup>→ egyptian/osiris</sup>, <ins>Isis</ins><sup>→ egyptian/isis</sup>, <ins>Set</ins><sup>→ egyptian/set</sup> and <ins>Nephthys</ins><sup>→ egyptian/nephthys</sup>. | Pewien stary spis wymienia <ins>Atuma</ins><sup>→ egyptian/atum</sup>, <ins>Szu</ins><sup>→ egyptian/shu</sup>, Tefnut, <ins>Geba</ins><sup>→ egyptian/geb</sup>, <ins>Nut</ins><sup>→ egyptian/nut</sup>, <ins>Ozyrysa</ins><sup>→ egyptian/osiris</sup>, <ins>Izydę</ins><sup>→ egyptian/isis</sup>, <ins>Seta</ins><sup>→ egyptian/set</sup> i <ins>Neftydę</ins><sup>→ egyptian/nephthys</sup>. |
 
 ### <a id="g-field-of-reeds"></a>Field of Reeds (`glossary:field-of-reeds`)
 
@@ -422,11 +426,11 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/osiris` | `pl` | `sha256:8935c9c861e41ff5df7db2725b10e874d1b8c6acea10a31e4b06e31471e90482` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/osiris` | `pl` | `sha256:ce94154c712186f48660fa87e6e5301a87d6a8533bb049bdb82447fe7c3b85fa` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:ammit` | `pl` | `sha256:d6b5e45c32dfd572283d709cce8ca6d160c16d48764573bb426502fe97f00d7e`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:apis` | `pl` | `sha256:d8ce39ecc28fb3f771d3a5a3a780045a7dc30034174d4d168360383aed599951`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `glossary:djed` | `pl` | `sha256:f62dd99b2212ba171fca50b7ec867034784ae91d604f5dc53745d06f8e4b248c`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:ennead` | `pl` | `sha256:047ccaf22056e12381ac6cd87a9b066ea274b62cc7cb2c16569e4c35b918b1f9`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `glossary:ennead` | `pl` | `sha256:cba53c0bd7cccf39b047c8b05b01af5e516d2775e2db62fe11b2bca06a2d93c7`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:field-of-reeds` | `pl` | `sha256:9c73c53311ee538db1ab94c827a4691b33b3a849f8fca09c496d8fc0ad1a047e`<br>recorded with `with: egyptian/osiris` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 | `image:osiris-statuette-cleveland` | `pl` | `sha256:6af36338b40b0ef91933cabdb2a24e5e66ad46bfe8ed4bf280eb0c166d842a87` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 

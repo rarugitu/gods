@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/thoth`, [`content/gods/egyptian/thoth.yaml`](../../../content/gods/egyptian/thoth.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 56 (40 sentences, 5 domains, 4 symbols, 5 relatives, 2 cited name forms)
 - **Checker's verdicts:** 54 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 183; 183 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:4edf4ce4096a5abfadd1ad58f929e7d37a03923898064da92937b6f0472feeb0`
+- **Fingerprint of the English text and its evidence:** `sha256:dd8c860edd269ea6fdce0e17c8a4e68e7c0b21a454e983e667637dda719c9680`
 
 ## <a id="contents"></a>Contents
 
@@ -1027,7 +1027,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 #### <a id="st-five-days-1"></a>`five-days-1`
 
-<strong>Plutarch tells how Ra learns that the sky goddess Nut has lain with the earth god Geb in secret.</strong>
+<strong>Plutarch tells how Ra learns that the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup> has lain with the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> in secret.</strong>
 
 - Plutarch, *On Isis and Osiris* 12, trans. Mead<br>source `isis-and-osiris` · rank 23 · group A · volume `thrice-greatest-hermes-1` · [scan page 300](https://archive.org/details/thricegreatesthe01hermuoft/page/n299/mode/1up) (printed 278)
 
@@ -1049,7 +1049,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 341.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-five-days-2"></a>`five-days-2`
 
@@ -1448,7 +1448,7 @@ Entries this page links to that are reviewed on another sheet:
 - [`glossary:weighing-of-the-heart`](horus.en.md#g-weighing-of-the-heart) Weighing of the heart: approved by the checks on 2026-12-25
 - [`glossary:eye-of-horus`](horus.en.md#g-eye-of-horus) Eye of Horus: approved by the checks on 2026-12-25
 - [`glossary:pyramid-texts`](ra.en.md#g-pyramid-texts) Pyramid Texts: approved by the checks on 2026-12-25
-- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-25
+- [`glossary:heliopolis`](ra.en.md#g-heliopolis) Heliopolis: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1470,7 +1470,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/thoth` | `en` | `sha256:4edf4ce4096a5abfadd1ad58f929e7d37a03923898064da92937b6f0472feeb0` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `egyptian/thoth` | `en` | `sha256:dd8c860edd269ea6fdce0e17c8a4e68e7c0b21a454e983e667637dda719c9680` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:thoth-statuette-met` | `en` | `sha256:a6428ffa8f29e099db2d91f2655e28dba3804501f9ccf28fadb25836bc06e92d` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/thoth en` prints it from the content file.

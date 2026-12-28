@@ -19,18 +19,22 @@ interface Props {
 const { page } = Astro.props;
 const language = languageOf(page.lang);
 const words = textsFor(language);
-const { browse, compare: texts, notes, page: parts, shortWords } = words;
+const { browse, compare: texts, draft, notes, page: parts, shortWords } = words;
 const view = compareView(page.pages, viewOptions(page.lang));
 const list = pageOfKind("browse", page.lang);
 const pairing = pairingKinds(model);
-/** The parts of a god page that are compared (`data-part` in GodPage.astro). */
+/**
+ * The parts of a god page that are compared (`data-part` in GodPage.astro);
+ * `whole` is the part that says so when none of its kind is known.
+ */
 const rows = [
-  { part: "summary", label: texts.summary, pairs: false },
-  { part: "domains", label: parts.domains, pairs: false },
-  { part: "symbols", label: parts.symbols, pairs: false },
-  { part: "names", label: parts.otherNames, pairs: false },
+  { part: "summary", label: texts.summary, whole: undefined, pairs: false },
+  { part: "domains", label: parts.domains, whole: undefined, pairs: false },
+  { part: "symbols", label: parts.symbols, whole: undefined, pairs: false },
+  { part: "names", label: parts.otherNames, whole: undefined, pairs: false },
   ...model.relations.map((kind) => ({
     part: `relation-${kind.id}`,
+    whole: "relatives",
     pairs: pairing.has(kind.id),
     label: kind.label[page.lang],
   })),
@@ -52,7 +56,7 @@ const pair = (first: string, second: string): string =>
   <h1>{texts.title}</h1>
   <div class="scripted">
     <p data-without>
-      {texts.without}
+      {texts.without}{" "}
       {list !== undefined && <a href={href(list.path)}>{browse.title}</a>}
     </p>
     <form
@@ -74,7 +78,9 @@ const pair = (first: string, second: string): string =>
             {view.choices.map((group) => (
               <optgroup label={group.label} data-inside={inside(group.label)}>
                 {group.gods.map((god) => (
-                  <option value={god.key}>{god.name}</option>
+                  <option value={god.key}>
+                    {god.draft ? `${god.name} (${draft.label})` : god.name}
+                  </option>
                 ))}
               </optgroup>
             ))}
@@ -113,12 +119,13 @@ const pair = (first: string, second: string): string =>
   >
     <h2 id="comparison_title" tabindex="-1" data-title></h2>
     <ul class="compare-pairings" data-pairings></ul>
-    <div class="compare-heads" data-heads></div>
+    <ul class="compare-heads" data-heads></ul>
     {rows.map((row) => (
       <section
         class="compare-row"
         aria-labelledby={`compare_${row.part}`}
         data-row={row.part}
+        data-whole={row.whole}
         data-pairs={row.pairs ? "" : undefined}
       >
         <h3 id={`compare_${row.part}`}>{row.label}</h3>
@@ -142,6 +149,9 @@ const pair = (first: string, second: string): string =>
               {group.pairs.map(({ gods: [first, second], state, source }) => (
                 <li data-pair={`${first.key} ${second.key}`}>
                   <a href={`#${state}`}>{pair(first.name, second.name)}</a>
+                  {(first.draft || second.draft) && (
+                    <span class="draft-mark">{draft.label}</span>
+                  )}
                   <span class="muted" data-citations>
                     <Citation segments={source} />
                   </span>

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/nephthys`, [`content/gods/egyptian/nephthys.yaml`](../../../content/gods/egyptian/nephthys.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 57 (37 sentences, 3 domains, 4 symbols, 12 relatives, 1 cited name form)
 - **Checker's verdicts:** 56 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 167; 167 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:1c84484f6cf34478cfcc3ad6e9fcaa72e440cf6088e06251d83a97097055c134`
+- **Fingerprint of the English text and its evidence:** `sha256:45a4d599b89b253b45ea45db2fb6a22dbdd250a7b17e754796ab1f3b448c3b61`
 
 ## <a id="contents"></a>Contents
 
@@ -219,7 +219,7 @@ Name forms that carry a citation:
 
 #### <a id="st-geb"></a>`geb`
 
-<strong>Parents: Geb<sup>→ egyptian/geb, no page yet</sup></strong>
+<strong>Parents: Geb<sup>→ egyptian/geb</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -239,7 +239,7 @@ Name forms that carry a citation:
 
 #### <a id="st-nut"></a>`nut`
 
-<strong>Parents: Nut<sup>→ egyptian/nut, no page yet</sup></strong>
+<strong>Parents: Nut<sup>→ egyptian/nut</sup></strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -255,7 +255,7 @@ Name forms that carry a citation:
 
 #### <a id="st-shu"></a>`shu`
 
-<strong>Parents: Shu<sup>→ egyptian/shu, no page yet</sup></strong>
+<strong>Parents: Shu<sup>→ egyptian/shu</sup></strong>
 
 Belongs to the variant [`v-shu`](#var-v-shu), not to the main version.
 
@@ -491,7 +491,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 #### <a id="st-summary-2"></a>`summary-2`
 
-<strong>She is a daughter of the earth god Geb and the sky goddess Nut, and a sister of <ins>Isis</ins><sup>→ egyptian/isis</sup>.</strong>
+<strong>She is a daughter of the earth god <ins>Geb</ins><sup>→ egyptian/geb</sup> and the sky goddess <ins>Nut</ins><sup>→ egyptian/nut</sup>, and a sister of <ins>Isis</ins><sup>→ egyptian/isis</sup>.</strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -513,7 +513,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
   ✅ Found word for word on scan page 35.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-summary-3"></a>`summary-3`
 
@@ -979,7 +979,7 @@ The page of the relative does not record this. Reason given: The books about Egy
 
 ### <a id="var-v-shu"></a>Variant `v-shu`: Daughter of Shu and Tefnut
 
-Differs from [`geb`](#st-geb) (Relatives): Parents: Geb<sup>→ egyptian/geb, no page yet</sup>
+Differs from [`geb`](#st-geb) (Relatives): Parents: Geb<sup>→ egyptian/geb</sup>
 
 Main version: rank 21 (`legends-of-the-gods`). This variant: rank 21 (`legends-of-the-gods`). Both rest on the same source.
 
@@ -987,7 +987,7 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
 #### <a id="st-v-shu-1"></a>`v-shu-1`
 
-<strong>A story of the creation survives in two versions: in one Shu and Tefnut are the grandparents of Nephthys, in the other her parents.</strong>
+<strong>A story of the creation survives in two versions: in one <ins>Shu</ins><sup>→ egyptian/shu</sup> and Tefnut are the grandparents of Nephthys, in the other her parents.</strong>
 
 - *Legends of the Gods*, p. 7, trans. Budge<br>source `legends-of-the-gods` · rank 21 · group A · volume `legends-of-the-gods` · [scan page 133](https://archive.org/details/india.history.resource.91924/page/n133/mode/1up) (printed 7)
 
@@ -1017,7 +1017,7 @@ Relatives that belong to this variant: [`shu`](#st-shu), [`tefnut`](#st-tefnut).
 
   ✅ Found word for word on scan page 139.
 
-✅ **Checker: supported** (2026-12-25).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="var-v-anubis"></a>Variant `v-anubis`: The father of Anubis
 
@@ -1347,7 +1347,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/nephthys` | `en` | `sha256:1c84484f6cf34478cfcc3ad6e9fcaa72e440cf6088e06251d83a97097055c134` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/nephthys` | `en` | `sha256:45a4d599b89b253b45ea45db2fb6a22dbdd250a7b17e754796ab1f3b448c3b61` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:nephthys-statuette-met` | `en` | `sha256:19e81f50ed386bc2039f1b81d25efa54c7ba8e71eec5fdf76233fce2a48bec33` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/nephthys en` prints it from the content file.

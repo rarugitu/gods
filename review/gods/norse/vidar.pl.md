@@ -82,7 +82,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-feast-1"></a>`feast-1` | Vidar is one of the guests at the feast of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>. | Widar jest jednym z gości na uczcie Aegira<sup>→ norse/aegir-and-ran, not in Polish yet</sup>, boga morza. |
+| <a id="st-feast-1"></a>`feast-1` | Vidar is one of the guests at the feast of the sea god <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>. | Widar jest jednym z gości na uczcie <ins>Aegira</ins><sup>→ norse/aegir-and-ran</sup>, boga morza. |
 | <a id="st-feast-2"></a>`feast-2` | <ins>Loki</ins><sup>→ norse/loki</sup> has killed a servant there and been driven out, but he comes back and asks for a seat. | <ins>Loki</ins><sup>→ norse/loki</sup> zabił tam sługę i został wypędzony, ale wraca i prosi o miejsce. |
 | <a id="st-feast-3"></a>`feast-3` | Odin tells Vidar to stand up and let Loki sit down, so that Loki will not speak evil in the hall. | Odyn każe Widarowi wstać i pozwolić Lokiemu usiąść, żeby Loki nie mówił we dworze złych słów. |
 | <a id="st-feast-4"></a>`feast-4` | Vidar gets up and pours Loki a drink. | Widar wstaje i nalewa Lokiemu trunku. |

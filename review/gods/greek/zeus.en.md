@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/zeus`, [`content/gods/greek/zeus.yaml`](../../../content/gods/greek/zeus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 97 (59 sentences, 5 domains, 4 symbols, 29 relatives)
-- **Checker's verdicts:** 97 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 99 (59 sentences, 5 domains, 4 symbols, 31 relatives)
+- **Checker's verdicts:** 99 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 10 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 229; 229 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:354478a07542edc68663baaf96fdb1788924429ba2efa28263a97eb7b5137872`
+- **Quoted passages:** 236; 236 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:8c93bf8e56eb44c888fe963f623eec9546f79577dc27aedf1698423b797fb0b2`
 
 ## <a id="contents"></a>Contents
 
@@ -235,7 +235,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
+<strong>Parents: Cronos<sup>→ greek/cronos</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -473,7 +473,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-consort-leto"></a>`consort-leto`
 
-<strong>Unions: Leto<sup>→ greek/leto, no page yet</sup></strong>
+<strong>Unions: Leto<sup>→ greek/leto</sup></strong>
 
 - Hesiod, *Theogony* 918–920, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -550,6 +550,52 @@ This sheet is the record of the check of the **English** text: every statement w
   ✅ Found word for word on scan page 199.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-child-fates"></a>`child-fates`
+
+<strong>Children: Fates<sup>→ greek/fates</sup> · otherParent: `consort-themis`</strong>
+
+- Hesiod, *Theogony* 899–906, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
+
+  > But Zeus put her into his own belly first
+
+  ✅ Found word for word on scan page 201.
+
+  > Next he married bright Themis who bare the Horae (Hours)
+
+  ✅ Found word for word on scan page 201.
+
+  > and the Moerae (Fates) to whom wise Zeus gave the greatest honour
+
+  ✅ Found word for word on scan page 201.
+
+- Apollodorus, *The Library* 1\.3.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 79](https://archive.org/details/apollodoruslibra01apol/page/n78/mode/1up) (printed 15)
+
+  > Now Zeus wedded Hera
+
+  ✅ Found word for word on scan page 79.
+
+  > By Themis, daughter of Sky, he had daughters, the Seasons, to wit, Peace, Order, and Justice; also the Fates
+
+  ✅ Found word for word on scan page 79.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="st-child-muses"></a>`child-muses`
+
+<strong>Children: Muses<sup>→ greek/muses</sup> · otherParent: `consort-mnemosyne`</strong>
+
+- Hesiod, *Theogony* 52–62, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 139](https://archive.org/details/hesiodhomerichym00hesi_0/page/n138/mode/1up) (printed 83)
+
+  > Muses, daughters of Zeus the aegis-holder
+
+  ✅ Found word for word on scan page 139.
+
+  > Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos
+
+  ✅ Found word for word on scan page 139.
+
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-child-apollo"></a>`child-apollo`
 
@@ -695,7 +741,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-child-persephone"></a>`child-persephone`
 
-<strong>Children: Persephone<sup>→ greek/persephone, no page yet</sup> · otherParent: `consort-demeter`</strong>
+<strong>Children: Persephone<sup>→ greek/persephone</sup> · otherParent: `consort-demeter`</strong>
 
 - Hesiod, *Theogony* 912–914, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -761,7 +807,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-s2"></a>`s2`
 
-<strong>He is a son of Cronos and Rhea and the youngest of their children.</strong>
+<strong>He is a son of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea and the youngest of their children.</strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -779,7 +825,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 171.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s3"></a>`s3`
 
@@ -825,7 +871,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-s5"></a>`s5`
 
-<strong>He overcomes his father Cronos by might, drives the Titans from heaven and shares out the honours of the gods.</strong>
+<strong>He overcomes his father Cronos by might, drives the <ins>Titans</ins><sup>→ greek/titans</sup> from heaven and shares out the honours of the gods.</strong>
 
 - Hesiod, *Theogony* 71–76, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 139](https://archive.org/details/hesiodhomerichym00hesi_0/page/n138/mode/1up) (printed 83)
 
@@ -849,7 +895,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 199.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -875,7 +921,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-birth-2"></a>`birth-2`
 
-<strong>He has learned from Earth and Heaven, the parents of Rhea, that his own son is destined to overcome him.</strong>
+<strong>He has learned from <ins>Earth</ins><sup>→ greek/gaia</sup> and Heaven, the parents of Rhea, that his own son is destined to overcome him.</strong>
 
 - Hesiod, *Theogony* 459–467, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -893,7 +939,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 169.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-birth-3"></a>`birth-3`
 
@@ -1095,7 +1141,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-titans-2"></a>`titans-2`
 
-<strong>For ten full years the <ins>Titan</ins><sup>→ glossary:titans</sup> gods fight the gods born of Rhea and Cronos.</strong>
+<strong>For ten full years the <ins>Titan</ins><sup>→ greek/titans</sup> gods fight the gods born of Rhea and Cronos.</strong>
 
 - Hesiod, *Theogony* 629–638, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 181](https://archive.org/details/hesiodhomerichym00hesi_0/page/n180/mode/1up) (printed 125)
 
@@ -1111,7 +1157,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 181.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-titans-9"></a>`titans-9`
 
@@ -1333,7 +1379,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-prometheus-1"></a>`prometheus-1`
 
-<strong>Prometheus, the son of Iapetus, cuts up a great ox and sets out the portions to trick Zeus.</strong>
+<strong><ins>Prometheus</ins><sup>→ greek/prometheus</sup>, the son of Iapetus, cuts up a great ox and sets out the portions to trick Zeus.</strong>
 
 - Hesiod, *Theogony* 535–541, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 175](https://archive.org/details/hesiodhomerichym00hesi_0/page/n174/mode/1up) (printed 119)
 
@@ -1351,7 +1397,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 181.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-prometheus-2"></a>`prometheus-2`
 
@@ -1655,7 +1701,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
 #### <a id="st-thetis-1"></a>`thetis-1`
 
-<strong>Thetis, daughter of the old man of the sea, asks Zeus to give might to the Trojans until the Achaeans honour her son.</strong>
+<strong><ins>Thetis</ins><sup>→ greek/thetis</sup>, daughter of the old man of the sea, asks Zeus to give might to the Trojans until the Achaeans honour her son.</strong>
 
 - Homer, *Iliad* 1\.495–510, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 67](https://archive.org/details/iliadmurray01homeuoft/page/n66/mode/1up) (printed 41)
 
@@ -1681,7 +1727,7 @@ Belongs to the variant [`v-hephaestus`](#var-v-hephaestus), not to the main vers
 
   ✅ Found word for word on scan page 69.
 
-✅ **Checker: supported** (2026-12-23).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-thetis-2"></a>`thetis-2`
 
@@ -2121,7 +2167,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 ### <a id="g-tartarus"></a>Tartarus (`glossary:tartarus`)
 
 - **File:** [`content/glossary/tartarus.yaml`](../../../content/glossary/tartarus.yaml) · Place · Greek, Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Tartarus
 - **Original form:** Τάρταρος (`grc`, Ancient Greek)
 
@@ -2139,7 +2185,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 #### <a id="g-tartarus--g2"></a>`g2`
 
-<strong>By the counsel of <ins>Zeus</ins><sup>→ greek/zeus</sup>, the Titan gods are hidden there under misty gloom.</strong>
+<strong>By the counsel of <ins>Zeus</ins><sup>→ greek/zeus</sup>, the <ins>Titan</ins><sup>→ greek/titans</sup> gods are hidden there under misty gloom.</strong>
 
 - Hesiod, *Theogony* 729–735, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 189](https://archive.org/details/hesiodhomerichym00hesi_0/page/n188/mode/1up) (printed 133)
 
@@ -2153,57 +2199,13 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
   ✅ Found word for word on scan page 187.
 
-✅ **Checker: supported** (2026-12-23).
-
-### <a id="g-titans"></a>Titans (`glossary:titans`)
-
-- **File:** [`content/glossary/titans.yaml`](../../../content/glossary/titans.yaml) · Being · Greek, Roman, Egyptian
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Term:** Titans
-
-#### <a id="g-titans--g1"></a>`g1`
-
-<strong>In the <em>Theogony</em>, Heaven calls some of his sons Titans in reproach, saying that they strained and did a fearful deed.</strong>
-
-- Hesiod, *Theogony* 207–210, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 151](https://archive.org/details/hesiodhomerichym00hesi_0/page/n150/mode/1up) (printed 95)
-
-  > But these sons whom he begot himself great
-
-  ✅ Found word for word on scan page 151.
-
-  > need to call Titans (Strainers) in reproach, for he said that they strained and did presumptuously
-
-  ✅ Found word for word on scan page 151.
-
-  > a fearful deed
-
-  ✅ Found word for word on scan page 151.
-
-✅ **Checker: supported** (2026-12-23).
-
-#### <a id="g-titans--g2"></a>`g2`
-
-<strong>They fight from high Othrys against the gods born of Cronos and Rhea, who fight from Olympus.</strong>
-
-- Hesiod, *Theogony* 629–638, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 181](https://archive.org/details/hesiodhomerichym00hesi_0/page/n180/mode/1up) (printed 125)
-
-  > Titans from high Othrys, but the gods, givers of good, whom rich-haired Rhea bare in union with Cronos, from Olympus
-
-  ✅ Found word for word on scan page 181.
-
-  > fighting continually with one another at that time for ten full years
-
-  ✅ Found word for word on scan page 181.
-
-✅ **Checker: supported** (2026-12-23).
-
-**Flag, answered** (checker, 2026-12-23): Guide, section 4.4, says “Gods do not get entries”, and the Theogony calls these beings “the Titan gods” (629–638, cited on g2). May the Titans have a glossary entry all the same, or should the page explain them in a few words of its own? **Answer:** Yes: a group of gods without a page of its own may have an entry (owner, 2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:semele`](dionysus.en.md#g-semele) Semele: approved by the checks on 2026-12-26
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -2229,11 +2231,10 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/zeus` | `en` | `sha256:354478a07542edc68663baaf96fdb1788924429ba2efa28263a97eb7b5137872` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/zeus` | `en` | `sha256:8c93bf8e56eb44c888fe963f623eec9546f79577dc27aedf1698423b797fb0b2` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:aegis` | `en` | `sha256:d51effc638573d384ac752c74f794946211f8d75163f9b29d441115eebcd2837`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:olympus` | `en` | `sha256:7bf8cb16c2d3c8c644cca5af1e1bceeba8b3a7297944c45cef9718b097add922`<br>recorded with `with: greek/zeus` | approved by the owner on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:tartarus` | `en` | `sha256:ee83397bc6496e5aef581c6902dd5abbf81e89bb91b4d96ab739230204b930b8`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:titans` | `en` | `sha256:7a70ddaa123080fb8824c7535be91f518ac2cc2bd7ee8b162c5d52021e09e365`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `glossary:tartarus` | `en` | `sha256:a7a3a5d84dc92efeb11420229902c3cab7d1d02469e02e804a11df31413929c3`<br>recorded with `with: greek/zeus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:zeus-tetradrachm-cleveland` | `en` | `sha256:ae345735af9695b1f2cf708a143c47fa3d730bec4824176ebab2e023e3f5bc6d` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/zeus en` prints it from the content file.

@@ -17,7 +17,7 @@ An overview in three parts: the sources that were harvested; what they have on e
 | 28 | `edition-notes` | [edition-notes.yaml](edition-notes.yaml) | 2026-12-25 | partial | 24 | 37 | – |
 | 31 | `gods-of-the-egyptians` | [gods-of-the-egyptians.yaml](gods-of-the-egyptians.yaml) | 2026-12-25 | partial | 32 | 77 | – |
 | 32 | `breasted` | [breasted.yaml](breasted.yaml) | 2026-12-25 | partial | 17 | 26 | `symbols` |
-| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 22 | 42 | – |
+| 33 | `mueller` | [mueller.yaml](mueller.yaml) | 2026-12-25 | partial | 23 | 44 | – |
 
 Not read, where the coverage is partial:
 
@@ -352,6 +352,7 @@ Silent:
 - `breasted#b145` `p. 145`: Horus marches out from Buto with his mother Isis before him and Nephthys behind him.
 - `mueller#m115b` `p. 115`: Most texts say that she conceived Horus from the dead Osiris, whom she had woken for a time. Others say that Horus was conceived before his father's…
 - `mueller#m116` `p. 116`: With the child she fled from Seth to the marshes of Lower Egypt and hid in the green bushes of an island that the Greeks call Chemmis. Nephthys and…
+- `mueller#m139` `p. 139`: Tradition also regards Min as a son of the sun, or of Osiris and Isis, or of Shu.
 
 Silent:
 
@@ -548,6 +549,7 @@ Silent:
 - `mueller#m114` `p. 114`: Isis looked for Osiris and found him in the desert or in the river; she brought him back to life with magic. By others Seth had cut him into fourteen… Note: Müller's joined story (pp. 113–118) with variants in square brackets; he takes Plutarch as the basis and does not name the source of each variant.
 - `mueller#m115b` `p. 115`: Most texts say that she conceived Horus from the dead Osiris, whom she had woken for a time. Others say that Horus was conceived before his father's… Note: Müller's joined story (pp. 113–118) with variants in square brackets; he takes Plutarch as the basis and does not name the source of each variant.
 - `mueller#m126` `p. 126`: While Horus and Seth fought as hippopotami, Isis dropped metal on them. She let go of Seth out of pity for her brother. Horus in his anger struck off… Note: Quoted: a calendar of lucky and unlucky days, for 13 Thout. In Budge's note the fight begins on 26 Thout (legends-of-the-gods 228, in edition-notes).…
+- `mueller#m139` `p. 139`: Tradition also regards Min as a son of the sun, or of Osiris and Isis, or of Shu. Note: Müller's words. "Him" is Min, named a few lines before. The line itself gives the other sides: the sun, or Shu, as his father.
 
 ### `other`
 

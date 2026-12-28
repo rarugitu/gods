@@ -186,7 +186,6 @@ relatives:
       pl: Ptah
     ref: ptah
     variant: v-memphis
-    oneSided: The page of Ptah was approved before this page was written.
     cites:
       - source: breasted
         passage: p. 45
@@ -205,7 +204,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:b6ff70c3145f3fe9
+      fingerprint: sha256:19f85d1fe0846fa6
   - id: iusaaset
     kind: consort
     name:
@@ -234,27 +233,6 @@ relatives:
       verdict: supported
       date: 2026-12-28
       fingerprint: sha256:214d9ddb88e8a61e
-  - id: rennutet
-    kind: child
-    name:
-      en: Rennutet
-      pl: Rennutet
-    ref: rennutet
-    otherParent: unknown
-    cites:
-      - source: book-of-the-dead
-        work: chapters
-        passage: 170 p. 579
-        volume: book-of-the-dead-3
-        pages:
-          - 67
-        quotes:
-          - text: The goddess Rennutet, the heir
-          - text: and first-born of Tem
-    check:
-      verdict: supported
-      date: 2026-12-28
-      fingerprint: sha256:79b1bef6cd045a41
   - id: shu
     kind: child
     name:
@@ -884,6 +862,32 @@ myths:
           verdict: supported
           date: 2026-12-28
           fingerprint: sha256:a9eb13c2ca0cfa96
+      - id: questions-8
+        text:
+          en: In another chapter of the *Book of the Dead*, Budge’s translation makes the goddess Rennutet the first-born of Atum, while in Naville’s she conceived him.
+          pl: W innym rozdziale *Księgi Umarłych* przekład Budge’a czyni boginię Rennutet pierworodną Atuma, a w przekładzie Naville’a to ona go poczęła.
+        cites:
+          - source: book-of-the-dead
+            work: chapters
+            passage: 170 p. 579
+            volume: book-of-the-dead-3
+            pages:
+              - 67
+            quotes:
+              - text: The goddess Rennutet, the heir
+              - text: and first-born of Tem
+          - source: book-of-the-dead-renouf
+            passage: 170 p. 346
+            volume: book-of-the-dead-renouf
+            pages:
+              - 512
+            quotes:
+              - text: Thou hast been raised by Rennut, the great one, who conceived
+              - text: Tnm in the presence of the circle of the gods of Nut
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:57678c2651301648
 variants:
   - id: v-atum
     of: beginning-6
@@ -1217,20 +1221,25 @@ flags:
     date: 2026-12-28
     status: resolved
     answer: "Rennutet is added as a child of the main version with “otherParent: unknown” and to people.yaml (standing rule of the owner, 2026-12-24)."
+  - note: "The child Rennutet (audit P2.4). Budge’s “first-born of Tem” (170 p. 579) is contradicted by Naville’s translation of the same line, where Rennut conceived him (book-of-the-dead-renouf, 170 p. 346); docs/SOURCES.md asks for the comparison, and a difference between two translations is no variant (guide, section 7). Recommended: take the relative out, and name both translators in a sentence."
+    by: drafter
+    date: 2026-12-28
+    status: resolved
+    answer: "The relative rennutet is taken out, and questions-8 names both translators (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:508aa6fa2679c64d7c17e336da63d36a187e75725f5e6dc53cf2170d8f2b1270
+    fingerprint: sha256:30a5184f51c827e554f91cb452deb21a03dc6b995bf71b1033003140f6778e5c
   pl:
     date: 2026-12-28
-    fingerprint: sha256:fa903169435a699caef97e11c1c09cb676641126a467f10210045c20d8406e6e
-    of: sha256:94d95c5a9e2098931b5836e8c787954dcfd4c87c234cdccc253b3e32b4762bd2
+    fingerprint: sha256:aadfbf79d02ef3f0d3eb45906ebcad035bc22abd595728adb9546de1ebc72370
+    of: sha256:fedafe2e12e0ea100bc9a4845a54f5406057241e8741f2295c14826a1d12772e
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:508aa6fa2679c64d7c17e336da63d36a187e75725f5e6dc53cf2170d8f2b1270
+    fingerprint: sha256:30a5184f51c827e554f91cb452deb21a03dc6b995bf71b1033003140f6778e5c
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:fa903169435a699caef97e11c1c09cb676641126a467f10210045c20d8406e6e
+    fingerprint: sha256:aadfbf79d02ef3f0d3eb45906ebcad035bc22abd595728adb9546de1ebc72370

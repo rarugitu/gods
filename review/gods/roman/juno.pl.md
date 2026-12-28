@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](juno.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/juno`, [`content/gods/roman/juno.yaml`](../../../content/gods/roman/juno.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 32 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 3 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:80e36e2ff405866a6a23b2c5ceb4d43e1d9a679924da4966fa20c8998c6463a1`
+- **Fingerprint of the Polish text:** `sha256:fe02c960826c6e5f3ea62d1993407128fa5e42e5a203b16305f2670abfd03e34`
 
 ## <a id="contents"></a>Contents
 
@@ -106,7 +106,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-flower-1"></a>`flower-1` | In Ovid's <em>Fasti</em>, the flower goddess Flora tells how Juno grieves that Jupiter became the father of <ins>Minerva</ins><sup>→ roman/minerva</sup> without her. | W <em>Fasti</em> Owidiusza Flora, bogini kwiatów, opowiada, jak Junona boleje nad tym, że Jowisz został ojcem <ins>Minerwy</ins><sup>→ roman/minerva</sup> bez jej udziału. |
+| <a id="st-flower-1"></a>`flower-1` | In Ovid's <em>Fasti</em>, the flower goddess <ins>Flora</ins><sup>→ roman/flora</sup> tells how Juno grieves that Jupiter became the father of <ins>Minerva</ins><sup>→ roman/minerva</sup> without her. | W <em>Fasti</em> Owidiusza <ins>Flora</ins><sup>→ roman/flora</sup>, bogini kwiatów, opowiada, jak Junona boleje nad tym, że Jowisz został ojcem <ins>Minerwy</ins><sup>→ roman/minerva</sup> bez jej udziału. |
 | <a id="st-flower-2"></a>`flower-2` | Juno wants to become a mother without a husband. | Junona chce zostać matką bez męża. |
 | <a id="st-flower-3"></a>`flower-3` | She begs Flora for help and promises to keep the helper's name secret. | Błaga Florę o pomoc i obiecuje zachować imię pomocnicy w tajemnicy. |
 | <a id="st-flower-4"></a>`flower-4` | Flora fears Jupiter's anger, but touches Juno with a flower that makes even a barren heifer a mother. | Flora boi się gniewu Jowisza, ale dotyka Junony kwiatem, który nawet bezpłodną jałówkę czyni matką. |
@@ -287,7 +287,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/juno` | `pl` | `sha256:80e36e2ff405866a6a23b2c5ceb4d43e1d9a679924da4966fa20c8998c6463a1` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/juno` | `pl` | `sha256:fe02c960826c6e5f3ea62d1993407128fa5e42e5a203b16305f2670abfd03e34` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:juno-statuette-met` | `pl` | `sha256:042c3ab3f8f15f1453ffdc95985c6258953f7e2b5fe2c85f66dfe155d2673a75` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/juno pl` prints it from the content file.

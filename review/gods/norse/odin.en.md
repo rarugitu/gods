@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/odin`, [`content/gods/norse/odin.yaml`](../../../content/gods/norse/odin.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 92 (61 sentences, 5 domains, 5 symbols, 21 relatives)
 - **Checker's verdicts:** 92 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 12 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 223; 221 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:f1e11cfb7170a7642a8e4830f023789cd2e2b445efae3fec2a132e0a11d57035`
+- **Fingerprint of the English text and its evidence:** `sha256:e4318378b0b380b9873c2d1d5e0557517e8895698bcf8ac149978c3ef99b71c1`
 
 ## <a id="contents"></a>Contents
 
@@ -39,12 +39,12 @@ This sheet is the record of the check of the **English** text: every statement w
 |---|---|---|
 | [`wisdom-9`](#st-wisdom-9)<br>Myth: The search for wisdom | At the end the giant admits that Odin is always the wiser. | ❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images |
 | [`hall-6`](#st-hall-6)<br>Myth: The lord of Valhalla | Each day Hugin and Munin fly over the earth, and Odin says that he fears for them. | ❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images |
-| [`child-hod`](#st-child-hod)<br>Relatives | Children: Hod<sup>→ norse/hod, no page yet</sup> · otherParent: `unknown` | Rests only on **our own translation** of the source |
+| [`child-hod`](#st-child-hod)<br>Relatives | Children: Hod<sup>→ norse/hod</sup> · otherParent: `unknown` | Rests only on **our own translation** of the source |
 | [`world-6`](#st-world-6)<br>Myth: The making of the world | In the <em>Poetic Edda</em>, three gods find the man Ask and the woman Embla, who have neither soul nor sense. | **Flag, answered** (checker, 2026-12-24): First mention (guide, section 3): "Ask and Embla" are named without saying who they are. The reader learns that they are a man and a woman only two sentences later, in world-8. |
 | [`wisdom-5`](#st-wisdom-5)<br>Myth: The search for wisdom | With a shriek Odin takes up the <ins>runes</ins><sup>→ glossary:runes</sup> and falls back. | **Flag, answered** (checker, 2026-12-24): Special term (guide, section 5): "runes" stands here for the first time and is nowhere explained, neither in the sentence nor by a glossary entry. A listed source has an explanation: Bellows's note to Voluspo 60 says that the runes "were both magic signs, generally carved on wood, and sung or spoken charms" (poetic-edda, printed page 25, scan page 65). Should the page explain the word, or is it familiar enough? |
 | [`mead-1`](#st-mead-1)<br>Myth: The mead of poetry | The giant Suttung owns a mead that makes whoever drinks it a poet. | **Flag, answered** (checker, 2026-12-24): The two translations of the Prose Edda differ. Anderson: whoever drinks the mead "becomes a skald and sage". Neckel and Niedner: "Skalde oder Gelehrter", a poet or a scholar (juengere-edda, scan pages 127-128). The guide (section 2, rule 7) says not to use Anderson's reading where the two disagree. Should "and a sage" be dropped, or is the difference small enough to keep it? |
 | [`mead-11`](#st-mead-11)<br>Myth: The mead of poetry | In the <em>Poetic Edda</em>, he leaves Gunnlod in grief. | **Flag, answered** (checker, 2026-12-24): Tense (guide, section 5): a myth is told in the present tense, and this sentence is in the past ("left"). |
-| [`baldr-3`](#st-baldr-3)<br>Myth: The death of Baldr | She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him. | **Flag, answered** (checker, 2026-12-24): First mention (guide, section 3): Hod is named here without saying who he is. The page explains it one sentence later ("the blind god Hod"). |
+| [`baldr-3`](#st-baldr-3)<br>Myth: The death of Baldr | She tells him that the blind god <ins>Hod</ins><sup>→ norse/hod</sup> will kill Baldr, and that Odin's son Vali will avenge him. | **Flag, answered** (checker, 2026-12-24): First mention (guide, section 3): Hod is named here without saying who he is. The page explains it one sentence later ("the blind god Hod"). |
 | [`end-6`](#st-end-6)<br>Myth: The end of the world | In one poem of the <em>Poetic Edda</em> his son Vidar stabs the wolf to the heart; in another he tears its jaws apart. | **Flag, answered** (checker, 2026-12-24): Sensitive content (guide, section 6: no detail of the body): "stabs the wolf to the heart" and "tears its jaws apart" say how the wolf is killed. Both are in the poems, and the difference between them is the point of the sentence. Is this wording acceptable, or should it say only that the poems tell the killing differently? **Answer:** Keep the sentence (owner, 2026-12-24). |
 | [`v-saxo-1`](#st-v-saxo-1)<br>Variant: Odin in Saxo | Saxo's <em>Danish History</em> tells of one Odin whom all Europe falsely honours as a god. | **Flag, answered** (checker, 2026-12-24): The heading of this variant, "A false god", gives Saxo's verdict as if it were the page's own (guide, section 5: no judgement; section 7: a variant is attributed). The sentence itself names Saxo. Should the heading be neutral, for example "Odin in Saxo"? |
 | [`v-humans-2`](#st-v-humans-2)<br>Variant: People from trees | All people descend from this pair, Ask and Embla. | **Flag, answered** (checker, 2026-12-24): Two versions may be mixed here (guide, section 7, rule 6). The two sentences before this one give the Poetic Edda's story, with Odin, Hönir and Lothur. This one comes from the Prose Edda's story, with Odin and his brothers, which the page gives as a variant ("People from trees"). The passage supports the sentence, but the reader is not told that the source changes. Should the sentence name the Prose Edda or move to the variant? |
@@ -494,7 +494,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-child-vidar"></a>`child-vidar`
 
-<strong>Children: Vidar<sup>→ norse/vidar, no page yet</sup> · otherParent: `consort-grid`</strong>
+<strong>Children: Vidar<sup>→ norse/vidar</sup> · otherParent: `consort-grid`</strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 192](https://archive.org/details/poeticedda00edda/page/n191/mode/1up) (printed 152)
 
@@ -512,7 +512,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-child-hod"></a>`child-hod`
 
-<strong>Children: Hod<sup>→ norse/hod, no page yet</sup> · otherParent: `unknown`</strong>
+<strong>Children: Hod<sup>→ norse/hod</sup> · otherParent: `unknown`</strong>
 
 - Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 13 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 150](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n150/mode/1up) (printed 143)
 
@@ -716,7 +716,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-s5"></a>`s5`
 
-<strong>At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son Vidar avenges him.</strong>
+<strong>At <ins>Ragnarok</ins><sup>→ glossary:ragnarok</sup>, the end of the world, the wolf <ins>Fenrir</ins><sup>→ glossary:fenrir</sup> kills him, and his son <ins>Vidar</ins><sup>→ norse/vidar</sup> avenges him.</strong>
 
 - *Poetic Edda*, Vafthruthnismol 52–53, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 123](https://archive.org/details/poeticedda00edda/page/n122/mode/1up) (printed 83)
 
@@ -754,7 +754,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 151.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1302,7 +1302,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-hall-3"></a>`hall-3`
 
-<strong>He sends the <ins>Valkyries</ins><sup>→ glossary:valkyries</sup> to every battle, where they choose who is to die.</strong>
+<strong>He sends the <ins>Valkyries</ins><sup>→ norse/valkyries</sup> to every battle, where they choose who is to die.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
 
@@ -1310,7 +1310,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 108.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-hall-4"></a>`hall-4`
 
@@ -1463,7 +1463,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
 #### <a id="st-baldr-3"></a>`baldr-3`
 
-<strong>She tells him that the blind god Hod will kill Baldr, and that Odin's son Vali will avenge him.</strong>
+<strong>She tells him that the blind god <ins>Hod</ins><sup>→ norse/hod</sup> will kill Baldr, and that Odin's son Vali will avenge him.</strong>
 
 - *Poetic Edda*, Baldrs Draumar 9–11, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 238](https://archive.org/details/poeticedda00edda/page/n237/mode/1up) (printed 198), [scan page 239](https://archive.org/details/poeticedda00edda/page/n238/mode/1up) (printed 199)
 
@@ -1493,7 +1493,7 @@ Belongs to the variant [`v-king`](#var-v-king), not to the main version.
 
   ✅ Found word for word on scan page 97.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): First mention (guide, section 3): Hod is named here without saying who he is. The page explains it one sentence later ("the blind god Hod").
 
@@ -1879,7 +1879,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
 #### <a id="st-v-avenger-2"></a>`v-avenger-2`
 
-<strong>He wins, but dies of his wounds the next day.</strong>
+<strong>He wins, but dies of his wounds.</strong>
 
 - Saxo Grammaticus, *Danish History*, book 3, p. 100, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 236](https://archive.org/details/firstninebooksof00saxouoft/page/n235/mode/1up) (printed 100)
 
@@ -1891,7 +1891,7 @@ Main version: rank 14 (`poetic-edda`). This variant: rank 17 (`saxo`). ✅ The m
 
   ✅ Found word for word on scan page 236.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="var-v-death"></a>Variant `v-death`: A death in bed
 
@@ -2360,64 +2360,6 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 **Flag, answered** (checker, 2026-12-24): Two points of the guide (section 5). Numbers from 11 are written in digits, so 540 and 800. And "the wolf" is not explained: the reader of this entry does not know that it is Fenrir, whom the stanza does not name either.
 
-### <a id="g-valkyries"></a>Valkyries (`glossary:valkyries`)
-
-- **File:** [`content/glossary/valkyries.yaml`](../../../content/glossary/valkyries.yaml) · Being · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
-- **Term:** Valkyries
-
-#### <a id="g-valkyries--g1"></a>`g1`
-
-<strong>The Valkyries are maidens of <ins>Odin</ins><sup>→ norse/odin</sup> who ride over the earth.</strong>
-
-- *Poetic Edda*, Voluspo 31, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 54](https://archive.org/details/poeticedda00edda/page/n53/mode/1up) (printed 14)
-
-  > Of Herjan’s maidens the list have ye heard, Valkyries ready to ride o’er the earth.
-
-  ✅ Found word for word on scan page 54.
-
-- *Poetic Edda*, Grimnismol 46, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 143](https://archive.org/details/poeticedda00edda/page/n142/mode/1up) (printed 103)
-
-  > Herjan and Hjalmberi
-
-  ✅ Found word for word on scan page 143.
-
-- *Poetic Edda*, Grimnismol 53, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 145](https://archive.org/details/poeticedda00edda/page/n144/mode/1up) (printed 105)
-
-  > now Othin behold !
-
-  ✅ Found word for word on scan page 145.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="g-valkyries--g2"></a>`g2`
-
-<strong>He sends them to every battle, where they choose who is to die and decide the victory.</strong>
-
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
-
-  > These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory.
-
-  ✅ Found word for word on scan page 108.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="g-valkyries--g3"></a>`g3`
-
-<strong>In <ins>Valhalla</ins><sup>→ glossary:valhalla</sup> they carry the drink round.</strong>
-
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 37, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 107](https://archive.org/details/youngereddaalsoc00snoruoft/page/n106/mode/1up) (printed 99), [scan page 108](https://archive.org/details/youngereddaalsoc00snoruoft/page/n107/mode/1up) (printed 100)
-
-  > There are still others who are to serve in Valhal, bear the drink around
-
-  ✅ Found word for word on scan page 107.
-
-  > These are called valkyries.
-
-  ✅ Found word for word on scan page 108.
-
-✅ **Checker: supported** (2026-12-24).
-
 ### <a id="g-yggdrasil"></a>Yggdrasil (`glossary:yggdrasil`)
 
 - **File:** [`content/glossary/yggdrasil.yaml`](../../../content/glossary/yggdrasil.yaml) · Object · Norse
@@ -2512,7 +2454,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/odin` | `en` | `sha256:f1e11cfb7170a7642a8e4830f023789cd2e2b445efae3fec2a132e0a11d57035` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/odin` | `en` | `sha256:e4318378b0b380b9873c2d1d5e0557517e8895698bcf8ac149978c3ef99b71c1` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:asgard` | `en` | `sha256:827dfdf889f1627aeabf895e6cce2ffae0b92e8d425fa06bb696f6bfb2512b83`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:draupnir` | `en` | `sha256:d283f329eb8b541382f351c62140441af4b2e8306b9dae86375e3cbcf4d72de6`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:fenrir` | `en` | `sha256:3462be2be9477d95ef5945363aeee1e1202cd14d5b2fb908b5d709ed035ca54d`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
@@ -2521,7 +2463,6 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | `glossary:runes` | `en` | `sha256:9bf8ab35f5ef0f2acef448f6e92e42a950ec17c8d69811c57d6f807bd4b6a2dd`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:sleipnir` | `en` | `sha256:492d37182e2615f1c5ab18c397351527f37b4fbe05b9a40cf372df05e23b5996`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:valhalla` | `en` | `sha256:dd3f3c579cb48073de09cc3e8d108256d92f88ec09c56f5eb42776081060caeb`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
-| `glossary:valkyries` | `en` | `sha256:d9f790fbd68a8fc6bd5792e96c7d5601355a6c2a52896e65e091b54f6e5acb51`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:yggdrasil` | `en` | `sha256:5ae2308a2227eb3f7d18830e712d8142fee0054ded9440b97811ba98292c0719`<br>recorded with `with: norse/odin` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:odin-watercolour-smk` | `en` | `sha256:b9ae4ccd29092b320829d721cd85c22778a22056693f514301c8bfeed91b6dde` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/honir`, [`content/gods/norse/honir.yaml`](../../../content/gods/norse/honir.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 43 (41 sentences, 2 domains)
 - **Checker's verdicts:** 43 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -978,7 +978,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:honir-illustration-harvard`, [`content/images/honir-illustration-harvard.yaml`](../../../content/images/honir-illustration-harvard.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/honir-illustration-harvard.jpg" alt="Book illustration between Danish verses: a long-bearded man and two younger men bend over two naked people lying between them. Odin, Lothur and Honir Create Ask and Embla." width="360">
 

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/cronos`, [`content/gods/greek/cronos.yaml`](../../../content/gods/greek/cronos.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 74 (46 sentences, 1 domain, 1 symbol, 26 relatives)
 - **Checker's verdicts:** 74 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -823,7 +823,7 @@ Belongs to the variant [`v-epimenides`](#var-v-epimenides), not to the main vers
 
   ✅ Found word for word on scan page 147.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1021,7 +1021,7 @@ Belongs to the variant [`v-epimenides`](#var-v-epimenides), not to the main vers
 
   ✅ Found word for word on scan page 67.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > And they lived like gods without sorrow of heart, remote and free from toil and grief
 
@@ -1643,9 +1643,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:cronos-relief-rijksmuseum`, [`content/images/cronos-relief-rijksmuseum.yaml`](../../../content/images/cronos-relief-rijksmuseum.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/cronos-relief-rijksmuseum.jpg" alt="Terracotta relief: a bearded man with a cloth around his head holds a sickle and lifts a child to his mouth, grain behind him. Saturn, Model for a High Relief." width="360">
+<img src="../../../content/images/cronos-relief-rijksmuseum.jpg" alt="Terracotta relief: a bearded man in a headcloth holds a sickle and lifts a child to his mouth; behind, grain; below, a man's head. Saturn, Model for a High Relief." width="360">
 
 | Field | Value |
 |---|---|
@@ -1656,7 +1656,7 @@ The image has a record and an approval of its own.
 | Institution | Rijksmuseum, Amsterdam |
 | Licence | Public domain (`public-domain`) |
 | Credit | Rijksmuseum, Amsterdam, on loan from the City of Amsterdam, BK-AM-51-14 |
-| Alt text | Terracotta relief: a bearded man with a cloth around his head holds a sickle and lifts a child to his mouth, grain behind him. Saturn, Model for a High Relief. |
+| Alt text | Terracotta relief: a bearded man in a headcloth holds a sickle and lifts a child to his mouth; behind, grain; below, a man's head. Saturn, Model for a High Relief. |
 | AI-generated | no |
 | Image file | [`cronos-relief-rijksmuseum.jpg`](../../../content/images/cronos-relief-rijksmuseum.jpg), sha256 `8bfd82858308202fdbe923391d4fd8c90dbab2ebfa8306557f1ddb3163595568` |
 
@@ -1666,8 +1666,8 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
-- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
+- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-28
 - [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
@@ -1685,7 +1685,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/cronos` | `en` | `sha256:911515b9bda9a5a01691258fffbfa13e458eaf923959adf59b9b1cf8085fea26` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:cronos-relief-rijksmuseum` | `en` | `sha256:97e655306c82dcb1b3b55a759f2aacfb243f27d64902a26009f80c03da9140c3` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:cronos-relief-rijksmuseum` | `en` | `sha256:ab4cd709b76d606d41fed01a4558c350b60418f23c1f0f676153a2776411ad2e` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/cronos en` prints it from the content file.
 

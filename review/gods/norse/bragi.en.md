@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/bragi`, [`content/gods/norse/bragi.yaml`](../../../content/gods/norse/bragi.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-25 · Polish: approved by the checks on 2026-12-25
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-25
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 32 (27 sentences, 2 domains, 1 symbol, 2 relatives)
 - **Checker's verdicts:** 32 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 6 answered
 - **Also:** 0 exempt sentences · 2 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 85; 84 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:cb0768d8dbf03554326fc231a36ea655ccf5812dc6dbb431fba6f3135b40073a`
+- **Fingerprint of the English text and its evidence:** `sha256:7b7d83f87157ef02b845432138cf50d3fe8fa0fdd7f7c4f36f6f1d10a34495f1`
 
 ## <a id="contents"></a>Contents
 
@@ -40,7 +40,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`long-beard`](#st-long-beard)<br>Symbols | Symbol: a long beard | Rests only on **our own translation** of the source |
 | [`poetry-3`](#st-poetry-3)<br>Myth: The god of poetry | The book also gives other names for him, such as the originator of poetry and the long-bearded god. | Rests only on **our own translation** of the source |
 | [`s2`](#st-s2)<br>Summary | The <em>Prose Edda</em> calls him a son of <ins>Odin</ins><sup>→ norse/odin</sup>, and his wife is the goddess <ins>Idun</ins><sup>→ norse/idun</sup>. | **Flag, answered** (checker, 2026-12-24): That Odin is his father rests on groups B and C alone, so the sentence must name its source (guide, section 5, rule 3). Recommended: "The \*Prose Edda\* calls him a son of \[\[odin\|Odin\]\], and his wife is the goddess \[\[idun\|Idun\]\].", with skaldskaparmal 10 (scan page 149) in place of Anderson's vocabulary. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`s4`](#st-s4)<br>Summary | In the <em>Prose Edda</em> he tells Aegir, a visitor in <ins>Asgard</ins><sup>→ glossary:asgard</sup>, many stories of what has happened to the gods. | **Flag, answered** (checker, 2026-12-24): No quote names Bragi. Recommended: add the line before it on scan page 162, "Next to ^ger sat Brage, and they talked much together over their drink." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`s4`](#st-s4)<br>Summary | In the <em>Prose Edda</em> he tells <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, a visitor in <ins>Asgard</ins><sup>→ glossary:asgard</sup>, many stories of what has happened to the gods. | **Flag, answered** (checker, 2026-12-24): No quote names Bragi. Recommended: add the line before it on scan page 162, "Next to ^ger sat Brage, and they talked much together over their drink." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`poetry-2`](#st-poetry-2)<br>Myth: The god of poetry | The same book says that very eloquent men and women are called by a word that comes from his name. | **Flag, answered** (checker, 2026-12-24): An explanation of a word must name its book in the sentence (guide, section 5, rule 2). Recommended: "The same book says that very eloquent men and women are called by a word that comes from his name." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`teller-5`](#st-teller-5)<br>Myth: The teller of stories | Two dwarfs have killed Kvasir, a man of great wisdom, and mixed the mead from his blood and honey. | **Flag, answered** (checker, 2026-12-24): Kvasir is not explained at first mention. Recommended: "Two dwarfs have killed Kvasir, a man of great wisdom, and mixed the mead from his blood and honey.", and begin the first quote at "shaped it into a man whose name was Kvaser". **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 
@@ -246,7 +246,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s4"></a>`s4`
 
-<strong>In the <em>Prose Edda</em> he tells Aegir, a visitor in <ins>Asgard</ins><sup>→ glossary:asgard</sup>, many stories of what has happened to the gods.</strong>
+<strong>In the <em>Prose Edda</em> he tells <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, a visitor in <ins>Asgard</ins><sup>→ glossary:asgard</sup>, many stories of what has happened to the gods.</strong>
 
 - Snorri Sturluson, *Prose Edda*, Brage's Talk 1, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 161](https://archive.org/details/youngereddaalsoc00snoruoft/page/n160/mode/1up) (printed 153), [scan page 162](https://archive.org/details/youngereddaalsoc00snoruoft/page/n161/mode/1up) (printed 154)
 
@@ -262,7 +262,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 162.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): No quote names Bragi. Recommended: add the line before it on scan page 162, "Next to ^ger sat Brage, and they talked much together over their drink." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
@@ -788,7 +788,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/bragi` | `en` | `sha256:cb0768d8dbf03554326fc231a36ea655ccf5812dc6dbb431fba6f3135b40073a` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `norse/bragi` | `en` | `sha256:7b7d83f87157ef02b845432138cf50d3fe8fa0fdd7f7c4f36f6f1d10a34495f1` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:bragi-watercolour-smk` | `en` | `sha256:47b438a7d59520a92702320a8d2fef0c21121e2b8bb2121e57ab4594cc04944a` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/bragi en` prints it from the content file.

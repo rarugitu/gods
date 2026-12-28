@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/fates`, [`content/gods/greek/fates.yaml`](../../../content/gods/greek/fates.yaml) · group page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 60 (45 sentences, 2 domains, 3 symbols, 10 relatives)
 - **Checker's verdicts:** 60 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -167,8 +167,6 @@ This sheet is the record of the check of the **English** text: every statement w
 #### <a id="st-parent-zeus"></a>`parent-zeus`
 
 <strong>Parents: Zeus<sup>→ greek/zeus</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Zeus was approved before this page was written.
 
 - Hesiod, *Theogony* 899–906, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 201](https://archive.org/details/hesiodhomerichym00hesi_0/page/n200/mode/1up) (printed 145)
 
@@ -472,7 +470,7 @@ Belongs to the variant [`sisters-of-furies`](#var-sisters-of-furies), not to the
 
   ✅ Found word for word on scan page 201.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > the Moerae (Fates) to whom wise Zeus gave the greatest honour, Clotho, and Lachesis, and Atropos who give mortal men evil and good to have<strong>.</strong>
 
@@ -667,6 +665,8 @@ Belongs to the variant [`sisters-of-furies`](#var-sisters-of-furies), not to the
   > niech się tam rozlicza Z wyrokami przeznaczeń, jakie tajemnicza Nić mu snuje przez twarde prządki uprzędzona, Kiedy na świat dziecięciem wyszedł z matki łona.
 
   ✅ Found word for word on scan page 206.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1230,9 +1230,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:fates-engraving-met`, [`content/images/fates-engraving-met.yaml`](../../../content/images/fates-engraving-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/fates-engraving-met.jpg" alt="Engraving: three seated women with distaff, spindle and reel; the oldest draws a thread to her mouth. The Three Fates Clotho, Lachesis, and Atropos." width="360">
+<img src="../../../content/images/fates-engraving-met.jpg" alt="Engraving: three seated women with distaff, spindle and reel; the oldest holds a thread between her lips. The Three Fates Clotho, Lachesis, and Atropos." width="360">
 
 | Field | Value |
 |---|---|
@@ -1243,7 +1243,7 @@ The image has a record and an approval of its own.
 | Institution | Metropolitan Museum of Art, New York |
 | Licence | CC0 1.0 (`cc0`), [licence text](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Credit | Metropolitan Museum of Art, New York, Purchase, Joseph Pulitzer Bequest, 1917, 17.50.16-125 |
-| Alt text | Engraving: three seated women with distaff, spindle and reel; the oldest draws a thread to her mouth. The Three Fates Clotho, Lachesis, and Atropos. |
+| Alt text | Engraving: three seated women with distaff, spindle and reel; the oldest holds a thread between her lips. The Three Fates Clotho, Lachesis, and Atropos. |
 | AI-generated | no |
 | Image file | [`fates-engraving-met.jpg`](../../../content/images/fates-engraving-met.jpg), sha256 `8ddb52912fab2d60139cbf6c65c6ba098cbf1726707e5cfe8ba1fa978f43f3e5` |
 
@@ -1253,7 +1253,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 - [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
 - [`glossary:phaeacians`](poseidon.en.md#g-phaeacians) Phaeacians: approved by the checks on 2026-12-24
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
@@ -1280,7 +1280,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/fates` | `en` | `sha256:441ab3a5ea5e902258e483637fe9522bd8ad2653703ace34a5ebb40ffa533b47` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:fates-engraving-met` | `en` | `sha256:70540068703ca0b86dbe578c9612f8be9c800bf63339fd6a64fc2fe39159092c` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:fates-engraving-met` | `en` | `sha256:828e829f5422a4826e3f9c87c3e48ea2f7a64a7cf6e79a9e15422b777323a571` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/fates en` prints it from the content file.
 

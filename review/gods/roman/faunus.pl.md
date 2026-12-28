@@ -250,7 +250,7 @@ Shown on the English page and not on the Polish page: a quote on [`oracle-3`](#s
 - **Record:** `image:faunus-etching-rijksmuseum`, [`content/images/faunus-etching-rijksmuseum.yaml`](../../../content/images/faunus-etching-rijksmuseum.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/faunus-etching-rijksmuseum.jpg" alt="Akwaforta: nimfy, satyrowie i dzieci z girlandami i instrumentami muzycznymi pod popiersiem rogatego, brodatego mężczyzny. Święto Fauna, boga lasów." width="360">
+<img src="../../../content/images/faunus-etching-rijksmuseum.jpg" alt="Akwaforta: nimfy, satyrowie i dzieci z girlandami i instrumentami muzycznymi wokół popiersia rogatego, brodatego mężczyzny. Święto Fauna, boga lasów." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -259,7 +259,7 @@ Shown on the English page and not on the Polish page: a quote on [`oracle-3`](#s
 | Date | 1683–1722 | 1683–1722 |
 | Institution | Rijksmuseum, Amsterdam | Rijksmuseum, Amsterdam |
 | Credit | Rijksmuseum, Amsterdam, RP-P-1905-5379 | Rijksmuseum, Amsterdam, RP-P-1905-5379 |
-| Alt text | Etching: nymphs, satyrs and children with garlands and musical instruments gather below the bust of a horned, bearded man. Festival of Faunus, God of the Forests. | Akwaforta: nimfy, satyrowie i dzieci z girlandami i instrumentami muzycznymi pod popiersiem rogatego, brodatego mężczyzny. Święto Fauna, boga lasów. |
+| Alt text | Etching: nymphs, satyrs and children with garlands and musical instruments gather around the bust of a horned, bearded man. Festival of Faunus, God of the Forests. | Akwaforta: nimfy, satyrowie i dzieci z girlandami i instrumentami muzycznymi wokół popiersia rogatego, brodatego mężczyzny. Święto Fauna, boga lasów. |
 
 ## <a id="sec-glossary"></a>Glossary entries
 
@@ -293,7 +293,7 @@ This review covers language and name forms only, so this fingerprint does not co
 |---|---|---|---|---|
 | `roman/faunus` | `pl` | `sha256:38dc190f5a985da25d4760e4b9aff6217e88506c608f03b1b68371bb1abba2ae` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:evander` | `pl` | `sha256:f5eaed8a6e58ae6d2d3034338beeabc6406a370aeff2622a1787a08474ea41df`<br>recorded with `with: roman/faunus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:faunus-etching-rijksmuseum` | `pl` | `sha256:01823d3bf17d67011e4c7a8cf44105dff9ab5f9e206238354e7d9efa94efe145` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:faunus-etching-rijksmuseum` | `pl` | `sha256:c2467313cd319fdd679c4dc5d8b1df1a40e9c1215c27ec287d5e841ca35d3e83` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/faunus pl` prints it from the content file.
 

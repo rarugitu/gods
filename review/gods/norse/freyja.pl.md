@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](freyja.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/freyja`, [`content/gods/norse/freyja.yaml`](../../../content/gods/norse/freyja.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 49 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 46 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:1b11ac7893615b1c7fc3dde5b87f44540fe452409804e7a25b69da382cf329c0`
+- **Fingerprint of the Polish text:** `sha256:11324ee65776ad313c8531b36256e6228817f32717e8e66999a997e74ef346c8`
 
 ## <a id="contents"></a>Contents
 
@@ -43,6 +43,8 @@ This sheet is the record of the language check of the **Polish** text. That chec
 | Relative `consort-od` | Od | Od |
 | Relative `child-hnoss` | Hnoss | Hnoss |
 | Relative `child-gerseme` | Gerseme | Gerseme |
+| Relative `group-asynjur` | Asynjur | Asynie |
+| Relative `group-vanir` | Vanir | Wanowie |
 | Title of the myth `kin` | The daughter of Njord | Córka Njorda |
 | Title of the myth `od` | Freyja and Od | Freja i Od |
 | Title of the myth `ottar` | Freyja and Ottar | Freja i Ottar |
@@ -65,6 +67,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | Heading over relatives of kind `sibling` | Siblings | Rodzeństwo |
 | Heading over relatives of kind `consort` | Unions | Związki |
 | Heading over relatives of kind `child` | Children | Dzieci |
+| Heading over relatives of kind `member-of` | Member of | Należy do |
 
 Notes of the language check on names, labels and the file:
 
@@ -87,7 +90,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-kin-1"></a>`kin-1` | Bellows, the translator of the <em>Poetic Edda</em>, names Njord and his children Freyr and Freyja as chief among the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>. | Bellows, tłumacz <em>Eddy poetyckiej</em>, wymienia Njorda i jego dzieci, Frejra i Freję, jako najważniejszych wśród <ins>Wanów</ins><sup>→ glossary:aesir-and-vanir</sup>. |
+| <a id="st-kin-1"></a>`kin-1` | Bellows, the translator of the <em>Poetic Edda</em>, names Njord and his children Freyr and Freyja as chief among the <ins>Vanir</ins><sup>→ norse/vanir</sup>. | Bellows, tłumacz <em>Eddy poetyckiej</em>, wymienia Njorda i jego dzieci, Frejra i Freję, jako najważniejszych wśród <ins>Wanów</ins><sup>→ norse/vanir</sup>. |
 | <a id="st-kin-loki"></a>`kin-loki` | In the <em>Poetic Edda</em>, <ins>Loki</ins><sup>→ norse/loki</sup> says that <ins>Njord</ins><sup>→ norse/njord</sup> had <ins>Freyr</ins><sup>→ norse/freyr</sup> with his own sister. | W <em>Eddzie poetyckiej</em> <ins>Loki</ins><sup>→ norse/loki</sup> mówi, że <ins>Frejr</ins><sup>→ norse/freyr</sup> jest synem <ins>Njorda</ins><sup>→ norse/njord</sup> i jego własnej siostry. |
 | <a id="st-v-noatun-1"></a>`v-noatun-1` | In the <em>Prose Edda</em>, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage. | W <em>Eddzie prozaicznej</em> Frejr i Freja przychodzą na świat w Noatun, gdy ich ojciec Njord jest już u bogów jako zakładnik. |
 | <a id="st-kin-4"></a>`kin-4` | When Loki says that every god and elf at a feast has been Freyja's lover, she calls his tongue false. | Gdy Loki mówi, że każdy bóg i elf obecny na uczcie był kochankiem Frei, bogini odpowiada, że ma on kłamliwy język. |
@@ -187,6 +190,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *The Poetic Edda (Bellows)*, p. 12 | *Edda poetycka (Bellows)*, s. 12 |
 | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 13, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 13, przeł. Laing (ang.) |
 | *The Poetic Edda (Bellows)*, p. 10 | *Edda poetycka (Bellows)*, s. 10 |
+| Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 20 (our translation) | Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 20 (przekład własny) |
 | *Poetic Edda*, Lokasenna 36, trans. Bellows | *Edda poetycka*, Lokasenna 36, przeł. Bellows (ang.) |
 | *The Poetic Edda (Bellows)*, p. 163 | *Edda poetycka (Bellows)*, s. 163 |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23–24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23–24, przeł. Anderson (ang.) |
@@ -213,11 +217,6 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Edda (1828)*, p. 27, trans. Lelewel (Polish) | *Edda (1828)*, s. 27, przeł. Lelewel |
 | *Poetic Edda*, Harbarthsljoth 24, trans. Bellows | *Edda poetycka*, Harbarthsljoth 24, przeł. Bellows (ang.) |
 | *The Poetic Edda (Bellows)*, p. 121 | *Edda poetycka (Bellows)*, s. 121 |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson (ang.) |
-| *Poetic Edda*, Vafthruthnismol 38–39, trans. Bellows | *Edda poetycka*, Vafthruthnismol 38–39, przeł. Bellows (ang.) |
-| *Poetic Edda*, Voluspo 23, trans. Bellows | *Edda poetycka*, Voluspo 23, przeł. Bellows (ang.) |
-| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23, przeł. Anderson (ang.) |
-| Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 3, przeł. Anderson (ang.) |
 | *The Poetic Edda (Bellows)*, p. 177 | *Edda poetycka (Bellows)*, s. 177 |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
@@ -272,25 +271,6 @@ Shown on the English page and not on the Polish page: a quote on [`slain-3`](#st
 
 A glossary entry is reviewed with the page that first needs it. These entries are approved with this page; each has a file and a fingerprint of its own.
 
-### <a id="g-aesir-and-vanir"></a>Aesir and Vanir (`glossary:aesir-and-vanir`)
-
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-25
-
-|   | English | Polish |
-|---|---|---|
-| Term | Aesir and Vanir | Asowie i Wanowie |
-
-Notes of the language check on names, labels and the file:
-
-- The file as a whole: **Flag, answered** (checker, 2026-12-24): The names of the two families. „Azowie” and „Wanowie”, or „Asowie” (Lelewel has „Asy”, „Asów”), or the undeclined „Aesir” and „Vanir”? Recommended: Azowie (Azów) and Wanowie (Wanów), current Polish forms that can be declined. **Answer:** Azowie (Azów) and Wanowie (Wanów), as recommended (standing rule of the owner, 2026-12-24).
-- The file as a whole: **Flag, answered** (checker, 2026-12-25): The owner asked on 2026-12-25 why the page says „Azowie” and not „Asowie”. Recommended: „Asowie”, „Wanowie”: Lelewel, the Polish book of the list, prints „Asów” and „Asom”, the Old Norse word has an s, and so has „Asgard” beside it. **Answer:** Asowie (Asów) and Wanowie (Wanów); replaces the earlier answer (standing rule of the owner, 2026-12-24).
-
-|   | English | Polish |
-|---|---|---|
-| <a id="g-aesir-and-vanir--g1"></a>`g1` | The Aesir are the gods of <ins>Asgard</ins><sup>→ glossary:asgard</sup>, the race of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>. | Asowie to bogowie z <ins>Asgardu</ins><sup>→ glossary:asgard</sup>, ród <ins>Odyna</ins><sup>→ norse/odin</sup> i <ins>Frigg</ins><sup>→ norse/frigg</sup>. |
-| <a id="g-aesir-and-vanir--g2"></a>`g2` | The Vanir are another people; <ins>Njord</ins><sup>→ norse/njord</sup>, the father of <ins>Freyr</ins><sup>→ norse/freyr</sup> and <ins>Freyja</ins><sup>→ norse/freyja</sup>, comes from them. | Wanowie to inny lud; wywodzi się z niego <ins>Njord</ins><sup>→ norse/njord</sup>, ojciec <ins>Frejra</ins><sup>→ norse/freyr</sup> i <ins>Frei</ins><sup>→ norse/freyja</sup>. |
-| <a id="g-aesir-and-vanir--g3"></a>`g3` | The two fight a war, make peace and exchange hostages. | Asowie i Wanowie toczą ze sobą wojnę, zawierają pokój i wymieniają się zakładnikami. |
-
 ### <a id="g-brisingamen"></a>Brisingamen (`glossary:brisingamen`)
 
 - **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
@@ -321,8 +301,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/freyja` | `pl` | `sha256:1b11ac7893615b1c7fc3dde5b87f44540fe452409804e7a25b69da382cf329c0` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:aesir-and-vanir` | `pl` | `sha256:a40d0d8372dcb748508d797e8e1bba9e8a46dc806c361c8201608c88307b7d02`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
+| `norse/freyja` | `pl` | `sha256:11324ee65776ad313c8531b36256e6228817f32717e8e66999a997e74ef346c8` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:brisingamen` | `pl` | `sha256:39bb0157863843d8c77d7be271f241acb3317fa831f0de3e4580c3aed9f16e7e`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyja-engraving-smk` | `pl` | `sha256:4ac4956fe4d94e7bb6fc3f2c12cdbddcf78fe715f362d2c92184112fc2364117` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

@@ -243,6 +243,28 @@ test("the texts of a content file are its sentences, names, quotes, image texts 
   );
 });
 
+test("the reasons that only the checks read are looked for", () => {
+  const site = loadContent(process.cwd());
+  const internal = new Set(
+    [...site.gods.values(), ...(site.people === null ? [] : [site.people])]
+      .flatMap(needlesOf)
+      .filter(({ kind }) => kind === "internal")
+      .map(({ text }) => text),
+  );
+  const reasons = [
+    ...[...site.gods.values()].flatMap((page) => [
+      ...(page.relatives ?? []).map(({ oneSided }) => oneSided),
+      ...(page.variants ?? []).map(({ noRelative }) => noRelative),
+    ]),
+    ...Object.values(site.people?.people ?? {}).map(({ distinct }) => distinct),
+  ].filter((text) => text !== undefined && [...text].length >= 20);
+  assert.ok(reasons.length > 20, String(reasons.length));
+  assert.deepEqual(
+    reasons.filter((text) => !internal.has(normaliseForSearch(text ?? ""))),
+    [],
+  );
+});
+
 test("a text that the site prints anyway is not looked for, and is reported", () => {
   const needles = [
     { text: "Page not found", key: "page:not-found", kind: "label" },

@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](mars.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/mars`, [`content/gods/roman/mars.yaml`](../../../content/gods/roman/mars.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Sentences:** 28 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 2 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:a61f05fd8d84b9ed75d27c1af4aa6cceda709e4ac1b23016d7f865805e83d533`
+- **Fingerprint of the Polish text:** `sha256:e4633cf246a910e4e83aad4dded49b96b44e1a645b1c918e1a47d417f772baf8`
 
 ## <a id="contents"></a>Contents
 
@@ -92,7 +92,7 @@ Notes of the language check on names, labels and the file:
 
 |   | English | Polish |
 |---|---|---|
-| <a id="st-birth-1"></a>`birth-1` | In Ovid's <em>Fasti</em>, the flower goddess Flora tells how <ins>Juno</ins><sup>→ roman/juno</sup> wants to become a mother without a husband. | W <em>Fasti</em> Owidiusza Flora, bogini kwiatów, opowiada, jak <ins>Junona</ins><sup>→ roman/juno</sup> chce zostać matką bez męża. |
+| <a id="st-birth-1"></a>`birth-1` | In Ovid's <em>Fasti</em>, the flower goddess <ins>Flora</ins><sup>→ roman/flora</sup> tells how <ins>Juno</ins><sup>→ roman/juno</sup> wants to become a mother without a husband. | W <em>Fasti</em> Owidiusza <ins>Flora</ins><sup>→ roman/flora</sup>, bogini kwiatów, opowiada, jak <ins>Junona</ins><sup>→ roman/juno</sup> chce zostać matką bez męża. |
 | <a id="st-birth-2"></a>`birth-2` | Flora touches her with a flower from her garden, Juno conceives, and Mars is born, a son without a father. | Flora dotyka jej kwiatem ze swojego ogrodu, Junona zachodzi w ciążę i rodzi się Mars, syn bez ojca. |
 | <a id="st-birth-3"></a>`birth-3` | Flora prays that Jupiter, who does not know of it, may never find out. | Flora modli się, by Jowisz, który o tym nie wie, nigdy się nie dowiedział. |
 
@@ -113,7 +113,7 @@ Notes of the language check on names, labels and the file:
 |---|---|---|
 | <a id="st-quirinus-1"></a>`quirinus-1` | Later Mars reminds Jupiter of a promise that one of the twins shall be raised to heaven. | Później Mars przypomina Jowiszowi obietnicę, że jeden z bliźniaków zostanie wyniesiony do nieba. |
 | <a id="st-quirinus-2"></a>`quirinus-2` | Jupiter nods, and a storm breaks over the place where Romulus is judging his people. | Jowisz skinieniem wyraża zgodę, a nad miejscem, w którym Romulus sądzi swój lud, rozpętuje się burza. |
-| <a id="st-quirinus-3"></a>`quirinus-3` | With his father's horses Romulus rises to the stars and becomes the god Quirinus. | Na koniach swojego ojca Romulus wznosi się do gwiazd i staje się bogiem Kwirynusem. |
+| <a id="st-quirinus-3"></a>`quirinus-3` | With his father's horses Romulus rises to the stars and becomes the god <ins>Quirinus</ins><sup>→ roman/quirinus</sup>. | Na koniach swojego ojca Romulus wznosi się do gwiazd i staje się bogiem <ins>Kwirynusem</ins><sup>→ roman/quirinus</sup>. |
 
 ### Myth: Shared myths
 
@@ -268,7 +268,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-romulus"></a>Romulus (`glossary:romulus`)
 
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 |   | English | Polish |
 |---|---|---|
@@ -278,7 +278,7 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 |---|---|---|
 | <a id="g-romulus--g1"></a>`g1` | Romulus and his twin brother Remus are sons of <ins>Mars</ins><sup>→ roman/mars</sup> and Silvia, a priestess of <ins>Vesta</ins><sup>→ roman/vesta</sup>. | Romulus i jego brat bliźniak Remus są synami <ins>Marsa</ins><sup>→ roman/mars</sup> i Sylwii, kapłanki <ins>Westy</ins><sup>→ roman/vesta</sup>. |
 | <a id="g-romulus--g2"></a>`g2` | He founds the city of Rome, rules it alone and gives it his name. | Zakłada miasto Rzym, rządzi nim sam i nadaje mu swoje imię. |
-| <a id="g-romulus--g3"></a>`g3` | In the end he is taken up among the gods and is called Quirinus. | Na koniec zostaje przyjęty w poczet bogów i nosi imię Kwirynus. |
+| <a id="g-romulus--g3"></a>`g3` | In the end he is taken up among the gods and is called <ins>Quirinus</ins><sup>→ roman/quirinus</sup>. | Na koniec zostaje przyjęty w poczet bogów i nosi imię <ins>Kwirynus</ins><sup>→ roman/quirinus</sup>. |
 
 ## <a id="approval"></a>Approval
 
@@ -292,8 +292,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/mars` | `pl` | `sha256:a61f05fd8d84b9ed75d27c1af4aa6cceda709e4ac1b23016d7f865805e83d533` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:romulus` | `pl` | `sha256:267582986670877321e49b09401e7dc85b272e8713ada67a0cf41b8152938472`<br>recorded with `with: roman/mars` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `roman/mars` | `pl` | `sha256:e4633cf246a910e4e83aad4dded49b96b44e1a645b1c918e1a47d417f772baf8` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:romulus` | `pl` | `sha256:38bfe82cc749de3e0f4f1953056770760013a9595142ac59511b6f27de40ace4`<br>recorded with `with: roman/mars` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:mars-relief-cleveland` | `pl` | `sha256:bce8b96d8ead8ba2aa91ae101fbbd112d03e75512df32c6097f7388c49e1647f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/mars pl` prints it from the content file.

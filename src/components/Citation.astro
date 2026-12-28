@@ -10,12 +10,17 @@ interface Props {
 const { segments } = Astro.props;
 ---
 
-{segments.map((segment) =>
-  segment.title ? (
-    <cite lang={segment.lang}>{segment.text}</cite>
-  ) : segment.lang !== undefined ? (
-    <span lang={segment.lang}>{segment.text}</span>
+{segments.map(({ text, title, lang, words }) =>
+  title && words !== undefined ? (
+    <cite>
+      <span lang={lang}>{words}</span>
+      {text.slice(words.length)}
+    </cite>
+  ) : title ? (
+    <cite lang={lang}>{text}</cite>
+  ) : lang !== undefined ? (
+    <span lang={lang}>{text}</span>
   ) : (
-    segment.text
+    text
   ),
 )}

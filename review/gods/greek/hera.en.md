@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/hera`, [`content/gods/greek/hera.yaml`](../../../content/gods/greek/hera.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 73 (52 sentences, 2 domains, 5 symbols, 14 relatives)
 - **Checker's verdicts:** 73 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 194; 194 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:e968ddc643700639808e194e0c54a869db4b49e41d387d203bfb4de178652ff2`
+- **Fingerprint of the English text and its evidence:** `sha256:8fd44d5ae06d414c82da49a004134f22425a76c3faea0493310639b525953e39`
 
 ## <a id="contents"></a>Contents
 
@@ -185,7 +185,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-parent-cronos"></a>`parent-cronos`
 
-<strong>Parents: Cronos<sup>→ greek/cronos, no page yet</sup></strong>
+<strong>Parents: Cronos<sup>→ greek/cronos</sup></strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -439,7 +439,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-s1"></a>`s1`
 
-<strong>Hera, a daughter of Cronos and Rhea, is the sister and the wife of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
+<strong>Hera, a daughter of <ins>Cronos</ins><sup>→ greek/cronos</sup> and Rhea, is the sister and the wife of <ins>Zeus</ins><sup>→ greek/zeus</sup>.</strong>
 
 - Hesiod, *Theogony* 453–458, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 169](https://archive.org/details/hesiodhomerichym00hesi_0/page/n168/mode/1up) (printed 113)
 
@@ -457,7 +457,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 325.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-s3"></a>`s3`
 
@@ -679,7 +679,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-anger-3"></a>`anger-3`
 
-<strong>He adds that Thetis, a daughter of the old man of the sea, and Eurynome, a daughter of Ocean, took him in.</strong>
+<strong>He adds that <ins>Thetis</ins><sup>→ greek/thetis</sup>, a daughter of the old man of the sea, and Eurynome, a daughter of Ocean, took him in.</strong>
 
 - Homer, *Iliad* 18\.394–399, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-2` · [scan page 327](https://archive.org/details/in.ernet.dli.2015.57762/page/n327/mode/1up) (printed 317)
 
@@ -701,7 +701,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 69.
 
-✅ **Checker: supported** (2026-12-26).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-anger-4"></a>`anger-4`
 
@@ -721,7 +721,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-anger-5"></a>`anger-5`
 
-<strong>She strikes the ground and prays to Earth, Heaven and the <ins>Titans</ins><sup>→ glossary:titans</sup> for a child stronger than Zeus.</strong>
+<strong>She strikes the ground and prays to <ins>Earth</ins><sup>→ greek/gaia</sup>, Heaven and the <ins>Titans</ins><sup>→ greek/titans</sup> for a child stronger than Zeus.</strong>
 
 - *Homeric Hymns* 3\.331–339, trans. Evelyn-White<br>source `homeric-hymns` · rank 6 · group A · volume `hesiod-hymns` · [scan page 403](https://archive.org/details/hesiodhomerichym00hesi_0/page/n402/mode/1up) (printed 347), [scan page 405](https://archive.org/details/hesiodhomerichym00hesi_0/page/n404/mode/1up) (printed 349)
 
@@ -741,7 +741,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 405.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-anger-6"></a>`anger-6`
 
@@ -1768,7 +1768,6 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 - [`glossary:argus`](hermes.en.md#g-argus) Argus: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 
@@ -1796,7 +1795,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/hera` | `en` | `sha256:e968ddc643700639808e194e0c54a869db4b49e41d387d203bfb4de178652ff2` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `greek/hera` | `en` | `sha256:8fd44d5ae06d414c82da49a004134f22425a76c3faea0493310639b525953e39` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:heracles` | `en` | `sha256:bd7e05b5d55a9ae937866d466a737f3831845437a168ba6e3c5c864e70e14bdc`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:troy` | `en` | `sha256:4470d5fd86bb1cc0930cd1f26ae356c1ad435a36905966a7142a3ce864bec577`<br>recorded with `with: greek/hera` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `image:hera-drachm-chicago` | `en` | `sha256:ce1b83de7bb773d97acc28afda0579af1ba5b38c327c4c144521840ace083b19` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

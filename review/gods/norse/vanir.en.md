@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/vanir`, [`content/gods/norse/vanir.yaml`](../../../content/gods/norse/vanir.yaml) · group page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 47 (41 sentences, 2 domains, 4 relatives)
 - **Checker's verdicts:** 47 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 2 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 116; 115 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:47dd5ab6af472f20f8458f6539bd5aee9e6c0e1a431ca60d23c0ca0c660a0f45`
+- **Quoted passages:** 117; 116 found word for word on the cited scan page, ⚠️ **1 not**
+- **Fingerprint of the English text and its evidence:** `sha256:9831dcf744e621e12d2cb286e31b781d2e7cdca43fc8187e9dcadcbdbefde61a`
 
 ## <a id="contents"></a>Contents
 
@@ -87,8 +87,6 @@ This sheet is the record of the check of the **English** text: every statement w
 
 <strong>Members: Njord<sup>→ norse/njord</sup></strong>
 
-The page of the relative does not record this. Reason given: The page of Njord was approved before this page was written.
-
 - *Poetic Edda*, Vafthruthnismol 38–39, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 119](https://archive.org/details/poeticedda00edda/page/n118/mode/1up) (printed 79)
 
   > Whence came up Njorth to the kin of the gods
@@ -110,8 +108,6 @@ The page of the relative does not record this. Reason given: The page of Njord w
 #### <a id="st-member-freyr"></a>`member-freyr`
 
 <strong>Members: Freyr<sup>→ norse/freyr</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Freyr was approved before this page was written.
 
 - *Poetic Edda*, Skirnismol 19, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 153](https://archive.org/details/poeticedda00edda/page/n152/mode/1up) (printed 113)
 
@@ -140,8 +136,6 @@ The page of the relative does not record this. Reason given: The page of Freyr w
 #### <a id="st-member-freyja"></a>`member-freyja`
 
 <strong>Members: Freyja<sup>→ norse/freyja</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Freyja was approved before this page was written.
 
 - *The Poetic Edda (Bellows)*, p. 10<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 50](https://archive.org/details/poeticedda00edda/page/n49/mode/1up) (printed 10)
 
@@ -273,13 +267,19 @@ Belongs to the variant [`v-kvasir`](#var-v-kvasir), not to the main version.
 
 #### <a id="st-s4"></a>`s4`
 
-<strong>In the poems of that book the Vanir are called wise, and they know the future well.</strong>
+<strong>In the poems of that book the Vanir are called wise, and one poem says that they know the future well.</strong>
 
 - *Poetic Edda*, Skirnismol 17, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 153](https://archive.org/details/poeticedda00edda/page/n152/mode/1up) (printed 113)
 
   > Art thou of the elves or the offspring of gods, Or of the wise Wanes?
 
   ✅ Found word for word on scan page 153.
+
+- *Poetic Edda*, Vafthruthnismol 39, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 119](https://archive.org/details/poeticedda00edda/page/n118/mode/1up) (printed 79)
+
+  > Home to the Wanes so wise.
+
+  ✅ Found word for word on scan page 119.
 
 - *Poetic Edda*, Thrymskvitha 14, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 218](https://archive.org/details/poeticedda00edda/page/n217/mode/1up) (printed 178)
 
@@ -431,6 +431,8 @@ Belongs to the variant [`v-kvasir`](#var-v-kvasir), not to the main version.
   > Zburzony był, popsuty i połamane ściany ogrodu Asów przez wojska Wanów
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -668,7 +670,7 @@ Belongs to the variant [`v-kvasir`](#var-v-kvasir), not to the main version.
 
   ✅ Found word for word on scan page 242.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Now let others give their advice
 
@@ -1006,14 +1008,14 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:vanir-illustration-newyork`, [`content/images/vanir-illustration-newyork.yaml`](../../../content/images/vanir-illustration-newyork.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/vanir-illustration-newyork.jpg" alt="Book illustration above German text: a bearded rider in a winged helmet with a raised spear, a kneeling archer, and fighting men behind them. The Aesir against the Vanir." width="360">
 
 | Field | Value |
 |---|---|
 | Title | The Aesir against the Vanir |
-| Creator | Carl Ehrenberg |
+| Creator | Groth, after Carl Ehrenberg |
 | Date | printed in 1882 |
 | Origin | [https://archive.org/details/nordischgermani00novegoog/page/n225/mode/1up](https://archive.org/details/nordischgermani00novegoog/page/n225/mode/1up) |
 | Institution | New York Public Library |
@@ -1027,9 +1029,94 @@ The image has a record and an approval of its own.
 
 ## <a id="sec-glossary"></a>Glossary entries
 
+A glossary entry is reviewed with the page that first needs it. These entries are approved with this page; each has a file and a fingerprint of its own.
+
+### <a id="g-aesir-and-vanir"></a>Aesir and Vanir (`glossary:aesir-and-vanir`)
+
+- **File:** [`content/glossary/aesir-and-vanir.yaml`](../../../content/glossary/aesir-and-vanir.yaml) · Being · Norse
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Term:** Aesir and Vanir
+
+#### <a id="g-aesir-and-vanir--g1"></a>`g1`
+
+<strong>The Aesir are the gods of <ins>Asgard</ins><sup>→ glossary:asgard</sup>, the race of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>.</strong>
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
+
+  > Odin seated himself there in the high-seat
+
+  ✅ Found word for word on scan page 73.
+
+  > His wife hight Frigg, and she was the daughter of Fjorgvin, and from their offspring are de- scended the race that we call asas, who inhab- ited Asgard
+
+  ✅ Found word for word on scan page 73.
+
+  > all that race are known to be gods.
+
+  ✅ Found word for word on scan page 73.
+
+✅ **Checker: supported** (2026-12-24).
+
+#### <a id="g-aesir-and-vanir--g2"></a>`g2`
+
+<strong>The <ins>Vanir</ins><sup>→ norse/vanir</sup> are another people; <ins>Njord</ins><sup>→ norse/njord</sup>, the father of <ins>Freyr</ins><sup>→ norse/freyr</sup> and <ins>Freyja</ins><sup>→ norse/freyja</sup>, comes from them.</strong>
+
+- *Poetic Edda*, Vafthruthnismol 38–39, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 119](https://archive.org/details/poeticedda00edda/page/n118/mode/1up) (printed 79)
+
+  > Whence came up Njorth to the kin of the gods
+
+  ✅ Found word for word on scan page 119.
+
+  > In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods;
+
+  ✅ Found word for word on scan page 119.
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23–24, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 92](https://archive.org/details/youngereddaalsoc00snoruoft/page/n91/mode/1up) (printed 84), [scan page 93](https://archive.org/details/youngereddaalsoc00snoruoft/page/n92/mode/1up) (printed 85)
+
+  > He was fostered in Vanaheim, but the vans
+
+  ✅ Found word for word on scan page 92.
+
+  > Njord, in Noatun, afterward begat two
+
+  ✅ Found word for word on scan page 93.
+
+  > a son, by name Fray, and a daughter, by name Freyja.
+
+  ✅ Found word for word on scan page 93.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="g-aesir-and-vanir--g3"></a>`g3`
+
+<strong>The two fight a war, make peace and exchange hostages.</strong>
+
+- *Poetic Edda*, Voluspo 23, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 51](https://archive.org/details/poeticedda00edda/page/n50/mode/1up) (printed 11)
+
+  > The wall that girdled the gods was broken, And the field by the warlike Wanes was trodden.
+
+  ✅ Found word for word on scan page 51.
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 92](https://archive.org/details/youngereddaalsoc00snoruoft/page/n91/mode/1up) (printed 84)
+
+  > a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer.
+
+  ✅ Found word for word on scan page 92.
+
+  > peace between the gods and vans.
+
+  ✅ Found word for word on scan page 92.
+
+- Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 168](https://archive.org/details/youngereddaalsoc00snoruoft/page/n167/mode/1up) (printed 160)
+
+  > the gods had a war with the people that are called vans. They agreed to hold a meeting for the purpose of making peace
+
+  ✅ Found word for word on scan page 168.
+
+✅ **Checker: supported** (2026-12-24).
+
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:aesir-and-vanir`](freyja.en.md#g-aesir-and-vanir) Aesir and Vanir: approved by the checks on 2026-12-24
 - [`glossary:mimir`](odin.en.md#g-mimir) Mimir: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1046,8 +1133,9 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/vanir` | `en` | `sha256:47dd5ab6af472f20f8458f6539bd5aee9e6c0e1a431ca60d23c0ca0c660a0f45` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:vanir-illustration-newyork` | `en` | `sha256:24abfbb78159126b9caef6bf01e651a162f38c0f88834efa838732b6fb5e688b` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/vanir` | `en` | `sha256:9831dcf744e621e12d2cb286e31b781d2e7cdca43fc8187e9dcadcbdbefde61a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:aesir-and-vanir` | `en` | `sha256:3966bb312bf1e5d8fd010eb41fb4d5f7489fe444e082672a39f95d32fc3a55ee`<br>recorded with `with: norse/vanir` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:vanir-illustration-newyork` | `en` | `sha256:a30538a6d96921451d0845db71f768e4cd1a6bbd2920dc7dd624427752163c96` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/vanir en` prints it from the content file.
 

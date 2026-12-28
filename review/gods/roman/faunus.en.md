@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/faunus`, [`content/gods/roman/faunus.yaml`](../../../content/gods/roman/faunus.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 52 (33 sentences, 3 domains, 3 symbols, 11 relatives, 2 cited name forms)
 - **Checker's verdicts:** 50 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1076,9 +1076,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:faunus-etching-rijksmuseum`, [`content/images/faunus-etching-rijksmuseum.yaml`](../../../content/images/faunus-etching-rijksmuseum.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/faunus-etching-rijksmuseum.jpg" alt="Etching: nymphs, satyrs and children with garlands and musical instruments gather below the bust of a horned, bearded man. Festival of Faunus, God of the Forests." width="360">
+<img src="../../../content/images/faunus-etching-rijksmuseum.jpg" alt="Etching: nymphs, satyrs and children with garlands and musical instruments gather around the bust of a horned, bearded man. Festival of Faunus, God of the Forests." width="360">
 
 | Field | Value |
 |---|---|
@@ -1089,7 +1089,7 @@ The image has a record and an approval of its own.
 | Institution | Rijksmuseum, Amsterdam |
 | Licence | Public domain (`public-domain`) |
 | Credit | Rijksmuseum, Amsterdam, RP-P-1905-5379 |
-| Alt text | Etching: nymphs, satyrs and children with garlands and musical instruments gather below the bust of a horned, bearded man. Festival of Faunus, God of the Forests. |
+| Alt text | Etching: nymphs, satyrs and children with garlands and musical instruments gather around the bust of a horned, bearded man. Festival of Faunus, God of the Forests. |
 | AI-generated | no |
 | Image file | [`faunus-etching-rijksmuseum.jpg`](../../../content/images/faunus-etching-rijksmuseum.jpg), sha256 `eb961e8213f6e5bd2b2a7d80c707ba5cc1d0a786825959fd62ac1fdc2e01cae5` |
 
@@ -1193,7 +1193,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 |---|---|---|---|---|
 | `roman/faunus` | `en` | `sha256:6d82e21e19d62574b9d80f1d8b436323c41edcc1f1720017636be0a212d53348` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:evander` | `en` | `sha256:a040d11222507d68fbc3efff081a81eedd4993a9e5a96dbf0e2e49c70522aa1d`<br>recorded with `with: roman/faunus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:faunus-etching-rijksmuseum` | `en` | `sha256:b5937219794405cdb7c98234b9c3abc143c73370a084858c0438b5b9b397d104` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:faunus-etching-rijksmuseum` | `en` | `sha256:6cf2d5824013a5e61faa228270fe0df1f801831f599657b6cd84fae86f5a352d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/faunus en` prints it from the content file.
 

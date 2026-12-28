@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/saturn`, [`content/gods/roman/saturn.yaml`](../../../content/gods/roman/saturn.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 47 (27 sentences, 2 domains, 2 symbols, 15 relatives, 1 cited name form)
 - **Checker's verdicts:** 46 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 4 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 122; 122 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:2f039c4986b9bb2ffd92018ae8cfe4695c1855beb36c272bd2da5b403e132a56`
+- **Fingerprint of the English text and its evidence:** `sha256:2597c6396aa48cd48787ab34f84d9c4368386409dfdc107cb2b3472f8a546b6a`
 
 ## <a id="contents"></a>Contents
 
@@ -685,7 +685,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
 #### <a id="st-bull-1"></a>`bull-1`
 
-<strong>Ovid tells how Saturn, angry at the loss of his throne, stirs up the <ins>Titans</ins><sup>→ glossary:titans</sup> to fight.</strong>
+<strong>Ovid tells how Saturn, angry at the loss of his throne, stirs up the <ins>Titans</ins><sup>→ greek/titans</sup> to fight.</strong>
 
 - Ovid, *Fasti* 3\.796–798, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 207](https://archive.org/details/fastiofovid0001jame/page/n206/mode/1up) (printed 169)
 
@@ -697,7 +697,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
   ✅ Found word for word on scan page 207.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-bull-2"></a>`bull-2`
 
@@ -1085,7 +1085,6 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
-- [`glossary:titans`](../greek/zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -1109,7 +1108,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/saturn` | `en` | `sha256:2f039c4986b9bb2ffd92018ae8cfe4695c1855beb36c272bd2da5b403e132a56` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `roman/saturn` | `en` | `sha256:2597c6396aa48cd48787ab34f84d9c4368386409dfdc107cb2b3472f8a546b6a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:saturn-engraving-chicago` | `en` | `sha256:ec34f9505296fc53bb56c2355ace390fd60265ac056f4b30ae53fae457d55f50` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/saturn en` prints it from the content file.

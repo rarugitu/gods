@@ -7,12 +7,15 @@
 import type { LoadedGodPage } from "../../tools/lib/content.ts";
 import { pairingsOf } from "../../tools/lib/compare.ts";
 import { PageBuilder } from "./views.ts";
+import { isReady } from "./visibility.ts";
 import type { CitationSegment, ViewOptions } from "./views.ts";
 
 export interface ComparedGod {
   /** `<pantheon>/<id>`: the value of the choice, and the path of the page. */
   readonly key: string;
   readonly name: string;
+  /** True for a page that is not ready for the public site: the draft marks it. */
+  readonly draft: boolean;
 }
 
 export interface CompareView {
@@ -55,6 +58,7 @@ export function compareView(
   const godOf = (page: LoadedGodPage): ComparedGod => ({
     key: page.key,
     name: builder.text(page.name),
+    draft: !isReady(model, page),
   });
   for (const page of pages) builder.showable(page, builder.text(page.name));
 

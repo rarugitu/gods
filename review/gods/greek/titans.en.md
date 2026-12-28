@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/titans`, [`content/gods/greek/titans.yaml`](../../../content/gods/greek/titans.yaml) · group page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 63 (47 sentences, 1 domain, 15 relatives)
 - **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1172,7 +1172,7 @@ Belongs to the variant [`v-dione`](#var-v-dione), not to the main version.
 
   ✅ Found word for word on scan page 189.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1257,6 +1257,8 @@ Belongs to the variant [`v-dione`](#var-v-dione), not to the main version.
   > Łatwo się Juno fkiania do it go życzenia , Zaraz, bogi pitkiclne, Tytany wymienia,
 
   ✅ Found word for word on scan page 56.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1462,7 +1464,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:titans-print-rijksmuseum`, [`content/images/titans-print-rijksmuseum.yaml`](../../../content/images/titans-print-rijksmuseum.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/titans-print-rijksmuseum.jpg" alt="Etching and engraving: a muscular man holds up a mass of rock while other men fall headlong or lie among boulders, under rays of light. Defeat of the Titans." width="360">
 
@@ -1485,7 +1487,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
 - [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 

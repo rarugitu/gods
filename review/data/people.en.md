@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `data:people`, [`content/data/people.yaml`](../../content/data/people.yaml) · the people without a page
-- **State:** English: approved by the checks on 2026-12-28 · Polish: ⚠️ **approval stale**: approved by the checks on 2026-12-26, but the text has changed since
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 22 (22 relatives)
 - **Checker's verdicts:** 22 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 47; 47 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:a048faa99f91c0627eea62e96d3351c9f2dfb0fd9f3ff4277dbcc6947f550b16`
+- **Fingerprint of the English text and its evidence:** `sha256:faa8c5abde24525d662a5e87f555bb80bef82c9a058243cacbf82db5847f59da`
 
 ## <a id="contents"></a>Contents
 
@@ -471,7 +471,6 @@ Nothing on this sheet is marked for attention.
 - `roman/alcmena` Alcmena
 - `roman/amphitrite` Amphitrite
 - `roman/anchises` Anchises
-- `roman/ariadne` Ariadne
 - `roman/atlas` Atlas
 - `roman/attis` Attis
 - `roman/autolycus` Autolycus
@@ -732,7 +731,6 @@ Nothing on this sheet is marked for attention.
 - `egyptian/nefertem` Nefertem
 - `egyptian/nekhbet` Nekhbet
 - `egyptian/nun` Nun
-- `egyptian/rennutet` Rennutet
 - `egyptian/satet` Satet
 - `egyptian/tefnut` Tefnut
 - `egyptian/tutu` Tutu
@@ -752,7 +750,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `data:people` | `en` | `sha256:a048faa99f91c0627eea62e96d3351c9f2dfb0fd9f3ff4277dbcc6947f550b16` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `data:people` | `en` | `sha256:faa8c5abde24525d662a5e87f555bb80bef82c9a058243cacbf82db5847f59da` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint data:people en` prints it from the content file.
 

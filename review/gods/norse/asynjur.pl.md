@@ -222,7 +222,7 @@ Shown on the English page and not on the Polish page: a quote on [`beside-2`](#s
 - **Record:** `image:asynjur-illustration-newyork`, [`content/images/asynjur-illustration-newyork.yaml`](../../../content/images/asynjur-illustration-newyork.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/asynjur-illustration-newyork.jpg" alt="Ilustracja książkowa nad niemieckim tekstem: kobieta na tronie, przy niej dwie inne, wskazuje na trzecią, w uskrzydlonym nakryciu głowy i z włócznią. Frigg i jej służebne." width="360">
+<img src="../../../content/images/asynjur-illustration-newyork.jpg" alt="Ilustracja książkowa nad niemieckim tekstem: kobieta na tronie, przy niej dwie inne, wyciąga rękę ku trzeciej, w uskrzydlonym nakryciu głowy i z włócznią. Frigg i jej służebne." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -231,7 +231,7 @@ Shown on the English page and not on the Polish page: a quote on [`beside-2`](#s
 | Date | printed in 1882 | druk z 1882 roku |
 | Institution | New York Public Library | New York Public Library (Nowojorska Biblioteka Publiczna) |
 | Credit | New York Public Library, via the Internet Archive | New York Public Library, via the Internet Archive |
-| Alt text | Book illustration above German text: a woman on a throne, two women beside her, points at a third with winged headdress and spear. Frigg and Her Handmaids. | Ilustracja książkowa nad niemieckim tekstem: kobieta na tronie, przy niej dwie inne, wskazuje na trzecią, w uskrzydlonym nakryciu głowy i z włócznią. Frigg i jej służebne. |
+| Alt text | Book illustration above German text: a woman on a throne, two women beside her, reaches a hand towards a third with winged headdress and spear. Frigg and Her Handmaids. | Ilustracja książkowa nad niemieckim tekstem: kobieta na tronie, przy niej dwie inne, wyciąga rękę ku trzeciej, w uskrzydlonym nakryciu głowy i z włócznią. Frigg i jej służebne. |
 
 ## <a id="approval"></a>Approval
 
@@ -246,7 +246,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `norse/asynjur` | `pl` | `sha256:1678c1cc9991ef6d2a89f9820b5f383506bc691f9033f8c49465ef9239cf0f7f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:asynjur-illustration-newyork` | `pl` | `sha256:d860f6c5d9be04cf6c968dbcffd45d8ac13f2d1c31195e69c07597fca70bf3a2` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:asynjur-illustration-newyork` | `pl` | `sha256:74352bbb44d176b6ba561edffa9d7a8c6217b7e1beb9f0f2d8fbe8381753d607` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/asynjur pl` prints it from the content file.
 

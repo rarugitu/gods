@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/norns`, [`content/gods/norse/norns.yaml`](../../../content/gods/norse/norns.yaml) · group page · Norse
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 53 (44 sentences, 4 domains, 2 symbols, 3 relatives)
 - **Checker's verdicts:** 53 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1077,7 +1077,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:norns-illustration-toronto`, [`content/images/norns-illustration-toronto.yaml`](../../../content/images/norns-illustration-toronto.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/norns-illustration-toronto.jpg" alt="Book illustration: three women by a great tree; one stands with a wreath and a winged headdress, two sit with tablets. Two swans beside them. The Norns." width="360">
 

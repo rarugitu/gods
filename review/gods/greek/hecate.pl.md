@@ -280,7 +280,7 @@ Shown on the English page and not on the Polish page: a quote on [`medea-6`](#st
 - **Record:** `image:hecate-plate-toronto`, [`content/images/hecate-plate-toronto.yaml`](../../../content/images/hecate-plate-toronto.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/hecate-plate-toronto.jpg" alt="Tablica z książki, marmurowy relief: kobieta w szacie, widziana od tyłu, z drugą twarzą obok własnej, unosi pochodnię obok zwojów węża. Hekate na fryzie pergamońskim." width="360">
+<img src="../../../content/images/hecate-plate-toronto.jpg" alt="Tablica z książki, marmurowy relief: kobieta widziana od tyłu, z drugą twarzą i drugą prawą ręką, trzyma pochodnię i tarczę; obok wąż. Hekate na fryzie pergamońskim." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -289,7 +289,7 @@ Shown on the English page and not on the Polish page: a quote on [`medea-6`](#st
 | Date | printed in 1896 | druk z 1896 roku |
 | Institution | Robarts Library, University of Toronto | Robarts Library, Uniwersytet w Toronto |
 | Credit | Robarts – University of Toronto, via the Internet Archive | Robarts – University of Toronto, via the Internet Archive |
-| Alt text | Book plate of a marble relief: a robed woman, seen from behind, with a second face beside her own, raises a torch beside a snake's coils. Hekate on Pergamene frieze. | Tablica z książki, marmurowy relief: kobieta w szacie, widziana od tyłu, z drugą twarzą obok własnej, unosi pochodnię obok zwojów węża. Hekate na fryzie pergamońskim. |
+| Alt text | Book plate of a marble relief: a woman, seen from behind, with a second face and second right arm, holds torch and shield near a snake. Hekate on Pergamene frieze. | Tablica z książki, marmurowy relief: kobieta widziana od tyłu, z drugą twarzą i drugą prawą ręką, trzyma pochodnię i tarczę; obok wąż. Hekate na fryzie pergamońskim. |
 
 ## <a id="approval"></a>Approval
 
@@ -304,7 +304,7 @@ This review covers language and name forms only, so this fingerprint does not co
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/hecate` | `pl` | `sha256:021093387401f521073ade02ee90598fd35a55250c424d77dbf1eb2ae775833a` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:hecate-plate-toronto` | `pl` | `sha256:a8037e6e591c9aa3d0da2cf884f1a8deb7f84fd4afb8fcadb6384e84031d0518` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:hecate-plate-toronto` | `pl` | `sha256:6925a77f3861a338f5f8e50f2f87b8070d8579e7873ccafaa974c25c10065f55` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/hecate pl` prints it from the content file.
 

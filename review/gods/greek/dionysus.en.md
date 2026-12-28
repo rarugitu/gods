@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/dionysus`, [`content/gods/greek/dionysus.yaml`](../../../content/gods/greek/dionysus.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 62 (45 sentences, 4 domains, 5 symbols, 8 relatives)
-- **Checker's verdicts:** 62 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 63 (45 sentences, 4 domains, 5 symbols, 9 relatives)
+- **Checker's verdicts:** 63 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 1 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 152; 152 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:7085d3bcbd7e3159c8fd9fb1e2f4ec92da67f3e85e21db74459f22511149d60b`
+- **Quoted passages:** 154; 154 found word for word on the cited scan page
+- **Fingerprint of the English text and its evidence:** `sha256:5e0f8aeb16528fe1253eb4c5fdc00490c0f055d1893fa98ac5b45d133da24c94`
 
 ## <a id="contents"></a>Contents
 
@@ -233,7 +233,7 @@ Nothing on this sheet is marked for attention.
 
 #### <a id="st-parent-persephone"></a>`parent-persephone`
 
-<strong>Parents: Persephone<sup>→ greek/persephone, no page yet</sup></strong>
+<strong>Parents: Persephone<sup>→ greek/persephone</sup></strong>
 
 Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
@@ -328,6 +328,24 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
   ✅ Found word for word on scan page 149.
 
 ✅ **Checker: supported** (2026-12-26).
+
+#### <a id="st-counterpart-liber"></a>`counterpart-liber`
+
+<strong>Counterparts: Liber<sup>→ roman/liber</sup></strong>
+
+- *Metamorphoses (Miller), vol. 2*, p. 467<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 477](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n476/mode/1up) (printed 467)
+
+  > Liber, an old Italian god who pre- sided over planting and fructi- fication; afterwards identified with the Greek Bacchus
+
+  ✅ Found word for word on scan page 477.
+
+- Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Liber<br>source `smith` · rank 29 · group B · volume `smith-2` · [scan page 790](https://archive.org/details/dictionaryofgree02smituoft/page/n789/mode/1up) (printed 776)
+
+  > the Greek Bacchus or Dionysus, who was accordingly regarded as identical with the Italian Liber
+
+  ✅ Found word for word on scan page 790.
+
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -761,7 +779,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
 #### <a id="st-lycurgus-3"></a>`lycurgus-3`
 
-<strong>Dionysus himself fled in dread into the sea, where the sea goddess Thetis received him.</strong>
+<strong>Dionysus himself fled in dread into the sea, where the sea goddess <ins>Thetis</ins><sup>→ greek/thetis</sup> received him.</strong>
 
 - Homer, *Iliad* 6\.135–137, trans. Murray<br>source `iliad` · rank 2 · group A · volume `iliad-1` · [scan page 299](https://archive.org/details/iliadmurray01homeuoft/page/n298/mode/1up) (printed 273)
 
@@ -787,7 +805,7 @@ Belongs to the variant [`v-zagreus`](#var-v-zagreus), not to the main version.
 
   ✅ Found word for word on scan page 175.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-lycurgus-4"></a>`lycurgus-4`
 
@@ -1061,7 +1079,7 @@ Relatives that belong to this variant: [`parent-persephone`](#st-parent-persepho
 
 #### <a id="st-v-zagreus-1"></a>`v-zagreus-1`
 
-<strong>Smith's <em>Dictionary</em> tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with Persephone.</strong>
+<strong>Smith's <em>Dictionary</em> tells of a mystic Dionysus, called Zagreus, whom Zeus, in the form of a dragon, is said to have fathered with <ins>Persephone</ins><sup>→ greek/persephone</sup>.</strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
@@ -1073,11 +1091,11 @@ Relatives that belong to this variant: [`parent-persephone`](#st-parent-persepho
 
   ✅ Found word for word on scan page 1321.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-v-zagreus-2"></a>`v-zagreus-2`
 
-<strong>The <ins>Titans</ins><sup>→ glossary:titans</sup> tear Zagreus to pieces, and <ins>Athena</ins><sup>→ greek/athena</sup> carries his heart to Zeus.</strong>
+<strong>The <ins>Titans</ins><sup>→ greek/titans</sup> tear Zagreus to pieces, and <ins>Athena</ins><sup>→ greek/athena</sup> carries his heart to Zeus.</strong>
 
 - Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Zagreus<br>source `smith` · rank 29 · group B · volume `smith-3` · [scan page 1321](https://archive.org/details/dictionaryofgree03smituoft/page/n1320/mode/1up) (printed 1309)
 
@@ -1089,7 +1107,7 @@ Relatives that belong to this variant: [`parent-persephone`](#st-parent-persepho
 
   ✅ Found word for word on scan page 1321.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 ### <a id="var-v-birthplace"></a>Variant `v-birthplace`: The place of his birth
 
@@ -1300,8 +1318,8 @@ A glossary entry is reviewed with the page that first needs it. These entries ar
 
 ### <a id="g-ariadne"></a>Ariadne (`glossary:ariadne`)
 
-- **File:** [`content/glossary/ariadne.yaml`](../../../content/glossary/ariadne.yaml) · Person · Greek
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-24
+- **File:** [`content/glossary/ariadne.yaml`](../../../content/glossary/ariadne.yaml) · Person · Greek, Roman
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Term:** Ariadne
 
 #### <a id="g-ariadne--g1"></a>`g1`
@@ -1456,7 +1474,6 @@ Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:cadmus`](aphrodite.en.md#g-cadmus) Cadmus: approved by the checks on 2026-12-26
 - [`glossary:diomedes`](aphrodite.en.md#g-diomedes) Diomedes: approved by the checks on 2026-12-24
-- [`glossary:titans`](zeus.en.md#g-titans) Titans: approved by the checks on 2026-12-26
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>
@@ -1479,8 +1496,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/dionysus` | `en` | `sha256:7085d3bcbd7e3159c8fd9fb1e2f4ec92da67f3e85e21db74459f22511149d60b` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:ariadne` | `en` | `sha256:ffb60a3e50aacf2be5f3d0e915712c2793f0f04feef5ff7ebd7e443f3550a720`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `greek/dionysus` | `en` | `sha256:5e0f8aeb16528fe1253eb4c5fdc00490c0f055d1893fa98ac5b45d133da24c94` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:ariadne` | `en` | `sha256:25d9b841d5eeaadde18d4f461ffdf94e93f31a840c825507a26ae2862ef9d040`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:semele` | `en` | `sha256:6d05593990941ca4b30a84fb9774792ff0e9f9eba8c3db2b9c82d96b268a6866`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
 | `glossary:thyrsus` | `en` | `sha256:d4a32c27ee1a011a91ba8035241cb8832d299660a1a82e102328baa583c36ba7`<br>recorded with `with: greek/dionysus` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:dionysus-statuette-met` | `en` | `sha256:56177464a474fef9b93b79af9f51a3491ef6d511abde8e14fda1d19c095ce0ab` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

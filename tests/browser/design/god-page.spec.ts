@@ -16,6 +16,7 @@ import {
 } from "../../site-characters.ts";
 import { expectNoViolations, expectPageFrame } from "../a11y.ts";
 import { fontsUsed } from "../fonts.ts";
+import { languages } from "../site.ts";
 
 const PAGE = "en/greek/zeus/";
 const WIDTHS = [
@@ -86,6 +87,24 @@ for (const { name, width, height } of WIDTHS) {
   });
 }
 
+// A group of gods with its members, and one of two gods.
+for (const { code } of languages) {
+  for (const group of ["greek/muses", "norse/aegir-and-ran"]) {
+    for (const { name, width, height } of WIDTHS) {
+      test(`${code}/${group}/ has no WCAG A or AA violation at ${name} width`, async ({
+        page,
+      }) => {
+        await page.setViewportSize({ width, height });
+        const response = await page.goto(`${code}/${group}/`);
+        expect(response?.status()).toBe(200);
+        await expect(page.locator(".god-pantheon .muted")).toBeVisible();
+        await expectPageFrame(page);
+        await expectNoViolations(page);
+      });
+    }
+  }
+}
+
 for (const width of [320, 390, 768, 1280]) {
   test(`does not scroll sideways at ${width} px`, async ({ page }) => {
     await open(page, width);
@@ -124,7 +143,21 @@ for (const width of [320, 390, 960, 1280]) {
           const lines = new Set(
             [...range.getClientRects()].map((line) => line.top),
           ).size;
-          return lines === 1 &&
+          // "Lares and Penates" may break between its words, no word may.
+          const node = heading.firstChild;
+          let end = 0;
+          const whole = name.split(" ").every((word) => {
+            const start = name.indexOf(word, end);
+            end = start + word.length;
+            const part = document.createRange();
+            part.setStart(node ?? heading, start);
+            part.setEnd(node ?? heading, end);
+            return (
+              new Set([...part.getClientRects()].map((line) => line.top))
+                .size === 1
+            );
+          });
+          return whole &&
             text.right <= box.right + 0.5 &&
             text.right <= document.documentElement.clientWidth
             ? []

@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 53 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 3
-- **Fingerprint of the Polish text:** `sha256:72c46d8c35e20353592194c01a8f0b954ba9b0b713abae5400857cd85433c544`
+- **Fingerprint of the Polish text:** `sha256:a272457c2d96c43ec437840aa5a138b3889f95313b13feb2740329478a9128de`
 
 ## <a id="contents"></a>Contents
 
@@ -142,7 +142,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-troy-1"></a>`troy-1` | Later, Leto is among the gods who help the people of <ins>Troy</ins><sup>→ glossary:troy</sup> against the Achaeans. | Później Leto jest wśród bogów, którzy pomagają mieszkańcom <ins>Troi</ins><sup>→ glossary:troy</sup> przeciwko Achajom. |
 | <a id="st-troy-4"></a>`troy-4` | When the gods fight one another, <ins>Hermes</ins><sup>→ greek/hermes</sup> stands against Leto. | Gdy bogowie walczą ze sobą, naprzeciw Leto staje <ins>Hermes</ins><sup>→ greek/hermes</sup>. |
 | <a id="st-troy-5"></a>`troy-5` | He will not fight a wife of Zeus, he says, and she may boast among the gods that she has beaten him. | Mówi, że nie będzie walczył z żoną Zeusa i że Leto może się chwalić wśród bogów, że go pokonała. |
-| <a id="st-troy-6"></a>`troy-6` | Hera has beaten Artemis with her own bow, and Leto gathers up her daughter's bow and scattered arrows. | Hera pokonała Artemidę jej własnym łukiem, a Leto zbiera łuk i rozrzucone strzały córki. |
+| <a id="st-troy-6"></a>`troy-6` | Hera has beaten Artemis with her own bow, and Leto gathers up her daughter's bow and scattered arrows. | Hera zbiła Artemidę jej własnym łukiem, a Leto zbiera łuk i rozrzucone strzały córki. |
 
 ### Variant: Wife or concubine of Zeus
 
@@ -295,7 +295,7 @@ Shown on the English page and not on the Polish page: a quote on [`troy-5`](#st-
 - **Record:** `image:leto-engraving-rijksmuseum`, [`content/images/leto-engraving-rijksmuseum.yaml`](../../../content/images/leto-engraving-rijksmuseum.yaml)
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/leto-engraving-rijksmuseum.jpg" alt="Miedzioryt: kobieta siedzi na skale pod drzewem, karmi piersią jedno dziecko, a drugie obejmuje; w górze na chmurze unosi się brodaty mężczyzna. Latona z Dianą i Apollinem." width="360">
+<img src="../../../content/images/leto-engraving-rijksmuseum.jpg" alt="Miedzioryt: kobieta siedzi na skale przy drzewie, karmi piersią jedno dziecko, a drugie obejmuje; w górze na chmurze brodaty mężczyzna z orłem. Latona z Dianą i Apollinem." width="360">
 
 |   | English | Polish |
 |---|---|---|
@@ -304,7 +304,7 @@ Shown on the English page and not on the Polish page: a quote on [`troy-5`](#st-
 | Date | 1686–1748 | 1686–1748 |
 | Institution | Rijksmuseum, Amsterdam | Rijksmuseum, Amsterdam |
 | Credit | Rijksmuseum, Amsterdam, RP-P-OB-36.166 | Rijksmuseum, Amsterdam, RP-P-OB-36.166 |
-| Alt text | Engraving: a woman sits on a rock under a tree, nursing one child and holding another; a bearded man floats on a cloud above. Latona with Diana and Apollo. | Miedzioryt: kobieta siedzi na skale pod drzewem, karmi piersią jedno dziecko, a drugie obejmuje; w górze na chmurze unosi się brodaty mężczyzna. Latona z Dianą i Apollinem. |
+| Alt text | Engraving: a woman sits on a rock by a tree, nursing one child, holding another; above, on a cloud, a bearded man with an eagle. Latona with Diana and Apollo. | Miedzioryt: kobieta siedzi na skale przy drzewie, karmi piersią jedno dziecko, a drugie obejmuje; w górze na chmurze brodaty mężczyzna z orłem. Latona z Dianą i Apollinem. |
 
 ## <a id="approval"></a>Approval
 
@@ -318,8 +318,8 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `greek/leto` | `pl` | `sha256:72c46d8c35e20353592194c01a8f0b954ba9b0b713abae5400857cd85433c544` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:leto-engraving-rijksmuseum` | `pl` | `sha256:b3833e6cb3dfe3d98c0138505707c018ab75624bed2e8eab65ff8b8917ab5858` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `greek/leto` | `pl` | `sha256:a272457c2d96c43ec437840aa5a138b3889f95313b13feb2740329478a9128de` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:leto-engraving-rijksmuseum` | `pl` | `sha256:19f4b043d97c788f81937626685c3cf71a0332f59d3b0841df2258b98e598de5` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/leto pl` prints it from the content file.
 

@@ -214,6 +214,40 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:fd4a07ddf5ee3375
+  - id: consort-carmentis
+    kind: consort
+    name: { en: Carmentis, pl: Karmenta }
+    ref: carmentis
+    cites:
+      - source: aeneid
+        passage: 8.138–139
+        volume: aeneid-2
+        pages: [83]
+        quotes:
+          - text: "Your sire is Mercury, whom fair Maia conceived and bore on Cyllene’s cold peak"
+      - source: aeneid
+        passage: "8.313"
+        volume: aeneid-2
+        pages: [93]
+        quotes:
+          - text: "Then King Evander, founder of Rome’s citadel"
+      - source: aeneid
+        passage: 8.333–336
+        volume: aeneid-2
+        pages: [95]
+        quotes:
+          - text: "the dread warnings of my mother, the nymph Car- mentis"
+      - source: smith
+        passage: Camenae
+        volume: smith-1
+        pages: [607]
+        quotes:
+          - text: "The third was Carmenta or Carmentis"
+          - text: "she was the mother of Evander, the Arcadian, by Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:0dbf9944026054f0
   - id: child-autolycus
     kind: child
     name: { en: Autolycus, pl: Autolykos }
@@ -238,6 +272,47 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:8e54546ea44083b2
+  - id: child-evander
+    kind: child
+    name: { en: Evander, pl: Ewander }
+    ref: glossary:evander
+    otherParent: consort-carmentis
+    cites:
+      - source: aeneid
+        passage: 8.138–139
+        volume: aeneid-2
+        pages: [83]
+        quotes:
+          - text: "Your sire is Mercury, whom fair Maia conceived and bore on Cyllene’s cold peak"
+      - source: aeneid
+        passage: "8.313"
+        volume: aeneid-2
+        pages: [93]
+        quotes:
+          - text: "Then King Evander, founder of Rome’s citadel"
+      - source: aeneid
+        passage: 8.333–336
+        volume: aeneid-2
+        pages: [95]
+        quotes:
+          - text: "the dread warnings of my mother, the nymph Car- mentis"
+      - source: edition-notes
+        work: metamorphoses-2
+        passage: p. 455
+        volume: metamorphoses-2
+        pages: [465]
+        quotes:
+          - text: "Euander, son of Carmentis"
+      - source: smith
+        passage: Camenae
+        volume: smith-1
+        pages: [607]
+        quotes:
+          - text: "she was the mother of Evander, the Arcadian, by Hermes"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:a973f869e166cc98
   - id: counterpart-hermes
     kind: counterpart
     name: { en: Hermes, pl: Hermes }
@@ -605,8 +680,8 @@ myths:
           fingerprint: sha256:515e0ac6920bf4c4
       - id: lara-6
         text:
-          en: She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome.
-          pl: "Zachodzi w ciążę i rodzi bliźnięta, Lary, które strzegą rozstajnych dróg i zawsze czuwają nad Rzymem."
+          en: She becomes pregnant and bears twins, the [[lares-and-penates|Lares]], who guard the crossroads and always watch over Rome.
+          pl: "Zachodzi w ciążę i rodzi bliźnięta, [[lares-and-penates|Lary]], które strzegą rozstajnych dróg i zawsze czuwają nad Rzymem."
         cites:
           - source: fasti
             passage: 2.615–616
@@ -616,8 +691,8 @@ myths:
               - text: "She went with child, and bore twins, who guard the cross-roads and ever keep watch in our city: they are the Lares"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:189e2f04d3013853
+          date: 2026-12-28
+          fingerprint: sha256:c15f92ee59815995
         flags:
           - note: 'Ovid''s line begins "She went with child"; without it, the link between the force and the birth is lost, which softens the story. Recommended: She becomes pregnant and bears twins, the Lares, who guard the crossroads and always watch over Rome.'
             by: checker
@@ -775,8 +850,8 @@ variants:
     claims:
       - id: v-may-1
         text:
-          en: "In Ovid's *Fasti*, the Muse Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin {{la|maiores}}."
-          pl: "W *Fasti* Owidiusza Muza Polihymnia wywodzi nazwę maja od bogini Majestatu, a Urania od starszych, po łacinie {{la|maiores}}."
+          en: "In Ovid's *Fasti*, the [[greek/muses|Muse]] Polyhymnia derives the name of May from the goddess Majesty, and Urania from the elders, in Latin {{la|maiores}}."
+          pl: "W *Fasti* Owidiusza [[greek/muses|Muza]] Polihymnia wywodzi nazwę maja od bogini Majestatu, a Urania od starszych, po łacinie {{la|maiores}}."
         cites:
           - source: fasti
             passage: 5.1–53
@@ -805,8 +880,8 @@ variants:
               - text: "the elders (mazores) gave their own name to the month of May"
         check:
           verdict: supported
-          date: 2026-12-26
-          fingerprint: sha256:7e75a5bf15ba903d
+          date: 2026-12-28
+          fingerprint: sha256:93d6bd222c1190f3
       - id: v-may-2
         text:
           en: "The Muse Calliope derives it from Maia, the mother of Mercury; there Ovid does not decide, but elsewhere he himself names the elders."
@@ -1014,18 +1089,18 @@ flags:
     answer: "„Muza” with a capital letter, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:8e417dba11eb0d6cd9bfe15af2bd79bd92008df8df787ba25a69d4436f0d1047
+    date: 2026-12-28
+    fingerprint: sha256:86509bc5bd8286685880e403bbc08ae4c0d5b6d8ce9ad7ce0376339849802858
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:57db0d57d376d6fb89d8d14305414d8a3524227ae12f0aaadf26187ec10113b7
-    of: sha256:f8e224f95a8c1fbc646ce1975ecfed3798ec0fb4302c2d75c93fe91bceb736e4
+    date: 2026-12-28
+    fingerprint: sha256:e1ca496c6e536b072979c0e0ab3304f18c4e58c6ec119d533178e0f75803d79c
+    of: sha256:87a8a9e0f7e8c1ab490eeb5986a4c09859639125d20103d2ec74954033323da5
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:8e417dba11eb0d6cd9bfe15af2bd79bd92008df8df787ba25a69d4436f0d1047
+    date: 2026-12-28
+    fingerprint: sha256:86509bc5bd8286685880e403bbc08ae4c0d5b6d8ce9ad7ce0376339849802858
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:57db0d57d376d6fb89d8d14305414d8a3524227ae12f0aaadf26187ec10113b7
+    date: 2026-12-28
+    fingerprint: sha256:e1ca496c6e536b072979c0e0ab3304f18c4e58c6ec119d533178e0f75803d79c

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/pan`, [`content/gods/greek/pan.yaml`](../../../content/gods/greek/pan.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 66 (44 sentences, 4 domains, 5 symbols, 12 relatives, 1 cited name form)
 - **Checker's verdicts:** 65 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -285,7 +285,7 @@ Belongs to the variant [`v-penelope`](#var-v-penelope), not to the main version.
 
 Belongs to the variant [`v-zeus`](#var-v-zeus), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Zeus was approved before this page was written.
+The page of the relative does not record this. Reason given: The page of Zeus has five variants already, the most that the guide allows.
 
 - Apollodorus, *The Library* 1\.4.1, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 91](https://archive.org/details/apollodoruslibra01apol/page/n90/mode/1up) (printed 27)
 
@@ -639,7 +639,7 @@ Belongs to the variant [`v-peitho`](#var-v-peitho), not to the main version.
 
   ✅ Found word for word on scan page 499.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -794,6 +794,8 @@ Belongs to the variant [`v-peitho`](#var-v-peitho), not to the main version.
   > Jak nakoniec nierówne trzciny, woskiem zliwa, I taki flet dziewicy imieniem przezywa
 
   ✅ Found word for word on scan page 102.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 - *Metamorphoses (Miller), vol. 2*, p. 479<br>source `edition-notes` · rank 28 · group B · volume `metamorphoses-2` · [scan page 489](https://archive.org/details/ovidmetamorphose0000fran_s4p5/page/n488/mode/1up) (printed 479)
 
@@ -1255,7 +1257,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:pan-statuette-met`, [`content/images/pan-statuette-met.yaml`](../../../content/images/pan-statuette-met.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/pan-statuette-met.jpg" alt="Bronze statuette of Pan: a naked, bearded figure with horns and shaggy thighs stretches out one arm; the other arm and both lower legs are broken off." width="360">
 

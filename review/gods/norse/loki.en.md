@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/loki`, [`content/gods/norse/loki.yaml`](../../../content/gods/norse/loki.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 59 (44 sentences, 1 domain, 1 symbol, 13 relatives)
 - **Checker's verdicts:** 59 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 4 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 134; 133 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:0b05cc13b916d239515fef0dcce97749478b2cfac26c1f320bc8406a298da0ee`
+- **Fingerprint of the English text and its evidence:** `sha256:63f696aaa214c1f1aba32dd7c5df97da057731cf0b5c41a9a84964ed94a951f9`
 
 ## <a id="contents"></a>Contents
 
@@ -810,7 +810,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-insults-1"></a>`insults-1`
 
-<strong>The gods feast in the hall of the giant Aegir, and Loki kills one of Aegir's servants.</strong>
+<strong>The gods feast in the hall of the giant <ins>Aegir</ins><sup>→ norse/aegir-and-ran</sup>, and Loki kills one of Aegir's servants.</strong>
 
 - *Poetic Edda*, Lokasenna 1, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 191](https://archive.org/details/poeticedda00edda/page/n190/mode/1up) (printed 151), [scan page 193](https://archive.org/details/poeticedda00edda/page/n192/mode/1up) (printed 153)
 
@@ -828,7 +828,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 179.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-insults-2"></a>`insults-2`
 
@@ -894,7 +894,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-insults-6"></a>`insults-6`
 
-<strong>It was Loki who gave the blind god Hod the mistletoe that killed Baldr.</strong>
+<strong>It was Loki who gave the blind god <ins>Hod</ins><sup>→ norse/hod</sup> the mistletoe that killed Baldr.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 140](https://archive.org/details/youngereddaalsoc00snoruoft/page/n139/mode/1up) (printed 132)
 
@@ -916,7 +916,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 97.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-insults-7"></a>`insults-7`
 
@@ -1341,7 +1341,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/loki` | `en` | `sha256:0b05cc13b916d239515fef0dcce97749478b2cfac26c1f320bc8406a298da0ee` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/loki` | `en` | `sha256:63f696aaa214c1f1aba32dd7c5df97da057731cf0b5c41a9a84964ed94a951f9` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:midgard-serpent` | `en` | `sha256:c17ebb89dd084e884e392e354ee23983b48df0346fe60393f0d6d5704099a909`<br>recorded with `with: norse/loki` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `glossary:mjolnir` | `en` | `sha256:9a1170c5d8f01f1c9a94ca72fe05ecd4cdb4a91917b5e3327d9805ccf635fbba`<br>recorded with `with: norse/loki` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:loki-illustration-toronto` | `en` | `sha256:5777089bed0115165c1af497b01598bcbf0e18d7b1a2fd150e16227d26189c1a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |

@@ -14,7 +14,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 0; 0 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:21d71846007a87bf0a2637b03e7398051b27531ddcb3b81d173d56ed727e4334`
+- **Fingerprint of the English text:** `sha256:07c2249c2755c04559c662932b5c3404623337ae1547b198db2b24a920e4a842`
 
 ## <a id="contents"></a>Contents
 
@@ -244,6 +244,7 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 - `egyptian/hathor` `v-ra` (of `ra`): Mother or daughter of Ra
 - `egyptian/hathor` `v-shu` (of `ra-consort`): Mother of Shu
+- `egyptian/hathor` `v-ombos` (of `ra-consort`): A family at Ombos
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -408,6 +409,7 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 - `egyptian/ptah` `v-children` (of `nefertem`): Maker of Amun-Ra
 - `egyptian/ptah` `v-nefertem` (of `nefertem`): Another mother of Nefertem
+- `egyptian/ptah` `v-atum` (of `nefertem`): Maker of Atum
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -518,6 +520,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `egyptian/amun` `v-ptah` (of `word-2`): Made by Ptah
+- `egyptian/amun` `v-neith` (of `word-2`): Son of Neith
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -822,6 +825,7 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 - `egyptian/ptah` `v-children` (of `nefertem`): Maker of Amun-Ra
 - `egyptian/ptah` `v-nefertem` (of `nefertem`): Another mother of Nefertem
+- `egyptian/ptah` `v-atum` (of `nefertem`): Maker of Atum
 - `egyptian/sekhmet` `v-sent` (of `night-1`): Sekhmet herself sent out
 - `egyptian/sekhmet` `v-nefertem` (of `nefertem`): The mother of Nefertem
 
@@ -955,6 +959,7 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 - `egyptian/ptah` `v-children` (of `nefertem`): Maker of Amun-Ra
 - `egyptian/ptah` `v-nefertem` (of `nefertem`): Another mother of Nefertem
+- `egyptian/ptah` `v-atum` (of `nefertem`): Maker of Atum
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1006,6 +1011,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `egyptian/amun` `v-ptah` (of `word-2`): Made by Ptah
+- `egyptian/amun` `v-neith` (of `word-2`): Son of Neith
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1048,6 +1054,7 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 - `egyptian/hathor` `v-ra` (of `ra`): Mother or daughter of Ra
 - `egyptian/hathor` `v-shu` (of `ra-consort`): Mother of Shu
+- `egyptian/hathor` `v-ombos` (of `ra-consort`): A family at Ombos
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1102,13 +1109,13 @@ Other variants on these pages, which no script ties to the question. Does one of
 - `sun` The sun god
 - `earth` The earth god
 
-**Explanation:** <ins>Thoth</ins><sup>→ egyptian/thoth</sup> wins a part of the moon’s light, and from it he makes five days and adds them to the 360 days of the year.
+**Explanation:** <ins>Thoth</ins><sup>→ egyptian/thoth</sup> wins the seventieth part of each of the lights, and from his winnings he makes five days and adds them to the 360 days of the year.
 
 Level: medium. About: `egyptian/thoth`.
 
 The right answer rests on:
 
-- [`egyptian/thoth` `five-days-3`](../gods/egyptian/thoth.en.md#st-five-days-3): Thoth, who loves Nut, plays draughts with the moon and wins the seventieth part of each of its lights.
+- [`egyptian/thoth` `five-days-3`](../gods/egyptian/thoth.en.md#st-five-days-3): Thoth, who loves Nut, plays draughts with the moon and wins the seventieth part of each of the lights.
 
   Plutarch, *On Isis and Osiris* 12, trans. Mead
 
@@ -1165,7 +1172,7 @@ Level: hard. About: `egyptian/osiris`. Follows `isis-and-osiris`, named by the w
 
 The right answer rests on:
 
-- [`egyptian/osiris` `v-ra-2`](../gods/egyptian/osiris.en.md#st-v-ra-2): Plutarch too makes him a son of the sun god, whom he calls Helios.
+- [`egyptian/osiris` `v-ra-2`](../gods/egyptian/osiris.en.md#st-v-ra-2): Plutarch too makes him a son of the sun god, whom he calls <ins>Helios</ins><sup>→ greek/helios</sup>.
 
   Versions differ here: `v-ra`.
 
@@ -1393,7 +1400,7 @@ Level: hard. About: `egyptian/ra`.
 
 The right answer rests on:
 
-- [`egyptian/ra` `creation-3`](../gods/egyptian/ra.en.md#st-creation-3): In another legend Ra says that he is Khepri in the morning, Ra at noon and Atum in the evening.
+- [`egyptian/ra` `creation-3`](../gods/egyptian/ra.en.md#st-creation-3): In another legend Ra says that he is Khepri in the morning, Ra at noon and <ins>Atum</ins><sup>→ egyptian/atum</sup> in the evening.
 
   *Legends of the Gods*, p. 53, trans. Budge
 
@@ -1455,6 +1462,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `egyptian/amun` `v-ptah` (of `word-2`): Made by Ptah
+- `egyptian/amun` `v-neith` (of `word-2`): Son of Neith
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1481,7 +1489,7 @@ The right answer rests on:
 
   > Seven Hathors acting the part of prophetic fairies
 
-- [`egyptian/hathor` `seven-2`](../gods/egyptian/hathor.en.md#st-seven-2): They come to look at the wife whom the god Khnum has made for the younger brother, Bata.
+- [`egyptian/hathor` `seven-2`](../gods/egyptian/hathor.en.md#st-seven-2): They come to look at the wife whom the god <ins>Khnum</ins><sup>→ egyptian/khnum</sup> has made for the younger brother, Bata.
 
   Budge, *The Gods of the Egyptians, vol. 1*, p. 102
 
@@ -1495,6 +1503,7 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 - `egyptian/hathor` `v-ra` (of `ra`): Mother or daughter of Ra
 - `egyptian/hathor` `v-shu` (of `ra-consort`): Mother of Shu
+- `egyptian/hathor` `v-ombos` (of `ra-consort`): A family at Ombos
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1686,7 +1695,7 @@ An approval stores the fingerprint below. A fingerprint is computed from what a 
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:egyptian` | `en` | `sha256:21d71846007a87bf0a2637b03e7398051b27531ddcb3b81d173d56ed727e4334` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:egyptian` | `en` | `sha256:07c2249c2755c04559c662932b5c3404623337ae1547b198db2b24a920e4a842` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:egyptian en` prints it from the content file.
 

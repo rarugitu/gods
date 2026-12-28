@@ -36,6 +36,9 @@ search:
       and numbers the lines of the papyrus; those marks and
       numbers stand inside some quotes, because the stored text
       has them there.
+  - how: >-
+      Added on 2026-12-28, when the page came to cite it: c17-95b and
+      c145-461, on Amsu (Min) as the son
 coverage: partial
 unread: >-
   The hits for Osiris outside the parts read whole: chapters 2–14,
@@ -1355,3 +1358,42 @@ passages:
     note: >-
       From the rubric that says when the book is to be recited; no
       date is given.
+
+  - id: c17-95b
+    work: chapters
+    passage: "17 p. 95"
+    volume: book-of-the-dead-1
+    pages: [203]
+    topics: [children]
+    says: >-
+      The god Amsu is explained as Horus, the avenger of his father.
+    quotes:
+      - text: "Amsu is Horus, the avenger (32) of his father, and"
+        page: 203
+    names: [Amsu, Horus]
+    note: >-
+      The father is not named here; c145-461 has Osiris as the father of
+      Amsu-Heru. Budge's index has 'Amsu, or Min'.
+
+  - id: c145-461
+    work: chapters
+    passage: "145 p. 461"
+    volume: book-of-the-dead-2
+    pages: [257]
+    topics: [children]
+    says: >-
+      The dead man calls himself Amsu-Heru, the avenger of his father
+      and the heir of his father Un-nefer. He has overthrown all the
+      enemies of his father Osiris.
+    quotes:
+      - text: "I am Amsu-Heru"
+        page: 257
+      - text: "the avenger of his father, the heir of his father"
+        page: 257
+      - text: "overthrown all the enemies of my father Osiris"
+        page: 257
+    names: [Amsu-Heru, Un-nefer, Osiris]
+    note: >-
+      The dead Auf-ankh speaks (p. 460). The joined name makes Amsu one
+      with Horus. A few lines on, the god is in the house of his father
+      Tem.

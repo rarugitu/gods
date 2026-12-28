@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/sobek`, [`content/gods/egyptian/sobek.yaml`](../../../content/gods/egyptian/sobek.yaml) · god page · Egyptian
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 63 (42 sentences, 5 domains, 4 symbols, 6 relatives, 6 cited name forms)
 - **Checker's verdicts:** 57 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -341,8 +341,6 @@ Belongs to the variant [`v-neith`](#var-v-neith), not to the main version.
 
 Belongs to the variant [`v-ombos`](#var-v-ombos), not to the main version.
 
-The page of the relative does not record this. Reason given: The page of Hathor was approved before this page was written.
-
 - *Egyptian Mythology (Müller)*, p. 366<br>source `edition-notes` · rank 28 · group B · volume `mythology-of-all-races-12` · [scan page 474](https://archive.org/details/themythologyofal12alexuoft/page/n473/mode/1up) (printed 366)
 
   > Thus at Ombos Khons appears as the son of the solarized Sobk and of Hat-hor, the sky
@@ -653,7 +651,7 @@ Belongs to the variant [`v-ombos`](#var-v-ombos), not to the main version.
 
   ✅ Found word for word on scan page 284.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -805,7 +803,7 @@ Belongs to the variant [`v-ombos`](#var-v-ombos), not to the main version.
 
   ✅ Found word for word on scan page 468.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > the beautiful green disk which shineth ever, the creator of whatsoever is and of whatsoever shall be
 
@@ -1349,7 +1347,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:sobek-statuette-chicago`, [`content/images/sobek-statuette-chicago.yaml`](../../../content/images/sobek-statuette-chicago.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/sobek-statuette-chicago.jpg" alt="Green-tinged copper-alloy statuette of Sobek: a striding man in a pleated kilt, with a crocodile's head and a tall crown of horns, feathers and a disk." width="360">
 

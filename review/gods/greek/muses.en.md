@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/muses`, [`content/gods/greek/muses.yaml`](../../../content/gods/greek/muses.yaml) · group page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 61 (43 sentences, 3 domains, 2 symbols, 13 relatives)
 - **Checker's verdicts:** 61 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -146,8 +146,6 @@ This sheet is the record of the check of the **English** text: every statement w
 #### <a id="st-parent-zeus"></a>`parent-zeus`
 
 <strong>Parents: Zeus<sup>→ greek/zeus</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Zeus was approved before this page was written.
 
 - Hesiod, *Theogony* 52–62, trans. Evelyn-White<br>source `hesiod` · rank 1 · group A · volume `hesiod-hymns` · [scan page 139](https://archive.org/details/hesiodhomerichym00hesi_0/page/n138/mode/1up) (printed 83)
 
@@ -911,7 +909,7 @@ Belongs to the variant [`heaven-and-gaia`](#var-heaven-and-gaia), not to the mai
 
   ✅ Found word for word on scan page 141.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > happy is he whom the Muses love: sweet flows speech from his mouth<strong>.</strong>
 
@@ -953,9 +951,13 @@ Belongs to the variant [`heaven-and-gaia`](#var-heaven-and-gaia), not to the mai
 
   ✅ Found word for word on scan page 68.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
   > My nic nie wiem, nas ledwie czczy odgłos dosięże
 
   ✅ Found word for word on scan page 69.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1239,7 +1241,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:muses-engraving-cleveland`, [`content/images/muses-engraving-cleveland.yaml`](../../../content/images/muses-engraving-cleveland.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/muses-engraving-cleveland.jpg" alt="Engraving: four women in light, fluttering dresses dance barefoot in a row, linked by their hands, with ribbons curling around them. Four Dancing Muses." width="360">
 
@@ -1265,7 +1267,7 @@ Entries this page links to that are reviewed on another sheet:
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 - [`glossary:pegasus`](poseidon.en.md#g-pegasus) Pegasus: approved by the checks on 2026-12-24
 
 <sub>[↑ contents](#contents)</sub>

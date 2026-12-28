@@ -305,6 +305,39 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:34529470652047b8
+  - id: group-vanir
+    kind: member-of
+    name:
+      en: Vanir
+      pl: Wanowie
+    ref: vanir
+    cites:
+      - source: poetic-edda
+        work: skirnismol
+        passage: "19"
+        volume: poetic-edda
+        pages: [153]
+        quotes:
+          - text: "Here will I give thee, Gerth, To buy thy troth that Freyr shall be Deemed to be dearest to you."
+      - source: poetic-edda
+        work: skirnismol
+        passage: "38–40"
+        volume: poetic-edda
+        pages: [159]
+        quotes:
+          - text: "Though I did not believe that I should so love Ever one of the Wanes."
+          - text: "And nine nights hence to the son of Njorth Will Gerth there grant delight."
+      - source: edition-notes
+        work: poetic-edda
+        passage: "p. 10"
+        volume: poetic-edda
+        pages: [50]
+        quotes:
+          - text: "Chief among the Wanes were Njorth and his children, Freyr and Freyja"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7db2a15f1df3e938
 image: freyr-engraving-smk
 
 summary:
@@ -441,8 +474,8 @@ myths:
     claims:
       - id: kin-1
         text:
-          en: Freyr, the son of Njord, belongs to the [[glossary:aesir-and-vanir|Vanir]].
-          pl: Frejr, syn Njorda, należy do [[glossary:aesir-and-vanir|Wanów]].
+          en: Freyr, the son of Njord, belongs to the [[vanir|Vanir]].
+          pl: Frejr, syn Njorda, należy do [[vanir|Wanów]].
         cites:
           - source: poetic-edda
             work: skirnismol
@@ -463,8 +496,8 @@ myths:
               - text: On Freyr, who belonged to the race of the Wanes
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:3c5766bdfb336115
+          date: 2026-12-28
+          fingerprint: sha256:454b857ba2a589ad
       - id: kin-loki
         text:
           en: In the *Poetic Edda*, [[loki|Loki]] says that [[njord|Njord]] had Freyr with his own sister.
@@ -1591,18 +1624,18 @@ flags:
     answer: "As recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:e71e118edb510c11a69fe32ac078dc75093ab76c432616b11e8771a03a6a9f5c
+    date: 2026-12-28
+    fingerprint: sha256:46846b955ccdb76c2f7885fc909ef87e440990aae069f1dda5071990d2c85a6f
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:d9cac60a7898353b25e59b085f54536b235957e51cfc320fb0f103289d1807a6
-    of: sha256:25228fe5b964c55e7317763207f2d6b72f7707299fe1e18ebeab4ffdae43dd3e
+    date: 2026-12-28
+    fingerprint: sha256:8223a079ea64ef8ea63ad00d056ec6f6e11bc5558c086fa1e2bed784e9eacb32
+    of: sha256:67e2304b25df258135e07f8a62aa77fcb2c944ad67eb06c3609fc21de6e4047a
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:e71e118edb510c11a69fe32ac078dc75093ab76c432616b11e8771a03a6a9f5c
+    date: 2026-12-28
+    fingerprint: sha256:46846b955ccdb76c2f7885fc909ef87e440990aae069f1dda5071990d2c85a6f
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:d9cac60a7898353b25e59b085f54536b235957e51cfc320fb0f103289d1807a6
+    date: 2026-12-28
+    fingerprint: sha256:8223a079ea64ef8ea63ad00d056ec6f6e11bc5558c086fa1e2bed784e9eacb32

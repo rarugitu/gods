@@ -92,7 +92,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |---|---|---|
 | <a id="st-s1"></a>`s1` | Gaia is the goddess Earth, whom a Homeric Hymn calls the mother of all. | Gaja to bogini Ziemia, którą jeden z hymnów homeryckich nazywa matką wszystkiego. |
 | <a id="st-s2"></a>`s2` | In the <em>Theogony</em>, she comes into being next after Chaos, as the foundation of all the deathless gods. | W <em>Teogonii</em> powstaje zaraz po Chaosie jako fundament wszystkich nieśmiertelnych bogów. |
-| <a id="st-s3"></a>`s3` | She bears Heaven and then, by him, the <ins>Titans</ins><sup>→ greek/titans</sup>, of whom <ins>Cronos</ins><sup>→ greek/cronos</sup> is the youngest. | Rodzi Niebo, a potem, ze związku z nim, Tytanów<sup>→ greek/titans, not in Polish yet</sup>, z których najmłodszy jest <ins>Kronos</ins><sup>→ greek/cronos</sup>. |
+| <a id="st-s3"></a>`s3` | She bears Heaven and then, by him, the <ins>Titans</ins><sup>→ greek/titans</sup>, of whom <ins>Cronos</ins><sup>→ greek/cronos</sup> is the youngest. | Rodzi Niebo, a potem, ze związku z nim, <ins>Tytanów</ins><sup>→ greek/titans</sup>, z których najmłodszy jest <ins>Kronos</ins><sup>→ greek/cronos</sup>. |
 | <a id="st-s4"></a>`s4` | She makes the sickle that Cronos uses against his father, Heaven. | Gaja sporządza sierp, którego Kronos używa przeciw swojemu ojcu, Niebu. |
 | <a id="st-s5"></a>`s5` | After the war with the Titans, the gods press her grandson <ins>Zeus</ins><sup>→ greek/zeus</sup> to rule over them, at her prompting. | Po wojnie z Tytanami bogowie, za namową Gai, nakłaniają jej wnuka <ins>Zeusa</ins><sup>→ greek/zeus</sup>, by nad nimi królował. |
 
@@ -111,12 +111,12 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-heaven-1"></a>`heaven-1` | Gaia then lies with Heaven and bears him children, among them Rhea and, last of these, <ins>Cronos</ins><sup>→ greek/cronos</sup>. | Potem Gaja łączy się z Niebem i rodzi mu dzieci, a wśród nich Reę i, jako ostatniego, <ins>Kronosa</ins><sup>→ greek/cronos</sup>. |
-| <a id="st-heaven-2"></a>`heaven-2` | Apollodorus calls the sons of this family <ins>Titans</ins><sup>→ greek/titans</sup> and the daughters Titanides. | Apollodoros nazywa synów z tego rodu Tytanami<sup>→ greek/titans, not in Polish yet</sup>, a córki Tytanidami. |
+| <a id="st-heaven-2"></a>`heaven-2` | Apollodorus calls the sons of this family <ins>Titans</ins><sup>→ greek/titans</sup> and the daughters Titanides. | Apollodoros nazywa synów z tego rodu <ins>Tytanami</ins><sup>→ greek/titans</sup>, a córki Tytanidami. |
 | <a id="st-heaven-3"></a>`heaven-3` | She also bears the <ins>Cyclopes</ins><sup>→ glossary:cyclopes</sup> and three sons with a hundred arms each. | Gaja rodzi też <ins>Cyklopów</ins><sup>→ glossary:cyclopes</sup> i trzech synów, którzy mają po sto rąk. |
 | <a id="st-heaven-4"></a>`heaven-4` | As soon as each of their children is born, Heaven hides it in a secret place of Gaia. | Każde ze wspólnych dzieci Niebo ukrywa zaraz po narodzinach w tajemnym miejscu we wnętrzu Gai. |
 | <a id="st-heaven-5"></a>`heaven-5` | Groaning under the strain, Gaia makes a great sickle and asks her sons to punish their father. | Jęcząc pod tym ciężarem, Gaja sporządza wielki sierp i prosi synów, by ukarali ojca. |
 | <a id="st-heaven-6"></a>`heaven-6` | Only Cronos takes courage, and with the sickle he castrates Heaven, as the page of <ins>Cronos</ins><sup>→ greek/cronos</sup> tells in full. | Tylko Kronos zdobywa się na odwagę i kastruje Niebo tym sierpem; całą opowieść można przeczytać na stronie <ins>Kronosa</ins><sup>→ greek/cronos</sup>. |
-| <a id="st-heaven-7"></a>`heaven-7` | From the drops of blood that fall on her, Gaia later bears the <ins>Furies</ins><sup>→ greek/furies</sup>, the Giants and the nymphs called Meliae. | Z kropli krwi, które na nią spadają, Gaja rodzi później Erynie<sup>→ greek/furies, not in Polish yet</sup>, Gigantów i nimfy zwane Meliadami. |
+| <a id="st-heaven-7"></a>`heaven-7` | From the drops of blood that fall on her, Gaia later bears the <ins>Furies</ins><sup>→ greek/furies</sup>, the Giants and the nymphs called Meliae. | Z kropli krwi, które na nią spadają, Gaja rodzi później <ins>Erynie</ins><sup>→ greek/furies</sup>, Gigantów i nimfy zwane Meliadami. |
 
 ### Myth: A plan for Rhea
 

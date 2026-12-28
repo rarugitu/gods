@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/hel`, [`content/gods/norse/hel.yaml`](../../../content/gods/norse/hel.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 44 (38 sentences, 2 domains, 4 relatives)
 - **Checker's verdicts:** 44 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 101; 100 found word for word on the cited scan page, ⚠️ **1 not**
-- **Fingerprint of the English text and its evidence:** `sha256:2ede1883fccbc4e74e1d7b3456e74f65ef7d220cf26d47821144e177dbc7bf81`
+- **Fingerprint of the English text and its evidence:** `sha256:84d21288d64a0349ddbd48e4322d70046ca8f718156274a7629861264e9a2983`
 
 ## <a id="contents"></a>Contents
 
@@ -40,7 +40,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | [`s5`](#st-s5)<br>Summary | The goddess will let the dead god <ins>Baldr</ins><sup>→ norse/baldr</sup> go if all things weep for him; one giantess refuses, and he must stay. | **Flag, answered** (checker, 2026-12-24): Nobody has said who Baldr is. Recommended: "She will let the dead god \[\[baldr\|Baldr\]\] go if all things weep for him; one giantess refuses, and he must stay." The cited lines carry it: he "shall go back to the asas". **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).<br>**Flag, answered** (checker, 2026-12-24): "She" now follows a sentence whose last person is Neckel, the translator, and can be read as Neckel. Recommended: "The goddess will let the dead god \[\[baldr\|Baldr\]\] go if all things weep for him; one giantess refuses, and he must stay." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`realm-3`](#st-realm-3)<br>Myth: The world of the dead | The maiden Modgud guards the bridge, and she says that the way there leads down and to the north. | **Flag, answered** (checker, 2026-12-24): "the way to Hel" can be the goddess or the place. Recommended: "The maiden Modgud guards the bridge, and she says that the way there leads down and to the north." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`end-1`](#st-end-1)<br>Myth: Hel at Ragnarok | In the <em>Poetic Edda</em>, a rust-red cock crows beneath the earth, at the bars of the realm of Hel. | **Flag, answered** (checker, 2026-12-24): "at the bars of Hel" can be the goddess or the place; the cited note speaks of "the people of Hel's domain". Recommended: "In the \*Poetic Edda\*, a rust-red cock crows beneath the earth, at the bars of the realm of Hel." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
-| [`end-3`](#st-end-3)<br>Myth: Hel at Ragnarok | Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him. | **Flag, answered** (checker, 2026-12-24): "from Hel" can be the goddess or the place. Recommended, in the words of the page of Odin: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`end-3`](#st-end-3)<br>Myth: Hel at Ragnarok | Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with <ins>Hod</ins><sup>→ norse/hod</sup>, the blind god who killed him. | **Flag, answered** (checker, 2026-12-24): "from Hel" can be the goddess or the place. Recommended, in the words of the page of Odin: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`v-dead-1`](#st-v-dead-1)<br>Variant: Who comes to Hel | Another chapter of the <em>Prose Edda</em> says that the wicked go to the realm of Hel, and from there down to Niflhel, the ninth world. | **Flag, answered** (checker, 2026-12-24): "to Hel" can be the goddess or the place, and Anderson ("from her") and the German ("von da", from there) differ here. Recommended, so that both carry it: "Another chapter of the \*Prose Edda\* says that the wicked go to the realm of Hel, and from there down to Niflhel, the ninth world." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 
 ## <a id="sec-names"></a>Names
@@ -717,7 +717,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-end-3"></a>`end-3`
 
-<strong>Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him.</strong>
+<strong>Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with <ins>Hod</ins><sup>→ norse/hod</sup>, the blind god who killed him.</strong>
 
 - Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 50, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 140](https://archive.org/details/youngereddaalsoc00snoruoft/page/n139/mode/1up) (printed 132)
 
@@ -739,7 +739,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 156.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): "from Hel" can be the goddess or the place. Recommended, in the words of the page of Odin: "Later the earth rises again from the sea, and Baldr comes back from the realm of Hel with Hod, the blind god who killed him." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
@@ -833,7 +833,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
 #### <a id="st-kings-6"></a>`kings-6`
 
-<strong>Three days later Baldr dies of his wound.</strong>
+<strong>Baldr dies of his wound.</strong>
 
 - Saxo Grammaticus, *Danish History*, book 3, p. 93, trans. Elton<br>source `saxo` · rank 17 · group A · volume `saxo` · [scan page 229](https://archive.org/details/firstninebooksof00saxouoft/page/n228/mode/1up) (printed 93)
 
@@ -841,7 +841,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 229.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
 
@@ -957,7 +957,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/hel` | `en` | `sha256:2ede1883fccbc4e74e1d7b3456e74f65ef7d220cf26d47821144e177dbc7bf81` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `norse/hel` | `en` | `sha256:84d21288d64a0349ddbd48e4322d70046ca8f718156274a7629861264e9a2983` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:hel-illustration-toronto` | `en` | `sha256:64a20b90da5e7a67fb4dca2d78cbf6445ab0c8847ee6f08c776c522179f04228` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/hel en` prints it from the content file.

@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/juno`, [`content/gods/roman/juno.yaml`](../../../content/gods/roman/juno.yaml) · god page · Roman
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 52 (32 sentences, 3 domains, 3 symbols, 13 relatives, 1 cited name form)
 - **Checker's verdicts:** 51 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 7 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 162; 162 found word for word on the cited scan page
-- **Fingerprint of the English text and its evidence:** `sha256:6db068970b1d6c388dadc380a2f53f28c3b3f8e414874d8a71ce707632416635`
+- **Fingerprint of the English text and its evidence:** `sha256:052570cd8ff605a7352892dfd85f9740f6f8c2105dff72952f398b6f5f87fd27`
 
 ## <a id="contents"></a>Contents
 
@@ -39,7 +39,7 @@ This sheet is the record of the check of the **English** text: every statement w
 | Statement | It says | Why it is listed |
 |---|---|---|
 | [`trojans-4`](#st-trojans-4)<br>Myth: Juno against the Trojans | When their king, <ins>Aeneas</ins><sup>→ glossary:aeneas</sup>, sails for Italy, she asks Aeolus, the king of the winds, to sink his ships. | **Flag, answered** (checker, 2026-12-24): The address of the Polish quote is wrong: on scan page 38 of the Eneida the lines “Ja, bogów pani …” are 1.49–50, not 1.46–47 (the printed numbers 45 and 50 stand in the margin). Recommended: 1.49–50. **Answer:** 1\.49–50: the address is corrected (standing rule of the owner, 2026-12-24). |
-| [`flower-1`](#st-flower-1)<br>Myth: The flower that gave her Mars | In Ovid's <em>Fasti</em>, the flower goddess Flora tells how Juno grieves that Jupiter became the father of <ins>Minerva</ins><sup>→ roman/minerva</sup> without her. | **Flag, answered** (checker, 2026-12-24): “Had Minerva without her” can be read as “owned”, and “without her” can mean “in her absence”. Recommended: “In Ovid's \*Fasti\*, the flower goddess Flora tells how Juno grieves that Jupiter became the father of \[\[minerva\|Minerva\]\] without her.” **Answer:** “Became the father of Minerva without her”, as recommended (standing rule of the owner, 2026-12-24). |
+| [`flower-1`](#st-flower-1)<br>Myth: The flower that gave her Mars | In Ovid's <em>Fasti</em>, the flower goddess <ins>Flora</ins><sup>→ roman/flora</sup> tells how Juno grieves that Jupiter became the father of <ins>Minerva</ins><sup>→ roman/minerva</sup> without her. | **Flag, answered** (checker, 2026-12-24): “Had Minerva without her” can be read as “owned”, and “without her” can mean “in her absence”. Recommended: “In Ovid's \*Fasti\*, the flower goddess Flora tells how Juno grieves that Jupiter became the father of \[\[minerva\|Minerva\]\] without her.” **Answer:** “Became the father of Minerva without her”, as recommended (standing rule of the owner, 2026-12-24). |
 | [`flower-3`](#st-flower-3)<br>Myth: The flower that gave her Mars | She begs Flora for help and promises to keep the helper's name secret. | **Flag, answered** (checker, 2026-12-24): The first quote (“Thou seemest, nymph”) stands at 5.246, one line before the cited 5.247–250. Recommended: 5.246–250. **Answer:** 5\.246–250: the address is widened (standing rule of the owner, 2026-12-24). |
 | [`flower-4`](#st-flower-4)<br>Myth: The flower that gave her Mars | Flora fears Jupiter's anger, but touches Juno with a flower that makes even a barren heifer a mother. | **Flag, answered** (checker, 2026-12-24): The third quote (“touched Juno”) stands at 5.256, one line after the cited 5.248–255. Recommended: 5.248–256. **Answer:** 5\.248–256: the address is widened (standing rule of the owner, 2026-12-24). |
 | [`shared-1`](#st-shared-1)<br>Myth: Shared myths | Virgil names the judgement of Paris among the causes of Juno's anger; it is told on the page of <ins>Hera</ins><sup>→ greek/hera</sup>. | **Flag, answered** (checker, 2026-12-24): “Her anger” has nobody to refer to: it is the first sentence of the block. Recommended: “Virgil names the judgement of Paris among the causes of Juno's anger; it is told on the page of \[\[greek/hera\|Hera\]\].” **Answer:** “Juno's anger”, as recommended (standing rule of the owner, 2026-12-24). |
@@ -720,7 +720,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
 #### <a id="st-flower-1"></a>`flower-1`
 
-<strong>In Ovid's <em>Fasti</em>, the flower goddess Flora tells how Juno grieves that Jupiter became the father of <ins>Minerva</ins><sup>→ roman/minerva</sup> without her.</strong>
+<strong>In Ovid's <em>Fasti</em>, the flower goddess <ins>Flora</ins><sup>→ roman/flora</sup> tells how Juno grieves that Jupiter became the father of <ins>Minerva</ins><sup>→ roman/minerva</sup> without her.</strong>
 
 - Ovid, *Fasti* 5\.183–195, trans. Frazer<br>source `fasti` · rank 10 · group A · volume `fasti-1` · [scan page 299](https://archive.org/details/fastiofovid0001jame/page/n298/mode/1up) (printed 261)
 
@@ -738,7 +738,7 @@ Belongs to the variant [`v-rhea`](#var-v-rhea), not to the main version.
 
   ✅ Found word for word on scan page 301.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): “Had Minerva without her” can be read as “owned”, and “without her” can mean “in her absence”. Recommended: “In Ovid's \*Fasti\*, the flower goddess Flora tells how Juno grieves that Jupiter became the father of \[\[minerva\|Minerva\]\] without her.” **Answer:** “Became the father of Minerva without her”, as recommended (standing rule of the owner, 2026-12-24).
 
@@ -1324,7 +1324,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/juno` | `en` | `sha256:6db068970b1d6c388dadc380a2f53f28c3b3f8e414874d8a71ce707632416635` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `roman/juno` | `en` | `sha256:052570cd8ff605a7352892dfd85f9740f6f8c2105dff72952f398b6f5f87fd27` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:juno-statuette-met` | `en` | `sha256:45c318e12ec0c6ccaf8d0148e65376d16206ff502176860655132ae6ae92c80a` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/juno en` prints it from the content file.

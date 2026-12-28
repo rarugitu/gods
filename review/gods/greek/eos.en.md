@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/eos`, [`content/gods/greek/eos.yaml`](../../../content/gods/greek/eos.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 72 (47 sentences, 1 domain, 3 symbols, 21 relatives)
 - **Checker's verdicts:** 72 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -373,8 +373,6 @@ Belongs to the variant [`v-tithonus`](#var-v-tithonus), not to the main version.
 #### <a id="st-consort-ares"></a>`consort-ares`
 
 <strong>Unions: Ares<sup>→ greek/ares</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Ares was approved before this page was written.
 
 - Apollodorus, *The Library* 1\.4.4, trans. Frazer<br>source `apollodorus` · rank 7 · group A · volume `apollodorus-1` · [scan page 97](https://archive.org/details/apollodoruslibra01apol/page/n96/mode/1up) (printed 33)
 
@@ -918,6 +916,8 @@ Belongs to the variant [`v-tithonus`](#var-v-tithonus), not to the main version.
 
   ✅ Found word for word on scan page 298.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-tithonus-2"></a>`tithonus-2`
@@ -962,7 +962,7 @@ Belongs to the variant [`v-tithonus`](#var-v-tithonus), not to the main version.
 
   ✅ Found word for word on scan page 477.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1326,6 +1326,8 @@ Belongs to the variant [`v-tithonus`](#var-v-tithonus), not to the main version.
 
   ✅ Found word for word on scan page 180.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 <sub>[↑ contents](#contents)</sub>
@@ -1502,7 +1504,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:eos-mirror-cleveland`, [`content/images/eos-mirror-cleveland.yaml`](../../../content/images/eos-mirror-cleveland.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/eos-mirror-cleveland.jpg" alt="Green bronze mirror with engraved lines: a winged woman carries a bearded man in armour, a crested helmet below them. Thesan and Memnun (Eos and Memnon)." width="360">
 
@@ -1525,7 +1527,7 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
+- [`glossary:achilles`](hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
 - [`glossary:troy`](hera.en.md#g-troy) Troy: approved by the checks on 2026-12-26
 - [`glossary:olympus`](zeus.en.md#g-olympus) Olympus: approved by the owner on 2026-12-24
 - [`glossary:odysseus`](poseidon.en.md#g-odysseus) Odysseus: approved by the checks on 2026-12-24

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/gaia`, [`content/gods/greek/gaia.yaml`](../../../content/gods/greek/gaia.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 77 (47 sentences, 5 domains, 1 symbol, 24 relatives)
 - **Checker's verdicts:** 77 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -276,8 +276,6 @@ Belongs to the variant [`v-parents`](#var-v-parents), not to the main version.
 #### <a id="st-consort-hephaestus"></a>`consort-hephaestus`
 
 <strong>Unions: Hephaestus<sup>→ greek/hephaestus</sup></strong>
-
-The page of the relative does not record this. Reason given: The page of Hephaestus was approved before this page was written, and names her as Earth.
 
 - *Apollodorus, The Library (Frazer), vol. 2*, p. 91<br>source `edition-notes` · rank 28 · group B · volume `apollodorus-2` · [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
 
@@ -598,8 +596,6 @@ The page of the relative does not record this. Reason given: The page of Hephaes
 #### <a id="st-child-erichthonius"></a>`child-erichthonius`
 
 <strong>Children: Erichthonius<sup>→ greek/erichthonius, no page yet</sup> · otherParent: `consort-hephaestus`</strong>
-
-The page of the relative does not record this. Reason given: The page of Hephaestus was approved before this page was written, and names her as Earth.
 
 - *Apollodorus, The Library (Frazer), vol. 2*, p. 91<br>source `edition-notes` · rank 28 · group B · volume `apollodorus-2` · [scan page 103](https://archive.org/details/apollodoruslibra02apol/page/n102/mode/1up) (printed 91)
 
@@ -1403,7 +1399,7 @@ Belongs to the variant [`v-muses`](#var-v-muses), not to the main version.
 
   ✅ Found word for word on scan page 513.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > I <strong>will</strong> sing of well-founded Earth, mother of all, eldest of all beings.
 
@@ -1455,7 +1451,7 @@ Belongs to the variant [`v-muses`](#var-v-muses), not to the main version.
 
   ✅ Found word for word on scan page 513.
 
-  **Shown on the English page** as it stands.
+  **Shown on the English page** as it stands (also shown on the Polish page: see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1619,7 +1615,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:gaia-lekythos-cleveland`, [`content/images/gaia-lekythos-cleveland.yaml`](../../../content/images/gaia-lekythos-cleveland.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
 <img src="../../../content/images/gaia-lekythos-cleveland.jpg" alt="Red-figure vase: a seated woman with long curls holds out a small child to a woman in a crested helmet, while other women watch. Birth of Erichthonios." width="360">
 
@@ -1642,8 +1638,8 @@ The image has a record and an approval of its own.
 
 Entries this page links to that are reviewed on another sheet:
 
-- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-26
-- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
+- [`glossary:tartarus`](zeus.en.md#g-tartarus) Tartarus: approved by the checks on 2026-12-28
+- [`glossary:cyclopes`](hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-28
 - [`glossary:heracles`](hera.en.md#g-heracles) Heracles: approved by the checks on 2026-12-24
 - [`glossary:delphi`](apollo.en.md#g-delphi) Delphi: approved by the checks on 2026-12-26
 

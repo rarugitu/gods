@@ -947,9 +947,9 @@ The image has a record and an approval of its own.
 Entries this page links to that are reviewed on another sheet:
 
 - [`glossary:aeneas`](../greek/aphrodite.en.md#g-aeneas) Aeneas: approved by the checks on 2026-12-26
-- [`glossary:cyclopes`](../greek/hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-26
-- [`glossary:achilles`](../greek/hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-26
-- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-24
+- [`glossary:cyclopes`](../greek/hades.en.md#g-cyclopes) Cyclopes: approved by the checks on 2026-12-28
+- [`glossary:achilles`](../greek/hephaestus.en.md#g-achilles) Achilles: approved by the checks on 2026-12-28
+- [`glossary:romulus`](mars.en.md#g-romulus) Romulus: approved by the checks on 2026-12-28
 
 <sub>[↑ contents](#contents)</sub>
 

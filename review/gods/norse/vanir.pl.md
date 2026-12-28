@@ -8,10 +8,10 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
 - **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
-- **Sentences:** 41 · **texts without a Polish form:** 0
+- **Sentences:** 44 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:b0e63f665c93a8a075f49d76e3c065d25df4d14938e47c4fce2cf7ebb9707e86`
+- **Fingerprint of the Polish text:** `sha256:28ab0003d74e94ea077cf04f14fb67541771db35b181786cbf42a88ac6a9cd0f`
 
 ## <a id="contents"></a>Contents
 
@@ -21,6 +21,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - [Citations](#sec-citations)
 - [Quotes shown on the Polish page](#sec-quotes)
 - [Image](#sec-image)
+- [Glossary entries](#sec-glossary)
 - [Approval](#approval)
 - [Legend](#legend)
 
@@ -63,7 +64,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-s1"></a>`s1` | The Vanir are a people who fight the gods in the first war in the world. | Wanowie to lud, który walczy z bogami w pierwszej wojnie na świecie. |
 | <a id="st-s2"></a>`s2` | When peace is made, they give <ins>Njord</ins><sup>→ norse/njord</sup> to the gods, the <ins>Aesir</ins><sup>→ glossary:aesir-and-vanir</sup>, as a hostage. | Gdy zostaje zawarty pokój, Wanowie oddają bogom, czyli <ins>Asom</ins><sup>→ glossary:aesir-and-vanir</sup>, jako zakładnika <ins>Njorda</ins><sup>→ norse/njord</sup>. |
 | <a id="st-s3"></a>`s3` | Bellows, the translator of the <em>Poetic Edda</em>, counts the Vanir as divinities and names Njord and his children <ins>Freyr</ins><sup>→ norse/freyr</sup> and <ins>Freyja</ins><sup>→ norse/freyja</sup> as chief among them. | Bellows, tłumacz <em>Eddy poetyckiej</em>, zalicza Wanów do bóstw i wymienia Njorda i jego dzieci, <ins>Frejra</ins><sup>→ norse/freyr</sup> i <ins>Freję</ins><sup>→ norse/freyja</sup>, jako najważniejszych wśród nich. |
-| <a id="st-s4"></a>`s4` | In the poems of that book the Vanir are called wise, and they know the future well. | W pieśniach tej księgi Wanowie nazywani są mądrymi i dobrze znają przyszłość. |
+| <a id="st-s4"></a>`s4` | In the poems of that book the Vanir are called wise, and one poem says that they know the future well. | W pieśniach tej księgi Wanowie nazywani są mądrymi, a jedna z pieśni mówi, że dobrze znają przyszłość. |
 | <a id="st-s5"></a>`s5` | The <em>Heimskringla</em>, a chronicle of kings, tells of their country on a river, their war with <ins>Odin</ins><sup>→ norse/odin</sup> and their magic. | <em>Heimskringla</em>, kronika królów, opowiada o kraju Wanów nad rzeką, o ich wojnie z <ins>Odynem</ins><sup>→ norse/odin</sup> i o ich magii. |
 
 ### Myth: The first war
@@ -149,6 +150,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | *Poetic Edda*, Voluspo 21–23, trans. Bellows | *Edda poetycka*, Voluspo 21–23, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, Brage's Talk 3, przeł. Anderson (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23, przeł. Anderson (ang.) |
+| *Poetic Edda*, Vafthruthnismol 39, trans. Bellows | *Edda poetycka*, Vafthruthnismol 39, przeł. Bellows (ang.) |
 | *Poetic Edda*, Thrymskvitha 14, trans. Bellows | *Edda poetycka*, Thrymskvitha 14, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Heimskringla*, Ynglinga Saga 1, trans. Laing | Snorri Sturluson, *Heimskringla*, Saga o Ynglingach 1, przeł. Laing (ang.) |
 | *Poetic Edda*, Voluspo 21, trans. Bellows | *Edda poetycka*, Voluspo 21, przeł. Bellows (ang.) |
@@ -163,6 +165,8 @@ Each citation of the page once, as the English and the Polish page print it.
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 24, przeł. Anderson (ang.) |
 | *Poetic Edda*, Skirnismol 23, trans. Bellows | *Edda poetycka*, Skirnismol 23, przeł. Bellows (ang.) |
 | Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 36, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 9, przeł. Anderson (ang.) |
+| Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23–24, trans. Anderson | Snorri Sturluson, *Edda prozaiczna*, The Fooling of Gylfe 23–24, przeł. Anderson (ang.) |
 
 ## <a id="sec-quotes"></a>Quotes shown on the Polish page
 
@@ -205,11 +209,34 @@ Shown on the English page and not on the Polish page: a quote on [`war-6`](#st-w
 |   | English | Polish |
 |---|---|---|
 | Title | The Aesir against the Vanir | Asowie przeciw Wanom |
-| Creator | Carl Ehrenberg | Carl Ehrenberg |
+| Creator | Groth, after Carl Ehrenberg | Groth według Carla Ehrenberga |
 | Date | printed in 1882 | druk z 1882 roku |
 | Institution | New York Public Library | New York Public Library (Nowojorska Biblioteka Publiczna) |
 | Credit | New York Public Library, via the Internet Archive | New York Public Library, via the Internet Archive |
 | Alt text | Book illustration above German text: a bearded rider in a winged helmet with a raised spear, a kneeling archer, and fighting men behind them. The Aesir against the Vanir. | Ilustracja książkowa nad niemieckim tekstem: brodaty jeździec w skrzydlatym hełmie, z uniesioną włócznią, klęczący łucznik, za nimi walczący mężczyźni. Asowie przeciw Wanom. |
+
+## <a id="sec-glossary"></a>Glossary entries
+
+A glossary entry is reviewed with the page that first needs it. These entries are approved with this page; each has a file and a fingerprint of its own.
+
+### <a id="g-aesir-and-vanir"></a>Aesir and Vanir (`glossary:aesir-and-vanir`)
+
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+
+|   | English | Polish |
+|---|---|---|
+| Term | Aesir and Vanir | Asowie i Wanowie |
+
+Notes of the language check on names, labels and the file:
+
+- The file as a whole: **Flag, answered** (checker, 2026-12-24): The names of the two families. „Azowie” and „Wanowie”, or „Asowie” (Lelewel has „Asy”, „Asów”), or the undeclined „Aesir” and „Vanir”? Recommended: Azowie (Azów) and Wanowie (Wanów), current Polish forms that can be declined. **Answer:** Azowie (Azów) and Wanowie (Wanów), as recommended (standing rule of the owner, 2026-12-24).
+- The file as a whole: **Flag, answered** (checker, 2026-12-25): The owner asked on 2026-12-25 why the page says „Azowie” and not „Asowie”. Recommended: „Asowie”, „Wanowie”: Lelewel, the Polish book of the list, prints „Asów” and „Asom”, the Old Norse word has an s, and so has „Asgard” beside it. **Answer:** Asowie (Asów) and Wanowie (Wanów); replaces the earlier answer (standing rule of the owner, 2026-12-24).
+
+|   | English | Polish |
+|---|---|---|
+| <a id="g-aesir-and-vanir--g1"></a>`g1` | The Aesir are the gods of <ins>Asgard</ins><sup>→ glossary:asgard</sup>, the race of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>. | Asowie to bogowie z <ins>Asgardu</ins><sup>→ glossary:asgard</sup>, ród <ins>Odyna</ins><sup>→ norse/odin</sup> i <ins>Frigg</ins><sup>→ norse/frigg</sup>. |
+| <a id="g-aesir-and-vanir--g2"></a>`g2` | The <ins>Vanir</ins><sup>→ norse/vanir</sup> are another people; <ins>Njord</ins><sup>→ norse/njord</sup>, the father of <ins>Freyr</ins><sup>→ norse/freyr</sup> and <ins>Freyja</ins><sup>→ norse/freyja</sup>, comes from them. | <ins>Wanowie</ins><sup>→ norse/vanir</sup> to inny lud; wywodzi się z niego <ins>Njord</ins><sup>→ norse/njord</sup>, ojciec <ins>Frejra</ins><sup>→ norse/freyr</sup> i <ins>Frei</ins><sup>→ norse/freyja</sup>. |
+| <a id="g-aesir-and-vanir--g3"></a>`g3` | The two fight a war, make peace and exchange hostages. | Asowie i Wanowie toczą ze sobą wojnę, zawierają pokój i wymieniają się zakładnikami. |
 
 ## <a id="approval"></a>Approval
 
@@ -223,8 +250,9 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/vanir` | `pl` | `sha256:b0e63f665c93a8a075f49d76e3c065d25df4d14938e47c4fce2cf7ebb9707e86` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:vanir-illustration-newyork` | `pl` | `sha256:60c8b356bb05c6eed63a71bfd45746af9cba4d0cb8f7e7df2dc5b7bb61bc8d2d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `norse/vanir` | `pl` | `sha256:28ab0003d74e94ea077cf04f14fb67541771db35b181786cbf42a88ac6a9cd0f` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `glossary:aesir-and-vanir` | `pl` | `sha256:cbe3d2edee81d5acae2697ca2d2fcabf1f24562a5b98e98dfbba458bae37d9ee`<br>recorded with `with: norse/vanir` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:vanir-illustration-newyork` | `pl` | `sha256:0f40969d67e7f273396e442e3426c00375178cabdf0aae5233661ab3bab54899` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/vanir pl` prints it from the content file.
 

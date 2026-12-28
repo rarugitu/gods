@@ -9,8 +9,8 @@ pantheons:
 claims:
   - id: g1
     text:
-      en: "In the *Theogony*, the Cyclopes are three children of Earth and Heaven, with a single eye in the middle of the forehead."
-      pl: "W *Teogonii* Cyklopi to troje dzieci Ziemi i Nieba, z jednym okiem pośrodku czoła."
+      en: "In the *Theogony*, the Cyclopes are three children of [[greek/gaia|Earth]] and Heaven, with a single eye in the middle of the forehead."
+      pl: "W *Teogonii* Cyklopi to troje dzieci [[greek/gaia|Ziemi]] i Nieba, z jednym okiem pośrodku czoła."
     cites:
       - source: hesiod
         work: theogony
@@ -24,8 +24,8 @@ claims:
           - text: And again, three other sons were born of Earth and Heaven
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:c0d7bf84a93725e6
+      date: 2026-12-28
+      fingerprint: sha256:875d66bf3ca85b91
     flags:
       - note: "The citation is too narrow for its last quote. Recommended: cite Theogony 132–149."
         by: checker
@@ -73,20 +73,20 @@ flags:
     answer: "The sentence on the Cyclopes of the Odyssey is added as g4, and g3 is taken out (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:f28846def4751690c1197a450fb4c57b38b3f668e94d232097095306c8db2b34
+    date: 2026-12-28
+    fingerprint: sha256:4aed4b3c10a8b480a6c0e7d2875a235b32fa2a3ed76ad7ef47cf94c8a1fad8cc
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:271ff916d664024f4f5f96ed54939f5335a8d9acdbf9dea4c4b6f327c339f9eb
-    of: sha256:20c3e808a527bedc20e3c3428bbb94eae511acd233207589a6605df264001e54
+    date: 2026-12-28
+    fingerprint: sha256:a09c6e83d2c2495dae4692aea2787dfc3d8284c7b52d09200dcabcc503be56ef
+    of: sha256:45df3f6fe5df75b16eb05899db272e78e8490a0225f6692a91565a9c93002d28
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:f28846def4751690c1197a450fb4c57b38b3f668e94d232097095306c8db2b34
+    date: 2026-12-28
+    fingerprint: sha256:4aed4b3c10a8b480a6c0e7d2875a235b32fa2a3ed76ad7ef47cf94c8a1fad8cc
     with: greek/hades
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:271ff916d664024f4f5f96ed54939f5335a8d9acdbf9dea4c4b6f327c339f9eb
+    date: 2026-12-28
+    fingerprint: sha256:a09c6e83d2c2495dae4692aea2787dfc3d8284c7b52d09200dcabcc503be56ef
     with: greek/hades

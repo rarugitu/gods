@@ -5,14 +5,14 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/freyja`, [`content/gods/norse/freyja.yaml`](../../../content/gods/norse/freyja.yaml) · god page · Norse
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Statements:** 54 (43 sentences, 2 domains, 3 symbols, 6 relatives)
-- **Checker's verdicts:** 54 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Statements:** 56 (43 sentences, 2 domains, 3 symbols, 8 relatives)
+- **Checker's verdicts:** 56 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
 - **Flags:** 0 open · 8 answered
 - **Also:** 0 exempt sentences · 1 resting only on our own translation · 0 with a citation that quotes no passage
-- **Quoted passages:** 137; 135 found word for word on the cited scan page, ⚠️ **2 not**
-- **Fingerprint of the English text and its evidence:** `sha256:dad0a31acf77765dc9fee54e78ba0a6aa73b7fcc01e5b94efec5014e9188a4a3`
+- **Quoted passages:** 142; 140 found word for word on the cited scan page, ⚠️ **2 not**
+- **Fingerprint of the English text and its evidence:** `sha256:baec1962160af6622823907917f9be1c587e1873d8d8b58a31592a9c52707345`
 
 ## <a id="contents"></a>Contents
 
@@ -38,7 +38,7 @@ This sheet is the record of the check of the **English** text: every statement w
 |---|---|---|
 | [`slain-3`](#st-slain-3)<br>Myth: Half of the slain | Each day she chooses half of the dead, and <ins>Odin</ins><sup>→ norse/odin</sup> has the other half. | ❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>❔ Quote: **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.<br>⚠️ volume "edda-lelewel-1828" has no recognised text: it is read from the page images |
 | [`necklace-7`](#st-necklace-7)<br>Myth: The necklace of the Brisings | In the German edition of that book, <ins>Heimdall</ins><sup>→ norse/heimdall</sup> and Loki contend for the necklace in the shape of seals. | Rests only on **our own translation** of the source |
-| [`kin-1`](#st-kin-1)<br>Myth: The daughter of Njord | Bellows, the translator of the <em>Poetic Edda</em>, names Njord and his children Freyr and Freyja as chief among the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>. | **Flag, answered** (checker, 2026-12-24): The editor is not named, and "as the chief of the Vanir" does not fit three persons. Recommended: "Bellows, the translator of the \*Poetic Edda\*, names Njord and his children Freyr and Freyja as chief among the \[\[glossary:aesir-and-vanir\|Vanir\]\]." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
+| [`kin-1`](#st-kin-1)<br>Myth: The daughter of Njord | Bellows, the translator of the <em>Poetic Edda</em>, names Njord and his children Freyr and Freyja as chief among the <ins>Vanir</ins><sup>→ norse/vanir</sup>. | **Flag, answered** (checker, 2026-12-24): The editor is not named, and "as the chief of the Vanir" does not fit three persons. Recommended: "Bellows, the translator of the \*Poetic Edda\*, names Njord and his children Freyr and Freyja as chief among the \[\[glossary:aesir-and-vanir\|Vanir\]\]." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`v-noatun-1`](#st-v-noatun-1)<br>Myth: The daughter of Njord | In the <em>Prose Edda</em>, Njord has Freyr and Freyja in Noatun, after he has come to the gods as a hostage. | **Flag, answered** (checker, 2026-12-24): The main version is not the one of the higher rank (guide, section 7, rule 1). On when and where Freyr and Freyja are born, the Prose Edda (row 15) outranks the Heimskringla (row 18), but kin-saga stands in the main text and this sentence in the variants. Loki's words in the Poetic Edda do not touch the point. Recommended: change places. This sentence goes into the story after kin-loki, unchanged; the variant, "Born among the Vanir", of this sentence, reads: "The \*Heimskringla\*, a chronicle of kings, says that Njord married his own sister among the Vanir, and that Freyr and Freyja are their children."; v-noatun-2 is left out. **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`kin-4`](#st-kin-4)<br>Myth: The daughter of Njord | When Loki says that every god and elf at a feast has been Freyja's lover, she calls his tongue false. | **Flag, answered** (checker, 2026-12-24): "Her" and "she" have no name in the sentence, and the woman named last before it is Njord's sister. Recommended: "When Loki says that every god and elf at a feast has been Freyja's lover, she calls his tongue false." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
 | [`od-4`](#st-od-4)<br>Myth: Freyja and Od | She travels in search of him, and changes her name as she goes. | **Flag, answered** (checker, 2026-12-24): Anderson and the German edition disagree (guide, section 2, rule 7): Anderson has "among the various nations", the German "durch unbekannte Lande", through unknown lands (Gylfis Betörung 35, scan page 87). Recommended, carried by both: "She travels in search of him, and changes her name as she goes." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24). |
@@ -298,6 +298,44 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
 ✅ **Checker: supported** (2026-12-26).
 
+#### <a id="st-group-asynjur"></a>`group-asynjur`
+
+<strong>Member of: Asynjur<sup>→ norse/asynjur</sup></strong>
+
+- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 36, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 105](https://archive.org/details/youngereddaalsoc00snoruoft/page/n104/mode/1up) (printed 97)
+
+  > Whicli are the goddesses ?
+
+  ✅ Found word for word on scan page 105.
+
+  > The sixth is Freyja
+
+  ✅ Found word for word on scan page 105.
+
+✅ **Checker: supported** (2026-12-28).
+
+#### <a id="st-group-vanir"></a>`group-vanir`
+
+<strong>Member of: Vanir<sup>→ norse/vanir</sup></strong>
+
+- *The Poetic Edda (Bellows)*, p. 10<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 50](https://archive.org/details/poeticedda00edda/page/n49/mode/1up) (printed 10)
+
+  > Chief among the Wanes were Njorth and his children, Freyr and Freyja
+
+  ✅ Found word for word on scan page 50.
+
+- Snorri Sturluson, *Die jüngere Edda*, Die Dichtersprache 20 (our translation)<br>source `juengere-edda` · rank 37 · group C · volume `juengere-edda` · [scan page 168](https://archive.org/details/diejungereeddamitdemsogeneckel/page/n168/mode/1up) (printed 161)
+
+  > ie umfchreibt man Freyja?
+
+  ✅ Found word for word on scan page 168.
+
+  > man nennt fie Wanengöttin,
+
+  ✅ Found word for word on scan page 168.
+
+✅ **Checker: supported** (2026-12-28).
+
 <sub>[↑ contents](#contents)</sub>
 
 ## <a id="sec-summary"></a>Summary
@@ -402,7 +440,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
 #### <a id="st-kin-1"></a>`kin-1`
 
-<strong>Bellows, the translator of the <em>Poetic Edda</em>, names Njord and his children Freyr and Freyja as chief among the <ins>Vanir</ins><sup>→ glossary:aesir-and-vanir</sup>.</strong>
+<strong>Bellows, the translator of the <em>Poetic Edda</em>, names Njord and his children Freyr and Freyja as chief among the <ins>Vanir</ins><sup>→ norse/vanir</sup>.</strong>
 
 - *The Poetic Edda (Bellows)*, p. 10<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 50](https://archive.org/details/poeticedda00edda/page/n49/mode/1up) (printed 10)
 
@@ -410,7 +448,7 @@ Belongs to the variant [`v-daughters`](#var-v-daughters), not to the main versio
 
   ✅ Found word for word on scan page 50.
 
-✅ **Checker: supported** (2026-12-24).
+✅ **Checker: supported** (2026-12-28).
 
 **Flag, answered** (checker, 2026-12-24): The editor is not named, and "as the chief of the Vanir" does not fit three persons. Recommended: "Bellows, the translator of the \*Poetic Edda\*, names Njord and his children Freyr and Freyja as chief among the \[\[glossary:aesir-and-vanir\|Vanir\]\]." **Answer:** Done as recommended (standing rule of the owner, 2026-12-24).
 
@@ -1213,90 +1251,6 @@ The image has a record and an approval of its own.
 
 A glossary entry is reviewed with the page that first needs it. These entries are approved with this page; each has a file and a fingerprint of its own.
 
-### <a id="g-aesir-and-vanir"></a>Aesir and Vanir (`glossary:aesir-and-vanir`)
-
-- **File:** [`content/glossary/aesir-and-vanir.yaml`](../../../content/glossary/aesir-and-vanir.yaml) · Being · Norse
-- **State:** English: approved by the checks on 2026-12-24 · Polish: approved by the checks on 2026-12-25
-- **Term:** Aesir and Vanir
-
-#### <a id="g-aesir-and-vanir--g1"></a>`g1`
-
-<strong>The Aesir are the gods of <ins>Asgard</ins><sup>→ glossary:asgard</sup>, the race of <ins>Odin</ins><sup>→ norse/odin</sup> and <ins>Frigg</ins><sup>→ norse/frigg</sup>.</strong>
-
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 9, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 73](https://archive.org/details/youngereddaalsoc00snoruoft/page/n72/mode/1up) (printed 65)
-
-  > Odin seated himself there in the high-seat
-
-  ✅ Found word for word on scan page 73.
-
-  > His wife hight Frigg, and she was the daughter of Fjorgvin, and from their offspring are de- scended the race that we call asas, who inhab- ited Asgard
-
-  ✅ Found word for word on scan page 73.
-
-  > all that race are known to be gods.
-
-  ✅ Found word for word on scan page 73.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="g-aesir-and-vanir--g2"></a>`g2`
-
-<strong>The Vanir are another people; <ins>Njord</ins><sup>→ norse/njord</sup>, the father of <ins>Freyr</ins><sup>→ norse/freyr</sup> and <ins>Freyja</ins><sup>→ norse/freyja</sup>, comes from them.</strong>
-
-- *Poetic Edda*, Vafthruthnismol 38–39, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 119](https://archive.org/details/poeticedda00edda/page/n118/mode/1up) (printed 79)
-
-  > Whence came up Njorth to the kin of the gods
-
-  ✅ Found word for word on scan page 119.
-
-  > In the home of the Wanes did the wise ones create him, And gave him as pledge to the gods;
-
-  ✅ Found word for word on scan page 119.
-
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23–24, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 92](https://archive.org/details/youngereddaalsoc00snoruoft/page/n91/mode/1up) (printed 84), [scan page 93](https://archive.org/details/youngereddaalsoc00snoruoft/page/n92/mode/1up) (printed 85)
-
-  > He was fostered in Vanaheim, but the vans
-
-  ✅ Found word for word on scan page 92.
-
-  > Njord, in Noatun, afterward begat two
-
-  ✅ Found word for word on scan page 93.
-
-  > a son, by name Fray, and a daughter, by name Freyja.
-
-  ✅ Found word for word on scan page 93.
-
-✅ **Checker: supported** (2026-12-24).
-
-#### <a id="g-aesir-and-vanir--g3"></a>`g3`
-
-<strong>The two fight a war, make peace and exchange hostages.</strong>
-
-- *Poetic Edda*, Voluspo 23, trans. Bellows<br>source `poetic-edda` · rank 14 · group A · volume `poetic-edda` · [scan page 51](https://archive.org/details/poeticedda00edda/page/n50/mode/1up) (printed 11)
-
-  > The wall that girdled the gods was broken, And the field by the warlike Wanes was trodden.
-
-  ✅ Found word for word on scan page 51.
-
-- Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 92](https://archive.org/details/youngereddaalsoc00snoruoft/page/n91/mode/1up) (printed 84)
-
-  > a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer.
-
-  ✅ Found word for word on scan page 92.
-
-  > peace between the gods and vans.
-
-  ✅ Found word for word on scan page 92.
-
-- Snorri Sturluson, *Prose Edda*, Brage's Talk 3, trans. Anderson<br>source `prose-edda` · rank 15 · group A · volume `prose-edda` · [scan page 168](https://archive.org/details/youngereddaalsoc00snoruoft/page/n167/mode/1up) (printed 160)
-
-  > the gods had a war with the people that are called vans. They agreed to hold a meeting for the purpose of making peace
-
-  ✅ Found word for word on scan page 168.
-
-✅ **Checker: supported** (2026-12-24).
-
 ### <a id="g-brisingamen"></a>Brisingamen (`glossary:brisingamen`)
 
 - **File:** [`content/glossary/brisingamen.yaml`](../../../content/glossary/brisingamen.yaml) · Object · Norse
@@ -1377,8 +1331,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/freyja` | `en` | `sha256:dad0a31acf77765dc9fee54e78ba0a6aa73b7fcc01e5b94efec5014e9188a4a3` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
-| `glossary:aesir-and-vanir` | `en` | `sha256:dee5256ace384878491fdc8b4919f3c0557fcf4341ee7c79aab0f20401755f49`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
+| `norse/freyja` | `en` | `sha256:baec1962160af6622823907917f9be1c587e1873d8d8b58a31592a9c52707345` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `glossary:brisingamen` | `en` | `sha256:9577bc27956786de302fa7f6b435d5a1b939ef9a16ae8d55e652d82eb4cc14bf`<br>recorded with `with: norse/freyja` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 | `image:freyja-engraving-smk` | `en` | `sha256:2aee415af0fde4ed1b3a929af4dde42ac39cf3ba33a1176a4f1339a6c86b2d6f` | approved by the checks on 2026-12-24 | ✅ a checker read this very text on 2026-12-24 |
 

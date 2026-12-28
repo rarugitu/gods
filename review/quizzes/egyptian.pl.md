@@ -11,7 +11,7 @@ This sheet is the record of the language check of the **Polish** text. That chec
 - **Sentences:** 0 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 0
-- **Fingerprint of the Polish text:** `sha256:11701af7cd9d2d049dca3b4c426dbe4a742c3d2ca2825d4d20fcc7121f435d80`
+- **Fingerprint of the Polish text:** `sha256:5d1178f253ecbaeaca763bdecda3fa38b10918b19972a1aff241e7f91ebc9f14`
 
 ## <a id="contents"></a>Contents
 
@@ -177,7 +177,7 @@ Nothing on this sheet is marked for attention.
 | Option `moon` (right) | The moon | Z księżycem |
 | Option `sun` | The sun god | Z bogiem słońca |
 | Option `earth` | The earth god | Z bogiem ziemi |
-| Explanation | <ins>Thoth</ins><sup>→ egyptian/thoth</sup> wins a part of the moon’s light, and from it he makes five days and adds them to the 360 days of the year. | <ins>Thot</ins><sup>→ egyptian/thoth</sup> wygrywa część światła księżyca, tworzy z niej pięć dni i dodaje je do 360 dni roku. |
+| Explanation | <ins>Thoth</ins><sup>→ egyptian/thoth</sup> wins the seventieth part of each of the lights, and from his winnings he makes five days and adds them to the 360 days of the year. | <ins>Thot</ins><sup>→ egyptian/thoth</sup> wygrywa siedemdziesiątą część każdego ze świateł, a z wygranej tworzy pięć dni i dodaje je do 360 dni roku. |
 | Question `father-of-osiris-plutarch` | According to Plutarch, whose son is Osiris? | Czyim synem jest według Plutarcha Ozyrys? |
 | Words that name the source | According to Plutarch | według Plutarcha |
 | Option `ra` (right) | The sun god’s | Boga słońca |
@@ -265,7 +265,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:egyptian` | `pl` | `sha256:11701af7cd9d2d049dca3b4c426dbe4a742c3d2ca2825d4d20fcc7121f435d80` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:egyptian` | `pl` | `sha256:5d1178f253ecbaeaca763bdecda3fa38b10918b19972a1aff241e7f91ebc9f14` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:egyptian pl` prints it from the content file.
 

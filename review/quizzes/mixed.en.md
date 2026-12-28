@@ -14,7 +14,7 @@ This sheet is the record of the check of the **English** text: every statement w
 - **Flags:** 0 open · 0 answered
 - **Also:** 0 exempt sentences · 0 resting only on our own translation · 0 with a citation that quotes no passage
 - **Quoted passages:** 0; 0 found word for word on the cited scan page
-- **Fingerprint of the English text:** `sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4`
+- **Fingerprint of the English text:** `sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77`
 
 ## <a id="contents"></a>Contents
 
@@ -77,45 +77,49 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `egyptian/amun` `v-ptah` (of `word-2`): Made by Ptah
+- `egyptian/amun` `v-neith` (of `word-2`): Son of Neith
 
 ✅ **Checker: supported** (2026-12-28).
 
-### <a id="q-norse-huntress-like-artemis"></a>`norse-huntress-like-artemis`
+### <a id="q-norse-shapers-at-birth"></a>`norse-shapers-at-birth`
 
-<strong>Which Norse goddess hunts with a bow, like the Greek Artemis?</strong>
+<strong>The Greek Fates give mortals both good and evil. Who come to every child at birth in Norse mythology and shape its life?</strong>
 
-- ✅ **right** `skadi` Skadi
-- `idun` Idun
-- `frigg` Frigg
-- `freyja` Freyja
+- ✅ **right** `norns` The Norns
+- `valkyries` The Valkyries
+- `vanir` The Vanir
+- `asynjur` The Asynjur
 
-**Explanation:** <ins>Skadi</ins><sup>→ norse/skadi</sup>, the ski-goddess, hunts wild animals with her bow; <ins>Artemis</ins><sup>→ greek/artemis</sup> is an archer and a huntress with golden arrows.
+**Explanation:** The <ins>Norns</ins><sup>→ norse/norns</sup> come to every child at birth: good ones shape good lives, and evil ones bring misfortune. The Greek <ins>Fates</ins><sup>→ greek/fates</sup> give mortals good and evil too.
 
-Level: easy. About: `norse/skadi`, `greek/artemis`.
+Level: easy. About: `norse/norns`, `greek/fates`.
 
 The right answer rests on:
 
-- [`norse/skadi` `s2`](../gods/norse/skadi.en.md#st-s2): She is called the ski-goddess, and she hunts wild animals with her bow.
+- [`norse/norns` `s4`](../gods/norse/norns.en.md#st-s4): Other Norns come to every child at birth: good ones shape good lives, and evil ones bring misfortune.
 
-  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 23, trans. Anderson
+  Snorri Sturluson, *Prose Edda*, The Fooling of Gylfe 15, trans. Anderson
 
-  > Then went Skade up on the mountain, and -dwelt in Thrymheim. She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis.
+  > namely those who come to every man when he is born, to shape his life
 
-- [`greek/artemis` `s2`](../gods/greek/artemis.en.md#st-s2): The <em>Homeric Hymns</em> praise her as a pure maiden, an archer and a huntress with golden arrows.
+  > Good norns and of good descent shape good lives, and when some men are weighed down with misfortune, the evil norns are the cause of it.
 
-  *Homeric Hymns* 27\.1–10, trans. Evelyn-White
+- [`greek/fates` `s2`](../gods/greek/fates.en.md#st-s2): They give mortals both good and evil.
 
-  > of Artemis, whose shafts are of gold, who cheers on the hounds, the pure maiden, shooter of stags, who delights in archery
+  Hesiod, *Theogony* 904–906, trans. Evelyn-White
+
+  > the Moerae (Fates) to whom wise Zeus gave the greatest honour, Clotho, and Lachesis, and Atropos who give mortal men evil and good to have
 
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
-- `norse/skadi` `v-eyes` (of `amends-8`): Odin and the eyes
-- `norse/skadi` `v-odin` (of `marriage-6`): The wife of Odin
-- `greek/artemis` `v-demeter` (of `parent-leto`): Demeter as the mother of Artemis
-- `greek/artemis` `v-birth` (of `huntress-1`): The birth of Artemis on Delos
-- `greek/artemis` `v-niobe` (of `niobe-4`): The children of Niobe who survive
-- `greek/artemis` `v-orion` (of `hunters-2`): Why Artemis kills Orion
-- `greek/artemis` `v-actaeon` (of `hunters-3`): Actaeon and Semele
+- `norse/norns` `v-giants` (of `good-2`): Maidens of the giants' kin
+- `norse/norns` `v-giant-maids` (of `s2`): Three maids from the land of the giants
+- `norse/norns` `v-shield` (of `well-4`): Runes on a shield
+- `greek/fates` `daughters-of-night` (of `parent-zeus`): Daughters of Night
+- `greek/fates` `night-and-erebus` (of `parent-zeus`): Daughters of Night and Erebus
+- `greek/fates` `zeus-submits` (of `thread-5`): Zeus under the Fates
+- `greek/fates` `three-sayings` (of `meleager`): Three sayings about Meleager
+- `greek/fates` `sisters-of-furies` (of `parent-zeus`): Sisters of the Furies
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -291,46 +295,57 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 ✅ **Checker: supported** (2026-12-28).
 
-### <a id="q-no-greek-god-like-him"></a>`no-greek-god-like-him`
+### <a id="q-animal-of-pan-and-faunus"></a>`animal-of-pan-and-faunus`
 
-<strong>Of which Roman god does Ovid say that Greece has no god like him?</strong>
+<strong>Which animal do both the Greek Pan and, in Ovid's <em>Fasti</em>, the Roman Faunus partly resemble?</strong>
 
-- `vulcan` Vulcan
-- `saturn` Saturn
-- `mercury` Mercury
-- ✅ **right** `janus` Janus
+- `horse` A horse
+- `bull` A bull
+- `wolf` A wolf
+- ✅ **right** `goat` A goat
 
-**Explanation:** Ovid says it of <ins>Janus</ins><sup>→ roman/janus</sup>, the two-headed Roman god of beginnings, doors and gates.
+**Explanation:** <ins>Pan</ins><sup>→ greek/pan</sup> has the feet of a goat and two horns, and Ovid describes <ins>Faunus</ins><sup>→ roman/faunus</sup> as half goat.
 
-Level: easy. About: `roman/janus`.
+Level: easy. About: `greek/pan`, `roman/faunus`.
 
 The right answer rests on:
 
-- [`roman/janus` `s2`](../gods/roman/janus.en.md#st-s2): Ovid says that Greece has no god like him.
+- [`greek/pan` `s1`](../gods/greek/pan.en.md#st-s1): Pan is the Greek god of flocks and shepherds, with the feet of a goat and two horns.
 
-  Ovid, *Fasti* 1\.89–90, trans. Frazer
+  *Homeric Hymns* 19\.1–5, trans. Evelyn-White
 
-  > But what god am I to say thou art, Janus of double shape ? for Greece hath no divinity like thee.
+  > tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns
 
-- [`roman/janus` `s1`](../gods/roman/janus.en.md#st-s1): Janus is the two-headed Roman god of beginnings, doors and gates.
+  > calling upon Pan, the shepherd-god
 
-  Ovid, *Fasti* 1\.65–66, trans. Frazer
+  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Pan
 
-  > Janus, opener of the softly gliding year
+  > the great god of flocks and shep- herds among the Greeks
 
-  Ovid, *Fasti* 1\.95–96, trans. Frazer
+- [`roman/faunus` `s3`](../gods/roman/faunus.en.md#st-s3): Ovid's <em>Fasti</em> describe him as half goat, with two horns and hard hoofs.
 
-  > sacred Janus, in his two-headed shape
+  Ovid, *Fasti* 4\.663–664, trans. Frazer
 
-  Smith, *Dictionary of Greek and Roman Biography and Mythology*, s.v. Janus
+  > Faunus was come, and setting his hard hoof on the sheep’s fleeces
 
-  > Janus was regarded as the god of all entrances and gates
+  Ovid, *Fasti* 2\.361, trans. Frazer
 
-  > Janus was the god of the beginning of everything
+  > been sacrificed as usual to hoof-footed Faunus
+
+  Ovid, *Fasti* 5\.99–101, trans. Frazer
+
+  > the rites of two-horned Faunus
+
+  > thou half-goat god, thou art worshipped by the Luperci
 
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
-- `roman/janus` `v-nymphs` (of `gate-4`): The nymphs who heat the spring
+- `greek/pan` `v-penelope` (of `parent-daughter-of-dryops`): Penelope as his mother
+- `greek/pan` `v-zeus` (of `parent-hermes`): Pan as a son of Zeus
+- `greek/pan` `v-peitho` (of `child-iynx`): Peitho as the mother of Iynx
+- `roman/faunus` `v-fauna-sister` (of `consort-fauna`): Fauna as his sister
+- `roman/faunus` `v-fauna-daughter` (of `consort-fauna`): Fauna as his daughter
+- `roman/faunus` `v-inuus` (of `festivals-2`): Inuus as the god of the Lupercalia
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -504,10 +519,12 @@ Other variants on these pages, which no script ties to the question. Does one of
 - `norse/freyja` `v-daughters` (of `od-2`): Two daughters
 - `norse/freyja` `v-slain` (of `slain-3`): The dead of noble birth
 - `greek/demeter` `v-styx` (of `child-persephone`): Another mother of Persephone
+- `greek/demeter` `v-hecate` (of `search-5`): Hecate as her daughter
 - `greek/demeter` `v-iasion` (of `iasion-1`): Iasion as an attacker
 - `greek/demeter` `v-hermion` (of `search-7`): Who tells Demeter
 - `greek/demeter` `v-demophon` (of `nurse-6`): The end of the child
 - `roman/ceres` `v-rhea` (of `parent-ops`): Rhea as her mother
+- `roman/ceres` `v-liber` (of `child-proserpina`): Liber and Libera as her children
 - `roman/ceres` `v-cerealia` (of `festivals-1`): The date of the Cerealia
 
 ✅ **Checker: supported** (2026-12-28).
@@ -727,6 +744,7 @@ The right answer rests on:
 Other variants on these pages, which no script ties to the question. Does one of them make another option right?
 
 - `roman/ceres` `v-rhea` (of `parent-ops`): Rhea as her mother
+- `roman/ceres` `v-liber` (of `child-proserpina`): Liber and Libera as her children
 - `roman/ceres` `v-cerealia` (of `festivals-1`): The date of the Cerealia
 
 ✅ **Checker: supported** (2026-12-28).
@@ -800,6 +818,7 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 - `egyptian/hathor` `v-ra` (of `ra`): Mother or daughter of Ra
 - `egyptian/hathor` `v-shu` (of `ra-consort`): Mother of Shu
+- `egyptian/hathor` `v-ombos` (of `ra-consort`): A family at Ombos
 - `egyptian/nephthys` `v-shu` (of `geb`): Daughter of Shu and Tefnut
 - `egyptian/nephthys` `v-anubis` (of `anubis`): The father of Anubis
 - `egyptian/nephthys` `v-water` (of `mourning-2`): Osiris brought to land
@@ -1030,6 +1049,7 @@ Other variants on these pages, which no script ties to the question. Does one of
 
 - `norse/hel` `v-dead` (of `origin-6`): Who comes to Hel
 - `roman/ceres` `v-rhea` (of `parent-ops`): Rhea as her mother
+- `roman/ceres` `v-liber` (of `child-proserpina`): Liber and Libera as her children
 - `roman/ceres` `v-cerealia` (of `festivals-1`): The date of the Cerealia
 
 ✅ **Checker: supported** (2026-12-28).
@@ -1046,7 +1066,7 @@ An approval stores the fingerprint below. A fingerprint is computed from what a 
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `quiz:mixed` | `en` | `sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `quiz:mixed` | `en` | `sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint quiz:mixed en` prints it from the content file.
 

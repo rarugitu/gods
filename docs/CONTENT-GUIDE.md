@@ -128,6 +128,8 @@ What the first group page, the Muses, has settled (2026-12-28):
 
 400 to 600 words in four to six headed sections: where the stories come from (which listed works, each statement about a work cited to its edition or to group B), the main gods with links, and how the world and its beginnings are told in the highest-ranked sources. Same rules as a god page: one claim per sentence, every sentence cited. *(shape assumed)*
 
+The Norse introduction may have up to 750 words: the owner asked on 2026-12-28 for a paragraph on the nine worlds.
+
 ### 4.6 Egyptian god page
 
 As 4.1, with two sections more: **worship** and **festivals**, as on a Roman page, each filled or listed in `notKnown`. The running text is 400 to 900 words in all, less for a god of whom little is told; 2 to 5 myth blocks are enough. *(this section assumed, 2026-12-25)*
@@ -604,6 +606,9 @@ Settled with the pages of Odin and Baldr (translator and language checker, 2026-
 | Hyndla | Hyndla (Hyndli) | |
 | Gerd, Hnoss, Gerseme; Mardol, Horn, Gefn, Syr | the same | Women's names, not declined |
 | Jotunheim, Alfheim, Folkvang | Jotunheim (Jotunheimu), Alfheim (Alfheimu), Folkwang (Folkwangu) | „w Jotunheimie” |
+| Muspelheim, Svartalfaheim | Muspelheim (Muspelheimu), Swartalfaheim (Swartalfaheimu) | Like Jotunheim |
+| Nidavellir | Nidawellir | Not declined |
+| light elves, dark elves | jasne elfy, ciemne elfy | |
 | Uppsala | Uppsala (Uppsali) | „w Uppsali” |
 | Noatun, Barri, Sessrumnir | the same | Not declined: „w Noatun”, „w lesie Barri” |
 | Yule; Fröblod | Jul; Fröblod | Not declined |

@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `greek/helios`, [`content/gods/greek/helios.yaml`](../../../content/gods/greek/helios.yaml) · god page · Greek
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 76 (49 sentences, 2 domains, 5 symbols, 20 relatives)
 - **Checker's verdicts:** 76 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -1647,9 +1647,9 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:helios-plate-toronto`, [`content/images/helios-plate-toronto.yaml`](../../../content/images/helios-plate-toronto.yaml)
-- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
 
-<img src="../../../content/images/helios-plate-toronto.jpg" alt="Book plate after a vase: a man with rays around his head drives four winged horses; four small naked figures dive or stand before him. Helios and Stars." width="360">
+<img src="../../../content/images/helios-plate-toronto.jpg" alt="Book plate after a vase: a man with rays around his head drives four winged horses; around them four small naked figures dive, stand or rise. Helios and Stars." width="360">
 
 | Field | Value |
 |---|---|
@@ -1660,7 +1660,7 @@ The image has a record and an approval of its own.
 | Institution | Robarts Library, University of Toronto |
 | Licence | Public domain (`public-domain`) |
 | Credit | Robarts – University of Toronto, via the Internet Archive |
-| Alt text | Book plate after a vase: a man with rays around his head drives four winged horses; four small naked figures dive or stand before him. Helios and Stars. |
+| Alt text | Book plate after a vase: a man with rays around his head drives four winged horses; around them four small naked figures dive, stand or rise. Helios and Stars. |
 | AI-generated | no |
 | Image file | [`helios-plate-toronto.jpg`](../../../content/images/helios-plate-toronto.jpg), sha256 `0678167f85025d0d8af72cbb4bdc10200e250137e8fb06b5774c661482a29be5` |
 
@@ -1694,7 +1694,7 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
 | `greek/helios` | `en` | `sha256:cfdb57d344adf94e9e4118101223d98b5b35026be25b485cca64ea5339eec1a6` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
-| `image:helios-plate-toronto` | `en` | `sha256:d151cf4f62cafe90a98948f25ceca517fb8db337d21693c8ca6a5a66d5eda707` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:helios-plate-toronto` | `en` | `sha256:b7e560484023579ed95a48ff57c8f52029348f4d83a5f3ff5c7ad1663a863d85` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint greek/helios en` prints it from the content file.
 

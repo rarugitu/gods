@@ -225,8 +225,8 @@ body:
             answer: "Done as recommended (standing rule of the owner, 2026-12-24)."
       - id: worlds-2
         text:
-          en: "Bellows, the translator, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]] and names worlds of gods, elves, people, giants, fire and the dead."
-          pl: "Tłumacz Bellows wyjaśnia, że tym drzewem jest jesion [[glossary:yggdrasil|Yggdrasil]], i wymienia światy bogów, elfów, ludzi, olbrzymów, ognia i zmarłych."
+          en: "Bellows, the translator, explains the tree as the ash [[glossary:yggdrasil|Yggdrasil]]."
+          pl: "Tłumacz Bellows wyjaśnia, że tym drzewem jest jesion [[glossary:yggdrasil|Yggdrasil]]."
         cites:
           - source: edition-notes
             work: poetic-edda
@@ -235,13 +235,10 @@ body:
             pages: [43]
             quotes:
               - text: "The tree : the world-ash Yggdrasil"
-              - text: "Nine worlds : the worlds of the gods (Asgarth), of the Wanes (Vanaheim, cf. stanza 21 and note), of the elves"
-              - text: "of men (Mithgarth), of the giants (Jotunheim), of fire"
-              - text: "of the dead (Niflheim)"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:2c6091a4982194ba
+          date: 2026-12-28
+          fingerprint: sha256:bece4377a9bff87e
       - id: worlds-3
         text:
           en: The branches of the ash spread over the whole world and reach above heaven.
@@ -259,10 +256,167 @@ body:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:2672aa66b0a83df0
+  - type: paragraph
+    claims:
+      - id: worlds-7
+        text:
+          en: "Bellows names eight of the nine: [[glossary:asgard|Asgard]], Vanaheim, Alfheim, Midgard, Jotunheim, Muspelheim, Svartalfaheim and Niflheim."
+          pl: "Bellows wymienia osiem z dziewięciu światów: [[glossary:asgard|Asgard]], Wanaheim, Alfheim, Midgard, Jotunheim, Muspelheim, Swartalfaheim i Niflheim."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "Nine worlds : the worlds of the gods (Asgarth), of the Wanes (Vanaheim, cf. stanza 21 and note), of the elves (Alf- heim), of men (Mithgarth), of the giants (Jotunheim), of fire (Muspellsheim, cf. stanza 47 and note), of the dark elves (Svartalfaheim), of the dead (Niflheim)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:d6f5dcfa5feefa7e
+      - id: worlds-8
+        text:
+          en: "The ninth he calls uncertain: perhaps it is Nidavellir, a home of the dwarfs."
+          pl: "Dziewiąty nazywa niepewnym: może to Nidawellir, siedziba karłów."
+        cites:
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "presumably of the dwarfs (perhaps Nithavellir, cf. stanza 37 and note, but the ninth world is uncertain)"
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 16"
+            volume: poetic-edda
+            pages: [56]
+            quotes:
+              - text: "a home of the dwarfs."
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:9d4c8cdf8d68f75f
+        flags:
+          - note: 'The name "Nithavellir" keeps the "th" of Bellows, against the guide, section 8: elsewhere the site writes d for it (Midgard, Vafthrudnir, Svadilfari), and Polish writes w for v (section 12). Recommended: "Nidavellir" in English, „Nidawellir” in Polish, and the same in the table of names; the quotes stay as printed.'
+            by: checker
+            date: 2026-12-28
+            status: resolved
+            answer: "Done as recommended: Nidavellir, in Polish Nidawellir (standing rule of the owner, 2026-12-24)."
+      - id: worlds-9
+        text:
+          en: "Jotunheim is the world of the giants; in the *Prose Edda* they have lands on the outer shore of the sea around the earth."
+          pl: "Jotunheim to świat olbrzymów; w *Eddzie prozaicznej* mają oni ziemie na zewnętrznym brzegu morza, które otacza ziemię."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "8"
+            volume: prose-edda
+            pages: [70]
+            quotes:
+              - text: "without it round about lies the deep ocean, and along the outer strand of that sea they gave lands for the giant races to dwell in"
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "of the giants (Jotunheim)"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0476ad7f98d86439
+      - id: worlds-10
+        text:
+          en: "In Alfheim live the light elves, fairer than the sun, while the dark elves live down in the earth."
+          pl: "W Alfheimie mieszkają jasne elfy, piękniejsze niż słońce, a ciemne elfy żyją w głębi ziemi."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "17"
+            volume: prose-edda
+            pages: [85]
+            quotes:
+              - text: "One is there called Alfheim. There dwell the folk that are called light-elves; but the dark-elves dwell down in the earth"
+              - text: "The light-elves are fairer than the sun to look upon"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0c1193828958bc18
+      - id: worlds-11
+        text:
+          en: "Vanaheim is the home of the [[vanir|Vanir]]; the god [[njord|Njord]] grew up there."
+          pl: "Wanaheim to siedziba [[vanir|Wanów]]; tam wychował się bóg [[njord|Njord]]."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "23"
+            volume: prose-edda
+            pages: [92]
+            quotes:
+              - text: "He was fostered in Vanaheim"
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 3"
+            volume: poetic-edda
+            pages: [43]
+            quotes:
+              - text: "of the Wanes (Vanaheim"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:0db7bf7c09c765dd
+      - id: worlds-12
+        text:
+          en: "Muspelheim, in the south, is light and hot, and the giant Surt guards its border with a flaming sword."
+          pl: "Muspelheim, na południu, jest jasny i gorący, a jego granicy strzeże olbrzym Surt z płonącym mieczem."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "4"
+            volume: prose-edda
+            pages: [64, 65]
+            quotes:
+              - text: "there was before a world to the south which hight Muspelheim. It is light and hot"
+                page: 64
+              - text: "Surt is the name of"
+                page: 65
+              - text: "him who stands on its border guarding it. He has a flaming sword in his hand"
+                page: 65
+          - source: edition-notes
+            work: poetic-edda
+            passage: "p. 21"
+            volume: poetic-edda
+            pages: [61]
+            quotes:
+              - text: "Surt is the giant who rules the fire-world"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:5913a5cd8a4820d1
+      - id: worlds-13
+        text:
+          en: "Niflheim existed long before the earth."
+          pl: "Niflheim istniał na długo przed ziemią."
+        cites:
+          - source: prose-edda
+            work: gylfe
+            passage: "4"
+            volume: prose-edda
+            pages: [64]
+            quotes:
+              - text: "Many ages before the earth was made"
+              - text: "had existed, in the midst of which is the well called Hvergelmer"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:4f6b017b33c4350d
+  - type: paragraph
+    claims:
       - id: worlds-4
         text:
-          en: The gods live in [[glossary:asgard|Asgard]], their stronghold in the middle of the world.
-          pl: "Bogowie mieszkają w [[glossary:asgard|Asgardzie]], swojej warowni pośrodku świata."
+          en: The gods live in Asgard, their stronghold in the middle of the world.
+          pl: "Bogowie mieszkają w Asgardzie, swojej warowni pośrodku świata."
         cites:
           - source: prose-edda
             work: gylfe
@@ -274,8 +428,8 @@ body:
               - text: "There dwelt the gods and their race"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:e5b8b4d470fbbdfe
+          date: 2026-12-28
+          fingerprint: sha256:d99ed6c7e7c0528a
       - id: worlds-5
         text:
           en: They have made a bridge from earth to heaven, the rainbow [[glossary:bifrost|Bifrost]].
@@ -436,8 +590,8 @@ body:
     claims:
       - id: vanir-1
         text:
-          en: The first war in the world is between the gods and another people, the Vanir.
-          pl: "Pierwszą wojnę na świecie toczą bogowie z innym ludem, Wanami."
+          en: The first war in the world is between the gods and another people, the [[vanir|Vanir]].
+          pl: "Pierwszą wojnę na świecie toczą bogowie z innym ludem, [[vanir|Wanami]]."
         cites:
           - source: poetic-edda
             work: voluspo
@@ -460,8 +614,8 @@ body:
               - text: "the gods had a war with the people that are called vans."
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:b6f0f52c88008c0a
+          date: 2026-12-28
+          fingerprint: sha256:618948b90fdd4ade
       - id: vanir-2
         text:
           en: The Vanir give the gods [[njord|Njord]], who calms the sea, as a hostage.
@@ -722,8 +876,8 @@ body:
           fingerprint: sha256:19bf6e787ea317a8
       - id: dead-3
         text:
-          en: The [[glossary:valkyries|Valkyries]], whom he sends to every battle, choose who is to die.
-          pl: "[[glossary:valkyries|Walkirie]], które Odyn posyła na każdą bitwę, wybierają, kto ma zginąć."
+          en: The [[valkyries|Valkyries]], whom he sends to every battle, choose who is to die.
+          pl: "[[valkyries|Walkirie]], które Odyn posyła na każdą bitwę, wybierają, kto ma zginąć."
         cites:
           - source: prose-edda
             work: gylfe
@@ -734,8 +888,8 @@ body:
               - text: "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain"
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:74f16365a28d0b85
+          date: 2026-12-28
+          fingerprint: sha256:c3068627703e1239
   - type: heading
     text:
       en: Ragnarok and the new earth
@@ -783,8 +937,8 @@ body:
           fingerprint: sha256:d021ea68fb244677
       - id: end-3
         text:
-          en: The wolf swallows Odin, but Odin's son Vidar kills it.
-          pl: "Wilk połyka Odyna, ale Widar, syn Odyna, zabija wilka."
+          en: The wolf swallows Odin, but Odin's son [[vidar|Vidar]] kills it.
+          pl: "Wilk połyka Odyna, ale [[vidar|Widar]], syn Odyna, zabija wilka."
         cites:
           - source: poetic-edda
             work: lokasenna
@@ -807,8 +961,8 @@ body:
                 page: 151
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:ff6b2f2a49c6db35
+          date: 2026-12-28
+          fingerprint: sha256:fb4acb3482f8c0fb
       - id: end-4
         text:
           en: Thor kills the Midgard serpent, walks nine steps and falls dead from its venom.
@@ -1088,18 +1242,18 @@ body:
           fingerprint: sha256:d42d9961fc4ccacf
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+    date: 2026-12-28
+    fingerprint: sha256:fd26e21aaf369474c56d24c0e874d0035273a0f7534cb7faf35cde960a358e8c
   pl:
-    date: 2026-12-25
-    fingerprint: sha256:a8537e674da3be308f0f35d3cb20cc60149b5e0b5278ce31afbfce67d8a4dc32
-    of: sha256:1f849d6e1d2deb1fe19b4e7565aee529c25dd07b6fd6835ed7b8548ea650dbad
+    date: 2026-12-28
+    fingerprint: sha256:dc7d8a7c8342bd293c529afe494d37c05cf0992dd5557924a2b1ede662cc673a
+    of: sha256:49910bdfa9f9a8c23ee81d263e8ac5578888fae1e5cb42b5a7d1598973b76236
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:2694e570d1a6659cb12acf81bd6854b6f7b21a6debfe381dd4b02fa93cb3b01d
+    date: 2026-12-28
+    fingerprint: sha256:fd26e21aaf369474c56d24c0e874d0035273a0f7534cb7faf35cde960a358e8c
   pl:
     by: checks
-    date: 2026-12-25
-    fingerprint: sha256:a8537e674da3be308f0f35d3cb20cc60149b5e0b5278ce31afbfce67d8a4dc32
+    date: 2026-12-28
+    fingerprint: sha256:dc7d8a7c8342bd293c529afe494d37c05cf0992dd5557924a2b1ede662cc673a

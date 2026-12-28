@@ -5,13 +5,13 @@
 This sheet is the record of the language check of the **Polish** text. That check covers **language and name forms only**: the claims and their passages are on the [English sheet](ptah.en.md). Each row sets the English text beside its translation. The sheet records no approval: [how a text is approved](#approval).
 
 - **File:** `egyptian/ptah`, [`content/gods/egyptian/ptah.yaml`](../../../content/gods/egyptian/ptah.yaml)
-- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-26
-- **State:** English: approved by the checks on 2026-12-26 · Polish: approved by the checks on 2026-12-26
-- **Language check of this very text:** ✅ a checker read this very text on 2026-12-26
-- **Sentences:** 32 · **texts without a Polish form:** 0
+- **English text, which must be approved first:** ✅ approved by the checks on 2026-12-28
+- **State:** English: approved by the checks on 2026-12-28 · Polish: approved by the checks on 2026-12-28
+- **Language check of this very text:** ✅ a checker read this very text on 2026-12-28
+- **Sentences:** 34 · **texts without a Polish form:** 0
 - **Notes of the language check:** 0 open · 0 answered
 - **Quotes shown on the Polish page:** 2
-- **Fingerprint of the Polish text:** `sha256:6ebe364dfbc4bede5eee3bc925fd524253546db0c92f3238f419fd41ede89721`
+- **Fingerprint of the Polish text:** `sha256:eea74fee649ec00949e1b6bb67119327136c5e00764668d50bb3dbb891fc5365`
 
 ## <a id="contents"></a>Contents
 
@@ -43,11 +43,13 @@ Nothing on this sheet is marked for attention.
 | Relative `hephaestus` | Hephaestus | Hefajstos |
 | Relative `amun` | Amun | Amon |
 | Relative `nefertem-bastet` | Nefertem | Nefertem |
+| Relative `atum` | Atum | Atum |
 | Title of the myth `heart` | Heart and tongue | Serce i język |
 | Title of the myth `mice` | The king and the mice | Król i myszy |
 | Title of the myth `oath` | The false oath | Fałszywa przysięga |
 | Title of the variant `v-children` | Maker of Amun-Ra | Stwórca Amona-Ra |
 | Title of the variant `v-nefertem` | Another mother of Nefertem | Inna matka Nefertema |
+| Title of the variant `v-atum` | Maker of Atum | Stwórca Atuma |
 
 The same in every language: Ptaḥ (`egy-Latn`, Ancient Egyptian).
 
@@ -84,7 +86,7 @@ Labels the page takes from the data files. They are shared by all pages and are 
 | <a id="st-heart-1"></a>`heart-1` | A damaged stone, whose text the scholar Breasted translates, preserves a teaching of the priests of Ptah; it is no folk tale. | Uszkodzony kamień, którego napis przełożył uczony Breasted, przechował naukę kapłanów Ptaha; nie jest to opowieść ludowa. |
 | <a id="st-heart-2"></a>`heart-2` | In it Ptah is the heart and tongue of the <ins>ennead</ins><sup>→ glossary:ennead</sup>; by the heart, Breasted explains, the Egyptians meant the mind. | Ptah jest w niej sercem i językiem <ins>Enneady</ins><sup>→ glossary:ennead</sup>; przez serce, wyjaśnia Breasted, Egipcjanie rozumieli umysł. |
 | <a id="st-heart-3"></a>`heart-3` | The heart thinks, the tongue commands, and so every divine word comes into being. | Serce myśli, język rozkazuje i tak powstaje każde boskie słowo. |
-| <a id="st-heart-4"></a>`heart-4` | Even the creator god Atum says that Ptah shaped the gods and that all things came from him. | Nawet bóg stwórca Atum mówi, że Ptah ukształtował bogów i że wszystko pochodzi od niego. |
+| <a id="st-heart-4"></a>`heart-4` | Even the creator god <ins>Atum</ins><sup>→ egyptian/atum</sup> says that Ptah shaped the gods and that all things came from him. | Nawet bóg stwórca <ins>Atum</ins><sup>→ egyptian/atum</sup> mówi, że Ptah ukształtował bogów i że wszystko pochodzi od niego. |
 | <a id="st-heart-5"></a>`heart-5` | The god founds the cities and puts the gods into their holy places. | Ptah zakłada miasta i wprowadza bogów do ich świętych miejsc. |
 | <a id="st-heart-6"></a>`heart-6` | When everything is made, Ptah is content. | Gdy wszystko jest już stworzone, Ptah jest zadowolony. |
 
@@ -118,6 +120,13 @@ Labels the page takes from the data files. They are shared by all pages and are 
 |   | English | Polish |
 |---|---|---|
 | <a id="st-v-nefertem-1"></a>`v-nefertem-1` | Budge and Müller also name <ins>Bastet</ins><sup>→ egyptian/bastet</sup> as the mother of Nefertem. | Budge i Müller wymieniają jako matkę Nefertema także <ins>Bastet</ins><sup>→ egyptian/bastet</sup>. |
+
+### Variant: Maker of Atum
+
+|   | English | Polish |
+|---|---|---|
+| <a id="st-v-atum-1"></a>`v-atum-1` | The priests of Memphis, Breasted writes, taught that all gods, even Atum, were made by Ptah, their own god. | Kapłani z Memfis, pisze Breasted, nauczali, że ich własny bóg Ptah stworzył wszystkich bogów, nawet Atuma. |
+| <a id="st-v-atum-2"></a>`v-atum-2` | In their text, Müller writes, one form of Ptah is the father of Atum and another is his mother. | W ich tekście, pisze Müller, jedna postać Ptaha jest ojcem Atuma, a inna jego matką. |
 
 ### Worship
 
@@ -161,6 +170,7 @@ Each citation of the page once, as the English and the Polish page print it.
 | Müller, *Egyptian Mythology*, p. 64 | Müller, *Egyptian Mythology*, s. 64 |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 6 | Budge, *The Gods of the Egyptians, t. 2*, s. 6 |
 | Budge, *The Gods of the Egyptians, vol. 2*, p. 7 | Budge, *The Gods of the Egyptians, t. 2*, s. 7 |
+| Müller, *Egyptian Mythology*, p. 220 | Müller, *Egyptian Mythology*, s. 220 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 46 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 46 |
 | Breasted, *Development of Religion and Thought in Ancient Egypt*, p. 44 | Breasted, *Development of Religion and Thought in Ancient Egypt*, s. 44 |
 | Herodotus, *History* 2\.141, trans. Macaulay | Herodot, *Dzieje* 2\.141, przeł. Macaulay (ang.) |
@@ -233,7 +243,7 @@ This review covers language and name forms only, so this fingerprint does not co
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `egyptian/ptah` | `pl` | `sha256:6ebe364dfbc4bede5eee3bc925fd524253546db0c92f3238f419fd41ede89721` | approved by the checks on 2026-12-26 | ✅ a checker read this very text on 2026-12-26 |
+| `egyptian/ptah` | `pl` | `sha256:eea74fee649ec00949e1b6bb67119327136c5e00764668d50bb3dbb891fc5365` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 | `image:ptah-statuette-met` | `pl` | `sha256:6250f2a4bccf0d3aaf2e96a909870288f126e81bf8869047130c681b046ead38` | approved by the checks on 2026-12-25 | ✅ a checker read this very text on 2026-12-25 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint egyptian/ptah pl` prints it from the content file.
