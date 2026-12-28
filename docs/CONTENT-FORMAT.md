@@ -39,11 +39,11 @@ Every file states its own `id`, and it must be the file's name. A god page also 
 | `content/pages/about.yaml` | `page:about` | by its `place` (section 9) |
 | `content/data/sources-page.yaml` | `data:sources-page` | `/<lang>/sources/` |
 | `content/data/people.yaml` | `data:people` | none |
-| `content/quizzes/testian.yaml` | `quiz:testian` | none yet (section 14) |
+| `content/quizzes/testian.yaml` | `quiz:testian` | `/<lang>/quiz/testian/` (section 14) |
 
 The **key** names a file among all content. The pantheon is part of a god's key, so the two Apollos do not clash. Addresses start with the language code and are otherwise the same in every language, so the language switch stays on the same page. The site puts its address prefix (`/gods`) in front.
 
-Three things follow, and the format check enforces them: no pantheon and no plain page with its own address may have the id `glossary`, `sources`, `gods` or `search`, which are the addresses of pages the site makes itself, and no such plain page the id of a pantheon; no glossary entry and no source may have the id `main`, which every page uses itself; file names are ids followed by `.yaml`.
+Three things follow, and the format check enforces them: no pantheon and no plain page with its own address may have the id `glossary`, `sources`, `gods`, `search` or `quiz`, which are the addresses of pages the site makes itself, and no such plain page the id of a pantheon; no glossary entry and no source may have the id `main`, which every page uses itself; file names are ids followed by `.yaml`.
 
 ## 3. Writing the YAML
 
@@ -889,7 +889,7 @@ assertNoProblems(model); // throws a ContentError that lists every problem
 | Need | Use |
 |---|---|
 | The lists | `model.languages`, `defaultLanguage`, `pantheons`, `domains`, `relations`, `glossaryKinds`, `foreignLanguages`, `licences`, `sectionKinds`, `sourceGroups`, `sourceLabels`, `sources` |
-| The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id), `sourcesPage`, `quizzes` (by id); `docByKey`, `allDocs` (what the site knows), `allFiles` (the quizzes too: what the tools check), `pagesOfPantheon`, `introductionOf` |
+| The files | `model.gods` (by `<pantheon>/<id>`), `glossary`, `images`, `plainPages` (by id), `sourcesPage`, `quizzes` (by id); `docByKey`, `allFiles`, `pagesOfPantheon`, `introductionOf` |
 | Languages of a file | `languagesOf`, `missingLanguages` |
 | Addresses and links | `pathOf`, `resolveInline`, `resolveRef`, `parseInline`, `inlineToPlain` |
 | Approvals | `fingerprint`, `coversEvidence`, `hasCoveredEvidence`, `approvalState`, `approvalSubject`, `isApproved`, `approvalConditions`, `stampState`, `stampConditions`, `textFingerprint`, `isPublishable`, `publicVisibility` |
@@ -994,6 +994,12 @@ Not seen by any script: a page that changes in a statement which is not in `from
 
 ### The site
 
-**The site has no page for a quiz yet.** `allDocs` does not list quizzes, `pathOf` gives none an address, and the draft preview does not show them. The check of the public build looks for them all the same (`tools/check/built-site.ts`): the question, the explanation and the notes of a quiz that is not approved in every language fail the build wherever they stand. Options are looked for only before the release: they are mostly names, which public pages print anyway. A public build also stops at an approval of a quiz that no longer holds, as for every other file (`staleApprovals`, `unmetApprovals` in `src/lib/visibility.ts`).
+A quiz has a page of its own, `/<lang>/quiz/<id>/`, and `/<lang>/quiz/` leads to them all, in the order of the pantheons and the quiz across mythologies last ([`DESIGN.md`](DESIGN.md), section 4). A quiz has the name of its mythology (`mythology` in `pantheons.yaml`); one without `pantheon` has the name that the interface texts give (`quiz.mixed`). The site has one such quiz; no check stops a second, which would have the same name.
 
-When the page is built, `LoadedQuiz` joins `ContentDoc`, `allFiles` and `allDocs` become one, and `pathOf` gives the address.
+**What is public.** A quiz is ready when it is approved in every language and every file in `about` and `from` is ready too, with its image (`isReady` in `src/lib/visibility.ts`). The start page of the quizzes is there while one of them is public. The draft preview shows every quiz in the languages it is written in; its banner names what is missing, that of a page it leads to included.
+
+**What a question shows:** its text and options; after the answer the explanation, the citations of the statements in `from`, each passage once and short as in the lists, the picture of the first file in `about` that has one, and a link to every file in `about` that the build shows. A round takes four easy, three medium and three hard questions. The page puts the questions and the options in a random order, so the order of the file does not matter to a reader with scripts.
+
+**The search does not know the quizzes:** a question found by its words would come with its answer.
+
+The check of the public build (`tools/check/built-site.ts`) looks for the question, the explanation and the notes of every quiz that is not public, wherever they stand. Options are looked for only before the release: they are mostly names, which public pages print anyway. A public build also stops at an approval of a quiz that no longer holds, as for every other file (`staleApprovals`, `unmetApprovals`).

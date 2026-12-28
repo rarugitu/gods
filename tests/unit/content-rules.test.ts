@@ -18,7 +18,7 @@ import { after, test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import {
-  allDocs,
+  allFiles,
   checkFingerprint,
   citables,
   loadContent,
@@ -89,7 +89,7 @@ const TODAY = "2026-12-23";
  * the tests below take approvals out and look for their first digits.
  */
 function storedApproval(file: string, lang: string): string {
-  const doc = allDocs(loadContent(SAMPLE)).find(
+  const doc = allFiles(loadContent(SAMPLE)).find(
     (item) => item.sourceFile === file,
   );
   const print = doc?.approvals?.[lang]?.fingerprint;

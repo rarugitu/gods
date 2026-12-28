@@ -25,24 +25,23 @@ import {
   visibility,
 } from "../../src/lib/visibility.ts";
 import {
-  allDocs,
+  allFiles,
   docByKey,
   isPublishable,
   loadContent,
   publicVisibility,
   resolveRef,
 } from "../../tools/lib/content.ts";
-import type { ContentDoc, ContentModel } from "../../tools/lib/content.ts";
+import type { ContentFile, ContentModel } from "../../tools/lib/content.ts";
 import type { BuildSettings, SiteState } from "../../tools/lib/site.ts";
 
 const FIXTURE = join(process.cwd(), "tests", "fixtures", "site-content");
 const OVERLAY = join(process.cwd(), "tests", "fixtures", "site-content-stale");
 
 const model = loadContent(FIXTURE);
-const doc = (key: string, from: ContentModel = model): ContentDoc => {
+const doc = (key: string, from: ContentModel = model): ContentFile => {
   const found = docByKey(from, key);
   assert.ok(found !== undefined, `the fixture has no ${key}`);
-  assert.ok(found.fileType !== "quiz", "the site has no page for a quiz");
   return found;
 };
 
@@ -81,6 +80,7 @@ const READY = [
   "page:about",
   "page:home",
   "data:sources-page",
+  "quiz:testian",
 ];
 
 test("the fixture is sound", () => {
@@ -89,18 +89,18 @@ test("the fixture is sound", () => {
     model.languages.map((language) => language.code),
     ["en", "pl"],
   );
-  assert.equal(allDocs(model).length, 17);
+  assert.equal(allFiles(model).length, 19);
 });
 
 test("a file is ready when it is approved in every language, and its image too", () => {
   assert.deepEqual(
-    allDocs(model)
+    allFiles(model)
       .filter((item) => isReady(model, item))
       .map((item) => item.key),
     READY,
   );
   // The same answer as the loader's rule asked of every language.
-  for (const item of allDocs(model)) {
+  for (const item of allFiles(model)) {
     assert.equal(
       isReady(model, item),
       model.languages.every(({ code }) => isPublishable(model, item, code)),
@@ -144,7 +144,7 @@ test("what keeps a file back is named language by language", () => {
 
 test("before the release nothing is visible", () => {
   const isVisible = visibility(model, "coming-soon");
-  for (const item of allDocs(model)) {
+  for (const item of allFiles(model)) {
     for (const { code } of model.languages) {
       assert.equal(isVisible(item, code), false, item.key);
     }
@@ -155,7 +155,7 @@ test("before the release nothing is visible", () => {
 
 test("after the release exactly the ready files are visible, in every language", () => {
   const isVisible = visibility(model, "released");
-  for (const item of allDocs(model)) {
+  for (const item of allFiles(model)) {
     for (const { code } of model.languages) {
       assert.equal(isVisible(item, code), READY.includes(item.key), item.key);
     }
@@ -168,7 +168,7 @@ test("after the release exactly the ready files are visible, in every language",
 
 test("the draft build shows every file in the languages it is written in", () => {
   const isVisible = visibility(model, "draft");
-  for (const item of allDocs(model)) {
+  for (const item of allFiles(model)) {
     assert.equal(isVisible(item, "en"), true, item.key);
     assert.equal(
       isVisible(item, "pl"),
@@ -196,6 +196,8 @@ test("the released site has the pages of ready files, and no empty list", () => 
       "/en/glossary/",
       "/en/about/",
       "/en/sources/",
+      "/en/quiz/",
+      "/en/quiz/testian/",
       "/en/gods/",
       "/en/compare/",
       "/en/search/",
@@ -212,12 +214,14 @@ test("the released site has the pages of ready files, and no empty list", () => 
       "/pl/glossary/",
       "/pl/about/",
       "/pl/sources/",
+      "/pl/quiz/",
+      "/pl/quiz/testian/",
       "/pl/gods/",
       "/pl/compare/",
       "/pl/search/",
     ],
   );
-  assert.equal(paths.length, 20);
+  assert.equal(paths.length, 24);
   const pages = sitePages(model, "released");
   const pantheon = pages.find((page) => page.path === "/en/testian/");
   assert.ok(pantheon?.kind === "pantheon");
@@ -308,6 +312,9 @@ test("the draft build has every page, and the table of drafts", () => {
     "/en/method/",
     "/en/gods/",
     "/en/compare/",
+    "/en/quiz/",
+    "/en/quiz/testian/",
+    "/pl/quiz/mixed/",
     "/pl/search/",
     "/pl/mockish/umbra/",
     "/preview/en/",
@@ -317,8 +324,8 @@ test("the draft build has every page, and the table of drafts", () => {
   }
   // An English draft has no Polish page.
   assert.ok(!paths.includes("/pl/testian/testia/"));
-  // Fifteen pages in English, fourteen in Polish, two tables of drafts.
-  assert.equal(paths.length, 33);
+  // Eighteen pages in English, seventeen in Polish, two tables of drafts.
+  assert.equal(paths.length, 39);
   assert.equal(new Set(paths).size, paths.length);
 });
 
@@ -397,7 +404,13 @@ test("an approval by the checks that does not hold makes nothing public, and sto
   const unmet = loadContent(root);
   assert.deepEqual(
     unmetApprovals(unmet).map((item) => `${item.key} ${item.lang}`),
-    ["testian/testus en"],
+    // The approvals of the quizzes that lead to the page fall with it.
+    [
+      "testian/testus en",
+      "quiz:mixed en",
+      "quiz:testian en",
+      "quiz:testian pl",
+    ],
   );
   assert.equal(
     languageState(unmet, doc("testian/testus", unmet), "en"),
@@ -408,7 +421,7 @@ test("an approval by the checks that does not hold makes nothing public, and sto
     assert.throws(() => loadSiteContent(settings(state, root)), {
       name: "ContentError",
       message:
-        /The public build stops: 1 approval by the checks does not hold\.[^]*testus\.yaml: approved by the checks in "en", but: .*only partly supported: /,
+        /The public build stops: 4 approvals by the checks do not hold\.[^]*testus\.yaml: approved by the checks in "en", but: .*only partly supported: /,
     });
   }
   assert.equal(loadSiteContent(settings("draft", root)).gods.size, 5);

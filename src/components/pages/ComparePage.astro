@@ -6,6 +6,7 @@ import Citation from "../Citation.astro";
 import Content from "./Content.astro";
 import { CHOICES, compareView } from "../../lib/compare-view.ts";
 import { model, pageOfKind, viewOptions } from "../../lib/content.ts";
+import { insidePhrase } from "../../lib/i18n.ts";
 import { textsFor } from "../../lib/i18n-texts.ts";
 import type { SitePage } from "../../lib/pages.ts";
 import { href, languageOf } from "../../lib/site.ts";
@@ -17,14 +18,8 @@ interface Props {
 
 const { page } = Astro.props;
 const language = languageOf(page.lang);
-const {
-  browse,
-  compare: texts,
-  mythologyInside,
-  notes,
-  page: parts,
-  shortWords,
-} = textsFor(language);
+const words = textsFor(language);
+const { browse, compare: texts, notes, page: parts, shortWords } = words;
 const view = compareView(page.pages, viewOptions(page.lang));
 const list = pageOfKind("browse", page.lang);
 const pairing = pairingKinds(model);
@@ -42,9 +37,7 @@ const rows = [
 ];
 /** The name of a mythology inside a phrase. */
 const inside = (name: string): string =>
-  mythologyInside === "lower"
-    ? name.slice(0, 1).toLocaleLowerCase(language.code) + name.slice(1)
-    : name;
+  insidePhrase(words, language.code, name);
 const pair = (first: string, second: string): string =>
   texts.pair.replace("{first}", first).replace("{second}", second);
 ---

@@ -109,8 +109,8 @@ test.describe("the table of drafts", () => {
       "Polski",
       "Ready for the public site",
     ]);
-    // Sixteen content files in the fixture, and the row of headings.
-    await expect(table.getByRole("row")).toHaveCount(18);
+    // Nineteen content files in the fixture, and the row of headings.
+    await expect(table.getByRole("row")).toHaveCount(20);
 
     const cells = (key: string) =>
       table.locator(`tr[data-file="${key}"]`).getByRole("cell");
@@ -130,6 +130,18 @@ test.describe("the table of drafts", () => {
       "God or group page",
       "not approved",
       "not written yet",
+      "no",
+    ]);
+    await expect(cells("quiz:testian")).toHaveText([
+      "Quiz",
+      "approved",
+      "approved",
+      "yes",
+    ]);
+    await expect(cells("quiz:mixed")).toHaveText([
+      "Quiz",
+      "approved",
+      "not approved",
       "no",
     ]);
     await expect(cells("mockish/testus")).toHaveText([
@@ -466,6 +478,7 @@ test("the start page leads to the pantheons, the glossary and the plain pages", 
   ).toHaveText([
     "All gods",
     "Search",
+    "Quiz",
     "Glossary",
     "Sources",
     "About this fixture",

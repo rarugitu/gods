@@ -86,6 +86,43 @@ compare:
   pairingsHint: Każdą z tych par łączy źródło podane pod nią.
   pair: "{first} i {second}"
 
+quiz:
+  title: Quiz
+  name: "Quiz: {name}"
+  mixed: Wszystkie mitologie
+  choose: Wybierz quiz
+  lead: >-
+    Dziesięć pytań w rundzie, od łatwych do trudnych. Przy każdej odpowiedzi
+    jest jej źródło. Odpowiedzi zostają na tej stronie: nic nie jest zapisywane
+    ani wysyłane.
+  count: "Pytania: {count}"
+  levels:
+    easy: Łatwe
+    medium: Średnie
+    hard: Trudne
+  without: >-
+    Rundy po dziesięć pytań wymagają JavaScriptu. Bez niego są tu wszystkie
+    pytania, każde ze swoją odpowiedzią.
+  answer: Pokaż odpowiedź
+  source: Źródło
+  read: "Czytaj dalej: {name}"
+  # Skrypt wstawia te teksty sam, więc twarda spacja po „z” stoi już tutaj.
+  place: "Pytanie {number} z\u00A0{total}"
+  frame: "Dzieło zawiśnie tu razem z\u00A0odpowiedzią."
+  right: Dobrze
+  wrong: Nie tym razem
+  rightAnswer: Dobra odpowiedź
+  yourAnswer: Twoja odpowiedź
+  next: Następne pytanie
+  finish: Zobacz wynik
+  score: "{right} z\u00A0{total}"
+  scoreText: dobrych odpowiedzi
+  byLevel: Według poziomu
+  again: Kolejna runda
+  other: Inne quizy
+  missed: Warto do tego wrócić
+  round: Twoja runda
+
 family:
   title: Drzewo rodowe
   and: "i {name}"
@@ -171,3 +208,4 @@ status:
     plain-page: plain-page (pl)
     sources-page: sources-page (pl)
     people: Postacie bez strony
+    quiz: Quiz

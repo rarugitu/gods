@@ -54,7 +54,6 @@
 .site-menu ul {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -73,9 +72,28 @@
   text-decoration: none;
 }
 
-/* The menu stands beside the name of the site, the languages at the end. */
+/* The menu stands beside the name of the site, the languages at the end. On
+   a narrow screen the menu goes under the name, and begins where it does. */
+.site-name {
+  margin-inline-end: var(--space-2);
+}
+
 .site-menu {
-  margin-inline: var(--space-2) auto;
+  margin-inline-end: auto;
+}
+
+.site-menu li:first-child a {
+  padding-inline-start: 0;
+}
+
+@media (min-width: 48rem) {
+  .site-name {
+    margin-inline-end: var(--space-3);
+  }
+
+  .site-menu ul {
+    gap: var(--space-2);
+  }
 }
 
 .page.wide {

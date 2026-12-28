@@ -32,7 +32,7 @@ import type {
   CitationParts,
   CitationWords,
   Claim,
-  ContentDoc,
+  ContentFile,
   ContentModel,
   LoadedGlossaryEntry,
   LoadedGodPage,
@@ -252,7 +252,7 @@ export class PageBuilder {
    * show; the draft build then records what keeps the file off the public
    * site, for the banner.
    */
-  showable(doc: ContentDoc, title: string): void {
+  showable(doc: ContentFile, title: string): void {
     const lacking = shortfalls(this.model, doc);
     if (this.state !== "draft") {
       if (this.state !== "released" || !isReady(this.model, doc)) {
@@ -959,7 +959,7 @@ export interface UseView {
 }
 
 /** The references of a file in one language: in its sentences, symbols and relatives. */
-function refsOf(doc: ContentDoc, lang: string): (RefTarget | string)[] {
+function refsOf(doc: ContentFile, lang: string): (RefTarget | string)[] {
   const refs: (RefTarget | string)[] = textSites(doc)
     .filter((site) => site.rich)
     .flatMap(({ value }) => {
@@ -988,7 +988,7 @@ function glossaryUses(
   const { model, lang } = options;
   const isVisible = visibility(model, options.state);
   const compare = new Intl.Collator(lang).compare;
-  const orderOf = (doc: ContentDoc): number =>
+  const orderOf = (doc: ContentFile): number =>
     doc.fileType === "god-page"
       ? (model.pantheons.find((item) => item.id === doc.pantheon)?.order ?? 0)
       : Number.POSITIVE_INFINITY;
@@ -1092,7 +1092,7 @@ export type FileState = "approved" | Shortfall["state"];
 
 export interface StatusRow {
   readonly key: string;
-  readonly fileType: ContentDoc["fileType"];
+  readonly fileType: ContentFile["fileType"];
   /** The name of the file in the language of the table, or in the first language it has. */
   readonly title: string;
   /** The page of the file in the language of the table, when the preview has one. */
@@ -1106,9 +1106,14 @@ export interface StatusRow {
   readonly ready: boolean;
 }
 
-function titleOf(model: ContentModel, doc: ContentDoc, lang: string): string {
-  // The list of the people has no title: the table says what it is.
+function titleOf(model: ContentModel, doc: ContentFile, lang: string): string {
+  // The list of the people has no title: the table says what it is. A quiz
+  // has the name of its mythology.
   if (doc.fileType === "people") return doc.id;
+  if (doc.fileType === "quiz") {
+    const pantheon = model.pantheons.find((item) => item.id === doc.pantheon);
+    return pantheon?.mythology[lang] ?? doc.id;
+  }
   const value =
     doc.fileType === "god-page"
       ? doc.name
@@ -1130,11 +1135,13 @@ function titleOf(model: ContentModel, doc: ContentDoc, lang: string): string {
 export function statusRows(
   model: ContentModel,
   lang: string,
-  docs: readonly ContentDoc[],
-  pathOf: (doc: ContentDoc) => string | null,
+  docs: readonly ContentFile[],
+  pathOf: (doc: ContentFile) => string | null,
 ): StatusRow[] {
   return docs.map((doc) => {
-    const lacking = shortfalls(model, doc).filter((item) => !item.image);
+    const lacking = shortfalls(model, doc).filter(
+      (item) => item.key === doc.key,
+    );
     return {
       key: doc.key,
       fileType: doc.fileType,

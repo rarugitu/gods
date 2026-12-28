@@ -30,7 +30,6 @@ import { main as approveMain } from "../../tools/content/approve.ts";
 import { main as stampMain } from "../../tools/content/stamp.ts";
 import { main as validateMain } from "../../tools/content/validate.ts";
 import {
-  allDocs,
   allFiles,
   approvalConditions,
   approvalState,
@@ -152,16 +151,11 @@ async function approvedQuiz(): Promise<string> {
 // ---------------------------------------------------------------------------
 // The format
 
-test("the sample quiz has no problems, and is a file like the others but for its address", () => {
+test("the sample quiz has no problems, and is a file like the others", () => {
   const { model, quiz } = open(quizRoot());
   assert.equal(quiz.key, KEY);
   assert.ok(allFiles(model).includes(quiz));
-  assert.equal(pathOf(quiz, "en"), null);
-  // The site is not handed what it has no page for.
-  assert.equal(
-    allDocs(model).some((doc) => doc.key === KEY),
-    false,
-  );
+  assert.equal(pathOf(quiz, "en"), "/en/quiz/testian/");
   // It states nothing of its own: its questions are judged.
   assert.deepEqual(citables(quiz), []);
   assert.deepEqual(

@@ -84,6 +84,41 @@ compare:
   pairingsHint: Each pair is made by the source named under it.
   pair: "{first} and {second}"
 
+quiz:
+  title: Quiz
+  name: "Quiz: {name}"
+  mixed: All mythologies
+  choose: Choose a quiz
+  lead: >-
+    Ten questions a round, from easy to hard. Every answer comes with its
+    source. Your answers stay on this page: nothing is stored or sent.
+  count: "{count} questions"
+  levels:
+    easy: Easy
+    medium: Medium
+    hard: Hard
+  without: >-
+    The rounds of ten questions need JavaScript. Without it, here are all the
+    questions, each with its answer.
+  answer: Show the answer
+  source: Source
+  read: "Read about {name}"
+  place: "Question {number} of {total}"
+  frame: The artwork is hung here with the answer.
+  right: Right
+  wrong: Not quite
+  rightAnswer: Right answer
+  yourAnswer: Your answer
+  next: Next question
+  finish: See the result
+  score: "{right} of {total}"
+  scoreText: right answers
+  byLevel: By level
+  again: Another round
+  other: Other quizzes
+  missed: Worth another look
+  round: Your round
+
 family:
   title: Family tree
   and: "and {name}"
@@ -169,3 +204,4 @@ status:
     plain-page: plain-page (en)
     sources-page: sources-page (en)
     people: People without a page
+    quiz: Quiz

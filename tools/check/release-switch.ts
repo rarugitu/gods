@@ -98,6 +98,8 @@ const RELEASED_PAGES = [
     "glossary/",
     "gods/",
     "compare/",
+    "quiz/",
+    "quiz/testian/",
     "search/",
     "sources/",
     "testian/",
@@ -131,6 +133,9 @@ const DRAFT_PAGES = [
     "glossary/",
     "gods/",
     "compare/",
+    "quiz/",
+    "quiz/testian/",
+    "quiz/mixed/",
     "search/",
     "sources/",
     "testian/",
@@ -173,6 +178,9 @@ const DRAFT_BANNERS: Readonly<Record<string, readonly string[]>> = {
   // Approved in English only.
   "en/mockish/testus/index.html": ["pl:unapproved"],
   "pl/mockish/testus/index.html": ["pl:unapproved"],
+  // A quiz that is approved in English only.
+  "en/quiz/mixed/index.html": ["pl:unapproved"],
+  "pl/quiz/mixed/index.html": ["pl:unapproved"],
   // Approved in every language, but its image is not.
   "en/mockish/umbra/index.html": ["en:unapproved", "pl:unapproved"],
   "pl/mockish/umbra/index.html": ["en:unapproved", "pl:unapproved"],
@@ -213,6 +221,12 @@ const NEVER_RELEASED = [
   "Słój Iskier to słój",
   "The Count Stone is the stone",
   "Kamień Rachuby to kamień",
+  // quiz:mixed: approved in English only
+  "Which people call their own god by the name",
+  "Który lud nazywa swojego boga",
+  "The two peoples have one name for two gods",
+  "Dwa ludy mają jedno imię dla dwóch bogów",
+  "The Samplic people",
   // plain pages that are not approved
   "A draft page such as this one",
   "Strona robocza, taka jak ta",
@@ -252,6 +266,11 @@ const RELEASED_SHOWS: readonly (readonly [string, string])[] = [
   ],
   ["en/glossary/index.html", "The Mock Mountain is where"],
   ["pl/glossary/index.html", "Góra Atrap to miejsce"],
+  // A quiz with its answers, for a reader without scripts too.
+  ["en/quiz/testian/index.html", "What does Testus carry in his hand?"],
+  ["en/quiz/testian/index.html", "The mountain is the place of the lamp."],
+  ["pl/quiz/testian/index.html", "Co Testus trzyma w dłoni?"],
+  ["en/quiz/index.html", "Testian mythology"],
   ["en/about/index.html", "Every sentence here is invented for the tests"],
   [
     "en/index.html",
@@ -276,6 +295,7 @@ const PLAIN_NAMES: readonly (readonly [string, string])[] = [
     ", and his sister Testia counts the trials.",
   ],
   ["pl/testian/testus/index.html", ", a jego siostra Testia liczy próby."],
+  ["en/quiz/testian/index.html", "a later handbook names Testia instead."],
   // mockish/testus is approved in English only
   ["en/testian/testus/index.html", "see the Mockish Testus."],
   ["pl/testian/testus/index.html", "zobacz Testusa atrapowego."],
@@ -293,6 +313,7 @@ const NEVER_LINKED = [
   "/mockish/",
   "/samplic/",
   "/method/",
+  "/quiz/mixed/",
   // With the language: Polona's own addresses hold "/preview/" too.
   "/preview/en/",
   "/preview/pl/",
