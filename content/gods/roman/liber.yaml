@@ -266,7 +266,6 @@ relatives:
     name: { en: Ceres, pl: Ceres }
     ref: ceres
     variant: v-ceres
-    oneSided: The page of Ceres was approved before this page was written.
     cites:
       - source: smith
         passage: Liber
@@ -277,7 +276,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:37d445d041025411
+      fingerprint: sha256:c2e9981330373d02
   - id: sibling-libera
     kind: sibling
     name: { en: Libera, pl: Libera }
@@ -297,7 +296,7 @@ relatives:
   - id: consort-ariadne
     kind: consort
     name: { en: Ariadne, pl: Ariadna }
-    ref: ariadne
+    ref: glossary:ariadne
     cites:
       - source: fasti
         passage: 3.460–462
@@ -315,12 +314,11 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:a3bc87e4d259442b
+      fingerprint: sha256:2caf3d855502274c
   - id: counterpart-dionysus
     kind: counterpart
     name: { en: Dionysus, pl: Dionizos }
     ref: greek/dionysus
-    oneSided: The page of Dionysus was approved before this page was written.
     cites:
       - source: edition-notes
         work: metamorphoses-2
@@ -338,7 +336,7 @@ relatives:
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:a43469d7a4b5fc59
+      fingerprint: sha256:3c55e7c31d4904a1
 image: liber-denarius-chicago
 
 summary:
@@ -996,17 +994,17 @@ flags:
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:b3571456931b792f44630be5c0f23c2163c21607fe610239abfef4ef421d72c7
+    fingerprint: sha256:129df7536a9d7df07c7c1da421106af7d2f39a31a36f06f6a2412342c4ddc079
   pl:
     date: 2026-12-28
-    fingerprint: sha256:c725026ff1f8c0f95a644e4db41b481959be0256a80e946c6b1ce3f9359af0be
-    of: sha256:b56a164cb13978be45d81add985ebda933ccbd3f4c0009632a8be98f12ef100f
+    fingerprint: sha256:5b691acb60c7e7751297ec569719a9803668508acb996e2c74c503f1cc021d4d
+    of: sha256:944f9705ce988580c6fee4df18bfad1e3791fba11efc6066048ee85bb2b4bbf1
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:b3571456931b792f44630be5c0f23c2163c21607fe610239abfef4ef421d72c7
+    fingerprint: sha256:129df7536a9d7df07c7c1da421106af7d2f39a31a36f06f6a2412342c4ddc079
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:c725026ff1f8c0f95a644e4db41b481959be0256a80e946c6b1ce3f9359af0be
+    fingerprint: sha256:5b691acb60c7e7751297ec569719a9803668508acb996e2c74c503f1cc021d4d

@@ -356,6 +356,40 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:0296f0e3417d9c77
+  - id: child-liber
+    kind: child
+    name: { en: Liber, pl: Liber }
+    ref: liber
+    variant: v-liber
+    otherParent: unknown
+    cites:
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [791]
+        quotes:
+          - text: "calls Liber and Libera children of Ceres"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:86c22e624f8eba5f
+  - id: child-libera
+    kind: child
+    name: { en: Libera, pl: Libera }
+    ref: libera
+    variant: v-liber
+    otherParent: unknown
+    cites:
+      - source: smith
+        passage: Liber
+        volume: smith-2
+        pages: [791]
+        quotes:
+          - text: "calls Liber and Libera children of Ceres"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:407aca604906083e
   - id: counterpart-demeter
     kind: counterpart
     name:
@@ -802,6 +836,30 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:2e77171c71c4775d
+  - id: v-liber
+    of: child-proserpina
+    title:
+      en: Liber and Libera as her children
+      pl: Liber i Libera jako jej dzieci
+    claims:
+      - id: v-liber-1
+        text:
+          en: "According to Smith's *Dictionary*, Cicero calls [[liber|Liber]] and the goddess Libera children of Ceres."
+          pl: "Według *Słownika* Smitha Cyceron nazywa [[liber|Libera]] i boginię Liberę dziećmi Cerery."
+        cites:
+          - source: smith
+            passage: Liber
+            volume: smith-2
+            pages: [790, 791]
+            quotes:
+              - text: "Liber and the feminine Libera were ancient Italian divi- nities"
+                page: 790
+              - text: "calls Liber and Libera children of Ceres"
+                page: 791
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:44b2f66f7321d327
   - id: v-cerealia
     of: festivals-1
     title:
@@ -994,18 +1052,18 @@ flags:
     answer: "„Staw”, as recommended (standing rule of the owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6
+    date: 2026-12-28
+    fingerprint: sha256:fd0fa2d8bfbf90cf45a8c383df610f5603a930a1411a1c40243c81c489e5d8f1
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:0b7b89a257eee6d5f570768fcac82ee93f39d922b673dd0038c881adfb5f4cdf
-    of: sha256:2f183a17a704ba05b434e0a4d5f91991155c859c3260fb9f447008229dcf519c
+    date: 2026-12-28
+    fingerprint: sha256:49ad779e466c7d4aaf171de8e4ee8b784d9841fadf40d3fdc60b342b002c06a6
+    of: sha256:ea4f9187a7c4b11db2293a16f23384df9489e7ae6c42f7f4bac0d7e849cd87f5
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:479052d63d5a7ba0bf97b42afd84409c6cd50027a3ec036a7f31169e7d2e2df6
+    date: 2026-12-28
+    fingerprint: sha256:fd0fa2d8bfbf90cf45a8c383df610f5603a930a1411a1c40243c81c489e5d8f1
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:0b7b89a257eee6d5f570768fcac82ee93f39d922b673dd0038c881adfb5f4cdf
+    date: 2026-12-28
+    fingerprint: sha256:49ad779e466c7d4aaf171de8e4ee8b784d9841fadf40d3fdc60b342b002c06a6

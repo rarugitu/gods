@@ -635,6 +635,51 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:b9b77559ed693324
+  - id: child-fates
+    kind: child
+    name: { en: Fates, pl: Mojry }
+    ref: fates
+    otherParent: consort-themis
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "899–906"
+        volume: hesiod-hymns
+        pages: [201]
+        quotes:
+          - text: "But Zeus put her into his own belly first"
+          - text: "Next he married bright Themis who bare the Horae (Hours)"
+          - text: "and the Moerae (Fates) to whom wise Zeus gave the greatest honour"
+      - source: apollodorus
+        work: library
+        passage: "1.3.1"
+        volume: apollodorus-1
+        pages: [79]
+        quotes:
+          - text: "Now Zeus wedded Hera"
+          - text: "By Themis, daughter of Sky, he had daughters, the Seasons, to wit, Peace, Order, and Justice; also the Fates"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:4aad2d9db7965d11
+  - id: child-muses
+    kind: child
+    name: { en: Muses, pl: Muzy }
+    ref: muses
+    otherParent: consort-mnemosyne
+    cites:
+      - source: hesiod
+        work: theogony
+        passage: "52–62"
+        volume: hesiod-hymns
+        pages: [139]
+        quotes:
+          - text: "Muses, daughters of Zeus the aegis-holder"
+          - text: "Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:7d086ccf0ee5768c
   - id: child-apollo
     kind: child
     name: { en: Apollo, pl: Apollo }
@@ -940,8 +985,8 @@ summary:
       fingerprint: sha256:8f250fbeed9cc95f
   - id: s2
     text:
-      en: "He is a son of Cronos and Rhea and the youngest of their children."
-      pl: Jest synem Kronosa i Rei, najmłodszym z ich dzieci.
+      en: "He is a son of [[cronos|Cronos]] and Rhea and the youngest of their children."
+      pl: Jest synem [[cronos|Kronosa]] i Rei, najmłodszym z ich dzieci.
     cites:
       - source: hesiod
         work: theogony
@@ -962,8 +1007,8 @@ summary:
           - text: "ready to bear great Zeus, the youngest of her children"
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:11715d883ebed473
+      date: 2026-12-28
+      fingerprint: sha256:febe4658825165c1
   - id: s3
     text:
       en: His sister [[hera|Hera]] is his wife.
@@ -1024,8 +1069,8 @@ summary:
       fingerprint: sha256:2958a91b7cc06ace
   - id: s5
     text:
-      en: "He overcomes his father Cronos by might, drives the Titans from heaven and shares out the honours of the gods."
-      pl: Siłą pokonuje swego ojca Kronosa, wypędza Tytanów z nieba i rozdziela zaszczyty między bogów.
+      en: "He overcomes his father Cronos by might, drives the [[titans|Titans]] from heaven and shares out the honours of the gods."
+      pl: Siłą pokonuje swego ojca Kronosa, wypędza [[titans|Tytanów]] z nieba i rozdziela zaszczyty między bogów.
     cites:
       - source: hesiod
         work: theogony
@@ -1056,8 +1101,8 @@ summary:
           - text: "the Titans, they pressed far-seeing Olympian Zeus to reign and to rule over them, by Earth’s prompting. So he divided their dignities amongst them"
     check:
       verdict: supported
-      date: 2026-12-23
-      fingerprint: sha256:68d2526adda9a4b2
+      date: 2026-12-28
+      fingerprint: sha256:b7d0baabd12f0daa
 myths:
   - id: birth
     title:
@@ -1084,9 +1129,9 @@ myths:
       - id: birth-2
         text:
           en:
-            He has learned from Earth and Heaven, the parents of Rhea, that his own son
+            He has learned from [[gaia|Earth]] and Heaven, the parents of Rhea, that his own son
             is destined to overcome him.
-          pl: Od Ziemi i Nieba, rodziców Rei, dowiedział się, że jest mu przeznaczone ulec własnemu synowi.
+          pl: Od [[gaia|Ziemi]] i Nieba, rodziców Rei, dowiedział się, że jest mu przeznaczone ulec własnemu synowi.
         cites:
           - source: hesiod
             work: theogony
@@ -1112,8 +1157,8 @@ myths:
                   might be concealed
         check:
           verdict: supported
-          date: 2026-12-23
-          fingerprint: sha256:e425d638e95b8c9a
+          date: 2026-12-28
+          fingerprint: sha256:bc64aee7de2da7cb
       - id: birth-3
         text:
           en:
@@ -1347,8 +1392,8 @@ myths:
           fingerprint: sha256:46a97eeb02f6c0de
       - id: titans-2
         text:
-          en: "For ten full years the [[glossary:titans|Titan]] gods fight the gods born of Rhea and Cronos."
-          pl: Przez dziesięć pełnych lat bogowie [[glossary:titans|Tytani]] walczą z bogami zrodzonymi z Rei i Kronosa.
+          en: "For ten full years the [[titans|Titan]] gods fight the gods born of Rhea and Cronos."
+          pl: Przez dziesięć pełnych lat bogowie [[titans|Tytani]] walczą z bogami zrodzonymi z Rei i Kronosa.
         cites:
           - source: hesiod
             work: theogony
@@ -1365,8 +1410,8 @@ myths:
               - text: fighting continually with one another at that time for ten full years
         check:
           verdict: supported
-          date: 2026-12-23
-          fingerprint: sha256:70eb11a80ba2125d
+          date: 2026-12-28
+          fingerprint: sha256:c16c23bf5a2ba168
       - id: titans-9
         text:
           en: "Three sons of Earth and Heaven, Cottus, Briareos and Gyes, have a hundred arms each."
@@ -1693,9 +1738,9 @@ myths:
       - id: prometheus-1
         text:
           en:
-            Prometheus, the son of Iapetus, cuts up a great ox and sets out the portions
-            to trick Zeus.
-          pl: Prometeusz, syn Japeta, dzieli na części wielkiego wołu i rozkłada porcje, chcąc oszukać Zeusa.
+            "[[prometheus|Prometheus]], the son of Iapetus, cuts up a great ox and sets out the portions
+            to trick Zeus."
+          pl: "[[prometheus|Prometeusz]], syn Japeta, dzieli na części wielkiego wołu i rozkłada porcje, chcąc oszukać Zeusa."
         cites:
           - source: hesiod
             work: theogony
@@ -1719,8 +1764,8 @@ myths:
                 page: 181
         check:
           verdict: supported
-          date: 2026-12-23
-          fingerprint: sha256:e9276134524186f8
+          date: 2026-12-28
+          fingerprint: sha256:72b84443697ae41c
       - id: prometheus-2
         text:
           en: For Zeus he sets out the white bones, covered with shining fat.
@@ -2146,8 +2191,8 @@ myths:
           fingerprint: sha256:9a229fea81635452
       - id: thetis-1
         text:
-          en: "Thetis, daughter of the old man of the sea, asks Zeus to give might to the Trojans until the Achaeans honour her son."
-          pl: Tetyda, córka morskiego starca, prosi Zeusa, by dawał siłę Trojanom, dopóki Achajowie nie okażą czci jej synowi.
+          en: "[[thetis|Thetis]], daughter of the old man of the sea, asks Zeus to give might to the Trojans until the Achaeans honour her son."
+          pl: "[[thetis|Tetyda]], córka morskiego starca, prosi Zeusa, by dawał siłę Trojanom, dopóki Achajowie nie okażą czci jej synowi."
         cites:
           - source: iliad
             passage: "1.495–510"
@@ -2170,8 +2215,8 @@ myths:
               - text: "man of the sea, had taken counsel with him"
         check:
           verdict: supported
-          date: 2026-12-23
-          fingerprint: sha256:7f9b5a8cce845f7e
+          date: 2026-12-28
+          fingerprint: sha256:63663b414596510a
       - id: thetis-2
         text:
           en: Zeus sits a long time in silence.
@@ -2515,18 +2560,18 @@ flags:
     answer: "Keep „Ziemia” and „Niebo” (owner, 2026-12-24)."
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:354478a07542edc68663baaf96fdb1788924429ba2efa28263a97eb7b5137872
+    date: 2026-12-28
+    fingerprint: sha256:8c93bf8e56eb44c888fe963f623eec9546f79577dc27aedf1698423b797fb0b2
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:c22cd4f28400e678421cf13e9f72a9bf1d4ccc9647a04795ba74e0ed6a98bb8f
-    of: sha256:6ef73e849a6ef7cb4a25820fa36acf18db5c8ba7ae38f5e7759345839d699650
+    date: 2026-12-28
+    fingerprint: sha256:e42266b724f4a6cff03071d7cef07d8fb7637eb00c8aebbf50636ca5acba62dc
+    of: sha256:8f981e2e68ddcf6f0ff40907b523f047c7cc39eefdf4fd0feb191f0d31c76aba
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:354478a07542edc68663baaf96fdb1788924429ba2efa28263a97eb7b5137872
+    date: 2026-12-28
+    fingerprint: sha256:8c93bf8e56eb44c888fe963f623eec9546f79577dc27aedf1698423b797fb0b2
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:c22cd4f28400e678421cf13e9f72a9bf1d4ccc9647a04795ba74e0ed6a98bb8f
+    date: 2026-12-28
+    fingerprint: sha256:e42266b724f4a6cff03071d7cef07d8fb7637eb00c8aebbf50636ca5acba62dc

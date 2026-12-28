@@ -48,8 +48,8 @@ body:
     claims:
       - id: world-1
         text:
-          en: In Hesiod's poem *Theogony*, Chaos comes to be first, then Earth.
-          pl: "W poemacie Hezjoda *Teogonia* najpierw powstaje Chaos, a potem Ziemia."
+          en: In Hesiod's poem *Theogony*, Chaos comes to be first, then [[gaia|Earth]].
+          pl: "W poemacie Hezjoda *Teogonia* najpierw powstaje Chaos, a potem [[gaia|Ziemia]]."
         cites:
           - source: hesiod
             work: theogony
@@ -67,8 +67,8 @@ body:
                     ours: true
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:a19dcab907a6e523
+          date: 2026-12-28
+          fingerprint: sha256:397de4bffa9fbe3d
       - id: world-2
         text:
           en: Chaos, says Smith's *Dictionary*, is the empty space before the creation of the world.
@@ -109,8 +109,8 @@ body:
           fingerprint: sha256:199469ab6393ac4e
       - id: world-4
         text:
-          en: Earth and Heaven have children, among them Rhea and Cronos.
-          pl: "Ziemia i Niebo mają dzieci, wśród nich Reę i Kronosa."
+          en: Earth and Heaven have children, among them Rhea and [[cronos|Cronos]].
+          pl: "Ziemia i Niebo mają dzieci, wśród nich Reę i [[cronos|Kronosa]]."
         cites:
           - source: hesiod
             work: theogony
@@ -132,8 +132,8 @@ body:
                 page: 145
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:c3a9ed0c36051529
+          date: 2026-12-28
+          fingerprint: sha256:f2d6ea9ef4569132
       - id: world-5
         text:
           en: Heaven hides children of his in a secret place of Earth as soon as each is born.
@@ -309,8 +309,8 @@ body:
           fingerprint: sha256:db4ffc02acafdd99
       - id: rule-5
         text:
-          en: For ten years the gods born of Cronos and Rhea fight the [[glossary:titans|Titans]], sons of Heaven.
-          pl: "Przez dziesięć lat bogowie zrodzeni z Kronosa i Rei walczą z [[glossary:titans|Tytanami]], synami Nieba."
+          en: For ten years the gods born of Cronos and Rhea fight the [[titans|Titans]], sons of Heaven.
+          pl: "Przez dziesięć lat bogowie zrodzeni z Kronosa i Rei walczą z [[titans|Tytanami]], synami Nieba."
         cites:
           - source: hesiod
             work: theogony
@@ -332,8 +332,8 @@ body:
               - text: fighting continually with one another at that time for ten full years
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:3330f949a22f1e97
+          date: 2026-12-28
+          fingerprint: sha256:e0b792c8343c2a84
       - id: rule-6
         text:
           en: The Titans lose and are hidden in [[glossary:tartarus|Tartarus]], as far beneath the earth as heaven is above.
@@ -510,8 +510,8 @@ body:
           fingerprint: sha256:e51a09148d9dfb0b
       - id: family-6
         text:
-          en: The goddess Leto bears him [[apollo|Apollo]] and [[artemis|Artemis]].
-          pl: "Bogini Leto rodzi mu [[apollo|Apollina]] i [[artemis|Artemidę]]."
+          en: The goddess [[leto|Leto]] bears him [[apollo|Apollo]] and [[artemis|Artemis]].
+          pl: "Bogini [[leto|Leto]] rodzi mu [[apollo|Apollina]] i [[artemis|Artemidę]]."
         cites:
           - source: hesiod
             work: theogony
@@ -531,8 +531,8 @@ body:
               - text: And Leto sware the great oath of the gods
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:d158bd504c787774
+          date: 2026-12-28
+          fingerprint: sha256:06e5bb1d7caf0cd2
       - id: family-7
         text:
           en: Zeus has [[hermes|Hermes]], the herald of the gods, by the nymph Maia.
@@ -983,18 +983,18 @@ body:
           fingerprint: sha256:7cbf0277b99ad946
 checked:
   en:
-    date: 2026-12-24
-    fingerprint: sha256:a4e9ffdf6c595fad6bfb9761d11837f6e7472e5036e7a5fcb16712d0c540f793
+    date: 2026-12-28
+    fingerprint: sha256:bcbe2a648aec58b5b16a056e7236eab84f64a77f40353078537de3df0941fd52
   pl:
-    date: 2026-12-24
-    fingerprint: sha256:14f6410a95592d157ddcd71ac398dafbdf71f2906d801af3561619aa6680c028
-    of: sha256:a8010387427decb06c4caf037adda4c363c6cacacc0cfd3465104a280f6d0017
+    date: 2026-12-28
+    fingerprint: sha256:4c5bcd0ee91cafd67afdd7a1d10fa315fdfbf416a7908e9a5ded6cb38dc7c202
+    of: sha256:f7587c3cd80a166447c7ddf346022a4f0553705bd198cfe4748500f332377090
 approvals:
   en:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:a4e9ffdf6c595fad6bfb9761d11837f6e7472e5036e7a5fcb16712d0c540f793
+    date: 2026-12-28
+    fingerprint: sha256:bcbe2a648aec58b5b16a056e7236eab84f64a77f40353078537de3df0941fd52
   pl:
     by: checks
-    date: 2026-12-24
-    fingerprint: sha256:14f6410a95592d157ddcd71ac398dafbdf71f2906d801af3561619aa6680c028
+    date: 2026-12-28
+    fingerprint: sha256:4c5bcd0ee91cafd67afdd7a1d10fa315fdfbf416a7908e9a5ded6cb38dc7c202

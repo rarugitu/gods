@@ -9,8 +9,8 @@ pantheons:
 claims:
   - id: g1
     text:
-      en: Achilles is the son of Peleus, a mortal, and the sea goddess Thetis.
-      pl: "Achilles jest synem Peleusa, śmiertelnika, i morskiej bogini Tetydy."
+      en: Achilles is the son of Peleus, a mortal, and the sea goddess [[greek/thetis|Thetis]].
+      pl: "Achilles jest synem Peleusa, śmiertelnika, i morskiej bogini [[greek/thetis|Tetydy]]."
     cites:
       - source: iliad
         passage: "1.1–2"
@@ -28,8 +28,8 @@ claims:
           - text: "A son he gave me to bear and to rear, pre-eminent among warriors"
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:356290283bf4d9e0
+      date: 2026-12-28
+      fingerprint: sha256:9c953ac55a12712c
   - id: g2
     text:
       en: He fights for the Achaeans in the war against [[glossary:troy|Troy]], and the *Iliad* sings of his wrath.
@@ -92,20 +92,20 @@ claims:
       fingerprint: sha256:d07de258ded12182
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:7133d8cd34ca5f58e972a8b1f256cc9e016e462da9fff2e946d02f669b6ead40
+    date: 2026-12-28
+    fingerprint: sha256:584b501a108492d1ae6beabeb0bb7f6e483fcd71de800a5babcf5bc61a9ed5fb
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:2ee13bf792ccf9bd09104254fd58cb6c32ccfeeacecfc028fb0a00729c49e57e
-    of: sha256:6fe06ed28994f348bc25d031f21d086d8e31357392edc382a7c5ce8ce02e8b1a
+    date: 2026-12-28
+    fingerprint: sha256:f0545a6031c7a1cd13ef9c31a7dbd49886e83cf5582785ceab6f37ea6a4a30b0
+    of: sha256:a3629ac35710ccb35085be4bd394eccf6a04e8cbd247d3929b0b345267600e40
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:7133d8cd34ca5f58e972a8b1f256cc9e016e462da9fff2e946d02f669b6ead40
+    date: 2026-12-28
+    fingerprint: sha256:584b501a108492d1ae6beabeb0bb7f6e483fcd71de800a5babcf5bc61a9ed5fb
     with: greek/hephaestus
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:2ee13bf792ccf9bd09104254fd58cb6c32ccfeeacecfc028fb0a00729c49e57e
+    date: 2026-12-28
+    fingerprint: sha256:f0545a6031c7a1cd13ef9c31a7dbd49886e83cf5582785ceab6f37ea6a4a30b0
     with: greek/hephaestus

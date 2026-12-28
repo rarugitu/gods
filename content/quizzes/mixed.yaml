@@ -31,34 +31,34 @@ questions:
       date: 2026-12-28
       fingerprint: sha256:dc0e646def390c08
 
-  - id: norse-huntress-like-artemis
-    about: [norse/skadi, greek/artemis]
+  - id: norse-shapers-at-birth
+    about: [norse/norns, greek/fates]
     level: easy
     text:
-      en: Which Norse goddess hunts with a bow, like the Greek Artemis?
-      pl: Która nordycka bogini poluje z łukiem, jak grecka Artemida?
+      en: The Greek Fates give mortals both good and evil. Who come to every child at birth in Norse mythology and shape its life?
+      pl: Greckie Mojry dają śmiertelnym dobro i zło. Kto w mitologii nordyckiej przychodzi do każdego dziecka przy narodzinach i kształtuje jego życie?
     options:
-      - id: skadi
+      - id: norns
         right: true
-        text: { en: Skadi, pl: Skadi }
-      - id: idun
-        text: { en: Idun, pl: Idun }
-      - id: frigg
-        text: { en: Frigg, pl: Frigg }
-      - id: freyja
-        text: { en: Freyja, pl: Freja }
+        text: { en: The Norns, pl: Norny }
+      - id: valkyries
+        text: { en: The Valkyries, pl: Walkirie }
+      - id: vanir
+        text: { en: The Vanir, pl: Wanowie }
+      - id: asynjur
+        text: { en: The Asynjur, pl: Asynie }
     explanation:
-      en: "[[norse/skadi|Skadi]], the ski-goddess, hunts wild animals with her bow; [[greek/artemis|Artemis]] is an archer and a huntress with golden arrows."
-      pl: "[[norse/skadi|Skadi]], bogini nart, poluje z łukiem na dzikie zwierzęta, a [[greek/artemis|Artemida]] jest łuczniczką i łowczynią o złotych strzałach."
+      en: "The [[norse/norns|Norns]] come to every child at birth: good ones shape good lives, and evil ones bring misfortune. The Greek [[greek/fates|Fates]] give mortals good and evil too."
+      pl: "[[norse/norns|Norny]] przychodzą do każdego dziecka przy narodzinach: dobre kształtują dobre życie, a złe przynoszą nieszczęście. Greckie [[greek/fates|Mojry]] też dają śmiertelnym dobro i zło."
     from:
-      - page: norse/skadi
-        statement: s2
-      - page: greek/artemis
+      - page: norse/norns
+        statement: s4
+      - page: greek/fates
         statement: s2
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:4f24978d399725b7
+      fingerprint: sha256:78da99099bad375e
 
   - id: mars-besides-war
     about: [roman/mars, greek/ares]
@@ -149,34 +149,34 @@ questions:
       date: 2026-12-28
       fingerprint: sha256:7b4d930770089ef1
 
-  - id: no-greek-god-like-him
-    about: [roman/janus]
+  - id: animal-of-pan-and-faunus
+    about: [greek/pan, roman/faunus]
     level: easy
     text:
-      en: Of which Roman god does Ovid say that Greece has no god like him?
-      pl: O którym rzymskim bogu Owidiusz mówi, że Grecja nie ma boga podobnego do niego?
+      en: Which animal do both the Greek Pan and, in Ovid's *Fasti*, the Roman Faunus partly resemble?
+      pl: Do jakiego zwierzęcia są częściowo podobni grecki Pan i, w *Fasti* Owidiusza, rzymski Faun?
     options:
-      - id: vulcan
-        text: { en: Vulcan, pl: O Wulkanie }
-      - id: saturn
-        text: { en: Saturn, pl: O Saturnie }
-      - id: mercury
-        text: { en: Mercury, pl: O Merkurym }
-      - id: janus
+      - id: horse
+        text: { en: A horse, pl: Do konia }
+      - id: bull
+        text: { en: A bull, pl: Do byka }
+      - id: wolf
+        text: { en: A wolf, pl: Do wilka }
+      - id: goat
         right: true
-        text: { en: Janus, pl: O Janusie }
+        text: { en: A goat, pl: Do kozła }
     explanation:
-      en: Ovid says it of [[roman/janus|Janus]], the two-headed Roman god of beginnings, doors and gates.
-      pl: Owidiusz mówi tak o [[roman/janus|Janusie]], dwugłowym rzymskim bogu początków, drzwi i bram.
+      en: "[[greek/pan|Pan]] has the feet of a goat and two horns, and Ovid describes [[roman/faunus|Faunus]] as half goat."
+      pl: "[[greek/pan|Pan]] ma kozie nogi i dwa rogi, a [[roman/faunus|Faun]] jest u Owidiusza w połowie kozłem."
     from:
-      - page: roman/janus
-        statement: s2
-      - page: roman/janus
+      - page: greek/pan
         statement: s1
+      - page: roman/faunus
+        statement: s3
     check:
       verdict: supported
       date: 2026-12-28
-      fingerprint: sha256:a9b6a4101d4cd9cb
+      fingerprint: sha256:d0d8d4604cd55fe8
 
   - id: bird-of-odin-and-apollo
     about: [norse/odin, roman/apollo]
@@ -551,17 +551,17 @@ questions:
 checked:
   en:
     date: 2026-12-28
-    fingerprint: sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4
+    fingerprint: sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77
   pl:
     date: 2026-12-28
-    fingerprint: sha256:f77838e7ee1231ba6eb401e8971dedf32a4ba5aeb132290381cd52c2c7166259
-    of: sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4
+    fingerprint: sha256:d8c463814646056c6ec6a790fa4d6af0ef2205d0501f82c5a9618bbdfd5e0449
+    of: sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77
 approvals:
   en:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:b4b281d4cea6b4d2924c6ad5525436f537d6e37c1b5f7159f4605a450213e1f4
+    fingerprint: sha256:9293312511f928b0622ca2c24a4c346ab00d852776cddff43ba942877e05fe77
   pl:
     by: checks
     date: 2026-12-28
-    fingerprint: sha256:f77838e7ee1231ba6eb401e8971dedf32a4ba5aeb132290381cd52c2c7166259
+    fingerprint: sha256:d8c463814646056c6ec6a790fa4d6af0ef2205d0501f82c5a9618bbdfd5e0449

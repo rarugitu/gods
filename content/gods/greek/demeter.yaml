@@ -411,6 +411,23 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:84f835fa99414918
+  - id: child-hecate
+    kind: child
+    name: { en: Hecate, pl: Hekate }
+    ref: hecate
+    variant: v-hecate
+    otherParent: consort-zeus
+    cites:
+      - source: smith
+        passage: "Hecate"
+        volume: smith-2
+        pages: [378]
+        quotes:
+          - text: "Others describe her as a daughter of Zeus and Demeter"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:ee3cffe3576b8f1e
   - id: counterpart-ceres
     kind: counterpart
     name: { en: Ceres, pl: Ceres }
@@ -454,8 +471,8 @@ summary:
       fingerprint: sha256:0c56c5017294e20e
   - id: s2
     text:
-      en: "She is a daughter of Cronos and Rhea and a sister of [[zeus|Zeus]]."
-      pl: "Jest córką Kronosa i Rei oraz siostrą [[zeus|Zeusa]]."
+      en: "She is a daughter of [[cronos|Cronos]] and Rhea and a sister of [[zeus|Zeus]]."
+      pl: "Jest córką [[cronos|Kronosa]] i Rei oraz siostrą [[zeus|Zeusa]]."
     cites:
       - source: hesiod
         work: theogony
@@ -468,12 +485,12 @@ summary:
           - text: and wise Zeus, father of gods and men
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:7c60c5f226b35962
+      date: 2026-12-28
+      fingerprint: sha256:c2465e65a6624464
   - id: s3
     text:
-      en: "By Zeus she has a daughter, Persephone, whom [[hades|Hades]], a brother of Zeus and Demeter, carries off."
-      pl: "Ma z Zeusem córkę, Persefonę, którą porywa [[hades|Hades]], brat Zeusa i Demeter."
+      en: "By Zeus she has a daughter, [[persephone|Persephone]], whom [[hades|Hades]], a brother of Zeus and Demeter, carries off."
+      pl: "Ma z Zeusem córkę, [[persephone|Persefonę]], którą porywa [[hades|Hades]], brat Zeusa i Demeter."
     cites:
       - source: hesiod
         work: theogony
@@ -492,8 +509,8 @@ summary:
           - text: Aidoneus, the Ruler of Many, is no unfitting husband among the deathless gods for your child, being your own brother and born of the same stock
     check:
       verdict: supported
-      date: 2026-12-24
-      fingerprint: sha256:ac7e27c41ded69cb
+      date: 2026-12-28
+      fingerprint: sha256:e6380f2bb9e38e65
   - id: s4
     text:
       en: In her grief and anger Demeter lets no seed sprout, and famine threatens the whole of mankind.
@@ -637,8 +654,8 @@ myths:
           fingerprint: sha256:bd00e30579a82753
       - id: search-5
         text:
-          en: "On the tenth day she meets Hecate, the daughter of Persaeus, who heard Persephone’s voice but did not see who took her."
-          pl: "Dziesiątego dnia spotyka Hekatę, córkę Persajosa, która słyszała głos Persefony, ale nie widziała, kto ją zabrał."
+          en: "On the tenth day she meets [[hecate|Hecate]], the daughter of Persaeus, who heard Persephone’s voice but did not see who took her."
+          pl: "Dziesiątego dnia spotyka [[hecate|Hekatę]], córkę Persajosa, która słyszała głos Persefony, ale nie widziała, kto ją zabrał."
         cites:
           - source: homeric-hymns
             passage: "2.24–25"
@@ -655,12 +672,12 @@ myths:
               - text: For I heard her voice, yet saw not with my eyes who it was
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:968733cc3dc04ffe
+          date: 2026-12-28
+          fingerprint: sha256:128007fc70ed9df5
       - id: search-6
         text:
-          en: "Together they go to Helios, who looks down with his beams over all the earth and sea."
-          pl: "Razem idą do Heliosa, który swoimi promieniami spogląda z góry na całą ziemię i morze."
+          en: "Together they go to [[helios|Helios]], who looks down with his beams over all the earth and sea."
+          pl: "Razem idą do [[helios|Heliosa]], który swoimi promieniami spogląda z góry na całą ziemię i morze."
         cites:
           - source: homeric-hymns
             passage: "2.59–71"
@@ -672,8 +689,8 @@ myths:
               - text: with your beams you look down from the bright upper air over all the earth and sea
         check:
           verdict: supported
-          date: 2026-12-24
-          fingerprint: sha256:c987a9f8a8901342
+          date: 2026-12-28
+          fingerprint: sha256:1403608648f05eca
       - id: search-7
         text:
           en: He tells Demeter that Zeus gave the girl to Hades as his wife, and that Hades took her down to his realm of gloom.
@@ -1341,6 +1358,27 @@ variants:
           verdict: supported
           date: 2026-12-24
           fingerprint: sha256:630b4bf78422a6d8
+  - id: v-hecate
+    of: search-5
+    title:
+      en: Hecate as her daughter
+      pl: Hekate jako jej córka
+    claims:
+      - id: v-hecate-1
+        text:
+          en: "According to Smith’s *Dictionary*, others make Hecate a daughter of Zeus and Demeter, sent out by her father to look for Persephone."
+          pl: "Według *Słownika* Smitha inni uważają Hekatę za córkę Zeusa i Demeter i podają, że ojciec wysłał ją na poszukiwanie Persefony."
+        cites:
+          - source: smith
+            passage: "Hecate"
+            volume: smith-2
+            pages: [378]
+            quotes:
+              - text: "Others describe her as a daughter of Zeus and Demeter, and state that she was sent out by her father in search of Persephone"
+        check:
+          verdict: supported
+          date: 2026-12-28
+          fingerprint: sha256:dc6097afd5d18f18
   - id: v-iasion
     of: iasion-1
     title:
@@ -1419,18 +1457,18 @@ variants:
           fingerprint: sha256:280ff31e3f29bb5d
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:ea3c9f1b7f45628b029e4f4cdbb1832712fb036fdfe5fc1a2a09ed0188f5c519
+    date: 2026-12-28
+    fingerprint: sha256:7e4a47332f09a561790bc929553cafda2e003a39bd5ebffed6437193fdc4b28f
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:c8d23a11c1f6ceeede617cd1e5dfd8a4488932a34ab64d7db6bcbd6aeefe55da
-    of: sha256:6c3b89ac34757f50eca60970d9e740220b0f3d9c7e0d3e135b9b6072d1fdf99b
+    date: 2026-12-28
+    fingerprint: sha256:d51c0c0e6b6e2e06cde3dd34f4286c563bbe1cbc4dbf93ebfbe6940cba74cebf
+    of: sha256:ce8ddba293aa24596f70cdb877700722e424c65c7e514381bf0550b884896e87
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:ea3c9f1b7f45628b029e4f4cdbb1832712fb036fdfe5fc1a2a09ed0188f5c519
+    date: 2026-12-28
+    fingerprint: sha256:7e4a47332f09a561790bc929553cafda2e003a39bd5ebffed6437193fdc4b28f
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:c8d23a11c1f6ceeede617cd1e5dfd8a4488932a34ab64d7db6bcbd6aeefe55da
+    date: 2026-12-28
+    fingerprint: sha256:d51c0c0e6b6e2e06cde3dd34f4286c563bbe1cbc4dbf93ebfbe6940cba74cebf

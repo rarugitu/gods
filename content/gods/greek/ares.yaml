@@ -304,6 +304,22 @@ relatives:
       verdict: supported
       date: 2026-12-26
       fingerprint: sha256:cb89de2dbc91db0d
+  - id: consort-eos
+    kind: consort
+    name: { en: Eos, pl: Eos }
+    ref: eos
+    cites:
+      - source: apollodorus
+        work: library
+        passage: "1.4.4"
+        volume: apollodorus-1
+        pages: [97]
+        quotes:
+          - text: "Dawn fell in love with Orion and carried him off and brought him to Delos; for Aphrodite caused Dawn to be perpetually in love, because she had bedded with Ares"
+    check:
+      verdict: supported
+      date: 2026-12-28
+      fingerprint: sha256:c45d2beafcd68ebd
   - id: child-panic
     kind: child
     name:
@@ -1421,18 +1437,18 @@ flags:
     answer: "These forms are taken; later Greek pages follow them. (standing rule of the owner, 2026-12-24)"
 checked:
   en:
-    date: 2026-12-26
-    fingerprint: sha256:533859bb2e65ff6fb4bad2c35e61a9f3cd01d836e1e1563208cfc64b5a04cfe6
+    date: 2026-12-28
+    fingerprint: sha256:909b3f89e55c78d5019ef56d28b7f9239793d5463209a8b4b2065281488f9103
   pl:
-    date: 2026-12-26
-    fingerprint: sha256:73c70a7bfe62c78faee59166bc18371901c315a8c6b50942c6c36379bd56bb05
-    of: sha256:064aa666ab3f79e28f5196cb12e0d38b1453fabb395cfa619a59b6e1b7411fe4
+    date: 2026-12-28
+    fingerprint: sha256:296281755f2db1c6c0e3025ccaf0376d3d592092d9f1f82c1256d1d12bb37457
+    of: sha256:de4e3d8be99d708817b2bc17ae56ec8c94132b561c420ec9e0384022f2a654f3
 approvals:
   en:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:533859bb2e65ff6fb4bad2c35e61a9f3cd01d836e1e1563208cfc64b5a04cfe6
+    date: 2026-12-28
+    fingerprint: sha256:909b3f89e55c78d5019ef56d28b7f9239793d5463209a8b4b2065281488f9103
   pl:
     by: checks
-    date: 2026-12-26
-    fingerprint: sha256:73c70a7bfe62c78faee59166bc18371901c315a8c6b50942c6c36379bd56bb05
+    date: 2026-12-28
+    fingerprint: sha256:296281755f2db1c6c0e3025ccaf0376d3d592092d9f1f82c1256d1d12bb37457
