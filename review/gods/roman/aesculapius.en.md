@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/aesculapius`, [`content/gods/roman/aesculapius.yaml`](../../../content/gods/roman/aesculapius.yaml) · god page · Roman
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: not written yet
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 35 (27 sentences, 1 domain, 2 symbols, 2 relatives, 3 cited name forms)
 - **Checker's verdicts:** 32 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -911,7 +911,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:aesculapius-engraving-rijksmuseum`, [`content/images/aesculapius-engraving-rijksmuseum.yaml`](../../../content/images/aesculapius-engraving-rijksmuseum.yaml)
-- **State:** English: written, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
 
 <img src="../../../content/images/aesculapius-engraving-rijksmuseum.jpg" alt="Engraving of a statue: a bearded, bare-chested man in a cloak holds a bowl and a thick staff with a snake coiled round it. Statue of Aesculapius." width="360">
 
@@ -951,13 +951,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/aesculapius` | `en` | `sha256:88a68bac975aff4be608b54f7bef1d946badde97b65e18012631ee6b97353351` | pre-checked, not approved | ✅ a checker read this very text on 2026-12-28 |
-| `image:aesculapius-engraving-rijksmuseum` | `en` | `sha256:aa096a3b92ca9a91457120b290d6cdcb72ae9ffcb7b55b4d35d4e78025db2fdd` | written, not approved | ✅ a checker read this very text on 2026-12-28 |
-
-What an approval by the checks still lacks:
-
-- `roman/aesculapius`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `image:aesculapius-engraving-rijksmuseum`: nothing that the file itself shows, only the record; the tool runs the content check first
+| `roman/aesculapius` | `en` | `sha256:88a68bac975aff4be608b54f7bef1d946badde97b65e18012631ee6b97353351` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:aesculapius-engraving-rijksmuseum` | `en` | `sha256:aa096a3b92ca9a91457120b290d6cdcb72ae9ffcb7b55b4d35d4e78025db2fdd` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/aesculapius en` prints it from the content file.
 

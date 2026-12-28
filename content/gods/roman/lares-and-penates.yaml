@@ -7,6 +7,7 @@ pantheon: roman
 type: group
 name:
   en: Lares and Penates
+  pl: "Lary i Penaty"
 original:
   text: Lares et Penates
   lang: la
@@ -88,7 +89,7 @@ domains:
       fingerprint: sha256:9fa7751039ba54ae
 symbols:
   - id: hearth
-    name: { en: hearth }
+    name: { en: hearth, pl: ognisko domowe }
     cites:
       - source: smith
         passage: Lares
@@ -116,7 +117,7 @@ symbols:
 relatives:
   - id: member-lares
     kind: member
-    name: { en: Lares }
+    name: { en: Lares, pl: Lary }
     ref: lares
     cites:
       - source: bulfinch
@@ -131,7 +132,7 @@ relatives:
       fingerprint: sha256:f94e6f79cb39fd3d
   - id: member-penates
     kind: member
-    name: { en: Penates }
+    name: { en: Penates, pl: Penaty }
     ref: penates
     cites:
       - source: smith
@@ -150,6 +151,7 @@ summary:
   - id: s1
     text:
       en: The Lares and the Penates are two kinds of Roman gods who guard the house.
+      pl: "Lary i Penaty to dwa rodzaje rzymskich bogów, którzy strzegą domu."
     cites:
       - source: fasti
         passage: 5.137–139
@@ -171,6 +173,7 @@ summary:
   - id: s2
     text:
       en: The Lares also guard the crossroads and always keep watch over Rome.
+      pl: "Lary strzegą też rozstajnych dróg i zawsze czuwają nad Rzymem."
     cites:
       - source: fasti
         passage: 2.615–616
@@ -185,6 +188,7 @@ summary:
   - id: s3
     text:
       en: In Ovid's *Fasti*, they are twins, born to the nymph Lara.
+      pl: "W *Fasti* Owidiusza są bliźniętami, które urodziła nimfa Lara."
     cites:
       - source: fasti
         passage: 2.599–616
@@ -201,6 +205,7 @@ summary:
   - id: s4
     text:
       en: According to Smith's *Dictionary*, there were Penates of each family and Penates of the Roman state.
+      pl: "Według *Słownika* Smitha swoje Penaty miała każda rodzina i swoje Penaty miało państwo rzymskie."
     cites:
       - source: smith
         passage: Penates
@@ -215,6 +220,7 @@ summary:
   - id: s5
     text:
       en: In Virgil's *Aeneid*, the hero [[glossary:aeneas|Aeneas]] saves the Penates of [[glossary:troy|Troy]] and takes them with him to Italy.
+      pl: "W *Eneidzie* Wergiliusza heros [[glossary:aeneas|Eneasz]] ratuje Penaty [[glossary:troy|Troi]] i zabiera je ze sobą do Italii."
     cites:
       - source: aeneid
         passage: 1.1–6
@@ -244,10 +250,12 @@ myths:
   - id: two-kinds
     title:
       en: Two kinds of household gods
+      pl: "Dwa rodzaje bogów domowych"
     claims:
       - id: lares-1
         text:
           en: In Ovid's *Fasti*, the Lar guards the house and is faithful to its master.
+          pl: "W *Fasti* Owidiusza Lar strzeże domu i jest wierny jego panu."
         cites:
           - source: fasti
             passage: 5.137–139
@@ -262,6 +270,7 @@ myths:
       - id: lares-2
         text:
           en: Like dogs, he loves crossroads and chases thieves.
+          pl: "Kocha rozstajne drogi i ściga złodziei, tak jak psy."
         cites:
           - source: fasti
             passage: 5.140–141
@@ -272,6 +281,9 @@ myths:
                 shown:
                   en:
                     text: "[C]ross-roads are dear to the god, cross-roads are dear to dogs: the Lar and Diana’s pack give chase to thieves"
+                  pl:
+                    text: "[R]ozstajne drogi są miłe bogu, rozstajne drogi są miłe psom: Lar i sfora Diany ścigają złodziei"
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -279,6 +291,7 @@ myths:
       - id: lares-3
         text:
           en: The Guardian Lares, Ovid adds, preside over the walls of the city and bring its people help.
+          pl: "Lary Opiekuńcze, dodaje Owidiusz, czuwają nad murami miasta i niosą pomoc jego ludowi."
         cites:
           - source: fasti
             passage: 5.129–136
@@ -294,6 +307,7 @@ myths:
       - id: lares-4
         text:
           en: Smith's *Dictionary* says that the Lares of a house were led by the {{la|Lar familiaris}}, the Lar of the family, regarded as its founder.
+          pl: "*Słownik* Smitha mówi, że Larom domu przewodził {{la|Lar familiaris}}, Lar rodziny, uważany za jej założyciela."
         cites:
           - source: smith
             passage: Lares
@@ -314,6 +328,7 @@ myths:
       - id: lares-5
         text:
           en: When the family moved, he went with it.
+          pl: "Gdy rodzina się przeprowadzała, przenosił się razem z nią."
         cites:
           - source: smith
             passage: Lares
@@ -328,6 +343,7 @@ myths:
       - id: penates-1
         text:
           en: The Penates, Smith writes, had their images in the central part of the house and protected the whole household.
+          pl: "Penaty, jak pisze Smith, miały swoje wizerunki w środkowej części domu i chroniły wszystkich domowników."
         cites:
           - source: smith
             passage: Penates
@@ -342,6 +358,7 @@ myths:
       - id: penates-2
         text:
           en: Bulfinch derives their name from {{la|penus}}, the pantry, which was sacred to them.
+          pl: "Bulfinch wywodzi ich nazwę od {{la|penus}}, spiżarni, która była im poświęcona."
         cites:
           - source: bulfinch
             passage: 1 p. 22
@@ -356,6 +373,7 @@ myths:
       - id: penates-3
         text:
           en: According to Smith, [[vesta|Vesta]] was counted among them, but their number and names were uncertain.
+          pl: "Według Smitha zaliczano do nich [[vesta|Westę]], ale liczba i imiona Penatów były niepewne."
         cites:
           - source: smith
             passage: Penates
@@ -373,6 +391,7 @@ myths:
       - id: both-1
         text:
           en: The names Lares and Penates, he says, are often used for the same gods.
+          pl: "Nazw Lary i Penaty, jak mówi Smith, często używa się na określenie tych samych bogów."
         cites:
           - source: smith
             passage: Penates
@@ -388,6 +407,7 @@ myths:
       - id: both-2
         text:
           en: But his entry on the Lares gives a house several, while his entry on the Penates says that a family usually had only one.
+          pl: "Ale według jego hasła o Larach dom miał ich kilka, a według hasła o Penatach rodzina miała zwykle tylko jednego Lara."
         cites:
           - source: smith
             passage: Lares
@@ -414,6 +434,7 @@ myths:
       - id: both-3
         text:
           en: The Penates are always spoken of in the plural.
+          pl: "O Penatach mówi się zawsze w liczbie mnogiej."
         cites:
           - source: smith
             passage: Penates
@@ -428,10 +449,12 @@ myths:
   - id: birth
     title:
       en: The birth of the Lares
+      pl: "Narodziny Larów"
     claims:
       - id: birth-1
         text:
           en: In Ovid's *Fasti*, the nymph Lara tells [[juno|Juno]] that her husband, [[jupiter|Jupiter]], is in love with the nymph Juturna.
+          pl: "W *Fasti* Owidiusza nimfa Lara mówi [[juno|Junonie]], że jej mąż, [[jupiter|Jowisz]], jest zakochany w nimfie Juturnie."
         cites:
           - source: fasti
             passage: 2.599–606
@@ -448,6 +471,7 @@ myths:
       - id: birth-2
         text:
           en: Jupiter angrily tears out her tongue and has [[mercury|Mercury]] lead her to the land of the dead.
+          pl: "Jowisz w gniewie wyrywa Larze język i każe [[mercury|Merkuremu]] zaprowadzić ją do krainy zmarłych."
         cites:
           - source: fasti
             passage: 2.607–611
@@ -471,6 +495,7 @@ myths:
       - id: birth-3
         text:
           en: On the way, it is said, she wins Mercury's heart, and he wants to use force.
+          pl: "Po drodze, jak opowiadają, Lara zdobywa serce Merkurego, a on chce użyć siły."
         cites:
           - source: fasti
             passage: 2.608–613
@@ -486,6 +511,7 @@ myths:
       - id: birth-4
         text:
           en: Lara, who can no longer speak, pleads with a look.
+          pl: "Lara, która nie może już mówić, błaga spojrzeniem."
         cites:
           - source: fasti
             passage: 2.613–614
@@ -506,6 +532,7 @@ myths:
       - id: birth-5
         text:
           en: She becomes pregnant and bears twins, the Lares.
+          pl: "Zachodzi w ciążę i rodzi bliźnięta, Lary."
         cites:
           - source: fasti
             passage: 2.615–616
@@ -520,10 +547,12 @@ myths:
   - id: gods-of-troy
     title:
       en: The Penates leave Troy
+      pl: "Penaty opuszczają Troję"
     claims:
       - id: troy-1
         text:
           en: In Virgil's *Aeneid*, as Troy falls, the dead Trojan Hector entrusts its household gods to Aeneas in a dream.
+          pl: "W *Eneidzie* Wergiliusza, gdy Troja upada, nieżyjący już Trojanin Hektor powierza we śnie Eneaszowi bogów domowych miasta."
         cites:
           - source: aeneid
             passage: 2.268–297
@@ -559,6 +588,12 @@ myths:
             pages: [79]
             quotes:
               - text: "Troia wśród zatraty, Tobie świętości , tobie oddaie Penaty , Tych weź za towarzyszów, tych obdarz fiolicą"
+                shown:
+                  pl:
+                    text: |-
+                      Troja wśród zatraty,
+                      Tobie świętości, tobie oddaje Penaty,
+                      Tych weź za towarzyszów, tych obdarz stolicą.
         check:
           verdict: supported
           date: 2026-12-28
@@ -566,6 +601,7 @@ myths:
       - id: troy-2
         text:
           en: Aeneas is to found a mighty city for them after he has wandered over the sea.
+          pl: "Po tułaczce przez morze Eneasz ma założyć dla nich potężne miasto."
         cites:
           - source: aeneid
             passage: 2.293–295
@@ -581,6 +617,7 @@ myths:
       - id: troy-3
         text:
           en: When they flee, Aeneas asks his father Anchises to carry the gods, because he himself comes from battle and must first wash in running water.
+          pl: "Gdy uciekają, Eneasz prosi swojego ojca, Anchizesa, by to on niósł bogów, ponieważ sam wraca z walki i musi się najpierw obmyć w bieżącej wodzie."
         cites:
           - source: aeneid
             passage: 2.717–720
@@ -601,10 +638,12 @@ myths:
   - id: voice-in-crete
     title:
       en: The Penates speak in Crete
+      pl: "Penaty przemawiają na Krecie"
     claims:
       - id: crete-1
         text:
           en: In the *Aeneid*, Aeneas begins to build his city in Crete, but a plague strikes.
+          pl: "W *Eneidzie* Eneasz zaczyna budować swoje miasto na Krecie, ale wybucha zaraza."
         cites:
           - source: aeneid
             passage: 3.129–139
@@ -632,6 +671,7 @@ myths:
       - id: crete-2
         text:
           en: One night, as he sleeps, the Penates of Troy seem to stand before him in the light of the full moon.
+          pl: "Pewnej nocy śpiącemu Eneaszowi zdaje się, że w świetle księżyca w pełni stoją przed nim Penaty Troi."
         cites:
           - source: aeneid
             passage: 3.147–152
@@ -647,6 +687,7 @@ myths:
       - id: crete-3
         text:
           en: They say that [[apollo|Apollo]] sends them, and that he did not mean Aeneas to settle in Crete.
+          pl: "Mówią, że posyła je [[apollo|Apollo]] i że nie było jego zamiarem, by Eneasz osiadł na Krecie."
         cites:
           - source: aeneid
             passage: 3.154–162
@@ -662,6 +703,7 @@ myths:
       - id: crete-4
         text:
           en: Their lasting home, they say, is a land that the Greeks call Hesperia, and others Italy.
+          pl: "Ich trwałą siedzibą, jak mówią, jest kraina, którą Grecy nazywają Hesperią, a inni Italią."
         cites:
           - source: aeneid
             passage: 3.163–167
@@ -677,6 +719,7 @@ myths:
       - id: crete-5
         text:
           en: The Penates promise to give empire to the city of his descendants.
+          pl: "Penaty obiecują dać imperium miastu potomków Eneasza."
         cites:
           - source: aeneid
             passage: 3.156–159
@@ -697,6 +740,7 @@ myths:
       - id: crete-6
         text:
           en: Aeneas makes offerings at the hearth and leaves Crete.
+          pl: "Eneasz składa dary ofiarne na ognisku i opuszcza Kretę."
         cites:
           - source: aeneid
             passage: 3.172–191
@@ -713,6 +757,7 @@ myths:
       - id: crete-7
         text:
           en: At last he greets the land destined for him, and the gods of Troy, and says that here is their home.
+          pl: "Wreszcie wita przeznaczoną mu ziemię oraz bogów Troi i mówi, że tu jest ich dom."
         cites:
           - source: aeneid
             passage: 7.120–122
@@ -730,11 +775,13 @@ variants:
     of: birth-5
     title:
       en: Mania as the mother
+      pl: "Mania jako matka"
     noRelative: The Lares are one part of the group, and the relatives of one part stand in the sentences only.
     claims:
       - id: v-mania-1
         text:
           en: Smith's *Dictionary* names another mother of the Lares, Mania, an ancient Italian goddess of the underworld.
+          pl: "*Słownik* Smitha wymienia inną matkę Larów, Manię, starożytną italską boginię świata podziemnego."
         cites:
           - source: smith
             passage: Mania
@@ -750,11 +797,13 @@ variants:
     of: birth-5
     title:
       en: The Lares as spirits of the dead
+      pl: "Lary jako duchy zmarłych"
     noRelative: The version names no parents.
     claims:
       - id: v-souls-1
         text:
           en: According to Smith's *Dictionary*, the Lares of a house were the spirits of its good dead, raised to the rank of heroes.
+          pl: "Według *Słownika* Smitha Lary domu były duchami jego dobrych zmarłych, wyniesionymi do godności herosów."
         cites:
           - source: smith
             passage: Lares
@@ -770,6 +819,7 @@ variants:
       - id: v-souls-2
         text:
           en: Bulfinch calls them the souls of the ancestors, who watched over their descendants and protected them.
+          pl: "Bulfinch nazywa je duszami przodków, którzy czuwali nad swoimi potomkami i ich chronili."
         cites:
           - source: bulfinch
             passage: 1 p. 22
@@ -787,6 +837,7 @@ sections:
       - id: worship-1
         text:
           en: Ovid writes that an altar to the Guardian Lares was founded on 1 May, with small images of them.
+          pl: "Owidiusz pisze, że 1 maja ufundowano ołtarz Larów Opiekuńczych wraz z ich małymi wizerunkami."
         cites:
           - source: fasti
             passage: 5.129–130
@@ -801,6 +852,7 @@ sections:
       - id: worship-2
         text:
           en: A dog, carved from the same stone, stood before their feet.
+          pl: "U ich stóp stał pies wyrzeźbiony z tego samego kamienia."
         cites:
           - source: fasti
             passage: 5.137–138
@@ -816,6 +868,7 @@ sections:
       - id: worship-3
         text:
           en: According to Smith's *Dictionary*, the Lares received a portion of the food at the meals of the house.
+          pl: "Według *Słownika* Smitha podczas domowych posiłków Lary otrzymywały część jedzenia."
         cites:
           - source: smith
             passage: Lares
@@ -830,6 +883,7 @@ sections:
       - id: worship-4
         text:
           en: A bride's first duty in her husband's house was to sacrifice to them.
+          pl: "Pierwszym obowiązkiem panny młodej w domu męża było złożenie im ofiary."
         cites:
           - source: smith
             passage: Lares
@@ -844,6 +898,7 @@ sections:
       - id: worship-5
         text:
           en: For the Penates, a fire was always kept burning on the hearth, and salt and first fruits stood on the table.
+          pl: "Dla Penatów na ognisku domowym stale podtrzymywano ogień, a na stole stały sól i pierwociny owoców."
         cites:
           - source: smith
             passage: Penates
@@ -859,6 +914,7 @@ sections:
       - id: worship-6
         text:
           en: Whoever went abroad prayed to both for a happy return.
+          pl: "Kto wyruszał w obce strony, modlił się i do Penatów, i do Larów o szczęśliwy powrót."
         cites:
           - source: smith
             passage: Penates
@@ -873,6 +929,7 @@ sections:
       - id: worship-7
         text:
           en: The Penates of the state had a chapel in Rome and were shown as two youths with lances.
+          pl: "Penaty państwa miały w Rzymie sanktuarium, a przedstawiano je jako dwóch młodzieńców z włóczniami."
         cites:
           - source: smith
             passage: Penates
@@ -889,6 +946,7 @@ sections:
       - id: festivals-1
         text:
           en: The Caristia came on the day after the Feralia, the last day for the rites of the dead.
+          pl: "Karystia przypadały nazajutrz po Feraliach, ostatnim dniu przeznaczonym na obrzędy dla zmarłych."
         cites:
           - source: fasti
             passage: 2.567–570
@@ -910,6 +968,7 @@ sections:
       - id: festivals-2
         text:
           en: Relatives then gathered before the family gods; Ovid tells them to burn incense and set out food for the Lares.
+          pl: "Krewni zbierali się wtedy przed bogami rodziny; Owidiusz każe im palić kadzidło i wystawiać jedzenie dla Larów."
         cites:
           - source: fasti
             passage: 2.617–634
@@ -929,6 +988,7 @@ sections:
       - id: festivals-3
         text:
           en: According to Smith's *Dictionary*, the Compitalia was a festival to appease the goddess Mania together with the Lares.
+          pl: "Według *Słownika* Smitha Kompitalia były świętem, które miało przebłagać boginię Manię wraz z Larami."
         cites:
           - source: smith
             passage: Mania
@@ -951,3 +1011,16 @@ checked:
   en:
     date: 2026-12-28
     fingerprint: sha256:b027f9b50341bfdcfc34de6d867f16dd34c9a566d7508d757b03440de029236d
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:951aa03d3ada15fa8b6c7f61322348949428d7cff270d1feffd71544a4273ddf
+    of: sha256:1207b55e6fe3a8591c9561d71b0ed300e4a7aa687191e7031f9ad7552d8a8754
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:b027f9b50341bfdcfc34de6d867f16dd34c9a566d7508d757b03440de029236d
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:951aa03d3ada15fa8b6c7f61322348949428d7cff270d1feffd71544a4273ddf

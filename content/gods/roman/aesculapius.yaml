@@ -5,6 +5,7 @@ pantheon: roman
 type: god
 name:
   en: Aesculapius
+  pl: "Eskulap"
 original:
   text: Aesculapius
   lang: la
@@ -60,7 +61,7 @@ domains:
       fingerprint: sha256:21cb3859b08a5143
 symbols:
   - id: snake
-    name: { en: snake }
+    name: { en: snake, pl: wąż }
     cites:
       - source: metamorphoses
         passage: 15.653–660
@@ -80,7 +81,7 @@ symbols:
       date: 2026-12-28
       fingerprint: sha256:7085393749dc9b75
   - id: staff
-    name: { en: staff }
+    name: { en: staff, pl: laska }
     cites:
       - source: metamorphoses
         passage: 15.653–656
@@ -103,7 +104,7 @@ symbols:
 relatives:
   - id: parent-apollo
     kind: parent
-    name: { en: Apollo }
+    name: { en: Apollo, pl: Apollo }
     ref: apollo
     cites:
       - source: fasti
@@ -125,7 +126,7 @@ relatives:
       fingerprint: sha256:b7730388e41dd45c
   - id: parent-coronis
     kind: parent
-    name: { en: Coronis }
+    name: { en: Coronis, pl: Koronis }
     ref: coronis
     cites:
       - source: fasti
@@ -151,6 +152,7 @@ summary:
   - id: s1
     text:
       en: Aesculapius, the son of [[apollo|Apollo]] and the nymph Coronis, is the god of healing.
+      pl: "Eskulap, syn [[apollo|Apollina]] i nimfy Koronis, jest bogiem uzdrawiania."
     cites:
       - source: fasti
         passage: "1.291"
@@ -178,6 +180,7 @@ summary:
   - id: s2
     text:
       en: Ovid tells how he comes from Epidaurus in Greece to Rome as a serpent and ends a plague.
+      pl: "Owidiusz opowiada, jak bóg pod postacią węża przybywa z Epidauros w Grecji do Rzymu i kładzie kres zarazie."
     cites:
       - source: metamorphoses
         passage: 15.641–645
@@ -208,6 +211,7 @@ summary:
   - id: s3
     text:
       en: His temple stood on the island in the river Tiber, in Rome.
+      pl: "Jego świątynia stała na wyspie na Tybrze, w Rzymie."
     cites:
       - source: fasti
         passage: 1.290–294
@@ -238,6 +242,7 @@ summary:
   - id: s4
     text:
       en: When he brings Hippolytus, a mortal, back from the dead, [[jupiter|Jupiter]] strikes him with a thunderbolt.
+      pl: "Gdy Eskulap przywraca do życia zmarłego Hipolita, śmiertelnika, [[jupiter|Jowisz]] razi uzdrowiciela piorunem."
     cites:
       - source: aeneid
         passage: 7.765–773
@@ -274,10 +279,12 @@ myths:
   - id: voyage
     title:
       en: From Epidaurus to Rome
+      pl: "Z Epidauros do Rzymu"
     claims:
       - id: voyage-1
         text:
           en: In the *Metamorphoses*, a deadly plague troubles the Romans, and the healers can do nothing.
+          pl: "W *Metamorfozach* Rzymian nęka śmiertelna zaraza, a lekarze nie mogą nic poradzić."
         cites:
           - source: metamorphoses
             passage: 15.626–637
@@ -297,6 +304,7 @@ myths:
       - id: voyage-2
         text:
           en: Through his oracle at [[glossary:delphi|Delphi]], Apollo tells them that they need his son.
+          pl: "Przez swoją wyrocznię w [[glossary:delphi|Delfach]] Apollo mówi im, że potrzebują jego syna."
         cites:
           - source: metamorphoses
             passage: 15.630–640
@@ -314,6 +322,7 @@ myths:
       - id: voyage-3
         text:
           en: The senate sends an embassy by ship to Epidaurus, a Greek city sacred to Aesculapius.
+          pl: "Senat wysyła okrętem poselstwo do Epidauros, greckiego miasta poświęconego Eskulapowi."
         cites:
           - source: metamorphoses
             passage: 15.641–645
@@ -336,6 +345,7 @@ myths:
       - id: voyage-4
         text:
           en: The elders there cannot agree, and many of them want to keep their god.
+          pl: "Tamtejsza starszyzna nie może się zgodzić, a wielu chce zatrzymać swojego boga."
         cites:
           - source: metamorphoses
             passage: 15.645–650
@@ -352,6 +362,7 @@ myths:
       - id: voyage-5
         text:
           en: That night he appears to a Roman in a dream and promises to come in the shape of the serpent on his staff.
+          pl: "Tej nocy bóg ukazuje się jednemu z Rzymian we śnie i obiecuje przybyć pod postacią węża ze swojej laski."
         cites:
           - source: metamorphoses
             passage: 15.651–662
@@ -369,6 +380,12 @@ myths:
             pages: [336]
             quotes:
               - text: "Widzisz węża , co wkoło tej laski się kręci, Byś go poznał, twarz iego zachwaj w pamięci, W niego się przeistoczę i tobie objawię , 665 Ale w większej"
+                shown:
+                  pl:
+                    text: |-
+                      Widzisz węża, co wkoło tej laski się kręci,
+                      Byś go poznał, twarz jego [zachowaj] w pamięci,
+                      W niego się przeistoczę i tobie objawię [...]
         check:
           verdict: supported
           date: 2026-12-28
@@ -376,6 +393,7 @@ myths:
       - id: voyage-6
         text:
           en: The next day he leaves his temple as a huge serpent and glides through the city to the Roman ship.
+          pl: "Następnego dnia opuszcza swoją świątynię jako ogromny wąż i sunie przez miasto do rzymskiego okrętu."
         cites:
           - source: metamorphoses
             passage: 15.664–693
@@ -397,6 +415,7 @@ myths:
       - id: voyage-7
         text:
           en: When the sea grows rough, he stops at Antium on the Italian coast, a guest in his father's temple.
+          pl: "Gdy morze się burzy, bóg zatrzymuje się w Ancjum na wybrzeżu Italii i gości w świątyni swojego ojca."
         cites:
           - source: metamorphoses
             passage: 15.700–724
@@ -416,6 +435,7 @@ myths:
       - id: voyage-8
         text:
           en: In Rome he lands on the island in the Tiber, takes his divine form again and ends the plague.
+          pl: "W Rzymie schodzi na ląd na wyspie na Tybrze, znów przybiera boską postać i kładzie kres zarazie."
         cites:
           - source: metamorphoses
             passage: 15.624–627
@@ -439,10 +459,12 @@ myths:
   - id: hippolytus
     title:
       en: Hippolytus and the thunderbolt
+      pl: "Hipolit i piorun"
     claims:
       - id: hippolytus-1
         text:
           en: In the *Fasti*, [[diana|Diana]] is enraged when his frightened horses drag young Hippolytus to his death.
+          pl: "W *Fasti* [[diana|Diana]] wpada w gniew, gdy młody Hipolit ginie, wleczony przez własne spłoszone konie."
         cites:
           - source: fasti
             passage: 6.739–745
@@ -459,6 +481,7 @@ myths:
       - id: hippolytus-2
         text:
           en: Aesculapius tells her not to grieve, for he will bring the youth back to life unharmed.
+          pl: "Eskulap mówi bogini, by się nie smuciła, ponieważ przywróci młodzieńca do życia bez żadnego uszczerbku."
         cites:
           - source: fasti
             passage: 6.745–748
@@ -480,6 +503,7 @@ myths:
       - id: hippolytus-3
         text:
           en: He takes herbs from an ivory casket, touches the youth's breast three times and speaks healing words three times.
+          pl: "Wyjmuje zioła ze szkatułki z kości słoniowej, trzy razy dotyka piersi młodzieńca i trzy razy wypowiada uzdrawiające słowa."
         cites:
           - source: fasti
             passage: 6.746–753
@@ -496,6 +520,7 @@ myths:
       - id: hippolytus-4
         text:
           en: Hippolytus lifts his head, and Diana hides him in her grove at Aricia in Italy.
+          pl: "Hipolit podnosi głowę, a Diana ukrywa go w swoim gaju w Arycji, w Italii."
         cites:
           - source: aeneid
             passage: 7.774–777
@@ -525,6 +550,7 @@ myths:
       - id: hippolytus-5
         text:
           en: In the *Aeneid*, Jupiter, angry that a mortal has risen from the dead, strikes the healer down with a thunderbolt.
+          pl: "W *Eneidzie* Jowisz, rozgniewany, że śmiertelnik wrócił spośród zmarłych, powala uzdrowiciela piorunem."
         cites:
           - source: aeneid
             passage: 7.770–773
@@ -551,6 +577,7 @@ myths:
       - id: hippolytus-6
         text:
           en: In the *Metamorphoses*, a prophetess foretells to him as a child that he will die and become a god again.
+          pl: "W *Metamorfozach* wieszczka przepowiada Eskulapowi, gdy ten jest jeszcze dzieckiem, że umrze i znów stanie się bogiem."
         cites:
           - source: metamorphoses
             passage: 2.638–648
@@ -570,6 +597,11 @@ myths:
             pages: [174]
             quotes:
               - text: "Z bożka czczeni ciałem będziesz, bożkiem z czczego ciała, I tak dwakroć cię zmieni fortuna niestała"
+                shown:
+                  pl:
+                    text: |-
+                      Z bożka czczem ciałem będziesz, bożkiem z czczego ciała,
+                      I tak dwakroć cię zmieni fortuna niestała.
           - source: edition-notes
             work: metamorphoses-2
             passage: p. 434
@@ -585,6 +617,7 @@ myths:
       - id: hippolytus-7
         text:
           en: In the *Fasti*, Apollo complains, and Ovid answers him that Aesculapius is a god.
+          pl: "W *Fasti* Apollo się skarży, a Owidiusz odpowiada mu, że Eskulap jest bogiem."
         cites:
           - source: fasti
             passage: 6.759–762
@@ -606,10 +639,12 @@ myths:
   - id: shared
     title:
       en: Shared myths
+      pl: "Wspólne mity"
     claims:
       - id: shared-1
         text:
           en: Ovid tells how Apollo kills Coronis and saves their unborn son from her pyre; it is told on the page of the [[greek/apollo|Greek Apollo]].
+          pl: "Owidiusz opowiada, jak Apollo zabija Koronis i ratuje z jej stosu pogrzebowego ich nienarodzonego syna; można o tym przeczytać na stronie [[greek/apollo|greckiego Apollina]]."
         cites:
           - source: metamorphoses
             passage: 2.598–630
@@ -640,10 +675,12 @@ variants:
     of: s4
     title:
       en: The revival of Glaucus
+      pl: "Wskrzeszenie Glaukosa"
     claims:
       - id: v-glaucus-1
         text:
           en: In Hyginus, Aesculapius is said to have revived Glaucus, a son of King Minos of Crete, and Jupiter strikes him for that.
+          pl: "U Hyginusa Eskulap podobno wskrzesił Glaukosa, syna Minosa, króla Krety, i za to Jowisz razi boga piorunem."
         cites:
           - source: edition-notes
             work: aeneid-2
@@ -680,6 +717,7 @@ sections:
       - id: worship-1
         text:
           en: Ovid writes that the senate dedicated his temple on the island in the Tiber, joined to a temple of Jupiter.
+          pl: "Owidiusz pisze, że senat poświęcił świątynię Eskulapa na wyspie na Tybrze, połączoną ze świątynią Jowisza."
         cites:
           - source: fasti
             passage: 1.290–294
@@ -712,6 +750,7 @@ sections:
       - id: worship-2
         text:
           en: According to Smith's *Dictionary*, the embassy to Epidaurus was sent in 294 BC, when the plague had lasted more than two years.
+          pl: "Według *Słownika* Smitha poselstwo do Epidauros wysłano w 294 r. p.n.e., gdy zaraza trwała już ponad dwa lata."
         cites:
           - source: smith
             passage: Ogulnius
@@ -726,6 +765,7 @@ sections:
       - id: worship-3
         text:
           en: Smith dates the beginning of his worship in Rome to 293 BC.
+          pl: "Smith datuje początek kultu Eskulapa w Rzymie na 293 r. p.n.e."
         cites:
           - source: smith
             passage: Aesculapius
@@ -740,6 +780,7 @@ sections:
       - id: worship-4
         text:
           en: In his temples, Smith writes, the sick usually had to spend a night or more, and the god usually revealed the cure in a dream.
+          pl: "W jego świątyniach, pisze Smith, chorzy musieli zwykle spędzić noc lub więcej, a bóg zwykle wyjawiał sposób leczenia we śnie."
         cites:
           - source: smith
             passage: Aesculapius
@@ -755,6 +796,7 @@ sections:
       - id: worship-5
         text:
           en: Smith adds that he was worshipped all over Greece; his Greek name is [[glossary:asclepius|Asclepius]].
+          pl: "Smith dodaje, że czczono go w całej Grecji; jego greckie imię to [[glossary:asclepius|Asklepios]]."
         cites:
           - source: smith
             passage: Aesculapius
@@ -774,6 +816,7 @@ sections:
       - id: festivals-1
         text:
           en: Ovid gives 1 January as the day on which the two temples on the island were dedicated.
+          pl: "Owidiusz podaje 1 stycznia jako dzień, w którym poświęcono obie świątynie na wyspie."
         cites:
           - source: fasti
             passage: 1.165–175
@@ -811,7 +854,39 @@ sections:
             date: 2026-12-28
             status: resolved
             answer: "The passage is 2.47–51, as recommended (standing rule of the owner, 2026-12-24)."
+flags:
+  - note: "Polish names that the guide does not list: Glaukos (Glaukosa), Ancjum (not declined, as on the page of Fortuna). Hipolit, Arycja, Epidauros and Koronis are as on the pages of Diana and Apollo. Recommended: these forms."
+    by: translator
+    lang: pl
+    date: 2026-12-28
+    status: resolved
+    answer: "These forms, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "Kiciński's line 664 prints „zachwaj”, which is one syllable short of the verse and is no change of spelling that the guide lists. Recommended: „[zachowaj]” in square brackets. The quote ends with „objawię [...]”, because the stored words break off in the middle of a clause („Ale w większej”)."
+    by: translator
+    lang: pl
+    date: 2026-12-28
+    status: resolved
+    answer: "The brackets and the cut stay, as recommended (standing rule of the owner, 2026-12-24)."
+  - note: "v-glaucus-1: the English says “strikes him for that”; Polish needs to say with what, so the Polish has „razi boga piorunem”, as the Latin does („fulmine percussit”). Recommended: keep the thunderbolt."
+    by: translator
+    lang: pl
+    date: 2026-12-28
+    status: resolved
+    answer: "The thunderbolt stays: the cited passage has it (standing rule of the owner, 2026-12-24)."
 checked:
   en:
     date: 2026-12-28
     fingerprint: sha256:88a68bac975aff4be608b54f7bef1d946badde97b65e18012631ee6b97353351
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:0f1d21699b2645c9d70ee87a2f6dc6ea6e80423b85fc1143371bb0af56dd400c
+    of: sha256:701c66c5d872b2d2266f1206ea6dc32763a4d2bb93e8190b216a53a29b3f1d79
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:88a68bac975aff4be608b54f7bef1d946badde97b65e18012631ee6b97353351
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:0f1d21699b2645c9d70ee87a2f6dc6ea6e80423b85fc1143371bb0af56dd400c

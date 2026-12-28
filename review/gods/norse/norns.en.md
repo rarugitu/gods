@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `norse/norns`, [`content/gods/norse/norns.yaml`](../../../content/gods/norse/norns.yaml) · group page · Norse
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 53 (44 sentences, 4 domains, 2 symbols, 3 relatives)
 - **Checker's verdicts:** 53 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -370,6 +370,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 - *The Poetic Edda (Bellows)*, p. 3<br>source `edition-notes` · rank 28 · group B · volume `poetic-edda` · [scan page 43](https://archive.org/details/poeticedda00edda/page/n42/mode/1up) (printed 3)
 
   > In stanza 1 the Volva, or wise-woman, called upon by Othin, answers him and demands a hearing.
@@ -670,6 +672,8 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ❔ **Read from the page image**: the scan has no recognised text, so no script can find these words. To be proofread against the image.
 
+  Not shown on the English page; shown on the Polish page (see that sheet).
+
 ✅ **Checker: supported** (2026-12-28).
 
 #### <a id="st-good-6"></a>`good-6`
@@ -736,7 +740,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 334.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > Mightily wove they the web of fate,\
   > While Bralund’s towns were trembling all;\
@@ -1073,7 +1077,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:norns-illustration-toronto`, [`content/images/norns-illustration-toronto.yaml`](../../../content/images/norns-illustration-toronto.yaml)
-- **State:** English: written, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
 
 <img src="../../../content/images/norns-illustration-toronto.jpg" alt="Book illustration: three women by a great tree; one stands with a wreath and a winged headdress, two sit with tablets. Two swans beside them. The Norns." width="360">
 
@@ -1113,13 +1117,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `norse/norns` | `en` | `sha256:660cc2aceeedcdd5791fcd291423f93f0c4363bcb8558dc9ab09a48c3e70a492` | pre-checked, not approved | ✅ a checker read this very text on 2026-12-28 |
-| `image:norns-illustration-toronto` | `en` | `sha256:bb58557909b839c7914331f033e9ef639cbcc924a6da188cde266546fb4358c5` | written, not approved | ✅ a checker read this very text on 2026-12-28 |
-
-What an approval by the checks still lacks:
-
-- `norse/norns`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `image:norns-illustration-toronto`: nothing that the file itself shows, only the record; the tool runs the content check first
+| `norse/norns` | `en` | `sha256:660cc2aceeedcdd5791fcd291423f93f0c4363bcb8558dc9ab09a48c3e70a492` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:norns-illustration-toronto` | `en` | `sha256:bb58557909b839c7914331f033e9ef639cbcc924a6da188cde266546fb4358c5` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint norse/norns en` prints it from the content file.
 

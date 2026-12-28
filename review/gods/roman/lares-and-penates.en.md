@@ -5,7 +5,7 @@
 This sheet is the record of the check of the **English** text: every statement with the passages it rests on, a link to each scan page, and the checker's verdict. It records no approval: [how a text is approved](#approval).
 
 - **File:** `roman/lares-and-penates`, [`content/gods/roman/lares-and-penates.yaml`](../../../content/gods/roman/lares-and-penates.yaml) · group page · Roman
-- **State:** English: pre-checked, not approved · Polish: not written yet
+- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
 - **Check of this very text:** ✅ a checker read this very text on 2026-12-28
 - **Statements:** 50 (44 sentences, 3 domains, 1 symbol, 2 relatives)
 - **Checker's verdicts:** 50 supported · 0 partly supported · 0 not supported · 0 without a verdict · 0 stale
@@ -310,7 +310,7 @@ This sheet is the record of the check of the **English** text: every statement w
 
   ✅ Found word for word on scan page 295.
 
-  **Shown on the English page in these words**; where they differ from the stored text they are bold:
+  **Shown on the English page in these words**; where they differ from the stored text they are bold (also shown on the Polish page: see that sheet):
 
   > <strong>\[C\]ross-roads</strong> are dear to the god, cross-roads are dear to dogs: the Lar and Diana’s pack give chase to thieves
 
@@ -585,6 +585,8 @@ This sheet is the record of the check of the **English** text: every statement w
   > Troia wśród zatraty, Tobie świętości , tobie oddaie Penaty , Tych weź za towarzyszów, tych obdarz fiolicą
 
   ✅ Found word for word on scan page 79.
+
+  Not shown on the English page; shown on the Polish page (see that sheet).
 
 ✅ **Checker: supported** (2026-12-28).
 
@@ -1000,7 +1002,7 @@ Every part of the page template is filled, or marked as not known from the sourc
 The image has a record and an approval of its own.
 
 - **Record:** `image:lar-statuette-met`, [`content/images/lar-statuette-met.yaml`](../../../content/images/lar-statuette-met.yaml)
-- **State:** English: written, not approved · Polish: written, not approved
+- **State:** English: approved by the checks on 2026-12-28 · Polish: written, not approved
 
 <img src="../../../content/images/lar-statuette-met.jpg" alt="Bronze statuette of a Lar: a curly-haired young man in a short tunic and boots raises a drinking horn with an animal's head and holds out a dish." width="360">
 
@@ -1046,13 +1048,8 @@ The fingerprint does not cover the checker's verdicts and the flags: they are no
 
 | File | Language | Fingerprint an approval would record | Now | Check of this very text |
 |---|---|---|---|---|
-| `roman/lares-and-penates` | `en` | `sha256:b027f9b50341bfdcfc34de6d867f16dd34c9a566d7508d757b03440de029236d` | pre-checked, not approved | ✅ a checker read this very text on 2026-12-28 |
-| `image:lar-statuette-met` | `en` | `sha256:a1fe49a6b80ee93e39865c06093bb6e85774a048616317378a6b2f76d9ee1654` | written, not approved | ✅ a checker read this very text on 2026-12-28 |
-
-What an approval by the checks still lacks:
-
-- `roman/lares-and-penates`: nothing that the file itself shows, only the record; the tool runs the content check first
-- `image:lar-statuette-met`: nothing that the file itself shows, only the record; the tool runs the content check first
+| `roman/lares-and-penates` | `en` | `sha256:b027f9b50341bfdcfc34de6d867f16dd34c9a566d7508d757b03440de029236d` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
+| `image:lar-statuette-met` | `en` | `sha256:a1fe49a6b80ee93e39865c06093bb6e85774a048616317378a6b2f76d9ee1654` | approved by the checks on 2026-12-28 | ✅ a checker read this very text on 2026-12-28 |
 
 To verify a fingerprint: `node tools/content/validate.ts --fingerprint roman/lares-and-penates en` prints it from the content file.
 

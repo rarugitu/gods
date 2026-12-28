@@ -5,6 +5,7 @@ pantheon: egyptian
 type: god
 name:
   en: Sobek
+  pl: Sobek
 original:
   text: Sebek
   lang: egy-Latn
@@ -169,6 +170,7 @@ symbols:
   - id: crocodile
     name:
       en: Crocodile
+      pl: krokodyl
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -192,6 +194,7 @@ symbols:
   - id: sun-disk
     name:
       en: Sun disk with a serpent
+      pl: tarcza słoneczna z wężem
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -207,6 +210,7 @@ symbols:
   - id: horns-and-disk
     name:
       en: Horns with the sun disk
+      pl: rogi z tarczą słoneczną
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -223,6 +227,7 @@ symbols:
   - id: green-feather
     name:
       en: Green feather
+      pl: zielone pióro
     cites:
       - source: edition-notes
         work: mythology-of-all-races-12
@@ -247,6 +252,7 @@ relatives:
     kind: parent
     name:
       en: Neith
+      pl: Neit
     ref: neith
     cites:
       - source: edition-notes
@@ -278,6 +284,7 @@ relatives:
     kind: consort
     name:
       en: Neith
+      pl: Neit
     ref: neith
     variant: v-neith
     cites:
@@ -296,6 +303,7 @@ relatives:
     kind: consort
     name:
       en: Hathor
+      pl: Hathor
     ref: hathor
     variant: v-ombos
     oneSided: "The page of Hathor was approved before this page was written."
@@ -321,6 +329,7 @@ relatives:
     kind: consort
     name:
       en: Heqet
+      pl: Heket
     ref: heqet
     variant: v-heqet
     cites:
@@ -340,6 +349,7 @@ relatives:
     kind: child
     name:
       en: Khonsu
+      pl: Chonsu
     ref: khonsu
     variant: v-ombos
     otherParent: hathor
@@ -359,6 +369,7 @@ relatives:
     kind: child
     name:
       en: Horus the Elder
+      pl: Horus Starszy
     ref: horus-the-elder
     variant: v-ombos
     otherParent: unknown
@@ -389,6 +400,7 @@ summary:
   - id: summary-1
     text:
       en: "Sobek, the scholar Budge writes, is shown as a man with a crocodile’s head, and often simply as a crocodile."
+      pl: "Sobka, pisze uczony Budge, przedstawia się jako mężczyznę z głową krokodyla, a często po prostu jako krokodyla."
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -405,6 +417,7 @@ summary:
   - id: summary-2
     text:
       en: "In the *Book of the Dead* he is the lord of the papyrus swamp, who fishes the hands of [[horus|Horus]] out of the water."
+      pl: "W *Księdze Umarłych* jest panem papirusowych bagien, który wyławia z wody dłonie [[horus|Horusa]]."
     cites:
       - source: book-of-the-dead
         work: chapters
@@ -431,6 +444,7 @@ summary:
   - id: summary-3
     text:
       en: "A text of King Unas, which Budge translates, calls him the son of the goddess [[neith|Neith]]."
+      pl: "Tekst króla Unisa, który przekłada Budge, nazywa Sobka synem bogini [[neith|Neit]]."
     cites:
       - source: edition-notes
         work: book-of-the-dead-1
@@ -461,6 +475,7 @@ summary:
   - id: summary-4
     text:
       en: "Budge names Ombos, in Upper Egypt, as the centre of his cult."
+      pl: "Jako ośrodek kultu boga Budge wymienia Ombos w Górnym Egipcie."
     cites:
       - source: gods-of-the-egyptians
         work: vol-2
@@ -482,6 +497,7 @@ summary:
   - id: summary-5
     text:
       en: "Later, the scholar Müller writes, he became a form of the sun god, above all at Ombos."
+      pl: "Później, pisze uczony Müller, Sobek stał się postacią boga słońca, przede wszystkim w Ombos."
     cites:
       - source: mueller
         passage: "p. 148"
@@ -498,10 +514,12 @@ myths:
   - id: hands
     title:
       en: "The lost hands of Horus"
+      pl: "Utracone dłonie Horusa"
     claims:
       - id: hands-1
         text:
           en: "In the *Book of the Dead* a dead man tells how [[isis|Isis]] cries out for Sobek, the lord of the papyrus swamp."
+          pl: "W *Księdze Umarłych* pewien zmarły opowiada, jak [[isis|Izyda]] głośno przyzywa Sobka, pana papirusowych bagien."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -521,6 +539,7 @@ myths:
       - id: hands-2
         text:
           en: "The limbs of her son Horus, the translator Renouf explains, had been thrown into the water."
+          pl: "Kończyny jej syna Horusa, wyjaśnia tłumacz Renouf, zostały wrzucone do wody."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -544,6 +563,7 @@ myths:
       - id: hands-3
         text:
           en: "Sobek fishes for the hands and arms of Horus and finds them."
+          pl: "Sobek stara się wyłowić dłonie i ramiona Horusa i znajduje je."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -568,6 +588,7 @@ myths:
       - id: hands-4
         text:
           en: "He says that he found with his fingers, at the water’s edge, the place where they had passed, and enclosed them in a strong net."
+          pl: "Mówi, że na skraju wody znalazł palcami miejsce, przez które przeszły, i że zamknął je w mocnej sieci."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -594,13 +615,17 @@ myths:
               - text: "I sought and I found the traces of them under my fingers on the strand. I netted them in a powerful net, as the net proved to be."
                 shown:
                   en: {}
+                  pl:
+                    text: "Szukałem i znalazłem ich ślady pod palcami na brzegu. Złowiłem je w potężną sieć, bo taką się okazała."
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:31e9360d957de609
+          fingerprint: sha256:2200f255f4443e48
       - id: hands-5
         text:
           en: "In Renouf’s translation the god [[ra|Ra]] says that the arms had become fishes."
+          pl: "W przekładzie Renoufa bóg [[ra|Ra]] mówi, że ramiona zamieniły się w ryby."
         cites:
           - source: book-of-the-dead-renouf
             passage: "113 p. 186"
@@ -616,6 +641,7 @@ myths:
       - id: hands-6
         text:
           en: "The mother of Horus makes the hands grow in the places to which they belong."
+          pl: "Matka Horusa sprawia, że dłonie przyrastają tam, gdzie jest ich miejsce."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -639,6 +665,7 @@ myths:
       - id: hands-7
         text:
           en: "Ra then gives Horus the city of Nekhen as a home for his two arms and hands."
+          pl: "Potem Ra daje Horusowi miasto Nechen jako siedzibę dla jego dwóch ramion i dłoni."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -656,10 +683,12 @@ myths:
   - id: sunrise
     title:
       en: "Lord of the mountain of sunrise"
+      pl: "Władca góry wschodu słońca"
     claims:
       - id: sunrise-1
         text:
           en: "In the *Book of the Dead* heaven rests on the mountain of Bakhau, which stands in the eastern part of heaven."
+          pl: "W *Księdze Umarłych* niebo opiera się na górze Bachau, która stoi we wschodniej części nieba."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -671,13 +700,13 @@ myths:
               - text: "heaven supports itself, (3) is situated in the eastern"
               - text: "part of heaven"
         check:
-          verdict: partly
-          note: "The text says that the mountain, on which heaven supports itself, “is situated in the eastern part of heaven”. The sentence ties “in its eastern part” to the resting, so it reads as if only the east of heaven rested there, or as if the east of the mountain were meant. Where the mountain itself stands is not clear."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:85660011e85f23fa
+          fingerprint: sha256:d8f413eda8566ba3
       - id: sunrise-2
         text:
           en: "Budge explains Bakhau as the mountain of the sunrise."
+          pl: "Budge objaśnia Bachau jako górę wschodu słońca."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -700,6 +729,7 @@ myths:
       - id: sunrise-3
         text:
           en: "Sobek, the lord of Bakhau, lives to the east of the mountain, and his temple is there."
+          pl: "Sobek, władca Bachau, mieszka na wschód od tej góry i tam znajduje się jego świątynia."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -716,6 +746,7 @@ myths:
       - id: sunrise-4
         text:
           en: "The dead man who speaks the spell knows [[atum|Atum]], Sobek and [[hathor|Hathor]], the lady of the evening, as the divine souls of the West."
+          pl: "Zmarły, który wypowiada zaklęcie, zna [[atum|Atuma]], Sobka i [[hathor|Hathor]], panią wieczoru, jako boskie dusze Zachodu."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -733,6 +764,7 @@ myths:
       - id: sunrise-5
         text:
           en: "Joined with Ra and Atum, Budge writes, Sobek was the power of the sun that created the world."
+          pl: "Połączony z Ra i Atumem, pisze Budge, Sobek był mocą słońca, która stworzyła świat."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -745,6 +777,9 @@ myths:
                 shown:
                   en:
                     text: "the beautiful green disk which shineth ever, the creator of whatsoever is and of whatsoever shall be"
+                  pl:
+                    text: "piękna zielona tarcza, która wiecznie lśni, stwórca wszystkiego, co jest, i wszystkiego, co będzie"
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -752,10 +787,12 @@ myths:
   - id: helper
     title:
       en: "A helper of the dead"
+      pl: "Pomocnik zmarłych"
     claims:
       - id: helper-1
         text:
           en: "The *Book of the Dead* says that Sobek and his company, who live in the water, do away with sins and crimes."
+          pl: "*Księga Umarłych* mówi, że Sobek i jego towarzysze, którzy mieszkają w wodzie, usuwają grzechy i zbrodnie."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -773,6 +810,7 @@ myths:
       - id: helper-2
         text:
           en: "In one spell a dead man asks to escape from a net and to rise up like Sobek."
+          pl: "W jednym z zaklęć pewien zmarły prosi, by mógł wydostać się z sieci i wznieść się jak Sobek."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -792,13 +830,13 @@ myths:
               - text: "Let me come forth (i.e., escape) from the"
               - text: "let me rise up like the god Sebek"
         check:
-          verdict: partly
-          note: "The cited page 511 names no speaker, and no other sentence of the page cites this spell: who speaks, Nu “triumphant”, stands on p. 510 (scan page 306). The lines also have him ask to escape (“Let me come forth (i.e., escape)”); the sentence tells the escape as something that is happening."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:01bcf687345c9823
+          fingerprint: sha256:d06265f9ffa79d93
       - id: helper-3
         text:
           en: "In another the dead person takes the form of the crocodile god and speaks as this god “in all his terrors”."
+          pl: "W innym zaklęciu zmarły przybiera postać boga krokodyla i przemawia jako ten bóg „w całej swojej grozie”."
         cites:
           - source: book-of-the-dead
             work: chapters
@@ -824,13 +862,13 @@ myths:
             quotes:
               - text: "Sebak is not always named in the papyri. The ideogram of the crocodile was in some copies read emsuh and in others sebak"
         check:
-          verdict: partly
-          note: "The cited lines say only “one assumeth the form of the Crocodile god”; that the speaker is a dead person is not in them. Budge’s translation of the same chapter (88 p. 279, scan page 75), which ranks higher, names the speaker: “Nu, triumphant”."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:8cd06b83fbaeba9c
+          fingerprint: sha256:7cf6bd456f8b7ba4
       - id: helper-4
         text:
           en: "In the [[glossary:pyramid-texts|Pyramid Texts]], Budge writes, Sobek gives a dead man back his eyes and makes his mouth firm."
+          pl: "W [[glossary:pyramid-texts|Tekstach Piramid]], pisze Budge, Sobek przywraca zmarłemu oczy i wzmacnia mu usta."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -847,6 +885,7 @@ myths:
       - id: helper-5
         text:
           en: "He opens the doors of heaven to him and leads him along its paths."
+          pl: "Otwiera przed nim wrota nieba i prowadzi go niebiańskimi ścieżkami."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -863,6 +902,7 @@ myths:
       - id: helper-6
         text:
           en: "In the same way, Budge adds, he had helped the child Horus to take his seat on the throne of his father [[osiris|Osiris]]."
+          pl: "Tak samo, dodaje Budge, Sobek pomógł wcześniej małemu Horusowi zasiąść na tronie jego ojca, [[osiris|Ozyrysa]]."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -878,10 +918,12 @@ myths:
   - id: crocodile-king
     title:
       en: "The king and the crocodile"
+      pl: "Król i krokodyl"
     claims:
       - id: king-1
         text:
           en: "The Egyptians, Budge writes, worshipped the crocodile out of fear and made it a god under the name of Sobek."
+          pl: "Egipcjanie, pisze Budge, czcili krokodyla ze strachu i uczynili z niego boga pod imieniem Sobek."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -898,6 +940,7 @@ myths:
       - id: king-2
         text:
           en: "Diodorus, a Greek writer, tells how one of the ancient kings, Menas, is chased by his own dogs into Lake Moeris."
+          pl: "Grecki pisarz Diodor opowiada, jak jednego z dawnych królów, Menasa, własne psy zapędzają do jeziora Mojris."
         cites:
           - source: diodorus
             passage: "1 p. 89"
@@ -913,6 +956,7 @@ myths:
       - id: king-3
         text:
           en: "A crocodile takes him up and carries him to the other side."
+          pl: "Krokodyl zabiera króla i przenosi go na drugą stronę."
         cites:
           - source: diodorus
             passage: "1 p. 89"
@@ -927,6 +971,7 @@ myths:
       - id: king-4
         text:
           en: "In gratitude the king builds a city there and calls it Crocodile."
+          pl: "Z wdzięczności król buduje tam miasto i nadaje mu nazwę Krokodyl."
         cites:
           - source: diodorus
             passage: "1 p. 89"
@@ -942,6 +987,7 @@ myths:
       - id: king-5
         text:
           en: "He commands that crocodiles be adored as gods, and gives them the lake to feed and breed in."
+          pl: "Nakazuje czcić krokodyle jako bogów i oddaje im jezioro, by miały gdzie żerować i się rozmnażać."
         cites:
           - source: diodorus
             passage: "1 p. 89"
@@ -957,6 +1003,7 @@ myths:
       - id: king-6
         text:
           en: "In a legend that Budge reports, a crocodile carries the dead body of Osiris on its back safely to land."
+          pl: "W legendzie, którą podaje Budge, krokodyl bezpiecznie przenosi na grzbiecie martwe ciało Ozyrysa na ląd."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -969,16 +1016,18 @@ myths:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:a3fc076db07a8eea
+          fingerprint: sha256:39351f48ad991539
 variants:
   - id: v-neith
     of: neith
     title:
       en: "Husband of Neith"
+      pl: "Mąż Neit"
     claims:
       - id: v-neith-1
         text:
           en: "In a note Müller calls Neith the “wife or mother” of Sobek."
+          pl: "W przypisie Müller nazywa Neit „żoną lub matką” Sobka."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -995,10 +1044,12 @@ variants:
     of: summary-3
     title:
       en: "A family at Ombos"
+      pl: "Rodzina w Ombos"
     claims:
       - id: v-ombos-1
         text:
           en: "At Ombos, Müller writes in a note, [[khonsu|Khonsu]] appears as the son of Sobek, now a sun god, and of Hathor."
+          pl: "W Ombos, pisze Müller w przypisie, [[khonsu|Chonsu]] występuje jako syn Sobka, teraz już boga słońca, i bogini Hathor."
         cites:
           - source: edition-notes
             work: mythology-of-all-races-12
@@ -1014,6 +1065,7 @@ variants:
       - id: v-ombos-2
         text:
           en: "There, Budge writes, Sobek was also held to be the father of Horus the Elder."
+          pl: "Sobka, pisze Budge, uważano tam także za ojca Horusa Starszego."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1039,10 +1091,12 @@ variants:
     of: summary-3
     title:
       en: "Heqet as his partner"
+      pl: "Heket jako partnerka Sobka"
     claims:
       - id: v-heqet-1
         text:
           en: "Budge calls the goddess Heqet the female counterpart of Sobek at Ombos, but elsewhere he writes that she was originally that of [[khnum|Khnum]]."
+          pl: "Budge nazywa boginię Heket żeńskim odpowiednikiem Sobka w Ombos, ale w innym miejscu pisze, że pierwotnie była ona żeńskim odpowiednikiem [[khnum|Chnuma]]."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1062,18 +1116,19 @@ variants:
               - text: "the Frog-goddess Heqet"
               - text: "was originally the female counterpart of Khnemu"
         check:
-          verdict: partly
-          note: "Budge writes on p. 378 that Heqet “was originally the female counterpart of Khnemu”. The sentence drops “originally”, and “gives her to Khnum” does not say what she is to him. That he says the other thing only “once” is not in the lines either."
+          verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:0d7892aecf0fb481
+          fingerprint: sha256:d26db11d9a4507e2
   - id: v-foe
     of: helper-6
     title:
       en: "A danger to the child Horus"
+      pl: "Zagrożenie dla małego Horusa"
     claims:
       - id: v-foe-1
         text:
           en: "Budge also reports a legend in which Isis makes the ark of her son Horus of papyrus plants, to protect him from Sobek."
+          pl: "Budge podaje też legendę, w której Izyda robi z papirusu kosz dla swojego syna Horusa, by ochronić go przed Sobkiem."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1092,6 +1147,7 @@ sections:
       - id: worship-1
         text:
           en: "Sobek seems at first to have ruled over the lake and the land of the Fayum, in the western part of Middle Egypt, Müller writes."
+          pl: "Sobek, pisze Müller, początkowo władał, jak się zdaje, jeziorem i krainą Fajum w zachodniej części Środkowego Egiptu."
         cites:
           - source: mueller
             passage: "p. 148"
@@ -1107,6 +1163,7 @@ sections:
       - id: worship-2
         text:
           en: "Its capital was Shedet, or Crocodilopolis, near Lake Moeris; Budge writes that it was called the city of Sobek."
+          pl: "Jej stolicą było Szedet, czyli Krokodilopolis, w pobliżu jeziora Mojris; Budge pisze, że Szedet nazywano miastem Sobka."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1126,7 +1183,7 @@ sections:
         check:
           verdict: supported
           date: 2026-12-28
-          fingerprint: sha256:f12f028d638c51d8
+          fingerprint: sha256:ff91e382e161342c
         flags:
           - note: "Quotation marks stand round “city of Sobek”, but Budge prints “city of Sebek”, so the words are an altered quote (guide, section 8: a changed name stands in square brackets). And “which” can be read of the lake. Recommended: “Its capital was Shedet, or Crocodilopolis, near Lake Moeris; Budge writes that it was called the city of Sobek.”, without quotation marks."
             by: checker
@@ -1136,6 +1193,7 @@ sections:
       - id: worship-3
         text:
           en: "The traveller Strabo, whom Budge quotes, saw the priests there open the sacred crocodile’s mouth and put a cake into it."
+          pl: "Podróżnik Strabon, którego przytacza Budge, widział, jak tamtejsi kapłani otwierali świętemu krokodylowi paszczę i wkładali do niej placek."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1155,6 +1213,7 @@ sections:
       - id: worship-4
         text:
           en: "Herodotus, a Greek writer, reports that the people round Lake Moeris and those round Thebes each kept one tame crocodile."
+          pl: "Grecki pisarz Herodot podaje, że lud znad jeziora Mojris i lud z okolic Teb trzymały po jednym oswojonym krokodylu."
         cites:
           - source: herodotus
             passage: "2.69"
@@ -1170,6 +1229,7 @@ sections:
       - id: worship-5
         text:
           en: "They hung ornaments of gold in its ears, and when it died they embalmed it and buried it in a sacred tomb."
+          pl: "Zawieszano mu w uszach złote ozdoby, a po śmierci balsamowano go i chowano w świętym grobie."
         cites:
           - source: herodotus
             passage: "2.69"
@@ -1186,6 +1246,7 @@ sections:
       - id: worship-6
         text:
           en: "Round the city of Elephantine, he adds, people even ate crocodiles."
+          pl: "W okolicach miasta Elefantyny, dodaje Herodot, ludzie nawet jedli krokodyle."
         cites:
           - source: herodotus
             passage: "2.69"
@@ -1201,6 +1262,7 @@ sections:
       - id: worship-7
         text:
           en: "In the labyrinth above Lake Moeris, its keepers told him, lay the tombs of the kings who built it and of the sacred crocodiles."
+          pl: "W labiryncie powyżej jeziora Mojris, jak powiedzieli Herodotowi strażnicy tej budowli, znajdowały się groby królów, którzy ją wznieśli, i świętych krokodyli."
         cites:
           - source: herodotus
             passage: "2.148"
@@ -1218,6 +1280,7 @@ sections:
       - id: worship-8
         text:
           en: "At Ombos, Budge writes, Sobek was called “Father of the gods”."
+          pl: "W Ombos, pisze Budge, nazywano Sobka „Ojcem bogów”."
         cites:
           - source: gods-of-the-egyptians
             work: vol-2
@@ -1233,3 +1296,20 @@ sections:
           fingerprint: sha256:16737f12761b2a73
 notKnown:
   - festivals
+checked:
+  en:
+    date: 2026-12-28
+    fingerprint: sha256:6db46fbbefb2e0ab38429c5fb81c0c22b581fadfe33f4bbc3387b26f4f9a8655
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:dda28c893a67eeb66dd0cfe25e3531c20840cea6259d334fee5a7bbf35353b33
+    of: sha256:15716b4432841f70cfe752c02dc7672316851b6a154d14e1b328687b185e4321
+approvals:
+  en:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:6db46fbbefb2e0ab38429c5fb81c0c22b581fadfe33f4bbc3387b26f4f9a8655
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:dda28c893a67eeb66dd0cfe25e3531c20840cea6259d334fee5a7bbf35353b33

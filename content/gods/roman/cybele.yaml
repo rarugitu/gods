@@ -7,6 +7,7 @@ pantheon: roman
 type: god
 name:
   en: Cybele
+  pl: "Kybele"
 original:
   text: Cybele
   lang: la
@@ -130,6 +131,7 @@ symbols:
   - id: lions
     name:
       en: lions
+      pl: "lwy"
     cites:
       - source: aeneid
         passage: 3.111–113
@@ -151,6 +153,7 @@ symbols:
   - id: crown-of-towers
     name:
       en: crown of towers
+      pl: "korona z wież"
     cites:
       - source: aeneid
         passage: 6.784–785
@@ -171,6 +174,7 @@ symbols:
   - id: pine
     name:
       en: pine
+      pl: "sosna"
     cites:
       - source: metamorphoses
         passage: 10.103–105
@@ -185,6 +189,7 @@ symbols:
   - id: cymbals-and-drums
     name:
       en: cymbals and drums
+      pl: "cymbały i bębny"
     cites:
       - source: aeneid
         passage: "3.111"
@@ -208,6 +213,7 @@ symbols:
   - id: black-stone
     name:
       en: black stone
+      pl: "czarny kamień"
     cites:
       - source: smith
         passage: Attalus
@@ -229,7 +235,7 @@ symbols:
 relatives:
   - id: consort-saturn
     kind: consort
-    name: { en: Saturn }
+    name: { en: Saturn, pl: Saturn }
     ref: saturn
     oneSided: The page of Saturn was approved before this page was written. It names Ops as his wife, and Rhea in a variant.
     cites:
@@ -251,7 +257,7 @@ relatives:
       fingerprint: sha256:8402070493a8a380
   - id: consort-gordius
     kind: consort
-    name: { en: Gordius }
+    name: { en: Gordius, pl: Gordios }
     ref: gordius
     cites:
       - source: edition-notes
@@ -267,7 +273,7 @@ relatives:
       fingerprint: sha256:002d68a4d50d5645
   - id: consort-attis
     kind: consort
-    name: { en: Attis }
+    name: { en: Attis, pl: Attis }
     ref: attis
     variant: v-mortal
     cites:
@@ -283,7 +289,7 @@ relatives:
       fingerprint: sha256:4627528cfbed50cd
   - id: parent-maeon
     kind: parent
-    name: { en: Maeon }
+    name: { en: Maeon, pl: Meon }
     ref: maeon
     variant: v-mortal
     cites:
@@ -299,7 +305,7 @@ relatives:
       fingerprint: sha256:425c7576ae3c5cb9
   - id: parent-dindyme
     kind: parent
-    name: { en: Dindyme }
+    name: { en: Dindyme, pl: Dindyme }
     ref: dindyme
     variant: v-mortal
     cites:
@@ -315,7 +321,7 @@ relatives:
       fingerprint: sha256:b252806eaa261809
   - id: child-jupiter
     kind: child
-    name: { en: Jupiter }
+    name: { en: Jupiter, pl: Jowisz }
     ref: jupiter
     otherParent: consort-saturn
     oneSided: The page of Jupiter was approved before this page was written. It names Ops as his mother, after Ovid, and Rhea in a variant.
@@ -354,7 +360,7 @@ relatives:
       fingerprint: sha256:939338e924b0804f
   - id: child-midas
     kind: child
-    name: { en: Midas }
+    name: { en: Midas, pl: Midas }
     ref: midas
     otherParent: consort-gordius
     cites:
@@ -378,7 +384,7 @@ relatives:
       fingerprint: sha256:4e926d0365bf1ae5
   - id: counterpart-rhea
     kind: counterpart
-    name: { en: Rhea }
+    name: { en: Rhea, pl: Rea }
     ref: greek/rhea
     cites:
       - source: smith
@@ -403,6 +409,7 @@ summary:
   - id: s1
     text:
       en: Cybele, the mother of the gods, is a Phrygian goddess and the Great Mother of the Romans.
+      pl: "Kybele, matka bogów, jest boginią frygijską i Wielką Matką Rzymian."
     cites:
       - source: aeneid
         passage: 10.219–235
@@ -432,6 +439,7 @@ summary:
   - id: s2
     text:
       en: In Ovid's *Fasti*, the Romans fetch her by ship from Phrygia, a country in Asia Minor.
+      pl: "W *Fasti* Owidiusza Rzymianie sprowadzają ją okrętem z Frygii, krainy w Azji Mniejszej."
     cites:
       - source: fasti
         passage: 4.263–276
@@ -462,6 +470,7 @@ summary:
   - id: s3
     text:
       en: She rides in a chariot drawn by lions and wears a crown of towers.
+      pl: "Jeździ rydwanem zaprzężonym w lwy i nosi koronę z wież."
     cites:
       - source: fasti
         passage: 4.191–219
@@ -481,6 +490,7 @@ summary:
   - id: s4
     text:
       en: In Virgil's *Aeneid* she is the mother of [[jupiter|Jupiter]].
+      pl: "W *Eneidzie* Wergiliusza jest matką [[jupiter|Jowisza]]."
     cites:
       - source: aeneid
         passage: 9.80–84
@@ -506,10 +516,12 @@ myths:
   - id: arrival
     title:
       en: The goddess comes to Rome
+      pl: "Bogini przybywa do Rzymu"
     claims:
       - id: arrival-1
         text:
           en: Ovid tells how a prophecy bids the Romans seek "the Mother" and receive her with chaste hands.
+          pl: "Owidiusz opowiada, jak przepowiednia nakazuje Rzymianom szukać „Matki” i przyjąć ją nieskalanymi rękami."
         cites:
           - source: fasti
             passage: 4.257–260
@@ -524,6 +536,7 @@ myths:
       - id: arrival-2
         text:
           en: "[[apollo|Apollo]] explains that they must fetch the mother of the gods from Mount Ida."
+          pl: "[[apollo|Apollo]] wyjaśnia, że muszą sprowadzić matkę bogów z góry Ida."
         cites:
           - source: fasti
             passage: 4.261–264
@@ -546,6 +559,7 @@ myths:
       - id: arrival-3
         text:
           en: King Attalus of Phrygia refuses to give her up.
+          pl: "Król Frygii Attalos odmawia jej wydania."
         cites:
           - source: fasti
             passage: 4.263–266
@@ -561,6 +575,7 @@ myths:
       - id: arrival-4
         text:
           en: Then the earth trembles, and the goddess says that she wants to go.
+          pl: "Wtedy ziemia drży, a bogini mówi, że chce wyruszyć."
         cites:
           - source: fasti
             passage: 4.267–270
@@ -572,6 +587,9 @@ myths:
               - text: "Rome is a place meet to be the resort of every god."
                 shown:
                   en: {}
+                  pl:
+                    text: "Rzym jest miejscem godnym tego, by przybywał do niego każdy bóg."
+                    ours: true
         check:
           verdict: supported
           date: 2026-12-28
@@ -579,6 +597,7 @@ myths:
       - id: arrival-9
         text:
           en: Attalus gives way.
+          pl: "Attalos ustępuje."
         cites:
           - source: fasti
             passage: 4.271–272
@@ -593,6 +612,7 @@ myths:
       - id: arrival-5
         text:
           en: Her ship reaches Ostia, at the mouth of the river Tiber, and sticks fast in the shallows.
+          pl: "Okręt bogini dociera do Ostii, u ujścia rzeki Tyber, i grzęźnie na płyciźnie."
         cites:
           - source: fasti
             passage: 4.275–276
@@ -615,6 +635,7 @@ myths:
       - id: arrival-6
         text:
           en: Claudia Quinta, a noblewoman wrongly accused of being unchaste, asks the goddess to prove her innocence.
+          pl: "Klaudia Kwinta, kobieta ze szlachetnego rodu, niesłusznie oskarżona o brak cnoty, prosi boginię, by dowiodła jej niewinności."
         cites:
           - source: fasti
             passage: 4.305–324
@@ -634,6 +655,7 @@ myths:
       - id: arrival-7
         text:
           en: She pulls the rope with little effort, and the goddess follows her.
+          pl: "Klaudia z niewielkim wysiłkiem ciągnie linę, a bogini podąża za nią."
         cites:
           - source: fasti
             passage: "4.305"
@@ -655,6 +677,7 @@ myths:
       - id: arrival-8
         text:
           en: The goddess enters Rome in a waggon drawn by oxen.
+          pl: "Bogini wjeżdża do Rzymu na wozie zaprzężonym w woły."
         cites:
           - source: fasti
             passage: 4.345–346
@@ -675,10 +698,12 @@ myths:
   - id: attis
     title:
       en: The madness of Attis
+      pl: "Szaleństwo Attisa"
     claims:
       - id: attis-1
         text:
           en: In the *Fasti*, Attis, a handsome Phrygian boy, wins the chaste love of the goddess.
+          pl: "W *Fasti* Attis, urodziwy frygijski chłopiec, zdobywa czystą miłość bogini."
         cites:
           - source: fasti
             passage: 4.223–224
@@ -699,6 +724,7 @@ myths:
       - id: attis-2
         text:
           en: She wants him to guard her temple and stay a boy for ever, and he promises.
+          pl: "Kybele chce, by strzegł jej świątyni i na zawsze pozostał chłopcem, a on to obiecuje."
         cites:
           - source: fasti
             passage: 4.223–227
@@ -714,6 +740,7 @@ myths:
       - id: attis-3
         text:
           en: He breaks his promise with the nymph Sagaritis.
+          pl: "Attis łamie tę obietnicę z nimfą Sagaritis."
         cites:
           - source: fasti
             passage: 4.223–230
@@ -733,6 +760,7 @@ myths:
       - id: attis-4
         text:
           en: The angry goddess strikes the tree to which the nymph's life is bound, and the nymph dies.
+          pl: "Rozgniewana bogini uderza w drzewo, z którym związane jest życie nimfy, i nimfa umiera."
         cites:
           - source: fasti
             passage: 4.229–232
@@ -748,6 +776,7 @@ myths:
       - id: attis-5
         text:
           en: Attis goes mad and runs to the top of Mount Dindymus.
+          pl: "Attis popada w szaleństwo i biegnie na szczyt góry Dindymos."
         cites:
           - source: fasti
             passage: 4.233–234
@@ -763,6 +792,7 @@ myths:
       - id: attis-6
         text:
           en: In his madness he castrates himself.
+          pl: "W szaleństwie sam się kastruje."
         cites:
           - source: fasti
             passage: 4.233–243
@@ -785,6 +815,7 @@ myths:
       - id: attis-7
         text:
           en: This, Ovid says, is why the goddess's attendants are eunuchs.
+          pl: "Dlatego, jak mówi Owidiusz, słudzy bogini są eunuchami."
         cites:
           - source: fasti
             passage: 4.183–186
@@ -807,6 +838,7 @@ myths:
       - id: attis-8
         text:
           en: In the *Metamorphoses*, Attis turns into a pine, the tree dear to the goddess.
+          pl: "W *Metamorfozach* Attis zamienia się w sosnę, drzewo miłe bogini."
         cites:
           - source: metamorphoses
             passage: 10.103–105
@@ -821,10 +853,12 @@ myths:
   - id: ships
     title:
       en: The ships that became nymphs
+      pl: "Okręty, które stały się nimfami"
     claims:
       - id: ships-1
         text:
           en: In the *Aeneid*, the goddess gives [[glossary:aeneas|Aeneas]] trees from her grove on Mount Ida for his fleet.
+          pl: "W *Eneidzie* bogini daje [[glossary:aeneas|Eneaszowi]] na budowę floty drzewa ze swojego gaju na górze Ida."
         cites:
           - source: aeneid
             passage: 9.80–89
@@ -852,6 +886,7 @@ myths:
       - id: ships-2
         text:
           en: She asks her son [[jupiter|Jupiter]] that no voyage or storm may overcome the ships.
+          pl: "Prosi swojego syna, [[jupiter|Jowisza]], by tych okrętów nie pokonała żadna podróż ani burza."
         cites:
           - source: aeneid
             passage: 9.82–92
@@ -871,6 +906,7 @@ myths:
       - id: ships-3
         text:
           en: He promises that the ships which survive the voyage will become goddesses of the sea.
+          pl: "Jowisz obiecuje, że okręty, które przetrwają podróż, staną się boginiami morza."
         cites:
           - source: aeneid
             passage: 9.93–103
@@ -886,6 +922,7 @@ myths:
       - id: ships-4
         text:
           en: When Turnus, an enemy of the Trojans, tries to burn the fleet, she keeps the flames away.
+          pl: "Gdy Turnus, wróg Trojan, próbuje spalić flotę, bogini nie dopuszcza do niej płomieni."
         cites:
           - source: aeneid
             passage: 9.57–72
@@ -909,6 +946,7 @@ myths:
       - id: ships-5
         text:
           en: Her voice from the sky sets the ships free.
+          pl: "Jej głos z nieba uwalnia okręty."
         cites:
           - source: aeneid
             passage: 9.111–117
@@ -925,6 +963,11 @@ myths:
             pages: [303]
             quotes:
               - text: "Wy zerwawszy wiązanie, idźcie iuż swobodne, Idźcie, tak rozkazuie matka, Nimfy wodne."
+                shown:
+                  pl:
+                    text: |-
+                      Wy zerwawszy wiązanie, idźcie już swobodne,
+                      Idźcie, tak rozkazuje matka, nimfy wodne.
         check:
           verdict: supported
           date: 2026-12-28
@@ -932,6 +975,7 @@ myths:
       - id: ships-6
         text:
           en: They dive like dolphins and come up as maidens.
+          pl: "Okręty nurkują jak delfiny i wynurzają się jako dziewczęta."
         cites:
           - source: aeneid
             passage: 9.117–122
@@ -946,10 +990,12 @@ myths:
   - id: shared
     title:
       en: Shared myths
+      pl: "Wspólne mity"
     claims:
       - id: shared-1
         text:
           en: Ovid says that the noise of her rites recalls the birth of Jupiter, which is told on the page of [[greek/zeus|Zeus]].
+          pl: "Owidiusz mówi, że zgiełk obrzędów Kybele przypomina o narodzinach Jowisza; można o nich przeczytać na stronie [[greek/zeus|Zeusa]]."
         cites:
           - source: fasti
             passage: 4.191–214
@@ -979,10 +1025,12 @@ variants:
     of: s1
     title:
       en: A king's daughter
+      pl: "Córka króla"
     claims:
       - id: v-mortal-1
         text:
           en: Smith's *Dictionary* reports a story in which Cybele is the abandoned daughter of Maeon, a king of Phrygia.
+          pl: "*Słownik* Smitha przytacza opowieść, w której Kybele jest porzuconą córką Meona, króla Frygii."
         cites:
           - source: smith
             passage: Atys
@@ -997,6 +1045,7 @@ variants:
       - id: v-mortal-2
         text:
           en: She secretly marries Attis, her father has him killed, and later an oracle commands divine honours for her.
+          pl: "Potajemnie poślubia Attisa, jej ojciec każe go zabić, a później wyrocznia nakazuje oddawać Kybele cześć boską."
         cites:
           - source: smith
             passage: Atys
@@ -1016,6 +1065,7 @@ sections:
       - id: worship-1
         text:
           en: According to Smith's *Dictionary*, her temple stood on the Palatine, a hill in Rome.
+          pl: "Według *Słownika* Smitha świątynia Kybele stała na Palatynie, wzgórzu w Rzymie."
         cites:
           - source: smith
             passage: Rhea
@@ -1038,6 +1088,7 @@ sections:
       - id: worship-4
         text:
           en: Smith adds that M. Junius Brutus dedicated it in 191 BC.
+          pl: "Smith dodaje, że w 191 r. p.n.e. poświęcił ją M. Juniusz Brutus."
         cites:
           - source: smith
             passage: Brutus
@@ -1060,6 +1111,7 @@ sections:
       - id: worship-2
         text:
           en: Ovid writes that Metellus built it with the copper coins of the people.
+          pl: "Owidiusz pisze, że Metellus zbudował ją za miedziane monety ludu."
         cites:
           - source: fasti
             passage: 4.350–352
@@ -1075,6 +1127,7 @@ sections:
       - id: worship-3
         text:
           en: Her priests were called Galli, after the Gallus, Ovid says, a river whose water drives people mad.
+          pl: "Jej kapłanów nazywano gallami, a według Owidiusza nazwa ta pochodzi od Gallusa, rzeki, której woda doprowadza ludzi do szaleństwa."
         cites:
           - source: fasti
             passage: 4.361–366
@@ -1098,6 +1151,7 @@ sections:
       - id: festivals-1
         text:
           en: Her festival, the Megalesia, was held in April with games and plays.
+          pl: "Jej święto, Megalezja, obchodzono w kwietniu, urządzając igrzyska i przedstawienia teatralne."
         cites:
           - source: fasti
             passage: 4.85–90
@@ -1127,6 +1181,7 @@ sections:
       - id: festivals-2
         text:
           en: Her attendants carried the goddess through the city, with drums, cymbals and a flute.
+          pl: "Słudzy nieśli boginię przez miasto przy dźwiękach bębnów, cymbałów i fletu."
         cites:
           - source: fasti
             passage: 4.181–190
@@ -1142,6 +1197,7 @@ sections:
       - id: festivals-3
         text:
           en: People invited one another to feasts, hoping for the luck the goddess had in changing her home.
+          pl: "Ludzie zapraszali się nawzajem na uczty, licząc na takie szczęście, jakie miała bogini, gdy zmieniła siedzibę."
         cites:
           - source: fasti
             passage: 4.353–356
@@ -1158,8 +1214,16 @@ checked:
   en:
     date: 2026-12-28
     fingerprint: sha256:c1abba5ef7ce20f5d2da8e9fffefb01fc209fa9bdeb5def8628cc5927132a486
+  pl:
+    date: 2026-12-28
+    fingerprint: sha256:39375dde93a9f7149108960e13dd2792a17f15b4dad489f1d3076900757d4847
+    of: sha256:9c5d948a16a41585278ff00c298760ac31a515db61ca61ae9d1e350efb464e2a
 approvals:
   en:
     by: checks
     date: 2026-12-28
     fingerprint: sha256:c1abba5ef7ce20f5d2da8e9fffefb01fc209fa9bdeb5def8628cc5927132a486
+  pl:
+    by: checks
+    date: 2026-12-28
+    fingerprint: sha256:39375dde93a9f7149108960e13dd2792a17f15b4dad489f1d3076900757d4847
