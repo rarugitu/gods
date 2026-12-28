@@ -305,6 +305,16 @@ function start(form) {
     return title.textContent;
   };
 
+  /**
+   * Hides the comparison or the button. What is hidden loses the focus: true
+   * when it had it, so that the reader is given another place.
+   */
+  const hide = (part) => {
+    const held = part.contains(document.activeElement);
+    part.hidden = true;
+    return held;
+  };
+
   let turn = 0;
   /** True when a link was followed: the reader goes on at the comparison. */
   let followed = false;
@@ -324,12 +334,9 @@ function start(form) {
     }
     const goThere = followed;
     followed = false;
-    // The button stays while the pages load: hidden, it would lose the focus.
-    const atRetry = retry.contains(document.activeElement);
     if (keys.length < 2) {
-      retry.hidden = true;
-      if (atRetry) choices[0].focus();
-      comparison.hidden = true;
+      const held = [hide(retry), hide(comparison)].includes(true);
+      if (held) choices[0].focus();
       document.title = pageTitle;
       say(status.dataset.choose);
       return;
@@ -350,10 +357,11 @@ function start(form) {
     } catch {
       await heard;
       if (own !== turn) return;
-      comparison.hidden = true;
+      const held = hide(comparison);
       document.title = pageTitle;
       say(status.dataset.failed);
       retry.hidden = false;
+      if (held) retry.querySelector("button").focus();
       return;
     } finally {
       clearTimeout(slow);
@@ -361,7 +369,9 @@ function start(form) {
     // Someone else was chosen in the meantime.
     if (own !== turn) return;
     const names = fillIn(pages);
-    retry.hidden = true;
+    // The button stays while the pages load, so the reader may have come to
+    // it, or left it, since.
+    const atRetry = hide(retry);
     comparison.hidden = false;
     document.title = `${names} – ${pageTitle}`;
     say(fill(status.dataset.shown, { names }), true);
@@ -408,8 +418,9 @@ function start(form) {
     choices[0]?.focus();
   });
   retry.querySelector("button").addEventListener("click", () => {
-    // The button goes away when the pages come.
-    followed = true;
+    // Safari gives a clicked button no focus. With it, the reader goes on at
+    // the comparison, unless they have left the button before the pages come.
+    retry.querySelector("button").focus();
     void show();
   });
   form.addEventListener("submit", (event) => event.preventDefault());

@@ -389,6 +389,55 @@ test("Back from a failure does not lose the focus with the button", async ({
   await expect(page.getByLabel("First god")).toBeFocused();
 });
 
+test("the focus follows the reader who moves while the pages load", async ({
+  page,
+}) => {
+  await page.route("**/en/roman/jupiter/", (route) => route.abort());
+  await page.goto(`en/compare/${state("greek/zeus", "roman/jupiter")}`);
+  const retry = page.getByRole("button", { name: "Try again" });
+  const title = page.locator("[data-title]");
+  await expect(retry).toBeVisible();
+  let answer = () => {};
+  const slowly = async (path: string) => {
+    const wait = new Promise<void>((resolve) => (answer = resolve));
+    await page.route(path, async (route) => {
+      await wait;
+      await route.continue();
+    });
+  };
+
+  // To the button, after another god was chosen: it goes when they come.
+  await slowly("**/en/norse/thor/");
+  await page.getByLabel("Second god").selectOption("norse/thor");
+  await retry.focus();
+  answer();
+  await expect(title).toHaveText("Zeus and Thor");
+  await expect(retry).toBeHidden();
+  await expect(title).toBeFocused();
+
+  // And away from it: nothing pulls the reader back.
+  await page.getByLabel("Second god").selectOption("roman/jupiter");
+  await expect(retry).toBeVisible();
+  await page.unroute("**/en/roman/jupiter/");
+  await slowly("**/en/roman/jupiter/");
+  await retry.click();
+  await page.getByLabel("Third god").focus();
+  answer();
+  await expect(title).toHaveText("Zeus and Jupiter");
+  await expect(page.getByLabel("Third god")).toBeFocused();
+});
+
+test("Back to the empty page does not lose the focus with the comparison", async ({
+  page,
+}) => {
+  await page.goto("en/compare/");
+  await page.getByRole("link", { name: "Zeus and Jupiter" }).click();
+  await expect(page.locator("[data-title]")).toBeFocused();
+  await page.goBack();
+  await expect(comparison(page)).toBeHidden();
+  await expect(page.getByLabel("First god")).toBeFocused();
+});
+
 test("Compare is printed without grids that lose what a page cuts", async ({
   page,
 }) => {
