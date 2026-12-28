@@ -573,6 +573,35 @@ test("in forced colours the marks of the round differ in shape", async ({
   expect(new Set(shapes.values()).size).toBe(4);
 });
 
+test("in forced colours the cross is drawn, and the score covers no heading", async ({
+  page,
+}) => {
+  const path = "en/quiz/greek/";
+  await page.emulateMedia({ forcedColors: "active", colorScheme: "dark" });
+  for (const width of [390, 1280]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto(path);
+    const entries = await answersOf(page, path);
+    const { entry } = await current(page, entries);
+    await (await option(page, entry.right, false)).button.click();
+    const cross = await page.locator(".quiz-wrong").evaluate((mark) => {
+      const { backgroundImage, color } = getComputedStyle(mark, "::before");
+      return { drawn: backgroundImage !== "none", color };
+    });
+    expect(cross).toEqual({ drawn: true, color: "rgb(255, 255, 255)" });
+
+    await page.goto(path);
+    await play(page, entries, [1]);
+    // The browser lays a field behind the whole height of the letters.
+    const [bottom, top] = await page.evaluate(() => [
+      document.querySelector("h1")?.getBoundingClientRect().bottom ?? 0,
+      document.querySelector(".quiz-score span")?.getBoundingClientRect().top ??
+        0,
+    ]);
+    expect(top, `at ${width} px`).toBeGreaterThanOrEqual(bottom ?? 0);
+  }
+});
+
 test("an answer and the result are printed without grids that lose what a page cuts", async ({
   page,
 }) => {

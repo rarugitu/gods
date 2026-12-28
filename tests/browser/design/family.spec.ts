@@ -25,6 +25,44 @@ for (const { code } of languages) {
       }
     });
 
+    test(`${path} has room for whole names from left to right`, async ({
+      page,
+    }) => {
+      // The narrowest window of this layout, one between, and the widest page.
+      for (const width of [1168, 1200, 1280]) {
+        await page.setViewportSize({ width, height: 800 });
+        await page.goto(path);
+        await page.evaluate(() => document.fonts.ready);
+        const faults = await page.locator(".tree").evaluate((tree) => {
+          const edge = tree.getBoundingClientRect().right + 1;
+          const names = tree.querySelectorAll(
+            ".tree-name a, .tree-name .god, .tree-names span, .tree-caption",
+          );
+          return [...names].flatMap((name) => {
+            const out = name.getBoundingClientRect().right > edge;
+            const text = document.createTreeWalker(name, NodeFilter.SHOW_TEXT);
+            let cut = false;
+            for (let node = text.nextNode(); node; node = text.nextNode()) {
+              for (const word of (node.textContent ?? "").matchAll(/\S+/g)) {
+                const range = document.createRange();
+                range.setStart(node, word.index);
+                range.setEnd(node, word.index + word[0].length);
+                // A word with a hyphen may go on in the next line.
+                if (range.getClientRects().length > 1 && !/-/.test(word[0]))
+                  cut = true;
+              }
+            }
+            return out || cut ? [name.textContent?.trim() ?? ""] : [];
+          });
+        });
+        expect(faults, `at ${width} px`).toEqual([]);
+        expect(
+          await page.evaluate(() => document.documentElement.scrollWidth),
+          `at ${width} px`,
+        ).toBeLessThanOrEqual(width);
+      }
+    });
+
     for (const width of [390, 1280]) {
       test(`${path} has no WCAG A or AA violation at ${width} px`, async ({
         page,

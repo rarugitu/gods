@@ -228,8 +228,23 @@
   border-bottom: 4px dotted var(--accent);
 }
 
-/* Forced colours leave one colour for all: the lines differ in shape. */
+/* Forced colours leave one colour for all: the lines differ in shape. They
+   also drop the gradients the cross is drawn with, and lay a field behind
+   every line of text: that of the large score would cover the heading. */
 @media (forced-colors: active) {
+  .quiz-mark.quiz-wrong::before {
+    forced-color-adjust: none;
+    color: CanvasText;
+  }
+
+  .quiz-option .quiz-mark.quiz-wrong::before {
+    color: ButtonText;
+  }
+
+  .page .quiz-score {
+    padding-top: var(--space-4);
+  }
+
   .quiz-progress [data-state="open"] {
     border-bottom-width: 1px;
   }

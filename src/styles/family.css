@@ -159,6 +159,15 @@
     align-items: flex-start;
   }
 
+  /* Deep in the tree the columns before give way, not the words of the last. */
+  .tree .tree-place > * {
+    min-width: min-content;
+  }
+
+  .tree-source {
+    overflow-wrap: break-word;
+  }
+
   .tree-person {
     flex: 0 1 auto;
     max-width: 13rem;

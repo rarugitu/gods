@@ -35,13 +35,16 @@
   gap: var(--space-3);
 }
 
-.compare-heads {
+.page .compare-heads {
   grid-auto-columns: minmax(0, 1fr);
   grid-auto-flow: column;
   grid-template-columns: none;
+  padding: 0;
+  list-style: none;
 }
 
-.compare-head {
+.page .compare-head {
+  margin: 0;
   border-top: 3px solid var(--accent);
 }
 
@@ -196,7 +199,7 @@
     grid-column: 2;
   }
 
-  .compare-heads {
+  .page .compare-heads {
     padding-left: calc(13rem + var(--space-4));
   }
 
@@ -244,6 +247,10 @@
   .pairings > * + *,
   .pairing-groups > * + *,
   .pairing-groups section > * + * {
+    margin-top: var(--space-3);
+  }
+
+  .page .compare-heads {
     margin-top: var(--space-3);
   }
 
