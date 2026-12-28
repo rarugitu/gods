@@ -259,7 +259,7 @@ The new pages (groups in italics):
 Notes on the material, 2026-12-28 (3,200 passages in 319 files, 20 to 187 for a page):
 
 - **Thinnest:** Honir, Gefjon, Ull, Anna Perenna, Flora. No note read says that Saxo's Oller is Ull, so his story does not belong on Ull's page; if the page stays too thin, Sif takes its place (her passages stand in `evidence/norse/asynjur`).
-- **Min** has worship, a festival and a description, but no story of his own: the page says so.
+- **Min** has worship, a festival and a description, but no story of his own. No listed source says so in words, so his page does not either; it tells of his journey with Osiris.
 - **Khonsu:** Müller's note 21 (p. 404) takes back the symbol in `khonsu/mueller.yaml` `m132`: it is not used.
 - **Quirinus is Romulus** by Ovid and by the editors' indexes, never by Livy's own words.
 - **Partly read:** the scattered hits in Smith and in Budge's *Gods of the Egyptians*, and the editors' notes. Their silence alone never makes a field "not known".
