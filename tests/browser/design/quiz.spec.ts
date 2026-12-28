@@ -533,6 +533,28 @@ test("the second of two quick taps does nothing, though the browser gives two si
   await expect(verdict(page)).toBeVisible();
 });
 
+test("a tap made while a slow device was drawing does nothing", async ({
+  page,
+}) => {
+  await page.goto("en/quiz/greek/");
+  await page.waitForTimeout(600);
+  await page.evaluate(async () => {
+    const made = () => [
+      new PointerEvent("pointerdown", { bubbles: true, pointerType: "touch" }),
+      new MouseEvent("click", { bubbles: true, cancelable: true, detail: 1 }),
+    ];
+    // Both taps are made now; the second is handled long after the change.
+    const [first, second] = [made(), made()];
+    for (const event of first)
+      document.querySelector(".quiz-option")?.dispatchEvent(event);
+    await new Promise((resolve) => setTimeout(resolve, 700));
+    for (const event of second)
+      document.querySelector(".quiz-next button")?.dispatchEvent(event);
+  });
+  await expect(page.locator(".quiz-level")).toContainText("Question 1 of 10");
+  await expect(verdict(page)).toBeVisible();
+});
+
 test("the room above the quiz is the one the design gives it", async ({
   page,
 }) => {

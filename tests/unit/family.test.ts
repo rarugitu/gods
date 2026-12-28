@@ -646,6 +646,62 @@ test("two versions that one page keeps apart are never one", () => {
   }
 });
 
+test("versions of a child whose own page names no parents stay two", () => {
+  inEveryOrder(
+    {
+      a: [
+        { kind: "consort", to: "b" },
+        {
+          id: "alone",
+          kind: "child",
+          to: "d",
+          otherParent: "none",
+          variant: "alone",
+        },
+        {
+          id: "two",
+          kind: "child",
+          to: "d",
+          otherParent: "consort-b",
+          variant: "two",
+        },
+      ],
+      b: [
+        { kind: "consort", to: "a" },
+        { kind: "child", to: "d", otherParent: "consort-a", variant: "v" },
+      ],
+    },
+    ["a none > d ~", "a+b > d ~"],
+  );
+});
+
+test("two versions with the same parents are one birth", () => {
+  // They differ in something else: how the birth came about.
+  inEveryOrder(
+    {
+      a: [],
+      d: [
+        { id: "p1", kind: "parent", to: "a", variant: "v1" },
+        { id: "p2", kind: "parent", to: "a", variant: "v2" },
+      ],
+    },
+    ["a > d ~"],
+  );
+  inEveryOrder(
+    {
+      a: ["x", "y"].map((variant) => ({
+        id: variant,
+        kind: "child",
+        to: "d",
+        otherParent: "unknown",
+        variant,
+      })),
+      d: [{ kind: "parent", to: "a", variant: "v" }],
+    },
+    ["a unknown > d ~"],
+  );
+});
+
 test("siblings have a parent in common though the link to it is cut", () => {
   const family = familyFrom({
     a: [
@@ -677,6 +733,14 @@ test("the site keeps every version of a page apart, with its own sources", () =>
       (page) => page.pantheon === pantheon,
     );
     const { births } = familyOf(site, pantheon, pages);
+    // No birth is there twice: the tree and its text would both double it.
+    const drawn = births.map(({ child, parents, version }) =>
+      JSON.stringify([child, [...parents].sort(), version === null]),
+    );
+    assert.deepEqual(
+      drawn.filter((birth, index) => drawn.indexOf(birth) !== index),
+      [],
+    );
     for (const page of pages) {
       const versions = new Map<string, string[]>();
       for (const entry of page.relatives ?? []) {

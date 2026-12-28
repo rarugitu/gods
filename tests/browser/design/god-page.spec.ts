@@ -144,7 +144,20 @@ for (const width of [320, 390, 960, 1280]) {
             [...range.getClientRects()].map((line) => line.top),
           ).size;
           // "Lares and Penates" may break between its words, no word may.
-          return lines <= name.split(" ").length &&
+          const node = heading.firstChild;
+          let end = 0;
+          const whole = name.split(" ").every((word) => {
+            const start = name.indexOf(word, end);
+            end = start + word.length;
+            const part = document.createRange();
+            part.setStart(node ?? heading, start);
+            part.setEnd(node ?? heading, end);
+            return (
+              new Set([...part.getClientRects()].map((line) => line.top))
+                .size === 1
+            );
+          });
+          return whole &&
             text.right <= box.right + 0.5 &&
             text.right <= document.documentElement.clientWidth
             ? []

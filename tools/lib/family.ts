@@ -164,6 +164,7 @@ function equalParents(a: OpenBirth, b: OpenBirth): boolean {
 /**
  * True when one page tells the two as different versions: "Night alone" and
  * "Night with Erebus" stay two, though the one names nobody the other does not.
+ * Of two that name the same parents this does not count: they are one birth.
  */
 function toldApart(a: OpenBirth, b: OpenBirth): boolean {
   return a.versions.some((one) =>
@@ -185,7 +186,7 @@ function addBirth(
       other.child === birth.child &&
       (other.version === null) === (birth.version === null) &&
       match(other, birth) &&
-      !toldApart(other, birth),
+      (equalParents(other, birth) || !toldApart(other, birth)),
   );
   const same =
     fitting.find((other) => equalParents(other, birth)) ?? fitting[0];
@@ -234,7 +235,9 @@ function settle(told: readonly OpenBirth[]): OpenBirth[] {
       addBirth(births, birth);
     }
   }
-  // The page of the child first: it says which versions there are.
+  // The page of the child first: it says which versions there are. Then those
+  // with both parents: one parent alone must not take the place of the two.
+  variants.sort((a, b) => b.edges.length - a.edges.length);
   for (const standing of STANDINGS) {
     for (const birth of variants) {
       if (birth.standing === standing) addBirth(births, birth);

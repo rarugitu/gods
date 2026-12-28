@@ -67,21 +67,26 @@ function start(root) {
   const levelName = (question) =>
     question.element.querySelector("[data-level-name]").textContent.trim();
 
-  /** When what stands under the pointer last changed. */
+  /**
+   * When what stands under the pointer was last changed, all of it: on the
+   * clock of the events, so a tap made while a slow device was drawing is
+   * older.
+   */
   let changed = 0;
 
   /** Shows a part of the round in the place of the one before. */
   const show = (section, heading, moves) => {
-    changed = Date.now();
     root.replaceChildren(section);
     root.dataset.ready = "";
-    if (!moves) return;
-    heading.focus({ preventScroll: true });
-    window.scrollTo({ top: 0 });
-    // Large text and a small window: the header would fill it.
-    if (heading.getBoundingClientRect().bottom > window.innerHeight) {
-      section.scrollIntoView();
+    if (moves) {
+      heading.focus({ preventScroll: true });
+      window.scrollTo({ top: 0 });
+      // Large text and a small window: the header would fill it.
+      if (heading.getBoundingClientRect().bottom > window.innerHeight) {
+        section.scrollIntoView();
+      }
     }
+    changed = performance.now();
   };
 
   /** One mark for each question; the words are in the verdict and the result. */
@@ -167,7 +172,6 @@ function start(root) {
     const choose = (chosen) => {
       if (section.dataset.answered !== undefined) return;
       section.dataset.answered = "";
-      changed = Date.now();
       const own = options.find((option) => option.button === chosen);
       const given = [
         ...answers,
@@ -226,6 +230,7 @@ function start(root) {
       const box = answer.getBoundingClientRect();
       const below = box.bottom + 16 - window.innerHeight;
       if (below > 0) window.scrollBy({ top: Math.min(below, box.top - 16) });
+      changed = performance.now();
     };
 
     show(section, heading, moves);
@@ -360,7 +365,7 @@ function start(root) {
     "click",
     (event) => {
       const unseen =
-        tapped && event.detail > 0 && Date.now() - changed < UNSEEN;
+        tapped && event.detail > 0 && event.timeStamp - changed < UNSEEN;
       if (event.detail < 2 && !unseen) return;
       event.preventDefault();
       event.stopPropagation();
