@@ -4,6 +4,8 @@
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 
+import { refKey } from "../../../tools/lib/content-rules-relations.ts";
+import { loadContent } from "../../../tools/lib/content.ts";
 import { expectNoViolations, expectPageFrame } from "../a11y.ts";
 import { languages } from "../site.ts";
 
@@ -350,6 +352,25 @@ test.describe("without scripts", () => {
     await page.goto("en/compare/");
     await expect(page.locator("[data-without]")).toBeVisible();
     await expect(page.locator("form[data-compare]")).toBeHidden();
-    await expect(page.locator("[data-pair]")).toHaveCount(23);
+    // Every two gods with pages whom the page of either calls
+    // counterparts, once.
+    const recorded = new Set<string>();
+    const { gods } = loadContent(process.cwd());
+    for (const god of gods.values()) {
+      for (const { kind, ref } of god.relatives ?? []) {
+        const other = refKey(ref, god.pantheon);
+        if (kind === "counterpart" && other !== null && gods.has(other))
+          recorded.add([god.key, other].sort().join(" "));
+      }
+    }
+    expect(recorded.size).toBeGreaterThan(20);
+    const shown = await page
+      .locator("[data-pair]")
+      .evaluateAll((items) =>
+        items.map((item) => item.getAttribute("data-pair") ?? ""),
+      );
+    expect(
+      shown.map((pair) => pair.split(" ").sort().join(" ")).sort(),
+    ).toEqual([...recorded].sort());
   });
 });
